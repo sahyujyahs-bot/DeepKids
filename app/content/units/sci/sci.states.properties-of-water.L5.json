@@ -1,0 +1,693 @@
+{
+ "id": "sci.states.properties-of-water.L5",
+ "title": "Properties of water: why water boils so late, swells as it freezes and has a skin",
+ "level": 5,
+ "summary": {
+  "text": "Nearly every liquid shrinks as it freezes, and its solid sinks. Water swells, and ice floats. Why is the most common liquid on Earth the one that breaks the rule? In this lesson you freeze water beside coconut oil and measure what each one does. Then you go down to the water molecule, whose two electric sides explain the high boiling point, the swelling ice and the skin on a drop.",
+  "art": "Two small steel tumblers side by side after freezing: one with a hump of ice above a marked line, one with solid white coconut oil dipped below its line."
+ },
+ "intro": {
+  "hook": "Drop an ice cube into a glass of water. The cube floats. Now think of a steel spoon in a pot of melted steel, or a lump of solid ghee in melted ghee. They sink. So why does ice float?",
+  "text": "A solid is usually heavier than the same amount of its own liquid, so it sinks. Ice does the opposite, and we are so used to it that we never ask why. Today you will test what water does as it freezes, and compare it with coconut oil. Then you will look for the cause inside the smallest piece of water there is.",
+  "art": "A glass of water with a floating ice cube beside a small bowl of melted ghee with a solid lump of ghee resting at the bottom."
+ },
+ "outcomes": [
+  "I can say what a water molecule is made of, and why water molecules cling to each other.",
+  "I can explain why water boils at a much higher temperature than other substances with molecules of its size.",
+  "I can explain how air pressure changes the boiling point, on a mountain and in a pressure cooker.",
+  "I can explain why water swells by about 9 per cent as it freezes, and why ice floats.",
+  "I can explain why a lake freezes from the top, using the fact that water is heaviest at 4 degrees Celsius.",
+  "I can explain surface tension with molecules, and say what soap does to it.",
+  "I can measure how water and coconut oil change in size as they freeze, and say what the test cannot tell me.",
+  "I can describe one question about water that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "Water is made of molecules, and each one is two hydrogen atoms joined to one oxygen atom",
+   "status": "defined",
+   "definition": "An atom is the smallest piece of a simple substance such as hydrogen or oxygen. A molecule is a group of atoms joined together. A water molecule is one oxygen atom with two hydrogen atoms, written H2O.",
+   "description": "Cut a drop of water in half, and in half again. You would have to cut about seventy times before you reached a piece that cannot be cut and still be water. That piece is a water molecule. It has one atom of oxygen and two atoms of hydrogen. The three are not in a straight line. The two hydrogen atoms sit on one side, like two ears on a round head. One small drop holds more than a thousand billion billion of these molecules. Everything water does comes from what these molecules do to each other.",
+   "examples": [
+    "Hydrogen alone is a very light gas. Oxygen alone is the gas we breathe in. Joined as H2O, they make a liquid that is like neither.",
+    "A molecule of water is about a third of a millionth of a millimetre across."
+   ],
+   "one_view": "That water is H2O with a bent shape has been measured in many ways for over a hundred years. Older views of water as a basic element are given in the last card.",
+   "art": "A zoom from a drop on a leaf into one water molecule: a larger red ball with two smaller white balls on one side, set at a wide angle.",
+   "context": "This card names the smallest piece of water, because every property in this lesson is explained by it."
+  },
+  {
+   "concept": "A water molecule has a slightly positive side and a slightly negative side, so water molecules cling to each other",
+   "status": "defined",
+   "definition": "A hydrogen bond is the pull between the slightly positive hydrogen side of one water molecule and the slightly negative oxygen side of another.",
+   "description": "Rub a plastic comb on dry hair, and it picks up bits of paper. The comb has gained electric charge. Charge comes in two kinds, positive and negative, and the two kinds attract each other. Inside a water molecule, the oxygen atom draws the shared charge towards itself. So the oxygen side is slightly negative and the hydrogen side is slightly positive. The hydrogen side of one molecule is attracted to the oxygen side of the next. This pull is called a hydrogen bond. It is much weaker than the joins inside a molecule. In liquid water each bond lasts about a millionth of a millionth of a second, then breaks and forms again with a new neighbour.",
+   "examples": [
+    "Water drops on a steel plate pull themselves into beads. A drop of kerosene, whose molecules have no charged sides, spreads out flat.",
+    "Each water molecule can hold up to four neighbours at once: two by its hydrogen atoms and two by its oxygen atom."
+   ],
+   "perspectives": [
+    {
+     "who": "Wendell Latimer and Worth Rodebush, chemists in California, in 1920",
+     "explanation": "They proposed that a hydrogen atom can sit between two molecules and hold them together, and that this explains why water behaves so unlike its chemical relatives."
+    },
+    {
+     "who": "Elangannan Arunan of the Indian Institute of Science, Bengaluru, and an international panel of chemists, in 2011",
+     "explanation": "By 2011 chemists had found hydrogen bonds of many strengths in many substances, and the old wording no longer fitted. Arunan led the panel that wrote the definition chemists now use. So even a basic term in chemistry was rewritten as evidence grew."
+    }
+   ],
+   "art": "Five water molecules, each with a plus sign on its hydrogen side and a minus sign on its oxygen side, joined by dotted lines from plus to minus.",
+   "context": "This card gives the one cause behind water's odd behaviour: its molecules attract each other by their charged sides."
+  },
+  {
+   "concept": "Because its molecules cling, water boils at a far higher temperature than its size predicts",
+   "status": "defined",
+   "definition": "The boiling point is the temperature at which bubbles of vapour form all through a liquid. For water at sea level it is 100 degrees Celsius.",
+   "description": "To boil, molecules must break free of their neighbours and fly off as a gas. Small, light molecules usually break free easily. Methane, the gas in cooking pipelines, has molecules about as heavy as water's. It boils at minus 162 degrees Celsius. Hydrogen sulphide, water's closest chemical relative, boils at minus 60. By that pattern water should boil at about minus 80, and be a gas on a hot day and on a cold day. Water boils at 100 degrees. The hydrogen bonds have to be broken first, and that takes a great deal of heat. This is why the Earth has seas.",
+   "examples": [
+    "Ammonia, another small molecule, boils at minus 33 degrees Celsius. It clings too, but less strongly than water.",
+    "A pot of water on a stove stays at 100 degrees while it boils, however high the flame. The extra heat goes into pulling molecules apart."
+   ],
+   "one_view": "These boiling points are measured values, and chemists agree that hydrogen bonds explain the gap.",
+   "art": "A thermometer scale from minus 180 to 120 degrees with methane, hydrogen sulphide, ammonia and water marked at their boiling points, water far above the rest.",
+   "context": "This card uses the clinging of molecules to explain the first property: water's high boiling point."
+  },
+  {
+   "concept": "The marks 0 and 100 on the Celsius scale were chosen from water",
+   "status": "defined",
+   "definition": "The Celsius scale sets the freezing point of water near 0 and its boiling point at sea level near 100, with 100 equal steps between them.",
+   "description": "The number 100 is not a fact about nature. It is a mark that people placed. In 1742 the Swedish astronomer Anders Celsius divided the gap between freezing and boiling water into 100 steps. He put 100 at freezing and 0 at boiling. The scale was turned the other way up within a few years. Water was chosen because it is everywhere and behaves the same in every country. Other scales give other numbers for the same two events. So ask of any temperature: on whose scale?",
+   "examples": [
+    "On the Fahrenheit scale, used in the United States, water freezes at 32 and boils at 212.",
+    "On the Kelvin scale, used by scientists, water freezes at about 273 and boils at about 373.",
+    "A fever thermometer in India may show 98.6 or 37 for the same healthy body."
+   ],
+   "perspectives": [
+    {
+     "who": "Anders Celsius, 1742, and the makers of thermometers after him",
+     "explanation": "A scale should hang on two events that anyone can repeat at home. Freezing and boiling water are the easiest two."
+    },
+    {
+     "who": "The General Conference on Weights and Measures, in 2019",
+     "explanation": "Water's boiling point shifts with air pressure and with what is dissolved in it. So the world's measuring body now fixes temperature by a constant of nature. On today's scale, pure water at sea level boils at about 99.97 degrees."
+    }
+   ],
+   "art": "Three thermometers side by side marked Celsius, Fahrenheit and Kelvin, with one dotted line across all three at freezing and another at boiling.",
+   "context": "This card shows that the famous numbers for water are human choices built on water's behaviour."
+  },
+  {
+   "concept": "The boiling point falls on a mountain and rises in a pressure cooker",
+   "status": "defined",
+   "definition": "Water boils when its vapour can push back against the pressure of the air above it. Lower pressure means a lower boiling point, and higher pressure means a higher one.",
+   "description": "Air presses down on the water in a pot. To form a bubble, the vapour inside the water must push as hard as the air does. On a mountain there is less air above, so the vapour wins at a lower temperature. The boiling point drops by about 1 degree for every 300 metres you climb. A pressure cooker does the reverse. Its sealed lid traps steam, and the pressure inside rises to about twice that of the room. Water in it boils at about 120 degrees, so dal and rice cook in a third of the time. A grown-up always handles a cooker.",
+   "examples": [
+    "In Leh, about 3,500 metres up, water boils at about 88 degrees Celsius. Rice takes longer to cook there, which is why cookers are common in Ladakh homes.",
+    "On top of Mount Everest water would boil at about 70 degrees, which is not hot enough to cook an egg hard in the usual time.",
+    "In Bengaluru, about 900 metres up, water boils at about 97 degrees."
+   ],
+   "one_view": "The link between pressure and boiling point is measured exactly and used daily in kitchens and factories.",
+   "art": "Three pots: one on a mountain marked 88 degrees, one at the seaside marked 100, and a pressure cooker marked 120, with air arrows of different thickness pressing down.",
+   "context": "This card shows that 100 degrees holds only at sea level, and explains the pressure cooker."
+  },
+  {
+   "concept": "Water freezes at 0 degrees Celsius, but very clean, still water can stay liquid well below that",
+   "status": "defined",
+   "definition": "The freezing point is the temperature at which a liquid turns solid. Supercooled water is liquid water that is below 0 degrees Celsius.",
+   "description": "At 0 degrees, ice and water can sit together without either one winning. Take heat away, and more ice forms. Add heat, and more ice melts. But ice needs a place to begin. The first few molecules must lock into the ice pattern, usually on a speck of dust or a scratch. In very clean, still water with no such starting place, the liquid can be cooled to minus 10 or minus 20 degrees. Tiny clean drops in clouds stay liquid down to about minus 40. Touch supercooled water, or drop in a grain of ice, and it freezes in seconds.",
+   "examples": [
+    "Salt gets in the way of the ice pattern. Sea water freezes at about minus 2 degrees Celsius.",
+    "A sealed bottle of clean drinking water left in a freezer for about two hours sometimes stays liquid, and turns to slush when it is knocked.",
+    "A home freezer is kept at about minus 18 degrees."
+   ],
+   "one_view": "Freezing points and supercooling are measured facts. Why water behaves strangely when it is deeply supercooled is argued over, and a later card gives that debate.",
+   "art": "A beaker at 0 degrees with ice and water together, and beside it a clear bottle marked minus 10 degrees turning to slush from the point where a finger taps it.",
+   "context": "This card gives the freezing point, and shows that freezing needs a starting place as well as cold."
+  },
+  {
+   "concept": "Water swells by about 9 per cent when it freezes, because its molecules lock into open six-sided rings",
+   "status": "defined",
+   "definition": "In ice, each water molecule is held by four neighbours in a fixed pattern of six-sided rings. The pattern has more empty space in it than liquid water has.",
+   "description": "In liquid water the molecules tumble, and they can crowd close. As water freezes, the hydrogen bonds stop breaking. Each molecule ends up holding four neighbours at arm's length, in fixed directions. The result is a pattern of six-sided rings with a hole in the middle of each ring. Ordered this way, the molecules take up more room than they did in the crowd. Ten litres of water become almost eleven litres of ice. Nearly every other substance does the reverse, and shrinks as it turns solid. Only a few others swell, among them silicon and the metal bismuth.",
+   "examples": [
+    "Every snowflake has six arms or six sides, because the rings in ice are six-sided.",
+    "A full plastic bottle of water left in the freezer bulges, and may split. Never freeze a full glass bottle.",
+    "Coconut oil in a steel bowl in the freezer sinks into a dip in the middle as it sets, because it shrinks."
+   ],
+   "one_view": "The pattern of ice has been mapped with X-rays since the 1920s, and the 9 per cent swelling is measured.",
+   "art": "Left: water molecules crowded close in a jumble. Right: the same number of molecules in a honeycomb of six-sided rings, filling a larger box.",
+   "context": "This card explains the second property: ice takes more room than the water it came from."
+  },
+  {
+   "concept": "Ice floats, with about nine-tenths of it under the water",
+   "status": "defined",
+   "definition": "Density is how much matter is packed into a given space. Ice is less dense than liquid water, so it floats on water.",
+   "description": "The last card showed that freezing spreads the same molecules over more space. So a litre of ice has fewer molecules in it than a litre of water. A litre of water has a mass of 1,000 grams. A litre of ice has about 917 grams. The lighter litre floats on the heavier one. The numbers also say how high it floats. About 917 parts in every 1,000 lie below the water line. That is roughly nine-tenths below and one-tenth above. Compare it with other solids in their own liquids, and you see how rare this is.",
+   "examples": [
+    "An iceberg shows only its top tenth. Ships must keep far away, because the hidden part spreads wide.",
+    "Solid ghee sinks in melted ghee, and solid candle wax sinks in melted wax.",
+    "Seals and polar bears in the Arctic rest, hunt and raise their young on floating sea ice."
+   ],
+   "one_view": "The densities are measured, and floating follows from them directly.",
+   "art": "An iceberg cut by the water line, with a small tenth above and nine-tenths below, and a scale bar on the side.",
+   "context": "This card turns the swelling of ice into its best-known result: ice floats."
+  },
+  {
+   "concept": "Water is heaviest at 4 degrees Celsius, so a lake freezes from the top down",
+   "status": "defined",
+   "definition": "Liquid water is densest at about 4 degrees Celsius. Cooled below that, it starts to expand, even before it freezes.",
+   "description": "Cool water from 30 degrees, and it shrinks, as most things do. At 4 degrees it stops shrinking. From 4 down to 0 it swells slightly, because some molecules are already forming loose, open rings. Now picture a lake in a cold winter. The top cools, grows heavier and sinks, until the whole lake is at 4 degrees. After that, colder water is lighter, so it stays on top. The ice forms there and floats. The ice then shields the water below from the cold wind. At the bottom the water stays liquid, at about 4 degrees, all winter.",
+   "examples": [
+    "Tsomgo Lake in Sikkim, about 3,750 metres up, freezes over in winter. Fish go on living in the water under the ice.",
+    "Frogs and turtles in cold countries spend the winter at the bottom of ponds, where the water does not freeze.",
+    "If ice sank, each night's ice would pile up on the lake bed, out of reach of the summer sun. Many lakes would end as solid ice."
+   ],
+   "perspectives": [
+    {
+     "who": "Lawrence Henderson, a chemist at Harvard, in his 1913 book The Fitness of the Environment",
+     "explanation": "Henderson argued that water's properties, floating ice among them, make the Earth remarkably fit for life. He asked if this fit could be an accident."
+    },
+    {
+     "who": "Most biologists today",
+     "explanation": "Living beings were shaped over billions of years by the water they lived in. So of course they fit water. In a world with a different liquid, different beings would fit that liquid, if any arose."
+    }
+   ],
+   "art": "A winter lake cut open: a white ice lid, water at 0 degrees just under it, 4 degrees at the bottom, and fish swimming low.",
+   "context": "This card follows the swelling of cold water into a lake, and shows why life survives under ice."
+  },
+  {
+   "concept": "Freezing water breaks pipes and rocks, and engineers plan for it",
+   "status": "defined",
+   "definition": "Frost wedging is the breaking of rock by water that freezes and swells inside its cracks.",
+   "description": "Water that swells inside a closed space pushes hard on the walls. A steel pipe cannot stretch by 9 per cent, so it splits. Rock does no better. Rain and melted snow run into cracks in a cliff. At night the water freezes and widens each crack a little. By day the ice melts and runs deeper. After thousands of nights the rock falls apart. The long slopes of broken stone under Himalayan cliffs were made this way. In time the pieces break down further and become part of the soil. So the same property that bursts a pipe helps to make farmland.",
+   "examples": [
+    "In Srinagar and Shimla, people wrap outdoor pipes in winter, or leave a tap dripping, because moving water is slower to freeze.",
+    "In Ladakh, Chewang Norphel has built low stone walls since 1987 that spread winter stream water over shaded ground so that it freezes. The ice melts in spring, when farmers need water.",
+    "In 2013 Sonam Wangchuk began building ice stupas in Ladakh. Pipes spray stream water into the freezing night air to build tall cones of ice, which melt slowly into the sowing season."
+   ],
+   "one_view": "Frost damage to pipes and rock is observed and measured. How much of mountain erosion it causes compared with other processes varies from place to place.",
+   "art": "A cracked cliff with ice in the cracks and a slope of broken stones below, and beside it a tall cone of ice standing in a dry Ladakh valley.",
+   "context": "This card shows the force of freezing water at work on pipes and mountains, and two Indian uses of it."
+  },
+  {
+   "concept": "Surface tension: the molecules at the top of water are pulled inwards, so the surface acts like a stretched skin",
+   "status": "defined",
+   "definition": "Surface tension is the pull that holds the surface of a liquid together. It comes from molecules at the surface being attracted sideways and downward, with no liquid above them.",
+   "description": "A molecule deep in water is pulled equally from all sides by its neighbours. A molecule at the top has neighbours beside it and below it, and only air above. So it is pulled sideways and inwards. The whole top layer is drawn tight. That is why the surface can hold up a dry steel needle laid flat, though steel is nearly eight times denser than water. It is also why a small drop is round. A ball has the smallest surface for a given amount of liquid, and the inward pull shrinks the surface as far as it can go. Water's surface tension is two to three times that of cooking oil or spirit.",
+   "examples": [
+    "You can fill a tumbler above its rim. The water stands up in a dome before it spills.",
+    "Raindrops on a lotus or colocasia leaf roll about as round beads.",
+    "Mercury, the liquid metal in old thermometers, has a surface tension about six times that of water. It forms round beads on any surface."
+   ],
+   "one_view": "Surface tension is measured to high accuracy, and its cause in the pull between molecules is agreed.",
+   "art": "A cut-away of water with one molecule deep down pulled by arrows on all sides and one molecule at the surface pulled only sideways and down.",
+   "context": "This card explains the third property, the skin on water, by what happens to molecules at the top."
+  },
+  {
+   "concept": "Soap weakens the skin of water, and that is how washing works",
+   "status": "defined",
+   "definition": "A soap molecule has one end that is attracted to water and one end that is attracted to oil. Soap molecules crowd at the surface of water and lower its surface tension.",
+   "description": "Strong surface tension makes water a poor washer. Plain water sits on greasy cloth in beads and does not soak in. A soap molecule is long. One end is attracted to water. The other end avoids water and is attracted to oil. In water, soap molecules gather at the surface with their oil-loving ends sticking out. They push the water molecules apart, and the surface tension drops to about a third. Now the water spreads and soaks into the threads. The oil-loving ends bury themselves in the grease, and the water-loving ends pull it away into the water.",
+   "examples": [
+    "Sprinkle pepper on a plate of water and touch the middle with a soapy finger. The pepper rushes to the edge, pulled by the stronger skin of the clean water.",
+    "Reetha, the soapnut, and shikakai have washed hair and cloth in India for centuries. Their fruit holds natural substances that act as soap does.",
+    "A soap bubble can exist because soap lets water stretch into a thin film without snapping into drops."
+   ],
+   "perspectives": [
+    {
+     "who": "Agnes Pockels of Brunswick, Germany, from about 1881, in a letter printed in the journal Nature in 1891",
+     "explanation": "Universities in her state did not admit women, so Pockels did not study at one. She measured surface tension at her kitchen sink, with a tin trough and a sliding strip. She found that a film of oil or soap changes the surface tension sharply once the film is squeezed below a certain area. She wrote to the physicist Lord Rayleigh, who had her letter printed."
+    },
+    {
+     "who": "Irving Langmuir and Katharine Blodgett, in the United States, from 1917",
+     "explanation": "They built on Pockels's trough and showed that such films are exactly one molecule thick. Langmuir won a Nobel Prize in 1932. Pockels's part was little known for many years."
+    }
+   ],
+   "art": "Soap molecules drawn as pins standing in the surface of water, heads down and tails up, and other pins surrounding a blob of grease on a thread of cloth.",
+   "context": "This card shows how to change water's skin, and credits the woman who first measured it at home."
+  },
+  {
+   "concept": "For small living beings, the skin of water is a floor, a ceiling or a trap",
+   "status": "defined",
+   "definition": "The smaller a body is, the more surface tension matters to it compared with its weight.",
+   "description": "You can push your hand through water's skin without noticing. A small insect cannot. Shrink a body, and its weight falls much faster than the length of its edges. So for a very small body, the pull of the surface is stronger than gravity. Pond skaters stand on ponds on six long legs covered in fine hairs. Their feet dent the skin and do not break it. The larvae of many mosquitoes hang under the surface and push a breathing tube up through it. An ant caught inside a drop may be unable to climb out, because the skin holds them in.",
+   "examples": [
+    "Watch a still pond or a water tank in a park. Each foot of a pond skater sits in a small dimple that shows as a round shadow on the bottom.",
+    "Some small water snails crawl upside down along the underside of the surface.",
+    "A wet ant on a kitchen counter drags a film of water with them and moves slowly until they dry."
+   ],
+   "perspectives": [
+    {
+     "who": "J. B. S. Haldane, a biologist who became an Indian citizen and worked in Kolkata and Bhubaneswar, in his 1926 essay 'On Being the Right Size'",
+     "explanation": "Haldane wrote that a person stepping out of a bath carries a thin film of water that weighs very little. A wet fly carries many times their own weight, and may not escape. The same water is a different thing to bodies of different sizes."
+    }
+   ],
+   "art": "A pond surface seen from the side with a pond skater standing in six dimples above, a mosquito larva hanging below by a tube, and a hand passing through with no resistance.",
+   "context": "This card looks at surface tension from the size of an insect, where it is one of the strongest forces in daily life."
+  },
+  {
+   "concept": "Water climbs narrow gaps, and this helps to lift water to the top of a tree",
+   "status": "defined",
+   "definition": "Capillary action is the rise of a liquid in a narrow tube or gap. Water clings to the walls and climbs, and its surface tension pulls the rest of the water up behind.",
+   "description": "Water molecules are attracted to many solids, such as glass, cotton and paper. Dip the corner of a towel in water, and the wet patch climbs. The water clings to the threads and creeps up them. Its surface tension drags more water along. The narrower the gap, the higher the climb. Inside a tree, water fills tubes thinner than a hair, from root to leaf. As water leaves the leaves into the air, each molecule pulls the one behind, because they cling. The pull runs down the whole column. In this way water reaches the tops of trees more than 100 metres tall.",
+   "examples": [
+    "Stand a white flower or a stalk of celery in coloured water. In a few hours the colour appears in the petals or leaves.",
+    "The cotton wick of an oil lamp lifts oil the same way. Oil climbs less high than water would.",
+    "Damp rises up a brick wall from wet ground through the tiny gaps in the bricks."
+   ],
+   "perspectives": [
+    {
+     "who": "Henry Dixon and John Joly, in Ireland, in 1894",
+     "explanation": "They proposed that water is pulled up a tree from the top, as one unbroken column held together by the clinging of its molecules. Most plant scientists accept this today."
+    },
+    {
+     "who": "Jagadish Chandra Bose of Kolkata, in The Physiology of the Ascent of Sap, 1923",
+     "explanation": "Bose measured small rhythmic pulses in plant stems. He argued that living cells in the stem squeeze the water upward, a little like a heart. Later tests showed that water still rises in stems whose cells have been killed, so his pump is not the main cause. Plants do use living cells to refill tubes that have filled with air."
+    }
+   ],
+   "art": "Three glass tubes of different widths standing in water with the water highest in the thinnest, beside a tall tree with a single blue line running from root to leaf.",
+   "context": "This card joins clinging to walls and clinging to itself, and shows the work they do inside a tree."
+  },
+  {
+   "concept": "Why is ice slippery? Scientists have changed their answer more than once",
+   "status": "debated",
+   "definition": "Ice is slippery because of a very thin, loose layer of water molecules on its surface. How that layer forms and behaves is still studied.",
+   "description": "You might expect a simple answer by now. For a century, books said that a skate's pressure melts the ice under it. The sums do not work. The pressure of a skater lowers the melting point by well under one degree, yet people skate at minus 20. A second answer says that rubbing heats the ice and melts a thin film. That helps once you are moving. It does not explain why you slip while standing still. A third answer is the oldest. In 1850 Michael Faraday proposed that the surface of ice always has a loose, liquid-like layer, because the top molecules have no neighbours above to lock them in place.",
+   "examples": [
+    "Two ice cubes pressed together in a freezer join into one block. Faraday used this to argue for a wet layer.",
+    "Ice at minus 40 degrees feels much less slippery, more like dry stone."
+   ],
+   "perspectives": [
+    {
+     "who": "John Joly, in 1886, and many textbooks after him",
+     "explanation": "Pressure lowers the melting point of ice, so a narrow blade melts a film of water and glides on it. This is true but far too small an effect at most temperatures."
+    },
+    {
+     "who": "Frank Bowden and T. P. Hughes, in 1939",
+     "explanation": "Heat from rubbing melts the film. They showed that skis of materials that carry heat away quickly slide less well."
+    },
+    {
+     "who": "Michael Faraday in 1850, and surface scientists since the 1980s",
+     "explanation": "Measurements with X-rays and other tools show a loose layer a few molecules thick on ice below zero. In 2018 a team in Amsterdam and Mainz reported that ice is most slippery at about minus 7 degrees, where the top molecules roll about most freely."
+    }
+   ],
+   "art": "A skate blade on ice with a magnified strip showing a thin layer of loose molecules lying on an ordered ice pattern.",
+   "context": "This card takes an everyday fact about ice and shows that its explanation is still being worked out."
+  },
+  {
+   "concept": "Can hot water freeze faster than cold water? The Mpemba effect",
+   "status": "debated",
+   "definition": "The Mpemba effect is the claim that, in some conditions, a hot liquid freezes sooner than the same liquid started colder.",
+   "description": "In 1963 Erasto Mpemba, a schoolboy in Tanzania, was making ice cream in class. He put his milk mixture into the freezer while it was still hot. It froze before his classmates' cooled mixtures. His teacher told him that he must be mistaken. Mpemba kept testing with plain water, and kept asking. A visiting physicist, Denis Osborne, tried it in his laboratory and saw the same. They published together in 1969. Some later tests have found the effect, and others have not. No explanation has been agreed. Ideas include faster evaporation, less dissolved gas, and stirring by currents in the hot water.",
+   "examples": [
+    "Aristotle wrote in his Meteorologica, in the 4th century BCE, that water heated beforehand freezes sooner.",
+    "The answer depends on what 'freezes' means: the first ice crystal, or the whole cup solid. Different tests have used different meanings."
+   ],
+   "perspectives": [
+    {
+     "who": "Erasto Mpemba and Denis Osborne, in the journal Physics Education, 1969",
+     "explanation": "In repeated tests with beakers in a freezer, water started at about 90 degrees froze sooner than water started at about 25 degrees. They asked others to test it."
+    },
+    {
+     "who": "Henry Burridge and Paul Linden, in 2016",
+     "explanation": "They ran careful tests and went through earlier ones. When the temperature was measured at exactly the same height in each cup, they found no good evidence for the effect."
+    },
+    {
+     "who": "Avinash Kumar and John Bechhoefer, at Simon Fraser University in Canada, in 2020",
+     "explanation": "They showed that a tiny glass bead in water can cool faster from a hotter start, under conditions set with care. So a Mpemba-like effect is possible in physics. Whether it happens in a kitchen cup of water is still open."
+    }
+   ],
+   "art": "Two beakers in a freezer, one labelled 'started hot' and one 'started cool', each with a thermometer, and a question mark above them.",
+   "context": "This card tells how a schoolboy's stubborn question became a debate that physicists have not closed."
+  },
+  {
+   "concept": "The ice we know is one of about twenty kinds, and most of the others would sink",
+   "status": "defined",
+   "definition": "Under great pressure or great cold, water molecules lock into other patterns. Scientists number these forms of ice with Roman numerals.",
+   "description": "The card on floating said that ice is less dense than water. That is true of the ice in your freezer, which scientists call ice one. Squeeze ice hard enough, and the open rings collapse into tighter patterns. About twenty such patterns have been made in laboratories. Most are denser than liquid water and would sink in it. Some stay solid at temperatures far above 100 degrees, because the pressure holds the molecules in place. In space, water vapour freezes onto cold dust so fast that the molecules have no time to line up. The result is ice with no pattern at all, like glass.",
+   "examples": [
+    "In 2018 scientists reported tiny specks of a dense ice, called ice seven, sealed inside diamonds that had formed deep in the Earth.",
+    "Most of the ice on comets and on dust between the stars is thought to be the glassy kind.",
+    "Deep inside planets such as Uranus and Neptune, water is thought to exist as hot, dense ice."
+   ],
+   "one_view": "The forms of ice are made and measured in laboratories. The exact count rises as new forms are found.",
+   "art": "A row of three ice patterns: open six-sided rings labelled 'ice in your freezer', a tight dense pattern labelled 'ice under great pressure', and a jumble labelled 'glassy ice in space'.",
+   "context": "This card widens the word ice, and shows that 'ice floats' is a fact about one form of ice at everyday pressure."
+  },
+  {
+   "concept": "Is very cold liquid water two liquids mixed together?",
+   "status": "debated",
+   "definition": "One hypothesis says that liquid water has two possible arrangements of its molecules, an open one and a crowded one, and that everyday water flickers between them.",
+   "description": "Water has dozens of odd properties. Being heaviest at 4 degrees is one of them. Many of the oddities get stronger when water is supercooled. In 1992 a group in Boston ran computer models of very cold water. The model water separated into two liquids, one open and light, one crowded and dense. They proposed that real water at room temperature is a quick-changing mix of patches of both. This would explain the oddities in one stroke. It is very hard to test, because deeply supercooled water freezes within a split second.",
+   "examples": [
+    "As water cools towards 4 degrees, crowded patches would win and the water shrinks. Below 4 degrees, open patches would win and the water swells.",
+    "To study water at about minus 70 degrees, scientists must take their measurement within a few millionths of a second, before ice forms."
+   ],
+   "perspectives": [
+    {
+     "who": "Peter Poole, Francesco Sciortino, Ulrich Essmann and Eugene Stanley, in 1992",
+     "explanation": "Their computer model showed two liquid forms at low temperature. Stanley's group argued for decades that real water does the same."
+    },
+    {
+     "who": "A team led from Stockholm by Anders Nilsson, with Kyung Hwan Kim, in 2020",
+     "explanation": "They heated glassy ice with a laser pulse and X-rayed it in the instant before it froze again. They reported seeing one liquid form change into the other."
+    },
+    {
+     "who": "Chemists who hold the single-liquid view, such as David Chandler until his death in 2017",
+     "explanation": "They argued that the two liquids in the computer were the model starting to freeze, and that water's oddities can be explained by ordinary hydrogen bonds bending and stretching. Some of their computer results were later found to contain an error, but not all chemists are persuaded by the two-liquid picture."
+    }
+   ],
+   "art": "A drop of water magnified into patches of two shades, one with open rings and one with crowded molecules, shifting into each other.",
+   "context": "This card shows that even liquid water at the molecular level is not fully understood."
+  },
+  {
+   "concept": "Every living being we know needs liquid water, and nobody knows if that must be so everywhere",
+   "status": "idea",
+   "definition": "All known living beings are built of cells that are mostly water, and their chemistry happens in water.",
+   "description": "Your body is about 60 per cent water. A bacterium, a banyan and a whale are each more than half water. The molecules of life fold, meet and react only when surrounded by water. Water's long liquid range, from 0 to 100 degrees, keeps it liquid over most of the Earth. So when scientists look for life elsewhere, they look for liquid water first. That is a working rule, not a law. Science has no agreed definition of life. We know one kind of life, the Earth's kind, and it grew up in water. What life could be in another liquid is unknown.",
+   "examples": [
+    "India's Chandrayaan-1 spacecraft, launched in 2008, carried instruments that found signs of water on the Moon.",
+    "Europa, a moon of Jupiter, and Enceladus, a moon of Saturn, each have an ocean of liquid water under a floating lid of ice.",
+    "Tiny eight-legged animals called tardigrades can dry out almost fully and stop all activity for years. They start again when water returns."
+   ],
+   "perspectives": [
+    {
+     "who": "The American space agency NASA, in its search plan called 'follow the water'",
+     "explanation": "Since every known living being needs liquid water, the best places to search are those that have water or once had it."
+    },
+    {
+     "who": "Chris McKay and Heather Smith, in 2005, and other scientists who study Titan",
+     "explanation": "Titan has lakes of liquid methane. They worked out what a living being there might eat and breathe, and what signs they would leave. No such sign has been confirmed. The point is that water-based life may be only what we happen to know."
+    }
+   ],
+   "art": "A row of beings with a water level drawn inside each to show how much of them is water: a bacterium, a banyan leaf, a fish, a child, with a small ice-covered moon at the end.",
+   "context": "This card asks how far water's link with life reaches, and marks where knowledge ends."
+  },
+  {
+   "concept": "Old sciences in India, Greece and China listed water's properties long before anyone knew of molecules",
+   "status": "idea",
+   "definition": "Several ancient schools of thought counted water as one of a few basic elements, and described its own special qualities.",
+   "description": "People studied water closely long before chemistry. The Vaisheshika school of India, founded on the sutras of the sage Kanada, counted water as one of nine basic substances. It listed water's qualities. Among them are cold touch, natural flowing, and sneha, a stickiness that makes loose things such as flour hold together when wet. That stickiness is close to what this lesson calls clinging. In Greece, Thales held that everything began as water. An old Chinese text says of water that it soaks and goes downward. These thinkers were right about what water does. Chemistry later showed that water is not basic. It is built of two other substances.",
+   "examples": [
+    "Atta turns into dough only when water is added. Vaisheshika thinkers explained this by water's stickiness.",
+    "Chemists today explain the same dough by water molecules clinging to the molecules in flour."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vaisheshika school, from the Vaisheshika Sutra of Kanada, book 2",
+     "explanation": "Water is a basic substance made of its own kind of tiny, uncuttable particles. Its flowing and its stickiness belong to it by nature."
+    },
+    {
+     "who": "Thales of Miletus, about 600 BCE, as reported by Aristotle in his Metaphysics, book 1",
+     "explanation": "Water is the first substance, from which all other things come. Aristotle guessed that Thales reasoned from the fact that all food and all seeds are moist."
+    },
+    {
+     "who": "The 'Great Plan' chapter of the Chinese Book of Documents",
+     "explanation": "Water is one of five phases, with wood, fire, earth and metal. Each is named by what it does, and water is the one that soaks and descends."
+    },
+    {
+     "who": "Antoine Lavoisier, in Paris in 1783, and chemists since",
+     "explanation": "Water can be made from two gases and split into them again. So water is a compound of hydrogen and oxygen, and is not an element."
+    }
+   ],
+   "art": "Three panels: a palm-leaf page with a water pot, a Greek coast with a wave, and a Chinese brush painting of a stream running downhill, with a small H2O drawing below all three.",
+   "context": "This card gives the old views of water as an element, and what was kept and what was dropped from them."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Water needs more heat than almost any common substance to get hotter by one degree, so seas and lakes change temperature slowly.",
+   "evidence": "Measured in laboratories since the 1700s. It is why Mumbai and Chennai, beside the sea, have smaller swings between day and night than Nagpur or Delhi, as weather records show."
+  },
+  {
+   "text": "Turning liquid water into vapour takes about five times as much heat as bringing it from freezing to boiling.",
+   "evidence": "Joseph Black measured this in Scotland about 1760, and it is confirmed with modern instruments. It is why sweat cools a body so well, and why a burn from steam is worse than one from boiling water."
+  },
+  {
+   "text": "Pure water is a very poor carrier of electricity. Tap water carries it because of dissolved salts.",
+   "evidence": "Meters show that carefully purified water lets through about a million times less electric current than sea water. Wet hands are still dangerous near sockets, because skin and tap water always hold salts."
+  },
+  {
+   "text": "A thick layer of water is faintly blue, even with nothing dissolved in it.",
+   "evidence": "Measurements of light passing through long tubes of pure water show that water molecules take in a little red light. The blue of a deep swimming pool comes partly from this, and partly from reflected sky."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Water keeps a 'memory' of substances that were once dissolved in it, even after none of the substance is left.",
+   "who": "Jacques Benveniste, in France, in 1988",
+   "for": "His laboratory reported that extremely diluted solutions still acted on blood cells. The claim is used to support homeopathy.",
+   "against": "A team sent by the journal Nature watched the tests repeated with the samples secretly labelled, and the effect vanished. Hydrogen bonds in water last about a millionth of a millionth of a second, so no pattern can be stored.",
+   "status": "rejected",
+   "context": "This claim was tested fairly and failed. It is here because many families meet it, and to show what a fair test looks like."
+  },
+  {
+   "claim": "A new, thick form of water called polywater exists.",
+   "who": "Nikolai Fedyakin and Boris Deryagin, in the Soviet Union, in the 1960s",
+   "for": "Water condensed in very thin glass tubes was thick like syrup and did not freeze at 0 degrees. Laboratories in several countries reported the same.",
+   "against": "By the early 1970s careful tests showed the samples held dissolved glass, salt and even traces of sweat. Clean samples were ordinary water. Deryagin himself withdrew the claim.",
+   "status": "rejected",
+   "context": "For a few years many scientists believed this. It is here to show how dirt in an experiment can look like a discovery."
+  },
+  {
+   "claim": "Water next to wet surfaces forms a fourth state, different from solid, liquid and gas.",
+   "who": "Gerald Pollack of the University of Washington, from about 2003",
+   "for": "Next to some gels, a layer of water a fraction of a millimetre wide pushes out small floating particles. Pollack argues that the water there is ordered in a new way.",
+   "against": "Other groups explain the particle-free layer by ordinary chemistry: substances leaking from the gel push the particles away. Most chemists do not accept a fourth state.",
+   "status": "minority",
+   "context": "The observation is real and the explanation is disputed. It is here as a live example of a minority view."
+  },
+  {
+   "claim": "Hot water can freeze faster than cold water.",
+   "who": "Erasto Mpemba and Denis Osborne, in 1969",
+   "for": "Several laboratories, and many classrooms, have reported it.",
+   "against": "The most careful study of kitchen-sized samples, in 2016, did not find it.",
+   "status": "debated",
+   "context": "This is the question from the Mpemba card. It is listed again because it is the easiest of these debates for a family to test."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Water is the substance we know best, and also one of the oddest. Does knowing a thing every day make it harder to see?",
+   "kind": "deep",
+   "hint": "Think of something else you see every day and have never asked about."
+  },
+  {
+   "q": "A single water molecule is not wet, does not flow and has no surface. Where do wetness, flowing and the skin come from?",
+   "kind": "deep",
+   "hint": "Ask how many molecules you would need before each of those words begins to make sense."
+  },
+  {
+   "q": "Fish live under the ice because ice floats. Is water suited to life, or is life suited to water?",
+   "kind": "big",
+   "hint": "Think about which came first, and what each answer would predict about life on a world with a different liquid."
+  },
+  {
+   "q": "The mark 100 on the thermometer was put there by people. Is anything about the boiling of water not chosen by people?",
+   "kind": "deep",
+   "hint": "Separate the event from the number given to it."
+  },
+  {
+   "q": "Erasto Mpemba's teacher told him he was mistaken. When should a learner trust what they saw over what a book or teacher says?",
+   "kind": "big",
+   "hint": "Think about what Mpemba did next, and what a single observation can and cannot show."
+  },
+  {
+   "q": "Agnes Pockels did her science at a kitchen sink because she was kept out of universities. What discoveries might be missing today because of who is kept out?",
+   "kind": "big",
+   "hint": "Think about who has time, tools and permission to ask questions."
+  },
+  {
+   "q": "For an ant, a drop of water can be a prison. For you, the same drop is a speck. Is the drop one thing or two?",
+   "kind": "deep",
+   "hint": "Ask what the drop does to each body, and if 'what a thing is' can be separated from that."
+  },
+  {
+   "q": "The swelling of ice breaks pipes and makes soil. Can a property of nature be called good or bad?",
+   "kind": "big",
+   "hint": "Notice who is doing the calling each time."
+  },
+  {
+   "q": "The hydrogen bonds in a glass of water all break and re-form many times each second. In what sense is it the same glass of water a second later?",
+   "kind": "deep",
+   "hint": "Think about what stays: the molecules, the bonds, or something else."
+  }
+ ],
+ "story": {
+  "title": "The Lid on the Lake",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Srinagar, Kashmir. The people are imagined. What is real: the forty coldest days of the Kashmir winter are called Chillai Kalan and begin on 21 December, the edges of Dal Lake freeze in hard winters, lotus stems called nadru are grown in the lake, and the Zabarwan hills stand beside it.",
+  "text": [
+   "It was the third week of Chillai Kalan, the forty coldest days of the Kashmir winter. Zooni, who was ten, woke to find no water in the kitchen tap. Outside, the pipe along the wall had split open down its side like a pea pod.",
+   "Nusrat the plumber came with her bag before the sun was over the hills. She ran a gloved thumb along the split. 'The water in here froze in the night,' she said. 'Ice needs more room than water. The pipe had no room to give.'",
+   "Zooni's cousin Faizan, who was eight, frowned. 'But things get smaller in the cold. Our teacher said so.'",
+   "'Everything in my bag does,' said Nusrat. 'Iron, copper, plastic. Water does too, until it is nearly ice. Then it turns round and swells. It is the one troublemaker I carry.'",
+   "Zooni thought about that all the way down to the lake. Hajra, who sold vegetables from her boat, was breaking the ice at the edge with her paddle. It was as thin as a windowpane. The broken pieces bobbed and floated.",
+   "'Why does it float?' asked Zooni. 'When ghee sets in the pot, the hard part sinks.'",
+   "'Because of what Nusrat told you,' said Hajra. 'The same water, spread out over more room. A bucket of ice has less in it than a bucket of water. The lighter one goes on top.'",
+   "Zooni knelt on the cold stone step. Through a clear patch of ice she saw dark shapes moving slowly, far below. Fish.",
+   "'Why are they not frozen?'",
+   "'Put your hand in here,' said Hajra, where the paddle had opened the water. Zooni did, and pulled it out fast. 'That is the top,' said Hajra. 'It is almost ice. The bottom is not so cold. Water is heaviest a little above freezing, at about four degrees. So that water goes down, and stays down. The colder water is lighter and stays up here, and up here is where the ice forms. The ice is a lid. It keeps the wind off what is below.'",
+   "Zooni tried to turn it round in her head. Suppose ice sank, as hard ghee does. Tonight's ice would go to the bottom. Tomorrow night's would land on top of it. In summer the sun would melt a little water at the top and never reach the rest.",
+   "'The lake would fill up with ice from the bottom,' she said. 'There would be no fish. No nadru either.'",
+   "'And no Hajra selling it to you,' said Hajra.",
+   "Faizan had been looking the other way, at the Zabarwan hills. Grey slopes of broken stone lay under each cliff. 'Our teacher said ice does that too,' he said. 'Water gets into the cracks and freezes and pushes. Like the pipe.'",
+   "'So the swelling breaks our pipe, and breaks the mountain,' said Zooni, 'and puts a roof over the fish.'",
+   "'Is water being kind to the fish, then?' asked Faizan.",
+   "Hajra laughed and pushed off from the step. 'Ask Nusrat if water is kind. Water does one thing. The fish who live here are the ones who can live with that thing. The pipe could not.'",
+   "By evening Nusrat had fitted a new pipe and wrapped it in old sacking. She left the tap dripping. 'Moving water is slower to freeze,' she said.",
+   "Before bed Zooni filled a steel tumbler to the very brim. She set it on the ledge outside the window. In the morning the water had become ice, and the ice had pushed up into a hump above the rim. Nobody had added anything.",
+   "She had drunk water every day of her life. She had washed in it and spilled it and never once looked at it. Of all the things in the house, this was the one that broke the rule."
+  ],
+  "epiphany": "The swelling that splits a pipe and cracks a mountain is the same swelling that floats the ice and keeps a lake alive beneath it. One property looks like harm or help depending on who meets it.",
+  "ask": [
+   "Hajra said the fish who live in the lake are the ones who can live with what water does. What do you think she meant?",
+   "Zooni had used water all her life without looking at it. What else do you use every day that might break a rule you have never noticed?",
+   "If ice sank, what would be different about the place where you live, even if it never freezes there?"
+  ],
+  "art": [
+   "A split pipe on a house wall on a frosty morning, with a woman plumber examining it and two children watching.",
+   "A girl kneeling on a stone step looking through thin clear ice at dark fish far below, with a vegetable boat beside her.",
+   "A steel tumbler on a snowy window ledge with a hump of ice risen above its rim."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For more than two thousand years, thinkers in India, Greece and China counted water as a basic element that could not be broken into anything simpler. It was a reasonable view. Water can be frozen, boiled and filtered, and it always comes back as water. In 1781 the English scientist Henry Cavendish burned a light gas, then called inflammable air, and found that the dew left behind was pure water. In Paris in 1783, Antoine Lavoisier repeated the test and drew the bold conclusion: water is a compound of two gases. He named the light one hydrogen, which means water-maker. Marie-Anne Paulze Lavoisier translated the English reports for the laboratory, kept its records and drew its apparatus. In 1800 William Nicholson and Anthony Carlisle in London passed an electric current through water and split it back into the two gases. In 1805 Joseph Gay-Lussac and Alexander von Humboldt measured two volumes of hydrogen for each one of oxygen. In 1920 Wendell Latimer and Worth Rodebush proposed the hydrogen bond, which explains why this small molecule behaves so strangely.",
+  "who": "Henry Cavendish, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, William Nicholson, Anthony Carlisle, Joseph Gay-Lussac, Alexander von Humboldt, Wendell Latimer, Worth Rodebush",
+  "when": "1781 to 1920",
+  "wrong_idea": "Water is a basic element that cannot be made from, or broken into, anything simpler."
+ },
+ "roots": {
+  "context": "You have watched water rise above its line as it froze, and followed that down to the molecule. Now we ask what this familiar, odd substance tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Freezing Line Test, the coconut oil sank below its mark as it set, and the water rose above its mark. Nearly every substance does what the oil did. Water is one of the very few that do the opposite. We call water plain because we meet water every day. So being used to a thing is different from having understood it.",
+   "habit": "We label water 'ordinary', and use it as the standard that other liquids are compared with. The label comes from how often we meet water, and says nothing about how water behaves. It stops us from asking questions about the thing closest to us.",
+   "evidence": "Two tumblers filled to the same marked line went into the same freezer for the same night. The oil's surface ended below the line with a dip in the middle. The water's surface ended above the line in a hump."
+  },
+  "three": {
+   "who_am_i": "More than half of your body is water. The floating of ice, the skin on a drop and the clinging of molecules are going on in you now, in every cell. To study water is to study most of what you are made of.",
+   "what_is_life": "Every living being we know does their living in water, and a lake stays alive under ice because of one odd property. Understanding that property shows how closely a life is tied to the matter around it. Life and water cannot be pulled apart on this planet.",
+   "what_is_this_world": "A water molecule alone has no wetness, no skin and no ice. These appear only when many molecules are together, each one pulling on its neighbours. Much of what the world is lies in how things hold on to each other."
+  },
+  "thread": "One small fact, a molecule with two charged sides, gives a late boiling point, floating ice, a skin, and water in the top of a tree. None of these belongs to a single molecule. They belong to molecules in relation. The lesson also showed that the nearest things can be the least examined. Consciousness is the ground from which matter and its relations arise, and water's clinging is one plain case of separate-looking parts acting as one body. The science shows the clinging and its results. It does not show the ground, and the other view below says that it need not.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 7.10.1",
+    "teaching": "The sage Sanatkumara tells Narada that water is greater than food. He says that the earth, the sky, the mountains, people and other animals, birds, grasses, trees, worms, flies and ants are all water that has taken solid form.",
+    "link": "This is a teaching about what the world rests on, and chemistry does not say that mountains are water. Where the two meet is in living bodies. Each being on the sage's list, from grass to ant, is mostly water by mass."
+   },
+   {
+    "source": "Tao Te Ching, chapter 78",
+    "teaching": "Nothing in the world is softer or weaker than water. Yet nothing is better at wearing down what is hard and strong.",
+    "link": "The lesson found the mechanism for one case. Water runs into a crack as a soft liquid and splits the rock when it freezes and swells."
+   },
+   {
+    "source": "Thales of Miletus, as reported by Aristotle in the Metaphysics, book 1",
+    "teaching": "Thales held that water is the source from which all things come.",
+    "link": "Chemistry showed that water is made of simpler parts, so Thales was wrong about the first substance. He was right that life cannot be understood without water. Science still has no agreed account of how life began in it."
+   }
+  ],
+  "science": [
+   {
+    "text": "The properties that make water what it is, such as its skin, its ice and its boiling point, belong to large groups of molecules and to no single molecule.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether life must be based on water, or could arise in another liquid, is unknown.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist chemists and biologists, with the writer Douglas Adams's picture of a puddle in The Salmon of Doubt",
+   "view": "Water's oddness is fully explained by hydrogen bonds, and needs no deeper ground. Life fits water because life was shaped by water, as a puddle fits its hole. Adams imagines a puddle that thinks the hole was made for it. To read meaning into the fit is to make the puddle's mistake."
+  },
+  "practice": {
+   "title": "One slow sip",
+   "mins": 3,
+   "say": "Pour a little drinking water into a steel tumbler. Before you drink, look at the surface. See how it curves up where it meets the steel. Now take one sip and hold it in your mouth for three slow breaths. Feel that it is cool, that it moves, that it clings. Swallow. This water is now part of you. Sit quietly for a few breaths and notice anything you had never noticed about water before.",
+   "kid": "Pour a little water into a tumbler. Look at how the surface curves at the edge. Take one sip and hold it for three slow breaths. Swallow, and sit still for a moment."
+  },
+  "ask": [
+   "What is the most ordinary thing in your day? What might you find if you tested it as you tested water?",
+   "Wetness belongs to many molecules together and to no single one. What belongs to your family, class or street that belongs to no one person in it?",
+   "The water you drank this morning is becoming part of you. When does it stop being 'water' and start being 'you'?"
+  ],
+  "art": "A child looking closely at the curved surface of water in a steel tumbler, with a faint pattern of linked molecules drawn in the water."
+ },
+ "open_questions": [
+  {
+   "q": "Is liquid water a mix of two liquid forms?",
+   "why_open": "Computer models and a few very fast experiments point that way. The water has to be studied in the instant before it freezes, and not all scientists accept that the measurements show two liquids."
+  },
+  {
+   "q": "Does the Mpemba effect happen in ordinary water, and if so, why?",
+   "why_open": "Results differ between laboratories, and depend on how freezing is defined and where the temperature is measured. Several causes have been proposed and none has been shown to be enough."
+  },
+  {
+   "q": "What exactly is the loose layer on the surface of ice, and how does it make ice slippery?",
+   "why_open": "The layer is only a few molecules thick and changes with temperature. Tools that can measure it without disturbing it are recent, and their results do not yet agree in detail."
+  },
+  {
+   "q": "Could life exist in a liquid other than water?",
+   "why_open": "Only one kind of life is known, and it uses water. Science has no agreed definition of life to test other liquids against, and no life has been found anywhere else."
+  },
+  {
+   "q": "How do tall trees keep their water columns from breaking, and how do they repair the ones that do?",
+   "why_open": "The pull from the leaves puts the water under great strain, and air bubbles do form. Plant scientists can see tubes refilling, and still argue about how living cells manage it."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids founder's rules on depth, many views, living beings and oneness (restated 9 December 2026)."
+  ],
+  "science": [
+   "Philip Ball, H2O: A Biography of Water (1999): history, anomalies, polywater and water memory.",
+   "Martin Chaplin, 'Water Structure and Science' (London South Bank University website): water's anomalies and the forms of ice.",
+   "E. Arunan and others, 'Definition of the hydrogen bond (IUPAC Recommendations 2011)', Pure and Applied Chemistry.",
+   "Agnes Pockels, 'Surface Tension', Nature, volume 43 (1891).",
+   "E. B. Mpemba and D. G. Osborne, 'Cool?', Physics Education (1969). H. C. Burridge and P. F. Linden, Scientific Reports (2016). A. Kumar and J. Bechhoefer, Nature (2020).",
+   "P. H. Poole, F. Sciortino, U. Essmann and H. E. Stanley, Nature (1992). K. H. Kim and others, Science (2020).",
+   "R. Rosenberg, 'Why is ice slippery?', Physics Today (2005). B. Weber and others, Journal of Physical Chemistry Letters (2018).",
+   "J. B. S. Haldane, 'On Being the Right Size' (1926).",
+   "J. C. Bose, The Physiology of the Ascent of Sap (1923). H. H. Dixon and J. Joly (1894).",
+   "ISRO, Chandrayaan-1 mission results on lunar water (2009).",
+   "The Ice Stupa Project, Ladakh, and published accounts of Chewang Norphel's artificial glaciers."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation uses a home freezer, two small steel tumblers or plastic cups (never glass), water, coconut oil, and a marker or rubber band to mark the level. No flame and no hot water by a child. Day 1: fill both to the same marked line and place in the freezer. Day 2: compare the surfaces with the lines, then float ice in water and a lump of solid coconut oil in liquid coconut oil. In a cold North Indian winter, coconut oil is already solid at room temperature. A grown-up stands the oil bottle in a bowl of tap-warm water until it is liquid. If a home has no freezer, the float part can be done with shop ice and oil hardened in a cool place, and the family can ask a neighbour or shop for freezer space for the line part. Boiling-point and pressure-cooker cards describe what happens and do not ask a child to boil anything. The supercooled bottle example is a 'sometimes' result and must not be made a core step. No family shape is assumed.",
+  "main_investigation": "The Freezing Line Test: water against coconut oil, each frozen overnight from the same marked line, followed by a float test of each solid in its own liquid.",
+  "verify": [
+   "About seventy halvings of a drop to reach one molecule. More than a thousand billion billion molecules in a small drop. Size of a water molecule of about a third of a millionth of a millimetre.",
+   "Hydrogen bond lifetime in liquid water of about a millionth of a millionth of a second. Up to four neighbours.",
+   "Latimer and Rodebush 1920. E. Arunan of IISc leading the IUPAC hydrogen bond definition, 2011.",
+   "Boiling points: methane minus 162, hydrogen sulphide minus 60, ammonia minus 33 degrees Celsius. Predicted boiling point of water without hydrogen bonds of about minus 80.",
+   "Celsius 1742 with the scale first reversed. The 2019 redefinition of the kelvin and water boiling at about 99.97 degrees Celsius.",
+   "Boiling point drop of about 1 degree per 300 m. Leh about 3,500 m and 88 degrees. Everest about 70 degrees. Bengaluru about 900 m and 97 degrees. Pressure cooker about twice room pressure and 120 degrees.",
+   "Supercooling of clean water to minus 10 or minus 20 at home scale, and cloud drops to about minus 40. Sea water freezing at about minus 2. Freezer at minus 18.",
+   "9 per cent expansion on freezing. Silicon and bismuth also expand on freezing. Coconut oil shrinks and dips when it sets.",
+   "Ice density about 917 grams per litre. Solid ghee sinks in melted ghee, and solid wax in melted wax.",
+   "Water densest at about 4 degrees Celsius. Tsomgo Lake at about 3,750 m freezing in winter, with fish under the ice.",
+   "Lawrence Henderson, The Fitness of the Environment, 1913.",
+   "Chewang Norphel's artificial glaciers from 1987. Sonam Wangchuk's ice stupas from 2013.",
+   "Steel nearly eight times denser than water. Water's surface tension two to three times that of cooking oil or spirit. Mercury about six times water.",
+   "Soap lowering surface tension to about a third. Reetha and shikakai containing soap-like substances (saponins).",
+   "Agnes Pockels: women not admitted to universities in her state, kitchen trough from about 1881, letter in Nature 1891 through Lord Rayleigh. Langmuir and Blodgett from 1917, Nobel Prize 1932.",
+   "Pond skater leg hairs. Mosquito larvae breathing tubes (true of many kinds, not all). Small snails crawling under the surface film.",
+   "J. B. S. Haldane's essay 'On Being the Right Size' (1926), and his Indian citizenship and work in Kolkata and Bhubaneswar.",
+   "Dixon and Joly 1894. Trees over 100 m. J. C. Bose, The Physiology of the Ascent of Sap, 1923, and the finding that water rises in killed stems.",
+   "Ice slipperiness: Joly 1886, Bowden and Hughes 1939, Faraday 1850, the 2018 Amsterdam and Mainz result of greatest slipperiness at about minus 7 degrees.",
+   "Mpemba 1963 in Tanzania (then Tanganyika), paper with Osborne 1969, starting temperatures of about 90 and 25 degrees. Aristotle's Meteorologica remark. Burridge and Linden 2016. Kumar and Bechhoefer 2020.",
+   "About twenty known forms of ice. Ice seven found in diamonds, reported 2018. Glassy ice as the common form in space. Hot dense ice inside Uranus and Neptune.",
+   "Poole, Sciortino, Essmann and Stanley 1992. Kim, Nilsson and others 2020. David Chandler's objection, his death in 2017, and the later finding of an error in the single-liquid computer work.",
+   "Body about 60 per cent water. Chandrayaan-1 launched 2008 and signs of lunar water. Oceans under ice on Europa and Enceladus. Tardigrades surviving drying for years. McKay and Smith 2005 on Titan.",
+   "Vaisheshika: nine substances, water's qualities including cold touch, natural fluidity and sneha, and the place in the Vaisheshika Sutra (book 2). Thales in Aristotle's Metaphysics book 1. The 'Great Plan' (Hong Fan) chapter of the Book of Documents saying water soaks and descends.",
+   "Agreed: water's high heat capacity and coastal temperature ranges. Joseph Black about 1760, and vaporising taking about five times the heat of raising water from 0 to 100. Pure water's conductivity about a million times lower than sea water. Water's faint blue from absorbing red light.",
+   "Challenging: Benveniste 1988 and the Nature investigation. Polywater (Fedyakin, Deryagin) and its withdrawal in the early 1970s. Gerald Pollack's exclusion zone water from about 2003.",
+   "History: Cavendish 1781, Lavoisier 1783, Marie-Anne Paulze Lavoisier's translating and drawing, Nicholson and Carlisle 1800, Gay-Lussac and Humboldt 1805.",
+   "Chandogya Upanishad 7.10.1 wording. Tao Te Ching 78 wording. Douglas Adams's puddle in The Salmon of Doubt.",
+   "Story: Chillai Kalan beginning 21 December and lasting forty days, Dal Lake edges freezing, nadru grown in the lake, the Zabarwan hills, a brim-full tumbler freezing into a hump overnight in a Srinagar January."
+  ],
+  "flashcard_words": [
+   "atom", "molecule", "hydrogen", "oxygen", "H2O", "electric charge", "positive", "negative", "attract", "hydrogen bond", "boiling point", "vapour", "methane", "Celsius scale", "Kelvin", "air pressure", "pressure cooker", "freezing point", "supercooled water", "expand", "density", "iceberg", "frost wedging", "ice stupa", "surface tension", "soap molecule", "film", "pond skater", "larva", "capillary action", "sap", "compound", "element", "Mpemba effect", "pressure", "glassy ice", "hypothesis", "cell", "tardigrade", "Vaisheshika", "sneha"
+  ]
+ }
+}

@@ -1,0 +1,664 @@
+{
+ "id": "sci.weather.clouds-and-rain.L4",
+ "title": "Clouds and rain: how a cloud forms, and how to read its shape and height",
+ "level": 4,
+ "summary": {
+  "text": "A small white cloud can hold as much water as a hundred elephants weigh. So why does it stay up, and why is its bottom so flat? In this lesson you find the temperature at which the air in your own room starts to make drops. Then you follow rising air up to the height where a cloud begins, and learn to name clouds by their shape and their height. You also meet the questions about clouds that scientists have not settled.",
+  "art": "A flat-bottomed white cloud over a town, with a dotted line under the cloud marked 'cold enough here', and a child at a window holding a fogged steel tumbler."
+ },
+ "intro": {
+  "hook": "Breathe on a cold steel tumbler. A grey patch appears and then fades. Where did the grey patch come from, and where did it go?",
+  "text": "Your breath carries water that you cannot see. The cold steel cooled your breath, and the water showed up as drops too small to see one by one. When the steel warmed, the drops went back into the air. A cloud is made the same way, high up, and far bigger. Today you will find out what has to happen to air before a cloud can appear in it.",
+  "art": "A child breathing on a steel tumbler, with a zoom circle showing tiny drops on the steel."
+ },
+ "outcomes": [
+  "I can say what a cloud is made of, and how it differs from water vapour.",
+  "I can explain why air cools as it rises, and why a cloud starts at one height.",
+  "I can explain why a drop needs a tiny seed, such as dust or sea salt, to form on.",
+  "I can name clouds by shape (cumulus, stratus, cirrus) and by height (low, middle, high).",
+  "I can tell the two rain clouds apart, and say two ways that rain starts inside a cloud.",
+  "I can find the dew point of the air in my room with cold water and a steel tumbler.",
+  "I can give one question about clouds that scientists still disagree on, with a reason for each side."
+ ],
+ "explanations": [
+  {
+   "concept": "A cloud is made of tiny drops of liquid water or tiny pieces of ice",
+   "status": "defined",
+   "definition": "A cloud is a very large number of tiny water drops or ice crystals, hanging in the air. Water vapour is water as a gas, and it cannot be seen.",
+   "description": "The white of a cloud is liquid water, or ice. It is never water vapour, because water vapour is a gas that nobody can see. Each cloud drop is about 0.02 millimetres across. Fifty of them in a row would measure about one millimetre. The 'steam' above a tumbler of hot tea is the same thing as a cloud. The clear gap just above the tea is the vapour. The white part higher up is where the vapour has cooled into drops.",
+   "examples": [
+    "On a cold morning your breath makes a small cloud in front of your mouth. On a hot afternoon the same breath stays clear.",
+    "The white trail from a pressure cooker's whistle starts a finger-width above the vent. In that clear gap the water is still a gas.",
+    "A thin, high cloud that looks like white hair is made of ice crystals, even over Chennai in May."
+   ],
+   "perspectives": [
+    {
+     "who": "Kalidasa, in the poem Meghaduta, written in Sanskrit about 1,600 years ago",
+     "explanation": "Near the start of the poem, Kalidasa calls a cloud a coming together of smoke, light, water and wind. He names water and moving air as parts of a cloud, long before anyone had seen a cloud drop under a lens."
+    },
+    {
+     "who": "European naturalists of the 1700s, such as Horace-Bénédict de Saussure",
+     "explanation": "They held that cloud drops were hollow bubbles, like tiny balloons, because that seemed the only way water could float. Later measurements showed that the drops are solid water all the way through. They stay up for another reason, which a later card gives."
+    }
+   ],
+   "art": "A zoom from a white cloud into a circle full of tiny round drops, with a ruler showing 50 drops across one millimetre.",
+   "context": "This card says what a cloud is made of, so that every later card can build on it."
+  },
+  {
+   "concept": "Air always holds some water vapour, and hot air can hold more than cold air",
+   "status": "defined",
+   "definition": "The dew point is the temperature at which a parcel of air is full of water vapour. Cooled below its dew point, the air gives up some vapour as liquid drops.",
+   "description": "Clear air is never fully dry. A box of air one metre long, wide and high can hold about 30 grams of water vapour at 30 degrees Celsius. At 10 degrees the same box can hold only about 9 grams. So if you cool full, hot air, some of its vapour has to come out as liquid. This change from gas to liquid is called condensation. The temperature at which it begins is called the dew point of that air. Damp air has a high dew point. Dry air has a low one.",
+   "examples": [
+    "In Kochi in July the dew point is often about 25 degrees Celsius, so a glass of cool water fogs at once.",
+    "In Leh in winter the air is so dry that the dew point is far below zero. Ice water in a steel tumbler may stay dry on the outside.",
+    "30 grams of water is about six teaspoons. That much can hide in one cubic metre of hot, damp air."
+   ],
+   "perspectives": [
+    {
+     "who": "School textbooks and weather reports",
+     "explanation": "They say that hot air 'holds' more water, as if air were a sponge with room in it. The picture is easy to use and gives the right numbers."
+    },
+    {
+     "who": "Physicists who study the air, such as Craig Bohren",
+     "explanation": "They point out that air is not a sponge. Water particles keep leaving a wet surface and keep landing back on it. When it is hot, more of them leave each second. The dew point is the temperature at which leaving and landing are equal. The other gases in the air hardly matter."
+    }
+   ],
+   "art": "Two equal boxes of air, one marked 30 degrees with six teaspoons of water drawn inside as dots, one marked 10 degrees with two teaspoons.",
+   "context": "This card gives the rule behind every cloud: cool the air enough, and its hidden water comes out as drops."
+  },
+  {
+   "concept": "Air cools as it rises, because it spreads out",
+   "status": "defined",
+   "definition": "Air pressure is the squeeze of all the air above pressing down. Higher up there is less air above, so rising air expands, and expanding air cools.",
+   "description": "The last card said that cooling brings water out of air. So what cools air in the sky? At the ground, air is squeezed by the weight of all the air above. Higher up, less air lies above, so the squeeze is weaker. A parcel of air that rises can spread out. To spread, it has to push the air around it aside. That push uses up some of the parcel's heat, so the parcel gets colder. Dry air cools by about 10 degrees Celsius for each kilometre it rises. No cold thing has to touch it.",
+   "examples": [
+    "Press the valve of a cycle tyre. The air that rushes out and spreads feels cool on your finger.",
+    "A cycle pump gets hot when you pump hard. That is the opposite change: air that is squeezed heats up.",
+    "Ooty is about 2,200 metres above the sea. The town is many degrees cooler than Coimbatore, which lies below at about 400 metres."
+   ],
+   "one_view": "That rising air expands and cools is measured every day by weather balloons, and scientists do not disagree about it.",
+   "art": "A parcel of air drawn as a small circle near the ground and a larger, bluer circle one kilometre up, with '30 degrees' and '20 degrees' beside them.",
+   "context": "This card explains the cooling that makes clouds: air cools as it rises, even with nothing cold nearby."
+  },
+  {
+   "concept": "A cloud begins at the height where rising air cools to its dew point",
+   "status": "defined",
+   "definition": "The cloud base is the height at which rising air has cooled to its dew point, so drops begin to form there.",
+   "description": "Put the last two cards together. Air rises and cools by about 10 degrees for each kilometre. At some height it reaches its dew point. Below that height its water stays a gas. Above that height drops form. All the air rising over one town started with nearly the same heat and the same dampness. So it reaches its dew point at nearly the same height. That is why the bottoms of fair-weather clouds are flat and stand in a level row. A rough rule gives the height. Take the air temperature, subtract the dew point, and multiply by 125 metres.",
+   "examples": [
+    "In Madurai the air is at 34 degrees and its dew point is 22 degrees. 34 minus 22 is 12. 12 times 125 metres is 1,500 metres. The clouds should start about one and a half kilometres up.",
+    "On a damp monsoon morning the two numbers may be only 2 degrees apart. Then the cloud base is about 250 metres up, and it hides the tops of tall hills.",
+    "In a desert the gap can be 30 degrees. The air would have to rise nearly 4 kilometres, so the sky often stays clear."
+   ],
+   "one_view": "The rule comes straight from the measured cooling of rising air. It is rough, because the dew point also falls a little as air rises, and scientists agree on that correction.",
+   "art": "A row of flat-bottomed clouds over a town, with a dotted level line under them marked 'dew point reached here' and arrows of rising air below.",
+   "context": "This card joins rising and cooling, and explains the flat bottom that many clouds have."
+  },
+  {
+   "concept": "Air is lifted in three main ways: by hot ground, by hills, and by other air",
+   "status": "defined",
+   "definition": "Air rises when it is heated from below, when wind pushes it up a slope, or when it meets colder air and is forced over it.",
+   "description": "A cloud needs air to rise. Three things make it rise. First, the Sun heats the ground, and the ground heats the air above it. That air gets lighter and floats up, like a bubble in water. Second, wind meets a hill or a mountain and has to climb. Third, two streams of air meet. The cooler stream is heavier and stays low, and the other stream is pushed up over it. Each way gives its own kind of cloud. Bubbles of hot air give heaped clouds. A wide, slow lift gives flat sheets.",
+   "examples": [
+    "Over Bengaluru on an April day, heaped clouds appear by noon above the hottest ground and fade after sunset.",
+    "The monsoon wind from the Arabian Sea climbs the Western Ghats. Agumbe in Karnataka, on the rainy side, gets more than 7,000 millimetres of rain in a year.",
+    "Mawsynram in Meghalaya gets about 11,800 millimetres in a year, because damp wind from the Bay of Bengal is pushed up the Khasi Hills.",
+    "In winter, streams of damp air from the west meet cold air over North India and bring grey sheets of cloud and rain to Punjab and Delhi."
+   ],
+   "one_view": "These three ways of lifting air are seen and measured by weather services everywhere, and they are not in dispute.",
+   "art": "Three small panels: a bubble of air rising from a hot town, wind climbing a green hill with cloud on top, and one stream of air sliding up over another.",
+   "context": "This card names the three things that push air upward, because without rising air there is no cloud."
+  },
+  {
+   "concept": "A cloud drop needs a tiny seed to form on",
+   "status": "defined",
+   "definition": "A condensation nucleus is a tiny floating speck, such as dust, sea salt or smoke, on which water vapour can gather into a drop.",
+   "description": "Cooling to the dew point is still not enough. Water vapour needs something to gather on. In your room it gathers on a cold tumbler. In the sky it gathers on floating specks far too small to see. These are called condensation nuclei, and one of them is a nucleus. They are salt from sea spray, dust from dry land, smoke, and pollen. Every cloud drop has one inside. A thimble of cloud holds some hundreds of drops, so the air must carry huge numbers of specks. In 1880 the Scottish scientist John Aitken showed this. He cooled damp air that he had filtered clean, and no fog formed.",
+   "examples": [
+    "Air over the open sea has fewer specks, so sea clouds have fewer and larger drops.",
+    "Air over a smoky city has many specks. The same water is shared among more drops, so each drop is smaller.",
+    "Salt left on a plate in damp monsoon air turns wet. Salt draws water from the air strongly, which makes sea salt a very good seed."
+   ],
+   "perspectives": [
+    {
+     "who": "John Aitken, 1880, and cloud physicists since",
+     "explanation": "The seeds are mostly non-living specks: salt, dust, smoke and tiny drops of acid made from gases in the air."
+    },
+    {
+     "who": "David Sands, a plant scientist in Montana, in 1982, and the scientists testing his idea",
+     "explanation": "Some bacteria who live on leaves are swept up by the wind. Their skin carries a protein that helps ice form at only a few degrees below zero. Sands proposed that these bacteria help to start rain and come back down in it. Living bacteria have been found in clouds and in hail. How much rain they start is not yet known."
+    }
+   ],
+   "art": "A zoom into one cloud drop with a dark speck of sea salt at its centre, beside smaller pictures of sea spray, dust and smoke rising.",
+   "context": "This card adds the third thing a cloud needs, after water vapour and cooling: a speck for each drop to start on."
+  },
+  {
+   "concept": "A cloud is heavy, and it stays up because its drops fall very slowly",
+   "status": "defined",
+   "definition": "A cloud drop is so small that the air slows its fall to about one centimetre each second. Air rising under the cloud moves upward faster than that.",
+   "description": "A fair-weather cloud about one kilometre long, wide and high holds about 500 tonnes of water. That is the weight of about a hundred elephants. So why does it not fall? Each drop does fall. But a drop that small is slowed by the air, and falls only about one centimetre each second. The air under the cloud is rising faster than that, so the drops are carried up as they fall. Drops that sink below the cloud base meet air that is not yet full, and they turn back into vapour. The cloud is falling all the time, and being rebuilt all the time.",
+   "examples": [
+    "Chalk dust in a sunbeam hangs in the air for minutes, though chalk is heavier than water. Being very small is what slows it.",
+    "At one centimetre a second, a drop would need more than a day to fall one kilometre in still air.",
+    "The 500 tonnes of water are spread through a billion cubic metres of air. Each cubic metre of the cloud holds only about half a gram."
+   ],
+   "one_view": "The size and fall speed of cloud drops are measured from aircraft, and scientists agree on why clouds stay up.",
+   "art": "A cloud with small arrows showing drops drifting down slowly and larger arrows of air rising, and a balance with the cloud on one side and a hundred small elephants on the other.",
+   "context": "This card answers the puzzle of a heavy cloud that does not fall, using the size of the drops."
+  },
+  {
+   "concept": "A cloud keeps its place while the water in it keeps changing",
+   "status": "defined",
+   "definition": "A cloud lasts as long as new drops form in it as fast as old drops dry up. The drops themselves last only minutes.",
+   "description": "The last card ended with a cloud that is always being rebuilt. Look at what that means. New drops form where air rises into the cloud. Old drops dry up at the top and sides, where the cloud mixes with drier air. A small heaped cloud lasts about ten to thirty minutes. A cloud that sits on a hilltop can stay all day while the wind blows straight through it. The air and the water are new each minute, and the cloud keeps its shape. A cloud also has no sharp edge. Up close the white fades slowly into clear air.",
+   "examples": [
+    "Watch one small heaped cloud for five minutes. Bumps grow on one side and thin wisps vanish on the other.",
+    "A cap of cloud often sits on Anamudi, the highest peak in Kerala, on a windy day. The wind passes through it and the cap stays.",
+    "A satellite has to be given a rule for where a cloud ends, because the cloud itself does not show one."
+   ],
+   "one_view": "Films of clouds played fast show the forming and drying plainly, and scientists do not dispute it. Where to draw a cloud's edge is a choice people make for each use.",
+   "art": "A cloud on a hilltop with wind arrows passing through it, new drops marked on the windward side and fading wisps on the far side.",
+   "context": "This card shows that a cloud is made new all the time, which matters for what a cloud is."
+  },
+  {
+   "concept": "Clouds are named by shape: cumulus is a heap, stratus is a layer, cirrus is a wisp",
+   "status": "defined",
+   "definition": "Cumulus clouds are heaped. Stratus clouds are flat layers. Cirrus clouds are thin wisps of ice, very high up.",
+   "description": "Clouds change every minute, and for a long time people thought they could not be sorted. In 1802 Luke Howard, a London maker of medicines, showed that they could. He saw that every cloud is built from a few shapes, and he gave the shapes Latin names. Cumulus means heap. These clouds are puffy with flat bottoms, made by bubbles of rising air. Stratus means layer. These are flat grey sheets, made when a wide stretch of air is lifted slowly. Cirrus means a curl of hair. These are thin white streaks of ice. The shape tells you how the air was lifted.",
+   "examples": [
+    "White heaps over a field at noon are cumulus.",
+    "A flat grey sky with no sun and no shadows is stratus.",
+    "Thin white strands very high up, like strokes of a brush, are cirrus."
+   ],
+   "perspectives": [
+    {
+     "who": "Jean-Baptiste Lamarck, in France, also in 1802",
+     "explanation": "Lamarck published his own list of cloud kinds with French names in the same year. It was little used. Howard's Latin names could be shared across languages, and they are the ones the world kept."
+    },
+    {
+     "who": "Tamil poets and farmers",
+     "explanation": "Tamil has many words for a cloud, among them mugil, kondal, ezhili and kaar. Kaar is the dark cloud of the rainy season, and also names that season. These words sort clouds by what they bring, where Howard sorted them by shape."
+    }
+   ],
+   "art": "Three sky panels side by side: a puffy heap labelled cumulus, a flat grey sheet labelled stratus, and thin high strands labelled cirrus.",
+   "context": "This card gives the three shape names that all other cloud names are built from."
+  },
+  {
+   "concept": "Clouds are also named by height: low, middle and high, in ten main kinds",
+   "status": "defined",
+   "definition": "Weather scientists sort clouds into three height bands and ten main kinds. The word 'alto' marks a middle cloud and 'cirro' marks a high cloud.",
+   "description": "Shape is half of a cloud's name. Height is the other half. Low clouds have bases below about 2 kilometres. They are cumulus, stratus, stratocumulus (a lumpy layer) and nimbostratus. Middle clouds lie between about 2 and 7 kilometres, and their names start with 'alto': altocumulus and altostratus. High clouds lie above about 6 kilometres, and their names start with 'cirr': cirrus, cirrocumulus and cirrostratus. They are made of ice, because the air there is far below zero. The tenth kind, cumulonimbus, is so tall that it passes through all three bands.",
+   "examples": [
+    "Small white ripples high up, like the scales of a fish, are cirrocumulus.",
+    "Rows of grey and white lumps at middle height, like rolled cotton, are altocumulus.",
+    "A thin high veil that puts a ring round the Sun or the Moon is cirrostratus. The ring is made by light bending through ice crystals.",
+    "Weather watchers also say how much of the sky is covered, in eighths called oktas. Four oktas means half the sky."
+   ],
+   "perspectives": [
+    {
+     "who": "The World Meteorological Organization's International Cloud Atlas, first published in 1896",
+     "explanation": "The Atlas is the shared rule book, with ten main kinds and many smaller ones. It lets a watcher in Thiruvananthapuram and one in Tokyo use the same word for the same cloud."
+    },
+    {
+     "who": "Gavin Pretor-Pinney and the Cloud Appreciation Society",
+     "explanation": "Members sent in photographs of a wavy, rough-bottomed cloud that fitted no name. They asked for a new one. In 2017 the Atlas added it as 'asperitas'. So the list is made by people, and people who are not scientists can change it."
+    }
+   ],
+   "art": "A tall sky chart with three bands marked low, middle and high, the ten cloud kinds drawn at their heights, and one tall cumulonimbus crossing all three.",
+   "context": "This card adds height to shape, which gives the full names used in weather reports."
+  },
+  {
+   "concept": "Two kinds of cloud bring most rain: nimbostratus and cumulonimbus",
+   "status": "defined",
+   "definition": "Nimbus means rain cloud. Nimbostratus is a thick grey layer that rains steadily. Cumulonimbus is a very tall heaped cloud that brings heavy showers, thunder and sometimes hail.",
+   "description": "Most clouds never rain. Two kinds do most of it. Nimbostratus is a thick, dark, flat layer. It gives steady rain for hours, as on a grey monsoon day in Mangaluru. Cumulonimbus is a cumulus that has kept growing. Over India it can reach 12 to 16 kilometres high. Its top spreads out flat, because the air above stops it rising further. It gives a short, heavy shower with lightning and thunder. The lesson to take from the two is that a rain cloud is a deep cloud. Rain needs time and depth for drops to grow.",
+   "examples": [
+    "In Bengal and Assam, the tall evening storms of April and May are called Kalbaishakhi.",
+    "In Kerala and coastal Karnataka, the thunder showers before the monsoon are called mango showers, because they come as the mangoes ripen.",
+    "If you see a tall cloud with a flat, spread top and hear thunder, go indoors. Lightning can strike several kilometres from the rain."
+   ],
+   "perspectives": [
+    {
+     "who": "Joanne Simpson, with Herbert Riehl, in 1958",
+     "explanation": "Simpson was the first woman in the United States to earn a doctorate in weather science. She and Riehl proposed that a few thousand very tall cumulonimbus clouds near the Equator carry most of the heat that moves from the warm sea to the high air. They called them hot towers. So these clouds help to drive the winds of the whole Earth."
+    }
+   ],
+   "art": "A wide dark flat cloud with even rain beside a towering cloud with a flat spread top, lightning and a short heavy shower, with a height scale in kilometres.",
+   "context": "This card picks out the two rain clouds from the ten kinds and says what kind of rain each one brings."
+  },
+  {
+   "concept": "Clouds look white, grey or orange because of what their drops do to sunlight",
+   "status": "defined",
+   "definition": "Cloud drops scatter all colours of sunlight about equally, so a cloud in sunlight looks white. A thick cloud lets little light through, so its underside looks grey.",
+   "description": "Sunlight is all colours mixed, which looks white. A cloud drop is big enough to bounce every colour about equally. So the light that comes out of a cloud is still mixed, and the cloud looks white. A deep cloud has so many drops that most of the light is bounced back up and out of the top. Little reaches the bottom, so from below it looks grey or nearly black. The water is the same in both. At sunset, the light has crossed a long path of air that has removed much of the blue. The clouds are then lit with orange and red.",
+   "examples": [
+    "From an aeroplane, the top of a dark rain cloud is bright white.",
+    "Milk is white for the same reason. It is full of tiny drops of fat that bounce all colours.",
+    "The darker the base of a cloud, the deeper the cloud is, and the more likely it is to rain."
+   ],
+   "one_view": "The way drops scatter light has been measured and worked out in full, and scientists agree on it.",
+   "art": "A side view of a thick cloud with sunlight arrows bouncing off the bright top and only a few thin arrows reaching the dark base.",
+   "context": "This card explains cloud colours, and why a dark base is a sign of a deep cloud."
+  },
+  {
+   "concept": "In clouds above zero degrees, rain starts when larger drops sweep up smaller ones",
+   "status": "defined",
+   "definition": "A raindrop is about a hundred times wider than a cloud drop, and holds about a million times as much water.",
+   "description": "A cloud drop is about 0.02 millimetres across and a raindrop about 2 millimetres. It takes about a million cloud drops to make one raindrop. Condensation alone is far too slow to build that. In clouds that are above zero degrees all through, a few drops start out larger, often on large specks of sea salt. They fall a little faster than their neighbours, bump into them and join them. The bigger they get, the faster they fall, and the more they sweep up. A falling raindrop is round when small. A large one is flat underneath, like a bun. No raindrop has the pointed tear shape of drawings.",
+   "examples": [
+    "A large raindrop falls at about 9 metres each second, which is about 32 kilometres per hour.",
+    "A drop bigger than about 5 millimetres across is pulled apart by the air and breaks into smaller drops.",
+    "Much of the rain from low clouds over the seas around India starts this way, in clouds with no ice at all."
+   ],
+   "one_view": "Drops joining by collision has been filmed in laboratories and measured in clouds. What scientists still argue about is how the first large drops appear so quickly, and that is given under open questions.",
+   "art": "One larger drop falling through many small cloud drops and growing, with three raindrop shapes below: a small ball, a bun shape, and a crossed-out teardrop.",
+   "context": "This card gives the first way rain starts, and corrects the common picture of a tear-shaped drop."
+  },
+  {
+   "concept": "In cold clouds, rain starts as ice",
+   "status": "defined",
+   "definition": "Supercooled water is liquid water that is colder than zero degrees Celsius. In a cloud that holds both supercooled drops and ice crystals, the crystals grow and the drops shrink.",
+   "description": "The tops of tall clouds are far below zero. Yet most of their drops are still liquid. A tiny, clean drop can stay liquid down to about minus 40 degrees. This is called supercooled water. A few drops do freeze, on special specks. Now ice crystals and liquid drops sit side by side. Water vapour settles on ice more easily than on liquid. So the crystals grow, and the drops beside them dry up and feed them. The crystals become snowflakes and fall. On the way down they reach air above zero and melt. Much of the heavy rain from tall monsoon clouds began as ice, high above.",
+   "examples": [
+    "Hail is ice that was carried up and down inside a cumulonimbus many times, gaining a new layer on each trip. Cut a large hailstone and you can see rings.",
+    "On the high Himalaya the flakes never meet air above zero, so they land as snow.",
+    "An aeroplane flying through supercooled cloud can gather ice on its wings, because the drops freeze the moment they touch metal."
+   ],
+   "perspectives": [
+    {
+     "who": "Alfred Wegener in 1911, Tor Bergeron in 1933 and Walter Findeisen in 1938",
+     "explanation": "Wegener worked out that ice and supercooled water cannot rest together. Bergeron, in Norway, noticed that fog among trees thinned when the trees were frosted, and proposed that all real rain begins as ice. Findeisen tested the idea."
+    },
+    {
+     "who": "Cloud physicists in the tropics, from the 1940s on",
+     "explanation": "They watched heavy rain fall from clouds that never reached freezing height. So Bergeron's 'all' was too strong. Rain has two beginnings, and both are at work over India."
+    }
+   ],
+   "art": "A tall cloud cut open: ice crystals growing among shrinking drops near the top, snowflakes falling through a dotted zero-degree line, and raindrops below it.",
+   "context": "This card gives the second way rain starts, and shows that rain can begin as snow even in hot places."
+  },
+  {
+   "concept": "Fog and mist are clouds that touch the ground",
+   "status": "defined",
+   "definition": "Fog is a cloud whose base is at ground level. In fog you can see less than one kilometre. Mist is thinner, and you can see further.",
+   "description": "No rising is needed for this cloud. On a clear, still night the ground loses its heat to the sky. The air lying on the ground is cooled to its dew point, and drops form in it. That is the winter fog of Delhi, Lucknow and Patna. In the hills, fog is often a cloud that the wind has pushed against the slope. Fog drops are too small to fall as rain, but they stick to whatever they touch. Trees in the hill forests of the Nilgiris and Kodaikanal catch fog on their leaves. The drops join and drip to the soil, on days with no rain at all.",
+   "examples": [
+    "Dew is the same change without the cloud. Vapour turns to drops on cold grass and on parked scooters.",
+    "In the dry hills of Morocco and Chile, people hang large nets across the foggy wind. The drops run down into pipes and give villages drinking water.",
+    "Some beetles of the Namib Desert in Africa climb a sand dune on foggy mornings and stand with their backs to the wind. Fog gathers on their bodies and runs down to their mouths."
+   ],
+   "one_view": "Fog is measured and forecast daily for trains and aeroplanes, and how it forms is agreed.",
+   "art": "A hill forest in fog with drops falling from leaves onto wet soil, and beside it a fog net on a dry hillside with water running into a pot.",
+   "context": "This card brings the cloud down to the ground, where a child can walk into one."
+  },
+  {
+   "concept": "Can people make a cloud rain? Cloud seeding",
+   "status": "debated",
+   "definition": "Cloud seeding means adding specks, such as salt or silver iodide, to a cloud so that more drops or ice crystals form and grow.",
+   "description": "If drops need seeds, could we add seeds and get more rain? In 1946 Vincent Schaefer in the United States dropped crushed dry ice into a supercooled cloud, and snow fell from it. His colleague Bernard Vonnegut found that smoke of silver iodide also starts ice. Since then many countries have tried seeding from aircraft. Indian states such as Karnataka, Maharashtra and Andhra Pradesh have paid for it in dry years. The trouble is proof. Nobody can know how much rain that same cloud would have given if left alone. So scientists must seed some clouds, leave others, and compare a great many.",
+   "examples": [
+    "For low clouds above zero degrees, aircraft burn flares that give off fine salt, to make a few larger drops.",
+    "For cold clouds, they use silver iodide, whose crystal shape is close to that of ice."
+   ],
+   "perspectives": [
+    {
+     "who": "The Indian Institute of Tropical Meteorology, Pune, in its CAIPEEX experiment near Solapur, Maharashtra, in 2018 and 2019",
+     "explanation": "The team seeded some suitable clouds and left others, chosen by chance. They reported more rain from the seeded ones. They also said the gain depends on choosing the right clouds, and that many clouds are not suitable."
+    },
+    {
+     "who": "A panel of the United States National Research Council, in 2003",
+     "explanation": "The panel reviewed fifty years of trials and found no convincing proof that seeding reliably adds rain over a region. Clouds differ so much from one another that a small gain is hard to tell from chance."
+    },
+    {
+     "who": "Critics of seeding in drought years",
+     "explanation": "In a real drought there are few clouds deep enough to seed. They argue that the money gives more water if it is spent on tanks, wells and saving water."
+    }
+   ],
+   "art": "A small aeroplane with flares flying under a cloud, and beside it two rain gauges marked 'seeded' and 'not seeded' with a question mark between them.",
+   "context": "This card shows an engineering use of the seed idea, and why it is so hard to prove that it works."
+  },
+  {
+   "concept": "Clouds both cool and heat the Earth, and which effect will grow is not settled",
+   "status": "debated",
+   "definition": "Clouds reflect sunlight back to space, which cools the Earth. They also stop some of the Earth's heat from leaving, which keeps the Earth hotter.",
+   "description": "A cloudy afternoon is cooler than a clear one. A cloudy night is less cold than a clear one. Clouds do both jobs at once. Low, thick clouds mostly cool, because they reflect a lot of sunlight. High, thin ice clouds mostly heat, because they let sunlight through and hold back the heat rising from below. Taken together, today's clouds cool the Earth. As the Earth heats up, the clouds will change in height, amount and place. Whether the changed clouds will cool less or more is one of the largest unknowns in climate science.",
+   "examples": [
+    "In December, a clear night in Jaipur can be 5 degrees colder than a cloudy night in the same week.",
+    "Aeroplanes leave long thin ice clouds called contrails. They are high and thin, so they add a little heating."
+   ],
+   "perspectives": [
+    {
+     "who": "The Intergovernmental Panel on Climate Change, in its 2021 report",
+     "explanation": "Most evidence says that clouds will change in a way that adds to the heating. Low clouds over the sea are likely to thin, and high clouds are likely to rise. The size of the effect is still uncertain."
+    },
+    {
+     "who": "Richard Lindzen of the Massachusetts Institute of Technology, in 2001",
+     "explanation": "Lindzen proposed that high clouds over hot seas shrink as the sea heats, letting more heat out, like the iris of an eye closing in bright light. Later satellite studies have mostly not found an effect this strong, and few scientists now hold this view."
+    }
+   ],
+   "art": "A split picture: by day a low thick cloud bouncing sun arrows upward, and by night a high thin cloud turning heat arrows from the ground back down.",
+   "context": "This card shows that clouds matter to the whole Earth's heat, and marks where scientists disagree."
+  },
+  {
+   "concept": "People have long read clouds as signs of rain, and only some of the signs have been tested",
+   "status": "idea",
+   "definition": "A weather sign is something seen in the sky today that people use to judge the weather to come.",
+   "description": "Long before the cloud names, farmers and sailors read the sky. About 1,500 years ago in Ujjain, the astronomer Varahamihira wrote the Brihat Samhita. Several of its chapters are about clouds and rain. He describes clouds by colour, shape and the direction they come from. He says that clouds seen in the cool months are a sign of rain about six and a half months later. Some old signs agree with what is now known. A ring round the Moon does often come a day before rain, because it shows high ice cloud ahead of a rain system. Many other signs have never been checked against records.",
+   "examples": [
+    "A halo round the Sun or the Moon means cirrostratus, which often runs ahead of thicker rain cloud.",
+    "Heaped clouds that are already tall before ten in the morning often grow into thunder showers by afternoon.",
+    "In North India, rhymed farming sayings about clouds and wind are passed on under the names of Ghagh and Bhaddari."
+   ],
+   "perspectives": [
+    {
+     "who": "Varahamihira, in the Brihat Samhita, about the 6th century CE",
+     "explanation": "Rain can be foretold months ahead from the clouds, winds and sky of the winter. The method was taught and used for centuries."
+    },
+    {
+     "who": "Weather scientists today",
+     "explanation": "A cloud lasts minutes to hours, and the air over a place is replaced within days. So signs can reach a day or two ahead. A link across six months has not been found in rainfall records. Some researchers in India have begun to test old sayings one by one, and a few hold up for the short term."
+    }
+   ],
+   "art": "A palm-leaf page with a drawn cloud beside a modern cloud chart, and a Moon with a ring round it between them.",
+   "context": "This card gives the old Indian science of reading clouds, and says which parts have been checked."
+  },
+  {
+   "concept": "Other planets have clouds that are not made of water",
+   "status": "defined",
+   "definition": "A cloud can form from any gas that turns to liquid or solid when its air is cooled.",
+   "description": "Everything so far was about water. But the recipe of a cloud is wider than water. It needs a gas in the air, cooling, and specks to form on. Venus is wrapped in clouds of sulphuric acid drops. Mars has thin clouds of water ice, and others of frozen carbon dioxide. Titan, the largest moon of Saturn, has clouds and rain of methane, which is a gas on Earth and is used as cooking fuel. Jupiter's bands are clouds of frozen ammonia. So what you worked out in your room, with a tumbler of cold water, also describes the skies of other worlds.",
+   "examples": [
+    "India's Mars Orbiter Mission, launched in 2013, photographed clouds and dust storms on Mars.",
+    "The Cassini spacecraft saw dark patches appear on Titan's surface after a methane storm passed, as wet ground appears after rain."
+   ],
+   "one_view": "Spacecraft have measured what these clouds are made of, and scientists agree on the main findings given here.",
+   "art": "Four small planets in a row, each with its cloud labelled: Venus acid, Mars ice, Jupiter ammonia, Titan methane rain.",
+   "context": "This card tests the idea of a cloud by taking it away from water and away from Earth."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Lightning is made inside a cloud when ice pieces of different sizes rub against each other.",
+   "evidence": "In tall clouds, small ice crystals are carried up and soft hail falls. Laboratory tests in the 1970s and after, and balloons flown into storms, show that when the two collide they swap electric charge. The top of the cloud becomes positive and the middle negative. A flash follows when the difference is large enough. The swap is measured. What exactly starts each flash is still studied."
+  },
+  {
+   "text": "About two-thirds of the Earth is covered by cloud at any moment.",
+   "evidence": "Satellites have photographed the whole Earth many times a day for decades. Averaged over years, cloud covers about 67 per cent of the surface, and more over the oceans than over land."
+  },
+  {
+   "text": "Rain is slightly acid even in clean air.",
+   "evidence": "Rain drops dissolve a little carbon dioxide from the air as they fall, which makes a very weak acid. Rain collected far from any town still shows this in tests. Smoke from fuels can make rain much more acid."
+  },
+  {
+   "text": "The smell of the first rain on dry soil comes partly from soil bacteria.",
+   "evidence": "In 1964 the Australian scientists Isabel Bear and Richard Thomas named the smell petrichor and traced part of it to oils held in dry soil. Later work showed that soil bacteria called Streptomyces make a substance named geosmin, which people can smell in tiny amounts. In Kannauj, Uttar Pradesh, perfume makers have long captured this smell as mitti attar."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Bacteria and other living beings in the air start a large share of the world's rain.",
+   "who": "David Sands in 1982, and later Cindy Morris and Brent Christner",
+   "for": "Some leaf bacteria help ice form at about minus 2 degrees, far above the temperature at which dust works. These bacteria have been found alive in snow, rain and hail on several continents.",
+   "against": "Counts of such bacteria in clouds are usually far lower than counts of dust specks. Most cloud models produce the right rain without them.",
+   "status": "debated",
+   "context": "This view asks if rain is partly made by living beings. It is here because the evidence is real but the size of the effect is unknown."
+  },
+  {
+   "claim": "Rays from deep space, called cosmic rays, control how much cloud the Earth has, and so control its climate.",
+   "who": "Henrik Svensmark of Denmark, from 1997",
+   "for": "Cosmic rays do help tiny specks form in air. An experiment named CLOUD at the CERN laboratory confirmed this in a test chamber.",
+   "against": "The same experiment found the effect too small to change cloud cover much. Cloud records do not follow the rise and fall of cosmic rays.",
+   "status": "minority",
+   "context": "This view was tested carefully and mostly did not hold. It is here to show how a bold idea is checked."
+  },
+  {
+   "claim": "Brightening sea clouds with a fine spray of sea water could cool the Earth.",
+   "who": "John Latham in 1990, and Stephen Salter",
+   "for": "More salt specks make more and smaller drops, and such a cloud reflects more sunlight. The bright trails that ships leave in low cloud show the effect in real life.",
+   "against": "Nobody knows how rain and winds elsewhere would change. Many scientists also fear that it would be used as a reason to keep burning fuels.",
+   "status": "debated",
+   "context": "This is an engineering idea built on the seed card. It is here because both its science and its fairness are argued over."
+  },
+  {
+   "claim": "All real rain begins as ice.",
+   "who": "Tor Bergeron in 1933",
+   "for": "In cold and cool countries, radar shows snow melting into rain at the zero-degree height in nearly every rain cloud.",
+   "against": "In the tropics, heavy rain falls from clouds that are above zero all through.",
+   "status": "rejected",
+   "context": "Bergeron was right about cold clouds and wrong about 'all'. It is here to show that a true idea can be stretched too far."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The air and the drops in a hilltop cloud are replaced every few minutes, yet people call it the same cloud all day. What makes it the same?",
+   "kind": "deep",
+   "hint": "Think about what stays and what changes. Then ask the same about a river, or a flame."
+  },
+  {
+   "q": "From far away a cloud has a clear edge. Inside it you cannot find the edge. Which view shows the cloud as it really is?",
+   "kind": "deep",
+   "hint": "Ask what each viewer can see that the other cannot."
+  },
+  {
+   "q": "If every cloud drop has a speck of dust, salt, smoke or a living bacterium inside, is rain pure water?",
+   "kind": "deep",
+   "hint": "Think about what 'pure' would have to mean, and if rain could exist without the specks."
+  },
+  {
+   "q": "A ring round the Moon often comes before rain. A sign seen six months ahead has not been found in the records. How should we decide which old weather signs to trust?",
+   "kind": "big",
+   "hint": "Think about what you would write down, for how long, before you made up your mind."
+  },
+  {
+   "q": "If a state seeds clouds and gets more rain, did that rain belong to the place where it would have fallen later?",
+   "kind": "big",
+   "hint": "Nobody knows where the unseeded cloud would have rained. Think about how people share a river, and if a cloud is like one."
+  },
+  {
+   "q": "Luke Howard sorted clouds by shape. Tamil words sort them by what they bring. Does the way we sort things change what we notice about them?",
+   "kind": "big",
+   "hint": "Try sorting the same set of clouds both ways, and see what each way hides."
+  },
+  {
+   "q": "A cloud is always falling and always being rebuilt. Would you call a cloud a thing, or something that is happening?",
+   "kind": "deep",
+   "hint": "Think of a queue at a shop or a wave in the sea. Look for what they share with a cloud."
+  },
+  {
+   "q": "Titan has rain of methane, and Venus has clouds of acid. If you had grown up there, what would the word 'rain' mean to you?",
+   "kind": "big",
+   "hint": "Ask which part of the idea of rain is about water, and which part is about falling drops."
+  }
+ ],
+ "story": {
+  "title": "The Cloud Thenmozhi Could Not Find",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story. The people are imagined. The ghat road from Batlagundu to Kodaikanal in Tamil Nadu is real, and so are the hill forests called sholas, the garlic farms and the way trees catch fog on their leaves.",
+  "text": [
+   "The bus to Kodaikanal left Batlagundu at seven in the morning. Thenmozhi, who was nine, had the seat just behind the driver. The driver was her aunt Selvi, who had driven this hill road for eleven years. Across the aisle sat Irfan, who was ten, holding a stack of empty plum crates on his knees.",
+   "High above them a white cloud lay against the hill. Its bottom was flat and grey, as if someone had trimmed it with a ruler.",
+   "'When we get up there,' said Thenmozhi, 'I am going to touch it.'",
+   "'You can't touch a cloud,' said Irfan. 'It is smoke.'",
+   "'Smoke is ash,' said Selvi, without turning her head. 'That is water. Wait and see.'",
+   "The road began to climb and bend. Thenmozhi's ears popped. The air from the window grew cooler, and she pulled her shawl round her arms. She kept her eyes on the cloud, so as not to miss the moment they went in.",
+   "She missed it anyway. The trees beside the road turned a little pale. Then they turned paler. Then the valley was gone, and the windscreen was grey, and Selvi switched on the yellow lamps and slowed down.",
+   "'Where is the cloud?' asked Thenmozhi.",
+   "'You are sitting in it,' said Selvi.",
+   "Thenmozhi put her hand out of the window. She felt nothing like cotton. The air was cool, and very slightly wet. When she pulled her arm in, the fine hairs on it carried drops too small to count.",
+   "'This is only fog,' said Irfan.",
+   "'Fog to us,' said Selvi. 'Cloud to the people in Batlagundu who are looking up. The drops are the same.'",
+   "At a bend the bus stopped for an old woman with a sack. Her name was Pechiammal, and she grew garlic and carrots on the slope. Her shawl shone with drops.",
+   "'There has been no rain for a week,' she said, sitting down. 'But listen to the trees.'",
+   "They listened. Under the dark shola trees beside the road, water was dripping steadily onto the dead leaves.",
+   "'The drops in this cloud are too small to fall,' said Pechiammal. 'But they touch a leaf and stick. Then another one sticks, and another. When the drop is heavy, it falls. My garlic drinks in months when the sky gives nothing.'",
+   "'So for the trees, the cloud is a drink,' said Thenmozhi.",
+   "'For me the cloud is a danger,' said Selvi. 'I cannot see the edge of my road.'",
+   "'And down in the town the cloud is a picture,' said Irfan.",
+   "Thenmozhi was still thinking about the edge. 'Athai, where exactly did we come in? I watched, and there was no door.'",
+   "'I have never found the door,' said Selvi. 'The wind pushes the air up this hill. The higher the air goes, the colder it gets. At some height it is cold enough, and the water in the air turns into drops. Below that height, the air has the very same water. You just cannot see it.'",
+   "'Then the flat bottom was never a floor,' said Thenmozhi slowly. 'It was the height where the air got cold enough.'",
+   "'That is why it looked so level,' said Selvi.",
+   "A few bends later the grey grew bright. Then the bus came out into sunlight, under a hard blue sky. Thenmozhi turned round in her seat. Below them lay a wide white field, lumpy and shining, with the valley hidden under it. From up here the cloud had an edge again, and a top.",
+   "'Is that the same cloud we saw from the bus stand?' asked Irfan.",
+   "Selvi laughed. 'The wind blows straight through it. New drops are forming at the front, and old ones are drying at the back. I have seen that cloud on that hill on a hundred mornings. I do not think it has kept the same drops for ten minutes.'",
+   "Thenmozhi looked at her arm. The tiny drops were gone, back into the air. She had been inside the cloud and could not find it. Now she was outside, and she could not miss it. She wondered how many other things were like that."
+  ],
+  "epiphany": "A cloud is easy to see from far away and has no edge when you are in it. The cloud is the part of the air that has become cold enough for its water to show. The air below it holds the same water, unseen.",
+  "ask": [
+   "Thenmozhi could not find the place where the cloud began. Can you think of something else that looks like one clear thing from far away and has no edge when you are in it?",
+   "Selvi, Pechiammal, Irfan and the trees each met the cloud in a different way. Is one of them more right about what the cloud is?",
+   "If the drops are all new every ten minutes, what was Selvi seeing on a hundred mornings?"
+  ],
+  "art": [
+   "A bus on a hill road seen from below, with a flat-bottomed white cloud resting on the hill above.",
+   "Inside the grey fog, an old woman with a shining wet shawl and dark trees dripping onto leaves.",
+   "A girl looking back from a sunlit bus window at a wide white field of cloud below."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, scholars in Europe held two ideas about clouds. One was that clouds change too fast to be sorted. The other was that cloud drops must be hollow bubbles, because full drops would fall. Both fitted what people saw: clouds never hold still, and clouds float. In December 1802 Luke Howard, a London maker of medicines who watched the sky as a hobby, read a paper to a small science club. He showed that all clouds are built from three shapes and gave them Latin names. In France, Jean-Baptiste Lamarck had offered French names earlier that year, and few took them up. In 1880 John Aitken of Scotland showed that drops form only on specks of dust. Careful measuring then showed that drops are full of water and simply fall very slowly. In 1933 Tor Bergeron of Sweden explained how ice makes rain in cold clouds. In 1946 Vincent Schaefer made snow fall from a cloud with dry ice. In India, Anna Mani built up the making and testing of weather instruments from the 1950s, so that such measurements could be trusted here.",
+  "who": "Luke Howard, Jean-Baptiste Lamarck, John Aitken, Tor Bergeron, Vincent Schaefer, Anna Mani",
+  "when": "1802 to the 1950s",
+  "wrong_idea": "Clouds cannot be sorted into kinds, and cloud drops are hollow bubbles that float."
+ },
+ "roots": {
+  "context": "You have found the temperature at which your room's air makes drops, and followed that to the sky. Now we ask what a cloud tells us about things, about life and about ourselves.",
+  "deep_truth": {
+   "truth": "In the Dew Line Test, fog stayed on the cold tumbler for as long as the water inside was cold. When you wiped the fog away, new fog came. When the water lost its cold, the fog left, and nobody had wiped it. So the fog was something the cold steel and the air kept doing together. A cloud is the same: a doing that lasts only while air keeps rising and cooling.",
+   "habit": "We call a cloud 'a thing', with the same word-shape we use for a stone or a cup. That makes us picture a white object that travels across the sky and carries its water along. The test shows a patch that exists only while it is being made.",
+   "evidence": "The fog on the coldest tumbler came back within a minute of being wiped, and faded when the water inside reached the dew point of the room. Nothing was carried to the tumbler or away from it by hand."
+  },
+  "three": {
+   "who_am_i": "Your body also keeps its shape while what it is made of changes. The water in you today is mostly not the water you held a month ago. Seeing how a cloud stays itself while its drops change gives you a way to ask what stays in you.",
+   "what_is_life": "A cloud needs sea, sun, wind, dust and a hill, and living beings add seeds and catch drops. A living being also lasts only while many things keep flowing through. Learning what keeps a cloud going is practice for seeing what keeps a life going.",
+   "what_is_this_world": "The sky looks like a place with separate objects in it. Up close, a cloud is the air itself in a certain state, with no line round it. The world may hold fewer separate things, and more happenings, than our words suggest."
+  },
+  "thread": "A cloud looks separate from the clear sky around it. The lesson showed that the clear air below the cloud holds the same water, and that the cloud is where that water has become visible. Seen and unseen are two states of one air. Consciousness is the ground from which air, water and the one who watches them all arise, and a cloud is one brief shape that the ground takes. The lesson's science shows the shape and the flow. It does not prove the ground, and many scientists do not take that last step. Their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 5.10.5 and 5.10.6",
+    "teaching": "The text describes a path of return. Those on it pass into space, from space into air, from air into smoke, from smoke into mist, and from mist into cloud. Having become cloud, they fall as rain, and are born as rice and barley, herbs and trees.",
+    "link": "The sage is speaking of what becomes of a being after death, which science does not test. The order of the steps is close to what this lesson found: air, mist, cloud, rain, and then plants. The text also treats each step as a change of form, with no new thing made."
+   },
+   {
+    "source": "Thirukkural, chapter 2, 'The Excellence of Rain', kural 12",
+    "teaching": "Thiruvalluvar says that rain makes food for those who eat, and is itself food for them as well.",
+    "link": "The lesson followed rain back to a cooled parcel of air. The kural follows rain forward into every meal. Together they join the sky to the plate."
+   },
+   {
+    "source": "Thich Nhat Hanh, The Heart of Understanding (1988), the chapter 'Interbeing'",
+    "teaching": "The Vietnamese Buddhist teacher writes that if you look deeply into a sheet of paper, you can see a cloud floating in it. Without the cloud there is no rain. Without rain the trees cannot grow, and without trees there is no paper.",
+    "link": "This is the lesson's chain of causes, read in the other direction. The teacher adds a claim that science does not make: that the cloud and the paper are not two separate things."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every cloud drop forms on a speck that came from somewhere else: salt from the sea, dust from a desert, smoke from a fire, or a living bacterium from a leaf.",
+    "status": "settled"
+   },
+   {
+    "text": "Some scientists propose that leaf bacteria help make the rain that waters the plants they live on.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers, and the old Indian Charvaka school",
+   "view": "A cloud is water drops obeying the laws of heat and motion, and that is the whole account. Calling it a shape of consciousness adds nothing that can be tested. That a cloud has no sharp edge tells us about our words, and tells us nothing about any deeper ground."
+  },
+  "practice": {
+   "title": "Three minutes with one cloud",
+   "mins": 3,
+   "say": "Let us sit where we can see the sky. Pick one small cloud and keep your eyes on it. Breathe slowly. Do not name it. Just watch one edge of it. See where it grows and where it fades. After three minutes, tell me what changed. If there are no clouds today, breathe on a cold steel tumbler and watch the grey patch fade.",
+   "kid": "Sit where you can see the sky. Choose one small cloud. Watch one edge of it for three minutes and breathe slowly. Then say what changed."
+  },
+  "ask": [
+   "The fog on your tumbler lasted only while the steel was cold. What in you lasts only while something else keeps going?",
+   "Where does a cloud go when it fades? Has anything been lost?",
+   "The clear air under a cloud holds the same water as the cloud. What else around you is there but not seen?"
+  ],
+  "art": "A child sitting at a window watching one small cloud, with faint arrows showing drops forming on one side of the cloud and fading on the other."
+ },
+ "open_questions": [
+  {
+   "q": "How do the first large drops appear so quickly in clouds that have no ice?",
+   "why_open": "Sums that use only condensation and gentle collisions say rain should take an hour or more to start. Real clouds can rain in about twenty minutes. Scientists suspect that swirling air throws drops together, or that a few giant salt specks start the process. Measurements have not settled it."
+  },
+  {
+   "q": "What starts a lightning flash inside a cloud?",
+   "why_open": "The electric push measured inside storm clouds is several times weaker than what is needed to make a spark in air. Some scientists think ice crystals sharpen the push at their tips. Others think fast particles from space open a path. Neither has been shown."
+  },
+  {
+   "q": "As the Earth heats up, will clouds change in a way that slows the heating or adds to it?",
+   "why_open": "Clouds are much smaller than the squares that climate computer models divide the Earth into. So the models must estimate them, and different estimates give different answers. Most evidence points to added heating, but the amount is uncertain."
+  },
+  {
+   "q": "How much of the world's rain is started by living bacteria and other living specks?",
+   "why_open": "They can be collected from clouds and rain, and they do help ice form in tests. Counting them through a whole cloud, and telling their work apart from dust, has not been done well enough."
+  },
+  {
+   "q": "Can any weather sign reach months ahead, as the Brihat Samhita says?",
+   "why_open": "No such link has been found in rainfall records. Few of the old signs have been tested against many years of local data, so the careful answer is that most are untested."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids founder's rules on depth, many views, living beings and oneness (restated 9 December 2026)."
+  ],
+  "science": [
+   "World Meteorological Organization, International Cloud Atlas (cloudatlas.wmo.int): the ten main kinds, height bands, asperitas (2017).",
+   "Luke Howard, 'On the Modifications of Clouds' (read 1802, printed 1803).",
+   "John Aitken, 'On Dust, Fogs, and Clouds' (1880).",
+   "R. R. Rogers and M. K. Yau, A Short Course in Cloud Physics: drop sizes, fall speeds, collision and ice processes.",
+   "Herbert Riehl and Joanne Malkus (later Simpson), 'On the heat balance in the equatorial trough zone' (1958).",
+   "Indian Institute of Tropical Meteorology, Pune: CAIPEEX Phase IV reports on cloud seeding near Solapur.",
+   "United States National Research Council, Critical Issues in Weather Modification Research (2003).",
+   "IPCC Sixth Assessment Report, Working Group I (2021), chapter 7, on cloud feedbacks.",
+   "D. C. Sands and others, 'The association between bacteria and rain' (1982).",
+   "Varahamihira, Brihat Samhita, chapters on clouds and rain (translated by M. Ramakrishna Bhat)."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation is designed to need no flame, no hot water and no thermometer. It compares steel tumblers of tap water, half tap and half fridge water, and ice water, and times when fog first appears on each. The result depends on the day's dampness, which is the point. In very dry air (a North Indian winter, or an air-conditioned room) even ice water may not fog. The backup is to do the test in a bathroom a few minutes after someone has bathed, or in the kitchen after cooking. The deep truth refers to wiping the fog and watching it return, so the investigation must include that step. Thunder safety is mentioned once. No family shape is assumed in any card.",
+  "main_investigation": "The Dew Line Test: three steel tumblers of water at different coldness, to find how cold the air of your room must get before drops form (with the wipe-and-return step).",
+  "verify": [
+   "Cloud drop about 0.02 mm, raindrop about 2 mm, about a million cloud drops to a raindrop.",
+   "Water vapour that air can hold: about 30 g per cubic metre at 30 degrees Celsius, about 9 g at 10 degrees.",
+   "Dry rising air cools about 10 degrees Celsius per kilometre. Cloud base rule of about 125 metres per degree of gap between temperature and dew point.",
+   "Typical July dew point in Kochi of about 25 degrees Celsius.",
+   "Ooty about 2,200 m and Coimbatore about 400 m above sea level.",
+   "Agumbe rainfall of more than 7,000 mm a year. Mawsynram about 11,800 mm a year.",
+   "John Aitken 1880 filtered-air experiment.",
+   "David Sands 1982 bioprecipitation idea. Cindy Morris and Brent Christner as later workers.",
+   "A cumulus of one cubic kilometre holds about 500 tonnes of water (about half a gram per cubic metre). Cloud drop fall speed about 1 cm per second.",
+   "Small cumulus lifetime of about 10 to 30 minutes. Cap cloud on Anamudi as an example (cap clouds are general, the named peak is from memory).",
+   "Luke Howard 1802, a manufacturing chemist. Lamarck's French cloud names in 1802.",
+   "Tamil cloud words mugil, kondal, ezhili, kaar and their senses.",
+   "Height bands: low below about 2 km, middle about 2 to 7 km, high above about 6 km in the tropics. International Cloud Atlas first edition 1896. Asperitas added 2017.",
+   "Cumulonimbus tops of 12 to 16 km over India.",
+   "Joanne Simpson as first US woman with a doctorate in meteorology. Hot tower paper with Herbert Riehl, 1958.",
+   "Large raindrop fall speed about 9 m per second. Break-up above about 5 mm.",
+   "Supercooled drops stay liquid to about minus 40 degrees Celsius. Wegener 1911, Bergeron 1933, Findeisen 1938. Bergeron's observation of fog among frosted trees.",
+   "Fog defined as visibility under 1 km. Fog nets in Morocco and Chile. Namib darkling beetles' fog-basking.",
+   "Fog drip under shola trees in the Nilgiris and Palani hills.",
+   "Schaefer 1946 dry ice, Vonnegut silver iodide. Seeding paid for by Karnataka, Maharashtra and Andhra Pradesh.",
+   "CAIPEEX Phase IV at Solapur in 2018 and 2019, randomised, reporting more rain from seeded clouds.",
+   "US National Research Council 2003 conclusion on cloud seeding.",
+   "IPCC 2021 on cloud feedback. Lindzen's iris idea, 2001.",
+   "Varahamihira of Ujjain, about the 6th century CE. Brihat Samhita chapters on clouds, and the claim of rain about six and a half months (195 days) after winter clouds.",
+   "Ghagh and Bhaddari sayings.",
+   "Kalidasa, Meghaduta, early verse calling a cloud a meeting of smoke, light, water and wind (usually numbered verse 5). Date of about 1,600 years ago.",
+   "De Saussure and the hollow-bubble idea of cloud drops.",
+   "Clouds of Venus (sulphuric acid), Mars (water ice and carbon dioxide ice), Jupiter (ammonia), Titan (methane rain, Cassini observations). Mars Orbiter Mission launched 2013.",
+   "Agreed: charge swap between ice crystals and soft hail. About 67 per cent global cloud cover. Petrichor named in 1964 by Isabel Bear and Richard Thomas. Geosmin from Streptomyces. Mitti attar of Kannauj.",
+   "Challenging: Svensmark 1997 and the CERN CLOUD experiment. John Latham 1990 and Stephen Salter on sea cloud brightening.",
+   "Anna Mani's work on Indian weather instruments from the 1950s.",
+   "Chandogya Upanishad 5.10.5 to 5.10.6 wording. Thirukkural 12 wording. Thich Nhat Hanh, The Heart of Understanding (1988), 'Interbeing'.",
+   "Story: the ghat road from Batlagundu to Kodaikanal, shola trees, garlic farming on the slopes."
+  ],
+  "flashcard_words": [
+   "cloud", "water vapour", "gas", "condensation", "dew point", "air pressure", "expand", "cloud base", "condensation nucleus", "sea spray", "pollen", "bacteria", "tonne", "cumulus", "stratus", "cirrus", "ice crystal", "stratocumulus", "nimbostratus", "altocumulus", "altostratus", "cirrocumulus", "cirrostratus", "cumulonimbus", "okta", "halo", "scatter", "supercooled water", "hail", "snowflake", "fog", "mist", "dew", "cloud seeding", "silver iodide", "dry ice", "contrail", "reflect", "weather sign", "methane", "lightning", "shola"
+  ]
+ }
+}

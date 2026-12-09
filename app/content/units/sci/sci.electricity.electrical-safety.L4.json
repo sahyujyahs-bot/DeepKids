@@ -1,0 +1,653 @@
+{
+ "id": "sci.electricity.electrical-safety.L4",
+ "title": "Keeping safe with electricity: why a shock needs a way in and a way out, and how fuses, earth wires and trip switches cut the path",
+ "level": 4,
+ "summary": {
+  "text": "A mynah sits on a bare power wire and comes to no harm. A person who touches the same wire while standing on wet ground can be killed. In this lesson you build a small, safe model with two cells and find that current passes through a body only when the body is part of a complete loop. You learn why water makes that loop easy, how little current can disturb a heart, and how fuses, earth wires and trip switches cut the loop in time. Each safety rule you know then gets its reason.",
+  "art": "A mynah on a single overhead wire above a rainy street, and below it a three-pin plug lying on a dry table with its long top pin marked."
+ },
+ "intro": {
+  "hook": "Ask a grown-up to show you a three-pin plug that is not in a socket. Look at the pins without plugging it in. A fan or a mixer runs on two wires. So what is the third pin for, and why is it longer and thicker than the other two?",
+  "text": "Two of the pins carry the current that runs the appliance. The third pin runs nothing at all. It is there only for the day something goes wrong inside the appliance. To see what it does, you first need to know what a shock is, and why the same wire can be harmless to a bird and deadly to a person. You will find out with two small cells, which are safe to handle. You will never test anything on a socket.",
+  "art": "A close view of an Indian three-pin plug on a wooden table, the long thick top pin drawn larger, with a question mark beside it."
+ },
+ "outcomes": [
+  "I can say what an electric shock is: current passing through a body that has become part of a circuit.",
+  "I can explain why a bird on one wire is safe, and why touching a live wire while touching the ground is not.",
+  "I can use push, resistance and current to explain why wet skin and tap water make a shock far more dangerous.",
+  "I can say what a fuse, an MCB, an earth wire and an RCCB each do, and which one is built to protect a person.",
+  "I can give the reason behind each safety rule at home, on the street and in a thunderstorm.",
+  "I can say what to do, and what never to do, when someone is getting a shock, and I know the number 112.",
+  "I can name one question about electricity and living bodies that science has not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "A shock is electric current passing through a body",
+   "status": "defined",
+   "definition": "An electric current is a flow of electric charge. An electric shock is what happens when a current flows through a living body.",
+   "description": "A wire that runs a fan has a current in it. A current is a flow of electric charge, carried in a metal wire by tiny particles called electrons. The current stays in the wire because metal lets it pass easily. A material that lets current pass easily is called a conductor. Your body is a conductor too, because the water inside you has salts in it. So if a current gets the chance, it can flow through you. That flow is a shock. Science can say exactly how charge behaves. What charge is, at bottom, nobody can yet say.",
+   "examples": [
+    "A tiny shock from a nine-volt battery on the tongue is a current through the wet tongue. Do not try it. It is named here only so you know what that tingle is.",
+    "A shock from the mains, which is the electricity that comes into a building from the street, is the same kind of flow, but with a push more than a hundred times as strong."
+   ],
+   "perspectives": [],
+   "one_view": "That a shock is a current through the body is measured and agreed. The lesson on conductors and insulators shows why salty water carries current.",
+   "art": "A side view of a hand and arm drawn as a pale outline, with a dotted line of small arrows passing in at one fingertip and out at the feet.",
+   "context": "This card says what a shock is, so that every later card can ask where the current goes."
+  },
+  {
+   "concept": "A current needs a way in and a way out: why a bird on one wire is safe",
+   "status": "defined",
+   "definition": "Current flows only round a complete loop, called a circuit. It passes through a body only if the body joins two places that the current can flow between.",
+   "description": "A mynah stands with both feet on one bare power wire. The wire is live, which means it carries the push of the mains. Yet almost no current goes through the mynah. Current flows only round a complete loop. The bird touches one wire and nothing else, so there is no second place for the current to go. Now think of an Indian flying fox, a fruit bat whose wings can stretch more than a metre. When a bat hanging on one wire touches a second wire with a wing, the bat's body joins the two wires. Current flows through the bat. Many bats and large birds die this way.",
+   "examples": [
+    "Line workers in many countries, including India, repair very high voltage lines without switching them off. They sit on an insulated platform, touch only one line and wear a suit with metal threads. They are doing what the bird does.",
+    "A kite string that falls across two wires, or across one wire and the ground, gives the current its second point. A wet string, or one coated with metal powder, carries current to the hand that holds it.",
+    "A person on a metal ladder who touches an overhead wire joins the wire to the ground through the ladder and their own body."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers who build power lines",
+     "explanation": "A bird on one wire does carry a very small current, because a little of the current takes the path through the bird beside the path through the wire. The wire is so much easier a path that the bird's share is far too small to feel."
+    },
+    {
+     "who": "Naturalists who count wildlife deaths on power lines, such as the Bombay Natural History Society",
+     "explanation": "The bird-on-a-wire picture is true for small birds only. For flying foxes, storks, vultures and the great Indian bustard, wires are a serious danger. They ask for wires to be spaced wider apart, covered, or laid under the ground where these birds and bats live."
+    }
+   ],
+   "art": "Two panels: a mynah with both feet on one wire and a tick, and a large fruit bat hanging from one wire with a wing tip touching a second wire and a small spark.",
+   "context": "This card shows that touching a live wire is not enough for a shock. The body must join two points."
+  },
+  {
+   "concept": "The ground is part of the circuit, so a person rarely needs a second wire",
+   "status": "defined",
+   "definition": "The mains supply is joined to the Earth at the transformer. So a current can flow from a live wire, through a body, into the ground and back to the supply.",
+   "description": "A bat needs two wires to get a shock. A person standing on the ground needs only one. Here is the reason. The electricity for your street comes from a transformer, the large grey box on poles or behind a fence. At the transformer, one of the supply wires is joined to a metal rod driven deep into the soil. The soil is damp and has salts in it, so the ground conducts. That makes the ground a part of every house circuit. Touch a live wire with your feet on the floor, and the loop is complete: live wire, body, floor, ground, transformer.",
+   "examples": [
+    "A tap, a metal water pipe, a wet wall and a concrete floor are all joined to the ground. Touching any of them while touching a live part completes the loop.",
+    "The bird is safe because the air between the wire and the ground is a very poor conductor. The bird stands on a live wire and is joined to nothing else."
+   ],
+   "perspectives": [],
+   "one_view": "How the supply is joined to the Earth is a matter of how electricity boards build the system, and they publish it. There is no second view of the fact.",
+   "art": "A street cut-away: a transformer on poles with a wire going down into a rod in the soil, a house, a person touching a wire, and a dotted loop running through the person and back through the soil to the rod.",
+   "context": "This card explains why the floor under your feet counts as a wire, which the bird card left open."
+  },
+  {
+   "concept": "The push behind a current is measured in volts: 1.5 for a cell, 230 for the mains",
+   "status": "defined",
+   "definition": "Voltage is the push that drives a current round a circuit. It is measured in volts.",
+   "description": "If the ground is always there, why can you hold both ends of a pencil cell and feel nothing? Because currents are driven by a push, and pushes differ in strength. The push is called voltage and is measured in volts. A pencil cell pushes with 1.5 volts. Two cells in a torch push with 3 volts. The mains in an Indian home pushes with about 230 volts, which is more than 150 times the push of one cell. The wires high on big steel towers carry pushes of several lakh volts. A stronger push drives more current through the same path.",
+   "examples": [
+    "A phone charger takes the 230 volts of the socket and gives the phone about 5 volts. That is why the thin cable from the charger is safe to hold, and the socket end is not.",
+    "A 'Danger 11000 volts' board on a pole means the push there is about 48 times the push in your home. At such pushes a current can jump through a gap of air, so you must not even go near."
+   ],
+   "perspectives": [],
+   "one_view": "These voltages are set by the makers and the electricity boards, and are printed on the cells and the meters. The volt is named after Alessandro Volta, who made the first battery in 1800.",
+   "art": "Three bars of very different heights labelled 1.5 volts (a cell), 230 volts (a wall socket) and 11000 volts (a pole with a danger board).",
+   "context": "This card gives the first of three numbers that decide a shock: the push."
+  },
+  {
+   "concept": "Resistance is how strongly a path holds a current back, and wet skin has far less of it",
+   "status": "defined",
+   "definition": "Resistance is a measure of how strongly a material or a path holds back a current. It is measured in ohms.",
+   "description": "The push is only half the story. The path matters too. Every path holds back a current to some degree. This holding back is called resistance and is measured in ohms. A short copper wire has less than one ohm. Dry rubber has many crores of ohms. A material with very high resistance is called an insulator. Your skin is your body's own insulator. The dry outer layer of skin can have about one lakh ohms. Wet skin is different. Water soaks into the outer layer and fills the gaps, and the resistance can fall to about one thousand ohms. Under the skin, the body is salty and wet, with only a few hundred ohms.",
+   "examples": [
+    "Sweat is salty water. Skin that is damp with sweat on a humid day in Chennai or Kolkata holds back less current than the same skin on a dry winter day in Jaipur.",
+    "A cut or a scratch is a gap in the dry outer layer, so current enters more easily there."
+   ],
+   "perspectives": [],
+   "one_view": "Skin resistance has been measured many times. It varies from person to person and moment to moment, which is why the numbers here say 'about'. The ohm is named after Georg Ohm.",
+   "art": "A zoomed-in slice of skin shown twice: dry, with a thick pale outer layer marked 'about 1,00,000 ohms', and wet, with water filling the layer marked 'about 1,000 ohms'.",
+   "context": "This card gives the second number that decides a shock: the resistance of the path, and what water does to it."
+  },
+  {
+   "concept": "Current is the push divided by the resistance, so the same socket can give a tingle or stop a heart",
+   "status": "defined",
+   "definition": "The current in a path is the voltage divided by the resistance. Current is measured in amperes. One thousandth of an ampere is a milliampere.",
+   "description": "Now put the two numbers together. In 1827 the German teacher Georg Ohm published a rule: the current is the push divided by the resistance. Current is measured in amperes. A shock is counted in thousandths of an ampere, called milliamperes. Take 230 volts and dry skin of one lakh ohms. 230 divided by 1,00,000 is about 2 milliamperes. Take the same 230 volts and wet skin of one thousand ohms. 230 divided by 1,000 is 230 milliamperes. The socket did not change. The water made the current a hundred times larger. These are example sums with round numbers, and a real shock depends on the exact path.",
+   "examples": [
+    "One pencil cell and dry fingers: 1.5 volts divided by 1,00,000 ohms is about 0.015 milliamperes, far too little to feel. That is why cells are safe to handle.",
+    "Twelve volts from a car battery across wet hands: 12 divided by 1,000 is 12 milliamperes, which can hurt. A low push is safer, and it is still not a toy."
+   ],
+   "perspectives": [],
+   "one_view": "Ohm's rule has been tested for almost two hundred years. A body is not a simple wire, so doctors and engineers treat these sums as rough guides.",
+   "art": "Two sums drawn as fractions side by side: 230 over 1,00,000 with a dry hand and '2 mA', and 230 over 1,000 with a wet hand and '230 mA'.",
+   "context": "This card joins push and resistance into the number that matters for a body: the current."
+  },
+  {
+   "concept": "A very small current is enough to harm: the numbers a body can bear",
+   "status": "defined",
+   "definition": "About 1 milliampere through the body can be felt. About 10 to 20 milliamperes can lock muscles so a person cannot let go. About 100 milliamperes through the chest for a second can stop the heart beating in rhythm.",
+   "description": "How much current is too much? Much less than most people guess. About 1 milliampere gives a tingle. At about 10 to 20 milliamperes the muscles of the hand tighten by themselves, and the person cannot open their fingers to let go. At about 100 milliamperes through the chest for one second, the heart can lose its rhythm and stop pumping blood. Compare this with a home. A small LED indicator light runs on about 20 milliamperes. An electric iron takes about 4,000. So a current too small to run an iron is forty times more than enough to stop a heart. Time matters too. The longer the current flows, the greater the harm.",
+   "examples": [
+    "The 2 milliamperes through dry skin in the last card would be felt as a sharp tingle. The 230 milliamperes through wet skin is more than twice the amount that can stop a heart.",
+    "A spark from a door handle in dry weather can have a push of thousands of volts. It is harmless because only a tiny amount of charge moves, and it is over in less than a thousandth of a second."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Dalziel, an engineer at the University of California, Berkeley, in the 1940s and 1950s",
+     "explanation": "Dalziel passed small, carefully raised currents through the hands of volunteers and recorded the largest current at which each could still let go. His numbers are behind many safety rules today. People differ: on average, the women he tested could let go only at lower currents than the men, and children are affected by less current still."
+    },
+    {
+     "who": "People who ask if such tests should be done at all",
+     "explanation": "The let-go numbers came from tests on people, and the heart numbers came from tests on sheep, pigs, calves and dogs, who did not agree to them. Some hold that the lives saved justify the tests. Others hold that no being should be harmed to find a number."
+    }
+   ],
+   "art": "A ladder of currents from bottom to top: 1 mA 'tingle', 10 to 20 mA 'cannot let go', 100 mA 'heart loses its rhythm', 4,000 mA 'an electric iron runs'.",
+   "context": "This card says how little current harms a body, and sets it beside the currents that everyday appliances use."
+  },
+  {
+   "concept": "So little is enough because a body runs on tiny electric signals of its own",
+   "status": "defined",
+   "definition": "Nerves, muscles and the heart work by small electric signals that the body's own cells make. A current from outside swamps these signals.",
+   "description": "Why should a few milliamperes matter to a body as large as yours? Because your body already runs on electricity, and its own signals are small. A nerve is a long cell that carries messages. Each message is a brief electric signal with a push of about a tenth of a volt. Muscles tighten when such signals reach them. Your heart has a small group of cells that send out a signal about once a second, and each signal makes the heart squeeze. A current from the mains is far stronger than these signals. Muscles obey the outside current and clamp. The heart's cells lose their shared beat, and each part twitches out of step.",
+   "examples": [
+    "A doctor's ECG machine draws the heart's own signals as a wavy line. The machine picks them up through pads on the skin, where they are only about a thousandth of a volt.",
+    "A defibrillator, the machine with two pads used in hospitals and ambulances, sends one strong, measured pulse through the chest. The pulse makes all the heart's cells stop together, so that the heart's own signal can start the beat again."
+   ],
+   "perspectives": [
+    {
+     "who": "Luigi Galvani and Lucia Galeazzi Galvani, in Bologna, in the 1780s",
+     "explanation": "The Galvanis saw that the leg of a dead frog kicked when metal touched its nerve. Luigi Galvani concluded that living bodies hold an electricity of their own, which he called animal electricity."
+    },
+    {
+     "who": "Alessandro Volta, in Pavia, in the 1790s",
+     "explanation": "Volta showed that in those experiments the electricity came from two different metals touching through the wet tissue. He was right about the experiment, and it led him to the first battery in 1800. Later measurements showed that Galvani was also right: nerves and muscles do make their own electricity."
+    }
+   ],
+   "art": "A child's outline with thin yellow lines for nerves and a small glowing dot in the heart sending out ripples, beside a strip of ECG paper with regular peaks.",
+   "context": "This card explains why a body is so easily upset by electricity: the body is already using it."
+  },
+  {
+   "concept": "Why water near electricity is dangerous: it lowers resistance and builds new paths",
+   "status": "defined",
+   "definition": "Tap water has salts dissolved in it and conducts electricity. Water near a live part wets the skin, joins the body to the ground and carries current to places it should never reach.",
+   "description": "Water does three separate things, and each one makes a shock worse. First, water wets your skin, and the skin's resistance falls about a hundred times. Second, water joins you to the ground. A wet floor, a full bucket and a running tap all connect your body to the Earth, which is part of the circuit. Third, water travels. It creeps into a socket, a switch or a cracked wire and makes a conducting film from the live metal inside to the outside, where your hand is. Pure water is a poor conductor. But water from a tap, a puddle, the sea or your own sweat always has salts in it.",
+   "examples": [
+    "A bathroom has all three together: wet skin, a wet floor and metal pipes joined to the ground. This is why switches for a geyser are placed outside the bathroom or high on the wall.",
+    "A hand that has just washed vessels should be dried fully on a cloth before it touches any switch.",
+    "A phone charging on the edge of a wash basin can slip in. The charger end in the socket still carries 230 volts."
+   ],
+   "perspectives": [],
+   "one_view": "That water with salts in it conducts is measured, and the lesson on conductors and insulators tests it with a cell. No scientist holds another view.",
+   "art": "A bathroom scene with three numbered labels: 1 on a wet hand, 2 on a wet floor joined by a dotted line to a pipe and the ground, 3 on drops running into a wall socket.",
+   "context": "This card answers the question in the lesson's first lines: what exactly water does that makes electricity near it so dangerous."
+  },
+  {
+   "concept": "Insulation keeps current in its path, and it can fail",
+   "status": "defined",
+   "definition": "Insulation is a covering of material with very high resistance, such as plastic or rubber, placed round a conductor to keep the current inside.",
+   "description": "If water opens paths, insulation closes them. The copper inside a cable is wrapped in plastic. Plugs, switch plates and the handles of an electrician's tools are plastic or rubber. These materials have such high resistance that almost no current passes through them at 230 volts. But insulation is only as good as its condition. A wire that is bent again and again, chewed, pinched under a door or heated grows cracks. Bare copper then shows. A film of water or damp dust over a cracked cover carries current across it. And at the very high pushes of street lines, even dry air and dry rubber chappals stop being reliable insulators.",
+   "examples": [
+    "A charger cable that shows copper near the plug should be thrown away. Sticking tape over it hides the crack and does not mend the insulation.",
+    "Dry wood and dry rubber soles add resistance between you and the ground. Wet wood and wet soles add very little.",
+    "Rats and squirrels gnaw the plastic of wires in lofts and meter boxes, which is one cause of house fires."
+   ],
+   "perspectives": [],
+   "one_view": "The resistance of plastics and rubber is measured by their makers, and every cable carries a printed limit. The belief that rubber chappals make a person safe is weighed under the debated ideas of this lesson.",
+   "art": "A cut cable end showing copper strands inside coloured plastic, beside a second cable with a crack near the plug and a tiny red warning mark at the bare copper.",
+   "context": "This card shows how homes keep current away from bodies, and why a damaged wire is treated as a live one."
+  },
+  {
+   "concept": "A short circuit is a path that skips the appliance, and it makes wires dangerously hot",
+   "status": "defined",
+   "definition": "A short circuit happens when the two supply wires touch each other with almost nothing between them. The resistance is then very low, so the current becomes very large.",
+   "description": "Insulation also keeps the two supply wires apart from each other. In normal use, current flows out along one wire, through the appliance, and back along the other. The appliance has resistance, which keeps the current small. Suppose the insulation between the two wires wears through and the bare wires touch. The current now has a path with almost no resistance. Push divided by a tiny resistance gives a huge current, hundreds of amperes or more. Any wire carrying a current heats up, and a large current heats it quickly. Within moments the wire can melt its plastic and set fire to a curtain, a mattress or the dust in a loft.",
+   "examples": [
+    "A spark and a burnt smell at a plug are signs of a short circuit or a loose contact. Tell a grown-up, who should switch off at the main switch.",
+    "Many shop and house fires reported in the news as 'due to a short circuit' began in old wiring, where the insulation had dried and cracked."
+   ],
+   "perspectives": [],
+   "one_view": "The heating of a wire by a current was measured by James Joule in the 1840s and is used in every heater and iron. There is no second view.",
+   "art": "Two drawings of the same lamp circuit: in the first the current goes round through the lamp, in the second two bare spots on the wires touch before the lamp and glow red.",
+   "context": "This card moves from danger to a body to danger from fire, and sets up why fuses exist."
+  },
+  {
+   "concept": "Too many appliances on one socket overheat the wire, even with no fault",
+   "status": "defined",
+   "definition": "Overloading means drawing more current through a wire or socket than it was built to carry.",
+   "description": "A wire can overheat without any short circuit. Each appliance that is switched on draws its own current, and the currents add up in the wire behind the socket. An LED bulb draws about 0.04 amperes. A ceiling fan draws about 0.3. An electric iron draws about 4, and a geyser about 9. Sockets are built for a limit. In India the small sockets are made for 6 amperes and the large ones for 16. An extension board with an iron, a kettle and a heater on one small socket can ask for 15 amperes from a wire made for 6. The wire and the plug grow hot long before anyone notices.",
+   "examples": [
+    "A plug that feels hot to the touch, or a socket whose plastic has turned brown, has been carrying too much current.",
+    "The geyser, the air conditioner and the mixer-grinder have large plugs because they draw large currents, and they belong only in the large 16-ampere sockets."
+   ],
+   "perspectives": [],
+   "one_view": "The currents are printed on each appliance and each socket, so this is a matter of adding numbers.",
+   "art": "An extension board with four plugs, each labelled with its current in amperes, a sum at the side, and the wall socket marked '6 A' glowing orange.",
+   "context": "This card shows that currents add, which is the second reason a home needs something that cuts the supply."
+  },
+  {
+   "concept": "A fuse is a thin wire made to melt first, and an MCB is a switch that turns itself off",
+   "status": "defined",
+   "definition": "A fuse is a short, thin wire that melts and breaks the circuit when the current rises above a set limit. An MCB, a miniature circuit breaker, is a switch that opens by itself when the current rises above its limit.",
+   "description": "Since too much current heats wires, every home needs a part that breaks the circuit before the wires in the wall get hot. The oldest answer is the fuse. A fuse is a short piece of thin wire, made of a metal that melts easily, placed where all the current must pass through it. When the current climbs too high, the fuse wire heats first, melts and leaves a gap. The current stops. The fuse is the weakest part of the circuit on purpose. Most homes now use MCBs in place of fuses. An MCB is a switch that flips itself off when the current passes its limit. It can be pushed back on once the fault is mended.",
+   "examples": [
+    "The row of small switches in the box near your front door are MCBs. Each one guards one part of the home, and a number such as 6 or 16 on it gives its limit in amperes.",
+    "If an MCB trips again as soon as it is pushed up, the fault is still there. Pushing it up again and again, or replacing a fuse with thick wire, removes the only protection the wires have."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Edison, who patented a fuse in 1890, and the telegraph engineers before him",
+     "explanation": "Their idea was to give up one cheap part in order to save the costly ones. A blown fuse is the fuse working correctly."
+    },
+    {
+     "who": "Engineers who design MCBs",
+     "explanation": "An MCB senses the current in two ways. A strip made of two metals bends slowly as it heats, which catches an overload. A small electromagnet pulls the switch open at once when the current leaps, which catches a short circuit. The lesson on electromagnets shows how a current makes a magnet."
+    }
+   ],
+   "art": "A glass fuse with its thin wire whole, the same fuse with the wire melted through, and beside them an MCB switch with its lever down and the number 16 on it.",
+   "context": "This card shows the first safety devices in a home, which protect the wires from too much current."
+  },
+  {
+   "concept": "The third pin: an earth wire gives stray current an easier path than your body",
+   "status": "defined",
+   "definition": "Earthing means joining the metal body of an appliance to the ground by a wire of very low resistance. The earth wire reaches the appliance through the third pin of the plug.",
+   "description": "Now the long pin of the plug can be explained. Think of a metal iron, a fridge or a washing machine. Inside, a live wire can work loose and touch the metal body. The body is now live, and the next person to touch it completes the loop to the ground. The earth wire prevents this. It runs from the metal body, through the third pin, to a rod or plate buried in the ground near the building. If a live wire touches the body, a large current rushes down the earth wire, because copper has far less resistance than a person. That rush trips the MCB or melts the fuse, and the supply is cut.",
+   "examples": [
+    "The earth pin is longer than the other two so that it goes into the socket first and comes out last. The appliance is earthed before it is live.",
+    "A phone charger has only two pins and a plastic case. With no metal body to become live, it relies on two layers of insulation in place of an earth wire.",
+    "Pushing a two-pin plug into a three-pin socket with a matchstick in the top hole forces the safety shutter open and leaves the appliance with no earth."
+   ],
+   "perspectives": [],
+   "one_view": "How earthing works follows from Ohm's rule, and it is required by the wiring rules of India and of most countries.",
+   "art": "A cut-away iron with a loose red wire touching the metal body, a green wire running from the body through the long plug pin down to a plate in the soil, and thick arrows following the green wire.",
+   "context": "This card answers the hook: the third pin carries nothing until the day a fault makes the metal body live."
+  },
+  {
+   "concept": "A fuse or an MCB will not save a person, and the RCCB was invented to do that",
+   "status": "defined",
+   "definition": "An RCCB, a residual current circuit breaker, compares the current going out along one wire with the current coming back along the other. If they differ by about 30 milliamperes, it cuts the supply within a small fraction of a second.",
+   "description": "Many people think the MCB protects them from shocks. Check the numbers. A 16-ampere MCB trips above 16,000 milliamperes. A heart can be stopped by 100. A person getting a shock takes far too little current to trip an MCB. A different device is needed, called an RCCB. In a healthy circuit, the current going out along one wire is exactly the current coming back along the other. If some current is leaking away through a person to the ground, less comes back. The RCCB senses the difference. When it reaches about 30 milliamperes, the RCCB cuts the supply within a small fraction of a second.",
+   "examples": [
+    "An RCCB is the wider switch in the box near the door, with a small button marked T or TEST. A grown-up should press the button every month or so. The switch should trip at once.",
+    "Many older homes in India have MCBs and no RCCB. An electrician can fit one in the same box."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Dalziel, who built the first device of this kind in 1961",
+     "explanation": "Dalziel used his own let-go measurements to choose the trip current. The device had to act below the current at which a hand locks, and faster than a heart can be thrown out of rhythm."
+    },
+    {
+     "who": "Electricians and safety trainers",
+     "explanation": "An RCCB lowers the risk greatly but does not remove it. It cannot act if a person touches both supply wires at once and no current leaks to the ground, because then the current going out still equals the current coming back."
+    }
+   ],
+   "art": "A balance scale with 'current out' on one pan and 'current back' on the other, tipping slightly, and a small figure below with a dotted arrow of leaking current going into the ground.",
+   "context": "This card corrects a common belief and shows the one device built around the numbers for a human body."
+  },
+  {
+   "concept": "The safety rules at home, each with its reason",
+   "status": "defined",
+   "definition": "Each home safety rule works in one of three ways: it keeps the body out of the loop, it keeps the resistance high, or it keeps the current in the wires small.",
+   "description": "You can now give the reason for each rule. Dry your hands before touching a switch, because dry skin has about a hundred times the resistance. Put nothing but a plug into a socket, because a pin, a key or a finger makes your body the way in. Pull a plug out by its body and never by the cable, because pulling cracks the insulation. Keep appliances away from basins and buckets, because water builds paths. Use one heavy appliance on one large socket, because currents add. Switch off and unplug before changing a bulb or cleaning a fan. Tell a grown-up at once about a spark, a burnt smell, a hot plug or a bare wire.",
+   "examples": [
+    "A socket near the floor can be covered with a plastic safety cap in a home where a baby is crawling.",
+    "A phone left charging under a pillow cannot lose its heat. The charger and battery can overheat, so phones are charged on a hard, open surface."
+   ],
+   "perspectives": [],
+   "one_view": "These rules follow directly from the earlier cards and are the same in the safety guides of electricity boards across India.",
+   "art": "Six small pictures in two rows, each a rule with a one-word reason under it: dry hands (resistance), nothing in sockets (way in), hold the plug (insulation), away from water (paths), one heavy load (currents add), switch off first (no push).",
+   "context": "This card gathers the rules for inside the home and ties each one to an idea from an earlier card."
+  },
+  {
+   "concept": "Outdoors the ground itself can carry a shock: fallen wires and flooded streets",
+   "status": "defined",
+   "definition": "When a live wire touches the ground, current spreads out through the soil or water around the spot. The voltage is highest at the wire and falls with distance.",
+   "description": "Outside the home the pushes are larger and the ground is often wet. When a live street wire falls, current spreads outwards through the ground from the place where it touches. Close to the wire, the push between two spots a step apart can be large. A person walking there has one foot on a spot with more push and the other on a spot with less. Current goes up one leg and down the other. In the monsoon, a flooded street can be live for many metres round a fallen wire, a damaged street light or an open junction box. So stay at least ten big steps away from any fallen wire, and tell a grown-up to call the electricity board.",
+   "examples": [
+    "Do not touch a street-light pole, a transformer fence or a metal shop shutter while standing in rain water.",
+    "Kites are flown in open ground, well away from overhead lines, at Sankranti, Uttarayan and Independence Day. A kite caught on a wire is left there.",
+    "A long pole, a ladder or a mango-plucking stick carried upright can touch an overhead line. Carry long things flat."
+   ],
+   "perspectives": [],
+   "one_view": "The spreading of current through the ground is measured by power engineers, who call the danger step voltage. There is no second view of it.",
+   "art": "A flooded lane seen from above with a fallen wire at the centre, rings spreading outwards coloured from red to pale yellow, and a child standing well outside the last ring.",
+   "context": "This card carries the idea that the ground is part of the circuit out to the street and the monsoon."
+  },
+  {
+   "concept": "Lightning is a giant current finding a path to the ground",
+   "status": "defined",
+   "definition": "Lightning is a very large, very brief electric current between a cloud and the ground, or between clouds.",
+   "description": "The largest current you will ever see is in the sky. A lightning flash carries about 30,000 amperes for a tiny part of a second, with a push of crores of volts. It takes the easiest path to the ground, which is often the tallest thing around: a tree, a tower, a person in an open field. As with a fallen wire, the current then spreads through the ground. Government records show that lightning kills more than two thousand people in India in most years, many of them people working in fields. When you hear thunder, go inside a building or a closed vehicle. Stay away from lone trees, open water, metal fences and rooftops.",
+   "examples": [
+    "Cows, buffaloes and goats sheltering under a tree are often killed together. Their front and back legs are far apart, so the current spreading through the ground passes through their bodies.",
+    "A lightning conductor is a metal rod on top of a building, joined by a thick strip to a plate in the ground. It gives the current an easy path that goes round the building.",
+    "The free Damini app from the Indian Institute of Tropical Meteorology in Pune warns of lightning near your location."
+   ],
+   "perspectives": [
+    {
+     "who": "Benjamin Franklin, in Philadelphia, in the 1750s",
+     "explanation": "Franklin argued that lightning is the same thing as the sparks made by rubbing, only far larger, and proposed the pointed metal rod to protect buildings."
+    },
+    {
+     "who": "The Brihadaranyaka Upanishad, chapter 5, section 7",
+     "explanation": "The text says that people call lightning Brahman, the ground of everything, because lightning splits the darkness. This is a teaching about what lightning can stand for. It does not describe a current, and it is not in conflict with one."
+    },
+    {
+     "who": "India's National Disaster Management Authority and the United States National Weather Service",
+     "explanation": "The Indian authority advises a person caught in the open to crouch low with feet together and hands over the ears. The American weather service stopped recommending the crouch in 2008, saying it gives little protection and may delay people from running to shelter. Both agree that getting indoors is what saves lives."
+    }
+   ],
+   "art": "A lone tree in a field struck by a branching flash, rings of current spreading in the ground, and at a distance a low building with a metal rod on the roof and a strip running down to the soil.",
+   "context": "This card applies the same ideas of path, ground and current to the largest electric event in everyday life."
+  },
+  {
+   "concept": "If someone is getting a shock: do not touch them, cut the supply, call 112",
+   "status": "defined",
+   "definition": "A person who is getting a shock is part of a live circuit. Anyone who touches them with bare hands joins the same circuit.",
+   "description": "This card can save two lives. A person getting a shock may be unable to let go, because their muscles have locked. Your first wish will be to pull them away. Do not. The current would pass through you as well. Shout for a grown-up at once. The grown-up switches off the main switch or pulls out the plug. If the supply cannot be cut, the grown-up stands on something dry and pushes the person clear with a dry wooden stick or broom handle. Call 112, the emergency number across India. A person who has had a mains shock needs a doctor even if they feel well, because the heart's rhythm can be disturbed.",
+   "examples": [
+    "Find out today, with a grown-up, where the main switch of your home is. Everyone in the home should be able to point to it.",
+    "If a wire has fallen on a car or a bus, the people inside are safest staying inside, like the bird on the wire, until the electricity board cuts the supply."
+   ],
+   "perspectives": [],
+   "one_view": "First-aid bodies such as the Indian Red Cross Society and St John Ambulance give the same order of steps: do not touch, cut the supply, call for help.",
+   "art": "Three numbered panels: a child shouting for help with hands held back, a grown-up's hand on a large main switch, and a phone showing 112.",
+   "context": "This card turns the idea of the loop into the one emergency rule a child must know by heart."
+  },
+  {
+   "concept": "Other living beings make, sense and use electricity",
+   "status": "defined",
+   "definition": "Every living cell keeps a small voltage across its outer skin. Some animals have organs that add these voltages into strong shocks, and some sense very weak electricity around them.",
+   "description": "People (who are also animals) learned to use electricity only about two hundred years ago. Other living beings have used it for far longer. Electric eels, who live in South American rivers, have thousands of flat cells stacked like the cells in a torch. Each makes about a tenth of a volt, and together they can give up to about 600 volts. Electric rays, some of whom live in the seas around India, stun their prey the same way. Sharks sense the faint electric signals from the muscles of a hidden fish. Bumblebees sense the weak electric charge on a flower. So electricity is not only something made in power stations. Living bodies make and read it all the time.",
+   "examples": [
+    "In 2013, Dominic Clarke, Daniel Robert and their team at the University of Bristol showed that bumblebees can learn to tell flowers apart by their electric fields alone.",
+    "The platypus of Australia finds prey in muddy water with electric sensors in the bill.",
+    "A touch-me-not plant folds their leaves after an electric signal travels along the stalk from the place that was touched."
+   ],
+   "perspectives": [
+    {
+     "who": "Biologists who study electric fish, such as Kenneth Catania of Vanderbilt University",
+     "explanation": "An eel's shock makes the prey's muscles clamp, the same effect a mains shock has on a human hand. How an eel avoids harming their own nerves and heart is only partly understood."
+    }
+   ],
+   "art": "A river scene with an electric eel whose body shows a row of small stacked cells like torch cells, and in a corner a bumblebee approaching a flower with faint rings round it.",
+   "context": "This card widens the picture: the same electricity that is dangerous in a wire is part of how living beings work."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The mains current in India changes direction 50 times each second, and a current that changes at about this rate is harder for a body to bear than a steady one of the same size.",
+   "evidence": "A current that flows one way and then the other is called alternating current. Charles Dalziel's let-go tests found that volunteers could release a steady current several times larger than the 50 or 60 cycle current they could release. Heart studies give the same result. Power is still sent as alternating current because its voltage is easy to raise and lower with transformers."
+  },
+  {
+   "text": "Most of a body's resistance is in the thin, dry outer layer of the skin.",
+   "evidence": "Measurements with pads on the skin give many thousands of ohms. Measurements that go past the outer layer, as in a hospital, give only a few hundred. This is why a small cut, a blister or soaked skin changes the danger so much."
+  },
+  {
+   "text": "A living tree conducts electricity, though dry timber hardly does.",
+   "evidence": "A living tree carries watery sap with minerals dissolved in it from root to leaf. Trees struck by lightning show a strip of bark blown off along the path of the sap, which the current boiled in an instant. This is why standing under a tree in a storm, or climbing a tree that touches a power line, is dangerous."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Rubber chappals make a person safe from electric shock.",
+   "who": "A belief held in many Indian households, and repeated in some older home-safety advice",
+   "for": "Dry rubber is a very good insulator. A dry sole between the feet and the floor adds a large resistance to the path through the body to the ground, and has surely made many shocks milder.",
+   "against": "A sole that is wet, thin or cracked adds little resistance. The current can also leave through a hand on a tap or a shoulder against a wall, or pass from one hand to the other. Electricians wear tested boots and gloves and still switch off the supply first.",
+   "status": "rejected",
+   "context": "This is a half-truth that many families hold. It is here so a child can see which part is true and why it cannot be relied on."
+  },
+  {
+   "claim": "Alternating current is more dangerous than direct current.",
+   "who": "Thomas Edison and Harold Brown in the 1880s, against George Westinghouse and Nikola Tesla",
+   "for": "At the same voltage, mains alternating current locks the muscles and disturbs the heart at a smaller current than steady direct current does. Later measurements confirmed this.",
+   "against": "Edison's side was also selling direct current, and Brown killed dogs and a horse with alternating current in public shows to frighten people. High-voltage direct current kills as well. Alternating current was adopted because it can be sent long distances with less loss.",
+   "status": "accepted",
+   "context": "The claim is true as a measurement, though it was first pressed for business reasons. It shows that who makes a claim, and why, is a separate matter from the evidence."
+  },
+  {
+   "claim": "Living close to power lines for years raises a child's risk of blood cancer.",
+   "who": "Nancy Wertheimer and Ed Leeper, in a study of homes in Denver published in 1979",
+   "for": "Several later studies, pooled together, found a small rise in childhood leukaemia in the few homes with the strongest magnetic fields. In 2002 the World Health Organization's cancer agency listed these fields as 'possibly' cancer-causing.",
+   "against": "Nobody has found a way in which such weak fields could damage cells. Experiments on cells and on rats and mice have not shown the effect. The rise is small and could come from chance or from something else about those homes.",
+   "status": "debated",
+   "context": "This question is still open after more than forty years. It is here to show a danger that is uncertain, set beside the shock, which is certain."
+  },
+  {
+   "claim": "Crouching low with feet together protects a person caught in the open by lightning.",
+   "who": "India's National Disaster Management Authority recommends it. The United States National Weather Service dropped it in 2008.",
+   "for": "Crouching makes a person shorter, and keeping the feet together lowers the current that the ground can drive up one leg and down the other.",
+   "against": "The American service judged that the crouch lowers the risk very little, and that people who crouch stay in danger when they could be running to a building or a vehicle.",
+   "status": "debated",
+   "context": "Two national bodies read the same evidence and give different advice. Both say shelter indoors is the real protection."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The same live wire is harmless to a mynah and deadly to a person on wet ground. So is 'dangerous' a fact about the wire, or about the whole loop?",
+   "kind": "deep",
+   "hint": "Try to describe the danger while naming only the wire. Notice what else you have to mention."
+  },
+  {
+   "q": "Your heart beats because of electricity, and electricity can stop it. How can one thing both keep a heart going and stop it?",
+   "kind": "deep",
+   "hint": "Think about the size and the timing of the heart's own signal, and of the current from outside."
+  },
+  {
+   "q": "A fuse is made to be the weakest part of a circuit. Can a weak point that fails on purpose be the most valuable part of a system?",
+   "kind": "deep",
+   "hint": "Ask what would fail in its place if the fuse were strong. Look for other things around you that are built to break first."
+  },
+  {
+   "q": "Power lines give people light, and they kill flying foxes, storks and bustards. When we call a line 'safe', whose safety are we counting?",
+   "kind": "big",
+   "hint": "List everyone who lives near a line, including those who cannot read a danger board. Then ask what a line that is safe for all of them would need."
+  },
+  {
+   "q": "The safe limits for current were found by passing currents through volunteers, and through sheep and dogs who were not asked. Was it right to find them out this way?",
+   "kind": "big",
+   "hint": "Weigh the lives that the numbers have saved against what was done to find them. Ask if there was another way."
+  },
+  {
+   "q": "Pure water hardly conducts, and tap water does. Is the sentence 'water conducts electricity' true, false, or missing something?",
+   "kind": "deep",
+   "hint": "Ask what is actually carrying the current in the tap water."
+  },
+  {
+   "q": "An RCCB costs about as much as a pair of shoes, and many homes do not have one. Who should make sure every home is protected: each family, the builder, or the government?",
+   "kind": "big",
+   "hint": "Think about who knows the danger, who can afford the device, and who is harmed when it is missing."
+  },
+  {
+   "q": "Nobody has ever seen a current. We see a bulb glow or a needle move. How sure can we be about something we know only by what it does?",
+   "kind": "deep",
+   "hint": "Think of other things you have never seen yourself and still trust. Ask what makes that trust reasonable."
+  }
+ ],
+ "story": {
+  "title": "The Kingfisher and the Flying Fox",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Kuttanad, in Alappuzha district, Kerala, where floods come most monsoons. Sainaba, Jomon and Ammini are imagined. What is real: line workers switch off the supply to flooded lanes, small birds sit safely on one wire, and flying foxes are killed when they bridge two wires. The ground is joined to the supply at every transformer.",
+  "text": [
+   "By noon the water had reached the second step of every house in the lane. Jomon, who was nine, sat on the top step and watched a duck paddle past the gate where the road used to be.",
+   "The fan stopped.",
+   "He knew who had done it. At the end of the lane, Sainaba stood on the board's wooden boat beside the transformer. She wore long orange gloves and held a pole as tall as a coconut seedling. She had worked on the lines of Kuttanad for twenty years, and she had just pulled the switch that fed the whole lane.",
+   "When she poled past his gate, Jomon called out. 'Sainaba chechi! The water is not even inside the houses. Why did you take our current?'",
+   "'Because of the sockets,' she said. 'In most of these houses there is one a hand's width above the floor. By evening the water will be in them.'",
+   "Jomon pointed up. A white-throated kingfisher sat on the bare wire above the lane, blue back shining, watching the water for fish. 'That wire was live all morning. The bird sat right there. Nothing happened. So the wire cannot be so dangerous.'",
+   "Sainaba rested her pole. 'What is the kingfisher touching?'",
+   "'The wire.'",
+   "'And what else?'",
+   "Jomon looked. Feet on the wire. Air all round. 'Nothing else.'",
+   "'Last month,' said Sainaba, 'I took a flying fox down from the lines near the church. The big fruit bats, you know them. That bat had hung from one wire, the same as the kingfisher. Then one wing opened and brushed the next wire.' She held her two gloved hands a metre apart. 'The bat touched nothing worse than the bird touches. The bat touched one thing more.'",
+   "Ammini, who was past seventy and lived next door, had come out to listen. She lifted one foot from the wet step to show a thick blue chappal. 'I have switched my pump motor on and off in every monsoon for forty years. Rubber underfoot. Never a tickle.'",
+   "'On a dry floor, Ammini chechi, that rubber is a good friend,' said Sainaba. 'It stands between you and the ground. Now look where it is.'",
+   "The chappal was under two fingers of brown water. So were Ammini's toes.",
+   "'The water goes round the rubber,' Jomon said slowly.",
+   "'Round the rubber, up the step, into the wall, down to the soil,' said Sainaba. She took a small notebook from her shirt pocket. Its pages were covered in circles drawn in pencil. 'Every accident I have been called to, I draw afterwards. It is always a circle. Transformer, wire, somebody, ground, and back to the transformer. A boy on a wet roof. A buffalo by a stay wire. A man with a metal ladder. I have never once drawn a line that just stops at the person. Current goes through someone only when there is a road out the other side.'",
+   "Jomon looked down the lane. The water lay flat and brown from wall to wall. It touched every gate, the well, the foot of the transformer pole, the roots of the coconut palms, the duck, Ammini's toes. It touched the step he was sitting on.",
+   "'Then today,' he said, 'the whole lane is the road out. Everything is joined to everything.'",
+   "'Today you can see it,' said Sainaba. 'That is the only thing that has changed. The ground under this lane was joined to that transformer on the driest day of April. There is a rod under that pole that goes down as deep as a well. The flood has only made the ground come up to meet you.'",
+   "Ammini looked at her chappal for a while. Then she went inside and came back with it in her hand, and set it on the windowsill to dry.",
+   "Above them the kingfisher dropped from the wire, hit the water and rose with a small silver fish. For half a second, Jomon noticed, the bird was touching nothing at all.",
+   "'Chechi,' he said, 'when the water goes down, and the current comes back, will I still be part of the circle?'",
+   "Sainaba pushed off with her pole. 'What do you think? You have a whole dry season to work it out.'"
+  ],
+  "epiphany": "Jomon had thought of danger as something inside the wire, like heat inside a hot pan. The kingfisher and the flying fox touched the same kind of wire. What differed was whether a body completed a circle. He saw that the flood had not created the circle. It had only made visible a joining to the ground that was there every day.",
+  "ask": [
+   "Sainaba has never drawn an accident as a line that stops at the person. Why does every one of her drawings close into a circle?",
+   "Ammini's chappals kept her safe for forty years. Does that prove they were what protected her? What else could explain it?",
+   "Jomon asks if he is still part of the circle on a dry day. What would you tell him, and what evidence would you give?"
+  ],
+  "art": [
+   "A flooded village lane in Kuttanad with houses on raised steps, a duck paddling past a gate, and a woman in orange gloves on a wooden boat beside a transformer pole.",
+   "A white-throated kingfisher on a single wire, and in a thought bubble a large fruit bat with one wing reaching to a second wire.",
+   "An open pocket notebook with several pencil circles, each passing through a tiny figure and a tiny transformer."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time people held that the electricity of machines and the life in bodies were two unrelated things. It was a fair belief. A spark from a rubbed rod looked nothing like a heartbeat. In the 1780s in Bologna, Luigi Galvani and Lucia Galeazzi Galvani, who worked beside him, saw a dead frog's leg kick when metal touched the nerve. Galvani published in 1791 that animals hold their own electricity. Alessandro Volta disagreed. He showed that two different metals had made the current, and in 1800 he built the first battery to prove it. Each was partly right. In the 1840s Emil du Bois-Reymond measured the small currents that nerves and muscles really do make. Once bodies were known to run on electricity, the next question was how much outside current they could bear. In the 1940s and 1950s Charles Dalziel measured the current at which volunteers could no longer let go. In 1961 he used those numbers to build a switch that cuts the supply when current leaks through a person.",
+  "who": "Luigi Galvani, Lucia Galeazzi Galvani, Alessandro Volta, Emil du Bois-Reymond, Charles Dalziel",
+  "when": "About 1780 to 1961",
+  "wrong_idea": "That the electricity of sparks and batteries has nothing to do with living bodies. It fitted what people saw, because a spark and a heartbeat look so unlike. The frog's leg, and later measurements on nerves, showed that bodies work by electric signals, which is exactly why an outside current harms them."
+ },
+ "roots": {
+  "context": "You have learned how a shock happens and how homes guard against it. Now we ask what the loop of a circuit tells us about where a body ends and the world begins.",
+  "deep_truth": {
+   "truth": "In the Way Out Test, the foil figure touched the live wire while standing on a dry plastic lid, and the LED stayed dark. On the steel plate the LED lit. When salty water joined the lid to the plate, it glowed again. The plate looked like a floor, and it was working as a wire. In a real home the Earth does the same work, so the ground is one of the wires of every house.",
+   "habit": "We call the cables in the wall 'the circuit' and treat the floor, the tap, the puddle and our own body as things outside it. That split makes electricity look like something shut away inside wires. The test shows the loop running through whatever conducts, with no regard for what we named it.",
+   "evidence": "Nothing about the cells, the wire or the LED changed between the three tries. Only the thing under the figure's feet changed: dry plastic, steel, or plastic bridged by salty water. The LED followed the feet."
+  },
+  "three": {
+   "who_am_i": "Your heart, nerves and muscles work by small electric signals, and your body is salty water that conducts. So you are not a visitor near electricity. You are made of the same charges that flow in a wire, and a circuit can run through you as easily as through a spoon.",
+   "what_is_life": "Every living cell keeps a tiny voltage across its outer skin, in a bee, an eel, a touch-me-not and you. Life uses electricity gently, in signals a thousand times weaker than the mains. A shock is that same electricity arriving too strong and at the wrong time.",
+   "what_is_this_world": "A current never flows from a thing to a thing. It flows round a whole loop, and the loop can include copper, soil, river water and a living body. Knowing this, you can look at a room and see how much of it is already joined: the pipe to the ground, the ground to the transformer, the wet floor to you."
+  },
+  "thread": "A shock cannot be explained by pointing at one object. You have to name the wire, the body, the floor, the soil and the transformer rod, because the current exists only when all of them are joined. Safety, in every device in this lesson, means opening that loop somewhere. So the first habit this lesson builds is to ask 'what is this joined to?' before asking 'what is this?'. Consciousness is the ground from which charge, copper, water and bodies all arise, and the closed loop is one small place where their joining can be measured. Many scientists accept the measurement and not this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Brihadaranyaka Upanishad 2.5, the honey teaching",
+    "teaching": "The sage Yajnavalkya says that this earth is honey for all beings, and all beings are honey for this earth. He then says the same of water, of fire, of air and of lightning. Each is nourished by the others, and none stands alone.",
+    "link": "The teaching is about how all things depend on each other, and it is not about circuits. The lesson gives one exact case of it. The Earth is a working part of every home's supply, and a body standing on the Earth can become a working part too."
+   },
+   {
+    "source": "The Buddha, in the Udana, chapter 1, the first discourse",
+    "teaching": "When this is, that is. When this arises, that arises. When this is not, that is not. When this stops, that stops.",
+    "link": "The Buddha is speaking of how suffering arises and ends. A circuit follows the same pattern of words in a small way. When every part of the loop is joined, there is a current. Open the loop at any one place, and the current everywhere stops."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every living cell that has been tested keeps a voltage across its outer skin, from bacteria to the cells of a banyan and a human heart.",
+    "status": "settled"
+   },
+   {
+    "text": "Physics can say exactly how electric charge behaves. Why charge exists, and why it comes in the amounts it does, has no accepted explanation.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and the Charvaka school of ancient India",
+   "view": "A circuit is charges moving through matter, and a body is matter that conducts. That is a complete account of a shock. Nothing in it calls for a ground of consciousness, and reading oneness into a wiring diagram adds a meaning that the physics does not need."
+  },
+  "practice": {
+   "title": "Feel the signal",
+   "mins": 3,
+   "say": "Sit still and close your eyes. Put two fingers on the side of your neck, just under the jaw, and find the beat. Each beat began as a tiny electric signal that your heart made itself. Count twenty beats without speaking. Now feel your feet on the floor. The floor rests on the building, and the building on the ground. Stay quiet for five breaths and notice both: the signal inside you, and the ground under you.",
+   "kid": "Sit still. Find the beat in your neck with two fingers. Count twenty beats. Then feel your feet on the floor for five slow breaths."
+  },
+  "ask": [
+   "In the Way Out Test, where did 'the circuit' end and 'the floor' begin?",
+   "Your heart makes electricity and a power station makes electricity. In what ways are they the same thing, and in what ways are they not?",
+   "If a current only exists when a whole loop is joined, which part of the loop does the current belong to?"
+  ],
+  "art": "A child sitting cross-legged with two fingers on the neck, a faint line running from the child down through the floor into the soil and across to a small distant transformer."
+ },
+ "open_questions": [
+  {
+   "q": "How does lightning begin inside a cloud?",
+   "why_open": "Instruments flown into thunderclouds measure electric pushes that are much weaker than what is needed to make air conduct. Some physicists, following Alexander Gurevich in 1992, think fast particles from space start the spark. Others think ice crystals sharpen the push at their tips. Neither idea is confirmed."
+  },
+  {
+   "q": "Do the weak magnetic fields near power lines harm health over many years?",
+   "why_open": "Some pooled studies find a small rise in one childhood cancer, and laboratory tests find no way it could happen. The numbers are too small to settle it either way."
+  },
+  {
+   "q": "How does an electric eel avoid harming their own heart and nerves with a shock of hundreds of volts?",
+   "why_open": "Part of the answer seems to be fat that insulates the vital organs and the short time of each pulse. Nobody has measured the full path of the current inside a living eel."
+  },
+  {
+   "q": "What is electric charge?",
+   "why_open": "Science describes with great accuracy what charge does. It cannot yet say what charge is, or why every electron carries exactly the same amount."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Charles F. Dalziel, 'Electric shock hazard', IEEE Spectrum, 1972, and his earlier let-go current papers",
+   "Central Electricity Authority of India, Measures relating to Safety and Electric Supply Regulations",
+   "Bureau of Indian Standards, IS 732 (wiring) and IS 1293 (plugs and sockets)",
+   "National Disaster Management Authority, India, Guidelines on Thunderstorm and Lightning",
+   "Marco Piccolino, 'Luigi Galvani and animal electricity', Trends in Neurosciences, 1997",
+   "Dominic Clarke and others, 'Detection and learning of floral electric fields by bumblebees', Science, 2013",
+   "Nancy Wertheimer and Ed Leeper, 'Electrical wiring configurations and childhood cancer', American Journal of Epidemiology, 1979",
+   "World Health Organization, Environmental Health Criteria 238: Extremely Low Frequency Fields, 2007"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. Every hands-on part must use cells only: no socket, no mains, no flame, no hot water. The main investigation is a model: two AA cells in series (3 volts), one white or blue LED (it lights only one way round, so try both ways first), three strips of kitchen foil as wires, a steel plate as 'the ground', a small figure cut from foil, a dry plastic lid as 'the chappal', and a spoon of salt in a little water. One end of the cells is joined to the plate. The figure holds the LED's other leg against the 'live' foil strip. Try the figure on the dry lid (dark), on the plate (lit), and on the lid after a trail of very salty water joins lid to plate (a dim glow, best seen in a shaded room; if nothing shows, add more salt and shorten the trail to two finger-widths). The child should guess the third result before trying. The roots deep truth depends on these three results. Wipe and dry the plate afterwards. The numbers for skin resistance and body currents are rounded teaching values and must stay marked 'about'. The emergency number is 112.",
+  "main_investigation": "The Way Out Test: a foil figure touches a 'live' strip from two AA cells and stands first on a dry plastic lid, then on a steel plate that plays the ground, then on the lid joined to the plate by salty water. An LED shows when current passes through the figure.",
+  "verify": [
+   "India's mains supply is about 230 volts at 50 cycles a second, and household sockets are rated 6 and 16 amperes.",
+   "The supply neutral is earthed at the distribution transformer in India.",
+   "Dry skin about 1,00,000 ohms, wet skin about 1,000 ohms, inside of the body a few hundred ohms.",
+   "About 1 mA felt, 10 to 20 mA cannot let go, about 100 mA for a second can cause the heart to lose rhythm.",
+   "Charles Dalziel's let-go tests (1940s to 1950s), the lower average for women, and his 1961 ground-fault device.",
+   "Heart-current limits came from tests on sheep, pigs, calves and dogs.",
+   "An RCCB for homes trips at about 30 mA.",
+   "The earth pin of an Indian three-pin plug is longer and thicker and connects first.",
+   "Thomas Edison patented a fuse in 1890.",
+   "Georg Ohm published his rule in 1827. Volta's battery, 1800. Galvani published in 1791. Lucia Galeazzi Galvani worked with him. Du Bois-Reymond measured nerve currents in the 1840s.",
+   "Nerve signal about a tenth of a volt. ECG signals at the skin about a thousandth of a volt.",
+   "Appliance currents: LED bulb about 0.04 A, fan about 0.3 A, iron about 4 A, geyser about 9 A.",
+   "A lightning flash carries about 30,000 amperes. Lightning deaths in India exceed 2,000 in most recent years (National Crime Records Bureau).",
+   "The Damini lightning app is from the Indian Institute of Tropical Meteorology, Pune.",
+   "The United States National Weather Service stopped recommending the lightning crouch in 2008. India's NDMA recommends crouching with feet together.",
+   "Brihadaranyaka Upanishad 5.7 says lightning is called Brahman. Brihadaranyaka Upanishad 2.5 includes earth, water, fire, air and lightning in the honey teaching.",
+   "Udana 1.1 contains the 'when this is, that is' formula.",
+   "Electric eels up to about 600 volts. Electric rays occur in Indian seas. Kenneth Catania's work on eels.",
+   "Clarke, Robert and others, Bristol, 2013, bumblebees and floral electric fields.",
+   "Bare-hand live-line work is done in India.",
+   "The Bombay Natural History Society has reported on power-line deaths of birds, and the great Indian bustard is at risk from lines.",
+   "Edison and Harold Brown's public killings of dogs and a horse with alternating current in 1888.",
+   "Wertheimer and Leeper 1979, and the 2002 'possibly carcinogenic' listing by the International Agency for Research on Cancer.",
+   "Alexander Gurevich's 1992 idea about how lightning starts.",
+   "An Indian flying fox's wingspan is more than a metre.",
+   "The price of a household RCCB compared with a pair of shoes (big question 7)."
+  ],
+  "flashcard_words": [
+   "electric current",
+   "electron",
+   "conductor",
+   "insulator",
+   "circuit",
+   "electric shock",
+   "mains",
+   "live wire",
+   "transformer",
+   "voltage",
+   "volt",
+   "resistance",
+   "ohm",
+   "ampere",
+   "milliampere",
+   "nerve",
+   "insulation",
+   "short circuit",
+   "overloading",
+   "fuse",
+   "MCB",
+   "earthing",
+   "earth wire",
+   "RCCB",
+   "main switch",
+   "alternating current",
+   "lightning",
+   "lightning conductor",
+   "defibrillator",
+   "112"
+  ]
+ }
+}

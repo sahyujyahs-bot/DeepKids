@@ -1,0 +1,678 @@
+{
+ "id": "sci.habitats.city-nature.L4",
+ "title": "Nature in towns and cities: how a city changes heat, water and light, who adapts, and how to design a greener town",
+ "level": 4,
+ "summary": {
+  "text": "Rain falls on a forest and soaks in. The same rain falls on a city street and floods the corner within an hour. What did the city change? In this lesson you pour a cup of rain over a model of paved ground and find out where the water goes, and where a patch of soil helps most. Then you look at the other conditions a city changes, such as heat, light at night and food. You meet the animals and plants who avoid cities, those who adapt and those who thrive, and you weigh real plans and real arguments about making towns greener.",
+  "art": "A tilted steel plate with a folded towel at the lower edge, a child pouring water through a sieve at the top, and a bowl catching the run-off."
+ },
+ "intro": {
+  "hook": "Think of the nearest road to your home after heavy rain. Where does the water stand? Now think of a patch of open soil or a park nearby. Does water stand there for as long?",
+  "text": "A city is a habitat, and people built almost all of it. Roads, roofs and walls changed the ground, the heat, the water and even the darkness of the night. Some living beings left. Some stayed and changed their ways. Some arrived because the city suited them. Today you will test one of the city's biggest changes with a plate, a towel and a cup of water. Then you will ask how a town could be built so that more kinds of living beings, including people, live well in it.",
+  "art": "A street corner after rain with a wide puddle on the tar road and no puddle on the soil of a small park behind a fence."
+ },
+ "outcomes": [
+  "I can name four conditions that a city changes: heat, water, light at night and food.",
+  "I can explain why paved ground floods, and why a patch of soil helps most on low ground.",
+  "I can explain why a city is hotter than the land around it.",
+  "I can describe three ways living beings meet a city: avoiding, adapting and thriving.",
+  "I can give examples of animals changing their behaviour in cities, and of bodies changing over many generations.",
+  "I can give both sides of a disagreement about city animals or city trees.",
+  "I can describe four ways to design a greener town, and what each one does.",
+  "I can say how ordinary people, including children, help find out who lives in a city."
+ ],
+ "explanations": [
+  {
+   "concept": "A city is a habitat that people built, and most of its conditions are new",
+   "status": "defined",
+   "definition": "A city or town is a place where many people live close together, with most of the ground covered by buildings and roads. Urban means belonging to a city or town.",
+   "description": "A habitat is a place whose conditions decide who can live there. A city has conditions that hardly existed on Earth a few thousand years ago. The ground is hard and sealed. Tall, flat walls stand where trees or rocks stood. The night is lit. Engines add noise. Food arrives from far away, and waste piles up in certain spots. Since about 2007, more than half of all people have lived in towns and cities. So this new habitat is now where most human animals live, and a great many other living beings live there with them.",
+   "examples": [
+    "Chennai, Kochi, Mysuru, Pune, Guwahati and Jaipur stand on what were coasts, wetlands, scrub, forest or farmland.",
+    "A new housing layout on the edge of Coimbatore may replace millet fields, a line of palmyra palms and a pond within two or three years."
+   ],
+   "perspectives": [],
+   "one_view": "This card only describes what a city is and how recent it is, which is not in dispute.",
+   "art": "Two views of one piece of land, side by side: scrub with a pond and palms, and the same land as streets, flats and a lit shop.",
+   "context": "This card sets out what kind of habitat a city is, and which conditions people have changed there."
+  },
+  {
+   "concept": "Tar, concrete and brick store the Sun's heat, so a city is hotter than the land around it",
+   "status": "defined",
+   "definition": "The urban heat island is the name for a city being hotter than the countryside nearby, mostly in the evening and at night.",
+   "description": "Start with heat. Dark tar and concrete take in the Sun's heat all day. Soil with plants does this less. Plants shade the ground, and they release water from their leaves into the air, which carries heat away. After sunset, roads and walls give their stored heat back to the air for hours. Engines, air-conditioner outlets and cooking add more. So the middle of a large city can be several degrees Celsius hotter at night than villages a few kilometres outside. Luke Howard measured this in London and described it in a book in 1818. For the city's residents, the hot season is longer and the nights give less rest.",
+   "examples": [
+    "A tar road at 3 in the afternoon can be too hot to stand on with bare feet, while the soil under a nearby tree is not.",
+    "A room under a bare concrete roof stays hot late into the night, because the slab is still giving back the day's heat.",
+    "Some plants flower earlier in city centres than outside, where nights are cooler."
+   ],
+   "perspectives": [],
+   "one_view": "The extra heat of cities has been measured in hundreds of cities, and its main causes are agreed.",
+   "art": "A side view of land from village to city centre to village, with a curved line of temperature above that rises over the city like a hill.",
+   "context": "This card explains why a city holds more heat than the land around it, and what that means for those who live there."
+  },
+  {
+   "concept": "Paved ground cannot soak up rain, so the water runs off at once",
+   "status": "defined",
+   "definition": "Run-off is rainwater that flows over the surface of the ground. Groundwater is water held underground in soil and rock, which wells and borewells draw from.",
+   "description": "Now water. In the Paved Ground Test you poured a cup of water over a bare steel plate. Nearly all of it reached the bowl within seconds. Then you covered the plate with a towel and poured again. Much less water reached the bowl, and it came slowly. The towel stands for soil with plants, which soaks rain in and passes it down to the groundwater. The bare plate stands for tar and concrete. In a heavily paved part of a city, about half of the rain or more may run off the surface. On natural ground the share is far smaller. So a city gets floods in the rains, and then low wells in summer.",
+   "examples": [
+    "After Chennai's very heavy rains of November and December 2015, large parts of the city stood under water for days.",
+    "Borewells in many Indian cities are drilled deeper every few years, because less rain reaches the groundwater than is pumped out."
+   ],
+   "perspectives": [],
+   "one_view": "That sealed ground sheds water and open soil absorbs it is measured and agreed.",
+   "art": "Two tilted plates side by side, one bare with water rushing into a full bowl, one covered by a towel with a few drips into a nearly empty bowl.",
+   "context": "This card explains the first result of the Paved Ground Test: sealed ground sends rain away as run-off."
+  },
+  {
+   "concept": "Water runs to low ground, so the place of a lake or a patch of soil matters as much as its size",
+   "status": "defined",
+   "definition": "A catchment is all the ground from which rainwater drains towards one low place, such as a lake, a tank or a drain.",
+   "description": "The test had a second part. You placed the same strip of towel at the top edge of the plate and poured. Then you placed it at the bottom edge and poured again. At the bottom, the strip soaked up more. At the top, the strip met only the water that fell on the strip. At the bottom, the strip also met water from the whole plate above. Real land works the same way. Lakes, tanks and marshes lie on low ground, and rain from a wide catchment reaches them. When a city fills a low lake and builds on it, the water still comes to the same spot. Now it has nowhere to stand except in the houses.",
+   "examples": [
+    "Many flooded neighbourhoods in Bengaluru and Chennai stand on the beds of old tanks or on the channels that joined one tank to the next.",
+    "A small soak pit at the lowest corner of a compound takes in more rain than the same pit at the highest corner."
+   ],
+   "perspectives": [],
+   "one_view": "Water flowing downhill to low ground is plain physics, and hydrologists agree on what follows from it.",
+   "art": "A tilted plate drawn twice, with a towel strip at the top in one and at the bottom in the other, and arrows showing far more water reaching the lower strip.",
+   "context": "This card explains the second result of the Paved Ground Test: a patch of soil helps most where the water gathers."
+  },
+  {
+   "concept": "The city night is lit, and many living beings set their lives by darkness",
+   "status": "defined",
+   "definition": "Artificial light at night is light from lamps, signs, vehicles and buildings after sunset. Nocturnal means active at night.",
+   "description": "A city changes one more condition that people rarely count: darkness. For as long as there has been life on land, nights were lit only by the Moon and stars. Many living beings use that. Moths and other night insects steer by the sky. A lamp confuses their steering, and they circle the lamp until they tire. Birds who migrate at night are drawn off course by lit towers. Some trees beside street lamps open their buds earlier in the year than trees of the same kind in dark streets. And some animals gain. Look at a wall lamp on a summer night. House geckos often wait beside the lamp and eat the insects who come.",
+   "examples": [
+    "Baby sea turtles on a beach crawl towards the brightest low part of the horizon, which on a dark coast is the sea.",
+    "Bats of some kinds hunt around street lamps, and other kinds of bats keep away from lit streets altogether.",
+    "From the middle of a large city, a person can see only a few dozen stars. From a dark village on a clear night, a few thousand can be seen."
+   ],
+   "perspectives": [],
+   "one_view": "The effects of night lighting on insects, birds and turtles are well recorded. How much it harms whole populations is still being measured.",
+   "art": "A wall lamp at night with moths circling in the light and two geckos waiting on the wall beside the lamp.",
+   "context": "This card adds light at night to the list of conditions a city changes, with a lamp and geckos you can watch yourself."
+  },
+  {
+   "concept": "Cities gather food into a few places, which suits living beings who eat many kinds of food",
+   "status": "defined",
+   "definition": "A generalist is a living being who can eat many kinds of food and live in many kinds of places. A specialist depends on a few kinds of food or one kind of place.",
+   "description": "Heat, water and light are three changed conditions. The fourth is food. A city of a million people brings in food from hundreds of kilometres away. Some of it ends up in bins, dumps, markets and drains. People also feed animals on purpose. For an animal who can eat cooked rice, fish scraps, fruit, insects and dead rats alike, this is plenty. Such an animal is called a generalist. House crows, black kites, street dogs, rats and bonnet macaques are generalists. A specialist is in a harder place. A bird who eats only the insects of forest leaf litter finds nothing to eat on a pavement.",
+   "examples": [
+    "Delhi holds one of the densest populations of black kites recorded anywhere. Researchers led by Nishant Kumar link this to waste and to people's custom of tossing meat scraps to kites.",
+    "Large fig trees in city streets feed barbets, koels, mynas, bulbuls and fruit bats when in fruit."
+   ],
+   "perspectives": [],
+   "one_view": "That generalists do better than specialists in cities is a consistent finding of urban ecology.",
+   "art": "A market street at dawn with a crow at a bin, a kite overhead, a dog by a fish stall and a rat at a drain.",
+   "context": "This card explains why animals who eat many foods do well in cities, and introduces the words generalist and specialist."
+  },
+  {
+   "concept": "Living beings meet a city in three ways: some avoid, some adapt and some thrive",
+   "status": "defined",
+   "definition": "Urban avoiders are kinds who disappear as a place becomes built up. Urban adapters manage in green or half-built parts. Urban exploiters do better in cities than outside.",
+   "description": "Put the changed conditions together, and living kinds fall into three rough groups. In 1996 the ecologist Robert Blair counted birds from wild land to city centre in California, and named the groups. Urban avoiders vanish early. Urban adapters stay where gardens, parks and old trees remain. Urban exploiters reach their highest numbers in the most built-up parts. Many exploiters came from habitats that a city happens to resemble. The wild ancestors of street pigeons nested on cliffs. A building ledge is a cliff as far as a pigeon's nesting goes.",
+   "examples": [
+    "Avoiders in South India include many forest birds, such as the Malabar trogon, and most frogs who need clean streams.",
+    "Adapters include tailorbirds, sunbirds, palm squirrels and garden lizards.",
+    "Exploiters include the house crow, the rock pigeon, the common myna and the house rat."
+   ],
+   "perspectives": [],
+   "one_view": "Blair's three groups are a widely used summary. Ecologists agree the borders between the groups are loose.",
+   "art": "A strip of land from forest to suburb to city centre, with three bars above showing where avoiders, adapters and exploiters are most numerous.",
+   "context": "This card sorts city wildlife into three groups by how they respond to building."
+  },
+  {
+   "concept": "Some animals learn new skills in cities, and others learn by watching them",
+   "status": "defined",
+   "definition": "Learning is a lasting change in what an animal does, caused by experience. Social learning is learning by watching others.",
+   "description": "How does an adapter adapt? Often by learning within one lifetime. In Britain in the 1920s, small birds called tits began pecking open the foil tops of milk bottles left on doorsteps, to drink the cream. Over about thirty years the habit spread across the country, as birds watched birds. In the city of Sendai in Japan, crows drop walnuts on roads. Passing cars crack the shells. In Mexico City, sparrows and finches weave cigarette ends into their nests. A study in 2012 found fewer blood-sucking mites in nests with more of this material. Nobody taught these animals. Each habit began with some individual trying something.",
+   "examples": [
+    "Bonnet macaques in South Indian towns learn to open taps, bags and tiffin boxes.",
+    "Street dogs in several cities have been seen waiting at kerbs and crossing with the flow of people."
+   ],
+   "perspectives": [
+    {
+     "who": "Animal behaviour scientists such as Louis Lefebvre of Canada",
+     "explanation": "They count new feeding tricks reported for each kind of bird. Kinds with more such reports, and with larger brains for their body size, tend to do better when moved to new places, including cities."
+    },
+    {
+     "who": "Researchers who urge caution",
+     "explanation": "They note that a few striking stories are told again and again. For most city animals nobody has tested how a habit is learned, or how much it helps. What an animal experiences while solving such a problem is also unknown."
+    }
+   ],
+   "art": "A crow on a signal post dropping a walnut on to a road, and another crow on the kerb watching.",
+   "context": "This card shows city animals learning new ways to find food, and how such habits spread."
+  },
+  {
+   "concept": "Over many generations, cities change bodies too",
+   "status": "defined",
+   "definition": "Evolution is change in the inherited features of a kind of living being over many generations. It happens when individuals with certain features leave more young than others.",
+   "description": "Learning changes what one animal does. A city can also change what a whole population is born with. In the 1800s, soot from factories blackened tree trunks around Manchester in England. Pale peppered moths resting on dark bark were easy for birds to find. Dark moths were hidden. Within about fifty years, nearly all the moths there were dark. After clean-air laws in the 1950s, the bark grew pale again, and so did the moths. In 2016 Kristin Winchell reported that small lizards in the cities of Puerto Rico have longer limbs and stickier toe pads than forest lizards of the same kind. These features help on smooth walls, and they are inherited.",
+   "examples": [
+    "In 2022 a team led by James Santangelo and Marc Johnson compared white clover plants in 160 cities across the world. In many cities, clover had changed in the same direction: city plants made less of a bitter defence chemical than plants outside.",
+    "In Cleveland in the United States, city acorn ants stand more heat than acorn ants from the woods nearby."
+   ],
+   "perspectives": [
+    {
+     "who": "Urban evolution researchers such as Kristin Winchell and Marc Johnson",
+     "explanation": "Cities are the same experiment run hundreds of times. When the same change appears in city after city, that is strong evidence that city conditions are driving evolution."
+    },
+    {
+     "who": "Other biologists",
+     "explanation": "Many differences between city and country animals come from growing up in different conditions, not from inherited change. Only breeding tests, where city and country young are raised side by side, can tell which is which. Such tests exist for few kinds so far."
+    }
+   ],
+   "art": "A sooty tree trunk with a dark moth nearly hidden and a pale moth standing out, beside a clean pale trunk with the reverse.",
+   "context": "This card shows that city conditions change inherited features over generations, and how scientists check that."
+  },
+  {
+   "concept": "Leopards live in and around Mumbai, mostly unseen",
+   "status": "defined",
+   "definition": "A predator is an animal who hunts other animals for food. Coexistence means different beings living in the same place over a long time.",
+   "description": "Small animals changing their ways is one thing. Large hunters in a city of crores is another. Sanjay Gandhi National Park is a forest inside Mumbai, and dozens of leopards live in and around the park. At night some walk through housing colonies beside the forest. Studies of their droppings show that street dogs are a large part of what they eat. The biologist Vidya Athreya has studied leopards for years in the farmland of western Maharashtra, far from any forest. She found leopards raising cubs among sugarcane fields and villages, and living mainly on dogs and other domestic animals. Attacks on people do happen, and they are rare compared with how often leopards and people pass close by.",
+   "examples": [
+    "Camera traps in Mumbai photograph the same leopards, known by their spot patterns, year after year.",
+    "Residents near the park are advised to keep rubbish closed, since rubbish draws dogs and dogs draw leopards."
+   ],
+   "perspectives": [
+    {
+     "who": "Warli communities who live in and around the park",
+     "explanation": "They have long honoured Waghoba, a big-cat deity, at small shrines. Many Warli say that the big cats were there before the city, and that sharing the land with them is the normal state of things."
+    },
+    {
+     "who": "Residents of newer housing colonies",
+     "explanation": "Many are afraid for their children and want leopards caught and moved away. Their fear is reasonable, since a few people have been killed."
+    },
+    {
+     "who": "Vidya Athreya and colleagues",
+     "explanation": "Their studies found that catching leopards and releasing them elsewhere did not reduce attacks, and in one region attacks rose near the release sites. They advise leaving settled leopards alone and removing what attracts them."
+    }
+   ],
+   "art": "A night scene at the edge of a housing colony with a leopard walking along a wall, a dog asleep by a bin and lit windows above.",
+   "context": "This card describes large predators sharing a city with people, and the different views of those who live beside them."
+  },
+  {
+   "concept": "Are house sparrows vanishing from Indian cities, and why?",
+   "status": "debated",
+   "definition": "A population is all the individuals of one kind living in one area. A decline is a fall in their number over time.",
+   "description": "Leopards manage in a city. Why would a sparrow fail? Many people in Chennai, Bengaluru, Mumbai and Delhi say that house sparrows, once at every window, are now rare. Counts support this for the centres of the largest cities. The State of India's Birds report of 2020 pooled lakhs of birdwatchers' records. It found sparrows declining in several big cities and roughly steady across India as a whole. The causes in cities are not settled. Sparrow chicks need soft insects in their first days, and paved, sprayed cities have fewer insects. Modern buildings have fewer holes for nests. Packaged grain leaves less spilt food.",
+   "examples": [
+    "Wooden nest boxes fixed under eaves are used by sparrows in many towns, which suggests that nest holes are short in those places.",
+    "In London, house sparrow numbers fell steeply from the 1990s, and studies there pointed to a shortage of insects for chicks."
+   ],
+   "perspectives": [
+    {
+     "who": "Many newspaper articles and campaign groups in India",
+     "explanation": "They blame radiation from mobile phone towers. The idea spread widely because towers and the decline arrived in the same years."
+    },
+    {
+     "who": "Ornithologists, including the authors of the State of India's Birds report",
+     "explanation": "They find no good evidence that phone towers harm sparrows. They point to fewer insects, fewer nest holes and less spilt grain, and they note that sparrows are still common in small towns and villages that have phone towers."
+    }
+   ],
+   "art": "An old tiled house with sparrows nesting in gaps under the roof, beside a smooth glass-and-concrete block with none.",
+   "context": "This card looks at the evidence on a popular belief about sparrows, and what scientists do and do not know."
+  },
+  {
+   "concept": "A cattle medicine nearly wiped out India's vultures, and the loss changed its cities",
+   "status": "defined",
+   "definition": "A scavenger is an animal who eats the bodies of animals already dead.",
+   "description": "Sparrows show that a hidden cause may lie far from where the loss is seen. Vultures show it more sharply. Until the 1990s, vultures were among the commonest large birds in India. Flocks cleaned cattle carcasses at the edge of every town within hours. Then, in about ten years, more than 95 of every 100 vultures died. Vibhu Prakash of the Bombay Natural History Society recorded the collapse. In 2004 a team led by Lindsay Oaks found the cause. A pain medicine called diclofenac, given to cattle, stayed in their bodies after death. Vultures who fed on such a carcass died of kidney failure. India banned the medicine for animals in 2006.",
+   "examples": [
+    "With few vultures left, carcasses fed more street dogs. Some studies link this to more dog bites and more deaths from rabies.",
+    "Parsi communities in Mumbai, who had laid their dead in open towers for vultures for centuries, had to seek other ways.",
+    "Breeding centres, such as the one at Pinjore in Haryana, now raise vultures for release."
+   ],
+   "perspectives": [],
+   "one_view": "The cause of the vulture collapse was tested and confirmed, and is accepted by scientists and by the government.",
+   "art": "A group of vultures at the edge of a town in a faded old-photograph style, beside the same spot today with only dogs.",
+   "context": "This card tells how a medicine used on cattle removed a city's cleaners, and what followed."
+  },
+  {
+   "concept": "Feeding pigeons and street dogs: kindness, harm, or both?",
+   "status": "debated",
+   "definition": "",
+   "description": "Vultures fell because of something people did without meaning harm. Feeding is something people do meaning good. In many Indian cities, people scatter grain for pigeons and put out food for street dogs every day. The fed animals multiply. Large pigeon flocks leave droppings on buildings, and dust from dried droppings can cause a lasting lung illness in some people. Packs of dogs frighten and sometimes bite. Other people answer that the animals did not choose the city, and that caring for them is right. Both sides are talking about real things. Cities and courts have gone back and forth on the rules.",
+   "examples": [
+    "Some cities, including Mumbai, have restricted or closed public pigeon-feeding spots, and some residents have protested.",
+    "India's animal birth control rules require street dogs to be sterilised, vaccinated and returned to their own streets, not removed."
+   ],
+   "perspectives": [
+    {
+     "who": "Jain and many other communities who feed birds, and animal welfare groups",
+     "explanation": "Feeding living beings is an old duty of compassion. A hungry animal in front of you has a claim on you. Welfare groups add that sterilising and vaccinating dogs, not starving them, is what lowers bites and rabies."
+    },
+    {
+     "who": "Lung doctors and public health workers",
+     "explanation": "They treat patients whose lung illness is linked to long contact with pigeon droppings. They ask that feeding in crowded places stop, and that dog numbers be brought down faster than they are now."
+    },
+    {
+     "who": "Urban ecologists",
+     "explanation": "Heavy feeding favours a few kinds, such as pigeons, and these crowd out others. They suggest planting fruiting and flowering trees instead, which feed many kinds without building one huge flock."
+    }
+   ],
+   "art": "A city square with a person scattering grain to a large flock of pigeons, a doctor's signboard nearby and a child watching from a balcony.",
+   "context": "This card lays out a real disagreement in Indian cities about feeding animals, with the strongest case for each side."
+  },
+  {
+   "concept": "Indian towns were built around tanks, groves and trees",
+   "status": "defined",
+   "definition": "A tank, called eri in Tamil and kere in Kannada, is a lake made by people by raising an earth bank across low ground to hold rainwater.",
+   "description": "The arguments so far may suggest that city and nature have always pulled against each other. Indian history says otherwise. Bengaluru has no large river. From the 1500s, when Kempe Gowda founded the town, and long before that in the villages around, people built chains of tanks. The overflow of one filled the next. The ecologist Harini Nagendra traced this in old records and maps. Tanks gave water, fish, grazing on their beds in summer, and silt for fields. Groves and big trees were protected at shrines and along roads. Madurai, Thanjavur and Udaipur grew around water in similar ways. So these towns were designed as habitats for many beings.",
+   "examples": [
+    "A temple tank in a Tamil Nadu town stores rain, raises the level in nearby wells and holds fish and turtles.",
+    "Old avenue trees along roads, such as tamarind and banyan, were planted for shade and still feed bats and birds."
+   ],
+   "perspectives": [
+    {
+     "who": "Harini Nagendra, in Nature in the City, 2016",
+     "explanation": "Bengaluru's green and blue spaces were made and cared for by people, often by particular communities with duties towards a tank. When those communities lost their rights and piped water arrived, the tanks were neglected and built over."
+    },
+    {
+     "who": "Engineers of piped water systems since the late 1800s",
+     "explanation": "Open tanks near homes bred mosquitoes and spread illness when sewage entered them. Piped water from distant rivers and dams was cleaner and more reliable, and it saved many lives."
+    }
+   ],
+   "art": "An old town map in ink showing a chain of three tanks joined by channels, with a temple, a grove and streets between them.",
+   "context": "This card shows that Indian towns were once planned around water and trees, and why that changed."
+  },
+  {
+   "concept": "Trees cool a city by shade and by releasing water into the air",
+   "status": "defined",
+   "definition": "Transpiration is the release of water vapour from the leaves of a plant. Water vapour is water as an invisible gas in the air.",
+   "description": "Now to design. Start with the first problem, heat. A tree cools in two ways. The canopy blocks sunlight, so the ground beneath never takes in that heat. A shaded road surface can be 10 degrees Celsius or more cooler than the same road in full sun. The tree also draws water up from the soil and releases it from the leaves as vapour. Turning liquid water into vapour uses up heat, as sweat does on skin. A large tree moves many litres of water this way on a hot day. So a street with old trees is cooler than a bare one, by day and by night.",
+   "examples": [
+    "Roofs painted white reflect sunlight and keep the rooms below cooler. This has been tried on thousands of low-cost homes in Ahmedabad and Hyderabad.",
+    "Roof gardens and creepers on walls shade the building and cool by transpiration."
+   ],
+   "perspectives": [],
+   "one_view": "The cooling effect of shade and transpiration is measured and agreed.",
+   "art": "A street half in tree shade and half in sun, with a thermometer on the road in each half and wavy vapour lines rising from the leaves.",
+   "context": "This card explains the two ways a tree cools the air and ground, as an answer to city heat."
+  },
+  {
+   "concept": "A sponge city lets rain soak in where it falls and gives water room on low ground",
+   "status": "defined",
+   "definition": "A sponge city is a city designed so that most rain soaks into the ground or is stored, and little runs off. Rainwater harvesting is collecting rain from roofs and ground and leading it into storage or into the soil.",
+   "description": "The second problem is water, and your plate and towel already showed the answer. Put soil back, mainly where water gathers. Paving blocks with gaps let rain through. A rain garden is a dip planted with tough plants at the low end of a road or car park. Roof water can be led into a pit that feeds the groundwater. Tamil Nadu made rainwater harvesting compulsory for buildings in 2003. Old tanks can be cleared of silt and their inlet channels reopened. The Chinese landscape architect Yu Kongjian gave the whole approach the name sponge city. China made it a national programme in the 2010s.",
+   "examples": [
+    "Residents' groups in Bengaluru and Chennai have restored neighbourhood lakes by removing sewage inflow, clearing silt and replanting the banks.",
+    "A school can lead its roof water into a recharge pit and measure the water level in a nearby well through the year."
+   ],
+   "perspectives": [
+    {
+     "who": "Yu Kongjian and sponge-city planners",
+     "explanation": "Work with water and not against it. Wide, soft, planted ground absorbs a storm more cheaply than ever-larger concrete drains."
+    },
+    {
+     "who": "Drainage engineers",
+     "explanation": "Soft ground helps in ordinary rain. In the rarest, heaviest storms the soil fills up, and a dense city still needs big drains and pumps. Several sponge-city districts in China flooded in extreme rains. Most engineers now ask for both."
+    }
+   ],
+   "art": "A street cross-section showing gapped paving, a planted dip at the roadside taking in water, and a pipe from a roof into a recharge pit.",
+   "context": "This card turns the Paved Ground Test into design: ways for a town to soak up its own rain."
+  },
+  {
+   "concept": "In the East Kolkata Wetlands, sunlight, algae and fish clean a city's waste water",
+   "status": "defined",
+   "definition": "Sewage is the used water from toilets, kitchens and drains. A wetland is land that is covered by shallow water for all or much of the year.",
+   "description": "Soaking up rain is one use of low ground. Kolkata shows another. East of the city lie about 12,500 hectares of shallow ponds, vegetable plots and paddy fields. For about a hundred years, a large share of the city's sewage has flowed into these ponds through canals. Sunlight and bacteria break the waste down. Algae grow on what is released. Fish eat the algae. Fishers and farmers, many of them from families who have done this for generations, harvest fish and vegetables for the city's markets. The engineer and ecologist Dhrubajyoti Ghosh studied the system from the 1980s. He showed that these people were doing, at no cost to the city, the job of a very large treatment plant.",
+   "examples": [
+    "The wetlands were listed in 2002 as a wetland of international importance under the Ramsar Convention.",
+    "Other cities build small planted ponds, called constructed wetlands, to treat waste water from a colony or a campus."
+   ],
+   "perspectives": [],
+   "one_view": "How the ponds clean water is understood and measured. The argument is over land, since builders want the wetlands and the fishers and the city need them.",
+   "art": "A wide view of shallow ponds with fishers hauling a net, a canal bringing dark water in on one side and clearer water leaving on the other, and the city skyline behind.",
+   "context": "This card gives a working Indian example of a city and a wetland cleaning water and growing food together."
+  },
+  {
+   "concept": "Which trees, and how: native kinds, introduced kinds and mini-forests",
+   "status": "debated",
+   "definition": "A native plant is one who has lived in a region for a very long time without being brought by people. An introduced plant was brought by people from another region.",
+   "description": "People who agree that a city needs trees still argue about which trees. Many well-loved city trees were introduced. The gulmohar came from Madagascar, and the rain tree from tropical America. Native trees such as neem, pungam, banyan, peepal and arjuna have lived alongside India's insects and birds for a very long time. Studies in several countries find more kinds of insects on native trees, and insects feed birds. There is also an argument about method. The Japanese botanist Akira Miyawaki devised a way of planting many native kinds very densely on a small plot. Such mini-forests now grow in many Indian cities.",
+   "examples": [
+    "One large native fig tree in fruit can feed dozens of kinds of birds and mammals in a week.",
+    "A lawn needs frequent watering and mowing and feeds very few living beings."
+   ],
+   "perspectives": [
+    {
+     "who": "Supporters of native planting, such as the American insect scientist Douglas Tallamy",
+     "explanation": "Most leaf-eating insects can eat only the plants they have lived with for thousands of years. A city of introduced trees looks green and feeds few insects, and so few birds."
+    },
+    {
+     "who": "City foresters and some ecologists",
+     "explanation": "A tough introduced tree that survives beside a road still gives shade, cooling and nesting places. In a hard city spot, a living introduced tree does more than a native one who died. They ask for a mix."
+    },
+    {
+     "who": "Supporters and critics of Miyawaki mini-forests",
+     "explanation": "Supporters say that a dense plot gives thick green cover in a few years where there was none. Critics, including several Indian ecologists, say the method is costly and copies a wet-climate forest. They say it does not suit dry regions, where the natural habitat is open scrub or grassland."
+    }
+   ],
+   "art": "A street with a gulmohar in red flower on one side and a fruiting fig crowded with birds on the other, and a small fenced dense plot of saplings behind.",
+   "context": "This card gives the arguments about which trees a city should plant and how."
+  },
+  {
+   "concept": "Greener design also means safe passage, some darkness and some untidy corners",
+   "status": "defined",
+   "definition": "A wildlife crossing is a bridge or tunnel built so that animals can cross a road safely.",
+   "description": "Trees and water are not the whole design. Living beings also need to move, to have dark nights and to find shelter. Three smaller measures help. First, passage. In Valparai in the Anamalai hills, rope and pipe bridges hung between treetops let lion-tailed macaques cross roads without coming down among vehicles. Singapore built a wide planted bridge over a six-lane expressway in 2013. Second, darkness. Lamps with shades that point light downward, and amber lamps near turtle beaches, light the road and spare the sky. Third, untidiness. A corner of a park left unswept, with fallen leaves, dead wood and wild plants, shelters far more small beings than a clipped lawn does.",
+   "examples": [
+    "Birds cannot see clear glass, and many die by flying into windows. Dots or stripes on the outside of the glass make it visible to them.",
+    "Empty plots with wild grasses in a city often hold more kinds of butterflies than a neat ornamental garden."
+   ],
+   "perspectives": [],
+   "one_view": "Each of these measures has been tested where it was installed. They are less well known than tree planting, not more disputed.",
+   "art": "A rope bridge between two trees over a hill road with a macaque crossing, a shaded street lamp pointing down, and a leafy unswept park corner with a butterfly.",
+   "context": "This card adds three less obvious parts of a greener town: ways to cross, darker nights and wild corners."
+  },
+  {
+   "concept": "Ordinary people, including children, do much of the counting that shows who lives in a city",
+   "status": "defined",
+   "definition": "Citizen science is research in which people who are not professional scientists collect observations that scientists then use.",
+   "description": "How does anyone know if a design is working, or which birds are declining? Somebody has to count, in many places, for many years. No team of scientists is large enough. So counting is shared. Birdwatchers across India enter what they see into a common online record called eBird. The State of India's Birds report was built from such lists. In a project called SeasonWatch, school children, many of them in Kerala, each choose a tree. Every week they note leaves, flowers and fruit. Over years this shows if trees are changing their timing. A count is useful only if it follows a fixed method that others can repeat.",
+   "examples": [
+    "In the Great Backyard Bird Count each February, people count birds for at least 15 minutes from wherever they are.",
+    "A child who counts the birds seen from one window at the same hour every Sunday for a year has made a real record."
+   ],
+   "perspectives": [],
+   "one_view": "That shared counting gives usable data when the method is fixed is accepted. Scientists check and correct for uneven effort.",
+   "art": "A child at a window with a notebook marked with tally lines, and a tree outside with a tag tied to the trunk.",
+   "context": "This card explains how knowledge about city nature is gathered, and that children take part."
+  },
+  {
+   "concept": "Is a city part of nature?",
+   "status": "idea",
+   "definition": "",
+   "description": "We have treated the city as a habitat throughout this lesson. Some people would object to that. In everyday talk, nature means forests and mountains, and a city is the opposite. Yet people are animals. Termites build mounds, corals build reefs, and people build cities. On that reasoning, a city is a kind of nest. Others reply that a city differs in speed and reach. It draws water, food and fuel from half a continent and changes conditions for beings who never come near. Science can measure those effects. Science has no agreed line to tell us which changes made by a living being count as natural.",
+   "examples": [
+    "A coral reef changes the waves, the seabed and the lives of thousands of kinds, and nobody calls a reef unnatural.",
+    "Plastic made in a city has been found in deep-sea trenches and in Arctic snow."
+   ],
+   "perspectives": [
+    {
+     "who": "William Cronon, an American historian, in his 1995 essay 'The Trouble with Wilderness'",
+     "explanation": "The idea of pure nature without people is a recent invention. It teaches us to value distant wild places and to neglect the tree in our own street. People should learn to see nature where they live."
+    },
+    {
+     "who": "Conservation biologists such as Michael Soulé",
+     "explanation": "Calling cities natural hides the damage. Many kinds can live only in large wild habitats away from people. If city greenery is counted as enough, those kinds will be lost."
+    },
+    {
+     "who": "The Tamil poet Kaniyan Pungundranar, in Purananuru, poem 192",
+     "explanation": "Every town is our town, and everyone is our kin. The poem does not divide the world into places that belong to us and places that do not. It was written about people. Some readers today extend its kinship to all living beings."
+    }
+   ],
+   "art": "A termite mound, a coral reef and a city skyline drawn in a row at the same size, with a question mark above them.",
+   "context": "This card asks if the line between city and nature is real, and gives three ways of answering."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The number of kinds of birds and plants usually falls from a city's edge towards the centre, while the total number of individual birds often rises.",
+   "evidence": "Counts along lines from countryside to city centre, in cities on several continents, find this pattern. A few exploiter kinds, such as pigeons and crows, become very numerous in the centre, and most other kinds drop out."
+  },
+  {
+   "text": "Cities across the world end up with many of the same plants and animals.",
+   "evidence": "Rock pigeons, house sparrows, house rats and certain roadside wild plants are found in cities on every inhabited continent. Ecologists call this sameness biotic homogenisation. It was described by Michael McKinney and others in the 2000s."
+  },
+  {
+   "text": "People who can reach green space in a city tend to have better health.",
+   "evidence": "Large studies in several countries link nearby parks and street trees with less heat illness and better reported well-being. In most cities, wealthier neighbourhoods have more trees than poorer ones, so the benefit is unevenly shared."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Mobile phone towers are the main reason sparrows have left cities.",
+   "who": "Many newspaper articles and campaign groups in India since the 2000s",
+   "for": "The fall in city sparrows and the spread of towers happened in the same years. A few small studies reported fewer sparrows near strong signals.",
+   "against": "Those studies did not separate towers from other features of dense city centres. Sparrows remain common in towns and villages with towers. Shortage of insects for chicks and of nest holes explains the pattern better.",
+   "status": "rejected",
+   "context": "This belief is widely repeated. It is here as an example of two things rising together without one causing the other."
+  },
+  {
+   "claim": "Leopards near towns should be trapped and released far away.",
+   "who": "Many residents and some forest officials",
+   "for": "It removes a feared animal from the spot at once and shows that something is being done.",
+   "against": "Studies by Vidya Athreya and colleagues found that moved leopards often walked back or caused trouble in the new place. A new leopard also soon takes over the empty territory.",
+   "status": "debated",
+   "context": "The evidence leans against moving leopards. Officials under public pressure still do it, so the practice is argued over."
+  },
+  {
+   "claim": "Nature belongs in protected forests, and cities should be for people alone.",
+   "who": "A long tradition of planning, and some conservationists who want effort spent only on wild lands",
+   "for": "Money and attention are limited. The rarest kinds live in forests, not cities. Dense cities use less land per person than spread-out ones, which leaves more land wild.",
+   "against": "Most people now live in cities and will care only for what they know. City trees, tanks and wetlands also cool, drain and clean the city for people. Many common kinds depend on cities.",
+   "status": "debated",
+   "context": "Both halves of this argument are held by people who care about living beings. The disagreement is about where effort is best spent."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "In the Paved Ground Test, the same towel did more at the bottom of the slope than at the top. Who in a real city lives at the bottom of the slope, and who decides what is built at the top?",
+   "kind": "big",
+   "hint": "Think about where the costliest houses stand in a town you know, and where water collects."
+  },
+  {
+   "q": "A pigeon nests on a ledge because a ledge is like a cliff. Has the pigeon adapted to the city, or did the city happen to copy the pigeon's old home?",
+   "kind": "deep",
+   "hint": "Ask what, if anything, the pigeon had to change. Then compare with a crow who learned to open a lunch box."
+  },
+  {
+   "q": "A moth circles a lamp until the moth is exhausted. The moth's way of steering worked for millions of years. Is the moth making a mistake?",
+   "kind": "deep",
+   "hint": "Think about what a mistake is. Can a way of acting be right in one world and wrong in another?"
+  },
+  {
+   "q": "City clover makes less of a bitter chemical than country clover. If a city stood for ten thousand years, would its clover, lizards and crows become new kinds?",
+   "kind": "deep",
+   "hint": "Think about what keeps city and country populations mixing, and what could stop the mixing."
+  },
+  {
+   "q": "One person feeds pigeons out of kindness. Their neighbour falls ill from the droppings. Is the feeding kind?",
+   "kind": "big",
+   "hint": "List everyone the feeding touches, including pigeons not yet hatched and birds of other kinds."
+  },
+  {
+   "q": "A leopard has walked the same path since before the housing colony was built. Whose path is it now?",
+   "kind": "big",
+   "hint": "Try the question from the side of the leopard, a parent in the colony and a Warli elder. Notice what each means by 'whose'."
+  },
+  {
+   "q": "Is a planted mini-forest in a city a forest?",
+   "kind": "deep",
+   "hint": "Decide what makes a forest for you: the trees, their age, who lives there, or how it came to be."
+  },
+  {
+   "q": "If you were given one empty plot in your neighbourhood to design for the most kinds of living beings, people included, what would you leave untouched?",
+   "kind": "big",
+   "hint": "Before adding anything, find out who already lives on the plot and where its water goes."
+  },
+  {
+   "q": "A termite mound and a city are both built by animals. What, if anything, makes one natural and the other not?",
+   "kind": "deep",
+   "hint": "Try several tests, such as speed, size, materials and effect on others, and see if any test draws a clean line."
+  }
+ ],
+ "story": {
+  "title": "The Brightest Way",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on a beach in the south of Chennai, Tamil Nadu. The people and the new lamp are imagined. What is real: olive ridley turtles nest on this coast from about January to April, volunteers have walked these beaches at night since 1988 to move nests to protected hatcheries and release the hatchlings, and hatchling sea turtles crawl towards the brightest low horizon. Amber, shaded lamps are used near turtle beaches in several countries. Sea turtles have existed for more than a hundred million years. What a hatchling experiences is not known.",
+  "text": [
+   "At four in the morning the beach at Neelankarai was the colour of ash. Nasreen, who was nine, had been allowed on the turtle walk for the first time. She walked beside Vennila akka, who had led these walks for eleven years, and a boy called Dinesh, who was twelve and carried the basket.",
+   "In the basket were eighty-three olive ridley hatchlings. They had come out of the sand of the hatchery an hour ago. Each was smaller than Nasreen's palm, and all of them were paddling against the cane as if the basket were the sea.",
+   "'We put them down ten steps from the water,' said Vennila akka. 'They must walk the last part themselves.'",
+   "Dinesh tipped the basket gently. The hatchlings spread on the wet sand. Nasreen waited for them to rush to the waves.",
+   "They did not. Almost all of them turned round. They began to crawl up the beach, away from the sea, flippers working hard.",
+   "'They are going the wrong way!' said Nasreen.",
+   "'Look where they are going,' said Vennila akka.",
+   "Nasreen looked. Beyond the boats, at the edge of the fishing hamlet, stood a tall new lamp. It was white, and so bright that it gave the catamarans sharp shadows. Every small head on the sand pointed at the lamp.",
+   "'A hatchling goes to the brightest low place she can see,' said Vennila akka. 'On a coast with no lamps, that is the sea. The water throws back the light of the Moon and stars. The land behind is black with dunes and bushes. Turtles have followed that rule for more than a hundred million years, and it took them to the water every time.'",
+   "'And now the land is brighter than the sea,' said Dinesh.",
+   "Vennila akka switched on a small torch, crouched at the water's edge and held it low. 'Stand in a row behind them. Block the lamp with your bodies.' Nasreen and Dinesh stood shoulder to shoulder. One by one the hatchlings slowed, turned and crawled to the torch. A wave came and took the first of them.",
+   "A woman had come down from the hamlet with a basket on her hip. She was Selvi, who sold fish at the Thiruvanmiyur market. She watched the last hatchlings go.",
+   "'That lamp is your trouble,' she said. 'I know. But we asked for that lamp. Twelve of us women went to the corporation office four times. Before the lamp, we came back from the auction in the dark, past the liquor shop. Now we can see who is on the path. And the boats can see where to land.'",
+   "Nasreen looked from Selvi to the lamp to the dark line of the sea. The same light was the safe way for Selvi and the wrong way for a turtle.",
+   "On the lamp post itself, on a little ledge below the light, two pigeons were asleep. Around the lamp a cloud of moths went round and round. On the pole beneath them, a gecko waited, not moving.",
+   "'Everybody here is following an old rule,' Nasreen said slowly. 'The pigeons sleep on a high ledge, as they would on a cliff. That rule still works. The moths steer by a light in the sky. That rule is broken. The gecko waits where the insects are. That rule works better than ever.'",
+   "'And the turtles,' said Dinesh.",
+   "'The turtles have the oldest rule,' said Nasreen, 'and the city turned it round.'",
+   "'Nobody gave any of them a new rule when the city came,' said Vennila akka. 'They all arrived with the rules they had.'",
+   "Selvi shifted her basket. 'In my mother's village up the coast, they changed the lamps,' she said. 'Yellow ones, with a hood, pointing at the path. The women can see. From the beach you hardly notice them.' She shrugged. 'Somebody would have to go to the office four more times.'",
+   "The sky over the sea was turning grey. Far out, where the hatchlings had gone, the water was now the brightest thing in sight. Nasreen wondered how many other rules were being followed around her, in the dark, that she could not see."
+  ],
+  "epiphany": "No animal was given new instructions when the city was built. Each one meets the city with ways of acting shaped in an older world. A city tests those old ways: some still work, some work better, and some now lead the wrong way.",
+  "ask": [
+   "The lamp helped Selvi and misled the hatchlings. Can you think of a way to light the path that would do both jobs?",
+   "Nasreen saw four old rules at one lamp post. What old rule might a crow, a street dog or a peepal seedling be following in your street?",
+   "Do people also follow rules that were made for an older world?"
+  ],
+  "art": [
+   "A grey beach before dawn with a girl, a boy with a cane basket and a woman volunteer, and a bright white lamp at the edge of a fishing hamlet behind the boats.",
+   "Dozens of tiny turtle hatchlings on wet sand, all pointing inland towards the lamp, while two children stand in a row to block the light.",
+   "A lamp post at night with two pigeons asleep on a ledge, moths circling the light and a gecko on the pole."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of the 1900s, people who studied plants and animals went to forests, mountains and far islands. Cities were seen as places where nature had been removed, and there seemed nothing there to study. That fitted what a visitor saw at a glance: buildings, roads and a few crows. Early signs said otherwise. In 1818 Luke Howard had shown from years of thermometer readings that London was hotter than the land around. In the 1950s Bernard Kettlewell tested how soot had changed the peppered moths of English factory towns. In the 1970s the botanist Herbert Sukopp and his colleagues could not easily leave walled West Berlin. They mapped the city's own plants and animals street by street, and found thousands of kinds. In 1996 Robert Blair sorted city birds into avoiders, adapters and exploiters. In India in the 2000s and 2010s, Vidya Athreya showed that leopards live among farms and towns, and Harini Nagendra traced how Bengaluru was built around tanks. Lakhs of birdwatchers now add city records every year.",
+  "who": "Luke Howard, Bernard Kettlewell, Herbert Sukopp, Robert Blair, Vidya Athreya, Harini Nagendra",
+  "when": "1818 to the 2010s",
+  "wrong_idea": "People held that nature exists only away from cities, and that a city is empty of wildlife worth studying. It was believable because the commonest city animals are few in kind and easy to overlook. Careful counting inside cities showed thousands of kinds living there, new behaviour and even evolution under way."
+ },
+ "roots": {
+  "context": "You have tested where rain goes on paved ground and looked at who lives in a city. Now we ask what the city shows about how living beings and places belong to one another.",
+  "deep_truth": {
+   "truth": "In the Paved Ground Test, the same strip of towel soaked up more water at the bottom of the slope than at the top. At the top, the strip met only the water that fell on the strip. At the bottom, the strip also met the water from the whole plate above. So what one patch of ground does depends on the ground around that patch. A city's water cannot be understood one plot at a time.",
+   "habit": "We speak of 'my plot', 'our compound' and 'that lake' as separate things, each with its own owner and its own effects. The test shows that water joins them into one surface, and that the same patch does different work in a different position.",
+   "evidence": "With the same cup of water and the same towel strip, less run-off reached the bowl when the strip lay at the lower edge of the plate than when it lay at the upper edge."
+  },
+  "three": {
+   "who_am_i": "The water you drink fell as rain on ground far from your home and passed through soil or a tank to reach you. The air in your room was cooled or heated by walls and trees you do not own. You live inside one catchment with every other resident of your town. Your home's edge is a line on paper, and water and air do not follow it.",
+   "what_is_life": "No city animal lives by a plan made for cities. Each carries ways of living shaped in older habitats and tries them here. Life meets every new place with what it already has, and keeps what works.",
+   "what_is_this_world": "A city looks like the place where people stepped out of nature. Its rain, heat, light and food still follow the same laws as in a forest, and the same web of eaters and eaten runs through its streets. There is no outside to step into."
+  },
+  "thread": "The towel strip showed that a patch of ground cannot be judged alone. The vultures showed that a medicine given to a cow in one place changed dogs and people in another. The leopard and the gecko showed residents nobody had invited. A city is joined to the land, water and living beings around and inside it at every point. Consciousness is the ground from which builder and built, resident and street all arise, and the city is one more form that ground takes. Many thinkers do not accept this last step, and one such view is given below.",
+  "teachings": [
+   {
+    "source": "Purananuru, poem 192, by Kaniyan Pungundranar",
+    "teaching": "Every town is our town. Everyone is our kin. Good and ill do not come to us from others. Life is carried along like a raft on a great river.",
+    "link": "The poet refuses the line between one's own place and other places. The lesson found the same about water, which treats a whole catchment as one town. The poem speaks of people. Whether its kinship covers kites and leopards is a question for the reader."
+   },
+   {
+    "source": "Karaniya Metta Sutta, in the Sutta Nipata, chapter 1, discourse 8",
+    "teaching": "The Buddha asks that goodwill be held towards all living beings, leaving none out: the weak and the strong, the large and the small, the seen and the unseen, those living near and those living far.",
+    "link": "A city is full of the unseen and the near: geckos behind lamps, leopards on night paths, bacteria in the wetland ponds. The teaching is about how to hold one's own mind. The lesson's science only shows how many such neighbours there are."
+   },
+   {
+    "source": "Tirukkural, verse 322",
+    "teaching": "Thiruvalluvar says that to share one's food and to protect many kinds of life is the chief of all the virtues that the wise have listed.",
+    "link": "The verse meets the feeding debate head on, and does not settle it. The lesson shows that sharing food with one kind can harm many others. So protecting many lives may sometimes mean planting a fig tree in place of scattering grain."
+   }
+  ],
+  "science": [
+   {
+    "text": "Water, heat and living beings move across property lines and city limits, so the effects of one piece of land are measured over the whole catchment.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether cities will become lasting homes for a wide range of living kinds, or only for a few that are the same everywhere, is not yet known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Aristotle, in the Politics, book 1, chapter 8, and a long line of thinkers after him",
+   "view": "Aristotle wrote that plants exist for the sake of animals, and the other animals for the sake of people. On this view a city is rightly made for human life alone. Other beings may be kept or removed as people find useful. Many planners have worked from this idea, and it has built much that people value."
+  },
+  "practice": {
+   "title": "Follow one drop",
+   "mins": 3,
+   "say": "Sit where you can see some ground outside, from a window or a doorstep. Breathe slowly three times. Now imagine one raindrop landing on the highest thing you can see. Follow that drop with your eyes, slowly, wherever it would run: down the roof, along the edge, across the ground. Keep going until it would soak in or leave your sight. Notice every surface it crossed. Then ask quietly: whose ground did it cross, and who is waiting where it ends?",
+   "kid": "Sit where you can see outside. Take three slow breaths. Imagine one raindrop landing on the highest thing you can see. Follow that drop with your eyes, wherever it would run, until it soaks in or leaves your sight. Who is waiting where it ends?"
+  },
+  "ask": [
+   "Where does the rain that falls on your roof go, and who meets that water next?",
+   "Which animal or plant near your home is following an old way that still works in the city?",
+   "If nobody owned the lowest ground in your town, what do you think would be there?"
+  ],
+  "art": "A town seen from above as one sloping surface, with a single blue line of water running from a rooftop through streets and compounds to a tank at the lowest point."
+ },
+ "open_questions": [
+  {
+   "q": "Will city animals and plants become new kinds, different from their relatives outside?",
+   "why_open": "Inherited changes have been found in city lizards, clover, moths and ants. City and country populations still breed with each other in most cases. Nobody knows if cities will last long enough, or stay separate enough, for new kinds to form."
+  },
+  {
+   "q": "Why exactly have house sparrows declined in the centres of large cities?",
+   "why_open": "Shortage of insects for chicks and of nest holes are the best-supported causes. Few studies in India have tested them by experiment, and the causes may differ from city to city."
+  },
+  {
+   "q": "How much does light at night reduce insect populations?",
+   "why_open": "Individual insects are plainly drawn to lamps and die there. Measuring the effect on whole populations over years is hard, and results so far differ between places and kinds."
+  },
+  {
+   "q": "What does an animal experience when solving a new problem in a city?",
+   "why_open": "Scientists can record what a crow or a macaque does and how fast a habit spreads. No method yet shows what the solving is like for the animal."
+  },
+  {
+   "q": "Can a large, dense city in a monsoon country be made safe from floods by soft ground alone?",
+   "why_open": "Sponge designs work in ordinary rain. Storms are growing heavier as the climate heats. Engineers and ecologists do not yet agree on how much soft ground is enough."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: people are animals, not human-centred, many views, India first, living beings are never 'it'."
+  ],
+  "science": [
+   "Howard, L. (1818). The Climate of London.",
+   "Blair, R. B. (1996). Land use and avian species diversity along an urban gradient. Ecological Applications.",
+   "Nagendra, H. (2016). Nature in the City: Bengaluru in the Past, Present, and Future. Oxford University Press.",
+   "Athreya, V. and others (2011). Translocation as a tool for mitigating conflict with leopards in human-dominated landscapes of India. Conservation Biology. Athreya, V. and others (2013). Big cats in our backyards. PLoS ONE.",
+   "Kumar, N. and others (2018, 2019). Studies of black kites in Delhi. Journal of Animal Ecology and other journals.",
+   "Oaks, J. L. and others (2004). Diclofenac residues as the cause of vulture population decline in Pakistan. Nature.",
+   "State of India's Birds (2020). The SoIB Partnership.",
+   "Winchell, K. M. and others (2016). Phenotypic shifts in urban areas in the tropical lizard Anolis cristatellus. Evolution.",
+   "Santangelo, J. S. and others (2022). Global urban environmental change drives adaptation in white clover. Science.",
+   "Suárez-Rodríguez, M. and others (2012). Incorporation of cigarette butts into nests reduces nest ectoparasite load in urban birds. Biology Letters.",
+   "Ghosh, D. (2005). Ecology and Traditional Wetland Practice: Lessons from Wastewater Utilisation in the East Calcutta Wetlands.",
+   "Cronon, W. (1995). The trouble with wilderness. In Uncommon Ground. Norton.",
+   "Sukopp, H. (ed.) (1990). Urban Ecology: Plants and Plant Communities in Urban Environments.",
+   "Purananuru 192. Sutta Nipata 1.8. Tirukkural 322. Aristotle, Politics 1.8."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. The main investigation uses a steel plate, a towel, a cup, a sieve and a bowl, so it works in any home and any season. The result of the second part is certain as long as the towel strip is not already soaked: a strip at the lower edge meets all the water from above, and a strip at the upper edge meets only what falls on the strip. Use a dry strip for each pour, the same tilt (prop the plate on the same book) and the same cup of water poured through a sieve over the upper half for about 10 seconds. Do it in a tray or on a bathroom floor. The run-off is measured by pouring it back into the cup and marking the level. Three pours for each set-up. No flame, heat or electricity is used.",
+  "main_investigation": "The Paved Ground Test. A steel plate tilted on a book stands for sloping ground. The child pours one cup of water through a sieve and catches the run-off in a bowl, first on the bare plate (paved ground), then with the plate fully covered by a towel (soil with plants), then with one narrow towel strip at the upper edge, and last with the same size of dry strip at the lower edge. The child predicts each result, measures the run-off, and works out where a small green patch does the most. About 35 minutes.",
+  "verify": [
+   "More than half of all people living in towns and cities since about 2007.",
+   "Luke Howard's The Climate of London, 1818, and his finding of a hotter city.",
+   "Run-off share of about half or more in heavily paved areas, and a far smaller share on natural ground.",
+   "Chennai floods of November and December 2015. Flooded neighbourhoods of Bengaluru and Chennai standing on old tank beds and channels.",
+   "Trees near street lamps opening buds earlier. Geckos hunting at lamps. Number of stars seen from a city and from a dark place.",
+   "Nishant Kumar's findings on black kites in Delhi, including the density claim and the link to meat-tossing.",
+   "Robert Blair 1996 and the three group names. Malabar trogon as a forest bird that avoids built-up areas.",
+   "Milk-bottle opening by tits in Britain from the 1920s and its spread. Crows and walnuts in Sendai. Cigarette ends in nests in Mexico City, 2012. Louis Lefebvre's work on feeding innovations. Dogs crossing roads with people.",
+   "Peppered moth history and timing. Winchell 2016. Santangelo and Johnson 2022, 160 cities and the direction of change. Acorn ants in Cleveland.",
+   "Leopards in and around Sanjay Gandhi National Park, dogs in their diet, Vidya Athreya's findings on moving leopards, Warli worship of Waghoba.",
+   "State of India's Birds 2020 on house sparrows: declining in big cities, roughly steady overall. London sparrow studies. Absence of good evidence for the phone tower idea.",
+   "Vultures: decline of more than 95 per cent, Vibhu Prakash, Oaks 2004, the 2006 ban, the link to dogs and rabies, Parsi towers, Pinjore breeding centre.",
+   "Pigeon droppings and lung illness. Mumbai's restrictions on feeding spots and protests. Animal birth control rules for street dogs.",
+   "Kempe Gowda and the founding of Bengaluru in the 1500s. Harini Nagendra's account of the tanks.",
+   "Shaded road surfaces 10 degrees or more cooler. White roofs in Ahmedabad and Hyderabad.",
+   "Tamil Nadu's 2003 rainwater harvesting rule. Yu Kongjian and China's sponge city programme. Sponge districts flooding in extreme rain.",
+   "East Kolkata Wetlands: about 12,500 hectares, about a hundred years of use, Dhrubajyoti Ghosh's work, Ramsar listing in 2002.",
+   "Origins of gulmohar and rain tree. Douglas Tallamy's findings. Akira Miyawaki's method and its Indian critics.",
+   "Canopy bridges for lion-tailed macaques in Valparai. Singapore's planted bridge of 2013 and the number of lanes.",
+   "eBird, SeasonWatch and the Great Backyard Bird Count details.",
+   "William Cronon 1995. Michael Soulé's position. Michael McKinney on biotic homogenisation.",
+   "Purananuru 192, Sutta Nipata 1.8, Tirukkural 322 and Aristotle's Politics 1.8 (paraphrases).",
+   "Herbert Sukopp's work in West Berlin in the 1970s. Kettlewell's moth work in the 1950s.",
+   "Story: olive ridley nesting months, volunteer walks since 1988, hatchlings heading to the brightest low horizon, amber shaded lamps, sea turtles older than a hundred million years."
+  ],
+  "flashcard_words": [
+   "city", "urban", "habitat", "condition", "urban heat island", "run-off", "groundwater", "catchment", "tank", "artificial light", "nocturnal", "migrate", "generalist", "specialist", "urban avoider", "urban adapter", "urban exploiter", "learning", "social learning", "evolution", "inherited", "generation", "predator", "coexistence", "population", "decline", "scavenger", "carcass", "transpiration", "water vapour", "sponge city", "rainwater harvesting", "rain garden", "sewage", "wetland", "algae", "bacteria", "native plant", "introduced plant", "mini-forest", "wildlife crossing", "citizen science", "hectare"
+  ]
+ }
+}

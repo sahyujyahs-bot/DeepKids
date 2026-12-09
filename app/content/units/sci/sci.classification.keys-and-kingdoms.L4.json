@@ -1,0 +1,664 @@
+{
+ "id": "sci.classification.keys-and-kingdoms.L4",
+ "title": "Branching keys: finding a living being's name with yes-or-no questions",
+ "level": 4,
+ "summary": {
+  "text": "A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, which is a chain of yes-or-no questions that ends at a name. You test your key on a person who has never seen it, and you find out which questions work and which fail. Then you follow keys outwards, to the big kingdoms of life, to healers in Kerala, to bird apps and DNA, and to the places where even scientists cannot agree on a name.",
+  "art": "A child holding one seed over a hand-drawn branching chart of yes-or-no questions, with eight small bowls of kitchen seeds beside the chart."
+ },
+ "intro": {
+  "hook": "Think of any animal, and do not say who. A grown-up or a friend may ask you only questions that you can answer with yes or no. Count how many questions they need to find your animal.",
+  "text": "Most people find the animal in fewer than twenty questions. Each answer throws out a large part of everything the animal could have been. Scientists use the same trick to find the name of a plant, an insect or a bacterium they have never met. They write the questions down in order, so that anyone can follow them. The written chain of questions is called a branching key. Today you will build one for eight kitchen seeds, and then try to break it.",
+  "art": "Two people facing each other, one with a thought bubble showing a peacock, the other counting questions on her fingers."
+ },
+ "outcomes": [
+  "I can say what a branching key is: a chain of yes-or-no questions that ends at a name.",
+  "I can build a branching key for eight things and count the questions it needs.",
+  "I can tell a good key question from a poor one, and say why two people must give the same answer.",
+  "I can explain why a key works only for the group it was built for.",
+  "I can explain why a key finds a name but does not show who is related to whom.",
+  "I can name the big kingdoms of life and ask a first question that separates them.",
+  "I can describe three other ways people identify living beings: by long practice, by a computer and by DNA.",
+  "I can say why scientists do not agree on one meaning of the word species."
+ ],
+ "explanations": [
+  {
+   "concept": "To identify a living being is to find the name people have already given to that kind",
+   "status": "defined",
+   "definition": "To identify means to find out which known kind a living being belongs to, and so to find the name of that kind.",
+   "description": "A green bird lands on the window grille. You want to know who the bird is. You are not making a new group. You are asking which of the kinds that people already know this bird belongs to. That job is called identifying. Sorting is a different job, where you decide what the groups should be. Identifying comes after sorting. Somebody has already described the rose-ringed parakeet and given the kind a name. Now you match the bird in front of you to that description. A name matters because it opens every book, every elder's memory and every website about that kind.",
+   "examples": [
+    "A doctor identifies which bacteria are making a child ill, so that the right medicine can be chosen.",
+    "A farmer in Thanjavur identifies a caterpillar on her paddy before deciding what to do.",
+    "A forest guard in Periyar identifies a footprint as a sloth bear's and not a wild pig's."
+   ],
+   "perspectives": [],
+   "one_view": "This card only says what the word identify means in science, and scientists use the word in this one way.",
+   "art": "A parakeet on a window grille, and beside the bird an open notebook page with a drawing and the words 'rose-ringed parakeet'.",
+   "context": "This card says what identifying is, and how it differs from sorting things into groups."
+  },
+  {
+   "concept": "A branching key is a chain of yes-or-no questions, and each answer chooses a branch",
+   "status": "defined",
+   "definition": "A branching key is a set of questions with two possible answers each. Every answer leads to the next question or to a name. Scientists also call it a dichotomous key. Dichotomous means cut in two.",
+   "description": "Put four kitchen seeds in a bowl: rajma, chana, mustard and jeera. Ask the first question. Is the seed bigger than a peppercorn? Rajma and chana go to the yes side. Mustard and jeera go to the no side. Now each side needs one more question. On the yes side, ask if the seed is shaped like a kidney. Yes is rajma, and no is chana. On the no side, ask if the seed is round like a ball. Yes is mustard, and no is jeera. Drawn on paper, the questions look like a branch that keeps dividing in two. A stranger can start at the top with one seed and follow the answers down to a name.",
+   "examples": [
+    "A key to the trees of a school ground may begin: Does one leaf stalk carry many small leaflets? Yes leads to neem, tamarind and gulmohar. No leads to mango, peepal and jackfruit.",
+    "A printed key in a field guide is often written as numbered pairs of lines. Each line ends with a name or with the number of the next pair."
+   ],
+   "perspectives": [],
+   "one_view": "This card describes how the tool is built, and there is no second view about its shape.",
+   "art": "A small upside-down tree drawn on paper: one question at the top, two questions below, and four seeds at the four branch ends.",
+   "context": "This card shows what a branching key looks like, using four kitchen seeds."
+  },
+  {
+   "concept": "A good key question gets the same answer from any two people",
+   "status": "defined",
+   "definition": "A good key question asks about a feature that anyone can check, and that different people will answer in the same way.",
+   "description": "In the Stranger Test you may have written: Is the seed small? One person says yes for moong. Another says no. They go down different branches, and one of them reaches a wrong name. The seed did not change. The question was the problem, because small means different sizes to different people. Now compare the seed with something both people have. Is the seed smaller than a peppercorn? Both people can check, and both give the same answer. Good questions use a count, a comparison or a clear shape. Poor questions use words such as big, pretty, dark or rough, which depend on who is looking.",
+   "examples": [
+    "Poor: Does the leaf feel rough? Better: Does the leaf edge have teeth like a saw?",
+    "Poor: Is the bird big? Better: Is the bird bigger than a crow?",
+    "Poor: Is the flower a nice colour? Better: Does the flower have five petals?",
+    "Scientists who write keys give lengths in millimetres, and they count parts such as legs, petals and wing veins."
+   ],
+   "perspectives": [
+    {
+     "who": "Key writers at herbaria, which are libraries of pressed plants",
+     "explanation": "They choose features that can be counted or measured on a dried plant, such as the number of petals. A feature that needs a living plant, such as smell, is left out, because the pressed plant has lost it."
+    },
+    {
+     "who": "Healers and gatherers who identify plants in the forest",
+     "explanation": "Many of them use smell, taste, the feel of a crushed leaf and the colour of the sap. These features are real and quick, and two skilled people do agree on them. They are hard to write down for a stranger, so printed keys rarely use them."
+    }
+   ],
+   "art": "Two children holding the same green moong seed, one saying 'small' and one saying 'not small', and below them both nodding as they hold the seed next to a peppercorn.",
+   "context": "This card explains why some questions send two people down different branches, and how to write questions that do not."
+  },
+  {
+   "concept": "Each yes-or-no answer cuts the possibilities in half, so few questions can separate many things",
+   "status": "defined",
+   "definition": "If each question splits a group into two equal halves, the number of things a key can separate doubles with every extra question.",
+   "description": "One question separates 2 things. Two questions in a row separate 4 things. Three separate 8, and four separate 16. Each extra question doubles the count. Keep doubling, and ten questions in a row can separate 1,024 things. Twenty questions can separate 1,048,576 things, which is more than ten lakh. That is why the guessing game of twenty questions so often ends with the right animal. There is a second number to notice. Count all the question boxes in your whole key for eight seeds. You will find seven. A branching key for any number of things always has one question fewer than the things.",
+   "examples": [
+    "8 seeds: each seed is reached in 3 answers, and the whole key holds 7 questions.",
+    "16 trees in a park: 4 answers each, and 15 questions in the whole key.",
+    "About 1,300 kinds of birds have been recorded in India. Eleven well-chosen answers in a row would be enough to separate that many, because eleven doublings make 2,048."
+   ],
+   "perspectives": [],
+   "one_view": "This is counting, and the doubling can be checked by anyone with a pencil.",
+   "art": "A branching diagram that doubles at each level, with the numbers 2, 4, 8 and 16 written beside the rows.",
+   "context": "This card gives the numbers behind a key: how doubling lets a few questions separate a huge number of things."
+  },
+  {
+   "concept": "A key that splits each group near the middle is shorter than a key that picks off one thing at a time",
+   "status": "defined",
+   "definition": "A balanced key divides each group into two parts of about the same size. A lopsided key separates one thing at each step.",
+   "description": "Doubling works only when each question splits a group near the middle. Suppose your first question is: Is the seed rajma? That question removes one seed and leaves seven. The next removes one more. The last seed in such a key needs seven answers, not three. Both keys are correct, and both hold seven questions in all. The balanced key is quicker to use. The lopsided key has one good use. When one kind is very common, asking about that kind first saves time on most days.",
+   "examples": [
+    "For 1,024 things, a balanced key needs 10 answers. A key that picks off one thing at a time may need 1,023.",
+    "A key to city birds may start with: Is the bird a house crow? In many Indian towns that one question settles a large share of sightings."
+   ],
+   "perspectives": [],
+   "one_view": "The two shapes can be drawn and counted, so there is one view of which is shorter.",
+   "art": "Two keys for eight seeds side by side: one wide and three rows deep, one a long staircase seven steps deep.",
+   "context": "This card compares a balanced key with a one-at-a-time key, and says when each is useful."
+  },
+  {
+   "concept": "One wrong answer early in a key leads to a wrong name, so every result needs a check",
+   "status": "defined",
+   "definition": "In a branching key a mistake at one question cannot be corrected lower down, because the right name is on a branch that was left behind.",
+   "description": "A key is fast because each answer throws away half the possibilities. That is also the weak point of a key. Suppose you answer the first question wrongly. The right name is now on the side you left, and no later question can bring it back. So people who use keys follow two habits. First, at the end, they read a full description or look at a picture of the named kind, and compare every part. Second, if something does not fit, they walk back up to the last question they were unsure about and try the other branch.",
+   "examples": [
+    "A good field guide prints a picture and a paragraph beside each name, so the user can check the key's answer.",
+    "Some keys reach the same name by two different branches, for kinds where one question is often answered both ways."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from the branching shape of a key, and key users agree about it.",
+   "art": "A branching key with a red path going down the wrong side at the first question, and a dotted arrow going back up to try the other side.",
+   "context": "This card shows how a single wrong answer spoils a key's result, and the two habits that catch the mistake."
+  },
+  {
+   "concept": "A key works only for the group it was built for",
+   "status": "defined",
+   "definition": "A key can only lead to the names that were put into the key. Anything else will be given one of those names wrongly.",
+   "description": "In the Stranger Test you added a ninth seed to your bowl. The key still gave an answer. The ninth seed followed the questions and stopped at a branch end that already held another seed's name. A key cannot say: I do not know this one. So every printed key states its limits on the first page. A key to the snakes of Kerala must not be used in Assam. A key to adult beetles must not be used on a grub. Before trusting a key, ask which place, which group and which stage of life the key was written for.",
+   "examples": [
+    "A key to eight kitchen seeds will call a peanut by the name of some other seed.",
+    "A key to the common butterflies of Bengaluru leaves out hundreds of kinds who live in the Western Ghats nearby.",
+    "When a scientist's specimen fits no branch well, that is sometimes the first sign of a kind nobody has described."
+   ],
+   "perspectives": [],
+   "one_view": "A key holds only the names its maker put in, so there is one view about this limit.",
+   "art": "A branching key ending in eight named bowls, with a peanut wrongly placed in the bowl labelled 'chana'.",
+   "context": "This card explains why a key gives a wrong name to anything outside the group it was made for."
+  },
+  {
+   "concept": "Living beings change with age, sex and season, so a key must say whom it describes",
+   "status": "defined",
+   "definition": "A feature is useful in a key only if it stays the same for every member of the kind that the key is meant to name.",
+   "description": "A seed in a jar stays the same for months. A living, growing being does not. A young mango leaf is coppery red, and an old one is dark green. A male Asian koel is glossy black. A female koel is brown with pale spots. A caterpillar and the butterfly they become share almost no feature you can see. So a question about colour may send a parent and their young down different branches. Key writers handle this in two ways. They choose features that stay, such as how leaves are arranged on a stem. Or they say plainly whom the key is for: adult males, or plants in flower.",
+   "examples": [
+    "Many plant keys need a flower or a fruit, so a tree without flowers can be very hard to name with them.",
+    "A tadpole has a tail and no legs, and the frog they become has legs and no tail.",
+    "Some keys to birds have separate branches for the male and the female of the same kind."
+   ],
+   "perspectives": [],
+   "one_view": "That living beings change through their lives is plainly observed, and key writers agree on what it means for keys.",
+   "art": "A male and a female koel on one branch, and below them a caterpillar and a butterfly joined by an arrow.",
+   "context": "This card shows why features that change with age, sex or season can mislead a key."
+  },
+  {
+   "concept": "A key finds a name. It does not show who is related to whom",
+   "status": "defined",
+   "definition": "The branches of a key are choices made by the key's writer for easy use. The branches of a family tree of life show which kinds share ancestors.",
+   "description": "Your seed key may split the bowl by colour, so green moong and black urad land on different sides. Yet these two plants are close relatives. Another person could split the same bowl by size first and still reach every name correctly. So there are many right keys for one group. A key is made by a person, and it is made for speed. A family tree of living beings is different. Scientists work it out from evidence of shared ancestors, and they cannot arrange it as they like. Reading relatedness from a key is a common mistake.",
+   "examples": [
+    "A key to animals who fly would place a bat, a crow and a butterfly together. Their nearest relatives are a mouse, a crocodile and a beetle.",
+    "Two field guides to the same forest often begin with different first questions."
+   ],
+   "perspectives": [
+    {
+     "who": "Carl Linnaeus of Sweden, in his Systema Naturae of 1735",
+     "explanation": "He grouped flowering plants by counting the parts inside their flowers. He said himself that this was an artificial system, made for finding names quickly, and that a natural system was still to be found."
+    },
+    {
+     "who": "Biologists since Charles Darwin's On the Origin of Species of 1859",
+     "explanation": "They hold that the natural system is the family tree: groups should contain an ancestor and all of the descendants. A key may cut across that tree freely, as long as it ends at the right names."
+    }
+   ],
+   "art": "On the left a key that splits seeds by colour, on the right a family tree in which moong and urad sit on neighbouring twigs.",
+   "context": "This card separates two things that look alike on paper: a key for finding names and a family tree of relatives."
+  },
+  {
+   "concept": "The biggest groups of life are called kingdoms, and a key to all life starts there",
+   "status": "defined",
+   "definition": "A kingdom is one of the largest groups into which scientists sort living beings, such as animals, plants and fungi.",
+   "description": "Keys can start anywhere, so where would a key to all of life start? Scientists sort living beings into a few very large groups called kingdoms. Plants make their own food from sunlight, air and water. Animals eat other living beings and digest the food inside their bodies. Fungi, such as mushrooms and bread mould, grow as fine threads and soak up food from what they grow on. Most other living beings are microbes, which are beings too small to see without a microscope. Bacteria are microbes. So the first question in a key to all life might be: Does this being make their own food from light? School books usually count five or six kingdoms. The count has changed several times, and it is still being changed.",
+   "examples": [
+    "A mushroom stands still like a plant, but makes no food from light, so mushrooms are not in the plant kingdom.",
+    "A sea anemone looks like a flower, but catches and swallows prey, so sea anemones are animals.",
+    "One spoon of curd holds millions of bacteria, who belong to none of the three kingdoms we can see with bare eyes."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Whittaker, an American ecologist, in 1969",
+     "explanation": "He proposed five kingdoms, and he set fungi apart from plants because of how they feed. For many years most school books followed him."
+    },
+    {
+     "who": "Carl Woese and George Fox, in 1977",
+     "explanation": "By comparing molecules inside cells, they found that the microbes called bacteria were really two very different groups. Woese later proposed three still larger groups, called domains, above the kingdoms."
+    }
+   ],
+   "art": "Four panels: a neem tree, a kingfisher, a mushroom on a log and a circle showing rod-shaped bacteria under a microscope.",
+   "context": "This card introduces the kingdoms, the largest groups of life, as the first branches of a key to everything alive."
+  },
+  {
+   "concept": "A key ends at a name, and a two-part scientific name is the same in every language",
+   "status": "defined",
+   "definition": "A scientific name has two parts. The first names a small group of close relatives, called a genus. The second marks one kind within that group, called a species.",
+   "description": "Whichever kingdom a key starts in, the last branch holds a name. But whose name? The mango tree is maa in Tamil, maavu in Kannada, aam in Hindi and mango in English. The Tamil word keerai covers many different plants. So scientists agreed to give each kind one name in two parts, written the same way in every country. The mango tree is Mangifera indica. The neem tree is Azadirachta indica. The house crow is Corvus splendens. The scientific name is not truer than the local one. It is only shared more widely, so a botanist in Brazil and a botanist in Madurai know they mean the same tree.",
+   "examples": [
+    "Your own kind is Homo sapiens.",
+    "The second word indica in the names of mango and neem means 'of India'.",
+    "Local names often carry knowledge the scientific name lacks. The Tamil name thoothuvalai is known in many homes together with the plant's use for coughs."
+   ],
+   "perspectives": [
+    {
+     "who": "Carl Linnaeus, in Species Plantarum of 1753",
+     "explanation": "He used two-part names for every plant he listed. Before him, a plant's scholarly name could be a whole sentence of description. Botanists still count plant names from this book."
+    },
+    {
+     "who": "Ethnobiologists such as Brent Berlin, who studied how Maya communities in Mexico name plants",
+     "explanation": "They found that communities everywhere name the living beings around them in ordered groups. These local groups often match the scientists' groups closely. They argue that local names are a science of their own, built by long observation."
+    }
+   ],
+   "art": "A mango tree with name tags hanging from the branches in Tamil, Kannada, Hindi and English, and one larger tag reading 'Mangifera indica'.",
+   "context": "This card explains why keys end in two-part scientific names, and what local names hold that scientific names do not."
+  },
+  {
+   "concept": "The Tolkappiyam sorted living beings by asking how many senses each one has",
+   "status": "defined",
+   "definition": "The Tolkappiyam is the oldest Tamil grammar that survives. Its section on customs of usage, called Marabiyal, groups living beings by their number of senses.",
+   "description": "People in India named and grouped living beings long before two-part names. About two thousand years ago, the Tamil text Tolkappiyam asked one kind of question again and again. Does this being have the sense of touch only? Then they are with grass and trees. Touch and taste? Then they are with snails. Add smell, and they are with ants. Add sight, and they are with crabs and bees. Add hearing, and they are with birds and four-legged animals. The text gives people one more, the mind. This is a branching scheme with clear steps, like a key. Its answers are questioned today, as the views below show.",
+   "examples": [
+    "The Chandogya Upanishad, in chapter 6, section 3, groups living beings by how they begin: from an egg, from a living parent, or from a sprout.",
+    "Scholars do not agree on the Tolkappiyam's date. Estimates run from a few centuries BCE to a few centuries CE."
+   ],
+   "perspectives": [
+    {
+     "who": "Jain thinkers, in the Tattvartha Sutra of Umasvati, chapter 2",
+     "explanation": "This Jain text also orders living beings from one sense to five. It counts earth, water, fire and air as bodies of one-sensed beings, so the living world reaches further than in most other schemes."
+    },
+    {
+     "who": "Plant scientists and animal behaviour scientists today",
+     "explanation": "They find that plants sense light, gravity, touch, water and many chemicals, so a tree has far more than one sense. They also find memory, learning and problem-solving in many non-human animals. So the old ladder with people alone at the top does not match the evidence."
+    }
+   ],
+   "art": "A ladder of six steps drawn in the style of a palm-leaf page, with grass, a snail, an ant, a bee, a bird and a person on the steps, and a question mark beside the ladder.",
+   "context": "This card shows an old Tamil way of grouping living beings by yes-or-no steps, and how today's evidence questions it."
+  },
+  {
+   "concept": "Healers of Malabar could identify hundreds of plants, and their knowledge fills the Hortus Malabaricus",
+   "status": "defined",
+   "definition": "The Hortus Malabaricus is a set of twelve books on the plants of Kerala, printed in Amsterdam between 1678 and 1693.",
+   "description": "Old texts hold one part of India's knowledge. The larger part lived in people. In the 1670s the Dutch governor of Kochi, Hendrik van Rheede, wanted a book of Malabar's plants. He could not identify them. Itty Achudan could. He was a physician of the Ezhava community, which was treated as a low caste at the time. He named the plants, described how to tell them apart and gave their uses. Three physicians named Ranga Bhat, Vinayaka Pandit and Appu Bhat checked his account against their own texts. The books describe about 740 plants and print their Malayalam names. Linnaeus later used these books when he named the plants of Asia.",
+   "examples": [
+    "The first volume prints Itty Achudan's own statement, in Malayalam, that the knowledge is his.",
+    "The botanist K. S. Manilal of Kozhikode spent decades translating the twelve books from Latin into English and Malayalam."
+   ],
+   "perspectives": [
+    {
+     "who": "Many European histories of botany",
+     "explanation": "For a long time they listed van Rheede as the author and Linnaeus as the namer, and passed over the Malabar physicians in a line."
+    },
+    {
+     "who": "K. S. Manilal and historians of science in Kerala",
+     "explanation": "They show from the books themselves that the identifying was done by Itty Achudan and the three physicians. They hold that he should be named as a chief source of the work."
+    }
+   ],
+   "art": "A Malabar physician holding up a plant and speaking, while a clerk writes and an artist draws the plant at a table under a tiled roof.",
+   "context": "This card credits the Kerala healers whose skill at identifying plants became one of the great plant books."
+  },
+  {
+   "concept": "People with long practice identify at a glance, without stepping through questions",
+   "status": "defined",
+   "definition": "Recognition is naming something from its whole look, sound, smell or feel at once, without checking features one by one.",
+   "description": "Itty Achudan did not need a printed key, and neither does a keerai seller in a Chennai market. She tells arai keerai from siru keerai and mulai keerai in a moment, by the whole look and feel of the bunch. Bird watchers do the same with a bird flying far away. They know the size, the shape and the way of flying together, as you know a friend from behind. This skill grows from seeing the same kinds many hundreds of times. A key is slower. But a key can be handed to a beginner, and it shows the reasons for a name.",
+   "examples": [
+    "You can tell a crow's call from a koel's without listing any features of the sounds.",
+    "Salim Ali's The Book of Indian Birds, first printed in 1941, helped beginners by grouping birds by size, compared with a sparrow, a myna and a crow."
+   ],
+   "perspectives": [
+    {
+     "who": "Field naturalists and bird watchers",
+     "explanation": "They say that real identifying is recognition, and that keys are a ladder for beginners to climb and then leave. An expert turns to a key only for an unfamiliar group."
+    },
+    {
+     "who": "Museum taxonomists, who describe and name kinds",
+     "explanation": "They answer that recognition cannot be checked by another person. For closely similar kinds, only stated features, examined one at a time, can settle a disagreement."
+    }
+   ],
+   "art": "A market seller holding three bunches of greens, and a thought bubble showing the three names appearing at once.",
+   "context": "This card compares identifying by long practice with identifying by a key, and what each is good for."
+  },
+  {
+   "concept": "A multi-access key lets you start with any feature, and a photo app compares pictures",
+   "status": "defined",
+   "definition": "A multi-access key is a key in which features can be entered in any order. Each feature entered removes the kinds that do not match.",
+   "description": "A branching key has one fixed path. If you cannot answer the first question, you are stuck. A flower may be missing, or a bird may have flown. A multi-access key removes that problem. You enter whatever you can see, such as leaf shape, bark and place. A computer crosses out every kind that does not fit and shows who is left. Photo and sound apps work in another way. A computer program has been shown lakhs of pictures or recordings that people already named. The program learns the patterns and gives a likely name for a new picture. These apps are quick. But such a program cannot list its reasons, as a key can.",
+   "examples": [
+    "The Merlin app from the Cornell Lab of Ornithology suggests a bird's name from a photo or from a recording of the song.",
+    "On iNaturalist, a computer suggests a name and then other people confirm or correct the name.",
+    "Photo apps do worst on kinds with few named pictures, which includes many insects and plants of India."
+   ],
+   "perspectives": [
+    {
+     "who": "Makers of identification apps",
+     "explanation": "They point out that crores of people can now put a name to a bird or plant for the first time. They also say that every confirmed photo makes the program better."
+    },
+    {
+     "who": "Taxonomists who train field workers",
+     "explanation": "They warn that an app gives a name with no reasons. A user who never learns the features cannot notice when the app is wrong, and cannot name anything the app has not been shown."
+    }
+   ],
+   "art": "A phone pointed at a leaf with three suggested names on the screen, beside a paper key with one question circled and a question mark.",
+   "context": "This card describes keys with no fixed order and apps that compare pictures, and what they cannot tell you."
+  },
+  {
+   "concept": "A DNA barcode identifies a living being from a short stretch of their DNA",
+   "status": "defined",
+   "definition": "DNA is the long molecule in every cell that carries instructions passed from parents to young. A DNA barcode is one short, agreed stretch of DNA that differs between kinds.",
+   "description": "Photos fail when two kinds look alike, or when only a piece of a being is left. Then scientists can read the DNA. DNA is a long molecule inside every cell, written in four chemical letters. In 2003 Paul Hebert and his team in Canada proposed reading one short stretch, about 650 letters long, from the same gene in every animal. Members of one kind have nearly the same letters there. Different kinds usually differ. The letters are compared with a public library of named stretches. This works on a feather, a fish fillet or a caterpillar. It needs a laboratory, and the kind must already be in the library.",
+   "examples": [
+    "A caterpillar and a butterfly of the same kind give the same barcode, though they look nothing alike.",
+    "Food inspectors use barcodes to check if fish sold under one name is really another fish.",
+    "For plants and fungi, other stretches of DNA are used, because the animal stretch does not separate them well."
+   ],
+   "perspectives": [
+    {
+     "who": "Paul Hebert and supporters of barcoding",
+     "explanation": "They say barcodes let non-experts identify quickly, and reveal hidden kinds that look identical but have different DNA."
+    },
+    {
+     "who": "Critics such as the insect taxonomist Quentin Wheeler",
+     "explanation": "They agree that a barcode is a good tool for identifying. They object when a new kind is declared from one short stretch alone, without studying the bodies and lives of the beings."
+    }
+   ],
+   "art": "A feather beside a strip of coloured bars, with an arrow from the strip to a shelf of similar strips, one of which matches.",
+   "context": "This card explains identifying by DNA, which works even on a feather or a caterpillar, and where it falls short."
+  },
+  {
+   "concept": "Bacteria are identified by what they do in yes-or-no tests",
+   "status": "defined",
+   "definition": "Bacteria are living beings of a single cell, too small to see without a microscope. Many kinds look alike, so they are told apart by chemical tests.",
+   "description": "For the smallest living beings, laboratories use DNA and one more method. Bacteria are single cells, and under a microscope many kinds are just rods or balls. So laboratories ask what the bacteria do. In 1884 the Danish doctor Hans Christian Gram found a stain that some bacteria hold and others lose. After the test, each kind looks either purple or pink. That is a yes-or-no question about the cell's outer wall. More tests follow. Can these bacteria live without air? Can they break down milk sugar? Each answer chooses a branch, as in your seed key.",
+   "examples": [
+    "A hospital laboratory identifies the bacteria in a sample so the doctor can choose a medicine that works against that kind.",
+    "Bergey's Manual, first printed in 1923, has been a standard book for identifying bacteria by such tests."
+   ],
+   "perspectives": [],
+   "one_view": "The tests and their use are standard laboratory practice, and there is no second view about how they work as a key.",
+   "art": "Two microscope views side by side, one of purple rods and one of pink rods, under a yes-or-no question box.",
+   "context": "This card shows that a key can use tests of what a being does, which is how hospital laboratories name bacteria."
+  },
+  {
+   "concept": "Doctors, mechanics and computers also use branching keys",
+   "status": "defined",
+   "definition": "A decision tree is a branching chain of questions used to reach a decision. It has the same shape as a branching key.",
+   "description": "The branching shape of a key is useful far outside biology. A nurse who meets a patient asks set questions in a set order. Is the person breathing? Is there bleeding? Each answer decides the next step. A phone repair guide asks if the screen lights up, then if the phone charges. Computer programmers call this shape a decision tree. They let a computer build one from thousands of examples, to sort emails or to spot a likely illness in a scan. The same strength and weakness travel with the shape. It is fast and open to checking. And it is wrong when one early answer is wrong.",
+   "examples": [
+    "A flow chart on a school wall for 'what to do in a fire drill' is a small key that ends in actions, not names.",
+    "Plant clinics for farmers use printed keys that start from the damage seen on a leaf and end at a likely cause."
+   ],
+   "perspectives": [],
+   "one_view": "That these tools share the branching shape is plain to see, so one view is enough here.",
+   "art": "Three small branching charts in a row labelled 'nurse', 'phone repair' and 'computer', each ending in action boxes.",
+   "context": "This card shows where the branching shape of a key is used in medicine, repair and computing."
+  },
+  {
+   "concept": "Every key ends at a species, but scientists do not agree on what a species is",
+   "status": "debated",
+   "definition": "Species is the word for one kind of living being. It has several working definitions and no single one that fits all of life.",
+   "description": "Every key, in a forest or a hospital, ends at the name of a kind. Scientists call a kind a species, and the word sounds settled. It is not. One working meaning says that a species is a group whose members can have young together, and whose young can have young. This works for many animals. It fails for bacteria, who multiply by splitting, and for many plants who cross freely with their neighbours. Another meaning uses body features. Another uses DNA. These meanings sometimes draw the lines in different places. So scientists argue about how many species there are, and a key can change when they change their minds.",
+   "examples": [
+    "In 2016 a team who compared giraffe DNA proposed that giraffes are four species and not one. For years, conservation lists went on counting one.",
+    "Scientists who prefer few, broad species are nicknamed lumpers. Those who prefer many, narrow ones are nicknamed splitters.",
+    "About twenty lakh species have been named so far, and estimates of how many exist differ widely."
+   ],
+   "perspectives": [
+    {
+     "who": "Ernst Mayr, a German-born biologist, in 1942",
+     "explanation": "A species is a group of beings who breed with one another in nature and not with other groups. This gives a test that does not depend on anyone's opinion of looks."
+    },
+    {
+     "who": "Botanists and microbiologists",
+     "explanation": "Mayr's test cannot be used for beings who multiply without a partner, and it breaks down where plants cross easily. They rely on features, DNA and way of life taken together."
+    },
+    {
+     "who": "Charles Darwin, in On the Origin of Species, 1859",
+     "explanation": "He wrote that he looked at the term species as one given for convenience to a set of individuals closely resembling each other. Kinds change slowly into new kinds, so sharp lines should not be expected."
+    }
+   ],
+   "art": "A long row of giraffes whose coat patterns change slowly from left to right, with two people arguing over where to draw dividing lines.",
+   "context": "This card says honestly that the word species, where every key ends, has no single agreed meaning."
+  },
+  {
+   "concept": "Does knowing the name mean knowing the being?",
+   "status": "idea",
+   "definition": "",
+   "description": "Scientists argue about where one kind ends. There is a second question, about what a name gives you. The physicist Richard Feynman told a story about his father and a bird. His father said that you can learn the bird's name in every language of the world. At the end you will know nothing about the bird. You will only know what people in different places call the bird. So they watched what the bird was doing. A key ends at a name, and the name is useful. It lets you look up what others have learned. But is the name the end of the finding out, or only the start?",
+   "examples": [
+    "You can identify a house crow in one second. How long would it take to know how one crow recognises another?",
+    "Some children can name fifty dinosaurs and have never watched one ant for ten minutes."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Feynman, recalling his father in the book 'What Do You Care What Other People Think?', 1988",
+     "explanation": "Knowing the name of something and knowing something are different. Watching what a being does teaches more than learning what the being is called."
+    },
+    {
+     "who": "Taxonomists, and the Confucian teaching called the rectification of names, in the Analects, book 13",
+     "explanation": "Without correct names, what is said does not match what is meant, and shared work fails. A name is the handle by which all other knowledge of a kind is stored and found, so naming correctly comes first."
+    },
+    {
+     "who": "Robin Wall Kimmerer, a botanist of the Potawatomi nation, in Braiding Sweetgrass, 2013",
+     "explanation": "She writes that learning a plant's name is like learning a neighbour's name. It is a first courtesy that begins a relationship, and it does not complete one."
+    }
+   ],
+   "art": "A child with a notebook watching a crow on a wall, the page showing no name at all, only small sketches of what the crow is doing.",
+   "context": "This card asks what a name gives us and what it leaves out, and leaves the question open."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "People in very different cultures, working apart, divide the living beings around them into nearly the same kinds.",
+   "evidence": "Ernst Mayr worked in the mountains of New Guinea from 1928. He later reported that the local people had 136 names for the birds that he, with museum methods, counted as 137 species. Studies by Brent Berlin among Maya communities in Mexico found a similar close match for plants. This suggests that kinds of birds and plants are not only a habit of one culture's language."
+  },
+  {
+   "text": "A key becomes out of date, because kinds new to science are described every year.",
+   "evidence": "Scientists describe thousands of new species each year. Many are found in museum drawers, where specimens fitted no branch of the old keys. In India, new frogs from the Western Ghats have been described in most recent years, by teams such as that of S. D. Biju."
+  },
+  {
+   "text": "The same plant can carry different local names a few villages apart, and one local name can cover several plants.",
+   "evidence": "The Hortus Malabaricus recorded Malayalam, Konkani and Arabic names side by side for this reason. Modern surveys of market greens in Tamil Nadu and Karnataka still find one name used for different plants in different districts."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Printed keys will soon be useless, because phone apps and DNA readers will identify everything.",
+   "who": "Some technologists and supporters of DNA barcoding since about 2003",
+   "for": "Apps already name common birds and garden plants faster than a beginner can use a key. Portable DNA readers are getting cheaper every year.",
+   "against": "Apps and barcodes can only match what experts have already named and put in a library. For most insects, fungi and microbes of the tropics, that library is nearly empty. People who can examine features and write keys are still needed to fill the library.",
+   "status": "debated",
+   "context": "This is a live argument about how identifying will be done in future. Both sides agree the tools are useful. They disagree about what will be lost."
+  },
+  {
+   "claim": "Species are real divisions in nature, and scientists only discover them.",
+   "who": "Ernst Mayr and many zoologists",
+   "for": "Beings of two species living side by side usually do not breed together. People in unconnected cultures pick out nearly the same kinds.",
+   "against": "Bacteria pass genes between distant kinds. Many plants and some animals cross freely. Along a long chain of neighbouring groups, each may breed with the next while the two ends cannot. In such cases any line is partly a human choice.",
+   "status": "debated",
+   "context": "Every key ends at a species, so this debate decides what a key's last branch really stands for."
+  },
+  {
+   "claim": "Living beings can be ranked on a ladder from lower to higher, with people at the top.",
+   "who": "Aristotle's followers, and the European idea of a Great Chain of Being, held widely until the 1800s",
+   "for": "It fitted what people saw: bodies and behaviour seem to become more complex from sponge to fish to monkey.",
+   "against": "Every living kind today has ancestors going back equally far, and each is suited to their own way of life. Bacteria outnumber and outlast every large animal. Biologists replaced the ladder with a branching tree in which no twig is higher than another.",
+   "status": "rejected",
+   "context": "Old ways of sorting life often placed people on top. This view is given here so that it can be recognised when it appears in a book or a key."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Your key told two seeds apart by one difference. Does that mean the two seeds differ in only one way, or did you stop looking once the key worked?",
+   "kind": "deep",
+   "hint": "Lay the two seeds side by side and list every difference you can find. Then ask why the key used only one."
+  },
+  {
+   "q": "If two people both write a correct key for the same eight seeds, and the keys ask different questions, which key is the true one?",
+   "kind": "deep",
+   "hint": "Think about what a key is for. Then ask if a tool can be true, or only useful."
+  },
+  {
+   "q": "A dog knows people apart by smell. If a dog could write a key to the people in your building, what would the first question be, and could you answer it?",
+   "kind": "deep",
+   "hint": "Think about which features you chose for your seeds, and why you did not choose smell."
+  },
+  {
+   "q": "A caterpillar becomes a butterfly, and every visible feature changes. What stayed the same, so that we say this is one being and one kind?",
+   "kind": "deep",
+   "hint": "Think about what a DNA barcode would show before and after, and then ask if that is the whole answer."
+  },
+  {
+   "q": "Before anyone named the kinds of living beings, were there kinds?",
+   "kind": "deep",
+   "hint": "Think about which beings can have young together, with nobody watching. Then think about the cases where that test fails."
+  },
+  {
+   "q": "A forest is to be cut, and the law protects only named species. Should a being without a name be protected less?",
+   "kind": "big",
+   "hint": "Ask who does the naming, how long it takes, and what the being needs in the meantime."
+  },
+  {
+   "q": "An app names a bird in one second and cannot say why. A key takes ten minutes and shows every reason. Which one would you trust when the two disagree?",
+   "kind": "big",
+   "hint": "Think about how you would find out which was right, and what you would need to know to do that."
+  },
+  {
+   "q": "You have a name, and every part of you is also described by questions such as tall or short, girl or boy, this language or that. Do the answers add up to you?",
+   "kind": "big",
+   "hint": "Notice what a key leaves out about a seed once it has reached the name. Then ask what a form leaves out about a person."
+  }
+ ],
+ "story": {
+  "title": "The Key That Stopped Working at Six O'Clock",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a vegetable market in Coimbatore, Tamil Nadu. The people, the goat and the stall are imagined. The greens are real, and so are their features: mint has square stems, drumstick leaves are made of many small round leaflets, and methi leaves come in threes. Goats, like dogs, have a far keener sense of smell than people. What the goat experienced is not known.",
+  "text": [
+   "Ilakkiya was nine, and she had homework she was proud of. On one sheet of chart paper she had drawn a branching key to six kinds of greens. Every Thursday the grown-up who looked after her bought greens from Pushpa akka's stall in the market near Gandhipuram. This Thursday Ilakkiya brought the key along to test.",
+   "Pushpa akka sat behind six green heaps. A boy called Imran, who was eleven, was helping her tie bunches. He was her neighbour's son, and he was learning the trade.",
+   "'I can name any of your greens without knowing them,' said Ilakkiya. 'I only have to answer questions. Give me one.'",
+   "Imran handed her a bunch. She read from the top. 'Is each leaf made of many small leaflets on one stalk? Yes. Are the leaflets round and smaller than my fingernail? Yes.' Her finger reached the end of the branch. 'Drumstick leaves. Murungai keerai.'",
+   "'Correct,' said Imran, surprised. He gave her another, and another. Methi, with leaflets in threes. Mint, with leaves in pairs and toothed edges. The key worked every time. Ilakkiya stood a little taller.",
+   "Then, at six o'clock, the lights of the whole market went out. A power cut. Under the tin roof the dusk was thick and grey. Somebody down the row laughed. Somebody lit a small battery lamp far away.",
+   "A customer came to the stall in a hurry. 'One coriander, one mint, quickly.'",
+   "Ilakkiya held her chart close to her nose. She could not read her own questions. Worse, she could not see the leaf edges at all. Toothed or smooth? In this light every heap was the same dark green.",
+   "Pushpa akka did not look down. Her hand went to one heap, pinched a leaf and lifted the pinch to her nose. 'Coriander.' Her hand went to another heap. She rolled a stem between finger and thumb. 'Mint. The stem has four corners. Feel.'",
+   "Ilakkiya felt. The stem was square, like a tiny pillar. She had drawn mint ten times and never known that.",
+   "'How do you tell amaranth from spinach in the dark?' Ilakkiya asked.",
+   "'Snap the stem,' said Pushpa akka. 'Listen. This one breaks with a crack and is hollow. That one bends and is full of water.' She said it the way Ilakkiya would say that two and two are four.",
+   "Imran was thinking. 'So akka also has a key,' he said slowly. 'Hers asks: does it smell sharp? Is the stem square? Does it crack? And yours asks about shapes.'",
+   "'Mine needs light,' said Ilakkiya. 'Hers does not.' She did not like saying it, but it was true.",
+   "Just then a brown goat, who belonged to the tea stall, pushed her head under the table. She moved her nose along the fallen leaves on the ground. She passed over the mint without stopping. She passed over the coriander. At the drumstick leaves she stopped and began to eat.",
+   "'She chose in one breath,' said Imran. 'No light, no fingers, no questions.'",
+   "'She has questions,' said Pushpa akka. 'They are not ours. I do not know what a goat's nose tells her. More than mine tells me, that is certain.'",
+   "Ilakkiya looked at her chart, which was only a pale square in the dark. Six greens lay on the table. They had been the same six greens before the lights went out. Her key had described them by what eyes can catch. Pushpa akka's hands and nose caught other things about the same leaves. The goat's nose caught something else again. Each key was correct. Each one was built out of the senses of whoever made it.",
+   "'If the goat wrote a key,' she said, 'I could not answer a single question in it.'",
+   "'And she could not answer yours,' said Imran.",
+   "The lights came back with a hum. The heaps turned from grey to six different greens. Ilakkiya took out her pencil. Under the question about toothed edges, she added a new line: 'Or roll the stem. Does it have four corners?'",
+   "Then she stopped, with the pencil in the air. How many more lines were there that she had no way to write?"
+  ],
+  "epiphany": "The six greens stayed the same while three different keys named them, one by sight, one by touch and smell, and one by a goat's nose. A key describes a living being only through the senses of the one who made the key.",
+  "ask": [
+   "Ilakkiya's key, Pushpa akka's key and the goat's choosing all told the greens apart. Were they finding the same differences, or different ones?",
+   "Which features of a plant might no human sense be able to catch at all?",
+   "If you could add one sense to your own key-making, which would you add, and what would your first question be?"
+  ],
+  "art": [
+   "A market stall with six heaps of greens under a tin roof, a girl holding a chart-paper key and a boy tying bunches.",
+   "The same stall in near darkness, the seller rolling a mint stem between finger and thumb while the girl squints at her chart.",
+   "A brown goat with her head under the table, nose at a small pile of drumstick leaves."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, naming a plant from a book was work for a trained scholar. Herbals listed hundreds of plants with long descriptions, often in the order of the alphabet. To name a plant you had to read until something matched. It seemed natural that only people with years of study could do it. In Malabar, between 1678 and 1693, the physician Itty Achudan and three colleagues identified about 740 plants from memory for the Hortus Malabaricus. Their skill lived in people and was learned over many years. In 1689 the English naturalist Richard Waller showed the Royal Society tables that led a reader to a plant by pictures in steps. In 1735 Carl Linnaeus made plant names quick to find by counting flower parts. In 1778 the French naturalist Jean-Baptiste Lamarck printed a guide to the plants of France built from pairs of opposite statements. He claimed that any reader, with no training, could follow them to a name. The method spread to animals, to bacteria in the 1900s, and to computers.",
+  "who": "Itty Achudan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Richard Waller, Carl Linnaeus, Jean-Baptiste Lamarck",
+  "when": "About 1678 to 1778",
+  "wrong_idea": "People held that only a trained scholar could find the name of an unknown plant. It was believable because the books of the time were long lists of descriptions with no path through them. Step-by-step keys showed that a beginner can reach a name by answering one clear question at a time."
+ },
+ "roots": {
+  "context": "You have built a key that leads to the names of eight seeds. Now we ask what a name is, and what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Stranger Test, seven questions separated eight seeds. Then you added a ninth seed, and one branch end held two seeds. No seed in the bowl had changed. You needed a new question only because a new neighbour had arrived. So what a key says about one being always depends on who else is in the group.",
+   "habit": "We speak of 'the features of a seed' as if the list sat inside that seed alone. The key shows that we pick out a feature only when it marks a difference from somebody else. The label we give one being is written with the help of all the others.",
+   "evidence": "The key for eight seeds had exactly seven questions. Adding a ninth seed made one old branch end hold two seeds, and the key needed an eighth question about a feature nobody had mentioned before."
+  },
+  "three": {
+   "who_am_i": "You are described every day by answers to questions: your class, your language, your height. Each answer says how you differ from someone else in the group. Change the group, and different things about you become worth saying. So part of who you are is found between you and the others.",
+   "what_is_life": "A key splits living beings apart to name them. Yet every question in a key works only because the beings share so much. A seed can be compared with a seed, and a leaf with a leaf. The differences that keys use are small marks on a very large sameness.",
+   "what_is_this_world": "The world does not arrive with labels on it. Living beings vary in thousands of ways, and each maker of a key chooses a few. A person chooses what eyes can see, and a dog would choose smells. The world holds more than any one key can list."
+  },
+  "thread": "A key seems to cut the living world into separate boxes. Look closer, and each box is defined by its neighbours, since a feature counts only when someone else lacks it. Take away the others, and there is nothing to say about the one. That is a plain fact about describing, and it points somewhere. Consciousness is the ground from which every kind arises, and the many names are our ways of marking differences within one living whole. Many scientists stop before this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad, chapter 6, section 1, verse 4",
+    "teaching": "Uddalaka tells his son Shvetaketu that by knowing one lump of clay, everything made of clay is known. The pot and the plate differ in name, he says, and the name comes from speech. The reality is the clay.",
+    "link": "The key gave eight names to eight seeds. All eight are seeds, built in the same way from the same kinds of parts. The lesson's science agrees that the names mark differences we chose. It does not by itself say that only one reality lies under them. That step is the sage's teaching."
+   },
+   {
+    "source": "Tao Te Ching, chapter 1",
+    "teaching": "The way that can be put in words is not the lasting way. The name that can be named is not the lasting name. Naming is called the mother of the ten thousand things.",
+    "link": "In the lesson, things became separate 'kinds' on paper at the moment a question divided them. Laozi says something close: the many things appear with naming. Scientists would add that the beings were there, breeding and growing, before anyone named them."
+   },
+   {
+    "source": "Tirukkural, verse 972",
+    "teaching": "Thiruvalluvar says that all living beings are alike by birth. Differences in standing come from differences in what each one does.",
+    "link": "This meets the lesson's finding that no branch of a key or a family tree is higher than another. The verse speaks about worth among people. The science speaks about kinds of life. Both refuse a ladder."
+   }
+  ],
+  "science": [
+   {
+    "text": "All living beings examined so far use the same chemical letters in their DNA, and nearly the same code for reading them. This is strong evidence that every kind on Earth shares one ancestry.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether species are real units in nature, or lines that people draw across a continuous spread of living beings, is not agreed among biologists.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Plato, in the Phaedrus, section 265e, and many biologists today",
+   "view": "Plato wrote that a good thinker divides things where the natural joints are, as a skilled carver does. Many biologists agree. They hold that kinds such as tiger and neem are real divisions made by nature, through breeding and ancestry. In their view names follow real joints, and the differences are as real as the sameness."
+  },
+  "practice": {
+   "title": "Unnaming",
+   "mins": 3,
+   "say": "Pick one leaf, seed or fruit and hold it in your palm. For one minute, look without using the name. If the name comes, let it pass. Notice colours, edges, lines and weight. Now close your eyes and feel the same things for one more minute. Open your eyes. Say one thing you noticed that the name never told you.",
+   "kid": "Hold one leaf or seed in your palm. Look for one minute without saying the name in your head. Close your eyes and feel for one more minute. Then say one thing you noticed that the name never told you."
+  },
+  "ask": [
+   "When you added the ninth seed, what did you suddenly notice about the old seeds that you had not needed to notice before?",
+   "Is there anything about one seed that you could describe without comparing with anything else?",
+   "If names come from the namer's choices, what was there before the naming?"
+  ],
+  "art": "Eight different seeds arranged in a circle on a palm, joined by faint lines to one another, with small empty name tags beside them."
+ },
+ "open_questions": [
+  {
+   "q": "What is a species?",
+   "why_open": "There are more than twenty working definitions. The test of breeding together fails for bacteria and for many plants. DNA and body features sometimes draw the lines in different places. No single definition fits all of life."
+  },
+  {
+   "q": "How many kinds of living beings are there on Earth?",
+   "why_open": "About twenty lakh have been named. Estimates of the real number run from a few million to far more if microbes are counted. Most small beings of soil, sea and forest have never been examined by anyone who could name them."
+  },
+  {
+   "q": "Can a computer program that names a living being from a photo ever show its reasons, as a key does?",
+   "why_open": "Today's programs find patterns in lakhs of pictures, and even their makers cannot fully say which patterns are used. Researchers are trying to make such programs explain themselves. It is not yet known how well this can work."
+  },
+  {
+   "q": "Why do unconnected human cultures pick out nearly the same kinds of birds and plants?",
+   "why_open": "One view is that the kinds are real breaks in nature that anyone will notice. Another is that human eyes and minds are built alike and so draw alike. The evidence so far cannot separate the two."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: many views, no ladder of life, living beings are never 'it', say where science runs out."
+  ],
+  "science": [
+   "Lamarck, J.-B. (1778). Flore Françoise. Paris.",
+   "Linnaeus, C. (1735). Systema Naturae. Linnaeus, C. (1753). Species Plantarum.",
+   "van Rheede, H. (1678 to 1693). Hortus Malabaricus, 12 volumes. Amsterdam. English edition by K. S. Manilal (2003), University of Kerala.",
+   "Mayr, E. (1942). Systematics and the Origin of Species. Columbia University Press.",
+   "Hebert, P. D. N. and others (2003). Biological identifications through DNA barcodes. Proceedings of the Royal Society B.",
+   "Whittaker, R. H. (1969). New concepts of kingdoms of organisms. Science.",
+   "Woese, C. R. and Fox, G. E. (1977). Phylogenetic structure of the prokaryotic domain. PNAS.",
+   "Berlin, B. (1992). Ethnobiological Classification. Princeton University Press.",
+   "Fennessy, J. and others (2016). Multi-locus analyses reveal four giraffe species instead of one. Current Biology.",
+   "Tolkappiyam, Porulathikaram, Marabiyal. Tattvartha Sutra, chapter 2. Chandogya Upanishad 6.1 and 6.3."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. The main investigation is planned so that its three results are certain in any home: a key for 8 things always has 7 questions, a vague question ('small') splits two users, and a ninth item always lands on an occupied branch end. Use dry whole kitchen seeds. Any eight that the home has will do. Seeds are small parts: keep them away from children under five. No explanation card depends on a fact in the verify list for its main point.",
+  "main_investigation": "The Stranger Test. The child builds a branching key for eight dry kitchen seeds (for example rajma, kabuli chana, green moong, whole masoor, mustard, jeera, peppercorn and rice), counts the questions, then gives the key and one unnamed seed at a time to a person who has not seen the key being made. The child records where the stranger goes wrong, rewrites vague questions as comparisons, and then adds a ninth seed to see where the old key sends that seed. About 35 minutes.",
+  "verify": [
+   "Lamarck's Flore Françoise (1778) as the first widely used printed dichotomous key, and his claim that untrained readers could use it.",
+   "Richard Waller presenting picture-based identification tables to the Royal Society in 1689.",
+   "Hortus Malabaricus: 12 volumes, 1678 to 1693, about 740 plants, Itty Achudan's statement printed in volume 1, the names Ranga Bhat, Vinayaka Pandit and Appu Bhat, and Linnaeus's use of the work.",
+   "Itty Achudan's community (Ezhava) and its standing at the time.",
+   "Tolkappiyam, Marabiyal: the six groups by number of senses and the example beings for each (grass and trees, snails, ants, crabs and bees, birds and four-legged animals, people).",
+   "Tattvartha Sutra chapter 2 on one-sensed to five-sensed beings, and earth, water, fire and air bodies as one-sensed.",
+   "Chandogya Upanishad 6.3.1: three origins (egg, living parent, sprout). Chandogya 6.1.4: the clay teaching.",
+   "Linnaeus calling his own plant system artificial.",
+   "Ernst Mayr in New Guinea: 136 local names for 137 species, and the year 1928.",
+   "DNA barcode length of about 650 letters and the year 2003.",
+   "Gram stain, 1884. Bergey's Manual first printed 1923.",
+   "About 1,300 bird species recorded in India. About twenty lakh species named worldwide.",
+   "Giraffe study of 2016 proposing four species, and how long conservation lists kept one.",
+   "Darwin's wording on the term species as given 'for convenience'.",
+   "Feynman's story of his father and the bird, and the book and year.",
+   "Analects book 13 on the rectification of names. Plato, Phaedrus 265e. Tirukkural 972. Tao Te Ching 1.",
+   "Robin Wall Kimmerer's point about names in Braiding Sweetgrass (paraphrased, not quoted).",
+   "Quentin Wheeler as a critic of species description by barcode alone.",
+   "Salim Ali's Book of Indian Birds, 1941, and its size comparisons with sparrow, myna and crow.",
+   "S. D. Biju's team describing new Western Ghats frogs.",
+   "Story details: mint stems are square, amaranth stems snap and may be hollow, goats' sense of smell."
+  ],
+  "flashcard_words": [
+   "identify", "feature", "branching key", "dichotomous", "balanced key", "field guide", "specimen", "herbarium", "kingdom", "plant", "animal", "fungus", "microbe", "bacteria", "microscope", "scientific name", "genus", "species", "local name", "sense", "physician", "recognition", "multi-access key", "app", "DNA", "cell", "gene", "DNA barcode", "laboratory", "Gram stain", "decision tree", "taxonomist", "ancestor", "family tree of life", "lumper and splitter"
+  ]
+ }
+}

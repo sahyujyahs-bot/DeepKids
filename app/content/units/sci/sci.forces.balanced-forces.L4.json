@@ -1,0 +1,697 @@
+{
+ "id": "sci.forces.balanced-forces.L4",
+ "title": "Balanced and unbalanced forces: who really wins a tug of war, and why a still thing can be straining hard",
+ "level": 4,
+ "summary": {
+  "text": "In a tug of war, the rope pulls both teams with exactly the same force, even while one team is winning. So how does anyone win? In this lesson you hold a sitting tug of war on a towel and a rubber mat, with a rubber band at each end of the rope to show the pull. You learn how forces add up and cancel, why balanced forces do not mean 'nothing is happening', and why a thing moving at a steady speed is as balanced as a thing standing still. Then you follow balance outwards, to bridges, trees, falling rain and stars.",
+  "art": "Two children sitting on a tiled floor pulling a rope, one on a cotton towel and one on a rubber mat, with a stretched rubber band tied in at each end of the rope."
+ },
+ "intro": {
+  "hook": "Press your two palms together in front of your chest, as hard as you can. Your hands do not move. Now ask: is anything happening? Your arms are shaking and getting tired. So where is all that effort going, if nothing moves?",
+  "text": "Each hand is pushing the other with a real force. The two pushes are equal and point opposite ways, so neither hand wins and nothing moves. Forces like these are called balanced. Balanced does not mean absent. In this lesson you will learn to find the forces on a thing that is not moving, and to say what happens when one of them becomes even a little bigger than the other.",
+  "art": "A child pressing two palms together at chest height, with two equal arrows pointing inwards at the hands."
+ },
+ "outcomes": [
+  "I can find more than one force acting on a single thing, and draw each as an arrow.",
+  "I can add forces that act along one line to find the net force, with newtons.",
+  "I can say what balanced forces are, and explain why balanced does not mean that no forces act.",
+  "I can explain why a thing moving at a steady speed in a straight line has balanced forces on it.",
+  "I can explain who wins a tug of war, using the rope's pull and the ground's push on each team.",
+  "I can tell a balanced pair of forces on one thing from the equal pair that two things exert on each other.",
+  "I can give examples of balance in a bridge, a living body, a falling raindrop and a star.",
+  "I can say what the word 'force' leaves unexplained."
+ ],
+ "explanations": [
+  {
+   "concept": "Almost everything has more than one force on it at the same moment",
+   "status": "defined",
+   "definition": "A force is a push or a pull. Several forces can act on one object at the same time, each with its own size and direction.",
+   "description": "A mango hangs still on a tree. It is easy to think that no force acts on it. In fact two do. The Earth pulls the mango down. The stalk pulls the mango up. To study any object, first list every push and pull on it. Draw each one as an arrow that starts on the object. The arrow points the way the force acts, and a longer arrow means a bigger force. The size of a force is measured in newtons. One newton is about the pull of the Earth on a small lemon of 100 grams. The lesson on measuring forces shows how to measure and draw them with care.",
+   "examples": [
+    "A school bag on your shoulders: the Earth pulls it down, and the straps pull it up.",
+    "A boat tied at a jetty in Kochi: the Earth pulls down, the water pushes up, the current pushes sideways, and the rope pulls back.",
+    "A kite: the wind pushes it, the Earth pulls it down, and the string pulls it towards your hand."
+   ],
+   "perspectives": [
+    {
+     "who": "The Vaisheshika Sutra of Kanada, book 5, chapter 1",
+     "explanation": "This early Indian text on nature says that a thing falls because of its heaviness when nothing is joined to it to hold it. A held thing is therefore under two influences at once, its heaviness and its holder. The text names causes of motion without measuring them."
+    }
+   ],
+   "art": "A mango hanging from a branch with a long arrow down labelled 'Earth pulls' and an equal arrow up along the stalk labelled 'stalk pulls'.",
+   "context": "This card starts the lesson by showing that a single still object usually has several forces on it."
+  },
+  {
+   "concept": "Forces in the same direction add up",
+   "status": "defined",
+   "definition": "When two or more forces act on an object in the same direction, their effect is the same as one force equal to their sum.",
+   "description": "An autorickshaw has stalled on the road in Madurai. The driver pushes from behind with 200 newtons. A passenger pushes beside her with 250 newtons, in the same direction. The auto cannot tell the two pushes apart. It responds as if one push of 450 newtons were acting. Forces that act the same way simply add. This is why many hands can move what one cannot. It is also why a small extra force in the right direction matters. A following wind of even 20 newtons adds to every push a cyclist makes.",
+   "examples": [
+    "During the Rath Yatra in Puri, thousands of people pull the ropes of a chariot the same way. Each adds a few hundred newtons, and the total moves a chariot as heavy as many lorries.",
+    "A team of four in tug of war, each pulling with 300 newtons, pulls the rope with 1,200 newtons."
+   ],
+   "perspectives": [],
+   "one_view": "That forces along one line add has been checked with spring balances for centuries and is used in every engineering sum.",
+   "art": "An autorickshaw seen from the side with two people pushing from behind, two arrows of 200 and 250 newtons, and below them one long arrow of 450 newtons.",
+   "context": "This card gives the first rule for combining forces: same direction, add."
+  },
+  {
+   "concept": "Forces in opposite directions take away, and what is left is the net force",
+   "status": "defined",
+   "definition": "The net force on an object is the single force that would have the same effect as all the forces on it together. For two opposite forces, it is the bigger minus the smaller, in the direction of the bigger.",
+   "description": "Now let two forces act in opposite directions. A trolley of vegetables is pushed to the right by one helper with 300 newtons. A playful friend pushes it to the left with 100 newtons. The pushes work against each other. The trolley responds as if one push of 200 newtons to the right were acting. That single leftover is called the net force. To find it along one line, choose one direction as 'forward'. Add the forces that point forward. Take away the forces that point back. The object's motion depends only on the net force, and not on how many forces went into it.",
+   "examples": [
+    "A tug of war: 1,200 newtons to the left and 1,150 newtons to the right leave a net force of 50 newtons to the left.",
+    "A bucket of water of weight 100 newtons, lifted with 120 newtons, has a net force of 20 newtons upwards.",
+    "A boat rowed forward with 80 newtons against a current pushing back with 80 newtons has a net force of zero."
+   ],
+   "perspectives": [],
+   "one_view": "The net force is a matter of arithmetic that every physicist does the same way. Simon Stevin of Flanders set out rules for combining forces in 1586.",
+   "art": "A vegetable trolley with a long arrow of 300 newtons to the right, a short arrow of 100 to the left, and below it a single arrow of 200 to the right labelled 'net force'.",
+   "context": "This card gives the second rule, and the key idea of the whole lesson: the net force."
+  },
+  {
+   "concept": "Balanced forces: the net force is zero, yet every force is still there",
+   "status": "defined",
+   "definition": "The forces on an object are balanced when they add up to a net force of zero. The separate forces still act, and they can stretch, squash or break the object.",
+   "description": "When the forces on an object add up to zero, we say they are balanced. The mango on the stalk is balanced: 3 newtons down, 3 newtons up. But 'net force zero' does not mean 'no force'. The stalk is stretched tight between the two pulls. If the mango grows heavier, both forces grow, and one day the stalk snaps. Press a lemon between your palms. The pushes are balanced and the lemon stays where it is, and it is also being squashed. So a balanced object can be under great strain. To know if a rope will hold or a shelf will crack, you need the separate forces and not only their sum.",
+   "examples": [
+    "A tug-of-war rope pulled with 1,000 newtons at each end does not move. It is stretched with 1,000 newtons and may break.",
+    "A pile of ten steel plates is still. The bottom plate is balanced and carries the weight of the nine above.",
+    "The legs of a chair with someone sitting on it are being squashed a tiny amount, too little to see."
+   ],
+   "perspectives": [],
+   "one_view": "That balanced forces still strain an object is measured in every test of ropes, cables and beams.",
+   "art": "A lemon squeezed between two palms with equal arrows pointing in, the lemon slightly flattened, and a note 'net force zero'.",
+   "context": "This card defines balance and corrects the common belief that a still object has no forces on it."
+  },
+  {
+   "concept": "Unbalanced forces change motion: they start, speed up, slow down or turn a thing",
+   "status": "defined",
+   "definition": "The forces on an object are unbalanced when the net force is not zero. A net force changes the object's speed, its direction, or both.",
+   "description": "When the net force is not zero, the forces are unbalanced, and the object's motion changes. If the object was still, it starts to move in the direction of the net force. If it was moving and the net force points forward, it speeds up. If the net force points backward, it slows down. If the net force points sideways, it turns. The change goes on for as long as the net force lasts. A bigger net force makes a quicker change, and a heavier object changes more slowly. The lesson on Newton's second law measures this. Here the point is only that change of motion is the sign of an unbalanced force.",
+   "examples": [
+    "A carrom striker flicked across the board slows down and stops. The only sideways force on it is friction, pointing backward, so the forces are unbalanced the whole time.",
+    "A ball dropped from your hand speeds up, because the Earth's pull is bigger than the air's push.",
+    "The Moon circles the Earth with one main force on it, the Earth's pull. That force is unbalanced, and it keeps turning the Moon's path."
+   ],
+   "perspectives": [],
+   "one_view": "This is Isaac Newton's account of 1687, tested ever since. Older views are given on the next card.",
+   "art": "Four small pictures of a ball with a net-force arrow: starting from rest, speeding up, slowing down and curving.",
+   "context": "This card says what unbalanced forces do, which is the other half of the rule that tug of war shows."
+  },
+  {
+   "concept": "Balanced does not mean still: a thing moving steadily in a straight line is balanced too",
+   "status": "defined",
+   "definition": "When the net force on an object is zero, its motion does not change. If it was at rest it stays at rest. If it was moving, it keeps the same speed in the same straight line.",
+   "description": "Here is the idea that most people get wrong. A cyclist rides along a flat road at a steady 15 kilometres per hour. Her legs push the cycle forward with, say, 30 newtons. Is there a net force forward? No. Air and the rubbing of the tyres push back with 30 newtons. The net force is zero. Her speed is not changing, and that is the sign of balance. If the forward push were bigger than the backward push, she would keep speeding up. So balanced forces go with unchanging motion. Standing still is one case of unchanging motion. Steady movement in a straight line is another.",
+   "examples": [
+    "A train running at a steady 100 kilometres per hour on a straight, level track has balanced forces on it. The engine's pull equals the drag.",
+    "A raindrop that has reached its steady falling speed has balanced forces: the Earth's pull down equals the air's push up.",
+    "A pied kingfisher hovering over a lake in Vedanthangal is balanced in a third way. The bird stays in one place because the wings push air down as hard as the Earth pulls the bird."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, in his Physics, in the 4th century BCE",
+     "explanation": "Aristotle taught that a thing keeps moving only while something pushes it, and that rest is the natural condition of heavy things. This matched daily life, where a cart stops when the bullocks stop pulling."
+    },
+    {
+     "who": "John Philoponus of Alexandria in the 6th century CE and Ibn Sina of Persia in the 11th century CE",
+     "explanation": "Both doubted Aristotle. Ibn Sina argued that a thrown thing carries something given by the thrower, which would keep it going for ever if nothing opposed it."
+    },
+    {
+     "who": "Galileo Galilei in 1638 and Isaac Newton in 1687",
+     "explanation": "Galileo reasoned from balls on smooth slopes that a moving thing on a level, frictionless surface would never stop. Newton made this his first law. The cart stops because friction is an unbalanced force, and not because pushing has ceased. The lesson on inertia tests this."
+    }
+   ],
+   "art": "A cyclist on a flat road with a forward arrow of 30 newtons at the wheel and a backward arrow of 30 newtons labelled 'air and rubbing', and a speed dial steady at 15.",
+   "context": "This card pushes against the belief that movement always needs a net force, and gives the history of that belief."
+  },
+  {
+   "concept": "A top speed is the speed at which the forces come into balance by themselves",
+   "status": "defined",
+   "definition": "When the force that holds a moving thing back grows with its speed, the thing speeds up only until that force equals the force driving it. After that its speed is steady.",
+   "description": "The cyclist's balance was not arranged by anyone. It arrived by itself, and here is how. When she starts from rest and pushes with 30 newtons, the air hardly pushes back at all. The forces are unbalanced, and she speeds up. But the faster she goes, the harder the air pushes back. The net force shrinks. At some speed the backward push has grown to exactly 30 newtons. The net force is now zero, and she stops speeding up. That speed is her top speed for that effort. To go faster she must push harder, and a new balance forms at a higher speed. Many steady motions in nature are balances that were reached this way.",
+   "examples": [
+    "A large raindrop falls at about 9 metres per second and gets no faster, however high the cloud.",
+    "A skydiver falling flat, with arms and legs spread, settles at about 200 kilometres per hour. When the parachute opens, the air's push is suddenly far bigger than the weight. The diver slows until a new balance is reached at about 20 kilometres per hour.",
+    "A ship's top speed is the speed at which the water's drag equals the push of the propeller."
+   ],
+   "perspectives": [],
+   "one_view": "The growth of air and water drag with speed is measured in wind tunnels and test tanks. The lesson on how things fly uses the same idea for a falling paper spinner.",
+   "art": "A falling raindrop shown at three heights: a long down arrow and tiny up arrow, then a larger up arrow, then two equal arrows with the label 'steady speed'.",
+   "context": "This card shows how an unbalanced situation can turn into a balanced one without anyone adjusting it."
+  },
+  {
+   "concept": "Forces that are not in one line can balance too, when three or more pulls close a triangle",
+   "status": "defined",
+   "definition": "Forces at angles to each other balance when their arrows, placed tip to tail, lead back to the starting point.",
+   "description": "So far every force has been forward or backward along one line. Often they are not. A cloth cradle hangs from two ropes tied to two hooks. Three forces act on the knot: the cradle pulls straight down, and each rope pulls up and to one side. No two of these are opposite, and no two are equal. Yet the knot is still, so they must balance. Here is the test. Draw the three arrows one after another, the tail of each at the tip of the last. If they bring you back to where you started, the net force is zero. For three forces the arrows make a closed triangle.",
+   "examples": [
+    "A pot hung for the game of uriyadi, from a rope between two poles, pulls the rope into a V. The two slanting pulls together hold up the pot.",
+    "Three friends pulling a ring with three ropes can hold it still with three different forces, if the directions are right.",
+    "A boat held in a river by two ropes, one to each bank, stays in midstream while the current pushes it."
+   ],
+   "perspectives": [
+    {
+     "who": "Simon Stevin of Flanders, in 1586",
+     "explanation": "Stevin imagined a loop of beads draped over a triangular block and argued that it could never start sliding round by itself. From that he worked out how slanting forces balance, and gave the triangle rule."
+    }
+   ],
+   "art": "A cloth cradle hanging from two slanting ropes meeting at a knot, with three arrows at the knot, and beside it the same three arrows redrawn tip to tail as a closed triangle.",
+   "context": "This card extends balance from a straight line to forces that pull in different directions."
+  },
+  {
+   "concept": "In a tug of war the rope pulls both teams with the same force, even when one is winning",
+   "status": "defined",
+   "definition": "A stretched rope pulls on whatever holds each of its ends. For a light rope, the pull at one end is equal to the pull at the other.",
+   "description": "Now for the tug of war itself. Two teams pull a rope. One team is dragged forward and loses. Most people say the winners pulled the rope harder. Test it. Tie a rubber band into the rope near each team, so that the rope's pull must pass through the band. The stretch of each band shows how hard the rope pulls that team. In a slow, steady contest, the two bands stretch by the same amount. They do so while the teams are level, and they do so while one team is being dragged. The rope cannot pull one end harder than the other. Whatever the rope does to one team, it does to the other.",
+   "examples": [
+    "Hook two spring balances together and have two people pull. Both balances show the same number, whoever pulls 'harder'.",
+    "When a tug-of-war rope snaps, both teams fall backwards. Each had been held up by the same pull."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in his third law of motion, 1687",
+     "explanation": "When one body pulls or pushes a second, the second pulls or pushes the first equally hard in the opposite direction. Each team pulls the rope, and the rope pulls each team back equally."
+    },
+    {
+     "who": "Engineers who work with heavy cables",
+     "explanation": "The two ends match exactly only when the rope is light and its speed is not changing fast. If a heavy rope is speeding up, a small part of the pull goes into speeding up the rope, and the ends differ by that small amount."
+    }
+   ],
+   "art": "A tug-of-war rope with a rubber band tied in near each team, both bands stretched to the same length and a ruler under each.",
+   "context": "This card gives the surprising fact at the centre of the lesson: the rope does not take sides."
+  },
+  {
+   "concept": "The team that wins is the one that pushes harder against the ground",
+   "status": "defined",
+   "definition": "Each team in a tug of war has two main sideways forces on it: the rope pulling it forward and the ground pushing it backward. A team is dragged forward when the rope's pull is bigger than the ground's push on that team.",
+   "description": "If the rope pulls both teams equally, the difference must lie elsewhere. Look at one team only. The rope pulls it forward, towards the centre line. The team digs its heels in and pushes the ground forward. The ground pushes the team backward with an equal force. That backward push is friction, the grip between feet and ground. Each team has only so much grip. Suppose the rope pulls each team with 1,000 newtons. Team A's feet can get 1,100 newtons of grip from the ground. Team B's can get only 950. Team A holds. Team B has 1,000 forward and 950 backward, so a net force of 50 newtons drags it to the line.",
+   "examples": [
+    "A strong puller in socks on a smooth floor loses to a lighter puller in rubber-soled shoes.",
+    "In Kerala's Onam vadamvali contests, pullers lean far back and dig their heels into the mud, which lets the ground push back harder.",
+    "Heavier teams usually win, because feet pressed harder onto the ground get more grip. That is why contests sort teams by total weight."
+   ],
+   "perspectives": [
+    {
+     "who": "Vadamvali coaches in Kerala and the Tug of War Federation of India",
+     "explanation": "Coaches train foot placement, a low body angle and pulling in rhythm together. They say contests are won by the feet and by timing more than by arm strength, which agrees with the physics."
+    }
+   ],
+   "art": "One tug-of-war team drawn alone, leaning back, with a forward arrow at the hands labelled 'rope pulls 1,000' and a backward arrow at the feet labelled 'ground pushes 950'.",
+   "context": "This card answers the question in the title by looking at the forces on one team at a time."
+  },
+  {
+   "concept": "Draw the forces on one thing at a time: the bullock and the cart",
+   "status": "defined",
+   "definition": "To find out how an object will move, count only the forces that act on that object. Forces that the object exerts on other things are left out.",
+   "description": "The tug of war was solved by a habit worth keeping: choose one object, and list only the forces on it. An old puzzle shows why. A bullock pulls a cart forward. By Newton's third law, the cart pulls the bullock backward just as hard. So how can the cart ever start moving? The puzzle mixes forces on two different objects. Take the cart alone. On it, the bullock's pull points forward, and friction at the axles points back. The pull is bigger, so the cart starts. Take the bullock alone. On them, the ground pushes forward at the hooves, and the cart pulls back. The ground's push is bigger, so the bullock starts.",
+   "examples": [
+    "When you walk, your foot pushes the floor backward. That force acts on the floor. The floor's forward push on your foot is the force that acts on you, and it is the one that moves you.",
+    "A swimmer pushes water backward with their hands. The water's forward push on the swimmer is what counts for the swimmer's motion."
+   ],
+   "perspectives": [],
+   "one_view": "Drawing the forces on one body alone is the standard method in physics and engineering, and every student is taught it.",
+   "art": "A bullock cart drawn twice: the cart alone with a forward arrow at the yoke and a small backward arrow at the axle, and the bullock alone with a forward arrow at the hooves and a backward arrow at the yoke.",
+   "context": "This card turns the tug-of-war solution into a general method, using a puzzle from the Indian road."
+  },
+  {
+   "concept": "Two kinds of equal and opposite pairs, and how to tell them apart",
+   "status": "defined",
+   "definition": "A balanced pair is two forces on the same object that cancel. An action and reaction pair is two forces on two different objects, which can never cancel each other.",
+   "description": "There are now two sorts of 'equal and opposite' in this lesson, and they are easy to confuse. Think of a coconut hanging from a palm. The Earth pulls the coconut down with 15 newtons. The stalk pulls the coconut up with 15 newtons. Both act on the coconut. They are a balanced pair, and they are equal only because the coconut is not speeding up. Cut the stalk, and one of them is gone. The other sort is Newton's pair. The Earth pulls the coconut down, and the coconut pulls the Earth up. These act on two different objects. They are equal always, even while the coconut falls. Ask of any pair: are both forces on the same object?",
+   "examples": [
+    "Rope pulls team A, and team A pulls rope: two objects, Newton's pair, always equal.",
+    "Rope pulls team A forward, and ground pushes team A backward: one object, equal only when team A is not speeding up or slowing down.",
+    "The falling coconut pulls the Earth upward with 15 newtons. The Earth is so massive, about 6 followed by 24 zeros in kilograms, that its movement is far too small to detect."
+   ],
+   "perspectives": [],
+   "one_view": "The difference between the two kinds of pair follows from Newton's laws and is not disputed.",
+   "art": "Two panels of a coconut on a palm: in the first, both arrows are on the coconut, labelled 'balanced pair'; in the second, one arrow is on the coconut and one on a small Earth, labelled 'Newton's pair'.",
+   "context": "This card separates two ideas that both sound like 'equal and opposite', which is the commonest confusion in this topic."
+  },
+  {
+   "concept": "Weighing is balancing: an unknown force is measured by a known one",
+   "status": "defined",
+   "definition": "A balance scale compares the Earth's pull on an object with the Earth's pull on known weights. When the beam is level, the two pulls are equal.",
+   "description": "People used balanced forces to measure long before anyone wrote down a law. A shopkeeper's balance has a beam held at its middle, with a pan at each end. Put vegetables in one pan and metal weights in the other. Each pan pulls its end of the beam down. When the two pulls are equal, the beam stays level. The shopkeeper then knows the weight of the vegetables without measuring any force directly. The cities of the Indus Valley, such as Harappa and Dholavira, used sets of small stone cubes as weights more than four thousand years ago. The cubes come in steps that double: 1, 2, 4, 8, 16, 32 and 64.",
+   "examples": [
+    "A balance scale gives the same reading on the Moon as on the Earth, because the Moon's weaker pull acts on both pans alike.",
+    "A see-saw with two children of equal weight sitting at equal distances is a balance scale that you sit on.",
+    "A chemist's balance can compare forces as small as the pull of the Earth on a single grain of salt."
+   ],
+   "perspectives": [
+    {
+     "who": "Archimedes of Syracuse, in 'On the Equilibrium of Planes', in the 3rd century BCE",
+     "explanation": "Archimedes set out the rule for when unequal weights balance at unequal distances from the middle. The lesson on simple machines works with this rule."
+    },
+    {
+     "who": "The Mohist Canon of China, about the 4th to 3rd century BCE",
+     "explanation": "The followers of the teacher Mozi described a force as that which makes a body move, and wrote about how a beam with a weight on one side tilts and how it can be made level again."
+    }
+   ],
+   "art": "A hand-held pan balance with brinjals in one pan and metal weights in the other, the beam level, and beside it a row of seven small stone cubes of doubling size.",
+   "context": "This card shows the oldest practical use of balanced forces, with India's early standard weights."
+  },
+  {
+   "concept": "Some balances restore themselves when nudged, and some fall apart",
+   "status": "defined",
+   "definition": "A balance is stable if the object returns to its place after a small push, and unstable if a small push makes it move further away.",
+   "description": "Stand a pencil on its flat end. It is balanced. Now try to stand it on its sharp point. For an instant the forces can balance there too. But the slightest lean brings in a net force that tips it further, and it falls. That is an unstable balance. The Thanjavur dancing doll shows the opposite. The doll has a heavy, rounded base. Push the head to one side, and the Earth's pull and the floor's push no longer line up. Together they turn the doll back upright. That is a stable balance. So balanced forces are not all alike. What matters is what happens after a small disturbance.",
+   "examples": [
+    "A marble at the bottom of a steel bowl is in stable balance. A marble on top of an upturned bowl is in unstable balance.",
+    "A bus is built with its heavy engine and chassis low down, so that on a tilted road the Earth's pull turns it back upright.",
+    "A person walking on a tightrope carries a long pole, which makes any tipping happen more slowly and gives time to correct it."
+   ],
+   "perspectives": [],
+   "one_view": "Stable and unstable balance are defined the same way throughout physics and engineering.",
+   "art": "A round-bottomed Thanjavur doll shown tilted and then upright with a curved arrow of return, beside a pencil on its point tipping over.",
+   "context": "This card adds a question to ask of any balance: what happens if it is disturbed a little?"
+  },
+  {
+   "concept": "Bridges and buildings are designed so that every part is balanced, with force to spare",
+   "status": "defined",
+   "definition": "A structure stands when the forces on every part of it balance. Tension is the stretching force inside a part that is pulled, and compression is the squashing force inside a part that is pushed.",
+   "description": "An engineer's first task is to make forces balance and stay balanced. Every part of a bridge has forces on it. The parts being pulled, such as cables, are in tension. The parts being squashed, such as pillars, are in compression. The engineer works out the largest load the bridge will ever carry. Then each part is made strong enough to balance several times that load. The extra is called a margin of safety. On a cable bridge such as the Bandra-Worli Sea Link in Mumbai, the cables pull upward on the road deck as hard as the deck and its traffic are pulled downward. Nothing moves, and every cable is under enormous tension.",
+   "examples": [
+    "The living root bridges of Meghalaya are grown by Khasi and Jaintia people, who guide the roots of rubber fig trees across a stream. The tree keeps adding wood where the pull is greatest, so the bridge grows stronger with use.",
+    "The tower Taipei 101 in Taiwan has a steel ball of 660 tonnes hung near its top. When wind pushes the tower one way, the ball swings the other way and reduces the sway.",
+    "A stone arch stands with no cement, because each stone is squashed between its neighbours and their pushes balance."
+   ],
+   "perspectives": [],
+   "one_view": "The balance of forces in structures is calculated by the same rules everywhere, and written into building codes.",
+   "art": "A cable-stayed bridge with a tall tower, arrows up along the cables and down from the deck, and an inset of a root bridge over a stream in a forest.",
+   "context": "This card shows where the idea of balance does its most visible work, in things that must not move."
+  },
+  {
+   "concept": "Living beings sense unbalanced forces and act to restore balance",
+   "status": "defined",
+   "definition": "Animals and plants have sensors that detect leaning, stretching and pressing. They respond by moving or by growing in ways that bring the forces on them back into balance.",
+   "description": "A statue stands because its maker balanced it once. You stand by balancing afresh every moment. Your body is tall with a small base, close to an unstable balance. Stand still and you sway a few millimetres all the time. Sensors in your inner ear, your eyes, your ankles and the soles of your feet detect each small lean. Muscles in your legs tighten to bring you back. Trees do this too, on a slower clock. A young tree bent again and again by wind senses the strain in its own wood. They then grow a shorter, thicker trunk and stronger roots on the stretched side.",
+   "examples": [
+    "Stand on one leg with your eyes open, then with them shut. You sway far more with eyes shut, because one of the sensors has been taken away.",
+    "Coconut palms on a windy beach lean and curve, with extra-thick bases, compared with palms of the same kind grown in shelter.",
+    "A gecko on a wall presses toes covered in millions of fine hairs against the surface. Their grip supplies the upward force that balances the Earth's pull."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant biologists such as Mark Jaffe, who named this response in 1973",
+     "explanation": "Jaffe showed that plants that are rubbed or shaken grow shorter and sturdier, and called it thigmomorphogenesis, which means growth shaped by touch. Many biologists describe it as an automatic growth response."
+    },
+    {
+     "who": "Plant scientists such as Monica Gagliano and Stefano Mancuso",
+     "explanation": "They describe the same behaviour as the plant sensing, remembering and deciding. What a tree experiences when strained is not known to anyone."
+    }
+   ],
+   "art": "A child standing on one leg with small arrows at the ankle showing tiny corrections, beside a curved coconut palm on a windy shore with a thick base.",
+   "context": "This card shows balance as something living beings do continuously, and not only a condition they are in."
+  },
+  {
+   "concept": "The churning rope: two pulls that take turns make a rod spin",
+   "status": "defined",
+   "definition": "When two opposite forces act at different places on an object, or take turns, they may fail to cancel and can turn the object.",
+   "description": "Two opposite pulls do not always cancel. A butter churn of the old kind has a wooden rod standing in a pot of curd, with a rope wound round the rod. One person holds both ends. Pull the right end, and the rod spins one way. Pull the left end, and it spins back. The two pulls are opposite, yet they never balance, because they act in turn and on opposite sides of the rod. The same picture is told at the scale of the cosmos in the story of the churning of the ocean. The devas and the asuras pull the serpent Vasuki, wound round Mount Mandara, in turn.",
+   "examples": [
+    "Turning a tap needs two fingers pushing in opposite directions on opposite sides of the handle. The pushes are equal and opposite, and the handle turns.",
+    "A bow drill, used for thousands of years to make fire and to drill beads, spins its shaft with a cord pulled back and forth.",
+    "The churning of the ocean is carved along a wall about 49 metres long at Angkor Wat in Cambodia."
+   ],
+   "perspectives": [
+    {
+     "who": "The Bhagavata Purana, book 8, in its chapters on the churning of the ocean",
+     "explanation": "In the story neither side can churn alone. The opposed pulls of devas and asuras together turn the mountain and bring up both poison and nectar. Many readers take it as a teaching that opposed efforts can produce what neither could alone. It is a sacred story, and it is not an account of an event in physics."
+    }
+   ],
+   "art": "A wooden churning rod in a clay pot with a rope wound round it and two hands pulling the ends in turn, with curved arrows showing the rod spinning both ways.",
+   "context": "This card shows a case where opposite forces do not balance, because of where and when they act."
+  },
+  {
+   "concept": "A balance we see can hide millions of unbalanced pushes: the jiggle of a speck of dust",
+   "status": "defined",
+   "definition": "Air and water are made of particles in constant motion. They strike every surface from all sides. On a large object the strikes even out, and on a very small one they do not.",
+   "description": "Look closer at something that seems perfectly balanced. A grain of pollen floats in a drop of water under a microscope. It should sit still. In 1827 the Scottish botanist Robert Brown saw that tiny specks from inside such grains never stop jiggling. The water is made of particles, far too small to see, that fly about and strike the speck from every side. In any instant a few more hit one side than the other. That tiny unbalanced push shoves the speck. An instant later the extra hits come from elsewhere. On a big object such as a table, crores of crores of strikes even out almost exactly. So balance at our size is an average over a storm of unbalanced pushes.",
+   "examples": [
+    "Dust specks in a beam of sunlight are moved mostly by drifts of air, but the very smallest specks also jiggle from the hits of air particles.",
+    "The steady push of air on your skin, about 10 newtons on every square centimetre, is the sum of countless separate strikes."
+   ],
+   "perspectives": [
+    {
+     "who": "Albert Einstein in 1905 and Jean Perrin in 1908",
+     "explanation": "Einstein calculated how far a speck should wander if matter is made of particles. Perrin measured it and the numbers matched. This convinced the last doubters that atoms are real."
+    }
+   ],
+   "art": "A large round speck surrounded by many tiny dots with arrows hitting it from all sides, a few more on the left than the right, and a wiggly path showing where the speck has wandered.",
+   "context": "This card looks at balance on a much smaller scale and finds that it is an average."
+  },
+  {
+   "concept": "A star is a balance between gravity pulling in and pressure pushing out",
+   "status": "defined",
+   "definition": "A star keeps its size when the inward pull of its own gravity is balanced, at every depth, by the outward push of the hot matter inside it.",
+   "description": "The largest balances are in the sky. The Sun is a ball of glowing matter with nothing to stand on. Its own gravity pulls every part of it towards the centre. If that were the only force, the Sun would collapse in less than an hour. It does not, because the matter inside is extremely hot, and hot matter pushes outward. At every depth, the push out equals the pull in. The Sun has held this balance for about 4.6 billion years. When a star runs out of fuel, the outward push weakens. The balance is lost, the star shrinks, and a new balance must be found.",
+   "examples": [
+    "In 1930 Subrahmanyan Chandrasekhar, aged 19, was on a ship from India to England. He calculated that a dead star heavier than about 1.4 Suns can find no such new balance and must go on collapsing.",
+    "India's Aditya-L1 spacecraft, with Nigar Shaji as project director, watches the Sun from a point about 15 lakh kilometres from the Earth. There the pulls of the Sun and the Earth combine so that the craft goes round the Sun in step with the Earth."
+   ],
+   "perspectives": [
+    {
+     "who": "Subrahmanyan Chandrasekhar, in papers from 1931 to 1935",
+     "explanation": "His sums showed a limit of mass beyond which nothing known could hold up a dead star. This pointed towards what are now called neutron stars and black holes."
+    },
+    {
+     "who": "Sir Arthur Eddington, the leading astronomer in England, in 1935",
+     "explanation": "Eddington rejected the result in public and said he thought there should be a law of nature to prevent a star from behaving in so absurd a way. He offered no such law. Later observations supported Chandrasekhar, who received the Nobel Prize in 1983."
+    }
+   ],
+   "art": "A cut-away Sun with arrows pointing inward labelled 'gravity' and equal arrows pointing outward labelled 'push of hot matter', and a small ship on a sea in one corner.",
+   "context": "This card carries balanced forces to the largest scale, with an Indian scientist's discovery and the dispute over it."
+  },
+  {
+   "concept": "What is a force? Science uses the word well and has no final definition of it",
+   "status": "idea",
+   "definition": "In physics a force is known by what it does: it changes the motion or the shape of an object. What a force is in itself is not agreed.",
+   "description": "This whole lesson has used the word 'force' as if everyone knew what one is. Nobody has seen a force. We see a rubber band stretch or a cart speed up, and we say a force did it. Newton's laws tell us how to calculate with forces, and the calculations work. They do not tell us what a force is. Some physicists think a force is only a helpful way of keeping accounts of motion. And the most familiar force of all may not be a force. In Einstein's theory, gravity is a bending of space and time. What do you think a force is? What could you do to check?",
+   "examples": [
+    "In Einstein's picture, the hanging mango has only one real force on it, the pull of the stalk. That pull keeps the mango from following its natural path, which would be to fall freely.",
+    "An astronaut in orbit feels no force of gravity at all, though Newton's sums say gravity is what keeps the spacecraft circling."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in the Principia, 1687",
+     "explanation": "Newton defined a force as an action on a body that changes its state of rest or of steady motion. He gave rules for measuring it and declined to say what causes gravity."
+    },
+    {
+     "who": "Ernst Mach in 1883 and Heinrich Hertz in 1894",
+     "explanation": "Both argued that 'force' names nothing that exists by itself. Hertz rewrote the whole of mechanics without using forces at all, to show that it could be done."
+    },
+    {
+     "who": "Albert Einstein, in his general theory of relativity, 1915",
+     "explanation": "Einstein described gravity as the shape of space and time, which tells matter how to move. On this view a falling thing has no force on it. His theory predicts the paths of planets and of light more exactly than Newton's."
+    },
+    {
+     "who": "Frank Wilczek, a Nobel Prize winner in physics, in 2004",
+     "explanation": "Wilczek wrote that force does not appear at all in the deepest modern theories, and yet physicists cannot do without it. He called it a kind of shared language that works, more than a thing found in nature."
+    }
+   ],
+   "art": "A hanging mango drawn twice: once with two arrows, up and down, labelled 'Newton', and once with a single arrow up on a curved grid, labelled 'Einstein'.",
+   "context": "This card says honestly where the idea of force runs out, and invites the child to question it."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "When you jump, you push the Earth away from you, and the Earth moves.",
+   "evidence": "Every push between two bodies acts equally on both. The Earth's mass is about 6 followed by 24 zeros in kilograms, so its movement when a child jumps is far smaller than an atom. The same rule is measured directly when a gun recoils or a rocket rises on its exhaust."
+  },
+  {
+   "text": "A spacecraft can keep station at certain points where the pulls of two bodies combine in the right way.",
+   "evidence": "These points were worked out by Joseph-Louis Lagrange in 1772. India's Aditya-L1 reached its orbit round one of them, between the Earth and the Sun, in January 2024, and has stayed there with only small corrections."
+  },
+  {
+   "text": "Tugging contests with ropes are an old practice in many cultures and were once an Olympic sport.",
+   "evidence": "Tug of war was part of the Olympic Games from 1900 to 1920. In 2015 UNESCO listed the tugging rituals and games of Cambodia, the Philippines, the Republic of Korea and Vietnam as shared heritage. In Kerala, vadamvali is a main event of the Onam season."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A thing moves only while a force keeps pushing it, and stops by itself when the pushing ends.",
+   "who": "Aristotle, in the 4th century BCE, and most people's everyday sense",
+   "for": "It matches nearly everything on Earth. A cart stops when the bullocks stop. A ball rolled on the ground comes to rest. Nobody has seen anything roll for ever.",
+   "against": "On smoother and smoother surfaces a ball rolls further and further, which points to friction as the thing that stops it. Spacecraft such as Voyager 1 have coasted for decades with their engines off.",
+   "status": "rejected",
+   "context": "This is the most natural wrong idea in the whole of physics. It is here because almost every child and adult starts out believing it."
+  },
+  {
+   "claim": "Gravity is not a force.",
+   "who": "Albert Einstein, in 1915",
+   "for": "In his theory a freely falling thing follows the straightest path in bent space and time, with no force on it. The theory predicts the bending of starlight, the slow turning of Mercury's orbit and the timing of satellite clocks, all of which are measured.",
+   "against": "For bridges, tugs of war and rockets, treating gravity as a force gives answers correct to many decimal places and is far simpler. And Einstein's theory has not yet been joined to quantum physics, so it may not be the last word.",
+   "status": "accepted",
+   "context": "Physicists accept Einstein's picture and still use Newton's every day. It shows that two descriptions can both be useful."
+  },
+  {
+   "claim": "Force is not a real thing in nature. It is a way of keeping accounts that people find convenient.",
+   "who": "Ernst Mach and Heinrich Hertz in the 19th century, and Frank Wilczek in 2004",
+   "for": "The deepest modern theories are written in terms of energy and fields, with no forces in them. Hertz showed that mechanics can be rebuilt without the word.",
+   "against": "Forces can be felt in the hand and measured with a spring to great accuracy. Engineers have never needed to give the idea up. Many physicists hold that something so reliably measurable is as real as anything is.",
+   "status": "debated",
+   "context": "This is a disagreement about what counts as real. The calculations come out the same on both sides."
+  },
+  {
+   "claim": "For extremely gentle pushes, Newton's rule linking net force to change of motion needs changing.",
+   "who": "Mordehai Milgrom, an Israeli physicist, in 1983",
+   "for": "Stars at the edges of galaxies go round faster than Newton's rule allows for the matter that can be seen. Milgrom's altered rule fits the speeds in many galaxies with no unseen matter.",
+   "against": "Most astronomers explain the speeds by unseen 'dark matter', which also explains clusters of galaxies and the oldest light in the universe. Milgrom's rule fits those less well. Dark matter itself has not been detected directly.",
+   "status": "minority",
+   "context": "This shows that even the central rule of this lesson is still being tested at its edges."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A tug-of-war rope held still by two straining teams and a rope lying loose on the ground both have a net force of zero. In what way are they the same, and in what way are they not?",
+   "kind": "deep",
+   "hint": "Think about what would happen to each rope if you cut it in the middle."
+  },
+  {
+   "q": "From inside a train with the windows covered, could any test with pushes and pulls tell you if the train is standing still or running steadily on a straight track?",
+   "kind": "deep",
+   "hint": "List the forces on a cup on the table in each case. Compare the lists."
+  },
+  {
+   "q": "The winning tug-of-war team is the one the ground pushes harder. Does that mean the team won, or that the ground won it for them?",
+   "kind": "deep",
+   "hint": "Ask what the team did that made the ground push harder. Then ask what the team could have done with no ground at all."
+  },
+  {
+   "q": "Tug-of-war teams are sorted by total weight so that contests are fair. Is a contest fair when the heavier side is kept out, or when anyone may enter? What does 'fair' mean when bodies differ?",
+   "kind": "big",
+   "hint": "Think of other contests and how they are sorted. Ask who is helped and who is left out by each way of sorting."
+  },
+  {
+   "q": "A tree in the wind grows thicker where the strain is greatest. A bridge cannot. Is a thing that keeps its balance by changing itself different in kind from a thing that was balanced once by its maker?",
+   "kind": "big",
+   "hint": "Compare what each one does after a storm stronger than any before."
+  },
+  {
+   "q": "Chandrasekhar was 19 and unknown, and Eddington was the most famous astronomer in England. For years most scientists sided with Eddington. How should we decide whom to believe when two people disagree?",
+   "kind": "big",
+   "hint": "Separate what each of them offered: one gave a calculation, and one gave a feeling that nature would not allow it."
+  },
+  {
+   "q": "If the push of air on a table is really crores of separate, uneven strikes, is the table 'truly' balanced or only balanced on average? Is there a difference?",
+   "kind": "deep",
+   "hint": "Think about what you would see at the size of a table, and what you would see at the size of a speck."
+  },
+  {
+   "q": "Nobody has ever seen a force, only its effects. Is a force something in the world, or something in our way of describing the world?",
+   "kind": "deep",
+   "hint": "Think of other things known only by what they do. Decide what would make you call such a thing real."
+  },
+  {
+   "q": "In the story of the churning of the ocean, two opposed sides produce something neither could make alone. Can you find a real case where opposed forces are needed to make a thing work?",
+   "kind": "big",
+   "hint": "Look at a bow, a tent, a suspension bridge, a drum skin and your own arm."
+  }
+ ],
+ "story": {
+  "title": "The Rope Does Not Take Sides",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near Thrissur in Kerala during the Onam season, when vadamvali, the tug of war, is held in many villages and women's teams compete. Ammu, Shyamala, Kunjumol and the two teams are imagined. The science is real: a taut rope pulls both ends equally, and the ground's push on each team decides the contest. Coir rope from Alappuzha is real.",
+  "text": [
+   "It had rained before dawn, and the school ground was the colour of strong tea. By ten o'clock half the village stood along the ropes, because the final of the women's vadamvali was between the Fish Market Seven and the College Seven.",
+   "Ammu, who was nine, squeezed to the front beside the centre line. Her neighbour Shyamala coached the Fish Market team. Shyamala had given Ammu one job. 'Watch the red ribbon on the rope. Shout when it crosses a line.'",
+   "The College Seven were tall and had matching jerseys. The Fish Market Seven had carried baskets since four that morning. Ammu's uncle said what everyone was thinking. 'Those college girls are stronger. Look at their arms.'",
+   "The whistle went. Fourteen women leaned back, and the thick coir rope came up off the mud and went as straight as a drawn line.",
+   "And then nothing happened.",
+   "The red ribbon hung over the centre line and did not move by a finger. Ammu had expected a great rush one way or the other. She looked along the rope. The women's faces were dark with effort. Their arms shook. Mud squeezed up between their toes. The rope creaked, a dry sound, like a door.",
+   "'Nobody is doing anything,' said a small boy near her.",
+   "'Everybody is doing everything,' said Ammu. But she saw why he had said it. The stillest thing on the whole ground was the ribbon, and the ribbon was where all the pulling met.",
+   "Old Kunjumol, who had twisted coir into rope in Alappuzha for fifty years, was standing behind them. She put a hand flat on the rope, lightly, near the middle. 'Feel,' she told Ammu.",
+   "Ammu touched it. The rope was as hard as an iron bar, and it hummed.",
+   "'Which team is that pull from?' asked Kunjumol.",
+   "Ammu thought. 'I cannot tell. It is just tight.'",
+   "'Because a rope has only one tightness,' said Kunjumol. 'I have made rope all my life. You cannot make one that pulls harder at one end than the other. Whatever goes in here comes out there. The rope carries. It does not choose.'",
+   "'Then how can anyone win?' said Ammu. 'If the rope pulls both teams the same?'",
+   "Kunjumol pointed down with her chin. 'Stop looking at the hands.'",
+   "Ammu looked at the feet. The Fish Market women stood with their heels sunk a hand deep, feet turned sideways, bodies low, each one's shoulder nearly on the knee of the one behind. They had dug those pits with their heels in the first second. The College team stood taller. Their feet were flat on top of the mud.",
+   "The rope pulled each team towards the middle. The ground pushed each team back. On one side the ground had a deep heel to push against. On the other side it had only the slippery top of the mud.",
+   "A College foot slid. It was a small slide, the width of a hand. The red ribbon moved the width of a hand. Then another foot went. Shyamala called a single word, and her seven took one short step back together, and then another. The ribbon crossed the line.",
+   "'Line!' shouted Ammu, far too late, and everyone laughed.",
+   "Afterwards the College captain came across, wiping mud from her elbows, and shook Shyamala's hand. 'You pulled harder,' she said.",
+   "'No,' said Shyamala. 'You pulled exactly as hard as we did. You had to. It is one rope. We only stood better.'",
+   "Ammu's uncle was still shaking his head. 'I would have bet on the strong ones.'",
+   "'They were the strong ones,' said Ammu. 'It was the ground that pushed our team harder.' She looked at the churned pits where the heels had been. 'When our team pushed the ground that way, did the ground go anywhere?'",
+   "Kunjumol laughed. 'The whole Earth? Ask your teacher. I only know rope.'",
+   "That night Ammu lay awake. She kept seeing the ribbon in the first minute, hanging still as a leaf while fourteen women gave everything they had. She had always thought that when nothing moved, nothing was going on."
+  ],
+  "epiphany": "Ammu had watched the hands, because pulling seems to be done with hands. The rope under her palm told her that the pull was one single tightness, shared by both teams and belonging to neither. The contest was settled lower down, where each team met the ground. She also saw that the stillest moment of the match had been the moment of greatest effort on both sides.",
+  "ask": [
+   "Kunjumol says nobody can make a rope that pulls harder at one end than the other. How could you test that at home?",
+   "The College captain says, 'You pulled harder.' Shyamala says, 'We only stood better.' Who is closer to the truth, and why?",
+   "Ammu asks if the ground went anywhere when her team pushed it. What do you think happened to the Earth?"
+  ],
+  "art": [
+   "A muddy school ground with two teams of seven women leaning back on a thick coir rope, a red ribbon hanging exactly over the centre line, and a crowd watching.",
+   "A close view of an old woman's hand and a girl's hand resting on a taut, hard rope.",
+   "Two pairs of feet side by side: one pair sunk heel-deep and turned sideways in a pit of mud, the other flat on the slippery surface with a skid mark behind."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, most scholars followed Aristotle. He taught that a thing moves only while something pushes it, and that rest needs no explaining. It fitted everything people saw, since every cart and ball on Earth does stop. Doubts came early. In the 6th century CE, John Philoponus of Alexandria asked what keeps an arrow going after it leaves the string. In the 11th century CE, Ibn Sina argued that a thrown thing would go on for ever if nothing opposed it. In 1586 Simon Stevin worked out how several forces combine and balance. In 1638 Galileo described rolling balls on smoother and smoother slopes, and concluded that on a perfectly smooth level surface a ball would never stop. Isaac Newton gathered this into three laws in 1687. Rest and steady motion were now the same condition, with zero net force. The French mathematician Émilie du Châtelet translated Newton's book, checked and extended its sums, and explained it for readers across Europe. Her translation, published in 1759, is still the standard French one.",
+  "who": "Aristotle, John Philoponus, Ibn Sina, Simon Stevin, Galileo Galilei, Isaac Newton, Émilie du Châtelet",
+  "when": "4th century BCE to 1759 CE",
+  "wrong_idea": "That motion needs a continuing push and that rest is the natural state. It was believable because friction is everywhere on Earth and nobody could see it as a force. Smoother surfaces, and later spacecraft that coast for decades, showed that an unbalanced force is needed to stop a thing, and none is needed to keep it going."
+ },
+ "roots": {
+  "context": "You have learned how forces add, cancel and balance, and who wins a tug of war. Now we ask what it means that the contest between two sides was decided by a third.",
+  "deep_truth": {
+   "truth": "In the Sitting Tug of War, the rubber bands at the two ends of the rope stretched by the same amount, even while one puller was sliding. The rope pulled both pullers equally hard. The puller on the towel slid, whoever sat there. So the tug was decided where each puller met the floor. Every tug of war has a third player, the Earth, and the Earth is joined to both sides.",
+   "habit": "We see a contest as two sides, one against the other, and we say the stronger side wins. That picture leaves out whatever both sides are standing on. The test shows that the pull between the two was always equal, and that the result came from the ground, which belongs to neither side.",
+   "evidence": "Both rubber bands were measured at the same stretch during a slow pull. When the two pullers swapped seats, the slide swapped with the seat and not with the person."
+  },
+  "three": {
+   "who_am_i": "You cannot take one step by yourself. Your foot pushes the Earth back, and the Earth pushes you forward. Each thing you do with force is half of a pair, and the other half is done by whatever you are touching. Standing still, you are being held up at every moment.",
+   "what_is_life": "A living body keeps its balance by sensing and correcting, breath by breath. A tree grows wood where the wind strains them, and your ankles correct a sway you never notice. A living being keeps making their balance anew at every moment.",
+   "what_is_this_world": "A mango on a stalk, a bridge, a raindrop at steady speed and the Sun are all held as they are by forces that cancel. The calm look of the world is the sum of pushes and pulls that are equal and opposite. Seeing this, you can look at any still thing and ask what is holding it."
+  },
+  "thread": "A net force of zero looks the same as no force at all, and this lesson has been about telling them apart. The hanging coconut, the taut rope and the standing child are each held between forces that match. None of those forces belongs to the object alone. The stalk, the other team, the ground and the Earth each supply half of a pair. So to explain why one thing stays put, you end up naming the things around it. Consciousness is the ground from which all these pushes and pulls arise, and a balance is one place where the joining of things can be measured. Many scientists accept the measurements and not this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita 2.48",
+    "teaching": "Krishna tells Arjuna to act while remaining even in success and failure, and says that this evenness is what is called yoga.",
+    "link": "The verse is about a steady mind in the middle of action, and not about ropes. The lesson offers a physical picture with the same shape. The red ribbon was still because every puller was acting fully, and stillness and effort were present together."
+   },
+   {
+    "source": "Heraclitus of Ephesus, fragment 51 in the Diels-Kranz numbering, about 500 BCE",
+    "teaching": "People do not understand how a thing that pulls against itself agrees with itself. There is a harmony of opposite tensions, as in the bow and the lyre.",
+    "link": "A bow is a stick and a string pulling against each other. Take away either pull and the bow is gone. A bridge cable, a drum skin and a tug-of-war rope are the same kind of thing, each made what it is by balanced tension."
+   },
+   {
+    "source": "Tao Te Ching, chapter 77",
+    "teaching": "The way of nature is like the drawing of a bow. What is high is pressed down, and what is low is lifted. What has too much is reduced, and what has too little is added to.",
+    "link": "The raindrop that speeds up until the air's push matches its weight behaves this way. An imbalance sets off the very change that removes it. The text draws a lesson about how to live. The lesson's science shows only that many balances in nature arrive without anyone arranging them."
+   }
+  ],
+  "science": [
+   {
+    "text": "Every force between two bodies acts equally on both, in opposite directions. No exception has been found in more than three hundred years of testing.",
+    "status": "settled"
+   },
+   {
+    "text": "What a force is, and whether gravity should be counted as one, is answered differently by Newton's physics, Einstein's physics and quantum physics.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists, and the Dvaita school of Madhvacharya",
+   "view": "Physicalists say that balanced forces are a fact of mechanics and carry no message about oneness. A rope and a team are separate bodies that happen to push on each other. From another side, Dvaita holds that individual beings and the highest reality are really and for ever distinct. On that view, the fact that things lean on one another shows dependence and does not show that they are one."
+  },
+  "practice": {
+   "title": "What is holding me?",
+   "mins": 3,
+   "say": "Stand with your feet a little apart and close your eyes. Feel the floor under your feet. The Earth is pulling you down, and the floor is pushing you up exactly as hard. Now notice your ankles. They are making tiny corrections all the time, without being asked. Lean forward very slightly and feel your toes press harder. Come back to the middle. Stay for five slow breaths, and feel yourself being held up.",
+   "kid": "Stand still with your eyes shut. Feel the floor push up on your feet. Feel your ankles wobble and correct. Take five slow breaths."
+  },
+  "ask": [
+   "In the Sitting Tug of War, who or what decided the winner?",
+   "Think of an argument you have seen between two people. Was there a 'ground' under both of them that the argument depended on?",
+   "If every push you make is answered by an equal push back, is anything you do done by you alone?"
+  ],
+  "art": "A child standing with eyes closed on a floor, an arrow down from the body and an equal arrow up from the floor, and a faint curve of the whole Earth beneath."
+ },
+ "open_questions": [
+  {
+   "q": "What is a force?",
+   "why_open": "Physics defines a force by what it does and calculates with it very accurately. The deepest theories do not use forces at all, and physicists disagree on whether force is a real feature of nature or a convenient way of describing it."
+  },
+  {
+   "q": "Is gravity a force like the others?",
+   "why_open": "Newton treats it as a force and Einstein as the shape of space and time. Three other basic interactions are described by quantum physics. Nobody has yet joined gravity to that description, so its true nature is not settled."
+  },
+  {
+   "q": "Does Newton's rule for net force hold for the very gentlest pushes, such as those on stars at the edge of a galaxy?",
+   "why_open": "Those stars move faster than expected. Most astronomers think unseen matter adds to the pull. A smaller group thinks the rule itself changes. Neither has been confirmed directly."
+  },
+  {
+   "q": "What, if anything, does a tree experience when wind strains their trunk?",
+   "why_open": "Scientists can measure the signals and the changed growth. Whether there is an inner experience, and how one could ever tell, is not known for trees or for any being other than oneself."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Isaac Newton, Philosophiae Naturalis Principia Mathematica, 1687, and the French translation by Émilie du Châtelet, 1759",
+   "Galileo Galilei, Discourses and Mathematical Demonstrations Relating to Two New Sciences, 1638",
+   "Simon Stevin, De Beghinselen der Weeghconst, 1586",
+   "Richard Feynman, The Feynman Lectures on Physics, volume 1, chapters 9 to 12",
+   "Frank Wilczek, 'Whence the force of F = ma? I: Culture shock', Physics Today, 2004",
+   "Arthur I. Miller, Empire of the Stars: Friendship, Obsession and Betrayal in the Quest for Black Holes, 2005",
+   "Jonathan Mark Kenoyer, Ancient Cities of the Indus Valley Civilization, 1998 (on Harappan weights)",
+   "M. J. Jaffe, 'Thigmomorphogenesis: the response of plant growth and development to mechanical stimulation', Planta, 1973",
+   "Indian Space Research Organisation, Aditya-L1 mission pages",
+   "UNESCO, Tugging rituals and games, Representative List of the Intangible Cultural Heritage of Humanity, 2015"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation is done sitting on the floor, so nobody can fall backwards. Use a smooth tiled or polished floor. One puller sits on a folded cotton towel and the other on a rubber or yoga mat, with a non-slip doormat as the backup. If no mat is to hand, one puller sits on the bare tile in rubber-soled shoes, heels on the floor. The rope is a cotton dupatta or a soft rope about two metres long, with one identical thick rubber band tied into it near each puller, so that the whole pull passes through each band. Pull slowly and steadily. A third person measures each band's stretched length with a ruler, or lays a marked card beside it. Expected: the bands match to within a few millimetres, and the puller on the towel slides whoever sits there. Swap seats and repeat three times, because one try can be a fluke. Bands of different make stretch differently, so both must come from the same packet, and they should be checked first by hanging the same weight from each. A fast jerk makes the bands differ for an instant and can sting if a band snaps, so the rule is slow pulls only, with hands kept away from faces. A grown-up and a child can do this together, because the seat and not the strength decides it. The roots deep truth depends on these results. Force sizes in the cards (200, 250, 1,000 newtons and so on) are round teaching numbers.",
+  "main_investigation": "The Sitting Tug of War: two pullers sit on a smooth floor, one on a cotton towel and one on a rubber mat, and pull a rope slowly with an identical rubber band tied in near each end. The child measures both bands, sees who slides, then swaps seats.",
+  "verify": [
+   "One newton is about the weight of 100 grams.",
+   "Simon Stevin, 1586, composition of forces and the loop of beads on a triangular block.",
+   "Vaisheshika Sutra, book 5, chapter 1: falling from heaviness in the absence of conjunction.",
+   "Rath Yatra chariots at Puri are pulled by thousands of people with ropes.",
+   "Aristotle's view of motion, John Philoponus (6th century CE), Ibn Sina (11th century CE), Galileo 1638, Newton 1687.",
+   "Large raindrops fall at about 9 metres per second. A skydiver spread flat falls at about 200 km per hour, and about 20 km per hour under an open parachute.",
+   "Pied kingfishers hover. They are seen at Vedanthangal.",
+   "Tug of war in the Olympics 1900 to 1920. UNESCO 2015 listing for Cambodia, the Philippines, the Republic of Korea and Vietnam.",
+   "Vadamvali at Onam in Kerala, women's teams, and the Tug of War Federation of India. Contests are sorted by team weight.",
+   "Harappan cubical stone weights in doubling steps 1, 2, 4, 8, 16, 32, 64, more than four thousand years old, found at Harappa and Dholavira.",
+   "Archimedes, On the Equilibrium of Planes, 3rd century BCE. The Mohist Canon's statement on force and its passages on the balance beam, about 4th to 3rd century BCE.",
+   "The Thanjavur dancing doll has a weighted rounded base.",
+   "Bandra-Worli Sea Link is a cable-stayed bridge. Living root bridges of the Khasi and Jaintia people use rubber fig roots. Taipei 101's damper is 660 tonnes.",
+   "Mark Jaffe coined thigmomorphogenesis in 1973. Wind-exposed trees grow shorter and thicker.",
+   "Gecko toes have millions of fine hairs.",
+   "Bhagavata Purana, book 8, tells the churning of the ocean (chapters 6 to 8). The Angkor Wat relief is about 49 metres long.",
+   "Robert Brown 1827, Einstein 1905, Jean Perrin 1908. Air pressure about 10 newtons on each square centimetre.",
+   "The Sun is about 4.6 billion years old and would collapse in under an hour without pressure.",
+   "Chandrasekhar's 1930 voyage at age 19, the limit of about 1.4 Suns, Eddington's 1935 objection and its wording, the 1983 Nobel Prize.",
+   "Aditya-L1: Nigar Shaji as project director, about 15 lakh km from Earth, reached its orbit in January 2024. Lagrange 1772.",
+   "Earth's mass about 6 followed by 24 zeros in kilograms.",
+   "Mach 1883, Hertz 1894, Wilczek 2004, Milgrom 1983. Voyager 1 coasting.",
+   "Émilie du Châtelet's translation was published in 1759 and remains the standard French version.",
+   "Bhagavad Gita 2.48. Heraclitus fragment 51 (Diels-Kranz). Tao Te Ching chapter 77.",
+   "Madhvacharya's Dvaita holds beings and the highest reality to be distinct for ever.",
+   "Gagliano and Mancuso describe plant behaviour as sensing and deciding."
+  ],
+  "flashcard_words": [
+   "force",
+   "push",
+   "pull",
+   "newton",
+   "arrow (for a force)",
+   "net force",
+   "balanced forces",
+   "unbalanced forces",
+   "steady speed",
+   "friction",
+   "drag",
+   "top speed",
+   "tension",
+   "compression",
+   "tug of war",
+   "grip",
+   "action and reaction",
+   "weight",
+   "balance scale",
+   "stable balance",
+   "unstable balance",
+   "margin of safety",
+   "sensor",
+   "gravity",
+   "pressure",
+   "particle",
+   "inner ear",
+   "structure"
+  ]
+ }
+}

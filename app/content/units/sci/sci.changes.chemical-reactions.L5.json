@@ -1,0 +1,681 @@
+{
+ "id": "sci.changes.chemical-reactions.L5",
+ "title": "Chemical reactions: what burning needs, and when a reaction helps or harms",
+ "level": 5,
+ "summary": {
+  "text": "A cut apple turns brown on the plate, an iron gate rusts, and a matchstick burns. Are these three different changes, or one change at three speeds? In this lesson you test what a slow reaction with the air needs, and you find the same three needs behind every fire: a fuel, oxygen and heat. Then you follow that reaction into rust, into your own cells and into the leaves that make the oxygen. Last, you ask who decides if a reaction is useful or harmful.",
+  "art": "A plate with apple slices, one brown and one pale under water, beside a rusty nail and an unlit matchstick, with a thought bubble holding a triangle marked fuel, oxygen and heat."
+ },
+ "intro": {
+  "hook": "Breathe out slowly onto the back of your hand. Your breath is hotter than the room. You have not been near a stove. So what inside you is making that heat?",
+  "text": "A stove makes heat by burning gas. Your body makes heat too, all day and all night, with no flame anywhere. Both use up oxygen from the air, and both give out the same gas. Today you will find what a fire needs, and then look for the same change where nobody sees a fire.",
+  "art": "A child breathing onto the back of her hand, with a small gas stove in the background and the same dotted arrow of oxygen going to both."
+ },
+ "outcomes": [
+  "I can name the three things burning needs, which are a fuel, oxygen and heat, and say what each one does.",
+  "I can explain how a fire is put out by taking away one of the three, and say which one a lid, water or a closed gas knob takes away.",
+  "I can say what part of the air is oxygen, and why too little oxygen makes soot and a poisonous gas.",
+  "I can explain why rusting, the browning of a cut apple and the work of my own cells are slow reactions with oxygen.",
+  "I can name three things that make a reaction go faster or slower.",
+  "I can give examples of useful and harmful reactions, and show that the same reaction can be both.",
+  "I can say what a catalyst or an enzyme does.",
+  "I can say what scientists still do not know about flames and about how life began."
+ ],
+ "explanations": [
+  {
+   "concept": "Burning is a fast chemical reaction between a fuel and oxygen",
+   "status": "defined",
+   "definition": "A chemical reaction is a change that makes new substances. Burning, also called combustion, is a chemical reaction in which a fuel joins with oxygen and gives out heat and light.",
+   "description": "You may have seen vinegar and baking soda make a new gas, and iron turn into rust. Each was a chemical reaction: the substances at the start were used up, and new substances appeared. Burning is one more reaction of this kind. When a piece of wood burns, the wood joins with a gas from the air called oxygen. Two new substances leave as gases, carbon dioxide and water, and ash stays behind. Burning has one special feature. It gives out so much heat, so quickly, that we see light. The substance that burns is called the fuel. Wood, wax, cooking gas, petrol, coal and ghee are all fuels.",
+   "examples": [
+    "Cooking gas burning on a stove joins with oxygen and makes carbon dioxide and water. The water leaves as a gas you cannot see.",
+    "A cold steel lid held for two seconds high above a pot on the stove mists over. That mist is water made by the burning gas. This is for a grown-up to show.",
+    "A camphor tablet burns away completely, because all of it turns into gases."
+   ],
+   "perspectives": [
+    {
+     "who": "Chemists today, following Antoine Lavoisier and Marie-Anne Paulze Lavoisier in the 1770s and 1780s",
+     "explanation": "Burning is a joining. The fuel takes oxygen from the air, and the new substances together weigh more than the fuel did alone."
+    },
+    {
+     "who": "The Vaisheshika and Nyaya schools of old Indian philosophy, arguing over a clay pot baked in a kiln",
+     "explanation": "A raw pot is dark and soft. The fired pot is red and hard. Vaisheshika thinkers said the heat breaks the pot down to its smallest particles, changes each one, and the particles join again. Nyaya thinkers said the heat changes the whole pot at once, through its tiny pores. Both schools agreed that heat can make a new substance, and they argued for centuries over how."
+    },
+    {
+     "who": "Georg Stahl and most European chemists of the early 1700s",
+     "explanation": "They held that a burning thing gives something out, which they named phlogiston. Ash is lighter than wood, so the idea fitted what they saw. It failed when metals were weighed before and after burning."
+    }
+   ],
+   "art": "A log with arrows of oxygen going in and arrows of carbon dioxide and water vapour going out, with heat and light drawn as rays and a small heap of ash below.",
+   "context": "This card says what burning is: a reaction with oxygen that makes new substances and gives out heat and light."
+  },
+  {
+   "concept": "Burning needs three things together: a fuel, oxygen and heat",
+   "status": "defined",
+   "definition": "A fire starts and keeps going only when a fuel, oxygen and enough heat are present at the same place and the same time. This is drawn as the fire triangle.",
+   "description": "A matchbox can lie in a drawer for years. The fuel is there, in the match head and the stick. Oxygen is there, in the air around it. Yet nothing burns. The third thing is missing, which is heat. Strike the match, and rubbing gives the head enough heat to start. Now think of a heap of dry leaves in the hot sun. It has fuel, oxygen and some heat, but not enough heat, so it does not burn. Fire fighters draw these three needs as a triangle with three sides. A triangle with a side missing is not a triangle. In the same way, a fire with one need missing is not a fire.",
+   "examples": [
+    "A gas stove with the knob open and no spark has fuel and oxygen and no heat. Nothing burns, and the room fills with gas. That is why a gas smell is an emergency.",
+    "A lamp with oil and a lit wick has all three. Run out of oil, and the flame dies for lack of fuel.",
+    "Wet wood is hard to light. The heat of the match goes into drying the water first, and too little is left to start the wood."
+   ],
+   "perspectives": [],
+   "one_view": "The three needs of a fire have been tested in every fire laboratory and are not in dispute. The next cards look at each need closely, and a later card gives the fourth side that fire fighters have added.",
+   "art": "A triangle with its sides labelled fuel, oxygen and heat, a flame in the middle, and beside it three broken triangles each with one side missing and no flame.",
+   "context": "This card gives the fire triangle: the three things every fire needs at once."
+  },
+  {
+   "concept": "Air is a mixture of gases, and only about one fifth of it is oxygen",
+   "status": "defined",
+   "definition": "Air is a mixture. Out of every 100 parts of dry air, about 78 are nitrogen, about 21 are oxygen and about 1 is other gases.",
+   "description": "People say that fire needs air. That is close, and we can be more exact. Air is several gases mixed together. Out of every 100 parts, about 78 are a gas called nitrogen. Nitrogen does not help things burn. About 21 parts are oxygen, and this is the part a fire uses. The last 1 part is mostly a gas called argon, with a little carbon dioxide. So only about one fifth of the air feeds a fire. In pure oxygen, things burn far more fiercely. And a fire does not need the oxygen to run out completely before it stops. A candle under a jar goes out when a good part of the oxygen is still there.",
+   "examples": [
+    "Hospitals keep oxygen in cylinders for people who need help breathing. Signs near them say no smoking, because a small spark becomes a strong fire in extra oxygen.",
+    "A candle under an upturned jar usually goes out when about 15 to 17 parts in 100 of the air are still oxygen. The flame needs a certain strength of oxygen to make heat fast enough.",
+    "On a high mountain pass such as Khardung La in Ladakh, the air is thinner. Each breath holds less oxygen, and a stove burns more weakly."
+   ],
+   "perspectives": [],
+   "one_view": "The make-up of air has been measured many thousands of times and is agreed.",
+   "art": "A row of 100 small circles: 78 grey for nitrogen, 21 red for oxygen and 1 yellow for the other gases, with a flame touching only the red ones.",
+   "context": "This card says which part of the air a fire uses, and how small that part is."
+  },
+  {
+   "concept": "Each fuel has its own starting heat, called its ignition temperature",
+   "status": "defined",
+   "definition": "The ignition temperature of a fuel is the lowest temperature at which it catches fire in air and goes on burning.",
+   "description": "The fire triangle says a fire needs heat. How much heat? Each fuel has its own answer. Paper catches fire at a little over 200 degrees Celsius. Dry wood needs about 300 degrees. Cooking gas needs more than 400 degrees, and the spark of a lighter reaches that in one tiny spot. A fuel below its ignition temperature can sit in oxygen for years and not burn. Size matters too. A thick log is hard to light with a match, because the heat spreads into the wood and no part gets hot enough. A thin shaving of the same wood lights at once. That is why a fire is started with small dry twigs and built up to logs.",
+   "examples": [
+    "A matchstick uses three steps of ignition. Rubbing lights the head, the burning head lights the wood, and the wood can then light a lamp wick.",
+    "Water boils at 100 degrees Celsius and stays there. A paper cup full of water held over a small flame does not burn, because the water keeps the paper far below its ignition temperature. This is a grown-up's demonstration.",
+    "White phosphorus catches fire in air at about 30 degrees Celsius, so chemists store it under water."
+   ],
+   "perspectives": [],
+   "one_view": "Ignition temperatures are measured values. They shift a little with the size and dryness of the fuel, which is why this card says 'about'.",
+   "art": "A thermometer scale with markers at about 200 for paper, about 300 for dry wood and above 400 for cooking gas, and a thick log beside a thin shaving with one match held to each.",
+   "context": "This card explains why a fuel sitting in air does not burn until some part of it gets hot enough."
+  },
+  {
+   "concept": "Some reactions give out heat and some take heat in",
+   "status": "defined",
+   "definition": "A reaction that gives out heat is called exothermic. A reaction that takes heat in from its surroundings is called endothermic.",
+   "description": "A match needs heat to start. Once lit, it gives out far more heat than it took. Burning is an exothermic reaction, which means a reaction that gives out heat. Some of that heat lights the next part of the fuel, and so a fire keeps itself going without more matches. Not every reaction is like this. Mix vinegar and baking soda in a cup and hold the cup. It gets a little colder. That reaction takes heat in from the cup and from your hand, and it is called endothermic. So heat can be something a reaction needs to begin, something it makes, or something it uses up as it goes.",
+   "examples": [
+    "Wet cement gets hot as it sets, because setting is an exothermic reaction between cement and water.",
+    "Instant cold packs used for sports injuries hold a salt and a bag of water. When the bag is broken, the salt dissolves and takes in heat, and the pack turns cold.",
+    "Green leaves make sugar from carbon dioxide and water. That change takes in energy, which comes from sunlight."
+   ],
+   "perspectives": [],
+   "one_view": "Whether a reaction gives out or takes in heat can be measured with a thermometer, and chemists agree on the results.",
+   "art": "Two cups side by side: one with a burning match above it and heat arrows going outward, one with fizzing vinegar and baking soda and heat arrows going inward from a hand.",
+   "context": "This card shows that a reaction can make heat or use heat, and why a fire needs only one match."
+  },
+  {
+   "concept": "Take away any one of the three and the fire goes out",
+   "status": "defined",
+   "definition": "Putting out a fire means removing the fuel, cutting off the oxygen, or cooling the fuel below its ignition temperature.",
+   "description": "Since a fire needs three things together, there are three ways to stop it. Take away the fuel: close the gas knob, or clear a strip of dry grass so a forest fire has nothing to reach. Take away the oxygen: put a lid on a burning pan, or cover the fire with sand or a thick blanket. Take away the heat: pour on water, which takes in a great deal of heat as it turns to steam. Water is wrong for two kinds of fire. Burning oil floats on water and spreads, so a pan fire is covered with a lid. Water also carries electricity, so the power is switched off first. In any fire, leave, and call 112 or the fire service on 101.",
+   "examples": [
+    "Pinching a lamp wick between wet fingers cools it and shuts out the air at the same moment. This is for grown-ups.",
+    "A fire extinguisher filled with carbon dioxide pushes the air away from the fuel. Carbon dioxide is heavier than air, so it settles over the fire.",
+    "If clothes catch fire, the rule is stop, drop and roll. Rolling on the ground presses the flames against the floor and shuts out the air."
+   ],
+   "perspectives": [],
+   "one_view": "Every method of fire fighting works by removing a side of the triangle. The next card gives the one addition fire scientists have made.",
+   "art": "Three small pictures: a hand closing a gas knob marked fuel, a lid going on a pan marked oxygen, and water falling on burning wood marked heat.",
+   "context": "This card turns the fire triangle into the three ways of putting a fire out."
+  },
+  {
+   "concept": "Fire fighters now draw a fourth side: the chain of reactions inside the flame",
+   "status": "defined",
+   "definition": "Inside a flame, each step of the reaction makes short-lived fragments of molecules that set off the next step. This is called a chain reaction. A fire also stops if the chain is broken.",
+   "description": "The triangle has one gap. Some fire-fighting powders put out a flame without cooling it much and without shutting out much air. How? Inside a flame, the fuel does not join oxygen in one step. Molecules, which are groups of atoms joined together, break into fragments. Each fragment reacts within a tiny part of a second and makes more fragments, which carry the burning on. This is a chain reaction. Certain powders and gases catch the fragments, and the chain stops. So since about the 1960s, fire scientists have drawn a shape with four sides, called the fire tetrahedron: fuel, oxygen, heat and the chain reaction.",
+   "examples": [
+    "The dry powder in many red fire extinguishers in shops and schools works partly by breaking the chain and partly by covering the fuel.",
+    "Glowing charcoal burns with almost no flame. The reaction happens on the solid surface, and powders that break the chain work poorly on it."
+   ],
+   "perspectives": [
+    {
+     "who": "School books and most fire safety posters",
+     "explanation": "They keep the triangle, because three needs are enough to explain how fires start and how most are put out."
+    },
+    {
+     "who": "Fire scientists and fire services",
+     "explanation": "They use the four-sided shape, because it explains the powders and gases that stop a flame chemically. For them the triangle is a first picture that is true but incomplete."
+    }
+   ],
+   "art": "A pyramid with four triangular faces labelled fuel, oxygen, heat and chain reaction, and a puff of powder knocking out the fourth face.",
+   "context": "This card adds what the fire triangle leaves out, and shows that a good picture in science can still be improved."
+  },
+  {
+   "concept": "With too little oxygen, burning is incomplete and makes soot and a poisonous gas",
+   "status": "defined",
+   "definition": "Complete burning has enough oxygen and makes carbon dioxide and water. Incomplete burning has too little oxygen and also makes soot and carbon monoxide.",
+   "description": "A fire can have some oxygen, but not enough. Then the reaction changes. With plenty of oxygen, a fuel such as cooking gas burns with a blue flame and makes carbon dioxide and water. With too little, some of the fuel is left half burnt. Part of it comes out as soot, which is tiny black specks of carbon. Part comes out as a gas called carbon monoxide. Carbon monoxide has no colour and no smell. In the blood it takes the place of oxygen, and it holds on about 200 times more strongly. That is why nobody should burn charcoal or run a generator in a closed room.",
+   "examples": [
+    "A stove burner with blocked holes burns yellow and blackens the pot. The yellow shows too little air is mixing with the gas.",
+    "The black mark on the wall above a lamp is soot, which is fuel that never finished burning.",
+    "Old vehicles with badly tuned engines give out more carbon monoxide and black smoke."
+   ],
+   "perspectives": [],
+   "one_view": "The products of complete and incomplete burning are measured and agreed. Doctors and fire services give the same warning about carbon monoxide.",
+   "art": "Two stove flames: a blue one with arrows labelled carbon dioxide and water, and a yellow sooty one with arrows labelled soot and carbon monoxide, under a closed window with a red cross.",
+   "context": "This card shows that the amount of oxygen changes what a fire makes, and why a closed room is dangerous."
+  },
+  {
+   "concept": "How fast a reaction goes depends on heat, on how finely the fuel is divided, and on how much oxygen reaches it",
+   "status": "defined",
+   "definition": "The rate of a reaction is how fast it uses up the starting substances. More heat, more surface and more of each substance usually make the rate higher.",
+   "description": "A log burns for an hour. The same wood as sawdust, blown into the air near a flame, burns in a flash. The reaction is the same, and the speed is not. Three things set the speed. The first is heat: hotter particles move faster and meet harder, so reactions speed up. The second is surface. Oxygen can reach only the outside of a lump, and a powder has far more outside than a lump has. The third is how much oxygen arrives each second. Blowing on embers makes them glow, because fresh oxygen keeps coming. The same three things slow a reaction down when we lower them.",
+   "examples": [
+    "A fridge keeps food at about 4 degrees Celsius. The reactions that spoil food go several times slower there than in a hot kitchen.",
+    "Flour mills and sugar mills guard against dust explosions. Fine dust hanging in the air has a huge surface and can burn all at once.",
+    "A person cooking on a wood stove blows through a pipe to make the fire hotter. The blowing brings more oxygen each second."
+   ],
+   "perspectives": [],
+   "one_view": "The effects of heat, surface and amount on reaction speed are measured in laboratories and are agreed.",
+   "art": "One log, a pile of sticks and a cloud of sawdust in a row, with a clock under each showing one hour, ten minutes and one second.",
+   "context": "This card says what makes the same reaction fast or slow, which the next cards use."
+  },
+  {
+   "concept": "Rusting is a reaction with oxygen too, and it gives out heat too slowly to feel",
+   "status": "defined",
+   "definition": "Rusting is the slow reaction of iron with oxygen and water, which makes a new brown substance called rust.",
+   "description": "Now slow the reaction right down. Iron left in damp air joins with oxygen and water and becomes rust. This is the same kind of change as burning, because a substance is joining with oxygen. Chemists call every such change oxidation. Rusting even gives out heat. It is so slow that the heat drifts away before anyone can feel it. Speed it up, and the heat shows. Hand-warmer packets sold in cold countries hold iron powder, salt and a little water. Open one to the air, and the iron rusts fast enough to reach about 50 degrees Celsius. Very fine steel wool can even burn with sparks. So a rusting gate and a burning match differ mostly in speed.",
+   "examples": [
+    "Iron gates and grills near the sea at Chennai, Kochi or Mumbai rust faster, because salt spray speeds the reaction.",
+    "Paint, oil and a coat of zinc all protect iron in the same way. They keep oxygen and water from touching it.",
+    "Stainless steel has another metal, chromium, mixed in. The chromium forms a thin clear layer with oxygen that seals the surface."
+   ],
+   "perspectives": [
+    {
+     "who": "The iron pillar at Mehrauli in Delhi, made about 1,600 years ago",
+     "explanation": "This pillar is about 7 metres tall and has stood in the open through about 1,600 monsoons with very little rust. In 2000 the metallurgist R. Balasubramaniam of IIT Kanpur reported why. The old iron holds a lot of phosphorus, which helped a thin protective layer form on the surface. The smiths who made it left no written recipe, and how much they understood of the reason is not known."
+    },
+    {
+     "who": "Engineers who build bridges and ships",
+     "explanation": "For them rust is a cost counted in crores of rupees each year. They cannot stop the reaction for ever. They can only slow it with coatings and repaint on a schedule."
+    }
+   ],
+   "art": "A rusty gate and a burning match joined by a long arrow marked 'the same kind of reaction, slow to fast', with a hand-warmer packet in the middle of the arrow.",
+   "context": "This card shows that rusting and burning are the same kind of reaction at very different speeds."
+  },
+  {
+   "concept": "Your cells run a slow reaction between food and oxygen, called respiration",
+   "status": "defined",
+   "definition": "Respiration is the reaction inside living cells in which sugar from food joins with oxygen. It makes carbon dioxide and water and releases energy the cell can use.",
+   "description": "Between the rusting gate and the match there is a reaction at a middle speed, and it is in you. Every cell of your body takes in sugar from your food and oxygen from your breath. Inside the cell they react. Carbon dioxide and water come out, and energy is released. These are the same starting substances and the same end substances as burning sugar on a spoon. The difference is the path. A flame does it in one hot rush. A cell does it in many small steps at about 37 degrees Celsius, and catches much of the energy to use for moving, growing and thinking. The rest becomes the heat of your body.",
+   "examples": [
+    "Your breath out holds about 4 parts in 100 of carbon dioxide. The air you breathed in held almost none.",
+    "Breathe onto a cold steel plate and it mists over. That water was made in your cells.",
+    "A resting person gives out heat at about the rate of a 100-watt bulb.",
+    "Yeasts, mushrooms, a mango tree and a crow all respire. Every one of them joins food with oxygen in their cells."
+   ],
+   "perspectives": [
+    {
+     "who": "Antoine Lavoisier and Pierre-Simon Laplace, in Paris in about 1783",
+     "explanation": "They put a guinea pig in a chamber packed round with ice and measured how much ice melted and how much carbon dioxide the guinea pig breathed out. Then they burned charcoal until it gave the same carbon dioxide. The melted ice was close to the same. They concluded that breathing is a slow burning."
+    },
+    {
+     "who": "The Bhagavad Gita, chapter 15, verse 14, and the Ayurvedic tradition",
+     "explanation": "The Gita speaks of a fire that lives in the bodies of breathing beings and digests their food. Ayurveda calls the body's digesting fire agni. These are teachings about life and health, older than chemistry. They place a fire inside the body, as the chemists later did in their own way."
+    },
+    {
+     "who": "Kamala Sohonie, the first Indian woman to earn a science doctorate, at Cambridge in 1939",
+     "explanation": "Working on potatoes, she found in plant cells a helper molecule called cytochrome c, which animal cells also use for respiration. Her work helped show that plants and animals respire by the same steps."
+    }
+   ],
+   "art": "A child, a mango tree and a crow, each with an arrow of sugar and oxygen going in and an arrow of carbon dioxide, water and heat going out, and a small flame doing the same beside them.",
+   "context": "This card shows the reaction with oxygen that keeps every living cell going, and how it compares with a flame."
+  },
+  {
+   "concept": "Catalysts and enzymes speed up a reaction and are not used up",
+   "status": "defined",
+   "definition": "A catalyst is a substance that makes a reaction go faster and is still there at the end. An enzyme is a catalyst made by a living cell.",
+   "description": "Sugar on a spoon needs a flame before it will join with oxygen. In your cells the same joining happens at 37 degrees. How can a cell manage without the heat? The cell uses enzymes. Enzymes are large molecules made by living cells. Each enzyme holds the reacting molecules in just the right position, so they react with far less heat than they would need alone. At the end the enzymes are unchanged, and they do the same job again and again. Any substance that speeds a reaction and is not used up is called a catalyst. Enzymes are life's catalysts. Your body makes thousands of kinds, and each kind helps one step.",
+   "examples": [
+    "Chew a piece of plain chapati or cooked rice for a full minute. It begins to taste sweet. An enzyme in your saliva is turning starch into sugar.",
+    "A cut apple browns because the knife lets an enzyme from the apple's cells meet oxygen. Lemon juice slows this enzyme, and cold slows it too.",
+    "Cars have a catalytic converter in the exhaust pipe. The metals platinum, palladium and rhodium in it turn carbon monoxide into carbon dioxide."
+   ],
+   "perspectives": [
+    {
+     "who": "Chemists, since Jöns Jacob Berzelius named catalysis in 1835",
+     "explanation": "A catalyst gives the reaction an easier path. It joins in for a moment and is released again, so none of it is used up."
+    },
+    {
+     "who": "Biologists who study cells",
+     "explanation": "Enzymes do more than speed things up. By making or holding back each enzyme, a cell decides which reactions run and when. So the cell steers its own chemistry."
+    }
+   ],
+   "art": "Two hills side by side with a ball rolling over each: a tall hill marked 'without a catalyst, needs much heat' and a low hill marked 'with an enzyme, needs little heat'.",
+   "context": "This card explains how living cells run at body temperature the reactions that otherwise need a flame."
+  },
+  {
+   "concept": "Green leaves run the reaction of burning backwards, using sunlight",
+   "status": "defined",
+   "definition": "Photosynthesis is the reaction in which plants, algae and some bacteria use the energy of light to make sugar and oxygen from carbon dioxide and water.",
+   "description": "Burning and respiration both use up oxygen and fuel. Why have they not run out? There is a reaction that goes the other way. Plants, algae and some bacteria take in carbon dioxide and water. Using the energy of sunlight, they build sugar and give out oxygen. This is photosynthesis. Put side by side, the two reactions are mirror images. Burning turns fuel and oxygen into carbon dioxide and water and gives out energy. Photosynthesis turns carbon dioxide and water into fuel and oxygen and takes energy in. Wood, coal, cooking oil and the rice on your plate were all built this way. So every fire gives back sunlight that a living being once stored.",
+   "examples": [
+    "Coal is the remains of forests that grew about 300 million years ago. Burning coal releases energy those plants took from the Sun.",
+    "Almost all the oxygen in the air was made by living beings. Tiny bacteria called cyanobacteria began filling the air with oxygen about 2.4 billion years ago.",
+    "A tree in the street takes in carbon dioxide from buses and from your breath, and builds part of it into new wood."
+   ],
+   "perspectives": [],
+   "one_view": "The overall reaction of photosynthesis and its link with respiration have been measured in detail and are agreed.",
+   "art": "A circle with a leaf on one side and a flame and a child on the other, arrows carrying oxygen and sugar one way and carbon dioxide and water back, and the Sun shining on the leaf.",
+   "context": "This card shows where fuel and oxygen come from, and that burning and photosynthesis are opposite reactions."
+  },
+  {
+   "concept": "Useful reactions: cooking, curd, cement and medicines",
+   "status": "defined",
+   "definition": "A reaction is called useful when its new substances or its energy help the one who is using it.",
+   "description": "People have learned to start, steer and stop many reactions for what they give. Burning gives heat and light for cooking. In milk, bacteria called lactobacilli turn milk sugar into an acid as they feed, and the acid sets the milk into curd. In idli batter, bacteria and yeasts make carbon dioxide, and the bubbles make the idli soft. Cement and water react and form stone-hard crystals, which is why a wall is kept wet while it sets. A cell or battery pushes electricity along a wire by a reaction inside it. Medicines are made by long chains of chosen reactions. In each case someone controls the three things from the earlier card: heat, surface and amount.",
+   "examples": [
+    "Asima Chatterjee, a chemist in Kolkata, studied the reactions of substances from Indian plants and developed medicines for epilepsy and malaria from them. In 1944 she became the first woman to earn a Doctor of Science degree from an Indian university.",
+    "Soap is made by a reaction between an oil and a strong alkali, which is the chemical opposite of an acid.",
+    "A pinch of turmeric on wet soap turns red. This reaction lets a cook test if something is alkaline."
+   ],
+   "perspectives": [],
+   "one_view": "These are well-known reactions with agreed chemistry. Whether a reaction counts as useful is a different kind of question, taken up two cards on.",
+   "art": "Four small scenes: a pot of curd, a plate of idlis with bubbles drawn inside, a wall being watered, and a strip of tablets, each with a small label naming the reaction.",
+   "context": "This card gives reactions that people rely on every day and says what is reacting in each."
+  },
+  {
+   "concept": "Harmful reactions: rust, spoiled food, smoke and acid rain",
+   "status": "defined",
+   "definition": "A reaction is called harmful when its new substances damage bodies, living beings, buildings or the air and water they share.",
+   "description": "The same kinds of reaction also do damage. Rust weakens bridges, pipes and ships. Reactions with oxygen turn oil stale and food bad. Smoke from wood and dung stoves holds soot and carbon monoxide. The World Health Organization counts millions of early deaths each year from cooking smoke, and those who cook, most often women, breathe the most of it. Burning coal and petrol gives out gases of sulphur and nitrogen. In the air these react with water and fall as acid rain, which eats into marble and harms forests and lakes. And all burning of coal, oil and gas adds carbon dioxide to the air, which is heating the Earth.",
+   "examples": [
+    "The white marble of the Taj Mahal in Agra has yellowed. In the 1990s the Supreme Court of India ordered factories near it to switch to cleaner fuel or move away.",
+    "Burning crop stubble in fields sends smoke across north India each November.",
+    "An oily snack left open for weeks smells sharp. Oxygen has reacted with the oil, and the snack is called rancid."
+   ],
+   "perspectives": [],
+   "one_view": "The chemistry of these harms is measured and agreed. How to weigh them against the uses of the same reactions is argued, and the next card takes that up.",
+   "art": "Four small scenes: a rusted bridge joint, a smoky wood stove with a person coughing, a factory chimney with rain falling on a marble dome, and a thermometer beside the Earth.",
+   "context": "This card gives reactions that damage health, buildings and the air, and says what is reacting in each."
+  },
+  {
+   "concept": "The same reaction can be useful and harmful, and people disagree about fire in forests",
+   "status": "debated",
+   "definition": "Useful and harmful are not kinds of reaction. They are judgements about a reaction's place, size, speed and who is affected.",
+   "description": "Look back at the last two cards. Rusting ruins a bridge and heats a hand-warmer. Bacteria souring milk make curd on Monday and spoil the milk by Friday. Burning cooks dinner and burns down a house. The chemistry is the same each time. What differs is where the reaction is, how big and fast it is, and whom it touches. So the question 'is this reaction good or bad?' has no answer inside chemistry. It needs a second question: for whom, and compared with what? Forest fire is a case where careful people still disagree, and the views are below.",
+   "examples": [
+    "Ozone is a form of oxygen. High above the Earth it shields living beings from the Sun's harsh rays. Near the ground the same gas hurts lungs and leaves.",
+    "Fermentation that makes idli batter rise is welcome for a day. Left a week, the same reaction makes the batter too sour to eat.",
+    "Carbon dioxide is needed by every green leaf, and too much of it in the air heats the planet."
+   ],
+   "perspectives": [
+    {
+     "who": "Forest departments in India through most of the 1900s",
+     "explanation": "All fire in a forest is damage. It kills seedlings and the small beings who live in the leaf litter, and it must be prevented and put out."
+    },
+    {
+     "who": "Soliga elders of the Biligiri Rangana Hills in Karnataka",
+     "explanation": "Their people used to light small, low fires in the leaf litter early in the dry season. They say these fires cleared the fuel, so the large fires of the hot months had little to burn. Some ecologists who studied these hills report that after the small fires were banned, the shrub lantana spread widely."
+    },
+    {
+     "who": "Aboriginal peoples of Australia",
+     "explanation": "For a very long time they have cared for the land with many small, cool fires, lit at chosen times. Australian fire services now work with Aboriginal fire keepers in some regions."
+    },
+    {
+     "who": "Ecologists who study wet evergreen forests, such as those of the southern Western Ghats",
+     "explanation": "Trees of wet forests have thin bark and little defence against fire. A practice that suits a dry forest could harm a wet one, so each forest has to be studied separately."
+    }
+   ],
+   "art": "A low line of small flames under tall trees on one side and a wall of fire reaching the treetops on the other, with a question mark between them.",
+   "context": "This card asks who decides if a reaction is useful or harmful, and gives a real disagreement about fire in forests."
+  },
+  {
+   "concept": "What is a flame? Hot reacting gas, glowing soot, and an argument about a fourth state of matter",
+   "status": "debated",
+   "definition": "A flame is the region where fuel gas and oxygen are reacting. It is a happening that continues, and the substances in it are replaced every moment.",
+   "description": "We have talked about fire for many cards without asking what a flame is made of. A flame is a zone of gas where the reaction is going on. The blue part is light from the reacting gas itself. The yellow part is light from specks of soot so hot that they glow, like the wire in an old bulb. New fuel and oxygen stream in at the bottom, and new gases leave at the top. So the flame you see now is made of different substances from the flame of a second ago. Only the shape stays. Is a flame a solid, a liquid or a gas? Mostly a hot gas. Some scientists say it is partly a fourth state, called plasma.",
+   "examples": [
+    "Astronauts have lit small flames in spacecraft, where nothing rises or sinks. The flame becomes a dim blue ball, because hot gas does not float upward there.",
+    "Hold a steel spoon for a moment in the yellow part of a candle flame and it comes out black with soot. In the blue part of a stove flame it stays clean. This is for a grown-up to show."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who call a flame a weak plasma",
+     "explanation": "A plasma is a gas in which many atoms have lost electrons, which are the tiny charged particles on the outside of an atom. The gas then carries electricity. A flame carries a little electricity and bends towards a charged plate, so it has some plasma in it."
+    },
+    {
+     "who": "Physicists who say a candle flame is not a plasma",
+     "explanation": "Only a very small share of the atoms in a candle flame are charged, far fewer than in lightning or the Sun. For them a candle flame is a hot gas with a trace of charge, and the word plasma should be kept for gases that are mostly charged."
+    },
+    {
+     "who": "Old traditions of India, Greece and China",
+     "explanation": "Indian thought counts fire, called tejas or agni, among five great elements. The Greek thinker Empedocles, in about 450 BCE, named fire as one of four. Chinese thought lists fire among five phases of change. Chemists today do not count fire as an element, because it is a reaction and can be taken apart into fuel, oxygen and heat. The Chinese idea of fire as a phase of change is closer to the modern view than the idea of fire as a substance."
+    },
+    {
+     "who": "Heraclitus of Ephesus, about 500 BCE",
+     "explanation": "He wrote that the world is an ever-living fire, kindling in measures and going out in measures. For him fire was the best picture of a world where everything keeps changing and the pattern stays."
+    }
+   ],
+   "art": "A cut-away candle flame with the blue base labelled 'reacting gas', the yellow body labelled 'glowing soot', arrows of fuel and air flowing in and gases flowing out, and a round blue flame in a spacecraft window.",
+   "context": "This card looks inside a flame and gives the open argument about what state of matter a flame is."
+  },
+  {
+   "concept": "Why do substances react at all? Electrons, energy, and where the explanation stops",
+   "status": "idea",
+   "definition": "In a chemical reaction, atoms change partners by sharing or passing electrons in a new way. Chemists use the word energy to keep count of what is given out or taken in, and science has no final definition of what energy is.",
+   "description": "Why does wood join with oxygen at all? Atoms are the tiny particles all substances are made of. They hold on to each other with their electrons. In a reaction the electrons settle into a new arrangement, and the atoms end up with new partners. When the new arrangement holds the atoms more tightly, energy comes out as heat and light. That is what happens in burning. Chemists can calculate this for many reactions. Here the explanation reaches its edge. Energy is a number that physicists calculate, and it always stays the same in total. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We know how to count it, and nobody can yet say what it is.",
+   "examples": [
+    "In 1916 the American chemist Gilbert Lewis proposed that two atoms hold together by sharing a pair of electrons. Chemists still draw his dots today.",
+    "A gold ring does not rust. Gold atoms hold their electrons in a way that makes joining with oxygen give out no energy."
+   ],
+   "perspectives": [
+    {
+     "who": "Chemists and physicists",
+     "explanation": "The rules for how electrons arrange themselves come from quantum physics, and they predict reactions very well. Why nature follows these rules and not others is not known."
+    },
+    {
+     "who": "Richard Feynman, in his Lectures on Physics, volume 1, chapter 4",
+     "explanation": "Energy is not a thing we can picture. It is a quantity that does not change when everything else does. He said plainly that physics does not know what energy is."
+    }
+   ],
+   "art": "Two pairs of atoms drawn as circles with small dots for electrons, swapping partners, with heat and light rays coming out and a large question mark over the word energy.",
+   "context": "This card says what happens to atoms in a reaction, and marks the point where science has a working word and no final answer."
+  },
+  {
+   "concept": "Did life begin as a chain of chemical reactions? Scientists think so and disagree about where",
+   "status": "debated",
+   "definition": "Most scientists think the first living cells arose on the young Earth from reactions among non-living chemicals. Nobody has yet shown the whole path, and life itself has no agreed definition.",
+   "description": "Your cells run thousands of reactions, steered by enzymes. Follow that back in time and a question appears. How did the first cell's reactions start, before there were any cells to make enzymes? In 1952 Stanley Miller and Harold Urey passed sparks through a flask of gases and water. Within a week the water held amino acids, which are building blocks of living bodies. So some of life's molecules form by themselves. But a pile of building blocks is not a living cell, and nobody has made a living cell from plain chemicals. Scientists do not even agree on a definition of life. Space scientists at NASA use a working one: a chemical system that keeps itself going and can evolve.",
+   "examples": [
+    "Viruses carry instructions and can evolve, but they copy themselves only inside a cell. They sit at the edge of every definition of life.",
+    "Amino acids have been found inside meteorites, so some of life's building blocks form in space too."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Russell, William Martin and Nick Lane, who favour hot springs on the deep sea floor",
+     "explanation": "Vents on the sea floor have tiny rock pores, a steady flow of chemicals and a natural difference in acidity across thin walls. Living cells today still make their energy using a difference like that, which may be a memory of where life began."
+    },
+    {
+     "who": "David Deamer and Bruce Damer, who favour shallow pools on land, an idea Charles Darwin wrote in a letter in 1871",
+     "explanation": "Pools near volcanoes dry out and fill again. Drying presses molecules together so that they join into long chains, and filling mixes them again. The sea would wash such molecules apart."
+    },
+    {
+     "who": "Our stance, and the view of many old traditions",
+     "explanation": "Living and non-living is a line people draw across one unbroken world. The ground of everything is consciousness, and matter and life both arise in it. Many scientists do not accept this and hold that awareness appears only once brains have formed."
+    }
+   ],
+   "art": "A deep-sea vent with rising plumes on the left, a steaming pool beside a volcano on the right, and between them a flask with a spark, all three with question marks.",
+   "context": "This card follows reactions back to the start of life and shows what is known, what is argued, and what nobody knows."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The amount of carbon dioxide in the air is rising, and the rise comes from burning coal, oil and gas.",
+   "evidence": "In 1958 Charles David Keeling began measuring the air on Mauna Loa, a mountain in Hawaii. The carbon dioxide was then about 315 parts in a million. It is now above 420. The carbon in the added gas carries the chemical marks of ancient plants. As early as 1856, Eunice Foote showed with glass tubes in sunlight that carbon dioxide traps heat, and she wrote that more of it would make the Earth hotter."
+  },
+  {
+   "text": "Rust takes up more room than the iron it formed from.",
+   "evidence": "Engineers find that steel rods inside concrete swell as they rust, and the swelling cracks the concrete from within. Rust can take up several times the space of the iron that made it. This is why a rusted bolt jams in its hole, and why builders keep water away from the steel in a roof slab."
+  },
+  {
+   "text": "A flame goes out before the oxygen around it is all used.",
+   "evidence": "Fire laboratories measure the air left after a candle dies in a sealed jar. A large part of the oxygen remains, commonly about 15 to 17 parts in 100. Below that, the reaction makes heat too slowly to keep the wax gas above its ignition temperature. Fire-safe storage rooms for old books and computers use this fact. Their air is kept at about 15 parts oxygen, where people can still breathe for a while and paper will not burn."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A candle flame is a plasma, the fourth state of matter.",
+   "who": "Some physicists and many science shows",
+   "for": "A flame contains some charged particles. It carries a small electric current and is pulled sideways by a strong electric field.",
+   "against": "Only a tiny share of a candle flame's atoms are charged. Many plasma physicists say that is too few, and that a candle flame behaves as a hot gas.",
+   "status": "debated",
+   "context": "This is here because 'solid, liquid, gas' does not settle what a flame is. The answer depends on how much charge a gas needs before it earns a new name."
+  },
+  {
+   "claim": "Small, low fires lit on purpose protect a dry forest from large fires.",
+   "who": "Soliga elders in Karnataka, Aboriginal fire keepers in Australia, and a growing number of fire ecologists",
+   "for": "Small fires remove the leaf litter that feeds large fires. In several dry forests and grasslands, areas burned lightly and often have had fewer severe fires.",
+   "against": "Fire kills seedlings and small beings in the litter, and its smoke harms lungs. Results differ from forest to forest, and in wet forests fire does clear harm. Long, careful comparisons in Indian forests are still few.",
+   "status": "debated",
+   "context": "This is here to show that 'useful or harmful' can be an open scientific question, and that people who live in a forest may know things the textbooks left out."
+  },
+  {
+   "claim": "A burning thing gives out a substance called phlogiston.",
+   "who": "Georg Stahl and most chemists of the 1700s",
+   "for": "Ash weighs less than the wood it came from, so something seemed to leave. A flame in a closed jar goes out, as if the air had soaked up all the phlogiston it could hold.",
+   "against": "A metal gains weight when it burns in air. Careful weighing in sealed jars, by Lavoisier and others, showed that burning takes something in from the air.",
+   "status": "rejected",
+   "context": "This is here because it was a reasonable idea that fitted much of what people saw, and it took weighing to show it wrong."
+  },
+  {
+   "claim": "Life began at hot vents on the deep sea floor.",
+   "who": "Michael Russell, William Martin, Nick Lane and others",
+   "for": "The vents offer rock pores, a steady supply of reacting chemicals and a natural difference in acidity like the one all cells use today.",
+   "against": "Long molecules tend to fall apart in water. Researchers who favour land pools say that cycles of drying are needed to join them.",
+   "status": "debated",
+   "context": "This is here because the largest question about chemical reactions, how they became alive, is not answered."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Rusting and burning are the same kind of reaction. At what speed does a reaction with oxygen become a fire, and who chose that line?",
+   "kind": "deep",
+   "hint": "Think of the hand-warmer packet and the glowing coal. Ask what you would need to see or feel before you used the word fire."
+  },
+  {
+   "q": "Everything in a flame is replaced each moment, and only the shape stays. Is a flame a thing, or something that is happening?",
+   "kind": "deep",
+   "hint": "Compare a flame with a stone, and then with a river or a whirlpool. Then ask the same about your own body, whose atoms are also replaced."
+  },
+  {
+   "q": "Your cells join food with oxygen, and a fire joins wood with oxygen. What, if anything, does a living body have that a fire lacks?",
+   "kind": "big",
+   "hint": "List what each one does: takes in fuel, gives out heat, grows, spreads, makes more of itself. See where the lists part."
+  },
+  {
+   "q": "The same reaction makes curd and spoils milk. Is 'harmful' a fact about the reaction, or about the one who is judging?",
+   "kind": "big",
+   "hint": "Ask how the bacteria in the milk would describe the same change, and how the grass that sprouts after a fire would."
+  },
+  {
+   "q": "A candle in a jar goes out while oxygen is still left. So what does 'a fire needs oxygen' really mean?",
+   "kind": "deep",
+   "hint": "Think about how fast the heat must be made, and what a thinner supply of oxygen does to that speed."
+  },
+  {
+   "q": "Coal is sunlight stored by plants over a very long time, and we burn it in a moment. Whose energy are we using?",
+   "kind": "big",
+   "hint": "Trace the energy back step by step, and then forward to those who will breathe the air afterwards."
+  },
+  {
+   "q": "An enzyme lets a reaction happen and comes out unchanged. Is the enzyme part of the reaction or outside it?",
+   "kind": "deep",
+   "hint": "Think of a person who introduces two friends and then leaves. Did that person take part in the friendship?"
+  },
+  {
+   "q": "If the first living cell came from reactions among non-living chemicals, was there one moment when 'not alive' became 'alive'?",
+   "kind": "big",
+   "hint": "Try to say where the line would go. Then ask if the line is in the world or in our words."
+  }
+ ],
+ "story": {
+  "title": "Ten Years of Leaves",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in the Biligiri Rangana Hills of Karnataka. The people are imagined. What is real: Soliga people of these hills used to light small fires in the leaf litter early in the dry season, the practice was stopped by the forest authorities, and scientists and Soliga elders still discuss what that has done to the forest. Leaf litter is also broken down slowly by fungi and other small beings, who respire as they feed.",
+  "text": [
+   "The dry season had come to the Biligiri Rangana Hills. Under the trees the fallen leaves lay ankle-deep, and every step crackled. Kethi, who was ten, walked behind Madamma, an elder of the Soliga people. Madamma had gathered honey and wild gooseberries in this forest for sixty years.",
+   "Near the ridge they met Naveen, a new forest guard from Mysuru. He was clearing dry grass from a long strip of ground.",
+   "'This is a fire line,' he said. 'Fire is the enemy of a forest. I learnt it in training. A fire needs three things together: a fuel, oxygen and heat. I cannot take the oxygen out of the air. So my work is to keep the heat away. No matches, no beedis, no sparks. If no fire ever starts, the forest is safe.'",
+   "Madamma looked down at the leaves. 'You counted three things and gave up on two,' she said. 'The oxygen I cannot remove either. But these leaves are the fuel, and more fall every year. When I was a girl, our people lit small fires in the cool months, early in the morning, when the ground was still damp. The flames stood no higher than my ankle. They went through the leaves and died out. Then in the hot months, a lightning strike or a careless hand found very little to burn.'",
+   "'And now?' asked Kethi.",
+   "'Now no small fires are allowed. So the fuel waits. This is ten years of leaves. One spark in April, and the flames will reach the treetops.'",
+   "Naveen shook his head. 'Small fires kill seedlings too. And the beetles, the lizards, everyone who lives in the litter. People have counted them. And the smoke hurts lungs. Fire is fire.'",
+   "'Some do die,' said Madamma. 'I will not say otherwise. I say the big fire kills more.'",
+   "Kethi listened to them both. They were arguing, and yet they were using the same three things. Naveen guarded against heat. Madamma wanted to remove fuel. 'Neither of you can do anything about the oxygen,' she said.",
+   "Madamma laughed. 'No. And I would not want to. Breathe on your hand.'",
+   "Kethi did. Her breath was hot on her skin.",
+   "'Where does that heat come from?'",
+   "'From the ragi ball I ate this morning?'",
+   "'From the ragi and the oxygen together. Your teacher told you. Inside you, food joins with oxygen, slowly, with no flame.'",
+   "Kethi pushed a stick into the leaves. The top layer was crisp and brown. Lower down, the leaves were dark, damp and crumbling, with white threads running through them. 'These are going too,' she said. 'Without any fire.'",
+   "'The white threads are fungi,' said Naveen, bending to look. 'They feed on the leaves. They take in oxygen as they do it, and give out carbon dioxide, the same as we do.'",
+   "'Slower than you,' said Madamma. 'In these dry hills the leaves fall faster than the fungi can eat.'",
+   "Kethi sat back on her heels. So there were three speeds. The fungi joined the leaves with oxygen over years. Her own body joined ragi with oxygen over hours. A flame would join these leaves with oxygen in minutes. The same leaves, the same oxygen, and at the end the same gas and the same water.",
+   "She said this aloud. Naveen frowned. 'Then which of the three is the harmful one?'",
+   "'That is what I am asking you,' said Madamma. 'The reaction is one. A fire I can step over leaves the big trees standing, and grass comes up green within weeks. A fire taller than a tree leaves black poles. Is it the fire that is harmful, or the size of it? And harmful to whom? Ask the lantana bush. Ask the grass. Ask the beetle.'",
+   "'My officers want the burnt area to be zero,' said Naveen.",
+   "'And the elders before me said that a forest which never burns small will one day burn whole. Maybe they were right for these dry hills and wrong for a wet forest. Somebody should test it. One slope your way, one slope my way, and count the trees for twenty years.'",
+   "Naveen took out his notebook and wrote that down.",
+   "That evening Kethi sat a safe distance from the cooking fire outside Madamma's house. Madamma pulled one stick out, and the flames shrank. She had taken away fuel. Kethi watched the flame bend and stand up again. A second ago it had been wood and air. A second from now it would be gas and water drifting over the roof. Nothing in the flame stayed, and still the flame stayed.",
+   "She breathed onto her hand again and felt the heat. Ragi and air, she thought, meeting slowly. She wondered how different she really was from the fire, and what the fungi under the leaves would say about either of them."
+  ],
+  "epiphany": "Decay, a living body and a flame are one reaction with oxygen at three speeds. The fire triangle gives three ways to act on it, and the question of harm depends on size, place and who is asked.",
+  "ask": [
+   "Naveen and Madamma both used the fire triangle and reached opposite plans. What would you need to measure to find out who is right for these hills?",
+   "Kethi counted three speeds of the same reaction. Where would you put a rusting gate among them?",
+   "Is a small fire that kills some beetles and prevents a large fire useful or harmful? Whose answer should count?"
+  ],
+  "art": [
+   "A girl and an elderly woman walking through ankle-deep dry leaves under tall trees, with a forest guard clearing a strip of grass on a ridge.",
+   "A stick lifting a layer of leaves to show dark crumbling leaves and white fungal threads underneath.",
+   "A girl sitting well back from a small outdoor cooking fire at dusk, breathing onto the back of her hand."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of the 1700s, chemists in Europe held that anything that burns gives out a substance, which Georg Stahl named phlogiston. It was a sensible idea. Flames leap out of wood, and the ash left behind is lighter. One fact would not fit. A metal heated in air turns to a powder that weighs more than the metal did. In about 1771 the Swedish pharmacist Carl Wilhelm Scheele made a new gas in which candles burned brilliantly. In 1774 the English minister Joseph Priestley made the same gas by heating a red powder of mercury with sunlight through a lens. Both men explained it with phlogiston. Priestley described his test to Antoine Lavoisier in Paris. Lavoisier worked with Marie-Anne Paulze Lavoisier, who translated the English papers for him, kept the laboratory records and drew the apparatus. They burned things in sealed vessels on a balance. The total weight never changed, while the substance that burned grew heavier and the air lost exactly that much. Burning was a joining with part of the air. Lavoisier named that part oxygen. Priestley never accepted it.",
+  "who": "Georg Stahl, Carl Wilhelm Scheele, Joseph Priestley, Antoine Lavoisier, Marie-Anne Paulze Lavoisier",
+  "when": "About 1700 to 1789",
+  "wrong_idea": "People held that a burning thing loses a substance called phlogiston. It fitted what they saw, because flames come out of wood and ash is lighter than wood. Weighing metals before and after burning, in sealed vessels, showed that burning takes oxygen in."
+ },
+ "roots": {
+  "context": "We have been learning what burning needs and where the same reaction hides. Now we ask what that reaction tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Browning Slices test, the slice kept away from air stayed pale, and the cold slice browned slowly. The slice needed oxygen and heat, just as a flame does. Your own cells join food with oxygen in the same way, and that keeps you at about 37 degrees Celsius. So a browning slice, a breathing body and a flame are doing one kind of change at three speeds.",
+   "habit": "We keep 'fire' and 'life' in two separate boxes, one for a dangerous thing and one for living beings. We also treat fire as a thing, like a stone. The lesson's science shows one reaction with oxygen running through a flame, a rusting nail, a cut apple and every living cell, and the word we pick depends mostly on the speed.",
+   "evidence": "In the Browning Slices test, the slice under water or wrapped tightly stayed pale, the slice in the fridge browned more slowly, and the open slice at room temperature browned first. Taking away oxygen or heat slowed the slice as it would slow a fire. Your breath on a cold plate shows the water that the same kind of reaction makes inside you."
+  },
+  "three": {
+   "who_am_i": "You take in fuel and oxygen and give out carbon dioxide, water and heat, as a flame does. Like a flame, you keep your shape while the substances in you are replaced. So when you ask who you are, the answer cannot be a fixed lump of matter. You are closer to something that keeps happening.",
+   "what_is_life": "A living cell runs the reaction of burning slowly and in small steps, and steers each step with enzymes. Life does not use a different chemistry from the rest of the world. Life is that same chemistry, held steady and guided from inside.",
+   "what_is_this_world": "Leaves use sunlight to build fuel and oxygen. Fires, fungi and breathing bodies join them again and return carbon dioxide and water to the leaves. The oxygen in your next breath was made by a living being. The world is one circle of reactions, and you are one turn of it."
+  },
+  "thread": "A fire needs fuel, oxygen and heat, and so do you. The oxygen you breathe was made by leaves and by tiny bacteria in the sea. The carbon dioxide you breathe out is built into wood and rice. So the line between your body's chemistry and the world's chemistry is hard to find. This lesson shows that as plain chemistry. Consciousness is the ground in which this whole circle of fuel, air, flame and breath arises. Many scientists do not take that last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita, chapter 15, verse 14",
+    "teaching": "The verse speaks of a fire that dwells in the bodies of breathing beings and, joined with the breath going in and out, digests their food.",
+    "link": "The Gita is teaching about what upholds life, not chemistry. Yet it puts fire and breath together inside the body. Lavoisier and Laplace measured the same pairing in 1783, when they found that an animal's breathing gives heat as burning does."
+   },
+   {
+    "source": "Aggi-Vacchagotta Sutta, Majjhima Nikaya 72",
+    "teaching": "The Buddha asks the wanderer Vaccha where a fire goes when it goes out: east, west, north or south? Vaccha answers that the question does not fit. The fire burned in dependence on its fuel of grass and sticks. When the fuel was used up and no more was given, the fire was simply out.",
+    "link": "This is the fire triangle seen 2,500 years ago. A flame is not a thing that travels somewhere. It is a happening that lasts only while its conditions are together, which is what the lesson found."
+   },
+   {
+    "source": "Heraclitus of Ephesus, fragment 30 in the Diels and Kranz numbering, about 500 BCE",
+    "teaching": "This world, the same for all, was not made by any god or person. It always was, is and will be an ever-living fire, kindling in measures and going out in measures.",
+    "link": "Heraclitus had no chemistry. He chose fire as his picture of a world that keeps its pattern while its substance changes. A flame, a forest and a living body all fit that picture in this lesson."
+   }
+  ],
+  "science": [
+   {
+    "text": "Respiration in living cells and the burning of the same food give the same end substances and the same total energy.",
+    "status": "settled"
+   },
+   {
+    "text": "Life began from reactions among non-living chemicals on the young Earth.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka school of old India, as later writers report its teaching",
+   "view": "Only matter exists. When the elements come together in the form of a body, awareness appears in them, just as the power to make a person drunk appears when certain grains and sugars are left to ferment, though none of them has that power alone. When the body breaks up, awareness ends. Many scientists today hold a similar view: awareness is what certain chemical reactions in brains do, and nothing lies beneath them."
+  },
+  "practice": {
+   "title": "The slow fire",
+   "mins": 3,
+   "say": "Sit comfortably. Hold the back of your hand near your mouth. Breathe in slowly through your nose, and think: oxygen, made by a leaf. Breathe out slowly onto your hand and feel the heat. Think: carbon dioxide, on its way back to a leaf. Do this five times. Then sit quietly for a few breaths and notice that this reaction has been running in you since before you were born, without your having to remember it.",
+   "kid": "Hold your hand near your mouth. Breathe in slowly and think of the leaf that made this oxygen. Breathe out onto your hand and feel the heat. Do it five times. Then sit still and notice that your body does this all by itself."
+  },
+  "ask": [
+   "A flame, a rusting nail and your body all join something with oxygen. What makes you call only one of them alive?",
+   "The oxygen you just breathed was inside a leaf or a tiny sea bacterium before. Where does the world end and where do you begin?",
+   "A fire is 'out' when its conditions part. What would it mean to say where the fire has gone?"
+  ],
+  "art": "A child breathing out towards a leafy branch, with a thin circle of arrows passing through the leaf, the child, a small flame and a rusty nail."
+ },
+ "open_questions": [
+  {
+   "q": "How did the first living cell arise from non-living chemicals?",
+   "why_open": "Experiments make some of life's building blocks easily. Nobody has shown how they joined into a cell that feeds, copies itself and evolves. Deep-sea vents and land pools are the two leading places proposed, and neither has been shown to work all the way."
+  },
+  {
+   "q": "Do small fires lit on purpose help or harm India's dry forests over many years?",
+   "why_open": "The answer needs matched areas compared for decades. Such long comparisons are few in India, forests differ from one another, and the knowledge of people who live in forests has only recently been studied seriously."
+  },
+  {
+   "q": "What exactly happens, step by step, inside a sooty flame?",
+   "why_open": "A candle flame involves hundreds of short-lived fragments and steps. How the first specks of soot form from gas is still studied with lasers and computer models, and the models do not yet agree."
+  },
+  {
+   "q": "What is energy?",
+   "why_open": "Physicists can calculate energy and it is always conserved. No one can say what it is beyond the number, and Richard Feynman wrote that physics has no knowledge of this."
+  },
+  {
+   "q": "Can people build a catalyst that makes fuel from sunlight, water and carbon dioxide as well as a leaf does?",
+   "why_open": "Leaves do it at ordinary temperature with common elements. Laboratory versions exist but are slow, costly or short-lived. How the leaf's own water-splitting enzyme works in every detail is still being studied."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy: oneness, many views, India first, no age-gating, living beings are never 'it'."
+  ],
+  "science": [
+   "Antoine Lavoisier, Traité élémentaire de chimie (1789), on burning as combination with oxygen.",
+   "Antoine Lavoisier and Pierre-Simon Laplace, Mémoire sur la chaleur (1783), on respiration as slow combustion.",
+   "R. Balasubramaniam, 'On the corrosion resistance of the Delhi iron pillar', Corrosion Science (2000).",
+   "Stanley Miller, 'A production of amino acids under possible primitive Earth conditions', Science (1953).",
+   "Eunice Foote, 'Circumstances affecting the heat of the sun's rays', American Journal of Science and Arts (1856).",
+   "Scripps Institution of Oceanography, the Keeling Curve of carbon dioxide at Mauna Loa.",
+   "World Health Organization, fact sheet on household air pollution.",
+   "Richard Feynman, The Feynman Lectures on Physics, volume 1, chapter 4.",
+   "National Fire Protection Association, material on the fire triangle and fire tetrahedron.",
+   "Studies of Soliga fire practice in the Biligiri Rangaswamy Temple reserve by researchers at ATREE, Bengaluru."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. The main investigation uses no flame: it is a slow reaction with oxygen (browning of cut apple, potato, brinjal or banana slices) tested against the three needs. One slice open on a plate, one under water or tightly wrapped (oxygen removed), one in the fridge (heat lowered), one dipped in lemon juice (enzyme slowed). Check at 20, 40 and 60 minutes. Apples differ by variety, so the backup is brinjal or potato, which brown reliably. Every flame demonstration named in the cards is marked as a grown-up's job and none is needed for the spine. The kitchen-science Class 4 lesson may already use apple browning: a reviewer should check and, if so, keep this test but point to that lesson in one line. Emergency number is given as 112 first.",
+  "main_investigation": "Browning Slices: which of oxygen and heat does a cut slice need to turn brown?",
+  "verify": [
+   "Dry air: about 78% nitrogen, 21% oxygen, about 1% other gases.",
+   "A candle in a sealed jar goes out with about 15 to 17% oxygen left.",
+   "Ignition temperatures: paper a little over 200 °C, dry wood about 300 °C, LPG above 400 °C, white phosphorus about 30 °C.",
+   "Vinegar and baking soda reaction cools the cup (endothermic).",
+   "Carbon monoxide binds haemoglobin about 200 times more strongly than oxygen.",
+   "Fire tetrahedron adopted from about the 1960s.",
+   "Hand-warmers reach about 50 °C by rusting iron powder.",
+   "Delhi iron pillar: about 1,600 years old, about 7 m tall, R. Balasubramaniam 2000, phosphorus-rich protective film.",
+   "Lavoisier and Laplace guinea pig ice calorimeter, about 1783.",
+   "Kamala Sohonie: first Indian woman with a science PhD (Cambridge, 1939), found cytochrome c in potato tissue.",
+   "Bhagavad Gita 15.14 wording (Vaishvanara fire digesting food with prana and apana).",
+   "Vaisheshika (pilupaka) versus Nyaya (pitharapaka) debate on the baked pot.",
+   "Exhaled air about 4% carbon dioxide. Resting person about 100 watts.",
+   "Berzelius named catalysis in 1835.",
+   "Great Oxidation about 2.4 billion years ago. Coal forests about 300 million years ago.",
+   "Asima Chatterjee: first woman DSc from an Indian university, 1944, anti-epileptic and anti-malarial drugs.",
+   "WHO figure of millions of deaths a year from household air pollution.",
+   "Supreme Court of India order on industries near the Taj Mahal, 1990s (M. C. Mehta case, 1996).",
+   "Soliga litter fires, the ban, and reported spread of lantana afterwards. Aboriginal cultural burning now used with fire services.",
+   "Scheele made oxygen about 1771, Priestley 1774. Marie-Anne Paulze Lavoisier's role as translator, record keeper and illustrator.",
+   "Keeling: about 315 ppm in 1958, above 420 ppm now. Eunice Foote 1856.",
+   "Low-oxygen fire prevention rooms at about 15% oxygen.",
+   "Rust occupies several times the volume of the iron.",
+   "Gilbert Lewis 1916 shared electron pair.",
+   "Miller and Urey 1952. Darwin's 'warm little pond' letter 1871. Vent hypothesis authors and pool hypothesis authors.",
+   "Heraclitus fragment B30. Majjhima Nikaya 72 summary. Empedocles about 450 BCE.",
+   "Charvaka fermentation analogy as reported in the Sarvadarshanasamgraha.",
+   "Flames in microgravity are dim blue spheres."
+  ],
+  "flashcard_words": [
+   "chemical reaction", "burning (combustion)", "fuel", "oxygen", "nitrogen", "carbon dioxide", "fire triangle", "ignition temperature", "exothermic", "endothermic", "chain reaction", "molecule", "atom", "electron", "fire tetrahedron", "complete burning", "incomplete burning", "soot", "carbon monoxide", "rate of reaction", "surface", "rusting", "oxidation", "respiration", "cell", "enzyme", "catalyst", "photosynthesis", "fermentation", "acid", "alkali", "acid rain", "rancid", "ozone", "flame", "plasma", "energy", "amino acid", "phlogiston", "leaf litter", "fungi"
+  ]
+ }
+}

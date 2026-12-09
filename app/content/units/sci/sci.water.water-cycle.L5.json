@@ -1,0 +1,692 @@
+{
+ "id": "sci.water.water-cycle.L5",
+ "title": "The water cycle: how water moves through sea, sky, ground, ice and living bodies, and reshapes the land",
+ "level": 5,
+ "summary": {
+  "text": "The air holds only enough water for about ten days of the world's rain. Yet rain has fallen for billions of years, and the rivers have not run dry or the seas run over. In this lesson you test how fast water leaves through the leaves of a plant, compared with open water. Then you follow water through each of its stores, work out how long it stays in each, and see how moving water carves and builds the land.",
+  "art": "A ring of arrows joining a sea, a cloud, a forested hill, a spring, a river and a child drinking from a tumbler, with small labels for days and years on the arrows."
+ },
+ "intro": {
+  "hook": "Breathe out onto a cold steel plate. A grey patch of tiny drops appears. A minute ago that water was inside you. Where was it last week, and where will it be next week?",
+  "text": "The water in your breath came from what you drank and ate. Before that it was in a tap, a tank, a river, a cloud and a sea. It will not stay in the room for long. Water is always on its way from one place to another, and you are one of the places it passes through. Today you will measure one of those passages, and then map the rest.",
+  "art": "A child breathing onto a steel plate, with a faint dotted trail leading back from the plate to a tumbler, a tap, a river and a cloud."
+ },
+ "outcomes": [
+  "I can name the stores that hold the Earth's water and the four main steps that move water between them: evaporation, condensation, precipitation and collection.",
+  "I can work out how long water stays in a store by dividing the size of the store by the flow through it.",
+  "I can explain how the Sun and gravity drive the cycle, and what part heat plays.",
+  "I can explain how plants and other living beings move water, and test this with a leafy sprig.",
+  "I can say where rain goes when it lands, and write a water budget for a place.",
+  "I can explain how water breaks, dissolves, carries and lays down rock and soil.",
+  "I can describe how people have changed the water cycle.",
+  "I can give one question about the Earth's water that scientists have not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "The water cycle is water moving between stores, by four main steps",
+   "status": "defined",
+   "definition": "A store is a place where water stays for a time, such as the sea, the air, ice, the ground, rivers and living bodies. The water cycle is the movement of water between these stores.",
+   "description": "The Earth's water sits in a few great stores. Four steps move it between them. Evaporation is liquid water turning into a gas, called water vapour, and entering the air. Condensation is that vapour turning back into tiny liquid drops, which we see as cloud. Precipitation is water falling from the sky as rain, snow or hail. Collection is fallen water gathering again in rivers, lakes, the ground, ice and the sea. The same water goes round and round. The amount on the Earth hardly changes from one year to the next.",
+   "examples": [
+    "A wet towel on a line dries by evaporation.",
+    "Drops on the outside of a cold bottle form by condensation.",
+    "A puddle after rain is a small, short collection."
+   ],
+   "one_view": "The four steps are observed everywhere and are not in dispute. The cards that follow show that real water takes many more paths than a simple ring.",
+   "art": "Six labelled boxes for sea, air, ice, ground, rivers and lakes, and living bodies, joined by arrows named evaporation, condensation, precipitation and collection.",
+   "context": "This card names the stores and the four steps, so the later cards can put numbers on them."
+  },
+  {
+   "concept": "The air is a very small store, yet all rain passes through it",
+   "status": "defined",
+   "definition": "At any moment the air holds about one part in a hundred thousand of the Earth's water.",
+   "description": "Of every 100 litres of water on the Earth, about 97 are in the sea. Most of the rest is ice and water under the ground. The air holds far less than any of these. If all the water vapour and cloud in the sky fell at once, it would cover the Earth to a depth of only about 25 millimetres. That is one heavy shower. Yet in a year about a metre of rain falls, averaged over the globe. So the air must be emptied and refilled about forty times each year. A small store with a large flow through it changes quickly.",
+   "examples": [
+    "A railway platform holds few people at any moment, but thousands pass over it in a day. The air is the platform of the water cycle.",
+    "Scientists measure large amounts of water in cubic kilometres. One cubic kilometre is a cube one kilometre long, wide and high. It holds a million million litres.",
+    "The air holds about 13,000 cubic kilometres of water. The sea holds about 1,340 million."
+   ],
+   "one_view": "These amounts come from many decades of weather balloon and satellite measurements, and estimates from different teams agree closely.",
+   "art": "A globe wrapped in a thin blue band labelled '25 millimetres', beside a rain gauge showing one metre for a year.",
+   "context": "This card separates how much a store holds from how much flows through it, which the next card turns into a sum."
+  },
+  {
+   "concept": "How long water stays in a store: divide the store by the flow",
+   "status": "defined",
+   "definition": "Residence time is the average time that water spends in a store. It is the amount in the store divided by the amount that flows through it each year.",
+   "description": "A bucket holds 10 litres, and a tap fills it at 2 litres a minute while a hole lets 2 litres a minute out. Each litre stays about 5 minutes, because 10 divided by 2 is 5. The same sum works for the Earth. The air holds about 13,000 cubic kilometres, and about 480,000 pass through in a year. 13,000 divided by 480,000 is about one thirty-seventh of a year, or about ten days. The sea is a huge store with the same flow going out. Water stays in the sea for about 3,000 years on average. So the cycle is many cycles, some fast and some very slow.",
+   "examples": [
+    "Water vapour in the air: about 10 days.",
+    "Water in a river: a few weeks.",
+    "Water in the soil near the surface: one or two months.",
+    "Water in a large lake: years to hundreds of years.",
+    "Water deep under the ground: hundreds to many thousands of years.",
+    "Ice deep in Antarctica: more than 800,000 years."
+   ],
+   "one_view": "Residence time is a definition and a sum. The numbers are averages, and single molecules may stay much less or much longer.",
+   "art": "A bucket with a tap above and a hole below, labelled 10 litres and 2 litres a minute, beside a bar chart of residence times from days to hundreds of thousands of years.",
+   "context": "This card gives the main tool of this lesson: a sum that says how long water stays in each store."
+  },
+  {
+   "concept": "The Sun lifts about 480,000 cubic kilometres of water a year, and most of it from the sea",
+   "status": "defined",
+   "definition": "Evaporation needs heat. Almost all the heat that drives the water cycle comes from sunlight.",
+   "description": "Something must lift all this water against gravity. The Sun does it. Sunlight heats the surface of the sea and the land. Some water molecules at the surface gain enough energy to break free and join the air as vapour. About half of the sunlight that the Earth's surface takes in is used up this way. Each year about 480,000 cubic kilometres of water evaporate. About 85 parts in every 100 rise from the sea, because the sea covers most of the Earth. The salt stays behind, so what rises is fresh water.",
+   "examples": [
+    "The Arabian Sea and the Bay of Bengal are among the hot seas that feed India's rain.",
+    "In salt pans at Thoothukudi in Tamil Nadu and at Kutch in Gujarat, sea water is left in shallow beds. The Sun removes the water and the salt is raked up.",
+    "480,000 cubic kilometres would fill a lake the size of India to a depth of about 150 metres."
+   ],
+   "one_view": "The amounts are measured from satellites and ocean buoys, and the Sun's role is not disputed. The word 'energy' is used here in its working sense, and physics has no final account of what energy is.",
+   "art": "Sun rays striking a wide sea with thin arrows of vapour rising, and salt crystals drawn left behind in a shallow pan at the shore.",
+   "context": "This card names the engine of the cycle and gives the size of the yearly lift."
+  },
+  {
+   "concept": "Water vapour carries heat up into the sky and gives it back when it condenses",
+   "status": "defined",
+   "definition": "Water takes in heat when it evaporates. It gives out the same heat when it condenses.",
+   "description": "The heat used to evaporate water does not vanish. The vapour carries it, hidden, wherever the wind takes it. When the vapour condenses into cloud drops, that heat is released into the surrounding air, high above the ground. So the water cycle is also a heat cycle. It moves heat from the sea surface to the upper air, and from the hot belt near the Equator towards the cold poles. The released heat makes the air inside a cloud lighter, so it rises faster and draws in more damp air. This is what powers a thunderstorm and a cyclone.",
+   "examples": [
+    "Sweat cools you because it takes heat from your skin as it evaporates.",
+    "A cyclone over the Bay of Bengal weakens quickly once it moves over land, because its supply of vapour from the hot sea is cut off.",
+    "Without this lifting of heat by water, the ground in the hot belt would be far hotter than it is."
+   ],
+   "one_view": "The heat taken in and given out is measured exactly, and its role in storms is agreed.",
+   "art": "A drop on the sea taking in a red arrow of heat as it rises as vapour, and giving out the same red arrow inside a cloud high above.",
+   "context": "This card shows that moving water also moves heat, which is why the cycle shapes the weather."
+  },
+  {
+   "concept": "The sea loses more water to the air than it gets back as rain, and the land gets the difference",
+   "status": "defined",
+   "definition": "Each year the wind carries about 40,000 cubic kilometres of water from over the sea to over the land. The same amount flows back to the sea in rivers and under the ground.",
+   "description": "Now follow the vapour to where it falls. Rain falls where air rises and cools, and most of it falls back on the sea. But the numbers do not match. About 410 thousand cubic kilometres evaporate from the sea each year, and about 370 thousand fall on it. The missing 40 thousand are blown over the land. On land about 110 thousand fall, and only about 70 thousand evaporate. The extra 40 thousand run back to the sea as rivers and as water seeping under the ground. The two gaps are equal. That is why the sea neither empties nor overflows.",
+   "examples": [
+    "410 minus 370 is 40. 110 minus 70 is 40. The books balance.",
+    "All the world's rivers together carry about 40,000 cubic kilometres a year. The Amazon alone carries about one-sixth of that.",
+    "In an Indian monsoon, the wind brings sea water vapour hundreds of kilometres inland in a day or two."
+   ],
+   "one_view": "Different research teams give totals that differ by a few per cent. All agree that the transfer from sea to land equals the return flow.",
+   "art": "A balance sheet drawn as two columns, sea and land, with evaporation arrows up, rain arrows down, one arrow of 40 blowing from sea to land and one river arrow of 40 flowing back.",
+   "context": "This card balances the Earth's water accounts and shows that rivers exist because of one small difference."
+  },
+  {
+   "concept": "Plants lift water from the soil into the air through their leaves",
+   "status": "debated",
+   "definition": "Transpiration is the loss of water vapour from a plant, mostly through tiny pores in the leaves called stomata.",
+   "description": "The land's 70 thousand cubic kilometres do not all rise from wet soil and lakes. Much of it passes through plants. Roots take in water from the soil. The water rises through the stem and leaves as vapour through tiny pores, called stomata, on the leaves. A plant opens these pores to take in air for making food, and closes them when the soil dries. So each plant controls how much water they let go. A large tree can give off more than 100 litres on a hot day. A forest sends up a steady stream of vapour from soil too deep for the Sun to dry.",
+   "examples": [
+    "Tie a clear plastic bag round a leafy twig of a potted plant in bright light. Within a few hours the inside of the bag is misted with drops.",
+    "A leaf may carry thousands of stomata on each square centimetre, mostly on its underside.",
+    "On a hot afternoon many plants close their pores for a while, which saves water and slows their food-making."
+   ],
+   "perspectives": [
+    {
+     "who": "Scott Jasechko and colleagues, in 2013",
+     "explanation": "By measuring heavy and light forms of water in large lakes, they worked out that plants carry 80 to 90 parts in every 100 of the water that leaves the land for the air."
+    },
+    {
+     "who": "Miriam Coenders-Gerrits and colleagues, in 2014",
+     "explanation": "They argued that the method counted too little of the water that evaporates from wet leaves and soil. Their range for the plants' share was about 35 to 80 parts in 100. Later reviews settled near 60, with wide uncertainty."
+    }
+   ],
+   "art": "A tree cut away to show a blue line from roots to leaves, and a magnified leaf underside with open pores releasing vapour.",
+   "context": "This card adds living beings to the cycle as movers of water, and shows that their exact share is still argued over."
+  },
+  {
+   "concept": "Much of the rain over land is water that already fell on land and rose again",
+   "status": "defined",
+   "definition": "Moisture recycling is rain that forms from water evaporated from land or given off by plants, and not directly from the sea.",
+   "description": "If plants send so much water up, some of it must come down again as rain. It does. Averaged over the world, about 40 parts in every 100 of the rain on land came from land. Far from the coast the share is higher. Over the Amazon forest, water that blows in from the Atlantic falls as rain, is lifted by trees, and falls again, five or six times before it reaches the Andes mountains. In South India, one study found that vapour from the forests of the Western Ghats supplies a quarter or more of the rain over Tamil Nadu in the late monsoon months.",
+   "examples": [
+    "Brazilian scientists call the stream of vapour that the Amazon forest sends towards the south of the continent a 'flying river'.",
+    "When a large forest is cut, places downwind can get less rain, even hundreds of kilometres away."
+   ],
+   "perspectives": [
+    {
+     "who": "Eneas Salati in Brazil in 1979, and Ruud van der Ent in the Netherlands in 2010",
+     "explanation": "Salati showed by measurement that about half the Amazon's rain is recycled by the forest. Van der Ent mapped recycling for the whole world."
+    },
+    {
+     "who": "Anastassia Makarieva and Victor Gorshkov, physicists in Russia, from 2007",
+     "explanation": "They go further. They argue that vapour condensing over a forest lowers the air pressure there, and that this draws damp sea wind inland. In their view forests help to make the wind that waters them. Most weather scientists think the effect is too small, and the question is still being argued in journals."
+    }
+   ],
+   "art": "A long forest seen from the side with rain falling, vapour rising and rain falling again in a chain of loops moving inland from the sea.",
+   "context": "This card follows the plants' vapour back down, and shows that forests feed rain to places far away."
+  },
+  {
+   "concept": "Rain that lands has four paths, and they must add up",
+   "status": "defined",
+   "definition": "A water budget is a sum for one place: the rain that falls equals the water that runs off, plus the water that returns to the air, plus the change in the water stored there.",
+   "description": "Collection is not one thing. A raindrop that lands can run over the surface to a stream. It can soak into the soil, which is called infiltration. From the soil it can be taken up by roots, or evaporate, or sink deeper to join the water under the ground. Nothing else can happen to it. So for any piece of land, the paths must add up to the rain. India gets about 1,170 millimetres of rain a year on average. About three-quarters of it falls in the four months from June to September. So how much soaks in, and how much is stored, decides the water of the other eight months.",
+   "examples": [
+    "On a tarred road nearly all the rain runs off within minutes. Under a forest most of it soaks in.",
+    "If 1,000 millimetres fall on a field, 300 run off and 600 go back to the air, then 100 must have gone into storage in the ground.",
+    "Kautilya's Arthashastra, written about 2,000 years ago, tells the keeper of the state storehouse to measure rain in a bowl kept for the purpose."
+   ],
+   "one_view": "The budget is a matter of counting, since water is not made or destroyed in these steps. Measuring each part for a real place is hard, and that is where the uncertainty lies.",
+   "art": "A raindrop above a hillside with four arrows: over the surface to a stream, into the soil, up a root, and down to deeper ground, with a sum written beside them.",
+   "context": "This card opens up the word 'collection' and gives the sum that every water planner uses."
+  },
+  {
+   "concept": "Groundwater: the slow river under our feet",
+   "status": "defined",
+   "definition": "Groundwater is water that fills the gaps between grains of soil and the cracks in rock. The water table is the level below which the ground is full of water. A layer of rock or sand that holds and passes water is called an aquifer.",
+   "description": "Water that sinks deep does not form underground lakes. It fills the small gaps in sand and the cracks in rock, like water in a sponge. It moves sideways, slowly, towards lower ground. Its speed is often a few centimetres to a few metres a day, and much less in tight rock. Where the water table meets the surface, water comes out as a spring or seeps into a river bed. This is why many rivers keep flowing months after the last rain. A well is a hole dug down past the water table. Pump faster than rain refills the gaps, and the water table falls.",
+   "examples": [
+    "India pumps more groundwater than any other country, about a quarter of all that the world pumps.",
+    "In 2009 Matthew Rodell and colleagues used a pair of satellites that sense the pull of gravity to weigh the ground from space. They found North-west India losing groundwater year after year.",
+    "Some deep groundwater under Gujarat and Rajasthan fell as rain thousands of years ago."
+   ],
+   "perspectives": [
+    {
+     "who": "Varahamihira, in the chapter on finding water underground in the Brihat Samhita, about the 6th century CE",
+     "explanation": "He lists surface signs of hidden water, such as certain trees, termite mounds and the colour of soil, with the depth to dig near each. Some Indian water scientists have tested these signs in the field and report that several of them do point to shallow water."
+    },
+    {
+     "who": "Hydrogeologists, the scientists of groundwater, today",
+     "explanation": "They map groundwater with drilling records, electric currents sent through the ground, and satellites. They treat plant and termite signs as useful hints for shallow water that cannot replace measurement."
+    }
+   ],
+   "art": "A cut through a hillside showing soil grains with water in the gaps, a dotted water table line, a well reaching below it and a spring where the line meets the slope.",
+   "context": "This card follows water underground, the store that feeds wells and keeps rivers running in dry months."
+  },
+  {
+   "concept": "Ice is the store that holds water for seasons, centuries and longer",
+   "status": "defined",
+   "definition": "A glacier is a large body of ice, built from many years of snow, that flows slowly downhill under its own weight.",
+   "description": "Snow that falls on high mountains may not melt that year. Buried by later snow, it is pressed into ice. The ice creeps downhill as a glacier, often by a few centimetres to a metre a day. At the lower end it melts and feeds a river. So a glacier is a slow store that takes in winter snow and pays out summer water. The Ganga, the Indus and the Brahmaputra all get part of their summer flow from Himalayan snow and ice. About two-thirds of the Earth's fresh water is held as ice, mostly in Antarctica and Greenland.",
+   "examples": [
+    "The Ganga's main source stream, the Bhagirathi, flows out from under the Gangotri glacier in Uttarakhand. The end of the glacier has been moving back for more than a century.",
+    "Bubbles of old air trapped in Antarctic ice let scientists measure the air of more than 800,000 years ago.",
+    "If all the ice on land melted, the sea would rise by more than 60 metres."
+   ],
+   "one_view": "The amounts of ice and the shrinking of most glaciers are measured by satellites and field teams, and are agreed.",
+   "art": "A glacier running down a mountain valley with snow falling on its top end, meltwater streaming from its lower end, and a year scale along its length.",
+   "context": "This card adds the slowest surface store, and shows how it evens out the flow of India's northern rivers."
+  },
+  {
+   "concept": "Living bodies are stores and paths of the water cycle",
+   "status": "defined",
+   "definition": "Every living being takes water in and gives water out. The water in a body is part of the Earth's water, on its way through.",
+   "description": "Diagrams of the water cycle show sea, cloud, mountain and river. They rarely show the living. Yet you are about 60 per cent water, and a tree or a fish is more than half water. Each day about two and a half litres pass through an adult person. Water comes in as drink and food. It leaves in urine, sweat and breath. You breathe out about a third of a litre of water every day as vapour. Within a few weeks most of the water in your body has been replaced. Soil animals matter too. The burrows of earthworms and termites let rain soak in.",
+   "examples": [
+    "In dry seasons, elephants dig into sandy river beds with their feet and trunks to reach water below. Many other animals then drink from those holes.",
+    "A camel can drink more than 100 litres at one time after days without water.",
+    "The mist on a cold window inside a crowded bus is water from the passengers' breath."
+   ],
+   "perspectives": [
+    {
+     "who": "Benjamin Abbott and colleagues, in a 2019 study of 464 water cycle diagrams from many countries",
+     "explanation": "They found that about 85 in every 100 diagrams showed no people at all, though people now move a large share of the world's river water. They argued that a diagram shapes what we think is part of the cycle."
+    }
+   ],
+   "art": "A child, an elephant, a tree and an earthworm, each with a small blue arrow going in and another coming out, all joined to a larger ring of arrows through sea and sky.",
+   "context": "This card puts living beings, the reader included, inside the water cycle."
+  },
+  {
+   "concept": "Is today's water the same water that dinosaurs drank? Mostly, but molecules are also broken and remade",
+   "status": "defined",
+   "definition": "The atoms in the Earth's water are very old. The molecules are not all as old, because living beings split water molecules and build new ones.",
+   "description": "People often say that we drink the same water the dinosaurs drank. The atoms are the same. But a water molecule does not last for ever. A green plant making food splits water molecules apart. The plant keeps the hydrogen and lets the oxygen go into the air. And each living being who uses food and oxygen for energy joins hydrogen to oxygen and makes new water. Your own body makes about 300 millilitres of new water a day. One estimate says that plants and other green beings split an amount equal to all the Earth's water about every two million years.",
+   "examples": [
+    "The oxygen you breathe in was once part of water molecules that a plant or a tiny green sea being split.",
+    "The kangaroo rats of North American deserts may never drink. They live largely on the water their bodies make from dry seeds.",
+    "Burning also makes water. A cold steel plate held for a moment in the gases above a gas stove, by a grown-up, mists over."
+   ],
+   "perspectives": [
+    {
+     "who": "Popular science books and many classroom posters",
+     "explanation": "The same water has cycled unchanged since the Earth was young. This is nearly right for the atoms and is a good way to feel how old water is."
+    },
+    {
+     "who": "Biochemists, who study the chemistry of living beings",
+     "explanation": "Water is one of the things that life takes apart and puts together. The water cycle and the cycle of life's chemistry are joined, and a molecule may be younger than the atoms in it."
+    }
+   ],
+   "art": "A leaf splitting a water molecule into a hydrogen pair and an oxygen atom, and beside it a small animal with a new water molecule forming inside from hydrogen and oxygen.",
+   "context": "This card questions a popular saying and shows that the water cycle is tied to the chemistry of life."
+  },
+  {
+   "concept": "Scientists follow water by its heavy and light molecules",
+   "status": "defined",
+   "definition": "A small share of water molecules contain a heavier kind of hydrogen or oxygen atom. The share differs from place to place, and works as a label on the water.",
+   "description": "How can anyone know where a raindrop came from, or how old a well's water is? Not all water molecules weigh the same. A few in every thousand carry a heavier atom. Light molecules evaporate a little more easily. Heavy ones condense and fall a little sooner. So rain near the coast is 'heavier' than rain far inland or high on a mountain. By measuring the share, scientists can tell where the water in a river, a tree or a cloud began its journey. Other labels work as clocks. Some atoms slowly change with age, and so tell how long ago the water last touched the air.",
+   "examples": [
+    "Layers of Antarctic ice with lighter water mark colder times, so ice cores are a record of past temperature.",
+    "Laboratories in Ahmedabad and Roorkee use these labels to find where India's rain and groundwater come from.",
+    "Atom bomb tests in the 1950s and 1960s put a marker into the world's rain. Groundwater without that marker fell as rain before the tests."
+   ],
+   "one_view": "The method was worked out by Willi Dansgaard and others in the 1950s and 1960s. It is used worldwide and is not in dispute.",
+   "art": "A cloud moving inland dropping rain, with the first raindrops drawn slightly larger and labelled 'heavier' and the last ones over a mountain labelled 'lighter'.",
+   "context": "This card explains how the claims in the earlier cards can be checked: water carries labels."
+  },
+  {
+   "concept": "Water breaks rock by freezing in cracks and by slowly dissolving it",
+   "status": "defined",
+   "definition": "Weathering is the breaking down of rock where it stands. Water does this by swelling as it freezes in cracks, and by dissolving some kinds of rock.",
+   "description": "On its way round the cycle, water changes the land it touches. The first change happens without the rock moving at all. In cold mountains, water freezes in cracks, swells and splits the rock. Everywhere, rain picks up a gas called carbon dioxide from the air and soil, which makes it a very weak acid. Over thousands of years this acid dissolves limestone, a rock made mostly of old shells. The water carries the dissolved rock away and leaves holes. The holes grow into caves. Where water drips inside a cave and evaporates, the dissolved rock is left behind, a little at a time, as stone icicles.",
+   "examples": [
+    "The Borra Caves near the Araku Valley in Andhra Pradesh and the Belum Caves in the same state were hollowed out of limestone by water.",
+    "Meghalaya has India's longest caves, some more than 30 kilometres long.",
+    "A stone icicle usually grows by less than a millimetre a year. Its layers record wet and dry times. One from Mawmluh Cave in Meghalaya recorded a long drought about 4,200 years ago, and geologists named the latest age of the Earth's history 'Meghalayan' after it."
+   ],
+   "one_view": "Both kinds of weathering are observed and measured, and geologists agree on them.",
+   "art": "A limestone hill cut open to show rain soaking down, a cave with dripping water and stone icicles, and a magnified crack with ice wedging rock apart.",
+   "context": "This card begins the second half of the lesson: what moving water does to the land."
+  },
+  {
+   "concept": "Moving water carries the land to the sea and builds new land there",
+   "status": "defined",
+   "definition": "Erosion is the carrying away of soil and broken rock. Deposition is the laying down of that material where the water slows.",
+   "description": "Once rock is broken, moving water lifts and carries the pieces. Even one raindrop, striking bare soil, throws grains tens of centimetres. Streams roll pebbles and carry silt, and the faster the flow, the larger the pieces it can move. Where the water slows, it drops its load: first pebbles, then sand, then fine mud. Over time a river cuts valleys in the hills and spreads flat, rich plains lower down. At the sea it builds a delta of new land. Rivers are the link between the two halves of this lesson. They return the water to the sea, and they take the mountains with them.",
+   "examples": [
+    "The Ganga and the Brahmaputra together carry about a thousand million tonnes of mud and sand to the Bay of Bengal each year.",
+    "That mud has built the Bengal delta, home to the Sundarbans. Under the sea it has built a fan of sediment about 3,000 kilometres long.",
+    "The Kaveri delta around Thanjavur is made of soil that the river carried down from the hills of Karnataka and Tamil Nadu.",
+    "The Himalaya rise by a few millimetres a year, and rain, rivers and ice wear them down at a rate of the same order."
+   ],
+   "one_view": "Erosion and deposition are measured directly in rivers, and geologists agree on how they work. The lesson on rivers follows one river's work in detail.",
+   "art": "A river running from steep hills to a flat delta, with large stones drawn in the upper course, sand in the middle and fine mud at the sea, and a brown plume spreading under the water.",
+   "context": "This card shows water moving the broken rock, and joins the water cycle to the slow making of plains and deltas."
+  },
+  {
+   "concept": "Ice and waves shape land too",
+   "status": "defined",
+   "definition": "A glacier scrapes and widens its valley as it flows. Sea waves cut cliffs in some places and build beaches in others.",
+   "description": "Water shapes land in its solid form and in the sea as well. A glacier carries rocks frozen into its base, and drags them over the valley floor like the teeth of a file. A river cuts a narrow valley shaped like the letter V. A glacier leaves a wide one shaped like the letter U, with heaps of dropped stones where the ice ended. At the coast, waves strike all day and all night. They undercut cliffs, grind rock to sand, and move the sand along the shore. A beach is sand that is always arriving at one end and leaving at the other.",
+   "examples": [
+    "Many high valleys of Ladakh, Himachal Pradesh and Sikkim have the wide U shape left by glaciers that were once much longer.",
+    "At Varkala in Kerala, the sea is cutting back a line of red cliffs.",
+    "When Chennai's harbour walls were built in the late 1800s, they blocked the sand that drifts north along the coast. Sand piled up on the south side and made the wide Marina Beach. The coast north of the harbour began to wash away."
+   ],
+   "one_view": "The work of glaciers and waves is observed and measured. The Chennai case is a well-documented result of harbour building.",
+   "art": "Two valleys side by side, one V-shaped with a river and one U-shaped with a glacier, and a coast with a harbour wall, a wide beach on one side and a worn shore on the other.",
+   "context": "This card completes the shaping of land with the two forms of water the last card left out."
+  },
+  {
+   "concept": "People now move a large share of the Earth's fresh water",
+   "status": "defined",
+   "definition": "People change the water cycle by storing river water behind dams, pumping groundwater, watering crops, cutting forests and covering soil with roads and buildings.",
+   "description": "For most of history people took a small sip from the cycle. That has changed. India alone has more than 5,000 large dams, which hold back monsoon water for the dry months. Pumps lift groundwater that took centuries to gather. Water spread on fields evaporates and comes down as rain somewhere else. Roads and roofs send rain straight to drains and stop it soaking in. People have also built with the cycle. For over a thousand years, the linked tanks of Tamil Nadu and Karnataka have caught monsoon run-off and let it sink in slowly. Each of these changes moves water from one store or path to another.",
+   "examples": [
+    "In Alwar district of Rajasthan, villagers working with Rajendra Singh's group built thousands of small earth dams called johads from the 1980s. Wells refilled, and the Arvari river, which had run only in the rains, began to flow all year.",
+    "So much groundwater has been pumped worldwide that it has added measurably to the rise of the sea.",
+    "A city of roofs and tar can flood after a rain that a forest would have soaked up."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers who design large dams",
+     "explanation": "India's rain comes in four months. Large stores are needed to carry water to the other eight, to water crops, to supply cities and to make electricity."
+    },
+    {
+     "who": "Medha Patkar and the Narmada Bachao Andolan, from 1985",
+     "explanation": "Large dams drown forests and villages and move the costs onto the people who lived there, many of them Adivasi families. They argue that many small local stores can hold the same water with less harm."
+    }
+   ],
+   "art": "A landscape with a large dam, a pump at a well, a watered field, a city of roofs with drains, and a chain of small tanks, each with an arrow showing which path of the cycle it changes.",
+   "context": "This card brings people into the cycle as one of its large movers, with the disagreement about how to do it well."
+  },
+  {
+   "concept": "Old texts in India, China and West Asia described the circle of water long before it was measured",
+   "status": "defined",
+   "definition": "Several ancient writers stated that clouds take water from the sea and return it as rain, and that rivers return it to the sea.",
+   "description": "The idea of a water cycle is much older than the measurements. The Chandogya Upanishad says that rivers flow to the sea, and go 'from sea to sea'. The Tamil poet Thiruvalluvar wrote that even the wide sea would shrink if the cloud did not give back what it drew up. In China, the scholar Wang Chong wrote in the 1st century CE that rain is not made in the heavens. It rises from the ground as vapour, gathers as cloud on the mountains and falls. In Greece, by contrast, most thinkers taught that rivers were fed by sea water rising through channels inside the Earth.",
+   "examples": [
+    "The Hebrew book of Ecclesiastes says that all rivers run into the sea, yet the sea is not full, and that the rivers return to the place they came from.",
+    "The Greek view lasted in Europe until the 1600s, because rain seemed far too little to fill a great river."
+   ],
+   "perspectives": [
+    {
+     "who": "Thiruvalluvar, Thirukkural, chapter 2, kural 17",
+     "explanation": "The sea's own wealth depends on the cloud that takes from it and gives back. The verse states both the lifting and the return."
+    },
+    {
+     "who": "Wang Chong, in the Lunheng, about 80 CE",
+     "explanation": "Clouds and rain are one substance. Vapour rises from the earth, and the mountains gather it. He argued against the belief of his day that rain was sent down from above."
+    },
+    {
+     "who": "Aristotle, in the Meteorologica, 4th century BCE, and European scholars for about two thousand years after",
+     "explanation": "Aristotle accepted that the Sun lifts water and that it falls as rain. But he held that rain was not enough for rivers, and that most river water forms from air turning to water in cold caverns inside mountains."
+    }
+   ],
+   "art": "Three small panels: a palm-leaf with a cloud over the sea, a Chinese ink mountain with mist rising, and a Greek drawing of rivers flowing out of caverns inside a mountain.",
+   "context": "This card gives the old statements of the cycle, and the rival Greek idea that later measurement overturned."
+  },
+  {
+   "concept": "Where did the Earth's water come from? Scientists disagree",
+   "status": "debated",
+   "definition": "The Earth's water is older than the Earth's surface. How it arrived, and when, is not settled.",
+   "description": "The cycle moves water round. It does not say where the water first came from. The young Earth was very hot, and many scientists thought it must have formed dry. So the water would have been brought later by bodies falling from space. Scientists test this with the label from an earlier card: the share of heavy hydrogen. The Earth's sea water has one value. Each kind of body in space has its own. Whichever kind matches the sea is a likely source. So far, three answers are on the table, and each has evidence.",
+   "examples": [
+    "Some of the Earth's water molecules are thought to be older than the Sun. They formed in the cold cloud of gas and dust from which the Sun and planets were made.",
+    "The Earth has had liquid water on its surface for at least 3.8 thousand million years, as very old rocks laid down in water show."
+   ],
+   "perspectives": [
+    {
+     "who": "Kathrin Altwegg and the team of the Rosetta spacecraft, in 2014",
+     "explanation": "Comets are icy bodies from the far edge of the Sun's family, and were long the favourite source. Rosetta measured the water of one comet and found about three times as much heavy hydrogen as in the Earth's seas. So comets like that one cannot be the main source."
+    },
+    {
+     "who": "Many planetary scientists, since the 1990s",
+     "explanation": "Certain rocky bodies called asteroids, from between Mars and Jupiter, hold water locked in their minerals. Its heavy hydrogen share matches the sea. Pieces of them fall to Earth as meteorites even now."
+    },
+    {
+     "who": "Laurette Piani and colleagues in France, in 2020",
+     "explanation": "They measured a kind of meteorite thought to be like the rock the Earth itself was built from. It held more hydrogen than expected. So the Earth may have had most of its water from the start, and needed little delivered later."
+    }
+   ],
+   "art": "A young glowing Earth with three arrows pointing at it, from a comet, a dark asteroid and a lump of the Earth's own building rock, each with a small bar showing its heavy hydrogen share beside the sea's.",
+   "context": "This card asks the question that the cycle cannot answer, and gives the three current answers."
+  },
+  {
+   "concept": "There may be a deeper, slower water cycle through the inside of the Earth",
+   "status": "idea",
+   "definition": "The deep water cycle is the carrying of water into the Earth's interior by sinking sea floor, and its return through volcanoes.",
+   "description": "The slowest loop of all may run through solid rock. The floor of the sea moves a few centimetres a year. In some places it bends and sinks into the hot interior of the Earth. The rock of the sea floor holds water locked inside its minerals, and takes that water down with it. Volcanoes bring some of it back up as steam. In 2014 scientists found a speck of a deep-Earth mineral inside a diamond from Brazil. About one part in a hundred of the speck was water. If the rock 400 to 660 kilometres down is like that speck, it may hold as much water as all the seas.",
+   "examples": [
+    "The steam from a volcano is partly water that was sea water many millions of years ago.",
+    "The water in deep rock is not liquid. Its hydrogen and oxygen are held inside the solid mineral."
+   ],
+   "perspectives": [
+    {
+     "who": "Graham Pearson and colleagues, with the diamond study of 2014",
+     "explanation": "One wet speck shows that the deep layer can hold water, and that at least one place does."
+    },
+    {
+     "who": "Other Earth scientists",
+     "explanation": "One speck cannot speak for a whole layer of the Earth. Records of earthquake waves suggest wet patches and dry patches. How much water is down there, and how fast it moves in and out, is unknown."
+    }
+   ],
+   "art": "A cut through the Earth showing sea floor bending downward on one side, a blue-tinted layer deep inside, and a volcano on the other side releasing steam.",
+   "context": "This card stretches the cycle to its longest loop, and marks it clearly as an idea still being tested."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The sea is rising, and both melting land ice and the swelling of water as it heats are causing it.",
+   "evidence": "Tide gauges since the 1800s and satellites since 1993 show the average sea level rising by a few millimetres each year. Measurements of ocean heat and of ice loss from Greenland, Antarctica and mountain glaciers together account for the rise."
+  },
+  {
+   "text": "Hotter air can hold more water vapour, by about 7 per cent for each degree Celsius.",
+   "evidence": "This follows from laboratory physics worked out in the 1800s and is confirmed by satellite measurements of vapour over the oceans. It is the main reason scientists expect the heaviest rainstorms to get heavier as the Earth heats up."
+  },
+  {
+   "text": "The sea is salty because rivers have carried dissolved rock into it for a very long time, while evaporation takes only the water out.",
+   "evidence": "River water holds small measured amounts of dissolved minerals from weathered rock. Lakes with rivers flowing in and none flowing out, such as Sambhar Lake in Rajasthan, turn salty in the same way."
+  },
+  {
+   "text": "Most of the Earth's liquid fresh water is under the ground, with far less in all lakes and rivers together.",
+   "evidence": "Drilling records and surveys from every continent, added up by water scientists, put groundwater at many times the volume of surface fresh water."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Forests create the winds that bring them rain, acting as a 'biotic pump'.",
+   "who": "Anastassia Makarieva and Victor Gorshkov, from 2007",
+   "for": "Rain stays high for thousands of kilometres inland over the Amazon and Congo forests, while it falls off quickly inland over land without forest. Condensing vapour does lower air pressure.",
+   "against": "Most weather scientists calculate that the pressure drop from condensation is small beside the effect of the heat released. Standard models reproduce the inland rain without the pump.",
+   "status": "minority",
+   "context": "This view makes forests into movers of wind as well as water. It is here because it is argued in journals and matters for what cutting forests might do."
+  },
+  {
+   "claim": "Plants carry 80 to 90 per cent of the water that leaves the land for the air.",
+   "who": "Scott Jasechko and colleagues, in 2013",
+   "for": "The heavy and light water in large lakes points to a very large plant share.",
+   "against": "Other teams find that the method undercounts evaporation from wet leaves and soil, and give a share nearer 60 per cent.",
+   "status": "debated",
+   "context": "The disagreement is about a number, and it shows how hard it is to measure a flow that nobody can see."
+  },
+  {
+   "claim": "Rivers are fed mainly by sea water rising through the Earth, and rain is too little to supply them.",
+   "who": "Aristotle and most European scholars until the 1600s",
+   "for": "Rivers flow in dry weather, and a great river carries far more water than seems to fall nearby.",
+   "against": "In 1674 Pierre Perrault measured the rain over the upper Seine and found about six times as much as the river carried away.",
+   "status": "rejected",
+   "context": "This was the leading view in Europe for two thousand years. It is here to show how one careful measurement ended it."
+  },
+  {
+   "claim": "The Earth was born with most of its water, and little was delivered later from space.",
+   "who": "Laurette Piani and colleagues, in 2020",
+   "for": "Meteorites like the Earth's building rock hold enough hydrogen to make several oceans.",
+   "against": "It is not certain that these meteorites truly match the rock the Earth formed from, or that the water survived the Earth's hot early years.",
+   "status": "debated",
+   "context": "This is one of three current answers to where the Earth's water came from."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A cycle has no first step. So what do we mean when we say a river has a source?",
+   "kind": "deep",
+   "hint": "Think about what changes at the place called the source: the water, or what we can see and name."
+  },
+  {
+   "q": "Most of the water in your body is replaced within a few weeks. If the water is new, in what way are you the same person?",
+   "kind": "deep",
+   "hint": "Ask what stays when the material changes. Then ask the same of a river."
+  },
+  {
+   "q": "A forest in one state helps to make rain in another. Who should have a say in what happens to that forest?",
+   "kind": "big",
+   "hint": "Think about people upstream and downstream of a river, and if wind makes people 'downstream' too."
+  },
+  {
+   "q": "Groundwater that took a thousand years to gather can be pumped out in thirty. Does that water belong to the people living now?",
+   "kind": "big",
+   "hint": "Think about who put it there, who will need it later, and the living beings who cannot ask."
+  },
+  {
+   "q": "If atoms last and molecules are broken and remade, is the water you drink 'the same water' the dinosaurs drank?",
+   "kind": "deep",
+   "hint": "Decide what you mean by 'same': the same atoms, the same molecules, or the same substance."
+  },
+  {
+   "q": "Most water cycle diagrams leave out people and other living beings. What else might a neat diagram teach us to forget?",
+   "kind": "big",
+   "hint": "Look at any diagram in a book and ask who drew the edges, and what lies outside them."
+  },
+  {
+   "q": "The Kaveri carries hills to the sea, grain by grain. Is a river a thing that flows through the land, or is the land something the river is doing?",
+   "kind": "deep",
+   "hint": "Think about which one would still be there, in the same shape, without the other."
+  },
+  {
+   "q": "The Earth's water may be older than the Sun. Does knowing how old something is change how you feel about using it?",
+   "kind": "big",
+   "hint": "Notice what you feel first. Then ask if the feeling should change what you do."
+  },
+  {
+   "q": "A dam helps a city and drowns a village. How could people decide fairly, when the water cycle joins them both?",
+   "kind": "big",
+   "hint": "List who gains, who loses and who was asked. Then think about who is missing from the list."
+  }
+ ],
+ "story": {
+  "title": "Where the Kaveri Begins",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story. The people are imagined. What is real: the Kaveri rises at Talakaveri on the Brahmagiri hills of Kodagu in Karnataka, above the town of Bhagamandala. The river flows about 800 kilometres east to the Bay of Bengal at Poompuhar in Tamil Nadu. Kodagu's rain comes mostly on monsoon winds from the Arabian Sea.",
+  "text": [
+   "Ponnamma, who was ten, had one line of homework. 'Find out where the Kaveri begins.' She thought it was the easiest homework she had ever been given. She lived in Bhagamandala, and everyone there knew the answer. It was eight kilometres up the hill.",
+   "On Saturday she went up with her aunt Dechamma, who read the rain gauge on the hill every week for the weather office. At Talakaveri there was a small square tank cut in stone. Clear water welled up in it without a sound. A board beside it said that this was the birthplace of the river.",
+   "Ponnamma wrote in her book: The Kaveri begins here.",
+   "'Where does the water in the tank come from?' asked Dechamma.",
+   "'Out of the ground.'",
+   "'And how did it get into the ground?'",
+   "Ponnamma looked at the wet grass, the dripping trees and the grey sky. 'Rain.'",
+   "Dechamma opened the lid of her gauge. 'More rain falls on this hill from June to September than falls on Bengaluru in five years. The soil under this grass takes it in like a sponge. It leaks out here, a little every day, all through the dry months.'",
+   "Ponnamma crossed out her line. She wrote: The Kaveri begins in the rain.",
+   "On the way down they met Muthanna, an old coffee grower, mending a fence. He read her book and shook his head. 'On the far slope they cut the forest when I was young. The stream there now runs brown in July and is dry by March. Same rain. No roots and no leaf litter to hold it. Your river begins in the forest floor, child.'",
+   "Ponnamma crossed out her line. She wrote: The Kaveri begins in the soil under the trees.",
+   "At the market in Bhagamandala, a woman named Zubeida was selling dried fish from Mangaluru. Ponnamma showed her the book, because by now she was showing everyone.",
+   "Zubeida laughed until her bangles shook. 'Your river begins in my sea! Every June I stand at the harbour and watch the clouds come in off the water. They go straight over my head and up to your hills. And then your Kaveri takes my sea's water and runs the other way, all across the country, and pours it into somebody else's sea.'",
+   "Ponnamma did not cross anything out this time. She sat down on the market step. 'But where does your sea get its water?'",
+   "'From rivers,' said Zubeida. 'Where else?'",
+   "Ponnamma turned to a new page and drew what she had been told. A sea. An arrow up to a cloud. An arrow across to a hill. An arrow down into the soil. An arrow out at a spring. A long arrow along a river. An arrow into a sea. Then she saw that the two seas were one water, joined round the tip of India, and she joined them.",
+   "It was a ring. She put her finger on it and went round, looking for the place where it started.",
+   "'It does not begin,' she said.",
+   "'Then why is there a board at the top of the hill?' asked Dechamma, who had come to find her.",
+   "Ponnamma thought. 'Because that is where we can first see it. Before the tank it is cloud, or rain, or wet soil, and nobody calls those the Kaveri. The name begins at Talakaveri. The water does not.'",
+   "Muthanna had told her one more thing, and she added it now with a small extra loop from the trees to the cloud. Some of the rain on the hill had never come from the sea that week. It had gone up from the forest the day before.",
+   "Then she drank a tumbler of water from the market tap, and looked at the ring, and drew one more loop. It went through a small figure with two plaits.",
+   "That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri. I could not find a place where the water begins.' She was not sure her teacher would give her the mark. She was sure that she was right."
+  ],
+  "epiphany": "A cycle has no first point. A 'source' is the place where people can first see the water and give it a name. Each person in the story pointed to the part of the ring that they knew.",
+  "ask": [
+   "Dechamma, Muthanna and Zubeida each gave a different beginning. Was any of them wrong?",
+   "Ponnamma said the name begins at the tank, and the water does not. Can you think of something else whose name has a beginning while the thing itself does not?",
+   "She drew a loop through herself. Where would you draw yourself on the ring?"
+  ],
+  "art": [
+   "A girl with two plaits beside a small square stone tank on a misty green hill, writing in a notebook, with a woman opening a rain gauge nearby.",
+   "A market step with a woman selling dried fish, pointing west and laughing, as the girl holds up her notebook.",
+   "A notebook page with a hand-drawn ring of arrows through sea, cloud, hill, soil, spring and river, with small extra loops through a tree and a child."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, most scholars in Europe followed the Greek view that rain could not possibly fill the rivers. It fitted what they saw. A river such as the Seine flows all summer, long after rain has stopped, and carries a great deal of water. So they held that sea water creeps through channels under the land, loses its salt, and rises in the mountains as springs. In 1580 Bernard Palissy, a French potter who knew no Latin, argued in a book that springs come from rain that has soaked into the ground. Few scholars listened. In 1674 Pierre Perrault measured it. He caught rain for three years near the head of the Seine and worked out the total falling on the land that drains to the river. It was about six times what the river carried away. Edme Mariotte repeated the work on a larger scale and agreed. In 1687 Edmond Halley measured how fast water evaporates from a pan, and showed that the Sun lifts more than enough from the sea to supply the rain. Writers in India and China had stated the circle long before. These three men were the first to test it with numbers.",
+  "who": "Bernard Palissy, Pierre Perrault, Edme Mariotte, Edmond Halley",
+  "when": "1580 to 1687",
+  "wrong_idea": "Rain is too little to feed the rivers, so rivers must be fed by sea water rising through the inside of the Earth."
+ },
+ "roots": {
+  "context": "You have measured water leaving through a leaf, and mapped the stores and paths of the Earth's water. Now we ask what the water cycle tells us about ourselves, about life and about the world.",
+  "deep_truth": {
+   "truth": "In the Leaf Pump Test, oil sealed the top of the water, yet the level fell in the tumbler that held the leafy sprig. That water went through a living body and out into the air. Scientists find that much of the rain on land has passed through plants. You also take water in, and breathe and sweat water out. So living beings are stretches of the path that water takes round the Earth, as rivers and clouds are.",
+   "habit": "Diagrams draw the water cycle as sea, cloud, mountain and river, with living beings standing beside it as users of water. That picture splits the world into a cycle 'out there' and the living who take from it. The test shows water travelling through the living as one of its regular routes.",
+   "evidence": "Of three tumblers, the one with oil and no sprig kept its level. The one with oil and a leafy sprig lost water, which could only have left through the plant."
+  },
+  "three": {
+   "who_am_i": "The water in you arrived from the cycle and is already leaving for it. Your breath joins the air that makes clouds. Knowing the cycle, you can see that your body is one of the places where the Earth's water is, for a while.",
+   "what_is_life": "A plant lifts water that the Sun could never reach, and a forest makes rain for land far away. Life does more than use the cycle. Understanding the cycle shows living beings as part of how the planet works.",
+   "what_is_this_world": "Sea, cloud, ice, river and groundwater look like separate things with separate names. The cycle shows one water passing through all of them at different speeds. The world's 'things' are often one flow, named differently at each stage."
+  },
+  "thread": "The lesson began with a puzzle about a tiny store of water in the air, and ended with a ring that has no first point. Along the way, each thing with its own name turned out to be a stage of one movement: sea into cloud, cloud into rain, rain into leaf, leaf into cloud. The reader is on that ring too. Consciousness is the ground from which the water and the one who studies it both arise, and the cycle is one clear picture of many forms being one. The science shows the flow and the sums. It does not prove the ground, and the other view below says so plainly.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.10.1 and 6.10.2",
+    "teaching": "Uddalaka tells his son Shvetaketu that the rivers flow, the eastern ones to the east and the western ones to the west. They go from sea to sea and become the sea itself. There they do not know 'I am this river' or 'I am that river'. In the same way, he says, all beings come from one Being and do not know it.",
+    "link": "The first half matches the lesson: river water does lose its name in the sea and return by the sky. The second half is the sage's teaching about the self, which science does not test. The lesson's own finding, that a name begins where the water does not, sits close to it."
+   },
+   {
+    "source": "Thirukkural, chapter 2, 'The Excellence of Rain', kural 17",
+    "teaching": "Thiruvalluvar says that even the wide sea will lose its wealth if the cloud does not draw from it and give back.",
+    "link": "The verse states evaporation and return in one line, and adds that the sea itself depends on the circle. The lesson's balance sheet says the same with numbers: 40 thousand cubic kilometres out, and 40 thousand back."
+   },
+   {
+    "source": "Ecclesiastes 1:7, in the Hebrew Bible",
+    "teaching": "All the rivers run into the sea, yet the sea is not full. To the place the rivers come from, there they return again.",
+    "link": "The writer saw the puzzle that this lesson opened with, and gave the answer that the water returns. How it returns was worked out and measured much later."
+   }
+  ],
+  "science": [
+   {
+    "text": "Water moves through living bodies as a regular part of the cycle. On land, plants carry a large share of the water that returns to the air.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether forests also help to drive the winds that bring them rain is argued over.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist scientists and philosophers, and the old Indian Charvaka school",
+   "view": "Water passes through a pipe too, and that does not make the pipe part of the river in any deep sense. A person is the pattern their body and brain keep, and when that pattern ends, the person ends. The water cycle is a fact about matter and energy, and nothing more needs to be read into it."
+  },
+  "practice": {
+   "title": "Your breath as weather",
+   "mins": 3,
+   "say": "Hold a cold steel plate or tumbler near your mouth. Breathe out slowly onto it and watch the grey patch appear. That water was in you a moment ago. Now watch the patch fade. The water is in the air of this room, and soon it will be outside. Take five slow breaths. With each breath out, think: this is going to the sky. With each sip of water today, think: this came from there.",
+   "kid": "Breathe out slowly onto a cold steel plate. Watch the grey patch come and fade. Take five slow breaths. Each time you breathe out, think of that water going to the sky."
+  },
+  "ask": [
+   "The sprig moved water from the tumbler to the air. What are you moving, from where to where, right now?",
+   "If the same water is sea, cloud, river and you at different times, what do the different names tell us?",
+   "Where on the ring would you say the water is 'at home'?"
+  ],
+  "art": "A child breathing onto a steel plate by a window, with a faint dotted line from the breath out of the window to a cloud, down as rain to a tree and back to a tumbler on the sill."
+ },
+ "open_questions": [
+  {
+   "q": "Where did the Earth's water come from?",
+   "why_open": "Asteroids, the Earth's own building rock and, to a small extent, comets each have evidence. The measurements come from a few meteorites and one or two comets, and scientists do not agree on which samples truly stand for the early Earth."
+  },
+  {
+   "q": "How much water is held deep inside the Earth, and how fast does it go in and come out?",
+   "why_open": "Nobody can drill that deep. The evidence is a few mineral specks in diamonds and the way earthquake waves travel. Estimates range from much less than one ocean to several."
+  },
+  {
+   "q": "What share of the land's water goes back to the air through plants?",
+   "why_open": "Estimates run from about a third to about nine-tenths. The flow is invisible, differs from forest to field to desert, and each method of measuring has its own blind spot."
+  },
+  {
+   "q": "Do forests help to drive the winds that bring them rain?",
+   "why_open": "The physics of condensation and pressure is agreed. Its size compared with other causes of wind is not. A real test would need whole regions with and without forest, and nobody can run that experiment on purpose."
+  },
+  {
+   "q": "As the Earth heats up, will India's monsoon rain come in fewer, heavier bursts?",
+   "why_open": "Hotter air holds more vapour, so heavy bursts are expected and some records already show them. How the winds that bring the monsoon will change is much less certain, and the models disagree."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids founder's rules on depth, many views, living beings and oneness (restated 9 December 2026)."
+  ],
+  "science": [
+   "K. E. Trenberth and others, 'Estimates of the global water budget and its annual cycle' (Journal of Hydrometeorology, 2007). T. Oki and S. Kanae, 'Global hydrological cycles and world water resources' (Science, 2006).",
+   "United States Geological Survey, Water Science School: stores, flows and the 2022 water cycle diagram that includes people.",
+   "S. Jasechko and others (Nature, 2013). A. M. J. Coenders-Gerrits and others (Nature, 2014). W. H. Schlesinger and S. Jasechko (2014).",
+   "R. J. van der Ent and others, 'Origin and fate of atmospheric moisture over continents' (2010). E. Salati and others (1979).",
+   "S. Paul, S. Ghosh and others, 'Moisture supply from the Western Ghats forests to water deficit East Coast of India' (Geophysical Research Letters, 2018).",
+   "A. M. Makarieva and V. G. Gorshkov, 'Biotic pump of atmospheric moisture' (2007).",
+   "M. Rodell, I. Velicogna and J. S. Famiglietti, 'Satellite-based estimates of groundwater depletion in India' (Nature, 2009).",
+   "B. W. Abbott and others, 'Human domination of the global water cycle absent from depictions and perceptions' (Nature Geoscience, 2019).",
+   "K. Altwegg and others (Science, 2015, Rosetta). L. Piani and others (Science, 2020). L. I. Cleeves and others (Science, 2014).",
+   "D. G. Pearson and others, 'Hydrous mantle transition zone indicated by ringwoodite included within diamond' (Nature, 2014).",
+   "Pierre Perrault, De l'origine des fontaines (1674). Asit K. Biswas, History of Hydrology (1970).",
+   "India Meteorological Department rainfall normals. Central Water Commission, National Register of Large Dams.",
+   "Varahamihira, Brihat Samhita, chapter on finding underground water (translated by M. Ramakrishna Bhat)."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation uses three equal steel or plastic tumblers, tap water, a spoon of cooking oil, a marker or strip of paper to mark levels, and a bunch of leafy sprigs with stems (mint, coriander with roots, tulsi, curry leaf or money plant). Tumbler A has water, sprigs and a thin layer of oil. Tumbler B has water and oil only. Tumbler C has open water. They stand in bright light away from a fan for two days, and the fall in level is measured in millimetres. The child does not know beforehand whether the sprig or the open water will lose more, and results differ with the leaf area and the dampness of the air. The deep truth relies only on A falling while B does not, which is robust if the oil covers the whole surface. Use a narrow tumbler so that a small loss shows as several millimetres, and at least ten leafy stems. If the sprigs wilt in the first hours, cut the stems again under water. The stove-plate example in the dinosaur card is marked for a grown-up. No family shape is assumed.",
+  "main_investigation": "The Leaf Pump Test: three tumblers over two days (sprigs with oil seal, oil seal alone, open water) to find how fast water leaves through leaves compared with open water.",
+  "verify": [
+   "Shares of Earth's water: about 97 per cent in the sea, the air about one part in a hundred thousand, about 13,000 cubic kilometres in the air, about 1,340 million in the sea, 25 mm if all fell at once, about one metre of rain a year averaged over the globe.",
+   "About 480,000 cubic kilometres evaporated a year, about 85 per cent from the sea. The budget numbers 410, 370, 110, 70 and 40 thousand cubic kilometres.",
+   "Residence times: air about 10 days, rivers a few weeks, soil one or two months, sea about 3,000 years, Antarctic ice more than 800,000 years.",
+   "About half of the sunlight taken in by the Earth's surface goes into evaporation.",
+   "480,000 cubic kilometres over India's area giving about 150 metres depth (India about 3.29 million square kilometres).",
+   "Salt pans at Thoothukudi and Kutch.",
+   "World river flow about 40,000 cubic kilometres a year, the Amazon about one-sixth.",
+   "A large tree giving off more than 100 litres on a hot day. Thousands of stomata per square centimetre.",
+   "Jasechko 2013 (80 to 90 per cent), Coenders-Gerrits 2014 (about 35 to 80), later reviews near 60.",
+   "About 40 per cent of land rain from land (van der Ent 2010). Amazon water falling five or six times. Salati 1979 on about half the Amazon's rain being recycled. The term 'flying river'.",
+   "Western Ghats forests supplying a quarter or more of Tamil Nadu's late monsoon rain (Paul and others 2018).",
+   "Makarieva and Gorshkov 2007.",
+   "India's average rainfall about 1,170 mm, about three-quarters in June to September.",
+   "Kautilya's Arthashastra on a rain-measuring bowl at the storehouse (Book 2), and its date of about 2,000 years ago.",
+   "Groundwater speeds. India pumping about a quarter of the world's groundwater. Rodell and others 2009. Old groundwater under Gujarat and Rajasthan.",
+   "Varahamihira's chapter on underground water and field tests of its signs by Indian scientists.",
+   "About two-thirds of fresh water held as ice. Gangotri glacier's retreat for over a century. More than 60 metres of sea level rise if all land ice melted. Glacier flow speeds.",
+   "Body about 60 per cent water, about two and a half litres a day through an adult, about a third of a litre breathed out, most body water replaced within a few weeks, about 300 millilitres of new water made a day.",
+   "Elephants digging for water in dry river beds. A camel drinking more than 100 litres at once. Kangaroo rats living largely on water made from food.",
+   "Abbott and others 2019: 464 diagrams, about 85 per cent without people.",
+   "Photosynthesis splitting an amount equal to all Earth's water about every two million years.",
+   "Isotope method: Dansgaard. Laboratories at Ahmedabad (Physical Research Laboratory) and Roorkee (National Institute of Hydrology). Bomb-test tritium as a marker.",
+   "Borra Caves and Belum Caves in Andhra Pradesh as limestone caves. Meghalaya caves longer than 30 km. Stone icicle growth under a millimetre a year. Mawmluh Cave and the Meghalayan Age, 4,200 years ago.",
+   "Raindrop splash throwing grains tens of centimetres. Ganga and Brahmaputra sediment of about a thousand million tonnes a year. Bengal Fan about 3,000 km long. Himalayan uplift and erosion of a few millimetres a year.",
+   "U-shaped valleys in Ladakh, Himachal Pradesh and Sikkim. Varkala cliffs. Chennai harbour walls and the growth of Marina Beach with erosion to the north.",
+   "India having more than 5,000 large dams. Tank systems over a thousand years old. Rajendra Singh, johads in Alwar from the 1980s and the Arvari river. Groundwater pumping adding to sea level rise. Narmada Bachao Andolan from 1985.",
+   "Chandogya Upanishad 6.10.1 to 6.10.2 wording. Thirukkural 17 wording. Wang Chong, Lunheng, about 80 CE. Ecclesiastes 1:7. Aristotle's Meteorologica on rivers.",
+   "Rosetta 2014 result of about three times the heavy hydrogen (Altwegg). Piani 2020. Water older than the Sun (Cleeves 2014). Liquid water for at least 3.8 thousand million years.",
+   "Pearson 2014 diamond from Brazil, about 1 per cent water, layer at 400 to 660 km.",
+   "Agreed: sea level rise in millimetres a year, satellites since 1993. 7 per cent more vapour per degree. Sambhar Lake as a salt lake with no outflow. Groundwater many times surface fresh water.",
+   "History: Palissy 1580, Perrault 1674 (three years of rain, about six times the river's flow), Mariotte, Halley 1687.",
+   "Story: Talakaveri about eight kilometres above Bhagamandala, the stone tank, Kaveri about 800 km to Poompuhar, Talakaveri's monsoon rain compared with five years of Bengaluru's rain."
+  ],
+  "flashcard_words": [
+   "water cycle", "store", "evaporation", "water vapour", "condensation", "precipitation", "collection", "cubic kilometre", "residence time", "flow", "energy", "cyclone", "transpiration", "stomata", "moisture recycling", "water budget", "infiltration", "run-off", "groundwater", "water table", "aquifer", "spring", "glacier", "molecule", "atom", "hydrogen", "oxygen", "carbon dioxide", "weathering", "limestone", "cave", "erosion", "deposition", "silt", "delta", "sediment", "dam", "johad", "comet", "asteroid", "meteorite", "mineral", "volcano", "hydrogeologist"
+  ]
+ }
+}

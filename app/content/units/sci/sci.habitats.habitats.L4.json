@@ -1,0 +1,640 @@
+{
+ "id": "sci.habitats.habitats.L4",
+ "title": "Habitats and microhabitats: how temperature, light and water decide who lives where, and how habitats change",
+ "level": 4,
+ "summary": {
+  "text": "An ice cube on the windowsill is gone in minutes. An ice cube under a bowl, a few steps away, lasts far longer. How many different places is your home? In this lesson you measure heat, light and water in four spots of one flat, and find that each spot is a small habitat of its own. Then you follow the same three conditions outwards to the deserts, forests and seas of the world, and you learn how habitats change by the hour, by the season, over centuries, and at human hands.",
+  "art": "A cutaway of a small flat with four plates holding ice cubes: on a sunny sill, on a shaded floor, under an upturned bowl and inside a cupboard."
+ },
+ "intro": {
+  "hook": "Put the back of your hand on a sunny windowsill or wall. Now put it on the floor under a bed or a table. Both places are in one home. Do they feel like the same place?",
+  "text": "A weather report gives one temperature for your whole city. Your hand has just found two different temperatures within a few steps. An ant, a spider or a patch of moss lives in one small spot, not in the whole city. For them the conditions of that spot are what count. Today you will measure three conditions, heat, light and water, in four spots of your home. Then you will see how those three conditions shape every living place on Earth.",
+  "art": "A child with one hand on a bright windowsill and the other reaching under a table, with small heat marks drawn over the sill."
+ },
+ "outcomes": [
+  "I can say what a habitat is, and name the three conditions that shape it most: temperature, light and water.",
+  "I can describe the world's big land and water habitats by those three conditions.",
+  "I can explain why a desert is defined by little water, not by heat.",
+  "I can find microhabitats in my home and measure how they differ.",
+  "I can explain why a small living being lives by the conditions of a microhabitat, not by the weather report.",
+  "I can describe how habitats change by the day, by the season and over many years.",
+  "I can give examples of living beings, including people, changing habitats for others.",
+  "I can give two sides of a debate about how habitats should be cared for."
+ ],
+ "explanations": [
+  {
+   "concept": "A habitat is a place whose conditions meet a living being's needs",
+   "status": "defined",
+   "definition": "A habitat is the place where a living being finds food, water, shelter and what they need to raise young. The conditions of a place are what that place is like: how hot, how bright, how wet.",
+   "description": "A frog lives beside a pond. A camel lives in dry country. Each place gives that animal food, water and shelter. But ask one more question. Why can a frog not live where the camel lives? The food is different, yes. Under the food lies something plainer. The frog's thin skin loses water quickly, and the desert air is dry and hot. So a habitat is described first by its conditions. Scientists measure these conditions with numbers, and the numbers show which living beings a place can hold.",
+   "examples": [
+    "A tank in Madurai holds standing water for part of the year, and that one condition brings frogs, lotus plants and pond herons.",
+    "The top of a rock in the Deccan sun is hot, bright and dry, and lichens and a few lizards live there."
+   ],
+   "perspectives": [],
+   "one_view": "This card gives the working meaning of the word habitat, which ecologists share.",
+   "art": "A frog at a pond edge and a camel on dry sand, each with three small dials beside them for heat, light and water.",
+   "context": "This card says what a habitat is and why it is described by its conditions."
+  },
+  {
+   "concept": "Three conditions shape a habitat most: temperature, light and water",
+   "status": "defined",
+   "definition": "Temperature is how hot or cold a place is, measured in degrees Celsius. Light is how much sunlight reaches the place. Water is how much rain, snow, damp or standing water the place has. Rainfall is measured in millimetres of depth in a year.",
+   "description": "Which conditions matter most? Three can be measured almost anywhere. Start with water. Mawsynram in Meghalaya gets about 11,800 millimetres of rain in a year. That much water would stand nearly 12 metres deep if none ran away. Jaisalmer in Rajasthan gets about 200 millimetres, which is the depth of a small bucket. Now temperature. A summer afternoon in the Thar can pass 45 degrees Celsius, while Dras in Ladakh falls far below zero in winter. Now light. The floor of a thick rainforest gets only a small part of the sunlight that falls on the treetops. Change any one of the three, and different plants can grow. Change the plants, and different animals come.",
+   "examples": [
+    "Plants make food only where there is light, so the amount of light sets how much food a habitat starts with.",
+    "Every living cell is mostly water, so no habitat without any water holds active life.",
+    "Other conditions matter too: salt in water, the kind of soil, wind and how much oxygen there is."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured quantities, and ecologists agree that these three explain most of where land plants grow.",
+   "art": "Two rain gauges side by side, one nearly 12 metres tall beside a small house and one the height of a small bucket, with place names below.",
+   "context": "This card names the three conditions and gives real numbers for each from places in India."
+  },
+  {
+   "concept": "Temperature and water together sort the world's land into a few big habitats, called biomes",
+   "status": "defined",
+   "definition": "A biome is a very large habitat found in many parts of the world, with similar temperature and rainfall and so with similar kinds of plants.",
+   "description": "Take two of the conditions, temperature and water, and look at the whole Earth. Hot all year and very wet, with more than about 2,000 millimetres of rain, gives tropical rainforest. Hot with a long dry season gives grassland with scattered trees, called savanna. Mild summers and cold winters with steady rain give forests whose trees drop their leaves. Long, hard winters give forests of cone-bearing trees, called taiga. Colder still, the ground below the surface stays frozen all year and no trees grow. That is tundra. Very little water, at any temperature, gives desert. Scientists call these large habitats biomes. The same biome appears on different continents, with different living beings who do similar work.",
+   "examples": [
+    "The rainforests of the Western Ghats, the Amazon in South America and the Congo in Africa are far apart and alike in heat and rain.",
+    "India's dry grasslands and Africa's savannas both hold tall grasses, antelopes and fast hunters.",
+    "Mountains pack several biomes into one slope, because air gets colder with height."
+   ],
+   "perspectives": [
+    {
+     "who": "Alexander von Humboldt, after climbing Chimborazo in Ecuador in 1802",
+     "explanation": "He recorded that plants change in bands up a mountain, as they change from the equator to the poles. He drew this as one picture. It was among the first to tie plant life to measured temperature and height."
+    },
+    {
+     "who": "Robert Whittaker, an American ecologist, in the 1970s",
+     "explanation": "He plotted yearly temperature against yearly rainfall on one chart and showed that each biome falls in its own region of the chart. He also said that the edges between biomes are gradual, not sharp."
+    }
+   ],
+   "art": "A chart with temperature along the bottom and rainfall up the side, with small pictures of rainforest, savanna, desert, leaf-dropping forest, taiga and tundra placed in their regions.",
+   "context": "This card shows how heat and rain together produce the world's large land habitats."
+  },
+  {
+   "concept": "A desert is a dry place, which may be hot or cold",
+   "status": "defined",
+   "definition": "A desert is a place that receives less than about 250 millimetres of rain or snow in a year.",
+   "description": "Many people picture a desert as hot sand. The definition says nothing about heat. A desert is a place with very little water falling on it. The Thar is a hot desert. Ladakh is a cold desert. Leh gets about 100 millimetres of rain and snow in a year, less than Jaisalmer, and its winters are far below freezing. The largest desert on Earth is Antarctica. So much ice lies there, yet very little new snow falls each year. So water decides if a place is a desert. Temperature then decides which kind of desert it is, and which living beings can manage there.",
+   "examples": [
+    "The Thar holds khejri trees, desert foxes and spiny-tailed lizards, who shelter from the midday heat in burrows.",
+    "Ladakh holds low cushion-shaped plants and wild asses called kiang, who face cold and dryness together.",
+    "In parts of the Atacama desert in Chile, years can pass with no measurable rain."
+   ],
+   "perspectives": [],
+   "one_view": "The dryness definition of a desert is the standard one in geography and ecology.",
+   "art": "Two dry landscapes side by side, one of hot sand dunes with a khejri tree and one of cold bare mountains with snow on the peaks, each with a nearly empty rain gauge.",
+   "context": "This card corrects the common idea that desert means hot, using Ladakh and Antarctica."
+  },
+  {
+   "concept": "Water habitats cover most of the Earth, and light and salt divide them",
+   "status": "defined",
+   "definition": "Fresh water has very little salt, as in ponds, lakes and rivers. Sea water is salty. An estuary is a place where a river meets the sea and the two waters mix.",
+   "description": "Land biomes are sorted by temperature and rain. In water, rain hardly matters. Two other conditions take over. The first is light. Sunlight strong enough for making food reaches only about 200 metres down in clear sea. Below about 1,000 metres there is no sunlight at all. The second is salt. Most fresh-water fish cannot live in the sea, and most sea fish cannot live in a river. Oceans cover about 71 parts in every 100 of the Earth's surface. So the largest habitat on the planet is the dark, cold, deep sea, which very few people have seen.",
+   "examples": [
+    "Coral reefs, as in Lakshadweep, grow only in warm, clear, shallow sea where light reaches the bottom.",
+    "Mangrove trees of the Sundarbans and Pichavaram grow where river and sea mix, and they can live with salt.",
+    "Chilika in Odisha turns saltier in the dry months and fresher in the rains, and different fish come in with each change."
+   ],
+   "perspectives": [],
+   "one_view": "The depths that light reaches and the share of the Earth under sea are measured values.",
+   "art": "A cross-section of the sea with a bright top layer, a dim middle layer and a black deep layer, with depths marked at 200 and 1,000 metres.",
+   "context": "This card shows which conditions shape habitats in water, where light and salt matter more than rain."
+  },
+  {
+   "concept": "Tamil poets sorted the land into five landscapes about two thousand years ago",
+   "status": "defined",
+   "definition": "A tinai is one of the five landscapes named in old Tamil poetry and in the grammar called the Tolkappiyam: mountains, forest and pasture, farmland, seashore and dry land.",
+   "description": "The idea that conditions decide who lives where is very old in India. The Tolkappiyam, in its part on the subject matter of poems, names five landscapes. Kurinji is the mountains. Mullai is forest and pasture. Marutham is farmland by rivers. Neithal is the seashore. Palai is dry, parched land. Each is named after a plant who grows there. The text and the poems give each landscape its own trees, birds, animals, water source and season. They also give each a time of day, a kind of work and a human mood. Palai has an interesting place in this scheme. Poets describe it as mountain or forest land that has dried out in a harsh summer, so a habitat can change into another.",
+   "examples": [
+    "Kurinji is named after a mountain shrub who flowers together across whole hillsides about once in twelve years.",
+    "Neithal is named after a water lily of the backwaters behind the shore."
+   ],
+   "perspectives": [
+    {
+     "who": "Sangam poets and the Tolkappiyam",
+     "explanation": "A landscape is a whole: its plants, animals, water, season, the work people do there and what they feel. People are placed inside the habitat as one part of it."
+    },
+    {
+     "who": "Ecologists who use biomes",
+     "explanation": "They define a habitat by measured temperature and rainfall and by its plants, and they study human work and feeling separately. This makes places easy to compare across the world. Some ecologists now say that leaving people out was a mistake, since people have shaped most habitats for thousands of years."
+    }
+   ],
+   "art": "Five panels in a row: a hillside of blue flowers, a jasmine-covered forest edge, a paddy field by a river, a shore with a water lily lagoon and a cracked dry plain.",
+   "context": "This card gives the Tamil scheme of five landscapes, an early way of tying living beings to the conditions of a place."
+  },
+  {
+   "concept": "Inside every habitat are microhabitats, small places with their own temperature, light and water",
+   "status": "defined",
+   "definition": "A microhabitat is a small part of a habitat where the conditions differ from the surroundings, such as the underside of a log, a crack in a wall or the shade below one bush.",
+   "description": "A biome and a tinai are both very large. Now go small. In the Four Corners Test, four ice cubes sat on four plates in one home. They did not melt together. The cube in the brightest spot melted first. The cube in the closed, shaded spot lasted longest. The water spread on a plate dried quickly in one corner and slowly in another. So one flat holds several small places with different heat, light and dampness. Outdoors it is the same. Under a flowerpot the soil is dark, cool and damp. On top of the same pot the rim is bright, hot and dry. Such a small place is called a microhabitat.",
+   "examples": [
+    "The shaded side of a compound wall grows moss, and the sunny side of the same wall stays bare.",
+    "Rainwater in a hole in a tree trunk is a pond for mosquito larvae and tiny water animals.",
+    "The underside of a leaf is shadier and damper than the top, and many insects lay eggs there."
+   ],
+   "perspectives": [],
+   "one_view": "That conditions differ over short distances can be measured by anyone, as the test shows.",
+   "art": "A flowerpot cut in half to show cool dark damp soil beneath and a hot bright dry rim above, with a small snail under the pot and an ant on the rim.",
+   "context": "This card names the small places you measured in the Four Corners Test and shows the same thing outdoors."
+  },
+  {
+   "concept": "A small living being lives by the conditions of a microhabitat, not by the weather report",
+   "status": "defined",
+   "definition": "The conditions a living being actually meets, at their own size and in their own spot, can be very different from the conditions measured for the whole area.",
+   "description": "A weather office measures air temperature in the shade, between about one and two metres above the ground. That suits a standing person. An ant is about 5 millimetres long and walks on the ground itself. On a sunny afternoon, bare ground can be 20 degrees Celsius hotter than the air at head height. A few centimetres away, under a leaf, it is much cooler. So the report may say 34 degrees while the ant chooses between 55 and 30. For small beings, a short walk is a big change of climate. This is why so many small animals are found under things, inside things and on the shaded side of things.",
+   "examples": [
+    "Lizards move between sun and shade through the day and keep their bodies within a narrow range of temperature that way.",
+    "Earthworms stay in damp soil and come to the surface mostly at night or after rain, when the air is wet.",
+    "Seedlings on a forest floor often survive only in the shade of a fallen log or a larger plant."
+   ],
+   "perspectives": [],
+   "one_view": "These are measured differences, and ecologists agree that small beings meet microclimates and not the regional average.",
+   "art": "A person standing beside a weather box at head height reading 34, and at ground level an ant between a patch of hot bare ground and the shade of a leaf.",
+   "context": "This card explains why the conditions that matter to a small animal or plant are those of their own small spot."
+  },
+  {
+   "concept": "Each kind of living being has limits of temperature, light and water",
+   "status": "defined",
+   "definition": "A tolerance range is the span of a condition, from the lowest to the highest, within which a kind of living being can stay alive.",
+   "description": "Why does a small change of spot matter so much to a living being? Every kind has limits. Inside the limits, the being lives well. Near an edge, they struggle. Beyond the edge, they die or must leave. For some, the range is wide. A house crow lives from Kanyakumari to the Himalayan foothills. For others it is very narrow. Reef corals live in partnership with tiny algae inside their bodies. If the sea stays about 1 degree Celsius hotter than the usual summer peak for a few weeks, the corals lose the algae and turn white. This is called bleaching. If the heat lasts, many corals die.",
+   "examples": [
+    "Paddy grows in standing water that would drown the roots of ragi, and ragi grows on rainfall too low for paddy.",
+    "Ferns under trees are scorched when the trees above are cut and full sun reaches them.",
+    "Corals in Lakshadweep and the Gulf of Mannar bleached widely in the hot sea years of 1998 and 2016."
+   ],
+   "perspectives": [],
+   "one_view": "Tolerance ranges are measured in laboratories and in the field, and the idea is not disputed.",
+   "art": "A horizontal bar for temperature with a green middle zone, yellow edges and red ends, and a coral shown healthy in the green zone and white near the red.",
+   "context": "This card introduces the limits within which each kind of living being can live, with coral as a narrow case."
+  },
+  {
+   "concept": "Living beings make and change habitats for others",
+   "status": "defined",
+   "definition": "An ecosystem engineer is a living being who changes the conditions of a place in a way that creates or alters habitat for other beings.",
+   "description": "So far the conditions seem to come first and the living beings after. It also runs the other way. A large banyan tree lowers the temperature beneath, cuts the light and keeps the soil damp. The tree has made a microhabitat. The hollows, bark, figs and hanging roots are homes and food for birds, bats, squirrels, wasps and ferns. Termites build mounds whose inner chambers stay damp through the dry season. Elephants open paths through thick forest and dig for water in dry riverbeds, and other animals drink there. In 1994 the ecologists Clive Jones, John Lawton and Moshe Shachak named such beings ecosystem engineers.",
+   "examples": [
+    "Corals build reefs of stone over thousands of years, and a great many kinds of fish live nowhere else.",
+    "Earthworms pull dead leaves underground and leave channels that let air and water into soil.",
+    "Beavers in North America and Europe dam streams with cut branches and turn a stretch of running water into a pond."
+   ],
+   "perspectives": [],
+   "one_view": "That living beings alter conditions for others is well documented. Ecologists differ only on how widely to use the word engineer.",
+   "art": "A banyan tree with a thermometer in the sun reading higher than one in the shade below, and birds, a bat, a squirrel and ferns on the tree.",
+   "context": "This card shows that habitats are partly made by the living beings in them."
+  },
+  {
+   "concept": "A habitat changes with the hour and the season, and living beings move, wait or change with it",
+   "status": "defined",
+   "definition": "Many habitats change in a regular rhythm: with day and night, with the tides, or with the seasons of the year.",
+   "description": "Living beings change a habitat slowly. The Sun and the sea change it by the clock. A rock pool on the shore is filled by the sea at high tide. At low tide the pool is cut off. Under the midday sun the water heats up and grows saltier as it dries. Hours later the sea returns. A rain-fed pond in Tamil Nadu is full in November and may be cracked mud in May. Living beings meet such rhythms in three ways. Some move away and come back. Some wait in a resting form, as an egg, a seed or a sleeping adult. Some change their own bodies, as a tree does by dropping leaves in the dry months.",
+   "examples": [
+    "Amur falcons stop in Nagaland in huge numbers each October and November on their way from East Asia to southern Africa.",
+    "The teak trees of Mudumalai drop their leaves in the dry season, and far more light reaches the forest floor.",
+    "Some frogs spend the dry months buried in soil and come up with the first heavy rain."
+   ],
+   "perspectives": [],
+   "one_view": "Daily and seasonal change in habitats is plainly observed and measured.",
+   "art": "The same pond drawn twice: full of water with a heron in November, and as cracked mud with a few grass tufts in May.",
+   "context": "This card describes the regular changes of a habitat through a day and a year, and the three ways living beings respond."
+  },
+  {
+   "concept": "Left alone, a bare place changes step by step as living beings arrive: this is succession",
+   "status": "defined",
+   "definition": "Succession is the gradual change in which living beings occupy a place over years, with earlier arrivals changing the conditions for later ones.",
+   "description": "Seasons come round again, so the habitat returns to where it was. Some changes do not return. In August 1883 the volcano Krakatau in Indonesia exploded. What was left of the island was covered in hot ash, and almost nothing remained alive. Nine months later a visiting scientist reported finding a single spider. Seeds came by wind, by sea and inside birds. Grasses and ferns covered the ash first. Their dead leaves made soil. Shrubs followed, and within about fifty years a young forest stood there. Each group of arrivals changed the light, the soil and the dampness, and so made the place fit for the next. This ordered change is called succession.",
+   "examples": [
+    "On bare rock, lichens often come first. A lichen is a fungus and a tiny alga living together as one body. Moss follows in the thin dust the lichens hold.",
+    "A crack in a city wall gathers dust, then moss, then a small fern, and one day a peepal seedling.",
+    "A pond with no stream running through it slowly fills with mud and dead plants and may become a marsh."
+   ],
+   "perspectives": [
+    {
+     "who": "Henry Cowles of Chicago, in 1899",
+     "explanation": "He walked inland from the shore of Lake Michigan across older and older sand dunes. He argued that the row of dunes, from bare sand to grass to shrubs to forest, showed the stages one dune passes through in time."
+    }
+   ],
+   "art": "Four panels of the same rock over time: bare, with lichen patches, with moss and grass, and with a shrub and small tree.",
+   "context": "This card explains how a bare place fills with life in a rough order, using the island of Krakatau."
+  },
+  {
+   "concept": "Does succession lead to one final, stable community?",
+   "status": "debated",
+   "definition": "A climax community is the name given to a final, lasting set of plants and animals that succession was once said to reach in each climate.",
+   "description": "If succession runs in order, does it have an end? For many years textbooks said yes. Each climate was said to have one final forest or grassland, which would then stay the same. Many ecologists now doubt this. Storms, fires, floods, grazing animals and slow shifts of climate keep changing every habitat. Which seeds happen to arrive first also changes the outcome. Records of old pollen in lake mud show that the mix of trees in a forest has changed again and again over thousands of years. So a forest may be better seen as a patchwork of pieces at different stages than as a finished thing.",
+   "examples": [
+    "When a large tree falls in a rainforest, light reaches the ground, and fast-growing plants fill the gap before slow shade-lovers return.",
+    "Two neighbouring abandoned fields often grow into different mixes of trees."
+   ],
+   "perspectives": [
+    {
+     "who": "Frederic Clements, in Plant Succession, 1916, working with the ecologist Edith Clements",
+     "explanation": "A plant community grows and matures like a single living body. In each climate it develops through fixed stages towards one final form, the climax."
+    },
+    {
+     "who": "Henry Gleason, in 1926",
+     "explanation": "Each kind of plant spreads and survives by their own limits and chances. A community is the set of kinds that happen to overlap in a place. There is no fixed path and no single end. Few accepted this in his time. Most ecologists moved closer to his view after the 1950s."
+    }
+   ],
+   "art": "On the left a staircase of plant stages ending in a single grand forest, on the right a patchwork quilt of forest pieces at different ages.",
+   "context": "This card gives a real debate among ecologists about where succession ends, or if it ends at all."
+  },
+  {
+   "concept": "Sudden events such as floods and fires destroy parts of a habitat, and some habitats depend on them",
+   "status": "defined",
+   "definition": "A disturbance is a sudden event, such as a flood, fire, storm or landslide, that removes living beings from part of a habitat and changes its conditions.",
+   "description": "That debate turns on sudden events, so look at one closely. Every year the Brahmaputra floods Kaziranga in Assam. Animals move to higher ground, and some drown. The flood also spreads fresh mud, refills the shallow lakes and holds back trees that would otherwise take over. The tall grassland that rhinos, wild buffalo and swamp deer depend on exists because of the floods. Fire can act in a similar way in grasslands. So a disturbance is destruction at one scale and renewal at another. How much disturbance, how often, and who decides are questions people argue about.",
+   "examples": [
+    "After a cyclone knocks down trees in a mangrove forest, seedlings that were waiting in the shade grow quickly in the new light.",
+    "In many grasslands, grasses regrow from their roots within weeks of a fire, while tree seedlings are killed."
+   ],
+   "perspectives": [
+    {
+     "who": "Soliga people of the Biligiri Rangaswamy hills in Karnataka",
+     "explanation": "For generations they set small, cool fires in the dry leaf litter early in the dry season. They say that these fires kept the forest open, held back thorny shrubs and reduced ticks, and prevented large fires later."
+    },
+    {
+     "who": "Forest departments in India since the colonial period",
+     "explanation": "They banned such burning, holding that fire kills young trees and animals and harms the soil. Some ecologists working with the Soliga now report that the spread of the shrub lantana followed the end of the small fires. Others say more evidence is needed, and the question is still studied."
+    }
+   ],
+   "art": "A flooded grassland with rhinos standing on a raised mound, and an inset of the same grassland green and tall some months later.",
+   "context": "This card shows that sudden events both damage and renew habitats, with Kaziranga's floods and a debate about forest fire."
+  },
+  {
+   "concept": "People now change habitats faster and more widely than any other living being",
+   "status": "defined",
+   "definition": "Habitat loss is the change of a habitat so that the beings who lived there no longer can. Fragmentation is the cutting of one large habitat into small separate pieces.",
+   "description": "Floods and fires are old forces, and living beings have long lived with them. One kind of animal now changes habitats at far greater speed. People clear forests for farms, drain marshes for buildings, dam rivers and lay roads. Pallikaranai marsh in Chennai covered about 5,500 hectares in the 1960s. About 600 hectares remain. The rest went under buildings, roads and a garbage dump. Even where habitat remains, roads and fields cut it into pieces. A small piece holds fewer kinds than the same area inside a large habitat. Animals who need to travel far for food or mates cannot cross between the pieces.",
+   "examples": [
+    "A highway through a forest stops many small animals from crossing, and others die trying.",
+    "A dam turns a flowing river into a still lake above and changes the flow below, so river fish who need running water decline.",
+    "Elephants in the Nilgiris use narrow strips of forest, called corridors, to walk between larger forests."
+   ],
+   "perspectives": [
+    {
+     "who": "Conservation biologists",
+     "explanation": "They hold that loss and fragmentation of habitat is the largest single cause of living kinds disappearing today. They call for keeping large habitats whole and joined by corridors."
+    },
+    {
+     "who": "Town planners and many residents of growing cities",
+     "explanation": "They point out that people need homes, roads, food and work, and that a marsh was long seen as empty land. Many now agree that marshes also store flood water, and that building on them has made city floods worse."
+    }
+   ],
+   "art": "A map-like view of a large green marsh shrinking over three panels as grey buildings, roads and a dump spread across it.",
+   "context": "This card describes how people change habitats, with a Chennai marsh as the example, and introduces fragmentation."
+  },
+  {
+   "concept": "Grassland and scrub are old habitats, though government maps long called them wasteland",
+   "status": "debated",
+   "definition": "A natural grassland is a habitat where grasses, not trees, are the main plants because of the conditions there, such as low rain, fire or grazing.",
+   "description": "Not all harm to habitats comes from cutting trees. Some comes from planting them. Large parts of the Deccan, Rajasthan and Gujarat are open country of grass and thorny shrubs. Rain there is low and comes in a short season. These open habitats are old, and they hold beings who live nowhere else, such as the great Indian bustard, the blackbuck and the Indian wolf. Fewer than about 150 great Indian bustards are left. For over a century, official maps marked much of this land as wasteland. Trees have been planted on it, and solar parks and factories built. People disagree about the right course.",
+   "examples": [
+    "A study published in 2023 mapped open natural habitats over about a tenth of India's land.",
+    "The shola grasslands of the Nilgiris were planted with wattle and eucalyptus in the 1900s, and the grassland's own plants and animals declined there."
+   ],
+   "perspectives": [
+    {
+     "who": "Grassland ecologists such as M. D. Madhusudan and Abi Tamim Vanak in India, and William Bond in South Africa",
+     "explanation": "Open grassy habitats are as old and as rich as forests. Planting trees there destroys one habitat to make a poor copy of another. They ask that grasslands be mapped and protected under their own name."
+    },
+    {
+     "who": "Tree-planting programmes of governments and many citizens' groups",
+     "explanation": "Trees take up carbon dioxide from the air, give shade and hold soil. They hold that open, dry land with few trees is damaged land that should be made green. Some of this land was indeed forest once, and telling the two cases apart takes careful study."
+    }
+   ],
+   "art": "A wide dry grassland with a great Indian bustard and blackbuck in front, and in the distance neat rows of planted saplings advancing.",
+   "context": "This card presents the argument over India's grasslands: old habitat to protect, or wasteland to plant."
+  },
+  {
+   "concept": "As the Earth heats up, habitats are shifting towards the poles and up the mountains",
+   "status": "defined",
+   "definition": "Climate change is the long-term change in the Earth's temperature and rainfall. The present heating is caused mainly by gases from burning coal, oil and gas.",
+   "description": "People also change a condition that no fence can keep out: temperature. The Earth's surface is now more than 1 degree Celsius hotter, on average, than in the late 1800s. That sounds small. But each kind of living being has limits. As a place heats up, it drifts out of the range of some of its residents. The conditions they need now lie nearer the poles, or higher up a mountain. In 2003 Camille Parmesan and Gary Yohe gathered records for more than a thousand kinds of plants and animals. On average their ranges had moved about 6 kilometres towards the poles every ten years.",
+   "examples": [
+    "Plants and animals who live only near a mountain top have no higher ground to move to.",
+    "A tree cannot walk. A kind of tree moves only when seeds sprout in a new place, which is far slower than a bird's flight.",
+    "A forest surrounded by farms and towns leaves its residents no path along which to shift."
+   ],
+   "perspectives": [],
+   "one_view": "That the Earth has heated and that ranges of many living kinds are shifting are measured findings, accepted by nearly all scientists who study them.",
+   "art": "A mountain with coloured bands of habitat, each band shown moving upward with arrows, and the top band squeezed against the peak.",
+   "context": "This card explains how a hotter Earth moves habitats, and why some living beings cannot follow."
+  },
+  {
+   "concept": "A damaged habitat can be partly repaired, by bringing back its conditions",
+   "status": "defined",
+   "definition": "Restoration is work that helps a damaged habitat recover, usually by returning the conditions and the native plants that it had before.",
+   "description": "If people can damage a habitat, can people mend one? Often, in part. The method follows from this lesson: restore the conditions, and many living beings return on their own. By the 1990s, Chilika lake in Odisha was silting up and turning fresh, and the fish catch had fallen. In 2000 a new opening to the sea was cut. Salt water and tides came back. Fish, crabs and sea grasses recovered within a few years. In the Anamalai hills near Valparai, Divya Mudappa and T. R. Shankar Raman have worked since about 2000 with tea and coffee estates. They plant native rainforest trees on damaged patches between the estates.",
+   "examples": [
+    "In Chennai, a stretch of the Adyar creek that had been a dumping ground was cleared and replanted, and opened in 2011 as an eco-park.",
+    "Removing a small dam lets a river run again, and fish who travel upstream to breed can return."
+   ],
+   "perspectives": [
+    {
+     "who": "Restoration ecologists",
+     "explanation": "They report that restored sites regain many of their plants and animals, and that recovery is faster where some old habitat survives nearby to supply seeds and animals."
+    },
+    {
+     "who": "Critics such as the philosopher Robert Elliot, in his essay 'Faking Nature' of 1982",
+     "explanation": "A restored forest is not the forest that was lost, as a copy of a painting is not the original. They warn that a promise to restore later can become an excuse to destroy now. Studies do find that restored sites usually hold fewer kinds than undamaged ones, even after decades."
+    }
+   ],
+   "art": "A lake with a narrow new channel to the sea, fishing boats on the water and dolphins near the mouth.",
+   "context": "This card shows that returning the right conditions can bring a habitat back in part, and gives the doubts about restoration."
+  },
+  {
+   "concept": "Is a habitat a place on a map, or the world as one living being senses it?",
+   "status": "idea",
+   "definition": "",
+   "description": "We have treated a habitat as a place with conditions that anyone can measure. A further idea remains. In the early 1900s the biologist Jakob von Uexküll studied what different animals can sense. A tick has no eyes that form pictures. A tick senses heat, a chemical in the sweat of mammals, and touch. A bee sees ultraviolet light that people cannot see. A bat hears echoes. He proposed that each animal lives in a world built from their own senses. He called this world the animal's Umwelt, a German word for surroundings. On this view, one tree holds as many worlds as there are kinds of beings on that tree. Nobody knows what any of those worlds is like from the inside.",
+   "examples": [
+    "A dog and a person walk down the same street. The dog meets a street made mostly of smells that the person never notices.",
+    "A plant senses the direction of light, the pull of gravity and chemicals from neighbours, and grows in answer to them."
+   ],
+   "perspectives": [
+    {
+     "who": "Jakob von Uexküll, in writings from 1909 to 1934",
+     "explanation": "Every animal is the centre of a sensed world of their own. A habitat cannot be fully described from outside, with a thermometer and a rain gauge alone."
+    },
+    {
+     "who": "Most working ecologists",
+     "explanation": "They measure habitats from outside, because temperature, light and water can be compared between places and checked by others. They accept that animals sense differently, and treat that as a fact about the animal, not about the habitat."
+    },
+    {
+     "who": "Jain teaching of anekantavada, the many-sidedness of reality",
+     "explanation": "No single viewpoint holds the whole truth of a thing. Each view is true from where it stands and incomplete. A habitat seen by a person, a bee and a tick would be three partial accounts of one reality."
+    }
+   ],
+   "art": "One tree drawn three times: as a person sees it, as a bee might with ultraviolet patterns on the flowers, and as a blur of heat and scent for a tick.",
+   "context": "This card asks if a habitat is only a measured place or also a sensed world, and leaves the question open."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The edge where two habitats meet often holds more kinds of living beings than the middle of either.",
+   "evidence": "Counts of birds and plants along forest edges, pond margins and shorelines often find residents of both habitats there, and some kinds who live mainly at edges. Ecologists call this the edge effect. It has a cost too: deep-forest kinds avoid edges, so a forest cut into small pieces is nearly all edge and loses them."
+  },
+  {
+   "text": "A small island or a small patch of habitat holds fewer kinds than a large one of the same type.",
+   "evidence": "Counts on islands of different sizes across the world show the same pattern. In 1967 Robert MacArthur and Edward Wilson gave an explanation based on arrivals and losses. Later counts in forest patches left among farms, including in the Western Ghats, show the pattern on land."
+  },
+  {
+   "text": "Air temperature falls as you go up a mountain, by roughly 6 degrees Celsius for each 1,000 metres.",
+   "evidence": "Weather stations at different heights record this fall across the world. It is why Ooty, at about 2,200 metres, is much cooler than Coimbatore, about 85 kilometres away by road and far lower."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Every climate has one final, stable community of plants that nature always returns to.",
+   "who": "Frederic Clements and many textbook writers from 1916 to about the 1950s",
+   "for": "In many places, abandoned land does pass through similar stages and ends in similar forest. The idea gave foresters a clear goal.",
+   "against": "Old pollen in lake mud shows that the mixes of trees have kept changing for thousands of years. Fires, storms and chance arrivals send succession along different paths.",
+   "status": "minority",
+   "context": "This was the main view for decades. Most ecologists now treat habitats as always changing, though the word climax is still used loosely."
+  },
+  {
+   "claim": "Planting trees is good for nature everywhere.",
+   "who": "Many governments, companies and volunteers who run mass tree-planting drives",
+   "for": "Trees store carbon, cool the ground, hold soil and give homes to many animals. In land that was once forest, planting native trees speeds recovery.",
+   "against": "In natural grasslands, deserts and marshes, planted trees replace the beings who need open, dry or wet conditions. Trees there may also use scarce water. Grassland ecologists ask that the habitat's own history decide.",
+   "status": "debated",
+   "context": "This argument is active in India today, where large planting targets meet land that is naturally open."
+  },
+  {
+   "claim": "The best way to protect a habitat is to keep all people out.",
+   "who": "Early national park makers, following the model of Yellowstone in the United States from 1872",
+   "for": "Hunting, logging and clearing by outsiders have emptied many forests. Strict protection has saved tigers, rhinos and others in several Indian parks.",
+   "against": "Many habitats were shaped for centuries by the people living in them, through grazing, small fires and careful harvest. Studies in several countries find forests managed by local communities doing as well as strictly guarded ones. India's Forest Rights Act of 2006 recognises such communities' rights.",
+   "status": "debated",
+   "context": "People who care about habitats disagree deeply about the place of human residents in them. Both sides have real evidence."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The ice cubes showed four different places inside one flat. If you used smaller and smaller ice cubes, would you keep finding more places, and where would it stop?",
+   "kind": "deep",
+   "hint": "Think about who would live in each smaller place, and how small a living being can be."
+  },
+  {
+   "q": "A banyan tree changes the heat, light and dampness beneath. Is the tree living in a habitat, or is the tree a habitat, or both?",
+   "kind": "deep",
+   "hint": "List who depends on the tree and what the tree depends on. Then see if you can draw a line between resident and home."
+  },
+  {
+   "q": "A rain-fed pond is water for six months and dry mud for six. Is that one habitat or two?",
+   "kind": "deep",
+   "hint": "Ask who is there in each half of the year, and where the pond's residents are during the dry half."
+  },
+  {
+   "q": "Krakatau's forest grew back after everything was destroyed. Is the forest that stands there now the same forest?",
+   "kind": "deep",
+   "hint": "Think about what would have to be the same for you to say yes: the trees, the kinds, the place, or something else."
+  },
+  {
+   "q": "A flood drowns some deer and renews the grassland that feeds thousands. Is the flood good or bad, and for whom are you answering?",
+   "kind": "big",
+   "hint": "Try answering for one deer, for all the deer over fifty years, and for the grass."
+  },
+  {
+   "q": "A marsh in a city could become homes for ten thousand families or stay a home for birds, fish and flood water. Who should decide, and what would they need to know?",
+   "kind": "big",
+   "hint": "List everyone, human and other, who is affected either way, including people living downstream."
+  },
+  {
+   "q": "People are animals who change habitats, as termites and elephants do. Is there a real difference between a termite mound and a city, or only a difference of size?",
+   "kind": "big",
+   "hint": "Compare speed, reach and the number of other beings affected. Then ask if any of these is a difference of kind."
+  },
+  {
+   "q": "A bee, a tick and you stand at one tree and sense three different worlds. Is there one habitat there, or three?",
+   "kind": "deep",
+   "hint": "Ask what a thermometer would add, and if the thermometer has a view of its own."
+  },
+  {
+   "q": "If your own body is hot, dark and damp inside, and millions of bacteria live there, are you a habitat?",
+   "kind": "big",
+   "hint": "Use the lesson's own test: a place whose conditions meet a living being's needs."
+  }
+ ],
+ "story": {
+  "title": "The Lake That Was a Cricket Ground",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set beside a rain-fed tank, called a kanmai, in Sivaganga district, Tamil Nadu. The people are imagined. What is real: such tanks fill in the north-east monsoon and often dry by summer, people graze animals and grow short crops on the dry bed, and the eggs of small water animals such as fairy shrimps and water fleas can lie alive in dry mud for years and hatch within days of being wetted. Lotus seeds can also stay alive in mud for a very long time.",
+  "text": [
+   "In May the kanmai outside the village was the best cricket ground for miles. The bed was flat and hard, and cracked into plates like the top of a burnt dosa. Thenmozhi, who was nine, bowled from the end where the sluice stood. Anbu, who was ten, kept wicket by a thorn bush.",
+   "'In my grandmother's stories this was a lake,' said Thenmozhi, wiping her face.",
+   "'It is a lake,' said Anbu. 'In November. Now it is a ground. It is two places.'",
+   "Arockia Mary came along the bund with a steel basin and a small spade. She was the first from the village to study zoology at the college in Karaikudi, and she was home for the holidays. She knelt at the deepest part of the bed and dug out a few lumps of grey mud. They were dry as biscuit.",
+   "'What will you do with dirt, akka?' asked Anbu.",
+   "'Wake it,' said Mary. 'Come and see in a few days.'",
+   "At her house she put the lumps in the basin and poured in water from the storage drum, water that had stood for a week. She set the basin in the shade of the neem tree. For two days nothing happened, except that the mud sank and the water cleared.",
+   "On the fourth day Thenmozhi looked in and stepped back. The water was alive with specks. Some jerked along like tiny commas. A few were longer, pale and see-through, and they swam on their backs, rippling a row of legs.",
+   "'Who put them in?' she said.",
+   "'Nobody,' said Mary. 'They were in the mud. The long ones are fairy shrimps. Their mothers laid eggs last December, before the water went. The eggs dried out with the mud. A dry egg like that can wait for years. When water comes, the egg hatches. In three weeks these will be grown and laying eggs of their own.'",
+   "Anbu was quiet. Then he said, 'So we were playing cricket on top of them.'",
+   "'On top of lakhs of them,' said Mary. 'And on seeds of water lily and grass. And on frogs, perhaps, deep down where the mud is still damp.'",
+   "That evening Muthulakshmi paatti came past with her two goats. She had grown cucumbers on the tank bed every summer for forty years. Anbu told her what was in the basin.",
+   "'You children talk as if the water is the real tank and the dry is the tank being dead,' she said. 'The dry is when the bed cracks and air goes in. The goats drop dung. I take my cucumbers and leave the roots. When the rain comes, all of that is food in the water. The fish grow fat on what the summer left. A tank that never dried would be a poor tank.'",
+   "'A scientist told me almost the same thing,' said Mary. 'Though some tanks are being kept full all year now, for boating. Then other fish take over, fish who eat every shrimp. The ones who need the dry time vanish.'",
+   "Thenmozhi looked at the basin. The fairy shrimps rippled past, upside down, all heading the same way.",
+   "'So where do they live?' she asked. 'You cannot say they live in the lake, because for half the year there is no lake. You cannot say they live in the mud, because in the mud they are only waiting.'",
+   "'Where do you think?' said Mary.",
+   "Thenmozhi thought for a long time. 'They live in the place and the season together,' she said at last. 'Their home is a place that keeps changing. The mud in May is part of the same home as the water in December.'",
+   "'Then our cricket ground is a lake,' said Anbu slowly, 'the way a seed is a plant.'",
+   "Paatti clicked her tongue at the goats and walked on. In the basin, under the neem, a shrimp no longer than a grain of rice turned at the steel wall and swam back the way she had come.",
+   "In October the first heavy rain fell. Thenmozhi stood on the bund and watched brown water spread over the pitch, plate by cracked plate. She tried to count the days until the specks would rise."
+  ],
+  "epiphany": "The dry tank bed and the full tank are one habitat at two times. The living beings of the lake are still there in the dry season, waiting as eggs and seeds in the mud. A habitat is a place together with its changes.",
+  "ask": [
+   "Anbu said the tank is two places. Thenmozhi said it is one home that keeps changing. What would you say, and why?",
+   "Paatti said a tank that never dried would be a poor tank. What did the dry season give to the wet one?",
+   "Can you think of another place near you that is a different habitat at a different time of day or year?"
+  ],
+  "art": [
+   "Children playing cricket on the cracked, dry bed of a tank, with a stone sluice and a bund behind them.",
+   "A steel basin of clear water in the shade of a neem tree, with tiny pale shrimps swimming upside down, and a girl looking in.",
+   "The same tank bed with brown rainwater spreading across the cracks, and a girl watching from the bund."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, many scholars in Europe held that each kind of plant and animal had simply been placed where they were found, and that the plant cover of a place was fixed. It fitted what a person sees in one lifetime, since a forest looks the same from one year to the next. Tamil poets about two thousand years ago had already tied each landscape to its own plants, animals and water, and had described land drying into another kind. In 1802 Alexander von Humboldt climbed the volcano Chimborazo with instruments. He recorded temperature and plants at each height and showed that plant life changes in step with measured conditions. In 1899 Henry Cowles studied sand dunes of different ages beside Lake Michigan and showed that plant cover changes in order over time. Frederic Clements, working with Edith Clements, argued in 1916 that the change always ends in one final community. In 1926 Henry Gleason answered that each kind follows their own limits. In 1996 Camille Parmesan showed that one butterfly's whole range had shifted north and uphill as the climate heated.",
+  "who": "Sangam poets and the author of the Tolkappiyam, Alexander von Humboldt, Henry Cowles, Frederic Clements, Edith Clements, Henry Gleason, Camille Parmesan",
+  "when": "About 2,000 years ago to 1996",
+  "wrong_idea": "People held that each place has a fixed set of plants and animals that does not change. It was believable because most habitats change too slowly to notice in one lifetime. Measurements up mountains, dunes of different ages, old pollen in lake mud and shifting ranges showed that habitats follow conditions and keep changing."
+ },
+ "roots": {
+  "context": "You have measured heat, light and water in four spots of your home. Now we ask what a place is, and what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Four Corners Test, ice cubes a few steps apart melted at very different speeds. You can walk past all four spots in ten seconds, and you feel one room. An ant is about 5 millimetres long, so those few steps are a long journey for an ant. For the ant, the sunny sill and the shade under the bowl are different lands. So the number of habitats in a room depends on the size of the being who lives there.",
+   "habit": "We say 'my home' or 'this forest' as if the place were one thing with one set of conditions. That label is cut to our own body size. The measurements show many places inside the one we named.",
+   "evidence": "Four ice cubes of the same size, on the same kind of plate, in one flat, took clearly different times to melt. The spoon of water dried at different speeds and the shadow test gave different results in the same four spots."
+  },
+  "three": {
+   "who_am_i": "Your skin is hot and dry in some places and damp in others, and different bacteria live in each. Your gut is dark and wet, and holds more living cells than there are people on Earth. By this lesson's own test, you are a habitat. So you are one living being and also a home for a great many others.",
+   "what_is_life": "No living being is found apart from conditions that fit them. And living beings keep changing those conditions for each other, as the banyan does for the fern. Life is a constant exchange between each being and the place, and the place is partly made of other lives.",
+   "what_is_this_world": "The Earth can be cut into biomes, each biome into habitats, and each habitat into microhabitats, down to the film of water round a grain of soil. Where you stop cutting depends on your size and your instruments. The world is one continuous spread of conditions, and the borders are ours."
+  },
+  "thread": "You began with one home and found four places in it. A smaller being would find forty. The lines between habitats are drawn by whoever is measuring, at their own scale. Beneath the lines there is one unbroken surface of heat, light and water, with living beings shaping it and shaped by it at every point. Consciousness is the ground from which the place and the dweller both arise, and a habitat is that ground appearing as home and as the one at home together. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Isha Upanishad, verse 1",
+    "teaching": "All this, whatever moves in this moving world, is dwelt in by the Lord. So take what is given and enjoy it without grasping, and do not covet what belongs to another.",
+    "link": "The Sanskrit word used means 'to be dwelt in'. The verse sees the whole moving world as one dwelling. The lesson's science shows a small part of that picture: every spot we measured was somebody's dwelling. The claim that one presence dwells in all of it is the sage's teaching, not a finding of ecology."
+   },
+   {
+    "source": "Tirukkural, verse 16",
+    "teaching": "Thiruvalluvar says that unless drops fall from the sky, not even a blade of green grass will be seen.",
+    "link": "The verse names water as the first condition of all life on land. This matches the lesson exactly: rainfall separates Mawsynram from Jaisalmer, and a spoon of water separated two corners of your home."
+   },
+   {
+    "source": "Tao Te Ching, chapter 8",
+    "teaching": "The highest good is like water. Water benefits the ten thousand things and does not strive. It settles in the low places that people look down on.",
+    "link": "In the test and outdoors, the low, shaded, damp spots that people avoid are the ones most crowded with small living beings. Laozi draws a lesson for how to live. The science only reports where the water goes and who gathers there."
+   }
+  ],
+  "science": [
+   {
+    "text": "The human body carries roughly as many bacterial cells as human cells, and different communities of bacteria live on different parts of the skin and gut.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether a community of living beings in a habitat is a real whole with its own development, or only a collection of separate kinds that overlap, is still argued among ecologists.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Henry Gleason and ecologists who follow his individualistic view",
+   "view": "They hold that a habitat is no kind of unity. Each kind of plant and animal is there for separate reasons, by their own limits and by chance of arrival. What looks like a whole is many separate lives that happen to overlap in one spot. In this view, the sense of oneness in a forest is a feeling in the human visitor, not a fact about the forest."
+  },
+  "practice": {
+   "title": "Ant-sized",
+   "mins": 3,
+   "say": "Sit on the floor near a window. Hold your open palm just above the floor in a sunny or bright patch for five slow breaths. Notice the heat on your skin. Move the palm one hand-width into shade for five breaths. Notice the change. Now close your eyes. Imagine you are the size of a grain of rice, standing where your palm was. Ask yourself, without answering aloud: which way would you walk?",
+   "kid": "Sit on the floor near a window. Hold your palm just above a bright patch for five slow breaths. Move it into the shade for five more. Close your eyes and imagine you are as small as a grain of rice, standing there. Which way would you walk?"
+  },
+  "ask": [
+   "How many habitats did you find in your home, and how many do you think an ant would find?",
+   "If you are a habitat for bacteria, where does your habitat end and theirs begin?",
+   "Is there any place you can think of that is nobody's habitat?"
+  ],
+  "art": "A room seen from above with four spots shaded in different colours, and a tiny ant at the border between two of them."
+ },
+ "open_questions": [
+  {
+   "q": "Is a community of plants and animals a real whole, or a set of separate kinds that happen to live together?",
+   "why_open": "Clements and Gleason began this argument about a hundred years ago. The evidence favours Gleason for where kinds occur. Yet some communities, such as coral reefs and fungus-linked forests, show very tight dependence between members. Ecologists still disagree on how to describe this."
+  },
+  {
+   "q": "How fast can living beings shift their ranges as the climate heats, and which will fail to keep up?",
+   "why_open": "Birds and butterflies have been tracked moving. For trees, soil animals and most small beings there are few records. Nobody can yet predict well which kinds will move, which will adjust where they are, and which will disappear."
+  },
+  {
+   "q": "Can a restored habitat ever fully become what was lost?",
+   "why_open": "Restored sites regain many kinds within decades but usually fewer than undamaged sites. It is not known if the gap closes after centuries, because no restoration project is that old."
+  },
+  {
+   "q": "What is the world like for a tick, a bee or a tree?",
+   "why_open": "Scientists can measure what each can sense and how each responds. No method exists for finding out what the sensing is like for that being, or how to compare one being's experience with another's."
+  },
+  {
+   "q": "Which of India's open, dry lands were always grassland, and which were once forest?",
+   "why_open": "Old pollen, soil chemistry and the kinds of plants present give clues, and the clues do not always agree. The answer matters for deciding where trees should and should not be planted."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: many views, not human-centred, living beings are never 'it', say where science runs out."
+  ],
+  "science": [
+   "von Humboldt, A. and Bonpland, A. (1807). Essay on the Geography of Plants.",
+   "Cowles, H. C. (1899). The ecological relations of the vegetation on the sand dunes of Lake Michigan. Botanical Gazette.",
+   "Clements, F. E. (1916). Plant Succession. Carnegie Institution of Washington.",
+   "Gleason, H. A. (1926). The individualistic concept of the plant association. Bulletin of the Torrey Botanical Club.",
+   "Jones, C. G., Lawton, J. H. and Shachak, M. (1994). Organisms as ecosystem engineers. Oikos.",
+   "Parmesan, C. (1996). Climate and species' range. Nature. Parmesan, C. and Yohe, G. (2003). A globally coherent fingerprint of climate change impacts across natural systems. Nature.",
+   "MacArthur, R. H. and Wilson, E. O. (1967). The Theory of Island Biogeography. Princeton University Press.",
+   "Madhusudan, M. D. and Vanak, A. T. (2023). Mapping the distribution and extent of India's semi-arid open natural ecosystems. Journal of Biogeography.",
+   "von Uexküll, J. (1934). A Foray into the Worlds of Animals and Humans.",
+   "Whittaker, R. H. (1975). Communities and Ecosystems. Macmillan.",
+   "Elliot, R. (1982). Faking nature. Inquiry.",
+   "Tolkappiyam, Porulathikaram. Tirukkural, chapter 2. Isha Upanishad. Tao Te Ching."
+  ]
+ },
+ "playtest": {
+  "note": "Deep part only. The main investigation uses ice, so it works in any season. In hot weather the first cube may melt in 20 to 40 minutes, and in a cold season the last may take over two hours, so the child checks every 10 minutes and the write-up can wait. For a fair test each cube sits on the same kind of small plate, and each plate sits on a folded cloth or newspaper, so the surface below is the same everywhere. A stone floor would otherwise melt a cube fast by itself. The four spots should include one bright spot and one closed, shaded spot. If there is no direct sun that day, the differences are smaller but still appear between open air and a closed cupboard or an upturned bowl. No flame, no mains electricity and no hot water are used. A grown-up takes the ice from the freezer.",
+  "main_investigation": "The Four Corners Test. The child chooses four spots in the home (for example a bright windowsill, a shaded floor corner, under an upturned steel bowl, and inside a cupboard). At each spot the child guesses and then measures three conditions: heat, by the time an ice cube takes to melt, light, by how sharp the shadow of a pencil held 10 centimetres above white paper is, and dryness, by how long one teaspoon of water spread on a steel plate takes to dry. The child ranks the four spots and says who might live in each. About 40 minutes of work, with checks spread over two hours.",
+  "verify": [
+   "Rainfall: Mawsynram about 11,800 mm, Jaisalmer about 200 mm, Leh about 100 mm a year. Desert threshold of about 250 mm. Rainforest above about 2,000 mm.",
+   "Thar summer temperatures above 45 degrees Celsius. Dras winter temperatures.",
+   "Sea light depths: about 200 m for food-making, about 1,000 m for no sunlight. Oceans about 71 per cent of the surface.",
+   "Tolkappiyam: the five tinai, each named after a plant, and palai described as dried-out mountain or forest land. Kurinji flowering about once in twelve years. Neithal as a water lily.",
+   "Humboldt on Chimborazo in 1802. Whittaker's temperature and rainfall chart.",
+   "Weather thermometers placed about 1 to 2 metres above ground. Bare ground up to about 20 degrees hotter than air in sun. Typical ant length.",
+   "Coral bleaching at about 1 degree above the usual summer peak for some weeks. Bleaching in Lakshadweep and the Gulf of Mannar in 1998 and 2016.",
+   "Jones, Lawton and Shachak 1994. Elephants digging for water in dry riverbeds. Termite mound chambers staying damp.",
+   "Amur falcons in Nagaland in October and November. Teak leaf fall in Mudumalai.",
+   "Krakatau 1883: a single spider found nine months later, and forest within about fifty years.",
+   "Cowles 1899. Clements 1916 and Edith Clements's part. Gleason 1926 and the later acceptance of his view.",
+   "Kaziranga's yearly floods and their part in keeping the grassland. Soliga litter fires, the ban, and the studies on lantana.",
+   "Pallikaranai marsh: about 5,500 hectares in the 1960s and about 600 hectares now.",
+   "Great Indian bustard numbers below about 150. The 2023 study mapping open natural habitats over about a tenth of India. Wattle and eucalyptus planted on Nilgiri shola grasslands.",
+   "Global heating of more than 1 degree Celsius since the late 1800s. Parmesan and Yohe 2003: about 6 km per decade, more than a thousand kinds. Parmesan 1996 on the butterfly.",
+   "Chilika: new sea mouth cut in 2000 and recovery of fish. Mudappa and Raman's restoration near Valparai since about 2000. Adyar eco-park opened 2011.",
+   "Robert Elliot, 'Faking Nature', 1982.",
+   "Uexküll's dates and the tick's senses. Anekantavada as described.",
+   "Temperature fall of about 6 degrees per 1,000 metres. Ooty's height and the road distance from Coimbatore.",
+   "MacArthur and Wilson 1967. Yellowstone 1872. Forest Rights Act 2006.",
+   "Isha Upanishad verse 1, Tirukkural 16, Tao Te Ching 8 (paraphrases).",
+   "Human body: roughly equal numbers of bacterial and human cells, and gut bacteria outnumbering the people on Earth.",
+   "Story: fairy shrimp eggs surviving years in dry mud, hatching within days, adults in about three weeks, swimming on their backs. Tanks kept full losing such animals to fish."
+  ],
+  "flashcard_words": [
+   "habitat", "condition", "temperature", "degree Celsius", "light", "rainfall", "millimetre", "biome", "tropical rainforest", "savanna", "taiga", "tundra", "desert", "cold desert", "fresh water", "sea water", "estuary", "mangrove", "coral reef", "tinai", "microhabitat", "larva", "tolerance range", "algae", "bleaching", "ecosystem engineer", "tide", "resting egg", "migration", "succession", "lichen", "climax community", "disturbance", "habitat loss", "fragmentation", "corridor", "hectare", "grassland", "climate change", "range", "restoration", "native plant", "Umwelt", "edge"
+  ]
+ }
+}

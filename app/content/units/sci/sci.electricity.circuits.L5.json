@@ -1,0 +1,644 @@
+{
+ "id": "sci.electricity.circuits.L5",
+ "title": "Circuit diagrams and series circuits: how a drawing of lines and symbols tells you what a circuit will do",
+ "level": 5,
+ "summary": {
+  "text": "A circuit diagram looks nothing like the circuit. Its lines are straight, its corners are square, and a bulb is a circle with a cross. Yet a person who has never seen your circuit can build one from your diagram, and it will work the same way. In this lesson you learn the symbols, draw and read diagrams, and test a series circuit, where every part sits in one single loop. You find out what is the same all the way round that loop, what gets shared out, and why the loop has no first part.",
+  "art": "A child's tangled circuit of two cells, foil strips, a paper-clip switch and two small bulbs on a table, with the neat square circuit diagram of the same circuit drawn on paper beside it."
+ },
+ "intro": {
+  "hook": "Draw the way from your front door to your bed for someone who has never been in your home. Did you draw the colour of the walls? Did you draw every step at its true length?",
+  "text": "You left out almost everything, and the drawing still works. It keeps only what the visitor needs: which room joins which. A circuit diagram does the same for electricity. It leaves out the colour, the length and the shape of every wire. It keeps one thing, which is what is joined to what. Today you will learn to write and read this kind of drawing. Then you will use it to ask a question about a loop of bulbs, and let the bulbs answer.",
+  "art": "A simple hand-drawn map from a front door to a bed, drawn as boxes joined by lines, next to a small square circuit diagram."
+ },
+ "outcomes": [
+  "I can draw a circuit diagram using the symbols for a cell, a battery, a wire, a lamp and a switch.",
+  "I can read a diagram and say if the lamp will light, by tracing the loop with a finger.",
+  "I can explain what a diagram leaves out on purpose, and why that makes it more useful.",
+  "I can say what a series circuit is, and why one gap stops every part of it.",
+  "I can explain that the current is the same at every point of a series loop, while the push of the cells is shared out among the parts.",
+  "I can compare two models of a circuit, the water loop and the rope loop, and say what each gets right and wrong.",
+  "I can tell the arrow that diagrams use for current from the way the electrons really move."
+ ],
+ "explanations": [
+  {
+   "concept": "A circuit diagram is a drawing that shows what is joined to what",
+   "status": "defined",
+   "definition": "A circuit diagram is a drawing of a circuit in which each part is shown by an agreed symbol and each wire by a line. It shows which parts are joined, and in what order.",
+   "description": "A circuit is a closed loop that electricity can go round. You can take a photo of a circuit, but a photo is hard to read. Wires cross, hide behind the cell and curl under the table. A circuit diagram is a different kind of drawing. Each part is drawn as a small sign, called a symbol. Each wire is drawn as a line. The diagram answers one question only: what is joined to what? That one answer is enough to tell if a lamp will light.",
+   "examples": [
+    "A torch has a spring, a metal strip, a sliding switch and a plastic case. Its diagram has only a battery, a switch, a lamp and four lines.",
+    "The wiring of a doorbell that runs on cells can be drawn on a piece of paper the size of your palm.",
+    "An electrician in Kochi and an engineer in Nairobi can read the same diagram, though they share no spoken language."
+   ],
+   "perspectives": [],
+   "one_view": "What a circuit diagram is has been agreed by the people who draw and use them. The different ways of drawing the symbols come in the next card.",
+   "art": "On the left a messy photo-like drawing of a torch circuit with curling wires. On the right the same circuit as a square diagram, with an arrow labelled 'what is joined to what'.",
+   "context": "This card says what a circuit diagram is and the one question it answers."
+  },
+  {
+   "concept": "The symbols: a cell is a long line and a short line, a lamp is a circle with a cross, a switch is a gap with a lifted line",
+   "status": "defined",
+   "definition": "A circuit symbol is an agreed sign for one part of a circuit. The cell symbol is a long thin line for the plus end and a short thick line for the minus end.",
+   "description": "A cell is one unit that pushes electricity, such as an AA cell. Its two ends are called terminals. The symbol for a cell is two lines side by side. The long thin line is the plus terminal. The short thick line is the minus terminal. Two or more cells joined in a row make a battery, drawn as cell symbols in a row. A wire is a straight line. A lamp is a circle with a cross in it. A switch is a break in the line with a small line lifted like an open gate. When the switch is closed, the gate is drawn down.",
+   "examples": [
+    "A dot where two lines meet means the wires are joined there. Two lines that cross with no dot are not joined.",
+    "An LED, the small light in a phone torch, is drawn as a triangle pointing at a bar, with two little arrows flying off for the light.",
+    "On an AA cell the plus terminal is the end with the small bump. In the symbol that end is the long line."
+   ],
+   "perspectives": [
+    {
+     "who": "The International Electrotechnical Commission, a body of engineers from many countries that publishes standard symbols",
+     "explanation": "A lamp is a circle with a cross. A part that resists the current, called a resistor, is a plain rectangle. Most of the world's engineering drawings follow this set."
+    },
+    {
+     "who": "Many school books in India and engineers in the United States",
+     "explanation": "A lamp is often drawn as a circle with a small loop inside, like the thin wire in an old bulb. A resistor is drawn as a zigzag line. Both sets of symbols are in use, and a good reader knows both."
+    }
+   ],
+   "art": "A chart of symbols in two columns: cell, battery of three cells, wire, joined wires with a dot, crossing wires, lamp as circle with cross, lamp as circle with loop, open switch, closed switch, LED.",
+   "context": "This card teaches the symbols you need to draw a circuit, and shows that people in different places draw two of them differently."
+  },
+  {
+   "concept": "A diagram is a model, and a model leaves things out on purpose",
+   "status": "defined",
+   "definition": "A model is something made to stand for a real thing or idea, which keeps the features that matter for one question and leaves out the rest. A circuit diagram is a model of a circuit.",
+   "description": "A model can be a drawing, a toy, a story or a sum. No model keeps everything. A circuit diagram leaves out how long each wire is, what colour it is and which way it bends. Those things hardly change what a small circuit does. So leaving them out makes the diagram quicker to draw and easier to read. Scientists use models and diagrams in the same way to describe things too small, too large or too tangled to see at once. A good model is not a copy. A good model is a clear answer to one question.",
+   "examples": [
+    "The map of the Chennai Metro shows the stations in order on straight coloured lines. It does not show the true distance between stations or the bends of the track.",
+    "In 1931 Harry Beck, who drew electrical diagrams for the London Underground, redrew its train map like a circuit diagram, with straight lines and even spacing. Travellers found it far easier to use.",
+    "A globe is a model of the Earth that keeps the shapes of the lands and leaves out every tree and house.",
+    "A circuit diagram cannot tell you if a wire is long enough to reach, so a builder also needs a layout drawing."
+   ],
+   "perspectives": [
+    {
+     "who": "Alfred Korzybski, a Polish-American thinker, in a talk of 1931",
+     "explanation": "He said that a map is not the land it stands for. A map is useful because it has the same pattern as the land, and it is never the same thing as the land. Forgetting this leads people to argue about the map when they should look at the land."
+    },
+    {
+     "who": "George Box, a British statistician, in 1976",
+     "explanation": "He wrote that all models are wrong, and some are useful. He meant that every model leaves something out, so the right question is what the model is good for."
+    }
+   ],
+   "art": "A metro map with straight coloured lines beside the real winding route of the same line on a city map.",
+   "context": "This card explains that a diagram is a model, and that leaving things out is what makes a model useful."
+  },
+  {
+   "concept": "One circuit can have many correct diagrams, and one diagram can be built in many ways",
+   "status": "defined",
+   "definition": "Two circuit diagrams are the same circuit if the same parts are joined to the same parts in the same order, however the lines are placed on the page.",
+   "description": "Draw a cell at the top of the page with a lamp below it. Now draw the cell on the left with the lamp on the right. The two drawings look different, and they are the same circuit. In both, the plus terminal is joined to one side of the lamp and the minus terminal to the other. The test is simple. Start at one part and list what it is joined to. Do the same for every part. If the two lists match, the circuits match. Mathematicians study this kind of sameness, where joining matters and shape does not. That part of mathematics is called topology.",
+   "examples": [
+    "Stretch a rubber band into a square, a triangle or a circle. The band is still one closed loop each time.",
+    "Give one diagram to three friends. One builds the circuit along a ruler, one round a plate and one in a heap. All three lamps light.",
+    "Two diagrams with the same symbols can be different circuits, if in one of them a line stops short of the cell."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from what a diagram keeps and what it leaves out, and you can check it by listing the joins.",
+   "art": "Three differently shaped drawings of the same one-cell, one-lamp circuit, with a tick, and a fourth with a line that does not reach the cell, with a cross.",
+   "context": "This card shows how to tell if two different-looking diagrams are the same circuit."
+  },
+  {
+   "concept": "To read a diagram, trace the loop with your finger from one terminal of the cell back to the other",
+   "status": "defined",
+   "definition": "A circuit is complete when there is an unbroken path from one terminal of the cell, through the parts, back to the other terminal. Only a complete circuit carries a current.",
+   "description": "Put your finger on the long line of the cell symbol. Follow the line away from it. Pass through each symbol you meet. If your finger comes back to the short line of the cell without lifting off the paper, the circuit is complete, and the lamp will light. If you meet an open switch or a line that ends, the circuit is broken, and nothing in that loop works. Tracing takes a few seconds. It lets you find a fault on paper before you touch a single wire.",
+   "examples": [
+    "A sikku kolam, drawn at many doorsteps in Tamil Nadu, is often one line that loops round a grid of dots and closes on itself. You can trace it with a finger and return to where you began.",
+    "A lamp that has both of its sides joined to the plus terminal is not in a complete circuit, and tracing shows this at once.",
+    "Engineers trace a new design on a screen before any part is made, because a mistake found on paper costs nothing."
+   ],
+   "perspectives": [],
+   "one_view": "Tracing the loop is a method, and anyone can check that it gives the right answer by building the circuit.",
+   "art": "A child's finger following the line of a square circuit diagram, with small footprints showing the path round and back to the cell.",
+   "context": "This card gives the way to read any circuit diagram: follow the loop all the way round."
+  },
+  {
+   "concept": "In a series circuit, every part sits in one single loop",
+   "status": "defined",
+   "definition": "A series circuit is a circuit with only one path. The current that leaves the cell passes through every part in turn before it returns.",
+   "description": "The word series means one after another. In a series circuit the parts are joined end to end, like beads on one string tied into a ring. There is no side road anywhere. On a diagram you can spot a series circuit quickly. Trace the loop with your finger. If you never reach a place where the line splits in two, the circuit is a series circuit. Because there is one path, whatever happens in one part of the loop is felt by every other part.",
+   "examples": [
+    "A torch with two cells, a switch and one lamp is a series circuit.",
+    "Two cells, one switch and two lamps joined in one ring make a series circuit of five parts.",
+    "A circuit where the line splits, so that two lamps each have their own path, is not a series circuit. That layout is called parallel."
+   ],
+   "perspectives": [],
+   "one_view": "The meaning of 'series' is a definition that engineers agree on.",
+   "art": "A square diagram with a battery of two cells, a switch and two lamps all on one loop, and beside it a ring of beads on a string.",
+   "context": "This card says what a series circuit is and how to spot one on a diagram."
+  },
+  {
+   "concept": "Current is the flow of electric charge, and it is the same at every point of a series loop",
+   "status": "defined",
+   "definition": "Electric current is the amount of electric charge that passes a point each second. It is measured in amperes. In a series circuit the current is the same at every point.",
+   "description": "Metal wires hold tiny particles called electrons, which carry electric charge. When the circuit is complete, the cell pushes the electrons, and they move along the loop. That flow is the current. It is measured in amperes. Many people expect the first lamp in the loop to get more current than the second. This is not what a meter finds. The meter reads the same before the first lamp, between the lamps and after the last lamp. The electrons that go into a lamp all come out of it. None are used up, and none pile up anywhere.",
+   "examples": [
+    "A small torch lamp carries about a quarter of an ampere. That is more than a million million million electrons passing each second.",
+    "People walking round a ring road in single file pass every gate at the same rate. If 30 people pass one gate each minute, 30 pass every other gate each minute.",
+    "If more electrons went into a lamp than came out, charge would build up in the lamp. No measurement has found this in a steady circuit."
+   ],
+   "perspectives": [
+    {
+     "who": "Many children and grown-ups before they test it, as teachers and researchers have recorded in many countries",
+     "explanation": "The lamp gives out light, so the lamp must use up some of the current. Then less current should come out than went in. The idea is sensible, and it fits how a tap or a food plate works."
+    },
+    {
+     "who": "Gustav Kirchhoff, who stated the rule in 1845 while he was a student in Germany",
+     "explanation": "The current flowing into any point of a circuit equals the current flowing out of it. Charge is not made or destroyed on the way. What the lamp takes from the electrons is energy. The count of electrons stays the same."
+    }
+   ],
+   "art": "A series loop with two lamps and three small meters, one before, one between and one after the lamps, all showing the same reading.",
+   "context": "This card says what current is and tests the common idea that a lamp uses up current."
+  },
+  {
+   "concept": "The push of the cells is called voltage, and in a series loop it is shared out among the parts",
+   "status": "defined",
+   "definition": "Voltage is a measure of how hard a cell pushes charge round a circuit, and of how much energy each bit of charge gives to a part. It is measured in volts. In a series circuit the voltages across the parts add up to the voltage of the battery.",
+   "description": "A cell does two things. It keeps the electrons moving, and it gives them energy to carry. The strength of this push is called voltage, and it is measured in volts. An AA cell pushes with 1.5 volts. Two AA cells in a row push with 3 volts. In a series loop the current is not shared, but the voltage is. Put two lamps of the same kind on a 3 volt battery. Each lamp gets 1.5 volts. With three such lamps, each gets 1 volt. So each lamp receives less energy each second, and glows less brightly.",
+   "examples": [
+    "Two cells and one lamp: the lamp gets all 3 volts. Two cells and two lamps of the same kind: 1.5 volts each.",
+    "If the two lamps are of different kinds, the shares are unequal, and they still add up to 3 volts.",
+    "A water slide park gives a picture of this. The pump lifts water 3 metres. If the water comes down two slides one after the other, the two drops add up to 3 metres."
+   ],
+   "perspectives": [],
+   "one_view": "The sharing of voltage in a series loop is measured with a voltmeter and agreed. What voltage is, in terms of energy and charge, is one account that physicists share.",
+   "art": "A series loop with a battery marked 3 volts and two lamps, each with a bracket marked 1.5 volts, and the sum 1.5 + 1.5 = 3 written below.",
+   "context": "This card names the push of the cells, voltage, and shows how a series loop shares it out."
+  },
+  {
+   "concept": "Every part resists the current, and in series the resistances add up",
+   "status": "defined",
+   "definition": "Resistance is a measure of how much a part holds back the current. It is measured in ohms. In a series circuit the total resistance is the sum of the resistances of all the parts.",
+   "description": "Electrons moving through a metal keep bumping into its atoms. The bumping slows the flow and makes the metal hot. This holding back is called resistance, and it is measured in ohms. A thick copper wire has very little resistance. The thin wire inside a lamp has a lot, which is why it glows. In a series loop the electrons must pass through every part, so the resistances add. Double the resistance on the same battery, and about half the current flows. This is the reason a second lamp in the loop makes both lamps dimmer.",
+   "examples": [
+    "One lamp of 10 ohms on 3 volts carries 0.3 ampere. Two such lamps in series make 20 ohms, and the current falls to 0.15 ampere.",
+    "The filament of a lamp changes its resistance as it heats up, so real lamps follow these sums only roughly.",
+    "A long, thin pencil line on paper can carry a tiny current, and a longer line has more resistance than a short one."
+   ],
+   "perspectives": [
+    {
+     "who": "Georg Ohm, a schoolteacher in Germany, in a book of 1827",
+     "explanation": "He measured that the current in a wire grows in step with the voltage across it, and falls as the wire gets longer. Several senior scientists of his time rejected the work. He received Britain's Copley Medal for it in 1841."
+    },
+    {
+     "who": "Physicists who study very cold materials, since Heike Kamerlingh Onnes in 1911",
+     "explanation": "Some materials, cooled far below the coldest winter on Earth, lose all their resistance. They are called superconductors. So resistance is not a fixed part of what a material is. It depends on the conditions."
+    }
+   ],
+   "art": "A zoomed-in view of electrons as small dots bumping between rows of atoms in a thin lamp wire, with the wire glowing.",
+   "context": "This card names resistance and explains why adding lamps in series lowers the current for all of them."
+  },
+  {
+   "concept": "One gap anywhere stops every part of a series loop",
+   "status": "defined",
+   "definition": "In a series circuit there is only one path, so a break at any point stops the current at every point.",
+   "description": "A series loop works as a whole or not at all. If one lamp breaks inside, the loop has a gap, and every other lamp goes dark too. This is a weakness. One failed part switches off everything, and you cannot tell by looking which part failed. It is also useful. A safety part called a fuse is put in series on purpose. A fuse is a thin wire that melts when too much current flows. When it melts, it makes a gap and stops the whole circuit before other parts are harmed.",
+   "examples": [
+    "In some older strings of festival lights the lamps were joined in series, so one dead lamp darkened the string. Many newer strings are wired in groups to avoid this.",
+    "The wiring of a home is not one series loop. Each light has its own path, so a failed tube light does not stop the fan.",
+    "To find the dead lamp in a series string, a mender swaps in one good lamp at each place in turn."
+   ],
+   "perspectives": [],
+   "one_view": "This follows directly from a series circuit having one path, and any child can test it with a cell circuit.",
+   "art": "A series string of five lamps with the third one broken and all five dark, and a small fuse symbol drawn in the loop.",
+   "context": "This card shows the weakness of a series loop and how engineers turn it into a safety feature."
+  },
+  {
+   "concept": "A switch works the same wherever it sits in a series loop",
+   "status": "defined",
+   "definition": "In a series circuit, a switch at any position controls the whole loop, because opening it breaks the only path.",
+   "description": "Many people think a switch must come before a lamp to turn it off. They picture the current setting out from the cell and reaching the switch first. Draw the two diagrams, one with the switch on the plus side of the lamp and one with it on the minus side. Trace each with your finger. In both, an open switch breaks the one path. So in both, the lamp is off. The lamp does not light for a moment and then go out. The current starts everywhere in the loop together, or it does not start.",
+   "examples": [
+    "In a torch the switch may sit between the cells and the lamp, or between the lamp and the case. Both designs work.",
+    "A paper clip switch placed after two lamps turns off both, though it comes after them on the diagram.",
+    "Electricians still choose where to put a switch in house wiring, for safety reasons that belong to mains electricity. Children never work on mains wiring."
+   ],
+   "perspectives": [],
+   "one_view": "The position test gives the same result every time, and the reason follows from the loop having one path.",
+   "art": "Two square diagrams side by side, one with the switch before the lamp and one after it, both switches open and both lamps dark.",
+   "context": "This card tests the idea that a switch only controls what comes after it."
+  },
+  {
+   "concept": "Cells joined in series make a battery, and their voltages add",
+   "status": "defined",
+   "definition": "A battery is two or more cells joined together. When cells are joined in series, plus terminal to minus terminal, the voltage of the battery is the sum of the voltages of the cells.",
+   "description": "In everyday talk people call one AA cell a battery. In science a battery is a group of cells. In a diagram you show it by drawing the cell symbol two, three or more times in a row. Joined plus to minus, the pushes of the cells add. Two AA cells give 3 volts. Four give 6 volts. A cell put in backwards pushes against the others, so its voltage is taken away from the total. This is why the picture inside a torch or a remote shows which way each cell must face.",
+   "examples": [
+    "A small rectangular 9 volt battery holds six small cells of 1.5 volts each, joined in series inside one case.",
+    "A car battery has six cells of about 2 volts each, which add up to about 12 volts.",
+    "The first battery, made by Alessandro Volta in Italy in 1800, was a pile of metal discs and wet card. It was a series stack from top to bottom."
+   ],
+   "perspectives": [
+    {
+     "who": "Benjamin Franklin, in letters written in the 1740s in North America",
+     "explanation": "He borrowed the army word 'battery', which meant a row of cannons fired together, for a row of glass jars that stored charge. The word later passed to rows of cells."
+    },
+    {
+     "who": "Shopkeepers and families in everyday speech across India and elsewhere",
+     "explanation": "One AA cell is called a battery, or simply a cell. This causes no trouble in a shop. In a diagram the difference matters, because the symbol shows how many cells there are."
+    }
+   ],
+   "art": "Three AA cells in a row, plus to minus, with the three-cell battery symbol below and the sum 1.5 + 1.5 + 1.5 = 4.5 volts.",
+   "context": "This card explains the word battery, how to draw one, and why cells in series push harder."
+  },
+  {
+   "concept": "The arrow on a diagram points from plus to minus, and the electrons move the other way",
+   "status": "defined",
+   "definition": "Conventional current is the direction of current that diagrams use by agreement, from the plus terminal round to the minus terminal. In metal wires the moving electrons travel the opposite way, from minus to plus.",
+   "description": "In the 1740s nobody knew what moved in a wire. Benjamin Franklin guessed that one kind of electric fluid flowed from where there was more to where there was less. He named the two sides plus and minus. Diagrams, rules and arrows were built on this guess. In 1897 the British physicist J. J. Thomson found the electron. Electrons carry the kind of charge that had been named minus, so they move from the minus terminal to the plus terminal. The old arrow was kept. Every sum gives the same answer with either direction, as long as you use one direction throughout.",
+   "examples": [
+    "The arrow inside the LED symbol points the way conventional current can pass, from plus to minus.",
+    "In salt water and inside living cells, charged atoms called ions carry the current. Plus ions and minus ions move in opposite directions at once.",
+    "Driving on the left in India and on the right in France is the same kind of agreement. Either works when everyone on the road follows the same one."
+   ],
+   "perspectives": [
+    {
+     "who": "Most engineers and the international standards they follow",
+     "explanation": "Keep the plus to minus arrow. All existing diagrams, textbooks and symbols use it, and it gives correct answers. In batteries, in the sea and in nerves the moving charges are not all electrons."
+    },
+    {
+     "who": "Some physics teachers, for example those who write electron-flow textbooks for technicians",
+     "explanation": "Teach the electron direction from the start, because that is what moves in a wire. Children who learn the old arrow first often believe that plus charges are walking along the copper."
+    }
+   ],
+   "art": "A series loop with a large arrow marked 'conventional current' going from the long line of the cell round to the short line, and small dots marked 'electrons' drifting the other way.",
+   "context": "This card explains why the arrow on diagrams and the movement of electrons point opposite ways."
+  },
+  {
+   "concept": "Electrons drift slower than a snail, yet the lamp lights at once",
+   "status": "defined",
+   "definition": "The drift speed is the average speed at which electrons move along a wire. In a torch circuit it is well under one millimetre each second. The signal that starts them moving travels at a large part of the speed of light.",
+   "description": "The lamp lights the moment you close the switch. It seems that electrons must race from the cell to the lamp. They do not. In a torch wire the electrons drift along at less than a millimetre each second. An electron leaving the cell would need many minutes to reach the lamp. The lamp lights at once because the wire is already full of electrons along its whole length. When the switch closes, the push travels round the loop at a large part of the speed of light. Every electron in the loop starts to drift at almost the same moment.",
+   "examples": [
+    "A hose already full of water gives water at the far end the moment you open the tap, though the water from the tap has not arrived there.",
+    "Push one end of a long row of marbles in a groove. The last marble moves almost at once, though each marble moves only a little.",
+    "A garden snail moves at about one millimetre each second, which is faster than the electrons drifting in a torch wire."
+   ],
+   "perspectives": [],
+   "one_view": "Drift speed and signal speed have both been measured many times, and physicists agree on them.",
+   "art": "A wire shown as a tube packed with dots along its whole length, a snail above it for scale, and a wavy arrow marked 'the push' racing round the loop.",
+   "context": "This card clears up how a lamp can light at once when the electrons themselves move very slowly."
+  },
+  {
+   "concept": "Two models of a circuit, the water loop and the rope loop, and where each one fails",
+   "status": "defined",
+   "definition": "A model of a circuit is a familiar system, such as water in pipes or a loop of rope, used to think about what cannot be seen in the wires. Each model matches the circuit in some ways and not in others.",
+   "description": "Nobody can see current, so people think with models. In the water model, a pump pushes water round a loop of full pipes, and a narrow pipe stands for a lamp. This model shows that the flow is the same all the way round. It fails in one way. Cut a water pipe and water pours out, but cut a wire and nothing spills. In the rope model, one person pulls a loop of rope round, and another grips it lightly. The gripping hand gets hot at once. This model shows that the whole loop moves together and that energy arrives wherever there is grip. It fails to show why two cells push harder.",
+   "examples": [
+    "In the water model, voltage is like how hard the pump pushes, current is how much water passes each second, and resistance is how narrow the pipe is.",
+    "In the rope model, a second gripping hand anywhere on the loop slows the whole rope, as a second lamp in series does.",
+    "A third model uses a crowd walking a ring road with a narrow gate. It shows the same flow at every point, and it wrongly suggests that each walker decides alone."
+   ],
+   "perspectives": [
+    {
+     "who": "Oliver Lodge, a British physicist, in his book 'Modern Views of Electricity' of 1889",
+     "explanation": "He built working models of circuits with cords, beads and water, and argued that a model you can handle helps the mind to reason. He also warned readers that the models were aids and not the thing itself."
+    },
+    {
+     "who": "Teachers at the Institute of Physics in Britain, in their guidance for schools",
+     "explanation": "They favour the rope loop, because it shows at once that nothing is used up and that energy is passed on by the whole loop. They advise using more than one model and asking pupils where each breaks down."
+    }
+   ],
+   "art": "Two panels: a pump pushing water round a pipe loop with one narrow section, and two children holding a loop of rope, one pulling and one gripping.",
+   "context": "This card compares two ways of picturing a circuit and shows that every model has a place where it stops working."
+  },
+  {
+   "concept": "The energy reaches the lamp through the space around the wires",
+   "status": "defined",
+   "definition": "In a circuit, energy travels from the cell to the lamp through the electric and magnetic fields in the space around the wires. The wires guide these fields.",
+   "description": "A field is a region of space where a force would act on something placed there. A magnet has a magnetic field around it. A cell in a complete circuit sets up electric and magnetic fields around the wires. In 1884 the British physicist John Henry Poynting worked out where the energy flows in such a circuit. His sums showed the energy moving through the space beside the wires, from the cell towards the lamp. The electrons in the wire guide the fields. They do not carry the energy along like parcels. This is hard to picture, and the simple models still give the right brightness for every lamp.",
+   "examples": [
+    "A phone charging pad passes energy to a phone through a small gap with no wire across it, using a changing magnetic field.",
+    "A radio aerial sends energy out into space as waves, with no wire going to the listener.",
+    "In 2021 a science film on this question set off a public argument among physicists and engineers about how best to describe it. They agreed on the equations."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who follow John Henry Poynting's result of 1884",
+     "explanation": "The fields carry the energy, and this has been checked by measurement. Saying that electrons carry energy along the wire gives the wrong picture."
+    },
+    {
+     "who": "Many electrical engineers in daily work",
+     "explanation": "For a torch or a house, it is enough to say that energy is delivered by the current and the voltage. The sums are simpler and the answers are the same. The field picture is needed for aerials, fast signals and long power lines."
+    }
+   ],
+   "art": "A simple loop of cell and lamp with faint arrows flowing through the space beside the wires from the cell to the lamp.",
+   "context": "This card gives the deeper answer to how energy gets from the cell to the lamp, and why two honest descriptions exist."
+  },
+  {
+   "concept": "What is electric charge? Science can measure it, and cannot say what it is",
+   "status": "idea",
+   "definition": "Electric charge is the name for the property of particles that makes them attract or repel each other electrically. Physics can measure charge very exactly. It has no accepted account of what charge is made of or why it exists.",
+   "description": "This whole lesson rests on one word, charge. We use the word for whatever makes electrons repel each other and makes a cell able to push them. Physicists can count charge and predict what it will do to many decimal places. Yet no theory explains what charge is, in terms of anything simpler. Every electron ever measured has exactly the same charge. A proton, a particle in the centre of an atom, has the same amount of the opposite kind. Nobody knows why these two match so exactly. Questions like this are how science grows. What would you want to test?",
+   "examples": [
+    "In 1909 Robert Millikan and Harvey Fletcher in the United States measured the charge of an electron using tiny oil drops. Fletcher was a student, and for many years the credit went to Millikan alone.",
+    "The words plus and minus are labels. If Franklin had swapped them, every circuit would work as it does now.",
+    "Some physicists propose that charge is a feature of how tiny strings vibrate, or of the shape of hidden extra directions of space. No experiment has yet tested these ideas."
+   ],
+   "perspectives": [
+    {
+     "who": "Kanada, in the Vaisheshika Sutra, composed in India probably between the 6th and 2nd century BCE",
+     "explanation": "He held that the world is built from tiny particles that cannot be cut further, each with qualities of its own. He also named an unseen cause, adrishta, for motions he could not explain, such as iron moving towards a magnet."
+    },
+    {
+     "who": "Richard Feynman, an American physicist, in his Lectures on Physics of 1964",
+     "explanation": "He pointed out that physics describes how nature behaves with great success, and often cannot say why it behaves in that way. He treated this as an honest limit and not as a failure."
+    }
+   ],
+   "art": "Two small spheres marked with a minus sign pushing apart with a question mark between them.",
+   "context": "This card tells you plainly that the word 'charge' names something science can measure and has not explained."
+  },
+  {
+   "concept": "Living beings build series circuits too: the electric eel stacks thousands of cells",
+   "status": "defined",
+   "definition": "An electric eel is a river fish of South America whose body holds thousands of flat living cells, called electrocytes, joined in series. Each gives a small voltage, and together they give several hundred volts.",
+   "description": "Every living cell keeps a small voltage across its outer skin, of about a tenth of a volt. Most bodies use it for signals. The electric eel has a special organ along most of their body. In it, thousands of flat cells called electrocytes are stacked face to face, like the cells in a battery. Each electrocyte gives about 0.15 volt. Joined in series, the voltages add. In 2019 a team led by Carlos David de Santana measured 860 volts from one kind of electric eel. The eel uses weak pulses to sense the water around them and strong pulses to stun prey.",
+   "examples": [
+    "About 5,000 electrocytes at 0.15 volt each would add up to 750 volts, by the same sum as cells in a torch.",
+    "Alessandro Volta studied electric fish and called his pile of 1800 an 'artificial electric organ'.",
+    "Your own nerve cells and heart cells use the same small voltages, which a doctor's heart tracing picks up from the skin."
+   ],
+   "perspectives": [],
+   "one_view": "The structure of the eel's electric organ and the voltages have been measured directly.",
+   "art": "A side view of an electric eel with a zoomed-in strip of the body showing rows of flat cells stacked like a pile of coins, each marked 0.15 volt.",
+   "context": "This card shows that the series rule, voltages add, is used by a living fish as well as by a torch."
+  },
+  {
+   "concept": "From a diagram on paper to a chip with billions of parts",
+   "status": "defined",
+   "definition": "An integrated circuit, or chip, is a complete circuit with a very large number of tiny parts made together on one small piece of silicon. Every chip begins as a circuit diagram.",
+   "description": "Every electrical thing you use was a diagram before it was a thing. For a doorbell the diagram fits on a palm. For the chip in a phone, the diagram has billions of parts, and no person could draw it by hand. Engineers draw small blocks, give each block a symbol of its own and join the blocks in larger diagrams. Computers then check every loop, as you do with a finger. The idea is the one you learned at the start. Leave out what does not matter, keep what is joined to what, and a drawing can hold a machine.",
+   "examples": [
+    "In 1921 Edith Clarke, an American engineer, invented a paper calculator in the form of a graph that solved sums for long power lines far faster than working by hand.",
+    "Rajeshwari Chatterjee, from Karnataka, taught and researched microwave engineering at the Indian Institute of Science in Bengaluru from the 1950s.",
+    "The wiring diagram of a passenger aircraft runs to many thousands of pages, and menders use it to find one faulty join."
+   ],
+   "perspectives": [],
+   "one_view": "This card describes how engineers work, which is a matter of record.",
+   "art": "A phone chip the size of a fingernail beside a huge wall of tiny circuit diagrams, with one block zoomed in to show familiar symbols.",
+   "context": "This card follows the circuit diagram from a child's torch to the largest circuits people make."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "An LED lets current pass in one direction only, so it matters which way round you draw and connect it.",
+   "evidence": "Hold the two legs of a small LED across a 3 volt coin cell, and it lights. Turn the LED round, and it stays dark. Nick Holonyak made the first LED that gave visible red light in 1962. Isamu Akasaki, Hiroshi Amano and Shuji Nakamura made bright blue LEDs in the early 1990s, which made white LED lamps possible."
+  },
+  {
+   "text": "At any join in any circuit, the current flowing in equals the current flowing out.",
+   "evidence": "Gustav Kirchhoff stated this in 1845. Meters placed on every wire meeting at a join have confirmed it ever since, and every circuit-checking program relies on it."
+  },
+  {
+   "text": "A fresh cell and a tired cell of the same kind show a different voltage when they are working in a circuit.",
+   "evidence": "A new AA cell reads about 1.5 to 1.6 volts. The voltage falls as the chemicals inside are used. Under about 1 volt, most torches no longer light well. This is why a series loop built with one tired cell behaves as if it had fewer cells."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "School diagrams should show the direction electrons move, not the old plus to minus arrow.",
+   "who": "Some physics teachers and writers of technician textbooks",
+   "for": "In a wire, electrons are what move, and they go from minus to plus. Teaching the true direction first avoids a picture that later has to be unlearned.",
+   "against": "Every standard symbol and most books use the plus to minus arrow, and it gives right answers. In batteries, sea water and nerves the moving charges are ions of both kinds, so 'the true direction' is not one direction.",
+   "status": "debated",
+   "context": "Teachers disagree about which direction to teach first. Both sides agree on what the electrons do."
+  },
+  {
+   "claim": "It is wrong to say that the wires carry the energy to the lamp.",
+   "who": "Physicists who teach from John Henry Poynting's result of 1884",
+   "for": "The equations of electricity place the flow of energy in the fields around the wires. Energy can cross gaps with no wire, as in a charging pad.",
+   "against": "Many engineers reply that for a torch the wire picture predicts every measurement correctly and is easier to use. They say a description that works is not wrong, only limited.",
+   "status": "debated",
+   "context": "This is an argument about which true description to prefer, and it is still lively."
+  },
+  {
+   "claim": "A clay jar found near Baghdad, about two thousand years old, was an ancient electric cell.",
+   "who": "Wilhelm König, a museum worker in Baghdad, in 1938, and some later writers",
+   "for": "The jar held a copper tube with an iron rod inside. Copies filled with vinegar or grape juice give about half a volt to one volt.",
+   "against": "No wires or electrically plated objects have been found with such jars. Most archaeologists think the jars held rolled scrolls. Giving a voltage in a modern test does not show what the makers intended.",
+   "status": "minority",
+   "context": "A few people hold this view and most archaeologists reject it. It shows how to weigh a claim: ask what evidence is missing."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A diagram leaves out almost everything about a circuit and still tells you what it will do. So how much of a thing is in its parts, and how much is in the way they are joined?",
+   "kind": "deep",
+   "hint": "Think of what stays the same when you rebuild a circuit with other wires, and what changes when you move one join."
+  },
+  {
+   "q": "If the current is the same before and after the lamp, what exactly did the lamp take?",
+   "kind": "deep",
+   "hint": "Compare what you can count going in and out with what you can feel or see at the lamp."
+  },
+  {
+   "q": "In a series loop, which part comes first?",
+   "kind": "deep",
+   "hint": "Try starting your finger at a different symbol each time and see if the answer about the lamp ever changes."
+  },
+  {
+   "q": "The water model and the rope model both get some things right and some things wrong. Can a model that is partly wrong still give you true knowledge?",
+   "kind": "deep",
+   "hint": "Think of a metro map. Ask what you would trust it for and what you would never trust it for."
+  },
+  {
+   "q": "The plus to minus arrow began as a guess about a fluid that does not exist, and people still use it. When should an old agreement be kept, and when should it be changed?",
+   "kind": "big",
+   "hint": "List who would gain and who would pay if every diagram in the world were redrawn."
+  },
+  {
+   "q": "Science can measure charge to many decimal places and cannot say what charge is. Is knowing exactly what something does the same as knowing what it is?",
+   "kind": "deep",
+   "hint": "Think of a friend. Ask how much of knowing them is knowing what they do."
+  },
+  {
+   "q": "An electric eel stacks living cells in series, and a torch stacks metal cells in series. Did the fish and the engineers discover the same rule, or did people learn it from the fish?",
+   "kind": "big",
+   "hint": "Look at what Volta studied before he built his pile, and ask what counts as discovering."
+  },
+  {
+   "q": "In a series loop, one gap anywhere stops everything. Is that a weakness of the loop, or a kind of fairness in it?",
+   "kind": "big",
+   "hint": "Think about a fuse, and about a team where the work passes through every member."
+  },
+  {
+   "q": "Could you draw a diagram of your day, your home or your friendships that leaves out nearly everything and still tells the truth?",
+   "kind": "big",
+   "hint": "Decide first which one question your diagram should answer."
+  }
+ ],
+ "story": {
+  "title": "The Drawing That Found the Gap",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Tirunelveli, Tamil Nadu. The people, the shop and the school fair are imagined. The science is real: a series loop with one gap lights nothing, a circuit diagram shows what is joined to what, the direction arrow is an agreement, and the current is the same at every point of the loop.",
+  "text": [
+   "The school fair was tomorrow, and Nila's model would not light. Nila, who was ten, had built a cardboard temple car with three small lamps along its top. Two cells sat in a matchbox underneath. Foil strips ran everywhere, taped down in loops and corners. She had checked them four times.",
+   "She carried the model down the lane to Devaki akka's shop. Devaki akka mended radios, mixers and torches, and people said she could hear what was wrong with a machine. Anbu, the seven-year-old boy from next door, came along to carry the spare cells.",
+   "Devaki akka did not touch the model. She pushed a pencil and the back of an old bill across the counter. 'Draw it for me,' she said.",
+   "'But the model is right here,' said Nila.",
+   "'I can see the model,' said Devaki akka. 'I cannot see what you think is joined to what. Draw that.'",
+   "So Nila drew. A long line and a short line for each cell. A circle with a cross for each lamp. Straight lines for the foil, with square corners.",
+   "Anbu looked over her arm and frowned. 'That is wrong. The foil is not straight. And the car is not a box.'",
+   "'Is the drawing for looking at the car,' asked Devaki akka, 'or for asking the car a question?'",
+   "Nila kept drawing. From the plus end of the cells to the first lamp. From the first lamp to the second. From the second lamp to the third. From the third lamp back to... She stopped. Her pencil hung in the air. She turned the model over and looked hard. The last foil strip ran neatly along the cardboard and ended under a blob of glue, a finger-width short of the matchbox.",
+   "'There is no line to draw,' she said slowly. 'It does not come back.'",
+   "'Four times you looked at the car and did not see that,' said Devaki akka. 'Once you tried to draw it, and you could not finish the loop.'",
+   "Rahim thatha, who had worked for forty years on the town's power lines, was waiting for his radio. He leaned in. 'A good drawing. One thing, though. Put the arrow. Current runs from plus, round to minus.'",
+   "'The electrons go the other way, thatha,' said Devaki akka. 'Minus to plus.'",
+   "'Maybe they do,' said Rahim thatha, 'but I lit this town for forty years with my arrow.'",
+   "'And both of you would mend her car the same way,' said Nila, surprising herself. They both laughed, because it was true. Whichever way the arrow pointed, the gap was in the same place.",
+   "Nila pressed a new piece of foil across the gap. All three lamps glowed, small and orange.",
+   "Anbu was not finished. 'Which lamp gets the electricity first? The one near the plus?'",
+   "Devaki akka stepped outside the shop. That morning she had drawn a kolam on the step, one white line looping round a grid of dots. 'Show me where this line begins,' she said.",
+   "Anbu put his finger on a curve and followed it. Round a dot, across, round another, and back to his finger. He tried from another curve. The same thing happened. 'It does not begin,' he said. 'You must have begun somewhere, when you drew it.'",
+   "'I did,' said Devaki akka. 'My hand had a first moment. The line that is here now does not. Once it closed, the beginning was gone. The lamps are on a line like that. When Nila closed the gap, the push went round the whole loop faster than you can blink, and everything in it started to move together. No lamp was served first.'",
+   "Nila looked from the kolam to the bill with her pencil lines on it, and then at the glowing car. Three things, she thought. Rice flour on a step, pencil on paper, and foil on cardboard. Not one of them looked like the others. Yet her finger could go round all three in the same way.",
+   "'Akka,' she said, 'the drawing looked less like my car than a photo would. So why did the drawing know more than I did?'",
+   "Devaki akka handed Rahim thatha his radio and did not answer. Anbu was already tracing the kolam again, looking for the place where it started."
+  ],
+  "epiphany": "Nila's drawing looked nothing like her model, and it showed the one thing her eyes had missed four times: the loop did not close. A closed loop, like the kolam line, has no place where it begins, so no lamp in it comes first.",
+  "ask": [
+   "The drawing showed less than the model, and Nila found the fault with the drawing. What did leaving things out make easier to see?",
+   "Rahim thatha and Devaki akka drew the arrow in opposite directions and would mend the car the same way. What does that tell you about the arrow?",
+   "Devaki akka's hand began the kolam at one moment, yet the finished line has no beginning. Can you think of anything else that had a start while it was being made and has none now?"
+  ],
+  "art": [
+   "A girl at a repair shop counter drawing a circuit diagram on the back of a bill, a cardboard temple car with three dark lamps beside her, and a woman in a work apron watching.",
+   "A small boy crouching on a doorstep tracing a looping white kolam line with one finger."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time people thought of electricity as a spark: something that jumps once and is gone. That fitted what they saw, because rubbed amber and lightning both give one quick flash. In 1800 Alessandro Volta in Italy stacked discs of two metals with wet card between them, and got a steady flow that lasted. For the first time there was a loop to study. People then supposed that the current was used up as it went round, since a wire got hot and a lamp gave light. In 1827 Georg Ohm, a schoolteacher in Germany, measured how current depends on the push and on the wire. Several senior scientists dismissed his book, and he gave up his teaching post. In 1845 Gustav Kirchhoff, aged 21, showed that the same current enters and leaves every part. In the 1740s Benjamin Franklin had guessed that electricity flows from plus to minus. In 1897 J. J. Thomson found the electron, which moves the other way. The agreed arrow was kept.",
+  "who": "Alessandro Volta, Georg Ohm, Gustav Kirchhoff, Benjamin Franklin, J. J. Thomson",
+  "when": "The 1740s to 1897",
+  "wrong_idea": "People held that a lamp or a wire uses up the current, so less comes out than goes in. It was believable because the lamp plainly takes something to give light. Meters placed before and after a lamp read the same, which showed that the lamp takes energy and passes on every bit of the charge."
+ },
+ "roots": {
+  "context": "You have drawn circuits as diagrams and tested a loop of lamps. Now we ask what a loop with no first part tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Order Test, you moved the switch from before the lamps to after them. It turned both lamps off just as well. You swapped the two lamps, and each glowed as before. The current was the same at every point of the loop. So a loop has no first part and no last part, and each part acts on all the others at once.",
+   "habit": "We read a circuit as a line with a start and an end: the cell first, then the switch, then the lamp. That habit comes from reading sentences and walking roads. It makes us expect the first lamp to get more, and a switch to rule only what comes after it.",
+   "evidence": "With two cells, a switch and two lamps of the same kind in one loop, the lamps were equally bright in either order. The switch darkened both lamps from every position you tried."
+  },
+  "three": {
+   "who_am_i": "Your breath goes in and out, your blood goes round, and your day goes from waking to sleep and back. You are made of loops. In a loop, asking which part matters most or comes first has no answer. Seeing that in a circuit helps you look at your own body and day as a whole.",
+   "what_is_life": "Life runs in loops that pass things on. Water, air and food go round through plants, other animals and you. In the series loop, each lamp shone only because every other part let the current through. A living being lives in the same way, through all the others in the loop.",
+   "what_is_this_world": "When we tell how something happened, we lay it out in a line: first this, then that. The loop shows a different pattern, where every part depends on every other at the same moment. Much of the world is joined like this. A line is often our drawing of the world, and the joining is the world."
+  },
+  "thread": "A circuit diagram taught you to look past how things appear and ask what is joined to what. The Order Test then showed that in a closed loop there is no first and no last. Put the two together. What a part does depends on the whole loop it sits in, and the whole loop depends on each part. Consciousness is the ground from which every part and every loop arises, and the separate parts are one whole seen in pieces. Many scientists would stop before that last sentence, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Heraclitus, a Greek thinker of about 500 BCE, fragment 103 in the Diels-Kranz collection",
+    "teaching": "On the rim of a circle, the beginning and the end are the same point.",
+    "link": "You traced a circuit diagram from the cell and arrived back at the cell. The place where you started was also the place where you finished, and any other symbol would have served as well."
+   },
+   {
+    "source": "The Buddha, in the Samyutta Nikaya, the book of connected teachings on causes (book 12)",
+    "teaching": "When this is, that is. When this arises, that arises. When this is not, that is not. When this stops, that stops.",
+    "link": "The teaching is about how suffering arises, not about lamps. The series loop gives a small working picture of its shape: when one lamp breaks, every lamp stops, and no lamp lights apart from the rest."
+   },
+   {
+    "source": "Alfred Korzybski, 'Science and Sanity', 1933",
+    "teaching": "A map is not the land. A map is useful when its pattern matches the pattern of the land.",
+    "link": "Your diagram was useful because its joins matched the circuit's joins. It reminds us that our words and pictures of the world are diagrams too, and that we should check them against what they stand for."
+   }
+  ],
+  "science": [
+   {
+    "text": "In a steady series circuit, the current is the same at every point, and a change at one point alters the current at all points.",
+    "status": "settled"
+   },
+   {
+    "text": "What electric charge is, and why every electron carries exactly the same amount, has no accepted explanation.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalists, including most working physicists and engineers",
+   "view": "A loop having no first part is a plain fact about one-path circuits, and nothing more needs to be read into it. On this view the world is matter and fields that follow laws, and wholeness is our way of describing many parts that affect each other. Talk of a ground of consciousness adds nothing that can be measured."
+  },
+  "practice": {
+   "title": "Trace your breath as a loop",
+   "mins": 3,
+   "say": "Sit comfortably. Put one finger on your knee. As you breathe in, slide the finger slowly up your leg. As you breathe out, slide it back down to where it started. Do this for five breaths. Now try to find the exact place where one breath ends and the next begins. Do not answer aloud. Just look for it for three more breaths.",
+   "kid": "Sit still. Put a finger on your knee. Breathe in and slide it up. Breathe out and slide it back. Do five breaths. Then look for the place where a breath starts. Can you find it?"
+  },
+  "ask": [
+   "In the loop of lamps, was there any part you could remove and still have light? What does that say about which part is most important?",
+   "When you tell the story of your day, you put things in a line. Where might your day be a loop instead?",
+   "A diagram is true about joins and silent about everything else. What might your own picture of a friend be silent about?"
+  ],
+  "art": "A child tracing a closed loop drawn on paper with one finger, with a small lamp glowing on the loop and no arrowhead anywhere on the line."
+ },
+ "open_questions": [
+  {
+   "q": "What is electric charge?",
+   "why_open": "Physics measures charge and predicts its effects very exactly. No accepted theory says what charge is made of, or explains it by anything simpler."
+  },
+  {
+   "q": "Why do an electron and a proton carry exactly equal and opposite charges?",
+   "why_open": "Measurements find the two equal to better than one part in a billion billion. The particles are otherwise very different, and physicists have proposals for why the charges match, and no tested answer."
+  },
+  {
+   "q": "Can a material carry current with no resistance at room temperature and ordinary pressure?",
+   "why_open": "Superconductors lose all resistance, but the known ones need great cold or enormous pressure. Claims of a room-temperature one, including a much-discussed claim in 2023, have not held up when other laboratories repeated the tests."
+  },
+  {
+   "q": "What is the best first model of a circuit for a learner?",
+   "why_open": "Researchers who study how children learn have compared water, rope and crowd models. Each helps with some ideas and plants a wrong idea elsewhere, and studies have not shown one to be best for everyone."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "International Electrotechnical Commission, IEC 60617, Graphical symbols for diagrams.",
+   "NCERT Science textbooks, Class 6 and Class 7, chapters on electricity and circuits.",
+   "G. Kirchhoff, 1845, paper on the passage of electric current through a plane, Annalen der Physik.",
+   "G. S. Ohm, 1827, Die galvanische Kette, mathematisch bearbeitet.",
+   "A. Volta, 1800, letter to the Royal Society, 'On the electricity excited by the mere contact of conducting substances'.",
+   "J. H. Poynting, 1884, 'On the transfer of energy in the electromagnetic field', Philosophical Transactions of the Royal Society.",
+   "C. D. de Santana and others, 2019, 'Unexpected species diversity in electric eels', Nature Communications.",
+   "R. Feynman, R. Leighton and M. Sands, 1964, The Feynman Lectures on Physics, volume 2.",
+   "Institute of Physics (UK), teaching guidance on models of electric circuits, including the rope loop.",
+   "R. Driver and others, 1994, Making Sense of Secondary Science, on children's ideas about current."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The hands-on parts are to be written from these cards. The main investigation uses only cells, never mains electricity, and no flame or heat. Use two AA cells (3 volts in all) and two small torch lamps of the same rating, so the lamps glow visibly in series. If the family has only LEDs, the order test still works with two LEDs of the same colour and a 3 volt coin cell, but each LED must face the right way and two LEDs in series may need more than 3 volts, so torch lamps are the safer choice. Two lamps that look the same can differ in brightness. The steps must have the child swap the lamps' places, so a difference that moves with the lamp is seen to belong to the lamp and not to the position. Foil strips must be pressed firmly on the cell ends. Never join the two ends of a cell with foil alone, because the foil and cell get hot. Pointers to the parallel layout are kept to one line because another lesson covers it.",
+  "main_investigation": "The Order Test: draw the diagram of a series loop with two cells, a paper-clip switch and two small lamps of the same kind. Predict from the diagram which lamp will be brighter and where the switch must go. Then build it, move the switch to three positions, swap the lamps, and record what changes.",
+  "verify": [
+   "IEC 60617 lamp symbol is a circle with a cross and resistor a rectangle. NCERT books draw the bulb as a circle with a filament loop and the resistor as a zigzag.",
+   "Harry Beck designed the London Underground diagram in 1931 and worked as an electrical draughtsman for the Underground.",
+   "Alfred Korzybski first said 'a map is not the territory' in a 1931 paper, printed in Science and Sanity, 1933.",
+   "George Box, 1976, 'all models are wrong' (Journal of the American Statistical Association), with 'some are useful' in his later writing.",
+   "Kirchhoff stated his circuit rules in 1845 as a student aged 21.",
+   "Ohm's 1827 book was badly received, he resigned his teaching post, and he received the Copley Medal in 1841.",
+   "Heike Kamerlingh Onnes found superconductivity in 1911.",
+   "A torch lamp carries about 0.25 ampere. One ampere is about 6 million million million electrons a second.",
+   "A 9 volt battery holds six 1.5 volt cells. A car battery has six cells of about 2 volts.",
+   "Franklin's use of the word 'battery' and his plus and minus naming date from the 1740s.",
+   "J. J. Thomson found the electron in 1897.",
+   "Electron drift speed in a torch wire is well under 1 mm per second. A garden snail moves at about 1 mm per second.",
+   "Poynting's paper is from 1884. A science film of 2021 on energy flow in circuits set off a public argument.",
+   "Millikan and Fletcher's oil drop experiment, 1909, and Fletcher's missing credit.",
+   "Vaisheshika Sutra: indivisible particles, and adrishta named as the cause of iron moving to a magnet. Date range of the text.",
+   "Feynman's remark about physics describing how and not why: check the wording against the Lectures before quoting.",
+   "Electrocyte voltage about 0.15 volt, thousands in series, and 860 volts measured for Electrophorus voltai (de Santana and others, 2019).",
+   "Volta called his pile an 'artificial electric organ'.",
+   "Edith Clarke invented the Clarke calculator in 1921.",
+   "Rajeshwari Chatterjee taught microwave engineering at the Indian Institute of Science from the 1950s.",
+   "Oliver Lodge, 'Modern Views of Electricity', 1889, with mechanical models of circuits.",
+   "The Institute of Physics recommends the rope loop model.",
+   "Holonyak's red LED in 1962. Blue LEDs by Akasaki, Amano and Nakamura in the early 1990s.",
+   "The Baghdad jar: described by Wilhelm König in 1938, copper tube and iron rod, replicas give about 0.5 to 1 volt, most archaeologists think it held scrolls.",
+   "Heraclitus fragment B103 (Diels-Kranz): beginning and end are common on the circumference of a circle.",
+   "The 'when this is, that is' formula appears in the Nidana-samyutta, Samyutta Nikaya book 12.",
+   "Electron and proton charges are equal to better than one part in a billion billion.",
+   "The 2023 room-temperature superconductor claim (LK-99) was not confirmed."
+  ],
+  "flashcard_words": [
+   "circuit", "circuit diagram", "symbol", "cell", "terminal", "battery", "lamp", "switch", "LED", "model", "topology", "complete circuit", "series circuit", "parallel", "electron", "electric charge", "current", "ampere", "voltage", "volt", "resistance", "ohm", "resistor", "fuse", "conventional current", "ion", "drift speed", "field", "energy", "superconductor", "electrocyte", "integrated circuit", "proton"
+  ]
+ }
+}
