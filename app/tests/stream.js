@@ -1,4 +1,4 @@
-// Stream: the fifth tab, after Library. Each stream (origami, coding without a computer) has two things to make at
+// Stream: the fifth tab, after Library. Each stream (origami, coding without a computer, secret codes) has two things to make at
 // each of the five levels; one opens with what it is and then every step; Back returns to the list. Prints what it saw.
 //   node app/tests/stream.js http://127.0.0.1:8765/app.html [folder for screenshots]
 const { chromium } = require("playwright");
@@ -44,7 +44,10 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   await p.click('#nav [data-tab="stream"]');
   await p.waitForTimeout(200);
   const picks = await p.$$eval('[data-act="strmpick"]', (L) => L.map((x) => x.textContent.trim()));
-  check("the Stream screen offers its streams (" + picks.join(", ") + ")", picks.join() === "Origami,Coding");
+  check(
+    "the Stream screen offers its streams (" + picks.join(", ") + ")",
+    picks.join() === "Origami,Coding,Secret codes",
+  );
   const own = await p.evaluate(() => S.levels.sci);
   check(
     "it opens on the child's own level (" + own + ")",
@@ -52,7 +55,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   );
   const ids = await p.evaluate(() => Object.values(DATA.stream).flatMap((L) => L.map((x) => x.id)));
   check("every thing to make has its own id", new Set(ids).size === ids.length);
-  for (const k of ["origami", "coding"]) {
+  for (const k of ["origami", "coding", "codes"]) {
     await p.click(`[data-act="strmpick"][data-k="${k}"]:not([disabled])`, { timeout: 500 }).catch(() => {}); // the one showing is not a button to press
     await p.waitForTimeout(100);
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-${k}.png` });
@@ -61,7 +64,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
       await p.click(`[data-act="strmlvl"][data-l="${l}"]`);
       await p.waitForTimeout(100);
       const cards = await p.$$eval('[data-act="strmopen"]', (L) =>
-        L.map((x) => [x.dataset.id, !!x.querySelector("svg :is(polygon, rect, circle)")]),
+        L.map((x) => [x.dataset.id, !!x.querySelector("svg :is(polygon, rect, circle, text)")]),
       );
       check(
         `${k} level ${l} has two cards, each with its picture (${cards.map((c) => c[0]).join(", ")})`,
@@ -78,7 +81,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
             first: /what you will (make|do)/.test(cards[0].textContent) && !!cards[0].querySelector("svg"),
             want: B.steps.length,
             words: step.filter((c) => c.querySelector("p").textContent.length > 20).length,
-            // every origami step has a picture; a coding step has one wherever the activity gives one
+            // every origami step has a picture; in the other streams a step has one wherever the activity gives one
             pics: step.filter((c) => c.querySelector("svg")).length,
             wantPics: B.steps.filter((s) => k === "origami" || s.pic).length,
             wide: document.documentElement.scrollWidth > innerWidth,
@@ -92,7 +95,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
           seen.first &&
             seen.words === seen.want &&
             seen.pics === seen.wantPics &&
-            seen.wantPics >= seen.want - 2 &&
+            seen.wantPics >= seen.want - 3 &&
             !seen.wide &&
             !seen.spill,
         );

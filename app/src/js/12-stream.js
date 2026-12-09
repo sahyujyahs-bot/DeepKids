@@ -5,7 +5,6 @@
    the folds themselves and always matches the words. Where the paper is opened or pushed into a new shape, the
    step gives the new layers (set). The paper is a list of layers, bottom first: {p: corners, u: 1 when the
    coloured side faces up, c: crease lines}. */
-const oriAll = () => DATA.stream?.origami || [];
 const ORI_PAPER = {
   square: [
     [0, 0],
@@ -258,7 +257,7 @@ const oriDone = (B) => oriSvg(B, oriStates(B).pop());
 function oriPage(B) {
   const st = oriStates(B),
     n = B.steps.length;
-  return strmPage(B, "origami", {
+  return strmPage(B, {
     first: `<span class="eyebrow">This is what you will make</span>${oriSvg(B, st[n])}<p>${esc(B.about)}</p>`,
     key: `<div class="card"><span class="eyebrow">How to read the pictures</span><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="orifl" points="0,3 40,3"/></svg> Fold along this line, towards you.</p><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="orifl orimt" points="0,3 40,3"/></svg> Fold along this line, away from you (behind).</p><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="oricr" points="0,3 40,3"/></svg> A crease made earlier. The arrow shows where the paper goes.</p></div>`,
     steps: B.steps.map((s, i) => oriSvg(B, st[i], s)),
@@ -269,7 +268,6 @@ function oriPage(B) {
 /* Coding without a computer (DATA.stream.coding, written in app/content/stream/coding.json): games and puzzles
    with paper, cards and beads that teach how a computer works. Each picture is given as what it shows (a grid and
    the path walked on it, a row of cards, a string of beads…) and drawn here, so words and pictures cannot drift. */
-const codeAll = () => DATA.stream?.coding || [];
 // arrows are drawn, not typed: phones do not all have the turn arrows in their fonts
 const CODE_ARROW = {
   "↑": "M0 7V-7M-5 -2L0 -7L5 -2",
@@ -432,7 +430,206 @@ function codeBar(p) {
   }
   return { w: 224, h: 50, x: -12, s };
 }
-const CODE_PIC = { grid: codeGrid, cards: codeCards, beads: codeBeads, spin: codeSpin, bar: codeBar };
+// Morse code: each letter's signals, "." short and "-" long
+const CODE_MORSE = {
+  A: ".-",
+  B: "-...",
+  C: "-.-.",
+  D: "-..",
+  E: ".",
+  F: "..-.",
+  G: "--.",
+  H: "....",
+  I: "..",
+  J: ".---",
+  K: "-.-",
+  L: ".-..",
+  M: "--",
+  N: "-.",
+  O: "---",
+  P: ".--.",
+  Q: "--.-",
+  R: ".-.",
+  S: "...",
+  T: "-",
+  U: "..-",
+  V: "...-",
+  W: ".--",
+  X: "-..-",
+  Y: "-.--",
+  Z: "--..",
+};
+const CODE_AZ = Object.keys(CODE_MORSE);
+// letters as Morse cards, six to a line: the letter, and under it its dots and dashes (a dash is three dots long)
+function codeMorse(p) {
+  const W = 50,
+    H = 34,
+    per = Math.min(6, p.s.length);
+  return {
+    w: per * W,
+    h: Math.ceil(p.s.length / 6) * H,
+    k: 1.1,
+    s: [...p.s]
+      .map((ch, i) => {
+        const x = (i % 6) * W,
+          y = Math.floor(i / 6) * H,
+          sig = [...CODE_MORSE[ch]],
+          len = sig.reduce((n, c) => n + (c === "-" ? 9 : 3), 0) + (sig.length - 1) * 2.5;
+        let at = x + (W - len) / 2,
+          marks = "";
+        sig.forEach((c) => {
+          const w = c === "-" ? 9 : 3;
+          marks += `<rect class="cdstart" x="${at}" y="${y + 23}" width="${w}" height="3" rx="1.5"/>`;
+          at += w + 2.5;
+        });
+        return `<rect class="cdcard" x="${x + 1}" y="${y + 1}" width="${W - 2}" height="${H - 2}" rx="4"/><text class="cdt" x="${x + W / 2}" y="${y + 18}" text-anchor="middle">${ch}</text>${marks}`;
+      })
+      .join(""),
+  };
+}
+// rows of letters in squares, one letter to a square; "." leaves a square out
+function codeLetters(p) {
+  const C = 20;
+  return {
+    w: Math.max(...p.rows.map((r) => r.length)) * C,
+    h: p.rows.length * (C + 3) - 3,
+    k: 1.3,
+    s: p.rows
+      .map((r, y) =>
+        [...r]
+          .map((ch, x) =>
+            ch === "."
+              ? ""
+              : `<rect class="cdcard" x="${x * C + 1}" y="${y * (C + 3)}" width="${C - 2}" height="${C}" rx="3"/><text class="cdlab" x="${x * C + C / 2}" y="${y * (C + 3) + 14}" text-anchor="middle">${ch}</text>`,
+          )
+          .join(""),
+      )
+      .join(""),
+  };
+}
+// a word as a mirror shows it
+function codeMirror(p) {
+  const w = p.s.length * 15 + 10;
+  return {
+    w,
+    h: 24,
+    k: 2,
+    s: `<text class="cdt" x="${w / 2}" y="19" text-anchor="middle" transform="translate(${w} 0) scale(-1 1)">${esc(p.s)}</text>`,
+  };
+}
+// the alphabet, and under it the alphabet moved along by n letters, in two halves so that it fits a phone
+function codeShift(p) {
+  const C = 15;
+  return {
+    w: 13 * C,
+    h: 64,
+    s: CODE_AZ.map((ch, i) => {
+      const x = (i % 13) * C,
+        y = i < 13 ? 0 : 36;
+      return `<rect class="cdcard" x="${x}" y="${y}" width="${C}" height="14"/><text class="cdlab" x="${x + C / 2}" y="${y + 11}" text-anchor="middle">${ch}</text><rect class="cdcard cdoff" x="${x}" y="${y + 14}" width="${C}" height="14"/><text class="cdlab" x="${x + C / 2}" y="${y + 25}" text-anchor="middle">${CODE_AZ[(i + p.n) % 26]}</text>`;
+    }).join(""),
+  };
+}
+// a cipher wheel: the alphabet around a big wheel, and around a small wheel turned by n letters. part draws one
+// wheel alone, for printing and cutting out
+function codeWheel(p) {
+  const ring = (r, n) =>
+    CODE_AZ.map(
+      (_, i) =>
+        `<text class="cdlab" x="70" y="${70 - r + 4}" text-anchor="middle" transform="rotate(${((i * 360) / 26).toFixed(1)} 70 70)">${CODE_AZ[(i + n) % 26]}</text>`,
+    ).join("");
+  return {
+    w: 140,
+    h: 140,
+    k: 2.2,
+    s:
+      (p.part === "inner" ? "" : `<circle class="cdc" cx="70" cy="70" r="68"/>${ring(59, 0)}`) +
+      (p.part === "outer" ? "" : `<circle class="cdc cdoff" cx="70" cy="70" r="50"/>${ring(41, p.n)}`) +
+      `<circle class="cdstart" cx="70" cy="70" r="2"/>`,
+  };
+}
+/* Pigpen: each letter is the shape of the space it sits in. A to I sit in a noughts-and-crosses grid and J to R in
+   a second one with dots; S to V sit in the four arms of a cross and W to Z in a second cross with dots.
+   key draws the four drawings with their letters; otherwise s is written out in the shapes. */
+const CODE_PIG_ARM = ["M2 4L10 16L18 4", "M4 2L16 10L4 18", "M16 2L4 10L16 18", "M2 16L10 4L18 16"];
+function codePigpen(p) {
+  if (p.key) {
+    let s = "";
+    [0, 1].forEach((g) => {
+      const x = g * 72;
+      s += `<path class="cdarrow" d="M${x + 22} 2V62M${x + 42} 2V62M${x + 2} 22H${x + 62}M${x + 2} 42H${x + 62}"/>`;
+      for (let i = 0; i < 9; i++) {
+        const cx = x + 12 + (i % 3) * 20,
+          cy = 12 + Math.floor(i / 3) * 20;
+        s += `<text class="cdlab" x="${cx}" y="${cy + 3}" text-anchor="middle">${CODE_AZ[g * 9 + i]}</text>${g ? `<circle class="cdstart" cx="${cx}" cy="${cy + 7}" r="1.3"/>` : ""}`;
+      }
+    });
+    [0, 1].forEach((g) => {
+      const x = 150 + g * 66;
+      s += `<path class="cdarrow" d="M${x + 4} 6L${x + 56} 58M${x + 56} 6L${x + 4} 58"/>`;
+      [
+        [30, 14],
+        [12, 34],
+        [48, 34],
+        [30, 54],
+      ].forEach(([dx, dy], i) => {
+        s += `<text class="cdlab" x="${x + dx}" y="${dy + 2}" text-anchor="middle">${CODE_AZ[18 + g * 4 + i]}</text>${g ? `<circle class="cdstart" cx="${x + dx}" cy="${dy + 6}" r="1.3"/>` : ""}`;
+      });
+    });
+    return { w: 276, h: 64, k: 1.15, s };
+  }
+  return {
+    w: p.s.length * 28 - 8,
+    h: 20,
+    k: 2,
+    s: [...p.s]
+      .map((ch, n) => {
+        const i = CODE_AZ.indexOf(ch),
+          x = n * 28,
+          g = i % 9,
+          col = g % 3,
+          row = Math.floor(g / 3),
+          d =
+            i < 18
+              ? (row ? "M2 2H18" : "") +
+                (row < 2 ? "M2 18H18" : "") +
+                (col ? "M2 2V18" : "") +
+                (col < 2 ? "M18 2V18" : "")
+              : CODE_PIG_ARM[(i - 18) % 4],
+          dotted = i < 18 ? i > 8 : i > 21;
+        return `<g transform="translate(${x} 0)"><path class="cdarrow" d="${d}"/>${dotted ? `<circle class="cdstart" cx="10" cy="10" r="1.8"/>` : ""}</g>`;
+      })
+      .join(""),
+  };
+}
+// how many times each letter of the alphabet appears in s, as bars
+function codeCount(p) {
+  const n = CODE_AZ.map((ch) => [...p.s].filter((c) => c === ch).length),
+    top = Math.max(...n);
+  return {
+    w: 26 * 11,
+    h: 62,
+    k: 1.1,
+    s: CODE_AZ.map(
+      (ch, i) =>
+        `<rect class="cdf" x="${i * 11 + 2}" y="${48 - (n[i] / top) * 46}" width="7" height="${(n[i] / top) * 46}"/><text class="cdlab" x="${i * 11 + 5.5}" y="60" text-anchor="middle">${ch}</text>`,
+    ).join(""),
+  };
+}
+const CODE_PIC = {
+  grid: codeGrid,
+  cards: codeCards,
+  beads: codeBeads,
+  spin: codeSpin,
+  bar: codeBar,
+  morse: codeMorse,
+  letters: codeLetters,
+  mirror: codeMirror,
+  shift: codeShift,
+  wheel: codeWheel,
+  pigpen: codePigpen,
+  count: codeCount,
+};
 function codePic(p, says) {
   if (!p) return "";
   const d = CODE_PIC[p.k](p),
@@ -440,7 +637,7 @@ function codePic(p, says) {
   return `<svg class="cdsvg" width="${Math.round((d.w + 4) * k)}" viewBox="${(d.x || 0) - 2} ${(d.y || 0) - 2} ${d.w + 4} ${d.h + 4}" role="img" aria-label="${esc(says)}">${d.s}</svg>`;
 }
 function codePage(B) {
-  return strmPage(B, "coding", {
+  return strmPage(B, {
     first: `<span class="eyebrow">This is what you will do</span>${codePic(B.cover, B.name)}<p>${esc(B.about)}</p><p class="sm"><b>The idea:</b> ${esc(B.idea)}</p>`,
     key: "",
     steps: B.steps.map((s) => codePic(s.pic, s.t)),
@@ -453,37 +650,41 @@ function codePage(B) {
 // the sheet to print and cut up: the cards and empty grids of one activity. It opens as its own document, so its
 // few styles travel with it
 function codePrintDoc(B) {
-  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
+  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
 }
 
-/* The Stream screen: choose a stream and a level, see the two things to make, open one. */
+/* The Stream screen: choose a stream and a level, see the two things to make, open one. A stream's things to make
+   are DATA.stream[k]; origami draws its pictures from folds, every other stream through codePic. */
 const STREAMS = [
   {
     k: "origami",
     name: "Origami",
     about:
       "Paper folding. No scissors, no glue. Any thin paper works: a page from an old notebook or magazine, or newspaper.",
-    all: oriAll,
-    pic: oriDone,
-    page: oriPage,
   },
   {
     k: "coding",
     name: "Coding",
     about:
       "Coding without a computer. Games with paper, cards and beads that show how a computer works. No screen needed.",
-    all: codeAll,
-    pic: (B) => codePic(B.cover, B.name),
-    page: codePage,
+  },
+  {
+    k: "codes",
+    name: "Secret codes",
+    about:
+      "Hidden messages, Morse, ciphers and code breaking. Paper and a pencil are enough, and a friend to send messages to.",
   },
 ];
+const strmAll = (k) => DATA.stream?.[k] || [];
+// the stream a thing to make belongs to
+const strmOf = (B) => STREAMS.find((s) => strmAll(s.k).includes(B));
 const strmNow = () => STREAMS.find((s) => s.k === ui.strm) || STREAMS[0];
 // the level whose cards are showing: the one tapped, or else the child's own
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
-function strmPage(B, k, o) {
+function strmPage(B, o) {
   const n = B.steps.length,
-    name = STREAMS.find((s) => s.k === k).name;
+    name = strmOf(B).name;
   return `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All ${name.toLowerCase()}</button><h1>${esc(B.name)}</h1><p class="sm muted">${name} · Level ${B.level} · ${n} steps · You need: ${esc(B.need)}</p></section>
    <section class="sec"><div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
@@ -491,22 +692,19 @@ function strmPage(B, k, o) {
    <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
 }
 function viewStream() {
-  for (const s of STREAMS) {
-    const B = s.all().find((b) => b.id === ui.strmOpen);
-    if (B) return s.page(B);
-  }
+  const B = STREAMS.flatMap((s) => strmAll(s.k)).find((b) => b.id === ui.strmOpen);
+  if (B) return B.paper ? oriPage(B) : codePage(B);
   const lv = strmLevel(),
     now = strmNow();
   return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. More streams are coming.</p></section>
    <section class="sec"><div class="seg">${STREAMS.map((s) => `<button aria-pressed="${s === now}"${s === now ? " disabled" : ""} data-act="strmpick" data-k="${s.k}">${s.name}</button>`).join("")}</div>
    <p class="sm muted">${now.about}</p>
    <div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>
-   <div class="grid2">${now
-     .all()
+   <div class="grid2">${strmAll(now.k)
      .filter((b) => b.level === lv)
      .map(
        (b) =>
-         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${now.pic(b)}<b>${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
+         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${b.paper ? oriDone(b) : codePic(b.cover, b.name)}<b>${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
      )
      .join("")}</div></section>`;
 }
@@ -534,6 +732,6 @@ Object.assign(ACT, {
     goBack();
   },
   strmprint(b) {
-    printDoc(codePrintDoc(codeAll().find((x) => x.id === b.dataset.id)));
+    printDoc(codePrintDoc(STREAMS.flatMap((s) => strmAll(s.k)).find((x) => x.id === b.dataset.id)));
   },
 });
