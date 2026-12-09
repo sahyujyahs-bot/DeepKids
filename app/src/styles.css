@@ -8796,6 +8796,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .cdarrow {
   stroke: var(--ink);
 }
+.cdfine {
+  stroke-width: 1.4;
+}
 .cdkolam {
   stroke: var(--tang);
   stroke-width: 1.4;

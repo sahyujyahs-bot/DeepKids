@@ -12826,6 +12826,30 @@ function codeCount(p) {
     ).join(""),
   };
 }
+/* A drawing given as its lines: each item is what a line is (paper, a cut, a fold…) and its path, plus small words
+   placed on it. Cutting and folding plans are drawn this way: a solid line is a cut, a dashed line a fold. */
+const CODE_INK = {
+  paper: "cdc",
+  soft: "cdc cdoff",
+  fill: "cdf",
+  dark: "cdx",
+  cut: "cdarrow cdfine",
+  fold: "orifl",
+  red: "cdbad",
+  thin: "cdthread",
+};
+function codeDraw(p) {
+  return {
+    w: p.w,
+    h: p.h,
+    k: Math.min(2.6, 290 / p.w, 300 / p.h),
+    s:
+      p.items.map(([ink, d]) => `<path class="${CODE_INK[ink]}" d="${d}"/>`).join("") +
+      (p.text || [])
+        .map(([x, y, t]) => `<text class="cdlab" x="${x}" y="${y}" text-anchor="middle">${esc(t)}</text>`)
+        .join(""),
+  };
+}
 const CODE_PIC = {
   grid: codeGrid,
   cards: codeCards,
@@ -12840,6 +12864,7 @@ const CODE_PIC = {
   pigpen: codePigpen,
   count: codeCount,
   sikku: codeSikku,
+  draw: codeDraw,
 };
 function codePic(p, says) {
   if (!p) return "";
@@ -12861,7 +12886,7 @@ function codePage(B) {
 // the sheet to print and cut up: the cards and empty grids of one activity. It opens as its own document, so its
 // few styles travel with it
 function codePrintDoc(B) {
-  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
+  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdfine{stroke-width:1.4}.orifl,.cdbad{fill:none;stroke:#222;stroke-width:1;stroke-dasharray:4 2.5}.cdbad{stroke-dasharray:none;stroke-width:2.4}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
 }
 
 /* The Stream screen: choose a stream and a level, see the two things to make, open one. A stream's things to make
@@ -12889,6 +12914,11 @@ const STREAMS = [
     k: "kolam",
     name: "Kolam",
     about: "Patterns drawn around dots, as people draw at their doorsteps every morning. Chalk or a pencil is enough.",
+  },
+  {
+    k: "paper",
+    name: "Paper engineering",
+    about: "Paper that spins, pops up, carries weight and surprises. Scissors, glue and old paper are all you need.",
   },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
