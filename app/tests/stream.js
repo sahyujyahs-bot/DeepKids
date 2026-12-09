@@ -1,4 +1,4 @@
-// Stream: the fifth tab, after Library. Each stream (origami, coding without a computer, secret codes) has two things to make at
+// Stream: the fifth tab, after Library. Each stream (origami, coding without a computer, secret codes, kolam) has two things to make at
 // each of the five levels; one opens with what it is and then every step; Back returns to the list. Prints what it saw.
 //   node app/tests/stream.js http://127.0.0.1:8765/app.html [folder for screenshots]
 const { chromium } = require("playwright");
@@ -46,7 +46,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   const picks = await p.$$eval('[data-act="strmpick"]', (L) => L.map((x) => x.textContent.trim()));
   check(
     "the Stream screen offers its streams (" + picks.join(", ") + ")",
-    picks.join() === "Origami,Coding,Secret codes",
+    picks.join() === "Origami,Coding,Secret codes,Kolam",
   );
   const own = await p.evaluate(() => S.levels.sci);
   check(
@@ -55,7 +55,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   );
   const ids = await p.evaluate(() => Object.values(DATA.stream).flatMap((L) => L.map((x) => x.id)));
   check("every thing to make has its own id", new Set(ids).size === ids.length);
-  for (const k of ["origami", "coding", "codes"]) {
+  for (const k of ["origami", "coding", "codes", "kolam"]) {
     await p.click(`[data-act="strmpick"][data-k="${k}"]:not([disabled])`, { timeout: 500 }).catch(() => {}); // the one showing is not a button to press
     await p.waitForTimeout(100);
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-${k}.png` });
@@ -149,6 +149,22 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
     if (even(par[3].rows)) out.push("parity: the flipped square is still even");
     return out;
   });
+  // a looped kolam on a full rectangle of dots has as many loops as the biggest number dividing both sides
+  await p.click('[data-act="strmlvl"][data-l="5"]');
+  await p.click('[data-act="strmopen"][data-id="predict"]');
+  await p.waitForTimeout(150);
+  const loops = await p.evaluate(() => {
+    const gcd = (a, b) => (b ? gcd(b, a % b) : a);
+    return (
+      [...document.querySelectorAll("#main .card svg")]
+        .map((v) => v.querySelectorAll("path.cdkolam").length)
+        .filter(Boolean)
+        .join() === [gcd(4, 2), gcd(4, 2), gcd(4, 3), gcd(6, 4)].join()
+    );
+  });
+  check("the kolams drawn for Predict the loops have the number of loops the rule gives", loops);
+  await p.click('[data-act="strmback"]');
+  await p.waitForTimeout(250);
   check("the coding puzzles work as written" + (puzzles.length ? ": " + puzzles.join(" | ") : ""), !puzzles.length);
   await p.click('[data-act="strmopen"]');
   await p.click('#nav [data-tab="library"]');

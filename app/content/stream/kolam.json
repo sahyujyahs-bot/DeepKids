@@ -1,0 +1,1702 @@
+[
+ {
+  "id": "dotsquare",
+  "name": "Nine dots",
+  "level": 1,
+  "idea": "A kolam starts with dots. The dots are a map: they tell your hand where the lines go.",
+  "need": "chalk and a bit of floor, or paper and a pencil. Rice flour if you have some.",
+  "about": "Every morning before sunrise, in front of homes across Tamil Nadu and much of South India, someone draws a kolam on the ground. Mostly women do this, and they teach their daughters, sons and neighbours. Start where they all started: with nine dots.",
+  "cover": {
+   "k": "spin",
+   "dots": [
+    [
+     26,
+     26
+    ],
+    [
+     50,
+     26
+    ],
+    [
+     74,
+     26
+    ],
+    [
+     26,
+     50
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     74,
+     50
+    ],
+    [
+     26,
+     74
+    ],
+    [
+     50,
+     74
+    ],
+    [
+     74,
+     74
+    ]
+   ],
+   "d": "M26 26H74V74H26ZM50 26L74 50L50 74L26 50ZM26 26L74 74M74 26L26 74",
+   "n": 1
+  },
+  "steps": [
+   {
+    "t": "Make nine dots: three rows of three. Keep the gaps the same in every direction. Take your time over this. Even dots make a good kolam.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       26
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       74,
+       26
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       74
+      ],
+      [
+       50,
+       74
+      ],
+      [
+       74,
+       74
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Join the eight outside dots with straight lines to make a square.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       26
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       74,
+       26
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       74
+      ],
+      [
+       50,
+       74
+      ],
+      [
+       74,
+       74
+      ]
+     ],
+     "d": "M26 26H74V74H26Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Join the four dots in the middle of each side. You get a diamond standing inside the square.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       26
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       74,
+       26
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       74
+      ],
+      [
+       50,
+       74
+      ],
+      [
+       74,
+       74
+      ]
+     ],
+     "d": "M26 26H74V74H26ZM50 26L74 50L50 74L26 50Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Draw two lines from corner to corner, through the middle dot.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       26
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       74,
+       26
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       74
+      ],
+      [
+       50,
+       74
+      ],
+      [
+       74,
+       74
+      ]
+     ],
+     "d": "M26 26H74V74H26ZM50 26L74 50L50 74L26 50ZM26 26L74 74M74 26L26 74",
+     "n": 1
+    }
+   },
+   {
+    "t": "Now make it yours. Fill some of the small triangles with colour, petals or flowers. Keep it the same on all four sides."
+   }
+  ],
+  "print": [
+   {
+    "t": "Dot paper for kolams.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo"
+     ],
+     "bare": 1
+    }
+   }
+  ],
+  "after": "Kolams are traditionally drawn with rice flour. Ants, sparrows and squirrels eat the flour during the day, so the drawing is also a small meal for the beings who live near the door. What other patterns can you find in nine dots?"
+ },
+ {
+  "id": "mirrorhalf",
+  "name": "Two matching halves",
+  "level": 1,
+  "idea": "Many kolams are symmetric: one half is the mirror picture of the other half.",
+  "need": "paper, a pencil, a small mirror if you have one, two people",
+  "about": "A butterfly's two wings match. So do the two halves of a leaf, and of most kolams. One of you draws half, and the other has to draw the matching half.",
+  "cover": {
+   "k": "spin",
+   "dots": [
+    [
+     26,
+     30
+    ],
+    [
+     42,
+     30
+    ],
+    [
+     58,
+     30
+    ],
+    [
+     74,
+     30
+    ],
+    [
+     26,
+     50
+    ],
+    [
+     42,
+     50
+    ],
+    [
+     58,
+     50
+    ],
+    [
+     74,
+     50
+    ],
+    [
+     26,
+     70
+    ],
+    [
+     42,
+     70
+    ],
+    [
+     58,
+     70
+    ],
+    [
+     74,
+     70
+    ]
+   ],
+   "d": "M50 50C42 30 28 24 26 38C25 48 40 50 50 50C40 52 28 56 30 68C38 76 46 62 50 50",
+   "n": 1,
+   "flip": 1
+  },
+  "steps": [
+   {
+    "t": "Make three rows of four dots. Draw a faint line down the middle, with two columns of dots on each side. This is the mirror line.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       30
+      ],
+      [
+       42,
+       30
+      ],
+      [
+       58,
+       30
+      ],
+      [
+       74,
+       30
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       42,
+       50
+      ],
+      [
+       58,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       70
+      ],
+      [
+       42,
+       70
+      ],
+      [
+       58,
+       70
+      ],
+      [
+       74,
+       70
+      ]
+     ],
+     "fold": 1
+    }
+   },
+   {
+    "t": "The first person draws any shape on the left of the line, using the dots as a guide. Start and end on the mirror line.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       30
+      ],
+      [
+       42,
+       30
+      ],
+      [
+       58,
+       30
+      ],
+      [
+       74,
+       30
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       42,
+       50
+      ],
+      [
+       58,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       70
+      ],
+      [
+       42,
+       70
+      ],
+      [
+       58,
+       70
+      ],
+      [
+       74,
+       70
+      ]
+     ],
+     "d": "M50 50C42 30 28 24 26 38C25 48 40 50 50 50C40 52 28 56 30 68C38 76 46 62 50 50",
+     "n": 1,
+     "fold": 1
+    }
+   },
+   {
+    "t": "The second person draws the mirror picture on the right. Every point must be just as far from the line as its partner on the other side.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       26,
+       30
+      ],
+      [
+       42,
+       30
+      ],
+      [
+       58,
+       30
+      ],
+      [
+       74,
+       30
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       42,
+       50
+      ],
+      [
+       58,
+       50
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       26,
+       70
+      ],
+      [
+       42,
+       70
+      ],
+      [
+       58,
+       70
+      ],
+      [
+       74,
+       70
+      ]
+     ],
+     "d": "M50 50C42 30 28 24 26 38C25 48 40 50 50 50C40 52 28 56 30 68C38 76 46 62 50 50",
+     "n": 1,
+     "flip": 1,
+     "fold": 1
+    }
+   },
+   {
+    "t": "Check with a mirror: stand it on the line and look in. Does the mirror show the same picture as the half that was drawn?"
+   },
+   {
+    "t": "Swap. Make the first half harder each time."
+   }
+  ],
+  "after": "Look for mirror lines around you: a leaf, a face, a door, a moth, a letter of the alphabet. Some things have more than one mirror line. How many does a square have? A circle?"
+ },
+ {
+  "id": "star",
+  "name": "Star kolam",
+  "level": 2,
+  "idea": "Two simple shapes laid over each other can make a new, richer shape.",
+  "need": "chalk or paper and a pencil",
+  "about": "The six-pointed star is one of the most loved kolams. It looks hard, but it is only two triangles, one of them upside down.",
+  "cover": {
+   "k": "spin",
+   "dots": [
+    [
+     50,
+     50
+    ],
+    [
+     50.0,
+     22.0
+    ],
+    [
+     74.2,
+     36.0
+    ],
+    [
+     74.2,
+     64.0
+    ],
+    [
+     50.0,
+     78.0
+    ],
+    [
+     25.8,
+     64.0
+    ],
+    [
+     25.8,
+     36.0
+    ]
+   ],
+   "d": "M50.0 22.0L74.2 64.0L25.8 64.0Z",
+   "n": 2
+  },
+  "steps": [
+   {
+    "t": "Make one dot in the middle and six dots around it in a ring, evenly spaced, like the numbers 12, 2, 4, 6, 8 and 10 on a clock.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50.0,
+       22.0
+      ],
+      [
+       74.2,
+       36.0
+      ],
+      [
+       74.2,
+       64.0
+      ],
+      [
+       50.0,
+       78.0
+      ],
+      [
+       25.8,
+       64.0
+      ],
+      [
+       25.8,
+       36.0
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Join the top dot to the two lower dots, skipping one dot each time. You have a triangle pointing up.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50.0,
+       22.0
+      ],
+      [
+       74.2,
+       36.0
+      ],
+      [
+       74.2,
+       64.0
+      ],
+      [
+       50.0,
+       78.0
+      ],
+      [
+       25.8,
+       64.0
+      ],
+      [
+       25.8,
+       36.0
+      ]
+     ],
+     "d": "M50.0 22.0L74.2 64.0L25.8 64.0Z",
+     "n": 1
+    }
+   },
+   {
+    "t": "Join the other three dots in the same way. This triangle points down, and the star appears.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50.0,
+       22.0
+      ],
+      [
+       74.2,
+       36.0
+      ],
+      [
+       74.2,
+       64.0
+      ],
+      [
+       50.0,
+       78.0
+      ],
+      [
+       25.8,
+       64.0
+      ],
+      [
+       25.8,
+       36.0
+      ]
+     ],
+     "d": "M50.0 22.0L74.2 64.0L25.8 64.0Z",
+     "n": 2
+    }
+   },
+   {
+    "t": "Count: how many points does the star have? How many small triangles? What shape is left in the middle?"
+   },
+   {
+    "t": "Decorate each point with the same small curl or petal, so that the star looks the same from every side."
+   }
+  ],
+  "after": "Turn the paper slowly. How many times does the star look exactly the same before you are back at the start? Try a star from eight dots in a ring, joining every third dot. What happens?"
+ },
+ {
+  "id": "fourway",
+  "name": "Four-way pattern",
+  "level": 2,
+  "idea": "Draw one small part, turn, and draw the same part again. Turning makes the pattern.",
+  "need": "chalk or squared paper and a pencil",
+  "about": "People who draw kolams every day do not plan the whole picture. They know one small part by heart, and they repeat it as they walk around the dots.",
+  "cover": {
+   "k": "spin",
+   "dots": [
+    [
+     18,
+     18
+    ],
+    [
+     34,
+     18
+    ],
+    [
+     50,
+     18
+    ],
+    [
+     66,
+     18
+    ],
+    [
+     82,
+     18
+    ],
+    [
+     18,
+     34
+    ],
+    [
+     34,
+     34
+    ],
+    [
+     50,
+     34
+    ],
+    [
+     66,
+     34
+    ],
+    [
+     82,
+     34
+    ],
+    [
+     18,
+     50
+    ],
+    [
+     34,
+     50
+    ],
+    [
+     50,
+     50
+    ],
+    [
+     66,
+     50
+    ],
+    [
+     82,
+     50
+    ],
+    [
+     18,
+     66
+    ],
+    [
+     34,
+     66
+    ],
+    [
+     50,
+     66
+    ],
+    [
+     66,
+     66
+    ],
+    [
+     82,
+     66
+    ],
+    [
+     18,
+     82
+    ],
+    [
+     34,
+     82
+    ],
+    [
+     50,
+     82
+    ],
+    [
+     66,
+     82
+    ],
+    [
+     82,
+     82
+    ]
+   ],
+   "d": "M50 50V18L66 34H50M50 50L66 50",
+   "n": 4
+  },
+  "steps": [
+   {
+    "t": "Make 25 dots: five rows of five. Find the middle dot.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       18,
+       18
+      ],
+      [
+       34,
+       18
+      ],
+      [
+       50,
+       18
+      ],
+      [
+       66,
+       18
+      ],
+      [
+       82,
+       18
+      ],
+      [
+       18,
+       34
+      ],
+      [
+       34,
+       34
+      ],
+      [
+       50,
+       34
+      ],
+      [
+       66,
+       34
+      ],
+      [
+       82,
+       34
+      ],
+      [
+       18,
+       50
+      ],
+      [
+       34,
+       50
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       66,
+       50
+      ],
+      [
+       82,
+       50
+      ],
+      [
+       18,
+       66
+      ],
+      [
+       34,
+       66
+      ],
+      [
+       50,
+       66
+      ],
+      [
+       66,
+       66
+      ],
+      [
+       82,
+       66
+      ],
+      [
+       18,
+       82
+      ],
+      [
+       34,
+       82
+      ],
+      [
+       50,
+       82
+      ],
+      [
+       66,
+       82
+      ],
+      [
+       82,
+       82
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw this small shape from the middle dot towards the top. This is your one part.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       18,
+       18
+      ],
+      [
+       34,
+       18
+      ],
+      [
+       50,
+       18
+      ],
+      [
+       66,
+       18
+      ],
+      [
+       82,
+       18
+      ],
+      [
+       18,
+       34
+      ],
+      [
+       34,
+       34
+      ],
+      [
+       50,
+       34
+      ],
+      [
+       66,
+       34
+      ],
+      [
+       82,
+       34
+      ],
+      [
+       18,
+       50
+      ],
+      [
+       34,
+       50
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       66,
+       50
+      ],
+      [
+       82,
+       50
+      ],
+      [
+       18,
+       66
+      ],
+      [
+       34,
+       66
+      ],
+      [
+       50,
+       66
+      ],
+      [
+       66,
+       66
+      ],
+      [
+       82,
+       66
+      ],
+      [
+       18,
+       82
+      ],
+      [
+       34,
+       82
+      ],
+      [
+       50,
+       82
+      ],
+      [
+       66,
+       82
+      ],
+      [
+       82,
+       82
+      ]
+     ],
+     "d": "M50 50V18L66 34H50M50 50L66 50",
+     "n": 1
+    }
+   },
+   {
+    "t": "Turn the paper a quarter turn, so that a new side is at the top. Draw exactly the same part again.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       18,
+       18
+      ],
+      [
+       34,
+       18
+      ],
+      [
+       50,
+       18
+      ],
+      [
+       66,
+       18
+      ],
+      [
+       82,
+       18
+      ],
+      [
+       18,
+       34
+      ],
+      [
+       34,
+       34
+      ],
+      [
+       50,
+       34
+      ],
+      [
+       66,
+       34
+      ],
+      [
+       82,
+       34
+      ],
+      [
+       18,
+       50
+      ],
+      [
+       34,
+       50
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       66,
+       50
+      ],
+      [
+       82,
+       50
+      ],
+      [
+       18,
+       66
+      ],
+      [
+       34,
+       66
+      ],
+      [
+       50,
+       66
+      ],
+      [
+       66,
+       66
+      ],
+      [
+       82,
+       66
+      ],
+      [
+       18,
+       82
+      ],
+      [
+       34,
+       82
+      ],
+      [
+       50,
+       82
+      ],
+      [
+       66,
+       82
+      ],
+      [
+       82,
+       82
+      ]
+     ],
+     "d": "M50 50V18L66 34H50M50 50L66 50",
+     "n": 4,
+     "show": 2
+    }
+   },
+   {
+    "t": "Turn and draw twice more. The four parts make a pinwheel.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       18,
+       18
+      ],
+      [
+       34,
+       18
+      ],
+      [
+       50,
+       18
+      ],
+      [
+       66,
+       18
+      ],
+      [
+       82,
+       18
+      ],
+      [
+       18,
+       34
+      ],
+      [
+       34,
+       34
+      ],
+      [
+       50,
+       34
+      ],
+      [
+       66,
+       34
+      ],
+      [
+       82,
+       34
+      ],
+      [
+       18,
+       50
+      ],
+      [
+       34,
+       50
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       66,
+       50
+      ],
+      [
+       82,
+       50
+      ],
+      [
+       18,
+       66
+      ],
+      [
+       34,
+       66
+      ],
+      [
+       50,
+       66
+      ],
+      [
+       66,
+       66
+      ],
+      [
+       82,
+       66
+      ],
+      [
+       18,
+       82
+      ],
+      [
+       34,
+       82
+      ],
+      [
+       50,
+       82
+      ],
+      [
+       66,
+       82
+      ],
+      [
+       82,
+       82
+      ]
+     ],
+     "d": "M50 50V18L66 34H50M50 50L66 50",
+     "n": 4
+    }
+   },
+   {
+    "t": "Invent your own part and repeat it four times around the middle. On the floor, you walk around the kolam instead of turning it."
+   }
+  ],
+  "print": [
+   {
+    "t": "Dot paper for kolams.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo"
+     ],
+     "bare": 1
+    }
+   }
+  ],
+  "after": "What if you turn only half as far each time, and draw the part eight times? The Coding stream has an activity called Repeat rangoli about the same idea. Coders call it a loop."
+ },
+ {
+  "id": "around",
+  "name": "The line that goes around",
+  "level": 3,
+  "idea": "In a looped kolam the line never touches a dot. It curves around every dot and comes back to where it began.",
+  "need": "chalk or paper and a pencil",
+  "about": "These kolams are called sikku or kambi kolam in Tamil, and melika muggu in Telugu. The line wanders between the dots like a thread and ends where it started. There are three rules.",
+  "cover": {
+   "k": "sikku",
+   "rows": [
+    "ooo"
+   ]
+  },
+  "steps": [
+   {
+    "t": "The three rules. One: the line never touches a dot. Two: every dot ends up with line all around it. Three: the line closes, joining its own beginning.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1. Never touch a dot.",
+      "2. Go around every dot.",
+      "3. End where you began."
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "One dot: the line simply goes around it.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "o"
+     ]
+    }
+   },
+   {
+    "t": "Two dots: go around the first, cross over in the middle between the two, go around the second and come back through the same crossing. It looks like the figure 8.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oo"
+     ]
+    }
+   },
+   {
+    "t": "Three dots in a row: the line crosses itself between each pair of dots. Draw it in one go without lifting the chalk.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "ooo"
+     ]
+    }
+   },
+   {
+    "t": "Try four and five dots in a row. Then trace each one with a finger, slowly, to check that it is one line."
+   }
+  ],
+  "after": "A long row of dots makes a border. Draw one along the edge of a page or along a doorstep. Does it matter where on the line you start?"
+ },
+ {
+  "id": "diamond5",
+  "name": "Five-dot diamond",
+  "level": 3,
+  "idea": "The same three rules work on any shape of dots, and the dots decide the shape of the line.",
+  "need": "chalk or paper and a pencil",
+  "about": "Dots do not have to sit in a row. Put five dots in a plus shape and the same wandering line makes a flower with four petals.",
+  "cover": {
+   "k": "sikku",
+   "rows": [
+    ".o.",
+    "ooo",
+    ".o."
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make five dots: one in the middle and one above, below, left and right of it.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      ".o.",
+      "ooo",
+      ".o."
+     ],
+     "bare": 1
+    }
+   },
+   {
+    "t": "Remember the rules: never touch a dot, go around every dot, end where you began. Wherever two dots are neighbours, the line crosses itself halfway between them.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oo"
+     ]
+    }
+   },
+   {
+    "t": "Start beside the middle dot. Go out around the top dot and come back, crossing your own line. Carry on around the right dot, the bottom dot and the left dot in the same way.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      ".o.",
+      "ooo",
+      ".o."
+     ]
+    }
+   },
+   {
+    "t": "Trace it with a finger. It is one line, with four crossings."
+   },
+   {
+    "t": "Draw it three times. By the third time your hand will know the way without your eyes."
+   }
+  ],
+  "after": "Add one more dot at the end of each arm, making nine dots in a bigger plus. Draw the line. Is it still one line?"
+ },
+ {
+  "id": "onetwo",
+  "name": "One line or two?",
+  "level": 4,
+  "idea": "Sometimes a kolam that looks like one line is really two or more separate loops woven together.",
+  "need": "paper, a pencil and two or three colours",
+  "about": "Draw two kolams by exactly the same rules. One comes out as a single line. The other, to most people's surprise, falls apart into two.",
+  "cover": {
+   "k": "sikku",
+   "rows": [
+    "oo",
+    "oo"
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw six dots, in two rows of three. Draw the kolam: around every dot, crossing halfway between every pair of neighbours.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "ooo",
+      "ooo"
+     ],
+     "bare": 1
+    }
+   },
+   {
+    "t": "Trace it with a finger, starting anywhere. You pass every part of the line before you return. It is one line.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "ooo",
+      "ooo"
+     ]
+    }
+   },
+   {
+    "t": "Now draw four dots, in two rows of two, and draw the kolam by the same rules.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oo",
+      "oo"
+     ],
+     "bare": 1
+    }
+   },
+   {
+    "t": "Trace this one. You return to the start too soon, and part of the kolam is still untouched. Go over each loop in its own colour. There are two.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oo",
+      "oo"
+     ]
+    }
+   },
+   {
+    "t": "Try three rows of three. Colour each loop. How many are there?",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "ooo",
+      "ooo",
+      "ooo"
+     ],
+     "bare": 1
+    }
+   }
+  ],
+  "print": [
+   {
+    "t": "Dot paper for kolams.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo"
+     ],
+     "bare": 1
+    }
+   }
+  ],
+  "after": "Many families prize a kolam made of one unbroken line. Why might that be? Can you think of a way to change the two-loop kolam a little so that the loops join into one?"
+ },
+ {
+  "id": "bigdiamond",
+  "name": "The big diamond",
+  "level": 4,
+  "idea": "A big pattern is made of small moves you already know. Work one part at a time.",
+  "need": "chalk and a floor, or a large sheet of paper, and three colours",
+  "about": "Thirteen dots in a diamond: rows of 1, 3, 5, 3 and 1. This is a kolam you could draw at your own door on a festival morning.",
+  "cover": {
+   "k": "sikku",
+   "rows": [
+    "..o..",
+    ".ooo.",
+    "ooooo",
+    ".ooo.",
+    "..o.."
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make the dots: one, then three, then five, then three, then one, each row centred under the one above.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "..o..",
+      ".ooo.",
+      "ooooo",
+      ".ooo.",
+      "..o.."
+     ],
+     "bare": 1
+    }
+   },
+   {
+    "t": "Start at the top dot. Go around it and come down, crossing between every pair of neighbouring dots. Keep your line sloping, always at the same slant, and only curve when you go around an outside dot."
+   },
+   {
+    "t": "When your line comes back to its start, stop. Look for a part of the kolam that has no line yet, and begin a new loop there.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "..o..",
+      ".ooo.",
+      "ooooo",
+      ".ooo.",
+      "..o.."
+     ]
+    }
+   },
+   {
+    "t": "This kolam is woven from three loops. Go over each one in its own colour to see how they weave through each other."
+   },
+   {
+    "t": "Draw it again, larger. On the floor, drop the flour or chalk line in long smooth strokes and move your feet, not only your hand."
+   }
+  ],
+  "after": "Leave out the top and bottom dots, so the rows are 3, 5, 3. How many loops now? Guess first, then draw and count."
+ },
+ {
+  "id": "predict",
+  "name": "Predict the loops",
+  "level": 5,
+  "idea": "There is a hidden rule that tells you how many loops a kolam will have before you draw one line.",
+  "need": "squared paper, a pencil, colours",
+  "about": "Mathematicians study kolams, and a kolam drawn on a rectangle of dots hides a neat piece of arithmetic. Be the one who finds the rule.",
+  "cover": {
+   "k": "sikku",
+   "rows": [
+    "oooo",
+    "oooo"
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw a kolam on a rectangle of dots, two rows of four. Colour each loop. Write down: 2 by 4 gives how many loops?",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oooo",
+      "oooo"
+     ]
+    }
+   },
+   {
+    "t": "Do the same for three rows of four.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oooo",
+      "oooo",
+      "oooo"
+     ]
+    }
+   },
+   {
+    "t": "Make a table. Try 2 by 2, 2 by 3, 3 by 3, 2 by 6, 3 by 6 and 4 by 6. Guess before you draw each one.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "2 by 2: 2 loops",
+      "2 by 3: 1 loop",
+      "3 by 3: 3 loops",
+      "2 by 4: 2 loops",
+      "3 by 4: 1 loop",
+      "4 by 6: ?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look for the rule. A hint: think about which numbers divide both the number of rows and the number of columns."
+   },
+   {
+    "t": "The rule: the number of loops is the biggest number that divides both. For 4 by 6 that is 2. For 3 by 4 it is 1, so the kolam is a single line. Check 4 by 6 by drawing it.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oooooo",
+      "oooooo",
+      "oooooo",
+      "oooooo"
+     ]
+    }
+   },
+   {
+    "t": "Use the rule to design a one-line kolam with more than 20 dots. Then draw it to prove it."
+   }
+  ],
+  "print": [
+   {
+    "t": "Dot paper for kolams.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo"
+     ],
+     "bare": 1
+    }
+   }
+  ],
+  "after": "Does the rule still work when the dots are not in a rectangle? Test it on the diamonds from the earlier levels. Nobody has a rule as simple as this one for every shape of dots, so here you are exploring with the mathematicians."
+ },
+ {
+  "id": "ownkolam",
+  "name": "Your own kolam",
+  "level": 5,
+  "idea": "Rules do not shut creativity out. They give it a shape to work in.",
+  "need": "dot paper, a pencil, colours; then chalk or rice flour and a doorstep",
+  "about": "Lines drawn around dots are found far from India too. The Chokwe people of Angola draw sona in the sand while telling stories, and the same loops appear in old Celtic stone carvings. Now add one of your own to the world.",
+  "cover": {
+   "k": "sikku",
+   "rows": [
+    "...o...",
+    "..ooo..",
+    ".ooooo.",
+    "ooooooo"
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose your own shape of dots: a triangle, a cross, a staircase, a letter. Keep the dots on a square grid so that the crossings work.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "...o...",
+      "..ooo..",
+      ".ooooo.",
+      "ooooooo"
+     ],
+     "bare": 1
+    }
+   },
+   {
+    "t": "Before drawing, guess: one line, or several?"
+   },
+   {
+    "t": "Draw the kolam by the three rules. Colour each loop to count them.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "...o...",
+      "..ooo..",
+      ".ooooo.",
+      "ooooooo"
+     ]
+    }
+   },
+   {
+    "t": "Change your dots to change the result. Add or remove one dot at the edge and draw again. Did the number of loops change?",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "...o...",
+      "..ooo..",
+      ".ooooo.",
+      "oooooo."
+     ]
+    }
+   },
+   {
+    "t": "Choose your best one and practise it on paper until you can draw it without stopping."
+   },
+   {
+    "t": "Draw it large at your own doorstep, with chalk or with rice flour dropped between finger and thumb. Ask someone older how they learned their first kolam."
+   }
+  ],
+  "print": [
+   {
+    "t": "Dot paper for kolams.",
+    "pic": {
+     "k": "sikku",
+     "rows": [
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo",
+      "oooooooo"
+     ],
+     "bare": 1
+    }
+   }
+  ],
+  "after": "A kolam is swept away and drawn again every day. Nobody keeps one. What does it feel like to make something beautiful that is not meant to last?"
+ }
+]

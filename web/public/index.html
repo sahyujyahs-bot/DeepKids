@@ -8750,6 +8750,10 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .strmlv .seg {
   flex: 1;
 }
+/* the streams to choose from: more than fit on one line, so they wrap */
+.strmpick {
+  flex-wrap: wrap;
+}
 .strmcard {
   display: grid;
   gap: 6px;
@@ -8829,6 +8833,12 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .cdthread {
   stroke: var(--muted);
   stroke-width: 1;
+}
+.cdloop1 {
+  stroke: var(--aqua);
+}
+.cdloop2 {
+  stroke: var(--peri);
 }
 .cdbad {
   stroke: var(--bad);
@@ -8953,9 +8963,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="854d86575ad670055e";window.DK_APPV="854d86575a";window.DK_DATAV="d670be0b80";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=854d86575ad670055e"></script>
+<script>window.DK_BUILD="3f901853f77003055e";window.DK_APPV="3f901853f7";window.DK_DATAV="7003bf85c1";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=3f901853f77003055e"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=854d86575ad670055e"></script>
+<script src="/platform.js?v=3f901853f77003055e"></script>
 </body>
 </html>

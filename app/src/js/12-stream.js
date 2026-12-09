@@ -404,11 +404,13 @@ function codeBeads(p) {
       [...p.s].map((b, i) => `<circle class="cdbead${b === "1" ? " cdf" : ""}" cx="${x(i)}" cy="7" r="5"/>`).join(""),
   };
 }
-// a kolam: dots, and one line (d) drawn n times, turned a little further around the middle each time
+// a kolam on its dots: one line (d) drawn n times, turned a little further around the middle each time (show
+// draws only the first few of those); flip adds the line's mirror picture; fold marks the mirror line
 function codeSpin(p) {
-  let s = "";
-  for (let i = 0; i < (p.n || 0); i++)
+  let s = p.fold ? `<path class="cdthread" d="M50 12V88"/>` : "";
+  for (let i = 0; i < (p.d ? p.show || p.n : 0); i++)
     s += `<path class="cdkolam" d="${p.d}" transform="rotate(${(360 / p.n) * i} 50 50)"/>`;
+  if (p.flip) s += `<path class="cdkolam" d="${p.d}" transform="translate(100 0) scale(-1 1)"/>`;
   return {
     w: 80,
     h: 80,
@@ -417,6 +419,63 @@ function codeSpin(p) {
     k: 2.6,
     s: s + p.dots.map(([x, y]) => `<circle class="cdstart" cx="${x}" cy="${y}" r="1.8"/>`).join(""),
   };
+}
+/* A looped kolam (sikku kolam), drawn from its dots alone: rows of "o" for a dot and "." for none. The line runs
+   on a slant around every dot; between two neighbouring dots it crosses itself, and where a dot has no neighbour
+   it curves around. Each dot has four short pieces of line (one per slanted side); following piece to piece
+   gives each closed loop, and each loop gets its own colour. bare draws the dots only. */
+const CODE_SIDE = [
+  [0, -1],
+  [1, 0],
+  [0, 1],
+  [-1, 0],
+];
+// the colours of a kolam's first, second and third loop
+const CODE_LOOP = ["", " cdloop1", " cdloop2"];
+function codeSikku(p) {
+  const C = 20,
+    has = (x, y) => (p.rows[y] || "")[x] === "o",
+    at = (x, y, dx, dy) => `${((x + 0.5 + dx) * C).toFixed(1)} ${((y + 0.5 + dy) * C).toFixed(1)}`,
+    // the middle of a dot's slanted side e (0 is the side between up and right, then clockwise)
+    mid = (x, y, e) =>
+      at(x, y, (CODE_SIDE[e][0] + CODE_SIDE[(e + 1) % 4][0]) / 4, (CODE_SIDE[e][1] + CODE_SIDE[(e + 1) % 4][1]) / 4),
+    seen = new Set();
+  let s = "",
+    loops = 0;
+  p.rows.forEach((row, y) =>
+    [...row].forEach((ch, x) => {
+      if (ch !== "o") return;
+      s += `<circle class="cdstart" cx="${(x + 0.5) * C}" cy="${(y + 0.5) * C}" r="1.6"/>`;
+      for (let e0 = 0; e0 < 4 && !p.bare; e0++) {
+        if (seen.has(`${x},${y},${e0}`)) continue;
+        let cx = x,
+          cy = y,
+          e = e0,
+          v = (e0 + 1) % 4, // the corner of the dot's diamond the line is heading for
+          d = `M${mid(x, y, e0)}`;
+        do {
+          seen.add(`${cx},${cy},${e}`);
+          const [dx, dy] = CODE_SIDE[v];
+          if (has(cx + dx, cy + dy)) {
+            // a neighbour: straight on through the crossing, onto the neighbour's far side
+            cx += dx;
+            cy += dy;
+            e = (e + 2) % 4;
+            v = (v + 2) % 4 === e ? (e + 1) % 4 : e;
+            d += `L${mid(cx, cy, e)}`;
+          } else {
+            // no neighbour: curve around the dot onto its next side
+            e = e === v ? (v + 3) % 4 : v;
+            d += `Q${at(cx, cy, dx * 0.62, dy * 0.62)} ${mid(cx, cy, e)}`;
+            v = v === e ? (e + 1) % 4 : e;
+          }
+        } while (cx !== x || cy !== y || e !== e0);
+        s += `<path class="cdkolam${CODE_LOOP[loops++ % 3]}" d="${d}Z"/>`;
+      }
+    }),
+  );
+  const w = Math.max(...p.rows.map((r) => r.length)) * C;
+  return { w, h: p.rows.length * C, k: Math.min(2.6, 300 / w), s };
 }
 // the numbers 1 to 100 as a bar: the part still possible (lo to hi) is coloured, and ask is the question's number
 function codeBar(p) {
@@ -629,6 +688,7 @@ const CODE_PIC = {
   wheel: codeWheel,
   pigpen: codePigpen,
   count: codeCount,
+  sikku: codeSikku,
 };
 function codePic(p, says) {
   if (!p) return "";
@@ -650,7 +710,7 @@ function codePage(B) {
 // the sheet to print and cut up: the cards and empty grids of one activity. It opens as its own document, so its
 // few styles travel with it
 function codePrintDoc(B) {
-  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
+  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdoff{fill:#ddd}.cdkolam,.cdthread{fill:none;stroke:#222;stroke-width:1.2}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
 }
 
 /* The Stream screen: choose a stream and a level, see the two things to make, open one. A stream's things to make
@@ -673,6 +733,11 @@ const STREAMS = [
     name: "Secret codes",
     about:
       "Hidden messages, Morse, ciphers and code breaking. Paper and a pencil are enough, and a friend to send messages to.",
+  },
+  {
+    k: "kolam",
+    name: "Kolam",
+    about: "Patterns drawn around dots, as people draw at their doorsteps every morning. Chalk or a pencil is enough.",
   },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
@@ -697,7 +762,7 @@ function viewStream() {
   const lv = strmLevel(),
     now = strmNow();
   return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. More streams are coming.</p></section>
-   <section class="sec"><div class="seg">${STREAMS.map((s) => `<button aria-pressed="${s === now}"${s === now ? " disabled" : ""} data-act="strmpick" data-k="${s.k}">${s.name}</button>`).join("")}</div>
+   <section class="sec"><div class="seg strmpick">${STREAMS.map((s) => `<button aria-pressed="${s === now}"${s === now ? " disabled" : ""} data-act="strmpick" data-k="${s.k}">${s.name}</button>`).join("")}</div>
    <p class="sm muted">${now.about}</p>
    <div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>
    <div class="grid2">${strmAll(now.k)

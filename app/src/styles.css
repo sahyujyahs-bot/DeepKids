@@ -8720,6 +8720,10 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .strmlv .seg {
   flex: 1;
 }
+/* the streams to choose from: more than fit on one line, so they wrap */
+.strmpick {
+  flex-wrap: wrap;
+}
 .strmcard {
   display: grid;
   gap: 6px;
@@ -8799,6 +8803,12 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .cdthread {
   stroke: var(--muted);
   stroke-width: 1;
+}
+.cdloop1 {
+  stroke: var(--aqua);
+}
+.cdloop2 {
+  stroke: var(--peri);
 }
 .cdbad {
   stroke: var(--bad);
