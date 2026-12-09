@@ -8726,9 +8726,20 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .strmlv .seg {
   flex: 1;
 }
-/* the streams to choose from: more than fit on one line, so they wrap */
-.strmpick {
-  flex-wrap: wrap;
+/* the streams to choose from, one card each: its picture on the left, its name and what it is on the right */
+.strmlist {
+  display: grid;
+  gap: 12px;
+}
+.strmcard.strmrow {
+  grid-template-columns: 84px 1fr;
+  column-gap: 14px;
+  align-items: center;
+}
+.strmcard.strmrow svg {
+  grid-row: span 2;
+  height: 84px;
+  margin: 0;
 }
 .strmcard {
   display: grid;
@@ -21919,7 +21930,6 @@ const STREAMS = [
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
 const strmOf = (B) => STREAMS.find((s) => strmAll(s.k).includes(B));
-const strmNow = () => STREAMS.find((s) => s.k === ui.strm) || STREAMS[0];
 // the level whose cards are showing: the one tapped, or else the child's own
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
@@ -21935,11 +21945,17 @@ function strmPage(B, o) {
 function viewStream() {
   const B = STREAMS.flatMap((s) => strmAll(s.k)).find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
-  const lv = strmLevel(),
-    now = strmNow();
-  return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. More streams are coming.</p></section>
-   <section class="sec"><div class="seg strmpick">${STREAMS.map((s) => `<button aria-pressed="${s === now}"${s === now ? " disabled" : ""} data-act="strmpick" data-k="${s.k}">${s.name}</button>`).join("")}</div>
-   <p class="sm muted">${now.about}</p>
+  const now = STREAMS.find((s) => s.k === ui.strm);
+  // no stream chosen yet: every stream as a card, with the picture of its first thing to make
+  if (!now)
+    return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
+   <section class="sec strmlist">${STREAMS.map((s) => {
+     const b = strmAll(s.k)[0];
+     return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
+   }).join("")}</section>`;
+  const lv = strmLevel();
+  return `<section class="sec pagetop"><button class="link" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
+   <section class="sec">
    <div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>
    <div class="grid2">${strmAll(now.k)
      .filter((b) => b.level === lv)
@@ -21953,9 +21969,16 @@ function viewStream() {
 /* What this file's buttons do, by their data-act name */
 Object.assign(ACT, {
   strmpick(b) {
+    navPush();
     ui.strm = b.dataset.k;
     sfx("tap");
     render();
+    scrollTo(0, 0);
+  },
+  strmall() {
+    ui.strm = null;
+    render();
+    scrollTo(0, 0);
   },
   strmlvl(b) {
     ui.strmLvl = +b.dataset.l;
