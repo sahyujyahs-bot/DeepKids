@@ -12979,6 +12979,12 @@ const STREAMS = [
     about:
       "Experiments with what is already in the kitchen: water, milk, turmeric, sugar, yeast. Each one ends with a question to test next.",
   },
+  {
+    k: "solarpunk",
+    name: "Solarpunk builds",
+    about:
+      "Things to build for a greener future: catch the rain, cook with the sun, turn peels into soil, and make room for other beings.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
