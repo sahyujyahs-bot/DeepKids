@@ -1,0 +1,40 @@
+{
+ "unit": "sci.states.floating-and-sinking.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Take turns. On your turn, place one card from your hand into the ladder, name side up. Put it where you think it belongs, from lightest at the top to densest at the bottom. Say aloud why. Then any other player may say 'Doubt!' before the next turn. If someone doubts, turn over the card and the cards on each side of it. If the card is in the right order, or within 0.1 of a neighbour's number, you score 2 points. The card is then locked. If it is in the wrong order, the doubter scores 2 points. The card goes to the tricky pile, out of the game. If nobody doubts, the card stays. At the end it scores 1 point for you if it is still in the right order. Draw a card to have 3 in your hand until the pile is empty. When all cards are placed, turn over the whole ladder and check it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "A grown-up cuts a drinking straw into a piece 10 to 12 centimetres long. Press a pea-sized ball of modelling clay on to one end. Shape the clay so the end is sealed and no water can get in. Stick a strip of masking tape along the whole length of the straw, from the clay end to the top. If you have no clay, use a small clean empty tablet bottle. Put a few grains of rice inside and close the cap."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Put 3 tablespoons of honey into a tall, clear glass, pouring down the middle so that none touches the sides. If you have no honey, a grown-up makes thick syrup. Stir 4 tablespoons of sugar into 2 tablespoons of warm tap water until it is clear, and let it cool. Colour 5 tablespoons of water with a pinch of turmeric or a few drops of food colour. Hold a spoon upside down just above the honey. Pour the coloured water slowly over the back of the spoon, so it settles on the honey in a layer."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "The open pattern of ice is understood. Scientists still argue about how the shifting links in liquid water make the density peak at 4 degrees. They also disagree about the liquid's inner arrangement."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "They work out displacement and stability with mathematics before a ship is built. That allows steel ships far larger than any wooden one. Some have measured traditional boats and found their shapes very well suited to their waters."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.one_view",
+   "value": "Submarines and swim bladders change average density in ways we understand well. How some deep-diving whales manage their density is still argued. That view is among the challenging ideas."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Straw Hydrometer test, the straw sinks until the water it pushes aside weighs the same as the straw. In salty water a smaller amount of water weighs that much, so the straw should stand higher. A floating thing sits in a space it has cleared, and the water that left that space weighs exactly what the thing weighs."
+  }
+ ]
+}

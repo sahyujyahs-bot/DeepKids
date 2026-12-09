@@ -174,7 +174,7 @@ Every idea so far shows in the boats people have built along India's coasts and 
 - e.g. A parisal is a bowl shape. It displaces its own weight of water while sinking in only a hand's width.
 - e.g. A sewn boat lets a little water through its seams. The crew bails as they go, and the boat survives the surf.
 - **Traditional boat builders of Beypore, the Coromandel coast and the Kerala backwaters:** They know how much load a hull will carry and how it will sit in the water. This knowledge is held in trained eyes and hands. It is passed from one builder to the next and tested by centuries of use.
-- **Naval architects, who design ships with calculation:** They work out displacement and stability with mathematics before a ship is built, which allows steel ships far larger than any wooden one. Some have measured traditional boats and found their shapes very well suited to their waters.
+- **Naval architects, who design ships with calculation:** They work out displacement and stability with mathematics before a ship is built. That allows steel ships far larger than any wooden one. Some have measured traditional boats and found their shapes very well suited to their waters.
 ### Rock floats on rock: the Himalaya stand on deep roots, like an iceberg · *defined*
 **Definition:** The Earth's outer layer of rock, the crust, is less dense than the hot rock beneath it and rests on it in balance. Where the crust is thicker and stands higher, it also reaches deeper.
 
@@ -225,7 +225,7 @@ Every card has used the word mass as if we knew what it meant. We know how to me
 ## Roots
 We have been learning how density decides what floats and how deep. Now we ask what floating tells us about ourselves and the world.
 
-**Deep truth.** In the Straw Hydrometer test, the straw sinks until the water pushed aside weighs the same as the straw. Then the straw stops. In salty water a smaller amount of water weighs that much, so the straw should stand higher. So a floating thing always sits in a space it has cleared, and the water that left that space weighs exactly what the thing weighs.  
+**Deep truth.** In the Straw Hydrometer test, the straw sinks until the water it pushes aside weighs the same as the straw. In salty water a smaller amount of water weighs that much, so the straw should stand higher. A floating thing sits in a space it has cleared, and the water that left that space weighs exactly what the thing weighs.  
 *Habit it breaks:* We picture a floating thing as resting on top of the water, the way a cup rests on a table, with the water as a floor. That makes the boat and the water two separate things. The test shows the float settling into the water until the two are in exact balance. So the float's height is a measurement of the liquid.  
 *Evidence:* The same straw, unchanged, should stand at one mark in tap water and at a clearly higher mark in strong salt water. The only way one straw can show two levels is if its level is set jointly by its own weight and the density of the liquid.
 
@@ -335,7 +335,7 @@ Selvi akka rinsed the float and stood it back in its case. 'Come tomorrow,' she 
   *Child mode:* Put the water card in the middle. Deal 3 cards to each player.
   - Note: Density is how much mass is packed into each bit of space, in grams per cubic centimetre. Water is 1. A solid with a smaller number floats in water and a solid with a larger number sinks. The numbers are rounded and come from standard tables.
 - **g1s2 (24 min)**  
-  *Parent does:* Take turns. On your turn, place one card from your hand into the ladder, name side up. Put it where you think it belongs, from lightest at the top to densest at the bottom. Say aloud why. Then any other player may say 'Doubt!' before the next turn. If someone doubts, turn over the card and the cards on each side of it. If the card is in the right order, or within 0.1 of a neighbour's number, you score 2 points. The card is then locked. If it is in the wrong order, the doubter scores 2 points and the card goes to the tricky pile, out of the game. If nobody doubts, the card stays and scores 1 point for you at the end if it is still in the right order. Draw a card to have 3 in your hand until the pile is empty. When all cards are placed, turn over the whole ladder and check it.  
+  *Parent does:* Take turns. On your turn, place one card from your hand into the ladder, name side up. Put it where you think it belongs, from lightest at the top to densest at the bottom. Say aloud why. Then any other player may say 'Doubt!' before the next turn. If someone doubts, turn over the card and the cards on each side of it. If the card is in the right order, or within 0.1 of a neighbour's number, you score 2 points. The card is then locked. If it is in the wrong order, the doubter scores 2 points. The card goes to the tricky pile, out of the game. If nobody doubts, the card stays. At the end it scores 1 point for you if it is still in the right order. Draw a card to have 3 in your hand until the pile is empty. When all cards are placed, turn over the whole ladder and check it.  
   *Parent says:* Is this lighter or denser than the card above it? And than the card below it? Does it float in water or sink?  
   *Child mode:* Put one card in the ladder and say why. Doubt a card if you think it is in the wrong place.
   - Ask: Why does a card above the water card float in water? (good: Its density is less than water's, so it is lighter for its size.; It has less mass in the same space.)
@@ -355,7 +355,7 @@ Selvi akka rinsed the float and stood it back in its case. 'Come tomorrow,' she 
 - **record:** Fill in the table. Write the spoons of salt in order beside the marks on the straw. Write what you think, what you saw and why.
 - **results table:** Glass | Spoons of salt | Mark on the tape | Gap from the tap-water mark (millimetres)
 - **e1s1 (8 min) · grown-up needed**  
-  *Parent does:* A grown-up cuts a drinking straw into a piece 10 to 12 centimetres long. Press a pea-sized ball of modelling clay on to one end. Shape the clay so the end is sealed and no water can get in. Stick a strip of masking tape along the whole length of the straw, from the clay end to the top. If you have no clay, use a small clean empty tablet bottle with a few grains of rice inside and the cap on.  
+  *Parent does:* A grown-up cuts a drinking straw into a piece 10 to 12 centimetres long. Press a pea-sized ball of modelling clay on to one end. Shape the clay so the end is sealed and no water can get in. Stick a strip of masking tape along the whole length of the straw, from the clay end to the top. If you have no clay, use a small clean empty tablet bottle. Put a few grains of rice inside and close the cap.  
   *Parent says:* This straw will be a float. The clay at the bottom keeps it upright. What do you think a float can tell us about the water it stands in?  
   *Child mode:* A grown-up cuts a straw. Stick clay on one end. Stick a strip of tape along the straw.
   - Note: The grown-up uses the scissors. Keep clay and small parts away from children under five. The straw must be sealed at the clay end. If the straw leaks, add more clay.
@@ -448,7 +448,7 @@ Selvi akka rinsed the float and stood it back in its case. 'Come tomorrow,' she 
 ### a2 · A tower of liquids: honey, water and oil in one glass (14 min)
 - **record:** Draw the glass with the three layers in order and write the name of each. Write which is the densest and which the lightest.
 - **a2s1 (8 min)**  
-  *Parent does:* Put 3 tablespoons of honey into a tall, clear glass, pouring down the middle so that none touches the sides. If you have no honey, a grown-up makes thick sugar syrup by stirring 4 tablespoons of sugar into 2 tablespoons of warm tap water until it is clear, and lets it cool. Colour 5 tablespoons of water with a pinch of turmeric or a few drops of food colour. Hold a spoon upside down just above the honey. Pour the coloured water slowly over the back of the spoon, so it settles on the honey in a layer.  
+  *Parent does:* Put 3 tablespoons of honey into a tall, clear glass, pouring down the middle so that none touches the sides. If you have no honey, a grown-up makes thick syrup. Stir 4 tablespoons of sugar into 2 tablespoons of warm tap water until it is clear, and let it cool. Colour 5 tablespoons of water with a pinch of turmeric or a few drops of food colour. Hold a spoon upside down just above the honey. Pour the coloured water slowly over the back of the spoon, so it settles on the honey in a layer.  
   *Parent says:* Honey, then water. Will the water sink into the honey or rest on it? Why do you think so?  
   *Child mode:* Pour honey into the glass. Pour coloured water slowly over the back of a spoon.
   - Note: The back of the spoon spreads the water gently. If the layers mix, wait for them to settle or start again. Use clean honey, since the tower is for looking, not for eating. Do not use hot water.
@@ -684,7 +684,7 @@ Selvi akka rinsed the float and stood it back in its case. 'Come tomorrow,' she 
 ## Open questions
 - **What is mass, and why do the two ways of measuring it always agree?** Mass shows up as resistance to being moved and as the strength of gravity's pull. Experiments find the two equal to extreme accuracy. Einstein built his theory of gravity on that fact, but no theory explains why it must be so.
 - **How do sperm whales and other deep-diving whales manage their density on dives of more than a kilometre?** The whales are hard to study at depth. The idea that they cool the oil in their heads has been challenged by calculation, and tags on diving whales give only part of the picture.
-- **Why is water less dense as a solid than as a liquid, and densest at about 4 degrees Celsius?** The open pattern of ice is understood. How liquid water's shifting links between molecules produce the peak in density at 4 degrees is still argued, and scientists disagree about the liquid's inner arrangement.
+- **Why is water less dense as a solid than as a liquid, and densest at about 4 degrees Celsius?** The open pattern of ice is understood. Scientists still argue about how the shifting links in liquid water make the density peak at 4 degrees. They also disagree about the liquid's inner arrangement.
 - **Was the basin at Lothal a dock for ships?** The structure can be read as a dockyard or as a water tank. The old river channels have moved, and the evidence found so far does not settle it.
 - **How fast will the sea rise as the oceans heat and expand?** The expansion of water with heat is well known. How quickly heat will mix into the deep ocean, and how fast the great ice sheets will melt, are both uncertain.
 
