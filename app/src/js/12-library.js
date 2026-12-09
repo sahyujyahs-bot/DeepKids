@@ -203,6 +203,7 @@ const storyHtml = (st) =>
 const LIBT = [
   ["topics", "Syllabus", "Every chapter of every board, by subject and class"],
   ["liked", "Liked", "Every unit, chapter and paper you have hearted"],
+  ["shelf", "Bookshelf", "Good books by age, with a place to keep what you want to read and what you have read"],
   ["research", "Research Papers", "Real scientific papers, made easy to read as flashcards"],
   ["games", "Games", "Quick games to play now, puzzles to play here, and every card and board game"],
   ["science", "Curated Resources", "Free activities, simulations and videos, tagged to chapters"],
@@ -1108,6 +1109,7 @@ function viewLibrary() {
   let h = `<section class="sec pagetop"><h1>Library</h1><div class="seg segmain">${LIBT.map(([k, n, d]) => `<button aria-pressed="${t === k}" data-act="lt" data-t="${k}" title="${esc(d)}">${n}</button>`).join("")}</div></section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
+  if (t === "shelf") h += shelfTab();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();
