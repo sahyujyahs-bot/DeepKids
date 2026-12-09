@@ -1,0 +1,45 @@
+{
+ "unit": "sci.the-very-small.light-wave-or-packet.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.examples.1",
+   "value": "Radio waves, infrared, visible light, ultraviolet and X-rays differ only in wavelength."
+  },
+  {
+   "op": "set",
+   "path": "buy.4.why",
+   "value": "To make the pinhole lamp. About ₹40 to ₹100 for a roll."
+  },
+  {
+   "op": "set",
+   "path": "buy.5.why",
+   "value": "For a packet clue in the project. About ₹30 to ₹80 for a sheet."
+  },
+  {
+   "op": "set",
+   "path": "buy.6.why",
+   "value": "For a packet clue in the project. About ₹100 to ₹250."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The argument was never settled in favour of one side, and engineers do not wait for it to be. A phone camera uses both. Its lens has a coating thinner than a wavelength, so that reflected waves cancel and a larger share of the light gets in. That is wave design. Its chip counts packets. That is packet design. The glass fibres that carry the internet under the sea guide light as a wave and read it at the far end as packets. Knowing which rules to use where is enough to build with. Knowing what light is would be something more, and that is still open."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.3.do",
+   "value": "Collect packet clues. If you have a glow sticker, rest it in a dark drawer for 10 minutes. Then light it with a phone screen for a few seconds and see how long it glows. If you have a solar calculator, cover half the strip and see if the numbers fade. Write what you see, and why you think it shows packets."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "Most of the soft edge of an everyday shadow has a different cause. The lamp is wide, so the edge gets light from part of the lamp. Diffraction is the much finer fringe seen with a very small lamp."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Move your hand slowly over the whole grid. Let 10 grains fall one at a time from about 30 centimetres up. Do not aim, so that they land anywhere on the paper. Count how many grains are in each square, and write the counts on a copy of the grid. This is a dim picture."
+  }
+ ]
+}

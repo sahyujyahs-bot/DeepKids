@@ -8825,6 +8825,24 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   fill: var(--tang);
   stroke: var(--tang);
 }
+.bkgrid {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+}
+.bkcard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.bkmeta {
+  color: var(--tang);
+}
+.bkacts {
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
 </style>
 <style>html,body{margin:0;background:var(--bg,#FFF6EC)}#dkLoading{position:fixed;inset:0;z-index:100000;display:grid;place-items:center;font:600 18px system-ui,sans-serif;color:#1F2440;background:#FCFCF8}</style>
 </head>
@@ -8857,9 +8875,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="c1d7811718679f055e";window.DK_APPV="c1d7811718";window.DK_DATAV="679f9f541f";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=c1d7811718679f055e"></script>
+<script>window.DK_BUILD="72e4e0cdde8f8b055e";window.DK_APPV="72e4e0cdde";window.DK_DATAV="8f8b4ec451";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=72e4e0cdde8f8b055e"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=c1d7811718679f055e"></script>
+<script src="/platform.js?v=72e4e0cdde8f8b055e"></script>
 </body>
 </html>

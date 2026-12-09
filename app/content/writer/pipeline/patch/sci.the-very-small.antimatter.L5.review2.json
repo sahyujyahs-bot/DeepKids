@@ -1,0 +1,30 @@
+{
+ "unit": "sci.the-very-small.antimatter.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "The positron was discovered in 1932. Carl Anderson photographed the trail of a particle as light as an electron, and it bent in a magnet the way a positive charge bends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Antimatter cannot serve as a fuel or a weapon. Making it takes far more energy than it gives back, and only tiny amounts can be made or stored."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "They photographed pairs appearing from gamma rays and measured the energy needed. Some accounts say that earlier they had seen positron tracks and taken them for electrons going backwards, and so missed the discovery."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "The measurements are settled. The picture behind them is not. Dirac first imagined that empty space is a full sea of hidden electrons, and that a positron is a missing electron, a hole. A bubble in water is such a hole, and a bubble moves as if it were a thing. Later Ernst Stueckelberg and Richard Feynman showed that the sums treat a positron exactly like an electron travelling backward in time. Today most physicists use a third picture. Space is filled with fields, and a particle is a small ripple in a field. The electron and the positron are the two kinds of ripple that the same field can carry. Each picture gives the same numbers. Science cannot yet say what a particle is, or which picture, if any, is how things are. Even the word 'space' has no final definition. We use it for where things are and how far apart they lie, and what space itself is made of, nobody knows."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.one_view",
+   "value": "That light with enough energy makes a particle and its twin together has been measured in cloud chambers and in laboratories, and physicists agree on it. What a particle is, in the pictures on a later card, is argued."
+  }
+ ]
+}

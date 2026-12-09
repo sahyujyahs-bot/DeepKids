@@ -1,0 +1,29 @@
+{
+ "unit": "sci.the-very-small.particle-zoo.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.examples",
+   "value": [
+    "A common picture is a famous cricketer walking through a crowded room and being slowed by fans, while an unknown person walks straight through. This is a simplification. The Higgs field does not drag on moving things the way a crowd or honey would.",
+    "The six were Robert Brout and François Englert in Brussels, Peter Higgs in Edinburgh, and Gerald Guralnik, Carl Hagen and Tom Kibble in London."
+   ]
+  },
+  {
+   "op": "insert",
+   "list": "explanations.10.examples",
+   "after": "end",
+   "item": "The word 'space' has no final definition. We use it for where things are and how far apart they lie, and nobody knows what space itself is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A Higgs boson lasts about a tenth of a billionth of a trillionth of a second. It breaks up before it has moved the width of an atom. What flies out are ordinary, lasting particles: photons, electrons, muons. The detector around the crash is built in layers, like an onion several storeys high. Inner layers trace the paths of charged particles as a magnet bends them. Outer layers measure how much energy each particle carries. From the pieces, physicists work out the mass of whatever broke up. One event proves nothing, because ordinary crashes can give the same pieces by chance. So they collect many millions of crashes and look for a small excess at one mass. They announce a discovery only when the odds of a fluke are below about 1 in 35 lakh. Physicists call this 'five sigma'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Each time people said a thing could not be cut, a smaller layer was found. Are quarks and electrons the last layer? So far, experiments show them as points with no size, down to about 10⁻¹⁸ metres, a thousand times smaller than a proton. In India, the sage Kanada, traditional author of the Vaisheshika Sutra, is linked with the teaching that matter is built of tiny, uncuttable, everlasting units called paramanu. In Greece, Democritus taught much the same. These were arguments from reasoning, made without experiments. The paramanu were of earth, water, fire and air. Neither they nor Democritus's atoms were the atoms of chemistry. Buddhist thinkers answered that nothing lasts, and that what we call a thing is a stream of brief events. The field picture, with its ripples, has something of both."
+  }
+ ]
+}

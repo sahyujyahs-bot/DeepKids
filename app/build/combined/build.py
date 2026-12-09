@@ -319,6 +319,7 @@ for w in web:
     assert w['url'].startswith('https://') and w['title'] and w['blurb'], 'web pick ' + w['id']
     w['topics'] = [t for t in w['topics'] if t in lines]
 data['web'] = [w for w in web if w['topics']] if cfg.get('on') else []  # parked until the founder turns it on
+data['books'] = json.load(open(os.path.join(APP, 'content', 'books.json')))  # the bookshelf: the same list as the website's
 print('web picks:', len(data['web']), 'of', len(web))
 data['combined'] = plan
 # the topic ladder for the Library's "By topic and level" view: strand > topic > level > its subtopic lessons

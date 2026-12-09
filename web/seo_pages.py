@@ -7,7 +7,6 @@ two pages share their body. Called by web/build_web.py after curriculum_pages.bu
 import json, os
 from unit_pages import ROOT, SITE, esc, slug, cut, page
 from curriculum_pages import load, covers, hub_path, CLASSES
-from books import SHELVES, AMAZON_TAG
 
 GUIDE = '/homeschooling-in-india/'          # the start page: a welcome, then the app's set-up
 GUIDE_PAGE = '/homeschooling-guide/'        # the long read: law, boards, a day
@@ -241,48 +240,10 @@ def deep_page():
     keys = 'deep learning for kids, deep learning tips for parents, deep learning tips for kids, deep learning tips for toddlers, deep learning tips for preschoolers, deep learning tips for elementary students, how to help a child learn deeply'
     return page(title, desc, DEEP, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
 
-BOOKS_FAQ = [
-    ('Which books are best for Indian children?', 'Books that mirror their own world are a good place to start: Ruskin Bond, R. K. Narayan, Sudha Murty, Tulika and Pratham Books, and Amar Chitra Katha. Mix them with well-loved books from elsewhere, so your child sees both their own country and the wider world.'),
-    ('How many books should a child read in a week?', 'There is no right number. Read aloud together every day, even for a child who reads alone, and let your child choose some of the books. Enthusiasm matters more than counting.'),
-    ('Are these Amazon links safe?', 'Each link searches Amazon.in for the book, so you can compare editions and prices before you buy. Many of these books are also in public libraries, and Pratham Books\' StoryWeaver has thousands of free children\'s stories in many Indian languages.'),
-    ('At what age should a child start reading chapter books?', 'Many children are ready around 6 to 8, but it varies. Keep reading aloud to them well past that age, because they can understand stories far above what they can read themselves.'),
-]
-
-FROM_INDIA = ' <span class="note">· from India</span>'
-
-def amazon(title, author):
-    q = (title + ' ' + author.split(',')[0].split(' and ')[0]).replace(' ', '+').replace("'", '%27')
-    return f'https://www.amazon.in/s?k={q}' + (f'&tag={AMAZON_TAG}' if AMAZON_TAG else '')
-
-def books_page():
-    title = 'Best Books for Kids in India: By Age, With Indian and International Picks'
-    desc = cut('Best books for Indian kids, by age (3 to 10): picture books, chapter books, science, maths, history and stories from India and around the world. With Amazon.in links.', 158)
-    shelves = ''
-    for sid, h, groups in SHELVES:
-        shelves += f'<section id="{sid}"><h2>{esc(h)}</h2>'
-        for gh, books in groups:
-            shelves += f'<h3>{esc(gh)}</h3><ul class="books">' + ''.join(
-                f'<li><a href="{esc(amazon(t, a))}" rel="sponsored nofollow noopener" target="_blank"><b>{esc(t)}</b></a> by {esc(a)}{FROM_INDIA if ind else ""}<br><span class="note">{esc(w)}</span></li>'
-                for t, a, w, ind in books) + '</ul>'
-        shelves += '</section>'
-    b = ['<p class="crumbs"><a href="/">Home</a> › Best books for kids in India</p>',
-         '<header class="chero"><p class="eyebrow">Reading list for parents</p><h1>Best books for kids in India</h1>'
-         '<p class="lead">Picture books, chapter books, science, maths, history and stories, by age, for children 3 to 10. We lean on writers and publishers from India, and add good books from around the world.</p>'
-         '<p class="levels">' + ''.join(f'<a href="#{sid}">{esc(h.split(":")[0])}</a>' for sid, h, _ in SHELVES) + '</p></header>',
-         shelves,
-         '<section><h2>Free reading for Indian children</h2><p>Pratham Books\' StoryWeaver has thousands of free illustrated stories in many Indian languages, and many public libraries lend children\'s books. Reading in your own language is as valuable as reading in English.</p></section>',
-         '<section><h2>How to choose a book for your child</h2><ul class="pts"><li>Let your child choose some of the books, even ones you would not.</li><li>Read aloud every day, past the age they can read alone.</li><li>Try a book above their reading level to read together, and one below it for easy pleasure.</li><li>Keep a mix: stories, facts, poems and puzzles.</li></ul></section>',
-         faq_block(BOOKS_FAQ),
-         '<p class="note">' + ('Links are Amazon.in searches, and DeepKids may earn a small commission on purchases, at no extra cost to you. ' if AMAZON_TAG else 'Links are Amazon.in searches for each title. ') + 'Availability and prices change, so please check before you buy.</p>',
-         cta(), class_age_links()]
-    ld = ld_for(title, desc, BOOKS, BOOKS_FAQ, [('Home', '/'), ('Best books for kids in India', BOOKS)])
-    keys = 'best books for kids in india, books for indian kids, children\'s books india, books for kids by age, best books for 8 year old india, best books for 6 year old, chapter books for kids india, science books for kids india, maths books for kids, history books for kids india, Ruskin Bond, Sudha Murty, books for homeschooling'
-    return BOOKS, page(title, desc, BOOKS, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
-
 def build(pub):
     """Write the guide and the class and age pages. Returns the page paths, for the sitemap."""
     by_class, plan, _ = load()
-    docs = [(GUIDE, start_page()), (GUIDE_PAGE, guide_page(by_class, plan)), (DEEP, deep_page()), books_page()]
+    docs = [(GUIDE, start_page()), (GUIDE_PAGE, guide_page(by_class, plan)), (DEEP, deep_page())]
     docs += [class_page(c, by_class, plan) for c in CLASSES]
     docs += [age_page(a, by_class, plan) for a in AGES]
     for path, doc in docs:

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.the-very-small.waves-of-matter.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Original Double Slit Experiment",
+    "channel": "Veritasium",
+    "mins": 8,
+    "youtube": "Iuv6hY6zsd0",
+    "why": "Shows dots building up into stripes in the double-slit test, and why the stripes need both gaps."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "What is the Heisenberg Uncertainty Principle? - Chad Orzel",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "TQKELOE9eY4",
+    "why": "A clear talk from TED-Ed on why a particle's position and motion cannot both be known sharply."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Quantum Tunneling Explained | Perimeter Institute for Theoretical Physics",
+    "channel": "Perimeter Institute for Theoretical Physics",
+    "mins": 5,
+    "youtube": "Yg0LT3n4mYY",
+    "why": "Explains how a particle's wave can leak through a barrier, a key step in how the Sun shines."
+   }
+  }
+ ]
+}

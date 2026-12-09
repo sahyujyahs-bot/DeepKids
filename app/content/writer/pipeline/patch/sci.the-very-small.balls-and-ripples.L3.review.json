@@ -1,0 +1,25 @@
+{
+ "unit": "sci.the-very-small.balls-and-ripples.L3",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "You should see a fan of lines. If you see only a mess, tap more slowly and a little more gently, and keep the fingers about a hand apart. If the pattern will not show, try a bigger tray or less water. If your fingers drift out of step, tape two pencils to a ruler, points down, about 4 centimetres apart. Tap the ruler on the water so both points touch together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "An electron is a very small piece of an atom. Electrons can be counted, and each has the same tiny weight. So everybody thought of an electron as a tiny ball. In 1927, three scientists sent beams of electrons at a crystal and at thin metal foil. Clinton Davisson and Lester Germer did it in the USA, and George Thomson did it in Scotland. The electrons came out in a ripple pattern. In 1989, Akira Tonomura's team in Japan sent electrons one at a time past a thin wire. The wire splits the beam into two paths, which works like two gaps. Each electron landed as one dot. After thousands of dots, the dots had gathered into stripes."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.a",
+   "value": "Two dots for fingers and fans of lines crossing. A wavy mark sits on a line where crests meet crests. A straight mark sits on a line where crests meet troughs."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A thin soap film shows a colour at one spot only. What could make a colour vanish elsewhere?"
+  }
+ ]
+}

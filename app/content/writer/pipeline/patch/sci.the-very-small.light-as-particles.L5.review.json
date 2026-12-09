@@ -1,0 +1,25 @@
+{
+ "unit": "sci.the-very-small.light-as-particles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A bright red lamp can shine on a glow sticker for ten minutes and leave it dark, while a dim blue light sets it glowing in seconds. How can a little light do what a lot of light cannot? The answer began with a puzzle about the glow of hot iron in 1900, and it started quantum physics. In this lesson you follow the evidence that light gives and takes its energy in whole packets. The clues are Planck's steps, Einstein's light packets, Compton's bouncing X-rays, Bose's counting and Raman's changed colours. You also meet the scientists who doubted it, and find out what a 'photon' is and is not."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "A teacher tells his son that bees gather nectar from many trees and make one honey. The nectars can no longer say 'I am from this tree' or 'I am from that tree'. He adds that rivers flowing into the sea no longer know 'I am this river' or 'I am that one'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "In 1924 Bohr, Kramers and Slater proposed a theory without light packets. In it, energy is kept the same only on average. Experiments in 1925 showed that energy is kept the same in every single collision."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Sunscreen cream takes in ultraviolet photons, which each carry enough energy to change bonds in skin. Skin also uses some ultraviolet light to make vitamin D. So a little sunlight is useful and too much is harmful."
+  }
+ ]
+}

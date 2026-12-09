@@ -1,0 +1,38 @@
+{
+ "unit": "sci.the-very-small.quantum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Quantum Entanglement & Spooky Action at a Distance",
+    "channel": "Veritasium",
+    "mins": 9,
+    "youtube": "ZuvK-od647c",
+    "why": "Explains how two linked particles can give matching results that cannot carry a message, as in the three-in-four game."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "7A55.20 Young's Double Slit Interference with single photon particles",
+    "channel": "Brown Physics Demos",
+    "mins": 3,
+    "youtube": "_MpvDAQrKbs",
+    "why": "A real demonstration of the double-slit test with single photons, building up interference one at a time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Quantum Computers Explained: How Quantum Computing Works",
+    "channel": "Science ABC",
+    "mins": 6,
+    "youtube": "B3U1NDUiwSA",
+    "why": "A plain introduction to what quantum computers do, with the idea that they use quantum rules and are not magic."
+   }
+  }
+ ]
+}

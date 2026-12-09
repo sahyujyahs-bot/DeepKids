@@ -1,0 +1,26 @@
+{
+ "unit": "sci.the-very-small.particle-zoo.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "The Standard Model has passed every laboratory test, and it is incomplete. First, it leaves out gravity altogether. 'Gravity' is our word for the pull between masses, and science has no final account of it. Second, astronomers measure that galaxies hold about five times more unseen matter than visible matter. This is called dark matter, and none of the 17 particles can be it. Third, the model first said neutrinos have no mass. In 1998 an experiment in Japan showed that neutrinos change from one kind to another as they travel, which can happen only if they have mass. Fourth, the model cannot explain why the universe kept matter and lost antimatter. Fifth, it has about 19 numbers, such as particle masses, that are put in by hand with no reason given. The lesson on unfinished theories follows these loose ends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Hold a magnet near a pin. The space around the magnet has something in it that pulls the pin. Physicists call that something a field. A field is a thing that has a value at every point in space, as the air has a temperature at every point in a room. In the modern theory, the whole universe is filled with fields: one for electrons, one for each kind of quark, one for photons and so on. Where a field is calm, we say there is nothing there. Where it carries one small ripple of energy, we say there is a particle. This is why every electron in the universe is exactly alike. They are all ripples of the same field. What a field is made of, science cannot say."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "People once said the atom could not be cut. Then the nucleus. Then the proton. Each time, a smaller layer was found. Are quarks and electrons the last layer? So far, experiments show them as points with no size, down to about 10⁻¹⁸ metres, a thousand times smaller than a proton. In India, the sage Kanada, traditional author of the Vaisheshika Sutra, is linked with the teaching that matter is built of tiny, uncuttable, everlasting units called paramanu. In Greece, Democritus taught much the same. These were arguments from reasoning, made without experiments. The paramanu were of earth, water, fire and air. Neither they nor Democritus's atoms were the atoms of chemistry. Buddhist thinkers answered that nothing lasts, and that what we call a thing is a stream of brief events. The field picture, with its ripples, has something of both."
+  },
+  {
+   "op": "insert",
+   "list": "explanations.12.examples",
+   "after": "end",
+   "item": "The word 'space' has no final definition. We use it for where things are and how far apart they lie, and nobody knows what space itself is."
+  }
+ ]
+}

@@ -166,8 +166,8 @@ manifest = {
 open(os.path.join(PUB, 'robots.txt'), 'w').write('User-agent: *\nAllow: /\nSitemap: https://app.deepkids.in/sitemap.xml\n')
 # a public preview page for every unit (web/unit_pages.py) and a hub at /learn/, then the 50 how-and-why question pages (web/howandwhy_pages.py); all of them go in the sitemap
 sys.path.insert(0, WEB)
-import unit_pages, howandwhy_pages, printables_pages, curriculum_pages, seo_pages
-SITEMAP = ['/', '/about', '/faq', '/privacy', '/terms'] + unit_pages.build(PUB) + curriculum_pages.build(PUB) + seo_pages.build(PUB) + howandwhy_pages.build(PUB) + printables_pages.build(PUB)
+import unit_pages, howandwhy_pages, printables_pages, curriculum_pages, seo_pages, books_pages
+SITEMAP = ['/', '/about', '/faq', '/privacy', '/terms'] + unit_pages.build(PUB) + curriculum_pages.build(PUB) + seo_pages.build(PUB) + books_pages.build(PUB) + howandwhy_pages.build(PUB) + printables_pages.build(PUB)
 open(os.path.join(PUB, 'sitemap.xml'), 'w').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + ''.join(f'<url><loc>https://app.deepkids.in{u}</loc></url>' for u in SITEMAP) + '</urlset>\n')
 open(os.path.join(PUB, 'manifest.webmanifest'), 'w').write(json.dumps(manifest, indent=1))
 

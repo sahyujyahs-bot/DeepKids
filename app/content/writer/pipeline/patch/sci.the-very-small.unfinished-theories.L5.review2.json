@@ -1,0 +1,15 @@
+{
+ "unit": "sci.the-very-small.unfinished-theories.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "In 1930 a 19-year-old student from Chennai, Subrahmanyan Chandrasekhar, was on a ship to England. He asked what holds up a star that has burnt all its fuel. Gravity squeezes it. A quantum rule, that electrons refuse to be crowded into the same state, pushes back. He worked out that a dead star with more than about 1.4 times the mass of the Sun cannot hold up. Gravity wins and the star must go on collapsing. Arthur Eddington criticised the idea sharply in public in 1935. Chandrasekhar was right, and received the Nobel Prize in 1983. In 1974 Stephen Hawking combined the two theories in another partial way. He showed that a black hole should glow very faintly and slowly shrink. They do not join the two."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "They combine three measured numbers: the strength of gravity, the speed of light and Planck's constant, which sets the size of quantum steps. The result is a length of about 1.6 × 10⁻³⁵ metres. It is called the Planck length, after Max Planck, who first calculated it in 1899. To see small things, a collider needs high energy. The Large Hadron Collider at CERN can see down to about 10⁻¹⁹ metres. The Planck length is smaller by 16 further steps of ten. A collider able to reach it, built the same way, would need to be far larger than any machine that could be built on Earth, perhaps as large as our galaxy. So this question cannot be answered by building a bigger machine."
+  }
+ ]
+}
