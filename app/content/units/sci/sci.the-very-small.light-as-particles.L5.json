@@ -2628,31 +2628,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The photoelectric effect and Einstein's light packets",
-   "channel": "",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how light of the right colour frees electrons from a metal, which is the heart of this lesson.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "title": "Wave-Particle Duality and the Photoelectric Effect",
+   "channel": "Professor Dave Explains",
+   "mins": 4,
+   "youtube": "MFPKwu5vugg",
+   "why": "Explains how light of the right colour frees electrons from metal, and why that points to light arriving in packets."
   },
   {
-   "title": "Planck's constant and the ultraviolet catastrophe",
-   "channel": "",
-   "mins": 10,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To follow the puzzle of the glow of hot objects and how steps of energy solved it.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
-  },
-  {
-   "title": "C. V. Raman and the Raman effect",
-   "channel": "",
+   "title": "Quantization of Energy Part 1: Blackbody Radiation and the Ultraviolet Catastrophe",
+   "channel": "Professor Dave Explains",
    "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To learn about the Indian scientist who found light changing colour as it bounces off molecules.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "youtube": "7BXvc9W97iU",
+   "why": "Shows why hot objects glow the way they do, and how steps of energy solved the puzzle that waves could not."
+  },
+  {
+   "title": "Raman Effect | Raman's Spectrum and Applications",
+   "channel": "Physics4students",
+   "mins": 3,
+   "youtube": "iO2_YTZH82w",
+   "why": "A short explanation of how light changes colour a little when it bounces off a molecule, with steps of energy."
   }
  ],
  "buy": [

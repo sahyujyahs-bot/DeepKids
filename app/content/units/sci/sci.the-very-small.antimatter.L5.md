@@ -602,9 +602,9 @@ Meenakshi held the steel plate beside the wall. In the plate, a left-turning sna
    **Answer:** A question such as why the universe has more matter, or whether the neutrino is its own twin. A start could be an underground experiment, a finer test of antihydrogen, or a map of gamma rays in the sky.. *Why:* A strong answer asks a real open question and names a test or a measurement that could help.
 
 ## Videos
-- **How a PET scan works, from sugar to a map of busy cells** (to be found, 6 min) id `to find`: To see how positrons and gamma rays in pairs make a map inside the body. *Check:* Not yet found. Find one, watch it, and check that it shows the pair of gamma rays in opposite directions and does not alarm children.
-- **Why is there more matter than antimatter? A short talk from a physicist** (to be found, 8 min) id `to find`: To hear physicists describe the leftover puzzle and what experiments are trying. *Check:* Not yet found. Find one, watch it, and check that it calls the puzzle unsolved and does not say it has been explained.
-- **Making and trapping antihydrogen at CERN** (to be found, 8 min) id `to find`: To see how antiprotons and positrons are joined into atoms and held in magnetic traps. *Check:* Not yet found. Find one, watch it, and check that it matches the 2011 trapping and the 2023 falling test.
+- **How does a PET scan work?** (Imperial College London, 4 min) id `yrTy03O0gWw`: Shows how a tiny amount of positron-emitting material helps doctors see which parts of the body are most active. *Check:* 
+- **Why is There More Matter Than Antimatter in the Universe?** (The Royal Institution, 7 min) id `6ZuMjNh3WuY`: A short Royal Institution talk on the unsolved puzzle of why any matter is left over. *Check:* 
+- **How ALPHA-g creates and drops antihydrogen atoms** (CERN, 4 min) id `prhmw9CavR0`: Shows CERN making antihydrogen atoms and dropping them to see which way they fall. *Check:* 
 
 ## Quiz
 1. (mcq) Which pair is a particle and its antiparticle?  

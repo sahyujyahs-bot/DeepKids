@@ -2521,31 +2521,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a PET scan works, from sugar to a map of busy cells",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 6,
-   "youtube": "",
-   "why": "To see how positrons and gamma rays in pairs make a map inside the body.",
-   "check": "Not yet found. Find one, watch it, and check that it shows the pair of gamma rays in opposite directions and does not alarm children."
+   "title": "How does a PET scan work?",
+   "channel": "Imperial College London",
+   "mins": 4,
+   "youtube": "yrTy03O0gWw",
+   "why": "Shows how a tiny amount of positron-emitting material helps doctors see which parts of the body are most active."
   },
   {
-   "title": "Why is there more matter than antimatter? A short talk from a physicist",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 8,
-   "youtube": "",
-   "why": "To hear physicists describe the leftover puzzle and what experiments are trying.",
-   "check": "Not yet found. Find one, watch it, and check that it calls the puzzle unsolved and does not say it has been explained."
+   "title": "Why is There More Matter Than Antimatter in the Universe?",
+   "channel": "The Royal Institution",
+   "mins": 7,
+   "youtube": "6ZuMjNh3WuY",
+   "why": "A short Royal Institution talk on the unsolved puzzle of why any matter is left over."
   },
   {
-   "title": "Making and trapping antihydrogen at CERN",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 8,
-   "youtube": "",
-   "why": "To see how antiprotons and positrons are joined into atoms and held in magnetic traps.",
-   "check": "Not yet found. Find one, watch it, and check that it matches the 2011 trapping and the 2023 falling test."
+   "title": "How ALPHA-g creates and drops antihydrogen atoms",
+   "channel": "CERN",
+   "mins": 4,
+   "youtube": "prhmw9CavR0",
+   "why": "Shows CERN making antihydrogen atoms and dropping them to see which way they fall."
   }
  ],
  "buy": [

@@ -627,9 +627,9 @@ Rahim put his two coins back in his pocket, one on each side, to keep them apart
    **Answer:** A good answer names a real open question, such as why energy is exchanged in steps or what a photon is between two places, and says what kind of test might help.. *Why:* Open questions mark the edge of what is known and often lead to new tests.
 
 ## Videos
-- **The photoelectric effect and Einstein's light packets** (, 8 min) id `to find`: To see how light of the right colour frees electrons from a metal, which is the heart of this lesson. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
-- **Planck's constant and the ultraviolet catastrophe** (, 10 min) id `to find`: To follow the puzzle of the glow of hot objects and how steps of energy solved it. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
-- **C. V. Raman and the Raman effect** (, 7 min) id `to find`: To learn about the Indian scientist who found light changing colour as it bounces off molecules. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
+- **Wave-Particle Duality and the Photoelectric Effect** (Professor Dave Explains, 4 min) id `MFPKwu5vugg`: Explains how light of the right colour frees electrons from metal, and why that points to light arriving in packets. *Check:* 
+- **Quantization of Energy Part 1: Blackbody Radiation and the Ultraviolet Catastrophe** (Professor Dave Explains, 7 min) id `7BXvc9W97iU`: Shows why hot objects glow the way they do, and how steps of energy solved the puzzle that waves could not. *Check:* 
+- **Raman Effect | Raman's Spectrum and Applications** (Physics4students, 3 min) id `iO2_YTZH82w`: A short explanation of how light changes colour a little when it bounces off a molecule, with steps of energy. *Check:* 
 
 ## Quiz
 1. (mcq) Two iron rods come from a fire. One glows dull red and one glows yellow-white. Which is hotter?  

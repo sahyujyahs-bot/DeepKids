@@ -2568,31 +2568,25 @@
  "links": [],
  "videos": [
   {
-   "title": "What is the Higgs boson? A short explainer from CERN or a physicist",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 8,
-   "youtube": "",
-   "why": "To see how the Higgs field gives some particles mass and how the boson was found.",
-   "check": "Not yet found. Find one, watch it, and check that it says the Higgs field gives quarks their own small masses and does not claim it gives most of our weight."
+   "title": "Your Mass is NOT From the Higgs Boson",
+   "channel": "Veritasium",
+   "mins": 7,
+   "youtube": "Ztc6QPNUqls",
+   "why": "Explains that the Higgs field gives quarks and electrons their own small masses, not most of our weight."
   },
   {
-   "title": "A tour of the Large Hadron Collider and its detectors",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 8,
-   "youtube": "",
-   "why": "To see the ring, the magnets and the layers of a detector at CERN.",
-   "check": "Not yet found. Find one, watch it, and check that it matches the 27 kilometre ring and the ATLAS and CMS detectors."
+   "title": "How does the Large Hadron Collider Work? | Colossal Machines | National Geographic UK",
+   "channel": "National Geographic UK",
+   "mins": 2,
+   "youtube": "euaPmKtjfR8",
+   "why": "A short look at the big ring and magnets at CERN where particles are sent around and collided."
   },
   {
-   "title": "Quarks and the proton: where does the mass come from?",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 8,
-   "youtube": "",
-   "why": "To see the sums that show the quarks' own masses are about a hundredth of the proton.",
-   "check": "Not yet found. Find one, watch it, and check that it says most of the proton's mass is the energy of the quarks and gluons."
+   "title": "Why Protons Are Still Such a Mystery to Scientists",
+   "channel": "SciShow",
+   "mins": 6,
+   "youtube": "nFoDOSzBM2I",
+   "why": "A SciShow look at the proton and the quarks and gluons inside it, and why it is still puzzling."
   }
  ],
  "buy": [

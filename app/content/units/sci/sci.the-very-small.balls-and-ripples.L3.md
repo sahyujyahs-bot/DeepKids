@@ -659,9 +659,9 @@ The pond had gone flat again, flat as a steel plate. Zainab looked at it differe
    **Answer:** True. *Why:* True. Light is caught in whole packets, and that is one clue that it comes in countable pieces.
 
 ## Videos
-- **Two waves meeting: ripples add and cancel in a ripple tank** (, 5 min) id `to find`: To see rings of water ripples cross, add and cancel in a clear tank, as in the tray test. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
-- **How noise-cancelling headphones work** (, 6 min) id `to find`: To see how a sound and its exact opposite cancel, which is the adding of ripples used on purpose. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
-- **The two-slit test with single electrons: dots that build stripes** (, 8 min) id `to find`: To watch single dots slowly build a stripe pattern, which is the puzzle at the heart of this lesson. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
+- **Ripple Tank and Waves** (Stuart Marsh (Mr Marsh Science Tutor), 3 min) id `DiSJspAVFh0`: A short ripple-tank demonstration of waves crossing and spreading out, to watch before the tray test. *Check:* 
+- **How Do Noise-Canceling Headphones Work?** (SciShow, 2 min) id `HOdEvhEjO2I`: A short, gentle look at how a sound and its exact opposite cancel out, which is adding ripples used on purpose. *Check:* 
+- **Single Photon Interference** (Veritasium, 6 min) id `GzbKb59my3U`: Shows single dots of light building up into a stripe pattern through two gaps, which is the puzzle this lesson is about. *Check:* 
 
 ## Quiz
 1. (mcq) Which sign tells you something travels like a ball?  

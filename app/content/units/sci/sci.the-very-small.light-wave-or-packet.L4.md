@@ -629,9 +629,9 @@ Far out, the boat's lamp rocked on the dark water. Mariam looked at it with her 
    **Answer:** Little or no clear pattern. *Why:* Thick, loose cloth does not have fine, even gaps, so it shows little clear pattern. Thin, even cloth shows the pattern best.
 
 ## Videos
-- **Young's double-slit experiment with light, explained** (, 6 min) id `to find`: To see light make bright and dark stripes behind two slits, the wave evidence at the heart of this lesson. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
-- **The photoelectric effect: why only some light knocks out electrons** (, 8 min) id `to find`: To see why the colour of light, and not its brightness, matters, which is the packet evidence. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
-- **C. V. Raman and the Raman effect** (, 7 min) id `to find`: To learn about the Indian scientist who found light trading energy with molecules in steps, in Calcutta. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
+- **The Double-Slit Experiment** (Professor Dave Explains, 4 min) id `uva6gBEpfDY`: Shows light making bright and dark stripes behind two slits, the main evidence that light spreads like a wave. *Check:* 
+- **Photoelectric Effect Explained in Simple Words for Beginners** (Science ABC, 4 min) id `H-FyOpURPXI`: Explains in simple words how light of the right colour knocks electrons out of metal, which is the packet evidence. *Check:* 
+- **Inspiring Story of Sir CV Raman | Raman Effect Explained | Stories for Kids | Heroes of India** (OKA BOKA - Indian Stories for Kids, 3 min) id `83WJN_hwnAY`: A children's story about the Indian scientist C. V. Raman and his discovery about light and molecules. *Check:* 
 
 ## Quiz
 1. (mcq) Which result is evidence that light spreads like a wave?  

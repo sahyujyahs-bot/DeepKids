@@ -599,9 +599,9 @@ Far below, something moved in the tea bushes, or perhaps it was the wind.
    **Answer:** The theory predicts well without settling the question. *Why:* Calculations work whichever view is taken. What the maths describes is an open question.
 
 ## Videos
-- **What is the Higgs boson? A short explainer from CERN or a physicist** (to be found, 8 min) id `to find`: To see how the Higgs field gives some particles mass and how the boson was found. *Check:* Not yet found. Find one, watch it, and check that it says the Higgs field gives quarks their own small masses and does not claim it gives most of our weight.
-- **A tour of the Large Hadron Collider and its detectors** (to be found, 8 min) id `to find`: To see the ring, the magnets and the layers of a detector at CERN. *Check:* Not yet found. Find one, watch it, and check that it matches the 27 kilometre ring and the ATLAS and CMS detectors.
-- **Quarks and the proton: where does the mass come from?** (to be found, 8 min) id `to find`: To see the sums that show the quarks' own masses are about a hundredth of the proton. *Check:* Not yet found. Find one, watch it, and check that it says most of the proton's mass is the energy of the quarks and gluons.
+- **Your Mass is NOT From the Higgs Boson** (Veritasium, 7 min) id `Ztc6QPNUqls`: Explains that the Higgs field gives quarks and electrons their own small masses, not most of our weight. *Check:* 
+- **How does the Large Hadron Collider Work? | Colossal Machines | National Geographic UK** (National Geographic UK, 2 min) id `euaPmKtjfR8`: A short look at the big ring and magnets at CERN where particles are sent around and collided. *Check:* 
+- **Why Protons Are Still Such a Mystery to Scientists** (SciShow, 6 min) id `nFoDOSzBM2I`: A SciShow look at the proton and the quarks and gluons inside it, and why it is still puzzling. *Check:* 
 
 ## Quiz
 1. (mcq) Which three kinds of particle build everything you can touch?  

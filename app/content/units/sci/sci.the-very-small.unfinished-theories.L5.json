@@ -2676,31 +2676,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Why general relativity and quantum theory do not fit together",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 8,
-   "youtube": "",
-   "why": "To hear physicists explain the clash of the two great theories in their own words.",
-   "check": "Not yet found. Find one, watch it, and check that it names the clash plainly and says the question is open."
+   "title": "Why General Relativity & Quantum Mechanics Don't Mix",
+   "channel": "StarTalk Plus",
+   "mins": 6,
+   "youtube": "XWhtI0_Q4dA",
+   "why": "Explains in plain words why the two great theories of physics do not yet fit together."
   },
   {
-   "title": "String theory: what it claims and why people disagree about it",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 10,
-   "youtube": "",
-   "why": "To see both the case for and the case against string theory.",
-   "check": "Not yet found. Find one, watch it, and check that it says string theory has no experimental test so far."
+   "title": "String Theory Explained – What is The True Nature of Reality?",
+   "channel": "Kurzgesagt – In a Nutshell",
+   "mins": 8,
+   "youtube": "Da-2h2B4faU",
+   "why": "Explains what string theory proposes, and that it is still an untested idea."
   },
   {
-   "title": "Dark matter and dark energy: the evidence and the open questions",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 8,
-   "youtube": "",
-   "why": "To see the evidence from galaxies and from the speeding-up of the universe.",
-   "check": "Not yet found. Find one, watch it, and check that it calls both dark matter and dark energy unexplained."
+   "title": "What is Dark Matter and Dark Energy?",
+   "channel": "Kurzgesagt – In a Nutshell",
+   "mins": 6,
+   "youtube": "QAa2O_8wBUQ",
+   "why": "Explains the unseen matter and energy that make up most of the universe, and that they are not yet understood."
   }
  ],
  "buy": [

@@ -639,9 +639,9 @@ Nilofer watched it. If she took the sari apart to look for the green, she though
    **Answer:** Laid side by side, they match in a way neither list shows alone. *Why:* Each list alone looks random. The link appears only when the two lists are compared.
 
 ## Videos
-- **Bell's theorem explained with simple games and cards** (to be found, 10 min) id `to find`: To see the same idea as the three-in-four game, with a short talk on why fixed answers cannot win more than 3 in 4. *Check:* Not yet found. Find one, watch it, and check that it says 3 in 4 for fixed answers and says nobody has settled what joins the pair.
-- **The double-slit test with single photons or electrons** (to be found, 6 min) id `to find`: To see single dots land one at a time and slowly build a striped pattern on a screen. *Check:* Not yet found. Find one, watch it, and check that it shows real recorded dots and not only a cartoon.
-- **What quantum computers can and cannot do, and the Nobel Prize for entanglement tests** (to be found, 8 min) id `to find`: To hear how scientists describe the real uses and limits of quantum machines, and the 2022 Nobel Prize for Clauser, Aspect and Zeilinger. *Check:* Not yet found. Find one, watch it, and check that it does not claim that quantum physics proves minds create reality.
+- **Quantum Entanglement & Spooky Action at a Distance** (Veritasium, 9 min) id `ZuvK-od647c`: Explains how two linked particles can give matching results that cannot carry a message, as in the three-in-four game. *Check:* 
+- **7A55.20 Young's Double Slit Interference with single photon particles** (Brown Physics Demos, 3 min) id `_MpvDAQrKbs`: A real demonstration of the double-slit test with single photons, building up interference one at a time. *Check:* 
+- **Quantum Computers Explained: How Quantum Computing Works** (Science ABC, 6 min) id `B3U1NDUiwSA`: A plain introduction to what quantum computers do, with the idea that they use quantum rules and are not magic. *Check:* 
 
 ## Quiz
 1. (mcq) Why do we not notice quantum steps when we push a swing?  

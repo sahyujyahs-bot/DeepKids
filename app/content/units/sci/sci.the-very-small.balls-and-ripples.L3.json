@@ -2820,31 +2820,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Two waves meeting: ripples add and cancel in a ripple tank",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see rings of water ripples cross, add and cancel in a clear tank, as in the tray test.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "title": "Ripple Tank and Waves",
+   "channel": "Stuart Marsh (Mr Marsh Science Tutor)",
+   "mins": 3,
+   "youtube": "DiSJspAVFh0",
+   "why": "A short ripple-tank demonstration of waves crossing and spreading out, to watch before the tray test."
   },
   {
-   "title": "How noise-cancelling headphones work",
-   "channel": "",
+   "title": "How Do Noise-Canceling Headphones Work?",
+   "channel": "SciShow",
+   "mins": 2,
+   "youtube": "HOdEvhEjO2I",
+   "why": "A short, gentle look at how a sound and its exact opposite cancel out, which is adding ripples used on purpose."
+  },
+  {
+   "title": "Single Photon Interference",
+   "channel": "Veritasium",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a sound and its exact opposite cancel, which is the adding of ripples used on purpose.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
-  },
-  {
-   "title": "The two-slit test with single electrons: dots that build stripes",
-   "channel": "",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch single dots slowly build a stripe pattern, which is the puzzle at the heart of this lesson.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "youtube": "GzbKb59my3U",
+   "why": "Shows single dots of light building up into a stripe pattern through two gaps, which is the puzzle this lesson is about."
   }
  ],
  "buy": [

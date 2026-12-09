@@ -637,9 +637,9 @@ Why did this electron land here? It is still the question.
    **Answer:** A good answer names a real open question, such as what the wave function is, and suggests the kind of test that might help.. *Why:* Open questions mark the edge of what we know and often lead to new tests.
 
 ## Videos
-- **The double-slit experiment with single electrons** (, 8 min) id `to find`: To watch single electrons build stripes one dot at a time, the central puzzle of this lesson. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
-- **Heisenberg's uncertainty principle explained** (, 9 min) id `to find`: To see the trade-off between position and momentum as a property of waves. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
-- **Quantum tunnelling and why the Sun shines** (, 8 min) id `to find`: To see how a wave leaks through a barrier and what it has to do with the Sun and your phone. *Check:* No video id yet. A parent should search for this title and preview the video before a child watches.
+- **The Original Double Slit Experiment** (Veritasium, 8 min) id `Iuv6hY6zsd0`: Shows dots building up into stripes in the double-slit test, and why the stripes need both gaps. *Check:* 
+- **What is the Heisenberg Uncertainty Principle? - Chad Orzel** (TED-Ed, 5 min) id `TQKELOE9eY4`: A clear talk from TED-Ed on why a particle's position and motion cannot both be known sharply. *Check:* 
+- **Quantum Tunneling Explained | Perimeter Institute for Theoretical Physics** (Perimeter Institute for Theoretical Physics, 5 min) id `Yg0LT3n4mYY`: Explains how a particle's wave can leak through a barrier, a key step in how the Sun shines. *Check:* 
 
 ## Quiz
 1. (mcq) Electrons are sent one at a time at two slits. After thousands of dots, what pattern forms?  

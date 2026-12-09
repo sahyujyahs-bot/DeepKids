@@ -2689,31 +2689,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Young's double-slit experiment with light, explained",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see light make bright and dark stripes behind two slits, the wave evidence at the heart of this lesson.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "title": "The Double-Slit Experiment",
+   "channel": "Professor Dave Explains",
+   "mins": 4,
+   "youtube": "uva6gBEpfDY",
+   "why": "Shows light making bright and dark stripes behind two slits, the main evidence that light spreads like a wave."
   },
   {
-   "title": "The photoelectric effect: why only some light knocks out electrons",
-   "channel": "",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why the colour of light, and not its brightness, matters, which is the packet evidence.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "title": "Photoelectric Effect Explained in Simple Words for Beginners",
+   "channel": "Science ABC",
+   "mins": 4,
+   "youtube": "H-FyOpURPXI",
+   "why": "Explains in simple words how light of the right colour knocks electrons out of metal, which is the packet evidence."
   },
   {
-   "title": "C. V. Raman and the Raman effect",
-   "channel": "",
-   "mins": 7,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To learn about the Indian scientist who found light trading energy with molecules in steps, in Calcutta.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "title": "Inspiring Story of Sir CV Raman | Raman Effect Explained | Stories for Kids | Heroes of India",
+   "channel": "OKA BOKA - Indian Stories for Kids",
+   "mins": 3,
+   "youtube": "83WJN_hwnAY",
+   "why": "A children's story about the Indian scientist C. V. Raman and his discovery about light and molecules."
   }
  ],
  "buy": [

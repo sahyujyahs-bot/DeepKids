@@ -1,0 +1,38 @@
+{
+ "unit": "sci.the-very-small.particle-zoo.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Your Mass is NOT From the Higgs Boson",
+    "channel": "Veritasium",
+    "mins": 7,
+    "youtube": "Ztc6QPNUqls",
+    "why": "Explains that the Higgs field gives quarks and electrons their own small masses, not most of our weight."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How does the Large Hadron Collider Work? | Colossal Machines | National Geographic UK",
+    "channel": "National Geographic UK",
+    "mins": 2,
+    "youtube": "euaPmKtjfR8",
+    "why": "A short look at the big ring and magnets at CERN where particles are sent around and collided."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why Protons Are Still Such a Mystery to Scientists",
+    "channel": "SciShow",
+    "mins": 6,
+    "youtube": "nFoDOSzBM2I",
+    "why": "A SciShow look at the proton and the quarks and gluons inside it, and why it is still puzzling."
+   }
+  }
+ ]
+}

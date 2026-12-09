@@ -608,9 +608,9 @@ Kayal stood with one foot in the water and one on the sand. The next wave slid u
    **Answer:** Neptune → Found; The Higgs boson → Found; A supersymmetric partner → Not found so far; A particle of dark matter → Not found so far; The planet Vulcan → Not found so far; Gravity waves → Found. *Why:* The found items were found by looking in the right place. The others are still guesses, and Vulcan was shown not to exist.
 
 ## Videos
-- **Why general relativity and quantum theory do not fit together** (to be found, 8 min) id `to find`: To hear physicists explain the clash of the two great theories in their own words. *Check:* Not yet found. Find one, watch it, and check that it names the clash plainly and says the question is open.
-- **String theory: what it claims and why people disagree about it** (to be found, 10 min) id `to find`: To see both the case for and the case against string theory. *Check:* Not yet found. Find one, watch it, and check that it says string theory has no experimental test so far.
-- **Dark matter and dark energy: the evidence and the open questions** (to be found, 8 min) id `to find`: To see the evidence from galaxies and from the speeding-up of the universe. *Check:* Not yet found. Find one, watch it, and check that it calls both dark matter and dark energy unexplained.
+- **Why General Relativity & Quantum Mechanics Don't Mix** (StarTalk Plus, 6 min) id `XWhtI0_Q4dA`: Explains in plain words why the two great theories of physics do not yet fit together. *Check:* 
+- **String Theory Explained – What is The True Nature of Reality?** (Kurzgesagt – In a Nutshell, 8 min) id `Da-2h2B4faU`: Explains what string theory proposes, and that it is still an untested idea. *Check:* 
+- **What is Dark Matter and Dark Energy?** (Kurzgesagt – In a Nutshell, 6 min) id `QAa2O_8wBUQ`: Explains the unseen matter and energy that make up most of the universe, and that they are not yet understood. *Check:* 
 
 ## Quiz
 1. (mcq) An engineer designs an LED bulb. Which theory does she use?  

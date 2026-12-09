@@ -2753,31 +2753,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Bell's theorem explained with simple games and cards",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 10,
-   "youtube": "",
-   "why": "To see the same idea as the three-in-four game, with a short talk on why fixed answers cannot win more than 3 in 4.",
-   "check": "Not yet found. Find one, watch it, and check that it says 3 in 4 for fixed answers and says nobody has settled what joins the pair."
+   "title": "Quantum Entanglement & Spooky Action at a Distance",
+   "channel": "Veritasium",
+   "mins": 9,
+   "youtube": "ZuvK-od647c",
+   "why": "Explains how two linked particles can give matching results that cannot carry a message, as in the three-in-four game."
   },
   {
-   "title": "The double-slit test with single photons or electrons",
-   "channel": "to be found",
-   "status": "find-id",
+   "title": "7A55.20 Young's Double Slit Interference with single photon particles",
+   "channel": "Brown Physics Demos",
+   "mins": 3,
+   "youtube": "_MpvDAQrKbs",
+   "why": "A real demonstration of the double-slit test with single photons, building up interference one at a time."
+  },
+  {
+   "title": "Quantum Computers Explained: How Quantum Computing Works",
+   "channel": "Science ABC",
    "mins": 6,
-   "youtube": "",
-   "why": "To see single dots land one at a time and slowly build a striped pattern on a screen.",
-   "check": "Not yet found. Find one, watch it, and check that it shows real recorded dots and not only a cartoon."
-  },
-  {
-   "title": "What quantum computers can and cannot do, and the Nobel Prize for entanglement tests",
-   "channel": "to be found",
-   "status": "find-id",
-   "mins": 8,
-   "youtube": "",
-   "why": "To hear how scientists describe the real uses and limits of quantum machines, and the 2022 Nobel Prize for Clauser, Aspect and Zeilinger.",
-   "check": "Not yet found. Find one, watch it, and check that it does not claim that quantum physics proves minds create reality."
+   "youtube": "B3U1NDUiwSA",
+   "why": "A plain introduction to what quantum computers do, with the idea that they use quantum rules and are not magic."
   }
  ],
  "buy": [

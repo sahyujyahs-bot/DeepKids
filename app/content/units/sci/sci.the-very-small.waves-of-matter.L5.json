@@ -2791,31 +2791,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The double-slit experiment with single electrons",
-   "channel": "",
+   "title": "The Original Double Slit Experiment",
+   "channel": "Veritasium",
    "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To watch single electrons build stripes one dot at a time, the central puzzle of this lesson.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "youtube": "Iuv6hY6zsd0",
+   "why": "Shows dots building up into stripes in the double-slit test, and why the stripes need both gaps."
   },
   {
-   "title": "Heisenberg's uncertainty principle explained",
-   "channel": "",
-   "mins": 9,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the trade-off between position and momentum as a property of waves.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "title": "What is the Heisenberg Uncertainty Principle? - Chad Orzel",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "TQKELOE9eY4",
+   "why": "A clear talk from TED-Ed on why a particle's position and motion cannot both be known sharply."
   },
   {
-   "title": "Quantum tunnelling and why the Sun shines",
-   "channel": "",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a wave leaks through a barrier and what it has to do with the Sun and your phone.",
-   "check": "No video id yet. A parent should search for this title and preview the video before a child watches."
+   "title": "Quantum Tunneling Explained | Perimeter Institute for Theoretical Physics",
+   "channel": "Perimeter Institute for Theoretical Physics",
+   "mins": 5,
+   "youtube": "Yg0LT3n4mYY",
+   "why": "Explains how a particle's wave can leak through a barrier, a key step in how the Sun shines."
   }
  ],
  "buy": [
