@@ -863,7 +863,8 @@
     },
     {
      "item": "a hand mirror made of plastic or steel",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a pet, if you have one",

@@ -132,7 +132,6 @@ ACT.iofin = ACT.ioskipday;
 ACT.ioskip = ACT.ioskipday;
 ACT.iosnz = ACT.ioskipday;
 ACT.iodone = ACT.ioskipday;
-ACT.rslike = ACT.rsdone;
 /* event dialog */
 const pick = document.getElementById("pick");
 function openPicker() {

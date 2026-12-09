@@ -1771,7 +1771,8 @@
    "materials": [
     {
      "item": "a shallow dish, such as a clay saucer, a steel plate or a plastic tray",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dish"
     },
     {
      "item": "a flat stone or a few pebbles, to stand in the water",
@@ -1946,9 +1947,15 @@
     "Measure how high the light goes up the wall, and try to make it lower."
    ],
    "materials": [
-    "a battery torch",
+    {
+     "item": "a battery torch",
+     "buy": "b-torch"
+    },
     "card or an old cereal box, aluminium foil, paper tape and thread",
-    "orange or yellow cellophane, tissue paper or thin plastic",
+    {
+     "item": "orange or yellow cellophane, tissue paper or thin plastic",
+     "buy": "b-orange"
+    },
     "a ruler and a pencil",
     "a safe pair of scissors, used only by a grown-up"
    ],

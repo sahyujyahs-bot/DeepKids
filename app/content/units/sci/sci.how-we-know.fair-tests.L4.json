@@ -1750,11 +1750,13 @@
     },
     {
      "item": "kitchen tissue, a clean cotton cloth or a paper napkin, cut to fit each katori",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "60 whole moong seeds (green gram) from the kitchen, all unbroken and fresh from the same packet",
-     "qty": 60
+     "qty": 60,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a teaspoon and some water",
@@ -1890,7 +1892,10 @@
    ],
    "materials": [
     "paper, a ruler, scissors, tape",
-    "two paper clips of the same size",
+    {
+     "item": "two paper clips of the same size",
+     "buy": "b-clips"
+    },
     "a phone stopwatch or a watch with a second hand",
     "a helper to drop",
     "a notebook and a pencil",

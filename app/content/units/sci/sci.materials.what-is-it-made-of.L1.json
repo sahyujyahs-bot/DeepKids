@@ -1017,7 +1017,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "record": "Stick the torn paper strip and the cloth thread on a page, and write one thing you saw under each. Or draw them as big as you can.",
@@ -1180,7 +1181,8 @@
     },
     {
      "item": "ice-cream sticks or a few dry twigs, for wood",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a clean bottle cap or kitchen foil, for metal",
@@ -1295,7 +1297,10 @@
     "a sheet of paper",
     "a handkerchief or a scrap of cloth",
     "an old plastic folder or a piece of a plastic bag",
-    "ice-cream sticks or a pencil",
+    {
+     "item": "ice-cream sticks or a pencil",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "sticky tape",
     "a small strip of paper to test with",
     "a piece of cardboard from an old box"

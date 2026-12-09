@@ -1106,19 +1106,23 @@
    "materials": [
     {
      "item": "red, yellow, green and brown paper, or white paper coloured with crayons, to cut 20 dots of each colour",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "scissors, used by a grown-up, or a hole punch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-punch"
     },
     {
      "item": "a green cloth, such as a green towel, dupatta or bedsheet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "a brown cloth or a brown doormat or sheet of brown paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cloth"
     },
     {
      "item": "a clock with a second hand, or a phone timer",
@@ -1267,7 +1271,8 @@
     },
     {
      "item": "10 each of whole coriander (dhania) seeds, moong, mustard seeds and rice grains from the kitchen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-seeds"
     },
     {
      "item": "a small piece of dry coconut husk or a short piece of coir rope",
@@ -1371,7 +1376,8 @@
     },
     {
      "item": "a mustard seed or a moong seed",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-seeds"
     },
     {
      "item": "a strip of paper about 10 centimetres long and 2 centimetres wide",
@@ -1466,7 +1472,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "paper and a pencil",
@@ -1619,11 +1626,13 @@
     },
     {
      "item": "a handful of soil from a plant pot or a bag of potting soil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pots"
     },
     {
      "item": "5 or 6 methi, mustard or moong seeds from the kitchen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-seeds"
     },
     {
      "item": "a spoon of water",

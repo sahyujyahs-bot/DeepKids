@@ -1166,7 +1166,8 @@
     },
     {
      "item": "a measuring tape, or a ruler and a pencil to mark the wall",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a hardbound notebook to fan with, or a table fan",
@@ -1370,7 +1371,8 @@
     },
     {
      "item": "cotton wool, about two handfuls",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a strip of stiff plastic cut from an old bottle, about 12 centimetres long and 3 centimetres wide. A flat plastic ruler also works",
@@ -2359,7 +2361,10 @@
     "kitchen foil, about 1 metre, or 2 empty plastic bottles to cut into strips",
     "a used plastic or paper cup. A grown-up makes one hole in the bottom, about as wide as a matchstick",
     "3 steel tumblers of the same size",
-    "books, clothes pegs and sticky tape, to hold the channels up",
+    {
+     "item": "books, clothes pegs and sticky tape, to hold the channels up",
+     "buy": "b-tape"
+    },
     "a measuring cup or a 300-millilitre bottle of water, and a ruler",
     "a large tray, or the bathroom floor, to work on"
    ],
@@ -2461,10 +2466,16 @@
    ],
    "materials": [
     "your best tower from the Two Lands Test, or your notes about it",
-    "2 single sheets of newspaper and 30 centimetres of sticky tape, for the new builder",
+    {
+     "item": "2 single sheets of newspaper and 30 centimetres of sticky tape, for the new builder",
+     "buy": "b-tape"
+    },
     "half a sheet of newspaper, for a model",
     "a sheet of plain paper and a pencil",
-    "a watch or a phone timer, and a measuring tape",
+    {
+     "item": "a watch or a phone timer, and a measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a second person: a parent, a grandparent, a brother, a sister or a friend"
    ],
    "general": [

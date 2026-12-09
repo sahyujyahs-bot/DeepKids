@@ -1775,7 +1775,8 @@
     },
     {
      "item": "sticky notes or small paper squares",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a kitchen or fridge thermometer, if you have one (optional). A fever thermometer only reads 35 to 42 degrees and cannot be used for the fridge or for hot water.",

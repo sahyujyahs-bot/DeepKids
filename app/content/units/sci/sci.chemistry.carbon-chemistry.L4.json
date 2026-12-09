@@ -663,7 +663,8 @@
     },
     {
      "item": "sugar, atta, table salt and baking soda, a small pinch of each",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-baking-soda"
     },
     {
      "item": "white cotton thread, a piece 3 centimetres long",
@@ -889,7 +890,8 @@
     },
     {
      "item": "clean cotton wool, a ball as big as a small lemon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "small steel or glass tumblers",
@@ -1633,7 +1635,10 @@
    ],
    "materials": [
     "aluminium foil, tongs, a pin and a gas stove, as in Foil Packet Charcoal",
-    "wooden things of different thickness: toothpicks, matchsticks with the heads cut off, bamboo skewers, ice-cream sticks",
+    {
+     "item": "wooden things of different thickness: toothpicks, matchsticks with the heads cut off, bamboo skewers, ice-cream sticks",
+     "buy": "b-wooden-ice-cream-sticks--a-p"
+    },
     "a sheet of newspaper and a length of thick cotton string",
     "white paper and a ruler for the line tests"
    ],

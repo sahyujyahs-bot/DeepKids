@@ -946,7 +946,8 @@
    "materials": [
     {
      "item": "a die",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-die"
     },
     {
      "item": "40 pale beans or buttons for the rabbits",
@@ -962,7 +963,8 @@
     },
     {
      "item": "6 red and 30 blue paper slips, about 2 centimetres on a side",
-     "qty": 36
+     "qty": 36,
+     "buy": "b-pens"
     },
     {
      "item": "a pencil",
@@ -1368,7 +1370,8 @@
     },
     {
      "item": "a calculator",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-calc"
     }
    ],
    "schedule": [
@@ -1457,7 +1460,8 @@
     },
     {
      "item": "about 20 beans",
-     "qty": 20
+     "qty": 20,
+     "buy": "b-beans"
     },
     {
      "item": "a pencil and paper",
@@ -1547,7 +1551,8 @@
     },
     {
      "item": "a calculator",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-calc"
     }
    ],
    "schedule": [

@@ -826,7 +826,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a spoon, a plate and an old cloth",
@@ -834,7 +835,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a clock, paper and a pencil",
@@ -1057,7 +1059,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a clock with a seconds hand, or a phone timer",
@@ -1640,7 +1643,10 @@
     "a drinking straw",
     "five groundnuts in their shells and a small square of paper",
     "sticky tape",
-    "a balloon",
+    {
+     "item": "a balloon",
+     "buy": "b-balloons--a-packet"
+    },
     "a sheet of stiff paper",
     "a hand fan or a piece of cardboard"
    ],

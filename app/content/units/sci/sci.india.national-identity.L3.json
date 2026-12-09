@@ -928,7 +928,8 @@
    "materials": [
     {
      "item": "a sheet of white chart paper, cut to at least 30 cm by 20 cm",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a ruler and a pencil",
@@ -1040,7 +1041,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [

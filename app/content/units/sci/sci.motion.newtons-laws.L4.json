@@ -788,7 +788,8 @@
    "materials": [
     {
      "item": "a strong toy truck or small cart with wheels that spin freely, which can carry about 1.5 kilograms",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-truck"
     },
     {
      "item": "3 plastic bottles of 500 millilitres, filled with water and with the caps tight",
@@ -801,7 +802,8 @@
     },
     {
      "item": "a small strong plastic bag or cloth bag for the water (put one plastic bag inside another so it does not leak), and a measuring cup with millilitre marks. No cup? A 500 millilitre bottle holds five lots of 100 millilitres, so mark it in fifths with a pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bottles"
     },
     {
      "item": "a smooth ball-pen or a cardboard tube from a tape roll, and tape, to be the pulley at the table edge",
@@ -1726,7 +1728,8 @@
     },
     {
      "item": "a ruler or measuring tape, and a pencil and paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "Make sure the stack of books cannot fall. Keep fingers away from the bottom of the ramp.",

@@ -2150,7 +2150,8 @@
     },
     {
      "item": "a phone camera to zoom in on marks, or a magnifying glass if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a pencil and the results table",
@@ -3256,7 +3257,8 @@
     },
     {
      "item": "a phone camera to zoom in, or a magnifying glass if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "safety": "Keep sharp and breakable things out.",

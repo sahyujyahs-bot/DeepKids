@@ -1607,7 +1607,8 @@
    "materials": [
     {
      "item": "a measuring tape, or a long strip of paper marked in centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "paper and a pencil",

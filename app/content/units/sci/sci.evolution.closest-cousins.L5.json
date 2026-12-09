@@ -834,7 +834,8 @@
     },
     {
      "item": "sesame seeds (til or ellu), 3 tablespoons. Ragi also works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sesame"
     },
     {
      "item": "a sheet of paper and a rubber band, to cover the tumbler",

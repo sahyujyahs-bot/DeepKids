@@ -1770,7 +1770,10 @@
    ],
    "materials": [
     "two identical straight-sided plastic jars",
-    "the top of a plastic bottle, to use as a funnel",
+    {
+     "item": "the top of a plastic bottle, to use as a funnel",
+     "buy": "b-a-small-funnel"
+    },
     "a little cooking oil",
     "a ruler and water"
    ],

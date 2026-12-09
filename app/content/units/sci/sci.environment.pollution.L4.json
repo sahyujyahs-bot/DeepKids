@@ -902,11 +902,13 @@
     },
     {
      "item": "3 strips of thick white kitchen tissue or coffee filter paper (a plain paper napkin also works), 2 centimetres wide and 12 centimetres long",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "3 pencils or ice-cream sticks, and sticky tape (a fourth strip and pencil are useful, see the notes)",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a ruler, a marker pen, and the results table",
@@ -1052,7 +1054,8 @@
     },
     {
      "item": "a teaspoon, a sheet of paper towel, a handful of cotton wool, and a small tuft of clean hair from a comb",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "dishwash liquid, a few drops",
@@ -1327,7 +1330,8 @@
    "materials": [
     {
      "item": "30 black seeds, such as whole black urad dal or black peppercorns",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a sheet of paper with 30 squares drawn on it, 6 across and 5 down",
@@ -1620,7 +1624,8 @@
    "materials": [
     {
      "item": "potter's clay or art clay, about 3 lumps the size of a lemon (from a potter or an art shop, about Rs 30 to 60 a kilo)",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-clay"
     },
     {
      "item": "turmeric powder and kumkum (or a little beetroot juice for the red), with a few drops of water to make paste",

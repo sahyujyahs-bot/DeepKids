@@ -1492,7 +1492,8 @@
     },
     {
      "item": "white vinegar, or lemon juice",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "a pan, a stove, a teaspoon and 3 bowls",
@@ -1881,7 +1882,8 @@
     },
     {
      "item": "colours, and small samples if you have them: cotton wool, a jute string, a rubber band, a pinch of salt, a coir strand, a piece of foil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "glue",
@@ -1965,7 +1967,8 @@
    "materials": [
     {
      "item": "a ball of cotton wool, the kind from a medical shop",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a pencil, and a disc of thick cardboard or an old CD with a hole for the pencil",
@@ -1973,7 +1976,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a takli, a small Indian hand spindle, if you have one",

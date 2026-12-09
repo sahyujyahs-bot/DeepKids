@@ -731,7 +731,8 @@
     },
     {
      "item": "a measuring tape, or a 30 cm ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a clear stretch of floor about 4 metres long, such as a hall or a corridor in the flat",
@@ -1038,7 +1039,8 @@
     },
     {
      "item": "a measuring tape, and a coin to mark where the marble stops",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "Pick up the marble after each roll so nobody slips on it. Keep marbles away from children under 3.",
@@ -1519,7 +1521,8 @@
    "materials": [
     {
      "item": "a toy car or a small toy truck",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-toy-car-with-free-ro"
     },
     {
      "item": "a lump of atta dough the size of a lemon, or play dough",
@@ -1712,7 +1715,8 @@
     },
     {
      "item": "a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "A grown-up uses the glue. Keep glue off fingers. Don't put a burst balloon in the mouth.",
@@ -1785,10 +1789,16 @@
     "The passenger must stay on the car, and keep their shape, in 3 tries out of 3."
    ],
    "materials": [
-    "a toy car",
+    {
+     "item": "a toy car",
+     "buy": "b-a-small-toy-car-with-free-ro"
+    },
     "atta dough",
     "rubber bands, tape and string",
-    "cotton wool, a sponge or folded cloth",
+    {
+     "item": "cotton wool, a sponge or folded cloth",
+     "buy": "b-cotton-wool"
+    },
     "cardboard and paper"
    ],
    "general": [

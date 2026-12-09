@@ -843,7 +843,8 @@
     },
     {
      "item": "a small LED torch (a pen torch or key-ring torch lies flat best; a phone torch also works if you prop the phone on its long edge with clay so its light faces sideways), with a piece of black card or thick black paper about 8 centimetres by 5 centimetres taped over its front. A grown-up cuts one thin vertical slit in the card, 2 millimetres wide and 3 centimetres tall",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a big sheet of plain white paper, such as A3 chart paper, a pencil, a ruler and a protractor",
@@ -852,7 +853,8 @@
     },
     {
      "item": "masking tape to hold the sheet down, and a few coins to keep the box from sliding",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a room that can be made dark, such as a room with curtains closed in the evening, and a cloth to wipe up spills",
@@ -1068,11 +1070,13 @@
     },
     {
      "item": "a white card or a sheet of paper stuck on thin cardboard, about 15 centimetres square, to be the retina",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a long ruler or a measuring tape, modelling clay or a stack of books to hold the magnifying glass upright, and a second stack for the card",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a bright window, or a bright lamp in a dark room, at least 3 metres from the magnifying glass (point at the bright sky or a lit window, never at the Sun)",
@@ -1613,11 +1617,13 @@
     },
     {
      "item": "two tubes that slide into each other, easiest made by rolling A3 chart paper or a thin cereal-box card into tubes and taping them: one about 8 centimetres wide and 40 centimetres long, and one a little thinner and 40 centimetres long",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "strong tape, black paper or a black marker, scissors and modelling clay (or a small ball of flour dough)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a ruler or tape measure, a white card and a bright window",

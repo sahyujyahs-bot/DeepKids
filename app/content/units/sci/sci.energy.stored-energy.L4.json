@@ -750,7 +750,8 @@
     },
     {
      "item": "2 lumps of clay or atta dough, each about the size of a lemon, and a few strips of masking tape to stick them to the floor",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "1 rubber band that is just snug when it goes round both pencils 10 centimetres apart",
@@ -925,7 +926,8 @@
    "materials": [
     {
      "item": "a ball that bounces well, such as a cricket tennis ball or a rubber ball (a ball that is flat or soft will bounce badly)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balls"
     },
     {
      "item": "a ball of dough or clay about the same size as the ball",
@@ -938,7 +940,8 @@
     },
     {
      "item": "masking tape, for flags at 30, 60 and 90 centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a hard floor beside the wall, such as tiles or cement",
@@ -1268,7 +1271,8 @@
     },
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a helper to watch the bounce",
@@ -1503,7 +1507,8 @@
     },
     {
      "item": "masking tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "2 stacks of books or boxes, one about 20 centimetres high and the other that you can change",
@@ -1628,9 +1633,15 @@
    ],
    "materials": [
     "a big ball, such as a football or a rubber ball of about 20 centimetres (if you have none, use a cricket tennis ball underneath and a ping-pong ball or a very light small bouncy ball on top)",
-    "a small bouncy ball, such as a cricket tennis ball or a rubber ball",
+    {
+     "item": "a small bouncy ball, such as a cricket tennis ball or a rubber ball",
+     "buy": "b-balls"
+    },
     "a tailor's tape or a metre stick stuck upright on a wall, with zero at the floor (a long tape of 150 centimetres or more helps)",
-    "masking tape",
+    {
+     "item": "masking tape",
+     "buy": "b-paper-masking-tape"
+    },
     "a helper to read the bounce",
     "paper and a pencil"
    ],

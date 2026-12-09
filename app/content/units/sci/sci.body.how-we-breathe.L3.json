@@ -1032,11 +1032,13 @@
    "materials": [
     {
      "item": "a clear plastic bottle of 1 litre",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bottle"
     },
     {
      "item": "a small balloon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloon"
     },
     {
      "item": "a big balloon or a piece of a rubber glove",
@@ -1294,7 +1296,8 @@
    "materials": [
     {
      "item": "a 2 litre plastic bottle with a cap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bottle"
     },
     {
      "item": "a bucket or a large steel pot, half full of water",
@@ -1302,7 +1305,8 @@
     },
     {
      "item": "a clean bendy straw for each person",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-straw"
     },
     {
      "item": "a measuring cup or a small cup of a known size, such as 100 millilitres or 200 millilitres",
@@ -1784,7 +1788,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     }
    ],
    "record": "A note of how much the chest grew, in centimetres, and a drawing of the diaphragm up and down.",
@@ -1998,7 +2003,8 @@
     },
     {
      "item": "petroleum jelly",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jelly"
     },
     {
      "item": "a ruler and a marker pen",
@@ -2010,7 +2016,8 @@
     },
     {
      "item": "a magnifier, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnifier"
     },
     {
      "item": "a closed box or a plastic tub with a lid",

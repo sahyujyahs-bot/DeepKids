@@ -910,7 +910,8 @@
    "materials": [
     {
      "item": "paper tape or a small piece of paper and tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a pencil and paper",

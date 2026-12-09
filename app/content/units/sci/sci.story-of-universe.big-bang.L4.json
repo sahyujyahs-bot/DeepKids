@@ -940,7 +940,8 @@
     },
     {
      "item": "a permanent marker or a pen that marks on rubber or elastic",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     },
     {
      "item": "a 30 centimetre ruler with a zero at its end",
@@ -1096,7 +1097,8 @@
    "materials": [
     {
      "item": "a tall clear plastic tumbler or a clear plastic bottle with the top cut off by a grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tumbler"
     },
     {
      "item": "clean water, about 3 cups",
@@ -1104,7 +1106,8 @@
     },
     {
      "item": "a torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a stiff white card or paper with a thick black cross drawn on it",
@@ -1413,7 +1416,8 @@
    "materials": [
     {
      "item": "a cycle pump or a football pump",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pump"
     },
     {
      "item": "a clock",
@@ -1508,7 +1512,8 @@
    "materials": [
     {
      "item": "a tailor's measuring tape of 150 centimetres or strips of paper taped together to 138 centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper tape or masking tape",

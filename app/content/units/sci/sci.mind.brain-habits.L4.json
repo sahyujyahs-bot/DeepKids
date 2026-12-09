@@ -915,11 +915,13 @@
     },
     {
      "item": "sketch pens or crayons in four colours that your child tells apart easily, such as red, blue, green and orange",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-pens"
     },
     {
      "item": "a phone or clock with a stopwatch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-timer"
     },
     {
      "item": "a ruler, to draw four rows of five boxes",
@@ -1191,7 +1193,8 @@
    "materials": [
     {
      "item": "a sheet of paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a ruler",
@@ -1275,7 +1278,8 @@
     },
     {
      "item": "a marble, or a small round bead",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marble"
     },
     {
      "item": "a spoon or a sieve",
@@ -1385,7 +1389,8 @@
     },
     {
      "item": "three small sticky notes or slips of paper",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-envelopes"
     }
    ],
    "schedule": [
@@ -1544,7 +1549,8 @@
    "materials": [
     {
      "item": "a sheet of paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a ruler",

@@ -27,6 +27,8 @@ node "$ROOT/app/tests/quizdone.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/shop.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/sessiontag.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitlinks.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/web.js" http://127.0.0.1:8777/app.html
+node "$ROOT/app/tests/likes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/itemshow.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/dayfixes.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/polish.js" http://127.0.0.1:8777/app.html
@@ -38,7 +40,6 @@ node "$ROOT/app/tests/iamlog.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/worklists.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/ontrack.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/obleave.js" http://127.0.0.1:8777/app.html
-node "$ROOT/app/tests/webstart.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/signin.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/trackmatch.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitreturn.js" http://127.0.0.1:8777/app.html

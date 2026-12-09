@@ -1084,7 +1084,8 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a pencil",
@@ -1217,7 +1218,8 @@
     },
     {
      "item": "white vinegar, enough to cover one bone",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "plain water, enough to cover the other bone",
@@ -1613,7 +1615,8 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     }
    ],
    "schedule": [
@@ -1692,7 +1695,8 @@
     },
     {
      "item": "a skipping rope, or a clear space for jumping",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-rope"
     },
     {
      "item": "a clock or a watch",
@@ -1804,7 +1808,8 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "newspaper or a magazine",
@@ -1910,7 +1915,8 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "books for two supports and a bag of notebooks, as in the Hollow Tube Test",

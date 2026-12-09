@@ -962,7 +962,8 @@
     },
     {
      "item": "dish soap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soap"
     },
     {
      "item": "a tray",
@@ -1207,7 +1208,8 @@
     },
     {
      "item": "dish soap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soap"
     },
     {
      "item": "a toothpick or a fingertip",
@@ -1301,7 +1303,8 @@
     },
     {
      "item": "dish soap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soap"
     }
    ],
    "schedule": [
@@ -1448,7 +1451,8 @@
    "materials": [
     {
      "item": "a magnifying glass or a phone camera with zoom",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a pinch of coarse salt on a dark plate",
@@ -1633,10 +1637,16 @@
    ],
    "materials": [
     "a plastic cup",
-    "3 or 4 kinds of cloth or mesh, such as muslin, a tea strainer net, a tissue and a net bag",
+    {
+     "item": "3 or 4 kinds of cloth or mesh, such as muslin, a tea strainer net, a tissue and a net bag",
+     "buy": "b-muslin"
+    },
     "rubber bands",
     "a sink or a big bowl",
-    "dish soap"
+    {
+     "item": "dish soap",
+     "buy": "b-soap"
+    }
    ],
    "setup": [
     {

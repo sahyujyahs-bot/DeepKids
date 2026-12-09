@@ -1036,7 +1036,8 @@
    "materials": [
     {
      "item": "a measuring tape, a tailor's inch tape, or a metre scale",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a hardback book or a small wooden board",
@@ -1566,7 +1567,8 @@
     },
     {
      "item": "a ruler or measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a notebook",
@@ -1780,7 +1782,10 @@
    "materials": [
     "paper and pencils",
     "a shoebox, to make a model room",
-    "dark cloth, cotton wool, foil and cardboard for the model"
+    {
+     "item": "dark cloth, cotton wool, foil and cardboard for the model",
+     "buy": "b-cotton-wool"
+    }
    ],
    "general": [
     "Hang a dark curtain or a thick bedsheet over the window to block the street light.",

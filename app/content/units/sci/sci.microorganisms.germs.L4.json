@@ -1050,7 +1050,8 @@
     },
     {
      "item": "2 level teaspoons of salt, 4 teaspoons of white vinegar, 1 clove of garlic and 2 level teaspoons of turmeric powder",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-vinegar"
     },
     {
      "item": "a teaspoon, and a spoon for stirring that you wash between glasses",
@@ -1062,7 +1063,8 @@
     },
     {
      "item": "a ruler with millimetres, sticky tape and a marker pen for labels",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a timer or a phone clock",
@@ -2117,7 +2119,8 @@
    "materials": [
     {
      "item": "a sheet of chart paper or plain A4 paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "sketch pens or crayons",
@@ -2314,11 +2317,17 @@
     "Use things from home such as chart paper, pens and tape."
    ],
    "materials": [
-    "a sheet of chart paper",
+    {
+     "item": "a sheet of chart paper",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "bold pens in three or four colours",
     "tape",
     "a real medicine label or a made-up one, checked by a grown-up",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "A table with the medicine name down the side and morning, afternoon and night across the top, with a tick box in each cell.",

@@ -1229,7 +1229,8 @@
     },
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a flat place that gets direct sunlight for most of the day: a balcony floor, a terrace or a wide window sill",
@@ -1384,7 +1385,8 @@
     },
     {
      "item": "whole green moong seeds",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a piece of chalk",

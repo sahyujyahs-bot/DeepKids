@@ -311,6 +311,15 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
 data['stream'] = {'origami': json.load(open(os.path.join(APP, 'content', 'stream', 'origami.json')))}
 # Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
+# good pages on other websites (app/content/web_picks.json), matched to lesson lines; a pick with no lesson in the app is dropped
+lines = {k.rsplit('.L', 1)[0] for k in data['units']}
+cfg = json.load(open(os.path.join(APP, 'content', 'web_picks.json')))
+web = cfg['picks']
+for w in web:
+    assert w['url'].startswith('https://') and w['title'] and w['blurb'], 'web pick ' + w['id']
+    w['topics'] = [t for t in w['topics'] if t in lines]
+data['web'] = [w for w in web if w['topics']] if cfg.get('on') else []  # parked until the founder turns it on
+print('web picks:', len(data['web']), 'of', len(web))
 data['combined'] = plan
 # the topic ladder for the Library's "By topic and level" view: strand > topic > level > its subtopic lessons
 # [id, name, on a board's syllabus], whether or not the unit is written yet

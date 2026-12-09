@@ -851,7 +851,8 @@
     },
     {
      "item": "a measuring tape, or count 4 big steps of a grown-up for about 3 metres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "paper and a pencil for the table",
@@ -1476,7 +1477,8 @@
    "materials": [
     {
      "item": "a sheet of chart paper or a newspaper page",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a toilet roll tube or a rolled paper tube",
@@ -1484,7 +1486,8 @@
     },
     {
      "item": "a piece of balloon or thin plastic and a rubber band",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons--a-packet"
     },
     {
      "item": "three small things, like chickpeas, beads or bits of pasta",
@@ -1822,7 +1825,10 @@
    "materials": [
     "a headband or a strip of cloth",
     "steel katoris or plastic cups",
-    "cotton wool, a sponge or folded cloth",
+    {
+     "item": "cotton wool, a sponge or folded cloth",
+     "buy": "b-cotton-wool"
+    },
     "rubber bands, tape, string",
     "the phone from the volume test"
    ],

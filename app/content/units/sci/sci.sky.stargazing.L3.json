@@ -579,7 +579,8 @@
     },
     {
      "item": "a sheet of chart paper, or two sheets of newspaper taped together, about 60 cm across",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a piece of cardboard from a box, about the size of a postcard (the Earth card)",
@@ -591,7 +592,8 @@
     },
     {
      "item": "a measuring tape, or a 30 cm school ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "7 small paper stars, about 2 cm across, cut from bright or white paper",

@@ -1004,7 +1004,8 @@
     },
     {
      "item": "strong black tea without milk, cooled: about 1 and a half cups. Or 10 drops of food colour stirred into 1 and a half cups of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "drinking water, about 2 litres, in a jug",
@@ -2268,7 +2269,8 @@
     },
     {
      "item": "a sheet of chart paper or plain paper, and sketch pens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     }
    ],
    "safety": "A grown-up chooses which phone messages and advertisements you see. Do not open or taste anything to test a claim.",

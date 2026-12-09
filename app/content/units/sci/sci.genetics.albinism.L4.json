@@ -1254,7 +1254,8 @@
    "materials": [
     {
      "item": "whole green moong, 3 tablespoons (about 25 grams)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-moong"
     },
     {
      "item": "a steel bowl for soaking, and water",
@@ -1266,7 +1267,8 @@
     },
     {
      "item": "kitchen tissue or cotton wool, to make two damp pads",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton"
     },
     {
      "item": "a cupboard that closes fully, or a cardboard box with a lid placed inside a cupboard",
@@ -1497,7 +1499,8 @@
    "materials": [
     {
      "item": "a sheet of plain white paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a teaspoon of cooking oil in a small bowl",
@@ -1650,7 +1653,8 @@
    "materials": [
     {
      "item": "1 apple (or a banana, a potato or a brinjal)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-apple"
     },
     {
      "item": "a kitchen knife and a board (a grown-up cuts)",
@@ -1670,7 +1674,8 @@
     },
     {
      "item": "cling film or a tight plastic bag",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-film"
     },
     {
      "item": "a clock and a pencil",
@@ -2000,11 +2005,13 @@
    "materials": [
     {
      "item": "3 sheets of plain paper and a thick black marker",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-markers"
     },
     {
      "item": "a sheet of butter paper or baking paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter"
     },
     {
      "item": "a measuring tape or a ruler",
@@ -2016,7 +2023,8 @@
     },
     {
      "item": "paper tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     }
    ],
    "schedule": [
@@ -2465,9 +2473,18 @@
     "Try at least two designs and compare the distance for each."
    ],
    "materials": [
-    "2 sheets of paper",
-    "a thick black marker and a few coloured pens",
-    "tape",
+    {
+     "item": "2 sheets of paper",
+     "buy": "b-paper"
+    },
+    {
+     "item": "a thick black marker and a few coloured pens",
+     "buy": "b-markers"
+    },
+    {
+     "item": "tape",
+     "buy": "b-paper"
+    },
     "a measuring tape or a ruler",
     "a friend or a family member as a reader"
    ],

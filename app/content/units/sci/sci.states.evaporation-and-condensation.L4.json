@@ -829,11 +829,13 @@
     },
     {
      "item": "six small cups holding: plain water; salt water made with a quarter teaspoon of salt in a tablespoon of water; sugar syrup made with a teaspoon of sugar in a tablespoon of water; vinegar; coconut oil; and hand sanitiser (the usual alcohol kind from a medical shop, about Rs 50) poured by a grown-up. About a tablespoon of each",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-vinegar"
     },
     {
      "item": "six clean ice-cream sticks or cotton buds, one for each liquid",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a phone timer or a clock",
@@ -1029,7 +1031,8 @@
     },
     {
      "item": "one level teaspoon each of table salt, white sugar, jaggery powder, dry uncooked rice and baking soda",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-baking-soda"
     },
     {
      "item": "a handful of puffed rice (murmura), crisp and dry, about one level tablespoon",
@@ -1200,7 +1203,8 @@
     },
     {
      "item": "a measuring jug marked in millilitres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-jug-or-syringe--"
     },
     {
      "item": "one litre of water at room temperature",
@@ -1862,7 +1866,8 @@
     },
     {
      "item": "a ruler with millimetres and a marker",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "water to fill each jar to a depth of 60 millimetres",

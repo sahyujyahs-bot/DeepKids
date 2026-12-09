@@ -1219,7 +1219,8 @@
    "materials": [
     {
      "item": "clear plastic cups of about 200 millilitres",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-cups"
     },
     {
      "item": "granulated sugar, about 2 tablespoons in a small bowl",
@@ -1235,7 +1236,8 @@
     },
     {
      "item": "a measuring cup or a jug with a mark at about 100 millilitres, or a pen line on each cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jug"
     },
     {
      "item": "a phone with a stopwatch",
@@ -1243,7 +1245,8 @@
     },
     {
      "item": "a kitchen thermometer, if you have one (digital, not glass)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "a tray",
@@ -1263,7 +1266,8 @@
     },
     {
      "item": "a teaspoon of crushed rock salt or powdered jaggery",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-salt"
     },
     {
      "item": "paper, a pen with ink and a notebook",
@@ -1429,7 +1433,8 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler, plastic, wood or steel, with the zero at the end",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a partner, such as a parent or a friend",
@@ -1557,7 +1562,8 @@
     },
     {
      "item": "a kitchen thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "a tray and a towel",
@@ -1647,11 +1653,13 @@
     },
     {
      "item": "a one-litre jug marked every 100 millilitres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jug"
     },
     {
      "item": "a medicine cup marked in millilitres, or a teaspoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-medcup"
     },
     {
      "item": "a phone with a stopwatch",
@@ -1751,7 +1759,8 @@
     },
     {
      "item": "a plastic dropper, or a drinking straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dropper"
     },
     {
      "item": "a small cup of water",
@@ -1961,7 +1970,8 @@
     },
     {
      "item": "a kitchen scale (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "paper, a pen and graph paper",
@@ -2086,7 +2096,8 @@
     },
     {
      "item": "a small plastic cup with 100 millilitres of water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cups"
     },
     {
      "item": "a phone and a notebook",
@@ -2179,15 +2190,18 @@
     },
     {
      "item": "a medicine cup or a syringe without a needle, with marks in millilitres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-medcup"
     },
     {
      "item": "masking tape and a waterproof pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a kitchen measuring cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-medcup"
     },
     {
      "item": "a tray and a cloth",

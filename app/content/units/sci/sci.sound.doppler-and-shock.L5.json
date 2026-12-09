@@ -1149,7 +1149,8 @@
    "materials": [
     {
      "item": "a wide steel plate, a thali or a baking tray, at least 30 centimetres across and with a low rim",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tray"
     },
     {
      "item": "water, about as deep as the thickness of a pencil, which is about one centimetre",
@@ -1460,11 +1461,13 @@
     },
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-geometry"
     },
     {
      "item": "a protractor",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-geometry"
     },
     {
      "item": "a pencil",
@@ -1568,7 +1571,8 @@
     },
     {
      "item": "a 30 centimetre ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-geometry"
     },
     {
      "item": "a sharp pencil",
@@ -1673,7 +1677,8 @@
    "materials": [
     {
      "item": "a balloon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons"
     },
     {
      "item": "a marker pen",
@@ -2029,8 +2034,14 @@
    "materials": [
     "the tray, water, torch and ruler from the first experiment",
     "a phone with a stopwatch and a video camera",
-    "a small plastic bottle with a tiny hole in the cap, made by a grown-up, or a dropper (optional)",
-    "paper tape for marks",
+    {
+     "item": "a small plastic bottle with a tiny hole in the cap, made by a grown-up, or a dropper (optional)",
+     "buy": "b-dropper"
+    },
+    {
+     "item": "paper tape for marks",
+     "buy": "b-tape"
+    },
     "paper and a pencil",
     "a calculator"
    ],

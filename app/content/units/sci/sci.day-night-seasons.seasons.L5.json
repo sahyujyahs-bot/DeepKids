@@ -744,7 +744,8 @@
     },
     {
      "item": "a cardboard tube about 15 cm long, such as the inside of a kitchen roll. A sheet of chart paper rolled and taped also works.",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a stiff card about the size of a notebook, such as the back cover of an old notebook",
@@ -752,7 +753,8 @@
     },
     {
      "item": "white paper to cover the card, and cello tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a 30 cm ruler and a pencil",
@@ -760,7 +762,8 @@
     },
     {
      "item": "a protractor from a geometry box. With no protractor, use the lean distances given in step 3.",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-protractor"
     },
     {
      "item": "a pile of books to rest the torch on, and one heavy book to prop the card",
@@ -1662,7 +1665,8 @@
     },
     {
      "item": "a sheet of chart paper, and tape to fix it to the floor",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a ruler and a pen",

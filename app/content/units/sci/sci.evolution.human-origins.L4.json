@@ -1271,7 +1271,8 @@
     },
     {
      "item": "about 4 kinds of dry grain or dal, such as rice, moong, masoor and rava",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-seeds"
     },
     {
      "item": "a pinch of flour or rava for ash bands",
@@ -1448,7 +1449,8 @@
    "materials": [
     {
      "item": "1 new bar of soap, the plain kind",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soap"
     },
     {
      "item": "a plastic spoon",
@@ -1532,7 +1534,8 @@
     },
     {
      "item": "poster paint or watercolour in red or brown, with a little water",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paint"
     },
     {
      "item": "a sponge or a small cloth pad for dabbing",
@@ -1814,7 +1817,10 @@
    "materials": [
     "a wooden spoon handle, a ruler or a pencil as the handle",
     "a strip of stiff card or a plastic lid about 6 centimetres long as the scraper",
-    "about 1 metre of cotton thread or string",
+    {
+     "item": "about 1 metre of cotton thread or string",
+     "buy": "b-thread"
+    },
     "a lump of atta dough or play dough on a plate",
     "a small bag holding roughly 300 grams of rice",
     "scissors, used by a grown-up for cutting the card"

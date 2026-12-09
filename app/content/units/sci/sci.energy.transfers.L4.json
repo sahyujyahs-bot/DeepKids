@@ -876,7 +876,8 @@
     },
     {
      "item": "an old postcard or a piece of thin card about 10 by 15 centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "sticky tape",
@@ -1116,7 +1117,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "A grown-up fills, switches on and pours. Children stand an arm's length away and never put a hand over the spout, because steam burns. Use the hot water for tea or cooking afterwards.",

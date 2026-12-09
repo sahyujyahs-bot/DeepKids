@@ -1323,7 +1323,8 @@
    "materials": [
     {
      "item": "clear closed bottles with a little air at the top: a water bottle, a clear bottle of coconut oil or cooking oil, and a clear bottle or jar of honey",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-honey"
     },
     {
      "item": "a phone stopwatch",

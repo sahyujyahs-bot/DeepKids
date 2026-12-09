@@ -771,7 +771,8 @@
     },
     {
      "item": "a 30 centimetre ruler, a metre scale or tape measure, and a spoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "old newspaper to put under the tray",
@@ -991,7 +992,8 @@
     },
     {
      "item": "a digital fever thermometer (optional; it reads only above about 32 degrees Celsius)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-thermometer--for-water-or-"
     }
    ],
    "safety": "A grown-up must be there if the test is on a balcony or terrace. Keep tumblers away from the edge. Do not touch a tumbler that has been in strong sun without checking that it is not hot. Plastic tumblers are safer than glass. Never look straight at the Sun.",
@@ -1148,7 +1150,8 @@
     },
     {
      "item": "a measuring tape or a long string marked in metres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a long corridor, hall or terrace of about 25 metres, and if possible an open ground or a quiet road for the outer planets",
@@ -1768,7 +1771,10 @@
     "6 paper cups or small plastic cups",
     "tissue paper, thin plastic bags or old cloth, for the parachute and cushioning",
     "string, sticky tape, rubber bands and straws",
-    "a tape measure or metre scale, to mark 1.5 metres",
+    {
+     "item": "a tape measure or metre scale, to mark 1.5 metres",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "a cherry tomato or a large grape",
     "a folded newspaper to land on"
    ],

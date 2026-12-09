@@ -1761,7 +1761,8 @@
     },
     {
      "item": "a pinch of baking soda and a spoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "4 straws, one for each jar",
@@ -1773,7 +1774,8 @@
     },
     {
      "item": "a lemon or a little vinegar, and 4 small clear cups, to make a colour ladder (see step 5)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "aluminium foil, enough to wrap one jar all over",

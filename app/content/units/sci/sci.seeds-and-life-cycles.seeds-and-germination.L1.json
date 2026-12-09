@@ -540,7 +540,8 @@
    "materials": [
     {
      "item": "whole chana seeds, kala chana or white chana, from the kitchen",
-     "qty": "6 (one spare)"
+     "qty": "6 (one spare)",
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a bowl of water for soaking",
@@ -556,7 +557,8 @@
     },
     {
      "item": "5 toothpicks or ice-cream sticks, numbered 1 to 5",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a spoon, a plate and a damp cloth",
@@ -825,7 +827,8 @@
     },
     {
      "item": "a steel plate with 2 layers of kitchen tissue or an old cotton hanky",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a spoon and a cup of water",
@@ -940,7 +943,8 @@
     },
     {
      "item": "whole seeds: rajma, chana, groundnut, moong, and a tamarind seed or a mango stone if you have one",
-     "qty": "2 of each"
+     "qty": "2 of each",
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a steel plate",
@@ -1278,7 +1282,10 @@
    ],
    "materials": [
     "moong seeds, soaked overnight",
-    "kitchen tissue or a cotton hanky",
+    {
+     "item": "kitchen tissue or a cotton hanky",
+     "buy": "b-a-roll-of-kitchen-tissue"
+    },
     "a strip of old cotton cloth",
     "a steel tumbler of water",
     "a plate or a lid"

@@ -1640,7 +1640,10 @@
    ],
    "materials": [
     "one tumbler of water with 1 level teaspoon of atta stirred in, for each try",
-    "paper tissues or paper napkins",
+    {
+     "item": "paper tissues or paper napkins",
+     "buy": "b-tissue"
+    },
     "a thin cotton cloth",
     "tea strainers, a colander or a sieve",
     "steel bowls and tumblers",

@@ -1742,11 +1742,20 @@
    ],
    "materials": [
     "a cardboard tube from a roll of kitchen foil or cling film, about 4 centimetres across",
-    "tape, such as masking tape",
-    "a little modelling clay or a ball of paper",
+    {
+     "item": "tape, such as masking tape",
+     "buy": "b-paper-masking-tape"
+    },
+    {
+     "item": "a little modelling clay or a ball of paper",
+     "buy": "b-modelling-clay-or-plasticine"
+    },
     "a pair of scissors, used by a grown-up",
     "a pencil, to mark holes",
-    "a paper strip or a little tape, to narrow the opening if the tube will not sing"
+    {
+     "item": "a paper strip or a little tape, to narrow the opening if the tube will not sing",
+     "buy": "b-paper-masking-tape"
+    }
    ],
    "general": [
     "Cover the far end of the tube with your palm for a lower note, and uncover it for a higher note. A tube closed at one end sounds an octave lower than the same tube open at both ends.",

@@ -1319,7 +1319,8 @@
     },
     {
      "item": "two small clear glasses, a spoon, a steel bowl, a piece of clean cotton cloth, and water with a drop of green food colour or green watercolour paint",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     }
    ],
    "safety": "Surgical spirit catches fire easily, so keep it away from any flame, and let only a grown-up pour it. Never shine an ultraviolet torch into anyone's eyes. Do not drink the green liquid.",

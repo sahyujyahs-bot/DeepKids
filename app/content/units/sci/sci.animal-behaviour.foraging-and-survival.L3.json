@@ -753,7 +753,8 @@
     },
     {
      "item": "a plain background the same colour as the plain paper, such as a white bedsheet, a plain dupatta or a sheet of chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "scissors",

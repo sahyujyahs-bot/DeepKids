@@ -990,7 +990,8 @@
    "materials": [
     {
      "item": "whole dry moong, about 3 tablespoons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-moong"
     },
     {
      "item": "3 small cups or katoris",
@@ -998,15 +999,18 @@
     },
     {
      "item": "cotton wool or soft kitchen tissue",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton"
     },
     {
      "item": "3 cardboard boxes with lids, such as shoe boxes or small cartons",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-boxes"
     },
     {
      "item": "1 sheet of red and 1 sheet of blue transparent film, sold as cellophane or gelatin paper at stationery shops",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-film"
     },
     {
      "item": "a piece of clear plastic from a bag",
@@ -1014,7 +1018,8 @@
     },
     {
      "item": "scissors and sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a plate to cover the cups",
@@ -1390,7 +1395,8 @@
     },
     {
      "item": "sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a ruler and a pencil",
@@ -1563,7 +1569,8 @@
    "materials": [
     {
      "item": "2 young potted plants of the same kind with soft green stems, such as tulsi, coleus or a small money plant",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-plants"
     },
     {
      "item": "a cloth and string to tie over the soil",
@@ -1681,7 +1688,10 @@
    "materials": [
     "a 30 centimetre ruler or a long stiff strip of card",
     "a pencil and an eraser",
-    "a drinking straw and thread",
+    {
+     "item": "a drinking straw and thread",
+     "buy": "b-straws"
+    },
     "10 sheets of printer paper, which is about 1 millimetre thick",
     "tape, a small mirror and a torch (optional)",
     "a measuring ruler with millimetres, paper and pencil"

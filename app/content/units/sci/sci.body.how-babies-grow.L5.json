@@ -750,7 +750,8 @@
     },
     {
      "item": "one die from a Ludo or snakes and ladders set. If you have none, write 1 to 6 on six paper chits and draw one from a tumbler each time",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-die"
     },
     {
      "item": "a large sheet of paper or newspaper, and a pen",
@@ -1472,7 +1473,8 @@
    "materials": [
     {
      "item": "a sheet of chart paper or the back of an old calendar, and colour pens",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a small box or tin with a lid, and slips of paper",

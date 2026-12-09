@@ -1355,7 +1355,8 @@
     },
     {
      "item": "a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a notebook page and a pencil",
@@ -1463,7 +1464,8 @@
     },
     {
      "item": "ink or food colour, 2 drops. Strong tea or coffee decoction also works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "a spoon",

@@ -1258,7 +1258,8 @@
     },
     {
      "item": "half a teaspoon of ground black pepper (or the fine dust from the bottom of a tea packet), and a few drops of fountain-pen ink or food colour in case the pepper does not show the loops",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "a gas stove or an induction plate, run by a grown-up",
@@ -2117,9 +2118,15 @@
    ],
    "materials": [
     "a sheet of stiff card about 15 cm by 20 cm",
-    "a straight pencil or a bamboo skewer",
+    {
+     "item": "a straight pencil or a bamboo skewer",
+     "buy": "b-protractor"
+    },
     "a small lump of clay or atta dough",
-    "a protractor",
+    {
+     "item": "a protractor",
+     "buy": "b-protractor"
+    },
     "a thick book or a box to rest the card on",
     "a sunny balcony, terrace or open window"
    ],

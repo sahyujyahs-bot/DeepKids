@@ -1141,7 +1141,8 @@
     },
     {
      "item": "masking tape or a chalk mark for the start line",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-masking"
     },
     {
      "item": "small paper chits marked 1 to 5 for the five covers, including no cover",
@@ -1288,7 +1289,8 @@
     },
     {
      "item": "clear sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clear-tape"
     },
     {
      "item": "a ruler and a pencil",
@@ -1304,7 +1306,8 @@
     },
     {
      "item": "a magnifying glass, or a phone camera that can zoom in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnifier"
     },
     {
      "item": "paper for the table and the chart",
@@ -1661,7 +1664,8 @@
    "materials": [
     {
      "item": "a steel tea strainer or a small sieve",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-strainer"
     },
     {
      "item": "a piece of thin cotton cloth about 30 centimetres square, such as an old handkerchief",
@@ -1760,11 +1764,13 @@
    "materials": [
     {
      "item": "whole green moong seeds, ten for each dish",
-     "qty": 40
+     "qty": 40,
+     "buy": "b-moong"
     },
     {
      "item": "flat steel plates or shallow dishes",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-dishes"
     },
     {
      "item": "sheets of kitchen tissue or small pieces of clean cloth, folded in two",
@@ -1792,7 +1798,8 @@
     },
     {
      "item": "masking tape and a pen for labels",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-masking"
     },
     {
      "item": "four paper chits marked 1 to 4, to choose the place of each dish",
@@ -1948,7 +1955,10 @@
     "a thick curtain, blanket, bedsheet or towel",
     "books or a bookshelf",
     "a rug, a mat or a folded carpet",
-    "masking tape and a pencil",
+    {
+     "item": "masking tape and a pencil",
+     "buy": "b-masking"
+    },
     "paper to write the notches"
    ],
    "setup": [

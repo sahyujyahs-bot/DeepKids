@@ -796,7 +796,8 @@
     },
     {
      "item": "the test liquids: lemon juice, vinegar (or amla juice), buttermilk (curd mixed with water), sugar water, salt water, cooking soda water (half a teaspoon of cooking soda in 2 tablespoons of water), soapy water (a bath soap rubbed in a little water), detergent water (a pinch of washing powder in 2 tablespoons of water)",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-vinegar"
     },
     {
      "item": "plain water, for the control glass",
@@ -1351,7 +1352,8 @@
     },
     {
      "item": "half a lemon, or 2 teaspoons of vinegar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "a pinch of salt and a pinch of sugar, for comparison",
@@ -1509,7 +1511,8 @@
     },
     {
      "item": "white kitchen towel, tissue paper or white blotting paper, cut into strips about 2 cm wide and 8 cm long",
-     "qty": 12
+     "qty": 12,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a steel plate or tray, a piece of string and a clothes clip or two",
@@ -1614,9 +1617,15 @@
     "The six colours must be clearly different when the glasses stand on white paper."
    ],
    "materials": [
-    "red cabbage water",
+    {
+     "item": "red cabbage water",
+     "buy": "b-cabbage"
+    },
     "6 clear glasses and a white sheet of paper",
-    "lemon juice, vinegar or buttermilk, cooking soda and detergent powder",
+    {
+     "item": "lemon juice, vinegar or buttermilk, cooking soda and detergent powder",
+     "buy": "b-vinegar"
+    },
     "a teaspoon"
    ],
    "general": [

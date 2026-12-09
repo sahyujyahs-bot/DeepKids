@@ -57,23 +57,6 @@ function accountCard() {
        : ""
    }</section>`;
 }
-// A family that chose its board, way and class on the website's start page begins set-up with those chosen.
-// "By the book" follows the chosen board; the other two ways are the DeepKids track.
-function obApplyStart(d) {
-  let w = null;
-  try {
-    w = JSON.parse(lsGet("dk-start") || "null");
-  } catch (e) {}
-  lsDel("dk-start");
-  if (!w) return;
-  d.age = w.cls + 5;
-  d.unschool = w.way === "unschool";
-  if (w.way === "book" && w.board !== "none") {
-    d.boards = [w.board];
-    d.board = w.board;
-    d.subjects = obBoardSubjects(d);
-  }
-}
 function startOnboarding() {
   ob = {
     d: JSON.parse(
@@ -93,7 +76,6 @@ function startOnboarding() {
       }),
     ),
   };
-  if (!S.setup) obApplyStart(ob.d);
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
   if (!S.setup && history.state?.dk !== "ob")
     try {

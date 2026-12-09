@@ -603,7 +603,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "safety": "A grown-up cuts the bottles and chops the peels. Never put your nose into a jar. Lift the cloth and waft the smell towards you with your hand. Use a spoon, not fingers, to poke the peels. Wash hands with soap after every check. Keep the jars away from the food and cooking area.",

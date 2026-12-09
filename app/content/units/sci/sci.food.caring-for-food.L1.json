@@ -982,7 +982,8 @@
     },
     {
      "item": "crayons or a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     },
     {
      "item": "one food from today's meal",
@@ -1159,7 +1160,8 @@
     },
     {
      "item": "crayons or a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     }
    ],
    "schedule": [
@@ -1235,7 +1237,8 @@
     },
     {
      "item": "a small tub or katori with a handful of soil from a plant pot",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soil"
     },
     {
      "item": "a spoon of water",
@@ -1243,11 +1246,13 @@
     },
     {
      "item": "paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     },
     {
      "item": "a magnifying glass, if you have one (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "safety": "Do not smell the peels closely and do not touch fuzzy patches. Look only. Wash your hands with soap after touching peel or soil. A grown-up throws the peels away at the end.",
@@ -1366,7 +1371,10 @@
    ],
    "materials": [
     "paper circles or torn paper as pretend rice",
-    "ten small paper plates or drawn circles",
+    {
+     "item": "ten small paper plates or drawn circles",
+     "buy": "b-plates"
+    },
     "a katori, to serve with",
     "paper cards and a pencil, to make signs or tokens"
    ],

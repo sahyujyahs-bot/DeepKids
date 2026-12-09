@@ -880,11 +880,13 @@
    "materials": [
     {
      "item": "a steel spoon, as big as you have, or a steel ladle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ladle"
     },
     {
      "item": "about 1 metre of thin cotton string",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-string"
     },
     {
      "item": "a table with a firm edge",
@@ -900,7 +902,8 @@
     },
     {
      "item": "a plastic zip bag with about one cup of water, sealed tight",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bags"
     },
     {
      "item": "paper and a pencil for the table",
@@ -1057,7 +1060,8 @@
     },
     {
      "item": "a rubber band",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bands"
     },
     {
      "item": "a steel plate",
@@ -1176,11 +1180,13 @@
    "materials": [
     {
      "item": "2 paper or plastic cups",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cups"
     },
     {
      "item": "about 3 metres of cotton thread",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-string"
     },
     {
      "item": "a pencil, for a grown-up to make a small hole in each cup",
@@ -1517,8 +1523,14 @@
    ],
    "materials": [
     "a shoebox or a small cardboard box with a lid",
-    "a steady ticking source, such as a wind-up kitchen timer, or a phone playing a quiet steady tone",
-    "a pillow cover or cloth, newspaper, cotton wool, a sponge or an egg tray",
+    {
+     "item": "a steady ticking source, such as a wind-up kitchen timer, or a phone playing a quiet steady tone",
+     "buy": "b-timer"
+    },
+    {
+     "item": "a pillow cover or cloth, newspaper, cotton wool, a sponge or an egg tray",
+     "buy": "b-soft"
+    },
     "tape and scissors, for a grown-up to use",
     "paper and a pencil"
    ],

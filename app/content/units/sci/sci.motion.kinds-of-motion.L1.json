@@ -436,7 +436,8 @@
    "materials": [
     {
      "item": "a rubber ball or a tennis ball",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tennis-ball"
     },
     {
      "item": "a pair of socks rolled into a ball",
@@ -880,7 +881,8 @@
     },
     {
      "item": "a spinning top, such as a bambaram, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spinning-top"
     }
    ],
    "schedule": [

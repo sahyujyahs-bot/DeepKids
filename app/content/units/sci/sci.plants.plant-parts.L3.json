@@ -2003,7 +2003,8 @@
     },
     {
      "item": "a dropper, or a cotton bud",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-dropper"
     },
     {
      "item": "small pieces of potato, carrot, sweet potato, ginger, onion and raw banana",
@@ -2941,7 +2942,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "Raw beans are not safe to eat, so plant them, do not taste them.",

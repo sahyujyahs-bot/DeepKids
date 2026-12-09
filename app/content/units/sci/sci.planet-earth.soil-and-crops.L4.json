@@ -1125,7 +1125,8 @@
     },
     {
      "item": "a few drops of food colour or blue ink (optional, it only makes the wet line easier to see), a ruler, a marker pen, a clock or phone timer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     }
    ],
    "safety": "A grown-up makes the holes in the cups, because the nail is sharp. When you rub the dry soil through the tea strainer, do it gently and do not breathe in the dust. Wash hands after touching soil. Do the hole-making over a towel, and keep the nail and scissors away from small children.",
@@ -1332,11 +1333,13 @@
     },
     {
      "item": "kitchen tissue or an old thin cotton cloth, enough to cover the bottom of each saucer in three layers",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "40 whole green moong seeds from the kirana, from one packet. Do not soak them first: the test is how salty water slows a dry seed taking in water. Not split moong dal",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "ordinary table salt (any kind) and a teaspoon",
@@ -1569,7 +1572,8 @@
     },
     {
      "item": "a sunny windowsill or balcony ledge, and a kitchen scale in grams if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     }
    ],
    "schedule": [
@@ -1740,7 +1744,8 @@
    "materials": [
     {
      "item": "a spoon of clean building sand",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clean-sand--a-small-bag"
     },
     {
      "item": "a spoon of garden soil (any soil from outside, with the stones picked out)",
@@ -1953,7 +1958,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a small sharp knife or a new blade, for a grown-up to use (or just squeeze a nodule between two fingernails)",
@@ -2147,7 +2153,8 @@
     },
     {
      "item": "a few tablespoons of clean sand",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clean-sand--a-small-bag"
     },
     {
      "item": "water and a spoon",
@@ -2155,7 +2162,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "Wash hands after touching the clay, in a bowl, not the sink, because clay can block drains. Do not put clay in your mouth.",
@@ -2241,7 +2249,8 @@
    "materials": [
     {
      "item": "a few leaves of red cabbage (sold in bigger vegetable shops and supermarkets; no red cabbage? see the note in step 1)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cabbage"
     },
     {
      "item": "hot water from a kettle or pan, in a heatproof bowl",
@@ -2253,7 +2262,8 @@
     },
     {
      "item": "white vinegar (or lemon juice), baking soda",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "two spoons of garden soil and a pinch of wood ash from a chulha (or two spoons of crushed school chalk)",
@@ -2451,7 +2461,8 @@
     },
     {
      "item": "about 12 whole green moong seeds and about 20 methi seeds, from the kirana (food seeds, not coloured treated packet seeds)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a bowl, a ruler, scissors and a notebook",

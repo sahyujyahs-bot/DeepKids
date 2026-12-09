@@ -876,7 +876,8 @@
     },
     {
      "item": "a sharp knife, a chopping board and a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "liquid food colour, red or blue (powder food colour mixed with a little water also works)",
@@ -1593,7 +1594,8 @@
     },
     {
      "item": "a dry towel, and some tissue or kitchen paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     }
    ],
    "safety": "A grown-up should sprinkle the powder low over the water, away from faces. Do not blow on it or breathe it in, because cinnamon, pepper and baby powder can irritate eyes, noses and lungs. Wash hands afterwards.",
@@ -1906,7 +1908,8 @@
    "materials": [
     {
      "item": "1 cardboard roll from kitchen foil or cling film, about 30 centimetres long. A toilet roll is too short. If you have none, tape two or three toilet rolls end to end",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "4 drinking straws",
@@ -1914,11 +1917,13 @@
     },
     {
      "item": "4 small strips of tissue paper or thin kitchen paper, about 1 centimetre by 5 centimetres",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "modelling clay or play dough, a lump the size of a lime",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "sticky tape and scissors",
@@ -2051,7 +2056,10 @@
    ],
    "materials": [
     "a wide bowl of water",
-    "liquid food colour",
+    {
+     "item": "liquid food colour",
+     "buy": "b-colour"
+    },
     "a spoon, a cup, a straw, a card, and a jug",
     "a timer",
     "paper and a pencil"
@@ -2152,7 +2160,10 @@
    "materials": [
     "a big sheet of paper",
     "coloured pencils",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a pencil"
    ],
    "general": [

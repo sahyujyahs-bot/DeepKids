@@ -1048,7 +1048,8 @@
     },
     {
      "item": "chapati dough (atta and water), or play clay",
-     "qty": "a ball the size of a lemon"
+     "qty": "a ball the size of a lemon",
+     "buy": "b-clay"
     },
     {
      "item": "small pieces of paper, to keep the dough off the bags",

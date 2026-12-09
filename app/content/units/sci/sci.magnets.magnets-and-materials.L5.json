@@ -2060,7 +2060,10 @@
    "materials": [
     "the Coin Sorter from the project",
     "a steel washer or a flat steel nut, or a flat steel disc, about the size of a coin",
-    "a ruler with millimetres",
+    {
+     "item": "a ruler with millimetres",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "cardboard, scissors and tape"
    ],
    "general": [
@@ -2158,7 +2161,10 @@
     "Test every metal that you have at home. Use the results in your reasons."
    ],
    "materials": [
-    "a steel spoon, a brass key or lamp, aluminium foil, copper wire and an iron nail",
+    {
+     "item": "a steel spoon, a brass key or lamp, aluminium foil, copper wire and an iron nail",
+     "buy": "b-iron-nails-or-iron-filings"
+    },
     "the magnet from the earlier experiments",
     "a notebook and a pencil"
    ],

@@ -1048,7 +1048,8 @@
     },
     {
      "item": "cotton wool, or a clean cloth cut into four pieces",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a cardboard box or a large vessel to cover two bowls",
@@ -1060,7 +1061,8 @@
     },
     {
      "item": "paper labels, a ruler with millimetres, a notebook and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "Change the water every two days so that the cloves do not rot. Throw away any clove that turns soft or smells bad. Wash your hands after touching the cloves.",
@@ -1734,7 +1736,8 @@
     },
     {
      "item": "a chart paper and colour pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "an older person to interview, in person or on the phone",

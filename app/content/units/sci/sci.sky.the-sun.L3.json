@@ -1253,7 +1253,8 @@
     },
     {
      "item": "a measuring tape and a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     }
    ],
    "safety": "Never look into the mirror at the Sun. Never shine the reflected sunlight into anyone's eyes, or out of the window at people or vehicles. A grown-up helps with the scissors.",
@@ -1632,7 +1633,10 @@
    "materials": [
     "a cardboard box, such as a shoebox",
     "aluminium foil",
-    "black paper",
+    {
+     "item": "black paper",
+     "buy": "b-black"
+    },
     "clear plastic wrap or a clear plastic bag",
     "tape, glue and scissors",
     "two small steel bowls, the same size",

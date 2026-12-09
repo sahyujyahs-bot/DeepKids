@@ -1300,7 +1300,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "the family's kitchen shelf, fridge and the day's food, looked at with a grown-up",
@@ -1442,7 +1443,8 @@
    "materials": [
     {
      "item": "40 dry pulses in 4 kinds, such as moong, chana, rajma and toor: 22 of one kind, 6 of each other (or paper squares)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pulses"
     },
     {
      "item": "2 steel bowls or plates",
@@ -1532,7 +1534,8 @@
     },
     {
      "item": "coloured pencils, 3 colours",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a ruler and a pencil",
@@ -1622,11 +1625,13 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "coloured pencils (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     }
    ],
    "schedule": [
@@ -1698,7 +1703,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     }
    ],
    "schedule": [
@@ -1777,7 +1783,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a clock or phone timer",
@@ -1933,7 +1940,10 @@
    ],
    "materials": [
     "2 strips of card about 30 centimetres by 6 centimetres for the road",
-    "card or an old cereal box for tunnels and bridges",
+    {
+     "item": "card or an old cereal box for tunnels and bridges",
+     "buy": "b-card"
+    },
     "string or wool for a rope bridge",
     "tape and a pencil",
     "a toy car or a small box on wheels",

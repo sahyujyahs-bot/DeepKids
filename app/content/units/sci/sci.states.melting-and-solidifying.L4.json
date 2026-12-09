@@ -1476,7 +1476,8 @@
    "materials": [
     {
      "item": "stiff atta dough kneaded with a few drops of oil, or modelling clay, in balls the size of a lemon",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "small hard objects to press in, such as a shell, a key, a big button or a small toy",

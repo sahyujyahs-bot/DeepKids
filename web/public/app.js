@@ -412,6 +412,8 @@ const ICONS = {
     '<path d="M4 7h3c3.5 0 5 10 9 10h4M4 17h3c1.5 0 2.6-1.4 3.5-3M20 7h-4c-1.5 0-2.6 1.4-3.5 3M17.5 4.5L20 7l-2.5 2.5M17.5 14.5L20 17l-2.5 2.5"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.4"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  heart:
+    '<path d="M12 20.3S3.6 15 3.6 8.9C3.6 6.2 5.7 4.2 8.2 4.2c1.6 0 3 .8 3.8 2.1.8-1.3 2.2-2.1 3.8-2.1 2.5 0 4.6 2 4.6 4.7 0 6.1-8.4 11.4-8.4 11.4z"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
   again: '<path d="M4.5 12a7.5 7.5 0 1 0 2.4-5.5M4.5 4v4.5H9"/>',
@@ -8740,7 +8742,7 @@ function fxDraw(open, cards) {
       : `<li class="fxpart ${st}" data-s="${i}" style="--kc:${kc}"><button class="fxph" data-fx="sec" data-s="${i}" aria-expanded="false">${head}</button></li>`;
   };
   const d =
-    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd"><button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
+    fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${SD}</b>${it ? "session" : "day"}${SD === 1 ? "" : "s"}</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
     <div class="fxcols"><div class="fxcol">${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
@@ -8753,7 +8755,7 @@ function fxDraw(open, cards) {
           n = L.filter((s) => fxSecState(u, s) === "done").length;
         return `<section class="fxgroup" data-g="${g}" style="--kc:${FXKC[g][2]}"><h2>${icon(FXKC[g][3])}${FXKC[g][4]}<span>${n ? `${n} of ${L.length} done` : `${L.length} part${L.length === 1 ? "" : "s"}`}</span></h2><ol class="fxparts">${L.map(part).join("")}</ol></section>`;
       })
-      .join("")}${fxUnitLinks(u)}</div>
+      .join("")}${fxUnitLinks(u)}${fxAlso(u)}</div>
     <aside class="fxplan" aria-label="Lesson plan"><h2>Lesson plan</h2><p class="fxsm">Every part, in the order we teach it.</p><ol>${SL.map((s, i) => `<li><button data-fx="sec" data-s="${i}" class="${fxSecState(u, s)}${i === open ? " now" : ""}" style="--kc:${fxKC(s.kind)[2]}"><i>${i + 1}</i><span>${esc(s.title)}</span><em>${s.mins} min</em></button></li>`).join("")}</ol></aside></div></div>`);
   d.querySelector(".fxpage").scrollTop = y;
   return d;
@@ -9239,6 +9241,10 @@ function fxClick(e) {
     d = document.getElementById("fxDlg");
   if (a === "close") return fxClose(true);
   // a link to another unit opens it; its Back button returns here
+  if (a === "like") {
+    likeToggle("unit|" + u.id);
+    return fxDraw(-1, "");
+  }
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
   if (a === "backunit") return fxOpen(b.dataset.u);
   if (a === "unitdone") {
@@ -10207,6 +10213,7 @@ const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
 const LIBT = [
   ["topics", "Syllabus", "Every chapter of every board, by subject and class"],
+  ["liked", "Liked", "Every unit, chapter and paper you have hearted"],
   ["research", "Research Papers", "Real scientific papers, made easy to read as flashcards"],
   ["games", "Games", "Quick games to play now, puzzles to play here, and every card and board game"],
   ["science", "Curated Resources", "Free activities, simulations and videos, tagged to chapters"],
@@ -11111,6 +11118,7 @@ function viewLibrary() {
     inv = S.inv || [];
   let h = `<section class="sec pagetop"><h1>Library</h1><div class="seg segmain">${LIBT.map(([k, n, d]) => `<button aria-pressed="${t === k}" data-act="lt" data-t="${k}" title="${esc(d)}">${n}</button>`).join("")}</div></section>`;
   if (t === "topics") h += topicsTab();
+  if (t === "liked") h += likedTab();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();
@@ -11365,6 +11373,75 @@ Object.assign(ACT, {
     sfx("flip");
     toast("Taken off the shelf");
     commit();
+  },
+});
+
+/* Hearts: a family likes any unit, chapter or research paper. What they like steers what comes next, on every track.
+   S.likes holds a key (unit|id, a chapter's key, paper|id) and the day it was liked. */
+const likeSt = () => (S.likes = S.likes || {});
+const likeOn = (key) => !!likeSt()[key];
+// the heart: plain, no circle; red and filled when liked. attr is how its press is heard (the unit dialog uses data-fx)
+const likeBtn = (key, label, cls = "", attr = 'data-act="like"') =>
+  `<button class="likebtn ${cls}" ${attr} data-k="${esc(key)}" aria-pressed="${likeOn(key)}" aria-label="${likeOn(key) ? "Liked" : "Like"}: ${esc(label)}">${icon("heart")}</button>`;
+function likeToggle(key) {
+  const L = likeSt();
+  if (L[key]) delete L[key];
+  else L[key] = today;
+  sfx(L[key] ? "ok" : "tap");
+  commit();
+}
+// papers liked before hearts were for everything move into the one list
+function likeMigrate() {
+  const old = S.rs?.like;
+  if (!old) return;
+  Object.keys(old).forEach((id) => old[id] && (likeSt()["paper|" + id] = today));
+  delete S.rs.like;
+  save();
+}
+// the units liked, newest first: they join what the family's interests lead to
+const likedUnits = () =>
+  Object.entries(likeSt())
+    .filter(([k]) => k.startsWith("unit|") && DATA.units?.[k.slice(5)])
+    .sort((a, b) => (a[1] < b[1] ? 1 : -1))
+    .map(([k]) => k.slice(5));
+// Library > Liked: everything hearted, kept together
+function likedTab() {
+  const L = likeSt(),
+    units = likedUnits().map((id) => ({ id })),
+    chapters = Object.keys(L)
+      .filter((k) => !k.startsWith("unit|") && !k.startsWith("paper|"))
+      .map((k) => unitBy(k))
+      .filter(Boolean),
+    papers = rsAll().filter((p) => L["paper|" + p.id]),
+    sec = (title, body) => `<section class="sec"><div class="sech"><h3>${title}</h3></div>${body}</section>`;
+  return units.length || chapters.length || papers.length
+    ? (units.length ? sec("Units", fxUnitBtns(units)) : "") +
+        (chapters.length
+          ? sec(
+              "Chapters",
+              chapters
+                .map(
+                  (u) =>
+                    `<button class="plain irow" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>`,
+                )
+                .join(""),
+            )
+          : "") +
+        (papers.length ? sec("Research papers", `<div class="rsgrid">${papers.map(rsCard).join("")}</div>`) : "")
+    : `<section class="sec"><div class="card"><p class="sm">Nothing hearted yet. Tap the heart on a unit, a chapter or a research paper and it is kept here.</p></div></section>`;
+}
+// a chapter or paper open in the sheet shows its heart beside the read-aloud button
+function sheetLike() {
+  const ex = document.getElementById("sheetExtra"),
+    m = ui.sheet?.mode,
+    key = m === "chapter" ? ui.sheet.k : m === "paper" ? "paper|" + ui.sheet.p : "";
+  ex?.querySelector(".likebtn")?.remove();
+  if (ex && key) ex.insertAdjacentHTML("beforeend", likeBtn(key, "this", "inkheart"));
+}
+Object.assign(ACT, {
+  like(b) {
+    likeToggle(b.dataset.k);
+    if (ui.sheet) renderSheet();
   },
 });
 
@@ -11891,11 +11968,10 @@ const RS_KIND = {
 };
 const rsAll = () => DATA.research || [];
 const rsBy = (id) => rsAll().find((p) => p.id === id);
-const rsSt = () => (S.rs = S.rs || { read: {}, like: {} });
+const rsSt = () => (S.rs = S.rs || { read: {} });
 // a paper scores for each tag or topic it shares with papers they liked, and for topics the child has worked on
 function rsScore(p) {
-  const st = rsSt(),
-    liked = rsAll().filter((x) => st.like[x.id]),
+  const liked = rsAll().filter((x) => likeOn("paper|" + x.id)),
     tags = new Set(liked.flatMap((x) => x.tags)),
     tops = new Set(liked.flatMap((x) => x.topics)),
     learnt = Object.keys(fxSt().time),
@@ -11927,7 +12003,7 @@ function rsToday(date) {
 }
 function rsCard(p) {
   const st = rsSt();
-  return `<article class="rscard"><button class="plain rsopen" data-act="paper" data-p="${esc(p.id)}"><img src="${esc(p.cover.src)}" alt="${esc(p.cover.alt || "")}" loading="lazy"><span class="rsbody"><span class="eyebrow">${esc(p.source.name)} · ${p.year || p.source.year}${st.read[p.id] ? " · Read ✓" : ""}</span><b>${esc(p.title)}</b><span class="sm muted">${esc(p.blurb)}</span><span class="xs muted">≈ ${p.mins || 6} min together · ${p.tags.slice(0, 3).map(esc).join(" · ")}</span></span></button><button class="rslike" data-act="rslike" data-p="${esc(p.id)}" aria-pressed="${!!st.like[p.id]}" aria-label="${st.like[p.id] ? "Liked" : "Like"}: ${esc(p.title)}">${st.like[p.id] ? "❤️" : "🤍"}</button></article>`;
+  return `<article class="rscard"><button class="plain rsopen" data-act="paper" data-p="${esc(p.id)}"><img src="${esc(p.cover.src)}" alt="${esc(p.cover.alt || "")}" loading="lazy"><span class="rsbody"><span class="eyebrow">${esc(p.source.name)} · ${p.year || p.source.year}${st.read[p.id] ? " · Read ✓" : ""}</span><b>${esc(p.title)}</b><span class="sm muted">${esc(p.blurb)}</span><span class="xs muted">≈ ${p.mins || 6} min together · ${p.tags.slice(0, 3).map(esc).join(" · ")}</span></span></button>${likeBtn("paper|" + p.id, p.title)}</article>`;
 }
 function researchTab() {
   const f = ui.rsf || "you",
@@ -11976,7 +12052,7 @@ function paperView() {
             "",
           )}${st.queued?.[p.id] ? `<p class="xs muted">✓ Added to the queue</p>` : `<button class="btn soft sm" data-act="rsq" data-p="${esc(p.id)}">Add them to the queue</button>`}</section>`
       : ""
-  }${last ? `<div class="row rsend"><button class="btn" data-act="rsdone" data-p="${esc(p.id)}" ${st.read[p.id] ? "disabled" : ""}>${st.read[p.id] ? "✓ Marked as read" : "Mark this paper as read"}</button><button class="btn soft" data-act="rslike" data-p="${esc(p.id)}" aria-pressed="${!!st.like[p.id]}">${st.like[p.id] ? "❤️ Liked" : "🤍 Like it"}</button></div>` : ""}</section>`;
+  }${last ? `<div class="row rsend"><button class="btn" data-act="rsdone" data-p="${esc(p.id)}" ${st.read[p.id] ? "disabled" : ""}>${st.read[p.id] ? "✓ Marked as read" : "Mark this paper as read"}</button></div>` : ""}</section>`;
 }
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
@@ -12010,18 +12086,8 @@ Object.assign(ACT, {
     renderSheet();
   },
   rsdone(b, e, a, k) {
-    const st = rsSt(),
-      id = b.dataset.p;
-    if (b.dataset.act === "rslike") st.like[id] = st.like[id] ? 0 : 1;
-    else rsMarkRead(id);
-    if (b.dataset.act === "rslike") sfx(st.like[id] ? "ok" : "tap");
-    toast(
-      b.dataset.act === "rslike"
-        ? st.like[id]
-          ? "Saved as a favourite"
-          : "Taken off your favourites"
-        : "Marked as read",
-    );
+    rsMarkRead(b.dataset.p);
+    toast("Marked as read");
     commit();
     if (ui.sheet) renderSheet();
   },
@@ -12330,6 +12396,67 @@ Object.assign(ACT, {
   },
 });
 
+/* "Also try": good pages on other websites, picked by hand (app/content/web_picks.json) and matched to a unit, to the
+   child's interests and to what the day holds. They open in their own tab; a family sees each one once. */
+const wbAll = () => DATA.web || [];
+const wbSt = () => (S.wb = S.wb || { seen: {}, no: [] });
+const wbLine = (id) => id.replace(/\.L\d+$/, "");
+// the units on today's plan, for any track
+function wbTodayIds() {
+  if (S.unschool) return uwDay(dayNo).map((p) => p.id);
+  return dayPlan(today)
+    .filter((i) => i.kind === "lesson" && !i.done && i.u)
+    .flatMap((i) => (i.u.c?.unit ? [i.u.c.unit] : (i.u.c?.units || []).map((x) => x.id)));
+}
+// units' own picks: the same lesson line first, then the same topic
+const wbForUnit = (id) => {
+  const L = wbAll().filter((p) => !wbSt().no.includes(p.id));
+  return [
+    ...L.filter((p) => p.topics.includes(wbLine(id))),
+    ...L.filter((p) => !p.topics.includes(wbLine(id)) && p.topics.some((t) => t.split(".")[1] === id.split(".")[1])),
+  ];
+};
+// today's pick: what is nearest the interests, or the lessons of the day, or both; one stays on screen all day
+function wbToday() {
+  const st = wbSt(),
+    lines = wbTodayIds().map(wbLine),
+    score = (p) => ixPaperScore(p) + 4 * p.topics.filter((t) => lines.includes(t)).length;
+  return (
+    wbAll()
+      .filter((p) => !st.no.includes(p.id) && (!st.seen[p.id] || st.seen[p.id] === today) && score(p) > 0)
+      .sort((a, b) => score(b) - score(a))[0] || null
+  );
+}
+const wbCard = () => {
+  const p = wbToday();
+  return p
+    ? `<div class="uw wbcard k-event"><button class="plain wbopen" data-act="webgo" data-w="${esc(p.id)}"><span class="eyebrow">From around the web · ${esc(p.site)}</span><b>${esc(p.title)}</b><span class="sm">${esc(p.blurb)}</span><span class="xs muted">Opens ${esc(p.site)} in its own tab. Best with a grown-up.</span></button><button class="link xs uwno" data-act="webno" data-w="${esc(p.id)}">Not for me</button></div>`
+    : "";
+};
+// at the end of a unit
+function fxAlso(u) {
+  const L = wbForUnit(u.id).slice(0, 3);
+  return L.length
+    ? `<section class="fxgroup"><h2>Also try</h2><div class="col">${L.map((p) => `<a class="menurow" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer"><span><b>${esc(p.title)}</b><br><span class="xs muted">${esc(p.site)} · opens in its own tab</span></span></a>`).join("")}</div></section>`
+    : "";
+}
+Object.assign(ACT, {
+  webgo(b) {
+    const p = wbAll().find((x) => x.id === b.dataset.w);
+    if (!p) return;
+    wbSt().seen[p.id] = today;
+    save();
+    sfx("ok");
+    window.open(p.url, "_blank", "noopener");
+  },
+  webno(b) {
+    wbSt().no.push(b.dataset.w);
+    sfx("flip");
+    toast("Okay, we won't suggest that one again");
+    commit();
+  },
+});
+
 /* "Draw it out": a whiteboard that draws an idea one step at a time while the phone reads it aloud (the voice is the one
    in 18-read-aloud.js). A board is a list of steps { say, draw: [op…], clear? }. A step with clear starts a fresh board;
    without it the step adds to what is already there. An op is { t, c? } on a 400 x 260 board:
@@ -12632,8 +12759,11 @@ function ixSources() {
       })),
     classes = [...new Set((S.events || []).map((e) => e.title))]
       .slice(0, 6)
-      .map((t) => ({ name: t, why: t + " class", ids: [] }));
-  return [...own, ...moments, ...classes].filter((x) => x.name);
+      .map((t) => ({ name: t, why: t + " class", ids: [] })),
+    liked = likedUnits()
+      .slice(0, 8)
+      .map((id) => ({ name: DATA.units[id].title, why: DATA.units[id].title, ids: [id] }));
+  return [...own, ...moments, ...classes, ...liked].filter((x) => x.name);
 }
 const uwState = (id) => fxUnitSt("unit|" + id);
 const uwTime = (id) => Object.values(fxSt().time[id] || {}).reduce((a, b) => a + b, 0);
@@ -12705,7 +12835,7 @@ const uwLvl = (id) => `Level ${id.split(".L")[1]}`;
 function uwUnit({ id, why }, i) {
   const u = DATA.units[id],
     gist = u.summary?.text || "";
-  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button></div>`;
+  return `<div class="uw uw-unit ${subjClass(id.split(".")[0])} ${["shape0", "shape1", "shape2"][i % 3]}"><button class="plain uwopen" data-act="fxopen" data-u="${esc(id)}"><img src="${esc(unitPic(id))}" alt="" loading="lazy"><span class="uwb"><span class="eyebrow">${esc(why || u.topic)}</span><b>${esc(u.title)}</b>${i % 2 ? `<span class="sm muted">${esc(gist.slice(0, 110))}${gist.length > 110 ? "…" : ""}</span>` : ""}<span class="xs muted">${uwLvl(id)} · ${esc(u.topic)}</span></span></button><button class="link xs uwno" data-act="uwno" data-u="${esc(id)}">Not for me</button>${likeBtn("unit|" + id, u.title)}</div>`;
 }
 // what was started and is not finished: one widget, to the list
 const uwGoingIds = () =>
@@ -12852,6 +12982,7 @@ function uwWidgets(picks, day = dayNo) {
     now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
     now && uwPaper(),
+    now && wbCard(),
     ...(now ? uwPlan() : []),
     uwNew(day),
     now &&
@@ -13636,7 +13767,7 @@ function viewToday() {
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
-  h += lessonLinkCard() + findBar() + readyCard();
+  h += lessonLinkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
   // the first-week guide on top, then what to do next, then the day as a list; the week's numbers sit below it
   h += `<div class="todaygrid">${firstWeekCard()}<section class="sec cal">${pastEvCard(real)}${nudgeCard()}${calHead(today)}`;
   if (lessonsDone || !real.length)
@@ -15516,6 +15647,8 @@ const shopKey = (name) =>
     .replace(/\b(a|an|the|some|sheets? of)\b/g, " ")
     .replace(/\s+/g, " ")
     .trim();
+// Unschooling plans two units a day a week ahead, so it has no month or year
+const shopRanges = () => Object.entries(SHOPR).filter(([k]) => !S.unschool || k === "tomorrow" || k === "week");
 function shopItems(r) {
   const [, days] = SHOPR[r],
     from = r === "tomorrow" ? addDays(today, 1) : today,
@@ -15537,16 +15670,14 @@ function shopItems(r) {
   return [...G.values()].map((g) => ({ ...g, got: g.ids.every((id) => S.prep[id]) }));
 }
 function shopView() {
-  const r = SHOPR[ui.shopr] ? ui.shopr : "week",
+  const r = shopRanges().some(([k]) => k === ui.shopr) ? ui.shopr : "week",
     L = shopItems(r),
     row = (g) =>
       `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
     buy = L.filter((g) => g.buy),
     home = L.filter((g) => !g.buy),
     left = L.filter((g) => !g.got);
-  return `<section class="sec"><p class="sm muted">Everything your lessons need, so you can shop once. Tick what you have; it ticks off in the daily prep too.</p><div class="seg">${Object.entries(
-    SHOPR,
-  )
+  return `<section class="sec"><p class="sm muted">Everything your lessons need, so you can shop once. Tick what you have; it ticks off in the daily prep too.</p><div class="seg">${shopRanges()
     .map(([k, [n]]) => `<button aria-pressed="${r === k}" data-act="shopr" data-r="${k}">${n}</button>`)
     .join("")}</div></section>
    <section class="sec">${
@@ -18906,23 +19037,6 @@ function accountCard() {
        : ""
    }</section>`;
 }
-// A family that chose its board, way and class on the website's start page begins set-up with those chosen.
-// "By the book" follows the chosen board; the other two ways are the DeepKids track.
-function obApplyStart(d) {
-  let w = null;
-  try {
-    w = JSON.parse(lsGet("dk-start") || "null");
-  } catch (e) {}
-  lsDel("dk-start");
-  if (!w) return;
-  d.age = w.cls + 5;
-  d.unschool = w.way === "unschool";
-  if (w.way === "book" && w.board !== "none") {
-    d.boards = [w.board];
-    d.board = w.board;
-    d.subjects = obBoardSubjects(d);
-  }
-}
 function startOnboarding() {
   ob = {
     d: JSON.parse(
@@ -18942,7 +19056,6 @@ function startOnboarding() {
       }),
     ),
   };
-  if (!S.setup) obApplyStart(ob.d);
   // a new family's set-up is a page of its own, so the browser's Back button can leave it (onPopState)
   if (!S.setup && history.state?.dk !== "ob")
     try {
@@ -21197,6 +21310,7 @@ function renderSheetBody(top) {
   updBack();
   const kept = top ? null : keepInputs(b);
   b.replaceChildren(htmlToEl(h));
+  sheetLike();
   if (kept) restoreInputs(b, kept);
   sheet.scrollTop = top ? 0 : y;
   requestAnimationFrame(initPads);
@@ -21228,6 +21342,7 @@ function render() {
 }
 function drawAll() {
   document.documentElement.classList.toggle("still", !!S.still);
+  likeMigrate();
   sciMerge();
   subjTrim();
   intSync();
@@ -21547,7 +21662,6 @@ ACT.iofin = ACT.ioskipday;
 ACT.ioskip = ACT.ioskipday;
 ACT.iosnz = ACT.ioskipday;
 ACT.iodone = ACT.ioskipday;
-ACT.rslike = ACT.rsdone;
 /* event dialog */
 const pick = document.getElementById("pick");
 function openPicker() {
@@ -22062,6 +22176,7 @@ document.getElementById("me").onclick = () => {
 };
 document.getElementById("main").addEventListener("click", onAct);
 document.getElementById("sheetBody").addEventListener("click", onAct);
+document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {
   const t = e.target;
   if (!t.dataset.ans) return;

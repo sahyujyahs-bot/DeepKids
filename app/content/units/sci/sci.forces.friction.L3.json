@@ -1641,7 +1641,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil and the results table",
@@ -2740,7 +2741,10 @@
    "materials": [
     "a shoebox or small cardboard box with 2 or 3 books inside",
     "a forcemeter, or a rubber band and a ruler",
-    "things from home, like rolling pins, round pencils, marbles, a cloth and a tray"
+    {
+     "item": "things from home, like rolling pins, round pencils, marbles, a cloth and a tray",
+     "buy": "b-marbles--a-few"
+    }
    ],
    "general": [
     "Put round things under the box, like round pencils or a rolling pin. Then it rolls instead of sliding.",

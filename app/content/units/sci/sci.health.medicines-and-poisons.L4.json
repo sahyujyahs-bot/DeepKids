@@ -1247,7 +1247,8 @@
    "materials": [
     {
      "item": "40 whole moong seeds, 10 for each bowl, plus a few spare",
-     "qty": 40
+     "qty": 40,
+     "buy": "b-moong"
     },
     {
      "item": "4 shallow bowls or plates",
@@ -1445,7 +1446,8 @@
     },
     {
      "item": "a few drops of food colour, added by a grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "a measuring cup",
@@ -1695,11 +1697,13 @@
     },
     {
      "item": "a sheet of card or paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     }
    ],
    "schedule": [
@@ -1894,8 +1898,14 @@
    ],
    "materials": [
     "one clean, empty plastic bottle with the old label removed",
-    "paper and card",
-    "coloured pens",
+    {
+     "item": "paper and card",
+     "buy": "b-paper"
+    },
+    {
+     "item": "coloured pens",
+     "buy": "b-paper"
+    },
     "sticky tape",
     "a few scraps of rough cloth, sandpaper or bubble wrap, if you have them",
     "scissors for a grown-up"

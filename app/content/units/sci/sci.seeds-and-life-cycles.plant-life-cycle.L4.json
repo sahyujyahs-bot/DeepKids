@@ -2197,7 +2197,8 @@
     },
     {
      "item": "a room thermometer or a phone that can show the temperature, if you have one. If you have none, write warm, cool or cold from how the place feels.",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-thermometer--for-water-or-"
     },
     {
      "item": "labels, a pencil and paper, and crayons for a colour scale from 1 (green) to 5 (red)",

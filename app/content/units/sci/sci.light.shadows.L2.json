@@ -1023,7 +1023,8 @@
     },
     {
      "item": "an ice-cream stick, a straw or a pencil, for the handle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "cellotape",
@@ -1198,7 +1199,8 @@
    "materials": [
     {
      "item": "a big sheet of paper or chart paper, taped on a wall",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a torch on a pile of books, or a table lamp with the shade taken off",
@@ -1343,7 +1345,8 @@
     },
     {
      "item": "white paper, butter paper, or a thin old white cotton cloth, for the screen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "thin card from old boxes, for the puppets",
@@ -1351,7 +1354,8 @@
     },
     {
      "item": "ice-cream sticks, straws or pencils, for handles",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "cellotape, a pencil and scissors used with a grown-up",

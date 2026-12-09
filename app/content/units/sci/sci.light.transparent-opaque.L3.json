@@ -807,7 +807,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a stack of books about 30 cm high, put right beside the card, to rest your chin on",
@@ -1041,7 +1042,8 @@
     },
     {
      "item": "a dropper or a cotton bud",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-dropper"
     },
     {
      "item": "a newspaper or a printed page to read through the paper",
@@ -2031,7 +2033,10 @@
     "The light should still be bright enough to see the door."
    ],
    "materials": [
-    "an LED tealight, or a small torch",
+    {
+     "item": "an LED tealight, or a small torch",
+     "buy": "b-ledtealight"
+    },
     "butter paper, tissue, a white plastic carry bag, a steel tumbler, an old white T-shirt, a clear plastic cup",
     "tape and scissors"
    ],

@@ -1119,7 +1119,8 @@
    "materials": [
     {
      "item": "a small handful each of whole moong, whole chana and methi seeds",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "3 small bowls or katoris, for soaking",

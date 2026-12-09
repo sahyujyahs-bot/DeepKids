@@ -1047,7 +1047,8 @@
     },
     {
      "item": "white vinegar, 4 teaspoons (or strained lemon juice)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "small clear bottles with lids, marked A, B and C",
@@ -1211,7 +1212,8 @@
    "materials": [
     {
      "item": "cooking soda, also called baking soda, 2 heaped teaspoons (baking powder is a different thing)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "a small dry steel or aluminium pan",
@@ -1676,7 +1678,10 @@
     "A grown-up mixes the plaster. No finger goes into wet plaster."
    ],
    "materials": [
-    "plaster of Paris, 6 level tablespoons",
+    {
+     "item": "plaster of Paris, 6 level tablespoons",
+     "buy": "b-pop"
+    },
     "3 bottle caps or small paper cups, marked 1, 2 and 3",
     "3 coins of the same kind with clear writing, and a drop of cooking oil to rub on them",
     "a teaspoon, a tablespoon, water and an ice cream stick",

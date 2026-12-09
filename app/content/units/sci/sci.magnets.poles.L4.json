@@ -767,7 +767,8 @@
    "materials": [
     {
      "item": "2 bar magnets of the same kind, each about 5 to 8 centimetres long (a school pair costs about Rs 50 to 100 at a stationery or school-supply shop; bendy fridge magnets will not do)",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-magnets"
     },
     {
      "item": "3 steel paper clips that a magnet picks up (a clip that has touched a magnet becomes weakly magnetic, so use a fresh one for each set-up)",
@@ -779,11 +780,13 @@
     },
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a small magnetic compass, about Rs 20 to 50 at a stationery or toy shop (not the maths compass from a geometry box), to find the north ends of the magnets",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-compass"
     },
     {
      "item": "strong sticky tape or 2 rubber bands, to hold the two magnets side by side, and a pen",
@@ -974,11 +977,13 @@
    "materials": [
     {
      "item": "a bar magnet about 5 to 8 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnets"
     },
     {
      "item": "a small magnetic compass with a needle about 2 centimetres long or less (about Rs 20 to 50 at a stationery or toy shop; not the maths compass from a geometry box)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-compass"
     },
     {
      "item": "a large sheet of paper, such as two A4 sheets taped together",
@@ -1128,11 +1133,13 @@
    "materials": [
     {
      "item": "a bar magnet about 5 to 8 centimetres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnets"
     },
     {
      "item": "a small magnetic compass (about Rs 20 to 50 at a stationery or toy shop; not the maths compass from a geometry box)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-compass"
     },
     {
      "item": "a sheet of paper at least 40 centimetres long, such as two A4 sheets taped end to end",
@@ -1320,7 +1327,8 @@
     },
     {
      "item": "a bar magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnets"
     },
     {
      "item": "a sheet of paper, a piece of cloth and a plastic lid",
@@ -1402,11 +1410,13 @@
    "materials": [
     {
      "item": "a bar magnet and a steel paper clip",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-magnets"
     },
     {
      "item": "a smooth table and a 30 centimetre ruler",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a sheet of paper, a piece of cloth, a piece of aluminium foil and a plastic lid",
@@ -1414,7 +1424,8 @@
     },
     {
      "item": "a thin wooden board or a wooden ruler, less than 1 centimetre thick (a wooden ruler is about 3 millimetres)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a lid from a tin, such as a biscuit tin or ghee tin, that the magnet sticks to; a second or third lid of the same kind if you have them",
@@ -1521,7 +1532,8 @@
    "materials": [
     {
      "item": "OPTIONAL: about a teaspoon of iron filings. A pot comes in many school science kits; a welding, lathe or grinding workshop will often give a spoonful for free",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-filings"
     },
     {
      "item": "a clear zip-lock bag that fits the filings flat",
@@ -1618,7 +1630,8 @@
    "materials": [
     {
      "item": "up to 5 magnets from around the home, such as fridge magnets, a cupboard door catch, a pencil box clasp, a school bar magnet and a toy magnet (3 is enough if you cannot find 5)",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-magnets"
     },
     {
      "item": "a steel paper clip and a spare",
@@ -1626,7 +1639,8 @@
     },
     {
      "item": "a smooth table and a 30 centimetre ruler",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a pencil and the results table on paper",
@@ -1730,7 +1744,8 @@
     },
     {
      "item": "a bar magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnets"
     },
     {
      "item": "2 stacks of books to rest the board on, each about 8 centimetres high",
@@ -1857,8 +1872,14 @@
     "You may not cut or break the magnets."
    ],
    "materials": [
-    "two identical bar magnets",
-    "a small compass",
+    {
+     "item": "two identical bar magnets",
+     "buy": "b-magnets"
+    },
+    {
+     "item": "a small compass",
+     "buy": "b-compass"
+    },
     "a sheet of paper with a north line drawn on it",
     "a protractor and a ruler",
     "sticky tape",

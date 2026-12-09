@@ -1820,7 +1820,8 @@
     },
     {
      "item": "one steel paper clip",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clips"
     },
     {
      "item": "about 30 sheets of thin paper, such as from an old notebook",
@@ -2005,7 +2006,8 @@
     },
     {
      "item": "about 20 steel paper clips",
-     "qty": 20
+     "qty": 20,
+     "buy": "b-clips"
     },
     {
      "item": "a steel nail, a steel bolt or large screw, and a steel spoon",
@@ -2813,7 +2815,8 @@
     },
     {
      "item": "a handful of steel paper clips or steel nuts",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clips"
     },
     {
      "item": "a strong fridge magnet",

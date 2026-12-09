@@ -891,7 +891,8 @@
     },
     {
      "item": "masking tape or a sticky note, to mark a drop height of about 2 metres. The top of an ordinary room door is about 2 metres, so you can drop from there with no tape measure; or measure 2 metres once with a tailor's tape or string",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "the results table and a pencil",
@@ -1064,7 +1065,8 @@
     },
     {
      "item": "masking tape or chalk to mark a start line",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "a clear space about 6 metres long, such as a corridor, a terrace or a big room",
@@ -1427,7 +1429,8 @@
     },
     {
      "item": "a piece of stiff card about the size of a postcard",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a room with the fans off and the windows and doors closed, or a large cardboard box laid on its side to shelter the smoke from draughts",
@@ -2255,7 +2258,10 @@
     "thread or thin string",
     "2 identical coins and sticky tape",
     "a pair of scissors and a ruler",
-    "a stopwatch"
+    {
+     "item": "a stopwatch",
+     "buy": "b-a-digital-stopwatch--optiona"
+    }
    ],
    "general": [
     "A big square canopy with a string at each corner, like the ones in the Parachute Races.",

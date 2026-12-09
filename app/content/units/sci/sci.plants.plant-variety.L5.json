@@ -947,7 +947,8 @@
     },
     {
      "item": "a measuring tape or a 30 cm ruler, and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "one more thing of your own choice to test, such as til (sesame), jeera, sooji or a small wisp of cotton",
@@ -1138,7 +1139,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a sunny windowsill",
@@ -1344,11 +1346,13 @@
    "materials": [
     {
      "item": "whole dhania (coriander) seeds",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a few mustard seeds, a rajma bean soaked in water overnight (start the evening before), and a few whole jeera",
-     "qty": "a few of each"
+     "qty": "a few of each",
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "a chilgoza pine nut, if you have one",
@@ -1986,7 +1990,10 @@
     "paper",
     "thread",
     "tape",
-    "cotton wool",
+    {
+     "item": "cotton wool",
+     "buy": "b-cotton-wool"
+    },
     "the paper track from the Fan Test"
    ],
    "general": [

@@ -1475,7 +1475,8 @@
    "materials": [
     {
      "item": "a sheet of chart paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "sketch pens or crayons",

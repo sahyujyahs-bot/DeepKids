@@ -980,7 +980,8 @@
     },
     {
      "item": "torch bulbs marked 2.5 V, both of the same kind",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-bulbs"
     },
     {
      "item": "kitchen foil",
@@ -1146,7 +1147,8 @@
     },
     {
      "item": "torch bulbs marked 2.5 V, both of the same kind",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-bulbs"
     },
     {
      "item": "kitchen foil strips",
@@ -1286,7 +1288,8 @@
     },
     {
      "item": "torch bulb marked 2.5 V",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bulbs"
     },
     {
      "item": "kitchen foil strips",
@@ -1379,7 +1382,8 @@
    "materials": [
     {
      "item": "a soft rope or a cloth strip of about 3 metres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-rope"
     },
     {
      "item": "a bright cloth or ribbon for a marker",
@@ -1680,7 +1684,8 @@
    "materials": [
     {
      "item": "a torch that uses 2 cells and fresh cells",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a dry cloth",
@@ -1774,7 +1779,8 @@
     },
     {
      "item": "torch bulb marked 2.5 V",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bulbs"
     },
     {
      "item": "kitchen foil strips",
@@ -1906,7 +1912,10 @@
    ],
    "materials": [
     "2 fresh AA cells",
-    "2 torch bulbs marked 2.5 V, of the same kind",
+    {
+     "item": "2 torch bulbs marked 2.5 V, of the same kind",
+     "buy": "b-bulbs"
+    },
     "kitchen foil strips and tape",
     "about 15 sheets of thin white paper",
     "a dim room",

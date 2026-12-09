@@ -768,7 +768,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a dark plate or a sheet of dark paper, so the paper bits are easy to see",
@@ -1103,7 +1104,8 @@
     },
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     }
    ],
    "safety": "Pick up every piece of a popped balloon at once, because small children can choke on them.",
@@ -1762,7 +1764,10 @@
    ],
    "materials": [
     "an empty aluminium drink can, or a foil-wrapped cardboard tube",
-    "one or two balloons",
+    {
+     "item": "one or two balloons",
+     "buy": "b-balloons"
+    },
     "wool, a cotton towel and other cloths to test",
     "tape for a start and finish line",
     "a phone timer or a clock with a seconds hand"

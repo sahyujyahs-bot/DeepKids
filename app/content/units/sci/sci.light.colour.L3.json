@@ -2535,7 +2535,10 @@
     "a glass of water, a tray of water and a small mirror",
     "a torch, or a sunny window",
     "white paper or a white wall",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "things to block extra light, like curtains or cardboard"
    ],
    "general": [

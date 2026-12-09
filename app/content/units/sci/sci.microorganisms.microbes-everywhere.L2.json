@@ -332,7 +332,8 @@
     },
     {
      "item": "a magnifying glass, or the zoom on a phone camera, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "safety": "Keep the boxes closed once the spots grow. Never sniff or open them wide, because mould spores can upset breathing, especially for anyone with asthma. A grown-up cuts the potato and throws away the boxes, tied in a bag. Wash hands with soap after touching the soil and after the test.",
@@ -891,7 +892,8 @@
     },
     {
      "item": "a magnifying glass, or the zoom on a phone camera, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     }
    ],
    "schedule": [

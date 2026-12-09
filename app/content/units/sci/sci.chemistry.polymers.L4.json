@@ -581,7 +581,8 @@
     },
     {
      "item": "3 teaspoons of vinegar",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-vinegar"
     },
     {
      "item": "3 teaspoons of glycerine, from a chemist shop",
@@ -957,7 +958,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a page from an old notebook and a page from a magazine",
@@ -1094,7 +1096,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "schedule": [
@@ -1332,7 +1335,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a short piece of bought cotton or sewing thread, about 30 centimetres, to compare and to start the yarn",
@@ -1553,7 +1557,10 @@
     "Let it dry for two to four days before testing."
    ],
    "materials": [
-    "cornflour, water and vinegar",
+    {
+     "item": "cornflour, water and vinegar",
+     "buy": "b-vinegar"
+    },
     "glycerine from a chemist shop",
     "a small steel pan and a spoon",
     "a steel plate and a few drops of oil",

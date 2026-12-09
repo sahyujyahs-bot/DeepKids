@@ -809,7 +809,8 @@
     },
     {
      "item": "water and a dropper, or a straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-dropper"
     },
     {
      "item": "a stain: a drop of brown iodine antiseptic (povidone-iodine) from the first-aid box, or blue fountain-pen ink if you have it",
@@ -940,7 +941,8 @@
    "materials": [
     {
      "item": "a new, clean flat ice-cream stick, or the handle of a clean steel spoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a glass slide and a coverslip, or two small squares of clear plastic",
@@ -1283,7 +1285,8 @@
     },
     {
      "item": "water and a dropper or a straw",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-dropper"
     },
     {
      "item": "a newspaper",
@@ -1384,7 +1387,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a mustard seed, and an ant or a picture of one",
@@ -1552,7 +1556,8 @@
     },
     {
      "item": "a little cotton wool",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a leaf with a purple underside, like Rhoeo (Moses-in-the-cradle), if you have one, or any soft leaf",
@@ -1782,7 +1787,10 @@
     "It must be safe: no broken glass."
    ],
    "materials": [
-    "clear plastic, water, a dropper",
+    {
+     "item": "clear plastic, water, a dropper",
+     "buy": "b-a-dropper"
+    },
     "a glass marble",
     "a phone with a camera",
     "a torch",
@@ -1853,7 +1861,10 @@
    "materials": [
     "6 steel cups or bowls",
     "a ball of string or wool",
-    "a measuring tape",
+    {
+     "item": "a measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    },
     "pebbles or bottle caps for meeting points"
    ],
    "general": [

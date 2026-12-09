@@ -1057,11 +1057,13 @@
    "materials": [
     {
      "item": "coins of the same kind and year style, such as ₹1 coins",
-     "qty": 10
+     "qty": 10,
+     "buy": "b-coins"
     },
     {
      "item": "a wooden or plastic ruler about 30 centimetres long, with marks in centimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a pencil with flat sides, or a round pencil with tape on each side so it cannot roll",
@@ -1209,7 +1211,8 @@
     },
     {
      "item": "a paper fastener (a brass pin with two legs)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-fasteners"
     },
     {
      "item": "a piece of thick card, such as the side of a cereal box",
@@ -1221,7 +1224,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a sharp pencil, and paper for the table",
@@ -1563,7 +1567,8 @@
     },
     {
      "item": "a paper fastener or a thick paper clip and a pin",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-fasteners"
     },
     {
      "item": "string about 40 centimetres long",
@@ -1676,7 +1681,8 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "two small paper cups",
@@ -1692,7 +1698,8 @@
     },
     {
      "item": "10 coins of the same kind",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-coins"
     },
     {
      "item": "small things to weigh, such as a spoon of rice, a teaspoon of salt, a paper clip, a small eraser",
@@ -1928,7 +1935,10 @@
     "a pencil or a small block as a fulcrum",
     "two small paper cups",
     "string and tape",
-    "20 coins of the same kind",
+    {
+     "item": "20 coins of the same kind",
+     "buy": "b-coins"
+    },
     "a tray or a towel"
    ],
    "setup": [

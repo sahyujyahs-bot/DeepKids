@@ -1605,7 +1605,8 @@
     },
     {
      "item": "2 or more family members as catchers (3 or more is better) and one dropper; a parent and child can swap jobs",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-a-dropper"
     }
    ],
    "schedule": [
@@ -1751,7 +1752,10 @@
    "materials": [
     "a pencil and paper for the code and the receiver's writing",
     "a clock or timer with seconds",
-    "a blindfold or a cloth, and soft earplugs or cotton wool for the receiver",
+    {
+     "item": "a blindfold or a cloth, and soft earplugs or cotton wool for the receiver",
+     "buy": "b-cotton-wool"
+    },
     "a partner",
     "a table to rest the hands on"
    ],

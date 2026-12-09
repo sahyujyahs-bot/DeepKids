@@ -1463,7 +1463,8 @@
     },
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     }
    ],
    "record": "Keep the finished body map. Write one sentence on which guess was right and which one surprised you.",
@@ -1632,7 +1633,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a strip of white paper and a sharp pencil",

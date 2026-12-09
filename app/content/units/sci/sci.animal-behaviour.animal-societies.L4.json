@@ -982,7 +982,8 @@
     },
     {
      "item": "about 500 grams of dry kabuli chana (white chickpeas, about Rs 60 at a kirana), or any dry bean of one kind. It is not for eating afterwards",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chana"
     },
     {
      "item": "small slips of paper, one per person, and a pencil",

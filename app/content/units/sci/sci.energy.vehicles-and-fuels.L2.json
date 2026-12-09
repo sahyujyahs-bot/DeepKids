@@ -1204,11 +1204,13 @@
    "materials": [
     {
      "item": "a smooth thread or nylon string, about 4 metres long (wool and rough twine will not work)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thread"
     },
     {
      "item": "a drinking straw, plastic or paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-straws"
     },
     {
      "item": "long balloons, one to use and two spare",
@@ -1216,7 +1218,8 @@
     },
     {
      "item": "sticky tape, two strips stuck ready to the edge of a table",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "two chairs, or a window bar and a door handle",
@@ -1224,11 +1227,13 @@
     },
     {
      "item": "a school ruler of 30 centimetres, or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-measure"
     },
     {
      "item": "sticky notes or small paper squares to mark where the balloon stops",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-sticky"
     },
     {
      "item": "pencil and paper for the results table",
@@ -1374,11 +1379,13 @@
     },
     {
      "item": "a school ruler of 30 centimetres, or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-measure"
     },
     {
      "item": "sticky notes to mark where the balloon stops",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-sticky"
     },
     {
      "item": "two spare balloons",
@@ -1469,7 +1476,8 @@
    "materials": [
     {
      "item": "a toy car, or a small box, a steel katori or a chappal to use in its place",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-toycar"
     },
     {
      "item": "a clear floor, about 2 metres of it",
@@ -1558,7 +1566,8 @@
     },
     {
      "item": "a clipboard or a hard book with paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clipboard"
     },
     {
      "item": "a phone or a watch that can time 5 minutes",
@@ -1674,11 +1683,13 @@
     },
     {
      "item": "a toothpick, a straw piece or a pencil to hold the sail up, with a lump of clay or sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a drinking straw to blow through",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-straws"
     },
     {
      "item": "a towel to wipe up spills",
@@ -2123,10 +2134,19 @@
    "materials": [
     "a small carton such as a toothpaste box or a tea box",
     "4 bottle caps of the same size for wheels",
-    "2 drinking straws and 2 pencils for axles",
-    "sticky tape, a rubber band, a long balloon and some thick paper for a sail",
+    {
+     "item": "2 drinking straws and 2 pencils for axles",
+     "buy": "b-straws"
+    },
+    {
+     "item": "sticky tape, a rubber band, a long balloon and some thick paper for a sail",
+     "buy": "b-tape"
+    },
     "10 one-rupee coins",
-    "a measuring tape or a ruler"
+    {
+     "item": "a measuring tape or a ruler",
+     "buy": "b-measure"
+    }
    ],
    "setup": [
     {

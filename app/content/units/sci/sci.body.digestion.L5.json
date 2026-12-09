@@ -1335,7 +1335,8 @@
     },
     {
      "item": "a cardboard tube from a kitchen roll, or a sheet of chart paper rolled into a tube. Your ear alone also works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a notebook and a pencil",

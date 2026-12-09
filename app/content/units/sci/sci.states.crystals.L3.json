@@ -701,7 +701,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "two small paper labels and a pencil",
@@ -941,7 +942,8 @@
     },
     {
      "item": "a mortar and pestle, or a steel tumbler and spoon, to crush a phitkari lump",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-alum"
     }
    ],
    "safety": "A grown-up handles the hot water. Phitkari is not food: do not eat it, and wash your hands after touching it.",
@@ -1510,7 +1512,10 @@
     "the biggest salt crystal from your slow glass, as a seed crystal",
     "a small clear glass",
     "paper and a pin, to make a lid with a few holes",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    }
    ],
    "general": [
     "Use a seed crystal. Put one good small cube into fresh saturated salt water, so new salt joins it instead of starting new crystals.",

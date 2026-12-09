@@ -1223,7 +1223,8 @@
     },
     {
      "item": "poster colour or thick paint on a plate, or an ink pad",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paint"
     },
     {
      "item": "plain paper or an old card",
@@ -1795,7 +1796,8 @@
     },
     {
      "item": "a magnifying glass, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "safety": "Look at insects and spiders without touching them. Wash hands after touching plants, soil or shells.",

@@ -278,7 +278,8 @@
     },
     {
      "item": "6 ordinary rubber bands, or a balloon cut open and laid flat",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-balloons--a-packet"
     },
     {
      "item": "a cotton hanky or a piece of old cotton cloth, as big as the board",
@@ -645,7 +646,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "schedule": [
@@ -1108,7 +1110,10 @@
    "materials": [
     "a piece of stiff card from a carton, about 30 cm long",
     "an empty matchbox with 2 coins inside",
-    "a plastic sheet or bag, foil, newspaper, butter paper and an unlit candle",
+    {
+     "item": "a plastic sheet or bag, foil, newspaper, butter paper and an unlit candle",
+     "buy": "b-butter-paper-or-tracing-pape"
+    },
     "sticky tape and a ruler"
    ],
    "general": [

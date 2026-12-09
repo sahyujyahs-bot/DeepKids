@@ -3002,7 +3002,8 @@
    "materials": [
     {
      "item": "a big sheet of chart paper, or four A4 sheets taped together",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "colour pencils or crayons, and a notebook",
@@ -3010,7 +3011,8 @@
     },
     {
      "item": "a magnifying glass, and binoculars if you have them",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "safety": "Watch animals from a distance. Go outdoors with a grown-up. Don't feed wild animals or touch dead ones.",

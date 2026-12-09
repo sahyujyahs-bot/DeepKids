@@ -1169,7 +1169,8 @@
    "materials": [
     {
      "item": "a measuring tape or a string 10 metres long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "paper tape or chalk to mark the two ends",
@@ -1270,7 +1271,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a pencil",
@@ -1501,12 +1503,21 @@
     "Try at least three ways, and write what changed each time."
    ],
    "materials": [
-    "a fridge magnet or a small magnet, and a second one if you have it",
-    "a steel paper clip",
+    {
+     "item": "a fridge magnet or a small magnet, and a second one if you have it",
+     "buy": "b-magnet"
+    },
+    {
+     "item": "a steel paper clip",
+     "buy": "b-clips"
+    },
     "about 30 centimetres of sewing thread",
     "sticky tape",
     "a hardback book, and two more books to build a stack",
-    "a ruler"
+    {
+     "item": "a ruler",
+     "buy": "b-ruler"
+    }
    ],
    "setup": [
     {
@@ -2767,7 +2778,8 @@
    "materials": [
     {
      "item": "a plastic comb, or a plastic ruler or pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-comb"
     },
     {
      "item": "dry hair (your own), or a dry woollen or nylon cloth",
@@ -2779,11 +2791,13 @@
     },
     {
      "item": "a fridge magnet with a strong grip, or any small magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     },
     {
      "item": "steel paper clips (check that the magnet holds one)",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-clips"
     },
     {
      "item": "a ruler about 30 cm long",
@@ -2961,7 +2975,8 @@
    "materials": [
     {
      "item": "a wide rubber band or a hair elastic about 10 cm long, not worn out",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bands"
     },
     {
      "item": "a cupboard handle or a hook to hang the band from",

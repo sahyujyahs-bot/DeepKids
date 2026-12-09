@@ -917,7 +917,8 @@
    "materials": [
     {
      "item": "a small ball that rolls well, such as a rubber ball or a tennis ball",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ball"
     },
     {
      "item": "a hardback book for a ramp and 3 or 4 other books to lift one end by about the height of a hand",
@@ -1119,7 +1120,8 @@
    "materials": [
     {
      "item": "a red, a yellow or orange, and a green sheet of paper, or white paper and crayons",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-paper"
     },
     {
      "item": "a clear floor space about 4 steps long",
@@ -1275,7 +1277,8 @@
     },
     {
      "item": "2 or 3 toy cars or small boxes as vehicles",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cars"
     },
     {
      "item": "a pencil, to be a pretend lamp",
@@ -1360,7 +1363,8 @@
     },
     {
      "item": "a lemon, a small rubber ball or a marble. Use a marble only if there is no child under 5 in the home",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ball"
     },
     {
      "item": "a katori, a cup or a roll of paper tape for the seat",
@@ -1649,7 +1653,10 @@
    ],
    "materials": [
     "paper tape or chalk for the road and stripes",
-    "2 or 3 toy cars and a book for a ramp",
+    {
+     "item": "2 or 3 toy cars and a book for a ramp",
+     "buy": "b-cars"
+    },
     "a small toy, a clothes peg or a paper person to cross the road",
     "paper, crayons and a rolled-up towel or sock for a speed breaker",
     "a steel spoon and a katori for a sound signal"

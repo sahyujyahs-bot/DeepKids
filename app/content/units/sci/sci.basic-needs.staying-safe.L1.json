@@ -944,7 +944,8 @@
    "materials": [
     {
      "item": "3 clear plastic tumblers of the same size",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-tumblers"
     },
     {
      "item": "drinking water, enough to fill each tumbler about three-quarters",
@@ -1230,7 +1231,8 @@
     },
     {
      "item": "crayons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-crayons"
     }
    ],
    "schedule": [
@@ -1624,8 +1626,14 @@
     "Use plastic bottles and paper, and no glass."
    ],
    "materials": [
-    "a shoebox or a small cardboard carton, laid on its side so it looks like a shelf",
-    "2 small plastic bottles with lids on, one full of water and one empty",
+    {
+     "item": "a shoebox or a small cardboard carton, laid on its side so it looks like a shelf",
+     "buy": "b-box"
+    },
+    {
+     "item": "2 small plastic bottles with lids on, one full of water and one empty",
+     "buy": "b-bottles"
+    },
     "tape and a few small books or paper pads",
     "a pencil and paper",
     "a clear table or the floor"

@@ -760,7 +760,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a sketch pen, or three small bits of sticking tape, to mark the blades",
@@ -1562,7 +1563,10 @@
     "half a cup of sticky wet soil from a plant pot (or a stiff dough of half a cup of old atta and water)",
     "a little dry grass, coconut fibre, or cotton thread cut into short bits",
     "a bowl of water",
-    "three marbles or three large chana",
+    {
+     "item": "three marbles or three large chana",
+     "buy": "b-marbles--a-few"
+    },
     "something to lean the cardboard against, such as a wall or a pile of books"
    ],
    "general": [

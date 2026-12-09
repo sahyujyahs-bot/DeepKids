@@ -269,7 +269,8 @@
    "materials": [
     {
      "item": "a small flat mirror, such as a hand mirror or the mirror from a make-up compact",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a picture of a butterfly with her wings spread flat, from a book, or drawn by a grown-up with both sides the same",
@@ -578,7 +579,8 @@
     },
     {
      "item": "a small hand mirror, to check at the end",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     }
    ],
    "schedule": [

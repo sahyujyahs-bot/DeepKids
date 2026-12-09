@@ -1030,7 +1030,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "schedule": [
@@ -1194,7 +1195,8 @@
     },
     {
      "item": "saucers or steel lids, each with a pad of wet cotton wool or folded tissue",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a cardboard box or a large steel vessel to turn upside down over the dark set",
@@ -1617,7 +1619,8 @@
     },
     {
      "item": "a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "colour pencils or sketch pens in six colours",
@@ -1795,7 +1798,8 @@
     },
     {
      "item": "chart paper, or two sheets of paper taped together",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "colour pencils",
@@ -1901,9 +1905,15 @@
     "A label for leftovers, such as 'protists', must look different from a real branch."
    ],
    "materials": [
-    "a sheet of chart paper, or two sheets of paper taped together",
+    {
+     "item": "a sheet of chart paper, or two sheets of paper taped together",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "a pencil and an eraser",
-    "small slips of paper and sticky tape, or sticky notes",
+    {
+     "item": "small slips of paper and sticky tape, or sticky notes",
+     "buy": "b-sticky-notes"
+    },
     "thread or wool, if you have it",
     "colour pencils"
    ],
@@ -1983,7 +1993,10 @@
     "The rule is written on the poster in one sentence."
    ],
    "materials": [
-    "a sheet of chart paper",
+    {
+     "item": "a sheet of chart paper",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "a pencil, a ruler and colour pencils",
     "the paper strip from the Weight of Life, if you made it"
    ],

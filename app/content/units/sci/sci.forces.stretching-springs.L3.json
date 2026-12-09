@@ -3178,8 +3178,14 @@
     "Never aim at people, animals or windows."
    ],
    "materials": [
-    "8 to 10 ice-cream sticks",
-    "4 or 5 rubber bands",
+    {
+     "item": "8 to 10 ice-cream sticks",
+     "buy": "b-sticks"
+    },
+    {
+     "item": "4 or 5 rubber bands",
+     "buy": "b-bands"
+    },
     "a plastic spoon or bottle cap",
     "tape",
     "paper balls",
@@ -3274,7 +3280,10 @@
    ],
    "materials": [
     "a small doll or soft toy",
-    "15 to 20 rubber bands of the same size",
+    {
+     "item": "15 to 20 rubber bands of the same size",
+     "buy": "b-bands"
+    },
     "a table",
     "a ruler or measuring tape",
     "a pencil and paper"

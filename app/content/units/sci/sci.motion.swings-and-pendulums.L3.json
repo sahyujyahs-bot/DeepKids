@@ -713,7 +713,8 @@
     },
     {
      "item": "a measuring tape or a second ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a pencil and the results table on paper",
@@ -928,7 +929,8 @@
     },
     {
      "item": "a measuring tape or a second ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a pencil and the results table on paper",
@@ -1045,7 +1047,8 @@
     },
     {
      "item": "a measuring tape or a second ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a pencil and the results table on paper",
@@ -1053,7 +1056,8 @@
     },
     {
      "item": "a postcard or a piece of thin card about the size of your hand",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a shoebox or a stack of books to stand under the pendulum",
@@ -1595,7 +1599,8 @@
     },
     {
      "item": "a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a piece of stiff cardboard as long as the broom",

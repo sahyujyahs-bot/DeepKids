@@ -1934,7 +1934,8 @@
     },
     {
      "item": "a clean muslin cloth or a tea strainer",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-muslin"
     },
     {
      "item": "a measuring cup with millilitres",
@@ -2062,7 +2063,10 @@
     "food labels or packets from the kitchen, such as roasted chana, jaggery, sesame, puffed rice, dried coconut, dates, banana chips or a biscuit packet",
     "paper and a pencil",
     "a calculator or a phone",
-    "a kitchen scale, if you have one"
+    {
+     "item": "a kitchen scale, if you have one",
+     "buy": "b-scale"
+    }
    ],
    "setup": [
     {

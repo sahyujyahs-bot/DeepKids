@@ -1207,7 +1207,10 @@
    "materials": [
     "your family drawing",
     "old cardboard from a box",
-    "paper",
+    {
+     "item": "paper",
+     "buy": "b-chart-paper-or-card--a-few-s"
+    },
     "tape or glue",
     "child-safe scissors",
     "a small box or a lump of atta dough, if you want to try them"

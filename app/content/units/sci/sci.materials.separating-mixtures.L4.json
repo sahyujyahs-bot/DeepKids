@@ -1559,7 +1559,8 @@
    "materials": [
     {
      "item": "2 clear plastic tumblers, each holding about 250 millilitres",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-tumblers"
     },
     {
      "item": "2 level tablespoons of fine soil from a plant pot, with stones and twigs picked out",
@@ -1575,7 +1576,8 @@
     },
     {
      "item": "a coffee filter paper, or a double layer of white kitchen tissue",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-filter-paper"
     },
     {
      "item": "a steel bowl to catch the poured-off water",
@@ -1583,7 +1585,8 @@
     },
     {
      "item": "a steel tea strainer or a plastic funnel to hold the filter over a tumbler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tumblers"
     },
     {
      "item": "a clean cotton handkerchief or cloth",
@@ -1599,7 +1602,8 @@
     },
     {
      "item": "a hand magnifying glass, or a phone camera that can zoom",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "safety": "Do not taste the muddy water, the filtered water or the crust. Soil carries germs, and filtering does not remove all of them. Wash your hands afterwards and put the leftover mud in the dustbin or on bare ground outside. It is salty, so keep it away from plants, and keep it out of the kitchen sink where it blocks the pipe.",
@@ -1751,11 +1755,13 @@
     },
     {
      "item": "a black washable water-based sketch pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pens"
     },
     {
      "item": "a green or brown water-based sketch pen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pens"
     },
     {
      "item": "a black ballpoint pen, and a permanent marker if you have one",
@@ -1877,7 +1883,8 @@
    "materials": [
     {
      "item": "clear plastic tumblers, each holding about 250 millilitres",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-tumblers"
     },
     {
      "item": "water, about 200 millilitres for each tumbler",
@@ -2013,7 +2020,8 @@
     },
     {
      "item": "clear plastic tumblers",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-tumblers"
     },
     {
      "item": "a clean cloth or a coffee filter",
@@ -2033,7 +2041,8 @@
     },
     {
      "item": "a hand magnifying glass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a pencil and paper",
@@ -2124,11 +2133,13 @@
     },
     {
      "item": "10 steel pins or paper clips",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-clips"
     },
     {
      "item": "a magnet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     },
     {
      "item": "a small plastic bag",
@@ -2325,7 +2336,8 @@
    "materials": [
     {
      "item": "clear plastic tumblers",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-tumblers"
     },
     {
      "item": "cold tap water, about 200 millilitres",
@@ -2337,11 +2349,13 @@
     },
     {
      "item": "food colour or ink, 2 drops",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "a spoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spoons"
     },
     {
      "item": "a clock or phone timer",
@@ -2536,7 +2550,8 @@
     },
     {
      "item": "a hand magnifying glass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a sunny windowsill or terrace corner, and a shady spot in the same room",
@@ -2909,8 +2924,14 @@
     "muddy water made with 2 tablespoons of soil in a litre of water",
     "a clean cotton cloth, a coffee filter paper and cotton wool",
     "washed sand, small clean pebbles and a tea strainer",
-    "a clear plastic bottle with the bottom cut off by an adult, and a rubber band",
-    "a tall clear tumbler and a sheet of paper with a black cross drawn on it",
+    {
+     "item": "a clear plastic bottle with the bottom cut off by an adult, and a rubber band",
+     "buy": "b-tumblers"
+    },
+    {
+     "item": "a tall clear tumbler and a sheet of paper with a black cross drawn on it",
+     "buy": "b-tumblers"
+    },
     "a clock or phone timer and a pencil"
    ],
    "setup": [

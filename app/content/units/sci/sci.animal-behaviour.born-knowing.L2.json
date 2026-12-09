@@ -443,7 +443,8 @@
     },
     {
      "item": "a magnifying glass, or a phone camera zoomed in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a notebook and pencil",

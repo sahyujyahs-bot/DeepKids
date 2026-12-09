@@ -2242,7 +2242,8 @@
    "materials": [
     {
      "item": "a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a helper",
@@ -2386,7 +2387,8 @@
     },
     {
      "item": "a pencil, and a ruler or a measuring tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a staircase, or one sturdy step",
@@ -3184,11 +3186,13 @@
     },
     {
      "item": "small sticky notes or bits of tape, and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a measuring tape, or a 30 centimetre ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a phone metronome app, or a song with a strong steady beat",

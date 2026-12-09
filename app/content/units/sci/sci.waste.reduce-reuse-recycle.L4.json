@@ -985,7 +985,8 @@
     },
     {
      "item": "two pieces of thin cotton cloth, each 25 centimetres square, from an old handkerchief or dupatta",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cloth"
     },
     {
      "item": "a flat steel plate or tray",
@@ -1341,7 +1342,8 @@
     },
     {
      "item": "a glue stick or a spoonful of atta paste",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glue"
     },
     {
      "item": "a pencil or thin stick",
@@ -1636,7 +1638,10 @@
     "old newspaper or used paper",
     "old cotton cloth, such as a dupatta or a worn shirt",
     "string, tape or glue",
-    "a 1 kilogram packet of rice or dal",
+    {
+     "item": "a 1 kilogram packet of rice or dal",
+     "buy": "b-dal"
+    },
     "scissors, used by a grown-up"
    ],
    "setup": [

@@ -1030,11 +1030,13 @@
    "materials": [
     {
      "item": "a clear plastic bottle of 1 litre with straight sides (a water or soft drink bottle), cap off",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bottle"
     },
     {
      "item": "a sewing pin, a thin nail about 1 millimetre thick, and a cork or a rubber to push the pin's head into",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-pins"
     },
     {
      "item": "a steel tumbler to stand the bottle on, upside down",
@@ -1307,7 +1309,8 @@
     },
     {
      "item": "a ruler, a tailor's tape or a steel tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper and a pencil",
@@ -1402,7 +1405,8 @@
     },
     {
      "item": "a tumbler and a measuring jug or a 5 millilitre spoon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jug"
     },
     {
      "item": "a packet of rice, sugar or atta that shows its mass on the label",
@@ -1741,7 +1745,8 @@
     },
     {
      "item": "a thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "a towel",
@@ -2114,7 +2119,10 @@
    "materials": [
     "a small plastic cup that holds 150 to 250 millilitres, such as a curd cup",
     "a bucket or large steel vessel at least 15 centimetres deep, filled with water",
-    "a sewing pin and a thin nail",
+    {
+     "item": "a sewing pin and a thin nail",
+     "buy": "b-pins"
+    },
     "a ball of plasticine",
     "a phone stopwatch",
     "sticky tape, a pencil and paper"

@@ -1344,7 +1344,8 @@
     },
     {
      "item": "a kitchen scale (an extra, if you have one)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "soap, water and a towel",
@@ -1977,11 +1978,13 @@
    "materials": [
     {
      "item": "rubber gloves or garden gloves, 1 pair for each person",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-gloves"
     },
     {
      "item": "kitchen tongs or a litter picker",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tongs"
     },
     {
      "item": "a strong cloth bag or a bucket for dry waste",
@@ -2081,7 +2084,8 @@
     },
     {
      "item": "sharp scissors, for the grown-up",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scissors"
     },
     {
      "item": "a ruler",
@@ -2198,7 +2202,8 @@
    "materials": [
     {
      "item": "2 clear plastic jars or containers with wide mouths, about 500 millilitres each",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jars"
     },
     {
      "item": "12 small pieces of vegetable or fruit peel, each about the size of a thumb (banana, potato, carrot, cucumber or apple)",
@@ -2218,7 +2223,8 @@
     },
     {
      "item": "a marker and masking tape for labels",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a ruler",
@@ -2367,7 +2373,8 @@
     },
     {
      "item": "a cloth bag, a steel bottle or a steel tiffin from home",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-bag"
     },
     {
      "item": "ruled paper for a table",
@@ -2516,7 +2523,10 @@
    "materials": [
     "three buckets, boxes or baskets, one with a lid",
     "old newspaper, a cloth bag and a plate to cover a bucket",
-    "coloured paper, marker pens and tape",
+    {
+     "item": "coloured paper, marker pens and tape",
+     "buy": "b-tape"
+    },
     "a timer on a phone",
     "paper and a pencil"
    ],

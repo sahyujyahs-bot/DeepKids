@@ -1776,7 +1776,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a towel, a pen and the results table",
@@ -2813,7 +2814,8 @@
     },
     {
      "item": "water, with 1 or 2 drops of blue food colour if you like",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     }
    ],
    "schedule": [
@@ -2904,7 +2906,8 @@
    "materials": [
     {
      "item": "a sheet of old newspaper or chart paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "sticky tape",
@@ -3330,7 +3333,10 @@
     "sticky tape",
     "string or thread",
     "scissors, used by a grown-up",
-    "a measuring tape or a string and ruler"
+    {
+     "item": "a measuring tape or a string and ruler",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    }
    ],
    "general": [
     "Make overlapping plates, like roof tiles or a woodlouse's back. As the arm grows, the plates slide apart but still overlap.",
@@ -3439,7 +3445,10 @@
     "sticky tape",
     "rubber bands",
     "an old sock",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a plate and a few drops of water"
    ],
    "general": [

@@ -1244,7 +1244,8 @@
     },
     {
      "item": "tape or paper slips to mark 0.5, 1, 2 and 4 metres",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-a-measuring-tape-of-3-metres"
     },
     {
      "item": "a pencil and the results table",
@@ -1523,7 +1524,8 @@
    "materials": [
     {
      "item": "chart paper or thin card cut into a strip at least 36 centimetres long and 6 centimetres wide, or two A4 sheets taped end to end",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "a ruler and a pencil",
@@ -1920,7 +1922,8 @@
    "materials": [
     {
      "item": "3 sheets of chart paper or thin card, each at least 30 centimetres on each side (A4 is too small for the 20 centimetre mouth)",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "cello tape, a pair of scissors and a ruler",

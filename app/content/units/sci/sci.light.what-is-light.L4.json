@@ -1132,7 +1132,8 @@
     },
     {
      "item": "a pencil and some modelling clay or sticky tape to hold the card upright",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a room that can be made very dark, such as one with curtains closed in the evening",
@@ -1320,7 +1321,8 @@
     },
     {
      "item": "5 squares of paper, each 10 centimetres by 10 centimetres: 1 black, 1 dark blue, 1 yellow and 2 white",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-chartpaper"
     },
     {
      "item": "a piece of thick cardboard, such as a cut-open carton or a wooden board, to carry the papers (not a steel tray, which heats up and muddles the test)",
@@ -1480,7 +1482,8 @@
     },
     {
      "item": "a small mirror, such as a pocket mirror or a hand mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a TV or other device that obeys the remote",
@@ -1628,7 +1631,8 @@
     },
     {
      "item": "a solar calculator, solar garden lamp or similar, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-solarcalc"
     }
    ],
    "schedule": [
@@ -1846,7 +1850,8 @@
     },
     {
      "item": "a thin pinch of cotton wool, pulled into a long wisp",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a long piece of thread, about 40 centimetres",
@@ -2051,7 +2056,8 @@
     },
     {
      "item": "a few drops of cooking oil and a piece of cotton wool or tissue",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "a phone with a torch",
@@ -2059,7 +2065,8 @@
     },
     {
      "item": "2 identical small LED key-ring torches",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-torch"
     },
     {
      "item": "a long table or a long board, at least 1 metre, and a tape measure",
@@ -2067,7 +2074,8 @@
     },
     {
      "item": "modelling clay or a stack of books, to hold the paper upright",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     }
    ],
    "safety": "Never shine a torch into anyone's eyes. Keep the cooking oil away from the torches and wipe your hands afterwards. Do not open the key-ring torches: their small button batteries are dangerous if swallowed, so keep them from little children. If anyone has a nut allergy, use coconut or sunflower oil, not groundnut oil.",

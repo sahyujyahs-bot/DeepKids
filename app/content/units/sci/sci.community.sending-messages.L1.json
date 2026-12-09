@@ -1000,7 +1000,8 @@
    "materials": [
     {
      "item": "plain paper, 8 sheets",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-paper"
     },
     {
      "item": "2 pencils and a rubber",
@@ -1173,7 +1174,8 @@
     },
     {
      "item": "paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     }
    ],
    "schedule": [
@@ -1271,11 +1273,13 @@
     },
     {
      "item": "a sheet of plain paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "pencils and crayons",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     }
    ],
    "schedule": [
@@ -1348,7 +1352,8 @@
    "materials": [
     {
      "item": "paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     }
    ],
    "schedule": [
@@ -1427,7 +1432,8 @@
    "materials": [
     {
      "item": "a postcard or an inland letter, from a post office",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcard"
     },
     {
      "item": "a stamp, if the card needs one",
@@ -1609,7 +1615,10 @@
     "Keep every way quiet and safe. Do not point a torch at anyone's eyes."
    ],
    "materials": [
-    "2 paper or plastic cups and about 5 metres of cotton thread",
+    {
+     "item": "2 paper or plastic cups and about 5 metres of cotton thread",
+     "buy": "b-thread"
+    },
     "a small torch that runs on batteries",
     "a coloured cloth or a paper flag on a stick",
     "paper and a pencil",

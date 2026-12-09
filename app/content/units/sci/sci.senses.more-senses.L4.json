@@ -1105,7 +1105,8 @@
     },
     {
      "item": "six lines of print with eight words each, marked with a pencil or sticky notes and numbered 1 to 6",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "six small slips of paper numbered 1 to 6, folded, in a bowl",
@@ -1513,7 +1514,8 @@
    "materials": [
     {
      "item": "a digital kitchen scale that reads in grams",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "a steady table or counter about as high as your child's hip, next to a wall",
@@ -1856,7 +1858,8 @@
     },
     {
      "item": "a thermometer that reads between 30 and 45 degrees: a kitchen thermometer, or a digital fever thermometer from a medical shop (about Rs 100 to 200)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     },
     {
      "item": "a table fan, or a breezy window",

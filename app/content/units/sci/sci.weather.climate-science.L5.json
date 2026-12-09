@@ -1540,7 +1540,8 @@
     },
     {
      "item": "a digital kitchen thermometer with a plastic probe, never glass",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-therm"
     },
     {
      "item": "a clock or phone timer",
@@ -1652,7 +1653,8 @@
     },
     {
      "item": "1 sheet of black paper and 1 sheet of white paper, cut to cover each plate",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-paper"
     },
     {
      "item": "2 ice cubes of the same size, from the same tray",
@@ -1741,7 +1743,8 @@
    "materials": [
     {
      "item": "a tall clear plastic glass or jar, about 7 to 8 centimetres wide",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jar"
     },
     {
      "item": "about 2 cups of rice",
@@ -2000,7 +2003,8 @@
    "materials": [
     {
      "item": "a digital kitchen thermometer with a plastic probe (or a plastic room thermometer)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-therm"
     },
     {
      "item": "a shaded spot outside, such as a shaded balcony or a window ledge on the shady side",
@@ -2165,9 +2169,15 @@
    ],
    "materials": [
     "2 shoeboxes or cartons of the same size, with lids",
-    "white paper, black paper and aluminium foil",
+    {
+     "item": "white paper, black paper and aluminium foil",
+     "buy": "b-foil"
+    },
     "a small piece of cloth and a little water",
-    "a digital kitchen thermometer with a plastic probe",
+    {
+     "item": "a digital kitchen thermometer with a plastic probe",
+     "buy": "b-therm"
+    },
     "scissors and a pencil (a grown-up pokes the hole)",
     "tape, and paper to record the readings",
     "a sunny sill or balcony for 20 minutes"

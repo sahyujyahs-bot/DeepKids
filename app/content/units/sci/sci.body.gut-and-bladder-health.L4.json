@@ -1003,11 +1003,13 @@
    "materials": [
     {
      "item": "a measuring cup marked in millilitres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-measuring-cup"
     },
     {
      "item": "small cups, steel or plastic",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-cups"
     },
     {
      "item": "a tea strainer",
@@ -1019,11 +1021,13 @@
     },
     {
      "item": "1 tablespoon of puffed rice (murmura)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-murmura"
     },
     {
      "item": "1 tablespoon of rolled oats or the bran sifted from whole wheat atta",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-oats"
     },
     {
      "item": "1 level teaspoon of isabgol or sabja seeds",
@@ -1192,11 +1196,13 @@
     },
     {
      "item": "2 teaspoons of cocoa powder or ground filter coffee",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cocoa"
     },
     {
      "item": "a bar of soap",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-soap"
     },
     {
      "item": "a jug of water or a tap",
@@ -1418,7 +1424,8 @@
     },
     {
      "item": "coloured pencils",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a ruler",
@@ -1572,7 +1579,8 @@
    "materials": [
     {
      "item": "1 ORS packet",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ors"
     },
     {
      "item": "clean drinking water",
@@ -1580,7 +1588,8 @@
     },
     {
      "item": "a clean measuring cup or a marked bottle",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-measuring-cup"
     },
     {
      "item": "a clean spoon",
@@ -1764,7 +1773,8 @@
    "materials": [
     {
      "item": "a balloon",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons"
     },
     {
      "item": "a clean tissue",
@@ -1859,7 +1869,8 @@
     },
     {
      "item": "a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pencils"
     },
     {
      "item": "a tumbler to count with",
@@ -1968,11 +1979,20 @@
    "materials": [
     "a plastic bottle of 1 or 2 litres, an empty one",
     "a jug or a steel mug and a bucket or basin",
-    "a bar of soap and a small dish",
+    {
+     "item": "a bar of soap and a small dish",
+     "buy": "b-soap"
+    },
     "string about 1 metre long",
-    "cocoa powder or ground coffee and a little oil, for the brown hands",
+    {
+     "item": "cocoa powder or ground coffee and a little oil, for the brown hands",
+     "buy": "b-cocoa"
+    },
     "white tissues",
-    "a measuring jug marked in millilitres or a 1 litre bottle"
+    {
+     "item": "a measuring jug marked in millilitres or a 1 litre bottle",
+     "buy": "b-measuring-cup"
+    }
    ],
    "setup": [
     {

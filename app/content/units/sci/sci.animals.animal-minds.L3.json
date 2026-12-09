@@ -944,7 +944,8 @@
     },
     {
      "item": "small stones, each about the size of a marble, washed. Glass marbles work too.",
-     "qty": 40
+     "qty": 40,
+     "buy": "b-marbles--a-few"
     },
     {
      "item": "20 small pieces of thermocol, each about the size of a marble. Break them off the packing from any box.",
@@ -1839,7 +1840,8 @@
    "materials": [
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a small round sticker or a dot of washable paint",
@@ -2099,7 +2101,10 @@
     "a tall plastic bottle with the top cut off by a grown-up",
     "a tiny paper bucket made from the bottom of a paper cup, with a handle of thin card taped on so it stands straight up",
     "a sweet",
-    "one pipe cleaner, or a strip of kitchen foil about 30 cm long, rolled tight"
+    {
+     "item": "one pipe cleaner, or a strip of kitchen foil about 30 cm long, rolled tight",
+     "buy": "b-pipe"
+    }
    ],
    "general": [
     "Bend the end of the pipe cleaner into a small hook, and catch the bucket's handle.",

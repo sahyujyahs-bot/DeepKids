@@ -999,7 +999,8 @@
     },
     {
      "item": "strong tape, such as brown parcel tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "paper and a pencil for the drawings",
@@ -1332,11 +1333,13 @@
     },
     {
      "item": "a phone torch or a small torch",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a stack of books to hold the torch at the right height",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-torch"
     },
     {
      "item": "a room that can be made dark, with the curtains drawn",
@@ -1686,7 +1689,8 @@
    "materials": [
     {
      "item": "a football or a ball about 22 centimetres across, or a steel plate that size",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-football"
     },
     {
      "item": "two mustard seeds, two poppy seeds (khus khus) or pinheads, and a marble, to stand for five planets",

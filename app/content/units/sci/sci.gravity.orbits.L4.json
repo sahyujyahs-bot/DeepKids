@@ -919,7 +919,8 @@
     },
     {
      "item": "a tape measure or a second ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "small paper slips to mark where the coins land",
@@ -1039,7 +1040,8 @@
    "materials": [
     {
      "item": "a rubber band or a loop of thin elastic",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-elastic"
     },
     {
      "item": "a small cloth bag or a sock with 8 coins",
@@ -1315,11 +1317,13 @@
    "materials": [
     {
      "item": "a piece of thick cardboard",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pins"
     },
     {
      "item": "2 drawing pins",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-pins"
     },
     {
      "item": "a loop of thread about 20 centimetres around",
@@ -1410,11 +1414,13 @@
    "materials": [
     {
      "item": "2 tablespoons of moong or chana",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-seeds"
     },
     {
      "item": "2 clear plastic cups",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-cups"
     },
     {
      "item": "paper towel or tissue",
@@ -1567,7 +1573,10 @@
     "a coin",
     "a table with a straight edge",
     "a ring of tape or a steel bowl for the target",
-    "a tape measure"
+    {
+     "item": "a tape measure",
+     "buy": "b-tape"
+    }
    ],
    "setup": [
     {

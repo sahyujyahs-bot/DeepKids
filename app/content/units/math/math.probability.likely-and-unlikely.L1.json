@@ -1192,7 +1192,8 @@
    "materials": [
     {
      "item": "a dice",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dice"
     },
     {
      "item": "paper and a pencil",

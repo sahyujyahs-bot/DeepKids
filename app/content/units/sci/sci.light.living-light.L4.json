@@ -2422,7 +2422,8 @@
    "materials": [
     {
      "item": "food colouring, 5 drops, or a strong tea decoction",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-foodcolour"
     },
     {
      "item": "half a cup of water for the coloured signal water",
@@ -2794,7 +2795,10 @@
    ],
    "materials": [
     "two torches, or phone torches",
-    "red, green or blue cellophane, if you have it",
+    {
+     "item": "red, green or blue cellophane, if you have it",
+     "buy": "b-cellophane"
+    },
     "paper and a pencil",
     "a watch or phone with a second hand",
     "a dim room"

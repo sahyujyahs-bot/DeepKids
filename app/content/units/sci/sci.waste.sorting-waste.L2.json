@@ -1091,7 +1091,10 @@
     "Each label must show at least one tricky thing, like a dry leaf or a rinsed packet."
    ],
    "materials": [
-    "two sheets of paper or card",
+    {
+     "item": "two sheets of paper or card",
+     "buy": "b-chart-waste"
+    },
     "crayons or sketch pens",
     "old magazines or newspaper pictures",
     "glue and sticky tape"

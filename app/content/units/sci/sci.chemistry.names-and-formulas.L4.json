@@ -1067,7 +1067,8 @@
     },
     {
      "item": "baking soda (cooking soda), 2 level teaspoons. Do not use baking powder, which is a mixture",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "a small steel or aluminium pan, old and completely dry. Do not use a non-stick pan",
@@ -1230,7 +1231,8 @@
    "materials": [
     {
      "item": "a tumbler of water, and the jars or packets of salt, sugar and baking soda from your kitchen",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-baking-soda"
     },
     {
      "item": "a sheet of paper and a pencil",

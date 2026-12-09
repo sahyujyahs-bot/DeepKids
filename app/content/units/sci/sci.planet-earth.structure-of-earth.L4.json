@@ -1359,7 +1359,8 @@
    "materials": [
     {
      "item": "4 identical plastic tubs or jars with lids, such as 500 millilitre containers",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-tubs"
     },
     {
      "item": "water to fill one tub",
@@ -1387,7 +1388,8 @@
     },
     {
      "item": "a kitchen scale (optional, for a number check)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-scale"
     },
     {
      "item": "a second person to fill the tubs in secret",
@@ -1498,7 +1500,8 @@
     },
     {
      "item": "a skipping rope or a long strip of cloth, about 2 to 3 metres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-rope"
     },
     {
      "item": "a chair or table leg to tie one end to",
@@ -1674,7 +1677,8 @@
     },
     {
      "item": "a ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     },
     {
      "item": "a pencil with a sharp point and 3 coloured pencils",
@@ -1752,11 +1756,13 @@
    "materials": [
     {
      "item": "a fine permanent marker or a dot of nail polish, to mark one nail",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     },
     {
      "item": "a ruler with millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-marker"
     },
     {
      "item": "a magnifying glass (optional)",

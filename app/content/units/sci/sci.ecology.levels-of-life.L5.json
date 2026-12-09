@@ -966,7 +966,8 @@
     },
     {
      "item": "a notebook, and squared paper for the graph",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph-paper"
     },
     {
      "item": "pencils of two colours",
@@ -1685,7 +1686,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a small tumbler to pour from",
@@ -2055,7 +2057,8 @@
     },
     {
      "item": "a marker pen or a strip of paper tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     }
    ],
    "safety": "A glass jar can break if it falls, so keep it on a low, steady shelf. Wash your hands after touching soil.",

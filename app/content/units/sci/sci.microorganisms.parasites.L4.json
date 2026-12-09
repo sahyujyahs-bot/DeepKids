@@ -1035,7 +1035,8 @@
     },
     {
      "item": "a few drops of food colour or washable blue ink, or half a cup of strong leftover tea, and a sheet of white paper to hold behind the glass",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-food-colour"
     },
     {
      "item": "a small plate to hold the six piles of seeds",
@@ -1484,7 +1485,8 @@
     },
     {
      "item": "a thin pencil or a flat ice-cream stick",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a ruler and a pen",
@@ -2005,7 +2007,8 @@
    "materials": [
     {
      "item": "3 sheets of plain A4 paper, folded to make a small book, or chart paper",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-chart-paper-or-card--a-few-s"
     },
     {
      "item": "pencils, coloured pens and a ruler",
@@ -2089,7 +2092,10 @@
     "a steel tea strainer",
     "string or rubber bands",
     "a bowl or pot to pour into, and a jug",
-    "10 mustard seeds and 10 khus khus seeds for each test",
+    {
+     "item": "10 mustard seeds and 10 khus khus seeds for each test",
+     "buy": "b-seeds"
+    },
     "a steel plate to pour the water on and count the seeds",
     "a clock"
    ],

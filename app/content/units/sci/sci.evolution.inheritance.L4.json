@@ -1017,11 +1017,13 @@
     },
     {
      "item": "a ruler with millimetre marks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "squared paper or a squared notebook page, for the tally",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-squared"
     },
     {
      "item": "a pencil",
@@ -1165,7 +1167,8 @@
     },
     {
      "item": "squared paper and a pencil",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-squared"
     },
     {
      "item": "the six-coin tally from the Thirty Beans Test, if you did it",
@@ -1265,11 +1268,13 @@
     },
     {
      "item": "clear sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a magnifying glass, or a phone camera zoom",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     }
    ],
    "schedule": [
@@ -1431,7 +1436,8 @@
     },
     {
      "item": "a ruler with millimetre marks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a plate",
@@ -1512,7 +1518,8 @@
    "materials": [
     {
      "item": "coloured pencils or pens in five colours",
-     "qty": 5
+     "qty": 5,
+     "buy": "b-pencils"
     },
     {
      "item": "paper",
@@ -1595,7 +1602,8 @@
    "materials": [
     {
      "item": "whole green moong seeds, 20 of them (methi seeds also work)",
-     "qty": 20
+     "qty": 20,
+     "buy": "b-moong"
     },
     {
      "item": "two shallow plates or lids",
@@ -1611,7 +1619,8 @@
     },
     {
      "item": "a ruler with millimetre marks",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-ruler"
     },
     {
      "item": "a sheet of paper for the record",
@@ -1721,11 +1730,13 @@
    "materials": [
     {
      "item": "squared paper, a 6 by 6 grid",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-squared"
     },
     {
      "item": "three coloured pencils: red, green and blue",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-pencils"
     },
     {
      "item": "a pencil and an eraser",

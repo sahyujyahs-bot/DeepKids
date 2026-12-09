@@ -1650,7 +1650,10 @@
     "small boxes, books or blocks",
     "paper, sticky tape and scissors",
     "a handful of dried beans or paper crabs",
-    "a toy car or a small box"
+    {
+     "item": "a toy car or a small box",
+     "buy": "b-a-small-toy-car-with-free-ro"
+    }
    ],
    "general": [
     "A tunnel under the road, with low walls that guide the crabs to it.",

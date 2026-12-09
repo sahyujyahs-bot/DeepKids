@@ -1156,7 +1156,8 @@
     },
     {
      "item": "a wall with a clear floor beside it, and 3 sticky notes or small pieces of masking tape (pencil marks may not rub off a painted wall)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     },
     {
      "item": "a flat book or tray for marking the top of the head",

@@ -2158,7 +2158,8 @@
    "materials": [
     {
      "item": "plain paper, a sharp pencil and a ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a strip of paper about 2 centimetres wide and 10 centimetres long",
@@ -2666,7 +2667,10 @@
     "a sheet of plain paper",
     "a bottle or a rolling pin to wrap the paper round",
     "tape",
-    "a ruler",
+    {
+     "item": "a ruler",
+     "buy": "b-a-30-centimetre-ruler-with-m"
+    },
     "a pencil and a red pen"
    ],
    "general": [
@@ -2746,7 +2750,10 @@
     "Nobody may hold the stem or pour water on the flower."
    ],
    "materials": [
-    "kitchen roll or tissue paper",
+    {
+     "item": "kitchen roll or tissue paper",
+     "buy": "b-a-roll-of-kitchen-tissue"
+    },
     "plain paper",
     "2 drinking straws, paper or plastic",
     "thread and tape",

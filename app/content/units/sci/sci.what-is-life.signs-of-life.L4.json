@@ -1111,7 +1111,8 @@
    "materials": [
     {
      "item": "whole seeds of one kind, such as whole green moong (the quickest and most reliable) or methi, from 3 or 4 packets or jars of different ages, with the date written on each. A packet bought today counts as the youngest. If you cannot find different ages, use a fresh packet, the oldest packet you have, and ten seeds boiled for 5 minutes by a grown-up as a dead group",
-     "qty": 4
+     "qty": 4,
+     "buy": "b-whole-seeds-for-sprouting--m"
     },
     {
      "item": "4 plates or lids, and 4 more plates to cover them in hot weather",
@@ -1119,7 +1120,8 @@
     },
     {
      "item": "kitchen tissue paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "water in a cup",
@@ -1571,7 +1573,8 @@
     },
     {
      "item": "kitchen tissue and a lidded dabba. Leave the lid slightly open",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "a knife, used by a grown-up",

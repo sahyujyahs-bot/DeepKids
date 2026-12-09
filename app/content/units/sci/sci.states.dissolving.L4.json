@@ -941,11 +941,13 @@
     },
     {
      "item": "liquid food colour, 4 drops, or 2 teaspoons of beetroot juice",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-food-colour"
     },
     {
      "item": "six clean spoons or ice-cream sticks for stirring, a marker or pen with paper slips for labels, and measuring spoons",
-     "qty": 6
+     "qty": 6,
+     "buy": "b-wooden-ice-cream-sticks--a-p"
     },
     {
      "item": "a white sheet of paper and a phone torch",
@@ -1326,7 +1328,8 @@
     },
     {
      "item": "a kitchen or fridge thermometer, if you have one (not needed; skip it if you do not)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-thermometer--for-water-or-"
     }
    ],
    "safety": "Salted ice gets far below zero and can hurt bare skin, so hold the bags in a tea towel or with gloves, and not for long. Do not let salt water into your eyes or mouth. Rinse the small bag under the tap before opening it. Do not do this test with a child who is allergic to milk, and do not eat the milk if the bag leaked.",

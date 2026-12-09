@@ -1084,15 +1084,18 @@
    "materials": [
     {
      "item": "a small toy motor from an old toy, with two wires or two metal tabs, and no gearbox",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-motor"
     },
     {
      "item": "a red LED, 5 millimetres wide, from an electronics shop",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-led"
     },
     {
      "item": "two crocodile clip leads, or two short thin wires and sticky tape",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-clips"
     },
     {
      "item": "strong thread or thin string about 1 metre long",
@@ -1270,7 +1273,8 @@
     },
     {
      "item": "two short thin wires, or two crocodile clip leads",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-clips"
     },
     {
      "item": "a phone or kitchen clock with a stopwatch",
@@ -1379,7 +1383,8 @@
     },
     {
      "item": "thin insulated or enamelled copper wire, about 25 metres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-wire"
     },
     {
      "item": "a strong disc or bar magnet that fits easily into the tube",
@@ -1387,11 +1392,13 @@
     },
     {
      "item": "a digital multimeter that can be set to a small direct voltage range, often marked 200 mV",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-meter"
     },
     {
      "item": "fine sandpaper, to scrape the wire ends",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sandpaper"
     },
     {
      "item": "sticky tape",
@@ -1594,11 +1601,13 @@
    "materials": [
     {
      "item": "a pipe of copper or thick aluminium, about 15 to 30 centimetres long and a little wider than the magnet, from a plumber's or hardware shop",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-pipe"
     },
     {
      "item": "a strong round magnet that slides easily down the pipe",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     },
     {
      "item": "a steel bolt or a plain steel washer stack of the same size, as a plain object to compare",
@@ -1758,7 +1767,8 @@
     },
     {
      "item": "an old CD or a round lid about 12 centimetres across",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cd"
     },
     {
      "item": "a pencil for an axle",
@@ -1774,7 +1784,8 @@
     },
     {
      "item": "two crocodile clip leads or thin wire",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-clips"
     },
     {
      "item": "a ruler, paper and pencil",
@@ -2006,7 +2017,10 @@
    ],
    "materials": [
     "the toy motor and the red LED that you used before",
-    "thread, rubber bands, tape and a CD or round lid",
+    {
+     "item": "thread, rubber bands, tape and a CD or round lid",
+     "buy": "b-cd"
+    },
     "cardboard, a pencil, bottle caps and string",
     "a kitchen whisk or hand egg beater, if you have one, and a grown-up to help",
     "paper and pencil for the table of results"

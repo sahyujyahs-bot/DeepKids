@@ -897,7 +897,8 @@
     },
     {
      "item": "a teaspoon, a measuring cup or a marked tumbler, and a sheet of paper rolled into a funnel",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-funnel"
     },
     {
      "item": "a piece of string about 50 centimetres long, a ruler, a marker pen and a watch",
@@ -1268,7 +1269,8 @@
     },
     {
      "item": "a digital fever thermometer, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-thermo"
     }
    ],
    "safety": "A grown-up mixes the warm water. It should be comfortable to hold a finger in.",
@@ -1626,7 +1628,8 @@
     },
     {
      "item": "a clean cotton cloth or a thick layer of cotton wool",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "water",
@@ -1765,7 +1768,10 @@
     "a steel tumbler with 150 millilitres of warm water",
     "a wide vessel with tap water 5 centimetres deep",
     "a flask or mug of hot water and a teaspoon",
-    "a digital fever thermometer or a kitchen thermometer",
+    {
+     "item": "a digital fever thermometer or a kitchen thermometer",
+     "buy": "b-thermo"
+    },
     "a watch",
     "things to redesign with: a bigger empty vessel, a steel plate for a lid, a plastic bag, a dry sock, a second tumbler"
    ],
@@ -1854,8 +1860,14 @@
    ],
    "materials": [
     "2 or 3 small plastic bottles of the same size",
-    "balloons of the same size",
-    "dry yeast, sugar and a teaspoon",
+    {
+     "item": "balloons of the same size",
+     "buy": "b-balloons"
+    },
+    {
+     "item": "dry yeast, sugar and a teaspoon",
+     "buy": "b-yeast"
+    },
     "tap water, warm water and a vessel to make a warm bath",
     "a towel, string, a ruler and a watch"
    ],

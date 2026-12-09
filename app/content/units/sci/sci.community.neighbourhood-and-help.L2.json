@@ -929,7 +929,8 @@
    "materials": [
     {
      "item": "a clock or a phone timer with seconds",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-timer"
     },
     {
      "item": "a paper and pencil",
@@ -1254,7 +1255,8 @@
    "materials": [
     {
      "item": "a large sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "pencils and crayons",
@@ -1610,7 +1612,8 @@
    "materials": [
     {
      "item": "a sheet of paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a pencil",
@@ -1794,7 +1797,8 @@
     },
     {
      "item": "a stamp",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcard"
     },
     {
      "item": "a pen",
@@ -2133,7 +2137,10 @@
    "materials": [
     "a card or stiff paper",
     "a pen",
-    "a clock or timer",
+    {
+     "item": "a clock or timer",
+     "buy": "b-timer"
+    },
     "a friend or family member to test"
    ],
    "setup": [

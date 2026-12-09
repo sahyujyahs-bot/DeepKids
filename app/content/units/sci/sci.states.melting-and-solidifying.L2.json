@@ -1448,7 +1448,8 @@
     },
     {
      "item": "three ice cream sticks or steel teaspoons, for handles",
-     "qty": 3
+     "qty": 3,
+     "buy": "b-ice-cream-sticks-melt"
     },
     {
      "item": "space in the freezer",
@@ -1626,7 +1627,10 @@
    "materials": [
     "a bar of chocolate",
     "a small steel bowl, and a bigger bowl of hot water for it to float on (a grown-up fills the bigger bowl)",
-    "moulds: an ice tray, bottle caps, a steel spoon, a small katori, a sheet of butter paper",
+    {
+     "item": "moulds: an ice tray, bottle caps, a steel spoon, a small katori, a sheet of butter paper",
+     "buy": "b-butter-paper"
+    },
     "a spoon to stir",
     "space in the fridge"
    ],

@@ -772,7 +772,8 @@
     },
     {
      "item": "a 30-centimetre ruler, or a stick about that long",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "two pencils or two short sticks",

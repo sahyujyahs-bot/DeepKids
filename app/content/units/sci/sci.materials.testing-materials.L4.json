@@ -1070,7 +1070,8 @@
     },
     {
      "item": "a ball of modelling clay or crumpled kitchen foil, about as big as the marble or a little bigger",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a tailor's tape measure or a long paper strip marked in centimetres, and masking tape",
@@ -1466,7 +1467,8 @@
     },
     {
      "item": "masking tape and a pencil to draw 8 lanes on the sandpaper and a 20 centimetre guide",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper-masking-tape"
     },
     {
      "item": "4 paper chits and a bowl, to draw the order",
@@ -1772,7 +1774,8 @@
     },
     {
      "item": "a school ruler marked in millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a plate, a pencil, paper and a strip of tape",
@@ -2192,7 +2195,8 @@
    "materials": [
     {
      "item": "strips 1 centimetre wide and 20 centimetres long, cut from kitchen towel (one layer), a paper napkin, newspaper and tissue paper (the thin gift-wrap kind): 2 strips of each",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-a-roll-of-kitchen-tissue"
     },
     {
      "item": "2 clothes pegs, a pencil, 2 piles of books or 2 chair backs",
@@ -2470,7 +2474,10 @@
    "materials": [
     "a ball that bounces well",
     "a cardboard tube, such as a paper-towel roll, or a folded sheet of thick paper",
-    "masking tape, string and a tape measure",
+    {
+     "item": "masking tape, string and a tape measure",
+     "buy": "b-paper-masking-tape"
+    },
     "scissors, used by a grown-up",
     "paper and pencil to draw the dot plots"
    ],

@@ -1766,7 +1766,8 @@
     },
     {
      "item": "graph paper or squared paper from a maths notebook",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-graph-paper"
     }
    ],
    "schedule": [
@@ -1857,9 +1858,15 @@
    ],
    "materials": [
     "clear glass tumblers or cut-down clear plastic bottles, and water",
-    "a strong colour: food colouring, ink, beetroot juice or very strong tea",
+    {
+     "item": "a strong colour: food colouring, ink, beetroot juice or very strong tea",
+     "buy": "b-food-colour"
+    },
     "an ice tray and a freezer, if you have one",
-    "kitchen foil, cotton wool, a strip of thick cloth, thread and a pin",
+    {
+     "item": "kitchen foil, cotton wool, a strip of thick cloth, thread and a pin",
+     "buy": "b-cotton-wool"
+    },
     "sugar, salt and a spoon",
     "a tea bag, a slice of raw potato or carrot",
     "a clock or timer"

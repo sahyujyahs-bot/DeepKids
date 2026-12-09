@@ -1953,7 +1953,8 @@
     },
     {
      "item": "a magnifying glass, or a phone camera zoomed in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "a pencil and a ruler",
@@ -2125,7 +2126,8 @@
     },
     {
      "item": "a hand mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     }
    ],
    "safety": "Only a grown-up uses the knife. Do not rub your eyes with onion on your hands.",
@@ -2204,7 +2206,8 @@
    "materials": [
     {
      "item": "a magnifying glass, or a phone camera zoomed in",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-magnifying-glass"
     },
     {
      "item": "clear sticky tape",
@@ -2573,7 +2576,8 @@
     },
     {
      "item": "cotton wool and a scrap of brown paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     }
    ],
    "schedule": [
@@ -2657,7 +2661,8 @@
     },
     {
      "item": "cotton wool, a little honey or glue for 'mucus', and blue cellophane or plastic for 'tears'",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton-wool"
     },
     {
      "item": "small balls of paper as germs and cotton balls as white blood cells",
@@ -2665,7 +2670,8 @@
     },
     {
      "item": "a card arrow and a paper dial for the fever knob",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-chart-paper-or-card--a-few-s"
     }
    ],
    "safety": "A grown-up helps with sharp scissors and cutting cardboard.",
@@ -2778,7 +2784,10 @@
     "a spray bottle (a clean plant mister or an old cleaner bottle, rinsed well) with water and a few drops of food colouring or ink",
     "several sheets of white paper, taped to a wall one at a time",
     "a tissue, a hanky, a cloth mask, and your own sleeve",
-    "a measuring tape"
+    {
+     "item": "a measuring tape",
+     "buy": "b-a-measuring-tape-of-3-metres"
+    }
    ],
    "general": [
     "Sneeze into a tissue, then throw the tissue away and wash your hands.",

@@ -2090,7 +2090,8 @@
     },
     {
      "item": "2 small sticky notes or bindis",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sticky-notes"
     }
    ],
    "schedule": [
@@ -2162,7 +2163,8 @@
    "materials": [
     {
      "item": "2 hand mirrors, or a hand mirror and a wall mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-mirror"
     },
     {
      "item": "a small toy or a lit torch",
@@ -2370,7 +2372,8 @@
     },
     {
      "item": "cling film and a clear plastic lid, or tracing paper",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-butter-paper-or-tracing-pape"
     },
     {
      "item": "paint or stickers to decorate",
@@ -2556,7 +2559,10 @@
    ],
    "materials": [
     "a wall or bathroom mirror",
-    "a hand mirror"
+    {
+     "item": "a hand mirror",
+     "buy": "b-mirror"
+    }
    ],
    "general": [
     "Stand with your back to the wall mirror. Hold the hand mirror in front of your face. Tilt it until you see the wall mirror in it.",

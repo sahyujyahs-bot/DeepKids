@@ -2016,7 +2016,8 @@
    "materials": [
     {
      "item": "graph paper or squared paper",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-graph-paper"
     },
     {
      "item": "a ruler and a pencil",
@@ -2534,7 +2535,10 @@
     "The collector must be held at 30 centimetres from the nozzle, and not touch it."
    ],
    "materials": [
-    "a spray bottle with water and a few drops of food colour",
+    {
+     "item": "a spray bottle with water and a few drops of food colour",
+     "buy": "b-food-colour"
+    },
     "white paper, kitchen towel, cling film, foil and card",
     "tape, scissors and a ruler",
     "a tray or an old sheet to catch spills",

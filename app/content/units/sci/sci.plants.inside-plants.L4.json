@@ -1169,7 +1169,8 @@
     },
     {
      "item": "petroleum jelly, a small tub",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-jelly"
     },
     {
      "item": "thread about 1 metre long",
@@ -1465,7 +1466,8 @@
    "materials": [
     {
      "item": "a long thin balloon, the kind used for twisting balloon animals",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-balloon"
     },
     {
      "item": "a strip of sticky tape about 15 centimetres long",
@@ -1546,11 +1548,13 @@
    "materials": [
     {
      "item": "a fresh stalk of celery with leaves, or a leafy coriander stalk, or a white flower with a long stalk",
-     "qty": 2
+     "qty": 2,
+     "buy": "b-plant"
     },
     {
      "item": "food colour, red or blue, about 10 to 15 drops",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-colour"
     },
     {
      "item": "2 clear plastic cups",
@@ -1562,7 +1566,8 @@
     },
     {
      "item": "a magnifying glass (optional)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glass"
     },
     {
      "item": "paper and a pencil",
@@ -1658,7 +1663,8 @@
     },
     {
      "item": "a magnifying glass, or a phone camera with zoom",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-glass"
     },
     {
      "item": "a small plate and a drop of water",

@@ -99,7 +99,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     render();
   });
   await p.waitForTimeout(400);
-  await p.click('[data-act="rslike"][data-p="ants"]');
+  await p.click('.rscard .likebtn[data-k="paper|ants"]');
   await p.waitForTimeout(200);
   const order = await p.$$eval(".rscard b", (x) => x.map((e) => e.textContent));
   await p.click('[data-act="paper"][data-p="ants"]');
@@ -114,7 +114,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   const btnDisabled = await p.$eval('[data-act="rsdone"]', (x) => x.disabled);
   const after = await p.evaluate(() => ({
     read: S.rs.read,
-    like: S.rs.like,
+    like: S.likes,
     today: dayPlan(today)
       .filter((i) => i.kind === "paper")
       .map((i) => i.title + " done=" + i.done),

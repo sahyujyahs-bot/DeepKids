@@ -1028,7 +1028,8 @@
     },
     {
      "item": "a dice, or 4 paper slips numbered 1 to 4 in a cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-dice"
     },
     {
      "item": "a coin to stand for the starfish on Board B",
@@ -1188,11 +1189,13 @@
     },
     {
      "item": "2 cups of washed sand, or torn newspaper, for the second tray",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-sand"
     },
     {
      "item": "a spray bottle or a spoon for watering",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-spray"
     },
     {
      "item": "a ruler, paper and a pencil",
@@ -1320,7 +1323,8 @@
     },
     {
      "item": "a magnifying glass or a phone camera, if you have one",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-lens"
     },
     {
      "item": "a ruler",
@@ -1385,7 +1389,8 @@
    "materials": [
     {
      "item": "cotton wool, a small ball",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-cotton"
     },
     {
      "item": "a paper spinner cut from a strip of paper 10 centimetres by 3 centimetres, cut halfway down the middle and folded",
@@ -1755,7 +1760,10 @@
     "about 3 cups of garden or pot soil, loosely packed",
     "2 or 3 books to lift one end of the tray about 10 centimetres",
     "a measuring cup or a jug",
-    "clear plastic cups or tumblers, one for each test",
+    {
+     "item": "clear plastic cups or tumblers, one for each test",
+     "buy": "b-tumblers"
+    },
     "dry leaves, small stones and torn newspaper",
     "a ruler and a sheet of white paper"
    ],

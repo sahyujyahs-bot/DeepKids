@@ -857,7 +857,8 @@
    "materials": [
     {
      "item": "firm chapati dough: about 1 cup of atta mixed with water and a few drops of oil. It must not stick to your hands. Maida dough or modelling clay also works",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "a clean steel plate, a rolling board or a clean kitchen counter",
@@ -869,7 +870,8 @@
     },
     {
      "item": "a piece of card about the size of a postcard, and scissors, for the width gauge",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-postcards-or-plain-cards"
     },
     {
      "item": "a notebook and a pencil",
@@ -1044,7 +1046,8 @@
     },
     {
      "item": "a ruler marked in centimetres and millimetres",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a helper to hold the ruler and read it",
@@ -1195,11 +1198,13 @@
    "materials": [
     {
      "item": "a mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "a notebook and a pencil",
@@ -1452,7 +1457,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     }
    ],
    "safety": "A balloon can burst, so work over a tray or in the bathroom. Keep balloons and bits of burst balloon away from children under five, who can choke on them.",
@@ -1715,7 +1721,8 @@
     },
     {
      "item": "a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-30-centimetre-ruler-with-m"
     },
     {
      "item": "8 or more family members, neighbours or friends of different ages who agree to be measured",

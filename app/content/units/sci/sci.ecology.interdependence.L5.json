@@ -1039,7 +1039,8 @@
     },
     {
      "item": "a kitchen weighing scale that shows grams",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-kitchen-or-weighing-scale"
     },
     {
      "item": "steel bowls of the same size, half full of water",
@@ -1610,7 +1611,8 @@
     },
     {
      "item": "methi seeds",
-     "qty": 48
+     "qty": 48,
+     "buy": "b-methi"
     },
     {
      "item": "mustard seeds",

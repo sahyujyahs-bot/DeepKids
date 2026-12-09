@@ -816,7 +816,8 @@
     },
     {
      "item": "eight things: a toy animal, a family photo, a small mirror, a blown-up balloon, a puppet or doll, a drawing, a real banana or other fruit, and a phone showing a cartoon",
-     "qty": 8
+     "qty": 8,
+     "buy": "b-balloons--a-packet"
     }
    ],
    "schedule": [
@@ -1370,7 +1371,8 @@
     },
     {
      "item": "a balloon, a steel tumbler and spoon, and two elaichi pods (or a piece of orange or lemon peel)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-balloons--a-packet"
     }
    ],
    "schedule": [
@@ -1455,7 +1457,10 @@
     "an empty plastic bottle with its cap",
     "a bucket or a big bowl of water",
     "a thin strip of tissue or newspaper",
-    "a balloon",
+    {
+     "item": "a balloon",
+     "buy": "b-balloons--a-packet"
+    },
     "a towel for spills"
    ],
    "general": [

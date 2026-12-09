@@ -946,7 +946,8 @@
     },
     {
      "item": "a large sheet of paper, such as two sheets of newspaper taped together, to cover the floor under and round the board",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-paper"
     },
     {
      "item": "a ruler and a pencil",
@@ -1137,7 +1138,8 @@
    "materials": [
     {
      "item": "a plastic comb or a plastic ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-comb"
     },
     {
      "item": "about 20 tiny bits of tissue or paper, each about 1 centimetre across",
@@ -1145,7 +1147,8 @@
     },
     {
      "item": "a roll of clear sticky tape",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape"
     },
     {
      "item": "a smooth table",
@@ -1479,7 +1482,8 @@
    "materials": [
     {
      "item": "a measuring tape or a ruler",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-tape-measure"
     },
     {
      "item": "paper and a pencil",
@@ -1808,7 +1812,8 @@
     },
     {
      "item": "a magnet, if you have one (a fridge magnet will do)",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-magnet"
     }
    ],
    "schedule": [
@@ -1969,7 +1974,10 @@
    ],
    "materials": [
     "a torch or a phone with a torch, with the light as bright as it goes",
-    "sheets of newspaper, plain paper, aluminium foil, cloth, cardboard and plastic bags",
+    {
+     "item": "sheets of newspaper, plain paper, aluminium foil, cloth, cardboard and plastic bags",
+     "buy": "b-foil"
+    },
     "a ruler",
     "tape",
     "paper and a pencil"

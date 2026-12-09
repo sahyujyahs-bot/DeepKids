@@ -276,7 +276,8 @@
     },
     {
      "item": "a small mirror",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-a-small-hand-mirror"
     },
     {
      "item": "a shiny bangle, or a piece of kitchen foil",
@@ -1085,7 +1086,8 @@
     },
     {
      "item": "a ball of atta dough or modelling clay, to hold inside the cup",
-     "qty": 1
+     "qty": 1,
+     "buy": "b-modelling-clay-or-plasticine"
     },
     {
      "item": "crayons or sketch pens",
@@ -1191,7 +1193,10 @@
     "a torch",
     "a phone",
     "a steel plate",
-    "a mirror",
+    {
+     "item": "a mirror",
+     "buy": "b-a-small-hand-mirror"
+    },
     "a white sheet of paper"
    ],
    "general": [
