@@ -1,0 +1,29 @@
+{
+ "unit": "sci.changes.chemical-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "This pillar is about 7 metres tall and has stood in the open for about 1,600 years with very little rust. In 2000 the metallurgist R. Balasubramaniam of IIT Kanpur reported why. The old iron holds a lot of phosphorus, which helped a thin protective layer form on the surface. The smiths who made it left no written recipe, and how much they understood of the reason is not known."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A candle goes out at about 15 or 16% oxygen (checked on a teaching-lab source; exact value depends on the candle and jar).",
+    "Ignition temperatures: paper a little over 200 degrees Celsius, dry wood about 300, LPG above 400, white phosphorus about 30.",
+    "Carbon monoxide binds haemoglobin about 200 times more strongly than oxygen.",
+    "Fire tetrahedron adopted from about the 1960s.",
+    "Hand-warmers reach about 50 degrees Celsius by rusting iron powder.",
+    "Bhagavad Gita 15.14 wording; Majjhima Nikaya 72 summary; Heraclitus fragment B30; Charvaka fermentation analogy as reported in the Sarvadarshanasamgraha.",
+    "WHO figure of millions of deaths a year from household air pollution.",
+    "Keeling about 315 ppm in 1958, above 420 now; Eunice Foote 1856; Miller and Urey 1952; Darwin letter 1871; the vent and pool authors."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 9 Dec 2026: about 24 items checked, 8 searched (Sohonie, Soliga litter fires and lantana, candle oxygen, low-oxygen rooms, Asima Chatterjee, Taj Mahal order 1996, Lavoisier and Laplace ice calorimeter, Delhi iron pillar). Fine: 6. Corrected or softened: 3 (candle 15 to 16%, not 15 to 17%; storage rooms are unoccupied; 'first Indian woman doctorate' now 'widely recognised as'; pillar 'monsoons' now 'years'). Removed: 0. The Class 4 kitchen lesson uses a hot dip, so the pointer now says so."
+  }
+ ]
+}

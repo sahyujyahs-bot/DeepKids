@@ -1,0 +1,70 @@
+{
+ "unit": "sci.electricity.electrical-safety.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A mynah sits on a bare power wire and comes to no harm. A person who touches the same wire while standing on wet ground can be killed. In this lesson a small, safe model with two cells shows that current passes through a body only when the body is part of a complete loop. You learn why water makes the loop easy, how little current disturbs a heart, and how fuses, earth wires and trip switches cut it. Each safety rule you know then gets its reason."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.context",
+   "value": "This card joins push and resistance into the number that matters for a body: the current. With real sums, the same 230 volts gives about 2 milliamperes through dry skin and roughly 230 through wet skin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "Dalziel raised small currents through the hands of volunteers. He recorded the largest current at which each could still let go. His numbers are behind many safety rules today. People differ. On average, the women he tested let go only at lower currents than the men. No reliable let-go numbers could be gathered for young children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "The Galvanis saw a dead frog's leg kick when metal touched the nerve. Luigi Galvani concluded that living bodies hold an electricity of their own, which he called animal electricity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "Plants send electric signals along their stalks when touched or hurt, and some biologists compare these signals to nerve signals. Others say the comparison goes too far, because plants have no nerves and sense the world in their own way. All agree that the signals are real and measured. What a plant senses from inside is not known."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "When several later studies were pooled, they found a small rise in childhood leukaemia. It was in the few homes with the strongest magnetic fields. In 2002 the World Health Organization's cancer agency listed these fields as 'possibly' cancer-causing."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Put a sixth seat beside the ring marked Person. Now the Person touches the Wire seat. The ball can leave the ring through the Person to the Ground bowl, instead of going on to the Lamp. Then add the fuse: one player sits in the ring as the Fuse and holds up two fingers. If more than two balls arrive in half a minute, the Fuse sits down and the ring is broken. Try it with three balls."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.do",
+   "value": "Practise the three steps with a soft toy that lies near a drawn cord. The child holds both hands behind the back and shouts, 'Help! Someone is getting a shock!' A grown-up walks to the main switch and points. The grown-up says, 'Supply off.' Then the child takes the toy phone and says '112'. If a second grown-up is in the home, they call 112 at the same time as the first one switches off. The child then says what happened and the home's address. Do this three times, changing roles."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Way Out Test, the foil figure touches the live strip. On the dry plastic lid the LED should stay dark. On the steel plate it should light. When salty water joins the lid to the plate, it should glow again, perhaps dimly. If your third try stays dark, the thin trail was too weak a path. The first two tries still show the point. The plate looks like a floor, and it works as a wire. In a real home the Earth does the same work, so the ground is one of the wires of every house."
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "A family storm plan can use a lightning alert app. Damini is free, and it warns when lightning is close to where you are."
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "Find a three-pin plug that is lying loose. Notice the top pin, which is longer and thicker than the other two. Now look at a phone charger, which has two pins and a plastic case. Never put a plug into a socket yourself."
+  },
+  {
+   "op": "set",
+   "path": "buy.0.plan",
+   "value": "Cells from a torch or a TV remote work if they are not flat."
+  },
+  {
+   "op": "set",
+   "path": "buy.1.why",
+   "value": "The LED shows when current passes through the foil figure. A red LED lights on a smaller push, so it is the backup. About Rs 5 to 10 each, or a small pack for Rs 30 to 60."
+  }
+ ]
+}

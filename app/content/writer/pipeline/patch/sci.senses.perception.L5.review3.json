@@ -1,0 +1,40 @@
+{
+ "unit": "sci.senses.perception.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "Draw a near dal grain and the far Moon, so that both make the same size picture on a retina."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "A pramana is a trustworthy way to gain knowledge. Every Indian school accepts perception, called pratyaksha, as one. The schools disagree about what makes a perception reliable."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "A perception can be tested in three ways: with another sense, with what other observers report, or with a measuring instrument. When these agree, the perception is more trustworthy."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "A doctor testing a new medicine compares it with a tablet that has no medicine, because expectation changes how people feel. So careful medical tests give some people a pill with no medicine."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Look at a phone screen through a magnifier or a drop of water. You see separate red, green and blue dots, and your eyes blend them. Your phone can show yellow with no yellow light in it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "You see a table as solid and still. Physics describes it as mostly empty space, with tiny building blocks called atoms that never stop moving."
+  },
+  {
+   "op": "set",
+   "path": "buy.0.plan",
+   "value": "It costs 300 to 600 rupees. Instead use a coat hanger with two strings, and add rice until the hanger sits level."
+  }
+ ]
+}

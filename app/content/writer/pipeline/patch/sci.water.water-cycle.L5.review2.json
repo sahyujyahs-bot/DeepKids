@@ -1,0 +1,45 @@
+{
+ "unit": "sci.water.water-cycle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "They argued that the method counted too little of the water that evaporates from wet leaves and soil. Their range for the plants' share was about 35 to 80 parts out of 100. Later reviews settled near 60, with wide uncertainty."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "The figures are about right: nearly 97 parts out of 100 are in the sea. Nearly all of the rest is ice and water under the ground. Lakes, rivers, soil, the air and living bodies together hold only a tiny share."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.answer",
+   "value": "2 litres of ice in every 100. 20 in every 1,000. 1 litre out of 100, and 10 out of 1,000, are fresh water that is not ice."
+  },
+  {
+   "op": "set",
+   "path": "maths.3.explain",
+   "value": "Two-thirds of 3 is 2. So 2 litres out of 100 are ice, and 2 times 10 is 20 litres out of 1,000. The fresh water that is not ice is 3 minus 2, which is 1 litre out of 100, or 10 out of 1,000."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Tide gauges have been read since the 1800s, and satellites since 1993. Both show the average sea level rising by a few millimetres each year. Measurements of ocean heat and of ice loss from Greenland, Antarctica and mountain glaciers together account for the rise."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Laboratory physics worked out in the 1800s predicts this. Satellite measurements of vapour over the oceans confirm it. It is the main reason scientists expect the heaviest rainstorms to get heavier as the Earth heats up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "If plants send so much water up, some of it must come down again as rain. It does. Averaged over the world, about 40 parts in every 100 of the rain on land came from land. Far from the coast the share is higher. Over the Amazon forest, water that blows in from the Atlantic falls as rain. Trees lift it, and it falls again, five or six times before it reaches the Andes mountains. In South India, a computer study found something similar. The forests of the Western Ghats supply about 25 to 40 parts in every 100 of the monsoon rain over Tamil Nadu. In dry years the share was higher."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expect a clear fall in A of about 3 to 12 millimetres in a day. Expect a fall in C of 1 to 3 millimetres, and almost none in B. The numbers depend on the number of leaves and on the dampness of the air. If A fell less than 2 millimetres, add more stems or use a narrower tumbler and start again."
+  }
+ ]
+}

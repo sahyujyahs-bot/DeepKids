@@ -1,0 +1,57 @@
+{
+ "unit": "sci.habitats.city-nature.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Paved Ground Test, one strip of towel soaked up more water at the bottom of the slope than at the top. Up high, the strip got only the rain falling right on it. Down low, it also got the run-off from everything above. So what a patch of ground does depends on the ground around it. A city's water cannot be understood one plot at a time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "The towel should hold most of the water, and only a little should reach the bowl. The towel is a stand-in for soil with plants. If water is still reaching the bowl quickly, use a thicker cloth folded in four."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.0",
+   "value": "Which place near you has the softest ground, and which the hardest? Where does rain stand after a storm?"
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "Ponds east of Kolkata clean much of the city's sewage with the help of sunlight, algae and fish. Ask at a library or search online for how a wetland cleans water."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.question",
+   "value": "Does ice melt faster on a dark surface than on a white one, or on dry soil than on damp soil? This is the first clue to why a city runs hot."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.5",
+   "value": {
+    "item": "6 narrow strips of dry thick towel, 5 centimetres wide and as long as the plate is wide, each folded in two",
+    "qty": 6
+   }
+  },
+  {
+   "op": "insert",
+   "list": "experiments.0.materials",
+   "after": 5,
+   "item": {
+    "item": "3 dry pieces of thick towel as big as the plate, each folded in two",
+    "qty": 3
+   }
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Rock pigeons, house sparrows, house rats and some roadside weeds live in cities on every inhabited continent. Ecologists call this biotic homogenisation, which means becoming alike. Michael McKinney and others described it around the year 2000."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Choose one window, balcony or doorstep. Choose a time of day when you can sit for 10 minutes on six days in a row, Just after breakfast works well. Write the rules on the first page: same spot, same time, 10 minutes by the timer, and count each being only once if you can tell. Draw the table. Count for 10 minutes today."
+  }
+ ]
+}

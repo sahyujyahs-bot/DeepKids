@@ -3,7 +3,7 @@
  "title": "Nature in towns and cities: how a city changes heat, water and light, who adapts, and how to design a greener town",
  "level": 4,
  "summary": {
-  "text": "Rain falls on a forest and soaks in, but the same rain on a city street floods the corner within an hour. What did the city change? In this lesson you pour a cup of rain over a model of paved ground and find out where the water goes, and where a patch of soil helps most. Then you look at the other conditions a city changes, such as heat, light at night and food. You meet the animals and plants who avoid cities, those who adapt and those who thrive, and you weigh real plans and real arguments about making towns greener.",
+  "text": "Rain falls on a forest and soaks in, but the same rain on a city street floods the corner within an hour. What did the city change? In this lesson you pour a cup of rain over a model of paved ground, and find where the water goes and where soil helps most. Then you look at heat, light at night and food, and meet the animals and plants who avoid cities, adapt or thrive. You also weigh real plans and real arguments about making towns greener.",
   "art": "A tilted steel plate with a folded towel at the lower edge, a child pouring water through a sieve at the top, and a bowl catching the run-off."
  },
  "intro": {
@@ -42,7 +42,7 @@
    "definition": "The urban heat island is the name for a city being hotter than the countryside nearby, mostly in the evening and at night.",
    "description": "Start with heat. Dark tar and concrete take in the Sun's heat all day. Soil with plants does this less. Plants shade the ground, and they release water from their leaves into the air, which carries heat away. After sunset, roads and walls give their stored heat back to the air for hours. Engines, air-conditioner outlets and cooking add more. So the middle of a large city can be several degrees Celsius hotter at night than villages a few kilometres outside. Luke Howard measured this in London and described it in a book in 1818. For the city's residents, the hot season is longer and the nights give less rest.",
    "examples": [
-    "A tar road at 3 in the afternoon can be too hot to stand on with bare feet, while the soil under a nearby tree is not.",
+    "A tar road at 3 in the afternoon can be too hot to stand on with bare feet. The soil under a nearby tree is not.",
     "A room under a bare concrete roof stays hot late into the night, because the slab is still giving back the day's heat.",
     "Some plants flower earlier in city centres than outside, where nights are cooler."
    ],
@@ -83,7 +83,7 @@
    "concept": "The city night is lit, and many living beings set their lives by darkness",
    "status": "defined",
    "definition": "Artificial light at night is light from lamps, signs, vehicles and buildings after sunset. Nocturnal means active at night.",
-   "description": "A city changes one more condition that people rarely count: darkness. For as long as there has been life on land, nights were lit only by the Moon and stars. Many living beings use that. Moths and other night insects steer by the sky. A lamp confuses their steering, and they circle the lamp until they tire. Birds who migrate at night are drawn off course by lit towers. Some trees beside street lamps open their buds earlier in the year than trees of the same kind in dark streets. And some animals gain. Look at a wall lamp on a summer night. House geckos often wait beside the lamp and eat the insects who come.",
+   "description": "A city changes one more condition that people rarely count: darkness. For as long as there has been life on land, nights were lit only by the Moon and stars. Many living beings use that. Moths and other night insects steer by the sky. A lamp confuses their steering, and they circle the lamp until they tire. Scientists are still testing exactly how a lamp fools them. Birds who migrate at night are drawn off course by lit towers. Some trees beside street lamps open their buds earlier in the year than trees of the same kind in dark streets. And some animals gain. Look at a wall lamp on a summer night. House geckos often wait beside the lamp and eat the insects who come.",
    "examples": [
     "Baby sea turtles on a beach crawl towards the brightest low part of the horizon, which on a dark coast is the sea.",
     "Bats of some kinds hunt around street lamps, and other kinds of bats keep away from lit streets altogether.",
@@ -135,7 +135,7 @@
    "perspectives": [
     {
      "who": "Animal behaviour scientists such as Louis Lefebvre of Canada",
-     "explanation": "They count new feeding tricks reported for each kind of bird. Kinds with more such reports, and with larger brains for their body size, tend to do better when moved to new places, including cities."
+     "explanation": "They count new feeding tricks reported for each kind of bird. Kinds with more such reports, and with larger brains for their body size, do better on average when moved to new places, including cities."
     },
     {
      "who": "Researchers who urge caution",
@@ -149,9 +149,9 @@
    "concept": "Over many generations, cities change bodies too",
    "status": "defined",
    "definition": "Evolution is change in the inherited features of a kind of living being over many generations. It happens when individuals with certain features leave more young than others.",
-   "description": "Learning changes what one animal does. A city can also change what a whole population is born with. In the 1800s, soot from factories blackened tree trunks around Manchester in England. Pale peppered moths resting on dark bark were easy for birds to find. Dark moths were hidden. Within about fifty years, nearly all the moths there were dark. After clean-air laws in the 1950s, the bark grew pale again, and so did the moths. In 2016 Kristin Winchell reported that small lizards in the cities of Puerto Rico have longer limbs and stickier toe pads than forest lizards of the same kind. These features help on smooth walls, and they are inherited.",
+   "description": "Learning changes what one animal does. A city can also change what a whole population is born with. In the 1800s, soot from factories blackened tree trunks around Manchester in England. Pale peppered moths resting on dark bark were easy for birds to find. Dark moths were hidden. Within about fifty years, nearly all the moths there were dark. After clean-air laws in the 1950s, the bark grew pale again, and so did the moths. In 2016 Kristin Winchell reported that small lizards in the cities of Puerto Rico have longer limbs and stickier toe pads. Forest lizards of the same kind do not. These features help on smooth walls, and they are inherited.",
    "examples": [
-    "In 2022 a team led by James Santangelo and Marc Johnson compared white clover plants in 160 cities across the world. In many cities, clover had changed in the same direction: city plants made less of a bitter defence chemical than plants outside.",
+    "In 2022 a team led by James Santangelo and Marc Johnson compared white clover plants across 160 cities. In many cities, clover had changed in the same direction. City plants made less of a bitter defence chemical than plants outside.",
     "In Cleveland in the United States, city acorn ants stand more heat than acorn ants from the woods nearby."
    ],
    "perspectives": [
@@ -182,12 +182,12 @@
      "explanation": "They have long honoured Waghoba, a big-cat deity, at small shrines. Many Warli say that the big cats were there before the city, and that sharing the land with them is the normal state of things."
     },
     {
-     "who": "Residents of newer housing colonies",
+     "who": "Residents of newer housing colonies near Sanjay Gandhi National Park",
      "explanation": "Many are afraid for their children and want leopards caught and moved away. Their fear is reasonable, since a few people have been killed."
     },
     {
      "who": "Vidya Athreya and colleagues",
-     "explanation": "Their studies found that catching leopards and releasing them elsewhere did not reduce attacks, and in one region attacks rose near the release sites. They advise leaving settled leopards alone and removing what attracts them."
+     "explanation": "Their studies found that catching leopards and releasing them elsewhere did not reduce attacks. In one region attacks rose near the release sites. They advise leaving settled leopards alone and removing what attracts them."
     }
    ],
    "art": "A night scene at the edge of a housing colony with a leopard walking along a wall, a dog asleep by a bin and lit windows above.",
@@ -197,19 +197,19 @@
    "concept": "Are house sparrows vanishing from Indian cities, and why?",
    "status": "debated",
    "definition": "A population is all the individuals of one kind living in one area. A decline is a fall in their number over time.",
-   "description": "Leopards manage in a city. Why would a sparrow fail? Many people in Chennai, Bengaluru, Mumbai and Delhi say that house sparrows, once at every window, are now rare. Counts support this for the centres of the largest cities. The State of India's Birds report of 2020 pooled lakhs of birdwatchers' records. It found sparrows declining in several big cities and roughly steady across India as a whole. The causes in cities are not settled. Sparrow chicks need soft insects in their first days, and paved, sprayed cities have fewer insects. Modern buildings have fewer holes for nests. Packaged grain leaves less spilt food.",
+   "description": "Leopards manage in a city. Why would a sparrow fail? Many people in Chennai, Bengaluru, Mumbai and Delhi say that house sparrows, once at every window, are now rare. Counts support this for the centres of the largest cities. The State of India's Birds report of 2020 pooled lakhs of birdwatchers' records. It found sparrows declining in six big cities, Bengaluru, Chennai, Delhi, Hyderabad, Kolkata and Mumbai, and roughly steady across India as a whole. The causes in cities are not settled. Sparrow chicks need soft insects in their first days, and paved, sprayed cities have fewer insects. Modern buildings have fewer holes for nests. Packaged grain leaves less spilt food.",
    "examples": [
     "Wooden nest boxes fixed under eaves are used by sparrows in many towns, which suggests that nest holes are short in those places.",
     "In London, house sparrow numbers fell steeply from the 1990s, and studies there pointed to a shortage of insects for chicks."
    ],
    "perspectives": [
     {
-     "who": "Many newspaper articles and campaign groups in India",
-     "explanation": "They blame radiation from mobile phone towers. The idea spread widely because towers and the decline arrived in the same years."
+     "who": "Campaign groups and newspaper writers who blame phone towers",
+     "explanation": "They blame the radio signals of mobile phone towers. The idea spread widely because towers and the decline arrived in the same years."
     },
     {
      "who": "Ornithologists, including the authors of the State of India's Birds report",
-     "explanation": "They find no good evidence that phone towers harm sparrows. They point to fewer insects, fewer nest holes and less spilt grain, and they note that sparrows are still common in small towns and villages that have phone towers."
+     "explanation": "They find no good evidence that phone towers harm sparrows. They point to fewer insects, fewer nest holes and less spilt grain. They also note that sparrows are still common in small towns and villages that have phone towers."
     }
    ],
    "art": "An old tiled house with sparrows nesting in gaps under the roof, beside a smooth glass-and-concrete block with none.",
@@ -221,7 +221,7 @@
    "definition": "A scavenger is an animal who eats the bodies of animals already dead.",
    "description": "Sparrows show that a hidden cause may lie far from where the loss is seen. Vultures show it more sharply. Until the 1990s, vultures were among the commonest large birds in India. Flocks cleaned cattle carcasses at the edge of every town within hours. Then, in about ten years, more than 95 of every 100 vultures died. Vibhu Prakash of the Bombay Natural History Society recorded the collapse. In 2004 a team led by Lindsay Oaks found the cause. A pain medicine called diclofenac, given to cattle, stayed in their bodies after death. Vultures who fed on such a carcass died of kidney failure. India banned the medicine for animals in 2006.",
    "examples": [
-    "With few vultures left, carcasses fed more street dogs. Some studies link this to more dog bites and more deaths from rabies.",
+    "With few vultures left, carcasses fed more street dogs. Some studies link this to more dog bites, and to more deaths from rabies.",
     "Parsi communities in Mumbai, who had laid their dead in open towers for vultures for centuries, had to seek other ways.",
     "Breeding centres, such as the one at Pinjore in Haryana, now raise vultures for release."
    ],
@@ -236,7 +236,7 @@
    "definition": "",
    "description": "Vultures fell because of something people did without meaning harm. Feeding is something people do meaning good. In many Indian cities, people scatter grain for pigeons and put out food for street dogs every day. The fed animals multiply. Large pigeon flocks leave droppings on buildings, and dust from dried droppings can cause a lasting lung illness in some people. Packs of dogs frighten and sometimes bite. Other people answer that the animals did not choose the city, and that caring for them is right. Both sides are talking about real things. Cities and courts have gone back and forth on the rules.",
    "examples": [
-    "Some cities, including Mumbai, have restricted or closed public pigeon-feeding spots, and some residents have protested.",
+    "In 2025 Mumbai closed or restricted public pigeon-feeding spots, and many residents protested.",
     "India's animal birth control rules require street dogs to be sterilised, vaccinated and returned to their own streets, not removed."
    ],
    "perspectives": [
@@ -259,7 +259,7 @@
   {
    "concept": "Indian towns were built around tanks, groves and trees",
    "status": "defined",
-   "definition": "A tank, called eri in Tamil and kere in Kannada, is a lake made by people by raising an earth bank across low ground to hold rainwater.",
+   "definition": "A tank is a lake made by people, who raise an earth bank across low ground to hold rainwater. It is called eri in Tamil and kere in Kannada.",
    "description": "The arguments so far may suggest that city and nature have always pulled against each other. Indian history says otherwise. Bengaluru has no large river. From the 1500s, when Kempe Gowda founded the town, and long before that in the villages around, people built chains of tanks. The overflow of one filled the next. The ecologist Harini Nagendra traced this in old records and maps. Tanks gave water, fish, grazing on their beds in summer, and silt for fields. Groves and big trees were protected at shrines and along roads. Madurai, Thanjavur and Udaipur grew around water in similar ways. So these towns were designed as habitats for many beings.",
    "examples": [
     "A temple tank in a Tamil Nadu town stores rain, raises the level in nearby wells and holds fish and turtles.",
@@ -268,11 +268,11 @@
    "perspectives": [
     {
      "who": "Harini Nagendra, in Nature in the City, 2016",
-     "explanation": "Bengaluru's green and blue spaces were made and cared for by people, often by particular communities with duties towards a tank. When those communities lost their rights and piped water arrived, the tanks were neglected and built over."
+     "explanation": "Bengaluru's green and blue spaces were made and cared for by people, often by particular communities with duties towards a tank. Then those communities lost their rights, and piped water arrived. The tanks were neglected and built over."
     },
     {
      "who": "Engineers of piped water systems since the late 1800s",
-     "explanation": "Open tanks near homes bred mosquitoes and spread illness when sewage entered them. Piped water from distant rivers and dams was cleaner and more reliable, and it saved many lives."
+     "explanation": "Open tanks near homes bred mosquitoes and spread illness when sewage entered them. Piped water from distant rivers and dams was cleaner and also more reliable, and it saved many lives."
     }
    ],
    "art": "An old town map in ink showing a chain of three tanks joined by channels, with a temple, a grove and streets between them.",
@@ -358,7 +358,7 @@
    "concept": "Greener design also means safe passage, some darkness and some untidy corners",
    "status": "defined",
    "definition": "A wildlife crossing is a bridge or tunnel built so that animals can cross a road safely.",
-   "description": "Trees and water are not the whole design. Living beings also need to move, to have dark nights and to find shelter. Three smaller measures help. First, passage. In Valparai in the Anamalai hills, rope and pipe bridges hung between treetops let lion-tailed macaques cross roads without coming down among vehicles. Singapore built a wide planted bridge over a six-lane expressway in 2013. Second, darkness. Lamps with shades that point light downward, and amber lamps near turtle beaches, light the road and spare the sky. Third, untidiness. A corner of a park left unswept, with fallen leaves, dead wood and wild plants, shelters far more small beings than a clipped lawn does.",
+   "description": "Trees and water are not the whole design. Living beings also need to move, to have dark nights and to find shelter. Three smaller measures help. First, passage. In Valparai in the Anamalai hills, rope and pipe bridges hung between treetops let lion-tailed macaques cross roads without coming down among vehicles. Singapore built a wide planted bridge over a busy expressway in 2013. Second, darkness. Lamps with shades that point light downward, and amber lamps near turtle beaches, light the road and spare the sky. Third, untidiness. A corner of a park left unswept, with fallen leaves, dead wood and wild plants, shelters far more small beings than a clipped lawn does.",
    "examples": [
     "Birds cannot see clear glass, and many die by flying into windows. Dots or stripes on the outside of the glass make it visible to them.",
     "Empty plots with wild grasses in a city often hold more kinds of butterflies than a neat ornamental garden."
@@ -416,11 +416,11 @@
   },
   {
    "text": "Cities across the world end up with many of the same plants and animals.",
-   "evidence": "Rock pigeons, house sparrows, house rats and certain roadside wild plants are found in cities on every inhabited continent. Ecologists call this sameness biotic homogenisation. It was described by Michael McKinney and others in the 2000s."
+   "evidence": "Rock pigeons, house sparrows, house rats and some roadside weeds live in cities on every inhabited continent. Ecologists call this biotic homogenisation, which means becoming alike. Michael McKinney and others described it. That was around the year 2000."
   },
   {
-   "text": "People who can reach green space in a city tend to have better health.",
-   "evidence": "Large studies in several countries link nearby parks and street trees with less heat illness and better reported well-being. In most cities, wealthier neighbourhoods have more trees than poorer ones, so the benefit is unevenly shared."
+   "text": "People who can reach green space in a city have better health on average.",
+   "evidence": "Large studies in several countries link nearby parks and street trees with less heat illness and better reported well-being. In most cities, wealthier neighbourhoods have more trees than poorer ones. So the benefit is unevenly shared."
   }
  ],
  "challenging": [
@@ -438,7 +438,7 @@
    "for": "It removes a feared animal from the spot at once and shows that something is being done.",
    "against": "Studies by Vidya Athreya and colleagues found that moved leopards often walked back or caused trouble in the new place. A new leopard also soon takes over the empty territory.",
    "status": "debated",
-   "context": "The evidence leans against moving leopards. Officials under public pressure still do it, so the practice is argued over."
+   "context": "The evidence leans against moving leopards. Officials under public demand still do it, so the practice is argued over."
   },
   {
    "claim": "Nature belongs in protected forests, and cities should be for people alone.",
@@ -537,22 +537,22 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of the 1900s, people who studied plants and animals went to forests, mountains and far islands. Cities were seen as places where nature had been removed, and there seemed nothing there to study. That fitted what a visitor saw at a glance: buildings, roads and a few crows. Early signs said otherwise. In 1818 Luke Howard had shown from years of thermometer readings that London was hotter than the land around. In the 1950s Bernard Kettlewell tested how soot had changed the peppered moths of English factory towns. In the 1970s the botanist Herbert Sukopp and his colleagues could not easily leave walled West Berlin. They mapped the city's own plants and animals street by street, and found thousands of kinds. In 1996 Robert Blair sorted city birds into avoiders, adapters and exploiters. In India in the 2000s and 2010s, Vidya Athreya showed that leopards live among farms and towns, and Harini Nagendra traced how Bengaluru was built around tanks. Lakhs of birdwatchers now add city records every year.",
+  "story": "For most of the 1900s, people who studied plants and animals went to forests, mountains and far islands. Cities were seen as places where nature had been removed, and there seemed nothing there to study. That fitted what a visitor saw at a glance: buildings, roads and a few crows. Early signs said otherwise. In 1818 Luke Howard had shown from years of thermometer readings that London was hotter than the land around. In the 1950s Bernard Kettlewell tested how soot had changed the peppered moths of English factory towns. In the 1970s the botanist Herbert Sukopp and his colleagues could not easily leave walled West Berlin. They mapped the city's own plants and animals street by street, and found thousands of kinds. In 1996 Robert Blair sorted city birds into avoiders, adapters and exploiters. In India in the 2000s and 2010s, Vidya Athreya showed that leopards live among farms and towns. Harini Nagendra traced how Bengaluru was built around tanks. Lakhs of birdwatchers now add city records every year.",
   "who": "Luke Howard, Bernard Kettlewell, Herbert Sukopp, Robert Blair, Vidya Athreya, Harini Nagendra",
   "when": "1818 to the 2010s",
-  "wrong_idea": "People held that nature exists only away from cities, and that a city is empty of wildlife worth studying. It was believable because the commonest city animals are few in kind and easy to overlook. Careful counting inside cities showed thousands of kinds living there, new behaviour and even evolution under way."
+  "wrong_idea": "People held that nature exists only away from cities. They held that a city is empty of wildlife worth studying. This was believable because the commonest city animals are few in kind and easy to overlook. Careful counting inside cities showed thousands of kinds living there, new behaviour and even evolution under way."
  },
  "roots": {
   "context": "You have tested where rain goes on paved ground and looked at who lives in a city. Now we ask what the city shows about how living beings and places belong to one another.",
   "deep_truth": {
-   "truth": "In the Paved Ground Test, the same strip of towel soaked up more water at the bottom of the slope than at the top. At the top, the strip met only the water that fell on the strip. At the bottom, the strip also met the water from the whole plate above. So what one patch of ground does depends on the ground around that patch. A city's water cannot be understood one plot at a time.",
+   "truth": "In the Paved Ground Test, one strip of towel soaked up more water at the bottom of the slope than at the top. Up high, the strip got only the rain falling right on it. Down low, it also got the run-off from everything above. So what a patch of ground does depends on the ground around it. A city's water cannot be understood one plot at a time.",
    "habit": "We speak of 'my plot', 'our compound' and 'that lake' as separate things, each with its own owner and its own effects. The test shows that water joins them into one surface, and that the same patch does different work in a different position.",
-   "evidence": "With the same cup of water and the same towel strip, less run-off reached the bowl when the strip lay at the lower edge of the plate than when it lay at the upper edge."
+   "evidence": "With the same cup of water and the same towel strip, less run-off reached the bowl when the strip lay at the lower edge. More ran off when the strip lay at the upper edge."
   },
   "three": {
    "who_am_i": "The water you drink fell as rain on ground far from your home and passed through soil or a tank to reach you. The air in your room was cooled or heated by walls and trees you do not own. You live inside one catchment with every other resident of your town. Your home's edge is a line on paper, and water and air do not follow it.",
    "what_is_life": "No city animal lives by a plan made for cities. Each carries ways of living shaped in older habitats and tries them here. Life meets every new place with what it already has, and keeps what works.",
-   "what_is_this_world": "A city looks like the place where people stepped out of nature. Its rain, heat, light and food still follow the same laws as in a forest, and the same web of eaters and eaten runs through its streets. There is no outside to step into."
+   "what_is_this_world": "A city looks like the place where people stepped out of nature. Its rain, heat, light and food still follow the same laws as in a forest, . The same web of eaters and eaten runs through its streets. There is no outside to step into."
   },
   "thread": "The towel strip showed that a patch of ground cannot be judged alone. The vultures showed that a medicine given to a cow in one place changed dogs and people in another. The leopard and the gecko showed residents nobody had invited. A city is joined to the land, water and living beings around and inside it at every point. Consciousness is the ground from which builder and built, resident and street all arise, and the city is one more form that ground takes. Many thinkers do not accept this last step, and one such view is given below.",
   "teachings": [
@@ -563,7 +563,7 @@
    },
    {
     "source": "Karaniya Metta Sutta, in the Sutta Nipata, chapter 1, discourse 8",
-    "teaching": "The Buddha asks that goodwill be held towards all living beings, leaving none out: the weak and the strong, the large and the small, the seen and the unseen, those living near and those living far.",
+    "teaching": "The Buddha asks that goodwill be held towards all living beings, leaving none out. This includes the weak and the strong, the large and the small, the seen and the unseen, and those living near and far.",
     "link": "A city is full of the unseen and the near: geckos behind lamps, leopards on night paths, bacteria in the wetland ponds. The teaching is about how to hold one's own mind. The lesson's science only shows how many such neighbours there are."
    },
    {
@@ -578,7 +578,7 @@
     "status": "settled"
    },
    {
-    "text": "Whether cities will become lasting homes for a wide range of living kinds, or only for a few that are the same everywhere, is not yet known.",
+    "text": "It is not yet known whether cities will become lasting homes for a wide range of living kinds. They may become homes for only a few kinds that are the same everywhere.",
     "status": "open"
    }
   ],
@@ -590,7 +590,7 @@
    "title": "Follow one drop",
    "mins": 3,
    "say": "Sit where you can see some ground outside, from a window or a doorstep. Breathe slowly three times. Now imagine one raindrop landing on the highest thing you can see. Follow that drop with your eyes, slowly, wherever it would run: down the roof, along the edge, across the ground. Keep going until it would soak in or leave your sight. Notice every surface it crossed. Then ask quietly: whose ground did it cross, and who is waiting where it ends?",
-   "kid": "Sit where you can see outside. Take three slow breaths. Imagine one raindrop landing on the highest thing you can see. Follow that drop with your eyes, wherever it would run, until it soaks in or leaves your sight. Who is waiting where it ends?"
+   "kid": "Sit where you can see outside. Take three slow breaths. Imagine one raindrop landing on the highest thing you can see. Follow that drop with your eyes, wherever it would run. Keep going until it soaks in or leaves your sight. Who is waiting where it ends?"
   },
   "ask": [
    "Where does the rain that falls on your roof go, and who meets that water next?",
@@ -643,28 +643,26 @@
   ]
  },
  "playtest": {
-  "note": "Deep part only. The main investigation uses a steel plate, a towel, a cup, a sieve and a bowl, so it works in any home and any season. The result of the second part is certain as long as the towel strip is not already soaked: a strip at the lower edge meets all the water from above, and a strip at the upper edge meets only what falls on the strip. Use a dry strip for each pour, the same tilt (prop the plate on the same book) and the same cup of water poured through a sieve over the upper half for about 10 seconds. Do it in a tray or on a bathroom floor. The run-off is measured by pouring it back into the cup and marking the level. Three pours for each set-up. No flame, heat or electricity is used.",
+  "note": "Deep part only. The main investigation uses a steel plate, a towel, a cup, a sieve and a bowl, so it works in any home and any season. The result of the second part is certain as long as the towel strip is not already soaked: a strip at the lower edge meets all the water from above, and a strip at the upper edge meets only what falls on the strip. Use a dry strip for each pour, the same tilt (prop the plate on the same book) and the same cup of water poured through a sieve, swept over the whole plate, for about 15 seconds. The strips are narrow (5 centimetres), so that the strip at the top meets only a fifth of the rain. Do it in a tray or on a bathroom floor. The run-off is measured by pouring it back into the cup and marking the level. Three pours for each set-up. No flame, heat or electricity is used. Fact check 8 Dec 2026: 27 items listed, 5 checked this pass. 4 were fine (State of India's Birds 2020 on sparrows, Mumbai pigeon-feeding rules in 2025, the run-off share from a standard impervious-cover table, Delhi black kite density and meat feeding), 1 softened (Singapore bridge lanes removed), 0 corrected, 0 removed. The rest were not re-checked and stay in the verify list.",
   "main_investigation": "The Paved Ground Test. A steel plate tilted on a book stands for sloping ground. The child pours one cup of water through a sieve and catches the run-off in a bowl, first on the bare plate (paved ground), then with the plate fully covered by a towel (soil with plants), then with one narrow towel strip at the upper edge, and last with the same size of dry strip at the lower edge. The child predicts each result, measures the run-off, and works out where a small green patch does the most. About 35 minutes.",
   "verify": [
    "More than half of all people living in towns and cities since about 2007.",
    "Luke Howard's The Climate of London, 1818, and his finding of a hotter city.",
-   "Run-off share of about half or more in heavily paved areas, and a far smaller share on natural ground.",
    "Chennai floods of November and December 2015. Flooded neighbourhoods of Bengaluru and Chennai standing on old tank beds and channels.",
    "Trees near street lamps opening buds earlier. Geckos hunting at lamps. Number of stars seen from a city and from a dark place.",
-   "Nishant Kumar's findings on black kites in Delhi, including the density claim and the link to meat-tossing.",
    "Robert Blair 1996 and the three group names. Malabar trogon as a forest bird that avoids built-up areas.",
    "Milk-bottle opening by tits in Britain from the 1920s and its spread. Crows and walnuts in Sendai. Cigarette ends in nests in Mexico City, 2012. Louis Lefebvre's work on feeding innovations. Dogs crossing roads with people.",
    "Peppered moth history and timing. Winchell 2016. Santangelo and Johnson 2022, 160 cities and the direction of change. Acorn ants in Cleveland.",
    "Leopards in and around Sanjay Gandhi National Park, dogs in their diet, Vidya Athreya's findings on moving leopards, Warli worship of Waghoba.",
-   "State of India's Birds 2020 on house sparrows: declining in big cities, roughly steady overall. London sparrow studies. Absence of good evidence for the phone tower idea.",
+   "London sparrow studies. Absence of good evidence for the phone tower idea.",
    "Vultures: decline of more than 95 per cent, Vibhu Prakash, Oaks 2004, the 2006 ban, the link to dogs and rabies, Parsi towers, Pinjore breeding centre.",
-   "Pigeon droppings and lung illness. Mumbai's restrictions on feeding spots and protests. Animal birth control rules for street dogs.",
+   "Pigeon droppings and lung illness. Animal birth control rules for street dogs.",
    "Kempe Gowda and the founding of Bengaluru in the 1500s. Harini Nagendra's account of the tanks.",
    "Shaded road surfaces 10 degrees or more cooler. White roofs in Ahmedabad and Hyderabad.",
    "Tamil Nadu's 2003 rainwater harvesting rule. Yu Kongjian and China's sponge city programme. Sponge districts flooding in extreme rain.",
    "East Kolkata Wetlands: about 12,500 hectares, about a hundred years of use, Dhrubajyoti Ghosh's work, Ramsar listing in 2002.",
    "Origins of gulmohar and rain tree. Douglas Tallamy's findings. Akira Miyawaki's method and its Indian critics.",
-   "Canopy bridges for lion-tailed macaques in Valparai. Singapore's planted bridge of 2013 and the number of lanes.",
+   "Canopy bridges for lion-tailed macaques in Valparai. Singapore's planted bridge of 2013.",
    "eBird, SeasonWatch and the Great Backyard Bird Count details.",
    "William Cronon 1995. Michael Soulé's position. Michael McKinney on biotic homogenisation.",
    "Purananuru 192, Sutta Nipata 1.8, Tirukkural 322 and Aristotle's Politics 1.8 (paraphrases).",
@@ -987,9 +985,9 @@
    "title": "The Paved Ground Test: where does the rain go?",
    "mins": 35,
    "days": 1,
-   "question": "A cup of rain falls on a tilted plate. How much water runs off the bare plate, off a plate covered by a towel, and off a plate with one narrow strip of towel at the top or at the bottom?",
+   "question": "A cup of rain falls on a tilted plate. How much runs off the bare plate? How much runs off a plate covered by a towel? How much runs off with one narrow strip of towel at the top, or at the bottom?",
    "predict": "Before each set-up, guess how much water will reach the bowl, compared with the bare plate. Will a strip at the top or at the bottom of the slope catch more? Say why you think so.",
-   "fair_test": "Every pour uses the same cup of water and the same sieve. The sieve is held 10 centimetres above the upper half of the plate for about 10 seconds. The plate sits on the same book, and the cloth is dry. Only the cloth changes. Each set-up is poured three times, because one pour can be a fluke, and the middle result is used.",
+   "fair_test": "Every pour uses the same cup of water and the same sieve. Hold the sieve 10 centimetres above the plate and sweep it slowly over the whole plate for about 15 seconds, so that the rain falls evenly. The plate sits on the same book, and the cloth is dry. Only the cloth changes. Each set-up is poured three times, because one pour can be a fluke, and the middle result is used.",
    "results_table": [
     "Set-up",
     "Pour 1 (water level in the cup, mm)",
@@ -1020,8 +1018,12 @@
      "buy": "b-cup"
     },
     {
-     "item": "9 dry pieces of old thick cotton cloth or towel: 3 as big as the plate, folded in two, and 6 strips about 10 centimetres wide and as long as the plate is wide",
-     "qty": 9
+     "item": "6 narrow strips of dry thick towel, 5 centimetres wide and as long as the plate is wide, each folded in two",
+     "qty": 6
+    },
+    {
+     "item": "3 dry pieces of thick towel as big as the plate, each folded in two",
+     "qty": 3
     },
     {
      "item": "water in a jug",
@@ -1047,7 +1049,7 @@
     },
     {
      "art": "A hand holding a sieve 10 centimetres above the upper half of the plate while water pours through.",
-     "caption": "2. Pour one cup of water through the sieve over the upper half for about 10 seconds."
+     "caption": "2. Pour one cup of water through the sieve, sweeping over the whole plate for about 15 seconds."
     },
     {
      "art": "A towel laid over the whole plate, and another towel strip across the top edge of a second plate.",
@@ -1066,12 +1068,12 @@
      "say": "This plate is a hillside, and the water is rain. What do you think will reach the bowl if the plate is bare? What if it is covered by a towel? A towel is like soil with plants. Why do you think so?",
      "kid": "Set up the plate on a book with a bowl at its low edge. Guess what will happen, and say why.",
      "adult": false,
-     "parent": "The plate must tilt gently, about 2 centimetres, so that the water takes a moment to cross it. Do not correct the guess. If the plate has a raised rim, tilt it a little more and let the water drop from its lowest point of the rim into the bowl."
+     "parent": "The plate must tilt gently, about 2 centimetres, so that the water takes a moment to cross it. Do not correct the guess. If the plate has a raised rim, tilt it a little more . Let the water drop from the lowest point of the rim into the bowl."
     },
     {
      "id": "s2",
      "mins": 6,
-     "do": "Bare plate first. Fill the cup with water to the tape line. Hold the sieve 10 centimetres above the upper half of the plate. Pour the cup slowly through the sieve over about 10 seconds. Pour the water in the bowl back into the cup. Mark its level with tape and measure the depth in millimetres. Empty the cup. Do this three times.",
+     "do": "Bare plate first. Fill the cup with water to the tape line. Hold the sieve 10 centimetres above the plate. Pour the cup slowly through the sieve, sweeping it over the whole plate, for about 15 seconds. Pour the water in the bowl back into the cup. Mark its level with tape and measure the depth in millimetres. Empty the cup. Do this three times.",
      "say": "Pour the cup like rain. Where does the water go? How much is left in the bowl? Is it nearly the same as the cup you poured?",
      "kid": "Pour a cup of rain through the sieve on the bare plate. Pour the run-off back into the cup. Mark the level.",
      "adult": false,
@@ -1080,7 +1082,7 @@
     {
      "id": "s3",
      "mins": 7,
-     "do": "Cover the whole plate with one dry cloth, folded in two. Pour a cup through the sieve over the upper half, in the same way. Pour the run-off back into the cup and mark the level. Use a new dry cloth for each pour, and do three pours.",
+     "do": "Cover the whole plate with one dry cloth, folded in two. Pour a cup through the sieve over the whole plate, in the same way. Pour the run-off back into the cup and mark the level. Use a new dry cloth for each pour, and do three pours.",
      "say": "Now the plate has a towel on it. It is soil with plants. Where did the water go this time? Was the bowl as full?",
      "kid": "Cover the plate with a dry cloth. Pour a cup. Mark the level. Use a new cloth each time.",
      "adult": false,
@@ -1093,25 +1095,25 @@
        ]
       }
      ],
-     "parent": "The towel should hold most of the water, and only a little should reach the bowl. The towel stands for soil with plants, which soaks rain in and passes it down to the groundwater. If water is still reaching the bowl quickly, use a thicker cloth folded in four."
+     "parent": "The towel should hold most of the water, and only a little should reach the bowl. The towel is a stand-in for soil with plants. If water is still reaching the bowl quickly, use a thicker cloth folded in four."
     },
     {
      "id": "s4",
      "mins": 6,
-     "do": "Take the bare plate again. Lay one dry strip across the upper edge of the plate. Pour a cup through the sieve over the strip and the plate below it, in the same way. Pour the run-off back into the cup and mark the level. Use a new dry strip each time, and do three pours.",
+     "do": "Take the bare plate again. Lay one dry strip across the upper edge of the plate. Pour a cup through the sieve over the whole plate, in the same way. Pour the run-off back into the cup and mark the level. Use a new dry strip each time, and do three pours.",
      "say": "The strip is a small green patch near the top of the slope. How much of the water will it catch? Is it a lot or a little?",
      "kid": "Put a dry strip at the top edge. Pour a cup. Mark the run-off level.",
      "adult": false,
-     "parent": "At the top, the strip meets only the rain that falls on the strip. Most of the water runs past below it. The result is only a small drop compared with the bare plate."
+     "parent": "At the top, the strip meets only the rain that falls on the strip, about a fifth of the cup. Most of the water runs past below it. The result is only a small drop compared with the bare plate."
     },
     {
      "id": "s5",
      "mins": 6,
-     "do": "Now lay one dry strip across the lower edge of the plate, just above where the water falls into the bowl. Pour a cup in the same way. Pour the run-off back into the cup and mark the level. Use a new dry strip each time, and do three pours.",
+     "do": "Now lay one dry strip across the lower edge of the plate, just above where the water falls into the bowl. Pour a cup through the sieve over the whole plate, in the same way. Pour the run-off back into the cup and mark the level. Use a new dry strip each time, and do three pours.",
      "say": "The same strip, at the bottom of the slope. Will it catch more than the strip at the top, or less? Why?",
      "kid": "Put a dry strip at the lower edge. Pour a cup. Mark the run-off level.",
      "adult": false,
-     "parent": "At the bottom, the strip meets all the water that runs down from the whole plate. It should catch more than the strip at the top did. If the two results are within a few millimetres of each other, use a wider, thicker strip and pour more slowly, and try again. A small difference is also a result."
+     "parent": "At the bottom, the strip meets all the water that runs down from the whole plate, so it can soak up more, until it is full. It should catch more than the strip at the top did. If the two results are within a few millimetres of each other, fold the strips in four and pour more slowly, and try again. A small difference is also a result."
     },
     {
      "id": "s6",
@@ -1131,7 +1133,7 @@
        "Water runs uphill to reach it"
       ],
       "a": 0,
-      "why": "At the lower edge the strip meets all the water running down, and at the upper edge it meets only the water that falls on the strip. The cloth was the same, and water does not run uphill."
+      "why": "At the lower edge the strip meets all the water running down. At the upper edge it meets only the water that falls on the strip. The cloth was the same, and water does not run uphill."
      }
     }
    ]
@@ -1141,7 +1143,7 @@
    "title": "Dark, white and green: which surface melts ice fastest in the sun?",
    "mins": 25,
    "days": 1,
-   "question": "Why is a city hotter than the land around it? Does ice melt faster on a dark surface than on a white one, or on dry soil or damp soil?",
+   "question": "Does ice melt faster on a dark surface than on a white one, or on dry soil than on damp soil? This is the first clue to why a city runs hot.",
    "predict": "Before you start, guess which of the four surfaces will melt its ice cube first and which last. Say why you think so.",
    "fair_test": "All four surfaces sit side by side in the same sun and start together. Each ice cube has the same size and sits on its own piece of plastic wrap. Only the surface changes. The ice is checked every 5 minutes for up to 40 minutes.",
    "results_table": [
@@ -1364,7 +1366,7 @@
     }
    ],
    "record": "Draw a simple map of the floor. Mark where you poured, the path of the water, and where it ended. Mark one spot where soil or a plant pot could soak up some water.",
-   "safety": "Work only on a floor with a wall or rail round it, and wipe up spilt water at once so nobody slips.",
+   "safety": "Work only on a floor with a wall or rail round it, and wipe up spilt water at once so nobody slips. Check that nobody is standing below the drain.",
    "setup": [
     {
      "art": "A balcony floor with a jug at its highest corner and a small drain at the lowest corner.",
@@ -1478,7 +1480,7 @@
      "what": "Count again, then add up and say what the count shows."
     }
    ],
-   "record": "For each morning write the date, the weather and the numbers in these rows: birds (and the kinds you know), insects, squirrels or lizards, and trees or big plants in view. On day 6 add up and find the commonest being.",
+   "record": "For each morning write the date and the weather. Then write the numbers for these rows: birds (and the kinds you know), insects, squirrels or lizards, and trees or big plants in view. On day 6 add up and find the commonest being.",
    "setup": [
     {
      "art": "A table drawn on paper with six columns for six mornings and four rows for birds, insects, squirrels or lizards, and plants.",
@@ -1497,7 +1499,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "Choose one window, balcony or doorstep, and a time of day when you can sit for 10 minutes on six days in a row, such as just after breakfast. Write the rules on the first page: same spot, same time, 10 minutes by the timer, and count each being only once if you can tell. Draw the table. Count for 10 minutes today.",
+     "do": "Choose one window, balcony or doorstep. Choose a time when you can sit for 10 minutes on six days in a row. Just after breakfast works well. Write the rules on the first page: same spot, same time, 10 minutes by the timer, and count each being only once if you can tell. Draw the table. Count for 10 minutes today.",
      "say": "Scientists who count must use the same method each time, so that someone else could repeat it. What are our rules? Let us write them down before we count.",
      "kid": "Choose a spot and a time. Write the rules. Count for 10 minutes.",
      "adult": false,
@@ -1519,7 +1521,8 @@
      "say": "Is it the same as yesterday? What is different?",
      "kid": "Count for 10 minutes at the same time and place. Write the numbers.",
      "adult": false,
-     "wait": "Come back tomorrow at the same time"
+     "wait": "Come back tomorrow at the same time",
+     "parent": "If you miss a morning, write missed in the table and carry on the next day at the same time. Never count at another time, because the method must stay the same."
     },
     {
      "id": "p1s3",
@@ -1558,7 +1561,8 @@
      "parent": "Six days cannot show a trend, but a count that is repeated over years can. A wider count, using the same method in many places, is how researchers learn about whole cities. Do not worry if the numbers are small.",
      "think": "What could you not tell from your window about who lives in your town?"
     }
-   ]
+   ],
+   "safety": "Count from inside, or from a safe doorstep or terrace with a rail. Do not lean out of a window or climb onto a ledge."
   }
  ],
  "challenges": [
@@ -1566,7 +1570,7 @@
    "id": "ch1",
    "title": "Make a sponge model: stop the flood on a tilted plate",
    "mins": 40,
-   "context": "This is a design problem. You use a tilted plate and a cup of rain as a model of a flooding street, and build a sponge from things at home to cut the run-off by half or more.",
+   "context": "This is a design problem. You use a tilted plate and a cup of rain as a model of a flooding street. You build a sponge from things at home to cut the run-off by half or more.",
    "problem": "Build a model of a street that cuts the run-off from one cup of rain to half of the bare plate, using only things from home.",
    "constraints": [
     "Use only things from home, such as cloth, sand, soil, a sponge, small stones, cardboard or dough.",
@@ -1731,7 +1735,7 @@
        "b": "Fixes that fit: White roof paint; Roof garden or creepers on walls."
       },
       {
-       "f": "A big flock of fed pigeons covers a building with droppings.",
+       "f": "Heavy feeding of grain draws one huge flock of pigeons, and other birds are crowded out.",
        "b": "Fixes that fit: Native flowering and fruiting trees; A mini-forest of native trees."
       },
       {
@@ -2215,7 +2219,7 @@
     {
      "t": "draw",
      "p": "Draw a lamp that lights a path but sends little light up. Label where the light goes.",
-     "a": "A lamp with a hood or shade over the top, a cone of light on the ground below, and a label that says light goes down only.",
+     "a": "A lamp with a hood or shade over the top. A cone of light on the ground below. A label that says light goes down only.",
      "why": "A shaded lamp lights the path and spares the sky, so night insects, birds and turtles are less misled.",
      "outcome": 6
     },
@@ -2279,7 +2283,7 @@
      "t": "write",
      "p": "How can a family help to find out which birds live near their home?",
      "lines": 3,
-     "a": "They can count birds from one window or the roof for 10 minutes at the same time on many days, and put the counts into a shared list such as a citizen science site.",
+     "a": "They can count birds from one window for 10 minutes at the same time on many days. They can put the counts into a shared list such as a citizen science site.",
      "why": "A strong answer names a fixed method and sharing the results.",
      "outcome": 7
     }
@@ -2662,7 +2666,7 @@
    "how": "p1",
    "math_unit": "math.data.averages.L4",
    "context": "This problem uses six daily counts like those of the window project.",
-   "why_maths": "An average and a range tell you the usual count and how much it varies, which is how scientists tell a real trend from a normal ups and downs."
+   "why_maths": "An average and a range tell you the usual count and how much it varies. This is how scientists tell a real trend from normal ups and downs."
   }
  ],
  "spotted": [
@@ -2690,12 +2694,12 @@
  "applications": [
   "Many Indian states ask for rainwater harvesting in new buildings, so that roof water goes into the ground and not onto the street. Look at a building near you for a recharge pit or a tank on the roof.",
   "White-painted roofs are used on thousands of low-cost homes in some Indian cities to keep rooms cooler. Look at roofs near you from a high floor. See which are dark and which are light, and ask which rooms feel hotter.",
-  "The East Kolkata Wetlands use sunlight, algae and fish to clean much of the city's waste water. Ask at a library or search online for how a wetland cleans water.",
+  "Ponds east of Kolkata clean much of the city's sewage with the help of sunlight, algae and fish. Ask at a library or search online for how a wetland cleans water.",
   "Citizen science projects such as eBird and SeasonWatch collect counts of birds and trees from ordinary people. A count from your window can be a record that others use.",
   "Rope bridges and shaded lamps are used in some places to help macaques cross roads and to spare turtle beaches. Ask what is done near a forest or a beach in your area."
  ],
  "ask_kids": [
-  "Where does the rain from your roof go, and who meets that water next?",
+  "Which place near you has the softest ground, and which the hardest? Where does rain stand after a storm?",
   "If a street lamp is wrong for a moth and right for a person walking home, what would you change about the lamp?",
   "Which animal near your home eats what people throw away? Is she an avoider, an adapter or an exploiter?",
   "A tank in your town was filled to build houses. Where would the rain go now?",
@@ -2784,7 +2788,7 @@
    [
     "A lamp may confuse a moth who steers by the sky.",
     true,
-    "The moth steers by a distant light, and a lamp is too near."
+    "The moth steers by a distant light such as the sky, and a lamp throws off the steering."
    ],
    [
     "All animals do badly in cities.",

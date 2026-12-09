@@ -167,7 +167,7 @@
   {
    "op": "set",
    "path": "explanations.6.description",
-   "value": "A fair-weather cloud about one kilometre long, wide and high holds about 500 tonnes of water. That is the weight of about a hundred elephants. So why does it not fall? Each drop does fall. But a drop that small is slowed by the air, and falls only about one centimetre each second. A small thing has a lot of surface for its weight, so the air grips it hard. The air under the cloud is rising faster than that, so the drops are carried up as they fall. Drops that sink below the cloud base meet air that is not yet full, and they turn back into vapour. The cloud is falling all the time, and being rebuilt all the time."
+   "value": "A fair-weather cloud about one kilometre long, wide and high holds close to 500 tonnes of water. That is the weight of about a hundred elephants. So why does it not fall? Each drop does fall. But a drop that small is slowed by the air, and falls only about one centimetre each second. A small thing has a lot of surface for its weight, so the air grips it hard. The air under the cloud is rising faster than that, so the drops are carried up as they fall. Drops that sink below the cloud base meet air that is not yet full, and they turn back into vapour. The cloud is falling all the time, and being rebuilt all the time."
   },
   {
    "op": "set",
@@ -178,6 +178,11 @@
    "op": "set",
    "path": "terms.31.example",
    "value": "Cut a large hailstone and you can see rings, layers added as it travelled up and down in the cloud."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.who",
+   "value": "The International Cloud Atlas, first published in 1896 and now kept by the World Meteorological Organization"
   },
   {
    "op": "set",
@@ -248,6 +253,11 @@
    "op": "set",
    "path": "roots.thread",
    "value": "A cloud looks separate from the clear sky around it. The lesson showed that the clear air below the cloud holds the same water, and that the cloud is where that water has become visible. Seen and unseen are two states of one air. Consciousness is the ground from which air, water and the one who watches them all arise. A cloud is one brief shape that the ground takes. The lesson's science shows the shape and the flow. It does not prove the ground, and many scientists do not take that last step. Their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Thich Nhat Hanh, writing on 'interbeing', for example in The Heart of Understanding (1988)"
   },
   {
    "op": "set",

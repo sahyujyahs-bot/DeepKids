@@ -1,7 +1,7 @@
 # The water cycle: how water moves through sea, sky, ground, ice and living bodies, and reshapes the land
 `sci.water.water-cycle.L5`
 
-**Summary.** The air holds only enough water for about ten days of the world's rain. Yet rain has fallen for billions of years, and the rivers have not run dry or the seas run over. In this lesson you test how fast water leaves through the leaves of a plant, compared with open water. Then you follow water through each of its stores, work out how long it stays in each, and see how moving water carves and builds the land.
+**Summary.** The air holds only enough water for about ten days of the world's rain. Yet rain has fallen for billions of years, and the rivers have not run dry or the seas run over. In this lesson you test how fast water leaves through the leaves of a plant, compared with open water. Then you follow water through each of its stores and work out how long it stays in each. You also see how moving water carves and builds the land.
 
 **Intro.** *Breathe out onto a cold steel plate. A grey patch of tiny drops appears. A minute ago that water was inside you. Where was it last week, and where will it be next week?* The water in your breath came from what you drank and ate. Before that it was in a tap, a tank, a river, a cloud and a sea. It will not stay in the room for long. Water is always on its way from one place to another, and you are one of the places it passes through. Today you will measure one of those passages, and then map the rest.
 
@@ -22,7 +22,7 @@
 - **Water vapour**: Water as a gas. It is in the air all around you, and you cannot see it. *e.g.* The air above a wet road holds water vapour that came from the road.
 - **Condensation**: The change of water vapour into liquid drops when the vapour is cooled. *e.g.* Drops on the outside of a cold water bottle form by condensation.
 - **Precipitation**: Water falling from the sky as rain, snow or hail. *e.g.* A monsoon shower is precipitation, and so is snow on the high Himalaya.
-- **Collection**: Fallen water gathering again in rivers, lakes, the ground, ice and the sea. *e.g.* A puddle after rain is a small, short collection.
+- **Collection**: Fallen water gathering again in rivers, lakes, the ground, ice and the sea. *e.g.* A tank filling up in the monsoon is collection.
 - **Cubic kilometre**: The amount of space in a cube that is one kilometre long, one kilometre wide and one kilometre high. *e.g.* The sea holds more than a thousand million cubic kilometres of water.
 - **Residence time**: The average time that water stays in a store. It is the amount in the store divided by the flow through it. *e.g.* A tank that holds 100 litres and has 10 litres flowing through it each day keeps its water for about 10 days.
 - **Flow**: The amount of water that moves through a place in a given time. *e.g.* A tap that fills a litre bottle in 10 seconds has a flow of 6 litres a minute.
@@ -80,17 +80,17 @@ Of every 100 litres of water on the Earth, about 97 are in the sea. Most of the 
 ### How long water stays in a store: divide the store by the flow · *defined*
 **Definition:** Residence time is the average time that water spends in a store. It is the amount in the store divided by the amount that flows through it each year.
 
-A bucket holds 10 litres, and a tap fills it at 2 litres a minute while a hole lets 2 litres a minute out. Each litre stays about 5 minutes, because 10 divided by 2 is 5. The same sum works for the Earth. The air holds about 13,000 cubic kilometres, and about 480,000 pass through in a year. 13,000 divided by 480,000 is about one thirty-seventh of a year, or about ten days. The sea is a huge store with the same flow going out. Water stays in the sea for about 3,000 years on average. So the cycle is many cycles, some fast and some very slow.
+A bucket holds 10 litres, and a tap fills it at 2 litres a minute while a hole lets 2 litres a minute out. Each litre stays about 5 minutes, because 10 divided by 2 is 5. The same sum works for the Earth. The air holds about 13,000 cubic kilometres, and close to 480,000 pass through in a year. 13,000 ÷ 480,000 is about one thirty-seventh of a year, or about ten days. The sea is a huge store with the same flow going out. Water stays in the sea for about 3,000 years on average. So the cycle is many cycles, some fast and some very slow.
 - e.g. Water vapour in the air: about 10 days.
 - e.g. Water in a river: a few weeks.
 - e.g. Water in the soil near the surface: one or two months.
 - e.g. Water in a large lake: years to hundreds of years.
 - e.g. Water deep under the ground: hundreds to many thousands of years.
 - e.g. Ice deep in Antarctica: more than 800,000 years.
-### The Sun lifts about 480,000 cubic kilometres of water a year, and most of it from the sea · *defined*
+### The Sun lifts close to 480,000 cubic kilometres of water a year, and most of it from the sea · *defined*
 **Definition:** Evaporation needs heat. Almost all the heat that drives the water cycle comes from sunlight.
 
-Something must lift all this water against gravity. The Sun does it. Sunlight heats the surface of the sea and the land. Some water molecules at the surface gain enough energy to break free and join the air as vapour. About half of the sunlight that the Earth's surface takes in is used up this way. Each year about 480,000 cubic kilometres of water evaporate. About 85 parts in every 100 rise from the sea, because the sea covers most of the Earth. The salt stays behind, so what rises is fresh water.
+Something must lift all this water against gravity. The Sun does it. Sunlight heats the surface of the sea and the land. Some water molecules at the surface gain enough energy to break free and join the air as vapour. About half of the sunlight that the Earth's surface takes in is used up this way. Each year close to 480,000 cubic kilometres of water evaporate. About 85 parts in every 100 rise from the sea, because the sea covers most of the Earth. The salt stays behind, so what rises is fresh water.
 - e.g. The Arabian Sea and the Bay of Bengal are among the hot seas that feed India's rain.
 - e.g. In salt pans at Thoothukudi in Tamil Nadu and at Kutch in Gujarat, sea water is left in shallow beds. The Sun removes the water and the salt is raked up.
 - e.g. 480,000 cubic kilometres would fill a lake the size of India to a depth of about 150 metres.
@@ -104,7 +104,7 @@ The heat used to evaporate water does not vanish. The vapour carries it, hidden,
 ### The sea loses more water to the air than it gets back as rain, and the land gets the difference · *defined*
 **Definition:** Each year the wind carries about 40,000 cubic kilometres of water from over the sea to over the land. The same amount flows back to the sea in rivers and under the ground.
 
-Now follow the vapour to where it falls. Rain falls where air rises and cools, and most of it falls back on the sea. But the numbers do not match. About 410 thousand cubic kilometres evaporate from the sea each year, and about 370 thousand fall on it. The missing 40 thousand are blown over the land. On land about 110 thousand fall, and only about 70 thousand evaporate. The extra 40 thousand run back to the sea as rivers and as water seeping under the ground. The two gaps are equal. That is why the sea neither empties nor overflows.
+Now follow the vapour to where it falls. Rain falls where air rises and cools, and most of it falls back on the sea. But the numbers do not match. close to 410 thousand cubic kilometres evaporate from the sea each year, and close to 370 thousand fall on it. The missing 40 thousand are blown over the land. On land close to 110 thousand fall, and only about 70 thousand evaporate. The extra 40 thousand run back to the sea as rivers and as water seeping under the ground. The two gaps are equal. That is why the sea neither empties nor overflows.
 - e.g. 410 minus 370 is 40. 110 minus 70 is 40. The books balance.
 - e.g. All the world's rivers together carry about 40,000 cubic kilometres a year. The Amazon alone carries about one-sixth of that.
 - e.g. In an Indian monsoon, the wind brings sea water vapour hundreds of kilometres inland in a day or two.
@@ -115,22 +115,22 @@ The land's 70 thousand cubic kilometres do not all rise from wet soil and lakes.
 - e.g. Tie a clear plastic bag round a leafy twig of a potted plant in bright light. Within a few hours the inside of the bag is misted with drops.
 - e.g. A leaf may carry thousands of stomata on each square centimetre, mostly on its underside.
 - e.g. On a hot afternoon many plants close their pores for a while, which saves water and slows their food-making.
-- **Scott Jasechko and colleagues, in 2013:** By measuring heavy and light forms of water in large lakes, they worked out that plants carry 80 to 90 parts in every 100 of the water that leaves the land for the air.
-- **Miriam Coenders-Gerrits and colleagues, in 2014:** They argued that the method counted too little of the water that evaporates from wet leaves and soil. Their range for the plants' share was about 35 to 80 parts in 100. Later reviews settled near 60, with wide uncertainty.
+- **Scott Jasechko and colleagues, in 2013:** They measured heavy and light forms of water in large lakes. From this they worked out that plants carry 80 to 90 parts in every 100 of the water that leaves the land for the air.
+- **Miriam Coenders-Gerrits and colleagues, in 2014:** They argued that the method counted too little of the water that evaporates from wet leaves and soil. Their range for the plants' share was about 35 to 80 parts out of 100. Later reviews settled near 60, with wide uncertainty.
 ### Much of the rain over land is water that already fell on land and rose again · *defined*
 **Definition:** Moisture recycling is rain that forms from water evaporated from land or given off by plants, and not directly from the sea.
 
-If plants send so much water up, some of it must come down again as rain. It does. Averaged over the world, about 40 parts in every 100 of the rain on land came from land. Far from the coast the share is higher. Over the Amazon forest, water that blows in from the Atlantic falls as rain, is lifted by trees, and falls again, five or six times before it reaches the Andes mountains. In South India, one study found that vapour from the forests of the Western Ghats supplies a quarter or more of the rain over Tamil Nadu in the late monsoon months.
+If plants send so much water up, some of it must come down again as rain. It does. Averaged over the world, about 40 parts in every 100 of the rain on land came from land. Far from the coast the share is higher. Over the Amazon forest, water that blows in from the Atlantic falls as rain. Trees lift it, and it falls again, five or six times before it reaches the Andes mountains. In South India, a computer study found something similar. The forests of the Western Ghats supply about 25 to 40 parts in every 100 of the monsoon rain over Tamil Nadu. In dry years the share was higher.
 - e.g. Brazilian scientists call the stream of vapour that the Amazon forest sends towards the south of the continent a 'flying river'.
 - e.g. When a large forest is cut, places downwind can get less rain, even hundreds of kilometres away.
 - **Eneas Salati in Brazil in 1979, and Ruud van der Ent in the Netherlands in 2010:** Salati showed by measurement that about half the Amazon's rain is recycled by the forest. Van der Ent mapped recycling for the whole world.
 - **Anastassia Makarieva and Victor Gorshkov, physicists in Russia, from 2007:** They go further. They argue that vapour condensing over a forest lowers the air pressure there, and that this draws damp sea wind inland. In their view forests help to make the wind that waters them. Most weather scientists think the effect is too small, and the question is still being argued in journals.
 ### Rain that lands has four paths, and they must add up · *defined*
-**Definition:** A water budget is a sum for one place: the rain that falls equals the water that runs off, plus the water that returns to the air, plus the change in the water stored there.
+**Definition:** A water budget is a sum for one place. The rain that falls equals the water that runs off, plus the water that returns to the air, plus the change in the water stored there.
 
 Collection is not one thing. A raindrop that lands can run over the surface to a stream. It can soak into the soil, which is called infiltration. From the soil it can be taken up by roots, or evaporate, or sink deeper to join the water under the ground. Nothing else can happen to it. So for any piece of land, the paths must add up to the rain. India gets about 1,170 millimetres of rain a year on average. About three-quarters of it falls in the four months from June to September. So how much soaks in, and how much is stored, decides the water of the other eight months.
 - e.g. On a tarred road nearly all the rain runs off within minutes. Under a forest most of it soaks in.
-- e.g. If 1,000 millimetres fall on a field, 300 run off and 600 go back to the air, then 100 must have gone into storage in the ground.
+- e.g. Say 1,000 millimetres fall on a field. If 300 run off and 600 go back to the air, then 100 must have gone into storage in the ground.
 - e.g. Kautilya's Arthashastra, written about 2,000 years ago, tells the keeper of the state storehouse to measure rain in a bowl kept for the purpose.
 ### Groundwater: the slow river under our feet · *defined*
 **Definition:** Groundwater is water that fills the gaps between grains of soil and the cracks in rock. The water table is the level below which the ground is full of water. A layer of rock or sand that holds and passes water is called an aquifer.
@@ -163,13 +163,12 @@ People often say that we drink the same water the dinosaurs drank. The atoms are
 - e.g. The oxygen you breathe in was once part of water molecules that a plant or a tiny green sea being split.
 - e.g. The kangaroo rats of North American deserts may never drink. They live largely on the water their bodies make from dry seeds.
 - e.g. A cold steel plate held in front of your mouth mists over. Part of that water was made inside your body from food and oxygen.
-- e.g. A cold steel plate held in front of your mouth mists over. Part of that water was made inside your body from food and oxygen.
 - **Popular science books and many classroom posters:** The same water has cycled unchanged since the Earth was young. This is nearly right for the atoms and is a good way to feel how old water is.
 - **Biochemists, who study the chemistry of living beings:** Water is one of the things that life takes apart and puts together. The water cycle and the cycle of life's chemistry are joined, and a molecule may be younger than the atoms in it.
 ### Scientists follow water by its heavy and light molecules · *defined*
 **Definition:** A small share of water molecules contain a heavier kind of hydrogen or oxygen atom. The share differs from place to place, and works as a label on the water.
 
-How can anyone know where a raindrop came from, or how old a well's water is? Not all water molecules weigh the same. A few in every thousand carry a heavier atom. Light molecules evaporate a little more easily. Heavy ones condense and fall a little sooner. So rain near the coast is 'heavier' than rain far inland or high on a mountain. By measuring the share, scientists can tell where the water in a river, a tree or a cloud began its journey. Other labels work as clocks. Some atoms slowly change with age, and so tell how long ago the water last touched the air.
+How can anyone know where a raindrop came from, or how old a well's water is? Not all water molecules weigh the same. A few in every thousand carry a heavier atom. Light molecules evaporate a little more easily. Heavy ones condense and fall a little sooner. So rain near the coast is 'heavier' than rain far inland or high on a mountain. By measuring the share, scientists can tell where the water in a river, a tree or a cloud began the journey. Other labels work as clocks. Some atoms slowly change with age, and so tell how long ago the water last touched the air.
 - e.g. Layers of Antarctic ice with lighter water mark colder times, so ice cores are a record of past temperature.
 - e.g. Laboratories in Ahmedabad and Roorkee use these labels to find where India's rain and groundwater come from.
 - e.g. Atom bomb tests in the 1950s and 1960s put a marker into the world's rain. Groundwater without that marker fell as rain before the tests.
@@ -178,8 +177,8 @@ How can anyone know where a raindrop came from, or how old a well's water is? No
 
 On its way round the cycle, water changes the land it touches. The first change happens without the rock moving at all. In cold mountains, water freezes in cracks, swells and splits the rock. Everywhere, rain picks up a gas called carbon dioxide from the air and soil, which makes it a very weak acid. Over thousands of years this acid dissolves limestone, a rock made mostly of old shells. The water carries the dissolved rock away and leaves holes. The holes grow into caves. Where water drips inside a cave and evaporates, the dissolved rock is left behind, a little at a time, as stone icicles.
 - e.g. The Borra Caves near the Araku Valley in Andhra Pradesh and the Belum Caves in the same state were hollowed out of limestone by water.
-- e.g. Meghalaya has India's longest caves, some more than 30 kilometres long.
-- e.g. A stone icicle usually grows by less than a millimetre a year. Its layers record wet and dry times. One from Mawmluh Cave in Meghalaya recorded a long drought about 4,200 years ago, and geologists named the latest age of the Earth's history 'Meghalayan' after it.
+- e.g. Meghalaya has India's longest caves. The longest is more than 30 kilometres long.
+- e.g. A stone icicle usually grows by less than a millimetre a year. Its layers record wet and dry times. One from Mawmluh Cave in Meghalaya recorded a long drought about 4,200 years ago. Geologists named the latest age of the Earth's history 'Meghalayan' after it.
 ### Moving water carries the land to the sea and builds new land there · *defined*
 **Definition:** Erosion is the carrying away of soil and broken rock. Deposition is the laying down of that material where the water slows.
 
@@ -208,7 +207,7 @@ For most of history people took a small sip from the cycle. That has changed. In
 **Definition:** Several ancient writers stated that clouds take water from the sea and return it as rain, and that rivers return it to the sea.
 
 The idea of a water cycle is much older than the measurements. The Chandogya Upanishad says that rivers flow to the sea, and go 'from sea to sea'. The Tamil poet Thiruvalluvar wrote that even the wide sea would shrink if the cloud did not give back what it drew up. In China, the scholar Wang Chong wrote in the 1st century CE that rain is not made in the heavens. It rises from the ground as vapour, gathers as cloud on the mountains and falls. In Greece, by contrast, most thinkers taught that rivers were fed by sea water rising through channels inside the Earth.
-- e.g. The Hebrew book of Ecclesiastes says that all rivers run into the sea, yet the sea is not full, and that the rivers return to the place they came from.
+- e.g. The Hebrew book of Ecclesiastes says that all rivers run into the sea, yet the sea is not full. It says the rivers return to the place they came from.
 - e.g. The Greek view lasted in Europe until the 1600s, because rain seemed far too little to fill a great river.
 - **Thiruvalluvar, Thirukkural, chapter 2, kural 17:** The sea's own wealth depends on the cloud that takes from it and gives back. The verse states both the lifting and the return.
 - **Wang Chong, in the Lunheng, about 80 CE:** Clouds and rain are one substance. Vapour rises from the earth, and the mountains gather it. He argued against the belief of his day that rain was sent down from above.
@@ -232,18 +231,18 @@ The slowest loop of all may run through solid rock. The floor of the sea moves a
 - **Other Earth scientists:** One speck cannot speak for a whole layer of the Earth. Records of earthquake waves suggest wet patches and dry patches. How much water is down there, and how fast it moves in and out, is unknown.
 
 ## Mostly agreed
-- The sea is rising, and both melting land ice and the swelling of water as it heats are causing it. *How we know:* Tide gauges since the 1800s and satellites since 1993 show the average sea level rising by a few millimetres each year. Measurements of ocean heat and of ice loss from Greenland, Antarctica and mountain glaciers together account for the rise.
-- Hotter air can hold more water vapour, by about 7 per cent for each degree Celsius. *How we know:* This follows from laboratory physics worked out in the 1800s and is confirmed by satellite measurements of vapour over the oceans. It is the main reason scientists expect the heaviest rainstorms to get heavier as the Earth heats up.
+- The sea is rising, and both melting land ice and the swelling of water as it heats are causing it. *How we know:* Tide gauges have been read since the 1800s, and satellites since 1993. Both show the average sea level rising by a few millimetres each year. Measurements of ocean heat and of ice loss from Greenland, Antarctica and mountain glaciers together account for the rise.
+- Hotter air can hold more water vapour, by about 7 per cent for each degree Celsius. *How we know:* Laboratory physics worked out in the 1800s predicts this. Satellite measurements of vapour over the oceans confirm it. It is the main reason scientists expect the heaviest rainstorms to get heavier as the Earth heats up.
 - The sea is salty because rivers have carried dissolved rock into it for a very long time, while evaporation takes only the water out. *How we know:* River water holds small measured amounts of dissolved minerals from weathered rock. Lakes with rivers flowing in and none flowing out, such as Sambhar Lake in Rajasthan, turn salty in the same way.
 - Most of the Earth's liquid fresh water is under the ground, with far less in all lakes and rivers together. *How we know:* Drilling records and surveys from every continent, added up by water scientists, put groundwater at many times the volume of surface fresh water.
 
 ## How we found out
-**Bernard Palissy, Pierre Perrault, Edme Mariotte, Edmond Halley, 1580 to 1687.** For about two thousand years, most scholars in Europe followed the Greek view that rain could not possibly fill the rivers. It fitted what they saw. A river such as the Seine flows all summer, long after rain has stopped, and carries a great deal of water. So they held that sea water creeps through channels under the land, loses its salt, and rises in the mountains as springs. In 1580 Bernard Palissy, a French potter who knew no Latin, argued in a book that springs come from rain that has soaked into the ground. Few scholars listened. In 1674 Pierre Perrault measured it. He caught rain for three years near the head of the Seine and worked out the total falling on the land that drains to the river. It was about six times what the river carried away. Edme Mariotte repeated the work on a larger scale and agreed. In 1687 Edmond Halley measured how fast water evaporates from a pan, and showed that the Sun lifts more than enough from the sea to supply the rain. Writers in India and China had stated the circle long before. These men were the first to test it with numbers.  
+**Bernard Palissy, Pierre Perrault, Edme Mariotte, Edmond Halley, 1580 to 1687.** For about two thousand years, most scholars in Europe followed the Greek view that rain could not possibly fill the rivers. It fitted what they saw. A river such as the Seine flows all summer, long after rain has stopped, and carries a great deal of water. So they held that sea water creeps through channels under the land, loses its salt, and rises in the mountains as springs. In 1580 Bernard Palissy, a French potter who knew no Latin, argued in a book that springs come from rain that has soaked into the ground. Few scholars listened. In 1674 Pierre Perrault measured it. He caught rain for three years near the head of the Seine and worked out the total falling on the land that drains to the river. It was about six times what the river carried away. Edme Mariotte repeated the work on a larger scale and agreed. In 1687 Edmond Halley measured how fast water evaporates from a pan. He showed that the Sun lifts more than enough from the sea to supply the rain. Writers in India and China had stated the circle long before. These men were the first to test it with numbers.  
 *What people believed before:* Rain is too little to feed the rivers, so rivers must be fed by sea water rising through the inside of the Earth.
 
 ## Challenging perspectives
 - **Forests create the winds that bring them rain, acting as a 'biotic pump'.** (Anastassia Makarieva and Victor Gorshkov, from 2007; *minority*)  
-  For: Rain stays high for thousands of kilometres inland over the Amazon and Congo forests, while it falls off quickly inland over land without forest. Condensing vapour does lower air pressure.  
+  For: Over the Amazon and Congo forests, rain stays high for thousands of kilometres inland. Over land without forest, it falls off quickly. Condensing vapour does lower air pressure.  
   Against: Most weather scientists calculate that the pressure drop from condensation is small beside the effect of the heat released. Standard models reproduce the inland rain without the pump.
 - **Plants carry 80 to 90 per cent of the water that leaves the land for the air.** (Scott Jasechko and colleagues, in 2013; *debated*)  
   For: The heavy and light water in large lakes points to a very large plant share.  
@@ -266,7 +265,7 @@ You have measured water leaving through a leaf, and mapped the stores and paths 
 - *what is life:* A plant lifts water that the Sun could never reach, and a forest makes rain for land far away. Life does more than use the cycle. Understanding the cycle shows living beings as part of how the planet works.
 - *what is this world:* Sea, cloud, ice, river and groundwater look like separate things with separate names. The cycle shows one water passing through all of them at different speeds. The world's 'things' are often one flow, named differently at each stage.
 
-The lesson began with a puzzle about a tiny store of water in the air, and ended with a ring that has no first point. Along the way, each thing with its own name turned out to be a stage of one movement: sea into cloud, cloud into rain, rain into leaf, leaf into cloud. The reader is on that ring too. Consciousness is the ground from which the water and the one who studies it both arise, and the cycle is one clear picture of many forms being one. The science shows the flow and the sums. It does not prove the ground, and the other view below says so plainly.
+The lesson began with a puzzle about a tiny store of water in the air, and ended with a ring that has no first point. Along the way, each thing with its own name turned out to be a stage of one movement. Sea became cloud, cloud became rain, rain went into a leaf, and the leaf gave water back to the cloud. The reader is on that ring too. Consciousness is the ground from which the water and the one who studies it both arise. The cycle is one clear picture of many forms being one. The science shows the flow and the sums. It does not prove the ground, and the other view below says so plainly.
 
 - **Chandogya Upanishad 6.10.1 and 6.10.2:** Uddalaka tells his son Shvetaketu that the rivers flow, the eastern ones to the east and the western ones to the west. They go from sea to sea and become the sea itself. There they do not know 'I am this river' or 'I am that river'. In the same way, he says, all beings come from one Being and do not know it. (The first half matches the lesson: river water does lose its name in the sea and return by the sky. The second half is the sage's teaching about the self, which science does not test. The lesson's own finding, that a name begins where the water does not, sits close to it.)
 - **Thirukkural, chapter 2, 'The Excellence of Rain', kural 17:** Thiruvalluvar says that even the wide sea will lose its wealth if the cloud does not draw from it and give back. (The verse states evaporation and return in one line, and adds that the sea itself depends on the circle. The lesson's balance sheet says the same with numbers: 40 thousand cubic kilometres out, and 40 thousand back.)
@@ -281,7 +280,7 @@ The lesson began with a puzzle about a tiny store of water in the air, and ended
 
 ## Deep and big questions
 - *deep:* A cycle has no first step. So what do we mean when we say a river has a source? (hint: Think about what changes at the place called the source: the water, or what we can see and name.)
-- *deep:* Most of the water in your body is replaced within a few weeks. If the water is new, in what way are you the same person? (hint: Ask what stays when the material changes. Then ask the same of a river.)
+- *deep:* The water in your body is replaced within a few weeks. If the water is new, in what way are you the same person? (hint: Ask what stays when the material changes. Then ask the same of a river.)
 - *big:* A forest in one state helps to make rain in another. Who should have a say in what happens to that forest? (hint: Think about people upstream and downstream of a river, and if wind makes people 'downstream' too.)
 - *big:* Groundwater that took a thousand years to gather can be pumped out in thirty. Does that water belong to the people living now? (hint: Think about who put it there, who will need it later, and the living beings who cannot ask.)
 - *deep:* If atoms last and molecules are broken and remade, is the water you drink 'the same water' the dinosaurs drank? (hint: Decide what you mean by 'same': the same atoms, the same molecules, or the same substance.)
@@ -307,7 +306,7 @@ Ponnamma wrote in her book: The Kaveri begins here.
 
 Ponnamma looked at the wet grass, the dripping trees and the grey sky. 'Rain.'
 
-Dechamma opened the lid of her gauge. 'More rain falls on this hill from June to September than falls on Bengaluru in five years. The soil under this grass takes it in like a sponge. It leaks out here, a little every day, all through the dry months.'
+Dechamma opened the lid of her gauge. 'More rain falls on this hill from June to September than falls on Bengaluru in two years. The soil under this grass takes it in like a sponge. It leaks out here, a little every day, all through the dry months.'
 
 Ponnamma crossed out her line. She wrote: The Kaveri begins in the rain.
 
@@ -348,7 +347,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 ## Games
 ### g1 · The Long Way Round: a dice game about a drop's journey (25 min)
 - **rules:** Everyone starts at the Sea. Tick Sea on your journey sheet.; On your turn, roll the die. Find your number on the card for the store you are in. Do what it says. Go to the store it names, or stay where you are.; Tick the new store on your journey sheet if you have not been there yet. Write your roll and your store on the next line.; Each roll is a long wait of different lengths. A roll that says stay means you wait for the next turn.; Each player takes 12 rolls. If you are in the Living body store, say whose body you are in. It can be yours, a tree's, a bird's or anyone's.; The player with the most ticked stores after 12 rolls wins. If two players have the same number, they both win.; With 2, 3 or 4 players, take turns in order. With 1 player, try to visit all 7 stores in 12 rolls, and write down how many rolls it took.; A drop in the Glacier has the hardest journey, so ticking it is something to be proud of. Any player who does it says one thing the Glacier does for rivers.
-- **Printable cards: 7 store cards. Roll one die and follow the line for your number.:** SEA. 1: stay in the sea, carried by a current. 2: stay in the sea, mixed deep down. 3: the Sun warms you and you evaporate. Go to AIR. 4: evaporate. Go to AIR. 5: evaporate. Go to AIR. 6: stay in the sea. Salt does not evaporate with you.; AIR. 1: rain falls on the sea. Go to SEA. 2: rain falls on the sea. Go to SEA. 3: rain falls on land. Go to SOIL AND PLANTS. 4: rain falls into a river. Go to RIVER. 5: you fall as snow on a mountain. Go to GLACIER. 6: the monsoon wind blows you inland. Go to SOIL AND PLANTS.; SOIL AND PLANTS. 1: a leaf lets you go as vapour. Go to AIR. 2: the Sun dries the soil. Go to AIR. 3: you sink down. Go to GROUNDWATER. 4: you run off. Go to RIVER. 5: a living being drinks you. Go to LIVING BODY. 6: you stay in the damp soil for the season. Stay here.; RIVER. 1: you flow on. Go to SEA. 2: you flow on. Go to SEA. 3: you flow on. Go to SEA. 4: you soak into the river bed. Go to GROUNDWATER. 5: a living being drinks you. Go to LIVING BODY. 6: a dam holds you for the dry months. Stay here.; GROUNDWATER. 1: you creep slowly sideways. Stay here. 2: you creep slowly sideways. Stay here. 3: you come out at a spring. Go to RIVER. 4: you come out at a spring. Go to RIVER. 5: a tree root draws you up. Go to SOIL AND PLANTS. 6: you seep out under the sea floor. Go to SEA.; GLACIER. 1: you stay frozen in the ice. Stay here. 2: you stay frozen in the ice. Stay here. 3: summer melts you. Go to RIVER. 4: summer melts you. Go to RIVER. 5: you pass from ice straight to vapour. Go to AIR. 6: meltwater soaks into the ground. Go to GROUNDWATER.; LIVING BODY. 1: you leave in a breath. Go to AIR. 2: you leave as sweat. Go to AIR. 3: you leave in urine. Go to SOIL AND PLANTS. 4: you are drunk by a being who lives nearby. Stay here. 5: the body keeps you for some days. Stay here. 6: you are washed away. Go to RIVER.
+- **Printable cards: 7 store cards. Roll one die and follow the line for your number.:** SEA. 1: stay in the sea, carried by a current. 2: stay in the sea, mixed deep down. 3: the Sun warms you and you evaporate. Go to AIR. 4: evaporate. Go to AIR. 5: evaporate. Go to AIR. 6: stay in the sea. Salt does not evaporate with you.; AIR. 1: rain falls on the sea. Go to SEA. 2: rain falls on the sea. Go to SEA. 3: rain falls on land. Go to SOIL AND PLANTS. 4: rain falls into a river. Go to RIVER. 5: you fall as snow on a mountain. Go to GLACIER. 6: the monsoon wind blows you inland. Go to SOIL AND PLANTS.; SOIL AND PLANTS. 1: a leaf lets you go as vapour. Go to AIR. 2: the Sun dries the soil. Go to AIR. 3: you sink down. Go to GROUNDWATER. 4: you run off. Go to RIVER. 5: a living being drinks you. Go to LIVING BODY. 6: you stay in the damp soil for the season. Stay here.; RIVER. 1: you flow on. Go to SEA. 2: you flow on. Go to SEA. 3: you flow on. Go to SEA. 4: you soak into the river bed. Go to GROUNDWATER. 5: a living being drinks you. Go to LIVING BODY. 6: a dam holds you for the dry months. Stay here.; GROUNDWATER. 1: you creep slowly sideways. Stay here. 2: you creep slowly sideways. Stay here. 3: you come out at a spring. Go to RIVER. 4: you come out at a spring. Go to RIVER. 5: a tree root draws you up. Go to SOIL AND PLANTS. 6: you seep out under the sea floor. Go to SEA.; GLACIER. 1: you stay frozen in the ice. Stay here. 2: you stay frozen in the ice. Stay here. 3: summer melts you. Go to RIVER. 4: summer melts you. Go to RIVER. 5: you pass from ice straight to vapour. Go to AIR. 6: meltwater soaks into the ground. Go to GROUNDWATER.; LIVING BODY. 1: you leave in a breath. Go to AIR. 2: you leave as sweat. Go to AIR. 3: you leave in urine. Go to SOIL AND PLANTS. 4: a being who lives nearby drinks you in turn. Stay here. 5: the body keeps you for some days. Stay here. 6: you are washed away. Go to RIVER.
 - **Printable score sheet: Journey sheet, to copy by hand for each player: seven boxes to tick and twelve lines for rolls:** Tick a box when you first reach each store: Sea, Air, Soil and plants, River, Groundwater, Glacier, Living body.; Twelve lines, one for each roll. On each line write the number you rolled and the store you went to.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 7 store cards and copy the journey sheet for each player. Lay the cards in a ring. Read all seven cards aloud together before you start, so everyone sees how the stores join.  
@@ -356,7 +355,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
   *Child mode:* Cut out the cards. Read them together. Lay them in a ring.
   - Note: Cutting is for the grown-up if the child is under 8. A bottle cap or a button makes a good marker. Keep markers away from children under 5.
 - **g1s2 (15 min)**  
-  *Parent does:* Play the game for 12 rolls each. After each roll, say aloud which step of the water cycle you just did: evaporation, condensation, precipitation or collection, or something else such as transpiration.  
+  *Parent does:* Play the game for 12 rolls each. After each roll, say which step of the water cycle you just did. It may be evaporation, condensation, precipitation or collection, or another step such as transpiration.  
   *Parent says:* You rolled a 4 on the Sea card. What happens to you? Which step of the water cycle is it? Where do you go next?  
   *Child mode:* Roll the die. Find your number on the card. Move to the store. Say the step you did.
   - Ask: Which store did you leave fastest, and which did you stay in longest? (good: The air was left quickly, and the sea and the glacier were left slowly.; The slow stores hold the water longest.)
@@ -396,7 +395,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
   *Parent says:* Which tumbler has gone down the most so far? Which has not gone down at all?  
   *Child mode:* Measure how far each level has fallen. Write the numbers.
   - Ask: Which tumbler fell the most, and which did not fall? (good: A fell the most, with the leaves. B did not fall, because the oil sealed it.; C fell a little, from evaporation.)
-  - Note: Expect a clear fall in A of about 5 to 15 millimetres in a day, a fall in C of 1 to 3 millimetres, and almost none in B. The numbers depend on the number of leaves and on the dampness of the air. If A fell less than 2 millimetres, add more stems or use a narrower tumbler and start again.
+  - Note: Expect a clear fall in A of about 3 to 12 millimetres in a day. Expect a fall in C of 1 to 3 millimetres, and almost none in B. The numbers depend on the number of leaves and on the dampness of the air. If A fell less than 2 millimetres, add more stems or use a narrower tumbler and start again.
 - **s5 (6 min)**  
   *Parent does:* Day 3, two days after the start. Measure again, and write the second set of numbers. Work out how much more A fell than B. That is the fall caused by the leaves.  
   *Parent says:* A and B both have an oil lid. So what is the difference between them? What does the difference tell us?  
@@ -407,7 +406,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
   *Parent does:* Write what you thought, what you saw and why. Say how much water the leaves moved, compared with open water. Say what the test cannot tell. Put the stems in the compost or use them in cooking. Wipe the oil out of the tumblers with paper and put the paper in the bin. Then wash them.  
   *Parent says:* Tell me: what did you think, what did you see, and why? Which lost more, the leaves or the open water? What does that mean for a whole tree?  
   *Child mode:* Write three sentences: what I thought, what I saw and why. Say which lost more water, leaves or open water.
-  - Note: What the test cannot tell: it shows that leaves move water, but not how much a real tree moves, which depends on the size of the tree and the dampness of the air. A large tree can give off more than 100 litres on a hot day. The test also does not show how the water rises. That is a different question.
+  - Note: What the test cannot tell: it shows that leaves move water, but not how much a real tree moves. That depends on the size of the tree and the dampness of the air. A big tree moves far more water than these stems. The test also does not show how the water rises. That is a different question.
   - Think: If ten small stems lost that much, what might a forest of big trees lose in a day?
 ### e2 · Rain in a Bowl: make a small water cycle and taste the rain (30 min)
 - **question:** A bowl of warm salty water is covered by a cold plate. Where do drops form, what happens to them, and are they salty like the water below?
@@ -442,7 +441,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
   *Parent does:* Write what you thought, what you saw and why. Say what the test cannot tell. A grown-up pours the water down the sink. Wash the bowl and plate.  
   *Parent says:* Tell me: what did you think, what did you see, and why? In which steps of the water cycle did you see each part?  
   *Child mode:* Write three sentences: what I thought, what I saw and why. Name the steps you saw.
-  - Note: What the test cannot tell: it shows evaporation, condensation and collection in a small space, but not how heat, wind and a whole sky change the cycle. The Sun heats the sea over weeks. The bowl does it in minutes.
+  - Note: What the test cannot tell: it shows evaporation, condensation and collection in a small space. It cannot show how heat, wind and a whole sky change the cycle. The Sun heats the sea over weeks. The bowl does it in minutes.
   - Think: Where in the real cycle is the cold plate?
 
 ## Activities
@@ -453,7 +452,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
   *Parent says:* This litre is all the Earth's water. How much do you think is in the sea? Let us see.  
   *Child mode:* Pretend the litre is all the Earth's water. Pour out the share you think is the sea.
   - Ask: How much of the litre did you guess for the sea? (good: Many people guess half or less. The sea holds nearly all of it.; The sea holds about 97 parts in every 100.)
-  - Note: The figures are about right: nearly 97 parts in 100 are in the sea. Most of the rest is ice and water under the ground. Lakes, rivers, soil, the air and living bodies together hold only a tiny share.
+  - Note: The figures are about right: nearly 97 parts out of 100 are in the sea. Nearly all of the rest is ice and water under the ground. Lakes, rivers, soil, the air and living bodies together hold only a tiny share.
 - **a1s2 (7 min)**  
   *Parent does:* Pour about 30 millilitres, which is two spoonfuls, into the second bowl. Say that this is the ice and the water under the ground. Look at what is left in the bottle, which is almost nothing. Use the dropper to move just a few drops into the third bowl and call it lakes, rivers, soil and living bodies.  
   *Parent says:* Two spoonfuls hold all the ice and all the water under the ground. What is left for the lakes, the rivers and your body?  
@@ -470,7 +469,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
   *Parent does:* Tilt the tray on a book. Lay the plastic sheet on the tray, and put the catching bowl at the lower end. Measure 250 millilitres of water. Ask your child to guess how much will run off the sheet, the towel and the sponge.  
   *Parent says:* This is rain falling on a road, a field and a forest floor. Which do you think will let the most run off?  
   *Child mode:* Set up the tray. Guess which surface lets the most water run off.
-  - Note: The plastic sheet stands for a tarred road or a roof, the towel for a field, and the sponge for a forest floor with its soft litter. It is a model, not the real thing.
+  - Note: The plastic sheet stands for a tarred road or a roof. The towel stands for a field, and the sponge for a forest floor with its soft litter. It is a model, not the real thing.
 - **a2s2 (15 min)**  
   *Parent does:* Pour the 250 millilitres slowly over the sheet, taking about 20 seconds. Measure what is in the catching bowl. Write it down. Empty the bowl. Do the same with the folded towel on the tray, and then with the sponge. Wring out nothing. Measure the run-off each time.  
   *Parent says:* Is the run-off the same for each? How much stayed in the towel? How much stayed in the sponge?  
@@ -512,7 +511,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
   *Parent does:* Day 1. Measure how many litres a mug holds, by filling it from a litre bottle. Time how many seconds your tap takes to fill the 1 litre bottle. Work out litres a minute. Rule a diary page.  
   *Parent says:* How much water do you think your family uses in a day? We will find out. Which use do you think is the biggest?  
   *Child mode:* Measure your mug in litres. Time the tap for a litre. Make a diary page.
-  - Note: If the family uses a bucket for bathing, measure the bucket in litres with a litre bottle. A mug is usually between 0.3 and 0.5 litres. These are estimates, and that is fine.
+  - Note: If the family uses a bucket for bathing, measure the bucket in litres with a litre bottle. A mug is usually between 0.3 and 0.5 litres. These are estimates, and that is fine. If you miss a day, write 'missed' and carry on. Three days still make a chart.
 - **p1s2 (12 min)**  
   *Parent does:* Day 2. Through the day, note each use of water. Count mugs for drinking, and mugs or tap minutes for washing and cooking. Count buckets for bathing. Turn the numbers into litres in the evening.  
   *Parent says:* Every time you use water today, write it in the diary. Which use is the biggest so far?  
@@ -539,7 +538,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 
 ## Challenges
 ### ch1 · The soaking courtyard: stop a yard from flooding after rain (40 min)
-- **problem:** Build a model courtyard on a tray that holds back or soaks up as much as possible of 500 millilitres of 'rain', so that the least runs off in 30 seconds. There is more than one good answer.
+- **problem:** Build a model courtyard on a tray. It should hold back or soak up as much as possible of 500 millilitres of 'rain', so that the least runs off in 30 seconds. There is more than one good answer.
 - **your turn:** Invent your own way to keep a courtyard from flooding, and test it beside the plain sheet. What mattered most: soaking, slowing or catching? Where in your own neighbourhood could your idea work?
 - **constraints:** Use only things you can find at home.; Pour the rain from the same mug, at the same height and in the same time every time.; Measure the run-off in a cup at the low end.; Test at least three designs and one plain sheet for comparison.; Write down what you used and the run-off for each.
 - **general:** Cover the tray with a layer of soil, sand or gravel that rain can soak into.; Put a sponge-like layer, such as soil mixed with leaves, under the rain.; Build a pit or a tank at the low end to hold the run-off, so it can sink in slowly.
@@ -578,37 +577,37 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 4. (fill) A tank holds 12 litres and 3 litres flow through it each minute, so each litre stays about ____ minutes.  
    **Answer:** ['4']. *Why:* Residence time is the amount divided by the flow. 12 divided by 3 is 4.
 5. (count) A pond holds 4,000 litres. Each day 100 litres flow through. About how many days does a litre stay?  
-   **Answer:** 40. *Why:* 4,000 divided by 100 is 40 days.
+   **Answer:** 40. *Why:* 4,000 ÷ 100 is 40 days.
 6. (truefalse) Most of the heat that drives the water cycle comes from the Sun.  
    **Answer:** True. *Why:* True. Sunlight heats the sea and the land, and that heat lifts water into the air as vapour.
-7. (mcq) Water runs downhill from a mountain to the sea. What pulls it down?  
-   Options: The Sun / The wind / Gravity  
-   **Answer:** Gravity. *Why:* Gravity pulls everything downwards, so water flows downhill.
+7. (mcq) Roots take up water from the soil and leaves let it out as vapour. What is this movement called?  
+   Options: Condensation / Collection / Transpiration  
+   **Answer:** Transpiration. *Why:* Transpiration is the loss of water vapour from a plant, mostly through tiny pores in the leaves.
 8. (write) Why was oil put on the water in two of the three tumblers in the Leaf Pump Test?  
    **Answer:** The oil sealed the surface so that no water could evaporate from the top. Then any fall in the level had to be water that left through the leaves. The open tumbler shows how much leaves 'pump' compared with open water.. *Why:* A fair test blocks the other ways the water could go, so the one you want to measure shows clearly.
 9. (truefalse) Only plants move water in the water cycle, and no other living beings do.  
    **Answer:** False. *Why:* False. Every living being takes water in and gives it out. Your breath, sweat and urine are part of the path.
 10. (order) Put these in order for a raindrop that soaks in on a hillside.  
    **Answer:** ['Rain falls on the hillside', 'The water soaks into the soil', 'It sinks down to groundwater', 'It creeps sideways under the hill', 'It comes out at a spring', 'The spring feeds a river that runs to the sea']. *Why:* Each step leads to the next. Water can spend months or years under the ground between falling and reaching the river.
-11. (draw) Draw the water cycle in a few sketches. Label the four steps, and include a plant and a person as part of the path.  
+11. (draw) Draw the water cycle in a few sketches. Label the four steps, and add a plant and a person.  
    **Answer:** A sea with an arrow up to a cloud, labelled evaporation. The cloud, labelled condensation. Rain, labelled precipitation. A river and ground, labelled collection. A plant and a person with arrows for water in and out.. *Why:* Living beings are part of the path of water. A diagram that leaves them out leaves out part of the cycle.
 12. (mcq) Why does a city with tarred roads flood sooner than a forest after the same rain?  
    Options: Rain cannot soak in, so it runs off at once / Tar makes more rain / Forests make rain stop  
    **Answer:** Rain cannot soak in, so it runs off at once. *Why:* The forest soil takes rain in and releases it slowly. Tar and concrete send it straight to the drains.
 13. (perspective) Where does the Kaveri begin?  
-   **Answer:** Answers vary. A strong answer says that both are useful: the map-maker gives people a place to find and name, and the scientist shows that the water has no start. It might say that a name can begin where the thing does not.. *Why:* Both views are true in their own way. One is about naming, and the other is about what happens to the water.
+   **Answer:** Answers vary. A strong answer says that both are useful. The map-maker gives people a place to find and name. The scientist shows that the water has no start. It might say that a name can begin where the thing does not.. *Why:* Both views are true in their own way. One is about naming, and the other is about what happens to the water.
 14. (mcq) Why is the soil of a river delta rich?  
    Options: The sea makes it / The river carried it down from the hills and laid it there / Rain falls on a delta more than anywhere else  
    **Answer:** The river carried it down from the hills and laid it there. *Why:* A river carries soil and rock from its whole length and drops it where it slows, at the sea. The delta is made of the hills.
 15. (write) Name one way people have changed the water cycle, and say what it did.  
    **Answer:** For example: dams hold monsoon water for dry months. Pumps lift groundwater faster than rain refills it, so the water table falls. Roads and roofs make rain run off instead of soaking in. A good answer names one change and what it moved.. *Why:* Each change moves water from one store or path to another.
 ### Budgets, plants and rivers (stretch) (stretch, 15 questions)
-1. (count) A lake holds 5,000 cubic metres of water. Each day 100 cubic metres flow through. How many days does an average drop stay?  
-   **Answer:** 50. *Why:* 5,000 divided by 100 is 50 days.
+1. (count) A lake holds 5,000 cubic metres, and 100 cubic metres flow through each day. How many days does a drop stay?  
+   **Answer:** 50. *Why:* 5,000 ÷ 100 is 50 days.
 2. (mcq) Which store holds its water the longest?  
    Options: A river / The air / Deep ice in a polar ice sheet  
    **Answer:** Deep ice in a polar ice sheet. *Why:* Ice deep in a polar ice sheet can hold water for hundreds of thousands of years. A river holds water for weeks, and the air for days.
-3. (fill) In a field, 1,000 millimetres of rain fall. 250 run off and 600 return to the air. The water stored is ____ millimetres.  
+3. (fill) Rain: 1,000 millimetres. Run-off: 250. Back to the air: 600. The water stored is ____ millimetres.  
    **Answer:** ['150']. *Why:* The paths must add up to the rain. 250 plus 600 is 850, and 1,000 minus 850 is 150.
 4. (mcq) A large forest is cut down. What may happen to rain in places downwind?  
    Options: It may fall less, because the trees no longer give off vapour / It must fall more / Nothing changes, because rain comes only from the sea  
@@ -629,7 +628,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 11. (draw) Draw a water budget for a small field. Use arrows for rain in, run-off, return to the air and water stored.  
    **Answer:** A field. An arrow for rain coming down. An arrow for run-off to a stream. An arrow up for water returning to the air. A box for stored water.. *Why:* A budget shows each path, and the paths add up to the rain.
 12. (perspective) Should a big dam be built on a river?  
-   **Answer:** Answers vary. A strong answer says that people who are affected should help to decide, that costs and gains should be shared fairly, and that smaller options such as tanks or johads can be compared.. *Why:* Both views have real costs and gains. No single view is marked right.
+   **Answer:** Answers vary. A strong answer says that people who are affected should help to decide. Costs and gains should be shared fairly. Smaller options such as tanks or johads can be compared.. *Why:* Both views have real costs and gains. No single view is marked right.
 13. (mcq) How can scientists tell where the water of a river first came from?  
    Options: The taste of the water / The colour of the water / The share of heavy water molecules acts as a label  
    **Answer:** The share of heavy water molecules acts as a label. *Why:* Water from different places and processes carries a slightly different share of heavy molecules. Measuring the share tells where the water began.
@@ -640,34 +639,34 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 ### Faulty sums and open questions (challenge) (challenge, 15 questions)
 1. (mcq) A student says, 'The air holds so little water that rain can fall only a few times a year.' What is wrong?  
    Options: The small store is emptied and refilled many times in a year / The air holds no water / Rain falls only from the sea  
-   **Answer:** The small store is emptied and refilled many times in a year. *Why:* A small store with a large flow through it changes quickly. The same air store can be emptied many times in a year.
-2. (count) The air holds 1,000 units of water. Each year 36,500 units pass through it. About how many days does a unit stay? Use 365 days in a year.  
+   **Answer:** The small store is emptied and refilled many times in a year. *Why:* The same small store can be emptied and refilled many times in a year. The same air store can be emptied many times in a year.
+2. (count) The air holds 1,000 units. In a 365-day year, 36,500 units pass through it. How many days does a unit stay?  
    **Answer:** 10. *Why:* 1,000 divided by 36,500 is one thirty-sixth of a year. 365 divided by 36.5 is 10 days.
 3. (truefalse) A water budget works only for a country, and cannot be written for one field.  
    **Answer:** False. *Why:* False. A budget can be written for a field, a lake, a town or the whole Earth. The paths must always add up to the rain.
-4. (mcq) In the Leaf Pump Test, tumbler A fell 12 millimetres, B fell 0 and C fell 2. How much of A's fall came through the leaves?  
+4. (mcq) Leaf test: A fell 12 millimetres, B 0 and C 2. How much of A's fall went through the leaves?  
    Options: 10 millimetres / 12 millimetres / 14 millimetres  
    **Answer:** 12 millimetres. *Why:* The oil sealed A, so none of its fall was evaporation from the top. All 12 millimetres went through the leaves. C only shows what open water does.
 5. (odd) Which is the odd one out, and why? Evaporation, transpiration, sweating, condensation.  
    **Answer:** Condensation, because it turns vapour into drops and gives out heat. The other three put water into the air as vapour.. *Why:* Evaporation, transpiration and sweating all move water from a liquid to the air. Condensation goes the other way.
-6. (write) A stream on one slope runs brown in July and is dry in March. A stream on a forested slope runs clear for most of the year. Explain the difference.  
-   **Answer:** Soil and leaves in the forest take in rain and release it slowly as groundwater and springs. On the bare slope, rain runs off at once and carries soil, so little is stored for the dry months.. *Why:* Infiltration stores rain. Run-off sends it away quickly.
+6. (write) Stream A runs brown in July and is dry by March. Stream B, below forest, runs clear most of the year. Why?  
+   **Answer:** Soil and leaves in the forest take in rain and release it slowly as groundwater and springs. Where the ground is bare, rain runs off at once and carries soil, so little is stored for the dry months.. *Why:* Infiltration stores rain. Run-off sends it away quickly.
 7. (order) Put the work of a river in order, from the hills to the sea.  
    **Answer:** ['It cuts a V-shaped valley in the hills', 'It carries pebbles and silt downstream', 'It slows on the plain and drops sand', 'It spreads mud over flat land', 'It builds a delta at the sea']. *Why:* Fast water cuts and carries. Slow water drops. At the sea, the load builds new land.
-8. (match) Match each store to about how long water stays.  
-   **Answer:** the air → about ten days; a river → a few weeks; shallow soil → one or two months; the sea → thousands of years. *Why:* Each store has a different size and flow, so each has its own stay.
+8. (count) Of every 100 litres of Earth's water, 97 are in the sea. How many litres of sea water are in 1,000 litres?  
+   **Answer:** 970. *Why:* 97 in every 100 is 970 in every 1,000. The sea holds nearly all of the Earth's water.
 9. (mcq) Why do scientists use heavy molecules as a label for water?  
    Options: Heavy molecules are easy to see / Heavy molecules never evaporate / The share of them differs from place to place and by process  
    **Answer:** The share of them differs from place to place and by process. *Why:* Light molecules evaporate a little more easily, and heavy ones fall sooner. So the share records where the water has been.
-10. (perspective) Where did the Earth's water come from?  
+10. (perspective) How did the Earth get its water?  
    **Answer:** Answers vary. A strong answer says that more samples from comets and asteroids are needed, and that the water may have come from more than one source. It notes that some water may be as old as the Sun.. *Why:* Scientists still argue about this. No view is marked right, because each has evidence.
 11. (mcq) Which change moves water from underground to the sea and has added to the rise of sea level?  
    Options: Pumping groundwater out in huge amounts / Planting trees / Building johads  
    **Answer:** Pumping groundwater out in huge amounts. *Why:* Water pumped from the ground eventually drains and evaporates and falls into the sea. Johads and trees keep water in the ground.
 12. (draw) Draw a way for a school roof to keep rain from running off, so it can soak into the ground.  
-   **Answer:** A roof with a gutter that leads to a pit or a trench filled with gravel next to the building, with an arrow for rain sinking into the ground.. *Why:* Soaking in refills the water table. This idea is called rainwater harvesting.
+   **Answer:** A roof with a gutter that leads to a pit or trench filled with gravel next to the building. An arrow shows rain sinking into the ground.. *Why:* Soaking in refills the water table. This idea is called rainwater harvesting.
 13. (write) Write one question about the Earth's water that nobody can answer yet. Say how someone might begin to find out.  
-   **Answer:** A good question is one scientists have not settled, such as where the Earth's water first came from, or whether a deep water cycle runs through the inside of the Earth. A good start is to measure the water in space rocks or in deep minerals.. *Why:* A real open question has no agreed answer yet. The way to begin is to measure and compare.
+   **Answer:** A good question is one scientists have not settled. Examples are where the Earth's water first came from, and whether a deep water cycle runs through the inside of the Earth. A good start is to measure the water in space rocks or in deep minerals.. *Why:* A real open question has no agreed answer yet. The way to begin is to measure and compare.
 14. (truefalse) Rivers only take material from the land to the sea, and never build new land.  
    **Answer:** False. *Why:* False. Rivers build deltas, flood plains and beaches out of the sand and mud that they carry and drop.
 15. (fill) Water takes in heat when it ____ and gives out heat when it ____.  
@@ -688,7 +687,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 3. (mcq) A tank holds 600 litres. Each day 20 litres flow in and 20 flow out. How long does an average litre stay?  
    Options: 20 days / 120 days / 30 days  
    **Answer:** 30 days. *Why:* Residence time is the amount in the store divided by the flow. 600 divided by 20 is 30 days.
-4. (mcq) Lake X and Lake Y each hold 1,000 units of water. Lake X has 10 units flowing through each year and Lake Y has 100. Which holds its water for a shorter time?  
+4. (mcq) Lakes X and Y each hold 1,000 units. Yearly flow: X 10, Y 100. Which holds its water for less time?  
    Options: Lake Y / Lake X / They are the same  
    **Answer:** Lake Y. *Why:* Residence time is the amount divided by the flow. X gives 100 years and Y gives 10 years. A larger flow through the same store means a shorter stay.
 5. (mcq) Rain falls from a cloud and runs down a hill to a river. Which pulls the water down?  
@@ -697,12 +696,12 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 6. (mcq) What gives the energy that lifts water from the sea into the air?  
    Options: Gravity / The salt in the sea / Sunlight  
    **Answer:** Sunlight. *Why:* Water needs heat to evaporate, and almost all of it comes from sunlight.
-7. (mcq) In the leaf test, the tumbler with oil and sprigs lost water, and the tumbler with oil only did not. What does this show?  
+7. (mcq) With oil on top, the tumbler with sprigs lost water and the one without sprigs did not. What does this show?  
    Options: The water left through the sprigs / Oil soaks up water / Leaves add water to a tumbler  
    **Answer:** The water left through the sprigs. *Why:* The oil stopped evaporation in both tumblers. The only difference was the sprigs, so the water that was lost went out through them.
-8. (mcq) Why was oil poured on the water in the leaf test?  
-   Options: To feed the sprigs / To stop water evaporating from the top / To make the water warmer  
-   **Answer:** To stop water evaporating from the top. *Why:* With the surface sealed, any fall in the level must be water that went through the leaves.
+8. (mcq) A cyclone moving over land soon weakens. What is the best reason?  
+   Options: Rain on land is heavier / The land cuts off the warm, damp air that fed it / Gravity is weaker on land  
+   **Answer:** The land cuts off the warm, damp air that fed it. *Why:* A cyclone is powered by the heat that vapour from the warm sea gives out as it condenses. Over land that supply of vapour is cut off.
 9. (mcq) The same rain falls on a tarred road and on a forest floor. Which has more run-off, and why?  
    Options: The forest, because trees push water off / They are the same / The road, because rain cannot soak in  
    **Answer:** The road, because rain cannot soak in. *Why:* Soil and leaf litter take in rain through infiltration. Tar is hard, so the rain runs off.
@@ -730,11 +729,11 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 
 ## Applications
 - Rainwater harvesting is now required for many new buildings in Chennai and Bengaluru. Roof water is led to a pit or a tank, so it sinks into the ground and refills the water table. Look for the pipe from a roof that leads into a pit near a building.
-- Weather services and farmers use the water cycle to plan: the monsoon is water vapour carried inland from the Arabian Sea and the Bay of Bengal. Look at a daily rainfall map on the website of the India Meteorological Department, and notice where the rain is falling.
-- Salt pans at Thoothukudi in Tamil Nadu and in Kutch in Gujarat use the Sun to evaporate sea water in shallow beds, leaving the salt behind to be raked up. Notice that the salt stays and only the water leaves.
+- Weather services and farmers plan with the water cycle. The monsoon is water vapour carried inland from the Arabian Sea and the Bay of Bengal. Look at a daily rainfall map on the website of the India Meteorological Department, and notice where the rain is falling.
+- Salt pans at Thoothukudi in Tamil Nadu and in Kutch in Gujarat use the Sun to evaporate sea water in shallow beds. The salt is left behind and raked up. Notice that the salt stays and only the water leaves.
 - A town's drinking water usually comes from a river, a reservoir or a well. Ask where your own tap water comes from, and trace the path back to the rain.
-- Hospitals and farmers use the idea of residence time. Water in shallow wells is renewed in years, while water deep in an aquifer may be thousands of years old. A farmer who pumps deep water is using water that rain will not replace in a lifetime.
-- Cities build drains and lakes to deal with run-off. A city of roofs and tar can flood after a rain that a forest would have soaked up. Look at where the water goes on your street after a heavy shower.
+- Water engineers and farmers use the idea of residence time. Water in shallow wells is renewed in years, while water deep in an aquifer may be thousands of years old. A farmer who pumps deep water is using water that rain will not replace in a lifetime.
+- Cities build drains and lakes to deal with run-off. Tar and roofs send rain to the drains at once. Look at where the water goes on your street after a heavy shower.
 
 ## Spotted around us
 - After a rain, look at a muddy puddle on the road, and at a sandy patch beside it. Notice how quickly the water sinks in on the sand and how long it stays on the road.
@@ -745,7 +744,7 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 - Look at where your family's wastewater goes: the drain outside the kitchen or the bathroom. Notice that the water leaves the house and joins a drain, then a stream or a river.
 
 ## Open questions
-- **Where did the Earth's water come from?** Asteroids, the Earth's own building rock and, to a small extent, comets each have evidence. The measurements come from a few meteorites and one or two comets, and scientists do not agree on which samples truly stand for the early Earth.
+- **How did the Earth get its water, and when?** Asteroids, the Earth's own building rock and, to a small extent, comets each have evidence. The measurements come from a few meteorites and one or two comets, and scientists do not agree on which samples truly stand for the early Earth.
 - **How much water is held deep inside the Earth, and how fast does it go in and come out?** Nobody can drill that deep. The evidence is a few mineral specks in diamonds and the way earthquake waves travel. Estimates range from much less than one ocean to several.
 - **What share of the land's water goes back to the air through plants?** Estimates run from about a third to about nine-tenths. The flow is invisible, differs from forest to field to desert, and each method of measuring has its own blind spot.
 - **Do forests help to drive the winds that bring them rain?** The physics of condensation and pressure is agreed. Its size compared with other causes of wind is not. A real test would need whole regions with and without forest, and nobody can run that experiment on purpose.
@@ -769,9 +768,9 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
 
 ## Connected maths
 - A lake holds 90,000 cubic metres of water, and 1,500 cubic metres flow through it each day. How many days does an average drop stay in the lake? A second lake holds the same amount but has 6,000 cubic metres flowing through each day. How long does water stay there? **60 days in the first lake. 15 days in the second.**. Residence time is the amount divided by the flow. 90,000 divided by 1,500 is 60 days. 90,000 divided by 6,000 is 15 days. The same store with a flow four times larger keeps its water four times less long. (queues `math.fractions.ratio-and-proportion.L5`)
-- India gets about 1,170 millimetres of rain in a year, and about three-quarters of it falls from June to September. How many millimetres fall in those four months, and how many in the other eight months? Which is greater, the monthly amount in the monsoon, or in the other months? **About 878 millimetres in the four monsoon months, and about 293 in the other eight. The monsoon months have about 220 a month and the other months about 37 a month.**. Three-quarters of 1,170 is 877.5. The rest is 1,170 minus 877.5, which is 292.5. 877.5 divided by 4 is about 220, and 292.5 divided by 8 is about 37. So the monsoon months get about six times as much rain each month. (queues `math.fractions.fractions-of-a-whole.L5`)
+- India gets about 1,170 millimetres of rain in a year, and about three-quarters of it falls from June to September. How many millimetres fall in those four months, and how many in the other eight months? Which is greater, the monthly amount in the monsoon, or in the other months? **About 878 millimetres in the four monsoon months, and close to 293 in the other eight. The monsoon months have close to 220 a month and the other months about 37 a month.**. Three-quarters of 1,170 is 877.5. The rest is 1,170 minus 877.5, which is 292.5. 877.5 divided by 4 is close to 220, and 292.5 divided by 8 is about 37. So the monsoon months get about six times as much rain each month. (queues `math.fractions.fractions-of-a-whole.L5`)
 - One millimetre of rain falls on a field that is 100 metres long and 100 metres wide. How many litres of water is that? A school roof of 200 square metres gets 50 millimetres of rain in a storm. How many litres does it catch? **10,000 litres on the field. 10,000 litres on the roof.**. 1 millimetre is 0.001 metre. The field is 100 times 100, which is 10,000 square metres. 10,000 times 0.001 is 10 cubic metres, and 1 cubic metre is 1,000 litres, so 10,000 litres. The roof is 200 times 0.05 metres, which is 10 cubic metres, so 10,000 litres. (queues `math.area-perimeter.volume.L5`)
-- Suppose 3 of every 100 litres of the Earth's water are fresh, and about two-thirds of that fresh water is ice. How many litres of ice are there in every 100 litres of all water? How many in every 1,000 litres, and how many litres of fresh water are not ice? **2 litres of ice in every 100. 20 in every 1,000. 1 litre in 100, and 10 in 1,000, are fresh water that is not ice.**. Two-thirds of 3 is 2. So 2 litres in 100 are ice, and 2 times 10 is 20 litres in 1,000. The fresh water that is not ice is 3 minus 2, which is 1 litre in 100, or 10 in 1,000. (queues `math.fractions.decimals-and-percentages.L5`)
+- Suppose 3 of every 100 litres of the Earth's water are fresh, and about two-thirds of that fresh water is ice. How many litres of ice are there in every 100 litres of all water? How many in every 1,000 litres, and how many litres of fresh water are not ice? **2 litres of ice in every 100. 20 in every 1,000. 1 litre out of 100, and 10 out of 1,000, are fresh water that is not ice.**. Two-thirds of 3 is 2. So 2 litres out of 100 are ice, and 2 times 10 is 20 litres out of 1,000. The fresh water that is not ice is 3 minus 2, which is 1 litre out of 100, or 10 out of 1,000. (queues `math.fractions.decimals-and-percentages.L5`)
 
 ## Song
 Every Drop Goes Somewhere (sci.water.L5): Topic-level song

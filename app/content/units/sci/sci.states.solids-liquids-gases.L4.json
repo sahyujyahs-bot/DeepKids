@@ -3,18 +3,18 @@
  "title": "Solids, liquids and gases: why rice pours like water and is still a solid, and what happens between the three states",
  "level": 4,
  "summary": {
-  "text": "Rice pours from a sack, fills a tumbler to its shape and runs through your fingers. Water does all of that too. So is rice a liquid? In this lesson you tilt and heap rice, sugar, rava and atta beside water, and find the tests that tell a pile of grains from a liquid. Then you meet materials that will not stay in one box: toothpaste, cornflour paste, pitch, glass, foam, and states beyond the usual three.",
+  "text": "Rice pours from a sack, fills a tumbler to its shape and runs through your fingers. Water does all of that too. So is rice a liquid? In this lesson you tilt and heap rice, sugar, rava and atta beside water to find the tests that tell grains from a liquid. Then you meet materials that will not stay in one box: toothpaste, cornflour paste, pitch, glass, foam, and states beyond the usual three.",
   "art": "A steel tumbler of rice and a steel tumbler of water, both tilted the same way: the water's top is level and the rice's top is a slope."
  },
  "intro": {
   "hook": "Pour a handful of rice slowly from one tumbler into another. Now pour water the same way. Both pour. Both take the shape of the tumbler. A book says a liquid is 'something that pours and takes the shape of its container'. By that rule rice is a liquid. Is the rule wrong, or is rice a liquid?",
-  "text": "Most people feel sure that rice is a solid, and they are right. But the usual rule cannot tell you why. To sort rice from water you need better tests than 'does it pour?'. You will find them today with things from the kitchen shelf. Along the way you will meet materials that pass some tests for a solid and some for a liquid, and you will have to decide what to call them.",
+  "text": "Most people feel sure that rice is a solid, and they are right. But the usual rule cannot tell you why. To sort rice from water you need better tests than 'does it pour?'. You will find them today with things from the kitchen shelf. Along the way you will meet materials that pass some tests for a solid and some for a liquid. You will have to decide what to call them.",
   "art": "Two hands pouring rice from one steel tumbler into another, with a thin stream of grains in the air between them."
  },
  "outcomes": [
   "I can say how a solid, a liquid and a gas each behave, using shape, volume, flow and squashing.",
   "I can explain why a powder or a heap of grains pours and is still made of solids.",
-  "I can use three tests to tell a pile of grains from a liquid: the heap, the tilted top and the gaps.",
+  "I can use three tests, the heap, the tilt and the gaps, to say whether a pile is grains or a liquid.",
   "I can measure the steepest slope a heap can hold, and say what changes it.",
   "I can give examples of materials that act as a solid or a liquid depending on how hard, how fast or how long they are pushed.",
   "I can name states beyond the usual three, and say why the count of states is not settled.",
@@ -53,7 +53,7 @@
    "concept": "A gas has no shape and no volume of its own, and can be squashed",
    "status": "defined",
    "definition": "A gas is matter that spreads to fill the whole of any closed container. It can be squeezed into a much smaller volume.",
-   "description": "The air in a balloon is a gas. Let the balloon go in a room, and that air spreads through the whole room. A gas has no shape of its own and no volume of its own. A gas also differs from solids and liquids in a way your hands can feel. Screw the cap on an empty plastic bottle and squeeze. The bottle gives, because the air inside can be pushed into less room. Fill the same bottle to the brim with water, cap it and squeeze. It hardly gives at all. The later lesson on gases weighs air and follows this further.",
+   "description": "The air in a balloon is a gas. Let the balloon go in a room, and that air spreads through the whole room. So a gas keeps neither shape nor volume. A gas also differs from solids and liquids in a way your hands can feel. Screw the cap on an empty plastic bottle and squeeze. The bottle gives, because the air inside can be pushed into less room. Fill the same bottle to the brim with water, cap it and squeeze. It hardly gives at all. The later lesson on gases weighs air and follows this further.",
    "examples": [
     "The smell of jasmine or of a fried mustard seed reaches you across a room because gases spread and mix.",
     "A cycle pump squeezes a pump-full of air into a tyre that is already full."
@@ -67,7 +67,7 @@
    "concept": "The three behaviours come from how firmly the particles hold each other",
    "status": "defined",
    "definition": "All matter is made of particles far too small to see. In a solid they hold each other in fixed places. In a liquid they stay close but slide past each other. In a gas they fly apart with large gaps between them.",
-   "description": "Why should there be three behaviours? All matter is made of particles far too small to see. In a solid, each particle is held in place by its neighbours and can only jiggle on the spot. So the solid keeps its shape. In a liquid, the particles still touch, which is why a liquid cannot be squashed much. But they are free to slide past one another, so the liquid flows. In a gas, the particles are far apart and fly about, so a gas spreads out and can be squeezed. The lesson on particles builds this picture step by step. Keep one thing from it: the state depends on how the particles hold each other.",
+   "description": "Why should there be three behaviours? The answer lies in the particles, which are far too small to see. In a solid, each particle is held in place by its neighbours and can only jiggle on the spot. So the solid keeps its shape. In a liquid, the particles still touch, which is why a liquid cannot be squashed much. But they are free to slide past one another, so the liquid flows. In a gas, the particles are far apart and fly about, so a gas spreads out and can be squeezed. The lesson on particles builds this picture step by step. Keep one thing from it: the state depends on how the particles hold each other.",
    "examples": [
     "Ice, water and steam are made of the same particles. Only the holding between them differs.",
     "A sugar crystal has flat faces because its particles are held in neat rows."
@@ -81,10 +81,10 @@
    "concept": "Rice, sugar, sand and atta pour, yet every grain is a solid",
    "status": "defined",
    "definition": "A powder or a granular material is a large collection of small solid pieces. The collection can pour, though each piece keeps its own shape and volume.",
-   "description": "Now back to the rice. Put one grain on your palm. It keeps its shape. You cannot pour one grain into a new shape, and you cannot squash it into less room. One grain passes every test for a solid. The same is true of one crystal of sugar and one grain of sand. A pile of grains pours only because the separate grains tumble and slide over each other. So rice is not a liquid. Rice is a crowd of small solids. Scientists call such a crowd a granular material when the pieces are easy to see, and a powder when the pieces are very fine, as in atta or turmeric.",
+   "description": "Now back to the rice. Put one grain on your palm. It keeps its shape. You cannot pour one grain into a new shape, and you cannot squash it into less room. One grain passes every test for a solid. The same is true of one crystal of sugar and one grain of sand. A pile of grains pours only because the separate grains tumble and slide over each other. So rice is not a liquid. Rice is a crowd of small solids. Scientists call such a crowd a granular material when the pieces are easy to see. When the pieces are very fine, as in atta or turmeric, it is a powder.",
    "examples": [
     "Look at salt through a magnifying glass or a phone camera on zoom. Each grain is a tiny cube.",
-    "Wheat in a godown, cement in a sack, coffee powder in a tin, sand on a beach and gravel on a railway track are all granular materials.",
+    "Wheat in a godown, cement in a sack, sand on a beach and gravel on a railway track are all granular materials.",
     "After water, sand and gravel are among the materials people move in the greatest amounts, mostly for building."
    ],
    "perspectives": [],
@@ -134,11 +134,12 @@
    "perspectives": [
     {
      "who": "Daniel Bonn's group at the University of Amsterdam, in 2014",
-     "explanation": "They measured the force needed to drag a sledge over sand and found it falls by about half when the sand is wetted by the right amount. A wall painting in the tomb of Djehutihotep in Egypt, from about 1900 BCE, shows a person pouring water in front of a sledge that carries a huge statue. The builders had already found this out."
+     "explanation": "They measured the force needed to drag a sledge over sand. It fell by up to about half when the sand was wetted by the right amount. A wall painting in the tomb of Djehutihotep in Egypt is nearly 4,000 years old. It shows a person pouring water in front of a sledge that carries a huge statue. The builders seem to have found this out long before."
     }
    ],
    "art": "Three jars of sand: dry and sloping, damp and standing as a small tower, soaked and slumped flat, with a zoomed circle showing a water bridge between two grains.",
-   "context": "This card shows that a pile of grains can be made firmer or runnier without changing the grains at all."
+   "context": "This card shows that a pile of grains can be made firmer or runnier without changing the grains at all.",
+   "one_view": "Tiny water bridges between grains are measured directly, and no rival explanation is argued today. What is still studied is how the effect changes with the shape of the grains and the exact amount of water."
   },
   {
    "concept": "A pile of grains can act as a solid, a liquid or a gas, and some physicists count it as its own kind of matter",
@@ -146,7 +147,7 @@
    "definition": "Granular matter is a large collection of solid grains. Depending on how it is disturbed, it can hold a load like a solid, flow like a liquid or fly about like a gas.",
    "description": "So what should the whole pile be called? Walk on a beach, and the sand holds you up as a solid floor would. Tip a bucket of the same sand, and it runs out in a stream. In a sandstorm, the same grains fly through the air, far apart and bouncing off each other, much as the particles of a gas do. One material shows all three behaviours, with no change in how hot it is. Some physicists therefore treat granular matter as a kind of matter in its own right, with rules that the three usual states do not cover. Others see no need for a new name.",
    "examples": [
-    "In quicksand, sand and water are mixed so that the mass turns runny when it is stirred by a struggling foot. A person does not sink out of sight, because a human body floats in the heavy mixture.",
+    "In quicksand, sand and water are mixed so that the mass turns runny when it is stirred by a struggling foot. A person does not sink out of sight, because a person's body floats in the heavy mixture.",
     "A raft of fire ants can drip and flow through a funnel, and can also spring back when pressed. The ants hold on to each other and let go, and so the raft changes between the two."
    ],
    "perspectives": [
@@ -160,7 +161,7 @@
     },
     {
      "who": "David Hu's group at the Georgia Institute of Technology, in the 2010s",
-     "explanation": "Their work on fire ants shows that living beings can also form a material that is solid-like and liquid-like by turns. Here the 'grains' sense their neighbours and choose when to grip."
+     "explanation": "Their work on fire ants shows that living beings can also form a material that is solid-like and liquid-like by turns. The ants grip and let go as their neighbours push and pull on them."
     }
    ],
    "art": "One strip in three parts: a foot standing on firm sand, sand pouring from a bucket, and sand grains flying apart in wind.",
@@ -169,8 +170,8 @@
   {
    "concept": "Shake a mixed jar and the big pieces rise, which no liquid would allow",
    "status": "defined",
-   "definition": "When a mixture of large and small grains is shaken, the large pieces tend to move to the top, even if they are heavier. This is called the Brazil nut effect.",
-   "description": "In water, a heavy thing sinks. Grains do something else. Bury a lemon or a big marble at the bottom of a jar of rice. Close the jar and shake it up and down for a while. The big piece comes up to the top. You have seen the result in a packet of mixture, where the large peanuts and fried dal sit on top and the fine sev lies at the bottom. Each shake opens small gaps for a moment. Small grains can fall into a gap under the big piece. The big piece cannot fall into a gap under a small grain. So with every shake the big piece is jacked up a little.",
+   "definition": "Bury a marble at the bottom of a jar of rice and shake the jar. The marble climbs to the top, though it is heavier than the rice. This is called the Brazil nut effect.",
+   "description": "In water, a heavy thing sinks. Grains do something else. Bury a lemon or a big marble at the bottom of a jar of rice. Close the jar and shake it up and down for a while. The big piece comes up to the top. You have seen this in a packet of mixture. The large peanuts and fried dal sit on top, and the fine sev lies at the bottom. Each shake opens small gaps for a moment. Small grains can fall into a gap under the big piece. The big piece cannot fall into a gap under a small grain. So with every shake the big piece is jacked up a little.",
    "examples": [
     "A box of breakfast cereal that has travelled in a lorry has its big flakes on top and its dust at the bottom.",
     "Stones 'grow' out of ploughed fields and river beds over the years, as soil grains keep settling under them."
@@ -191,7 +192,7 @@
   {
    "concept": "Sand runs through a hole at a steady rate, which is why sand timers work",
    "status": "defined",
-   "definition": "The rate at which dry grains flow out of a hole depends on the size of the hole and hardly at all on how deep the grains are above it.",
+   "definition": "Dry grains flow out of a hole at a rate set by the size of the hole. How deep the grains are above it hardly matters.",
    "description": "Here is another rule that grains break. Make a small hole near the bottom of a bottle of water. The water squirts out fast when the bottle is full and dribbles when it is nearly empty. Deep water pushes harder on what is below it, as the lesson on liquids up close shows. Now do the same with dry sand or rava. The stream runs at almost the same rate from start to finish. Grains press on each other at slanting points of contact, so much of the weight of the upper grains is passed sideways to the wall. The grains near the hole hardly feel how many are above them.",
    "examples": [
     "A sand timer measures time evenly for this reason. A timer filled with water would run fast at first and slow at the end.",
@@ -206,7 +207,7 @@
   {
    "concept": "Even a true solid changes shape under a large enough force: springing back, staying bent, or snapping",
    "status": "defined",
-   "definition": "A solid is elastic if it returns to its shape when the force is removed, plastic if it stays in the new shape, and brittle if it breaks with almost no bending.",
+   "definition": "A solid is elastic if it returns to its shape when the force is removed. It is plastic if it stays in the new shape, and brittle if it breaks with almost no bending.",
    "description": "Leave grains now and look again at a single solid. The first card said a solid keeps its shape. That is true only up to a point. Stretch a rubber band, let go, and it returns. This is elastic behaviour. Press a thumb into chapati dough or wet clay, and the dent stays. This is plastic behaviour, a word that here means 'able to be shaped' and has nothing to do with plastic bags. Bend a stick of chalk, and it snaps with hardly any bending. This is brittle behaviour. Most solids do all three in turn as the force grows. So 'keeps its shape' really means 'keeps its shape until the push is big enough'.",
    "examples": [
     "A steel spoon bent a little springs back. Bent a lot, it stays bent. Bent back and forth many times, it breaks.",
@@ -231,7 +232,7 @@
    "perspectives": [
     {
      "who": "Eugene Bingham, an American chemist, in the 1920s",
-     "explanation": "Bingham studied paints and clays that flow only above a certain push, and helped name a new science for all such materials: rheology, the study of how matter flows."
+     "explanation": "Bingham studied paints and clays that flow only above a certain push. He helped name a new science for all such materials: rheology, the study of how matter flows."
     },
     {
      "who": "Howard Barnes and Kenneth Walters, in a 1985 paper called 'The yield stress myth?'",
@@ -267,7 +268,7 @@
    "concept": "How long you watch can change the answer: pitch shatters under a hammer and drips over years",
    "status": "defined",
    "definition": "Some materials behave as brittle solids over seconds and as flowing liquids over years.",
-   "description": "Toothpaste depends on how hard you push, and cornflour on how fast. A third thing matters: how long you wait. Pitch is the black material once used to seal boats and roads. At room temperature a lump of pitch feels as hard as stone, and a hammer blow shatters it into sharp pieces. In 1927, Thomas Parnell at the University of Queensland in Australia put pitch in a glass funnel and left it. It has been dripping ever since. Nine drops have fallen in all, the ninth in 2014. Pitch is roughly a hundred billion times thicker than water. Over one second it is a solid. Over ten years it is a liquid.",
+   "description": "Toothpaste depends on how hard you push, and cornflour on how fast. A third thing matters: how long you wait. Pitch is the black material once used to seal boats and roads. At room temperature a lump of pitch feels as hard as stone, and a hammer blow shatters it into sharp pieces. In 1927, Thomas Parnell at the University of Queensland in Australia poured pitch into a glass funnel. Three years later the stem was opened, and the pitch has been dripping ever since. By 2014, nine drops had fallen. Pitch is roughly a hundred billion times thicker than water. Over one second it is a solid. Over ten years it is a liquid.",
    "examples": [
     "A block of jaggery or a stick of sealing wax left on a shelf through a hot summer sags and takes the shape of the shelf.",
     "A ball of the toy putty sold as 'bouncing putty' bounces when dropped, snaps when pulled fast and spreads into a puddle when left overnight."
@@ -275,7 +276,7 @@
    "perspectives": [
     {
      "who": "Markus Reiner, a founder of rheology, in 1964",
-     "explanation": "Reiner proposed a number that compares how long a material takes to flow with how long you watch it. He named it the Deborah number, after the song of Deborah in the Book of Judges, chapter 5, verse 5, which says that the mountains flowed before the Lord. His point was that even mountains flow if the watcher has long enough."
+     "explanation": "Reiner proposed a number that compares how long a material takes to flow with how long you watch it. He named it the Deborah number, after the song of Deborah in the Book of Judges, chapter 5, verse 5. In his reading of that song, the mountains flowed before the Lord. His point was that even mountains flow if the watcher has long enough."
     },
     {
      "who": "Marc-Antoine Fardin, a French physicist, in 2014",
@@ -344,11 +345,11 @@
   {
    "concept": "Liquid crystals flow like a liquid while their particles line up like a crystal's",
    "status": "defined",
-   "definition": "A liquid crystal is a state in which the particles can flow past each other and yet point in the same direction or stack in an ordered way.",
+   "definition": "In a liquid crystal the particles can flow past each other. Yet they point the same way or stack in an ordered way.",
    "description": "There are also true states that lie between the usual three, with no mixing. In 1888 the Austrian botanist Friedrich Reinitzer heated a substance taken from carrots. It melted at one temperature into a cloudy liquid, and at a higher temperature the cloudy liquid turned clear. A substance with two melting points was unheard of. The physicist Otto Lehmann looked at the cloudy stage under a microscope. It flowed, and yet it bent light the way a crystal does. Its rod-shaped particles could slide past each other while all pointing the same way. He named it a liquid crystal. The screen of nearly every phone, watch and calculator uses liquid crystals.",
    "examples": [
-    "In 1977 Sivaramakrishna Chandrasekhar and his team at the Raman Research Institute in Bengaluru discovered a new family of liquid crystals, made of disc-shaped particles that stack like piles of coins.",
-    "The outer skin of each of your cells is a liquid crystal. Its particles stay in a neat double layer and are still free to move sideways within it."
+    "In 1977 Sivaramakrishna Chandrasekhar and his team at the Raman Research Institute in Bengaluru found a new family of liquid crystals. Their particles are disc-shaped and stack like piles of coins.",
+    "The outer skin of each of your cells behaves much like a liquid crystal. Its particles stay in a neat double layer and are still free to move sideways within it."
    ],
    "perspectives": [],
    "one_view": "Liquid crystals are measured, manufactured and classified. Their existence as a separate state is not disputed.",
@@ -371,7 +372,7 @@
     },
     {
      "who": "Physicists who point out that plasma has no melting-style changeover",
-     "explanation": "Ice becomes water at one sharp temperature. A gas becomes plasma gradually as more and more atoms lose electrons. So some prefer to call plasma a kind of gas, and others a state of its own. The behaviour is not in doubt, only the label."
+     "explanation": "Ice becomes water at one sharp temperature. A gas becomes plasma gradually as ever more atoms lose electrons. So some prefer to call plasma a kind of gas, and others a state of its own. The behaviour is not in doubt, only the label."
     }
    ],
    "art": "A staircase of four steps labelled solid, liquid, gas, plasma, with a flame under it, and on the top step a small Sun and a lightning flash.",
@@ -381,7 +382,7 @@
    "concept": "At the coldest end, atoms can merge into one shared state that Satyendra Nath Bose's work predicted",
    "status": "defined",
    "definition": "A Bose-Einstein condensate is a state reached by certain atoms at temperatures within a tiny fraction of a degree of the coldest possible. The atoms behave as one.",
-   "description": "Now go the other way, towards cold. In 1924 Satyendra Nath Bose, a physicist at the University of Dhaka, sent Albert Einstein a paper with a new way of counting particles of light. Einstein saw that Bose's counting should apply to certain atoms as well. It predicted something strange. Cooled almost to the lowest temperature there can be, such atoms should stop acting as separate particles and behave together as one. For seventy years nobody could make a gas cold enough. In 1995 Eric Cornell and Carl Wieman in the United States cooled a few thousand atoms to less than a millionth of a degree above that lowest temperature, and the new state appeared.",
+   "description": "Now go the other way, towards cold. In 1924 Satyendra Nath Bose, a physicist at the University of Dhaka, sent Albert Einstein a paper with a new way of counting particles of light. Einstein saw that Bose's counting should apply to certain atoms as well. It predicted something strange. Cooled almost to the lowest temperature there can be, such atoms should stop acting as separate particles and behave together as one. For seventy years nobody could make a gas cold enough. In 1995 Eric Cornell and Carl Wieman in the United States cooled about two thousand atoms. They reached less than a millionth of a degree above that lowest temperature, and the new state appeared.",
    "examples": [
     "Helium, the gas in party balloons, becomes a liquid at about 269 degrees below zero Celsius. A little colder still, it flows with no friction at all and can creep up the wall of its cup.",
     "The class of particles that can enter this state is named 'bosons' in Bose's honour."
@@ -407,7 +408,7 @@
     },
     {
      "who": "The Vaisheshika Sutra of Kanada, book 2, chapter 1",
-     "explanation": "This early Indian text on nature treats fluidity as a quality that a substance can have, not as a kind of substance. It notes that water is fluid by nature, while ghee, lac, wax and metals such as tin, lead and gold become fluid when fire acts on them. That is an early statement that the same matter can change state."
+     "explanation": "This early Indian text on nature treats fluidity as a quality that a substance can have, not as a kind of substance. It notes that water is fluid by nature. Ghee, lac, wax and metals such as tin, lead and gold become fluid only when fire acts on them. That is an early statement that the same matter can change state."
     },
     {
      "who": "Empedocles of Sicily, in the 5th century BCE, and the Chinese five phases",
@@ -425,15 +426,15 @@
  "agreed": [
   {
    "text": "A liquid can be squashed, though only a very little.",
-   "evidence": "At the bottom of the deepest ocean trench, about 11 kilometres down, the water above presses more than a thousand times harder than air does at the surface. Measurements show that the water there is squeezed into only about 5 percent less room. This is why a liquid is said to keep its volume."
+   "evidence": "At the bottom of the deepest ocean trench, about 11 kilometres down, the pressure is over a thousand times the pressure of air at the surface. Measurements show that the water there is squeezed into only about 5 percent less room. This is why a liquid is said to keep its volume."
   },
   {
    "text": "Helium is the one substance that stays liquid however cold it gets, unless it is also squeezed.",
    "evidence": "Every other liquid freezes when cooled far enough. Helium at ordinary pressure remains liquid down to the lowest temperatures ever reached. It turns solid only when pressed to about 25 times the pressure of the air, as Willem Keesom first showed in 1926."
   },
   {
-   "text": "Dragging a heavy load across sand takes about half the force when the sand is wetted by the right amount.",
-   "evidence": "Daniel Bonn's group measured this with a weighted sledge in 2014. Too little water leaves the sand loose, and too much makes it mud. An Egyptian tomb painting from about 1900 BCE shows a worker pouring water in front of a sledge."
+   "text": "Dragging a heavy load across sand can take about half the force when the sand is wetted by the right amount.",
+   "evidence": "Daniel Bonn's group measured this with a weighted sledge in 2014. Too little water leaves the sand loose, and too much makes it mud. An Egyptian tomb painting nearly 4,000 years old shows a worker pouring water in front of a sledge."
   }
  ],
  "challenging": [
@@ -448,7 +449,7 @@
   {
    "claim": "Granular matter, such as sand and grain, should be counted as a state of matter of its own.",
    "who": "Heinrich Jaeger, Sidney Nagel and Robert Behringer, in 1996",
-   "for": "Grains show behaviours that no ordinary solid, liquid or gas shows: heaps with a fixed slope, big pieces rising on shaking, steady flow whatever the depth, and sudden jamming. One set of rules for atoms does not cover them.",
+   "for": "Grains show behaviours that no ordinary solid, liquid or gas shows. Heaps keep a fixed slope, big pieces rise on shaking, flow stays steady whatever the depth, and grains can jam suddenly. One set of rules for atoms does not cover them.",
    "against": "A state usually describes a substance at a given temperature and pressure. Sand is quartz, a solid, in many pieces. Heat plays no part in how the grains move. Many scientists see grains as a special kind of mixture and not as a state.",
    "status": "debated",
    "context": "Scientists agree on how grains behave and disagree on what to call them. It shows that naming is a choice with reasons on both sides."
@@ -465,7 +466,7 @@
    "claim": "A material such as toothpaste truly does not flow at all below a certain push.",
    "who": "Eugene Bingham in the 1920s, against Howard Barnes and Kenneth Walters in 1985",
    "for": "Engineers measure a clear push below which paste in a pipe does not move, and they design pumps and tubes with that number. Buildings stand on clay that has held for centuries.",
-   "against": "Barnes and Walters showed that with instruments sensitive enough, many such materials can be seen to creep under very small pushes. They suggested the 'no flow' limit is only a limit on the watcher's patience.",
+   "against": "Barnes and Walters said that sensitive enough instruments show many such materials creeping under very small pushes. They suggested that the 'no flow' limit only reflects how long the watcher waits.",
    "status": "debated",
    "context": "The argument is about whether 'solid' ever means 'never flows', or only 'flows too slowly for us to see'."
   }
@@ -502,12 +503,12 @@
    "hint": "Think about what each test actually measures. Ask if a material has to give one answer."
   },
   {
-   "q": "Sand and gravel are dug from rivers such as the Kaveri and the Yamuna faster than the rivers bring more. If a material is solid enough to build with and flows enough to be carried away by lorries, who does the river bed belong to?",
+   "q": "Sand and gravel are dug from rivers such as the Kaveri and the Yamuna. Where this is measured, digging often outpaces what the rivers bring. If a material is solid enough to build with and flows enough to be carried away by lorries, who does the river bed belong to?",
    "kind": "big",
    "hint": "List who and what depends on the sand staying in the river: fish, turtles, wells, farmers, builders. Then weigh their needs."
   },
   {
-   "q": "Your body is partly solid bone, partly liquid blood, partly gel, and each cell's skin is a liquid crystal. Which state are you?",
+   "q": "Your body is partly solid bone, partly liquid blood, partly gel, and each cell's skin behaves like a liquid crystal. Which state are you?",
    "kind": "deep",
    "hint": "Try the lesson's tests on yourself in your mind: shape, flow, how fast, how long. See which give a clear answer."
   }
@@ -530,8 +531,8 @@
    "The steep side was perfectly smooth, at one slant from top to bottom. As Kani watched, a tongue of sand let go near the crest and slid down, hissing, and stopped. The slant was the same as before.",
    "'It always stops at that slope,' said Kani.",
    "'Always. Mariammal's salt heaps do the same. Pour more on top, and the sides slide until they are back at their own angle.' Dr Thenmozhi pushed a white stake into the sand exactly at the foot of the steep side. 'Each grain is a little stone. It sits still nearly all the time. It makes one hop, perhaps, in a windy hour. But every hop is the same way.'",
-   "Near the stake, in a patch of fine dry sand, Kani saw a small pit shaped like a cone, no wider than a tumbler. An ant came over the rim. The side of the pit slid under the ant's feet, and the ant went down with it. Something at the bottom flicked sand.",
-   "'An antlion larva,' said Dr Thenmozhi. 'They dig the pit just as steep as loose sand can stand. One more footstep, and it flows. That small hunter has known what you just saw for longer than there have been people.'",
+   "Near the stake, in a patch of fine dry sand, Kani saw a small pit shaped like a cone, no wider than a tumbler. An ant came over the rim. The side of the pit slid under the ant's feet, and the ant slid down with the sand. Something at the bottom flicked sand.",
+   "'An antlion larva,' said Dr Thenmozhi. 'They dig the pit just as steep as loose sand can stand. One more footstep, and it flows. That small hunter has used what you just saw for longer than there have been people.'",
    "Kani sat up. 'So for the ant, the sand was a floor, and then all at once it was not.'",
    "'And for you?'",
    "'For me it is a hill. I can stand on it.' She thought of Mariammal's forty steps. 'But for Mariammal aunty's whole life, it is more like a wave coming in. Only very slow.'",
@@ -553,11 +554,11 @@
   "art": [
    "A tall hill of red sand behind a village, with a stone bench half ringed by sand under a tamarind tree and three grown-ups arguing.",
    "A girl lying flat at the crest of a dune, eyes level with the edge, watching single grains hop over and a tongue of sand sliding down the steep side.",
-   "A small cone-shaped pit in dry sand with an ant slipping down its side, and a white bamboo stake standing nearby."
+   "A small cone-shaped pit in dry sand with an ant sliding down the pit wall, and a white bamboo stake standing nearby."
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, people in India, Greece and China held that the world was built from a few lasting kinds of matter, such as earth, water, air and fire. Being solid was the nature of earth, and flowing was the nature of water. It fitted what everyone saw: a stone stays a stone. But some noticed awkward cases. The Vaisheshika Sutra of Kanada pointed out that ghee, wax and gold turn fluid when fire acts on them. In the 1760s the Scottish chemist Joseph Black measured the heat that ice takes in while it melts, without getting any hotter. In 1789 Antoine Lavoisier wrote that almost every substance can be solid, liquid or gas, depending only on how much heat it holds. Much of his laboratory record was kept by Marie-Anne Paulze Lavoisier, who also drew the apparatus. In 1823 Michael Faraday turned chlorine gas into a liquid by squeezing and cooling it. States were now seen as conditions of one substance. Then, in 1888, Friedrich Reinitzer found a substance with two melting points, and the neat list of three began to grow.",
+  "story": "For most of history, people in India, Greece and China held that the world was built from a few lasting kinds of matter. These were earth, water, air and fire. Being solid was the nature of earth, and flowing was the nature of water. It fitted what everyone saw: a stone stays a stone. But some noticed awkward cases. The Vaisheshika Sutra of Kanada pointed out that ghee, wax and gold turn fluid when fire acts on them. In the 1760s the Scottish chemist Joseph Black measured the heat that ice takes in while it melts, without getting any hotter. In 1789 Antoine Lavoisier wrote that almost every substance can be solid, liquid or gas, depending only on how much heat it holds. Much of his laboratory record was kept by Marie-Anne Paulze Lavoisier, who also drew the apparatus. In 1823 Michael Faraday turned chlorine gas into a liquid by squeezing and cooling it. States were now seen as conditions of one substance. Then, in 1888, Friedrich Reinitzer found a substance with two melting points, and the neat list of three began to grow.",
   "who": "Kanada, Joseph Black, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, Michael Faraday, Friedrich Reinitzer",
   "when": "From ancient times to 1888",
   "wrong_idea": "That solid, liquid and gas are different kinds of matter, each with its own nature. It was believable because in daily life a stone never flows and air never sets. Measurements of melting and of squeezed gases showed that the same substance passes through all three."
@@ -570,7 +571,7 @@
    "evidence": "The rice heap stood at one steady slope and then slid when tilted past it. The same paste gave way to a slow finger and resisted a quick jab. In both cases the only thing that changed was the push."
   },
   "three": {
-   "who_am_i": "Your bones hold firm, your blood flows, and the skin of every cell in you is a liquid crystal. Over one day you keep your shape. Over the years much of the material in your body is exchanged for new material. So you are firm on one clock and flowing on another, as the theri and the pitch are.",
+   "who_am_i": "Your bones hold firm, your blood flows, and the skin of every cell in you behaves like a liquid crystal. Over one day you keep your shape. Over the years much of the material in your body is exchanged for new material. So you are firm on one clock and flowing on another, as the sand hill in the story and the pitch are.",
    "what_is_life": "A living cell must be firm enough to hold together and fluid enough to move, feed and divide. Life sits on purpose in the in-between: gels, foams and liquid crystals. A body that was all solid could not act, and one that was all liquid could not last.",
    "what_is_this_world": "Glaciers creep, the rock under continents flows, and stars are plasma. The firm ground is firm only for the time we usually watch. Knowing this, you can see the world as slower and faster flows, some of which we have agreed to call things."
   },
@@ -655,37 +656,18 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses raw rice, sugar, rava or fine sand, atta and water, with steel tumblers, a plate, a ruler and a paper protractor (or a folded-paper angle guide drawn by hand). No heat is needed anywhere in this lesson, and nothing should be heated by a child. For the heap test, pour each dry material slowly from a spoon onto the same spot on a plate until the heap is about four fingers wide, then measure the slope. Repeat three times, because one heap can be a fluke. Expected: sugar and rava give clean cones with a steady slope. Rice gives a lower, less tidy cone. Atta clumps and gives uneven, steeper sides, and that result should be recorded as it is. On a very humid day sugar and salt may clump. Use rava or dry rice as the backup. For the tilt test, half-fill clear plastic tumblers and tilt slowly. The cornflour paste needs about two measures of cornflour to one of water, adjusted a spoon at a time. Throw the paste in the dustbin afterwards and never down a sink, where it can settle and block the pipe. The lemon-in-rice shake works in a jar about two-thirds full, with firm up-and-down shakes. The roots deep truth depends on the rice heap sliding when tilted further and on the slow-finger, fast-jab result with the paste.",
+  "note": "Deep fields only. The main investigation uses raw rice, sugar, rava or fine sand, atta and water, with steel tumblers, a plate, a ruler and a paper protractor (or a folded-paper angle guide drawn by hand). No heat is needed anywhere in this lesson, and nothing should be heated by a child. For the heap test, pour each dry material slowly from a spoon onto the same spot on a plate until the heap is about four fingers wide, then measure the slope. Repeat three times, because one heap can be a fluke. Expected: sugar and rava give clean cones with a steady slope. Rice gives a lower, less tidy cone. Atta clumps and gives uneven, steeper sides, and that result should be recorded as it is. On a very humid day sugar and salt may clump. Use rava or dry rice as the backup. For the tilt test, half-fill clear plastic tumblers and tilt slowly. The cornflour paste needs about two measures of cornflour to one of water, adjusted a spoon at a time. Throw the paste in the dustbin afterwards and never down a sink, where it can settle and block the pipe. The lemon-in-rice shake works in a jar about two-thirds full, with firm up-and-down shakes. The roots deep truth depends on the rice heap sliding when tilted further and on the slow-finger, fast-jab result with the paste.\n\nFact check 9 Dec 2026: 28 items checked: 12 fine, 3 corrected (pitch drops: nine by 2014 and the funnel stem opened in 1930; Vaisheshika Sutra: the ghee, lac and wax line is 2.1.6 and the metals line 2.1.7, so the chapter is right; the tomb painting date, which sources give from 1880 to 1900 BCE, now says nearly 4,000 years old), 3 softened (Bonn's sledge result to 'up to about half'; sand mining in the Kaveri and Yamuna; cell membranes as liquid crystals), 0 removed, 10 not searched or not found and left unverified.",
   "main_investigation": "The Tilt and Heap Test: rice, sugar, rava and atta are compared with water by heaping each on a plate and measuring the slope, tilting each in a tumbler to see if the top stays level, and pouring water into a 'full' glass of rice to find the gaps.",
   "verify": [
-   "Angle of repose of common dry grains lies between about 25 and 45 degrees. Dune slip faces about 30 to 34 degrees.",
-   "Antlion larvae dig pits with sides near the angle of repose.",
-   "Fall and others (Daniel Bonn's group), 2014: wetting sand about halves the sliding force. The Djehutihotep tomb painting dates from about 1900 BCE.",
-   "Jaeger, Nagel and Behringer, 1996 review title and argument.",
-   "Quicksand: a person does not sink fully (Bonn's group, Nature, 2005).",
-   "Fire ant rafts flow and spring back (David Hu's group, Georgia Tech).",
-   "Rosato and others 1987. Knight, Jaeger and Nagel 1993.",
-   "H. A. Janssen, 1895, silo wall loads. Steady flow of grains from a hole.",
-   "Eugene Bingham and the naming of rheology in the 1920s. Barnes and Walters 1985.",
-   "Waitukaitis and Jaeger 2012, the growing jammed plug under an impact.",
-   "Pitch drop: begun 1927 by Thomas Parnell at the University of Queensland, nine drops, the ninth in 2014, pitch about a hundred billion times thicker than water.",
-   "Markus Reiner 1964, the Deborah number and Judges 5:5. Marc-Antoine Fardin's cat paper 2014 and the Ig Nobel Prize 2017.",
-   "Gangotri glacier about 30 km long. Glacier speeds of metres to hundreds of metres a year. Mantle flow of a few centimetres a year. India's plate moving about 5 cm a year.",
-   "Zanotto 1998. Zanotto and Mauro 2017. Philip Anderson's 1995 remark. Glass bangles of Firozabad.",
-   "Friedrich Reinitzer 1888 (a substance from carrots, two melting points). Otto Lehmann named liquid crystals. S. Chandrasekhar's team, Raman Research Institute, 1977. Cell membranes as liquid crystals.",
-   "William Crookes 1879, Irving Langmuir 1928, Meghnad Saha 1920.",
-   "S. N. Bose at the University of Dhaka, 1924. Cornell and Wieman, 1995, less than a millionth of a degree above the lowest temperature.",
-   "Helium liquefies at about minus 269 degrees Celsius, stays liquid at ordinary pressure, and solidifies at about 25 atmospheres (Keesom 1926).",
-   "Water at 11 km depth is compressed by about 5 percent.",
-   "Taittiriya Upanishad 2.1, the order of the five elements.",
-   "Vaisheshika Sutra, book 2, chapter 1: fluidity of ghee, lac, wax and of tin, lead and gold through fire.",
-   "Empedocles' four roots, 5th century BCE. The Chinese five phases.",
-   "Plato, Cratylus 402a. Dhammapada 277.",
-   "Joseph Black's latent heat work in the 1760s. Lavoisier's 1789 statement on three states. Marie-Anne Paulze Lavoisier's laboratory records and drawings. Faraday liquefied chlorine in 1823.",
-   "More than fifteen known forms of ice.",
-   "Much of the material in a body is exchanged over the years (roots). Some parts, such as many nerve cells, are kept for life.",
-   "Liu and Nagel 1998.",
-   "River sand mining in the Kaveri and the Yamuna exceeds natural supply (big question 7)."
+   "Angle of repose of common dry grains between about 25 and 45 degrees; dune slip faces about 30 to 34 degrees; antlion pits near the angle of repose.",
+   "Quicksand: a person does not sink fully, and the fire ant raft findings (David Hu's group).",
+   "Rosato and others 1987; Knight, Jaeger and Nagel 1993; Waitukaitis and Jaeger 2012; Jaeger, Nagel and Behringer 1996; Liu and Nagel 1998; Janssen 1895 on silo wall loads.",
+   "Eugene Bingham and the naming of rheology in the 1920s; Barnes and Walters 1985.",
+   "Friedrich Reinitzer 1888 (a substance from carrots, two melting points) and Otto Lehmann naming liquid crystals; cell membranes behaving like liquid crystals.",
+   "William Crookes 1879, Irving Langmuir 1928, Meghnad Saha 1920; S. N. Bose at Dhaka 1924; helium liquefying at about minus 269 degrees Celsius and solidifying at about 25 atmospheres (Keesom 1926); water at 11 km depth compressed by about 5 percent.",
+   "Taittiriya Upanishad 2.1 order of the five elements; Plato, Cratylus 402a; Dhammapada 277; Empedocles' four roots; the Chinese five phases.",
+   "Joseph Black 1760s, Lavoisier 1789, Marie-Anne Paulze Lavoisier's records, Faraday 1823; India's plate moving about 5 cm a year; more than fifteen known forms of ice; Firozabad glass bangles.",
+   "Sand mining in the Kaveri and the Yamuna: illegal digging is widely reported, but no replenishment figure was found for these two rivers; big question 7 and the applications line say only that digging is reported and that, where measured, it often outpaces supply."
   ],
   "flashcard_words": [
    "solid",
@@ -847,7 +829,7 @@
   {
    "term": "Pitch",
    "meaning": "A black, sticky material once used to seal boats and roads. It shatters under a hammer and slowly drips if left for years.",
-   "example": "A lump of pitch in a funnel in Australia has dripped nine times since 1927.",
+   "example": "A lump of pitch in a funnel in Australia dripped nine times between 1938 and 2014.",
    "art": "A glass funnel with a black lump and a drop hanging at the tip."
   },
   {
@@ -900,9 +882,9 @@
   },
   {
    "term": "Electron",
-   "meaning": "A very tiny particle that circles the centre of an atom and carries electric charge.",
+   "meaning": "A very tiny particle found around the centre of an atom. It carries electric charge.",
    "example": "In plasma, some electrons have been torn away from their atoms.",
-   "art": "An atom drawn as a centre with a small dot circling it."
+   "art": "An atom drawn as a centre with a small cloud of dots around it."
   },
   {
    "term": "State of matter",
@@ -949,7 +931,7 @@
    "days": 1,
    "question": "Rice pours like water and takes the shape of a tumbler. Is rice a liquid, or does it behave unlike water in ways that show it is a pile of solids?",
    "predict": "Before you start, guess for rice: will it stand in a heap on a plate, or spread flat like water? Will its top stay level when the tumbler is tilted? Will water run into a tumbler that looks full of rice? Say why you think so.",
-   "fair_test": "Each material is poured in the same way, with the same spoon, the same height of about 5 centimetres, the same slow speed and the same plate. Each heap is made three times, because one heap can be a fluke. Only the material changes from heap to heap.",
+   "fair_test": "Each material is poured in the same way. Use the same spoon, the same height of about 5 centimetres, the same slow speed and the same plate. Each heap is made three times, because one heap can be a fluke. Only the material changes from heap to heap.",
    "results_table": [
     "Material",
     "Width of the heap across its base (cm)",
@@ -1333,52 +1315,52 @@
      "title": "12 material cards. The front has three clues. The back says the best verdict, a second verdict that also works, and why",
      "items": [
       {
-       "f": "Clue 1: You can pour me from a sack. Clue 2: One of me on your palm keeps my shape. Clue 3: A pile of me stands in a heap with a sloping top. What am I? (Rice)",
+       "f": "Clue 1: You can pour me from a sack. Clue 2: One of me on your palm keeps my shape. Clue 3: A pile of me stands in a heap with a sloping top. The material: rice. Which verdict fits?",
        "b": "Best: A pile of solid grains. Also works: Solid, since every grain is a solid. A pile of grains fails the heap, tilt and gap tests as a liquid."
       },
       {
-       "f": "Clue 1: I take the shape of the jug. Clue 2: My top is level when I rest. Clue 3: I cannot stand in a heap. What am I? (Water in a steel jug)",
+       "f": "Clue 1: I take the shape of the jug. Clue 2: My top is level when I rest. Clue 3: I cannot stand in a heap. The material: water in a steel jug. Which verdict fits?",
        "b": "Best: Liquid. Also works: none. A liquid keeps its volume, flows and has a level top."
       },
       {
-       "f": "Clue 1: I have no shape of my own. Clue 2: I fill whatever holds me. Clue 3: Squeeze the bottle that holds me and I pack into less room. What am I? (Air in a bottle)",
+       "f": "Clue 1: I have no shape of my own. Clue 2: I fill whatever holds me. Clue 3: Squeeze the bottle that holds me and I pack into less room. The material: air in a bottle. Which verdict fits?",
        "b": "Best: Gas. Also works: none. A gas fills any container and can be squashed."
       },
       {
-       "f": "Clue 1: I sit in a ridge on a brush. Clue 2: I flowed out of a tube a moment ago. Clue 3: I hold my shape under my own small weight. What am I? (Toothpaste)",
-       "b": "Best: Solid or liquid, depending on the push or the wait. Also works: A mixed or in-between state. A small push leaves it solid, and a big push makes it flow."
+       "f": "Clue 1: I sit in a ridge on a brush. Clue 2: I flowed out of a tube a moment ago. Clue 3: I hold my shape under my own small weight. The material: toothpaste. Which verdict fits?",
+       "b": "Best: Solid or liquid, depending on the push or the wait. Also works: A mix, or another state. A small push leaves it solid, and a big push makes it flow."
       },
       {
-       "f": "Clue 1: A slow finger sinks into me. Clue 2: A quick slap stops dead on my top. Clue 3: Squeezed into a ball, I run when you open your hand. What am I? (Cornflour paste)",
+       "f": "Clue 1: A slow finger sinks into me. Clue 2: A quick slap stops dead on my top. Clue 3: Squeezed into a ball, I run when you open your hand. The material: cornflour paste. Which verdict fits?",
        "b": "Best: Solid or liquid, depending on the push or the wait. Also works: none. Slow gives a liquid and fast gives a solid."
       },
       {
-       "f": "Clue 1: A hammer shatters me into sharp pieces. Clue 2: I feel as hard as stone. Clue 3: Left in a funnel for years, I drip. What am I? (Pitch)",
+       "f": "Clue 1: A hammer shatters me into sharp pieces. Clue 2: I feel as hard as stone. Clue 3: Left in a funnel for years, I drip. The material: pitch. Which verdict fits?",
        "b": "Best: Solid or liquid, depending on the push or the wait. Also works: Solid. Over a second it is a solid and over years it flows."
       },
       {
-       "f": "Clue 1: I am made of small bubbles. Clue 2: A peak of me stands up in your hand. Clue 3: I am air in a little soapy water. What am I? (Soap foam)",
-       "b": "Best: A mixed or in-between state. Also works: none. Foam is gas held in a liquid and behaves like neither."
+       "f": "Clue 1: I am made of small bubbles. Clue 2: A peak of me stands up in your hand. Clue 3: I am air in a little soapy water. The material: soap foam. Which verdict fits?",
+       "b": "Best: A mix, or another state. Also works: none. Foam is gas held in a liquid and behaves like neither."
       },
       {
-       "f": "Clue 1: Turn my pot over gently and I stay. Clue 2: Stir me and I pour. Clue 3: A net of milk protein holds my watery part. What am I? (Curd)",
-       "b": "Best: A mixed or in-between state. Also works: Solid or liquid, depending on the push or the wait. Curd is a gel, a liquid held in a net."
+       "f": "Clue 1: Turn my pot over gently and I stay. Clue 2: Stir me and I pour. Clue 3: A net of milk protein holds my watery part. The material: curd. Which verdict fits?",
+       "b": "Best: A mix, or another state. Also works: Solid or liquid, depending on the push or the wait. Curd is a gel, a liquid held in a net."
       },
       {
-       "f": "Clue 1: I am hard and I shatter. Clue 2: My particles are jumbled, not in neat rows. Clue 3: Scientists still argue about my state. What am I? (Window glass)",
-       "b": "Best: Solid. Also works: A mixed or in-between state. Scientists argue about this one, so both can be defended."
+       "f": "Clue 1: I am hard and I shatter. Clue 2: My particles are jumbled, not in neat rows. Clue 3: Scientists still argue about my state. The material: window glass. Which verdict fits?",
+       "b": "Best: Solid. Also works: A mix, or another state. Scientists argue about this one, so both can be defended."
       },
       {
-       "f": "Clue 1: I keep my shape when moved from drawer to bowl. Clue 2: I do not flow or spread. Clue 3: Bend me hard and I stay bent. What am I? (A steel spoon)",
+       "f": "Clue 1: I keep my shape when moved from drawer to bowl. Clue 2: I do not flow or spread. Clue 3: Bend me hard and I stay bent. The material: a steel spoon. Which verdict fits?",
        "b": "Best: Solid. Also works: none. A solid keeps its shape unless the push is big enough."
       },
       {
-       "f": "Clue 1: I am ice you could stand on. Clue 2: I creep downhill by metres each year. Clue 3: Cracks open in my cold top layer. What am I? (A glacier)",
+       "f": "Clue 1: I am ice you could stand on. Clue 2: I creep downhill by metres each year. Clue 3: Cracks open in my cold top layer. The material: a glacier. Which verdict fits?",
        "b": "Best: Solid or liquid, depending on the push or the wait. Also works: Solid. A glacier is solid ice that flows slowly under its own weight."
       },
       {
-       "f": "Clue 1: I glow. Clue 2: I carry electric current. Clue 3: My atoms have lost some electrons. What am I? (The glow in a tube light)",
-       "b": "Best: A mixed or in-between state. Also works: Gas, since plasma begins as a heated gas. Plasma is a separate state, not a mix of solid and liquid."
+       "f": "Clue 1: I glow. Clue 2: I carry electric current. Clue 3: My atoms have lost some electrons. The material: the glow in a tube light. Which verdict fits?",
+       "b": "Best: A mix, or another state. Also works: Gas, since plasma begins as a heated gas. Plasma is a separate state, not a mix of solid and liquid."
       }
      ]
     },
@@ -1391,7 +1373,7 @@
       "Gas",
       "A pile of solid grains",
       "Solid or liquid, depending on the push or the wait",
-      "A mixed or in-between state"
+      "A mix, or another state"
      ]
     },
     {
@@ -1717,7 +1699,7 @@
     {
      "id": "a3s1",
      "mins": 8,
-     "do": "Put half a cup of flour in each of four bowls. Add 0 spoons of water to the first, 1 to the second, 3 to the third and 8 to the fourth. Stir each with a spoon until the water is spread through. Guess which bowl will make the tallest tower.",
+     "do": "Put half a cup of rice flour in each of four bowls. Add 0 spoons of water to the first, 1 to the second, 3 to the third and 8 to the fourth. Stir each with a spoon until the water is spread through. Guess which bowl will make the tallest tower.",
      "say": "Which bowl do you think will build the tallest tower? Why? Is more water always stronger?",
      "kid": "Add 0, 1, 3 and 8 spoons of water to four bowls. Stir. Guess which will stand tallest.",
      "adult": false,
@@ -1843,7 +1825,7 @@
     {
      "id": "a4s2",
      "mins": 10,
-     "do": "Stand the cup of rava over the bowl. Peel off the tape and start the stopwatch. Stop it when the rava level reaches the half-way line. Keep the clock running until the cup is empty and note the second time. Do this twice and write both times. Rava should run at about the same rate throughout.",
+     "do": "Rest the cup of rava on the rim of the steel bowl, with the hole over the bowl. Peel off the tape and start the stopwatch. Stop it when the rava level reaches the half-way line. Keep the clock running until the cup is empty and note the second time. Do this twice and write both times. Rava should run at about the same rate throughout.",
      "say": "Is the second half as quick as the first half?",
      "kid": "Start the clock when you peel off the tape. Stop at half-way. Stop at empty.",
      "adult": false,
@@ -1981,7 +1963,7 @@
        ]
       }
      ],
-     "parent": "The soft ball is usually flatter and wider than the stiff one. The stiff ball has often kept most of its height. If both look the same, press the stiff ball gently and the soft ball gently."
+     "parent": "The soft ball is usually flatter and wider than the stiff one. The stiff ball has often kept most of its height. If both look the same, press the stiff ball gently and the soft ball gently. If you miss day 2, measure whenever you can and write the real number of hours, so the graph uses true times."
     },
     {
      "id": "p1s3",
@@ -2281,19 +2263,19 @@
     },
     {
      "t": "mcq",
-     "p": "Which of these is a state of matter beyond solid, liquid and gas?",
+     "p": "Lava runs down a hillside, then cools into hard rock. Which statement fits?",
      "opts": [
-      "Ice",
-      "Plasma, such as the glow inside a tube light",
-      "Steam"
+      "It was never a liquid, because rock is a solid",
+      "A liquid while hot, and a solid once set",
+      "It turned into a gas as it cooled"
      ],
      "a": 1,
-     "why": "Ice is a solid and steam is a gas. Plasma is a gas so energetic that its atoms lose electrons, and it glows.",
+     "why": "Hot lava flows like a liquid. As it cools its particles stop sliding past each other, and the rock keeps its shape. Cooling does not turn it into a gas.",
      "outcome": 5
     },
     {
      "t": "count",
-     "p": "A 200 millilitre tumbler of rice takes 60 millilitres of water into its gaps. What percent of the tumbler is air between grains?",
+     "p": "A 200 millilitre tumbler of rice takes 60 millilitres of water into its gaps. What percent of the tumbler is air?",
      "a": "30",
      "why": "60 ÷ 200 = 0.3, which is 30 percent. The gaps are what make a heap different from a liquid.",
      "outcome": 2
@@ -2482,7 +2464,7 @@
     },
     {
      "t": "count",
-     "p": "A sand timer lets 60 grams run through in 60 seconds at a steady rate. How many grams run through in 15 seconds?",
+     "p": "A sand timer runs 60 grams of sand in 60 seconds at a steady rate. How many grams run in 15 seconds?",
      "a": "15",
      "why": "Steady means the same amount each second, which is 1 gram. In 15 seconds, 15 grams run through.",
      "outcome": 2
@@ -2647,7 +2629,7 @@
     },
     {
      "t": "mcq",
-     "p": "A man says there are exactly three states of matter because his book says so. Which reply is best?",
+     "p": "A neighbour says there are exactly three states of matter because her book says so. Which reply is best?",
      "opts": [
       "He is right, because books are always right",
       "The book lists the usual three. Scientists study more states too",
@@ -2827,7 +2809,7 @@
   "Potters in Manamadurai, Khurja and many other places shape clay while it is plastic. After firing in a kiln, the same clay is brittle, and a fall can break the pot.",
   "The screen of a phone, a watch or a calculator uses liquid crystals. They flow like a liquid while their particles line up. An electric push can then turn the light on and off.",
   "A tube light and a neon sign glow because the gas inside has become plasma. The same state fills the Sun and the stars.",
-  "Many Indian rivers, including the Kaveri and the Yamuna, are dug for sand faster than they bring it. Sand is a granular material used in all concrete, so the question of who the river bed belongs to touches every new building."
+  "Sand is dug from many Indian rivers, including the Kaveri and the Yamuna. Illegal digging is often reported. Sand is a granular material used in all concrete, so who the river bed belongs to touches every new building."
  ],
  "spotted": [
   {
@@ -2895,8 +2877,8 @@
    "a": "It only spills when it is stirred."
   },
   {
-   "j": "What did the iceberg say to the glacier?",
-   "a": "'Do not rush. We both flow in our own time.'"
+   "j": "Why did the cornflour paste win the race across the tank?",
+   "a": "The faster it ran, the firmer it got!"
   }
  ],
  "maths": [
@@ -3074,7 +3056,7 @@
    [
     "A single grain of salt keeps its own shape.",
     true,
-    "One grain passes every test for a solid."
+    "One grain of salt is a tiny solid."
    ],
    [
     "Water can stand in a heap on a plate.",

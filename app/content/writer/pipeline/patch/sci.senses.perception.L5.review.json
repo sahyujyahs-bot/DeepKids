@@ -1,0 +1,315 @@
+{
+ "unit": "sci.senses.perception.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Two boxes weigh exactly the same on a kitchen scale. Lift them, and the small one feels heavier, so where did the extra weight come from? In this lesson you find out that your brain does not wait for the senses and then copy what they send. Your brain predicts what is out there, and the senses report how far the prediction was off. You see why two people can look at one picture and see different colours, Then you work out when a sense can be trusted, and how to check it."
+  },
+  {
+   "op": "set",
+   "path": "intro.hook",
+   "value": "Read this aloud, quickly: 'A bird in the the hand.' Now read it again. Go one word at a time, with your finger under each word. What did you miss the first time?"
+  },
+  {
+   "op": "set",
+   "path": "outcomes.3",
+   "value": "I can give three reasons why two people may perceive the same thing differently. The reasons are their bodies, their past and the question their brain is answering."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.explanation",
+   "value": "He called perception 'unconscious inference'. The brain reasons from the signals to their likely cause, as a doctor reasons from signs to an illness. We are aware only of the conclusion."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.0.who",
+   "value": "Ibn al-Haytham, writing his Book of Optics in Cairo between about 1011 CE and 1021 CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "The picture that light makes at the back of the eye is flat. A flat picture of a given size and shape could come from many different objects at different distances. So the signals alone cannot say which is there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "At the back of each eye is a thin sheet of sensors called the retina. Light from the world lands on it as a flat picture. Hold a grain of toor dal at arm's length, and it can just cover the full Moon. On the retina the two make pictures of the same size. One is small and near. The other is about 3,500 kilometres wide and far away. The flat picture cannot tell you which is which. The same is true of shape. A tilted round plate and an oval plate seen straight make the same picture. So seeing cannot be simple copying. Something has to choose."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "He pointed out that distance cannot be seen directly. A point of light on the eye is the same whether it came from near or far. He held that we learn distance by linking what we see with what we have touched and walked."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.one_view",
+   "value": "That a flat picture on the retina fits many different scenes is a matter of simple geometry, and nobody disputes it. How much of the choosing is learned, and how much is built in, is taken up in the next card."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "A hollow mask seen from the inside looks like a normal face that bulges towards you. The brain has met a great many faces and almost no hollow ones."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "He showed with shaded discs that the brain assumes a single light source shining from above. He also found that 'above' is measured from the head and not from the ground. Tilting your head changes which discs look like bumps."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The old picture has signals travelling one way, from the eye up to the brain. Brain scientists found something odd. In the pathways for seeing, several times more nerve fibres run back down from the higher parts of the brain than run up to them. What are they for? One answer, now widely studied, is that they carry predictions. The brain sends down its guess about what the eye will report next. The lower level compares guess and signal, and sends up only what the guess got wrong. If the guess was good, little needs to travel. This idea explains many findings. It has not been shown to be how the whole brain works. Prediction looks ahead in time. Here \"time\" only means the order of things, before and after. What time itself is, science cannot yet say fully."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.definition",
+   "value": "In the size-weight illusion, the smaller of two objects with the same weight feels heavier."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "A kilogram of cotton in a big sack and a kilogram of iron nails in a small packet weigh the same. The nails feel heavier in the hand."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.definition",
+   "value": "When a signal is missing, weak or unclear, the brain's prediction can stand in for it. A person then perceives what was expected instead of what arrived."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "Crisps taste fresher to people when the sound of the crunch is made louder in their headphones. Massimiliano Zampini and Charles Spence found this in 2004."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.one_view",
+   "value": "The blending of seen and heard speech has been repeated in many languages and laboratories. How strongly it happens differs from person to person."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.definition",
+   "value": "The feeling that a hand or leg is part of you is built by the brain. It uses sight, touch and position signals that agree. If the signals are arranged cleverly, the brain can take an object to be part of the body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "People who use a cane or a cricket bat for years come to feel the ground or the ball at the tip of the tool. They do not feel it in the palm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "A mirror box costs almost nothing. Hospitals in many countries have used it in therapy after an arm or leg is lost, with mixed but often helpful results."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "Interoception is the sensing of the inside of the body, such as the heartbeat, hunger and the need for air. One hypothesis holds that the brain predicts these signals too. What we call feelings are then its best guess about what the body's state means."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "People are born with different sets of sensors. People differ in the colour sensors of the eye and the taste sensors of the tongue. So the same light or the same food produces different signals in different people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The retina has colour sensors called cones. Most people have three kinds. Some people have two working kinds, or three with one shifted, and find some reds and greens hard to tell apart. This is called colour vision deficiency. In many populations it is found in about 8 in every 100 boys and men and about 5 in every 1,000 girls and women. A few women have four kinds of cone. Taste differs too. A chemical called PTC is very bitter to about seven people in ten and has no taste for the rest. So before any guessing begins, two brains may be handed different signals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "The English chemist John Dalton described his own colour vision in 1794. He wrote that colours other people call red and green looked alike to him."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "In 2010 Gabriele Jordan and her team in Britain tested women with four kinds of cone. They found one who could tell apart colour mixtures that look identical to other people."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "In the arrow illusion, two equal lines look unequal because of the fins on their ends. In 1901 and 1902 the British researcher W. H. R. Rivers tested the Toda people of the Nilgiri hills. He reported that they were fooled less by the arrow illusion than people he tested in England. In the 1960s Marshall Segall's team tested nearly 2,000 people in many societies and found the same pattern. They suggested that people raised among straight walls and square corners learn to read such lines as edges in depth. Other scientists doubt this. The argument is still going on."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "Perception by prediction is not special to people. Other animals also fill gaps and respond to illusions. Each kind of animal perceives a world built from their own sensors and needs, called an Umwelt."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "People are animals, and brains across the animal world face the same problem of unclear signals. Draw four black 'pac-man' shapes with their mouths facing inward. People see a white square that is not drawn. In 1992 Adrian Horridge and his colleagues in Australia reported that honeybees respond to such missing edges as if they were real. In 2021 Gabriella Smith's team asked cat owners to lay the shapes on the floor at home. The cats sat inside the missing square about as often as inside a real taped square. In 1909 the Estonian-born biologist Jakob von Uexkull gave a name to the world each animal perceives. He called it their Umwelt."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "He argued that even every fact about a bat's brain and sonar would not tell us what it is like to be that bat. There is something it is like for the bat, and our methods can describe the bat only from outside."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.one_view",
+   "value": "That other animals fill gaps and respond to illusions has been shown in experiments on bees, cats, fish and birds. What their perceiving is like from inside is not known to anyone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "After meeting so many illusions, you may think the brain is easy to fool. The opposite is closer to the truth. You catch a ball. You cross a room without hitting a chair. You know a friend's face in a crowd in a fraction of a second. Each of those needs thousands of good guesses. The rules that slip in an illusion are the ones that succeed elsewhere. 'Light comes from above' is nearly always correct. 'Big things weigh more' is nearly always correct. Scientists build illusions on purpose, like a doctor tapping a knee, to find out which rules the brain is using."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "The rule that turns an upside-down photo of hollows into bumps also lets you see the shape of a face in ordinary light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "In 2016 two artists in Ahmedabad, Saumya Pandya Thakkar and Shakuntala Pandya, painted a road crossing so that its stripes look like raised blocks. The aim was to make drivers slow down."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Before a new medicine is accepted, neither the patient nor the doctor is told who received the real pill. This way, expectation cannot shape what they report."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "A thermometer shows that a steel plate and a wooden board in the same room are equally hot. One still feels colder to the hand."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "The rope-and-snake example is an old Indian illustration of mistaken perception. Some thinkers used it to ask a larger question. Could ordinary perception as a whole be a mistake about what is really there?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "A rope in the dark is imagined to be a snake or a stream of water. In the same way, the one Self is imagined to be the many separate things. When the rope is known, the imagined snake goes. He holds that the world of separate things has the same standing as the snake."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.who",
+   "value": "Gaudapada, in the Mandukya Karika, chapter 2, verses 17 and 18, somewhere between about the 6th and 8th century CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "He dreamed he was a butterfly, flying about happily. He woke and was Zhuangzi again. He did not know if he was a man who had dreamed of being a butterfly. Or was he a butterfly now dreaming of being a man?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.definition",
+   "value": "The 'hard problem' asks why the brain's processing of signals comes with an inner experience, such as the redness of red or the hurt of pain. Science has no accepted explanation."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.1.who",
+   "value": "Thinkers who hold that experience is basic: the Indian philosopher Shankara in the 8th century CE and, differently, the modern philosopher Philip Goff"
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "In 1980 the British psychologist Anne Treisman showed that people find a single odd colour in a crowd at once. They need time to find an odd combination, such as a red T among red Xs and green Ts. In 1982 she showed that when attention is overloaded, people report combinations that were never shown. For example, they report a red X when there was a red T and a green X."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "From the 1960s, Robert Fantz and later researchers showed that babies a few days old look longer at face-like patterns than at scrambled ones. They can also tell some shapes apart. Much is in place at birth."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For centuries the eye was thought to work like an open window. The world came in, and the mind looked at it. This fitted daily life, since seeing feels instant and effortless. Around 1011 CE to 1021 CE in Cairo, Ibn al-Haytham showed that light enters the eye. He argued that judging size and distance needs quick, unnoticed reasoning. In 1867 Hermann von Helmholtz in Germany named this unconscious inference. In 1891 Augustin Charpentier in France measured the size-weight illusion, in which expectation changes felt weight. In 1980 Anne Treisman showed that colour and shape are handled separately and must be joined by attention. So the single picture we see is assembled. In 1998 the rubber hand experiment showed that even the sense of one's own body is assembled. In 1999 Rajesh Rao and Dana Ballard built a model in which the brain predicts and the senses report errors. That idea is now being tested in many laboratories."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "The lesson's science meets it at one point. Every check of a perception, even reading a ruler, is done by a perceiver. That perceiver is never one of the things laid on the table to be checked."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "On this view there is a world of matter that exists whether or not anyone perceives it. Awareness is produced by brains. No further ground is needed to explain the findings in this lesson."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit quietly and close your eyes. Listen for one sound outside the room. Before you name it, notice the sound by itself for a moment: is it high or low, steady or broken? Now notice the name your mind gives it: 'a scooter', 'a crow'. That name is your brain's guess. Do this with three sounds. Then open your eyes and look at one thing in the room. For one breath, try to see only its colours and edges before the name arrives."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.1",
+   "value": "Every animal perceives a world fitted to their own senses. What would it mean to say that one of those worlds is the correct one?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Science can trace signals and predictions through the brain. No accepted theory explains why any of this comes with experience. Researchers do not agree on what kind of evidence would settle it."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.1.why_open",
+   "value": "The idea explains many findings. Clear recordings of separate prediction and error signals in nerve cells are still limited. Critics say the theory is flexible enough to fit almost any result."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Expectation is the leading explanation. The illusion persists after the hands have learned the true weights, and some researchers argue that the brain is really judging something like density, which is how tightly packed the material in a box is. More than 130 years after Charpentier, the full account is not agreed."
+  },
+  {
+   "op": "set",
+   "path": "terms.0.example",
+   "value": "A cell in the skin of your finger reacts when you touch a hot dosa pan by mistake. It sends a signal along a nerve."
+  },
+  {
+   "op": "set",
+   "path": "terms.30.meaning",
+   "value": "The question of why the brain's work comes with an inner experience, such as the look of red or the taste of mango."
+  },
+  {
+   "op": "set",
+   "path": "terms.20.meaning",
+   "value": "A German word for the world as sensed by one kind of animal. Each kind of animal has their own."
+  },
+  {
+   "op": "set",
+   "path": "terms.6.example",
+   "value": "A grain of toor dal held at arm's length and the Moon can land as pictures of the same size on the retina."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "For 2 players, the parent is the Reader every turn. For 3 or 4 players, the player on the left of the Answerer is the Reader. The roles move one place round after each card."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": "Answers vary. A strong answer says that checks across senses, people and instruments agree most of the time. It also admits that no check can step outside perceiving altogether."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "You see a table as solid and still. Physics describes it as mostly empty space, with tiny particles called atoms that never stop moving."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "A pramana is a trustworthy way of gaining knowledge, in Indian philosophy. Every school accepts perception, called pratyaksha, as a pramana. The schools disagree about what makes a perception reliable."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Your phone screen can show yellow with no yellow light in it. When red and green dots glow side by side, your cones send the same signals as yellow light would. Look at a phone screen with a magnifier or a drop of water to see the dots."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.0.2",
+   "value": "An eye and an ear send pulses of the same kind."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "the carpentered-world hypothesis of Segall, Campbell and Herskovits, 1966"
+  }
+ ]
+}

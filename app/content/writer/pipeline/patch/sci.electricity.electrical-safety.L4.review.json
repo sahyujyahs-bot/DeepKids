@@ -1,0 +1,393 @@
+{
+ "unit": "sci.electricity.electrical-safety.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A mynah sits on a bare power wire and comes to no harm. A person who touches the same wire while standing on wet ground can be killed. In this lesson you build a small, safe model with two cells. You find that current passes through a body only when the body is part of a complete loop. You learn why water makes that loop easy and how little current can disturb a heart. You learn how fuses, earth wires and trip switches cut the loop in time. Each safety rule you know then gets its reason."
+  },
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "Two of the pins carry the current that runs the appliance. The third pin runs nothing at all. It is there only for the day something goes wrong inside the appliance. To see what it does, you first need to know what a shock is. You also need to know why the same wire can be harmless to a bird and deadly to a person. You will find out with two small cells, which are safe to handle. You will never test anything on a socket."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "A shock from the mains is the same kind of flow. The mains is the electricity that comes into a building from the street, and its push is more than a hundred times as strong."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "A bird on one wire does carry a very small current. A little of the current takes the path through the bird, beside the path through the wire. The wire is so much easier a path that the bird's share is far too small to feel."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "If the ground is always there, why can you hold both ends of a pencil cell and feel nothing? Because currents are driven by a push, and pushes differ in strength. The push is called voltage and is measured in volts. A pencil cell pushes with 1.5 volts. Two cells in a torch push with 3 volts. The mains in an Indian home pushes with roughly 230 volts, which is more than 150 times the push of one cell. The wires high on big steel towers carry pushes of several lakh volts. A stronger push drives more current through the same path."
+  },
+  {
+   "op": "set",
+   "path": "terms.14.meaning",
+   "value": "The unit for measuring voltage. A pencil cell gives 1.5 volts. The mains in an Indian home is roughly 230 volts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Sweat is salty water. Skin damp with sweat on a humid day in Chennai or Kolkata holds back less current. The same skin on a dry winter day in Jaipur holds back more."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.context",
+   "value": "This card joins push and resistance into the number that matters for a body: the current. With real sums, the same 230 volts gives about 2 milliamperes through dry skin and about 230 through wet skin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "How much current is too much? Much less than most people guess. About 1 milliampere gives a tingle. At about 10 to 20 milliamperes the muscles of the hand tighten by themselves, and the person cannot open their fingers to let go. At about 100 milliamperes through the chest for one second, the heart can lose its rhythm and stop pumping blood. Compare this with a home. A small LED indicator light runs on about 20 milliamperes. An electric iron takes about 4,000. So a current that could stop a heart is only one-fortieth of what an iron takes. A heart needs very little. Time matters too. The longer the current flows, the greater the harm."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.1.explanation",
+   "value": "The let-go numbers came from tests on people. The heart numbers came from tests on sheep, pigs, calves and dogs, who did not agree to them. Some hold that the lives saved justify the tests. Others hold that no being should be harmed to find a number."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "Dalziel passed small, carefully raised currents through the hands of volunteers and recorded the largest current at which each could still let go. His numbers are behind many safety rules today. People differ: on average, the women he tested could let go only at lower currents than the men, and no reliable let-go numbers could be gathered for young children."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "The Galvanis saw that the leg of a dead frog kicked when metal touched the nerve. Luigi Galvani concluded that living bodies hold an electricity of their own, which he called animal electricity."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Water does three separate things, and each one makes a shock worse. First, water wets your skin, and the skin's resistance falls about a hundred times. Second, water joins you to the ground. A wet floor, a full bucket and a running tap all connect your body to the Earth, which is part of the circuit. Third, water travels. It creeps into a socket, a switch or a cracked wire. There it makes a film that conducts from the live metal inside to the outside, where your hand is. Pure water is a poor conductor. But water from a tap, a puddle, the sea or your own sweat always has salts in it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.who",
+   "value": "Thomas Edison, who patented a fuse for his lighting system in 1880, and the telegraph engineers before him"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "A matchstick pushed into the top hole of a three-pin socket forces the safety shutter open. A two-pin plug then goes in and leaves the appliance with no earth."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.context",
+   "value": "This card corrects a common belief and shows the one device built around the numbers for a body."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Many people think the MCB protects them from shocks. Check the numbers. A 16-ampere MCB trips above 16,000 milliamperes. A heart can be stopped by just 100 milliamperes. A person getting a shock takes far too little current to trip an MCB. A different device is needed, called an RCCB. In a healthy circuit, the current going out along one wire is exactly the current coming back along the other. If some current is leaking away through a person to the ground, less comes back. The RCCB senses the difference. When it reaches about 30 milliamperes, the RCCB cuts the supply within a small fraction of a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.who",
+   "value": "Charles Dalziel, who built an early device of this kind in the early 1960s, after earlier work in Europe and South Africa"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "An RCCB lowers the risk greatly but does not remove it. It cannot act if a person touches both supply wires at once and no current leaks to the ground. Then the current going out still equals the current coming back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "Each home safety rule works in one of three ways. It keeps the body out of the loop, or it keeps the resistance high, or it keeps the current in the wires small."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.1",
+   "value": "If a wire has fallen on a car or a bus, the people inside are safest staying inside until the electricity board cuts the supply. They are like the bird on the wire."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.one_view",
+   "value": "First-aid bodies such as the Indian Red Cross Society and St John Ambulance give the same order: do not touch, cut the supply, call for help."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "People (who are also animals) learned to use electricity only about two hundred years ago. Other living beings have used it for far longer. Electric eels, who live in South American rivers, have thousands of flat cells stacked like the cells in a torch. Each makes about a tenth of a volt, and together they can give up to roughly 600 volts. Electric rays, some of whom live in the seas around India, stun their prey the same way. Sharks sense the faint electric signals from the muscles of a hidden fish. Bumblebees sense the weak electric charge on a flower. So electricity is not only something made in power stations. Living bodies make and read it all the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.definition",
+   "value": "Every living cell keeps a small voltage across its outer skin. Some non-human animals have organs that add these voltages into strong shocks, and some sense very weak electricity around them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "In 2013, Dominic Clarke, Daniel Robert and their team at the University of Bristol showed that bumblebees sense the electric field of a flower. Bumblebees can tell different fields apart and use them to remember where nectar is."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.0.explanation",
+   "value": "An eel's shock makes the prey's muscles clamp, the same effect a mains shock has on a person's hand. How an eel avoids harming their own nerves and heart is only partly understood."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives",
+   "value": [
+    {
+     "who": "Biologists who study electric fish, such as Kenneth Catania of Vanderbilt University",
+     "explanation": "An eel's shock makes the prey's muscles clamp, the same effect a mains shock has on a person's hand. How an eel avoids harming their own nerves and heart is only partly understood."
+    },
+    {
+     "who": "Plant biologists who study electric signals in plants, such as those in the touch-me-not",
+     "explanation": "Plants send electric signals along their stalks when touched or hurt, and some biologists compare these signals to nerve signals. Others say the comparison goes too far, because plants have no nerves or brain. All agree that the signals are real and measured. What a plant senses from inside is not known."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "The mains current in India changes direction 50 times each second. A current that changes at about this rate is harder for a body to bear than a steady one of the same size."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Dry rubber is a very good insulator. A dry sole between the feet and the floor adds a large resistance to the path through the body to the ground. It has surely made many shocks milder."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "The American service judged that the crouch lowers the risk very little. People who crouch stay in danger when they could be running to a building or a vehicle."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "Crouching makes a person shorter, and keeping the feet together lowers the current that the ground can drive up one leg and down the other."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time people held that the electricity of machines and the life in bodies were two unrelated things. It was a fair belief. A spark from a rubbed rod looked nothing like a heartbeat. In the 1780s in Bologna, Luigi Galvani and Lucia Galeazzi Galvani, who worked beside him, saw a dead frog's leg kick when metal touched the nerve. Galvani published in 1791 that animals hold their own electricity. Alessandro Volta disagreed. He showed that two different metals had made the current, and in 1800 he built the first battery to prove it. Each was partly right. In the 1840s Emil du Bois-Reymond measured the small currents that nerves and muscles really do make. Once bodies were known to run on electricity, the next question was how much outside current they could bear. In the 1940s and 1950s Charles Dalziel measured the current at which volunteers could no longer let go. In the early 1960s he used those numbers to help build a switch that cuts the supply when current leaks through a person."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "A current never flows from a thing to a thing. It flows round a whole loop, and the loop can include copper, soil, river water and a living body. Knowing this, you can look at a room and see how much is already joined. The pipe joins to the ground, the ground to the transformer, and the wet floor to you."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "A shock cannot be explained by pointing at one object. You have to name the wire, the body, the floor, the soil and the transformer rod. The current exists only when all of them are joined. Safety, in every device in this lesson, means opening that loop somewhere. So the first habit this lesson builds is to ask 'what is this joined to?' before asking 'what is this?'. Consciousness is the ground from which charge, copper, water and bodies all arise. The closed loop is one small place where their joining can be measured. Many scientists accept the measurement and not this last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Way Out Test, the foil figure touches the live strip. On the dry plastic lid the LED should stay dark. On the steel plate it should light. When salty water joins the lid to the plate, it should glow again, perhaps dimly. If your third try stays dark, the thin trail was too weak a path, and the first two tries still show the point. The plate looks like a floor, and it works as a wire. In a real home the Earth does the same work, so the ground is one of the wires of every house."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "Nothing about the cells, the wire or the LED changed between the three tries. Only the thing under the figure's feet changed: dry plastic, steel, or plastic bridged by salty water. If the test works as designed, the LED follows the feet."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We call the cables in the wall 'the circuit' and treat the floor, the tap, the puddle and our own body as things outside it. That split makes electricity look like something shut away inside wires. The test should show the loop running through whatever conducts, with no regard for what we named it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.1.explanation",
+   "value": "The text says that people call lightning Brahman, the ground of everything. This is a teaching about what lightning can stand for. It does not describe a current, and it is not in conflict with one."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "The Buddha, in the Udana 1.1, the Bodhi Sutta"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "In this sutta the Buddha is going through how suffering arises and ends. A circuit follows the same pattern of words in a small way. When every part of the loop is joined, there is a current. Open the loop at any one place, and the current everywhere stops."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.mins",
+   "value": 46
+  },
+  {
+   "op": "set",
+   "path": "activities.0.mins",
+   "value": 22
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Try 3: put the figure back on the dry lid, near the edge. Stir a heaped teaspoon of salt into a small cup of water until no more will dissolve. Use the teaspoon to draw a wet trail from the figure's feet over the rim of the lid and onto the plate. Keep it about two finger-widths long. Watch the LED in a shaded room. Do this three times, drying and redrawing the trail each time."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "The LED should show a dim glow, best seen in a shaded room. This is the least certain result of the model, because a thin trail holds back more current than foil. If the LED stays dark, add more salt and shorten the trail to two finger-widths. You can also make the trail wider with a strip of kitchen tissue soaked in the salty water. Press the cell pads again. If it is still dark, write 'dark' and read the next step. As a last backup, change to a red LED for all three tries, because it lights on a smaller push."
+  },
+  {
+   "op": "set",
+   "path": "terms.10.art",
+   "value": "A bare overhead wire with a small bird sitting on the wire and a lightning-bolt warning sign on the pole."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.b",
+   "value": "Best: Shout for help, do not touch. Also works: Call 112. If you touch the person, the current passes through you too."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.3.b",
+   "value": "Best: Replace the cable, done by a grown-up. Also works: Tell a grown-up at once. Copper that shows is a way in for the current, and tape over a crack is not a repair."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.4.b",
+   "value": "Best: Main switch off, done by a grown-up. Also works: Tell a grown-up at once. The currents add up and the wire and plug are overheating."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.7.b",
+   "value": "Best: Tell a grown-up at once. Also works: Main switch off, done by a grown-up. A spark and a burnt smell can mean a loose joint or two wires touching."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.9.b",
+   "value": "Best: Main switch off, done by a grown-up. Also works: Tell a grown-up at once. With the supply off, the water cannot become part of a live loop."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.10.b",
+   "value": "Best: Shout for help, do not touch. Also works: Tell a grown-up at once. A shout brings a grown-up before the cousin reaches the socket."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items",
+   "value": [
+    "Walk away ten big steps",
+    "Tell a grown-up at once",
+    "Call 112",
+    "Main switch off (grown-up)",
+    "Go indoors or into a closed vehicle",
+    "Shout for help, do not touch",
+    "Replace the cable (grown-up)",
+    "Keep it away from water",
+    "Walk away ten big steps",
+    "Tell a grown-up at once",
+    "Call 112",
+    "Main switch off (grown-up)",
+    "Go indoors or into a closed vehicle",
+    "Shout for help, do not touch",
+    "Replace the cable (grown-up)",
+    "Keep it away from water",
+    "Walk away ten big steps",
+    "Tell a grown-up at once",
+    "Call 112",
+    "Main switch off (grown-up)",
+    "Go indoors or into a closed vehicle",
+    "Shout for help, do not touch",
+    "Replace the cable (grown-up)",
+    "Keep it away from water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.parent",
+   "value": "Cutting is for the grown-up if the child is under 8. The game never asks anyone to touch a socket or a wire, and the fixes that need a grown-up say so on the card."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.do",
+   "value": "Put a sixth seat beside the ring marked Person. Now the Person touches the Wire seat, and the ball can leave the ring through the Person to the Ground bowl, instead of going on to the Lamp. Then add the fuse: one player sits in the ring as the Fuse and holds up two fingers. If more than two balls arrive in half a minute, the Fuse sits down and the ring is broken. Try it with three balls."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.do",
+   "value": "Add an Earth seat beside the Lamp, with a slip that says Metal body. Pretend a wire has come loose and touches the Metal body. That ball must be rolled along the Earth seat to the bowl on the floor. The bowl is the Ground. Rolling it is an easier road than going through the Person. Now add a Watcher who counts balls out of the Supply and balls back into it. If the counts differ by even one ball, the Watcher shouts 'trip' and the ring stops."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.3.do",
+   "value": "Talk about the ring. Match each seat to the street, the wires, the lamp, the ground, the fuse, the earth wire and the RCCB. Draw the ring on paper."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.do",
+   "value": "Write five cards. LED bulb: about 0.04 amperes. Ceiling fan: about 0.3. Iron: about 4. A second iron: about 4. Geyser: about 9. Draw two sockets, a small one marked 6 A and a large one marked 16 A."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.do",
+   "value": "Practise the three steps with a soft toy that lies near a drawn cord. The child holds both hands behind the back and shouts, 'Help! Someone is getting a shock!' A grown-up walks to the main switch, points and says, 'Supply off.' Then the child takes the toy phone and says '112'. If a second grown-up is in the home, they call 112 at the same time as the first one switches off. The child then says what happened and the home's address. Do this three times, changing roles."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.parent",
+   "value": "Never dial 112 for practice. Use a toy phone or a phone that is switched off. After practice, say why the doctor visit matters: the heart's rhythm can be upset without any sign."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Day 2. Walk the street with a grown-up in daylight, if it is safe. Look for a transformer, overhead wires and a danger board. Look for a tall building with a lightning conductor, and the nearest place to shelter in a storm. Write them in the notebook. Touch no pole, box, fence or wire. If it is raining, do this on a dry day."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.kid",
+   "value": "Add a light that needs no mains. Add a way to switch off from a dry place. Draw your own idea."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.kid",
+   "value": "Touch the LED to strip B and the plate. Turn it round if it stays dark. Then tape the long leg to strip B. Wrap the short leg on the figure's hand."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "An RCCB for a home costs a few thousand rupees, plus an electrician's fee, and many homes do not have one. Who should make sure every home is protected: each family, the builder, or the government?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Part of the answer may be the short time of each pulse and the way the vital organs sit away from the electric organs. Nobody has measured the full path of the current inside a living eel."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.2",
+   "value": "Your home has a guard for the wires, the MCB, and a different guard for people, the RCCB. Why can one guard not do both jobs?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.p",
+   "value": "A kite is caught on a wire above your lane. What is the best first action?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.opts",
+   "value": [
+    "Climb up and pull the string free",
+    "Leave it there and tell a grown-up, who tells the electricity board",
+    "Knock it down with a long wooden stick"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.why",
+   "value": "A kite string can carry current from the wire to your hand, and a stick or a ladder can touch the wire. Leave the kite there and tell a grown-up."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.why",
+   "value": "230 ÷ 1.5 is roughly 153. The mains is far stronger than one cell, and this is why cells are safe to hold."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Meena says a 12 volt car battery cannot hurt anyone, since the mains is 230 volts. What is wrong?"
+  }
+ ]
+}

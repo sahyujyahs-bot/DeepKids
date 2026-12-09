@@ -1,0 +1,10 @@
+{
+ "unit": "sci.classification.keys-and-kingdoms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, a chain of yes-or-no questions that ends at a name. You test the key on a person who has never seen it, and find which questions fail. Then you follow keys outwards, to the big kingdoms of life, to healers in Kerala, to bird apps and DNA, and to where scientists cannot agree."
+  }
+ ]
+}

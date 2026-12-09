@@ -1,0 +1,28 @@
+{
+ "unit": "sci.energy.heat.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "This method is called kangaroo care. The Colombian doctor Edgar Rey Sanabria and his colleagues began it in Bogotá in 1978, when their hospital had too few heated cots. The grown-up's body is the heater, and a cloth wrap is the insulation. A large trial reported in 2021 from hospitals in India and four African countries found that starting it straight after birth cut deaths among small babies by about a quarter."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Relative conductivities taking still air as 1: wood about 6, water about 24, glass about 40, stainless steel about 600, aluminium about 9,000, copper about 16,000; diamond about 5 times copper; thermocol more than 95% air.",
+    "Locke, Essay, book 2, chapter 8, section 21 (two hands in one water); Bhagavad Gita 2.14; Heraclitus B126; Chandogya Upanishad 6.2.3 wording.",
+    "Tarka-sangraha: three kinds of touch, cold in water, hot in tejas (author's date and Telugu family origin checked; the touch classes not re-read).",
+    "TRPV1 switches on above about 43 degrees Celsius; menthol and the cold sensor; birds not sensitive to capsaicin; Nobel 2021.",
+    "Wiedemann and Franz 1853; electron 1897; Drude 1900; Fourier 1822; Newton cooling paper 1701; Rumford 1798; Joule 1840s; Pictet about 1790 and Prevost 1791; Ingenhousz wax wires in the 1780s at Franklin's suggestion.",
+    "Dewar flask 1892, not patented, Thermos sold from 1904; Chandrayaan-3 gold-coloured insulation 2023; aerogel (Kistler 1931, up to about 99.8% air, used on Mars rovers).",
+    "Emperor penguin huddles; Laurie Baker rat-trap bond about a quarter fewer bricks; Hassan Fathy 1940s; vaccines kept at 2 to 8 degrees Celsius; Vanadium dioxide 2017 (Junqiao Wu, about a tenth of expected heat)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 9 Dec 2026: about 30 items listed, 9 searched. Fine: 5 (Barker 1775 at Allahabad, Mahila Housing Trust white roof paint, Frederick McKinley Jones patent July 1940, kangaroo care Bogotá 1978 and the 2021 trial, camel study). Corrected or softened: 5 (Tarka-sangraha was by a scholar of Telugu family who settled in Varanasi, not written in South India; James Webb hot side about 85 and cold side about minus 233 degrees Celsius; sea otter 'more than a lakh' in places; Barker's pans lay on dry stalks; camel 'used more water'). Removed: 0. The rest are left on the verify list."
+  }
+ ]
+}

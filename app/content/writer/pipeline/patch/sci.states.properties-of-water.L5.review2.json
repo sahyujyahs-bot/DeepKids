@@ -1,0 +1,44 @@
+{
+ "unit": "sci.states.properties-of-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.opts",
+   "value": [
+    "The egg is bigger on a mountain",
+    "Boiling water there is cooler than at sea level",
+    "Boiling water cools eggs"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expect a hump of ice about 3 to 8 millimetres high on 150 millilitres of water. Expect a dip of about 3 to 10 millimetres in the oil. If the water has not frozen all the way, leave it longer. If the water cup is plastic, the sides may bulge a little. That is the swelling. If your oil is still liquid, the freezer is not cold enough or the oil needs longer, so give it another 2 hours."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": "The pond skater is so small and light that the pull of the water's skin is strong next to her weight. Her fine leg hairs spread the load. A person's weight is far too large for the skin to hold, so the skin breaks."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Day 1. With a marker, draw a line on the outside of each cup, three-quarters of the way up. Make it the same height on both. Check the oil. If cold weather has set it solid, a grown-up stands the closed bottle in tap-warm water until it is liquid. Then fill one cup with water exactly to the line. Fill the other with liquid oil exactly to the line. If you use steel tumblers, measure with a ruler how far the surface is below the rim, and write it down."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For more than two thousand years, thinkers in India, Greece and China counted water as a basic element. They held that nothing simpler could be made from it. It was a reasonable view. Water can be frozen, boiled and filtered, and it always comes back as water. In 1781 the English scientist Henry Cavendish burned a light gas, then called inflammable air, and found that the dew left behind was pure water. In Paris in 1783, Antoine Lavoisier repeated the test and drew the bold conclusion: water is a compound of two gases. He named the light one hydrogen, which means water-maker. Marie-Anne Paulze Lavoisier translated the English reports for the laboratory, kept its records and drew its apparatus. In 1800 William Nicholson and Anthony Carlisle in London passed an electric current through water and split it back into the two gases. In 1805 Joseph Gay-Lussac and Alexander von Humboldt measured two volumes of hydrogen for each one of oxygen. In 1920 Wendell Latimer and Worth Rodebush proposed the hydrogen bond, which explains why this small molecule behaves so strangely."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.a",
+   "value": "A good question is one scientists have not settled. One example is whether very cold water is two liquids. Another is exactly why ice is slippery. A good start is a careful measurement or a computer model, compared with real water."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "A team sent by the journal Nature watched the tests repeated with the samples secretly labelled. The effect vanished. Hydrogen bonds in water last about a millionth of a millionth of a second, so no pattern can be stored."
+  }
+ ]
+}

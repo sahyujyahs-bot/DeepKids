@@ -3,7 +3,7 @@
  "title": "Branching keys: finding a living being's name with yes-or-no questions",
  "level": 4,
  "summary": {
-  "text": "A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, which is a chain of yes-or-no questions that ends at a name. You test your key on a person who has never seen it, and you find out which questions work and which fail. Then you follow keys outwards. They lead to the big kingdoms of life, to healers in Kerala, to bird apps and DNA, and to the places where even scientists cannot agree on a name.",
+  "text": "A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, a chain of yes-or-no questions that ends at a name. You test the key on a person who has never seen it, and find which questions fail. Then you follow keys outwards, to the big kingdoms of life, to healers in Kerala, to bird apps and DNA, and to where scientists cannot agree.",
   "art": "A child holding one seed over a hand-drawn branching chart of yes-or-no questions, with eight small bowls of kitchen seeds beside the chart."
  },
  "intro": {
@@ -83,7 +83,7 @@
    "examples": [
     "8 seeds: each seed is reached in 3 answers, and the whole key holds 7 questions.",
     "16 trees in a park: 4 answers each, and 15 questions in the whole key.",
-    "About 1,300 kinds of birds have been recorded in India. Eleven well-chosen answers in a row would be enough to separate that many, because eleven doublings make 2,048."
+    "About 1,350 kinds of birds have been recorded in India. Eleven well-chosen answers in a row would be enough to separate that many, because eleven doublings make 2,048."
    ],
    "perspectives": [],
    "one_view": "This is counting, and the doubling can be checked by anyone with a pencil.",
@@ -164,7 +164,7 @@
     },
     {
      "who": "Biologists since Charles Darwin's On the Origin of Species of 1859",
-     "explanation": "They hold that the natural system is the family tree: groups should contain an ancestor and all of the descendants. A key may cut across that tree freely, as long as it ends at the right names."
+     "explanation": "They hold that the natural system is the family tree: groups should contain an ancestor and all of the descendants. A key may cut across that tree freely, as long as the key ends at the right names."
     }
    ],
    "art": "On the left a key that splits seeds by colour, on the right a family tree in which moong and urad sit on neighbouring twigs.",
@@ -220,10 +220,10 @@
    "concept": "The Tolkappiyam sorted living beings by asking how many senses each one has",
    "status": "defined",
    "definition": "The Tolkappiyam is the oldest Tamil grammar that survives. Its section on customs of usage, called Marabiyal, groups living beings by their number of senses.",
-   "description": "People in India named and grouped living beings long before two-part names. About two thousand years ago, the Tamil text Tolkappiyam asked one kind of question again and again. Does this being have the sense of touch only? Then they are with grass and trees. Touch and taste? Then they are with snails. Add smell, and they are with ants. Add sight, and they are with crabs and bees. Add hearing, and they are with birds and four-legged animals. The text gives people one more, the mind. This is a branching scheme with clear steps, like a key. Its answers are questioned today, as the views below show.",
+   "description": "People in India named and grouped living beings long before two-part names. More than a thousand years ago, the Tamil text Tolkappiyam asked one kind of question again and again. Does this being have the sense of touch only? Then they are with grass and trees. Touch and taste? Then they are with snails. Add smell, and they are with termites and ants. Add sight, and they are with crabs and some insects. Add hearing, and they are with four-legged animals. The text gives people one more, the mind, and says a few animals have it too. This is a branching scheme with clear steps, like a key. Its answers are questioned today, as the views below show.",
    "examples": [
     "The Chandogya Upanishad, in chapter 6, section 3, groups living beings by how they begin: from an egg, from a living parent, or from a sprout.",
-    "Scholars do not agree on the Tolkappiyam's date. Estimates run from a few centuries BCE to a few centuries CE."
+    "Scholars do not agree on the Tolkappiyam's date. Estimates run from a few centuries BCE to about the 10th century CE."
    ],
    "perspectives": [
     {
@@ -242,7 +242,7 @@
    "concept": "Healers of Malabar could identify hundreds of plants, and their knowledge fills the Hortus Malabaricus",
    "status": "defined",
    "definition": "The Hortus Malabaricus is a set of twelve books on the plants of Kerala, printed in Amsterdam between 1678 and 1693.",
-   "description": "Old texts hold one part of India's knowledge. The larger part lived in people. In the 1670s the Dutch governor of Kochi, Hendrik van Rheede, wanted a book of Malabar's plants. He could not identify them. Itty Achudan could. He was a physician of the Ezhava community, which was treated as a low caste at the time. He named the plants, described how to tell them apart and gave their uses. Three physicians named Ranga Bhat, Vinayaka Pandit and Appu Bhat checked his account against their own texts. The books describe about 740 plants and print their Malayalam names. Linnaeus later used these books when he named the plants of Asia.",
+   "description": "Old texts hold one part of India's knowledge. The larger part lived in people. In the 1670s the Dutch governor of Malabar, Hendrik van Rheede, wanted a book of Malabar's plants. He could not identify them. Itty Achudan could. He was a physician of the Ezhava community, which was treated as a low caste at the time. He named the plants, described how to tell them apart and gave their uses. Three physicians named Ranga Bhat, Vinayaka Pandit and Appu Bhat, who were scholars of local medicine, vouched for his account. The books describe about 740 plants and print their Malayalam names. Linnaeus later relied on these books when he named the plants of tropical Asia.",
    "examples": [
     "The first volume prints Itty Achudan's own statement, in Malayalam, that the knowledge is his.",
     "The botanist K. S. Manilal of Kozhikode spent decades translating the twelve books from Latin into English and Malayalam."
@@ -267,7 +267,7 @@
    "description": "Itty Achudan did not need a printed key, and neither does a keerai seller in a Chennai market. She tells arai keerai from siru keerai and mulai keerai in a moment, by the whole look and feel of the bunch. Bird watchers do the same with a bird flying far away. They know the size, the shape and the way of flying together, as you know a friend from behind. This skill grows from seeing the same kinds many hundreds of times. A key is slower. But a key can be handed to a beginner, and it shows the reasons for a name.",
    "examples": [
     "You can tell a crow's call from a koel's without listing any features of the sounds.",
-    "In Salim Ali's The Book of Indian Birds, first printed in 1941, each bird's size is given by comparison with a sparrow, a myna, a crow or another bird the reader knows."
+    "Salim Ali's The Book of Indian Birds was first printed in 1941. It gives each bird's size by comparing the bird with a sparrow, a myna or a crow."
    ],
    "perspectives": [
     {
@@ -362,7 +362,7 @@
    "definition": "Species is the word for one kind of living being. It has several working definitions and no single one that fits all of life.",
    "description": "Every key, in a forest or a hospital, ends at the name of a kind. Scientists call a kind a species, and the word sounds settled. It is not. One working meaning says that a species is a group whose members can have young together, and whose young can have young. This works for many animals. It fails for bacteria, who multiply by splitting, and for many plants who cross freely with their neighbours. Another meaning uses body features. Another uses DNA. These meanings sometimes draw the lines in different places. So scientists argue about how many species there are, and a key can change when they change their minds.",
    "examples": [
-    "In 2016 a team who compared giraffe DNA proposed that giraffes are four species and not one. For years, conservation lists went on counting one.",
+    "In 2016 a team that compared giraffe DNA proposed four species, not one. Conservation lists counted one species until 2025. Then the giraffe specialists of the IUCN, the main world conservation group, recognised four.",
     "Scientists who prefer few, broad species are nicknamed lumpers. Those who prefer many, narrow ones are nicknamed splitters.",
     "About twenty lakh species have been named so far, and estimates of how many exist differ widely."
    ],
@@ -403,7 +403,7 @@
     },
     {
      "who": "Robin Wall Kimmerer, a botanist of the Potawatomi nation, in Braiding Sweetgrass, 2013",
-     "explanation": "She writes that learning a plant's name is like learning a neighbour's name. It is a first courtesy that begins a relationship, and it does not complete one."
+     "explanation": "She writes that names are the way people build a relationship with the living world. She also notes that some people stop exploring who a being is once a scientific label is attached. Learning a plant's name begins a relationship. It does not complete one."
     }
    ],
    "art": "A child with a notebook watching a crow on a wall, the page showing no name at all, only small sketches of what the crow is doing.",
@@ -421,7 +421,7 @@
   },
   {
    "text": "The same plant can carry different local names a few villages apart, and one local name can cover several plants.",
-   "evidence": "The Hortus Malabaricus printed Malayalam, Konkani and Arabic names side by side, to help readers match plants. Ask sellers of greens in Tamil Nadu or Karnataka, and many will tell you the same: one name can mean different plants in different districts."
+   "evidence": "The Hortus Malabaricus printed Malayalam, Konkani and Arabic names side by side. This helped readers match plants. Ask sellers of greens in Tamil Nadu or Karnataka. Many will say one name can mean different plants in different districts."
   }
  ],
  "challenging": [
@@ -534,7 +534,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time, naming a plant from a book was work for a trained scholar. Herbals listed hundreds of plants with long descriptions, often in the order of the alphabet. To name a plant you had to read until something matched. It seemed natural that only people with years of study could do it. In Malabar, between 1678 and 1693, the physician Itty Achudan and three colleagues identified about 740 plants from memory for the Hortus Malabaricus. Their skill lived in people and was learned over many years. In 1689 the English naturalist Richard Waller showed the Royal Society tables that led a reader to a plant by pictures in steps. In 1735 Carl Linnaeus made plant names quick to find by counting flower parts. In 1778 the French naturalist Jean-Baptiste Lamarck printed a guide to the plants of France built from pairs of opposite statements. He claimed that any reader, with no training, could follow them to a name. The method spread to animals, to bacteria in the 1900s, and to computers.",
+  "story": "For a long time, naming a plant from a book was work for a trained scholar. Herbals listed hundreds of plants with long descriptions, often in the order of the alphabet. To name a plant you had to read until something matched. It seemed natural that only people with years of study could do it. In Malabar, between 1678 and 1693, the physician Itty Achudan and three colleagues identified about 740 plants for the Hortus Malabaricus, from their own long knowledge. Their skill lived in people and was learned over many years. In 1689 the English naturalist Richard Waller showed the Royal Society tables that led a reader to a plant by pictures in steps. In 1735 Carl Linnaeus made plant names quick to find by counting flower parts. In 1778 the French naturalist Jean-Baptiste Lamarck printed a guide to the plants of France built from pairs of opposite statements. He wrote that the method would help any beginner reach a name step by step. The method spread to animals, to bacteria in the 1900s, and to computers.",
   "who": "Itty Achudan, Ranga Bhat, Vinayaka Pandit, Appu Bhat, Richard Waller, Carl Linnaeus, Jean-Baptiste Lamarck",
   "when": "About 1678 to 1778",
   "wrong_idea": "People held that only a trained scholar could find the name of an unknown plant. It was believable because the books of the time were long lists of descriptions with no path through them. Step-by-step keys showed that a beginner can reach a name by answering one clear question at a time."
@@ -632,34 +632,15 @@
   ]
  },
  "playtest": {
-  "note": "Deep part only. The main investigation is planned so that its three results are certain in any home: a key for 8 things always has 7 questions, a vague question ('small') splits two users, and a ninth item always lands on an occupied branch end. Use dry whole kitchen seeds. Any eight that the home has will do. Seeds are small parts: keep them away from children under five. No explanation card depends on a fact in the verify list for its main point.",
+  "note": "Deep part only. The main investigation is planned so that its three results are certain in any home: a key for 8 things always has 7 questions, a vague question ('small') splits two users, and a ninth item always lands on an occupied branch end. Use dry whole kitchen seeds. Any eight that the home has will do. Seeds are small parts: keep them away from children under five. No explanation card depends on a fact in the verify list for its main point. Fact check 8 Dec 2026: 25 items checked. 12 were fine, 5 corrected (Tolkappiyam groups and date, Salim Ali size comparison, giraffe lists now four species since 2025, India bird count about 1,350, Kimmerer wording), 2 softened (Lamarck claim, amaranth story detail), 0 removed, 6 left unverified because no source could be reached.",
   "main_investigation": "The Stranger Test. The child builds a branching key for eight dry kitchen seeds (for example rajma, kabuli chana, green moong, whole masoor, mustard, jeera, peppercorn and rice), counts the questions, then gives the key and one unnamed seed at a time to a person who has not seen the key being made. The child records where the stranger goes wrong, rewrites vague questions as comparisons, and then adds a ninth seed to see where the old key sends that seed. About 35 minutes.",
   "verify": [
-   "Lamarck's Flore Françoise (1778) as the first widely used printed dichotomous key, and his claim that untrained readers could use it.",
-   "Richard Waller presenting picture-based identification tables to the Royal Society in 1689.",
-   "Hortus Malabaricus: 12 volumes, 1678 to 1693, about 740 plants, Itty Achudan's statement printed in volume 1, the names Ranga Bhat, Vinayaka Pandit and Appu Bhat, and Linnaeus's use of the work.",
-   "Itty Achudan's community (Ezhava) and its standing at the time.",
-   "Tolkappiyam, Marabiyal: the six groups by number of senses and the example beings for each (grass and trees, snails, ants, crabs and bees, birds and four-legged animals, people).",
    "Tattvartha Sutra chapter 2 on one-sensed to five-sensed beings, and earth, water, fire and air bodies as one-sensed.",
    "Chandogya Upanishad 6.3.1: three origins (egg, living parent, sprout). Chandogya 6.1.4: the clay teaching.",
-   "Linnaeus calling his own plant system artificial.",
-   "Ernst Mayr in New Guinea: 136 local names for 137 species, and the year 1928.",
-   "DNA barcode length of about 650 letters and the year 2003.",
    "Gram stain, 1884. Bergey's Manual first printed 1923.",
-   "About 1,300 bird species recorded in India. About twenty lakh species named worldwide.",
-   "Giraffe study of 2016 proposing four species, and how long conservation lists kept one.",
    "Darwin's wording on the term species as given 'for convenience'.",
-   "Feynman's story of his father and the bird, and the book and year.",
-   "Analects book 13 on the rectification of names. Plato, Phaedrus 265e. Tirukkural 972. Tao Te Ching 1.",
-   "Robin Wall Kimmerer's point about names in Braiding Sweetgrass (paraphrased, not quoted).",
-   "Quentin Wheeler as a critic of species description by barcode alone.",
-   "Salim Ali's Book of Indian Birds, 1941, and its size comparisons with sparrow, myna and crow.",
-   "S. D. Biju's team describing new Western Ghats frogs.",
-   "Story details: mint stems are square, amaranth stems snap and may be hollow, goats' sense of smell.",
-   "Coriandrum sativum as the scientific name of coriander.",
-   "Yeast as a single-celled fungus used in bread.",
-   "Large seaweeds placed in several groups, with brown seaweeds not close kin of plants.",
-   "People's Biodiversity Registers kept by village councils."
+   "Plato, Phaedrus 265e. Analects book 13 on the rectification of names. Tao Te Ching 1.",
+   "S. D. Biju's team describing new Western Ghats frogs."
   ],
   "flashcard_words": [
    "identify",
@@ -1067,7 +1048,7 @@
        ]
       }
      ],
-     "parent": "If your child is the only other person at home, ask a neighbour or a friend. You can also video-call a relative and hold each seed up to the camera. If the stranger and the grown-up agree about every middle seed for the small question, ask a third person, or write that result down as it is. Then check the next step: even if they agreed, nobody can say that small has one size. Stay quiet and let the stranger work alone. If the stranger errs, say nothing."
+     "parent": "If your child is the only other person at home, ask a neighbour or a friend. You can also video-call a relative and hold each seed up to the camera. Suppose the stranger and the grown-up agree about every middle seed for the small question. Then ask a third person, or write that result down as it is. Even so, nobody can say that small has one size. Stay quiet and let the stranger work alone. If the stranger errs, say nothing."
     },
     {
      "id": "s5",
@@ -1553,7 +1534,7 @@
     {
      "id": "ch1s2",
      "mins": 20,
-     "do": "Build the sorter in layers. A grown-up cuts the holes. Top sheet: cut a hole a little wider than a chana but narrower than a rajma. Try each seed over the hole before you cut it. Tilt the sheet over a cup, so the rajma slides off the low edge into the cup while the other three fall through. Second sheet: cut a hole big enough for rice and mustard but too small for a chana, and tilt it the same way, so the chana slides off. Last sheet: no hole, tilted a little, so the round mustard rolls off and the long rice grains stay. Draw a picture of each seed on the cup or tray where that seed ends.",
+     "do": "Build the sorter in layers. A grown-up cuts the holes. Top sheet: cut a hole a little wider than a chana but narrower than a rajma. Try each seed over the hole before you cut the hole. Tilt the sheet over a cup. The rajma slides off the low edge into the cup, and the other three fall through. Second sheet: cut a hole that rice and mustard fall through, but a chana cannot. Tilt it the same way, so the chana slides off. Last sheet: no hole, tilted a little. The round mustard rolls off, and the long rice grains stay. Draw a picture of each seed on the cup or tray where that seed ends.",
      "say": "Each hole asks a question: does this seed fit? The tray at the bottom says the name with a picture. Where will each seed end up?",
      "kid": "Build a sorter with holes of different sizes and trays. Draw a picture of each seed at the tray where the seed belongs.",
      "adult": true,
@@ -1562,7 +1543,7 @@
     {
      "id": "ch1s3",
      "mins": 12,
-     "do": "Hand a friend or a grown-up one unnamed seed at a time. They drop it in at the top. Write down which tray each seed reached and if it was right. Then ask your child what to change.",
+     "do": "Hand a friend or a grown-up one unnamed seed at a time. They drop it in at the top. Write down which tray each seed reached, and whether the tray was right. Then ask your child what to change.",
      "say": "Drop the seed in at the top and see which tray the seed lands in. Was it the right tray? What would you change?",
      "kid": "Let a friend drop in each seed. Check which tray it lands in. Change one thing.",
      "adult": false,
@@ -1725,7 +1706,7 @@
     {
      "id": "g1s1",
      "mins": 6,
-     "do": "Cut out the 20 being cards and the 6 helper cards. Glue the front and the back of each being card together, back to back, or write the clues on the back of a paper slip. Shuffle the being cards face down. Draw a score sheet with a column for each player.",
+     "do": "Cut out the 20 being cards and the 6 helper cards. Glue the front and back of each being card together, or write the clues on the back of a paper slip. Shuffle the being cards face down. Draw a score sheet with a column for each player.",
      "say": "We cut out the cards, and shuffle them. Each card shows a living being on the front, and clues on the back. Only the keeper looks at the back.",
      "kid": "Cut out the cards. Shuffle them. Draw a score sheet.",
      "adult": false,
@@ -2214,9 +2195,9 @@
     },
     {
      "t": "write",
-     "p": "A sponge stays in one place on a sea rock and filters tiny living beings from the water for food. Which kingdom is she in, and which feature decides it?",
+     "p": "A sponge stays on a sea rock and filters tiny living beings from the water for food. Which kingdom is she in?",
      "lines": 3,
-     "a": "The animal kingdom. She takes in other living beings as food. Staying still does not decide it, because plants and fungi also stay in one place.",
+     "a": "The animal kingdom. She takes in other living beings as food. Staying in one place is no test, because plants and fungi also stay in one place.",
      "why": "Two kinds of mistake are common here: judging by staying still, or by living in water. How a being gets food is the feature that separates the kingdoms.",
      "outcome": 5
     },

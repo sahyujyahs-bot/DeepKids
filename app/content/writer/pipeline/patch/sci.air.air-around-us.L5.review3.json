@@ -1,0 +1,45 @@
+{
+ "unit": "sci.air.air-around-us.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "How strong is the push? At the seashore, the air presses on every square centimetre with a force equal to the weight of about one kilogram. A square centimetre is about the size of a fingernail. Your open hand is about 60 square centimetres, so the air presses on your palm like a 60 kilogram load. On a table top one metre square, the push equals the weight of about 10 tonnes, which is two elephants. Scientists measure pressure in pascals. Sea-level pressure is close to 101,000 pascals. Weather reports use hectopascals or millibars, and give it as close to 1013."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "The Moon is close to 384,000 kilometres away. By the 2019 report, the Moon moves inside the faintest outer reach of the Earth's atmosphere."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.2.explanation",
+   "value": "The Earth's outermost hydrogen can be detected out to close to 630,000 kilometres. On this evidence no sharp edge exists at all, and any line is a matter of convenience."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Trap some air in an upturned glass over water with a piece of wet iron, and wait. The water climbs about one-fifth of the way up and then stops, however long you leave it. Why one-fifth, and why does it stop? In this lesson you find out that air is several gases mixed together, and why the mixture presses on you with the weight of about ten tonnes on every square metre. Then you climb through the layers of the atmosphere and look for the place where the air ends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "On 18 August 1868, Jules Janssen, a French astronomer, watched an eclipse from Guntur in Andhra Pradesh. He saw a bright yellow line in the Sun's light. It belonged to a new element, later named helium after the Greek word for the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.examples.2",
+   "value": "On 21 November 1963 India's first research rocket rose from Thumba, a fishing village near Thiruvananthapuram. It went up to study this layer. Thumba was chosen because it lies close to the Earth's magnetic equator."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "The lower air is heating. Measurements show that the mesosphere and thermosphere are cooling and shrinking. How this will affect satellites and the ozone layer is still being worked out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.one_view",
+   "value": "Many experiments show that gases mix because their molecules keep moving. One example is the smell of perfume crossing a room. Only the old debate about whether atoms are real is covered above."
+  }
+ ]
+}

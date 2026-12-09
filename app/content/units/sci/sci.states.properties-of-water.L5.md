@@ -35,7 +35,7 @@
 - **Vapour**: A substance as a gas, when it is usually a liquid or a solid. *e.g.* The steam that rises from a boiling pot is full of water vapour.
 - **Methane**: A gas that people burn as fuel. It has molecules about as heavy as water molecules. *e.g.* The gas in many kitchen pipelines is mostly methane.
 - **Celsius scale**: A scale for temperature that puts the freezing of water near 0 and the boiling of water near 100. *e.g.* A hot day in Chennai is about 36 on the Celsius scale.
-- **Kelvin**: A temperature scale used by scientists, whose zero is the coldest anything can be. *e.g.* On the Kelvin scale, water freezes at about 273.
+- **Kelvin**: A temperature scale used by scientists, whose zero is the coldest anything can be. *e.g.* On the Kelvin scale, water freezes at close to 273.
 - **Air pressure**: The squeeze that all the air above you puts on everything below it. *e.g.* A cycle tyre feels hard because the air inside is squeezed more than the air outside.
 - **Pressure**: A push spread over an area. *e.g.* A thumb pressed on a drawing pin pushes harder on the pin's point than on its head.
 - **Pressure cooker**: A pot with a sealed lid that traps steam, so the water inside gets hotter than 100 degrees before it boils. *e.g.* A cooker whistles when the trapped steam is let out through a small valve.
@@ -76,7 +76,7 @@ Cut a drop of water in half, and in half again. You would have to cut about seve
 Rub a plastic comb on dry hair, and it picks up bits of paper. The comb has gained electric charge. Charge comes in two kinds, positive and negative, and the two kinds attract each other. Inside a water molecule, the oxygen atom draws the shared charge towards itself. So the oxygen side is slightly negative and the hydrogen side is slightly positive. The hydrogen side of one molecule is attracted to the oxygen side of the next. This pull is called a hydrogen bond. It is much weaker than the joins inside a molecule. In liquid water each bond lasts about a millionth of a millionth of a second, then breaks and forms again with a new neighbour.
 - e.g. Water drops on a steel plate pull themselves into beads. A drop of kerosene, whose molecules have no charged sides, spreads out flat.
 - e.g. Each water molecule can hold up to four neighbours at once: two by its hydrogen atoms and two by its oxygen atom.
-- **Wendell Latimer and Worth Rodebush, chemists in California, in 1920:** They proposed that a hydrogen atom can sit between two molecules and hold them together, and that this explains why water behaves so unlike its chemical relatives.
+- **Wendell Latimer and Worth Rodebush, chemists in California, in 1920:** They proposed that a hydrogen atom can sit between two molecules and hold them together. This, they said, explains why water behaves so unlike its chemical relatives.
 - **Elangannan Arunan of the Indian Institute of Science, Bengaluru, and an international panel of chemists, in 2011:** By 2011 chemists had found hydrogen bonds of many strengths in many substances, and the old wording no longer fitted. Arunan led the panel that wrote the definition chemists now use. So even a basic term in chemistry was rewritten as evidence grew.
 ### Because its molecules cling, water boils at a far higher temperature than its size predicts · *defined*
 **Definition:** The boiling point is the temperature at which bubbles of vapour form all through a liquid. For water at sea level it is 100 degrees Celsius.
@@ -87,23 +87,23 @@ To boil, molecules must break free of their neighbours and fly off as a gas. Sma
 ### The marks 0 and 100 on the Celsius scale were chosen from water · *defined*
 **Definition:** The Celsius scale sets the freezing point of water near 0 and its boiling point at sea level near 100, with 100 equal steps between them.
 
-The number 100 is not a fact about nature. It is a mark that people placed. In 1742 the Swedish astronomer Anders Celsius divided the gap between freezing and boiling water into 100 steps. He put 100 at freezing and 0 at boiling. The scale was turned the other way up within a few years. Water was chosen because it is everywhere and behaves the same in every country. Other scales give other numbers for the same two events. So ask of any temperature: on whose scale?
+Water boils at 100 degrees, but where does that number come from? The number 100 is not a fact about nature. It is a mark that people placed. In 1742 the Swedish astronomer Anders Celsius divided the gap between freezing and boiling water into 100 steps. He put 100 at freezing and 0 at boiling. The scale was turned the other way up within a few years. Water was chosen because it is everywhere and behaves the same in every country. Other scales give other numbers for the same two events. So ask of any temperature: on whose scale?
 - e.g. On the Fahrenheit scale, used in the United States, water freezes at 32 and boils at 212.
-- e.g. On the Kelvin scale, used by scientists, water freezes at about 273 and boils at about 373.
+- e.g. On the Kelvin scale, used by scientists, water freezes at close to 273 and boils at close to 373.
 - e.g. A fever thermometer in India may show 98.6 or 37 for the same healthy body.
 - **Anders Celsius, 1742, and the makers of thermometers after him:** A scale should hang on two events that anyone can repeat at home. Freezing and boiling water are the easiest two.
-- **The General Conference on Weights and Measures, in 2019:** Water's boiling point shifts with air pressure and with what is dissolved in it. So the world's measuring body now fixes temperature by a constant of nature. On today's scale, pure water at sea level boils at about 99.97 degrees.
+- **The General Conference on Weights and Measures, in 2019:** Water's freezing and boiling points shift with air pressure and with what is dissolved in it, so they are not exact marks. Since 2019 the kelvin is fixed by a constant of nature, and no longer by water. On today's scale, pure water at sea level boils at about 99.97 degrees.
 ### The boiling point falls on a mountain and rises in a pressure cooker · *defined*
 **Definition:** Water boils when its vapour can push back against the pressure of the air above it. Lower pressure means a lower boiling point, and higher pressure means a higher one.
 
-Air presses down on the water in a pot. To form a bubble, the vapour inside the water must push as hard as the air does. On a mountain there is less air above, so the vapour wins at a lower temperature. The boiling point drops by about 1 degree for every 300 metres you climb. A pressure cooker does the reverse. Its sealed lid traps steam, and the pressure inside rises to about twice that of the room. Water in it boils at about 120 degrees, so dal and rice cook in a third of the time. A grown-up always handles a cooker.
+The 100 degrees was measured at sea level. Climb a mountain and it changes. Air presses down on the water in a pot. To form a bubble, the vapour inside the water must push as hard as the air does. On a mountain there is less air above, so the vapour wins at a lower temperature. The boiling point drops by about 1 degree for every 300 metres you climb. A pressure cooker does the reverse. Its sealed lid traps steam, and the pressure inside rises to about twice that of the room. Water in it boils at about 120 degrees, so dal and rice cook in a third of the time. A grown-up always handles a cooker.
 - e.g. In Leh, about 3,500 metres up, water boils at about 88 degrees Celsius. Rice takes longer to cook there, which is why cookers are common in Ladakh homes.
 - e.g. On top of Mount Everest water would boil at about 70 degrees, which is not hot enough to cook an egg hard in the usual time.
 - e.g. In Bengaluru, about 900 metres up, water boils at about 97 degrees.
 ### Water freezes at 0 degrees Celsius, but very clean, still water can stay liquid well below that · *defined*
 **Definition:** The freezing point is the temperature at which a liquid turns solid. Supercooled water is liquid water that is below 0 degrees Celsius.
 
-At 0 degrees, ice and water can sit together without either one winning. Take heat away, and more ice forms. Add heat, and more ice melts. But ice needs a place to begin. The first few molecules must lock into the ice pattern, usually on a speck of dust or a scratch. In very clean, still water with no such starting place, the liquid can be cooled to minus 10 or minus 20 degrees. Tiny clean drops in clouds stay liquid down to about minus 40. Touch supercooled water, or drop in a grain of ice, and it freezes in seconds.
+Now the other mark, 0. At 0 degrees, ice and water can sit together without either one winning. Take heat away, and a little extra ice forms. Add heat, and a little extra ice melts. But ice needs a place to begin. The first few molecules must lock into the ice pattern, usually on a speck of dust or a scratch. In very clean, still water with no such starting place, the liquid can be cooled several degrees below zero. In small laboratory drops it goes much lower. Tiny clean drops in clouds stay liquid down to about minus 40. Touch supercooled water, or drop in a grain of ice, and it freezes in seconds.
 - e.g. Salt gets in the way of the ice pattern. Sea water freezes at about minus 2 degrees Celsius.
 - e.g. A sealed bottle of clean drinking water left in a freezer for about two hours sometimes stays liquid, and turns to slush when it is knocked.
 - e.g. A home freezer is kept at about minus 18 degrees.
@@ -117,7 +117,7 @@ In liquid water the molecules tumble, and they can crowd close. As water freezes
 ### Ice floats, with about nine-tenths of it under the water · *defined*
 **Definition:** Density is how much matter is packed into a given space. Ice is less dense than liquid water, so it floats on water.
 
-The last card showed that freezing spreads the same molecules over more space. So a litre of ice has fewer molecules in it than a litre of water. A litre of water has a mass of 1,000 grams. A litre of ice has about 917 grams. The lighter litre floats on the heavier one. The numbers also say how high it floats. About 917 parts in every 1,000 lie below the water line. That is roughly nine-tenths below and one-tenth above. Compare it with other solids in their own liquids, and you see how rare this is.
+The last card showed that freezing spreads the same molecules over more space. So a litre of ice has fewer molecules in it than a litre of water. A litre of water has a mass of 1,000 grams. A litre of ice has close to 917 grams. The lighter litre floats on the heavier one. The numbers also say how high it floats. Close to 917 parts in every 1,000 lie below the water line. That is roughly nine-tenths below and one-tenth above. Compare it with other solids in their own liquids, and you see how rare this is.
 - e.g. An iceberg shows only its top tenth. Ships must keep far away, because the hidden part spreads wide.
 - e.g. Solid ghee sinks in melted ghee, and solid candle wax sinks in melted wax.
 - e.g. Seals and polar bears in the Arctic rest, hunt and raise their young on floating sea ice.
@@ -125,7 +125,7 @@ The last card showed that freezing spreads the same molecules over more space. S
 **Definition:** Liquid water is densest at about 4 degrees Celsius. Cooled below that, it starts to expand, even before it freezes.
 
 Cool water from 30 degrees, and it shrinks, as most things do. At 4 degrees it stops shrinking. From 4 down to 0 it swells slightly, because some molecules are already forming loose, open rings. Now picture a lake in a cold winter. The top cools, grows heavier and sinks, until the whole lake is at 4 degrees. After that, colder water is lighter, so it stays on top. The ice forms there and floats. The ice then shields the water below from the cold wind. At the bottom the water stays liquid, at about 4 degrees, all winter.
-- e.g. Tsomgo Lake in Sikkim, about 3,750 metres up, freezes over in winter. Fish go on living in the water under the ice.
+- e.g. Tsomgo Lake in Sikkim, about 3,750 metres up, freezes over in winter. The water under the ice stays liquid.
 - e.g. Frogs and turtles in cold countries spend the winter at the bottom of ponds, where the water does not freeze.
 - e.g. If ice sank, each night's ice would pile up on the lake bed, out of reach of the summer sun. Many lakes would end as solid ice.
 - **Lawrence Henderson, a chemist at Harvard, in his 1913 book The Fitness of the Environment:** Henderson argued that water's properties, floating ice among them, make the Earth remarkably fit for life. He asked if this fit could be an accident.
@@ -140,7 +140,7 @@ Water that swells inside a closed space pushes hard on the walls. A steel pipe c
 ### Surface tension: the molecules at the top of water are pulled inwards, so the surface acts like a stretched skin · *defined*
 **Definition:** Surface tension is the pull that holds the surface of a liquid together. It comes from molecules at the surface being attracted sideways and downward, with no liquid above them.
 
-A molecule deep in water is pulled equally from all sides by its neighbours. A molecule at the top has neighbours beside it and below it, and only air above. So it is pulled sideways and inwards. The whole top layer is drawn tight. That is why the surface can hold up a dry steel needle laid flat, though steel is nearly eight times denser than water. It is also why a small drop is round. A ball has the smallest surface for a given amount of liquid, and the inward pull shrinks the surface as far as it can go. Water's surface tension is two to three times that of cooking oil or spirit.
+The clinging of molecules also gives water a skin. A molecule deep in water is pulled equally from all sides by its neighbours. A molecule at the top has neighbours beside it and below it, and only air above. So it is pulled sideways and inwards. The whole top layer is drawn tight. That is why the surface can hold up a dry steel needle laid flat, though steel is nearly eight times denser than water. It is also why a small drop is round. A ball has the smallest surface for a given amount of liquid, and the inward pull shrinks the surface as far as it can go. Water's surface tension is two to three times that of cooking oil or spirit.
 - e.g. You can fill a tumbler above its rim. The water stands up in a dome before it spills.
 - e.g. Raindrops on a lotus or colocasia leaf roll about as round beads.
 - e.g. Mercury, the liquid metal in old thermometers, has a surface tension about six times that of water. It forms round beads on any surface.
@@ -169,23 +169,23 @@ Water molecules are attracted to many solids, such as glass, cotton and paper. D
 - e.g. The cotton wick of an oil lamp lifts oil the same way. Oil climbs less high than water would.
 - e.g. Damp rises up a brick wall from wet ground through the tiny gaps in the bricks.
 - **Henry Dixon and John Joly, in Ireland, in 1894:** They proposed that water is pulled up a tree from the top, as one unbroken column held together by the clinging of its molecules. Most plant scientists accept this today.
-- **Jagadish Chandra Bose of Kolkata, in The Physiology of the Ascent of Sap, 1923:** Bose measured small rhythmic pulses in plant stems. He argued that living cells in the stem squeeze the water upward, a little like a heart. Later tests showed that water still rises in stems whose cells have been killed, so his pump is not the main cause. Plants do use living cells to refill tubes that have filled with air.
+- **Jagadish Chandra Bose of Kolkata, in The Physiology of the Ascent of Sap, 1923:** Bose measured small rhythmic pulses in plant stems. He argued that living cells in the stem squeeze the water upward, a little like a heart. Tests by others, some made before his book, showed that water still rises in stems whose cells have been killed. So his pump is not the main cause. Plants do use living cells to refill tubes that have filled with air.
 ### Why is ice slippery? Scientists have changed their answer more than once · *debated*
 **Definition:** Ice is slippery because of a very thin, loose layer of water molecules on its surface. How that layer forms and behaves is still studied.
 
-You might expect a simple answer by now. For a century, books said that a skate's pressure melts the ice under it. The sums do not work. The pressure of a skater lowers the melting point by well under one degree, yet people skate at minus 20. A second answer says that rubbing heats the ice and melts a thin film. That helps once you are moving. It does not explain why you slip while standing still. A third answer is the oldest. In 1850 Michael Faraday proposed that the surface of ice always has a loose, liquid-like layer, because the top molecules have no neighbours above to lock them in place.
+You might expect a simple answer by now. For a century, books said that a skate's pressure melts the ice under it. The sums do not work. The pressure of a skater lowers the melting point by well under one degree, yet people skate at minus 20. A second answer says that rubbing heats the ice and melts a thin film. That helps once you are moving. It does not explain why you slip while standing still. A third answer is the oldest. In 1850 Michael Faraday proposed that the surface of ice always has a loose, liquid-like layer. The top molecules have no neighbours above to lock them in place.
 - e.g. Two ice cubes pressed together in a freezer join into one block. Faraday used this to argue for a wet layer.
 - e.g. Ice at minus 40 degrees feels much less slippery, more like dry stone.
 - **John Joly, in 1886, and many textbooks after him:** Pressure lowers the melting point of ice, so a narrow blade melts a film of water and glides on it. This is true but far too small an effect at most temperatures.
 - **Frank Bowden and T. P. Hughes, in 1939:** Heat from rubbing melts the film. They showed that skis of materials that carry heat away quickly slide less well.
-- **Michael Faraday in 1850, and surface scientists since the 1980s:** Measurements with X-rays and other tools show a loose layer a few molecules thick on ice below zero. In 2018 a team in Amsterdam and Mainz reported that ice is most slippery at about minus 7 degrees, where the top molecules roll about most freely.
+- **Michael Faraday in 1850, and surface scientists since the 1980s:** Tools such as X-rays show a loose layer, a few molecules thick, on ice below zero. In 2018 a team in Amsterdam and Mainz reported that ice is most slippery at about minus 7 degrees. The loosely held top molecules roll over the ice. Nearer zero the ice goes soft, and a sliding object digs in.
 ### Can hot water freeze faster than cold water? The Mpemba effect · *debated*
 **Definition:** The Mpemba effect is the claim that, in some conditions, a hot liquid freezes sooner than the same liquid started colder.
 
 In 1963 Erasto Mpemba, a schoolboy in Tanzania, was making ice cream in class. He put his milk mixture into the freezer while it was still hot. It froze before his classmates' cooled mixtures. His teacher told him that he must be mistaken. Mpemba kept testing with plain water, and kept asking. A visiting physicist, Denis Osborne, tried it in his laboratory and saw the same. They published together in 1969. Some later tests have found the effect, and others have not. No explanation has been agreed. Ideas include faster evaporation, less dissolved gas, and stirring by currents in the hot water.
 - e.g. Aristotle wrote in his Meteorologica, in the 4th century BCE, that water heated beforehand freezes sooner.
 - e.g. The answer depends on what 'freezes' means: the first ice crystal, or the whole cup solid. Different tests have used different meanings.
-- **Erasto Mpemba and Denis Osborne, in the journal Physics Education, 1969:** In repeated tests with beakers in a freezer, water started at about 90 degrees froze sooner than water started at about 25 degrees. They asked others to test it.
+- **Erasto Mpemba and Denis Osborne, in the journal Physics Education, 1969:** In repeated tests with small beakers in a home freezer, water that started hot often froze before water that started cooler. They asked others to test it.
 - **Henry Burridge and Paul Linden, in 2016:** They ran careful tests and went through earlier ones. When the temperature was measured at exactly the same height in each cup, they found no good evidence for the effect.
 - **Avinash Kumar and John Bechhoefer, at Simon Fraser University in Canada, in 2020:** They showed that a tiny glass bead in water can cool faster from a hotter start, under conditions set with care. So a Mpemba-like effect is possible in physics. Whether it happens in a kitchen cup of water is still open.
 ### The ice we know is one of about twenty kinds, and most of the others would sink · *defined*
@@ -196,14 +196,14 @@ The card on floating said that ice is less dense than water. That is true of the
 - e.g. Most of the ice on comets and on dust between the stars is thought to be the glassy kind.
 - e.g. Deep inside planets such as Uranus and Neptune, water is thought to exist as hot, dense ice.
 ### Is very cold liquid water two liquids mixed together? · *debated*
-**Definition:** One hypothesis says that liquid water has two possible arrangements of its molecules, an open one and a crowded one, and that everyday water flickers between them.
+**Definition:** One hypothesis says that liquid water has two possible arrangements of its molecules, an open one and a crowded one. Everyday water would flicker between them.
 
 Water has dozens of odd properties. Being heaviest at 4 degrees is one of them. Many of the oddities get stronger when water is supercooled. In 1992 a group in Boston ran computer models of very cold water. The model water separated into two liquids, one open and light, one crowded and dense. They proposed that real water at room temperature is a quick-changing mix of patches of both. This would explain the oddities in one stroke. It is very hard to test, because deeply supercooled water freezes within a split second.
 - e.g. As water cools towards 4 degrees, crowded patches would win and the water shrinks. Below 4 degrees, open patches would win and the water swells.
 - e.g. To study water at about minus 70 degrees, scientists must take their measurement within a few millionths of a second, before ice forms.
 - **Peter Poole, Francesco Sciortino, Ulrich Essmann and Eugene Stanley, in 1992:** Their computer model showed two liquid forms at low temperature. Stanley's group argued for decades that real water does the same.
 - **A team led from Stockholm by Anders Nilsson, with Kyung Hwan Kim, in 2020:** They heated glassy ice with a laser pulse and X-rayed it in the instant before it froze again. They reported seeing one liquid form change into the other.
-- **Chemists who hold the single-liquid view, such as David Chandler until his death in 2017:** They argued that the two liquids in the computer were the model starting to freeze, and that water's oddities can be explained by ordinary hydrogen bonds bending and stretching. Some of their computer results were later found to contain an error, but not all chemists are persuaded by the two-liquid picture.
+- **Chemists who hold the single-liquid view, such as David Chandler until his death in 2017:** They argued that the two liquids in the computer were really the model starting to freeze. They said that ordinary hydrogen bonds, bending and stretching, explain water's oddities. Some of their computer results were later found to contain an error, but not all chemists are persuaded by the two-liquid picture.
 ### Every living being we know needs liquid water, and nobody knows if that must be so everywhere · *idea*
 **Definition:** All known living beings are built of cells that are mostly water, and their chemistry happens in water.
 
@@ -231,20 +231,20 @@ People studied water closely long before chemistry. The Vaisheshika school of In
 - A thick layer of water is faintly blue, even with nothing dissolved in it. *How we know:* Measurements of light passing through long tubes of pure water show that water molecules take in a little red light. The blue of a deep swimming pool comes partly from this, and partly from reflected sky.
 
 ## How we found out
-**Henry Cavendish, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, William Nicholson, Anthony Carlisle, Joseph Gay-Lussac, Alexander von Humboldt, Wendell Latimer, Worth Rodebush, 1781 to 1920.** For more than two thousand years, thinkers in India, Greece and China counted water as a basic element that could not be broken into anything simpler. It was a reasonable view. Water can be frozen, boiled and filtered, and it always comes back as water. In 1781 the English scientist Henry Cavendish burned a light gas, then called inflammable air, and found that the dew left behind was pure water. In Paris in 1783, Antoine Lavoisier repeated the test and drew the bold conclusion: water is a compound of two gases. He named the light one hydrogen, which means water-maker. Marie-Anne Paulze Lavoisier translated the English reports for the laboratory, kept its records and drew its apparatus. In 1800 William Nicholson and Anthony Carlisle in London passed an electric current through water and split it back into the two gases. In 1805 Joseph Gay-Lussac and Alexander von Humboldt measured two volumes of hydrogen for each one of oxygen. In 1920 Wendell Latimer and Worth Rodebush proposed the hydrogen bond, which explains why this small molecule behaves so strangely.  
+**Henry Cavendish, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, William Nicholson, Anthony Carlisle, Joseph Gay-Lussac, Alexander von Humboldt, Wendell Latimer, Worth Rodebush, 1781 to 1920.** For more than two thousand years, thinkers in India, Greece and China counted water as a basic element. They held that nothing simpler could be made from it. It was a reasonable view. Water can be frozen, boiled and filtered, and it always comes back as water. In 1781 the English scientist Henry Cavendish burned a light gas, then called inflammable air, and found that the dew left behind was pure water. In Paris in 1783, Antoine Lavoisier repeated the test and drew the bold conclusion: water is a compound of two gases. He named the light one hydrogen, which means water-maker. Marie-Anne Paulze Lavoisier translated the English reports for the laboratory, kept its records and drew its apparatus. In 1800 William Nicholson and Anthony Carlisle in London passed an electric current through water and split it back into the two gases. In 1805 Joseph Gay-Lussac and Alexander von Humboldt measured two volumes of hydrogen for each one of oxygen. In 1920 Wendell Latimer and Worth Rodebush proposed the hydrogen bond, which explains why this small molecule behaves so strangely.  
 *What people believed before:* Water is a basic element that cannot be made from, or broken into, anything simpler.
 
 ## Challenging perspectives
 - **Water keeps a 'memory' of substances that were once dissolved in it, even after none of the substance is left.** (Jacques Benveniste, in France, in 1988; *rejected*)  
   For: His laboratory reported that extremely diluted solutions still acted on blood cells. The claim is used to support homeopathy.  
-  Against: A team sent by the journal Nature watched the tests repeated with the samples secretly labelled, and the effect vanished. Hydrogen bonds in water last about a millionth of a millionth of a second, so no pattern can be stored.
+  Against: A team sent by the journal Nature watched the tests repeated with the samples secretly labelled. The effect vanished. Hydrogen bonds in water last about a millionth of a millionth of a second, so no pattern can be stored.
 - **A new, thick form of water called polywater exists.** (Nikolai Fedyakin and Boris Deryagin, in the Soviet Union, in the 1960s; *rejected*)  
   For: Water condensed in very thin glass tubes was thick like syrup and did not freeze at 0 degrees. Laboratories in several countries reported the same.  
   Against: By the early 1970s careful tests showed the samples held dissolved glass, salt and even traces of sweat. Clean samples were ordinary water. Deryagin himself withdrew the claim.
 - **Water next to wet surfaces forms a fourth state, different from solid, liquid and gas.** (Gerald Pollack of the University of Washington, from about 2003; *minority*)  
   For: Next to some gels, a layer of water a fraction of a millimetre wide pushes out small floating particles. Pollack argues that the water there is ordered in a new way.  
   Against: Other groups explain the particle-free layer by ordinary chemistry: substances leaking from the gel push the particles away. Most chemists do not accept a fourth state.
-- **Hot water can freeze faster than cold water.** (Erasto Mpemba and Denis Osborne, in 1969; *debated*)  
+- **Water that starts hot can freeze before water that starts cold.** (Erasto Mpemba and Denis Osborne, in 1969; *debated*)  
   For: Several laboratories, and many classrooms, have reported it.  
   Against: The most careful study of kitchen-sized samples, in 2016, did not find it.
 
@@ -261,10 +261,10 @@ You have watched water rise above its line as it froze, and followed that down t
 
 One small fact, a molecule with two charged sides, gives a late boiling point, floating ice, a skin, and water in the top of a tree. None of these belongs to a single molecule. They belong to molecules in relation. The lesson also showed that the nearest things can be the least examined. Consciousness is the ground from which matter and its relations arise, and water's clinging is one plain case of separate-looking parts acting as one body. The science shows the clinging and its results. It does not show the ground, and the other view below says that it need not.
 
-- **Chandogya Upanishad 7.10.1:** The sage Sanatkumara tells Narada that water is greater than food. He says that the earth, the sky, the mountains, people and other animals, birds, grasses, trees, worms, flies and ants are all water that has taken solid form. (This is a teaching about what the world rests on, and chemistry does not say that mountains are water. Where the two meet is in living bodies. Each being on the sage's list, from grass to ant, is mostly water by mass.)
+- **Chandogya Upanishad 7.10.1:** The sage Sanatkumara tells Narada that water is greater than food. He names the earth, the sky, the mountains, people and other animals, birds, grasses, trees, worms, flies and ants. All of these, he says, are water that has taken solid form. (This is a teaching about what the world rests on, and chemistry does not say that mountains are water. Where the two meet is in living bodies. Each being on the sage's list, from grass to ant, is mostly water by mass.)
 - **Tao Te Ching, chapter 78:** Nothing in the world is softer or weaker than water. Yet nothing is better at wearing down what is hard and strong. (The lesson found the mechanism for one case. Water runs into a crack as a soft liquid and splits the rock when it freezes and swells.)
 - **Thales of Miletus, as reported by Aristotle in the Metaphysics, book 1:** Thales held that water is the source from which all things come. (Chemistry showed that water is made of simpler parts, so Thales was wrong about the first substance. He was right that life cannot be understood without water. Science still has no agreed account of how life began in it.)
-- Science (settled): The properties that make water what it is, such as its skin, its ice and its boiling point, belong to large groups of molecules and to no single molecule.
+- Science (settled): Water's skin, its ice and its boiling point belong to large groups of molecules, and to no single molecule.
 - Science (open): Whether life must be based on water, or could arise in another liquid, is unknown.
 - Other view, Physicalist chemists and biologists, with the writer Douglas Adams's picture of a puddle in The Salmon of Doubt: Water's oddness is fully explained by hydrogen bonds, and needs no deeper ground. Life fits water because life was shaped by water, as a puddle fits its hole. Adams imagines a puddle that thinks the hole was made for it. To read meaning into the fit is to make the puddle's mistake.
 - Practice, One slow sip (3 min): Pour a little drinking water into a steel tumbler. Before you drink, look at the surface. See how it curves up where it meets the steel. Now take one sip and hold it in your mouth for three slow breaths. Feel that it is cool, that it moves, that it clings. Swallow. This water is now part of you. Sit quietly for a few breaths and notice anything you had never noticed about water before.
@@ -318,8 +318,6 @@ Faizan had been looking the other way, at the Zabarwan hills. Grey slopes of bro
 
 Nusrat had come down to wash her hands at the step. 'In Ladakh they use the swelling on purpose,' she said. 'They spray stream water into the cold night until it freezes into a tall cone. In spring, when the fields are thirsty, the cone melts slowly. The same ice that splits my pipes can feed a field.'
 
-Nusrat had come down to wash her hands at the step. 'In Ladakh they use the swelling on purpose,' she said. 'They spray stream water into the cold night until it freezes into a tall cone. In spring, when the fields are thirsty, the cone melts slowly. The same ice that splits my pipes can feed a field.'
-
 'Is water being kind to the fish, then?' asked Faizan.
 
 Hajra laughed and pushed off from the step. 'Ask Nusrat if water is kind. Water does one thing. The fish who live here are the ones who can live with that thing. The pipe could not.'
@@ -365,9 +363,9 @@ She had drunk water every day of her life. She had washed in it and spilled it a
 - **fair test:** The two cups are the same size. They are filled to the same line, they stand on the same shelf of the same freezer, and they stay for the same night. Only the liquid changes. For the float test, a solid and its own liquid are used, so the only thing that changes is which substance you test. Each float test is done three times, because one try can be a fluke.
 - **record:** Draw both cups from the side, before and after, with the line marked. Write how many millimetres above or below the line each surface ended. Write float or sink for each solid. Then write one sentence each for what you thought, what you saw and why.
 - **results table:** Liquid | Surface at the start (line) | Surface after the night (above, below or at the line, and how many millimetres) | Does its solid float or sink in its own liquid (3 tries)
-- **schedule:** day 1: Mark the line on each cup, fill one with water and one with oil, and put both in the freezer. (20 min); day 2: Measure how far each surface has moved from the line, draw both, then float an ice cube in water and a lump of solid oil in liquid oil. (25 min)
+- **schedule:** day 1: Mark the line on each cup, fill one with water and one with oil, and put both in the freezer. (20 min); day 2: Measure how far each surface has moved from the line, and draw both. Then float an ice cube in water and a lump of solid oil in liquid oil. (25 min)
 - **s1 (8 min) · grown-up needed**  
-  *Parent does:* Day 1. Draw a line with a marker on the outside of each cup, about three-quarters of the way up, at the same height on both. Check the oil. If it is solid because the weather is cold, a grown-up stands the closed bottle in a bowl of tap-warm water until it is liquid. Then fill one cup with water exactly to the line. Fill the other with liquid oil exactly to the line. If you use steel tumblers, measure with a ruler how far the surface is below the rim, and write it down.  
+  *Parent does:* Day 1. With a marker, draw a line on the outside of each cup, three-quarters of the way up. Make it the same height on both. Check the oil. If cold weather has set it solid, a grown-up stands the closed bottle in tap-warm water until it is liquid. Then fill one cup with water exactly to the line. Fill the other with liquid oil exactly to the line. If you use steel tumblers, measure with a ruler how far the surface is below the rim, and write it down.  
   *Parent says:* We are going to fill two cups to the same line. One has water and one has coconut oil. Why do you think we use the same cup and the same line?  
   *Child mode:* Draw a line on each cup. Fill one with water and one with oil, exactly to the line.
   - Note: Tap-warm water means about as warm as a comfortable bath, never hot. A grown-up does this step. Pour slowly so that the surface is exactly at the line. Use plastic cups, never glass, because glass can crack in a freezer.
@@ -389,7 +387,7 @@ She had drunk water every day of her life. She had washed in it and spilled it a
   *Child mode:* Look at each cup from the side. Is the surface above or below the line? Measure it. Draw both cups.
   - Ask: Which one rose and which one sank, and by how much? (good: The water rose above the line with a hump. The oil sank below the line with a dip.; The water takes up more room as ice, and the oil takes up less room as it sets.)
   - Ask: What do you think happened to the molecules in the water to make the hump? (good: They moved into a pattern that takes up more room.; They stopped crowding and locked into open places.)
-  - Note: Expect a hump of ice 5 to 10 millimetres high on 150 millilitres of water, and a dip of 5 to 15 millimetres in the oil. If the water has not frozen all the way, leave it longer. If the water cup is plastic, the sides may bulge a little. That is the swelling. If your oil is still liquid, the freezer is not cold enough or the oil needs longer, so give it another 2 hours.
+  - Note: Expect a hump of ice about 3 to 8 millimetres high on 150 millilitres of water. Expect a dip of about 3 to 10 millimetres in the oil. If the water has not frozen all the way, leave it longer. If the water cup is plastic, the sides may bulge a little. That is the swelling. If your oil is still liquid, the freezer is not cold enough or the oil needs longer, so give it another 2 hours.
   - Check: The water ended above the line and the oil ended below it. What does this show? → **Water takes up more room when it freezes, and the oil takes up less.**
 - **s5 (8 min)**  
   *Parent does:* Now the float test. Fill a clear plastic tumbler halfway with water and put in an ice cube. Does it float or sink? Do this three times with three cubes. Then chip a lump of solid oil from the oil cup with a spoon. Drop it into a clear cup of liquid oil. Does the lump float or sink? Do this three times. If the liquid oil has started to set, stand its cup in tap-warm water for a few minutes.  
@@ -412,7 +410,7 @@ She had drunk water every day of her life. She had washed in it and spilled it a
 - **s1 (3 min)**  
   *Parent does:* Ask for the prediction and the reason. Write both on the results page.  
   *Parent says:* What do you think will happen to the pepper when I touch the water? And with soap? Why?  
-  *Child mode:* Guess what the pepper will do with a plain finger and with a soapy finger.
+  *Child mode:* Guess what the pepper will do with each finger.
   - Note: Do not say who is right.
 - **s2 (7 min)**  
   *Parent does:* Fill a steel plate with water about 1 centimetre deep. Shake pepper over the surface, so that it floats in a thin layer. First touch the middle with a clean, dry finger, and look. Then wash your finger, put a drop of liquid soap on it, and touch the middle again. Look at the pepper.  
@@ -428,7 +426,7 @@ She had drunk water every day of her life. She had washed in it and spilled it a
   - Ask: Why does the clip sink after the soap? (good: Soap weakens the skin, so it cannot hold the clip.; There are fewer pulls between the surface molecules.)
   - Note: If the clip sinks at once, it is too heavy or was lowered too fast. Try a lighter, smaller clip, and lower the tissue flat. Practise twice. Success takes some tries, and that is useful to say aloud.
 - **s4 (9 min)**  
-  *Parent does:* Put the coin on a flat table. Use a dropper or a straw to put drops of plain water on the coin, one at a time, and count them until the water spills over the edge. Do this three times. Then do the same with soapy water. Write your counts in the table.  
+  *Parent does:* Put the coin on a flat table. Use a dropper or a straw to put drops of plain water on the coin, one at a time. Count them until the water spills over the edge. Do this three times. Then do the same with soapy water. Write your counts in the table.  
   *Parent says:* Count each drop. How many drops can the coin hold before the water spills? Will soapy water hold more or fewer?  
   *Child mode:* Count the drops on the coin before it spills. Do this three times for plain water and three times for soapy water.
   - Ask: Which water held a bigger dome on the coin, and why? (good: Plain water, because its skin is stronger and holds the dome together.; Soapy water spreads and spills sooner because its skin is weaker.)
@@ -506,7 +504,7 @@ She had drunk water every day of her life. She had washed in it and spilled it a
   *Parent does:* Day 1. A grown-up cuts a thin slice off the bottom of each stalk, so the tubes are open. Stand one stalk in plain water, as the control. Stand two stalks in water with 10 drops of food colour. Put the three tumblers together on a window ledge. After 2 hours, look at the stalk bottoms.  
   *Parent says:* Plants move water from the roots up to the leaves. Will the colour climb? How high do you think it will go in one day?  
   *Child mode:* A grown-up cuts the stalks. Put them in water. Guess how high the colour will climb.
-  - Note: If the celery is old and limp, it still works but slower. If you cannot find celery, use a white flower such as a chrysanthemum, or a thick stem of coriander with its leaves. The coloured water takes about a day to reach the leaves.
+  - Note: If the celery is old and limp, it still works but slower. If you miss a day, do that day's step the next day. The colour stays in the stalk, so nothing is lost. Write down that a day was missed. If you cannot find celery, use a white flower such as a chrysanthemum, or a thick stem of coriander with its leaves. The coloured water takes about a day to reach the leaves.
 - **p1s2 (15 min)**  
   *Parent does:* Day 2. Measure how high the colour has gone in each stalk, from the water line to the highest colour. Write the heights. Look at the leaves and mark where the colour is.  
   *Parent says:* Where has the colour got to? Which stalk shows the colour highest? What is the plain water stalk doing?  
@@ -529,7 +527,7 @@ She had drunk water every day of her life. She had washed in it and spilled it a
 - **problem:** Freeze a plastic bottle of water overnight so that the bottle does not bulge or split. There is more than one good answer.
 - **your turn:** Invent your own way to stop a full bottle of water from splitting in a freezer, and test it beside a plain full bottle. What mattered most? Where else do people need this idea?
 - **constraints:** Use plastic bottles only, never glass.; Use the same freezer shelf and the same night for every bottle.; Test at least three designs and one plain bottle for comparison.; Measure the bulge with a piece of string around the bottle, before and after.; Write down what you did and how much each bottle changed.
-- **general:** Leave air space in the bottle, so the ice has room to grow.; Wrap the container in cloth or sacking, to slow down the freezing.; Let a tap drip, because moving water is slower to freeze.
+- **general:** Leave air space in the bottle, so the ice has room to grow.; Wrap the container in cloth or sacking, to slow down the freezing.; Freeze the water in a flexible ice-cube tray, where each cube has room to swell.
 - **creative:** Use a bottle with soft, bendy sides that can squeeze in as the ice grows.; Put a small piece of sponge or foam inside the bottle, which can be squashed by the ice.; Use a flexible bag inside a rigid box, so the bag bulges into spare room.; Use a bottle shaped with pleats, like a bellows, so it can lengthen.
 - **schedule:** day 1: Measure around each bottle, fill the bottles in different ways, and freeze them overnight. (25 min); day 2: Measure again, compare the bulges and rank the designs. (15 min)
 - **ch1s1 (15 min)**  
@@ -575,7 +573,7 @@ She had drunk water every day of her life. She had washed in it and spilled it a
    **Answer:** It should say lighter for the same amount of space. A litre of ice has less matter in it than a litre of water, because the molecules are spread over more room. A big iceberg is heavier than a cup of water, but still floats.. *Why:* Weight depends on how much there is. Floating depends on how much matter is packed into each bit of space.
 8. (draw) Draw a glass of water with an ice cube floating in it. Show how the cube sits, and mark the water line.  
    **Answer:** A glass of water with a cube floating mostly below the water line, with a small part above, and the line marked.. *Why:* Ice floats low, with most of it under the water.
-9. (count) Water swells by one tenth when it freezes. A bottle holds 200 millilitres of water. How much ice is that?  
+9. (count) For easy sums, say water swells by one tenth when it freezes. A bottle holds 200 millilitres. How much ice is that?  
    **Answer:** 220. *Why:* One tenth of 200 is 20. 200 plus 20 is 220 millilitres.
 10. (order) Put these in order for what happens in a lake in a hard winter.  
    **Answer:** ['The top water cools and gets heavier', 'It sinks, until the whole lake is at its heaviest temperature', 'Colder water, now lighter, stays on top', 'Ice forms on top and floats', 'The ice lid shields the water below from the cold wind']. *Why:* Each step follows from the one before. Because ice floats, the lake freezes from the top down, and the life below stays in liquid water.
@@ -586,17 +584,17 @@ She had drunk water every day of her life. She had washed in it and spilled it a
    **Answer:** False. *Why:* False. Soap weakens the skin of water, which lets water spread and soak into cloth.
 13. (perspective) Is water an ordinary thing?  
    **Answer:** Answers vary. A strong answer notes that water is ordinary in how often we meet it, and strange in how it behaves. Both can be true, and being used to something is not the same as understanding it.. *Why:* Neither view is wrong. The point is that being familiar with water is different from understanding it.
-14. (mcq) Which pair of things must be kept the same in the Freezing Line Test?  
-   Options: The liquid and the freezer / The shape of the ice / The size of the cup and the starting line  
-   **Answer:** The size of the cup and the starting line. *Why:* A fair test keeps everything the same except the one thing you want to compare. Here you compare liquids, so the cups and the line stay the same.
-15. (write) In the Freezing Line Test, name two things that must stay the same, and say why.  
-   **Answer:** The size of the cup and the line it is filled to. The freezer shelf and the time in the freezer. If any of these changed, the difference in the surface could be due to the change and not to the liquid.. *Why:* A fair test changes only one thing.
+14. (mcq) Water at 4 degrees is cooled to 1 degree without freezing. What happens to the room it takes?  
+   Options: It takes a little less room / It takes exactly the same room / It takes a little more room  
+   **Answer:** It takes a little more room. *Why:* Water is densest at about 4 degrees. Cooled below that, it starts to swell, even before it freezes.
+15. (write) A pond skater stands on the water of a pond. A person wading in goes straight through it. Say why.  
+   **Answer:** The pond skater is so small and light that the pull of the water's skin is strong next to her weight. Her fine leg hairs spread the load. A person's weight is far too large for the skin to hold, so the skin breaks.. *Why:* The smaller a body is, the more surface tension matters compared with its weight.
 ### Pressure, floating and surface tension (stretch) (stretch, 15 questions)
 1. (mcq) A sealed pressure cooker boils water at a higher temperature than an open pan. What causes this?  
    Options: The flame is hotter under a cooker / The trapped steam raises the pressure on the water / The lid keeps cold air out  
    **Answer:** The trapped steam raises the pressure on the water. *Why:* Water boils when its vapour can push back against the pressure on it. A higher pressure means water needs a higher temperature to boil.
-2. (count) Rule: the boiling point falls about 1 degree for each 300 metres of climbing. A village is 1,500 metres above where water boils at 100 degrees. At about what temperature does water boil there?  
-   **Answer:** 95. *Why:* 1,500 divided by 300 is 5, so water boils about 5 degrees lower. 100 minus 5 is 95 degrees.
+2. (count) Boiling point falls 1 degree for each 300 metres up. At sea level it is 100. What is it at 1,500 metres?  
+   **Answer:** 95. *Why:* 1,500 metres is five lots of 300 metres, so water boils about 5 degrees lower. 100 minus 5 is 95 degrees.
 3. (truefalse) Water boils at the same temperature everywhere on Earth.  
    **Answer:** False. *Why:* False. It boils lower where the air pressure is lower, such as on a mountain, and higher in a sealed cooker.
 4. (fill) Ice floats because it is less ____ than liquid water.  
@@ -616,37 +614,37 @@ She had drunk water every day of her life. She had washed in it and spilled it a
    **Answer:** One large oxygen circle with two small hydrogen circles joined at a bent angle. A plus sign near the hydrogens and a minus sign near the oxygen.. *Why:* The oxygen side pulls charge towards itself, so it is slightly negative, and the hydrogen side is slightly positive.
 11. (mcq) A lake in Sikkim freezes over in winter. What is true of the water at the bottom?  
    Options: It stays liquid, because the ice lid blocks the cold wind / It is frozen solid / It is boiling  
-   **Answer:** It stays liquid, because the ice lid blocks the cold wind. *Why:* The ice floats on top and shields the water below. The fish below stay in liquid water.
+   **Answer:** It stays liquid, because the ice lid blocks the cold wind. *Why:* The ice floats on top and shields the water below. Life below the ice stays in liquid water.
 12. (perspective) Why is ice slippery?  
    **Answer:** Answers vary. A strong answer gives a test, such as checking if ice is slippery when something very light rests on it, or at very low temperatures. It notes that scientists have changed their answer more than once.. *Why:* The pressure idea fails some sums, and the loose-layer idea fits more of the evidence. Scientists still study the details.
 13. (truefalse) Plain water beads on a greasy cloth because of its surface tension.  
    **Answer:** True. *Why:* True. The strong skin pulls the drop into a bead. Soap weakens the skin and lets the water soak in.
-14. (mcq) The oil dipped and the water rose in the Freezing Line Test. A student says, 'So water molecules push each other apart.' What is wrong?  
-   Options: Water molecules do not move / The test shows what happened, not why / The oil was a different colour  
-   **Answer:** The test shows what happened, not why. *Why:* The test measures the size change. The reason needs a model of the molecules, and the test cannot show that by itself.
+14. (mcq) A glass is full to the brim, with ice cubes floating in it. The ice melts. What happens to the water level?  
+   Options: The water spills over the rim / The water drops below the rim / The water stays at the rim  
+   **Answer:** The water stays at the rim. *Why:* A floating cube pushes aside water that weighs as much as the cube. When it melts, it becomes exactly that much water, so the level stays the same.
 15. (fill) On the top of Mount Everest, water boils at a ____ temperature than at sea level.  
    **Answer:** ['lower']. *Why:* There is less air pressing down, so the vapour pushes back sooner.
 ### Reasoning with water's odd properties (challenge) (challenge, 15 questions)
 1. (mcq) A student says, 'Ice floats because it is cold, and cold things float.' Which fact shows this is wrong?  
    Options: Solid ghee is cold, and it sinks in melted ghee / Ice melts at room temperature / Ice is clear and ghee is not  
    **Answer:** Solid ghee is cold, and it sinks in melted ghee. *Why:* If cold made things float, solid ghee would float. It sinks, because it takes up less room than the liquid.
-2. (count) A tank holds 1,000 litres of water. Suppose water swells by 9 per cent as it freezes. How many litres of room does the ice need?  
+2. (count) 1,000 litres of water freeze, swelling by 9 per cent. How many litres of room does the ice need?  
    **Answer:** 1090. *Why:* 9 per cent of 1,000 is 90. 1,000 plus 90 is 1,090 litres.
 3. (truefalse) A single water molecule is wet.  
    **Answer:** False. *Why:* False. Wetness comes from many molecules clinging and sliding. One molecule has no surface and does not flow.
 4. (order) Put these in order to explain why dal cooks faster in a pressure cooker.  
    **Answer:** ['The lid is sealed and traps the steam', 'The pressure inside rises', 'The water boils at a higher temperature', 'The dal cooks at a higher temperature', 'The dal cooks in less time']. *Why:* Each step follows from the one before. A sealed lid is the first step, and a higher temperature is the cause of faster cooking.
 5. (mcq) On a mountain, the water is boiling hard but an egg stays soft for a long time. Why?  
-   Options: The egg is bigger on a mountain / The boiling water is not as hot as it would be at sea level / Boiling water cools eggs  
-   **Answer:** The boiling water is not as hot as it would be at sea level. *Why:* Boiling is bubbling, not a fixed heat. With less pressure, water boils at a lower temperature, so food cooks slower.
-6. (odd) Which is the odd one out, and why? A dome of water above a full tumbler, a bead on a leaf, a paper clip on water, an ice cube floating.  
+   Options: The egg is bigger on a mountain / Boiling water there is cooler than at sea level / Boiling water cools eggs  
+   **Answer:** Boiling water there is cooler than at sea level. *Why:* Boiling is bubbling, not a fixed heat. With less pressure, water boils at a lower temperature, so food cooks slower.
+6. (odd) Odd one out, and why? Dome of water on a tumbler, bead on a leaf, clip on water, floating ice.  
    **Answer:** The floating ice cube, because it floats by density. The other three are caused by surface tension.. *Why:* A floating cube is about how heavy the ice is for its size, and the other three are about the skin of water.
 7. (match) Match each place to what the property of water does there.  
-   **Answer:** Leh, high in Ladakh → water boils at a lower temperature; Srinagar in winter → a pipe splits because water swells; Tsomgo Lake in Sikkim → fish live under floating ice; a village in Ladakh in spring → stored ice melts into the fields. *Why:* Each place shows one property at work, from boiling points to floating ice.
+   **Answer:** Leh, high in Ladakh → water boils at a lower temperature; Srinagar in winter → a pipe splits because water swells; Tsomgo Lake in Sikkim → the water under floating ice stays liquid; a village in Ladakh in spring → stored ice melts into the fields. *Why:* Each place shows one property at work, from boiling points to floating ice.
 8. (write) Design a fair test to find if salt water freezes at the same temperature as plain water.  
    **Answer:** Use two cups of the same size with the same amount of water, one plain and one with salt stirred in. Put both in the same freezer. Check every 15 minutes. Use a thermometer to record the temperature when ice first forms. Repeat to be sure.. *Why:* Only the salt changes. Everything else stays the same, and the test is repeated.
 9. (perspective) Does hot water freeze sooner than cold water?  
-   **Answer:** Answers vary. A strong answer says they must agree on what counts as frozen, the starting temperatures, the container, the amount of water and the place in the freezer. Without that, they could both be right about different tests.. *Why:* Scientists still argue about this. No view is marked right, because the evidence is mixed.
+   **Answer:** Answers vary. A strong answer says they must first agree on what counts as frozen. They must also agree on the starting temperatures, the container, the amount of water and the place in the freezer. Without that, they could both be right about different tests.. *Why:* Scientists still argue about this. No view is marked right, because the evidence is mixed.
 10. (mcq) Coconut oil sets with a dip in the middle. What does this say about its molecules as the oil sets?  
    Options: They move farther apart / They stop moving and weigh more / They pack closer together than in the liquid  
    **Answer:** They pack closer together than in the liquid. *Why:* The oil takes up less room as it sets, so its molecules pack closer. Water does the opposite.
@@ -655,10 +653,10 @@ She had drunk water every day of her life. She had washed in it and spilled it a
 12. (mcq) An ant caught in a drop of water may be unable to climb out, but a person is not trapped. Why?  
    Options: The skin of water matters more to something very small / The ant is made of lighter atoms / Water is stickier to ants  
    **Answer:** The skin of water matters more to something very small. *Why:* For a very small body, the pull of the surface is strong compared with its weight. For a large body, it is too small to notice.
-13. (count) A pan takes 45 minutes to cook dal. A cooker takes one third of that time. How many minutes does the cooker take?  
+13. (count) A pan cooks dal in 45 minutes. A cooker takes one third of that time. How many minutes is that?  
    **Answer:** 15. *Why:* One third of 45 is 15 minutes.
 14. (write) Write one question about water that nobody can answer yet. Say how someone might begin to find out.  
-   **Answer:** A good question is one scientists have not settled, such as whether very cold water is two liquids, or exactly why ice is slippery. A good start is a careful measurement or a computer model, compared with real water.. *Why:* A real open question has no agreed answer yet, and the way to begin is to measure.
+   **Answer:** A good question is one scientists have not settled. One example is whether very cold water is two liquids. Another is exactly why ice is slippery. A good start is a careful measurement or a computer model, compared with real water.. *Why:* A real open question has no agreed answer yet, and the way to begin is to measure.
 15. (fill) Water boils only after the ____ bonds between its molecules are broken.  
    **Answer:** ['hydrogen']. *Why:* The cling between water molecules is why water needs so much heat to boil.
 
@@ -669,50 +667,50 @@ She had drunk water every day of her life. She had washed in it and spilled it a
 
 ## Quiz
 1. (mcq) Why do water molecules cling to each other?  
-   Options: Each molecule is coated in glue / Each molecule has a slightly positive side and a slightly negative side that attract its neighbours / The molecules are too heavy to move  
-   **Answer:** Each molecule has a slightly positive side and a slightly negative side that attract its neighbours. *Why:* The oxygen side is slightly negative and the hydrogen side is slightly positive. The positive side of one molecule is pulled to the negative side of the next. This pull is a hydrogen bond.
-2. (mcq) A drop of kerosene spreads flat on a steel plate, and a drop of water stands up as a bead. What does this suggest?  
+   Options: Each molecule is coated in glue / Slightly positive and negative sides attract their neighbours / The molecules are too heavy to move  
+   **Answer:** Slightly positive and negative sides attract their neighbours. *Why:* The oxygen side is slightly negative and the hydrogen side is slightly positive. The positive side of one molecule is pulled to the negative side of the next. This pull is a hydrogen bond.
+2. (mcq) Kerosene spreads flat on a steel plate, but water stands up as a bead. What does this suggest?  
    Options: Water is heavier than kerosene / Steel dislikes kerosene / The water molecules pull each other inwards more strongly  
    **Answer:** The water molecules pull each other inwards more strongly. *Why:* Beads form when molecules pull each other inwards. Water molecules cling to each other more strongly than kerosene molecules do.
 3. (mcq) Methane molecules are about as heavy as water molecules, but methane boils far below zero. What explains water's much higher boiling point?  
    Options: Hydrogen bonds must be broken before water can become a gas / Water has more atoms of oxygen / Water is wetter than methane  
    **Answer:** Hydrogen bonds must be broken before water can become a gas. *Why:* A liquid boils when its molecules break free of each other. Water molecules cling, so they need much more heat to break free.
-4. (mcq) A pot of water is boiling hard. The cook turns the flame up higher. What happens to the temperature of the boiling water?  
+4. (mcq) Water in a pot is boiling hard, and the cook turns the flame up. What happens to the water's temperature?  
    Options: It rises quickly / It stays at the boiling point / It falls a little  
    **Answer:** It stays at the boiling point. *Why:* Extra heat is used to pull molecules apart into vapour, so the water makes steam faster but the temperature stays at the boiling point.
 5. (mcq) Water boils at a lower temperature on a high mountain than at the sea. Why?  
-   Options: The mountain air is colder, which pulls heat out / Water molecules are lighter up there / There is less air pressing down on the water, so vapour can push back sooner  
-   **Answer:** There is less air pressing down on the water, so vapour can push back sooner. *Why:* Water boils when its vapour can push back against the air above it. With less air pressing down, the vapour wins at a lower temperature.
+   Options: The mountain air is colder, which pulls heat out / Water molecules are lighter up there / Less air presses down, so vapour pushes back sooner  
+   **Answer:** Less air presses down, so vapour pushes back sooner. *Why:* Water boils when its vapour can push back against the air above it. With less air pressing down, the vapour wins at a lower temperature.
 6. (mcq) How does a sealed pressure cooker make food cook faster?  
-   Options: The trapped steam raises the pressure, so the water gets hotter before it boils / The lid keeps cold air out / The steam is hotter than the flame  
-   **Answer:** The trapped steam raises the pressure, so the water gets hotter before it boils. *Why:* A higher pressure means a higher boiling point. Water at a higher temperature cooks dal and rice in less time.
+   Options: Trapped steam raises the pressure, so water gets hotter before boiling / The lid keeps cold air out / The steam is hotter than the flame  
+   **Answer:** Trapped steam raises the pressure, so water gets hotter before boiling. *Why:* A higher pressure means a higher boiling point. Water at a higher temperature cooks dal and rice in less time.
 7. (mcq) A full steel bottle of water splits in a freezer. What caused the split?  
    Options: Cold makes steel brittle / Water takes up more room as it freezes / Water gets heavier as it freezes  
    **Answer:** Water takes up more room as it freezes. *Why:* Water swells as it freezes. A closed steel bottle cannot stretch to hold the extra room, so it splits.
 8. (mcq) Which statement about freezing is true?  
-   Options: Every liquid takes up more room as it freezes / Water and oil both shrink as they freeze / Most liquids take up less room as they freeze, and water takes up more  
-   **Answer:** Most liquids take up less room as they freeze, and water takes up more. *Why:* Coconut oil, ghee and candle wax take up less room as they set, so their solids sink. Water is unusual, and its solid floats.
+   Options: Every liquid takes up more room as it freezes / Water and oil both shrink as they freeze / Most liquids take up less room frozen, but water takes more  
+   **Answer:** Most liquids take up less room frozen, but water takes more. *Why:* Coconut oil, ghee and candle wax take up less room as they set, so their solids sink. Water is unusual, and its solid floats.
 9. (mcq) Why does ice float in water?  
-   Options: The same molecules are spread over more room, so ice is less dense than water / Ice is colder than water / Ice is made of lighter atoms  
-   **Answer:** The same molecules are spread over more room, so ice is less dense than water. *Why:* Ice has the same kind of molecules as water, in an open pattern. A cupful of ice has fewer molecules than a cupful of water, so it is lighter and floats.
+   Options: The same molecules spread over more room, so ice is less dense / Ice is colder than water / Ice is made of lighter atoms  
+   **Answer:** The same molecules spread over more room, so ice is less dense. *Why:* Ice has the same kind of molecules as water, in an open pattern. A cupful of ice has fewer molecules than a cupful of water, so it is lighter and floats.
 10. (mcq) A pond in a cold place freezes over in winter, yet fish live below the ice. Why can they survive?  
-   Options: The fish make heat to melt the ice / The ice floats and forms a lid that keeps the cold off the water below / The ice sinks and is warm at the bottom  
-   **Answer:** The ice floats and forms a lid that keeps the cold off the water below. *Why:* Because ice floats, it forms on the top and shields the water below from the cold. If ice sank, ponds would fill with ice from the bottom.
+   Options: The fish make heat to melt the ice / Floating ice forms a lid that keeps cold off the water below / The ice sinks and is warm at the bottom  
+   **Answer:** Floating ice forms a lid that keeps cold off the water below. *Why:* Because ice floats, it forms on the top and shields the water below from the cold. If ice sank, ponds would fill with ice from the bottom.
 11. (mcq) A paper clip rests on the surface of water though steel is denser than water. What holds it up?  
    Options: The air under the clip / The clip is hollow / Surface tension, the skin made by molecules pulling together  
    **Answer:** Surface tension, the skin made by molecules pulling together. *Why:* The molecules at the top of the water pull each other inwards, so the surface acts like a stretched skin. A light clip laid flat rests on that skin.
 12. (mcq) A drop of soapy water spreads and soaks into a greasy cloth, but plain water stays as a bead. Why?  
    Options: Soap lowers the surface tension, so the water can spread / Soap makes the water hotter / Soap makes the cloth thicker  
    **Answer:** Soap lowers the surface tension, so the water can spread. *Why:* Soap molecules gather at the surface and weaken the pull. The skin gets weaker, so the water spreads out and soaks into the threads.
-13. (mcq) In the Freezing Line Test, the oil dipped below the line and the water rose above it. What can this test not tell us?  
+13. (mcq) The oil dipped below the line and the water rose above it. What can this test not tell us?  
    Options: Which liquid took up more room / Why water molecules behave this way as they freeze / Whether the two liquids differ  
    **Answer:** Why water molecules behave this way as they freeze. *Why:* The test shows what the two liquids did, but not the reason. The reason comes from a model of the molecules, which is a separate step.
-14. (mcq) Two cups are frozen. One is in the freezer for 8 hours and one for 2 hours. Why is it unfair to compare them?  
+14. (mcq) Two cups freeze, one for 8 hours and one for 2 hours. Why is it unfair to compare them?  
    Options: The cups should have different amounts / One cup must be warmer at the start / The time in the freezer should be the same  
    **Answer:** The time in the freezer should be the same. *Why:* A fair test changes one thing at a time. If the time changes too, the ice may differ because of the time and not the liquid.
 15. (mcq) Which question about water do scientists still argue about?  
-   Options: Whether very cold liquid water is a mix of two kinds of liquid / Whether water is made of molecules / Whether ice floats on water  
-   **Answer:** Whether very cold liquid water is a mix of two kinds of liquid. *Why:* That water is made of molecules and that ice floats are measured and agreed. The two-liquid idea for very cold water is a hypothesis that is hard to test.
+   Options: Whether very cold water is a mix of two liquids / Whether water is made of molecules / Whether ice floats on water  
+   **Answer:** Whether very cold water is a mix of two liquids. *Why:* That water is made of molecules and that ice floats are measured and agreed. The two-liquid idea for very cold water is a hypothesis that is hard to test.
 
 ## Applications
 - Pressure cookers are used in many Indian kitchens, and in high places such as Leh they matter even more. Water there boils at a lower temperature, so dal and rice take much longer in an open pot. Look at the whistle on a cooker, and notice that it blows when trapped steam has raised the pressure.
@@ -732,7 +730,7 @@ She had drunk water every day of her life. She had washed in it and spilled it a
 
 ## Open questions
 - **Is liquid water a mix of two liquid forms?** Computer models and a few very fast experiments point that way. The water has to be studied in the instant before it freezes, and not all scientists accept that the measurements show two liquids.
-- **Does the Mpemba effect happen in ordinary water, and if so, why?** Results differ between laboratories, and depend on how freezing is defined and where the temperature is measured. Several causes have been proposed and none has been shown to be enough.
+- **Does the Mpemba effect happen in ordinary water, and if so, why?** Results differ between laboratories. They depend on how freezing is defined and where the temperature is measured. Several causes have been proposed and none has been shown to be enough.
 - **What exactly is the loose layer on the surface of ice, and how does it make ice slippery?** The layer is only a few molecules thick and changes with temperature. Tools that can measure it without disturbing it are recent, and their results do not yet agree in detail.
 - **Could life exist in a liquid other than water?** Only one kind of life is known, and it uses water. Science has no agreed definition of life to test other liquids against, and no life has been found anywhere else.
 - **How do tall trees keep their water columns from breaking, and how do they repair the ones that do?** The pull from the leaves puts the water under great strain, and air bubbles do form. Plant scientists can see tubes refilling, and still argue about how living cells manage it.
@@ -755,8 +753,8 @@ She had drunk water every day of her life. She had washed in it and spilled it a
 
 ## Connected maths
 - Water swells by about 9 per cent when it freezes. A family fills a 20-litre can with water and puts it in a freezer. How many litres of ice would there be if it could swell freely? How much extra room is needed? **21.8 litres of ice. 1.8 litres of extra room.**. 9 per cent of 20 is 0.09 times 20, which is 1.8. 20 plus 1.8 is 21.8. A sealed 20-litre can has no room for the 1.8 litres, so it would bulge or split. (queues `math.fractions.decimals-and-percentages.L5`)
-- The boiling point of water falls about 1 degree for every 300 metres of climbing. Leh is about 3,500 metres above the sea, and Bengaluru is about 900 metres. Find the boiling point in each, starting from 100 degrees at the sea. How much lower is Leh than Bengaluru? **Leh about 88 degrees. Bengaluru about 97 degrees. Leh is about 9 degrees lower.**. Leh: 3,500 divided by 300 is about 11.7, so 100 minus 11.7 is about 88. Bengaluru: 900 divided by 300 is 3, so 100 minus 3 is 97. 97 minus 88 is 9. (queues `math.fractions.ratio-and-proportion.L5`)
-- One litre of ice has a mass of 917 grams and one litre of water has 1,000 grams. What fraction of a floating block of ice is under the water? An iceberg has a total volume of 5,000 cubic metres. How much shows above the sea? **About 91.7 per cent is under water. About 415 cubic metres shows.**. The share under water is 917 divided by 1,000, which is 0.917. The share above is 1 minus 0.917, which is 0.083. 0.083 times 5,000 is about 415 cubic metres. (queues `math.fractions.decimals-and-percentages.L5`)
+- The boiling point of water falls about 1 degree for every 300 metres of climbing. Leh is about 3,500 metres above the sea, and Bengaluru is about 900 metres. Find the boiling point in each, starting from 100 degrees at the sea. How much lower is Leh than Bengaluru? **Leh about 88 degrees. Bengaluru about 97 degrees. Leh is about 9 degrees lower.**. Leh: 3,500 metres holds about 11.7 lots of 300 metres, so 100 minus 11.7 is about 88. Bengaluru: 900 metres is 3 lots of 300 metres, so 100 minus 3 is 97. 97 minus 88 is 9. (queues `math.fractions.ratio-and-proportion.L5`)
+- One litre of ice has a mass of 917 grams and one litre of water has 1,000 grams. What fraction of a floating block of ice is under the water? An iceberg has a total volume of 5,000 cubic metres. How much shows above the sea? **About 91.7 per cent is under water. Roughly 415 cubic metres shows.**. The share under water is 917 divided by 1,000, which is 0.917. The share above is 1 minus 0.917, which is 0.083. 0.083 times 5,000 is close to 415 cubic metres. (queues `math.fractions.decimals-and-percentages.L5`)
 - A cube of side 1 centimetre is doubled to a cube of side 2 centimetres. How many times bigger is its surface? How many times bigger is its volume? Which one grows faster, and why does that matter for how small a body is? **The surface is 4 times bigger. The volume is 8 times bigger. Volume grows faster.**. A cube has 6 faces. Side 1: surface is 6 times 1 times 1, which is 6, and volume is 1. Side 2: surface is 6 times 2 times 2, which is 24, and volume is 8. 24 divided by 6 is 4, and 8 divided by 1 is 8. A small body has more surface for its volume, so the skin of water matters more to it. (queues `math.measurement-basics.scale-models.L5`)
 
 ## Song

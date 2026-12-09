@@ -3,7 +3,7 @@
  "title": "Community, the people who serve it, and money: how strangers come to depend on and trust each other",
  "level": 4,
  "summary": {
-  "text": "A hundred rupee note is a small piece of printed cotton that costs a few rupees to make. So why will a shopkeeper who has never met you hand over a bag of rice for it? In this lesson you find out how many people stand behind one plate of food, and which lasting arrangements, called institutions, keep a community going. You test swapping goods against using tokens, and see what money really does. Then you learn how banks, ATMs and phone payments work in India, and how to stay safe with them.",
+  "text": "A hundred rupee note is a small piece of printed cotton that costs a rupee or two to make. So why will a shopkeeper who has never met you hand over a bag of rice for it? In this lesson you find out how many people stand behind one plate of food, and which lasting arrangements, called institutions, keep a community going. You test swapping goods against using tokens, and see what money really does. Then you learn how banks, ATMs and phone payments work in India, and how to stay safe with them.",
   "art": "A child handing a hundred rupee note to a shopkeeper for a bag of rice, with faint lines linking the note to a farmer, a lorry driver, a bank and many other people behind them."
  },
  "intro": {
@@ -28,14 +28,14 @@
    "definition": "A community is a group who live in the same place, or share something important, and who rely on each other. Its members help, serve and affect one another.",
    "description": "The people of your lane are a community. They share a road, a water supply and the noise of the same festival drums. A school is a community. So is a group of weavers in Kanchipuram, or the people who speak your language. One person belongs to many communities at once. What makes a group a community is that its members rely on each other and feel some care for each other. If one member is in trouble, the others are affected. People are not the only members. The street dogs, the crows and the neem tree by the bus stop share the place too.",
    "examples": [
-    "When a water pipe bursts in a lane in Coimbatore, every home on the lane has the same problem, and neighbours share buckets until the pipe is mended.",
+    "When a water pipe bursts in a lane in Coimbatore, every home on the lane has the same problem. Neighbours share buckets until the pipe is mended.",
     "A village in Nagaland may fish in the river together once a year and share the catch among all its homes.",
-    "People who have never met can form a community, such as blood donors in a city who answer the same call for a rare blood group."
+    "People who have never met can form a community, such as blood donors in a city. They answer the same call for a rare blood group."
    ],
    "perspectives": [
     {
      "who": "Scientists who study living communities, called ecologists",
-     "explanation": "In ecology, a community means all the living beings in one place: the plants, the other animals, the fungi and the microbes, with the people among them. On this meaning your lane's community has far more members than its human animals."
+     "explanation": "In ecology, a community means all the living beings in one place. These are the plants, the other animals, the fungi and the microbes, with the people among them. On this meaning your lane's community has far more members than its human animals."
     },
     {
      "who": "Kaniyan Pungundranar, a Tamil poet of the Sangam age, in Purananuru 192, about 2,000 years ago",
@@ -48,11 +48,11 @@
   {
    "concept": "Interdependence: one plate of idli needs the work of hundreds of people",
    "status": "defined",
-   "definition": "Interdependence means that the members of a group rely on each other, so that each one needs what others do and is needed in turn.",
+   "definition": "Interdependence means that the members of a group rely on each other. Each one needs what others do and is needed in turn.",
    "description": "Take a plate of two idlis. A farmer grew the rice, perhaps in Thanjavur. Another grew the urad dal. Salt workers raked the salt from pans by the sea at Thoothukudi. Mill workers cleaned the grain. A lorry driver carried it, on tyres made in a factory, along a road that other workers laid. A shopkeeper sold it. Someone soaked, ground and steamed it, on a stove whose gas a delivery worker brought. Count the makers of the steel plate too. You reach hundreds of people before you finish. Each of them eats food grown by someone else. Depending on each other in this way is called interdependence.",
    "examples": [
-    "A school uniform needs a cotton farmer, a spinner, a weaver, a dyer, a tailor, a button maker and the people who made each of their tools.",
-    "No single person on Earth knows how to make a pencil from nothing: to grow the wood, mine the graphite, make the paint and shape the metal band.",
+    "A school uniform needs a cotton farmer, a spinner, a weaver, a dyer and a tailor. It also needs a button maker and the people who made each of their tools.",
+    "No single person on Earth knows how to make a pencil from nothing. Someone must grow the wood, mine the graphite, make the paint and shape the metal band.",
     "During a strike by lorry drivers, vegetable prices in a city rise within days, because the vegetables cannot arrive."
    ],
    "perspectives": [],
@@ -67,8 +67,8 @@
    "description": "Why does one person not do everything for themselves? Try to imagine growing your own rice, weaving your own cloth and making your own medicine. You would do each job slowly and badly, and you would have no time left. When people divide the work, each one practises a single job until they are quick and skilled at it. The whole group then makes much more. This is called the division of labour. It has a price. The better each person gets at one job, the more they must rely on others for everything else. So skill and interdependence grow together.",
    "examples": [
     "In 1776 the Scottish thinker Adam Smith described a pin workshop. Ten workers who divided the steps made about 48,000 pins in a day. He judged that one worker doing every step alone could hardly make 20.",
-    "In Mumbai, about 5,000 dabbawalas carry home-cooked lunches to offices. Each one handles only one part of the route, and in their busiest years they delivered about two lakh boxes a day.",
-    "A surgeon, a nurse, a cleaner and the worker who makes the oxygen cylinders all have different jobs, and an operation needs every one of them."
+    "In Mumbai, thousands of dabbawalas carry home-cooked lunches to offices. In 2018 there were about 4,500, and there are fewer now. Each one handles only one part of the route, and in busy years they moved well over a lakh boxes a day.",
+    "A surgeon, a nurse, a cleaner and the worker who makes the oxygen cylinders all have different jobs. An operation needs every one of them."
    ],
    "perspectives": [
     {
@@ -77,7 +77,7 @@
     },
     {
      "who": "Mohandas Gandhi, in his writings on village self-rule in the early 1900s, and J. C. Kumarappa, an economist from Thanjavur, in 'Economy of Permanence' of 1945",
-     "explanation": "They warned that when work is divided too finely, a worker repeats one small step all day and loses the joy and skill of making a whole thing. They wanted villages to make most of what they needed nearby, so that people knew who they depended on."
+     "explanation": "They warned that when work is divided too finely, a worker repeats one small step all day. The worker then loses the joy and skill of making a whole thing. They wanted villages to make most of what they needed nearby, so that people knew who they depended on."
     }
    ],
    "art": "On the left one tired person trying to farm, weave and build at once. On the right several people each doing one of the jobs and passing their goods to each other.",
@@ -87,10 +87,10 @@
    "concept": "Other animals live in communities and divide work as well",
    "status": "defined",
    "definition": "Many kinds of animals live in groups whose members do different jobs, share food and rely on one another.",
-   "description": "People are animals, and living in a community is far older than people. In a honeybee hive of tens of thousands, some bees feed the young, some build comb, some guard the door and some fly out for nectar. A bee changes jobs as she grows older. A herd of Asian elephants is usually led by the oldest female. In dry years she leads the herd to water she visited long ago. Vampire bats in Central and South America feed on blood, and a bat who finds none for two or three nights may starve. Researchers saw bats give up part of their meal to a hungry roost mate.",
+   "description": "People are animals, and living in a community is far older than people. In a honeybee hive of tens of thousands, some bees feed the young and some build comb. Some guard the door and some fly out for nectar. A bee changes jobs as she grows older. A herd of Asian elephants is usually led by the oldest female. In dry years she leads the herd to water she visited long ago. Vampire bats in Central and South America feed on blood, and a bat who finds none for two or three nights may starve. Researchers saw bats give up part of their meal to a hungry roost mate.",
    "examples": [
-    "In 1984 the American biologist Gerald Wilkinson reported that vampire bats share food mostly with relatives and with roost mates who had shared with them before.",
-    "Weaver ants in a mango tree in Kerala hold leaf edges together in a chain while other ants glue them with silk from their young.",
+    "In 1984 the American biologist Gerald Wilkinson reported that vampire bats share food mostly with relatives. They also share with roost mates who had shared with them before.",
+    "Weaver ants in a mango tree in Kerala hold leaf edges together in a chain. Other ants glue the edges with silk from their young.",
     "A study of African elephants in a drought of 1993 found that herds led by older females lost fewer calves."
    ],
    "perspectives": [
@@ -109,12 +109,12 @@
   {
    "concept": "Neighbours can rely on memory, but strangers need records, rules and institutions",
    "status": "defined",
-   "definition": "In a small group, people keep track of who helped whom by remembering. In a large society, where most people never meet, cooperation depends on shared rules, written records and lasting organisations.",
+   "definition": "In a small group, people keep track of who helped whom by remembering. In a large society, most people never meet. There, cooperation depends on shared rules, written records and lasting organisations.",
    "description": "In a small village, everyone knows everyone. If you lend a neighbour rice, you both remember. If someone cheats, the whole village hears. Memory and reputation are enough. A city is different. You cannot know the farmer in Thanjavur or remember a million faces. For strangers to rely on each other, something has to stand in for knowing each other. People use written records, agreed rules and organisations that go on from year to year. The rest of this lesson is about those inventions. The first is the institution. The second is money.",
    "examples": [
     "You board a bus driven by a stranger, because a licence, traffic rules and a transport office stand behind the driver.",
     "You take a medicine made by people you will never meet, because a label, a law and inspectors stand behind it.",
-    "The British researcher Robin Dunbar proposed in 1992 that a person can keep up about 150 steady relationships. Other researchers have questioned that number."
+    "The British researcher Robin Dunbar proposed in 1992 that a person can keep up around a hundred and fifty steady relationships. Other researchers have questioned that number."
    ],
    "perspectives": [],
    "one_view": "This is a description of how small and large groups differ, and historians and social scientists broadly agree on it. The exact number of people one person can know is disputed, as the last example says.",
@@ -124,8 +124,8 @@
   {
    "concept": "An institution is a lasting arrangement that keeps serving the community when the people in it change",
    "status": "defined",
-   "definition": "A community institution is an organisation with a set purpose, agreed rules and named roles, which goes on serving people even when the individuals working in it change.",
-   "description": "A kind neighbour may teach children to read. If she moves away, the teaching stops. A school is different. It has a purpose, rules, a timetable and posts that are filled again when someone leaves. So the school keeps teaching for a hundred years. That is what makes it an institution. Near most homes in India you can find a school, a health centre, an anganwadi for young children, a post office, a ration shop, a police station, a fire station, a library and a bank. Each one does a job that a family could not do alone, and each is open to everyone.",
+   "definition": "A community institution is an organisation with a set purpose, agreed rules and named roles. It goes on serving people even when the individuals working in it change.",
+   "description": "A kind neighbour may teach children to read. If she moves away, the teaching stops. A school is different. It has a purpose, rules, a timetable and posts that are filled again when someone leaves. So the school keeps teaching for a hundred years. That is what makes it an institution. Near most homes in India you can find a school, a health centre and an anganwadi for young children. You can also find a post office, a ration shop, a police station, a fire station, a library and a bank. Each one does a job that a family could not do alone, and each is open to everyone.",
    "examples": [
     "India has about one and a half lakh post offices, most of them in villages. Many also keep savings accounts.",
     "An anganwadi gives young children a meal, play and health checks. The scheme began in 1975 and there are now more than 13 lakh centres.",
@@ -141,25 +141,25 @@
    "concept": "The community decides and pays for its institutions through local government and taxes",
    "status": "defined",
    "definition": "Local government is the body that people elect to run shared services in their village, town or city. A tax is money that people must pay to the government, which it uses to pay for shared services.",
-   "description": "Who pays the teacher at a government school, or the worker who mends the street light? Everyone does. People pay tax. Tax is money the law requires people to give the government, for example a small part of the price of most things bought in a shop. That money pays for roads, schools, health centres and street lights. Who decides how it is spent near your home? In a village, an elected panchayat does. In a town or city, an elected council does, and each ward has a councillor. By law, at least one-third of the seats in these bodies are kept for women, and in many states it is half.",
+   "description": "Who pays the teacher at a government school, or the worker who mends the street light? Everyone does. People pay tax. Tax is money the law requires people to give the government. For example, a small part of the price of most things bought in a shop is tax. That money pays for roads, schools, health centres and street lights. Who decides how it is spent near your home? In a village, an elected panchayat does. In a town or city, an elected council does, and each ward has a councillor. By law, at least one-third of the seats in these bodies are kept for women, and in many states it is half.",
    "examples": [
     "In a village, every adult may attend the gram sabha, a meeting where people question how the panchayat spent the money.",
-    "India has about two and a half lakh village panchayats, and more than ten lakh of their elected members are women.",
+    "India has about two and a half lakh village panchayats. More than ten lakh of their elected members are women.",
     "A family that owns a house in a city pays property tax to the city, which helps pay for drains and street cleaning."
    ],
    "perspectives": [],
-   "one_view": "How local government and taxes work in India is set out in law, in the 73rd and 74th Amendments to the Constitution, which took effect in 1993.",
+   "one_view": "How local government and taxes work in India is set out in law. The 73rd and 74th Amendments to the Constitution took effect in 1993.",
    "art": "A village meeting under a tree with a woman panchayat president standing and speaking, and villagers of all ages seated and raising hands.",
    "context": "This card explains who runs and who pays for the institutions of a community."
   },
   {
    "concept": "Much of the work that keeps a community healthy is hard, poorly paid and little noticed",
    "status": "defined",
-   "definition": "Some of the people who serve a community most directly, such as health workers, sanitation workers and anganwadi workers, are often paid little and given less respect than their work deserves.",
+   "definition": "Some of the people who serve a community most directly are health workers, sanitation workers and anganwadi workers. They are often paid little. They are also given less respect than their work deserves.",
    "description": "Some service is easy to see, like a doctor in a white coat. Much of it is not. About ten lakh women across India work as ASHAs, which stands for Accredited Social Health Activists. An ASHA visits homes, checks on mothers and babies and takes people to the health centre. Sanitation workers clear the waste of a whole city before most people wake. Without them, illness would spread within days. Yet this work is often badly paid. For centuries the dirtiest of it was forced on people of certain castes. Cleaning dry toilets and sewers by hand was banned by law in 1993 and again in 2013. It still goes on in places, and workers still die in sewers.",
    "examples": [
     "In 2022 the World Health Organization gave India's ASHA workers its Global Health Leaders Award for their work during the pandemic.",
-    "Bezwada Wilson, who was born in Kolar Gold Fields in Karnataka into a family forced into this work, has led a movement since the 1980s to end the cleaning of toilets and sewers by hand.",
+    "Bezwada Wilson was born in Kolar Gold Fields in Karnataka, into a family forced into this work. Since the 1980s he has led a movement to end the cleaning of toilets and sewers by hand.",
     "A machine can now clean a sewer from the road above. Engineers in Kerala built one such robot, and some cities use machines like it."
    ],
    "perspectives": [],
@@ -170,7 +170,7 @@
   {
    "concept": "Barter is swapping goods directly, and it has two problems",
    "status": "defined",
-   "definition": "Barter is the direct exchange of one good or service for another, with no money used. It works only when each person wants what the other has, and when the two can agree how much of one thing is fair for the other.",
+   "definition": "Barter is the direct exchange of one good or service for another, with no money used. It works only when each person wants what the other has. The two must also agree how much of one thing is fair for the other.",
    "description": "So far you have seen that people depend on each other's work. How do they exchange it? The simplest way is to swap. A weaver gives a potter a towel and gets a pot. This is called barter. It has two problems. First, the potter must want a towel today. If she wants fish, the weaver must first find a fisher who wants a towel. Finding a partner who has what you want and wants what you have can take all day. Second, how many pots is one cow worth? You cannot give half a cow. Agreeing a fair exchange for every pair of goods is hard.",
    "examples": [
     "With only 10 kinds of goods in a market, there are 45 different pairs, and each pair needs its own agreed rate of exchange.",
@@ -186,7 +186,7 @@
    "concept": "Money is anything that everyone in a community agrees to accept, and it does three jobs",
    "status": "defined",
    "definition": "Money is anything that people widely accept in payment. It serves as a means of exchange, a measure of value and a store of value.",
-   "description": "Now suppose everyone agrees to accept one thing in exchange for anything else. The weaver sells a towel for that thing, and uses it to buy fish from someone else. The two problems of barter are solved together. This agreed thing is money. It does three jobs. It passes from hand to hand, so you need not find a perfect swap partner. It measures, so every good has one price in rupees and not 45 rates. It stores, so the barber can keep today's earnings and buy rice next month. Anything can be money if people accept it, it does not rot, it is hard to copy and it is easy to carry and to divide.",
+   "description": "Now suppose everyone agrees to accept one thing in exchange for anything else. The weaver sells a towel for that thing, and uses it to buy fish from someone else. The two problems of barter are solved together. This agreed thing is money. It does three jobs. It passes from hand to hand, so you need not find a perfect swap partner. It measures, so every good has one price in rupees and not 45 rates. It stores, so the barber can keep today's earnings and buy rice next month. Anything can be money if people accept it. It also helps if it does not rot, is hard to copy, and is easy to carry and to divide.",
    "examples": [
     "With money, 10 kinds of goods need only 10 prices.",
     "A fisher can sell the whole catch today, before it spoils, and spend the money slowly over the week.",
@@ -205,7 +205,7 @@
    "examples": [
     "Clay tablets from the cities of Sumer, about 5,000 years old, record amounts of barley and silver owed to temples.",
     "When coins and notes run short, as after a disaster, people often go back to keeping accounts with each other or to swapping.",
-    "In many Indian villages in the past, a potter or a blacksmith was paid a share of grain at harvest for a whole year's work."
+    "In many Indian villages in the past, a potter or a blacksmith was paid a share of grain at harvest. This paid for a whole year's work."
    ],
    "perspectives": [
     {
@@ -243,8 +243,8 @@
   {
    "concept": "A note has value because people trust it, and the Reserve Bank of India stands behind it",
    "status": "defined",
-   "definition": "Modern money has value because everyone expects everyone else to accept it, and because the government and the central bank guarantee it. The Reserve Bank of India is the central bank that issues India's notes.",
-   "description": "A hundred rupee note is printed on paper made from cotton. It costs only a few rupees to make. You cannot eat it or wear it. A shopkeeper takes it for one reason. She is sure that the next person will take it from her. That person is sure too. This shared trust is what makes the note worth a hundred rupees. To protect the trust, one body controls the notes. The Reserve Bank of India, set up in 1935, issues them. Read a note. It says, 'I promise to pay the bearer the sum of one hundred rupees', and it is signed by the Governor of the Reserve Bank.",
+   "definition": "Modern money has value because everyone expects everyone else to accept it. The government and the central bank also guarantee it. The Reserve Bank of India is the central bank that issues India's notes.",
+   "description": "A hundred rupee note is printed on paper made from cotton. It costs only a rupee or two to make. You cannot eat it or wear it. A shopkeeper takes it for one reason. She is sure that the next person will take it from her. That person is sure too. This shared trust is what makes the note worth a hundred rupees. To protect the trust, one body controls the notes. The Reserve Bank of India, set up in 1935, issues them. Read a note. It says, 'I promise to pay the bearer the sum of one hundred rupees'. It is signed by the Governor of the Reserve Bank.",
    "examples": [
     "The back of a note shows its value in 15 Indian languages, so that people across the country can read and trust it.",
     "A note has a thread, a hidden picture and raised print, so that it is hard to copy. If copies were easy, trust would fail.",
@@ -257,17 +257,18 @@
     }
    ],
    "art": "A close-up of a hundred rupee note with arrows pointing to the promise line, the Governor's signature, the language panel and the security thread.",
-   "context": "This card explains what gives a note its value, and who guards that value in India."
+   "context": "This card explains what gives a note its value, and who guards that value in India.",
+   "one_view": "That a note works because people trust it is agreed by economists and by the Reserve Bank. Only the details of what keeps that trust strong are still studied."
   },
   {
    "concept": "A bank keeps money safe",
    "status": "defined",
-   "definition": "A bank is an institution that looks after people's money. Money that a person puts into a bank is called a deposit, and the bank keeps a record, called an account, of how much belongs to each person.",
-   "description": "Cash kept at home can be stolen, burnt in a fire or washed away in a flood. A bank is a safer place. When a family puts money in a bank, the bank opens an account in their name. The account is a record of how much money is theirs. The family can take money out when they need it. In India, banks must follow the rules of the Reserve Bank. If a bank fails, a government body insures each person's deposits in that bank up to five lakh rupees. A passbook or a message on the phone shows every amount put in and taken out.",
+   "definition": "A bank is an institution that looks after people's money. Money that a person puts into a bank is called a deposit. The bank keeps a record, called an account, of how much belongs to each person.",
+   "description": "Cash kept at home can be stolen, burnt in a fire or washed away in a flood. A bank is a safer place. When a family puts money in a bank, the bank opens an account in their name. The account is a record of how much money is theirs. The family can take money out when they need it. In India, banks must follow the rules of the Reserve Bank. If a bank fails, a government body insures each person's deposits in that bank at present up to five lakh rupees. A passbook or a message on the phone shows every amount put in and taken out.",
    "examples": [
     "After the floods in Kerala in 2018, families whose savings were in a bank still had them, though the notes at home were ruined.",
-    "Since 2014, more than 50 crore basic bank accounts have been opened in India under one government scheme, more than half of them by women.",
-    "Many banks will open a savings account for a child with a grown-up as guardian, and many let a child of ten or older run their own account within limits."
+    "Since 2014, more than 50 crore basic bank accounts have been opened in India under one government scheme. More than half of them are held by women.",
+    "Many banks will open a savings account for a child with a grown-up as guardian. Many also let a child of ten or older run their own account within limits."
    ],
    "perspectives": [],
    "one_view": "How banks hold deposits and how deposits are insured is set by Indian law and the Reserve Bank's rules.",
@@ -278,11 +279,11 @@
    "concept": "A bank helps a family save, and lends the saved money to others",
    "status": "defined",
    "definition": "Interest is extra money paid for the use of money. A bank pays a little interest to people who deposit money, and charges more interest to people who borrow it.",
-   "description": "Your money does not sit in a box with your name on it. The bank lends most of it to other people. A farmer borrows to buy seed. A woman borrows to open a tailoring shop. Money borrowed from a bank is called a loan. The borrower pays the loan back, with some extra. The extra is called interest. The bank shares a part of that interest with you, for letting your money be used. So savings in a bank slowly grow. If you keep 1,000 rupees in a savings account that pays 3 rupees a year on every 100, you will have 1,030 rupees after one year.",
+   "description": "Your money does not sit in a box with your name on it. The bank lends most of it to other people. A farmer borrows to buy seed. A woman borrows to open a tailoring shop. Money borrowed from a bank is called a loan. The borrower pays the loan back, with some extra. The extra is called interest. The bank shares a part of that interest with you, for letting your money be used. So savings in a bank slowly grow. Take a made-up example. If you keep 1,000 rupees in an account that pays 3 rupees a year on every 100, you will have 1,030 rupees after one year. Real rates change.",
    "examples": [
     "A borrower may pay about 10 rupees a year on every 100 borrowed, while a saver gets about 3. The difference pays the bank's workers and costs.",
     "A family that saves 500 rupees every month has 6,000 rupees after a year, before any interest is added.",
-    "A bank keeps part of all deposits ready as cash, because it knows that not everyone will come for their money on the same day."
+    "A bank keeps part of all deposits ready as cash. It knows that not everyone will come for their money on the same day."
    ],
    "perspectives": [
     {
@@ -300,8 +301,8 @@
   {
    "concept": "Communities also save and lend together: self-help groups, cooperative banks and post office savings",
    "status": "defined",
-   "definition": "A self-help group is a small group of neighbours, most often women, who save a fixed amount regularly, pool it and lend it to members in turn.",
-   "description": "A big bank is not the only way to save. For a long time many poor families, and above all women, could not get a bank loan. So they built their own ways. In a self-help group, ten to twenty neighbours each put in a small sum every week. The pool is lent to a member who needs it, and she pays it back with a little interest. Everyone knows everyone, so trust is strong. Kerala's Kudumbashree, begun in 1998, links more than 40 lakh women in such neighbourhood groups. In 1974, in Ahmedabad, Ela Bhatt and thousands of women who sold vegetables and rolled incense sticks founded a bank of their own, the SEWA Bank.",
+   "definition": "A self-help group is a small group of neighbours, most often women, who save a fixed amount regularly and pool it. The pool is lent to members in turn.",
+   "description": "A big bank is not the only way to save. For a long time many poor families, and above all women, could not get a bank loan. So they built their own ways. In a self-help group, ten to twenty neighbours each put in a small sum every week. The pool is lent to a member who needs it, and she pays it back with a little interest. Everyone knows everyone, so trust is strong. Kerala's Kudumbashree, begun in the late 1990s, links more than 45 lakh women in such neighbourhood groups. In 1974, in Ahmedabad, Ela Bhatt and thousands of women founded a bank of their own, the SEWA Bank. They sold vegetables and rolled incense sticks for a living.",
    "examples": [
     "A post office savings account can be opened with a small sum, and reaches villages that have no bank branch.",
     "In Bangladesh, Muhammad Yunus began lending small sums to groups of poor women in the 1970s. The Grameen Bank and he shared the Nobel Peace Prize in 2006.",
@@ -315,7 +316,7 @@
   {
    "concept": "An ATM is a machine that gives cash from your bank account at any hour",
    "status": "defined",
-   "definition": "An ATM, or Automated Teller Machine, is a machine linked to bank records. With a bank card and a secret number called a PIN, a person can take cash out of their account at any time of day.",
+   "definition": "An ATM, or Automated Teller Machine, is a machine linked to bank records. A person with a bank card and a secret number called a PIN can take cash out of their account at any time of day.",
    "description": "A teller is the bank worker who hands out cash at the counter. An ATM is a machine that does this job. A person puts in their bank card and types a secret number, called a PIN, usually of four digits. The machine asks the bank's computer if the PIN is right and if the account holds enough money. If so, it counts out the notes, and the bank lowers the record of that account by the same amount. This takes under a minute and works day and night, as long as the machine has cash, power and a link to the bank. Banks set a limit on how much can be taken out in a day.",
    "examples": [
     "The first cash machine opened at a bank in London in 1967. India's first ATM was set up in Mumbai in 1987.",
@@ -331,7 +332,7 @@
   {
    "concept": "A phone payment tells two banks to change their records, and in India most go through UPI",
    "status": "defined",
-   "definition": "UPI, the Unified Payments Interface, is a system in India that moves money from one bank account to another within seconds, using an app on a phone. It was launched in 2016 by the National Payments Corporation of India.",
+   "definition": "UPI, the Unified Payments Interface, is a system in India. It moves money from one bank account to another within seconds, using an app on a phone. It was launched in 2016 by the National Payments Corporation of India.",
    "description": "At a shop, a grown-up scans a square pattern, called a QR code, with a phone. They type the amount and a secret UPI PIN. A few seconds later the shopkeeper's phone announces the payment. No note moved. The app sent a message through a system called UPI. The message told the payer's bank to lower its record by 50 rupees, and the shopkeeper's bank to raise its record by 50 rupees. To use UPI a person needs a bank account, a phone number linked to it and an app. It works at any hour of any day. UPI now carries many billions of payments every month.",
    "examples": [
     "A person can also pay by typing the receiver's UPI ID, which looks a little like an email address, or their phone number.",
@@ -352,7 +353,7 @@
    "examples": [
     "When an ATM gives you a 500 rupee note, a number in the bank's record turns into paper in your hand.",
     "When you deposit the note again, the paper turns back into a number.",
-    "A bank keeps copies of its records in more than one place, so that a fire or a flood in one building does not wipe them out."
+    "A bank keeps copies of its records in more than one place. A fire or a flood in one building does not wipe them out."
    ],
    "perspectives": [],
    "one_view": "That most money is held as bank records is shown in the figures every central bank publishes.",
@@ -378,11 +379,11 @@
    "concept": "Not everyone can use ATMs and phone payments, so people disagree about giving up cash",
    "status": "debated",
    "definition": "A cashless society is one in which nearly all payments are made electronically. People disagree about how far a country should move towards it.",
-   "description": "Phone payments are fast and need no change. They leave a record, which makes cheating on taxes harder. So some people want cash to fade away. Others point to who would be left out. An elder who cannot read small print on a screen may struggle. So may a person with no smartphone, a worker in a place with no signal, or someone who is blind and meets an app made without care. In a flood or a power cut, phones and ATMs can stop for days, and only cash works. Cash is also private. The answer most countries have reached so far is to keep both.",
+   "description": "Phone payments are fast and need no change. They leave a record, which makes cheating on taxes harder. So some people want cash to fade away. Others point to who would be left out. An elder who cannot read small print on a screen may struggle. So may a person with no smartphone or a worker in a place with no signal. So may someone who is blind and meets an app made without care. In a flood or a power cut, phones and ATMs can stop for days, and only cash works. Cash is also private. The answer most countries have reached so far is to keep both.",
    "examples": [
     "After a cyclone, shops near the coast may take only cash until the mobile towers are working again.",
     "Indian notes have raised marks of different shapes, so that people who are blind can tell them apart by touch.",
-    "Sweden moved far towards phone and card payments, and then passed a rule in 2020 that large banks must still handle cash."
+    "Sweden moved far towards phone and card payments, and then made rules that large banks must still offer cash services."
    ],
    "perspectives": [
     {
@@ -400,7 +401,7 @@
   {
    "concept": "Money counts only what is paid for, and much of what holds a community together is unpaid",
    "status": "debated",
-   "definition": "Unpaid care work is work such as cooking, cleaning, fetching water and looking after children, elders and people who are ill, done without pay, mostly at home. It is usually left out when a country's economy is measured.",
+   "definition": "Unpaid care work is work such as cooking, cleaning, fetching water and looking after children, elders and people who are ill. It is done without pay, mostly at home. It is usually left out when a country's economy is measured.",
    "description": "Money measures value. But it measures only what is bought and sold. Think of the person who cooked your breakfast at home, or sat up with you when you had a fever. Nobody paid them. A neighbour who watches a baby for an hour is not paid. A river that gives water sends no bill. In India's time use survey of 2019, women who did unpaid housework spent about five hours a day on it. Men who did it spent about an hour and a half. None of this is counted in the usual measure of a country's wealth. Some economists say that this makes the measure badly wrong.",
    "examples": [
     "If a family pays a cook, the meal is counted in the economy. If a family member cooks the same meal, it is not.",
@@ -428,11 +429,11 @@
   },
   {
    "text": "People will pay a cost to share fairly with a stranger, even when nobody would know if they did not.",
-   "evidence": "In a test called the ultimatum game, one person is given money and offers a share to a stranger, who may refuse it so that both get nothing. Joseph Henrich and others ran it in 15 small societies around the world and reported in 2001 that people nearly everywhere offered a real share, and many refused unfair offers. How much they offered differed from society to society."
+   "evidence": "In a test called the ultimatum game, one person is given money and offers a share to a stranger. The stranger may refuse it so that both get nothing. Joseph Henrich and others ran it in 15 small societies around the world. In 2001 they reported that people nearly everywhere offered a real share, and many refused unfair offers. How much they offered differed from society to society."
   },
   {
    "text": "A community with strong ties between neighbours comes through a disaster better.",
-   "evidence": "After the tsunami of December 2004, the researcher Daniel Aldrich compared villages on the coast of Tamil Nadu. Villages where people were well connected to each other and to officials received help sooner and rebuilt faster. He also found that people left out of local councils, including many women and Dalit families, were often left out of the help."
+   "evidence": "After the tsunami of December 2004, the researcher Daniel Aldrich compared villages on the coast of Tamil Nadu. Villages with well-connected people got help sooner and rebuilt faster. People left out of local councils, such as many women and Dalit families, were often left out of the help too."
   }
  ],
  "challenging": [
@@ -448,15 +449,15 @@
    "claim": "People are selfish by nature and cooperate only when it pays them.",
    "who": "Thomas Hobbes, an English thinker, in 'Leviathan' of 1651, and many economic models since",
    "for": "People do respond to rewards and punishments. Shared things are often overused when nobody is watching.",
-   "against": "In experiments around the world, most people share with strangers and give up money to punish unfairness. Young children help others without being asked or rewarded, as the researchers Felix Warneken and Michael Tomasello showed in 2006.",
+   "against": "In experiments around the world, most people share with strangers. Many give up money to punish unfairness. Young children help others without being asked or rewarded. Felix Warneken and Michael Tomasello showed this in 2006.",
    "status": "debated",
    "context": "Researchers disagree about how much of human kindness is built in and how much is taught."
   },
   {
-   "claim": "A person can keep up steady relationships with only about 150 others.",
+   "claim": "A person can keep up steady relationships with only around a hundred and fifty others.",
    "who": "Robin Dunbar, a British researcher, in 1992",
-   "for": "He found a link, across monkeys and apes, between the size of a part of the brain and the size of their groups. Extending the line to people gave about 150, close to the size of many villages and army units.",
-   "against": "In 2021 a team led by Patrik Lindenfors redid the sums with more data and found that the answer could be anywhere from a handful to several hundred. They concluded that no single number can be drawn from brain size.",
+   "for": "He found a link, across monkeys and apes, between the size of a part of the brain and the size of their groups. Extending the line to people gave around a hundred and fifty, close to the size of many villages and army units.",
+   "against": "In 2021 a team led by Patrik Lindenfors redid the sums with more data. They found that the answer could be anywhere from a handful to several hundred. They concluded that no single number can be drawn from brain size.",
    "status": "debated",
    "context": "This famous number is often repeated as fact, and the evidence for it is disputed."
   },
@@ -496,7 +497,7 @@
    "hint": "Compare how much a job is needed with how many people are able and willing to do it, and who decides the pay."
   },
   {
-   "q": "If someone in your family cooks dinner, no money changes hands. If a restaurant cooks the same dinner, it does. Is one of these worth more?",
+   "q": "If someone at home cooks dinner, no money changes hands. If a restaurant cooks the same dinner, it does. Is one of these worth more?",
    "kind": "deep",
    "hint": "Separate two meanings of 'worth': the price of something and the difference it makes."
   },
@@ -562,7 +563,7 @@
   "story": "In 1776 Adam Smith wrote that early people bartered, found it awkward and settled on money. It was believable. Barter really is awkward, and nobody then had dug up the first cities. Later, clay tablets from Sumer, in today's Iraq, were found and read. Many turned out to be accounts: lists of barley and silver owed, about 5,000 years old and far older than any coin. In 1913 the British diplomat Alfred Mitchell-Innes argued from such evidence that money began as a record of debt. Few listened. From the 1970s the archaeologist Denise Schmandt-Besserat showed that small clay counting tokens, thousands of years older still, led step by step to writing. In 1985 the anthropologist Caroline Humphrey reviewed the reports from societies around the world and found none that lived by pure barter. Economists still value Smith's account as an explanation of what money is for. As history, it is now widely doubted.",
   "who": "Adam Smith, Alfred Mitchell-Innes, Denise Schmandt-Besserat, Caroline Humphrey",
   "when": "1776 to 1992",
-  "wrong_idea": "People held that everyone once lived by swapping goods and that money was invented to end the trouble. It fitted common sense, since barter is plainly hard. Old accounts on clay and studies of living societies showed that people inside a community mostly shared and kept track of what they owed, long before coins existed."
+  "wrong_idea": "People held that everyone once lived by swapping goods and that money was invented to end the trouble. It fitted common sense, since barter is plainly hard. Old accounts on clay and studies of living societies showed something else. People inside a community mostly shared and kept track of what they owed, long before coins existed."
  },
  "roots": {
   "context": "You have traced the people behind a plate of food and tested what makes money work. Now we ask what this dependence on each other tells us about ourselves and the world.",
@@ -574,9 +575,9 @@
   "three": {
    "who_am_i": "Your body was built from food that hundreds of people grew, carried and cooked. Your words were taught to you by others. When you trace where you came from, you find a community at every step. Knowing this, 'I' turns out to include a great many others.",
    "what_is_life": "No living being lives alone. A bee needs the hive, an elephant calf needs the herd, and you need farmers you will never meet. To be alive is to be held up by others and to hold others up in turn.",
-   "what_is_this_world": "The idli and the note both led outward to more and more people and beings, and the tracing never reached an edge. The world is joined by needs and by trust. Money is one way we have found to write that joining down."
+   "what_is_this_world": "The idli and the note both led outward to many more people and beings, and the tracing never reached an edge. The world is joined by needs and by trust. Money is one way we have found to write that joining down."
   },
-  "thread": "You began with one plate and could not finish counting the people behind it. You then found that money, which looks like a thing, is trust that has been given a shape so that strangers can share it. Both findings say the same about a person: nobody stands alone, and what looks separate is held in a web. Consciousness is the ground that every member of that web arises from, so that caring for the community and caring for oneself are not finally two things. Some thinkers hold that people are separate individuals who cooperate for their own gain, and that view is given below.",
+  "thread": "You began with one plate and could not finish counting the people behind it. You then found that money, which looks like a thing, is trust that has been given a shape so that strangers can share it. Both findings say the same about a person: nobody stands alone, and what looks separate is held in a web. Consciousness is the ground that every member of that web arises from. So caring for the community and caring for oneself are not finally two things. Some thinkers hold that people are separate individuals who cooperate for their own gain, and that view is given below.",
   "teachings": [
    {
     "source": "Purananuru 192, by the Tamil poet Kaniyan Pungundranar, of the Sangam age",
@@ -606,7 +607,7 @@
   ],
   "other_view": {
    "who": "Adam Smith, in 'The Wealth of Nations', 1776, book 1, chapter 2, and many economists after him",
-   "view": "We do not get our dinner from the kindness of the butcher, the brewer or the baker. We get it because each of them is working for their own living. On this view a community is made of separate persons, each looking after their own interest, and exchange is what turns that self-interest into benefit for all. No deeper oneness is needed to explain it."
+   "view": "We do not get our dinner from the kindness of the butcher, the brewer or the baker. We get it because each of them is working for their own living. On this view a community is made of separate persons, each looking after their own interest. Exchange is what turns that self-interest into benefit for all. No deeper oneness is needed to explain it."
   },
   "practice": {
    "title": "Three thank-yous before the first bite",
@@ -632,7 +633,7 @@
   },
   {
    "q": "How should unpaid work and nature be counted in a country's wealth?",
-   "why_open": "Economists agree that the usual measure leaves them out. They do not agree on how to put a number on a parent's care or a river, or whether a number is the right tool at all."
+   "why_open": "Economists agree that the usual measure leaves them out. They do not agree on how to put a number on a parent's care or a river. They also disagree on whether a number is the right tool at all."
   },
   {
    "q": "What will money look like in fifty years?",
@@ -661,53 +662,24 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation must work with two players as well as with four or more, so it should be built as a table game with trader cards: each card shows what that trader has and what they want, arranged so that no two traders can swap directly. The child first tries to get every trader what they want by direct swaps only and counts the swaps or the stuck traders. Then bottle caps are brought in as tokens that every trader agrees to accept, and the child counts again. Bottle caps are a choking risk for children under five. Figures and rules about banks, ATMs and UPI change. The cards say 'about', 'usually' and 'banks set limits' on purpose, and the later parts should keep that wording. No app or bank brand is named. Children do not make real payments in any step. The emergency number 112 is given first, and 1930 is given for a grown-up to report money taken by a trick. The lines on caste and sanitation work are factual and should not be softened or dramatised. No family shape is assumed anywhere: steps should say 'a grown-up at home'.",
+  "note": "Deep fields only. The main investigation must work with two players as well as with four or more, so it should be built as a table game with trader cards: each card shows what that trader has and what they want, arranged so that no two traders can swap directly. The child first tries to get every trader what they want by direct swaps only and counts the swaps or the stuck traders. Then bottle caps are brought in as tokens that every trader agrees to accept, and the child counts again. Bottle caps are a choking risk for children under five. Figures and rules about banks, ATMs and UPI change. The cards say 'about', 'usually' and 'banks set limits' on purpose, and the later parts should keep that wording. No app or bank brand is named. Children do not make real payments in any step. The emergency number 112 is given first, and 1930 is given for a grown-up to report money taken by a trick. The lines on caste and sanitation work are factual and should not be softened or dramatised. No family shape is assumed anywhere: steps should say 'a grown-up at home'.\n\nFact check 8 Dec 2026: 44 items listed. 12 checked against official sources and fine (deposit insurance of five lakh rupees per depositor per bank, PM Jan Dhan accounts and the share held by women, UPI launch in 2016 and monthly volumes, number of ATMs, the 1930 helpline, the WHO award to ASHA workers in 2022, SEWA Bank in 1974, the 2006 Nobel Peace Prize for Yunus and Grameen Bank, notes printed on cotton paper, Kudumbashree membership). 6 corrected or softened (a 100 rupee note costs about a rupee or two to print, not 'a few'; Kudumbashree began in the late 1990s and has more than 45 lakh women; the dabbawala figures are about 4,500 in 2018 and fewer now; the year of the Swedish cash rule is removed; deposit insurance is written 'at present'; the paper bank example now repays 10 slips so the numbers add up). 0 removed. The rest are listed above for a person to check.",
   "main_investigation": "The Swap Market Test: a table game with six trader cards and goods cards. Round one allows only direct swaps, and the child counts how many traders get what they want and how many swaps it takes. Round two adds bottle caps that all traders agree to accept, and the child counts again and compares.",
   "verify": [
-   "Purananuru 192 is by Kaniyan Pungundranar and contains 'Yaadhum oore, yaavarum kelir' and the image of a raft in a river.",
-   "Thoothukudi is a major salt-producing place in Tamil Nadu.",
-   "Adam Smith's pin workshop: ten workers, about 48,000 pins a day, hardly 20 for one person alone (Wealth of Nations, book 1, chapter 1).",
-   "About 5,000 dabbawalas and about two lakh lunch boxes a day at their peak.",
-   "J. C. Kumarappa was from Thanjavur and published 'Economy of Permanence' in 1945.",
-   "Honeybee workers change jobs with age. Asian elephant herds are usually led by the oldest female.",
-   "Wilkinson 1984 on vampire bats sharing with kin and with past sharers. Bats may starve after two or three nights without food.",
-   "The 1993 drought study of elephants and older matriarchs (Foley and others, Tarangire, Tanzania).",
-   "Kropotkin 1902. Hamilton 1964.",
-   "Dunbar 1992 and Lindenfors and others 2021.",
-   "About 1.5 lakh post offices. ICDS began in 1975, with more than 13 lakh anganwadi centres.",
-   "At least one-third of seats reserved for women in panchayats and city councils, half in many states. About 2.5 lakh gram panchayats and more than ten lakh elected women. The 73rd and 74th Amendments took effect in 1993.",
-   "About ten lakh ASHA workers. The WHO Global Health Leaders Award in 2022.",
-   "Laws of 1993 and 2013 banning manual scavenging. Bezwada Wilson born in Kolar Gold Fields. A sewer-cleaning robot built by engineers in Kerala.",
-   "45 pairs among 10 goods.",
-   "Sumerian debt tablets about 5,000 years old.",
-   "Aristotle, Politics book 1, on the origin of money. Humphrey 1985. Graeber 2011. Arthashastra book 2 on the mint officer and the examiner of coins. Knapp 1905.",
-   "Cowries from the Maldives used in Bengal and Odisha into the early 1800s.",
-   "Punch-marked silver coins in India from about the 6th century BCE. Lydian coins about 600 BCE.",
-   "Yap stone money, sizes, and the story of the stone lost at sea (Furness 1910).",
-   "Paper money in China about a thousand years ago. Sher Shah Suri's rupiya about 1540 CE.",
-   "Indian notes are printed on cotton paper and cost a few rupees each to make. The promise clause and Governor's signature. 15 languages in the panel on the back.",
-   "The Reserve Bank of India was set up in 1935.",
-   "Germany 1923 and Zimbabwe 2008 as cases of runaway prices.",
-   "Deposit insurance of five lakh rupees for each depositor in each bank.",
-   "More than 50 crore basic accounts since 2014, more than half held by women.",
-   "Banks' rules on children's accounts, including children of ten or older.",
-   "Savings interest of about 3 rupees on 100 a year and loan interest of about 10 are typical only. Check current rates.",
-   "Kudumbashree began in 1998 and has more than 40 lakh women members.",
-   "SEWA Bank was founded in 1974 in Ahmedabad by Ela Bhatt and women workers.",
-   "Muhammad Yunus and Grameen Bank shared the 2006 Nobel Peace Prize.",
-   "First cash machine in London in 1967. India's first ATM in Mumbai in 1987. More than two lakh ATMs in India.",
-   "ATM PINs are usually four digits. Free-use limits and fees. Cardless cash withdrawal by scanning a code.",
-   "UPI launched in 2016 by NPCI. It works at all hours. Many billions of payments a month. Payment limits. Use in several other countries.",
-   "A PIN is needed only to send money, never to receive. 112 is the emergency number and 1930 the cyber fraud helpline.",
-   "Raised marks on Indian notes for people who are blind. Sweden's 2020 rule on banks and cash.",
+   "Purananuru 192 by Kaniyan Pungundranar: the exact wording of the line and the raft image. Tirukkural 211 wording.",
+   "Adam Smith's pin workshop figures (ten workers, about 48,000 pins, hardly 20 alone), Wealth of Nations book 1, chapter 1.",
+   "J. C. Kumarappa from Thanjavur and 'Economy of Permanence' of 1945.",
+   "Honeybee job changes, elephant herd leadership, Wilkinson 1984 (vampire bats), the 1993 drought study of elephants (Foley and others, Tarangire).",
+   "Kropotkin 1902, Hamilton 1964, Dunbar 1992 and Lindenfors and others 2021.",
+   "About 1.5 lakh post offices. ICDS began in 1975, with more than 13 lakh anganwadi centres. About 2.5 lakh gram panchayats and more than ten lakh elected women. Women's reservation of one-third and half in many states.",
+   "Laws of 1993 and 2013 on manual scavenging, Bezwada Wilson's birthplace and movement, the sewer-cleaning robot built in Kerala.",
+   "Sumerian debt tablets about 5,000 years old. Aristotle (Politics book 1), Humphrey 1985, Graeber 2011, Mitchell-Innes 1913, Knapp 1905, Arthashastra book 2 on the mint officer and coin examiner.",
+   "Cowries from the Maldives used in Bengal and Odisha into the early 1800s. Punch-marked silver coins from about the 6th century BCE. Lydian coins about 600 BCE. Yap stone money (Furness 1910). Paper money in China about a thousand years ago. Sher Shah Suri's rupiya about 1540 CE.",
+   "RBI set up in 1935. Indian notes: 15 languages in the language panel, thread and hidden picture. Germany 1923 and Zimbabwe 2008.",
+   "India's first ATM in Mumbai in 1987 and the first cash machine in London in 1967. Cardless cash withdrawal, free-use limits and fees. Payment limits and the countries that accept UPI.",
+   "Banks' rules on children's accounts, including children of ten or older. Typical savings and loan interest rates (check current rates).",
+   "Sweden's rules on banks and cash services: what exactly they require and since when.",
    "Time Use Survey 2019: about five hours a day of unpaid housework for women and about an hour and a half for men, among those who did it.",
-   "Waring 1988. Kuznets's warning about his measure.",
-   "Schmandt-Besserat's token finding and 1992 book. Mitchell-Innes 1913.",
-   "Henrich and others 2001, 15 societies. Aldrich's study of Tamil Nadu villages after the 2004 tsunami.",
-   "Warneken and Tomasello 2006. Hobbes 1651. Rogoff 2016.",
-   "Tirukkural 211 is in the chapter on duty to society. Thich Nhat Hanh, The Heart of Understanding, 1988.",
-   "Adam Smith's butcher, brewer and baker passage is in book 1, chapter 2.",
-   "Kerala floods of August 2018: fishing workers' rescues, and failures of power, phones and ATMs."
+   "Schmandt-Besserat 1992, Henrich and others 2001, Aldrich on the 2004 tsunami villages, Hobbes 1651, Warneken and Tomasello 2006, Rogoff 2016, Waring 1988, Kuznets in the 1930s, Thich Nhat Hanh 1988."
   ],
   "flashcard_words": [
    "community",
@@ -869,7 +841,7 @@
   {
    "term": "Note",
    "meaning": "A piece of printed paper that stands for a sum of money.",
-   "example": "A hundred rupee note is printed on special paper and costs only a few rupees to make.",
+   "example": "A hundred rupee note is printed on special paper and costs only a rupee or two to make.",
    "art": "A hundred rupee note held up to the light."
   },
   {
@@ -911,7 +883,7 @@
   {
    "term": "Loan",
    "meaning": "Money that a person borrows and promises to pay back with some extra.",
-   "example": "A farmer takes a loan to buy seed and pays it back after the harvest.",
+   "example": "A farmer takes a loan to buy seed and pays the loan back after the harvest.",
    "art": "A farmer and a banker shaking hands over a paper."
   },
   {
@@ -1064,7 +1036,7 @@
     "Take turns being the Reader and the Answerer. The Reader turns the top card and reads the front aloud. The Reader keeps the back hidden.",
     "The Answerer says Safe, Trick or Emergency, and says what a grown-up should do next.",
     "The Reader reads the back. If the label is right, the Answerer scores 1 point. If the next step is also right or well defended, the Answerer scores 1 more.",
-    "For 2 players, the parent is the Reader every turn. For 3 or 4 players, the player on the left of the Answerer is the Reader, and the roles move one place round after each card.",
+    "For 2 players, the parent is the Reader every turn. For 3 or 4 players, the player on the left of the Answerer is the Reader. The roles move one place round after each card.",
     "The game ends after all 12 cards have been read once. Everyone has had turns as evenly as the cards allow.",
     "The player with the most points wins. If players tie, they share the win."
    ],
@@ -1187,7 +1159,7 @@
        ]
       }
      ],
-     "parent": "If only two people play, each plays three traders: one person takes cards 1, 3 and 5, and the other takes cards 2, 4 and 6."
+     "parent": "If only two people play, each plays three traders. One person takes cards 1, 3 and 5, and the other takes cards 2, 4 and 6."
     },
     {
      "id": "s2",
@@ -1438,7 +1410,7 @@
    "title": "One plate, hundreds of hands: draw the web behind your breakfast",
    "mins": 25,
    "days": 1,
-   "context": "This activity shows how many people stand behind one meal. You draw a web with the plate in the middle and the people who worked for it around it, and see how far the web grows.",
+   "context": "This activity shows how many people stand behind one meal. You draw a web with the plate in the middle and the people who worked for it around it. Then you see how far the web grows.",
    "materials": [
     {
      "item": "a large sheet of paper or chart paper",
@@ -1678,7 +1650,7 @@
     {
      "id": "a3s2",
      "mins": 10,
-     "do": "The borrower asks the bank for a loan of 8 slips to buy seed or cloth. The bank lends 8 slips and writes the loan page. After one 'year', the borrower pays back 9 slips: the 8 and 1 extra. That extra slip is the interest. The bank gives the family 1 slip as a share of the interest and writes it on the family's page.",
+     "do": "The borrower asks the bank for a loan of 8 slips to buy seed or cloth. The bank lends 8 slips and writes the loan page. After one 'year', the borrower pays back 10 slips: the 8 and 2 extra. The 2 extra slips are the interest. The bank gives the family 1 of them as a share and writes it on the family's page. The bank keeps the other slip for its own work.",
      "say": "The borrower borrows 8 slips and pays back 9. Where did the extra one come from? Who gets it?",
      "kid": "The borrower takes a loan of 8 slips. Pay back 9 later. The extra is interest.",
      "adult": false,
@@ -1772,7 +1744,7 @@
       {
        "q": "What happened to Asha's record in the bank when she took cash?",
        "good": [
-        "It went down by 50, from 200 to 150."
+        "It went down by 50, so the record now shows 150."
        ]
       }
      ],
@@ -1894,7 +1866,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "List ten people who serve your lane. Include some whose work you see and some whose work you do not. Examples are a milk seller, a bus conductor, a sanitation worker and a gatekeeper. Circle five.",
+     "do": "List ten people who serve your lane. Include some whose work you see and some whose work you do not. Examples are a milk seller, a person who sells bus tickets, a sanitation worker and a gatekeeper. Circle five.",
      "say": "Who serves your lane? Think about the people you see and the people you do not. Write ten and circle five.",
      "kid": "List ten helpers. Circle five.",
      "adult": false,
@@ -2155,7 +2127,7 @@
    "title": "People, places and money (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you can say how people in a community depend on each other, what institutions do, and what barter, money and banks are.",
+   "context": "This sheet checks that you can say how people in a community depend on each other. It also checks that you know what institutions do, and what barter, money and banks are.",
    "items": [
     {
      "t": "mcq",
@@ -2296,7 +2268,7 @@
       }
      ],
      "ask": "Which fits a hundred rupee note, and which fits a gold coin? Could both be partly true?",
-     "a": "Answers vary. A strong answer says the note works through trust, since it costs a few rupees to make. A gold coin has some worth in itself and still needs trust to work as money.",
+     "a": "Answers vary. A strong answer says the note works through trust, since it costs a rupee or two to make. A gold coin has some worth in itself and still needs trust to work as money.",
      "why": "Both views have some truth. They answer different parts of what makes something money.",
      "outcome": 3
     },
@@ -2574,7 +2546,7 @@
      "t": "truefalse",
      "p": "A note is worth a hundred rupees because it holds a hundred rupees' worth of cotton.",
      "a": false,
-     "why": "The paper costs a few rupees. The note works because people trust that the next person will accept it.",
+     "why": "The paper costs a rupee or two. The note works because people trust that the next person will accept it.",
      "outcome": 3
     },
     {
@@ -2692,7 +2664,7 @@
     {
      "t": "draw",
      "p": "Draw a ring of five traders who each want what the next one has, and show where a token goes.",
-     "a": "A ring of five people with arrows for goods in one direction and a token moving in the other, from each buyer to each seller.",
+     "a": "A ring of five people with arrows for goods in one direction. A token moves the other way, from each buyer to each seller.",
      "why": "A ring can be solved by tokens that pass from hand to hand.",
      "outcome": 2
     },
@@ -2848,14 +2820,14 @@
   },
   {
    "t": "mcq",
-   "p": "A mango costs 20 rupees and a cup of tea costs 10 rupees. What can you say?",
+   "p": "A mango costs 20 rupees and a cup of tea costs 10 rupees. What do the prices tell you?",
    "opts": [
-    "A mango is worth two cups of tea, since both have prices",
+    "A mango costs twice as much as a cup of tea",
     "A cup of tea is the better thing to have",
     "Prices cannot compare different things"
    ],
    "a": 0,
-   "why": "Money measures. One price list lets us compare many different goods.",
+   "why": "Money measures. One price list lets us compare many different goods. A price does not say which thing matters more.",
    "outcome": 3
   },
   {

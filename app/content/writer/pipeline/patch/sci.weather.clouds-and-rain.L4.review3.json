@@ -1,0 +1,25 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "Wegener worked out that ice and supercooled water cannot rest together. Bergeron, a Swedish meteorologist working in Norway, noticed that fog among trees thinned when the trees were frosted. He proposed that all real rain begins as ice. Findeisen then worked out the sums for it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "Much of the rain from low clouds over the seas around India is thought to start this way. Those clouds have no ice at all."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "Damp air rises over a dusty hill town and over the clean sea. Where are there more cloud drops, each one smaller?"
+  },
+  {
+   "op": "set",
+   "path": "spotted.5.text",
+   "value": "When a grown-up has a cup of hot tea or milk, look at the steam. Notice the clear gap just above the cup, where the water is still a gas. Then look higher, where the steam has turned white."
+  }
+ ]
+}

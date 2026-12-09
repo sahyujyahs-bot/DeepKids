@@ -1,0 +1,34 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.opts",
+   "value": [
+    "The fog came back each time it was wiped",
+    "The fog looked white and grey",
+    "The fog showed on the outside"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Rest the sheet on a tray. Dip the cotton bud in water and touch it to the sheet. Make about 10 small drops in a column down the middle, each about 2 centimetres apart. Dip the end of the teaspoon handle in the water. Touch it to the top of the column to leave one bigger drop, about the size of a lentil. Dry any spills."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Satellites photograph the whole Earth every day. They have done so for decades. On average, cloud covers about two-thirds of the surface, with more over the oceans than over land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Everything so far was about water. But the recipe of a cloud is wider than water. It needs a gas in the air, cooling, and specks to form on. Venus is wrapped in clouds of sulphuric acid drops. Mars has thin clouds of water ice, and others of frozen carbon dioxide. Titan, the largest moon of Saturn, has clouds and rain of methane, which is a gas on Earth. People burn it for cooking in homes with piped gas or biogas. Jupiter's bands are clouds of frozen ammonia. So what you worked out in your room, with a tumbler of cold water, also describes the skies of other worlds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "Simpson was the first woman in the United States to earn a doctorate in weather science. She (then named Joanne Malkus) and Riehl looked at the tropics. They proposed that a few thousand very tall cumulonimbus clouds near the Equator carry most of the heat. This is the heat that moves from the warm sea to the high air. They called them hot towers. So these clouds help to drive the great circling winds of the tropics."
+  }
+ ]
+}

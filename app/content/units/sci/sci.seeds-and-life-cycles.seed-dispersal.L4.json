@@ -3,12 +3,12 @@
  "title": "How seeds travel, and why a plant's young do better far from the parent",
  "level": 4,
  "summary": {
-  "text": "A neem tree drops thousands of fruits straight down, and almost no young neem trees grow in that shade. So where do new neem trees come from? In this lesson you drop thirty seeds from a pretend tree, map where they land and find out which ones are still there after a seed-eater's visit. You learn three reasons why a seed does better away from the parent, and why far is not always best. Then you meet the carriers, which are wind, water, animals, bursting pods and people, and you ask what happens to a forest when the carriers are gone.",
+  "text": "A neem tree drops thousands of fruits straight down, but almost no young neem trees grow in that shade. So where do new neem trees come from? In this lesson you drop thirty seeds from a pretend tree, map where they land and find which are left after a seed-eater's visit. You learn three reasons why a seed does better away from the parent, and why far is not always best. Then you meet the carriers (wind, water, animals, bursting pods and people) and ask what happens to a forest when they are gone.",
   "art": "A child standing over a chalk cross on the floor, dropping a rajma seed from shoulder height, with other seeds scattered around and two chalk rings drawn on the floor."
  },
  "intro": {
   "hook": "Look at a wall, a roof edge or the fork of an old tree near your home. Is a small peepal or banyan plant growing there, where nobody could have planted one? How did a seed get up there?",
-  "text": "A plant cannot walk. Yet young plants appear on walls, on islands in rivers, and on hills far from any parent. Each one began as a seed who made a journey. The journey of a seed away from the parent plant is called seed dispersal. Today you will find out where seeds land when nothing carries them, and why that is a poor place to be. Then you will look closely at how plants and their carriers move seeds across a compound, a forest and an ocean.",
+  "text": "A plant cannot walk. Yet young plants appear on walls, on islands in rivers, and on hills far from any parent. Each one began as a seed who made a journey. That journey away from the parent is called seed dispersal. Today you will find out where seeds land when nothing carries them, and why that is a poor place to be. Then you will look closely at how plants and their carriers move seeds across a compound, a forest and an ocean.",
   "art": "A small peepal seedling growing from a crack high on a brick wall, with a myna perched on the wall above."
  },
  "outcomes": [
@@ -55,7 +55,7 @@
    "concept": "First reason to leave: under the parent, a seedling must compete for light and water",
    "status": "defined",
    "definition": "Competition is what happens when several living beings need the same thing and there is not enough for all of them.",
-   "description": "Why is the crowd under the parent a poor place? The first reason is plain. A seedling needs light to make food. Under a large tree, most of the light has already been caught by the parent's leaves. A seedling needs water. The parent's roots fill that soil and drink first. And the seedling is surrounded by hundreds of brothers and sisters who need the same light and water. This is called competition. A seed who lands in an open spot, even a few metres away, may get more light in a day than the crowded one gets in a week.",
+   "description": "Why is the crowd under the parent a poor place? The first reason is plain. A seedling needs light to make food. Under a large tree, most of the light has already been caught by the parent's leaves. A seedling needs water. The parent's roots fill that soil and drink first. And the seedling is surrounded by hundreds of brothers and sisters who need the same light and water. This is called competition. A seed who lands in an open spot, even a few metres away, may get far more light than a crowded one.",
    "examples": [
     "Sow thirty moong seeds in one small cup and thirty across a wide tray. The crowded seedlings grow thin and pale and lean over.",
     "Farmers thin out young plants in a nursery bed for this reason.",
@@ -69,7 +69,7 @@
   {
    "concept": "Second reason to leave: seed-eaters and diseases gather where seeds are thickest",
    "status": "debated",
-   "definition": "The Janzen-Connell idea says that the enemies of a tree's seeds and seedlings gather near the parent, so that young of the same kind survive better farther away.",
+   "definition": "The Janzen-Connell idea says that the enemies of a tree's seeds and seedlings gather near the parent. So young of the same kind survive better farther away.",
    "description": "The second reason is harder to see. In the test, the seed-eater's rule removed every seed who lay close to another seed. Seeds lying alone were missed. Real enemies work in a similar way. Beetles, moths and rodents who eat a tree's seeds find them easily where they are heaped. Moulds that kill seedlings spread from one to the next when they stand close. The parent tree also carries enemies of that kind of tree. In 1970 Daniel Janzen, and in 1971 Joseph Connell, proposed that this explains a puzzle of rainforests. Trees of one kind there are often widely scattered, with many other kinds growing in between.",
    "examples": [
     "Under a fruiting tree, many fallen seeds have a small round hole where a beetle grub ate the inside.",
@@ -106,7 +106,7 @@
    "concept": "Far is not always better: some plants keep their seeds close",
    "status": "defined",
    "definition": "Each kind of plant disperses seeds over distances that suit the places where that kind grows well.",
-   "description": "Three reasons favour leaving. That does not make the longest journey the best one. A seed who flies a kilometre may land on a road, in a lake or on bare rock. The parent's spot has one sure advantage: a plant of this kind has already grown there. So some plants keep their seeds near. After a groundnut flower is pollinated, the stalk bends down and pushes the young fruit into the soil. The seeds ripen underground beside the parent. In the French city of Montpellier, a small wild plant grows in the patches of soil around street trees. In 2008 Pierre-Olivier Cheptou's team reported a change in these plants. In a few generations, the city plants had come to make more heavy seeds, who drop on the patch, and fewer light ones, who fly on to the pavement.",
+   "description": "Three reasons favour leaving. That does not make the longest journey the best one. A seed who flies a kilometre may land on a road, in a lake or on bare rock. The parent's spot has one sure advantage: a plant of this kind has already grown there. So some plants keep their seeds near. After a groundnut flower is pollinated, the stalk bends down and pushes the young fruit into the soil. The seeds ripen underground beside the parent. In the French city of Montpellier, a small wild plant grows in the patches of soil around street trees. In 2008 Pierre-Olivier Cheptou's team reported a change in these plants. In a few generations, the city plants made more heavy seeds, who drop on the patch. They made fewer light ones, who fly on to the pavement.",
    "examples": [
     "Many desert plants drop seeds close by, in the small patch where water has collected before.",
     "Most plants send most seeds a short way and a few a long way, which covers both chances."
@@ -148,8 +148,8 @@
   {
    "concept": "Water carries seeds and fruits that float and keep water out",
    "status": "defined",
-   "definition": "A seed or fruit dispersed by water has trapped air or light tissue that keeps them afloat, and a coat that keeps water out for a long time.",
-   "description": "Wind suits the light. Water can carry the heavy, if the load floats. A coconut is a large seed inside a hard shell, wrapped in a thick husk of fibres with air between them. The husk makes the whole fruit float, and the shell keeps the sea out. A coconut can drift for about three months and still sprout on a beach. Mangrove trees go one step further. In the mangroves called Rhizophora, the seed sprouts while still hanging on the parent. The seedling grows into a green rod as long as a pencil or longer. Then the seedling drops, floats away upright or flat, and roots when the tip touches mud.",
+   "definition": "A seed or fruit dispersed by water has trapped air or light tissue that keeps them afloat. It also has a coat that keeps water out for a long time.",
+   "description": "Wind suits the light. Water can carry the heavy, if the load floats. A coconut is a large seed inside a hard shell, wrapped in a thick husk of fibres with air between them. The husk makes the whole fruit float, and the shell keeps the sea out. A coconut can drift for months and still sprout on a beach. In one test from 1941, most coconuts that floated for up to 110 days could still grow. Mangrove trees go one step further. In the mangroves called Rhizophora, the seed sprouts while still hanging on the parent. The seedling grows into a green rod as long as a pencil or longer. Then the seedling drops, floats away upright or flat, and roots when the tip touches mud.",
    "examples": [
     "Lotus and water lily seeds float for a time on a tank before sinking to the mud.",
     "Along rivers, the seeds of bankside trees are carried downstream in the monsoon flood and left on the banks as the water falls.",
@@ -159,6 +159,10 @@
     {
      "who": "Botanists who study coconut DNA, such as Bee Gunn and Kenneth Olsen in 2011",
      "explanation": "They found two separate groups of coconuts, one from the Pacific side and one from the Indian Ocean side. They conclude that coconuts drifted by sea, and that people in boats also carried them across oceans. How much of the spread was the sea's doing and how much was people's is still argued."
+    },
+    {
+     "who": "Austronesian voyagers of the Pacific and Indian Oceans",
+     "explanation": "Their boats carried coconut plants as food and drink on long voyages. So some coconut groves began where a canoe landed, and not where the sea washed a nut ashore."
     }
    ],
    "art": "A coconut cut in half to show husk, shell and seed, floating on waves, and beside it a mangrove branch with long green seedlings hanging down.",
@@ -177,7 +181,7 @@
    "perspectives": [
     {
      "who": "Nyishi families living beside Pakke Tiger Reserve in Arunachal Pradesh",
-     "explanation": "Hornbill beaks and feathers have long had a place in Nyishi dress and custom. Since about 2011, a number of Nyishi villagers, some of them former hunters, have worked as paid protectors of hornbill nests in a programme begun with Aparajita Datta's team. Many of them speak of the birds as planters of the forest."
+     "explanation": "Hornbill beaks and feathers have long had a place in Nyishi dress and custom. Since the early 2010s, a number of Nyishi villagers, some of them former hunters, have worked as paid protectors of hornbill nests. The programme began with Aparajita Datta's team. Many of them speak of the birds as planters of the forest."
     },
     {
      "who": "Evolutionary biologists",
@@ -203,7 +207,7 @@
     },
     {
      "who": "Critics such as the ecologist Henry Howe",
-     "explanation": "These trees have survived ten thousand years without the giants, so something else must move or plant their seeds, such as rodents, floods or gravity on slopes. The idea is attractive, and the evidence for each tree needs checking."
+     "explanation": "These trees have survived ten thousand years without the giants. So something else must move or plant their seeds, such as rodents, floods or gravity on slopes. The idea is attractive, and the evidence for each tree needs checking."
     }
    ],
    "art": "An elephant walking away from a heap of dung with small seedlings sprouting from an older heap, and a faded outline of a giant ground sloth reaching for an avocado.",
@@ -263,10 +267,10 @@
    "concept": "Some pods store tension as they dry, and then burst and throw the seeds",
    "status": "defined",
    "definition": "Explosive dispersal is the sudden splitting of a fruit that throws the seeds away from the plant.",
-   "description": "Some plants use no carrier at all. They throw. A pod wall is made of layers. As the pod dries, one layer shrinks more than the other. The wall is pulled like a bent ruler held down at both ends. The seams hold, and the pull builds up. Then a seam gives way. The two halves snap into a curl or a twist in a fraction of a second, and the seeds are flung out. Balsam pods do this at a touch. Castor and rubber pods crack loudly on hot afternoons. The pods of the sandbox tree of tropical America can throw seeds tens of metres. A metre or two is more common. Even that clears the parent's deepest shade.",
+   "description": "Some plants use no carrier at all. They throw. A pod wall is made of layers. As the pod dries, one layer shrinks more than the other. The wall is pulled like a bent ruler held down at both ends. The seams hold, and the pull builds up. Then a seam gives way. The two halves snap into a curl or a twist in a fraction of a second, and the seeds are flung out. Balsam pods do this at a touch. Castor and rubber pods crack loudly on hot afternoons. The pods of the sandbox tree of tropical America can throw seeds more than ten metres. A metre or two is more common. Even that clears the parent's deepest shade.",
    "examples": [
     "Ripe green gram and black gram pods twist open in the field, which is why farmers harvest them before they are fully dry.",
-    "Children in Tamil Nadu wet the dry brown pods of a small roadside plant called pattas kai, the cracker pod. A moment later the pod pops and scatters the seeds.",
+    "The dry brown pods of a small roadside plant, Ruellia, pop when they are wetted and scatter the seeds. Its Tamil name, pattasu kai, means cracker pod.",
     "Sesame pods split open from the tip when dry and spill the seeds."
    ],
    "perspectives": [],
@@ -314,7 +318,7 @@
    "concept": "When the carriers disappear, trees may stop spreading",
    "status": "debated",
    "definition": "Defaunation is the loss of animals from a habitat, usually through hunting or loss of the places they need.",
-   "description": "A plant who depends on a carrier is at risk if the carrier goes. In forests where hornbills, large monkeys and elephants have been hunted out, fruits pile up and rot under the parent trees. Surveys in north-east India and elsewhere find fewer seedlings of large-seeded trees in heavily hunted forests. How bad the long-term effect is remains uncertain, because trees live for centuries. One famous story shows the need for care. In 1977 Stanley Temple claimed that a tree of Mauritius was dying out because its seeds needed to pass through the gut of the dodo, a bird extinct since the 1600s. The story spread to textbooks. Later researchers found younger trees, and showed that the seeds can sprout without any such treatment.",
+   "description": "A plant who depends on a carrier is at risk if the carrier goes. In forests where hornbills, large monkeys and elephants have been hunted out, fruits pile up and rot under the parent trees. Surveys in north-east India and elsewhere find fewer seedlings of large-seeded trees in heavily hunted forests. How bad the long-term effect is remains uncertain, because trees live for centuries. One famous story shows the need for care. In 1977 Stanley Temple claimed that a tree of Mauritius was dying out. He said its seeds needed to pass through the gut of the dodo, a bird extinct since the 1600s. The story spread to textbooks. Later researchers found younger trees, and showed that the seeds can sprout without any such treatment.",
    "examples": [
     "A forest can look healthy and green for decades while holding only old trees of some kinds and no young ones.",
     "Smaller birds can replace a lost hornbill for small fruits but cannot swallow the largest ones."
@@ -322,7 +326,7 @@
    "perspectives": [
     {
      "who": "Field ecologists such as Rohit Naniwadekar and Aparajita Datta",
-     "explanation": "Their counts in hunted and protected forests of Arunachal Pradesh found fewer hornbills and fewer young of hornbill-dispersed trees where hunting was heavy. They conclude that losing large fruit-eaters is already changing which trees will make up the future forest."
+     "explanation": "Their counts in hunted and protected forests of Arunachal Pradesh found fewer hornbills where hunting was heavy. They also found fewer young trees of hornbill-dispersed kinds. They conclude that losing large fruit-eaters is already changing which trees will make up the future forest."
     },
     {
      "who": "Researchers who examined the dodo tree claim, such as Mark Witmer and Anthony Cheke in 1991",
@@ -336,7 +340,7 @@
    "concept": "The few seeds who travel very far decide how fast a kind of plant can spread",
    "status": "defined",
    "definition": "Long-distance dispersal is the rare event in which a seed travels many times farther than most seeds of that plant.",
-   "description": "The far seeds in your test were few. Here is why they count for so much. About ten thousand years ago the last ice age ended, and trees spread north across Europe as the land thawed. In 1899 the British botanist Clement Reid did a sum. An oak drops acorns a few metres. At that rate, oaks would have needed about a million years to reach northern Britain. They had done it in less than ten thousand. Something was carrying a few acorns very much farther than the rest. In 1998 James Clark and colleagues showed with calculations that such rare long journeys set the speed of spread. Birds who bury acorns are the likely carriers. Today the question is urgent again. As the climate heats, each kind of plant must move to stay within conditions that suit them.",
+   "description": "The far seeds in your test were few. Here is why they count for so much. About ten thousand years ago the last ice age ended, and trees spread north across Europe as the land thawed. In 1899 the British botanist Clement Reid did a sum. An oak drops acorns a few metres. At that rate, oaks would have needed many times longer than they had to reach northern Britain. They had done it in less than ten thousand years. Something was carrying a few acorns very much farther than the rest. In 1998 James Clark and colleagues showed with calculations that such rare long journeys set the speed of spread. Birds who bury acorns are the likely carriers. Today the question is urgent again, as the climate heats.",
    "examples": [
     "One storm, one flood or one bird flying to a new valley can start a population far beyond the edge of the old one.",
     "Scientists find rare long journeys very hard to measure, because seed traps catch only the seeds that land nearby."
@@ -366,7 +370,7 @@
     },
     {
      "who": "Jagadish Chandra Bose of Kolkata, in the early 1900s",
-     "explanation": "With instruments he built himself, he recorded electrical signals in plants after touch and injury, and argued that plants respond in ways like those of animals. Many scientists of his day rejected this. Electrical signalling in plants is now accepted and widely studied."
+     "explanation": "With instruments he built himself, he recorded electrical signals in plants after touch and injury. He argued that plants respond in ways like those of animals. Many scientists of his day rejected this. Electrical signalling in plants is now accepted and widely studied."
     }
    ],
    "art": "A dandelion head with some tufts open and some closed, a small sun on one side and a raincloud on the other, and a question mark above.",
@@ -383,7 +387,7 @@
    "evidence": "In the 1850s Darwin soaked the seeds of 87 kinds of plants in salt water. Seeds of 64 kinds still sprouted after 28 days, and a few after 137 days. He worked out that ocean currents could carry such seeds hundreds of kilometres in that time."
   },
   {
-   "text": "Fruits dispersed by birds are often red or black, and fruits dispersed by mammals who are active at night are often dull in colour and strong in smell.",
+   "text": "Fruits dispersed by birds are often red or black, while fruits dispersed by night-active mammals are often dull and strong-smelling.",
    "evidence": "Surveys of fruit colours in forests across several continents show this pattern. Birds find food mainly by sight in daylight. Bats and many other mammals rely more on smell."
   }
  ],
@@ -500,7 +504,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In the early 1800s, naturalists were puzzled by islands. The same kinds of plants grew on islands separated by hundreds of kilometres of sea. Many held that seeds could not cross salt water alive. Some, such as Edward Forbes, proposed that land bridges had once joined the islands and later sunk. This was believable, since nobody had seen a seed cross an ocean. In the 1850s Charles Darwin tested the matter at home. He soaked seeds of 87 kinds in jars of salt water. Most still sprouted after a month. He also raised 82 plants from one ball of mud on a bird's leg. In 1930 Henry Ridley gathered thousands of records in his book The Dispersal of Plants Throughout the World. In 1970 and 1971, Daniel Janzen and Joseph Connell asked a new question: what dispersal does for the seed, by taking the seed away from enemies near the parent. From the 1990s, Aparajita Datta's long study of hornbills in Arunachal Pradesh showed how much an Indian forest depends on a few large birds.",
+  "story": "In the early 1800s, naturalists were puzzled by islands. The same kinds of plants grew on islands separated by hundreds of kilometres of sea. Many held that seeds could not cross salt water alive. Some, such as Edward Forbes, proposed that land bridges had once joined the islands and later sunk. This was believable, since nobody had seen a seed cross an ocean. In the 1850s Charles Darwin tested the matter at home. He soaked seeds of 87 kinds in jars of salt water. Most still sprouted after a month. He also raised 82 plants from one ball of mud on a bird's leg. In 1930 Henry Ridley gathered thousands of records in his book The Dispersal of Plants Throughout the World. In 1970 and 1971, Daniel Janzen and Joseph Connell asked a new question. What does dispersal do for the seed, by taking her away from enemies near the parent? From the 1990s, Aparajita Datta's long study of hornbills in Arunachal Pradesh showed how much an Indian forest depends on a few large birds.",
   "who": "Edward Forbes, Charles Darwin, Henry Ridley, Daniel Janzen, Joseph Connell, Aparajita Datta",
   "when": "About 1846 to the present",
   "wrong_idea": "People held that seeds could not survive a sea crossing, so plants shared between distant islands must have walked over vanished land bridges. It was believable because no one had watched a seed cross an ocean. Darwin's soaking tests, and seeds found in mud on birds, showed that seeds can and do cross seas."
@@ -508,9 +512,9 @@
  "roots": {
   "context": "You have mapped where seeds fall and learned how they travel. Now we ask what a seed's journey tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Seed Shadow Test, most of the thirty seeds came to rest near the tree mark. After the seed-eater's turn, most of the seeds still on the floor had landed far out, alone. So the next trees come mostly from the few seeds who did the unusual thing. Counting where most seeds fall tells you little about where the next forest will stand.",
+   "truth": "In the Seed Shadow Test, most of the thirty seeds usually come to rest near the tree mark. After the seed-eater's turn, the seeds left on the floor usually lie farther out, alone. So the next trees come mostly from the few seeds who did the unusual thing. Counting where most seeds fall tells you little about where the next forest will stand.",
    "habit": "We describe a group by what most of its members do, and call that 'the typical seed' or 'the average'. We then treat the rare ones as exceptions that do not matter. The test shows that the future of the group can rest on its rare members.",
-   "evidence": "Your tally of landing places was heaviest in the inner ring. Your tally of survivors after the crowding rule was heaviest in the outer ring. Clement Reid's sum about oaks shows the same thing over a whole country."
+   "evidence": "Your tally of landing places was usually heaviest in the inner ring. Your tally of survivors after the crowding rule was usually heaviest in the outer rings. Clement Reid's sum about oaks shows the same thing over a whole country."
   },
   "three": {
    "who_am_i": "Every one of your ancestors, human and earlier, was a survivor among many who did not survive. Somewhere in that line were individuals who went where few went. You are also a carrier. Seeds have passed through you and ridden on your clothes. So you stand at the end of old journeys, and you are part of journeys now under way.",
@@ -586,7 +590,7 @@
  ],
  "sources": {
   "founder": [
-   "DeepKids principles: living beings are never 'it', no mind denied, many views, India first, credit to women and underdogs."
+   "DeepKids principles: living beings are never 'it', every being may have a mind, many views, India first, credit to women and underdogs."
   ],
   "science": [
    "Darwin, C. (1859). On the Origin of Species, chapters 11 and 12. Darwin, C. (1857). On the action of sea-water on the germination of seeds. Journal of the Linnean Society.",
@@ -605,8 +609,8 @@
   ]
  },
  "playtest": {
-  "note": "Deep part only. The main investigation needs thirty dry rajma or chana seeds, chalk or thread, and a clear patch of hard floor about two metres across. It works in any season. Seeds dropped one at a time from shoulder height on to a hard floor bounce and roll, so most stop near the mark and a few go far. On a bedsheet they hardly move, which makes a useful second round: a fruit that drops with no bounce and no carrier. The crowding rule (remove every seed that has another seed within one hand-width) is applied after all thirty have landed. Results vary from home to home, so the lesson's claims say 'most'. If a run gives a flat pattern, repeat it and add the tallies together. Seeds on a floor are a slipping risk, and small parts are unsafe for children under five: pick up every seed afterwards and count to thirty.",
-  "main_investigation": "The Seed Shadow Test. The child marks a 'tree' with a chalk cross on a hard floor and draws two rings round it, at two and at five hand-spans. The child predicts where seeds will land, then drops thirty seeds one at a time from shoulder height over the cross and tallies how many rest in the inner ring, the middle ring and beyond. Then comes the seed-eater's turn: every seed with another seed within one hand-width is removed, and the survivors are tallied by ring. The child compares the two tallies, then repeats the drop on to a folded bedsheet. About 35 minutes.",
+  "note": "Deep part only. The main investigation needs thirty dry rajma or chana seeds, chalk or thread, and a clear patch of hard floor about two metres across. It works in any season. Seeds dropped one at a time from shoulder height on to a hard floor bounce and roll, so most stop near the mark and a few go far. On a bedsheet they hardly move, which makes a useful second round: a fruit that drops with no bounce and no carrier. The crowding rule (remove every seed that has another seed within one hand-width) is applied after all thirty have landed. Results vary from home to home, so the lesson's claims say 'most'. If a run gives a flat pattern, repeat it and add the tallies together. Seeds on a floor are a slipping risk, and small parts are unsafe for children under five: pick up every seed afterwards and count to thirty. The crowding rule uses one hand-span because a closer rule may take away too few seeds. Fact check 8 Dec 2026: 25 items listed, 5 checked this pass. 2 corrected (the coconut drift test is 110 days from one 1941 test, and the Tamil name of the cracker pod is pattasu kai), 3 softened (the Nyishi nest programme date, Reid's oak figure removed, sandbox tree throw distance), 0 removed. The rest were not re-checked and stay in the verify list.",
+  "main_investigation": "The Seed Shadow Test. The child marks a 'tree' with a chalk cross on a hard floor and draws two rings round it, at two and at five hand-spans. The child predicts where seeds will land, then drops thirty seeds one at a time from shoulder height over the cross and tallies how many rest in the inner ring, the middle ring and beyond. Then comes the seed-eater's turn: every seed with another seed within one hand-span is removed, and the survivors are tallied by ring. The child compares the two tallies, then repeats the drop on to a folded bedsheet. About 35 minutes.",
   "verify": [
    "Janzen 1970 and Connell 1971, and Stephen Hubbell's position on how much the effect explains.",
    "Surtsey: formed 1963, first flowering plant found in 1965, seeds arriving by sea and later by seabirds, dozens of kinds since.",
@@ -614,17 +618,17 @@
    "Cheptou 2008 on the Montpellier plant: more heavy non-flying seeds in city patches within a few generations.",
    "Orchid seed numbers per pod, and the need for a fungus partner. Vanilla as an orchid.",
    "Tridax, erukku and silk cotton seeds carried on hairs. Nakayama and Viola's 2018 dandelion study and the ring of swirling air. Dandelion tufts closing in damp air.",
-   "Coconut drifting about three months and still sprouting. Rhizophora seedlings sprouting on the parent. Gunn and Olsen 2011 on two coconut groups. Splash-cup plants.",
-   "Seeds passing through birds in about an hour. Hornbills flying kilometres between feeding trees. Aparajita Datta's work since the 1990s, the Nyishi nest protection programme and its starting year, and the place of hornbill beaks and feathers in Nyishi custom.",
+   "Rhizophora seedlings sprouting on the parent. Gunn and Olsen 2011 on two coconut groups. Splash-cup plants. The 1941 coconut test: 10 of 15 nuts, up to 110 days.",
+   "Seeds passing through birds in about an hour. Hornbills flying kilometres between feeding trees. Aparajita Datta's work since the 1990s, the Nyishi nest protection programme, and the place of hornbill beaks and feathers in Nyishi custom.",
    "Elephants and chalta fruit in Bengal and Assam. Janzen and Martin 1982, the extinction date of about ten thousand years ago, and Henry Howe as a critic.",
    "George de Mestral: 1941 and the 1955 patent. Nayuruvi and cocklebur burs.",
    "Elaiosomes on thousands of plant kinds, and on castor seeds. Ants discarding seeds on waste heaps.",
    "A Eurasian jay hiding several thousand acorns. Rats and squirrels burying seeds in Indian forests. Stephen Vander Wall's work.",
-   "Balsam, castor and rubber pods bursting. Sandbox tree throwing seeds tens of metres. Green gram and black gram pods twisting open. The Tamil name pattas kai for the Ruellia pod that pops when wetted. Sesame pods splitting.",
+   "Balsam, castor and rubber pods bursting. Green gram and black gram pods twisting open. Sesame pods splitting. Ruellia pods popping when wetted.",
    "Pine cone scales and wild oat bristles moving with dampness, and building vents that copy them.",
    "Crops from the Americas reaching India after 1498 CE. Parthenium arriving in the 1950s with wheat. Dorian Fuller's estimate of one to two thousand years for the loss of bursting. Michael Pollan's book and year.",
    "Naniwadekar and Datta's findings in hunted forests. Temple 1977, and Witmer and Cheke 1991. The dodo's extinction in the 1600s.",
-   "Clement Reid 1899 and his figure of about a million years. Clark and colleagues 1998.",
+   "Clement Reid 1899. Clark and colleagues 1998.",
    "Trewavas 2014, Taiz and colleagues 2019, and J. C. Bose's recordings. Touch-me-not plants folding less after repeated harmless touches.",
    "Darwin: 87 kinds, 64 sprouting after 28 days, a few after 137 days, and 82 plants from mud on a partridge's leg. Edward Forbes and land bridges. Ridley 1930.",
    "Fruit colour patterns for bird and mammal dispersal. Assisted migration debate since about 2007.",
@@ -1016,8 +1020,8 @@
      "caption": "2. Drop thirty seeds, one at a time, from shoulder height over the cross."
     },
     {
-     "art": "A hand holding a thread of the length of one hand-width beside two seeds, and a few seeds picked off the floor.",
-     "caption": "3. The seed-eater's turn: remove every seed that has another within one hand-width."
+     "art": "A hand holding a thread of the length of one hand-span beside two seeds, and a few seeds picked off the floor.",
+     "caption": "3. The seed-eater's turn: remove every seed that has another within one hand-span."
     },
     {
      "art": "A folded bedsheet on the floor with all the seeds in a small heap near the cross.",
@@ -1046,9 +1050,9 @@
     {
      "id": "s3",
      "mins": 7,
-     "do": "Now play the seed-eater. Look at each seed on the floor. Take away every seed that has another seed within one hand-width. Seeds that lie alone are missed. Keep the seeds that you take out in a pile. Count the seeds that are left in each ring, and write the second tally.",
+     "do": "Now play the seed-eater. Look at each seed on the floor. Take away every seed that has another seed within one hand-span. Seeds that lie alone are missed. Keep the seeds that you take out in a pile. Count the seeds that are left in each ring, and write the second tally.",
      "say": "A beetle finds seeds more easily where they are heaped. Which seeds will she miss? Where do you think the seeds that are left will be?",
-     "kid": "Take away every seed that has another within one hand-width. Count the seeds that are left in each ring.",
+     "kid": "Take away every seed that has another within one hand-span. Count the seeds that are left in each ring.",
      "adult": false,
      "ask": [
       {
@@ -1059,7 +1063,7 @@
        ]
       }
      ],
-     "parent": "A hand-width is the width of your four fingers. The seed-eater rule is the same for every seed, so apply it fairly to every seed. Real enemies work like this because they find seeds in heaps. The survivors are mostly in the middle and outer rings."
+     "parent": "A hand-span is the same length as the one you measured to mark the rings. The seed-eater rule is the same for every seed, so apply it fairly to every seed. Real enemies work like this because they find seeds in heaps. The survivors are usually in the middle and outer rings. If the rule takes away hardly any seeds, use two hand-spans for every seed and count again."
     },
     {
      "id": "s4",
@@ -1163,7 +1167,7 @@
      "adult": false,
      "ask": [
       {
-       "q": "Which seed drifted sideways as it fell?",
+       "q": "Which paper seed drifted sideways while falling?",
        "good": [
         "The winged one, because it fell slowly.",
         "The one with wings, which spun and floated."
@@ -1387,7 +1391,15 @@
      "qty": 1
     },
     {
-     "item": "a piece of coconut husk or a coir scrubber, a dry rajma, a dry chana, a pinch of sesame and a pinch of mustard, and dry coconut shell if you have it",
+     "item": "a piece of coconut husk or a coir scrubber",
+     "qty": 1
+    },
+    {
+     "item": "a dry rajma, a dry chana, a pinch of sesame and a pinch of mustard",
+     "qty": 1
+    },
+    {
+     "item": "dry coconut shell, if you have it",
      "qty": 1
     },
     {
@@ -1584,7 +1596,7 @@
      "say": "What has changed since yesterday? Do the two look the same?",
      "kid": "Water lightly. Look for shoots and mould.",
      "adult": false,
-     "parent": "Mould thrives where seeds touch and the air is damp. If mould appears on the crowded cup, write that down. It is a result about disease spreading between close seedlings.",
+     "parent": "Mould thrives where seeds touch and the air is damp. If mould appears on the crowded cup, write that down. It is a result about disease spreading between close seedlings. If you miss a day, measure on the next day and write the day number. The seedlings keep growing, so the graph just has a gap.",
      "wait": "Leave the seeds for one day"
     },
     {
@@ -1693,7 +1705,7 @@
     {
      "id": "ch1s2",
      "mins": 22,
-     "do": "Build a model seed with a paperclip inside it. Test it three times in the same way as the baseline. Change one thing and test again. For wind, add wings, a tuft of cotton or a paper parachute. For water, wrap the clip in plastic wrap with air trapped inside. For fur, add small hooks of bent wire or a bit of hook-and-loop tape.",
+     "do": "Build a model seed around a paperclip. Test it three times in the same way as the baseline. Change one thing and test again. For wind, add wings, a tuft of cotton or a paper parachute. For water, wrap the clip in plastic wrap with air trapped inside. For fur, add small hooks made from folded tape, or a bit of hook-and-loop tape.",
      "say": "What will make this carrier move your seed better? Test one idea at a time.",
      "kid": "Build a model seed. Test it three times. Change one thing and test again.",
      "adult": false,
@@ -1725,7 +1737,7 @@
    ],
    "creative": [
     "A parachute of tissue paper on four threads, so that the clip floats down like a jellyfish.",
-    "A seed with both a float and a hook, so that it can ride on water and then catch on fur on the shore.",
+    "A seed with both a float and a hook, so that the clip can ride on water and then catch on fur on the shore.",
     "A seed that pops up from a folded paper pod when it is wet, to copy a bursting pod."
    ],
    "your_turn": "Design a model seed of your own. Which carrier did you choose, and what real seed does your design copy?"
@@ -1737,7 +1749,7 @@
    "title": "Seed Travellers: a card game of 20 seeds and 8 carriers",
    "mins": 25,
    "players": "2 to 4 players. A parent and a child are enough, and friends can join.",
-   "context": "This is a matching game. You send each seed with the carrier that suits her features. A far journey scores more steps, but only a true match counts. It teaches how a seed's shape fits its carrier.",
+   "context": "This is a matching game. You send each seed with the carrier that suits her features. A far journey scores more steps, but only a true match counts. It teaches how a seed's shape suits her carrier.",
    "setup": [
     {
      "art": "Eight carrier cards laid face up in two rows, each showing the carrier and the steps it scores.",
@@ -1844,7 +1856,7 @@
        "b": "A bursting pod. The pod opens and spills the seeds close by, as with sesame."
       },
       {
-       "f": "A grain on a plant that does not drop it when ripe",
+       "f": "A ripe grain that stays on the stalk instead of falling",
        "b": "People. Farmers harvest and sow the grains, as with wheat and rice."
       },
       {
@@ -1858,7 +1870,7 @@
     "Lay the 8 carrier cards face up. Shuffle the 20 seed cards. Deal 3 to each player and put the rest face down as the draw pile. Keep your seed cards where others can read the front only.",
     "On your turn, put one seed card from your hand beside the carrier that suits her, and say aloud why the seed and the carrier fit.",
     "Another player reads the back of the seed card. If the carrier is the one named on the back, the seed has a true match. You keep the card and score the steps shown on the carrier card.",
-    "If the card fits a second carrier too, as the castor seed does, and you name it, you score 1 extra step.",
+    "If the card fits a second carrier too, as the castor seed does, and you name the second carrier, you score 1 extra step.",
     "If the carrier is not the one named, you score 0, and the seed goes to the eaten pile. Nothing is returned from the eaten pile.",
     "After your turn, draw one card if the draw pile has any. You can always play a card, even a wrong one, so nobody is stuck.",
     "When the draw pile is empty, play on until every hand is empty. With 2 players that is 10 turns each. With 3 players, 7, 7 and 6 turns. With 4 players, 5 turns each.",
@@ -1980,7 +1992,7 @@
     },
     {
      "t": "match",
-     "p": "Match each seed feature to its job.",
+     "p": "Match each seed feature to what the feature does.",
      "pairs": [
       [
        "Fine hairs",
@@ -2377,7 +2389,7 @@
     },
     {
      "t": "match",
-     "p": "Match each carrier to what the seed offers it.",
+     "p": "Match each carrier to what the seed gives the carrier.",
      "pairs": [
       [
        "Ant",
@@ -2439,10 +2451,10 @@
     },
     {
      "t": "count",
-     "p": "Acorns land up to 20 metres away and an oak bears acorns at 40 years. How far could oaks spread in 400 years?",
-     "a": "200",
-     "why": "400 ÷ 40 = 10 generations. 10 × 20 metres = 200 metres. This is far slower than real forests spread, so rare long journeys must matter.",
-     "outcome": 7
+     "p": "A seed falls 1.5 metres in 3 seconds. Wind blows 2 metres each second. How far sideways is the seed carried?",
+     "a": "6",
+     "why": "3 seconds × 2 metres each second = 6 metres. A seed that fell in 1 second would be carried only 2 metres. A slow fall gives the wind more time.",
+     "outcome": 3
     },
     {
      "t": "truefalse",
@@ -2667,7 +2679,7 @@
    "explain": "1,000 kilometres is 1,000,000 metres. 1,000,000 ÷ 20 = 50,000 steps. 50,000 × 40 years = 2,000,000 years. In 10,000 years, 1,000,000 ÷ 10,000 = 100 metres a year. 20 metres in 40 years is 0.5 metres a year, and 100 ÷ 0.5 = 200.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
    "context": "This problem repeats the sum that showed that rare long journeys must carry acorns.",
-   "why_maths": "Dividing the distance by the step gives how many generations are needed, and comparing it with the real time shows that ordinary acorn fall cannot explain the spread."
+   "why_maths": "Dividing the distance by the step gives how many generations are needed. Comparing that with the real time shows that ordinary acorn fall cannot explain the spread."
   },
   {
    "problem": "A plant makes 2,000 seeds in her life. To replace herself, only one of those seeds must grow into an adult plant. What share of the seeds must survive? What does this say about how many seeds are lost?",
@@ -2714,7 +2726,7 @@
   "Gardeners and farmers sow seeds with room between them and thin out crowded seedlings. They do this for the same reason that a plant sends her seeds away. Look at a nursery bed or a pot with crowded seedlings.",
   "Groups who bring back a forest often plant fruit trees first, so that birds and bats come and drop more seeds. Ask a forest department or a nature group near you how they bring a forest back.",
   "Some engineers are copying pine cones to make building vents and shades that open and close with the dampness of the air, without motors or electricity.",
-  "Farmers harvest green gram and similar pulses a little before the pods are fully dry, because dry pods twist open and throw the seeds on the ground. Ask a farmer or look at pods in a market."
+  "Farmers harvest green gram and similar pulses a little before the pods are fully dry. Dry pods twist open and throw the seeds on the ground. Ask a farmer or look at pods in a market."
  ],
  "ask_kids": [
   "If a seed cannot walk, how can a plant on a wall have got there?",
@@ -2789,8 +2801,8 @@
    "SEEDS",
    "WINDY",
    "HOOKS",
-   "FIGSS",
-   "PODSY"
+   "SPORE",
+   "GRAIN"
   ],
   "quiz": [
    [
@@ -2847,23 +2859,23 @@
   "odd": [
    [
     [
-     "Wind",
-     "Water",
-     "Ants",
-     "Moonlight"
+     "Squirrel",
+     "Jay",
+     "Rat",
+     "Bee"
     ],
-    "Moonlight",
-    "The first three carry seeds. Moonlight does not."
+    "Bee",
+    "The first three hide seeds to eat later. A bee does not."
    ],
    [
     [
-     "Pappus",
-     "Bur",
-     "Elaiosome",
-     "Thermometer"
+     "Drumstick",
+     "Dandelion",
+     "Erukku",
+     "Coconut"
     ],
-    "Thermometer",
-    "The first three are seed features. A thermometer is a tool."
+    "Coconut",
+    "The first three ride the wind. A coconut rides the sea."
    ],
    [
     [

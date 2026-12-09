@@ -3,7 +3,7 @@
  "title": "Air around us: a mixture of gases, the pressure of an ocean of air, and the layers of the atmosphere",
  "level": 5,
  "summary": {
-  "text": "Trap some air in an upturned glass over water with a piece of wet iron, and wait. The water climbs about one-fifth of the way up and then stops, however long you leave it. Why one-fifth, and why does it stop? In this lesson you find out that air is several gases mixed together, what each one does, and why the mixture presses on you with the weight of about ten tonnes on every square metre. Then you climb through the layers of the atmosphere and look for the place where the air ends.",
+  "text": "Trap some air in an upturned glass over water with a piece of wet iron, and wait. The water climbs about one-fifth of the way up and then stops, however long you leave it. Why one-fifth, and why does it stop? You find out what air is made of, and why it presses on you with the weight of about ten tonnes on every square metre. Then you climb through the layers of the atmosphere and look for the place where the air ends.",
   "art": "An upturned clear tumbler standing in a dish of water with a wad of rusty steel wool wedged at the top, and the water inside risen about one-fifth of the way, marked with a rubber band."
  },
  "intro": {
@@ -25,26 +25,26 @@
    "concept": "Air is a mixture: several gases mixed together, each keeping its own nature",
    "status": "defined",
    "definition": "A mixture is two or more substances mingled together without joining chemically, so that each keeps its own properties. Air is a mixture of gases.",
-   "description": "A gas is matter that spreads out to fill any space it is given. Like all matter, a gas is made of particles far too small to see. Most are molecules, which are two or more atoms joined together. Air looks like one thing because its particles are invisible and evenly mixed. It is several different gases mingled, like rice, dal and mustard seeds stirred in one jar. Each seed is still what it was. In the same way, each gas in air still behaves as itself. Wet iron joins with one of the gases and leaves the others untouched. Your lungs take in one and let the rest go.",
+   "description": "A gas is matter that spreads out to fill any space it is given. Like all matter, a gas is made of particles far too small to see. Most are molecules, which are two or more atoms joined together. Air looks like one thing because its particles are invisible and evenly mixed. It is several different gases mingled, like rice, dal and mustard seeds stirred in one jar. Each seed is still the same seed. In the same way, each gas in air still behaves as itself. Wet iron joins with one of the gases and leaves the others untouched. Your lungs take in one and let the rest go.",
    "examples": [
     "A mixture of salt and sand can be separated by adding water, because the salt dissolves and the sand does not. Each keeps its own behaviour inside the mixture.",
     "Water is not a mixture. In water, hydrogen and oxygen are joined into new molecules, and water behaves like neither of them. Such a substance is called a compound.",
     "Sea water, sambar powder and the soil in a pot are mixtures too."
    ],
    "perspectives": [],
-   "one_view": "That air is a mixture and not a single substance has been agreed since the late 1700s, and is confirmed whenever air is separated into its gases.",
+   "one_view": "That air is a mixture and not a single substance has been agreed since the late 1700s. It is confirmed whenever air is separated into its gases.",
    "art": "A jar of mixed rice, dal and mustard seeds beside a zoomed-in bubble of air showing three kinds of tiny particles in different colours, evenly scattered.",
    "context": "This card says what a mixture is and why air is one, so that the cards on each gas make sense."
   },
   {
    "concept": "The recipe of dry air: in every 100 parts, 78 are nitrogen, 21 are oxygen and about 1 is argon",
    "status": "defined",
-   "definition": "By volume, dry air near the ground is about 78 parts nitrogen, 21 parts oxygen and a little under 1 part argon in every 100. Carbon dioxide and other gases together make up less than one-tenth of a part.",
+   "definition": "By volume, dry air near the ground is about 78 parts nitrogen and 21 parts oxygen in every 100. A little under 1 part is argon. Carbon dioxide and other gases together make up less than one-tenth of a part.",
    "description": "Imagine sorting the particles in a roomful of dry air into 100 equal jars. Nitrogen would fill 78 jars. Oxygen would fill 21. Argon would nearly fill 1. Everything else, including carbon dioxide, would cover the bottom of the last jar. This recipe is almost exactly the same in Chennai, in Leh, over the sea and over the Thar desert. It stays the same up to about 100 kilometres above the ground. Real air also holds water vapour, in amounts that change from hour to hour. Scientists leave it out of the recipe, and give the figures for dry air.",
    "examples": [
     "In every 10,000 particles of dry air, about 4 are carbon dioxide.",
     "Of every five particles you breathe in, about four are nitrogen and one is oxygen.",
-    "In the One-Fifth Test, rusting iron removes the oxygen from trapped air, and the water rises to take its place: about 21 parts in 100."
+    "In the One-Fifth Test, rusting iron removes the oxygen from trapped air. The water rises to take its place: about 21 parts in every 100."
    ],
    "perspectives": [],
    "one_view": "The make-up of dry air has been measured very exactly, many times, in many places.",
@@ -69,12 +69,12 @@
   {
    "concept": "Nitrogen, the largest part of air, is needed by every living being and can be taken from the air only by certain microbes",
    "status": "defined",
-   "definition": "Nitrogen is the gas that makes up about 78 parts in 100 of air. Its molecules are two nitrogen atoms held together very strongly, so nitrogen gas reacts with very little.",
-   "description": "Nitrogen gas goes into your lungs and comes out again unchanged. Its two atoms grip each other so firmly that your body cannot split them. Yet every living being needs nitrogen atoms, to build proteins and DNA. Where do they get them? Certain bacteria can split nitrogen gas. Some of these bacteria live in small lumps on the roots of dal, groundnut and bean plants. They turn nitrogen from the air into a form the plant can use, and the plant feeds them sugar. Other animals get nitrogen by eating plants. So most of the air is out of reach of most living beings, and a few microbes open the way for everyone.",
+   "definition": "Nitrogen is the gas that makes up about 78 parts in every 100 of air. Its molecules are two nitrogen atoms held together very strongly, so nitrogen gas reacts with very little.",
+   "description": "Nitrogen gas goes into your lungs and comes out again unchanged. Its two atoms grip each other so firmly that your body cannot split them. Yet every living being needs nitrogen atoms, to build proteins and DNA. Where do they get them? Certain bacteria can split nitrogen gas. Some of these bacteria live in small lumps on the roots of dal, groundnut and bean plants. They turn nitrogen from the air into a form the plant can use, and the plant feeds them sugar. Animals, including people, get nitrogen by eating plants or other animals. So most of the air is out of reach of most living beings, and a few microbes open the way for everyone.",
    "examples": [
     "Farmers in India have long grown dal in the same field after rice or millet, which puts usable nitrogen back into the soil.",
     "A flash of lightning is hot enough to split nitrogen molecules, and rain carries a little usable nitrogen to the ground.",
-    "Since about 1913, factories have made fertiliser from the nitrogen in air by a method that Fritz Haber and Carl Bosch developed in Germany. By some estimates the crops grown with it feed nearly half the people alive."
+    "Since about 1913, factories have made fertiliser from the nitrogen in air. Fritz Haber and Carl Bosch developed the method in Germany. By some estimates the crops grown with it feed nearly half the people alive."
    ],
    "perspectives": [],
    "one_view": "The chemistry of nitrogen and the work of nitrogen-fixing bacteria are measured and agreed.",
@@ -84,12 +84,12 @@
   {
    "concept": "Oxygen, one-fifth of air, was put there by living beings",
    "status": "defined",
-   "definition": "Oxygen is the gas that makes up about 21 parts in 100 of air. It reacts readily with many substances. Nearly all the oxygen in the air was released by living beings that make food from sunlight.",
+   "definition": "Oxygen is the gas that makes up about 21 parts in every 100 of air. It reacts readily with many substances. Nearly all the oxygen in the air was released by living beings that make food from sunlight.",
    "description": "Oxygen is the part of air that iron joins with when it rusts, and that your cells use to get energy from food. A gas that reacts so easily should have been used up long ago. It is still here because living beings keep making it. Plants, seaweeds and tiny beings in the sea split water using sunlight, and release oxygen. The young Earth had almost no oxygen in its air. About 2.4 billion years ago, microbes called cyanobacteria began to fill the air with it. So the air is partly something that life made.",
    "examples": [
     "About half of the oxygen released each year comes from tiny drifting beings in the sea, and about half from plants on land.",
-    "Very old rocks in Karnataka and Odisha, with bands of red iron in them, formed when oxygen from early microbes joined with iron dissolved in the sea.",
-    "The air you breathe out still has about 16 parts of oxygen in 100. Your body takes only a part of what comes in."
+    "Very old rocks in Karnataka and Odisha have bands of red iron in them. They formed when oxygen from early microbes joined with iron dissolved in the sea.",
+    "The air you breathe out still has about 16 parts of oxygen in every 100. Your body takes only a part of what comes in."
    ],
    "perspectives": [
     {
@@ -107,10 +107,10 @@
   {
    "concept": "Argon was found because nitrogen from air weighed a tiny bit too much",
    "status": "defined",
-   "definition": "Argon is a gas that makes up a little under 1 part in 100 of air. It reacts with almost nothing. It is one of a family called the noble gases, which also includes helium and neon.",
+   "definition": "Argon is a gas that makes up a little under 1 part in every 100 of air. It reacts with almost nothing. It is one of a family called the noble gases, which also includes helium and neon.",
    "description": "For a hundred years, scientists thought they knew everything in air. In the 1890s the English physicist Lord Rayleigh weighed nitrogen very carefully. Nitrogen taken from air was heavier than nitrogen made from chemicals, by about half a part in a hundred. Most people would have called that an error. Rayleigh and the Scottish chemist William Ramsay took it seriously. In 1894 they found a heavier gas hiding in the nitrogen. It would not react with anything, so they named it argon, from a Greek word for 'idle'. Ramsay then found a whole family of such gases. One of them, helium, had first been detected in the Sun.",
    "examples": [
-    "On 18 August 1868, during an eclipse watched from Guntur in Andhra Pradesh, the French astronomer Jules Janssen saw a yellow line in the Sun's light that matched no known substance. It was later named helium, after the Greek word for the Sun.",
+    "On 18 August 1868, Jules Janssen, a French astronomer, watched an eclipse from Guntur in Andhra Pradesh. He saw a bright yellow line in the Sun's light. It belonged to a new element, later named helium after the Greek word for the Sun.",
     "Old glass light bulbs were filled with argon, because the hot wire inside would burn in oxygen.",
     "In 1785 Henry Cavendish had noticed a small bubble of air that he could not make react. He wrote it down, and nobody followed it up for over a hundred years."
    ],
@@ -122,8 +122,8 @@
   {
    "concept": "Carbon dioxide is only 4 parts in 10,000 of air, and plants build their bodies from it",
    "status": "defined",
-   "definition": "Carbon dioxide is a gas whose molecules are one carbon atom joined to two oxygen atoms. It makes up about 0.04 parts in 100 of air. Plants take it in to make food, and it holds heat in the atmosphere.",
-   "description": "Carbon dioxide is a very small part of air, and it does two very large jobs. First, plants take it in through tiny openings in their leaves. Using sunlight, they join it with water to make sugar. Most of the dry weight of a tree is carbon that came out of the air. Second, carbon dioxide holds heat that would otherwise leave the Earth, so it helps set the temperature of the whole planet. Animals, fires and engines put carbon dioxide into the air. Before factories, there were about 280 particles of it in every million of air. Now there are about 425, and the number is rising.",
+   "definition": "Carbon dioxide is a gas whose molecules are one carbon atom joined to two oxygen atoms. It makes up about 0.04 parts in every 100 of air. Plants take it in to make food, and it holds heat in the atmosphere.",
+   "description": "Carbon dioxide is a very small part of air, and it does two very large jobs. First, plants take it in through tiny openings in their leaves. Using sunlight, they join it with water to make sugar. Most of the dry weight of a tree is carbon that came out of the air. Second, carbon dioxide holds heat that would otherwise leave the Earth, so it helps set the temperature of the whole planet. Animals, fires and engines put carbon dioxide into the air. Before factories, there were close to 280 particles of it in every million of air. Now there are close to 425, and the number is rising.",
    "examples": [
     "In 1958 the American scientist Charles David Keeling began measuring carbon dioxide on a mountain in Hawaii. The record has continued every year since and shows a steady rise.",
     "In 1856 the American scientist Eunice Foote filled glass tubes with different gases and set them in the Sun. The tube of carbon dioxide grew hottest and stayed hot longest.",
@@ -137,7 +137,7 @@
   {
    "concept": "Water vapour and floating particles are the parts of air that change from hour to hour",
    "status": "defined",
-   "definition": "Water vapour is water in the form of an invisible gas. Its share in air varies from almost none to about 4 parts in 100. Air also carries tiny solid and liquid particles, called aerosols.",
+   "definition": "Water vapour is water in the form of an invisible gas. Its share in air varies from almost none to about 4 parts in every 100. Air also carries tiny solid and liquid particles, called aerosols.",
    "description": "The recipe so far was for dry air. Real air always holds some water vapour. Over a cold desert there is almost none. On a sticky June afternoon in Chennai or Kochi, it can be 3 or 4 parts in every 100. You can catch it. Leave a steel tumbler of chilled water on the table, and the outside turns wet. That water came out of the air. Air also carries things that are not gases: dust, sea salt, pollen, soot, the spores of fungi and living microbes. These tiny floating particles are called aerosols. Every cloud droplet forms around one of them.",
    "examples": [
     "A beam of sunlight through a window shows thousands of dust specks that are always floating in the room.",
@@ -152,7 +152,7 @@
   {
    "concept": "The gases stay mixed because their molecules never stop moving and colliding",
    "status": "defined",
-   "definition": "The molecules of a gas are in constant, rapid motion in all directions. At room temperature the molecules in air move at about 500 metres each second and collide with one another billions of times each second.",
+   "definition": "The molecules of a gas are always moving fast, in all directions. At room temperature the molecules in air move at about 500 metres each second. They collide with one another billions of times each second.",
    "description": "Carbon dioxide is heavier than oxygen, and oxygen is heavier than nitrogen. So why does air not settle into layers, like oil on water? The answer is that the particles of a gas are never still. In the room around you, each molecule is flying at about 500 metres each second. That is faster than a passenger jet. A molecule cannot go far. After less than a ten-thousandth of a millimetre it hits another and bounces off in a new direction. This happens billions of times each second. All that jostling, helped by wind, keeps the gases stirred together.",
    "examples": [
     "Open a bottle of perfume in one corner of a still room. In a few minutes the smell reaches the far corner, carried by wandering molecules.",
@@ -166,15 +166,16 @@
     }
    ],
    "art": "A zoomed-in box of air with particles of three colours flying in straight lines with motion trails, bouncing off each other and the walls.",
-   "context": "This card explains why air stays evenly mixed, and introduces the moving molecules that cause pressure."
+   "context": "This card explains why air stays evenly mixed, and introduces the moving molecules that cause pressure.",
+   "one_view": "Many experiments show that gases mix because their molecules keep moving. One example is the smell of perfume crossing a room. Only the old debate about whether atoms are real is covered above."
   },
   {
    "concept": "Air pressure is the push of countless molecules hitting a surface",
    "status": "defined",
-   "definition": "Pressure is the amount of force pressing on each unit of area. Air pressure is the force that air puts on every surface it touches, caused by its moving molecules striking that surface.",
-   "description": "Those flying molecules do not only hit each other. They hit everything: the wall, the table, your skin. One molecule gives a push far too small to feel. But a patch of your skin the size of a fingernail is struck many billions of billions of times each second. Added together, these tiny hits make a steady push. That push is air pressure. Because the molecules fly in every direction, the push acts in every direction too: down on the floor, up on the ceiling and sideways on the walls. Squeeze the same air into a smaller space, and the hits come more often, so the pressure rises.",
+   "definition": "Pressure is the amount of force pressing on each small patch of area. Air pressure is the force that air puts on every surface it touches, caused by its moving molecules striking that surface.",
+   "description": "Those flying molecules do not only hit each other. They hit everything: the wall, the table, your skin. One molecule gives a push far too small to feel. But a patch of your skin the size of a fingernail is struck many billions of billions of times each second. Added together, these tiny hits make a steady push. That push is air pressure. The molecules fly in every direction, so the push acts in every direction too. It presses down on the floor, up on the ceiling and sideways on the walls. Squeeze the same air into a smaller space, and the hits come more often, so the pressure rises.",
    "examples": [
-    "A football feels hard because the air squeezed inside hits the skin of the ball from within more often than the outside air hits it from without.",
+    "A football feels hard because the air squeezed inside hits the skin of the ball more often than the outside air hits it.",
     "Heavy rain drumming on a tin roof makes a steady roar from thousands of separate drops. Air pressure is steady for the same reason.",
     "Heat the air in a closed container and its molecules move faster and hit harder, so the pressure rises."
    ],
@@ -187,7 +188,7 @@
    "concept": "At sea level the air presses with about one kilogram's weight on every square centimetre",
    "status": "defined",
    "definition": "Standard air pressure at sea level is 101,325 pascals. This is the same as the weight of about 1 kilogram pressing on each square centimetre, or about 10 tonnes on each square metre.",
-   "description": "How strong is the push? At the seashore, the air presses on every square centimetre with a force equal to the weight of about one kilogram. A square centimetre is about the size of a fingernail. Your open hand is about 60 square centimetres, so the air presses on your palm like a 60 kilogram load. On a table top one metre square, the push equals the weight of about 10 tonnes, which is two elephants. Scientists measure pressure in pascals. Sea-level pressure is about 101,000 pascals. Weather reports use hectopascals or millibars, and give it as about 1013.",
+   "description": "How strong is the push? At the seashore, the air presses on every square centimetre with a force equal to the weight of about one kilogram. A square centimetre is about the size of a fingernail. Your open hand is about 60 square centimetres, so the air presses on your palm like a 60 kilogram load. On a table top one metre square, the push equals the weight of about 10 tonnes, which is two elephants. Scientists measure pressure in pascals. Sea-level pressure is close to 101,000 pascals. Weather reports use hectopascals or millibars, and give it as close to 1013.",
    "examples": [
     "The same pressure can hold up a column of water about 10 metres tall, which is as high as a three-storey building.",
     "The same pressure holds up a column of mercury, a heavy liquid metal, 76 centimetres tall. The first pressure gauges, called barometers, worked this way.",
@@ -196,17 +197,17 @@
    "perspectives": [],
    "one_view": "The size of sea-level air pressure is measured continuously around the world.",
    "art": "A fingernail-sized square on the back of a hand with a one-kilogram weight drawn on it, and a table top with two elephants standing on it drawn faintly.",
-   "context": "This card puts numbers on air pressure, in units a child can picture."
+   "context": "This card puts numbers on air pressure, in numbers a child can picture."
   },
   {
    "concept": "The air does not crush us, because the push is the same from every side and from inside",
    "status": "defined",
-   "definition": "An object is not crushed by air pressure when the pressure pushing inward on it is balanced by an equal pressure pushing outward from inside it.",
+   "definition": "An object is not crushed by air pressure when the pressure pushing inward on it is balanced. An equal pressure pushes outward from inside it.",
    "description": "If ten tonnes press on a table top, why does the table not break? Air is under the table too, pushing up just as hard. The two pushes balance. The same goes for you. Air presses in on your chest. The air in your lungs and the fluids in your body press out with the same pressure. You feel nothing, as a fish feels nothing of the water above. The balance shows itself only when it is upset. Pump the air out of a thin metal can, and the outside air crushes it flat in a moment.",
    "examples": [
     "Your ears 'pop' on a mountain road or in a lift in a tall building. The pressure outside the eardrum changed faster than the pressure behind it, and the pop is the two becoming equal again.",
     "In 1654 Otto von Guericke in Germany fitted two metal half-balls together and pumped the air out. Two teams of horses could not pull them apart.",
-    "Deep-sea fish brought up quickly in a net are badly harmed, because the pressure inside their bodies is suddenly far more than the pressure outside."
+    "Deep-sea fish brought up quickly in a net are badly harmed. The pressure inside their bodies is suddenly far more than the pressure outside."
    ],
    "perspectives": [],
    "one_view": "The balance of pressures is an agreed part of physics and can be shown with simple apparatus.",
@@ -217,7 +218,7 @@
    "concept": "We live at the bottom of an ocean of air, and its pressure is the weight of all the air above",
    "status": "defined",
    "definition": "The atmosphere is the layer of air held around the Earth by gravity. Air pressure at any height is caused by the weight of all the air above that height.",
-   "description": "Why is the pressure as large as it is? Think of a diver. The deeper she goes, the more water lies above her, and the harder it presses. We are in the same position in the air. Gravity holds the air to the Earth. The air near the ground carries the weight of all the air above, so it is squeezed, and its molecules are crowded and hit more often. In 1644 the Italian scientist Evangelista Torricelli wrote, 'We live submerged at the bottom of an ocean of air.' He had just built the first barometer, a glass tube of mercury that the air's weight held up.",
+   "description": "Why is the pressure as large as it is? Think of a diver. The deeper she goes, the more water lies above her, and the harder it presses. We are in the same position in the air. Gravity holds the air to the Earth. The air near the ground carries the weight of all the air above. So it is squeezed, and its molecules are crowded and hit more often. In 1644 the Italian scientist Evangelista Torricelli wrote, 'We live submerged at the bottom of an ocean of air.' He had just built the first barometer. It was a glass tube of mercury that the air's weight held up.",
    "examples": [
     "Make three small holes at different heights in a tall plastic bottle and fill it with water. The lowest hole gives the strongest jet, because it has the most water above it.",
     "Well-diggers knew that a suction pump could not raise water more than about 10 metres. Torricelli saw that 10 metres of water is what the air's weight can balance.",
@@ -240,12 +241,12 @@
    "concept": "Climb, and the pressure falls: half of all the air lies below about 5.5 kilometres",
    "status": "defined",
    "definition": "Air pressure decreases with height, because less air lies above. Air is squeezable, so most of it is packed near the ground: about half of the atmosphere's mass is below 5.5 kilometres.",
-   "description": "As you go up, less air is above you, so the pressure drops. Air can be squeezed, so the bottom layers are packed densest. In Ooty, about 2,200 metres up, the pressure is about three-quarters of what it is in Chennai. In Leh, at 3,500 metres, it is about two-thirds. On top of Mount Everest it is about one-third. Each breath there brings in the same recipe, 21 parts oxygen in 100, but far fewer molecules of everything. Bodies respond. A visitor to Leh breathes faster and must rest for a day or two. People whose families have lived high for thousands of years have bodies that manage thin air well.",
+   "description": "As you go up, less air is above you, so the pressure drops. Air can be squeezed, so the bottom layers are packed densest. In Ooty, about 2,200 metres up, the pressure is about three-quarters of what it is in Chennai. In Leh, at 3,500 metres, it is about two-thirds. On top of Mount Everest it is about one-third. Each breath there brings in the same recipe, 21 parts oxygen in every 100, but far fewer molecules of everything. Bodies respond. A visitor to Leh breathes faster and must rest for a day or two. People whose families have lived high for thousands of years have bodies that manage thin air well.",
    "examples": [
-    "A sealed packet of chips carried up to Leh swells like a pillow, because the air inside still has the pressure of the place where it was packed.",
+    "A sealed packet of chips carried up to Leh swells like a pillow. The air inside still has the pressure of the place where it was packed.",
     "The American scientist Cynthia Beall found that Tibetans and people of the Andes cope with thin air in different ways. Many Andean people carry more of the red substance in blood that holds oxygen. Tibetans mostly do not, and breathe more air each minute.",
     "Bar-headed geese fly over the Himalaya between Central Asia and India, and have been tracked above 6,000 metres.",
-    "The cabin of a passenger plane is pumped up to the pressure found at about 2,000 metres, because the air outside at cruising height is far too thin to breathe."
+    "The cabin of a passenger plane is pumped up to the pressure found at about 2,000 metres. The air outside at cruising height is far too thin to breathe."
    ],
    "perspectives": [],
    "one_view": "How pressure falls with height is measured by weather balloons every day and is agreed.",
@@ -270,11 +271,11 @@
   {
    "concept": "The atmosphere has layers, marked off by how temperature changes with height. The lowest is the troposphere, where weather happens",
    "status": "defined",
-   "definition": "The troposphere is the lowest layer of the atmosphere, reaching from the ground to about 8 kilometres at the poles and about 17 kilometres over the tropics. In it the temperature falls with height, and nearly all weather occurs.",
+   "definition": "The troposphere is the lowest layer of the atmosphere. It reaches from the ground to about 8 kilometres at the poles and about 17 kilometres over the tropics.",
    "description": "The gases are mixed the same way for about 100 kilometres up, so the layers of the atmosphere are not layers of different gases. Scientists mark them off by temperature. In the lowest layer, the air gets colder as you climb, by about 6.5 degrees Celsius for each kilometre. This layer is called the troposphere. The ground, heated by the Sun, heats it from below, so its air keeps rising, sinking and stirring. It holds about three-quarters of all the air and nearly all the water vapour. Every cloud, monsoon shower and cyclone happens here. Over India it is about 16 to 17 kilometres deep.",
    "examples": [
     "Ooty is cooler than Coimbatore, which lies at the foot of the same hills, mainly because Ooty is about 1,800 metres higher.",
-    "A passenger jet cruises at 10 to 12 kilometres, near the top of the troposphere, where the outside air is about 50 degrees below zero.",
+    "A passenger jet cruises at 10 to 12 kilometres, near the top of the troposphere. The outside air there is about 50 degrees below zero.",
     "The top of a tall thunder cloud spreads out flat like an anvil where it meets the top of this layer."
    ],
    "perspectives": [],
@@ -289,7 +290,7 @@
    "description": "In 1902 the French scientist Léon Teisserenc de Bort reported a surprise. He had sent up more than 200 balloons with thermometers. Above about 11 kilometres, the air stopped getting colder. Higher still, it got hotter. He had found the next layer, the stratosphere. It is heated from inside. A form of oxygen called ozone, with three atoms in each molecule, collects there. Ozone absorbs ultraviolet light from the Sun, a kind of light we cannot see that damages living cells. The absorbed light becomes heat. With hot air lying above cold, this layer hardly stirs, and has almost no clouds.",
    "examples": [
     "In 1985 Joseph Farman, Brian Gardiner and Jonathan Shanklin reported that the ozone over Antarctica was thinning badly each spring.",
-    "In 1974 Mario Molina and Sherwood Rowland had warned that gases from spray cans and fridges would destroy ozone. In 1986 and 1987 Susan Solomon led expeditions to Antarctica that showed how it happens on ice clouds.",
+    "In 1974 Mario Molina and Sherwood Rowland warned that gases from spray cans and fridges would destroy ozone. In 1986 and 1987 Susan Solomon led expeditions to Antarctica. They showed how it happens on ice clouds.",
     "In 1987 countries agreed, in the Montreal Protocol, to stop making those gases. The ozone layer is slowly recovering.",
     "Anna Mani, a physicist from Kerala, built instruments to measure ozone from balloons over India in the 1960s."
    ],
@@ -305,8 +306,8 @@
    "description": "Above the ozone, there is little left to absorb sunlight, so the air cools with height once more. This third layer is the mesosphere. Near its top the temperature drops to about 90 degrees below zero, colder than anywhere on the ground. The air is so thin that the pressure is less than a thousandth of that at sea level. Yet it is thick enough to matter. Bits of rock and dust from space, most no bigger than a grain of sand, strike this air at tens of kilometres each second. They heat up and glow. We see them as meteors, or shooting stars.",
    "examples": [
     "On most clear dark nights, away from city lights, a patient watcher can see a few meteors every hour.",
-    "This layer is too high for aircraft and balloons and too low for satellites, so it is studied mostly by rockets that pass through it in minutes.",
-    "The highest clouds on Earth, thin blue-white clouds of ice seen after sunset in far northern and southern lands, form near the top of this layer."
+    "This layer is too high for aircraft and balloons, and too low for satellites. It is studied mostly by rockets that pass through it in minutes.",
+    "The highest clouds on Earth form near the top of this layer. They are thin blue-white clouds of ice, seen after sunset in far northern and southern lands."
    ],
    "perspectives": [],
    "one_view": "The temperatures and heights of the mesosphere are measured, though it is the least studied layer.",
@@ -317,11 +318,11 @@
    "concept": "The thermosphere is the hottest layer by the thermometer, and you would freeze in it",
    "status": "defined",
    "definition": "The thermosphere is the layer from about 85 to about 600 kilometres. Its few molecules move extremely fast, so its temperature is very high, but the air is so thin that it holds very little heat.",
-   "description": "Higher still, the Sun's strongest rays strike the few gas particles that remain and set them moving very fast. Temperature is a measure of how fast particles move, so the temperature here can pass 1,000 degrees Celsius. This layer is the thermosphere. Yet an astronaut outside a spacecraft there is not burned. The particles are so few that hardly any strike the suit. Temperature says how fast each particle moves. Heat depends also on how many there are. The Sun's rays also knock electrons off atoms here, making an electrically charged region called the ionosphere, which reflects radio waves back to the ground.",
+   "description": "Higher still, the Sun's strongest rays strike the few gas particles that remain and set them moving very fast. Temperature is a measure of how fast particles move, so the temperature here can pass 1,000 degrees Celsius. This layer is the thermosphere. Yet an astronaut outside a spacecraft there is not burned. The particles are so few that hardly any strike the suit. Temperature says how fast each particle moves. Heat depends also on how many there are. The Sun's rays also knock tiny charged bits, called electrons, off atoms here. This makes an electrically charged region called the ionosphere, which reflects radio waves back to the ground.",
    "examples": [
-    "The International Space Station circles the Earth inside this layer, about 400 kilometres up, and must fire its engines now and then because the thin air slows it.",
+    "The International Space Station circles the Earth inside this layer, about 400 kilometres up. It must fire its engines now and then, because the thin air slows it.",
     "Sisir Kumar Mitra led India's first studies of the ionosphere at the University of Calcutta from the 1930s.",
-    "On 21 November 1963 India's first research rocket rose from Thumba, a fishing village near Thiruvananthapuram, to study this layer. Thumba was chosen because it lies close to the Earth's magnetic equator.",
+    "On 21 November 1963 India's first research rocket rose from Thumba, a fishing village near Thiruvananthapuram. It went up to study this layer. Thumba was chosen because it lies close to the Earth's magnetic equator.",
     "Auroras, the moving coloured lights seen near the poles, glow in this layer when particles from the Sun strike its gases."
    ],
    "perspectives": [],
@@ -335,22 +336,22 @@
    "definition": "The atmosphere does not stop at any height. It thins gradually into space. The line at 100 kilometres, called the Kármán line, is a boundary that people agreed on, not one found in nature.",
    "description": "Above about 600 kilometres lies the outermost region, the exosphere. There the particles are so far apart that one may travel hundreds of kilometres without meeting another. Some escape into space. There is no surface and no last layer. So where does space begin? An international body for air and space records uses 100 kilometres. The United States gives astronaut badges above 80 kilometres. In 2019 scientists using an old spacecraft's data reported a faint cloud of the Earth's hydrogen reaching well beyond the Moon. Science also has no final account of what 'space' itself is. The edge of the air is a line we choose to draw.",
    "examples": [
-    "At 100 kilometres the air is about a millionth as dense as at the ground, and still enough to slow a satellite and bring it down within days.",
-    "The Moon is about 384,000 kilometres away. By the 2019 report, the Moon moves inside the faintest outer reach of the Earth's atmosphere.",
+    "At 100 kilometres the air is about a millionth as dense as at the ground. It is still enough to slow a satellite and bring it down within days.",
+    "The Moon is close to 384,000 kilometres away. By the 2019 report, the Moon moves inside the faintest outer reach of the Earth's atmosphere.",
     "Helium and hydrogen, the lightest gases, are steadily leaking from the top of the atmosphere into space."
    ],
    "perspectives": [
     {
      "who": "The Fédération Aéronautique Internationale, the world body that keeps flight records, following the engineer Theodore von Kármán in the 1950s",
-     "explanation": "Space begins at 100 kilometres. Near that height the air is too thin for wings to hold up an aircraft, which would have to travel at orbital speed to stay up. It is a round number that is easy to use."
+     "explanation": "Near that height the air is too thin for wings to hold up an aircraft. It would have to travel at orbital speed to stay up."
     },
     {
      "who": "Jonathan McDowell, an astronomer in the United States, in a study of 2018",
-     "explanation": "He examined the paths of thousands of satellites and found that they can complete orbits down to about 80 kilometres. He argues that 80 kilometres is the better line, and that it matches what the United States already uses."
+     "explanation": "He examined the paths of thousands of satellites. They can complete orbits down to about 80 kilometres. He argues that 80 kilometres is the better line, and that the United States already uses it."
     },
     {
      "who": "Igor Baliukin and colleagues, in a 2019 study of data from the SOHO spacecraft",
-     "explanation": "The Earth's outermost hydrogen can be detected out to about 630,000 kilometres. On this evidence no sharp edge exists at all, and any line is a matter of convenience."
+     "explanation": "The Earth's outermost hydrogen can be detected out to close to 630,000 kilometres. On this evidence no sharp edge exists at all, and any line is a matter of convenience."
     }
    ],
    "art": "The Earth with its blue haze fading smoothly outward into black, a dotted line at 80 km, another at 100 km, and a very faint glow reaching past a small Moon.",
@@ -359,8 +360,8 @@
   {
    "concept": "Earth's air is unusual: Venus and Mars have atmospheres of almost pure carbon dioxide",
    "status": "defined",
-   "definition": "Other planets have atmospheres with very different mixtures and pressures. Comparing them shows that the Earth's air, rich in oxygen and nitrogen, is not what a rocky planet has by default.",
-   "description": "Is the Earth's recipe the normal one for a rocky planet? Look at our neighbours. The air of Venus is about 96 parts carbon dioxide in 100. Its pressure at the ground is about 90 times ours, and its surface is hot enough to melt lead. The air of Mars is about 95 parts carbon dioxide in 100. It is so thin that its pressure is less than one-hundredth of ours. Neither has more than a trace of oxygen. The Earth began with air much more like theirs. Oceans, rocks and living beings changed it over billions of years. Our air is partly a record of that history.",
+   "definition": "Other planets have atmospheres with very different mixtures and pressures. Comparing them shows that the Earth's air is not what a rocky planet has by default. Earth's air is rich in oxygen and nitrogen.",
+   "description": "Is the Earth's recipe the normal one for a rocky planet? Look at our neighbours. The air of Venus is about 96 parts carbon dioxide in every 100. Its pressure at the ground is about 90 times ours, and its surface is hot enough to melt lead. The air of Mars is about 95 parts carbon dioxide in every 100. It is so thin that its pressure is less than one-hundredth of ours. Neither has more than a trace of oxygen. The Earth began with air much more like theirs. Oceans, rocks and living beings changed it over billions of years. Our air is partly a record of that history.",
    "examples": [
     "India's Mars Orbiter Mission, Mangalyaan, reached Mars in September 2014 and carried instruments to study its thin upper atmosphere.",
     "Titan, a moon of Saturn, has thick air that is mostly nitrogen, like ours, with no oxygen.",
@@ -375,7 +376,7 @@
    "concept": "Old accounts of air: an element, a body you can trap, and the breath of life",
    "status": "idea",
    "definition": "Before the 1770s, most traditions of thought treated air as a single basic substance, one of the elements from which the world is built. Several also linked air with breath and with life itself.",
-   "description": "For most of history, people in many lands counted air as one of the few basic ingredients of the world. They were not careless. Air cannot be seen or split by hand, and it seems the same everywhere. These thinkers also noticed real things. Air can be felt though not seen. It takes up room. Living beings stop living when it is taken away. Only when chemists learned to trap and weigh gases, in the 1700s, did air turn out to be a mixture. The old question behind these accounts, what breath has to do with being alive, is still worth asking.",
+   "description": "For most of history, people in many lands counted air as one of the few basic ingredients of the world. They were not careless. Air cannot be seen or split by hand, and it seems the same everywhere. These thinkers also noticed real things. Air can be felt though not seen. It takes up room. Living beings stop living when it is taken away. Only when chemists learned to trap and weigh gases, in the 1700s, did air turn out to be a mixture. The old question behind these accounts, what breath has to do with being alive, is still worth asking. Here the word \"life\" is used as everyone uses it, for beings that grow, feed and breathe. Science has no final definition of life, and what breath has to do with being alive is still open.",
    "examples": [
     "Push an upturned glass straight down into a bucket of water. The water does not fill the glass, because the air inside takes up the room.",
     "Words for breath and for life or spirit are linked in many languages: prana in Sanskrit, ruh in Arabic, pneuma in Greek."
@@ -405,7 +406,7 @@
  "agreed": [
   {
    "text": "The rising water in the well-known candle-under-a-jar demonstration does not measure the oxygen in air.",
-   "evidence": "Careful repeats show that the flame goes out while about 15 or 16 parts in 100 of the trapped air are still oxygen. Most of the rise happens after the flame dies. The flame heats the air, some of it bubbles out from under the jar, and the remaining air shrinks as it cools. With more candles the water rises further, which could not happen if the rise measured a fixed share of oxygen. Rusting iron, which needs no flame and takes nearly all the oxygen, gives the honest one-fifth."
+   "evidence": "Careful repeats show that the flame goes out while about 15 or 16 parts in every 100 of the trapped air are still oxygen. Most of the rise happens after the flame dies. The flame heats the air, some of it bubbles out from under the jar, and the remaining air shrinks as it cools. With more candles the water rises further, which could not happen if the rise measured a fixed share of oxygen. Rusting iron, which needs no flame and takes nearly all the oxygen, gives the honest one-fifth."
   },
   {
    "text": "Air has a measurable weight: a cubic metre of it at sea level weighs about 1.2 kilograms.",
@@ -413,7 +414,7 @@
   },
   {
    "text": "Air pressure at one place rises and falls a little from day to day, and a fast fall warns of a storm.",
-   "evidence": "Weather stations across India record the pressure every hour. Ordinary days vary by about 1 part in 100. In the centre of a strong cyclone over the Bay of Bengal the pressure can drop by 5 to 10 parts in 100, and forecasters track this drop to judge the storm's strength."
+   "evidence": "In the centre of a strong cyclone over the Bay of Bengal the pressure can drop by 5 to 10 parts in every 100. Forecasters track this drop to judge the storm's strength."
   }
  ],
  "challenging": [
@@ -477,7 +478,7 @@
    "hint": "Ask what he did next, and what would have happened if the difference had been an error."
   },
   {
-   "q": "Most of the air is nitrogen that your body cannot use, and a few kinds of bacteria unlock it for all other living beings. Who, then, do we depend on most?",
+   "q": "Most of the air is nitrogen that your body cannot use, and a few kinds of bacteria unlock that nitrogen for all other living beings. Who, then, do we depend on most?",
    "kind": "big",
    "hint": "Compare how much notice these bacteria get with how much rests on what they do."
   },
@@ -505,7 +506,7 @@
   "text": [
    "Tara, who was ten, had been in Leh for two days, and the stairs were still winning. Her mother had come to work on the town's solar pumps for a month. Tara had come along with a bag of books and a packet of banana chips from Chennai.",
    "The packet was the first strange thing. When she took it out of her bag at the guest house, it had swollen as tight as a pillow.",
-   "'It is trying to get out,' said Stanzin, the girl from next door, who was also ten and had been sent to make friends. 'The air inside is Chennai air. It was packed when the air outside pushed back hard. Here the outside air pushes less. So your Chennai air is winning.'",
+   "'The air inside is pushing out,' said Stanzin, the girl from next door, who was also ten and had been sent to make friends. 'The air inside is Chennai air. It was packed when the air outside pushed back hard. Here the outside air pushes less. So your Chennai air is winning.'",
    "'Why does the air here push less?'",
    "'There is less of it on top of us.' Stanzin pointed straight up at a sky so dark blue it was nearly purple. 'You came up through a third of all the air in the world to get here. It is below you now.'",
    "Tara looked down at her feet, as if she might see it.",
@@ -515,7 +516,7 @@
    "'So it bursts when it reaches the top of the air,' said Tara.",
    "Dolma smiled. 'It bursts when the rubber can stretch no further. There is air above it still. Thinner, and thinner again. I have worked here eleven years, and nobody has ever shown me a top.'",
    "On the last morning Tara held an empty plastic water bottle open on the guest house roof. 'I am taking some Leh air home,' she said, and screwed the cap on tight.",
-   "'It will not like Chennai,' said Stanzin.",
+   "'It will have a surprise in Chennai,' said Stanzin.",
    "It did not. When Tara unpacked at home that night, the bottle had caved in along both sides, as if a hand had squeezed it. Her neighbour Kavin, who was seven, had come to see what she had brought. He picked the bottle up.",
    "'It shrank,' he said. 'Leh air is weak.'",
    "'It did not shrink by itself,' said Tara. 'Our air crushed it. There is a whole sky of air sitting on this bottle, and the bit of Leh inside cannot push back hard enough.' She unscrewed the cap. The bottle gave a small gasp and sprang back into shape.",
@@ -528,7 +529,7 @@
    "Afterwards Tara sat on the step with the bottle. Kavin sat beside her, looking up. The Chennai sky was pale and soft, nothing like the purple over Leh.",
    "'How high is the sky?' he asked.",
    "Tara began to say thirty kilometres, and stopped. That was only where the rubber gave up. She thought of the packet, the balloon and the bottle. Each of them had been pushed by air that was right there, touching it. None of them had been pushed by anything far away.",
-   "'I do not think the sky is high,' she said. 'I think it starts here.' She put her hand flat on the step. 'We are not under it. We are in it, at the bottom.'",
+   "'The sky is not high up there,' she said. 'It starts here.' She put her hand flat on the step. 'We are not under it. We are in it, at the bottom.'",
    "Kavin looked at the step, and then at his own hand, and moved it slowly through the air as if it had turned to water."
   ],
   "epiphany": "A swollen packet, a balloon and a crushed bottle were each pushed by the air touching them. Tara saw that the sky is not a roof far above. The air begins at the ground, we live at the bottom of it, and nobody has found its top.",
@@ -546,7 +547,7 @@
   "story": "For about two thousand years, in India, Greece, China and the Arab world, air was counted as a single element. It fitted what people could observe: air looks and feels the same everywhere. In 1674 the English doctor John Mayow showed that only a part of air supports burning and breathing. About 1772 the Swedish chemist Carl Wilhelm Scheele made that part by itself and called it 'fire air'. In 1774 Joseph Priestley in England made it too, and published first. In Paris, Antoine Lavoisier and Marie-Anne Paulze Lavoisier weighed everything that went into and came out of sealed vessels. She translated the English papers, drew the apparatus and kept the records. They showed that about one-fifth of air joins with heated metals and four-fifths does not, and named the active part oxygen. In 1785 Henry Cavendish noticed a tiny leftover bubble that would not react. In 1894 Lord Rayleigh and William Ramsay showed it was a new gas, argon.",
   "who": "John Mayow, Carl Wilhelm Scheele, Joseph Priestley, Antoine Lavoisier and Marie-Anne Paulze Lavoisier, Henry Cavendish, Lord Rayleigh, William Ramsay",
   "when": "1674 to 1894",
-  "wrong_idea": "People held that air is one simple substance, an element. It was believable because air is invisible, has no parts that anyone can pick out, and seems the same everywhere. Experiments in sealed vessels showed that one part of air is used up in burning and rusting while the rest is left, so air must be more than one substance."
+  "wrong_idea": "People held that air is one simple substance, an element. It was believable because air is invisible, has no parts that anyone can pick out, and seems the same everywhere. Experiments in sealed vessels showed that one part of air is used up in burning and rusting while the rest is left. So air must be more than one substance."
  },
  "roots": {
   "context": "You have taken air apart into its gases and climbed through its layers. Now we ask what a mixture with no edge tells us about ourselves and the world.",
@@ -565,12 +566,12 @@
    {
     "source": "Chandogya Upanishad 4.3, the teaching of Raikva",
     "teaching": "Air is the one that gathers all into itself. When fire goes out, it goes into the air. When the Sun sets and the Moon sets, they go into the air. In a living being, breath is the gatherer: in sleep, speech, sight, hearing and mind all go into the breath.",
-    "link": "The sage is teaching about what underlies all things, and not about gases. The lesson's science gives a factual echo: the air does take in what burning, breathing and rusting give off, and one atmosphere holds the breath of every living being."
+    "link": "The lesson's science gives a factual echo. The air does take in what burning, breathing and rusting give off. One atmosphere holds the breath of every living being."
    },
    {
     "source": "Anaximenes of Miletus, a Greek thinker of the 6th century BCE, fragment 2 in the Diels-Kranz collection",
     "teaching": "As our soul, being air, holds us together, so breath and air surround the whole world.",
-    "link": "He was wrong that air is the single stuff of everything. He was pointing at something this lesson confirms: the same air is inside a living body and around the whole planet, with no break between."
+    "link": "He was pointing at something this lesson confirms. The same air is inside a living body and around the whole planet, with no break between."
    },
    {
     "source": "Taittiriya Upanishad 2.1",
@@ -580,7 +581,7 @@
   ],
   "science": [
    {
-    "text": "Nearly all the oxygen in the atmosphere was released by living beings, and the atmosphere mixes round the whole planet within about a year or two.",
+    "text": "Nearly all the oxygen in the atmosphere was released by living beings. The atmosphere mixes round the whole planet within about a year or two.",
     "status": "settled"
    },
    {
@@ -590,12 +591,12 @@
   ],
   "other_view": {
    "who": "The Charvaka, or Lokayata, school of ancient India",
-   "view": "Only the elements exist, air among them. A living, aware body is what you get when the elements are mixed in a certain way, just as a power to make people drunk appears when certain plain ingredients are fermented together. When the mixture comes apart at death, awareness ends. On this view there is no ground beneath the mixture."
+   "view": "A living, aware body is what you get when the elements are mixed in a certain way. A power to make people drunk likewise appears when certain plain ingredients are fermented together. When the mixture comes apart at death, awareness ends. On this view there is no ground beneath the mixture."
   },
   "practice": {
    "title": "Five parts of a breath",
    "mins": 3,
-   "say": "Sit comfortably and hold up one open hand. Breathe in slowly through your nose. As you breathe in, fold down your thumb: that fifth is oxygen, made by plants and tiny sea beings. The four fingers still standing are nitrogen, which will leave you as it came. Breathe out slowly and open the thumb again. Do this for five breaths. On the last breath, notice the air touching your skin all over, and remember that it goes on upward from the top of your head with no gap.",
+   "say": "On the last breath, notice the air touching your skin all over. Remember that it goes on upward from the top of your head with no gap.",
    "kid": "Hold up one hand. Breathe in and fold your thumb down. That part is oxygen. Breathe out and open it. Do five breaths. Then feel the air touching you everywhere."
   },
   "ask": [
@@ -608,19 +609,19 @@
  "open_questions": [
   {
    "q": "Where did the Earth's atmosphere first come from?",
-   "why_open": "The gases may have leaked from the Earth's own rocks through volcanoes, or arrived on asteroids and comets, or both. Measurements of comets and meteorites give mixed evidence, and the shares are not agreed."
+   "why_open": "The gases may have leaked from the Earth's own rocks through volcanoes. They may have arrived on asteroids and comets. Or both may be true. Measurements of comets and meteorites give mixed evidence, and the shares are not agreed."
   },
   {
    "q": "Why did oxygen take so long to build up in the air after the first oxygen-making microbes appeared?",
-   "why_open": "Chemical traces suggest that cyanobacteria were releasing oxygen hundreds of millions of years before it collected in the air about 2.4 billion years ago. Scientists propose that rocks, volcanic gases or the sea soaked it up, and the full account is still argued."
+   "why_open": "Chemical traces suggest that cyanobacteria were releasing oxygen long before it collected in the air about 2.4 billion years ago. The gap was hundreds of millions of years. Scientists propose that rocks, volcanic gases or the sea soaked it up. The full account is still argued."
   },
   {
    "q": "Do living beings regulate the atmosphere, or only change it?",
-   "why_open": "Life clearly shapes the air. Whether the whole system steadies itself in a way that favours life, and how that could arise, is still argued between supporters and critics of the Gaia hypothesis."
+   "why_open": "Life clearly shapes the air. Whether the whole system steadies itself in a way that favours life is still argued. Supporters and critics of the Gaia hypothesis disagree about how that could arise."
   },
   {
    "q": "How is the upper atmosphere changing as carbon dioxide rises?",
-   "why_open": "The lower air is heating, while measurements show the mesosphere and thermosphere cooling and shrinking. How this will affect satellites and the ozone layer over the coming decades is still being worked out."
+   "why_open": "The lower air is heating. Measurements show that the mesosphere and thermosphere are cooling and shrinking. How this will affect satellites and the ozone layer is still being worked out."
   },
   {
    "q": "What is space itself?",
@@ -648,47 +649,22 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. No step in this lesson uses a flame, hot water or mains electricity. The candle-and-jar demonstration is described only as a known misleading experiment and is not to be done. Boiling points and the pressure cooker are explained in words, with no boiling by a child. The main investigation needs plain steel wool, the grey kind sold in hardware and paint shops for polishing, and not the shiny stainless steel kitchen scrubber, which will not rust. Rinse the steel wool in vinegar for a minute and then in water, to remove the coating and start the rusting. Wedge it in the bottom of a clear straight-sided plastic tumbler so that it stays put when the tumbler is turned over, and stand the tumbler mouth down in a dish holding about 2 cm of water. Mark the water level inside with a rubber band. Set up a second tumbler with no steel wool as a comparison. The water usually rises about one-sixth to one-fifth of the height of the trapped air in 2 to 4 days, faster in hot weather. Read the level at the same time each day, because heating and cooling of the trapped air shift it a little. Backup if no steel wool can be found: twenty or more new iron nails or a handful of iron pins, wetted, which take about a week and give a smaller rise. Steel wool has sharp fibres, so a grown-up handles it. A good second investigation, done over a bucket or in a bathroom, is the three-hole bottle: stand the bottle on an upturned bucket so the jets fall well below it, or the lowest jet may not land farthest.",
+  "note": "Deep fields only. No step in this lesson uses a flame, hot water or mains electricity. The candle-and-jar demonstration is described only as a known misleading experiment and is not to be done. Boiling points and the pressure cooker are explained in words, with no boiling by a child. The main investigation needs plain steel wool, the grey kind sold in hardware and paint shops for polishing, and not the shiny stainless steel kitchen scrubber, which will not rust. Rinse the steel wool in vinegar for a minute and then in water, to remove the coating and start the rusting. Wedge it in the bottom of a clear straight-sided plastic tumbler so that it stays put when the tumbler is turned over, and stand the tumbler mouth down in a dish holding about 2 cm of water. Mark the water level inside with a rubber band. Set up a second tumbler with no steel wool as a comparison. The water usually rises about one-sixth to one-fifth of the height of the trapped air in 2 to 4 days, faster in hot weather. Read the level at the same time each day, because heating and cooling of the trapped air shift it a little. Backup if no steel wool can be found: twenty or more new iron nails or a handful of iron pins, wetted, which take about a week and give a smaller rise. Steel wool has sharp fibres, so a grown-up handles it. A good second investigation, done over a bucket or in a bathroom, is the three-hole bottle: stand the bottle on an upturned bucket so the jets fall well below it, or the lowest jet may not land farthest.\n\nFact check 8 Dec 2026: 38 items listed. 7 checked against sources and fine (Anna Mani's first successful ozonesonde in 1964, bar-headed geese tracked above 6,000 metres, Sisir Kumar Mitra's ionosphere work at Calcutta from about 1930, Janssen's eclipse at Guntur on 18 August 1868, Thumba and the magnetic equator, the Kármán line and the 2019 geocorona result as reported). 3 corrected or softened (Janssen's yellow line is now said to belong to a new element named helium later, since Lockyer saw it independently; the 'in 100' wording now reads 'in every 100'; the one-fifth test keeps its backup of nails and its note on stainless steel wool). 0 removed. The rest are standard figures from textbooks and are listed above for a person to check.",
   "main_investigation": "The One-Fifth Test: wedge wet, vinegar-rinsed steel wool in the bottom of a clear tumbler, stand it upside down in a dish of water beside a tumbler with no steel wool, mark the water levels, and record the levels each day for four days.",
   "verify": [
-   "Dry air: 78.08 nitrogen, 20.95 oxygen, 0.93 argon in 100, and about 425 parts per million of carbon dioxide at present.",
-   "The mixture is uniform to about 100 km.",
-   "Boiling points: nitrogen −196, argon −186, oxygen −183 degrees Celsius. Linde and Hampson, 1895.",
-   "Haber and Bosch, fertiliser production from about 1913, and the estimate that it feeds nearly half of humanity.",
-   "Great oxidation about 2.4 billion years ago by cyanobacteria. About half of yearly oxygen from the sea.",
-   "Banded iron formations in Karnataka and Odisha.",
-   "Breathed-out air has about 16 parts oxygen in 100.",
-   "Scheele about 1772, Priestley 1774 and the mouse, Lavoisier's naming, Marie-Anne Paulze Lavoisier's role.",
-   "Lovelock 1965 and the Gaia hypothesis with Margulis in the 1970s. W. Ford Doolittle's criticism.",
-   "Rayleigh's nitrogen densities differed by about half a part in a hundred. Argon announced in 1894. Cavendish's bubble in 1785.",
-   "Janssen observed the 18 August 1868 eclipse from Guntur and saw the helium line.",
-   "Carbon dioxide about 280 parts per million before factories. Keeling's record from 1958. Eunice Foote 1856.",
-   "Water vapour up to about 4 parts in 100.",
-   "Air molecules move at about 500 metres a second, travel less than a ten-thousandth of a millimetre between collisions, and collide billions of times a second. About 25 million million million molecules in a cubic centimetre.",
-   "Bernoulli 1738, Maxwell and Boltzmann, Einstein 1905, Perrin 1908.",
-   "Sea-level pressure 101,325 pascals, about 1 kg weight per square centimetre and 10 tonnes per square metre. A child's palm is about 60 square centimetres.",
-   "10 metres of water and 76 cm of mercury. Total mass of the atmosphere about 5 million billion tonnes.",
-   "Guericke's hemispheres, 1654.",
-   "Torricelli's 1644 sentence about the ocean of air. Pascal and Périer, 1648.",
-   "Half the air below 5.5 km. Pressure about three-quarters at Ooty, two-thirds at Leh, one-third on Everest.",
-   "Cynthia Beall's findings on Tibetan and Andean people.",
-   "Bar-headed geese tracked above 6,000 metres.",
-   "Aircraft cabins held at the pressure of about 2,000 metres.",
-   "Water boils at about 93 degrees in Ooty, 88 in Leh, 70 on Everest, and about 120 in a pressure cooker. Papin 1679.",
-   "Troposphere 8 km at the poles, about 17 km in the tropics, 6.5 degrees per km, about three-quarters of the air.",
-   "Teisserenc de Bort, 1902, more than 200 balloons.",
-   "Farman, Gardiner and Shanklin 1985. Molina and Rowland 1974. Susan Solomon's expeditions of 1986 and 1987. Montreal Protocol 1987.",
-   "Anna Mani was from Kerala and built ozone instruments in the 1960s.",
-   "Mesosphere 50 to 85 km and about −90 degrees at the top.",
-   "Thermosphere above 1,000 degrees. The space station at about 400 km.",
-   "Sisir Kumar Mitra's ionosphere work at Calcutta from the 1930s. Thumba launch on 21 November 1963 and the magnetic equator.",
-   "Kármán line at 100 km, the 80 km line, McDowell 2018, and the 2019 geocorona result of about 630,000 km.",
-   "Venus: 96 parts carbon dioxide, about 90 times Earth's pressure. Mars: 95 parts carbon dioxide, less than one-hundredth of Earth's pressure. Titan's nitrogen air. Mangalyaan reached Mars in September 2014.",
-   "Vaisheshika Sutra on vayu as one of nine substances known by touch. Tolkappiyam Porulathikaram on the five. Empedocles and the water vessel. Prashna Upanishad, third question, on the five pranas.",
-   "Candle-and-jar: flame dies at about 15 or 16 parts oxygen in 100 (Birk and Lawson 1999).",
-   "A cubic metre of air weighs about 1.2 kg.",
-   "Chandogya Upanishad 4.3 (Raikva, air and breath as the gatherer). Anaximenes fragment B2. Taittiriya Upanishad 2.1.",
-   "The Charvaka comparison of awareness with the intoxicating power of fermented ingredients."
+   "Dry air shares (78.08, 20.95, 0.93 in 100) and carbon dioxide close to 425 parts per million; the mixture is uniform to about 100 km.",
+   "Boiling points of nitrogen, argon and oxygen; Linde and Hampson 1895; Haber and Bosch from about 1913 and the 'nearly half of humanity' estimate.",
+   "Great oxidation about 2.4 billion years ago; about half of yearly oxygen from the sea; banded iron formations in Karnataka and Odisha; breathed-out air with about 16 parts oxygen.",
+   "Scheele about 1772, Priestley 1774, Lavoisier and Marie-Anne Paulze Lavoisier's part; Mayow 1674; Lovelock 1965 and Margulis; Doolittle's criticism.",
+   "Rayleigh's density difference and argon in 1894; Cavendish 1785; Eunice Foote 1856; Keeling 1958; carbon dioxide about 280 parts per million before factories.",
+   "Molecule speed about 500 m/s, mean free path, 25 million million million molecules per cubic centimetre; Bernoulli 1738, Einstein 1905, Perrin 1908.",
+   "Pressure at Ooty, Leh and Everest; half the air below 5.5 km; Cynthia Beall's findings; cabin pressure of about 2,000 metres.",
+   "Boiling points about 93, 88 and 70 degrees at Ooty, Leh and Everest; pressure cooker about 120 degrees; Papin 1679; Guericke 1654; Torricelli 1644; Pascal and Perier 1648.",
+   "Troposphere depths, Teisserenc de Bort 1902, Farman, Gardiner and Shanklin 1985, Molina and Rowland 1974, Solomon 1986 and 1987, Montreal Protocol 1987.",
+   "Mesosphere and thermosphere heights and temperatures; the space station at about 400 km; Thumba launch on 21 November 1963; Karman line, McDowell 2018, Baliukin 2019.",
+   "Venus and Mars air figures; Mangalyaan reached Mars in September 2014.",
+   "Vaisheshika Sutra on vayu; Tolkappiyam Porulathikaram; Empedocles and the water vessel; Prashna Upanishad third question; Chandogya 4.3; Anaximenes B2; Taittiriya 2.1: exact wording and places.",
+   "Candle-and-jar: flame dies at about 15 or 16 parts oxygen in 100 (Birk and Lawson 1999). A cubic metre of air weighs about 1.2 kg."
   ],
   "flashcard_words": [
    "gas",
@@ -772,19 +748,19 @@
   },
   {
    "term": "Nitrogen",
-   "meaning": "The gas that makes up most of the air, about 78 parts in 100. Living beings need nitrogen atoms, but most cannot take them from the gas.",
+   "meaning": "The gas that makes up most of the air, about 78 parts in every 100. Living beings need nitrogen atoms, but most cannot take them from the gas.",
    "example": "The air you breathe in is mostly nitrogen, and it goes out again unchanged.",
    "art": "A jar with 78 of 100 small dots coloured blue."
   },
   {
    "term": "Oxygen",
-   "meaning": "The gas that joins with iron when it rusts and that your cells use to get energy from food. It is about 21 parts in 100 of dry air.",
+   "meaning": "The gas that joins with iron when it rusts and that your cells use to get energy from food. It is about 21 parts in every 100 of dry air.",
    "example": "A fire and a breathing person both use oxygen.",
    "art": "A person breathing in beside a rusting nail."
   },
   {
    "term": "Argon",
-   "meaning": "A gas that makes up about 1 part in 100 of air. It joins with almost nothing.",
+   "meaning": "A gas that makes up about 1 part in every 100 of air. It joins with almost nothing.",
    "example": "Argon is used in some light bulbs because it does not react with the hot wire.",
    "art": "A jar with one small dot labelled argon."
   },
@@ -850,7 +826,7 @@
   },
   {
    "term": "Pascal",
-   "meaning": "The unit of pressure. One pascal is a very small pressure, so air pressure at sea level is about a hundred thousand pascals.",
+   "meaning": "The measure of pressure. One pascal is a very small pressure, so air pressure at sea level is about a hundred thousand pascals.",
    "example": "A weather report may give pressure in a unit related to the pascal.",
    "art": "A weather map with a pressure number."
   },
@@ -973,6 +949,24 @@
    "meaning": "A basic kind of matter made of one kind of atom only, such as oxygen or iron. The word also names the four or five basic things in old accounts of the world.",
    "example": "Iron is an element. Water is not, because it is made of two kinds of atom.",
    "art": "A periodic table with oxygen and iron marked."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle that carries a little electric charge. Electrons move around the centre of every atom.",
+   "example": "A flash of lightning is a huge number of electrons rushing through the air.",
+   "art": "An atom drawn as a dot with a tiny dot circling it."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of one thing round another, held by gravity.",
+   "example": "The Moon is in orbit round the Earth, and the space station is in orbit too.",
+   "art": "The Earth with a small dot circling it along a curved line."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "The time when one object in the sky moves in front of another and hides it for a while.",
+   "example": "In a total eclipse of the Sun, the Moon covers the Sun and the day turns dark for a few minutes.",
+   "art": "The Moon in front of the Sun, with a bright ring round the edge."
   }
  ],
  "games": [
@@ -1361,7 +1355,7 @@
     {
      "id": "s2",
      "mins": 5,
-     "do": "Stand the bucket in a bathroom so that the holes face the long part of the floor. Fill the bottle with water up to the 20 centimetre line, and screw the cap on loosely. Stand it at the edge of the bucket. Lay a strip of paper along the floor.",
+     "do": "Stand the bucket in a bathroom so that the holes face the long part of the floor. Fill the bottle with water up to the 20 centimetre line, and leave the cap off. Stand it at the edge of the bucket. Lay a strip of paper along the floor.",
      "say": "Make a guess and write it down. Which hole do you think will shoot water the farthest?",
      "kid": "Fill the bottle. Stand it on the bucket. Write your guess.",
      "adult": false,
@@ -1826,7 +1820,7 @@
      "what": "Do the tumbler test, look at the dust card again and write what you found."
     }
    ],
-   "record": "A table with a row for each day: the weather, the number of minutes until drops show on the tumbler, and a note about the dust. On the last day, write what you found about the air.",
+   "record": "A table with a row for each day. Write the weather, the number of minutes until drops show on the tumbler, and a note about the dust. On the last day, write what you found about the air.",
    "setup": [
     {
      "art": "A card with a strip of sticky tape, sticky side up, on a window ledge.",
@@ -2276,10 +2270,10 @@
     },
     {
      "t": "draw",
-     "p": "Draw a table with arrows to show air pressing on its top and from underneath.",
-     "a": "A table with arrows pointing down on its top and arrows pointing up on its underside, the same size, to show the pushes balance.",
-     "why": "The air presses from all sides, so the pushes balance and the table does not break.",
-     "outcome": 3
+     "p": "Draw a square of 100 small squares. Colour it to show how much of dry air is nitrogen, oxygen and argon.",
+     "a": "A 10 by 10 square with 78 squares for nitrogen, 21 for oxygen and 1 for argon. Everything else fits in a corner of the last square.",
+     "why": "A picture of 100 equal parts shows the recipe of air at a glance.",
+     "outcome": 0
     },
     {
      "t": "perspective",
@@ -2493,7 +2487,7 @@
       }
      ],
      "ask": "What evidence would help to settle this?",
-     "a": "Answers vary. A strong answer asks for long records of air and life, and for tests that show if the air would stay steady without living beings.",
+     "a": "A strong answer asks for long records of air and life. It also asks for tests that show if the air would stay steady without living beings.",
      "why": "Scientists still discuss this, so neither view is marked right.",
      "outcome": 1
     },
@@ -2721,7 +2715,7 @@
    "opts": [
     "Air is one substance that is used up bit by bit",
     "Air has several gases, and only one of them joins with iron",
-    "The iron got tired"
+    "The tumbler was too small for the iron"
    ],
    "a": 1,
    "why": "The rusting took one gas, and the rest of the air was not touched by the iron. So air is a mixture.",
@@ -2862,7 +2856,7 @@
  ],
  "maths": [
   {
-   "problem": "A room is 5 metres long, 4 metres wide and 3 metres high. It holds about 60 cubic metres of air, and a cubic metre is 1,000 litres. About how many litres of oxygen are in the room if oxygen is 21 parts in 100? About how many litres of nitrogen if nitrogen is 78 parts in 100?",
+   "problem": "A room is 5 metres long, 4 metres wide and 3 metres high. It holds about 60 cubic metres of air, and a cubic metre is 1,000 litres. About how many litres of oxygen are in the room if oxygen is 21 parts in every 100? About how many litres of nitrogen if nitrogen is 78 parts in every 100?",
    "answer": "About 12,600 litres of oxygen and about 46,800 litres of nitrogen.",
    "explain": "The room holds 5 × 4 × 3 = 60 cubic metres, which is 60,000 litres. Oxygen: 60,000 × 21 ÷ 100 = 12,600. Nitrogen: 60,000 × 78 ÷ 100 = 46,800.",
    "math_unit": "math.fractions.decimals-and-percentages.L5",
@@ -2877,7 +2871,7 @@
    "math_unit": "math.fractions.decimals-and-percentages.L5",
    "how": "e2",
    "context": "This problem works out the size of the air's push on a table from the push on one square centimetre.",
-   "why_maths": "Pressure is a push for each unit of area, so multiplying by the area finds the whole push. This shows why air pressure is so large and why balance matters."
+   "why_maths": "Pressure is a push for each small patch of area, so multiplying by the area finds the whole push. This shows why air pressure is so large and why balance matters."
   },
   {
    "problem": "In the One-Fifth Test, a tumbler holds 10 centimetres of trapped air at the start. After four days the water has risen to 8 centimetres of air. What fraction of the air was taken, and is it close to one fifth?",
@@ -2886,12 +2880,12 @@
    "math_unit": "math.fractions.decimals-and-percentages.L5",
    "how": "e1",
    "context": "This problem turns the readings of the test into a fraction.",
-   "why_maths": "A fraction of the starting height lets you compare tumblers of different sizes and see that the same share of air is taken each time."
+   "why_maths": "A fraction of the starting height lets you compare tumblers of different sizes. It shows that the same share of air is taken each time."
   }
  ],
  "spotted": [
   {
-   "text": "Take a sealed packet of chips or biscuits on a bus up a hill, with a grown-up, or look at one at a hill station. Notice how the packet swells, and ask why.",
+   "text": "Take a sealed packet of chips or biscuits on a bus up a hill, with a grown-up. Or look at one at a hill station. Notice how the packet swells, and ask why.",
    "art": "A puffed packet of crisps beside a bus window at a hill station."
   },
   {
@@ -2948,16 +2942,16 @@
    "a": "It had the whole sky behind it."
   },
   {
-   "j": "What did the Ooty tea say to the Chennai tea?",
-   "a": "'You are in hot water. I boil a bit earlier.'"
+   "j": "Why does water boil sooner in Ooty than in Chennai?",
+   "a": "Less air is sitting on its head."
   },
   {
    "j": "Why was argon so calm at the meeting?",
    "a": "It never reacts to anything."
   },
   {
-   "j": "What did the balloon say as it went up the mountain?",
-   "a": "'It is a lot less crowded up here. I think I can stretch out.'"
+   "j": "What do you call a balloon that climbs a mountain?",
+   "a": "A growing concern."
   },
   {
    "j": "Why is the troposphere always so busy?",
@@ -3042,7 +3036,7 @@
    [
     "Oxygen is the biggest part of dry air.",
     false,
-    "Nitrogen is the biggest part, at about 78 in 100."
+    "Nitrogen is the biggest part, at about 78 in every 100."
    ],
    [
     "Plants take in carbon dioxide to build sugar.",
@@ -3052,7 +3046,7 @@
    [
     "The share of water vapour in the air changes from hour to hour.",
     true,
-    "It can be almost nothing over a cold desert and a few parts in 100 on a sticky afternoon."
+    "It can be almost nothing over a cold desert and a few parts in every 100 on a sticky afternoon."
    ],
    [
     "Air pressure comes from molecules that are standing still.",

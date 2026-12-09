@@ -1,0 +1,50 @@
+{
+ "unit": "sci.habitats.habitats.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "The shola grasslands of the Nilgiris were planted with wattle, eucalyptus and pine, mostly from the 1800s onwards. The grassland's own plants and animals declined there."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Choose four spots in one room or flat. Pick a bright windowsill (in the sun if you can) and a shaded floor corner. Pick a place under an upturned steel bowl resting on two pencils. Pick the inside of a closed cupboard. Write the four names in the table. Write down your child's guess and their reason."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.record",
+   "value": "Make a table with five rows. Write the spot in the first column. Then add three more columns. They are the warmth on the back of your hand (warm, cool or cold), the light (bright, dim or dark), and the dampness (dry, damp or wet). Last, write anyone you see there."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.record",
+   "value": "Make a table with three columns for the three times. For each time write three things. First, the warmth on the back of your hand (cool, warm or hot). Second, the shadow score from 0 to 3. Third, one thing you saw there."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Think of three ways to make shade and cool air. Build one from the materials. Then put one ice cube on a plate under it and one on a plate in the open sun beside it, at the same moment. Write the start time. Note how long each lasts. Try a second design the same way, with two new ice cubes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.1.explanation",
+   "value": "They said early arrivals do not always prepare the ground for later ones. Sometimes early arrivals make it harder for others to settle. Sometimes later arrivals simply put up with what is already there."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "People held that each place has a fixed set of plants and animals. This was believable because most habitats change too slowly to notice in one lifetime. Then came measurements up mountains, dunes of different ages, old pollen in lake mud and shifting ranges. They showed that habitats follow conditions and keep changing."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Sit on the floor near a window. Hold your palm just above a bright patch for five slow breaths. Move it into the shade for five more. Close your eyes. Imagine you are as small as a grain of rice, standing there. Which way would you walk?"
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.1.2",
+   "value": "Heat is not the test. A desert can be hot or cold."
+  }
+ ]
+}

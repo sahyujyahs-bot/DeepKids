@@ -1,0 +1,10 @@
+{
+ "unit": "sci.energy.heat.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "This method is called kangaroo care. The Colombian doctor Edgar Rey Sanabria and his colleagues began it in Bogotá in 1978, when their hospital had too few heated cots. The grown-up's body is the heater, and a cloth wrap is the insulation. A large trial reported in 2021 used hospitals in India and four African countries. It found that starting it straight after birth cut deaths among small babies by about a quarter."
+  }
+ ]
+}

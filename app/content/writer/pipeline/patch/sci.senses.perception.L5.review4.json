@@ -1,0 +1,36 @@
+{
+ "unit": "sci.senses.perception.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Two boxes weigh exactly the same on a kitchen scale, yet the small one feels heavier when you lift it. Where did the extra weight come from? In this lesson you find out that your brain does not wait for the senses and then copy what they send. Your brain predicts what is out there, and the senses report how far the prediction was off. You see why two people may see different colours in one picture, and you learn when a sense can be trusted."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Some studies in the Nilgiris, Africa and elsewhere found differences between groups in illusions. Studies of newly sighted children and of other animals point to causes built in at birth. Better comparisons across societies are still needed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "The rules the brain uses to guess suit the everyday world, so its perceptions are usually quick and accurate. An illusion appears when a scene is arranged so that the usual rule gives the wrong answer."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "A doctor testing a new medicine also tests a tablet that has no medicine, because expectation changes how people feel. So careful tests give some people the tablet with no medicine."
+  },
+  {
+   "op": "insert",
+   "list": "terms",
+   "after": "end",
+   "item": {
+    "term": "Atom",
+    "meaning": "One of the tiny building blocks that everything is made of. A speck of dust holds huge numbers of them.",
+    "example": "A drop of water is made of a huge number of atoms, joined in small groups.",
+    "art": "A drop of water drawn magnified, with small groups of dots inside."
+   }
+  }
+ ]
+}

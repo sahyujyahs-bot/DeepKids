@@ -74,14 +74,14 @@ Stir salt into water and the grains vanish from sight. You may already know that
 ### Soluble and insoluble are the two ends of one scale · *defined*
 **Definition:** A soluble substance dissolves well in a solvent. An insoluble substance dissolves so little that we do not notice. Solubility is the amount that dissolves in a fixed amount of solvent.
 
-We call salt and sugar soluble in water, and we call sand and chalk insoluble. That sounds like two boxes. The measurements show a scale. In 100 grams of water at room temperature, about 200 grams of sugar will dissolve. About 36 grams of salt will dissolve. Only about a thousandth of a gram of chalk will dissolve. Even less sand will. But the amount is never exactly zero. A glass tumbler loses a trace of itself to the water it holds. So insoluble does not mean that nothing dissolves. It means too little dissolves for us to notice. Where we draw the line between the two words depends on how carefully we measure.
-- e.g. The white crust inside a kettle or on a tap is rock that had dissolved in the water in tiny amounts and was left behind when the water dried.
+We call salt and sugar soluble in water, and we call sand and chalk insoluble. That sounds like two boxes. The measurements show a scale. For every 100 grams of water at room temperature, roughly 200 grams of sugar will dissolve. About 36 grams of salt will dissolve. Only about a thousandth of a gram of chalk will dissolve. Even less sand will. But the amount is never exactly zero. A glass tumbler loses a trace of itself to the water it holds. So insoluble does not mean that nothing dissolves. It means too little dissolves for us to notice. Where we draw the line between the two words depends on how carefully we measure.
+- e.g. The white crust inside a kettle or on a tap is rock. It had dissolved in the water in tiny amounts and was left behind when the water dried.
 - e.g. Limestone caves, such as the Borra Caves in Andhra Pradesh, were hollowed out by water dissolving 'insoluble' rock over a very long time.
 - e.g. Turmeric powder mostly does not dissolve in water. It hangs in the water and slowly settles.
 ### A dissolved solute keeps all its mass, though the volumes do not simply add up · *defined*
 **Definition:** When a solute dissolves, the mass of the solution equals the mass of the solvent plus the mass of the solute. The volume of the solution is usually less than the two volumes added together.
 
-If the salt is still there, a weighing scale should show it. It does. Dissolve 10 grams of salt in 100 grams of water, and the solution weighs exactly 110 grams. Nothing is lost. Space behaves differently. Pour a heap of salt into a glass of water, and the level rises much less than the size of the heap. In a laboratory, 50 millilitres of water mixed with 50 millilitres of pure alcohol give about 97 millilitres, and not 100. The particles of one substance fit partly into the gaps between the particles of the other. So mass adds up exactly, and volume does not.
+If the salt is still there, a weighing scale should show it. It does. Dissolve 10 grams of salt into 100 grams of water, and the solution weighs exactly 110 grams. Nothing is lost. Space behaves differently. Pour a heap of salt into a glass of water, and the level rises much less than the size of the heap. In a laboratory, 50 millilitres of water mixed with 50 millilitres of pure alcohol give about 97 millilitres, and not 100. The particles of one substance fit partly into the gaps between the particles of the other. So mass adds up exactly, and volume does not.
 - e.g. A glass of sand looks full, and yet you can pour water into it. The water goes into the gaps between the grains. Dissolving is like this at a far smaller size.
 - e.g. A cook who adds a cup of sugar to four cups of water gets less than five cups of syrup.
 ### Three kinds of mixture with water: solution, suspension and colloid · *defined*
@@ -92,20 +92,20 @@ Not everything stirred into water dissolves. Stir in fine mud. The water turns c
 - e.g. Fog is a colloid of water droplets in air, which is why a car's headlight beams show in fog.
 - e.g. A bottle of medicine that says 'shake well before use' is a suspension that has settled.
 - **John Tyndall, an Irish physicist, in the 1860s:** He studied how fine particles scatter a beam of light. The bright path in a colloid is named the Tyndall effect after him.
-- **Chemists who set the size limits:** A common rule calls a particle dissolved if it is smaller than about one millionth of a millimetre, and suspended if it is larger than about a thousandth of a millimetre. Nature has particles of every size in between. The three names are lines people have drawn on a smooth scale.
+- **Chemists who set the size limits:** A common rule calls a particle dissolved if it is smaller than about one millionth of a millimetre. It calls the particle suspended if it is larger than about a thousandth of a millimetre. Nature has particles of every size in between. The three names are lines people have drawn on a smooth scale.
 ### Every way of separating a mixture uses one difference between its parts · *defined*
-**Definition:** To separate a mixture, find a property in which its parts differ, such as size, weight, being attracted by a magnet, solubility or how easily each becomes a gas. Then use a method that acts on that property.
+**Definition:** To separate a mixture, find a property in which its parts differ. It may be size, weight, being attracted by a magnet, solubility or how easily each becomes a gas. Then use a method that acts on that property.
 
-Now turn the problem round. Things have been mixed, and we want them apart. Every method ever used does one thing: it finds a difference and works on it. Picking stones out of rice by hand uses a difference the eye can see. A sieve for atta uses size: flour falls through the holes and bran does not. Winnowing uses weight. Grain is tossed in the air or poured from a height in a breeze, and the wind carries off the light husk while the heavy grain falls straight. A magnet pulls iron pins out of a box of buttons. If two things in a mixture differed in nothing, no method could part them.
-- e.g. A flat winnowing tray, called a muram in Tamil and a soop in Hindi, is flicked so that husk flies off the front and grain stays at the back.
+Now turn the problem round. Things have been mixed, and we want them apart. Every method ever used does one thing: it finds a difference and works on it. Picking stones out of rice by hand uses a difference the eye can see. A sieve for atta uses size: flour falls through the holes and bran does not. Winnowing uses weight. Grain is tossed in the air or poured from a height in a breeze. The wind carries off the light husk, and the heavy grain falls straight. A magnet pulls iron pins out of a box of buttons. If two things in a mixture differed in nothing, no method could part them.
+- e.g. A flat winnowing tray is called a muram in Tamil and a soop in Hindi. It is flicked so that husk flies off the front and grain stays at the back.
 - e.g. Recycling plants pull steel cans out of mixed waste with large magnets.
 - e.g. Gold panners swirl river sand in a pan of water. Heavy grains of gold stay behind when the lighter sand washes over the edge.
 ### Settling and pouring off: letting the heavier part sink · *defined*
 **Definition:** Sedimentation is letting the heavier, insoluble particles of a suspension sink to the bottom. Decanting is gently pouring off the clearer liquid above them.
 
 Start with the simplest mixture with water, a suspension. Its particles are heavier than water, so the difference to use is weight. Leave muddy water to stand, and the mud sinks. This is sedimentation. Then tip the vessel gently and pour off the clearer water on top, which is called decanting. Everyone who washes rice does this: the rice sinks, and the cloudy water is poured away. Settling is slow for very fine particles, which can hang in water for days. People long ago found ways to hurry it. A lump of alum stirred through cloudy water makes the fine particles stick together in clumps, and the bigger clumps sink in minutes.
-- e.g. Seeds of the clearing-nut tree, called thettran kottai in Tamil and nirmali in Hindi, have been rubbed on the inside of water pots in India for many centuries to clear muddy water.
-- e.g. In the 1970s the scientist Samia Al Azharia Jahn recorded how women in villages of Sudan cleared Nile water with crushed seeds of the drumstick tree. Laboratories later confirmed that the seeds clump fine particles.
+- e.g. The seeds of the clearing-nut tree are called thettran kottai in Tamil and nirmali in Hindi. For many centuries they have been rubbed on the inside of water pots in India to clear muddy water.
+- e.g. In the 1970s Samia Al Azharia Jahn, a scientist, saw women in Sudan clear Nile water with crushed drumstick seeds. Laboratories later found that the seeds make fine bits clump together.
 - e.g. City water works begin with huge settling tanks, where river water stands still and drops its mud.
 ### Filtering: a wall of holes that sorts by size · *defined*
 **Definition:** Filtration is passing a mixture through a material with small holes. Particles larger than the holes are held back, and everything smaller passes through. What stays is the residue, and what passes is the filtrate.
@@ -130,8 +130,8 @@ Evaporation gives back the salt and loses the water to the air. What if the wate
 - e.g. A lid lifted from a pot of boiling salty rasam drips water that is not salty. The lid has done a small distillation.
 - e.g. Ships and some islands make drinking water from the sea by distilling it.
 - e.g. Distilled water is used in car batteries and laboratories, where dissolved minerals would get in the way.
-- **Maria the Jewess, who worked in Alexandria in Egypt between about the 1st and 3rd centuries CE:** Later writers credit her with designing early distilling vessels of metal and glass, and with the gentle water bath that cooks still call by her name, the bain-marie. None of her own writing survives. We know of her through Zosimos of Panopolis, who wrote in about 300 CE.
-- **The archaeologist F. R. Allchin, in 1979:** Clay vessels about 2,000 years old, dug up in the Gandhara region around Taxila, look to him like parts of stills. He argued that distillation may have begun in the Indian subcontinent. Other scholars think the vessels had other uses and that the evidence is too thin to decide.
+- **Maria the Jewess, who worked in Alexandria in Egypt between about the 1st and 3rd centuries CE:** Later writers credit her with designing early distilling vessels of metal and glass. They also credit her with the gentle water bath that cooks still call by her name, the bain-marie. None of her own writing survives. We know of her through Zosimos of Panopolis, who wrote in about 300 CE.
+- **The archaeologist F. R. Allchin, in 1979:** Clay vessels about 2,000 years old, dug up in the Gandhara region around Taxila, look to him like parts of stills. He argued that distillation may have begun in the Indian subcontinent. Other scholars think the vessels had other uses and that the evidence is too thin to decide. Studies in 2025 questioned the still reconstruction too.
 ### Chromatography: separating two dissolved things from each other · *defined*
 **Definition:** Chromatography separates dissolved substances by letting a solvent carry them through paper or powder. Each substance travels at its own speed, so they spread out into separate bands.
 
@@ -159,12 +159,12 @@ Earlier we said a filter cannot catch dissolved salt. Engineers took that as a c
 
 So far every solvent has been water. The idea is wider. A solution is any mixture that is even right down to its smallest particles. Air fits. Oxygen and other gases are spread evenly through nitrogen, and air never settles into layers in a room. Solids can be solutions too. Melt copper, stir in tin, and let it cool. The tin stays spread evenly through the copper, and the new solid, bronze, is harder than either metal. A solid solution of metals is called an alloy. The great bronze statues made in Tamil Nadu under the Chola kings, about a thousand years ago, are solutions you can walk around.
 - e.g. Brass, used for lamps and water pots, is zinc dissolved in copper.
-- e.g. Jewellery marked 22 carat is 22 parts gold in every 24, with copper or silver making up the rest. That is about 92 parts gold in 100.
+- e.g. Jewellery marked 22 carat is 22 parts gold in every 24, with copper or silver making up the rest. That is about 92 parts gold out of every 100.
 - e.g. Steel is iron with a little carbon dissolved in it. Stainless steel has chromium dissolved in as well.
 ### Why water dissolves so many things: a molecule with two differently charged ends · *defined*
-**Definition:** A water molecule has a slightly negative end and a slightly positive end. These ends pull on charged particles and on other lopsided molecules, and draw them into the water.
+**Definition:** A water molecule has a slightly negative end and a slightly positive end. These ends pull on charged particles and on other lopsided molecules. That draws them into the water.
 
-Why is water such a good solvent? The answer is in the shape of its smallest particle. A particle of water is a molecule, which means a group of atoms joined together: one oxygen atom and two hydrogen atoms. The oxygen end carries a slight negative electric charge. The hydrogen end carries a slight positive charge. Salt is built of two kinds of charged atoms, called ions, one positive and one negative. When salt meets water, the water molecules crowd round each ion with their oppositely charged ends facing it, and pull the ions out of the crystal one by one. Oil molecules carry no such charges. Water has no grip on them, so oil does not dissolve.
+Why is water such a good solvent? The answer is in the shape of its smallest particle. A particle of water is a molecule, which means a group of atoms joined together: one oxygen atom and two hydrogen atoms. The oxygen end carries a slight negative electric charge. The hydrogen end carries a slight positive charge. Salt is built of two kinds of charged atoms, called ions, one positive and one negative. When salt meets water, the water molecules crowd round each ion with their oppositely charged ends facing it. They pull the ions out of the crystal one by one. Oil molecules carry no such charges. Water has no grip on them, so oil does not dissolve.
 - e.g. Sugar molecules have many small charged spots on them, so water grips them well, though they do not break into ions.
 - e.g. Soap molecules have one end that water grips and one end that mixes with oil. That is how soap carries grease away in water.
 - **Many school books and websites, which call water 'the universal solvent':** Water dissolves more kinds of substance than any other common liquid, and all life uses it as its solvent.
@@ -179,13 +179,13 @@ The last card raises a problem. When sugar dissolves, each sugar molecule stays 
 - **Some chemistry teachers and researchers:** The links in the salt crystal are broken and new attractions form between ions and water. By the usual meaning of a chemical change, that counts. Getting the salt back does not settle it, since many chemical changes can also be reversed.
 - **Other chemists:** The two boxes, physical and chemical, are a teaching aid. Nature has a range of changes between them, and dissolving salt shows that the boxes do not always fit.
 ### Living bodies are solutions at work, and a kidney is a filter that takes back what the body needs · *defined*
-**Definition:** The liquids inside living beings are solutions of salts, sugars and many other solutes in water. Kidneys clean the blood by filtering it and then returning the useful solutes and most of the water.
+**Definition:** The liquids inside living beings are solutions: salts, sugars and many other solutes in water. Kidneys clean the blood. They filter it, then return the useful solutes and most of the water.
 
-Solutions and filters are not only in kitchens and factories. Your blood is mostly water with salts, sugar and thousands of other substances dissolved in it. Your two kidneys keep that solution right. Each kidney holds about a million tiny filters. Together they filter about 180 litres of liquid out of the blood every day. That is far more liquid than your body holds, so nearly all of it must be taken back. Tubes beyond the filters return about 99 parts in 100 of the water, with the sugar and the salts the body needs. Only about one and a half litres leaves as urine, carrying the wastes. Trees do something similar. Roots take in water with minerals dissolved in it.
+Solutions and filters are not only in kitchens and factories. Your blood is mostly water with salts, sugar and thousands of other substances dissolved in it. Your two kidneys keep that solution right. Each kidney holds about a million tiny filters. Together they filter roughly 180 litres of liquid out of the blood every day. That is far more liquid than your body holds, so nearly all of it must be taken back. Tubes beyond the filters return about 99 parts out of every 100 of the water, with the sugar and the salts the body needs. Only about one and a half litres leaves as urine, carrying the wastes. Trees do something similar. Roots take in water with minerals dissolved in it.
 - e.g. When kidneys fail, a dialysis machine does the filtering. Blood flows past a thin membrane, and wastes pass through it into a cleaning solution. Willem Kolff built the first working one in the Netherlands in 1943.
 - e.g. Grey mangrove trees at Pichavaram in Tamil Nadu grow with their roots in salty water. They push extra salt out through their leaves, where it dries as crystals you can see and taste.
 - e.g. Tears, sweat and saliva are all solutions the body makes for different jobs.
-### The sea is a solution that evaporation has been concentrating for a very long time · *defined*
+### The sea is a solution that evaporation has been concentrating for billions of years · *defined*
 **Definition:** Rivers carry small amounts of dissolved minerals from rocks to the sea. Evaporation removes water from the sea and leaves the minerals, so the sea is salty while rivers and rain are fresh.
 
 Rain is distilled water with almost nothing dissolved in it. As it runs over and through rocks, it dissolves traces of minerals. A river tastes fresh because the traces are small. The river carries them to the sea. From the sea, the Sun lifts only water, and the minerals stay behind. This has gone on for billions of years. So the whole ocean is like one vast salt pan that is never raked. Is the sea getting saltier? In 1715 Edmond Halley thought so, and suggested using the rate to find the age of the Earth. He was wrong on one point. Salt also leaves the sea, into the mud of the sea floor and into salt beds, so the saltiness stays roughly steady.
@@ -196,7 +196,7 @@ Rain is distilled water with almost nothing dissolved in it. As it runs over and
 ### There is no perfectly pure water outside a laboratory, and 'pure' means different things to different people · *defined*
 **Definition:** In chemistry, pure water is water with nothing else in it. All natural water and all drinking water are solutions. In everyday speech, pure water means water that is safe to drink.
 
-Put the lesson together and a surprise follows. Water dissolves a trace of almost everything it touches. So rain holds dissolved gases from the air. River water holds minerals from rock. Tap water holds minerals and a little added chlorine. Bottled 'mineral water' lists its solutes on the label. Water with truly nothing in it exists only in laboratories and factories, and it does not stay pure for long, because it begins dissolving its own container. So when a label says 'pure water', it is using the word in another sense: safe to drink. A chemist's pure and a shopkeeper's pure are two different ideas. Clear water can be unsafe, and safe water is never chemically pure.
+Put the lesson together and a surprise follows. Water dissolves a trace of almost everything it touches. So rain holds dissolved gases from the air. River water holds minerals from rock. Tap water holds minerals and a little added chlorine. Bottled 'mineral water' lists its solutes on the label. Water with truly nothing in it exists only in laboratories and factories. It does not stay pure for long, because it begins dissolving its own container. So when a label says 'pure water', it is using the word in another sense: safe to drink. A chemist's pure and a shopkeeper's pure are two different ideas. Clear water can be unsafe, and safe water is never chemically pure.
 - e.g. Rain is very slightly acid, because carbon dioxide from the air dissolves in it.
 - e.g. A water testing meter gives a number called TDS, which stands for total dissolved solids. India's standard for drinking water accepts up to 500 milligrams in a litre.
 - e.g. Factories that make computer chips use water cleaned so thoroughly that only a few stray particles remain in each litre.
@@ -205,18 +205,18 @@ Put the lesson together and a surprise follows. Water dissolves a trace of almos
 ### What is liquid water like inside? Scientists still argue · *debated*
 **Definition:** Water molecules in the liquid keep linking to their neighbours and letting go, many billions of times a second. Scientists disagree about the pattern these links make.
 
-This whole lesson has rested on water, and water itself is not fully understood. Each water molecule can link weakly to up to four neighbours. In ice the links are fixed, in an open pattern. In liquid water they form and break without pause. What does the liquid look like from moment to moment? One group of scientists reads the measurements as showing two arrangements, one open like ice and one packed more tightly, with every part of the water flickering between the two. Another group reads the same measurements as one smoothly varying jumble. The question matters, because the way water arranges itself round a solute decides what dissolves. Water is the most studied liquid on Earth, and it is still surprising people.
+This whole lesson has rested on water, and water itself is not fully understood. Each water molecule can link weakly to up to four neighbours. In ice the links are fixed, in an open pattern. In liquid water they form and break without pause. What does the liquid look like from moment to moment? One group of scientists reads the measurements as showing two arrangements: one open like ice and one packed more tightly. Every part of the water flickers between the two. Another group reads the same measurements as one smoothly varying jumble. The question matters, because the way water arranges itself round a solute decides what dissolves. Water is the most studied liquid on Earth, and it is still surprising people.
 - e.g. Water is at its heaviest for its size at about 4 degrees Celsius, and gets lighter if cooled further. Most liquids simply get heavier for their size as they cool. This odd behaviour is one thing the two-arrangement idea tries to explain.
 - **Anders Nilsson and Lars Pettersson of Stockholm University, and others:** X-ray measurements of very cold water show signs of two kinds of local arrangement. They argue that ordinary water at room temperature is a rapidly changing mixture of the two.
 - **Many scientists who model water on computers:** Their models match the measurements with a single liquid whose links vary smoothly. They say that sorting the molecules into two groups is a choice made by the person analysing the data.
 
 ## Mostly agreed
 - When sea water freezes, the ice is far less salty than the sea it formed from. *How we know:* Researchers in the Arctic and Antarctic melt samples of sea ice and measure the salt. New sea ice holds only a small part of the sea's salt, and old sea ice is nearly fresh. As ice crystals grow, they are built of water alone, and the salt is pushed out into the water below. So freezing is one more way of separating a solute from a solvent.
-- A lake with rivers flowing in and none flowing out becomes salty. *How we know:* Sambhar Lake in Rajasthan and the Dead Sea between Jordan and Israel both lose water only by evaporation. Measurements show both far saltier than the rivers that feed them, and the Dead Sea is close to ten times as salty as the ocean. The rivers keep bringing traces of dissolved minerals, and evaporation takes away only the water.
-- Salt dissolved in water exists there as separate charged ions, while dissolved sugar stays as whole molecules. *How we know:* Salt water carries an electric current and sugar water does not. Salt also lowers the freezing point of water about twice as much as the same number of sugar particles would, as if each unit of salt had become two particles. Both findings were explained by Svante Arrhenius in 1884.
+- A lake with rivers flowing in and none flowing out becomes salty. *How we know:* Sambhar Lake in Rajasthan and the Dead Sea between Jordan and Israel both lose water only by evaporation. Measurements show both far saltier than the rivers that feed them. The Dead Sea is close to ten times as salty as the ocean. The rivers keep bringing traces of dissolved minerals, and evaporation takes away only the water.
+- Salt dissolved in water exists there as separate charged ions, while dissolved sugar stays as whole molecules. *How we know:* Salt water carries an electric current and sugar water does not. Salt also lowers the freezing point of water about twice as much as the same number of sugar particles would. It is as if each piece of salt had become two particles. Both findings were explained by Svante Arrhenius in 1884.
 
 ## How we found out
-**Michael Faraday, Svante Arrhenius, Wilhelm Ostwald, Jacobus van 't Hoff, About 1834 to 1903.** What happens to salt when it dissolves? In the 1830s Michael Faraday in London showed that salt water carries electricity, and he named the moving charged particles ions. He and most chemists after him held that salt particles stay whole in water and are torn into ions only when an electric current is switched on. It was a reasonable view. Salt is a very stable substance, and water seemed far too gentle to break it. In 1884 a young Swedish student, Svante Arrhenius, argued the opposite in his doctoral thesis at Uppsala. Salt, he said, splits into ions the moment it dissolves, with no current needed. That would explain why salt water conducts and sugar water does not. His examiners were not convinced and gave the thesis a low pass. He sent it to chemists abroad. Wilhelm Ostwald in Riga supported him. Jacobus van 't Hoff in Amsterdam had found that salt lowers the freezing point of water about twice as much as expected, as if each unit had become two particles. The evidence grew, and in 1903 Arrhenius received the Nobel Prize in Chemistry for the idea his examiners had doubted.  
+**Michael Faraday, Svante Arrhenius, Wilhelm Ostwald, Jacobus van 't Hoff, About 1834 to 1903.** What happens to salt when it dissolves? In the 1830s Michael Faraday in London showed that salt water carries electricity, and he named the moving charged particles ions. He and most chemists after him held that salt particles stay whole in water. They thought the particles are torn into ions only when an electric current is switched on. It was a reasonable view. Salt is a very stable substance, and water seemed far too gentle to break it. In 1884 a young Swedish student, Svante Arrhenius, argued the opposite in his doctoral thesis at Uppsala. Salt, he said, splits into ions the moment it dissolves, with no current needed. That would explain why salt water conducts and sugar water does not. His examiners were not convinced and gave the thesis a low pass. He sent it to chemists abroad. Wilhelm Ostwald in Riga supported him. In Amsterdam, Jacobus van 't Hoff had found that salt lowers the freezing point of water twice as much as expected. Each piece of salt seemed to count twice. The evidence grew, and in 1903 Arrhenius received the Nobel Prize in Chemistry for the idea his examiners had doubted.  
 *What people believed before:* Chemists held that dissolved salt stays as whole particles and breaks into charged ions only when electricity is passed through. It fitted what they knew, because salt is hard to break apart in other ways. Arrhenius showed that the ions are there as soon as salt dissolves, which explains both the electric current and the doubled effect on freezing.
 
 ## Challenging perspectives
@@ -231,28 +231,28 @@ This whole lesson has rested on water, and water itself is not fully understood.
   Against: No residue proves what the vessels held. Stills were also described in Alexandria at about the same period, and some scholars find the Gandhara dating and reading uncertain.
 - **Every home should clean its drinking water by reverse osmosis.** (Many sellers of water purifiers; *debated*)  
   For: RO removes dissolved substances that boiling and ordinary filters cannot, including harmful ones such as arsenic and fluoride.  
-  Against: Where the supply is already low in dissolved solids, RO wastes most of the water and removes useful minerals. India's National Green Tribunal asked for limits on it in 2019.
+  Against: Where the supply already has few dissolved solids, RO wastes most of the water and removes useful minerals. In 2019 India's National Green Tribunal asked for limits on it.
 
 ## Roots
 We have been learning how things dissolve and how mixtures are taken apart again. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** In the Sand and Salt Rescue, the filter paper caught the sand and let the salt pass with the water. To the paper, salt water was one single liquid. Then evaporation carried off the water and left the salt, so to evaporation the same liquid was two things. Every way of separating works on one difference between the parts. So how many things a glass of water holds depends on which difference you test for.  
+**Deep truth.** In the Sand and Salt Rescue, the filter paper should catch the sand and let the salt pass with the water. To the paper, salt water is one single liquid. Then evaporation should carry off the water and leave the salt, so to evaporation the same liquid is two things. Every way of separating works on one difference between the parts. So how many things a glass of water holds depends on which difference you test for.  
 *Habit it breaks:* We call a glass of water 'one thing' or 'pure' because that is how it looks, and we call other things 'a mixture'. We treat these as fixed facts about the glass. The lesson shows that each label reports what one test could tell apart. A finer test, or a different one, changes the count.  
-*Evidence:* The clear filtrate looked like plain water and passed straight through the paper. Left to dry on a plate, it gave white crystals of salt. The same liquid was one thing to the filter and two things to evaporation.
+*Evidence:* The clear filtrate should look like plain water and pass straight through the paper. Left to dry on a plate, it should give white crystals of salt. The same liquid is one thing to the filter and two things to evaporation.
 
 - *who am i:* Your blood, tears and sweat are solutions, and the salt in them was once in the sea and in rock. Your kidneys sort this solution every minute, keeping some solutes and letting others go. So the substance of your body is on its way through you, and what you call 'me' is kept up by constant sorting.
-- *what is life:* Every living cell is a bag of solution that keeps its inside different from its outside. A mangrove tree pushes salt out through their leaves, and a kidney takes sugar back. To be alive is to keep choosing, from the mixture around you, what to take in and what to let pass.
+- *what is life:* Every living cell is a bag of solution that keeps its inside different from its outside. Mangrove trees push salt out through their leaves, and a kidney takes sugar back. To be alive is to keep choosing, from the mixture around you, what to take in and what to let pass.
 - *what is this world:* Rain dissolves rock, rivers carry the solution to the sea, and the Sun distils the water back into rain. Nothing in this circle is ever pure, and nothing is lost. The world keeps mixing and separating itself, and salt pans and filters borrow steps from that circle.
 
-You began with salt that a cloth could not catch. You learnt that it was still there, spread through every drop, and that the right test brings it back. You also learnt that 'one thing' and 'two things' depend on the test. The same holds outside the glass: rock, river, sea, salt and your own blood are stages of one journey, and the lines between them are drawn by us. Consciousness is the ground in which the whole journey arises, present throughout as the salt is present in the water. Many thinkers do not accept this, and one such view is given below.
+You began with salt that a cloth could not catch. You learnt that it was still there, spread through every drop, and that the right test brings it back. You also learnt that 'one thing' and 'two things' depend on the test. The same holds outside the glass. Rock, river, sea, salt and your own blood are stages of one journey, and the lines between them are drawn by us. Consciousness is the ground in which the whole journey arises, present throughout as the salt is present in the water. Many thinkers do not accept this, and one such view is given below.
 
-- **Chandogya Upanishad, chapter 6, section 13:** Uddalaka asks his son Shvetaketu to put a lump of salt in water at night. In the morning the lump cannot be found. He has the boy sip from the top, the middle and the bottom, and each sip is salty. Then he says: you do not see the salt, yet it is there throughout. In the same way, the finest essence is in all this world, and you are that. (This is a real experiment on a solution, about 2,700 years old, and it gives the same result today: a solute is spread evenly and cannot be seen. Uddalaka uses it as a picture of something that science does not test, a ground present in everything.)
-- **Brihadaranyaka Upanishad, chapter 2, section 4, verse 12:** Yajnavalkya tells Maitreyi that a lump of salt thrown into water dissolves and cannot be picked out again, yet wherever one tastes the water, it is salty. So, he says, is the great Being, without end and without limit. (The lesson adds what the sage's listeners also knew from the salt pans: the salt can be got back by drying. The picture is of something present everywhere in a thing without being a separate lump in it.)
+- **Chandogya Upanishad, chapter 6, section 13:** Uddalaka asks his son Shvetaketu to put a lump of salt in water at night. In the morning the lump cannot be found. He has the boy sip from the top, the middle and the bottom, and each sip is salty. Then he says: you do not see the salt, yet it is there throughout. In the same way, the finest essence is in all this world, and you are that. (This is a real experiment on a solution, about 2,700 years old. It gives the same result today: a solute is spread evenly and cannot be seen. Uddalaka uses it as a picture of something that science does not test, a ground present in everything.)
+- **Brihadaranyaka Upanishad, chapter 2, section 4, verse 12:** Yajnavalkya tells Maitreyi that a lump of salt thrown into water dissolves and cannot be picked out again. Yet wherever one tastes the water, it is salty. So, he says, is the great Being, without end and without limit. (The lesson adds what the sage's listeners also knew from the salt pans: the salt can be got back by drying. The picture is of something present everywhere in a thing without being a separate lump in it.)
 - **Lonaphala Sutta, the discourse on the lump of salt, in the Anguttara Nikaya, Book of the Threes:** The Buddha says that a lump of salt dropped into a small cup of water makes the water too salty to drink. The same lump dropped into the river Ganga does not. So the same act weighs differently on a narrow mind and on a wide one. (This is the idea of concentration, the amount of solute in a given amount of solvent, used as a picture of the mind. The chemistry in it is exact: the same mass of salt gives a strong solution in a cup and a weak one in a river.)
-- Science (settled): The salts dissolved in human blood are the same kinds as those in sea water, in different amounts, and both come in the end from the weathering of rock.
+- Science (settled): The salts dissolved in human blood are the same kinds as those in sea water, in different amounts. Both come in the end from the weathering of rock.
 - Science (idea): Life began in water, and cells still keep a salty solution inside them because of this.
 - Other view, Dvaita Vedanta, taught by Madhvacharya of Udupi in Karnataka in the 13th century CE: The individual soul and God are for ever two, and so are one soul and another. The differences in the world are real and are not appearances drawn by us. A follower of this school could point to this very lesson. The salt was never turned into water. It stayed salt the whole time, and evaporation brought it back. Being mixed evenly, on this view, does not make two things one.
-- Practice, Top, middle, bottom (4 min): Stir half a teaspoon of salt into a glass of drinking water until you cannot see it. Sit quietly and look into the glass for five slow breaths. Notice that your eyes report only water. Now use a clean spoon to take a little from the top and taste it. Use a straw, with a finger over its top end, to lift a little from the middle, and then from the bottom. Taste each. Then sit for five more breaths and ask yourself what else might be all through a thing and not show to the eye.
+- Practice, Top, middle, bottom (4 min): Stir half a teaspoon of salt into a glass of drinking water until you cannot see it. Sit quietly and look into the glass for five slow breaths. Notice that your eyes report only water. Now use a clean spoon to take a little from the top and taste it. Use a straw, with a finger over its top end, to lift a little from the middle, and then from the bottom. Taste each. Then sit for five more breaths. Ask yourself what else might be all through a thing and not show to the eye.
 - Ask: The filter counted one thing in the glass and evaporation counted two. Is there a 'real' number of things in it?
 - Ask: The salt in your tears has been in the sea and in rock. Is your body a thing, or a place that things pass through?
 - Ask: Uddalaka's salt was everywhere in the water and could not be seen. How would you test a claim that something is present everywhere and invisible?
@@ -265,7 +265,7 @@ You began with salt that a cloth could not catch. You learnt that it was still t
 - *deep:* Dissolved sugar cannot be seen, yet it can be tasted, weighed and got back. What should have to be true before you say a thing has gone? (hint: List the ways you checked for the sugar. Ask what you would say if only one of them worked.)
 - *deep:* Every separating method uses a difference. If two things differed in no way at all, could they be separated, and would they be two things? (hint: Try to imagine telling them apart. Then think about what 'two' means.)
 - *big:* An RO machine gives one home clean water and sends saltier water on to the drain or the sea. Has the water been cleaned, or has the salt only been moved? (hint: Remember that mass adds up exactly. Ask where every gram of the salt is at the end.)
-- *big:* Your kidneys filter 180 litres a day and take back 99 parts in 100. Why would a body filter out so much, only to take nearly all of it back? (hint: Compare two ways of tidying a room: picking out only the rubbish, or emptying everything and putting back what you want to keep. Think about rubbish you have never seen before.)
+- *big:* Your kidneys filter 180 litres a day and take back 99 parts out of every 100. Why would a body filter out so much, only to take nearly all of it back? (hint: Compare two ways of tidying a room: picking out only the rubbish, or emptying everything and putting back what you want to keep. Think about rubbish you have never seen before.)
 
 ## Story: The Salt Nobody Made
 *A made-up story set in the salt pans of Thoothukudi, Tamil Nadu. The people are imagined. What is real: sea water is moved through a chain of shallow pans and evaporated by Sun and wind over some weeks, the folk tale of a magic mill grinding salt at the bottom of the sea is told in several countries, making salt was restricted by law in India in 1930, human blood holds about 9 grams of salts in a litre and sea water about 35, and dried sweat leaves white salt marks.*
@@ -294,9 +294,9 @@ Muthulakshmi akka laughed. 'People tell that one in many countries. It is a good
 
 'Almost nothing,' she said. 'Rain runs over rock, and takes the smallest pinch of the rock with it, too small to taste. The river carries the pinch to the sea. Then the Sun lifts the water back up to make rain, and the pinch stays. Pinch after pinch, for longer than anyone has counted. Nobody is grinding. The sea is a salt pan with no one to rake it.'
 
-Jeni had a cloth and a steel tumbler ready. She scooped muddy water from the first pan and poured it through the cloth into the tumbler. Brown mud stayed on the cloth. 'Taste a drop,' she said.
+Jeni had a cloth and a steel tumbler ready. She scooped muddy water from the first pan and poured it through the cloth into the tumbler. Brown mud stayed on the cloth. 'Hold it up to the light,' she said.
 
-Arjun touched his tongue to it and screwed up his face. 'Still salty. The cloth did not catch it.'
+Arjun held the tumbler up. The water was clear, but a drop that had run down the steel was already drying into a white film. 'The salt is still in it,' he said. 'The cloth did not catch it.'
 
 'The cloth catches what is big,' said Jeni. 'Mud is big. Salt in water is too small for any cloth. So akka uses the one thing salt cannot do. Water can fly up into the air. Salt cannot follow.'
 
@@ -310,7 +310,7 @@ The Sun came up, and within an hour Arjun's shirt was stuck to his back. He lick
 
 'So I am a quarter of a sea,' said Arjun.
 
-'And where did you get it?' asked Muthulakshmi akka. 'From your food. And the food's salt came from a pan like this one, or from a plant who took it from the soil. Before that the sea, and before that a river, and before that a mountain.'
+'And where did you get it?' asked Muthulakshmi akka. 'From your food. And the food's salt came from a pan like this one, or from a plant who took the salt from the soil. Before that the sea, and before that a river, and before that a mountain.'
 
 By the time they walked back, the sweat on Arjun's dark blue shirt had dried in the wind. Jeni pointed at his shoulder. There was a thin white line across it, like a chalk mark.
 
@@ -371,7 +371,7 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
   *Parent says:* Sand and salt in water. What do you see? What happens to the salt? What happens to the sand? What do you think the filter will catch?  
   *Child mode:* Stir sand and salt into half a glass of water. Say what you see. Do not taste it.
   - Ask: What do you think the filter will catch, and what will pass through? (good: The sand will be caught, and the water and maybe the salt will pass.; Any guess with a reason.)
-  - Note: If you have no sand, use a spoon of semolina (sooji) or fine rice flour. Both are insoluble in cold water. Write the guess and do not correct it.
+  - Note: If you have no sand, use a spoon of semolina (sooji), which does not dissolve in cold water. Write the guess and do not correct it.
 - **e1s3 (10 min)**  
   *Parent does:* Let the glass stand for 5 minutes, without stirring. Look at the bottom. Then pour the liquid above the sand gently into the filter, leaving most of the sand in the glass. Pour in the last bit of sand and water as well. Watch the clear liquid drip into the second tumbler. If the liquid in the tumbler is cloudy, pour it through the filter again, using a fresh filter.  
   *Parent says:* Where is the sand now? What is dripping out? Is it clear? Where do you think the salt is?  
@@ -381,11 +381,11 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
 - **e1s4 (6 min)**  
   *Parent does:* Spread two tablespoons of the clear liquid on a dark plate or a steel plate. Make a thin layer about 2 or 3 millimetres deep. Spread two tablespoons of plain tap water on a second plate of the same kind. Label them 'salt water' and 'tap water'. Set both plates side by side on a sunny or breezy windowsill. Keep them out of reach of children under five and of pets. Write the time.  
   *Parent says:* What do you think will be left on each plate when the water has gone? Will they look the same? Why do you think so?  
-  *Child mode:* Put two spoons of the clear liquid on one plate and two spoons of tap water on another. Put them in the Sun.
+  *Child mode:* Put two spoons of the clear liquid on one plate. Put two spoons of tap water on another. Put them in the Sun.
   - Note: Do not use a fan or any heater. Never taste what is on the plates. In dry weather the water leaves in about a day. In humid weather it can take two or three days. If it is very humid, spread the liquid thinner over a bigger plate.
   - Think: Where does the water go? Where does the salt go, if it is still in the clear liquid?
 - **e1s5 (3 min)**  
-  *Parent does:* Look at both plates. Write what you see. Do not touch the liquid.  
+  *Parent does:* Look at both plates. Write what you see. Do not touch the liquid. If you miss a day, look the next day. Nothing is lost.  
   *Parent says:* Is there still water on the plates? Do they look different from each other yet?  
   *Child mode:* Look at both plates. Write what you see.
   - Wait: Wait one day
@@ -413,7 +413,7 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
   - Ask: In which tumbler will you be able to see the torch beam, and why? (good: The muddy or milky ones, because they have bigger pieces.; Any guess with a reason.)
   - Note: Use clean spoons for each. If no soil, stir in a spoon of crushed chalk or fine rice flour instead. Do not drink any of the three.
 - **e2s2 (7 min)**  
-  *Parent does:* Darken the room. Hold a phone torch, or a battery torch, against the side of each tumbler in turn, with the beam pointing across the tumbler. Look from the side against the dark cloth. Write down whether you can see the beam inside each one. Look at the bottom of each tumbler too.  
+  *Parent does:* Darken the room. Hold a phone torch or a battery torch against the side of each tumbler in turn. Point the beam across the tumbler. Look from the side against the dark cloth. Write down whether you can see the beam inside each one. Look at the bottom of each tumbler too.  
   *Parent says:* Where does the beam show up inside the tumbler? Where does it not show? What does that tell you about the pieces in the water?  
   *Child mode:* Shine the torch through each tumbler from the side. Write where you can see the beam.
   - Ask: In which tumblers did the beam show up? (good: The milk water clearly and the muddy water too, but hardly in the salt water.; Whichever the child sees. The beam shows up when there are bigger pieces.)
@@ -445,12 +445,12 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
   *Parent says:* Which dissolved most? Which least? Does the order match your guess?  
   *Child mode:* Add a spoon at a time and stir. Count how many spoons dissolve in each tumbler.
   - Ask: In which tumbler did the most dissolve and in which the least? (good: The most in the sugar and the least in the chalk, which hardly dissolved.; Whichever the counts show.)
-  - Note: The counts will usually run chalk, then baking soda, then salt, then sugar. The numbers change with the water's warmth. The order stays. Stop at 12 spoons for sugar. If it has not stopped by 12, write '12 or more'.
+  - Note: The counts will usually run chalk, then baking soda, then salt, then sugar. The numbers change with the water's temperature. The order stays. Stop at 12 spoons for sugar. If it has not stopped by 12, write '12 or more'.
 - **a1s3 (5 min)**  
   *Parent does:* Put the four substances in a line from least soluble to most soluble on paper, with the number of spoons beside each. Draw a line with 'insoluble' at one end and 'soluble' at the other. Put each substance on the line. Pour the water down the sink.  
   *Parent says:* Is there a place where soluble stops and insoluble begins? Where would you put the line?  
   *Child mode:* Draw a line with insoluble at one end and soluble at the other. Put the four things on it.
-  - Note: Soluble and insoluble are the ends of one scale. Nothing is completely unable to dissolve, and nothing dissolves without limit in a fixed amount of water.
+  - Note: Nothing is completely unable to dissolve, and nothing dissolves without limit in a fixed amount of water.
   - Think: If chalk dissolves a tiny, tiny bit, is it insoluble?
 ### a2 · One black dot, many colours: chromatography with paper and water (20 min)
 - **record:** Stick or draw the dry strips. Write the number of colours and which colour travelled farthest.
@@ -458,7 +458,7 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
   *Parent does:* Tear or cut a coffee filter into a strip about 2 centimetres wide and 10 centimetres long. With a washable black felt-tip pen, make a thick dot in the middle of the strip, about 2 centimetres from one end. Lay a pencil across the top of a tumbler. Pour about one centimetre of water into the tumbler. Hang the strip from the pencil with its dotted end just touching the water, so that the dot is above the water.  
   *Parent says:* The ink is a mixture of colours. How could water show us the colours? Where will the colours go?  
   *Child mode:* Make a black dot near the end of a paper strip. Hang the strip so its end touches the water.
-  - Note: Use a water-based pen, such as a washable marker. A permanent marker or a ball pen will not move in water. If the dot touches the water, the ink washes into the tumbler, so start again. If you have no pen, use a colourful sugar-coated sweet. Wet it and dab it on the paper.
+  - Note: Use a water-based pen, such as a washable marker. A permanent marker or a ball pen will not move in water. Some washable black pens hold only one dye and will not split. If the black stays one colour, try a brown, green or purple washable pen, which usually splits. Or use a colourful sugar-coated sweet: wet it and dab it on the paper. If the dot touches the water, the ink washes into the tumbler, so start again.
 - **a2s2 (12 min)**  
   *Parent does:* Wait for about 10 minutes, as the water rises up the paper. Watch the dot spread into bands of colour. When the water has nearly reached the pencil, take out the strip, lay it on a plate and let it dry. Look at the colours. Try a second pen of another black or a brown and compare the bands.  
   *Parent says:* How many colours came out of the black dot? Which went farthest? Do two black pens give the same colours?  
@@ -473,11 +473,11 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
 - **record:** Keep a table with the three containers across and six days down. Write how far the water dropped each day. Draw a graph on day 6.
 - **schedule:** day 1: Pour salt water into three containers and mark the levels. (15 min); day 2: Measure how far the water has dropped. (6 min); day 3: Measure again and look for crystals. (6 min); day 4: Measure again. (6 min); day 5: Measure again. (6 min); day 6: Measure the last time, draw the graph and write the result. (16 min)
 - **p1s1 (15 min)**  
-  *Parent does:* Make salt water by stirring one spoon of salt into half a glass of water. Pour 25 millilitres, which is two tablespoons, into each of three containers. Use a wide steel plate, a small katori and a tall narrow glass. Mark the level on the outside of the katori and the glass with a pencil or a piece of tape. Place all three side by side on a sunny or breezy windowsill, away from the reach of children under five and pets. Draw a plan of the three containers.  
+  *Parent does:* Make salt water by stirring one spoon of salt into half a glass of water. Pour 30 millilitres, which is two tablespoons, into each of three containers. Use a wide steel plate, a small katori and a tall narrow glass. Mark the level on the outside of the katori and the glass with a pencil or a piece of tape. Place all three side by side on a sunny or breezy windowsill, away from the reach of children under five and pets. Draw a plan of the three containers.  
   *Parent says:* Sea water is dried in wide, shallow pans. Which of these three containers will dry first? Which last? Why do you think so?  
   *Child mode:* Put two spoons of salt water in each of three containers. Mark the water level. Put them in the Sun.
   - Ask: Which container will dry first, and why? (good: The wide plate, because more of the water touches the air.; Any guess with a reason.)
-  - Note: The three containers must hold the same amount of salt water and sit in the same place. Do not use a fan or heat. The order of drying stays the same in any weather, but the number of days changes.
+  - Note: The three containers must hold the same amount of salt water and sit in the same place. Do not use a fan or heat. The order of drying stays the same in any weather, but the number of days changes. If you miss a day, measure the next day and write the day beside the number.
 - **p1s2 (6 min)**  
   *Parent does:* Look at the three containers. Measure with a ruler how far the water has dropped on the glass and the katori. For the plate, look at whether the water has gone. Write the results. Take a photo.  
   *Parent says:* Which is drying fastest? Is the plate still wet?  
@@ -554,8 +554,8 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
    **Answer:** a sieve → the size of the pieces; a magnet → being pulled by the magnet; evaporation → water leaves as a gas and salt does not; winnowing → how heavy the pieces are. *Why:* Each method works on one difference. Choosing the method means finding a difference.
 7. (fill) When salty water dries on a plate, the water leaves as a ____.  
    **Answer:** ['gas', 'vapour']. *Why:* Evaporation turns the water into a gas, water vapour, and leaves the salt behind.
-8. (truefalse) A coffee filter can catch salt that has dissolved in water.  
-   **Answer:** False. *Why:* False. Dissolved salt is in pieces far smaller than the holes, so it passes through with the water.
+8. (truefalse) When sugar dissolves in tea, the sugar has been destroyed.  
+   **Answer:** False. *Why:* False. The sugar is still there as pieces too small to see. You can taste it, weigh it, and get it back by evaporating the water.
 9. (write) A torch beam shows clearly in milky water but hardly in salt water. What does this say about the pieces?  
    **Answer:** The pieces in milk are larger, large enough to scatter the light so we see the beam. The pieces in salt water are too small to scatter light, so the beam is hard to see.. *Why:* A strong answer says that bigger pieces scatter light and smaller ones do not, and links this to the milk and salt.
 10. (draw) Draw a filter with sand and salt water being poured in. Show what stays and what passes.  
@@ -572,9 +572,9 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
 15. (write) A bowl holds iron nails, sand and salt water. Write the steps to get all three back.  
    **Answer:** Use a magnet to take out the nails. Let the sand settle and filter it out. Evaporate the clear liquid to get the salt.. *Why:* A strong answer puts the steps in order, and gives the difference each step uses.
 ### Choosing the right difference (stretch) (stretch, 15 questions)
-1. (mcq) A glass is cloudy, never settles overnight, and paper does not clear it. What can you say?  
-   Options: Its pieces are too small to settle or to be caught / It must be a suspension / It must be pure water  
-   **Answer:** Its pieces are too small to settle or to be caught. *Why:* Pieces that settle would have sunk. A filter would catch bigger ones. So the pieces are very small, as in a colloid.
+1. (mcq) A strainer has holes 0.5 millimetres wide. A sand grain is 0.2 and a tea leaf is 3. What stays in it?  
+   Options: Only the tea leaf / Only the sand grain / Both of them  
+   **Answer:** Only the tea leaf. *Why:* A filter holds back pieces larger than its holes. The tea leaf is bigger than 0.5 millimetres and stays. The sand grain is smaller, so it falls through.
 2. (fill) To get salt out of sea water, you let the ____ leave.  
    **Answer:** ['water']. *Why:* Evaporation lets the water go as a gas, and the salt stays.
 3. (truefalse) Insoluble means that nothing at all dissolves.  
@@ -597,8 +597,8 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
 11. (mcq) A few drops of milk make water look milky. Which test tells a colloid from a solution?  
    Options: Taste it / Weigh it / Shine a torch beam through it  
    **Answer:** Shine a torch beam through it. *Why:* A colloid scatters a beam of light, so the beam shows up. A solution hardly does.
-12. (count) 50 grams of sugar dissolves in 200 grams of water. What is the mass of the solution, in grams?  
-   **Answer:** 250. *Why:* Mass is kept: 200 + 50 = 250 grams. The volume may be less than the volumes added, but the mass adds exactly.
+12. (count) An empty tumbler weighs 120 grams. Filled with 150 grams of water and dissolved sugar, it weighs 300 grams. How much sugar?  
+   **Answer:** 30. *Why:* Mass is kept. The water and sugar together weigh 300 − 120 = 180 grams. Take away the 150 grams of water, and 30 grams of sugar is left.
 13. (truefalse) Air is a solution of gases.  
    **Answer:** True. *Why:* True. A solution can be a gas, a liquid or a solid. Air is several gases mixed evenly.
 14. (fill) In sea water, salt is the solute and water is the ____.  
@@ -689,7 +689,7 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
 - A tea strainer catches the leaves and lets the tea through, and a chalni sieves atta so the bran stays in the sieve. Each is a wall of holes that sorts by size.
 - On the coasts of Gujarat and Tamil Nadu, sea water is let into shallow pans and left in the Sun. The water evaporates and salt is left, which workers rake up.
 - Many homes keep a pinch of alum, called phitkari, to clear muddy water in a pot. It makes the mud clump and sink, and the clear water is poured off. Clear water is not always safe to drink.
-- Oral rehydration solution, sold as ORS, is salt and sugar dissolved in clean water in the right amounts. It helps children and adults who have lost water from the body to recover.
+- Oral rehydration solution, sold as ORS, is salt and sugar dissolved in clean water in the right amounts. It helps children and adults who have lost water from the body to recover. Always use a packet and follow its directions, because the amounts matter.
 - Your kidneys filter your blood, take out wastes and extra water as urine, and put back what the body needs. A dialysis machine does this job when the kidneys cannot.
 - Brass lamps, bells and taps are made of an alloy, which is a solid solution of zinc in copper. Chola bronze statues in Tamil Nadu are made from another alloy, of copper and tin.
 
@@ -702,7 +702,7 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
 - Stir a spoon of sugar into water and a spoon of sand into another. Notice which one disappears and which sinks, and what it shows about dissolving.
 
 ## Open questions
-- **Is liquid water one kind of liquid or a flickering mixture of two arrangements?** X-ray measurements of very cold water point to two local patterns. Computer models match the same data with one smoothly varying liquid. The experiments that could decide it are at the edge of what instruments can do.
+- **Is liquid water one kind of liquid or a flickering mixture of two arrangements?** X-ray measurements of very cold water point to two local patterns. Other computer models fit the same data with a single liquid whose links vary smoothly. The experiments that could decide it are at the edge of what instruments can do.
 - **Should dissolving salt be called a physical change or a chemical change?** The crystal's links are broken, which fits a chemical change, and the salt returns unchanged on drying, which fits a physical one. The disagreement is about where to draw a line, and chemists have not agreed on one rule.
 - **What does the extra-salty water from desalination plants do to the beings living in the sea near the outlet?** Large plants are fairly new, and each coast differs in currents and in who lives there. Long studies near Indian plants are still few.
 - **Where and when did people first distil liquids?** Possible stills from Gandhara and written accounts from Alexandria date from about the same period. Clay vessels can be read in more than one way, and no residue has settled what they held.
@@ -730,7 +730,7 @@ Muthulakshmi akka lifted her rake onto her shoulder. 'I have raked it for thirty
 - How does a sieve tell the truth? *It lets everything small pass, and holds the big stuff back.*
 
 ## Connected maths
-- A solution is made by dissolving 35 grams of sugar in 200 grams of water. What is the mass of the solution? Then 25 grams are poured out. What mass of sugar was in the 25 grams, if the sugar is spread evenly? **235 grams. About 3.7 grams of sugar.**. The mass of the solution is 200 + 35 = 235 grams. The sugar is 35 out of 235 of it. In 25 grams, the sugar is 25 × 35 ÷ 235, which is about 3.7 grams. (queues `math.addition-subtraction.L5`)
+- A solution is made by dissolving 35 grams of sugar into 200 grams of water. What is the mass of the solution? Then 25 grams are poured out. What mass of sugar was in the 25 grams, if the sugar is spread evenly? **235 grams. About 3.7 grams of sugar.**. The mass of the solution is 200 + 35 = 235 grams. The sugar is 35 out of 235 of it. In 25 grams, the sugar is 25 × 35 ÷ 235, which is about 3.7 grams. (queues `math.addition-subtraction.L5`)
 - A glass of salt water has 200 grams of water and 10 grams of salt. What fraction of the solution is salt? Write it as a percentage. **10 out of 210, which is about 4.8 per cent.**. The solution has a mass of 200 + 10 = 210 grams. The salt is 10 ÷ 210, which is about 0.048, or about 4.8 per cent. (queues `math.fractions.L5`)
 - Three trays of the same salt water start with 30 millilitres each. One loses 5 millilitres each day, one loses 2 millilitres each day and one loses 1 millilitre each day. How many days does each take to dry? Which tray is the widest? **6 days, 15 days and 30 days. The first tray, which loses most each day.**. 30 ÷ 5 = 6, 30 ÷ 2 = 15 and 30 ÷ 1 = 30 days. Water leaves from the top surface, so the tray that loses most each day has the widest surface. (queues `math.division.L5`)
 
@@ -740,7 +740,7 @@ Particles on the Move (sci.states.L5): Topic-level song
 ## Links
 
 ## Things to buy
-- [A small bag of clean fine sand](https://www.amazon.in/s?k=fine+sand+for+plants) (material): For the Sand and Salt Rescue. About Rs 20 to Rs 50 at a hardware, aquarium or plant shop. Used in e1. Use a spoon of semolina (sooji) or fine rice flour.
+- [A small bag of clean fine sand](https://www.amazon.in/s?k=fine+sand+for+plants) (material): For the Sand and Salt Rescue. About Rs 20 to Rs 50 at a hardware, aquarium or plant shop. Used in e1. Use a spoon of semolina (sooji).
 - [A pack of paper coffee filters, or a few paper napkins](https://www.amazon.in/s?k=paper+coffee+filter+cones) (material): For the filters in three tests. About Rs 100 to Rs 250 a pack. Used in e1, e2, a2. Use a clean white paper tissue folded into a cone.
 - [A small battery torch (optional)](https://www.amazon.in/s?k=small+led+torch) (tool): To shine a beam through the mixtures. About Rs 100 to Rs 300. Used in e2. Use the torch of a phone.
 - [Washable felt-tip pens, a small pack](https://www.amazon.in/s?k=washable+felt+tip+pens) (material): For the colour-splitting strip. About Rs 50 to Rs 150. The ink must be water-based. Used in a2. Use sugar-coated colourful sweets.

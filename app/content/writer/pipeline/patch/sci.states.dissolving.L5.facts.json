@@ -1,0 +1,32 @@
+{
+ "unit": "sci.states.dissolving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "Clay vessels about 2,000 years old, dug up in the Gandhara region around Taxila, look to him like parts of stills. He argued that distillation may have begun in the Indian subcontinent. Other scholars think the vessels had other uses and that the evidence is too thin to decide. Studies in 2025 questioned the still reconstruction too."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Solubility at room temperature per 100 g water: sugar about 200 g, salt about 36 g, chalk about a thousandth of a gram; 50 mL water plus 50 mL alcohol gives about 97 mL.",
+    "Tyndall effect, John Tyndall, 1860s; size limits for solution, colloid and suspension; filter paper pores about a hundredth of a millimetre.",
+    "Clearing-nut seeds used for clearing water in India for many centuries; Samia Al Azharia Jahn and drumstick seeds in Sudan, 1970s.",
+    "Colwell and Huq 2003: 65 villages, folded sari cloth, cholera reduced by about half.",
+    "Sea water about 35 g salts per kg; Gujarat about three-quarters of India's salt; Dandi April 1930, Vedaranyam march, Sarojini Naidu at Dharasana May 1930.",
+    "Kannauj perfume distillation in copper pots; Maria the Jewess known through Zosimos about 300 CE; Mikhail Tsvet in Warsaw in the early 1900s, ignored for about thirty years.",
+    "Home RO rejects two to three litres per litre; BIS limit of 500 mg per litre TDS.",
+    "Chola bronzes about a thousand years old; kidneys about a million filters each, about 180 litres filtered a day; Kolff 1943; grey mangroves at Pichavaram.",
+    "Halley 1715; Joly 1899; Sambhar Lake; Dead Sea close to ten times as salty as the ocean; rain slightly acid; sea ice less salty than sea water; blood about 9 g salts per litre.",
+    "Nilsson and Pettersson two-state water; Benveniste 1988; Faraday named ions in the 1830s; Arrhenius 1884 thesis and Nobel 1903; Ostwald in Riga.",
+    "Chandogya Upanishad 6.13; Brihadaranyaka Upanishad 2.4.12; Madhvacharya, Udupi, 13th century CE."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 9 Dec 2026: about 30 items listed, 5 searched (Allchin on Gandhara stills, Lonaphala Sutta numbering, Minjur plant, NGT 2019 order, plus the story's tasting step). Fine: 4 (Allchin 1979 with vessels dated from about 150 BCE; Lonaphala Sutta is AN 3.99 or 3.100 by edition; Minjur 100 million litres a day, 2010; NGT order of 20 May 2019). Corrected or softened: 2 (a 2025 reassessment of the Gandhara still added; the story no longer has a child taste pan water). Removed: 0. The rest remain on the verify list. Felt-tip chromatography now gives a safe alternative if the black pen does not split."
+  }
+ ]
+}

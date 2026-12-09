@@ -1,0 +1,34 @@
+{
+ "unit": "sci.air.air-around-us.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.25",
+   "value": "'The sky is not high up there,' she said. 'It starts here.' She put her hand flat on the step. 'We are not under it. We are in it, at the bottom.'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Dry air shares (78.08, 20.95, 0.93 in 100) and carbon dioxide close to 425 parts per million; the mixture is uniform to about 100 km.",
+    "Boiling points of nitrogen, argon and oxygen; Linde and Hampson 1895; Haber and Bosch from about 1913 and the 'nearly half of humanity' estimate.",
+    "Great oxidation about 2.4 billion years ago; about half of yearly oxygen from the sea; banded iron formations in Karnataka and Odisha; breathed-out air with about 16 parts oxygen.",
+    "Scheele about 1772, Priestley 1774, Lavoisier and Marie-Anne Paulze Lavoisier's part; Mayow 1674; Lovelock 1965 and Margulis; Doolittle's criticism.",
+    "Rayleigh's density difference and argon in 1894; Cavendish 1785; Eunice Foote 1856; Keeling 1958; carbon dioxide about 280 parts per million before factories.",
+    "Molecule speed about 500 m/s, mean free path, 25 million million million molecules per cubic centimetre; Bernoulli 1738, Einstein 1905, Perrin 1908.",
+    "Pressure at Ooty, Leh and Everest; half the air below 5.5 km; Cynthia Beall's findings; cabin pressure of about 2,000 metres.",
+    "Boiling points about 93, 88 and 70 degrees at Ooty, Leh and Everest; pressure cooker about 120 degrees; Papin 1679; Guericke 1654; Torricelli 1644; Pascal and Perier 1648.",
+    "Troposphere depths, Teisserenc de Bort 1902, Farman, Gardiner and Shanklin 1985, Molina and Rowland 1974, Solomon 1986 and 1987, Montreal Protocol 1987.",
+    "Mesosphere and thermosphere heights and temperatures; the space station at about 400 km; Thumba launch on 21 November 1963; Karman line, McDowell 2018, Baliukin 2019.",
+    "Venus and Mars air figures; Mangalyaan reached Mars in September 2014.",
+    "Vaisheshika Sutra on vayu; Tolkappiyam Porulathikaram; Empedocles and the water vessel; Prashna Upanishad third question; Chandogya 4.3; Anaximenes B2; Taittiriya 2.1: exact wording and places.",
+    "Candle-and-jar: flame dies at about 15 or 16 parts oxygen in 100 (Birk and Lawson 1999). A cubic metre of air weighs about 1.2 kg."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. No step in this lesson uses a flame, hot water or mains electricity. The candle-and-jar demonstration is described only as a known misleading experiment and is not to be done. Boiling points and the pressure cooker are explained in words, with no boiling by a child. The main investigation needs plain steel wool, the grey kind sold in hardware and paint shops for polishing, and not the shiny stainless steel kitchen scrubber, which will not rust. Rinse the steel wool in vinegar for a minute and then in water, to remove the coating and start the rusting. Wedge it in the bottom of a clear straight-sided plastic tumbler so that it stays put when the tumbler is turned over, and stand the tumbler mouth down in a dish holding about 2 cm of water. Mark the water level inside with a rubber band. Set up a second tumbler with no steel wool as a comparison. The water usually rises about one-sixth to one-fifth of the height of the trapped air in 2 to 4 days, faster in hot weather. Read the level at the same time each day, because heating and cooling of the trapped air shift it a little. Backup if no steel wool can be found: twenty or more new iron nails or a handful of iron pins, wetted, which take about a week and give a smaller rise. Steel wool has sharp fibres, so a grown-up handles it. A good second investigation, done over a bucket or in a bathroom, is the three-hole bottle: stand the bottle on an upturned bucket so the jets fall well below it, or the lowest jet may not land farthest.\n\nFact check 8 Dec 2026: 38 items listed. 7 checked against sources and fine (Anna Mani's first successful ozonesonde in 1964, bar-headed geese tracked above 6,000 metres, Sisir Kumar Mitra's ionosphere work at Calcutta from about 1930, Janssen's eclipse at Guntur on 18 August 1868, Thumba and the magnetic equator, the Kármán line and the 2019 geocorona result as reported). 3 corrected or softened (Janssen's yellow line is now said to belong to a new element named helium later, since Lockyer saw it independently; the 'in 100' wording now reads 'in every 100'; the one-fifth test keeps its backup of nails and its note on stainless steel wool). 0 removed. The rest are standard figures from textbooks and are listed above for a person to check."
+  }
+ ]
+}

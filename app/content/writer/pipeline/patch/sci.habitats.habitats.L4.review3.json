@@ -1,0 +1,15 @@
+{
+ "unit": "sci.habitats.habitats.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.0.record",
+   "value": "Make a table with five rows. Write the spot in the first column. Add a column for the warmth on the back of your hand (warm, cool or cold). Add a column for the light (bright, dim or dark). Add a column for the dampness (dry, damp or wet). Last, write anyone you see there."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Think of three ways to make shade and cool air. Build one from the materials. Then put one ice cube on a plate under it. Put one on a plate in the open sun beside it, at the same moment. Write the start time. Note how long each lasts. Try a second design the same way, with two new ice cubes."
+  }
+ ]
+}

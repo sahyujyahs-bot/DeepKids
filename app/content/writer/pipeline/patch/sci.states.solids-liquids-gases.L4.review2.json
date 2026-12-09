@@ -1,0 +1,40 @@
+{
+ "unit": "sci.states.solids-liquids-gases.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "big_questions.6.q",
+   "value": "Sand and gravel are dug from rivers such as the Kaveri and the Yamuna. Where this is measured, digging often outpaces what the rivers bring. If a material is solid enough to build with and flows enough to be carried away by lorries, who does the river bed belong to?"
+  },
+  {
+   "op": "set",
+   "path": "applications.6",
+   "value": "Sand is dug from many Indian rivers, including the Kaveri and the Yamuna. Illegal digging is often reported. Sand is a granular material used in all concrete, so who the river bed belongs to touches every new building."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "They measured the force needed to drag a sledge over sand. It fell by up to about half when the sand was wetted by the right amount. A wall painting in the tomb of Djehutihotep in Egypt is nearly 4,000 years old. It shows a person pouring water in front of a sledge that carries a huge statue. The builders seem to have found this out long before."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "Now go the other way, towards cold. In 1924 Satyendra Nath Bose, a physicist at the University of Dhaka, sent Albert Einstein a paper with a new way of counting particles of light. Einstein saw that Bose's counting should apply to certain atoms as well. It predicted something strange. Cooled almost to the lowest temperature there can be, such atoms should stop acting as separate particles and behave together as one. For seventy years nobody could make a gas cold enough. In 1995 Eric Cornell and Carl Wieman in the United States cooled about two thousand atoms. They reached less than a millionth of a degree above that lowest temperature, and the new state appeared."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "Bury a marble at the bottom of a jar of rice and shake the jar. The marble climbs to the top, though it is heavier than the rice. This is called the Brazil nut effect."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.opts.1",
+   "value": "A liquid while hot, and a solid once set"
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Barnes and Walters said that sensitive enough instruments show many such materials creeping under very small pushes. They suggested that the 'no flow' limit only reflects how long the watcher waits."
+  }
+ ]
+}

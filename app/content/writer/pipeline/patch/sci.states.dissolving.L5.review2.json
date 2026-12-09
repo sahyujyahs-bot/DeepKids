@@ -1,0 +1,50 @@
+{
+ "unit": "sci.states.dissolving.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "A strainer's holes are 0.5 millimetres wide. A sand grain is 0.2 and a tea leaf is 3 millimetres wide. What stays in it?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "An empty tumbler weighs 120 grams. Filled with 150 grams of water and dissolved sugar, it weighs 300 grams. How much sugar?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "In the 1970s the scientist Samia Al Azharia Jahn recorded how women in Sudan cleared Nile water with crushed drumstick seeds. Laboratories later confirmed that the seeds make fine particles clump together."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Sambhar Lake in Rajasthan and the Dead Sea between Jordan and Israel both lose water only by evaporation. Measurements show both far saltier than the rivers that feed them. The Dead Sea is close to ten times as salty as the ocean. The rivers keep bringing traces of dissolved minerals, and evaporation takes away only the water."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Where the supply already has few dissolved solids, RO wastes most of the water and removes useful minerals. In 2019 India's National Green Tribunal asked for limits on it."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "Use a water-based pen, such as a washable marker. A permanent marker or a ball pen will not move in water. Some washable black pens hold only one dye and will not split. If the black stays one colour, try a brown, green or purple washable pen, which usually splits. Or use a colourful sugar-coated sweet: wet it and dab it on the paper. If the dot touches the water, the ink washes into the tumbler, so start again."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Salt water carries an electric current and sugar water does not. Salt also lowers the freezing point of water about twice as much as the same number of sugar particles would. It is as if each piece of salt had become two particles. Both findings were explained by Svante Arrhenius in 1884."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "A solution is made by dissolving 35 grams of sugar into 200 grams of water. What is the mass of the solution? Then 25 grams are poured out. What mass of sugar was in the 25 grams, if the sugar is spread evenly?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Solutions and filters are not only in kitchens and factories. Your blood is mostly water with salts, sugar and thousands of other substances dissolved in it. Your two kidneys keep that solution right. Each kidney holds about a million tiny filters. Together they filter roughly 180 litres of liquid out of the blood every day. That is far more liquid than your body holds, so nearly all of it must be taken back. Tubes beyond the filters return about 99 parts out of every 100 of the water, with the sugar and the salts the body needs. Only about one and a half litres leaves as urine, carrying the wastes. Trees do something similar. Roots take in water with minerals dissolved in it."
+  }
+ ]
+}

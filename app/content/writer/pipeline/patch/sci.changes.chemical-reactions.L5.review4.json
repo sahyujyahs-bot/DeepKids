@@ -1,0 +1,10 @@
+{
+ "unit": "sci.changes.chemical-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "Long chains of building blocks, such as the ones that carry instructions in living cells, tend to break apart in water. Picture a necklace of 100 beads in a shaking jar of water. It has 99 links, and any one that snaps splits it. So it can break faster than new beads are added. Researchers who favour land pools say that cycles of drying are needed to join them."
+  }
+ ]
+}

@@ -1,0 +1,282 @@
+{
+ "unit": "sci.states.floating-and-sinking.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "intro.text",
+   "value": "The deeper you push the tumbler, the harder the water pushes back. The tumbler pushes a larger and larger amount of water out of its way, and the water pushes back harder. Today you will measure that push and find the rule behind it. Then you will use the rule to explain why some things float low, some float high and some sink."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A straw with a lump of clay on one end stands upright in a glass of water. When salt is stirred into the water the same straw stands higher, so what is it telling you? In this lesson you put a number on 'heavy for its size', called density, and build a float that measures the density of a liquid. You find the rule that every floating thing obeys, from a cargo ship to an iceberg to the Himalaya. Then you ask what mass is, and find that science has not finished answering."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "With mass and volume measured, materials can be listed by density, in grams per cubic centimetre. Cork is about 0.2. Teak is about 0.65. Ice and coconut oil are about 0.92. Water is 1. Glass is about 2.5. Aluminium is 2.7. Steel is about 7.8. Silver is 10.5, lead 11.3 and gold 19.3. Now compare each with water. Everything below 1 floats in water. Everything above 1 sinks. The rule holds for a piece of any size. Cutting a thing in half halves its mass and its volume together, so the density stays the same. And the rule works for any liquid, if you compare with that liquid's density."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "A whole watermelon floats and a single grape sinks. Size is not what settles it. The density of each fruit does."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.1.why",
+   "value": "A thing floats if it is less dense than the liquid, and sinks if it is denser. Size alone is not what settles it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Put the last card to work on something that floats. Lower a block of teak into water. As it goes in, it displaces more water, and the upthrust grows. At some depth the upthrust equals the block's own weight. There the block stops and floats. So a floating thing always displaces exactly its own weight of liquid. This gives a neat result. Teak has a density of 0.65 and water has 1, so the block floats with 65 parts out of every 100 of itself under water. Ice has a density of 0.92, so an ice cube floats with about nine-tenths under. You can read a floating thing's density from how low it sits."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "A floating thing displaces its own weight of liquid. What if the liquid changes? A litre of fresh water has a mass of 1,000 grams. A litre of sea water has about 1,025 grams, because of the dissolved salt. So a ship in the sea needs to push aside slightly less water to match its weight. It rises a little. When the same ship sails from the sea into a river port, it settles deeper. For a large ship sitting 10 metres deep, the change is about 25 centimetres. The saltier the water, the higher things float. The Dead Sea, between Jordan and Israel, has a density of about 1.24. A person floats there with head, arms and feet out of the water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.definition",
+   "value": "A load line, or Plimsoll line, is a set of marks on a ship's hull. They show how deep the ship may safely sit in water of different densities."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "A ship loaded to the summer line at sea sinks deeper when it reaches a river port. So the fresh-water line sits higher on the hull, to allow for it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.0.explanation",
+   "value": "They argued that the captain knows the ship best, and that a fixed mark would cut the cargo and the earnings of every voyage."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "Her student Synesius of Cyrene wrote her a letter asking her to have a 'hydroscope' made for him. He described a tube with notches, weighted so that it floats upright, for reading the weight of liquids. It is one of the earliest clear descriptions of a hydrometer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.definition",
+   "value": "An object under water rises if its average density is less than the water's. It sinks if its density is greater, and stays level if the two are equal. Changing the amount of air or gas inside changes the average density."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "A ship can have the right average density and still be lost, by rolling over. Float an empty steel tumbler upright in a bucket, and it tips onto its side. Put a few coins in the bottom, and it stands. Weight placed low pulls the bottom down and holds the craft upright. Ships carry heavy cargo, engines and tanks of water low in the hull for this reason. The extra low weight is called ballast. In 1628 the Swedish warship Vasa was built tall, with heavy guns high up and too little ballast. On its first voyage it sailed about a kilometre, leaned in a gust of wind, and sank. The other way to stay upright is to be wide."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "A boat's shape, material and joints are chosen for the water it works in. They suit the water's density, depth and movement, and the load the boat must carry."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.0.explanation",
+   "value": "They know how much load a hull will carry and how it will sit in the water. This knowledge is held in trained eyes and hands. It is passed from one builder to the next and tested by centuries of use."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "Every idea so far shows in the boats people have built along India's coasts and rivers. The masula boat of the Coromandel coast is made of planks sewn together with coconut-fibre rope, with no nails. It flexes when the heavy surf throws it on the beach, where a stiff boat would crack. The kettuvallam of Kerala's backwaters is also sewn, and it rides shallow because the water is shallow. At Beypore near Kozhikode, shipwrights build large wooden cargo ships called urus, working from memory with no drawn plans. On the Kaveri at Hogenakkal, people cross in round basket boats called parisal, which are so wide and shallow that they float in very shallow water."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Measurements from the Argo floats and from ships show that the upper ocean has been heating for decades. Heated water spreads out and takes up more room, with the same mass. Scientists who add up the causes find that this spreading accounts for a large share of the measured rise in sea level. Melting ice on land adds much of the rest."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Galileo showed that the chip, once wetted and pushed under, sinks and stays down. He also showed that a ball of wax rises from the bottom whatever its shape. Density decides. The dry chip was being held by what we now call surface tension."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.for",
+   "value": "The basin is carefully built and lies beside an old river channel. It has an inlet and a spillway that could keep the water level steady for floating boats."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "The Greek thinker Aristotle, about 350 BCE, taught that heavy things sink because they seek their natural place at the centre of the world. He also taught that a thing's shape helps decide if it floats. It fitted daily life: stones go down, and a flat leaf rides on a pond. About a hundred years later, Archimedes of Syracuse wrote On Floating Bodies. He showed by reasoning that a liquid pushes up on a body with a force equal to the weight of liquid the body displaces. The Roman writer Vitruvius wrote down the famous tale of the king's crown and the bath about two centuries afterwards. Nobody knows how much of it is true. Archimedes' rule was copied and used by scholars writing in Arabic, who measured densities with great care. In Europe Aristotle's view still ruled. In 1611 Galileo argued in Florence, against the philosopher Lodovico delle Colombe, that density and not shape decides floating. He tested balls and chips of wax and ebony in water, and published the results in 1612. His tests settled the question for most readers."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We picture a floating thing as resting on top of the water, the way a cup rests on a table, with the water as a floor. That makes the boat and the water two separate things. The test shows the float settling into the water until the two are in exact balance. So the float's height is a measurement of the liquid."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Straw Hydrometer test, the straw sinks until the water pushed aside weighs the same as the straw. Then the straw stops. In salty water a smaller amount of water weighs that much, so the straw should stand higher. So a floating thing always sits in a space it has cleared, and the water that left that space weighs exactly what the thing weighs."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The same straw, unchanged, should stand at one mark in tap water and at a clearly higher mark in strong salt water. The only way one straw can show two levels is if its level is set jointly by its own weight and the density of the liquid."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A fish hangs still by matching the density of the water they live in. A seed such as a coconut crosses the sea by being a little lighter than the water. Living beings do not fight their surroundings to stay up. They adjust themselves until the pushes balance."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "Your body's density is very close to water's, and a deep breath is enough to tip you from sinking to floating. The air around you carries a few tens of grams of your weight at every moment. So you are always resting in a balance with what surrounds you, though you seldom feel it."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Every object in a liquid or gas is pushed up by the weight of the fluid it displaces. It floats where that push equals its own weight."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Floating is fully explained by pressure in the fluid and the pull of gravity on mass. The balance is a sum of forces, and it needs no ground beneath it. On this view, saying that a thing's level is set 'together with its surroundings' only means that forces act between separate objects. Awareness is something brains produce, not something the float and the water share."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.0",
+   "value": "The straw's level depended on the straw and on the liquid together. Can you name one thing you do or feel that depends on you and your surroundings together?"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "A fish who matches the water's density needs almost no effort to stay level. In the same way, we seldom notice the air around us. Zhuangzi points at a state of being so well fitted to one's surroundings that the surroundings disappear from notice."
+  },
+  {
+   "op": "set",
+   "path": "roots.ask.2",
+   "value": "A fish matched to the water needs almost no effort to stay level. What are you so well matched to that you seldom notice it?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.17",
+   "value": "'Yes. Now think. If I take the cream out of a can, what is left is heavier for its size. My float would stand higher. Thirty-three, perhaps. And if I then pour in some water?'"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "The same straw with the same clay is used in every glass. The glasses are the same kind, and have the same amount of water at the same temperature. Only the salt changes: 0, 1, 2 and 3 spoons. The salt is stirred until it is gone each time, and the straw is dried before each glass. Mark each glass twice, because one reading can be a fluke."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "The straw will stand higher by about 5 to 12 millimetres, so less of it is under water. On the tape the S mark will be nearer to the clay than the T mark. Dry the straw each time before putting it in a new glass."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Fill a tall tumbler with tap water to about 3 centimetres from the top. The tumbler must be wide enough for the straw to float without touching the side. The water must be deeper than the straw's underwater part, so the clay does not rest on the bottom. Lower the straw gently into the water with the clay end down. Let go. It should float upright with about 2 centimetres showing above the water. If it tips over or lies down, add a little more clay. If it sinks, remove some clay."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.12.b",
+   "value": "Density: about 7.8 grams per cubic centimetre. Sinks in water as a solid block. A steel ship floats because of the air inside the hull."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.do",
+   "value": "Put 3 tablespoons of honey into a tall, clear glass, pouring down the middle so that none touches the sides. If you have no honey, a grown-up makes thick sugar syrup by stirring 4 tablespoons of sugar into 2 tablespoons of warm tap water until it is clear, and lets it cool. Colour 5 tablespoons of water with a pinch of turmeric or a few drops of food colour. Hold a spoon upside down just above the honey. Pour the coloured water slowly over the back of the spoon, so it settles on the honey in a layer."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.why",
+   "value": "10,000 ÷ 40 = 250 kilograms per cubic metre. Water is 1,000 kilograms per cubic metre, so the hull floats."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.4.why",
+   "value": "Adding mass in the same space raises the average density, and adding gas lowers it."
+  },
+  {
+   "op": "set",
+   "path": "applications.3",
+   "value": "Fishing families on the coast of Tamil Nadu go to sea on kattumarams, which are logs tied together. Wood is less dense than water, so the logs float and carry the fishers and their nets."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "Fishers paddle out in a kattumaram to the open sea in the morning."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Swimmers float more easily in sea water than in a river or pool. Salty water is denser, so less of a floating body has to sink in to find its balance."
+  },
+  {
+   "op": "set",
+   "path": "buy.0.plan",
+   "value": "Seal the straw end with sticky tape and tape two small steel nuts or washers on that end."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.concept",
+   "value": "Ice floats on its own liquid, which is unusual, and the beings in cold lakes depend on it"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Steel has a density of 7.8, and a steel bolt sinks at once. You may already know that a steel ship floats because of its hollow shape. Now we can put numbers on it. A ship's hull is a thin steel shell around a great volume of air. Divide the total mass by the total volume, air included, and the average density comes out well below 1. The ship then sinks in only until it has displaced its own weight of water. Ships are even weighed this way. A ship said to be '45,000 tonnes' displaces 45,000 tonnes of water. If the hull is holed, water replaces the air, the average density climbs past 1, and the ship sinks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "INS Vikrant, the aircraft carrier built at Cochin Shipyard in Kerala and taken into the Navy in 2022, displaces about 45,000 tonnes of sea water."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.4",
+   "value": "INS Vikrant: about 45,000 tonnes displacement, Cochin Shipyard, 2022."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "The whale's head holds a great volume of an oil that becomes denser as it cools and turns partly solid. Cooling the oil could help the whale sink, and heating the oil could help the whale rise."
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "What do you get if you cross a stone with a boat?",
+     "a": "A very short trip."
+    },
+    {
+     "j": "Which weighs more, a kilogram of cotton wool or a kilogram of iron?",
+     "a": "Neither. They weigh the same. But the cotton wool needs a much bigger bag."
+    },
+    {
+     "j": "Why does cork win every density race?",
+     "a": "Because it always comes out on top."
+    },
+    {
+     "j": "How can you tell roughly how big an iceberg is from its tip?",
+     "a": "Multiply the tip by ten. About nine-tenths are hidden below."
+    },
+    {
+     "j": "What is the best way to keep a boat afloat in a thunderstorm?",
+     "a": "Keep the water on the outside."
+    },
+    {
+     "j": "Why does a ship builder never worry about the empty space inside a hull?",
+     "a": "Because the empty space is the part that does the floating."
+    },
+    {
+     "j": "Why was the glass of honey, water and oil so neat?",
+     "a": "Each liquid had found its own level."
+    },
+    {
+     "j": "Why was the bottle diver so easy to push around?",
+     "a": "Every squeeze and it went straight down."
+    },
+    {
+     "j": "Why did the submarine win the density quiz?",
+     "a": "It was a deep thinker."
+    }
+   ]
+  }
+ ]
+}

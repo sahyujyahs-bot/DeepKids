@@ -1,0 +1,20 @@
+{
+ "unit": "sci.electricity.electrical-safety.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.2.explanation",
+   "value": "The Indian authority advises a person caught in the open to crouch low. The American weather service stopped recommending the crouch in 2008, saying it gives little protection and may delay people from running to shelter. Both agree that getting indoors is what saves lives."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Edison's side was also selling direct current, and Brown killed animals with alternating current in public shows to frighten people. High-voltage direct current kills as well. Alternating current was adopted because it can be sent long distances with less loss."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "Plants send electric signals along their stalks when touched or hurt, and some biologists compare these signals to nerve signals. Others say the comparison goes too far, because plants do not have nerve cells like ours. Plants sense the world in their own way. All agree that the signals are real and measured. What a plant senses from inside is not known."
+  }
+ ]
+}

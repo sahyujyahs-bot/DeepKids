@@ -1,0 +1,15 @@
+{
+ "unit": "sci.states.properties-of-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "maths.2.answer",
+   "value": "About 91.7 per cent is under water. Roughly 415 cubic metres shows."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "The share under water is 917 divided by 1,000, which is 0.917. The share above is 1 minus 0.917, which is 0.083. 0.083 times 5,000 is close to 415 cubic metres."
+  }
+ ]
+}

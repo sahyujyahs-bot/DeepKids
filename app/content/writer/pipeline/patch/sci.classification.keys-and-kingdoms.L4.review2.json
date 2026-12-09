@@ -1,0 +1,50 @@
+{
+ "unit": "sci.classification.keys-and-kingdoms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Salim Ali's The Book of Indian Birds was first printed in 1941. It gives each bird's size by comparing the bird with a sparrow, a myna or a crow."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The Hortus Malabaricus printed Malayalam, Konkani and Arabic names side by side. This helped readers match plants. Ask sellers of greens in Tamil Nadu or Karnataka. Many will say one name can mean different plants in different districts."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A stranger hands you one small seed from a kitchen jar. How could you find the seed's name without asking anyone? In this lesson you build a branching key, which is a chain of yes-or-no questions that ends at a name. You test your key on a person who has never seen it, and you find out which questions work and which fail. Then you follow keys outwards. They lead to the big kingdoms of life and to healers in Kerala. They also lead to bird apps and DNA, and to places where even scientists cannot agree on a name."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "If your child is the only other person at home, ask a neighbour or a friend. You can also video-call a relative and hold each seed up to the camera. Suppose the stranger and the grown-up agree about every middle seed for the small question. Then ask a third person, or write that result down as it is. Even so, nobody can say that small has one size. Stay quiet and let the stranger work alone. If the stranger errs, say nothing."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Build the sorter in layers. A grown-up cuts the holes. Top sheet: cut a hole a little wider than a chana but narrower than a rajma. Try each seed over the hole before you cut the hole. Tilt the sheet over a cup. The rajma slides off the low edge into the cup, and the other three fall through. Second sheet: cut a hole that rice and mustard fall through, but a chana cannot. Tilt it the same way, so the chana slides off. Last sheet: no hole, tilted a little. The round mustard rolls off, and the long rice grains stay. Draw a picture of each seed on the cup or tray where that seed ends."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Hand a friend or a grown-up one unnamed seed at a time. They drop it in at the top. Write down which tray each seed reached, and whether the tray was right. Then ask your child what to change."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "They hold that the natural system is the family tree: groups should contain an ancestor and all of the descendants. A key may cut across that tree freely, as long as the key ends at the right names."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.0.do",
+   "value": "Cut out the 20 being cards and the 6 helper cards. Glue the front and back of each being card together, or write the clues on the back of a paper slip. Shuffle the being cards face down. Draw a score sheet with a column for each player."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.p",
+   "value": "A sponge stays on a sea rock and filters tiny living beings from the water for food. Which kingdom is she in?"
+  }
+ ]
+}

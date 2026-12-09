@@ -3,7 +3,7 @@
  "title": "Chemical reactions: what burning needs, and when a reaction helps or harms",
  "level": 5,
  "summary": {
-  "text": "A cut apple turns brown on the plate, an iron gate rusts, and a matchstick burns. Are these three different changes, or one change at three speeds? In this lesson you test what a slow reaction with the air needs, and you find the same three needs behind every fire: a fuel, oxygen and heat. Then you follow that reaction into rust, into your own cells and into the leaves that make the oxygen. Last, you ask who decides if a reaction is useful or harmful.",
+  "text": "A cut apple turns brown on the plate, an iron gate rusts, and a matchstick burns. Are these three different changes, or one change at three speeds? You test what a slow reaction with the air needs, and you find the same three needs behind every fire: a fuel, oxygen and heat. Then you follow that reaction into rust, into your own cells and into the leaves that make the oxygen. Last, you ask who decides if a reaction is useful or harmful.",
   "art": "A plate with apple slices, one brown and one pale under water, beside a rusty nail and an unlit matchstick, with a thought bubble holding a triangle marked fuel, oxygen and heat."
  },
  "intro": {
@@ -13,7 +13,7 @@
  },
  "outcomes": [
   "I can name the three things burning needs, which are a fuel, oxygen and heat, and say what each one does.",
-  "I can explain how a fire is put out by taking away one of the three, and say which one a lid, water or a closed gas knob takes away.",
+  "I can explain how a fire is put out by taking away one of the three. I can say which one a lid, water or a closed gas knob takes away.",
   "I can say what part of the air is oxygen, and why too little oxygen makes soot and a poisonous gas.",
   "I can explain why rusting, the browning of a cut apple and the work of my own cells are slow reactions with oxygen.",
   "I can name three things that make a reaction go faster or slower.",
@@ -71,7 +71,7 @@
    "description": "People say that fire needs air. That is close, and we can be more exact. Air is several gases mixed together. Out of every 100 parts, about 78 are a gas called nitrogen. Nitrogen does not help things burn. About 21 parts are oxygen, and this is the part a fire uses. The last 1 part is mostly a gas called argon, with a little carbon dioxide. So only about one fifth of the air feeds a fire. In pure oxygen, things burn far more fiercely. And a fire does not need the oxygen to run out completely before it stops. A candle under a jar goes out when a good part of the oxygen is still there.",
    "examples": [
     "Hospitals keep oxygen in cylinders for people who need help breathing. Signs near them say no smoking, because a small spark becomes a strong fire in extra oxygen.",
-    "A candle under an upturned jar usually goes out when about 15 to 17 parts in 100 of the air are still oxygen. The flame needs a certain strength of oxygen to make heat fast enough.",
+    "A candle under an upturned jar usually goes out when about 15 or 16 parts out of every 100 of the air are still oxygen. The flame needs a certain strength of oxygen to make heat fast enough.",
     "On a high mountain pass such as Khardung La in Ladakh, the air is thinner. Each breath holds less oxygen, and a stove burns more weakly."
    ],
    "perspectives": [],
@@ -91,7 +91,7 @@
    ],
    "perspectives": [],
    "one_view": "Ignition temperatures are measured values. They shift a little with the size and dryness of the fuel, which is why this card says 'about'.",
-   "art": "A thermometer scale with markers at about 200 for paper, about 300 for dry wood and above 400 for cooking gas, and a thick log beside a thin shaving with one match held to each.",
+   "art": "A thermometer scale with markers at about 200 degrees for paper, about 300 degrees for dry wood and above 400 degrees for cooking gas, and a thick log beside a thin shaving with one match held to each.",
    "context": "This card explains why a fuel sitting in air does not burn until some part of it gets hot enough."
   },
   {
@@ -101,7 +101,7 @@
    "description": "A match needs heat to start. Once lit, it gives out far more heat than it took. Burning is an exothermic reaction, which means a reaction that gives out heat. Some of that heat lights the next part of the fuel, and so a fire keeps itself going without more matches. Not every reaction is like this. Mix vinegar and baking soda in a cup and hold the cup. It gets a little colder. That reaction takes heat in from the cup and from your hand, and it is called endothermic. So heat can be something a reaction needs to begin, something it makes, or something it uses up as it goes.",
    "examples": [
     "Wet cement gets hot as it sets, because setting is an exothermic reaction between cement and water.",
-    "Instant cold packs used for sports injuries hold a salt and a bag of water. When the bag is broken, the salt dissolves and takes in heat, and the pack turns cold.",
+    "Instant cold packs used for sports injuries hold a salt and a bag of water. When the bag is broken, the salt dissolves and takes in heat, and the pack turns cold. Dissolving is not a chemical reaction, but it shows that heat can be taken in.",
     "Green leaves make sugar from carbon dioxide and water. That change takes in energy, which comes from sunlight."
    ],
    "perspectives": [],
@@ -150,7 +150,7 @@
    "concept": "With too little oxygen, burning is incomplete and makes soot and a poisonous gas",
    "status": "defined",
    "definition": "Complete burning has enough oxygen and makes carbon dioxide and water. Incomplete burning has too little oxygen and also makes soot and carbon monoxide.",
-   "description": "A fire can have some oxygen, but not enough. Then the reaction changes. With plenty of oxygen, a fuel such as cooking gas burns with a blue flame and makes carbon dioxide and water. With too little, some of the fuel is left half burnt. Part of it comes out as soot, which is tiny black specks of carbon. Part comes out as a gas called carbon monoxide. Carbon monoxide has no colour and no smell. In the blood it takes the place of oxygen, and it holds on about 200 times more strongly. That is why nobody should burn charcoal or run a generator in a closed room.",
+   "description": "A fire can have some oxygen, but not enough. Then the reaction changes. With plenty of oxygen, a fuel such as cooking gas burns with a blue flame and makes carbon dioxide and water. With too little, some of the fuel is left half burnt. Part of it comes out as soot, which is tiny black specks of carbon. Part comes out as a gas called carbon monoxide. Carbon monoxide has no colour and no smell. In the blood it takes the place of oxygen, and it holds on about two hundred times more strongly. That is why nobody should burn charcoal or run a generator in a closed room.",
    "examples": [
     "A stove burner with blocked holes burns yellow and blackens the pot. The yellow shows too little air is mixing with the gas.",
     "The black mark on the wall above a lamp is soot, which is fuel that never finished burning.",
@@ -164,10 +164,10 @@
   {
    "concept": "How fast a reaction goes depends on heat, on how finely the fuel is divided, and on how much oxygen reaches it",
    "status": "defined",
-   "definition": "The rate of a reaction is how fast it uses up the starting substances. More heat, more surface and more of each substance usually make the rate higher.",
+   "definition": "The rate of a reaction is how fast it uses up the starting substances. More heat, a finer powder or a larger amount of each substance usually makes the rate higher.",
    "description": "A log burns for an hour. The same wood as sawdust, blown into the air near a flame, burns in a flash. The reaction is the same, and the speed is not. Three things set the speed. The first is heat: hotter particles move faster and meet harder, so reactions speed up. The second is surface. Oxygen can reach only the outside of a lump, and a powder has far more outside than a lump has. The third is how much oxygen arrives each second. Blowing on embers makes them glow, because fresh oxygen keeps coming. The same three things slow a reaction down when we lower them.",
    "examples": [
-    "A fridge keeps food at about 4 degrees Celsius. The reactions that spoil food go several times slower there than in a hot kitchen.",
+    "A fridge keeps food at about 4 degrees Celsius. The reactions that spoil food go much slower there than in a hot kitchen.",
     "Flour mills and sugar mills guard against dust explosions. Fine dust hanging in the air has a huge surface and can burn all at once.",
     "A person cooking on a wood stove blows through a pipe to make the fire hotter. The blowing brings more oxygen each second."
    ],
@@ -189,7 +189,7 @@
    "perspectives": [
     {
      "who": "The iron pillar at Mehrauli in Delhi, made about 1,600 years ago",
-     "explanation": "This pillar is about 7 metres tall and has stood in the open through about 1,600 monsoons with very little rust. In 2000 the metallurgist R. Balasubramaniam of IIT Kanpur reported why. The old iron holds a lot of phosphorus, which helped a thin protective layer form on the surface. The smiths who made it left no written recipe, and how much they understood of the reason is not known."
+     "explanation": "This pillar is about 7 metres tall and has stood in the open for about 1,600 years with very little rust. In 2000 the metallurgist R. Balasubramaniam of IIT Kanpur reported why. The old iron holds a lot of phosphorus, which helped a thin protective layer form on the surface. The smiths who made it left no written recipe, and how much they understood of the reason is not known."
     },
     {
      "who": "Engineers who build bridges and ships",
@@ -205,7 +205,7 @@
    "definition": "Respiration is the reaction inside living cells in which sugar from food joins with oxygen. It makes carbon dioxide and water and releases energy the cell can use.",
    "description": "Between the rusting gate and the match there is a reaction at a middle speed, and it is in you. Every cell of your body takes in sugar from your food and oxygen from your breath. Inside the cell they react. Carbon dioxide and water come out, and energy is released. These are the same starting substances and the same end substances as burning sugar on a spoon. The difference is the path. A flame does it in one hot rush. A cell does it in many small steps at about 37 degrees Celsius, and catches much of the energy to use for moving, growing and thinking. The rest becomes the heat of your body.",
    "examples": [
-    "Your breath out holds about 4 parts in 100 of carbon dioxide. The air you breathed in held almost none.",
+    "Your breath out holds about 4 parts out of every 100 of carbon dioxide. The air you breathed in held almost none.",
     "Breathe onto a cold steel plate and it mists over. That water was made in your cells.",
     "A resting person gives out heat at about the rate of a 100-watt bulb.",
     "Yeasts, mushrooms, a mango tree and a crow all respire. Every one of them joins food with oxygen in their cells."
@@ -213,15 +213,15 @@
    "perspectives": [
     {
      "who": "Antoine Lavoisier and Pierre-Simon Laplace, in Paris in about 1783",
-     "explanation": "They put a guinea pig in a chamber packed round with ice and measured how much ice melted and how much carbon dioxide the guinea pig breathed out. Then they burned charcoal until it gave the same carbon dioxide. The melted ice was close to the same. They concluded that breathing is a slow burning."
+     "explanation": "They put a guinea pig in a chamber packed round with ice. They measured how much ice melted and how much carbon dioxide the guinea pig breathed out. Then they burned charcoal until it gave the same carbon dioxide. The two amounts of melted ice were in the same range. They concluded that breathing is a slow burning."
     },
     {
      "who": "The Bhagavad Gita, chapter 15, verse 14, and the Ayurvedic tradition",
      "explanation": "The Gita speaks of a fire that lives in the bodies of breathing beings and digests their food. Ayurveda calls the body's digesting fire agni. These are teachings about life and health, older than chemistry. They place a fire inside the body, as the chemists later did in their own way."
     },
     {
-     "who": "Kamala Sohonie, the first Indian woman to earn a science doctorate, at Cambridge in 1939",
-     "explanation": "Working on potatoes, she found in plant cells a helper molecule called cytochrome c, which animal cells also use for respiration. Her work helped show that plants and animals respire by the same steps."
+     "who": "Kamala Sohonie, widely recognised as the first Indian woman to earn a science doctorate, at Cambridge in 1939",
+     "explanation": "She worked on potatoes. In their cells she found a helper molecule called cytochrome c, which animal cells, ours too, also use for respiration. Her work helped show that plants and animals, people included, respire by much the same steps."
     }
    ],
    "art": "A child, a mango tree and a crow, each with an arrow of sugar and oxygen going in and an arrow of carbon dioxide, water and heat going out, and a small flame doing the same beside them.",
@@ -271,7 +271,7 @@
    "definition": "A reaction is called useful when its new substances or its energy help the one who is using it.",
    "description": "People have learned to start, steer and stop many reactions for what they give. Burning gives heat and light for cooking. In milk, bacteria called lactobacilli turn milk sugar into an acid as they feed, and the acid sets the milk into curd. In idli batter, bacteria and yeasts make carbon dioxide, and the bubbles make the idli soft. Cement and water react and form stone-hard crystals, which is why a wall is kept wet while it sets. A cell or battery pushes electricity along a wire by a reaction inside it. Medicines are made by long chains of chosen reactions. In each case someone controls the three things from the earlier card: heat, surface and amount.",
    "examples": [
-    "Asima Chatterjee, a chemist in Kolkata, studied the reactions of substances from Indian plants and developed medicines for epilepsy and malaria from them. In 1944 she became the first woman to earn a Doctor of Science degree from an Indian university.",
+    "Asima Chatterjee was a chemist in Kolkata. She studied the substances in Indian plants and helped make medicines for epilepsy and malaria from them. In 1944 she became the first woman to earn a Doctor of Science degree from an Indian university.",
     "Soap is made by a reaction between an oil and a strong alkali, which is the chemical opposite of an acid.",
     "A pinch of turmeric on wet soap turns red. This reaction lets a cook test if something is alkaline."
    ],
@@ -342,7 +342,7 @@
     },
     {
      "who": "Physicists who say a candle flame is not a plasma",
-     "explanation": "Only a very small share of the atoms in a candle flame are charged, far fewer than in lightning or the Sun. For them a candle flame is a hot gas with a trace of charge, and the word plasma should be kept for gases that are mostly charged."
+     "explanation": "Only a very small share of the atoms in a candle flame are charged, far fewer than in lightning or the Sun. For them a candle flame is a hot gas with a trace of charge. They would keep the word plasma for gases that are mostly charged."
     },
     {
      "who": "Old traditions of India, Greece and China",
@@ -359,7 +359,7 @@
   {
    "concept": "Why do substances react at all? Electrons, energy, and where the explanation stops",
    "status": "idea",
-   "definition": "In a chemical reaction, atoms change partners by sharing or passing electrons in a new way. Chemists use the word energy to keep count of what is given out or taken in, and science has no final definition of what energy is.",
+   "definition": "In a chemical reaction, atoms change partners by sharing or passing electrons. Chemists use the word energy to count what is given out or taken in. Science has no final answer on what energy is.",
    "description": "Why does wood join with oxygen at all? Atoms are the tiny particles all substances are made of. They hold on to each other with their electrons. In a reaction the electrons settle into a new arrangement, and the atoms end up with new partners. When the new arrangement holds the atoms more tightly, energy comes out as heat and light. That is what happens in burning. Chemists can calculate this for many reactions. Here the explanation reaches its edge. Energy is a number that physicists calculate, and it always stays the same in total. The physicist Richard Feynman wrote that we have no knowledge of what energy is. We know how to count it, and nobody can yet say what it is.",
    "examples": [
     "In 1916 the American chemist Gilbert Lewis proposed that two atoms hold together by sharing a pair of electrons. Chemists still draw his dots today.",
@@ -390,7 +390,7 @@
    "perspectives": [
     {
      "who": "Michael Russell, William Martin and Nick Lane, who favour hot springs on the deep sea floor",
-     "explanation": "Vents on the sea floor have tiny rock pores, a steady flow of chemicals and a natural difference in acidity across thin walls. Living cells today still make their energy using a difference like that, which may be a memory of where life began."
+     "explanation": "Vents on the sea floor have tiny rock pores and a steady flow of chemicals. The water in the pores differs in acidity from the sea outside, with a thin wall between. Living cells today still make their energy from a difference like that. It may be a memory of where life began."
     },
     {
      "who": "David Deamer and Bruce Damer, who favour shallow pools on land, an idea Charles Darwin wrote in a letter in 1871",
@@ -408,7 +408,7 @@
  "agreed": [
   {
    "text": "The amount of carbon dioxide in the air is rising, and the rise comes from burning coal, oil and gas.",
-   "evidence": "In 1958 Charles David Keeling began measuring the air on Mauna Loa, a mountain in Hawaii. The carbon dioxide was then about 315 parts in a million. It is now above 420. The carbon in the added gas carries the chemical marks of ancient plants. As early as 1856, Eunice Foote showed with glass tubes in sunlight that carbon dioxide traps heat, and she wrote that more of it would make the Earth hotter."
+   "evidence": "In 1958 Charles David Keeling began measuring the air on Mauna Loa, a mountain in Hawaii. The carbon dioxide was then roughly 315 parts in a million. It is now above 420. The carbon in the added gas carries the chemical marks of ancient plants. As early as 1856, Eunice Foote showed with glass tubes in sunlight that carbon dioxide traps heat. She wrote that more of it would make the Earth hotter."
   },
   {
    "text": "Rust takes up more room than the iron it formed from.",
@@ -416,7 +416,7 @@
   },
   {
    "text": "A flame goes out before the oxygen around it is all used.",
-   "evidence": "Fire laboratories measure the air left after a candle dies in a sealed jar. A large part of the oxygen remains, commonly about 15 to 17 parts in 100. Below that, the reaction makes heat too slowly to keep the wax gas above its ignition temperature. Fire-safe storage rooms for old books and computers use this fact. Their air is kept at about 15 parts oxygen, where people can still breathe for a while and paper will not burn."
+   "evidence": "Fire laboratories measure the air left after a candle dies in a sealed jar. A large part of the oxygen remains, commonly about 15 or 16 parts out of every 100. Below that, the reaction makes heat too slowly to keep the wax gas above its ignition temperature. Some fire-safe storage rooms for old books and computers use this fact. Their air is kept at about 15 parts oxygen out of every 100, which makes a fire much harder to start. Nobody stays in such rooms, because the thin air is not safe to work in."
   }
  ],
  "challenging": [
@@ -434,7 +434,7 @@
    "for": "Small fires remove the leaf litter that feeds large fires. In several dry forests and grasslands, areas burned lightly and often have had fewer severe fires.",
    "against": "Fire kills seedlings and small beings in the litter, and its smoke harms lungs. Results differ from forest to forest, and in wet forests fire does clear harm. Long, careful comparisons in Indian forests are still few.",
    "status": "debated",
-   "context": "This is here to show that 'useful or harmful' can be an open scientific question, and that people who live in a forest may know things the textbooks left out."
+   "context": "This is here to show that 'useful or harmful' can be an open scientific question. It also shows that people who live in a forest may know things the textbooks left out."
   },
   {
    "claim": "A burning thing gives out a substance called phlogiston.",
@@ -448,7 +448,7 @@
    "claim": "Life began at hot vents on the deep sea floor.",
    "who": "Michael Russell, William Martin, Nick Lane and others",
    "for": "The vents offer rock pores, a steady supply of reacting chemicals and a natural difference in acidity like the one all cells use today.",
-   "against": "Long molecules tend to fall apart in water. Researchers who favour land pools say that cycles of drying are needed to join them.",
+   "against": "Long chains of building blocks, such as the ones that carry instructions in living cells, tend to break apart in water. Picture a necklace of 100 beads in a shaking jar of water. It has 99 links, and any one that snaps splits it. So it can break faster than new beads are added. Researchers who favour land pools say that cycles of drying are needed to join them.",
    "status": "debated",
    "context": "This is here because the largest question about chemical reactions, how they became alive, is not answered."
   }
@@ -548,9 +548,9 @@
  "roots": {
   "context": "We have been learning what burning needs and where the same reaction hides. Now we ask what that reaction tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Browning Slices test, the slice kept away from air stayed pale, and the cold slice browned slowly. The slice needed oxygen and heat, just as a flame does. Your own cells join food with oxygen in the same way, and that keeps you at about 37 degrees Celsius. So a browning slice, a breathing body and a flame are doing one kind of change at three speeds.",
-   "habit": "We keep 'fire' and 'life' in two separate boxes, one for a dangerous thing and one for living beings. We also treat fire as a thing, like a stone. The lesson's science shows one reaction with oxygen running through a flame, a rusting nail, a cut apple and every living cell, and the word we pick depends mostly on the speed.",
-   "evidence": "In the Browning Slices test, the slice under water or wrapped tightly stayed pale, the slice in the fridge browned more slowly, and the open slice at room temperature browned first. Taking away oxygen or heat slowed the slice as it would slow a fire. Your breath on a cold plate shows the water that the same kind of reaction makes inside you."
+   "truth": "In the Browning Slices test, the slice kept away from air should stay pale, and the cold slice should brown slowly. So a cut slice needs oxygen, and it goes faster with more heat, just as a flame does. Your own cells join food with oxygen in the same way, and that keeps you at about 37 degrees Celsius. So a browning slice, a breathing body and a flame are doing one kind of change at three speeds.",
+   "habit": "We keep 'fire' and 'life' in two separate boxes, one for a dangerous thing and one for living beings. We also treat fire as a thing, like a stone. The lesson's science shows one reaction with oxygen running through a flame, a rusting nail, a cut apple and every living cell. The word we pick depends mostly on the speed.",
+   "evidence": "In the Browning Slices test, the slice under water or wrapped tightly should stay pale. The slice in the fridge should brown more slowly. The open slice at room temperature should brown first. Taking away oxygen or lowering the heat slows the slice, as it would slow a fire. If your slices did something else, write it down: that is evidence too. Your breath on a cold plate shows the water that the same kind of reaction makes inside you."
   },
   "three": {
    "who_am_i": "You take in fuel and oxygen and give out carbon dioxide, water and heat, as a flame does. Like a flame, you keep your shape while the substances in you are replaced. So when you ask who you are, the answer cannot be a fixed lump of matter. You are closer to something that keeps happening.",
@@ -562,7 +562,7 @@
    {
     "source": "Bhagavad Gita, chapter 15, verse 14",
     "teaching": "The verse speaks of a fire that dwells in the bodies of breathing beings and, joined with the breath going in and out, digests their food.",
-    "link": "The Gita is teaching about what upholds life, not chemistry. Yet it puts fire and breath together inside the body. Lavoisier and Laplace measured the same pairing in 1783, when they found that an animal's breathing gives heat as burning does."
+    "link": "The Gita is teaching about what upholds life, not chemistry. Yet it puts fire and breath together inside the body. Lavoisier and Laplace measured the same pairing in 1783, when they found that a guinea pig's breathing gives heat as burning does."
    },
    {
     "source": "Aggi-Vacchagotta Sutta, Majjhima Nikaya 72",
@@ -587,12 +587,12 @@
   ],
   "other_view": {
    "who": "The Charvaka school of old India, as later writers report its teaching",
-   "view": "Only matter exists. When the elements come together in the form of a body, awareness appears in them, just as the power to make a person drunk appears when certain grains and sugars are left to ferment, though none of them has that power alone. When the body breaks up, awareness ends. Many scientists today hold a similar view: awareness is what certain chemical reactions in brains do, and nothing lies beneath them."
+   "view": "Only matter exists. When the elements come together in the form of a body, awareness appears in them. It is like the power to make a person drunk, which appears when grains and sugars ferment, though none of them has it alone. When the body breaks up, awareness ends. Many scientists today hold a similar view: awareness is what certain chemical reactions in brains do, and nothing lies beneath them."
   },
   "practice": {
    "title": "The slow fire",
    "mins": 3,
-   "say": "Sit comfortably. Hold the back of your hand near your mouth. Breathe in slowly through your nose, and think: oxygen, made by a leaf. Breathe out slowly onto your hand and feel the heat. Think: carbon dioxide, on its way back to a leaf. Do this five times. Then sit quietly for a few breaths and notice that this reaction has been running in you since before you were born, without your having to remember it.",
+   "say": "Sit comfortably. Hold the back of your hand near your mouth. Breathe in slowly through your nose, and think: oxygen, made by a leaf. Breathe out slowly onto your hand and feel the heat. Think: carbon dioxide, on its way back to a leaf. Do this five times. Then sit quietly for a few breaths. Notice that this reaction has been running in you since before you were born, and you never had to remember it.",
    "kid": "Hold your hand near your mouth. Breathe in slowly and think of the leaf that made this oxygen. Breathe out onto your hand and feel the heat. Do it five times. Then sit still and notice that your body does this all by itself."
   },
   "ask": [
@@ -609,7 +609,7 @@
   },
   {
    "q": "Do small fires lit on purpose help or harm India's dry forests over many years?",
-   "why_open": "The answer needs matched areas compared for decades. Such long comparisons are few in India, forests differ from one another, and the knowledge of people who live in forests has only recently been studied seriously."
+   "why_open": "The answer needs matched areas to be compared for decades. Few such long comparisons exist in India. Forests also differ from one another. The knowledge of people who live in forests has only lately been studied seriously."
   },
   {
    "q": "What exactly happens, step by step, inside a sooty flame?",
@@ -642,37 +642,17 @@
   ]
  },
  "playtest": {
-  "note": "Deep part only. The main investigation uses no flame: it is a slow reaction with oxygen (browning of cut apple, potato, brinjal or banana slices) tested against the three needs. One slice open on a plate, one under water or tightly wrapped (oxygen removed), one in the fridge (heat lowered), one dipped in lemon juice (enzyme slowed). Check at 20, 40 and 60 minutes. Apples differ by variety, so the backup is brinjal or potato, which brown reliably. Every flame demonstration named in the cards is marked as a grown-up's job and none is needed for the spine. The kitchen-science Class 4 lesson may already use apple browning: a reviewer should check and, if so, keep this test but point to that lesson in one line. Emergency number is given as 112 first.",
+  "note": "Deep part only. The main investigation uses no flame: it is a slow reaction with oxygen (browning of cut apple, potato, brinjal or banana slices) tested against the three needs. One slice open on a plate, one under water or tightly wrapped (oxygen removed), one in the fridge (heat lowered), one dipped in lemon juice (enzyme slowed). Check at 20, 40 and 60 minutes. Apples differ by variety, so the backup is brinjal or potato, which brown reliably. Every flame demonstration named in the cards is marked as a grown-up's job and none is needed for the spine. The kitchen-science Class 4 lesson may already use apple browning: a reviewer should check and, if so, keep this test but point to that lesson in one line. Emergency number is given as 112 first. Fact check 9 Dec 2026: about 24 items checked, 8 searched (Sohonie, Soliga litter fires and lantana, candle oxygen, low-oxygen rooms, Asima Chatterjee, Taj Mahal order 1996, Lavoisier and Laplace ice calorimeter, Delhi iron pillar). Fine: 6. Corrected or softened: 3 (candle 15 to 16%, not 15 to 17%; storage rooms are unoccupied; 'first Indian woman doctorate' now 'widely recognised as'; pillar 'monsoons' now 'years'). Removed: 0. The Class 4 kitchen lesson uses a hot dip, so the pointer now says so.",
   "main_investigation": "Browning Slices: which of oxygen and heat does a cut slice need to turn brown?",
   "verify": [
-   "Dry air: about 78% nitrogen, 21% oxygen, about 1% other gases.",
-   "A candle in a sealed jar goes out with about 15 to 17% oxygen left.",
-   "Ignition temperatures: paper a little over 200 °C, dry wood about 300 °C, LPG above 400 °C, white phosphorus about 30 °C.",
-   "Vinegar and baking soda reaction cools the cup (endothermic).",
+   "A candle goes out at about 15 or 16% oxygen (checked on a teaching-lab source; exact value depends on the candle and jar).",
+   "Ignition temperatures: paper a little over 200 degrees Celsius, dry wood about 300, LPG above 400, white phosphorus about 30.",
    "Carbon monoxide binds haemoglobin about 200 times more strongly than oxygen.",
    "Fire tetrahedron adopted from about the 1960s.",
-   "Hand-warmers reach about 50 °C by rusting iron powder.",
-   "Delhi iron pillar: about 1,600 years old, about 7 m tall, R. Balasubramaniam 2000, phosphorus-rich protective film.",
-   "Lavoisier and Laplace guinea pig ice calorimeter, about 1783.",
-   "Kamala Sohonie: first Indian woman with a science PhD (Cambridge, 1939), found cytochrome c in potato tissue.",
-   "Bhagavad Gita 15.14 wording (Vaishvanara fire digesting food with prana and apana).",
-   "Vaisheshika (pilupaka) versus Nyaya (pitharapaka) debate on the baked pot.",
-   "Exhaled air about 4% carbon dioxide. Resting person about 100 watts.",
-   "Berzelius named catalysis in 1835.",
-   "Great Oxidation about 2.4 billion years ago. Coal forests about 300 million years ago.",
-   "Asima Chatterjee: first woman DSc from an Indian university, 1944, anti-epileptic and anti-malarial drugs.",
+   "Hand-warmers reach about 50 degrees Celsius by rusting iron powder.",
+   "Bhagavad Gita 15.14 wording; Majjhima Nikaya 72 summary; Heraclitus fragment B30; Charvaka fermentation analogy as reported in the Sarvadarshanasamgraha.",
    "WHO figure of millions of deaths a year from household air pollution.",
-   "Supreme Court of India order on industries near the Taj Mahal, 1990s (M. C. Mehta case, 1996).",
-   "Soliga litter fires, the ban, and reported spread of lantana afterwards. Aboriginal cultural burning now used with fire services.",
-   "Scheele made oxygen about 1771, Priestley 1774. Marie-Anne Paulze Lavoisier's role as translator, record keeper and illustrator.",
-   "Keeling: about 315 ppm in 1958, above 420 ppm now. Eunice Foote 1856.",
-   "Low-oxygen fire prevention rooms at about 15% oxygen.",
-   "Rust occupies several times the volume of the iron.",
-   "Gilbert Lewis 1916 shared electron pair.",
-   "Miller and Urey 1952. Darwin's 'warm little pond' letter 1871. Vent hypothesis authors and pool hypothesis authors.",
-   "Heraclitus fragment B30. Majjhima Nikaya 72 summary. Empedocles about 450 BCE.",
-   "Charvaka fermentation analogy as reported in the Sarvadarshanasamgraha.",
-   "Flames in microgravity are dim blue spheres."
+   "Keeling about 315 ppm in 1958, above 420 now; Eunice Foote 1856; Miller and Urey 1952; Darwin letter 1871; the vent and pool authors."
   ],
   "flashcard_words": [
    "chemical reaction",
@@ -1075,7 +1055,7 @@
      "say": "We have four slices from one apple. They are the same in every way. We will treat each in a different way and watch the colour change. What do you think makes a cut apple turn brown?",
      "kid": "A grown-up cuts four slices. Label four plates A, B, C and D.",
      "adult": true,
-     "parent": "Only the grown-up uses the knife. Cut all four slices within two minutes of each other, because the browning clock starts when a slice is cut. Apples differ by variety: some brown in 10 minutes and a few barely in an hour. A brinjal or potato is the dependable backup. If you have used the Class 4 kitchen lesson on stopping a cut apple from browning, this test looks at why those tricks work."
+     "parent": "Only the grown-up uses the knife. Cut all four slices within two minutes of each other, because the browning clock starts when a slice is cut. Apples differ by variety: some brown in 10 minutes and a few barely in an hour. A brinjal or potato is the dependable backup. If you did the Class 4 lesson 'Science in the kitchen', a hot dip stopped the browning there by stopping the enzyme. Here you test what else browning needs: oxygen and a cool place. Lemon juice is a third way to slow it."
     },
     {
      "id": "e1s2",
@@ -1181,10 +1161,10 @@
   {
    "id": "e2",
    "title": "The Fizz Clock: timing a reaction in cold, room and warm water",
-   "mins": 25,
+   "mins": 30,
    "question": "Does a reaction go faster when the water is warmer?",
    "predict": "Guess which tumbler, cold, room or warm, will fizz for the shortest time. Say why you think so.",
-   "fair_test": "The amount of water, the amount of Eno, the tumblers and the person pressing the stopwatch all stay the same. Only the warmth of the water changes. The set of three is done three times, because one try can be a fluke, and the middle time of the three is used.",
+   "fair_test": "The amount of water, the amount of Eno, the tumblers and the person pressing the stopwatch all stay the same. Only the temperature of the water changes. The set of three is done three times, because one try can be a fluke, and the middle time of the three is used.",
    "results_table": [
     "Water",
     "Try 1 (seconds)",
@@ -1220,7 +1200,7 @@
     }
    ],
    "record": "Fill in the table. Circle the middle time for each tumbler. Then write what you think, what you saw and why.",
-   "context": "In this test three tumblers of water at different warmth each get the same amount of Eno. You time how long the fizzing lasts, which shows how the heat of the water changes how fast a reaction goes.",
+   "context": "In this test three tumblers of water at different temperatures each get the same amount of Eno. You time how long the fizzing lasts, which shows how the heat of the water changes how fast a reaction goes.",
    "safety": "The grown-up fills the tumbler of warm water. Use water that is only comfortably warm to the back of the hand, never hot. Do not drink the water from the test.",
    "setup": [
     {
@@ -1242,10 +1222,10 @@
      "id": "e2s1",
      "mins": 6,
      "do": "A grown-up sets out three clear tumblers on a tray. In the first, put 100 millilitres of water from the fridge, about half a small tumbler, with no ice left in. In the second, put 100 millilitres of tap water at room temperature. In the third, the grown-up puts 100 millilitres of tap water. It must feel comfortably warm to the back of the hand, and no hotter. Label them cold, room and warm. Put 1 level teaspoon of Eno or baking soda in a saucer for each tumbler. If you use baking soda, you also need 2 tablespoons of vinegar for each tumbler. The vinegar must be at the same temperature as the water in that tumbler.",
-     "say": "Cold, room and warm. The same amount of water, the same amount of Eno. Only the warmth of the water changes. Which one do you think will fizz out first, and why?",
+     "say": "Cold, room and warm. The same amount of water, the same amount of Eno. Only the temperature of the water changes. Which one do you think will fizz out first, and why?",
      "kid": "A grown-up fills three tumblers: cold, room and warm. Put one teaspoon of Eno in each saucer.",
      "adult": true,
-     "parent": "Never use hot or boiling water. Warm means about the warmth of a baby's bath. Do not drink the water from the tumblers. Eno is a mix of baking soda and a food acid, and it gives carbon dioxide when it meets water. Use 1 level teaspoon each time, measured the same way."
+     "parent": "Never use hot or boiling water. Warm means about the temperature of a baby's bath water. Do not drink the water from the tumblers. Eno is a mix of baking soda and a food acid, and it gives carbon dioxide when it meets water. Use 1 level teaspoon each time, measured the same way."
     },
     {
      "id": "e2s2",
@@ -1266,7 +1246,7 @@
     },
     {
      "id": "e2s3",
-     "mins": 9,
+     "mins": 14,
      "do": "Start the stopwatch at the moment one teaspoon of Eno is tipped in. Stop it when the fizzing has stopped and no bubbles rise from the bottom. Write the time in seconds. Do the cold tumbler first, then room, then warm. Between each, rinse the spoon. Do the whole set of three three times, with fresh water and fresh Eno each time. A pause of a few seconds is normal while you decide when the fizz has stopped. Use the same person to start and stop each time.",
      "say": "Ready, steady, tip. Watch the bubbles on the bottom of the glass. Stop the clock when none rise. Do you still think your guess was right?",
      "kid": "Tip in the Eno and start the clock. Stop it when no bubbles rise. Do each tumbler three times.",
@@ -1309,7 +1289,7 @@
      "items": [
       {
        "f": "1. Cooking oil in a kadai on the gas stove has caught fire. Flames rise above the pan.",
-       "b": "Works, 2 points: put a lid on it, close the gas knob, cover it with sand. Works with a risk, 1 point: a thick damp cloth wrung out and laid over the pan. Does not work, 0 points: pour water, blow on it. Why: Burning oil is lighter than water. Water sinks under it, the oil floats up and spreads, and blowing feeds the fire oxygen. A lid shuts out oxygen and a closed knob takes away the heat."
+       "b": "Works, 2 points: put a lid on it, close the gas knob, cover it with sand. Works with a risk, 1 point: a thick damp cloth wrung out and laid over the pan. Does not work, 0 points: pour water, blow on it. Why: Burning oil is lighter than water. Water sinks under it, the oil floats up and spreads, and blowing feeds the fire oxygen. A lid shuts out oxygen and a closed knob takes away the fuel."
       },
       {
        "f": "2. A small candle in a steel plate on the puja shelf has fallen over. The flame is touching a paper garland.",
@@ -1341,7 +1321,7 @@
       },
       {
        "f": "9. Petrol has spilled and caught fire on the floor of a garage.",
-       "b": "Works, 2 points: cover it with sand, leave and call 112 or 101. Does not work, 0 points: pour water on it, blow on it. Why: Petrol floats on water like oil does, so water spreads the fire. Sand cuts off the oxygen. If the pool is large, leave and call."
+       "b": "Works, 2 points: leave and call 112 or 101. Works with a risk, 1 point: cover a very small spill with sand. Does not work, 0 points: pour water on it, blow on it. Why: Petrol floats on water like oil does, so water spreads the fire. Sand cuts off the oxygen, but petrol burns fiercely and a big pool is no job for a child. Leave and call."
       },
       {
        "f": "10. A burning mosquito coil has fallen against the curtain and the curtain has started to burn.",
@@ -1353,7 +1333,7 @@
       },
       {
        "f": "12. A grass fire is coming towards a hut. It is 20 metres away. A spade lies next to you, and no water is nearby.",
-       "b": "Works, 2 points: leave and call 101, clear a bare strip of ground so the fire has no fuel to cross. Does not work, 0 points: blow on it, put a lid on it, close the gas knob. Why: No fuel means no fire. A strip of bare earth is a break that a fire cannot cross. Never try to fight a big grass fire alone, so call and move people away first."
+       "b": "Works, 2 points: leave with everyone and call 101. Works with a risk, 1 point: scrape a bare strip with the spade, with a grown-up, while the fire is far off. Does not work, 0 points: blow on it, put a lid on it, close the gas knob. Why: No fuel means no fire, and a strip of bare earth can stop a small grass fire. But a grass fire can move faster than anyone can dig, so the safe choice is to call and move away first."
       }
      ]
     },
@@ -1583,7 +1563,7 @@
        ]
       }
      ],
-     "parent": "Reactions among the twelve: match burning, nail rusting, brinjal browning, idli batter rising, milk to curd, baking soda fizzing, log burning. Not reactions: ice melting, wax melting, sugar dissolving, paper torn, clothes drying. Dissolving is where children disagree. Say that scientists check by asking if the sugar can be got back by drying the water, and it can."
+     "parent": "Reactions among the twelve: match burning, nail rusting, brinjal browning, idli batter rising, milk to curd, baking soda fizzing, log burning. Not reactions: ice melting, butter melting, sugar dissolving, paper torn, clothes drying. Dissolving is where children disagree. Say that scientists check by asking if the sugar can be got back by drying the water, and it can."
     },
     {
      "id": "a2s2",
@@ -1747,7 +1727,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "Choose 5 plain iron nails that look dull grey or black, not shiny silver, because shiny ones are often coated with zinc. Wash them with soap, rinse and dry them. Set out five small steel bowls or cups and label them: dry, tap water, salt water, oil, and wet cloth. Put a nail in each. Dry: leave it on a dry saucer. Tap water: half cover the nail with tap water. Salt water: half cover with water in which 2 teaspoons of salt are stirred. Oil: cover the nail with cooking oil, a few millimetres deep. Wet cloth: lay the nail on a damp cloth and fold the cloth over it. Put all five in a safe spot in the room. Take a photo of all five.",
+     "do": "Choose 5 plain iron nails that look dull grey or black, not shiny silver, because shiny ones are often coated with zinc. Wash them with soap, rinse and dry them. Set out five small glass, plastic or steel cups and label them: dry, tap water, salt water, oil, and wet cloth. Put a nail in each. Dry: leave it on a dry saucer. Tap water: half cover the nail with tap water. Salt water: half cover with water in which 2 teaspoons of salt are stirred. Oil: cover the nail with cooking oil, a few millimetres deep. Wet cloth: lay the nail on a damp cloth and fold the cloth over it. Put all five in a safe spot in the room. Take a photo of all five.",
      "say": "Which nail will rust first? Which will not rust at all? Why do you think so?",
      "kid": "Set up five nails in five places. Write your guess for each.",
      "adult": false,
@@ -2052,7 +2032,7 @@
      "views": [
       {
        "who": "A forest guard (an imagined view)",
-       "says": "Put out every fire at once. A fire kills trees, nests and animals."
+       "says": "Put out every fire at once. A fire kills trees, nests and the non-human animals who live there."
       },
       {
        "who": "A Soliga elder (an imagined view)",
@@ -2089,7 +2069,7 @@
      "a": [
       "used"
      ],
-     "why": "An enzyme is a catalyst, so it is not used up and can do the same job again and again.",
+     "why": "Enzymes are catalysts, so they are not used up and can do the same job again and again.",
      "outcome": 6
     },
     {
@@ -2308,7 +2288,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A boy says: more fuel makes any fire stronger, so a heap of wet wood is the best. What is wrong?",
+     "p": "A girl says: more fuel makes any fire stronger, so a heap of wet wood is the best. What is wrong?",
      "opts": [
       "Wet wood wastes heat on boiling off the water",
       "Wet wood has no fuel in it",
@@ -2494,7 +2474,7 @@
     "Putting on a tight lid"
    ],
    "a": 2,
-   "why": "A lid keeps air out. Closing the knob takes away the heat source. Water makes burning oil spread.",
+   "why": "A lid keeps air out. Closing the knob takes away the fuel. Water makes burning oil spread.",
    "outcome": 1
   },
   {
@@ -2547,14 +2527,14 @@
   },
   {
    "t": "mcq",
-   "p": "Which sentence describes an enzyme?",
+   "p": "Which sentence describes enzymes?",
    "opts": [
-    "It helps a reaction go and is not used up",
-    "It is used up as the reaction goes",
-    "It works only at a flame's heat"
+    "Enzymes help a reaction go and are not used up",
+    "Enzymes are used up as the reaction goes",
+    "Enzymes work only at a flame's heat"
    ],
    "a": 0,
-   "why": "An enzyme is a cell's catalyst. It works at body warmth and does its job again and again.",
+   "why": "Enzymes are a cell's catalysts. They work at body temperature and do their job again and again.",
    "outcome": 6
   },
   {
@@ -2624,7 +2604,7 @@
   "Pressure cookers cook dal and rice faster. The sealed pot lets the water get hotter than an open pot, and hotter means a faster reaction in the food. This is the same idea as hotter water making a fizz finish sooner.",
   "Idli and dosa batter is set out overnight and rises by morning, because yeasts and bacteria run a slow reaction on the sugars. In a cold Himalayan winter the batter rises slowly, and in a warm Chennai kitchen it rises fast. Heat changes the rate, as in this lesson.",
   "Paint and oil on gates, ships and railway bridges keep air and water off the iron so it rusts less. Indian Railways and port workers repaint to keep the reaction away from the metal.",
-  "Hand-warmers, sold in cold hill towns, hold iron powder. It rusts quickly and gives out warmth, which is the same reaction as rust at a quicker speed. The powder has a lot of surface, which is why it works.",
+  "Hand-warmers, sold in cold hill towns, hold iron powder. It rusts quickly and gives out heat, which is the same reaction as rust at a quicker speed. The powder has a lot of surface, which is why it works.",
   "Packaged snacks come in sealed wraps, to keep oxygen away. Then the oil does not turn rancid and the chips stay crisp. It is the same idea as keeping oxygen away from a cut apple."
  ],
  "spotted": [
@@ -2633,7 +2613,7 @@
    "art": "Two cooking pots side by side, one with a black base and one clean."
   },
   {
-   "text": "Cut a lemon and a brinjal, and see which one browns on the cut. Notice that the brinjal browns in minutes and the lemon stays pale, because its acid slows the enzyme.",
+   "text": "Cut a lemon and a brinjal, and see which one browns on the cut. Notice that the brinjal browns in minutes and the lemon stays pale, partly because its acid slows the browning enzyme.",
    "art": "A cut brinjal with brown edges beside a cut lemon."
   },
   {
@@ -2689,16 +2669,16 @@
    "a": "'I am feeling a bit stuffy. Could someone open a window?'"
   },
   {
-   "j": "Why is the dosa batter never lonely in the morning?",
-   "a": "It has millions of tiny friends partying all night and making bubbles."
+   "j": "Why does dosa batter need a quiet night?",
+   "a": "So that by morning its bubbles are rising to the occasion."
   },
   {
-   "j": "Why did the pan not like cooking on a smoky flame?",
-   "a": "Because it kept going home with a black eye, and soot from ear to ear."
+   "j": "Why is the pot from the wood fire always dressed in black?",
+   "a": "Because soot suits it."
   },
   {
-   "j": "Why did the leaf say it was the best cook in the forest?",
-   "a": "Because it made its own lunch, and gave out the air for everyone else too."
+   "j": "Why is a leaf the only cook that never needs a stove?",
+   "a": "Because the Sun does the heating, and the leaf only has to make the sugar."
   }
  ],
  "maths": [
@@ -2773,7 +2753,7 @@
    "used_in": [
     "e2"
    ],
-   "plan": "Use half a teaspoon of baking soda with 2 tablespoons of vinegar for each tumbler instead."
+   "plan": "Use 1 level teaspoon of baking soda with 2 tablespoons of vinegar for each tumbler instead."
   },
   {
    "id": "b-nails",
@@ -2784,7 +2764,7 @@
    "used_in": [
     "p1"
    ],
-   "plan": "Use five coin-sized pieces of steel wool from a kitchen scrubber instead."
+   "plan": "Use five coin-sized pieces of plain steel wool (not stainless) from a kitchen scrubber instead."
   },
   {
    "id": "b-cling-film",
@@ -2908,7 +2888,7 @@
     "A powder has far more surface for oxygen to touch."
    ],
    [
-    "An enzyme is used up each time it speeds a reaction.",
+    "Enzymes are used up each time they speed a reaction.",
     false,
     "An enzyme is not used up and can do the same job again and again."
    ],
