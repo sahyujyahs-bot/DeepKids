@@ -1,0 +1,446 @@
+[
+ {
+  "id": "the-very-hungry-caterpillar",
+  "title": "The Very Hungry Caterpillar",
+  "author": "Eric Carle",
+  "ages": [
+   3,
+   5
+  ],
+  "kind": "Picture books",
+  "india": false,
+  "why": "Counting, days of the week and a small creature that changes. Chewable, rereadable."
+ },
+ {
+  "id": "the-gruffalo",
+  "title": "The Gruffalo",
+  "author": "Julia Donaldson and Axel Scheffler",
+  "ages": [
+   3,
+   5
+  ],
+  "kind": "Picture books",
+  "india": false,
+  "why": "A rhyming tale of a clever mouse. Children join in by the third reading."
+ },
+ {
+  "id": "handa-s-surprise",
+  "title": "Handa's Surprise",
+  "author": "Eileen Browne",
+  "ages": [
+   3,
+   5
+  ],
+  "kind": "Picture books",
+  "india": false,
+  "why": "A girl carries fruit through the savannah, and the animals have their own plans."
+ },
+ {
+  "id": "why-why-girl",
+  "title": "Why Why Girl",
+  "author": "Mahasweta Devi, illustrated by Tapas Guha",
+  "ages": [
+   3,
+   5
+  ],
+  "kind": "Picture books",
+  "india": true,
+  "why": "A girl who asks \"why?\" about everything. A Tulika Books favourite."
+ },
+ {
+  "id": "following-my-paint-brush",
+  "title": "Following My Paint Brush",
+  "author": "Dulari Devi",
+  "ages": [
+   3,
+   5
+  ],
+  "kind": "Picture books",
+  "india": true,
+  "why": "The story of Mithila artist Dulari Devi, told for young readers by Tulika Books."
+ },
+ {
+  "id": "mayil-will-not-be-quiet",
+  "title": "Mayil Will Not Be Quiet",
+  "author": "Niveditha Subramaniam",
+  "ages": [
+   3,
+   5
+  ],
+  "kind": "Picture books",
+  "india": true,
+  "why": "A loud, happy girl who will not be hushed. Warm and funny."
+ },
+ {
+  "id": "the-crescent-moon",
+  "title": "The Crescent Moon",
+  "author": "Rabindranath Tagore",
+  "ages": [
+   3,
+   5
+  ],
+  "kind": "Poems and rhymes",
+  "india": true,
+  "why": "Tagore's poems about childhood, still fresh a century on. Read a few aloud."
+ },
+ {
+  "id": "where-the-sidewalk-ends",
+  "title": "Where the Sidewalk Ends",
+  "author": "Shel Silverstein",
+  "ages": [
+   3,
+   5
+  ],
+  "kind": "Poems and rhymes",
+  "india": false,
+  "why": "Funny, odd poems that make children want to write their own."
+ },
+ {
+  "id": "the-magic-tree-house-series",
+  "title": "The Magic Tree House series",
+  "author": "Mary Pope Osborne",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Chapter books",
+  "india": false,
+  "why": "A treehouse takes two children to dinosaurs, pyramids and more. Short chapters."
+ },
+ {
+  "id": "nate-the-great",
+  "title": "Nate the Great",
+  "author": "Marjorie Weinman Sharmat",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Chapter books",
+  "india": false,
+  "why": "A small detective and easy mysteries, ideal for a child reading alone for the first time."
+ },
+ {
+  "id": "the-blue-umbrella",
+  "title": "The Blue Umbrella",
+  "author": "Ruskin Bond",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Chapter books",
+  "india": true,
+  "why": "A short, gentle story of a hill girl and a blue umbrella. Beautiful first Ruskin Bond."
+ },
+ {
+  "id": "the-magic-drum-and-other-favourite-stories",
+  "title": "The Magic Drum and Other Favourite Stories",
+  "author": "Sudha Murty",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Chapter books",
+  "india": true,
+  "why": "Short stories with a quiet moral and a lot of heart."
+ },
+ {
+  "id": "grandma-s-bag-of-stories",
+  "title": "Grandma's Bag of Stories",
+  "author": "Sudha Murty",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Chapter books",
+  "india": true,
+  "why": "Grandma tells children tales from across India. Good for reading together."
+ },
+ {
+  "id": "tales-from-the-panchatantra",
+  "title": "Tales from the Panchatantra",
+  "author": "Amar Chitra Katha",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Stories from India",
+  "india": true,
+  "why": "The classic animal fables in comic form. Children return to them for years."
+ },
+ {
+  "id": "one-grain-of-rice",
+  "title": "One Grain of Rice",
+  "author": "Demi",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Stories from India",
+  "india": true,
+  "why": "A clever girl and a king in a mathematical folktale from India."
+ },
+ {
+  "id": "ada-twist-scientist",
+  "title": "Ada Twist, Scientist",
+  "author": "Andrea Beaty",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Science",
+  "india": false,
+  "why": "A girl whose questions never stop. A good start for young scientists."
+ },
+ {
+  "id": "national-geographic-little-kids-first-big-book-of-why",
+  "title": "National Geographic Little Kids First Big Book of Why",
+  "author": "Amy Shields",
+  "ages": [
+   6,
+   7
+  ],
+  "kind": "Science",
+  "india": false,
+  "why": "Short, clear answers to the questions young children ask."
+ },
+ {
+  "id": "malgudi-days",
+  "title": "Malgudi Days",
+  "author": "R. K. Narayan",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Chapter books",
+  "india": true,
+  "why": "Stories of a small South Indian town, funny and affectionate. Many are short enough for one sitting."
+ },
+ {
+  "id": "rusty-the-boy-from-the-hills",
+  "title": "Rusty, the Boy from the Hills",
+  "author": "Ruskin Bond",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Chapter books",
+  "india": true,
+  "why": "A boy growing up in the foothills, told with warmth and humour."
+ },
+ {
+  "id": "the-daughter-from-a-wishing-tree",
+  "title": "The Daughter from a Wishing Tree",
+  "author": "Sudha Murty",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Chapter books",
+  "india": true,
+  "why": "Four stories of courage and kindness, with Indian settings throughout."
+ },
+ {
+  "id": "charlotte-s-web",
+  "title": "Charlotte's Web",
+  "author": "E. B. White",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Chapter books",
+  "india": false,
+  "why": "A spider, a pig and a barn. A story about friendship and loss."
+ },
+ {
+  "id": "matilda",
+  "title": "Matilda",
+  "author": "Roald Dahl",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Chapter books",
+  "india": false,
+  "why": "A very clever girl, a very awful school, and a love of reading."
+ },
+ {
+  "id": "the-wild-robot",
+  "title": "The Wild Robot",
+  "author": "Peter Brown",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Chapter books",
+  "india": false,
+  "why": "A robot stranded on an island learns to live with the animals."
+ },
+ {
+  "id": "the-usborne-children-s-encyclopedia",
+  "title": "The Usborne Children's Encyclopedia",
+  "author": "Usborne",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Science",
+  "india": false,
+  "why": "A reliable general reference to browse together or alone."
+ },
+ {
+  "id": "rosie-revere-engineer",
+  "title": "Rosie Revere, Engineer",
+  "author": "Andrea Beaty",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Science",
+  "india": false,
+  "why": "A shy inventor who learns that failing is part of building."
+ },
+ {
+  "id": "women-in-science-50-fearless-pioneers",
+  "title": "Women in Science: 50 Fearless Pioneers",
+  "author": "Rachel Ignotofsky",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Science",
+  "india": false,
+  "why": "Fifty scientists, with illustrations. Read a page a day."
+ },
+ {
+  "id": "wings-of-fire-special-edition-for-young-adults",
+  "title": "Wings of Fire (Special Edition for Young Adults)",
+  "author": "A. P. J. Abdul Kalam",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Science",
+  "india": true,
+  "why": "A scientist from Rameswaram on rockets, teachers and perseverance."
+ },
+ {
+  "id": "figuring-the-joy-of-numbers",
+  "title": "Figuring: The Joy of Numbers",
+  "author": "Shakuntala Devi",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Maths",
+  "india": true,
+  "why": "The famous mental calculator on how numbers behave."
+ },
+ {
+  "id": "puzzles-to-puzzle-you",
+  "title": "Puzzles to Puzzle You",
+  "author": "Shakuntala Devi",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Maths",
+  "india": true,
+  "why": "Short puzzles to try over tea. Good for thinking aloud."
+ },
+ {
+  "id": "the-number-devil",
+  "title": "The Number Devil",
+  "author": "Hans Magnus Enzensberger",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Maths",
+  "india": false,
+  "why": "A boy who hates maths meets a devil who makes it fun."
+ },
+ {
+  "id": "math-curse",
+  "title": "Math Curse",
+  "author": "Jon Scieszka and Lane Smith",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Maths",
+  "india": false,
+  "why": "A child sees maths problems in everything. Funny and clever."
+ },
+ {
+  "id": "the-man-who-counted",
+  "title": "The Man Who Counted",
+  "author": "Malba Tahan",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "Maths",
+  "india": false,
+  "why": "A calculator wanders the desert solving puzzles, with a nod to Arabic mathematics."
+ },
+ {
+  "id": "letters-from-a-father-to-his-daughter",
+  "title": "Letters from a Father to His Daughter",
+  "author": "Jawaharlal Nehru",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "History",
+  "india": true,
+  "why": "Letters on the Earth, life and early people, written to a ten-year-old."
+ },
+ {
+  "id": "a-little-history-of-the-world",
+  "title": "A Little History of the World",
+  "author": "E. H. Gombrich",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "History",
+  "india": false,
+  "why": "The sweep of history, told as a story."
+ },
+ {
+  "id": "the-story-of-the-world-volume-1",
+  "title": "The Story of the World, Volume 1",
+  "author": "Susan Wise Bauer",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "History",
+  "india": false,
+  "why": "A homeschool favourite: ancient times, told as stories with activities."
+ },
+ {
+  "id": "amar-chitra-katha-great-indians-and-freedom-fighters",
+  "title": "Amar Chitra Katha: Great Indians and Freedom Fighters",
+  "author": "Amar Chitra Katha",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "History",
+  "india": true,
+  "why": "Illustrated lives of people who shaped India. A gateway to history."
+ },
+ {
+  "id": "horrible-histories",
+  "title": "Horrible Histories",
+  "author": "Terry Deary",
+  "ages": [
+   8,
+   10
+  ],
+  "kind": "History",
+  "india": false,
+  "why": "Funny and gruesome, and children remember it. Treat it as a starter, then read deeper."
+ }
+]
