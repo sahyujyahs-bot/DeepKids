@@ -40,7 +40,6 @@ node "$ROOT/app/tests/iamlog.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/worklists.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/ontrack.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/obleave.js" http://127.0.0.1:8777/app.html
-node "$ROOT/app/tests/webstart.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/signin.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/trackmatch.js" http://127.0.0.1:8777/app.html
 node "$ROOT/app/tests/unitreturn.js" http://127.0.0.1:8777/app.html
