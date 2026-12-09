@@ -1285,7 +1285,7 @@
      "kid": "Draw a bur on fur. Say what the plant gets and what the animal gets.",
      "adult": false,
      "parent": "A bur gives the animal no meal, unlike a sweet fruit. Do not pull burs off a living animal. Ask a grown-up to help.",
-     "think": "A bur gives the animal nothing and may bother her. Is it fair that the plant uses her?"
+     "think": "Is it fair that a plant uses an animal who gains nothing and may be bothered?"
     }
    ]
   },
@@ -1805,7 +1805,7 @@
       },
       {
        "f": "A fruit of sweet flesh with a few hard seeds, and a purple colour when ripe",
-       "b": "A fruit-eating animal. Bird and bat find the colour and the seeds pass through, as with a jamun."
+       "b": "A fruit-eating animal. Birds find the ripe colour by sight, and the seeds pass through, as with a jamun."
       },
       {
        "f": "A huge, hard fruit that only a very large animal could swallow or break",
@@ -2273,7 +2273,7 @@
     },
     {
      "t": "count",
-     "p": "Of 30 seeds, 20 fell inner, 7 middle, 3 beyond. Survivors were 1, 2 and 3. What fraction of survivors came from beyond?",
+     "p": "30 seeds fell: 20 inner, 7 middle, 3 beyond. Survivors were 1, 2 and 3. What fraction of survivors were beyond?",
      "a": "3 out of 6, or one half",
      "why": "There are 1 + 2 + 3 = 6 survivors, and 3 are from beyond. 3 ÷ 6 = one half.",
      "outcome": 7
@@ -2439,7 +2439,7 @@
     },
     {
      "t": "count",
-     "p": "An oak's acorns land up to 20 metres away, and a new oak first has acorns at about 40 years. How far could oaks spread in 400 years by this way alone?",
+     "p": "Acorns land up to 20 metres away and an oak bears acorns at 40 years. How far could oaks spread in 400 years?",
      "a": "200",
      "why": "400 ÷ 40 = 10 generations. 10 × 20 metres = 200 metres. This is far slower than real forests spread, so rare long journeys must matter.",
      "outcome": 7

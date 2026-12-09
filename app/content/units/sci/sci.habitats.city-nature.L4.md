@@ -599,8 +599,8 @@ The sky over the sea was turning grey. Far out, where the hatchlings had gone, t
 7. (sort) Sort each example by whether it is learning in one lifetime or evolution over generations.  
    **Answer:** A macaque learns to open a tap by watching others → Learning in one lifetime; Sticky-toed lizards leave more young on smooth walls, so each generation has stickier toes → Evolution over generations; A crow learns to wait at the kerb → Learning in one lifetime; Dark moths are hidden on sooty bark and leave more young → Evolution over generations. *Why:* Learning changes what one animal does. Evolution changes the inherited features of a whole population over generations.
 8. (mcq) Why can soft ground still fail in the heaviest storms?  
-   Options: The soil fills up, so a dense city also needs drains and pumps / Soil cannot hold any water / Storms never reach soft ground  
-   **Answer:** The soil fills up, so a dense city also needs drains and pumps. *Why:* Soft ground helps in ordinary rain, and in the rarest storms it fills up.
+   Options: The soil fills up, so drains are still needed / Soil cannot hold any water / Storms never reach soft ground  
+   **Answer:** The soil fills up, so drains are still needed. *Why:* Soft ground helps in ordinary rain, and in the rarest storms it fills up.
 9. (perspective) Which trees should a city plant?  
    **Answer:** Answers vary. A strong answer asks which trees survive there, which insects and birds come, and what shade is needed.. *Why:* No view is marked right. Scientists and foresters still argue about the right mix.
 10. (write) A moth circles a lamp until she is tired. Is she making a mistake? Say why, or why not.  
