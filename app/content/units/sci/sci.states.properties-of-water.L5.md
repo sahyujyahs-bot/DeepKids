@@ -661,9 +661,9 @@ She had drunk water every day of her life. She had washed in it and spilled it a
    **Answer:** ['hydrogen']. *Why:* The cling between water molecules is why water needs so much heat to boil.
 
 ## Videos
-- **Why ice floats and why that matters for life** (to be chosen, 5 min) id `to find`: To see the open ring pattern of ice and why it makes ice lighter than liquid water. *Check:* No video chosen yet. Pick an accurate short explainer that shows hydrogen bonds and the ring pattern of ice, and preview it before use.
-- **Surface tension: the skin on water** (to be chosen, 5 min) id `to find`: To see a paper clip floating, pepper racing away from soap, and the molecules pulling at the surface. *Check:* No video chosen yet. Pick one that shows the pepper and soap test and the pull between molecules, and preview it before use.
-- **How a pressure cooker works, and boiling at altitude** (to be chosen, 5 min) id `to find`: To see how pressure changes the boiling point on a mountain and in a cooker. *Check:* No video chosen yet. Pick one that explains pressure and boiling point without asking a child to boil anything, and preview it before use.
+- **Why does ice float in water?** (TED-Ed, 4 min) id `UukRgqzk-KE`: To see why water is lighter as ice, because its molecules open into a ring pattern when it freezes. *Check:* 
+- **Pepper and Water Science Trick! Surface Tension** (learningscienceisfun, 3 min) id `SS2jBoGwT8s`: To see the skin on water pull back from soap, which sends the pepper racing to the edges. *Check:* 
+- **How does a Pressure Cooker Work? - Science for Kids** (MocomiKids, 3 min) id `TWV3FbgPPXo`: To see how a sealed pot holds steam under pressure, so the water inside boils at a higher temperature. *Check:* 
 
 ## Quiz
 1. (mcq) Why do water molecules cling to each other?  

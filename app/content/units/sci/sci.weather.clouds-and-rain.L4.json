@@ -2890,31 +2890,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How clouds form: rising air, cooling and condensation",
-   "channel": "to be chosen",
+   "title": "What Are Clouds Made Of?",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "DigBbR3FeP8",
+   "why": "To see how water vapour in rising air cools and turns into tiny drops that make a cloud."
+  },
+  {
+   "title": "Types of Clouds | Learn all about 10 types of clouds",
+   "channel": "Learn Bright",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see rising air cool and the water vapour in it turn into drops, which is the idea of the dew line test.",
-   "check": "No video chosen yet. Pick an accurate short explainer that shows condensation at the dew point and the flat cloud base, and preview it before use."
+   "youtube": "jKBgoX1vGnE",
+   "why": "To see the ten main kinds of cloud and how to tell them apart by their shape and height."
   },
   {
-   "title": "The ten main cloud types and how to tell them apart",
-   "channel": "to be chosen",
+   "title": "How Are Rain Droplets Formed? | WATER CYCLE",
+   "channel": "The Dr. Binocs Show | Peekaboo Kidz",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see photographs of the ten main kinds of cloud, named by shape and height.",
-   "check": "No video chosen yet. Pick one that names the clouds by shape and height and shows real photographs, and preview it before use."
-  },
-  {
-   "title": "How raindrops grow: collisions and ice in a cloud",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a raindrop grows by joining smaller drops, and how ice starts rain in cold clouds.",
-   "check": "No video chosen yet. Pick one that shows both ways rain starts, and preview it before use."
+   "youtube": "LkGvA0WZS5o",
+   "why": "To see how small cloud drops join together until they are heavy enough to fall as rain."
   }
  ],
  "buy": [

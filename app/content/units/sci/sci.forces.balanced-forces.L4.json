@@ -3047,31 +3047,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Balanced and unbalanced forces",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see forces added as arrows, and to see what happens when the net force is zero.",
-   "check": "Search for a short explainer on balanced and unbalanced forces for children. A parent should preview it."
+   "title": "Balanced and Unbalanced Forces",
+   "channel": "MightyOwl Science",
+   "mins": 6,
+   "youtube": "_-yzCNniwuw",
+   "why": "To see forces drawn as arrows, and what happens when the forces on a thing are equal or unequal."
   },
   {
-   "title": "Terminal velocity: why a falling thing stops speeding up",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the push of the air grows until it equals the weight of a falling thing.",
-   "check": "Search for a short explainer on terminal velocity with a skydiver. A parent should preview it."
+   "title": "Terminal Velocity and Air Resistance",
+   "channel": "Next Generation Science",
+   "mins": 2,
+   "youtube": "ElpqPZd1RJU",
+   "why": "To see how the push of the air grows until it equals the weight of a falling thing."
   },
   {
-   "title": "Living root bridges of Meghalaya",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a bridge that grows stronger where the pull is greatest, made by Khasi and Jaintia people.",
-   "check": "Search for a documentary clip on the living root bridges of Meghalaya. A parent should preview it."
+   "title": "Meghalaya. Living Root Bridges.",
+   "channel": "Thirsty Universe",
+   "mins": 4,
+   "youtube": "1H0qTm7wNjk",
+   "why": "To see living root bridges in Meghalaya, grown over many years by the Khasi and Jaintia people who tend them."
   }
  ],
  "buy": [

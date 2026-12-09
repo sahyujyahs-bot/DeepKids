@@ -655,9 +655,9 @@ She breathed onto her hand again and felt the heat. Ragi and air, she thought, m
    **Answer:** Carbon dioxide. The other three are signs of incomplete burning, which happens when oxygen is short.. *Why:* Complete burning makes carbon dioxide and water. Incomplete burning makes soot and carbon monoxide too.
 
 ## Videos
-- **How a candle flame works** (, 5 min) id `to find`: To see the hot gas, the glowing soot and the way fuel and air stream into a flame. *Check:* Search for a short video on the science of a candle flame. Not yet chosen or watched. A parent should preview it.
-- **Why does iron rust?** (, 5 min) id `to find`: To see rusting as a slow reaction with oxygen and water. *Check:* Search for a short video on rusting. Not yet chosen or watched. A parent should preview it.
-- **Photosynthesis and respiration compared** (, 6 min) id `to find`: To see the two reactions as nearly the reverse of one another. *Check:* Search for a short video on photosynthesis and respiration. Not yet chosen or watched. A parent should preview it.
+- **The Science of How a Candle Burns** (American Chemical Society, 3 min) id `B9asozzeAwY`: To see how a candle works as a chemical reaction, with fuel vapour meeting oxygen in the air. *Check:* 
+- **Experiment to prove that the presence of air and water are essential for corrosion/rusting** (RAJU'S NATURAL SCIENCE ACADEMY, 4 min) id `Y0s44Wcrwak`: To see that iron rusts only when both air and water are present, shown in a simple test. *Check:* 
+- **Photosynthesis and Cellular Respiration: Relationship** (MooMooMath and Science, 3 min) id `rXzN89I4_Yk`: To see the two reactions as nearly the reverse of one another, with energy and gases passing between them. *Check:* 
 
 ## Quiz
 1. (mcq) Dry logs lie next to a tandoor's hot coals. A heap of wet logs beside them will not light. What is missing?  

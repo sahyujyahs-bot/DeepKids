@@ -2881,31 +2881,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a string telephone works",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a vibration travel along a tight string from one cup to the other.",
-   "check": "Search for a short clip of a string telephone with a clear explanation. A parent should preview it."
-  },
-  {
-   "title": "Why sound cannot travel in space",
-   "channel": "",
+   "title": "The Science of the String Phone!",
+   "channel": "SciShow Kids",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a watch or a bell in a jar as the air is pumped out, and to hear the tick fade.",
-   "check": "Search for a clip of a bell or an alarm in a vacuum jar. A parent should preview it."
+   "youtube": "3yqB2KFwJCo",
+   "why": "To see a sound vibration travel along a tight string from one cup to the other."
   },
   {
-   "title": "How elephants use sound through the ground",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear about elephants that sense low rumbles through their feet.",
-   "check": "Search for a short clip on elephant infrasound and ground vibrations, naming Katy Payne or Caitlin O'Connell-Rodwell. A parent should preview it."
+   "title": "Why sound can't travel in a vacuum – Christmas Lecture with Charles Taylor",
+   "channel": "The Royal Institution",
+   "mins": 2,
+   "youtube": "YxUERaXBAU8",
+   "why": "To see why sound cannot cross empty space, shown with a bell in a jar as the air is pumped out."
+  },
+  {
+   "title": "How Elephants Listen...With Their Feet",
+   "channel": "Deep Look",
+   "mins": 5,
+   "youtube": "iYM9oXftLIQ",
+   "why": "To see how elephants pick up low rumbles through the ground with their feet, which is a real kind of sound."
   }
  ],
  "buy": [

@@ -2918,31 +2918,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How seeds travel: wind, water, animals and bursting pods",
-   "channel": "",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 7,
-   "why": "To see real seeds on the wind, on water and in fur, as in the lesson.",
-   "check": "No address yet. Find a short clip from a school or nature channel. Check that it shows each carrier and does not say that a plant decides."
-  },
-  {
-   "title": "Explosive seed dispersal: pods that throw their seeds",
-   "channel": "",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see a pod snap open and throw seeds, which a still picture cannot show.",
-   "check": "No address yet. Find a slow-motion clip of a balsam or similar pod. Check that it shows the pod wall curling."
-  },
-  {
-   "title": "Hornbills and the forest: how a bird plants trees",
-   "channel": "",
-   "youtube": "",
-   "status": "find-id",
+   "title": "How Do Plant Seeds Travel?",
+   "channel": "SciShow Kids",
    "mins": 6,
-   "why": "To see how large fruit-eating birds carry seeds between feeding trees.",
-   "check": "No address yet. Find a clip from a nature channel or a research group. Check that it shows the hornbill eating fruit and does not harm the birds."
+   "youtube": "WqgVks9NViQ",
+   "why": "To see how seeds travel by wind, water and animals, and why a plant's young should go far from home."
+  },
+  {
+   "title": "Squirting Cucumber: The Plant That Explodes",
+   "channel": "Animalogic",
+   "mins": 5,
+   "youtube": "LLBg0In8Dtw",
+   "why": "To see a pod that bursts open and throws its seeds away from the parent plant."
+  },
+  {
+   "title": "The Forest Farmer of India | Great Indian Hornbill",
+   "channel": "JustWild",
+   "mins": 10,
+   "youtube": "g--WUr_aAwU",
+   "why": "To see how the great hornbill, a bird of Indian forests, carries seeds between fruiting trees."
   }
  ],
  "buy": [

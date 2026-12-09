@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.solids-liquids-gases.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The science of cornstarch and water",
+    "channel": "Massachusetts Institute of Technology (MIT)",
+    "mins": 2,
+    "youtube": "mYTerCbDUzE",
+    "why": "To see a mixture of starch and water that acts like a solid when hit hard and like a liquid when pushed slowly."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "This pitch is (technically) a liquid",
+    "channel": "Emma Wolf",
+    "mins": 3,
+    "youtube": "YEHHyoLWvfs",
+    "why": "To see why pitch, which looks like a solid, is a very thick liquid that flows over years."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Bose Einstein Condensate | Satyendra Nath Bose",
+    "channel": "Science Seeken",
+    "mins": 6,
+    "youtube": "Tt44sEJXEv0",
+    "why": "To meet a very cold state of matter, and the Indian physicist Satyendra Nath Bose whose work helped to explain it."
+   }
+  }
+ ]
+}

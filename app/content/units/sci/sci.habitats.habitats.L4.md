@@ -643,9 +643,9 @@ In October the first heavy rain fell. Thenmozhi stood on the bund and watched br
    **Answer:** A yearly flood in a grassland. It is a natural disturbance that renews the grassland. The other three remove or cut habitat.. *Why:* Habitat loss changes a place so that the beings who lived there cannot. A flood is old and the grassland depends on it.
 
 ## Videos
-- **Biomes of the world explained: how temperature and rainfall decide the habitat** (, 8 min) id `to find`: To see the big land habitats and how heat and rain sort them, as in the lesson. *Check:* No address yet. Find a short clip from a school or science channel. Check that it names tropical rainforest, savanna, taiga, tundra and desert and says that deserts are dry places.
-- **Microhabitats: life under a log or stone, seen close up** (, 5 min) id `to find`: To see how small beings live in a spot that is cooler and damper than the open ground around. *Check:* No address yet. Find a clip from a nature channel. Check that it shows the conditions of the spot and does not show anyone harming the beings.
-- **Succession: how a forest grows back on bare ground** (, 6 min) id `to find`: To see how early arrivals prepare the ground for later ones, as on the ash of Krakatau. *Check:* No address yet. Find a clip from a school channel. Check that it says that scientists now doubt a single fixed end.
+- **Biomes of the World | Types of Biomes** (learning junction, 4 min) id `_vAOarzqZhg`: To see the big land habitats and how heat and rain sort them into different biomes. *Check:* 
+- **Exploring Micro-Habitats: Life Under Logs** (Hidden Villa's Science and Nature Video Series, 9 min) id `5mXEsvrJUnU`: To see how small creatures live in the cooler, damper spot under a log, close to the ground. *Check:* 
+- **Ecological Succession: Nature's Great Grit** (Amoeba Sisters, 6 min) id `uqEUzgVAF6g`: To see how the first living things prepare bare ground for the ones that come after them. *Check:* 
 
 ## Quiz
 1. (mcq) Which three conditions shape a habitat most?  

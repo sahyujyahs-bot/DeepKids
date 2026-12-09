@@ -1,0 +1,38 @@
+{
+ "unit": "sci.community.community-and-helpers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What is a Bank? Lessons in Money for Kids",
+    "channel": "Chad Schiel",
+    "mins": 3,
+    "youtube": "CqD3hnjZBTM",
+    "why": "To see how a bank keeps savings safe and lends them to others, paying interest for the time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How UPI Works: Real-Time Payments in India",
+    "channel": "ByteMonk",
+    "mins": 10,
+    "youtube": "iI2NaN_QVTI",
+    "why": "To see how a phone payment in India moves between two banks, with two records changed and no coin or note moving."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Who Invented Money? | The History of Money | Barter System of Exchange",
+    "channel": "The Dr. Binocs Show | Peekaboo Kidz",
+    "mins": 6,
+    "youtube": "GZ7y-yFdX9M",
+    "why": "To meet the idea of barter, and how people came to use shells, coins and notes as money."
+   }
+  }
+ ]
+}

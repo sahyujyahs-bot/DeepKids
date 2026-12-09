@@ -2512,31 +2512,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a vacuum flask works",
-   "channel": "",
+   "title": "How Does A Thermos Flask Work?",
+   "channel": "ExperiHub",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the double wall, the vacuum and the shiny coat that block conduction, convection and radiation.",
-   "check": "Search for a short video explaining a vacuum flask. Not yet chosen or watched. A parent should preview it."
+   "youtube": "iv5EbIrWgh4",
+   "why": "To see the double wall, the vacuum and the shiny coat that together keep a drink hot or cold."
   },
   {
-   "title": "Why does metal feel colder than wood?",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see that touch senses how fast heat leaves the skin, not temperature.",
-   "check": "Search for a short video on why metal feels cold. Not yet chosen or watched. A parent should preview it."
+   "title": "Why Does Metal Feel Colder Than Wood? | Thermal Conductivity for Kids",
+   "channel": "ShruSays",
+   "mins": 2,
+   "youtube": "fHeU_KlsTpE",
+   "why": "To see that touch senses how fast heat leaves the skin, not the real temperature."
   },
   {
-   "title": "Insulation and trapped air",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how air held still in wool, feathers and foam slows heat.",
-   "check": "Search for a short video on insulation and trapped air. Not yet chosen or watched. A parent should preview it."
+   "title": "How Insulation Works for Kids | Heat Transfer Explained with Fun Real-Life Examples!",
+   "channel": "Homestead Ec",
+   "mins": 4,
+   "youtube": "FJ6tFIAJpWE",
+   "why": "To see how air trapped in wool, feathers and foam slows the flow of heat."
   }
  ],
  "buy": [

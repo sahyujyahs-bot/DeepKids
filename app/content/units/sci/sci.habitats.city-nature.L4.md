@@ -619,9 +619,9 @@ The sky over the sea was turning grey. Far out, where the hatchlings had gone, t
    **Answer:** Phases of the Moon. A city cannot change them. Heat, water and night light are changed by buildings, roads and lamps.. *Why:* The Moon follows its own path. The city changes only the conditions on the ground.
 
 ## Videos
-- **The urban heat island: why cities are hotter than the countryside** (, 6 min) id `to find`: To see why tar, concrete and a lack of plants make a city hot at night. *Check:* No address yet. Find a short clip from a science or school channel. Check that it names stored heat and the cooling of trees.
-- **How a sponge city soaks up the rain** (, 6 min) id `to find`: To see rain gardens, paving with gaps and soak pits used in streets, as in the lesson. *Check:* No address yet. Find a clip from a design or news channel. Check that it says soft ground helps in ordinary rain and that big drains are still needed.
-- **Olive ridley turtle hatchlings and beach lamps** (, 5 min) id `to find`: To see how hatchlings follow the brightest low horizon, and how shaded lamps help. *Check:* No address yet. Find a clip from a conservation group or nature channel. Check that it shows a coast that is lit with amber or shaded lamps, and does not touch the turtles.
+- **The urban heat island effect** (Museum of Science, 2 min) id `304Eo7Ux_wE`: To see why tar, concrete and few plants make a city hotter than the countryside. *Check:* 
+- **How China is designing flood-resistant cities** (Vox, 7 min) id `nf-Yy3EuZi0`: To see how a sponge city uses rain gardens and porous paving to soak up rain in streets. *Check:* 
+- **Baby turtle's first steps** (BBC, 6 min) id `HYF_vUBFSsA`: To see newly hatched sea turtles find their way to the sea, which is the main idea of this lesson. *Check:* 
 
 ## Quiz
 1. (mcq) Which four conditions does a city change most?  

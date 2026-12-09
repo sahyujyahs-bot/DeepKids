@@ -2888,31 +2888,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The urban heat island: why cities are hotter than the countryside",
-   "channel": "",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 6,
-   "why": "To see why tar, concrete and a lack of plants make a city hot at night.",
-   "check": "No address yet. Find a short clip from a science or school channel. Check that it names stored heat and the cooling of trees."
+   "title": "The urban heat island effect",
+   "channel": "Museum of Science",
+   "mins": 2,
+   "youtube": "304Eo7Ux_wE",
+   "why": "To see why tar, concrete and few plants make a city hotter than the countryside."
   },
   {
-   "title": "How a sponge city soaks up the rain",
-   "channel": "",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 6,
-   "why": "To see rain gardens, paving with gaps and soak pits used in streets, as in the lesson.",
-   "check": "No address yet. Find a clip from a design or news channel. Check that it says soft ground helps in ordinary rain and that big drains are still needed."
+   "title": "How China is designing flood-resistant cities",
+   "channel": "Vox",
+   "mins": 7,
+   "youtube": "nf-Yy3EuZi0",
+   "why": "To see how a sponge city uses rain gardens and porous paving to soak up rain in streets."
   },
   {
-   "title": "Olive ridley turtle hatchlings and beach lamps",
-   "channel": "",
-   "youtube": "",
-   "status": "find-id",
-   "mins": 5,
-   "why": "To see how hatchlings follow the brightest low horizon, and how shaded lamps help.",
-   "check": "No address yet. Find a clip from a conservation group or nature channel. Check that it shows a coast that is lit with amber or shaded lamps, and does not touch the turtles."
+   "title": "Baby turtle's first steps",
+   "channel": "BBC",
+   "mins": 6,
+   "youtube": "HYF_vUBFSsA",
+   "why": "To see newly hatched sea turtles find their way to the sea, which is the main idea of this lesson."
   }
  ],
  "buy": [

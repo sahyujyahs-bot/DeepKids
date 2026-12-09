@@ -2846,31 +2846,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The water cycle and the stores of the Earth's water",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the stores and steps of the water cycle, and how little of the water is in the air.",
-   "check": "No video chosen yet. Pick an accurate short explainer that shows more than the four-step ring, such as groundwater, ice and living beings, and preview it before use."
+   "title": "NASA | Earth's Water Cycle",
+   "channel": "NASA Goddard",
+   "mins": 6,
+   "youtube": "oaDkph9yQBs",
+   "why": "To see where Earth's water is stored, and how it moves between sea, sky, ground and ice."
   },
   {
-   "title": "How rivers shape land: erosion and deposition",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see rivers cut valleys and build deltas, and how a river carries mud to the sea.",
-   "check": "No video chosen yet. Pick one that shows a delta forming, and preview it before use."
+   "title": "Erosion and sedimentation: How rivers shape the landscape",
+   "channel": "Geography Lessons",
+   "mins": 3,
+   "youtube": "EMwGPPJ1Umk",
+   "why": "To see how a river wears away rock and drops mud, shaping valleys and the land around them."
   },
   {
-   "title": "Transpiration: how plants move water into the air",
-   "channel": "to be chosen",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how water rises through a plant and leaves through the pores of the leaves.",
-   "check": "No video chosen yet. Pick one that shows water leaving through the leaves, and preview it before use."
+   "title": "How Do Trees Transport Water from Roots to Leaves?",
+   "channel": "California Academy of Sciences",
+   "mins": 2,
+   "youtube": "9-dicqNoODg",
+   "why": "To see how water is carried up from the roots and leaves a plant through its leaves."
   }
  ],
  "buy": [

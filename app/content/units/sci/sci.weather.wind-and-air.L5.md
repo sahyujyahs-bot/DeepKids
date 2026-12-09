@@ -677,9 +677,9 @@ The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up
    **Answer:** True. *Why:* True. Air mixes round the whole Earth within a year or two.
 
 ## Videos
-- **Why hot air rises, and how a convection loop moves air** (to be chosen, 5 min) id `to find`: To see a loop of moving air or water driven by a hot place and a cool place, as in the Ice Corner Test. *Check:* No video chosen yet. Pick an accurate short explainer that shows a loop and says why hot air rises, and preview it before use.
-- **Sea breezes and land breezes** (to be chosen, 4 min) id `to find`: To see how the wind turns round between day and night on a coast. *Check:* No video chosen yet. Pick one that shows both breezes and the return flow above, and preview it before use.
-- **How the monsoon works** (to be chosen, 6 min) id `to find`: To see the south-west and north-east monsoon winds over India and the places they water. *Check:* No video chosen yet. Pick one that says honestly that scientists still argue about the causes, and preview it before use.
+- **Warm Air Rises - The Spinning Paper Plate** (George Mehler, 3 min) id `4cOMushj7w8`: To see warm air rise and turn a paper plate, which shows a loop of moving air. *Check:* 
+- **Land and Sea Breezes | Animation** (EarthPen, 3 min) id `mnVJqcXYKww`: To see how the wind turns round between day and night on a coast, as the land and sea warm and cool. *Check:* 
+- **Southwest Monsoon in India | Formation, Mechanism explained** (Amit Sengupta, 7 min) id `c8VxTNwfmzM`: To see the south-west and north-east monsoon winds over India and the rain they bring. *Check:* 
 
 ## Quiz
 1. (mcq) A balloon sits over a bottle's mouth. The bottle is stood in warm water. What does the balloon do, and why?  

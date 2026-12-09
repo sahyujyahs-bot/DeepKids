@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.properties-of-water.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Why does ice float in water?",
+    "channel": "TED-Ed",
+    "mins": 4,
+    "youtube": "UukRgqzk-KE",
+    "why": "To see why water is lighter as ice, because its molecules open into a ring pattern when it freezes."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Pepper and Water Science Trick! Surface Tension",
+    "channel": "learningscienceisfun",
+    "mins": 3,
+    "youtube": "SS2jBoGwT8s",
+    "why": "To see the skin on water pull back from soap, which sends the pepper racing to the edges."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How does a Pressure Cooker Work? - Science for Kids",
+    "channel": "MocomiKids",
+    "mins": 3,
+    "youtube": "TWV3FbgPPXo",
+    "why": "To see how a sealed pot holds steam under pressure, so the water inside boils at a higher temperature."
+   }
+  }
+ ]
+}

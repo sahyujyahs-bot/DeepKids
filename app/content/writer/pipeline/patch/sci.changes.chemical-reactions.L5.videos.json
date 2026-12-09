@@ -1,0 +1,38 @@
+{
+ "unit": "sci.changes.chemical-reactions.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Science of How a Candle Burns",
+    "channel": "American Chemical Society",
+    "mins": 3,
+    "youtube": "B9asozzeAwY",
+    "why": "To see how a candle works as a chemical reaction, with fuel vapour meeting oxygen in the air."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Experiment to prove that the presence of air and water are essential for corrosion/rusting",
+    "channel": "RAJU'S NATURAL SCIENCE ACADEMY",
+    "mins": 4,
+    "youtube": "Y0s44Wcrwak",
+    "why": "To see that iron rusts only when both air and water are present, shown in a simple test."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Photosynthesis and Cellular Respiration: Relationship",
+    "channel": "MooMooMath and Science",
+    "mins": 3,
+    "youtube": "rXzN89I4_Yk",
+    "why": "To see the two reactions as nearly the reverse of one another, with energy and gases passing between them."
+   }
+  }
+ ]
+}

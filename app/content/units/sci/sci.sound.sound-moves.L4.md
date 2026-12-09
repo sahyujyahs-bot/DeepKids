@@ -675,9 +675,9 @@ He sat up and knocked on the floor with his knuckle.
    **Answer:** Answers vary. A good question might be how a vibration becomes the experience of hearing. Another is whether whales talk across oceans through the deep sound layer. A good test starts with careful measurements.. *Why:* A strong answer asks a real open question and gives a test that could be tried.
 
 ## Videos
-- **How a string telephone works** (, 4 min) id `to find`: To see a vibration travel along a tight string from one cup to the other. *Check:* Search for a short clip of a string telephone with a clear explanation. A parent should preview it.
-- **Why sound cannot travel in space** (, 5 min) id `to find`: To see a watch or a bell in a jar as the air is pumped out, and to hear the tick fade. *Check:* Search for a clip of a bell or an alarm in a vacuum jar. A parent should preview it.
-- **How elephants use sound through the ground** (, 6 min) id `to find`: To hear about elephants that sense low rumbles through their feet. *Check:* Search for a short clip on elephant infrasound and ground vibrations, naming Katy Payne or Caitlin O'Connell-Rodwell. A parent should preview it.
+- **The Science of the String Phone!** (SciShow Kids, 5 min) id `3yqB2KFwJCo`: To see a sound vibration travel along a tight string from one cup to the other. *Check:* 
+- **Why sound can't travel in a vacuum – Christmas Lecture with Charles Taylor** (The Royal Institution, 2 min) id `YxUERaXBAU8`: To see why sound cannot cross empty space, shown with a bell in a jar as the air is pumped out. *Check:* 
+- **How Elephants Listen...With Their Feet** (Deep Look, 5 min) id `iYM9oXftLIQ`: To see how elephants pick up low rumbles through the ground with their feet, which is a real kind of sound. *Check:* 
 
 ## Quiz
 1. (mcq) An astronaut taps a spacecraft's outer wall in empty space. Why can another astronaut nearby not hear it through space?  

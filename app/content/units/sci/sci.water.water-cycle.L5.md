@@ -673,9 +673,9 @@ That evening she wrote her answer in ink. 'The name Kaveri begins at Talakaveri.
    **Answer:** ['evaporates', 'condenses']. *Why:* The heat that lifts water into the air travels in the vapour, and it is given out in the cloud.
 
 ## Videos
-- **The water cycle and the stores of the Earth's water** (to be chosen, 5 min) id `to find`: To see the stores and steps of the water cycle, and how little of the water is in the air. *Check:* No video chosen yet. Pick an accurate short explainer that shows more than the four-step ring, such as groundwater, ice and living beings, and preview it before use.
-- **How rivers shape land: erosion and deposition** (to be chosen, 5 min) id `to find`: To see rivers cut valleys and build deltas, and how a river carries mud to the sea. *Check:* No video chosen yet. Pick one that shows a delta forming, and preview it before use.
-- **Transpiration: how plants move water into the air** (to be chosen, 4 min) id `to find`: To see how water rises through a plant and leaves through the pores of the leaves. *Check:* No video chosen yet. Pick one that shows water leaving through the leaves, and preview it before use.
+- **NASA | Earth's Water Cycle** (NASA Goddard, 6 min) id `oaDkph9yQBs`: To see where Earth's water is stored, and how it moves between sea, sky, ground and ice. *Check:* 
+- **Erosion and sedimentation: How rivers shape the landscape** (Geography Lessons, 3 min) id `EMwGPPJ1Umk`: To see how a river wears away rock and drops mud, shaping valleys and the land around them. *Check:* 
+- **How Do Trees Transport Water from Roots to Leaves?** (California Academy of Sciences, 2 min) id `9-dicqNoODg`: To see how water is carried up from the roots and leaves a plant through its leaves. *Check:* 
 
 ## Quiz
 1. (mcq) A puddle disappears on a hot afternoon, and no one touches it. Which step moved its water?  

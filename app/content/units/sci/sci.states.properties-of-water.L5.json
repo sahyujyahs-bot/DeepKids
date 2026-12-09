@@ -2856,31 +2856,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Why ice floats and why that matters for life",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the open ring pattern of ice and why it makes ice lighter than liquid water.",
-   "check": "No video chosen yet. Pick an accurate short explainer that shows hydrogen bonds and the ring pattern of ice, and preview it before use."
+   "title": "Why does ice float in water?",
+   "channel": "TED-Ed",
+   "mins": 4,
+   "youtube": "UukRgqzk-KE",
+   "why": "To see why water is lighter as ice, because its molecules open into a ring pattern when it freezes."
   },
   {
-   "title": "Surface tension: the skin on water",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a paper clip floating, pepper racing away from soap, and the molecules pulling at the surface.",
-   "check": "No video chosen yet. Pick one that shows the pepper and soap test and the pull between molecules, and preview it before use."
+   "title": "Pepper and Water Science Trick! Surface Tension",
+   "channel": "learningscienceisfun",
+   "mins": 3,
+   "youtube": "SS2jBoGwT8s",
+   "why": "To see the skin on water pull back from soap, which sends the pepper racing to the edges."
   },
   {
-   "title": "How a pressure cooker works, and boiling at altitude",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how pressure changes the boiling point on a mountain and in a cooker.",
-   "check": "No video chosen yet. Pick one that explains pressure and boiling point without asking a child to boil anything, and preview it before use."
+   "title": "How does a Pressure Cooker Work? - Science for Kids",
+   "channel": "MocomiKids",
+   "mins": 3,
+   "youtube": "TWV3FbgPPXo",
+   "why": "To see how a sealed pot holds steam under pressure, so the water inside boils at a higher temperature."
   }
  ],
  "buy": [

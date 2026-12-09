@@ -1,0 +1,27 @@
+{
+ "unit": "sci.senses.perception.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How optical illusions trick your brain",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "rfdJyDfIHIc",
+    "why": "To see more illusions, and why the brain guesses what the eyes see."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Watch: How Animals and People See the World Differently",
+    "channel": "National Geographic",
+    "mins": 3,
+    "youtube": "6HWVgQdSTDQ",
+    "why": "To see that each kind of animal, and each person, sees a different world."
+   }
+  }
+ ]
+}

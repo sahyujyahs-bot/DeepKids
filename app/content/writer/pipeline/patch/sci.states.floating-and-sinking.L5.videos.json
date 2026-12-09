@@ -1,0 +1,38 @@
+{
+ "unit": "sci.states.floating-and-sinking.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How Do Ships Float on Water? What is Archimedes' Principle?",
+    "channel": "The Dr. Binocs Show | Peekaboo Kidz",
+    "mins": 6,
+    "youtube": "0eIXMs_NQVU",
+    "why": "To see why a steel ship floats, since it pushes aside water that weighs as much as the ship."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How taking a bath led to Archimedes' principle",
+    "channel": "TED-Ed",
+    "mins": 3,
+    "youtube": "ijj58xD5fDI",
+    "why": "To see the story of the rule that a floating thing pushes aside its own weight of liquid."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Cartesian Diver | Experiment & Explain | Bottle Diver Experiment",
+    "channel": "Hungry SciANNtist",
+    "mins": 4,
+    "youtube": "aYNpTomZeGM",
+    "why": "To see the diver sink and rise as the bottle is squeezed, and why the air inside shrinks."
+   }
+  }
+ ]
+}

@@ -610,9 +610,9 @@ Then she stopped, with the pencil in the air. How many more lines were there tha
    **Answer:** Features change with age and sex. *Why:* Living beings change with age, sex and season. A key states the group whose features it uses.
 
 ## Videos
-- **How a branching (dichotomous) key works, with a plant or animal example** (, 6 min) id `to find`: To watch someone follow a key step by step to a name, as you did with the seeds. *Check:* No address yet. Find a short clip from a school or nature channel that uses a real key. Check that it shows two-way questions.
-- **DNA barcoding explained: naming a kind from a short stretch of DNA** (, 6 min) id `to find`: To see how scientists read a barcode and compare it with a library of named kinds. *Check:* No address yet. Find a clip from a university or museum channel. Check that it says the kind must already be in the library.
-- **A herbarium: how pressed plants are kept and used** (, 5 min) id `to find`: To see the drawers of pressed plants and the sheets with names, places and dates, like the sheet you made. *Check:* No address yet. Find a clip from a botanical garden or museum. Check that it shows the place and date on each sheet.
+- **Dichotomous Keys: Identification Achievement Unlocked** (Amoeba Sisters, 6 min) id `wpKulkADzBk`: To watch a key work step by step, with each yes-or-no question leading to the next. *Check:* 
+- **What is DNA Barcoding? How it works? Importance and applications** (XploreBio, 4 min) id `HpRHhIbDFd8`: To see how a short stretch of DNA can name a living being by matching it with a library of named kinds. *Check:* 
+- **How herbarium specimens are prepared at the Cambridge University Herbarium** (Cambridge University Herbarium, 3 min) id `fpfmfTZV4G4`: To see pressed plants kept on sheets with their names, places and dates, as in a real herbarium. *Check:* 
 
 ## Quiz
 1. (mcq) Which one is a branching key?  

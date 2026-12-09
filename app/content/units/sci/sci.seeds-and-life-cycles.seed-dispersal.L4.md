@@ -623,9 +623,9 @@ Whoosh. Whoosh. The male came over the ridge, low, heading for the nest tree wit
    **Answer:** Short trips keep the good spot, far trips find new ground. *Why:* This covers both chances and is common in many plants.
 
 ## Videos
-- **How seeds travel: wind, water, animals and bursting pods** (, 7 min) id `to find`: To see real seeds on the wind, on water and in fur, as in the lesson. *Check:* No address yet. Find a short clip from a school or nature channel. Check that it shows each carrier and does not say that a plant decides.
-- **Explosive seed dispersal: pods that throw their seeds** (, 5 min) id `to find`: To see a pod snap open and throw seeds, which a still picture cannot show. *Check:* No address yet. Find a slow-motion clip of a balsam or similar pod. Check that it shows the pod wall curling.
-- **Hornbills and the forest: how a bird plants trees** (, 6 min) id `to find`: To see how large fruit-eating birds carry seeds between feeding trees. *Check:* No address yet. Find a clip from a nature channel or a research group. Check that it shows the hornbill eating fruit and does not harm the birds.
+- **How Do Plant Seeds Travel?** (SciShow Kids, 6 min) id `WqgVks9NViQ`: To see how seeds travel by wind, water and animals, and why a plant's young should go far from home. *Check:* 
+- **Squirting Cucumber: The Plant That Explodes** (Animalogic, 5 min) id `LLBg0In8Dtw`: To see a pod that bursts open and throws its seeds away from the parent plant. *Check:* 
+- **The Forest Farmer of India | Great Indian Hornbill** (JustWild, 10 min) id `g--WUr_aAwU`: To see how the great hornbill, a bird of Indian forests, carries seeds between fruiting trees. *Check:* 
 
 ## Quiz
 1. (mcq) What is a seed shadow?  

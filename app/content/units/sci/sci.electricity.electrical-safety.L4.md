@@ -632,9 +632,9 @@ Sainaba pushed off with her pole. 'What do you think? You have a whole dry seaso
    **Answer:** Answers vary. A good question might be how an electric eel avoids harming her own heart, or whether weak fields near power lines affect health. A good test starts with careful measurements and a comparison group.. *Why:* A strong answer asks a real open question and suggests a test that could be done, even if it is hard.
 
 ## Videos
-- **How a circuit breaker works** (, 5 min) id `to find`: To see an MCB open when the current rises, and how it differs from a fuse. *Check:* Search for a short, clear explainer on how MCBs and circuit breakers work. Choose one that shows the inside of the switch. A parent should preview it.
-- **What is an RCCB and how does it protect people?** (, 6 min) id `to find`: To see how an RCCB compares the current going out with the current coming back. *Check:* Search for an explainer on RCCB or RCD operation by an Indian electrician or a science channel. A parent should preview it.
-- **How does lightning work?** (, 6 min) id `to find`: To see the largest current in everyday life, and why a lightning conductor gives it an easy path. *Check:* Search for a short explainer on lightning and lightning conductors. A parent should preview it for length and for any unsafe advice.
+- **How Does a Miniature Circuit Breaker (MCB) work?** (Explorer, 5 min) id `oYLIpN4RwEg`: To see how a breaker opens the circuit when the current gets too high, and how that differs from a fuse. *Check:* 
+- **What is a Residual Current Device (RCD)? and how do they work?** (Ben Ryder, 6 min) id `iETEHRFjh2M`: To see how a residual current device compares the current going out with the current coming back, and cuts the power if they differ. *Check:* 
+- **What Is Lightning? for Kids** (Learn Bright, 3 min) id `1BvHet0AgSo`: To see why lightning is a very large electric current, and why a lightning rod gives it a safe path to the ground. *Check:* 
 
 ## Quiz
 1. (mcq) What must a body do for a current to pass through it?  

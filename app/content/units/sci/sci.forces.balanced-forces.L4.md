@@ -706,9 +706,9 @@ That night Ammu lay awake. She kept seeing the ribbon in the first minute, hangi
    **Answer:** Answers vary. A good question might be what a force really is, or whether gravity is a force like the others. Another is what a tree senses when the wind strains the trunk. A good test starts with careful measurements.. *Why:* A strong answer asks a real open question and gives a test that could be tried.
 
 ## Videos
-- **Balanced and unbalanced forces** (, 5 min) id `to find`: To see forces added as arrows, and to see what happens when the net force is zero. *Check:* Search for a short explainer on balanced and unbalanced forces for children. A parent should preview it.
-- **Terminal velocity: why a falling thing stops speeding up** (, 6 min) id `to find`: To see how the push of the air grows until it equals the weight of a falling thing. *Check:* Search for a short explainer on terminal velocity with a skydiver. A parent should preview it.
-- **Living root bridges of Meghalaya** (, 6 min) id `to find`: To see a bridge that grows stronger where the pull is greatest, made by Khasi and Jaintia people. *Check:* Search for a documentary clip on the living root bridges of Meghalaya. A parent should preview it.
+- **Balanced and Unbalanced Forces** (MightyOwl Science, 6 min) id `_-yzCNniwuw`: To see forces drawn as arrows, and what happens when the forces on a thing are equal or unequal. *Check:* 
+- **Terminal Velocity and Air Resistance** (Next Generation Science, 2 min) id `ElpqPZd1RJU`: To see how the push of the air grows until it equals the weight of a falling thing. *Check:* 
+- **Meghalaya. Living Root Bridges.** (Thirsty Universe, 4 min) id `1H0qTm7wNjk`: To see living root bridges in Meghalaya, grown over many years by the Khasi and Jaintia people who tend them. *Check:* 
 
 ## Quiz
 1. (mcq) A bag hangs still from a hook on a wall. Which statement about the forces on the bag is right?  

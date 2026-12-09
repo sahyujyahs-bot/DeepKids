@@ -670,9 +670,9 @@ Thenmozhi looked at her arm. The tiny drops were gone, back into the air. She ha
    **Answer:** 500. *Why:* 1 centimetre is 10 millimetres. 10 divided by 0.02 is 500. A line of 500 cloud drops is only as long as your fingernail is wide.
 
 ## Videos
-- **How clouds form: rising air, cooling and condensation** (to be chosen, 5 min) id `to find`: To see rising air cool and the water vapour in it turn into drops, which is the idea of the dew line test. *Check:* No video chosen yet. Pick an accurate short explainer that shows condensation at the dew point and the flat cloud base, and preview it before use.
-- **The ten main cloud types and how to tell them apart** (to be chosen, 6 min) id `to find`: To see photographs of the ten main kinds of cloud, named by shape and height. *Check:* No video chosen yet. Pick one that names the clouds by shape and height and shows real photographs, and preview it before use.
-- **How raindrops grow: collisions and ice in a cloud** (to be chosen, 6 min) id `to find`: To see how a raindrop grows by joining smaller drops, and how ice starts rain in cold clouds. *Check:* No video chosen yet. Pick one that shows both ways rain starts, and preview it before use.
+- **What Are Clouds Made Of?** (SciShow Kids, 4 min) id `DigBbR3FeP8`: To see how water vapour in rising air cools and turns into tiny drops that make a cloud. *Check:* 
+- **Types of Clouds | Learn all about 10 types of clouds** (Learn Bright, 5 min) id `jKBgoX1vGnE`: To see the ten main kinds of cloud and how to tell them apart by their shape and height. *Check:* 
+- **How Are Rain Droplets Formed? | WATER CYCLE** (The Dr. Binocs Show | Peekaboo Kidz, 6 min) id `LkGvA0WZS5o`: To see how small cloud drops join together until they are heavy enough to fall as rain. *Check:* 
 
 ## Quiz
 1. (mcq) You breathe out on a cold morning and see a small white puff. What is the puff made of?  

@@ -684,9 +684,9 @@ Kani scooped up a handful of red sand and let it run through her fingers onto th
    **Answer:** True. *Why:* True. Sand holds you up on a beach, runs from a bucket and flies in a sandstorm. How it is disturbed makes the difference.
 
 ## Videos
-- **Cornflour and water: a liquid that acts like a solid** (, 4 min) id `to find`: To see a paste stiffen under a fast hit and flow under a slow push. *Check:* Search for a short clip of cornflour paste on a speaker or a tank. A parent should preview it for length and safety.
-- **The pitch drop experiment** (, 5 min) id `to find`: To see a material that shatters under a hammer and drips over years. *Check:* Search for the University of Queensland pitch drop experiment. A parent should preview it.
-- **What is a Bose-Einstein condensate?** (, 6 min) id `to find`: To meet a state of matter at the coldest end, and the Indian physicist Satyendra Nath Bose's part in it. *Check:* Search for a short explainer on Bose-Einstein condensates that names S. N. Bose. A parent should preview it.
+- **The science of cornstarch and water** (Massachusetts Institute of Technology (MIT), 2 min) id `mYTerCbDUzE`: To see a mixture of starch and water that acts like a solid when hit hard and like a liquid when pushed slowly. *Check:* 
+- **This pitch is (technically) a liquid** (Emma Wolf, 3 min) id `YEHHyoLWvfs`: To see why pitch, which looks like a solid, is a very thick liquid that flows over years. *Check:* 
+- **Bose Einstein Condensate | Satyendra Nath Bose** (Science Seeken, 6 min) id `Tt44sEJXEv0`: To meet a very cold state of matter, and the Indian physicist Satyendra Nath Bose whose work helped to explain it. *Check:* 
 
 ## Quiz
 1. (mcq) Which test best shows that something is a gas and not a liquid?  
