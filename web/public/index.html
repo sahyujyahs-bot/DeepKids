@@ -8741,16 +8741,16 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   height: 8px;
   vertical-align: middle;
 }
-.orilv {
+.strmlv {
   display: flex;
   align-items: center;
   gap: 12px;
   margin: 12px 0;
 }
-.orilv .seg {
+.strmlv .seg {
   flex: 1;
 }
-.oricard {
+.strmcard {
   display: grid;
   gap: 6px;
   text-align: left;
@@ -8760,9 +8760,87 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   background: var(--surface);
   box-shadow: var(--shadow);
 }
-.oricard .orisvg {
+.strmcard svg {
+  width: 100%;
   height: 170px;
   margin-bottom: 6px;
+}
+/* Coding without a computer: its pictures (grids, cards, beads, a kolam, a number bar) are drawn in js/12-stream.js */
+.cdsvg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 4px auto 8px;
+}
+.cdc,
+.cdcard,
+.cdbead {
+  fill: var(--surface);
+  stroke: var(--ink);
+  stroke-width: 0.7;
+}
+.cdx {
+  fill: var(--ink);
+}
+.cdf {
+  fill: var(--peri);
+}
+.cdoff {
+  fill: var(--line);
+}
+.cdhi {
+  stroke: var(--tang);
+  stroke-width: 2;
+}
+.cdband {
+  fill: var(--sun);
+  opacity: 0.35;
+}
+.cdkeep {
+  fill: var(--aqua);
+}
+.cdgoal {
+  fill: var(--sun);
+  stroke: var(--ink);
+  stroke-width: 0.6;
+}
+.cdstart,
+.cdhead {
+  fill: var(--ink);
+}
+.cdpath,
+.cdarrow,
+.cdkolam,
+.cdthread,
+.cdbad {
+  fill: none;
+  stroke: var(--aqua);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.cdarrow {
+  stroke: var(--ink);
+}
+.cdkolam {
+  stroke: var(--tang);
+  stroke-width: 1.4;
+}
+.cdthread {
+  stroke: var(--muted);
+  stroke-width: 1;
+}
+.cdbad {
+  stroke: var(--bad);
+}
+.cdt {
+  font-size: var(--fs-5);
+  font-weight: 700;
+  fill: var(--ink);
+}
+.cdlab {
+  font-size: var(--fs-1);
+  fill: var(--ink);
 }
 .wbopen {
   display: grid;
@@ -8875,9 +8953,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="72e4e0cdde8f8b055e";window.DK_APPV="72e4e0cdde";window.DK_DATAV="8f8b4ec451";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=72e4e0cdde8f8b055e"></script>
+<script>window.DK_BUILD="e269884dc8d299055e";window.DK_APPV="e269884dc8";window.DK_DATAV="d299400b35";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=e269884dc8d299055e"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=72e4e0cdde8f8b055e"></script>
+<script src="/platform.js?v=e269884dc8d299055e"></script>
 </body>
 </html>

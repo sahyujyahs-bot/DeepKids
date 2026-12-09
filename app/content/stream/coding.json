@@ -1,0 +1,1138 @@
+[
+ {
+  "id": "robot",
+  "name": "Robot parent",
+  "level": 1,
+  "idea": "A program is a list of instructions, done one at a time, in order.",
+  "need": "a clear bit of floor, a toy, paper and a pen",
+  "about": "Your grown-up is a robot. The robot does exactly what you say and nothing more. Can you get the robot to the toy?",
+  "cover": {
+   "k": "grid",
+   "rows": [
+    "...G",
+    "..x.",
+    "....",
+    "S..."
+   ],
+   "path": "UUURRR"
+  },
+  "steps": [
+   {
+    "t": "Draw three cards, or print them: step forward, turn left, turn right. Make a few of each. These three are the only words the robot knows.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "↑",
+      "↰",
+      "↱"
+     ]
+    }
+   },
+   {
+    "t": "Put a toy on the floor a few steps away, with a chair or a cushion in the way. The grown-up stands at the start. The grown-up is the robot now.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "...G",
+      "..x.",
+      "....",
+      "S..."
+     ]
+    }
+   },
+   {
+    "t": "Say one instruction at a time. The robot does exactly that, even when it is wrong. If you say forward and a chair is there, the robot bumps gently into the chair and says \"beep\". The robot never guesses what you meant.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "...G",
+      "..x.",
+      "....",
+      "S..."
+     ],
+     "path": "UUU"
+    }
+   },
+   {
+    "t": "Now do it the way coders do. Lay out the whole row of cards first, before the robot moves at all. Then the robot runs the row from left to right. Did the robot reach the toy?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "↑",
+      "↑",
+      "↑",
+      "↱",
+      "↑",
+      "↑",
+      "↑"
+     ]
+    }
+   },
+   {
+    "t": "Swap. You are the robot and the grown-up lays the cards. Do exactly what the cards say, and nothing else."
+   }
+  ],
+  "print": [
+   {
+    "t": "Robot cards: cut them out. Print two copies for a long program.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "↑",
+      "↑",
+      "↑",
+      "↑",
+      "↑",
+      "↰",
+      "↰",
+      "↰",
+      "↱",
+      "↱",
+      "↱",
+      "↑",
+      "↑",
+      "↰",
+      "↱"
+     ]
+    }
+   }
+  ],
+  "after": "Move the toy and the chair and write a new row of cards. What is the smallest number of cards that works? Is there more than one way?"
+ },
+ {
+  "id": "arrows",
+  "name": "Arrow path",
+  "level": 1,
+  "idea": "A program can be written down, and anyone who reads it can follow it.",
+  "need": "squared paper or the printed grid, a pebble or a button, a pencil",
+  "about": "The pebble wants to get home. You write the way as a row of arrows, and someone else follows your arrows without any help from you.",
+  "cover": {
+   "k": "grid",
+   "rows": [
+    "S.x..",
+    "..x..",
+    ".....",
+    ".xx..",
+    "....G"
+   ],
+   "path": "DDRRRDDR"
+  },
+  "steps": [
+   {
+    "t": "Draw a grid of five squares by five. Colour a few squares dark: these are rocks, and nobody can go through them. Mark where the pebble starts and where home is.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "S.x..",
+      "..x..",
+      ".....",
+      ".xx..",
+      "....G"
+     ]
+    }
+   },
+   {
+    "t": "There are four arrows: up, down, left and right. Each arrow moves the pebble one square.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "↑",
+      "↓",
+      "←",
+      "→"
+     ]
+    }
+   },
+   {
+    "t": "Without touching the pebble, write the arrows that take the pebble home, one after another in a row. This row is your program.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "↓",
+      "↓",
+      "→",
+      "→",
+      "→",
+      "↓",
+      "↓",
+      "→"
+     ]
+    }
+   },
+   {
+    "t": "Give the program to someone else. They move the pebble one square for each arrow, reading from left to right. You may not speak or point.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "S.x..",
+      "..x..",
+      ".....",
+      ".xx..",
+      "....G"
+     ],
+     "path": "DDRRRDDR"
+    }
+   },
+   {
+    "t": "Did the pebble get home? If not, look at where things went wrong and change only that arrow."
+   }
+  ],
+  "print": [
+   {
+    "t": "A grid to draw your own rocks, start and home on.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      ".....",
+      ".....",
+      ".....",
+      ".....",
+      "....."
+     ]
+    }
+   }
+  ],
+  "after": "Draw a new grid for a friend. Can you write two different programs that both get home? Which one is shorter?"
+ },
+ {
+  "id": "rangoli",
+  "name": "Repeat rangoli",
+  "level": 2,
+  "idea": "A loop does the same small thing again and again, so you only have to say it once.",
+  "need": "paper and a pencil, or chalk or rice flour on the floor",
+  "about": "Every morning, at doorsteps across South India, people draw a kolam: a pattern of lines around dots. Many kolams are one small move done again and again. That is exactly what coders call a loop.",
+  "cover": {
+   "k": "spin",
+   "d": "M50 50 C37 40 38 16 50 13 C62 16 63 40 50 50",
+   "n": 8,
+   "dots": [
+    [
+     50,
+     50
+    ],
+    [
+     50,
+     26
+    ],
+    [
+     74,
+     50
+    ],
+    [
+     50,
+     74
+    ],
+    [
+     26,
+     50
+    ],
+    [
+     67,
+     33
+    ],
+    [
+     67,
+     67
+    ],
+    [
+     33,
+     67
+    ],
+    [
+     33,
+     33
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw one dot in the middle, and four dots around it: above, below, left and right.",
+    "pic": {
+     "k": "spin",
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       50,
+       74
+      ],
+      [
+       26,
+       50
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Start at the middle dot. Draw one petal: out around the top dot and back to the middle. This is your one small move.",
+    "pic": {
+     "k": "spin",
+     "d": "M50 50 C37 40 38 16 50 13 C62 16 63 40 50 50",
+     "n": 1,
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       50,
+       74
+      ],
+      [
+       26,
+       50
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Here is the program: REPEAT 4 TIMES: draw the petal, then turn the paper a quarter turn. Follow it exactly.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "REPEAT 4 TIMES:",
+      "  draw the petal",
+      "  turn a quarter turn"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "You wrote two instructions and drew four petals. The loop did the rest.",
+    "pic": {
+     "k": "spin",
+     "d": "M50 50 C37 40 38 16 50 13 C62 16 63 40 50 50",
+     "n": 4,
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       50,
+       74
+      ],
+      [
+       26,
+       50
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Change one number in the program. Add four more dots in between, and REPEAT 8 TIMES with half a quarter turn each time.",
+    "pic": {
+     "k": "spin",
+     "d": "M50 50 C37 40 38 16 50 13 C62 16 63 40 50 50",
+     "n": 8,
+     "dots": [
+      [
+       50,
+       50
+      ],
+      [
+       50,
+       26
+      ],
+      [
+       74,
+       50
+      ],
+      [
+       50,
+       74
+      ],
+      [
+       26,
+       50
+      ],
+      [
+       67,
+       33
+      ],
+      [
+       67,
+       67
+      ],
+      [
+       33,
+       67
+      ],
+      [
+       33,
+       33
+      ]
+     ]
+    }
+   }
+  ],
+  "after": "Invent your own small move and loop it. Then look for loops at home: a border on a sari or a bedsheet, tiles on the floor, the beat of a song. What is the one small part that repeats?"
+ },
+ {
+  "id": "bug",
+  "name": "Find the bug",
+  "level": 2,
+  "idea": "Programs go wrong. Finding the one wrong step and fixing it is called debugging.",
+  "need": "squared paper or the printed grid, a pebble, a pencil",
+  "about": "This program should take the pebble home, but one arrow is wrong. A mistake in a program is called a bug. Your job is to find the bug and fix only that.",
+  "cover": {
+   "k": "grid",
+   "rows": [
+    "....G",
+    ".x...",
+    ".x.x.",
+    "...x.",
+    "S...."
+   ],
+   "path": "RRUURRRU",
+   "bad": 4
+  },
+  "steps": [
+   {
+    "t": "Here is the grid. The dark squares are rocks.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "....G",
+      ".x...",
+      ".x.x.",
+      "...x.",
+      "S...."
+     ]
+    }
+   },
+   {
+    "t": "Here is the program. Somebody wrote it in a hurry. Do not fix anything yet.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "→",
+      "→",
+      "↑",
+      "↑",
+      "→",
+      "→",
+      "→",
+      "↑"
+     ]
+    }
+   },
+   {
+    "t": "Run the program. Move the pebble one square for each arrow and count the arrows as you go. Stop the moment something goes wrong.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "....G",
+      ".x...",
+      ".x.x.",
+      "...x.",
+      "S...."
+     ],
+     "path": "RRUU"
+    }
+   },
+   {
+    "t": "The fifth arrow sends the pebble into a rock. That arrow is the bug. Everything before it was fine.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "....G",
+      ".x...",
+      ".x.x.",
+      "...x.",
+      "S...."
+     ],
+     "path": "RRUURRRU",
+     "bad": 4
+    }
+   },
+   {
+    "t": "Change only the fifth arrow, from right to up. Run the whole program again from the start, to check that it now works.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "....G",
+      ".x...",
+      ".x.x.",
+      "...x.",
+      "S...."
+     ],
+     "path": "RRUUURRU"
+    }
+   }
+  ],
+  "print": [
+   {
+    "t": "A grid for your own buggy programs.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      ".....",
+      ".....",
+      ".....",
+      ".....",
+      "....."
+     ]
+    }
+   }
+  ],
+  "after": "Write a program with one bug hidden in it, on purpose, for someone else to find. Coders spend more time finding bugs than writing new code, and they are not upset by it: a bug is a puzzle."
+ },
+ {
+  "id": "ifthen",
+  "name": "If-then game",
+  "level": 3,
+  "idea": "A program can choose what to do: IF something is true, do this, ELSE do that.",
+  "need": "two pieces of coloured paper (say red and green), paper and a pen",
+  "about": "A game of rules. You hold up a colour, and the player must do what the rule says for that colour. The fun starts when the rules pile up.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "IF red: jump",
+    "ELSE: sit down"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Write the first rule on a card and read it together. One person holds up either the red paper or nothing. The other follows the rule.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "IF red: jump"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Add ELSE. ELSE means: in every other case. Now there is always something to do. Play ten quick rounds.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "IF red: jump",
+      "ELSE: sit down"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Add a second colour and a rule for it. Play faster.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "IF red: jump",
+      "IF green: clap",
+      "ELSE: sit down"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Add a rule with AND. It is true only when both colours are up. Which rule should the player check first? Try it both ways and see what happens.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "IF red AND green: spin",
+      "IF red: jump",
+      "IF green: clap",
+      "ELSE: sit down"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Swap places. Now you write three rules of your own and the grown-up must follow them."
+   }
+  ],
+  "after": "Find the if-then rules that already run your day: IF the bell rings, open the door. IF it is raining, take an umbrella, ELSE wear a cap. Can you write the rules a traffic light follows?"
+ },
+ {
+  "id": "pixels",
+  "name": "Picture by numbers",
+  "level": 3,
+  "idea": "A computer stores a picture as numbers. The numbers say which small squares are dark and which are light.",
+  "need": "squared paper or the printed grids, a pencil",
+  "about": "A screen is a grid of tiny squares called pixels. Here you turn numbers into a picture, and then a picture into numbers, the way a computer does.",
+  "cover": {
+   "k": "grid",
+   "rows": [
+    ".##.##.",
+    "#######",
+    "#######",
+    ".#####.",
+    "..###..",
+    "...#..."
+   ],
+   "nums": 1
+  },
+  "steps": [
+   {
+    "t": "Each row of the grid has its own numbers. The first number says how many squares to leave white. The next says how many to colour. Then white again, and so on. If a row begins with 0, it starts with colour straight away.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      ".##.##.",
+      "#######"
+     ],
+     "nums": 1
+    }
+   },
+   {
+    "t": "Do one row at a time, from the top. Here is the whole picture and its numbers.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      ".##.##.",
+      "#######",
+      "#######",
+      ".#####.",
+      "..###..",
+      "...#..."
+     ],
+     "nums": 1
+    }
+   },
+   {
+    "t": "Now you are the computer. Colour this grid from its numbers. What do you see?",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "...#...",
+      "..###..",
+      ".#####.",
+      "#######",
+      "...#...",
+      "...#..."
+     ],
+     "nums": 1,
+     "blank": 1
+    }
+   },
+   {
+    "t": "Go the other way. Draw your own picture on an empty grid, by colouring whole squares. Then write the numbers for each row.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      "......."
+     ]
+    }
+   },
+   {
+    "t": "Give only the numbers to someone else. Can they draw your picture without seeing it?"
+   }
+  ],
+  "print": [
+   {
+    "t": "Colour this grid from its numbers.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "...#...",
+      "..###..",
+      ".#####.",
+      "#######",
+      "...#...",
+      "...#..."
+     ],
+     "nums": 1,
+     "blank": 1
+    }
+   },
+   {
+    "t": "An empty grid for your own picture. Write its numbers beside each row.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      ".......",
+      "......."
+     ]
+    }
+   }
+  ],
+  "after": "Look very closely at a phone screen through a drop of water. Can you see the tiny squares? A bigger grid makes a sharper picture, and needs more numbers. How many numbers would a grid of 100 by 100 need?"
+ },
+ {
+  "id": "binary",
+  "name": "Binary bangles",
+  "level": 4,
+  "idea": "Computers have only two signals, on and off. With enough of them, in order, they can write any number and any letter.",
+  "need": "five cards or pieces of paper, beads or beans in two colours, thread",
+  "about": "Inside a computer everything is on or off. That is enough to count, and to spell your name. You will make a bangle or a bookmark that says your name in on-and-off code.",
+  "cover": {
+   "k": "beads",
+   "s": "00001100110100000001"
+  },
+  "steps": [
+   {
+    "t": "Make five cards with 16, 8, 4, 2 and 1 dots, and lay them in this order. What do you notice about the numbers, from right to left?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      {
+       "dots": 16,
+       "t": "16"
+      },
+      {
+       "dots": 8,
+       "t": "8"
+      },
+      {
+       "dots": 4,
+       "t": "4"
+      },
+      {
+       "dots": 2,
+       "t": "2"
+      },
+      {
+       "dots": 1,
+       "t": "1"
+      }
+     ]
+    }
+   },
+   {
+    "t": "A card is either face up (on) or face down (off). Add up the dots you can see. To make 5, you need the 4 and the 1, and no others.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      {
+       "dots": 16,
+       "t": "16",
+       "off": 1
+      },
+      {
+       "dots": 8,
+       "t": "8",
+       "off": 1
+      },
+      {
+       "dots": 4,
+       "t": "4"
+      },
+      {
+       "dots": 2,
+       "t": "2",
+       "off": 1
+      },
+      {
+       "dots": 1,
+       "t": "1"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Write 1 for a card that is up and 0 for a card that is down. So 5 is 00101. Make 9, 12, 21 and 31 with the cards and write each one in 1s and 0s. There is only one way to make each number.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      {
+       "dots": 16,
+       "t": "0",
+       "off": 1
+      },
+      {
+       "dots": 8,
+       "t": "0",
+       "off": 1
+      },
+      {
+       "dots": 4,
+       "t": "1"
+      },
+      {
+       "dots": 2,
+       "t": "0",
+       "off": 1
+      },
+      {
+       "dots": 1,
+       "t": "1"
+      }
+     ]
+    }
+   },
+   {
+    "t": "Give each letter a number: A is 1, B is 2, and so on up to Z, which is 26. Find the numbers for the letters of your name."
+   },
+   {
+    "t": "Choose a dark bead for 1 and a light bead for 0. Each letter takes five beads. This thread says ASHA: A is 1, S is 19, H is 8, A is 1.",
+    "pic": {
+     "k": "beads",
+     "s": "00001100110100000001"
+    }
+   },
+   {
+    "t": "Thread your own name and tie it into a bangle. Give a friend the dot cards and see if they can read it."
+   }
+  ],
+  "print": [
+   {
+    "t": "Dot cards: cut them out.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      {
+       "dots": 16,
+       "t": "16"
+      },
+      {
+       "dots": 8,
+       "t": "8"
+      },
+      {
+       "dots": 4,
+       "t": "4"
+      },
+      {
+       "dots": 2,
+       "t": "2"
+      },
+      {
+       "dots": 1,
+       "t": "1"
+      }
+     ]
+    }
+   }
+  ],
+  "after": "What is the biggest number five cards can make? What would the sixth card be, and the seventh? With eight cards, how high can you count?"
+ },
+ {
+  "id": "sort",
+  "name": "Sort like a computer",
+  "level": 4,
+  "idea": "There is more than one way to do a job, and some ways take far fewer steps. A way of doing a job, step by step, is called an algorithm.",
+  "need": "8 small pieces of paper, a pen, and paper for keeping count",
+  "about": "You can see all eight numbers at once. A computer cannot: it can only compare two numbers at a time. Sort the cards the way a computer must, by two different methods, and count which method does less work.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "1",
+    "2",
+    "5",
+    "8",
+    "3",
+    "4",
+    "6",
+    "7"
+   ]
+  },
+  "steps": [
+   {
+    "t": "Write the numbers 1 to 8 on eight cards. Shuffle them and lay them in a row, face down. The one rule: you may only turn over two cards at a time, compare them, and turn them back. Make a tally mark for every comparison.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      {
+       "t": "",
+       "off": 1
+      },
+      {
+       "t": "",
+       "off": 1
+      },
+      {
+       "t": "",
+       "off": 1
+      },
+      {
+       "t": "",
+       "off": 1
+      },
+      {
+       "t": "",
+       "off": 1
+      },
+      {
+       "t": "",
+       "off": 1
+      },
+      {
+       "t": "",
+       "off": 1
+      },
+      {
+       "t": "",
+       "off": 1
+      }
+     ]
+    }
+   },
+   {
+    "t": "Method one. Compare the first two cards. If the left one is bigger, swap them. Move one place along and do the same, to the end of the row. Then start again from the left. Stop when you get through the whole row without one swap.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "5",
+      "2",
+      "8",
+      "1",
+      "7",
+      "3",
+      "6",
+      "4"
+     ],
+     "hi": [
+      0,
+      1
+     ]
+    }
+   },
+   {
+    "t": "Count your tally marks. Shuffle and try once more. For eight cards, this method can take up to 28 comparisons."
+   },
+   {
+    "t": "Method two. Shuffle. First sort the cards in pairs: four comparisons make four small sorted lines of two.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "2",
+      "5",
+      "1",
+      "8",
+      "3",
+      "7",
+      "4",
+      "6"
+     ],
+     "groups": 2
+    }
+   },
+   {
+    "t": "Now join two sorted lines into one. Compare only the front card of each line, and take the smaller one. Keep going until both lines are used up. Join the pairs into two lines of four.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1",
+      "2",
+      "5",
+      "8",
+      "3",
+      "4",
+      "6",
+      "7"
+     ],
+     "groups": 4
+    }
+   },
+   {
+    "t": "Join the two lines of four in the same way. Count your tally marks. This method never needs more than 17 comparisons for eight cards.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+     ]
+    }
+   }
+  ],
+  "after": "Try both methods with 16 cards. Does the gap between them grow or shrink? Now think of a library with ten lakh books to sort: why do coders care so much about the method?"
+ },
+ {
+  "id": "guess",
+  "name": "Guess in seven",
+  "level": 5,
+  "idea": "If each question throws away half of what is left, you find the answer very fast. Computers search this way.",
+  "need": "two people, paper and a pen",
+  "about": "Someone thinks of a number from 1 to 100. You can find it in seven questions or fewer, every single time. It is not luck. It is a method.",
+  "cover": {
+   "k": "bar",
+   "lo": 51,
+   "hi": 75,
+   "ask": 63
+  },
+  "steps": [
+   {
+    "t": "One person secretly writes down a number from 1 to 100. The other may only ask questions of one kind: is it bigger than this number? The answer is yes or no.",
+    "pic": {
+     "k": "bar",
+     "lo": 1,
+     "hi": 100,
+     "ask": null
+    }
+   },
+   {
+    "t": "First try it any way you like, and count your questions. Asking \"is it bigger than 1? than 2? than 3?\" could take 99 questions."
+   },
+   {
+    "t": "Now the method. Always ask about the middle of what is left. Is it bigger than 50? Whatever the answer, half of the numbers are gone.",
+    "pic": {
+     "k": "bar",
+     "lo": 1,
+     "hi": 100,
+     "ask": 50
+    }
+   },
+   {
+    "t": "Say the secret number is 68. Bigger than 50? Yes. So it is from 51 to 100. Ask about the middle again: bigger than 75? No. So it is from 51 to 75.",
+    "pic": {
+     "k": "bar",
+     "lo": 51,
+     "hi": 100,
+     "ask": 75
+    }
+   },
+   {
+    "t": "Keep halving: bigger than 63? Yes. Than 69? No. Than 66? Yes. Than 68? No. Than 67? Yes. It is 68, in seven questions.",
+    "pic": {
+     "k": "bar",
+     "lo": 64,
+     "hi": 69,
+     "ask": 66
+    }
+   },
+   {
+    "t": "Why seven? Start with 100 numbers and keep halving: 50, 25, 13, 7, 4, 2, 1. Seven halvings bring 100 down to one. Play five games and check."
+   }
+  ],
+  "after": "How many questions for a number from 1 to 1,000? From 1 to 10 lakh? Work it out by halving. This is how you find a word in a dictionary, too: you open in the middle, never at page one. The catch: it only works when the list is in order. Why?"
+ },
+ {
+  "id": "parity",
+  "name": "The card that catches lies",
+  "level": 5,
+  "idea": "By sending a little extra information, a computer can tell when a message has been damaged, and even where.",
+  "need": "36 playing cards, or 36 coins or paper squares with two different sides",
+  "about": "A magic trick that is really mathematics. Someone flips one card while you look away, and you find that card every time. Computers use the same idea to notice when a message has been damaged on its way.",
+  "cover": {
+   "k": "grid",
+   "rows": [
+    "#..#..",
+    ".##...",
+    "#.#.##",
+    "..#.##",
+    ".#.###",
+    "....##"
+   ],
+   "band": [
+    2,
+    3
+   ]
+  },
+  "steps": [
+   {
+    "t": "Ask someone to lay 25 cards in a square of five by five, some face up and some face down, in any mix they like. Here, dark means face down.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "#..#.",
+      ".##..",
+      "#.#.#",
+      "....#",
+      ".#.##"
+     ]
+    }
+   },
+   {
+    "t": "Say you will make it harder, and add one more card to the end of every row. This is the secret. Choose each new card so that its row has an even number of face-down cards: 0, 2, 4 or 6.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "#..#..",
+      ".##...",
+      "#.#.##",
+      "....##",
+      ".#.###"
+     ],
+     "band": [
+      5,
+      null
+     ]
+    }
+   },
+   {
+    "t": "Add one more row along the bottom in the same way, so that every column also has an even number of face-down cards. Now every row and every column is even.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "#..#..",
+      ".##...",
+      "#.#.##",
+      "....##",
+      ".#.###",
+      "....##"
+     ]
+    }
+   },
+   {
+    "t": "Turn away. The other person flips over any one card.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "#..#..",
+      ".##...",
+      "#.#.##",
+      "..#.##",
+      ".#.###",
+      "....##"
+     ]
+    }
+   },
+   {
+    "t": "Turn back and count the face-down cards in each row. One row is now odd. Count each column. One column is now odd. The flipped card is where that row and that column cross.",
+    "pic": {
+     "k": "grid",
+     "rows": [
+      "#..#..",
+      ".##...",
+      "#.#.##",
+      "..#.##",
+      ".#.###",
+      "....##"
+     ],
+     "band": [
+      2,
+      3
+     ]
+    }
+   },
+   {
+    "t": "Practise until you are quick. Then show the trick, and afterwards show how it is done."
+   }
+  ],
+  "after": "What happens if two cards are flipped? Can you still tell that something changed? Can you still tell where? The extra cards are called parity bits. Find the long number under the barcode on a book or a packet: its last digit is a check of this kind."
+ }
+]

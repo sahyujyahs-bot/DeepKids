@@ -1,5 +1,5 @@
-// Stream: the fifth tab, after Library. Origami has two builds at each of the five levels; a build opens with its
-// finished picture and then one picture for every step; Back returns to the list. Prints what it saw.
+// Stream: the fifth tab, after Library. Each stream (origami, coding without a computer) has two things to make at
+// each of the five levels; one opens with what it is and then every step; Back returns to the list. Prints what it saw.
 //   node app/tests/stream.js http://127.0.0.1:8765/app.html [folder for screenshots]
 const { chromium } = require("playwright");
 const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
@@ -43,66 +43,115 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   check("all five tab names fit on a phone", fits);
   await p.click('#nav [data-tab="stream"]');
   await p.waitForTimeout(200);
-  check("the Stream screen shows Origami", (await p.textContent("#main")).includes("Origami"));
+  const picks = await p.$$eval('[data-act="strmpick"]', (L) => L.map((x) => x.textContent.trim()));
+  check("the Stream screen offers its streams (" + picks.join(", ") + ")", picks.join() === "Origami,Coding");
   const own = await p.evaluate(() => S.levels.sci);
   check(
     "it opens on the child's own level (" + own + ")",
-    (await p.getAttribute('[data-act="orilvl"][aria-pressed="true"]', "data-l")) === String(own),
+    (await p.getAttribute('[data-act="strmlvl"][aria-pressed="true"]', "data-l")) === String(own),
   );
-  if (SHOTS) await p.screenshot({ path: SHOTS + "/stream-list.png" });
-  let steps = [];
-  for (let l = 1; l <= 5; l++) {
-    await p.click(`[data-act="orilvl"][data-l="${l}"]`);
+  const ids = await p.evaluate(() => Object.values(DATA.stream).flatMap((L) => L.map((x) => x.id)));
+  check("every thing to make has its own id", new Set(ids).size === ids.length);
+  for (const k of ["origami", "coding"]) {
+    await p.click(`[data-act="strmpick"][data-k="${k}"]:not([disabled])`, { timeout: 500 }).catch(() => {}); // the one showing is not a button to press
     await p.waitForTimeout(100);
-    const cards = await p.$$eval('[data-act="oriopen"]', (L) =>
-      L.map((x) => [x.dataset.id, !!x.querySelector("svg polygon")]),
-    );
-    check(
-      "level " + l + " has two builds, each with its picture (" + cards.map((c) => c[0]).join(", ") + ")",
-      cards.length === 2 && cards.every((c) => c[1]),
-    );
-    for (const [id] of cards) {
-      await p.click(`[data-act="oriopen"][data-id="${id}"]`);
-      await p.waitForTimeout(150);
-      const seen = await p.evaluate(() => {
-        const cards = [...document.querySelectorAll("#main .card")],
-          B = DATA.stream.origami.find((x) => x.id === ui.ori);
-        return {
-          first: cards[0].textContent.includes("what you will make") && !!cards[0].querySelector("svg polygon"),
-          want: B.steps.length,
-          drawn: cards.filter(
-            (c) =>
-              /^Step \d+ of \d+/.test(c.textContent) &&
-              c.querySelector("svg polygon") &&
-              c.querySelector("p").textContent.length > 20,
-          ).length,
-          wide: document.documentElement.scrollWidth > innerWidth,
-        };
-      });
-      check(
-        id + ": the finished build first, then " + seen.want + " steps, each with a picture and words",
-        seen.first && seen.drawn === seen.want && !seen.wide,
+    if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-${k}.png` });
+    const steps = [];
+    for (let l = 1; l <= 5; l++) {
+      await p.click(`[data-act="strmlvl"][data-l="${l}"]`);
+      await p.waitForTimeout(100);
+      const cards = await p.$$eval('[data-act="strmopen"]', (L) =>
+        L.map((x) => [x.dataset.id, !!x.querySelector("svg :is(polygon, rect, circle)")]),
       );
-      steps.push(seen.want);
-      if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-${l}-${id}.png`, fullPage: true });
-      await p.click('[data-act="oriback"]');
-      await p.waitForTimeout(250);
       check(
-        id + ": Back returns to the list, on level " + l,
-        (await p.getAttribute('[data-act="orilvl"][aria-pressed="true"]', "data-l")) === String(l),
+        `${k} level ${l} has two cards, each with its picture (${cards.map((c) => c[0]).join(", ")})`,
+        cards.length === 2 && cards.every((c) => c[1]),
+      );
+      for (const [id] of cards) {
+        await p.click(`[data-act="strmopen"][data-id="${id}"]`);
+        await p.waitForTimeout(150);
+        const seen = await p.evaluate((k) => {
+          const cards = [...document.querySelectorAll("#main .card")],
+            B = DATA.stream[k].find((x) => x.id === ui.strmOpen),
+            step = cards.filter((c) => /^Step \d+ of \d+/.test(c.textContent));
+          return {
+            first: /what you will (make|do)/.test(cards[0].textContent) && !!cards[0].querySelector("svg"),
+            want: B.steps.length,
+            words: step.filter((c) => c.querySelector("p").textContent.length > 20).length,
+            // every origami step has a picture; a coding step has one wherever the activity gives one
+            pics: step.filter((c) => c.querySelector("svg")).length,
+            wantPics: B.steps.filter((s) => k === "origami" || s.pic).length,
+            wide: document.documentElement.scrollWidth > innerWidth,
+            spill: [...document.querySelectorAll("#main .card svg")].some(
+              (v) => v.getBoundingClientRect().right > v.closest(".card").getBoundingClientRect().right,
+            ),
+          };
+        }, k);
+        check(
+          `${id}: what it is first, then ${seen.want} steps with words, ${seen.wantPics} with a picture, all inside the screen`,
+          seen.first &&
+            seen.words === seen.want &&
+            seen.pics === seen.wantPics &&
+            seen.wantPics >= seen.want - 2 &&
+            !seen.wide &&
+            !seen.spill,
+        );
+        steps.push(seen.want);
+        if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-${l}-${id}.png`, fullPage: true });
+        await p.click('[data-act="strmback"]');
+        await p.waitForTimeout(250);
+        check(
+          `${id}: Back returns to the ${k} list, on level ${l}`,
+          (await p.getAttribute('[data-act="strmlvl"][aria-pressed="true"]', "data-l")) === String(l) &&
+            (await p.getAttribute('[data-act="strmpick"][aria-pressed="true"]', "data-k")) === k,
+        );
+      }
+    }
+    if (k === "origami") {
+      const perLevel = [0, 2, 4, 6, 8].map((i) => steps[i] + steps[i + 1]);
+      check(
+        "origami builds get longer level by level (" + perLevel.join(", ") + " steps)",
+        perLevel.every((n, i) => !i || n > perLevel[i - 1]),
       );
     }
   }
-  const perLevel = [0, 2, 4, 6, 8].map((i) => steps[i] + steps[i + 1]);
-  check(
-    "builds get longer level by level (" + perLevel.join(", ") + " steps)",
-    perLevel.every((n, i) => !i || n > perLevel[i - 1]),
-  );
-  await p.click('[data-act="oriopen"]');
+  // the coding puzzles must be true: a walk stays on the grid, off the rocks, and ends on the goal unless it is
+  // the one with the bug, which must hit a rock; the trick's cards are even in every row and column
+  const puzzles = await p.evaluate(() => {
+    const out = [],
+      pics = DATA.stream.coding.flatMap((B) => [B.cover, ...B.steps.map((s) => s.pic)].map((x) => [B.id, x]));
+    pics.forEach(([id, g]) => {
+      if (!g || g.k !== "grid" || !g.path) return;
+      let y = g.rows.findIndex((r) => r.includes("S")),
+        x = g.rows[y].indexOf("S"),
+        hit = -1;
+      [...g.path].forEach((m, i) => {
+        if (hit >= 0) return;
+        x += { L: -1, R: 1 }[m] || 0;
+        y += { U: -1, D: 1 }[m] || 0;
+        if (!g.rows[y] || !g.rows[y][x] || g.rows[y][x] === "x") hit = i;
+      });
+      const whole = !g.rows.join("").includes("G") || g.path.length < 5 || (g.rows[y] || "")[x] === "G";
+      if (g.bad === undefined ? hit >= 0 || (id !== "robot" && !whole && g.path.length > 4) : hit !== g.bad)
+        out.push(id + " " + g.path);
+    });
+    const even = (rows) =>
+      rows.every((r) => [...r].filter((c) => c === "#").length % 2 === 0) &&
+      [...rows[0]].every((_, c) => rows.filter((r) => r[c] === "#").length % 2 === 0);
+    const par = DATA.stream.coding
+      .find((B) => B.id === "parity")
+      .steps.map((s) => s.pic)
+      .filter(Boolean);
+    if (!even(par[2].rows)) out.push("parity: the full square is not even");
+    if (even(par[3].rows)) out.push("parity: the flipped square is still even");
+    return out;
+  });
+  check("the coding puzzles work as written" + (puzzles.length ? ": " + puzzles.join(" | ") : ""), !puzzles.length);
+  await p.click('[data-act="strmopen"]');
   await p.click('#nav [data-tab="library"]');
   await p.click('#nav [data-tab="stream"]');
   await p.waitForTimeout(150);
-  check("coming back to the Stream tab shows the list", !!(await p.$('[data-act="orilvl"]')));
+  check("coming back to the Stream tab shows the list", !!(await p.$('[data-act="strmlvl"]')));
   check("no errors on the page" + (errs.length ? ": " + errs.join(" | ") : ""), !errs.length);
   console.log(bad ? "stream: " + bad + " FAILED" : "stream: all ok");
   await b.close();

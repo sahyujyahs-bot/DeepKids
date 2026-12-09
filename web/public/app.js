@@ -12149,8 +12149,9 @@ Object.assign(ACT, {
   },
 });
 
-/* Stream: things to make with your hands, apart from the lessons. Origami is the first stream.
-   A build (DATA.stream.origami, written in app/content/stream/origami.json) is a list of steps. A fold is a line
+/* Stream: things to make with your hands, apart from the lessons. Each stream (STREAMS, below) has two things to
+   make at each of the five levels. Origami is the first stream, coding without a computer the second.
+   An origami build (DATA.stream.origami, written in app/content/stream/origami.json) is a list of steps. A fold is a line
    (a to b) and the corner that moves (p); the paper is folded here, layer by layer, so every picture is drawn from
    the folds themselves and always matches the words. Where the paper is opened or pushed into a new shape, the
    step gives the new layers (set). The paper is a list of layers, bottom first: {p: corners, u: 1 when the
@@ -12405,50 +12406,286 @@ function oriSvg(B, L, st) {
   return `<svg class="orisvg oc-${B.col}" viewBox="${((x0 - pad) * 100).toFixed(1)} ${((y0 - pad) * 100).toFixed(1)} ${((x1 - x0 + 2 * pad) * 100).toFixed(1)} ${((y1 - y0 + 2 * pad) * 100).toFixed(1)}" role="img" aria-label="${esc(st ? st.t : "The finished " + B.name.toLowerCase())}">${shapes}${over.join("")}${marks}</svg>`;
 }
 const oriDone = (B) => oriSvg(B, oriStates(B).pop());
-// the level whose builds are showing: the one tapped, or else the child's own
-const oriLevel = () => ui.oriLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
-function oriBuildPage(B) {
+function oriPage(B) {
   const st = oriStates(B),
     n = B.steps.length;
-  return `<section class="sec pagetop"><button class="link" data-act="oriback">${icon("back")}All origami</button><h1>${esc(B.name)}</h1><p class="sm muted">Origami · Level ${B.level} · ${n} steps · ${esc(B.need)}</p></section>
-   <section class="sec"><div class="card"><span class="eyebrow">This is what you will make</span>${oriSvg(B, st[n])}<p>${esc(B.about)}</p></div>
-   <div class="card"><span class="eyebrow">How to read the pictures</span><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="orifl" points="0,3 40,3"/></svg> Fold along this line, towards you.</p><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="orifl orimt" points="0,3 40,3"/></svg> Fold along this line, away from you (behind).</p><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="oricr" points="0,3 40,3"/></svg> A crease made earlier. The arrow shows where the paper goes.</p></div>
-   ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${oriSvg(B, st[i], s)}<p>${esc(s.t)}</p></div>`).join("")}
-   <div class="card r-you tint"><span class="eyebrow">Finished</span>${oriSvg(B, st[n])}<p>${esc(B.after)}</p></div>
-   <button class="btn soft self-start" data-act="oriback">Back to all origami</button></section>`;
+  return strmPage(B, "origami", {
+    first: `<span class="eyebrow">This is what you will make</span>${oriSvg(B, st[n])}<p>${esc(B.about)}</p>`,
+    key: `<div class="card"><span class="eyebrow">How to read the pictures</span><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="orifl" points="0,3 40,3"/></svg> Fold along this line, towards you.</p><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="orifl orimt" points="0,3 40,3"/></svg> Fold along this line, away from you (behind).</p><p class="sm"><svg class="orikeyl" viewBox="0 0 40 6"><polyline class="oricr" points="0,3 40,3"/></svg> A crease made earlier. The arrow shows where the paper goes.</p></div>`,
+    steps: B.steps.map((s, i) => oriSvg(B, st[i], s)),
+    last: `<span class="eyebrow">Finished</span>${oriSvg(B, st[n])}`,
+  });
+}
+
+/* Coding without a computer (DATA.stream.coding, written in app/content/stream/coding.json): games and puzzles
+   with paper, cards and beads that teach how a computer works. Each picture is given as what it shows (a grid and
+   the path walked on it, a row of cards, a string of beads…) and drawn here, so words and pictures cannot drift. */
+const codeAll = () => DATA.stream?.coding || [];
+// arrows are drawn, not typed: phones do not all have the turn arrows in their fonts
+const CODE_ARROW = {
+  "↑": "M0 7V-7M-5 -2L0 -7L5 -2",
+  "↓": "M0 -7V7M-5 2L0 7L5 2",
+  "←": "M7 0H-7M-2 -5L-7 0L-2 5",
+  "→": "M-7 0H7M2 -5L7 0L2 5",
+  "↰": "M5 7V-2H-6M-2 -6L-6 -2L-2 2",
+  "↱": "M-5 7V-2H6M2 -6L6 -2L2 2",
+};
+// one move on a grid: how far across and down, and which way the arrowhead turns
+const CODE_MOVE = { U: [0, -1, 180], D: [0, 1, 0], L: [-1, 0, 90], R: [1, 0, 270] };
+// a row of squares as numbers: how many white, how many coloured, how many white… (white at the end is left out)
+function codeRuns(row) {
+  const runs = [];
+  let dark = false,
+    n = 0;
+  [...row].forEach((ch) => {
+    if ((ch === "#") === dark) n++;
+    else {
+      runs.push(n);
+      dark = !dark;
+      n = 1;
+    }
+  });
+  if (dark) runs.push(n);
+  return runs;
+}
+/* A grid of squares: "." empty, "x" a rock, "#" coloured, "S" the start, "G" the goal. path is the moves made from
+   the start (U D L R); bad is the number of the move that goes wrong, where the walk stops. nums writes each
+   row's numbers beside it; blank leaves the coloured squares for the child to colour; band lights up one column
+   and one row. */
+function codeGrid(p) {
+  const C = 20,
+    w = p.rows[0].length,
+    h = p.rows.length,
+    mid = (x, y) => [x * C + C / 2, y * C + C / 2];
+  let s = "",
+    at;
+  p.rows.forEach((row, y) =>
+    [...row].forEach((ch, x) => {
+      s += `<rect class="cdc${ch === "x" ? " cdx" : ch === "#" && !p.blank ? " cdf" : ""}" x="${x * C}" y="${y * C}" width="${C}" height="${C}"/>`;
+      const [cx, cy] = mid(x, y);
+      if (ch === "S") at = [x, y];
+      if (ch === "G")
+        s += `<polygon class="cdgoal" points="${[0, 1, 2, 3, 4, 5, 6, 7, 8, 9].map((i) => `${(cx + (i % 2 ? 3 : 7) * Math.sin((i * Math.PI) / 5)).toFixed(1)},${(cy - (i % 2 ? 3 : 7) * Math.cos((i * Math.PI) / 5)).toFixed(1)}`).join(" ")}"/>`;
+    }),
+  );
+  if (p.band) {
+    const [bx, by] = p.band;
+    if (bx !== null) s += `<rect class="cdband" x="${bx * C}" y="0" width="${C}" height="${h * C}"/>`;
+    if (by !== null) s += `<rect class="cdband" x="0" y="${by * C}" width="${w * C}" height="${C}"/>`;
+  }
+  if (p.nums)
+    p.rows.forEach((row, y) => {
+      s += `<text class="cdlab" x="${w * C + 6}" y="${y * C + 14}">${codeRuns(row).join(" ")}</text>`;
+    });
+  if (at) {
+    const pts = [mid(...at)];
+    let turn = null;
+    [...(p.path || "")].forEach((m, i) => {
+      if (p.bad !== undefined && i > p.bad) return;
+      const [dx, dy, deg] = CODE_MOVE[m];
+      at = [at[0] + dx, at[1] + dy];
+      const q = mid(...at);
+      if (i === p.bad) {
+        const [fx, fy] = pts[pts.length - 1];
+        s += `<path class="cdbad" d="M${fx} ${fy}L${q[0]} ${q[1]}M${q[0] - 5} ${q[1] - 5}l10 10m0 -10l-10 10"/>`;
+      } else {
+        pts.push(q);
+        turn = deg;
+      }
+    });
+    const [ex, ey] = pts[pts.length - 1];
+    s += `<polyline class="cdpath" points="${pts.map((q) => q.join(",")).join(" ")}"/><circle class="cdstart" cx="${pts[0][0]}" cy="${pts[0][1]}" r="5"/>`;
+    if (turn !== null && p.bad === undefined)
+      s += `<polygon class="cdhead" points="-5,-2 5,-2 0,6" transform="translate(${ex} ${ey}) rotate(${turn})"/>`;
+  }
+  return { w: w * C + (p.nums ? 62 : 0), h: h * C, s, k: Math.min(2.4, 300 / (w * C + (p.nums ? 62 : 0))) };
+}
+/* A row of cards, eight to a line. A card is an arrow, a few letters, or {dots: how many, t: the label under the
+   card, off: 1 for face down}. hi marks the cards being looked at; groups leaves a gap after every so many.
+   wide draws each card as one written line of a program instead (two spaces at the start step the line in). */
+function codeCards(p) {
+  if (p.wide)
+    return {
+      w: 190,
+      h: p.c.length * 20 - 4,
+      s: p.c
+        .map((t, i) => {
+          const dent = (t.length - t.trimStart().length) * 5;
+          return `<rect class="cdcard" x="${dent}" y="${i * 20}" width="${190 - dent}" height="16" rx="3"/><text class="cdlab" x="${dent + 6}" y="${i * 20 + 12}">${esc(t.trim())}</text>`;
+        })
+        .join(""),
+    };
+  const W = 26,
+    H = 34,
+    per = 8,
+    lab = p.c.some((c) => c.t !== undefined) ? 14 : 0,
+    gap = (col) => (p.groups ? Math.floor(col / p.groups) * 8 : 0),
+    cols = Math.min(per, p.c.length);
+  const s = p.c
+    .map((c, i) => {
+      const col = i % per,
+        x = col * (W + 5) + gap(col),
+        y = Math.floor(i / per) * (H + 5 + lab),
+        cx = x + W / 2,
+        cy = y + H / 2,
+        o = typeof c === "object" ? c : {};
+      let inside = "";
+      if (o.dots && !o.off) {
+        const n = o.dots,
+          dc = n > 8 ? 4 : n > 2 ? 2 : 1,
+          dr = n / dc;
+        for (let d = 0; d < n; d++)
+          inside += `<circle class="cdstart" cx="${cx + ((d % dc) - (dc - 1) / 2) * 5.5}" cy="${cy + (Math.floor(d / dc) - (dr - 1) / 2) * 7}" r="2"/>`;
+      } else if (CODE_ARROW[c])
+        inside = `<path class="cdarrow" d="${CODE_ARROW[c]}" transform="translate(${cx} ${cy})"/>`;
+      else if (typeof c === "string")
+        inside = `<text class="cdt" x="${cx}" y="${cy + 6}" text-anchor="middle">${esc(c)}</text>`;
+      return `<rect class="cdcard${o.off ? " cdoff" : ""}${(p.hi || []).includes(i) ? " cdhi" : ""}" x="${x}" y="${y}" width="${W}" height="${H}" rx="4"/>${inside}${o.t ? `<text class="cdlab" x="${cx}" y="${y + H + 11}" text-anchor="middle">${esc(o.t)}</text>` : ""}`;
+    })
+    .join("");
+  return { w: cols * (W + 5) - 5 + gap(cols - 1), h: Math.ceil(p.c.length / per) * (H + 5 + lab) - 5, s };
+}
+// a thread of beads, dark for 1 and light for 0, with a small gap after every five (one letter)
+function codeBeads(p) {
+  const x = (i) => 6 + i * 11 + Math.floor(i / 5) * 6,
+    n = p.s.length;
+  return {
+    w: x(n - 1) + 6,
+    h: 14,
+    s:
+      `<path class="cdthread" d="M0 7H${x(n - 1) + 6}"/>` +
+      [...p.s].map((b, i) => `<circle class="cdbead${b === "1" ? " cdf" : ""}" cx="${x(i)}" cy="7" r="5"/>`).join(""),
+  };
+}
+// a kolam: dots, and one line (d) drawn n times, turned a little further around the middle each time
+function codeSpin(p) {
+  let s = "";
+  for (let i = 0; i < (p.n || 0); i++)
+    s += `<path class="cdkolam" d="${p.d}" transform="rotate(${(360 / p.n) * i} 50 50)"/>`;
+  return {
+    w: 80,
+    h: 80,
+    x: 10,
+    y: 10,
+    k: 2.6,
+    s: s + p.dots.map(([x, y]) => `<circle class="cdstart" cx="${x}" cy="${y}" r="1.8"/>`).join(""),
+  };
+}
+// the numbers 1 to 100 as a bar: the part still possible (lo to hi) is coloured, and ask is the question's number
+function codeBar(p) {
+  const x = (n) => ((n - 1) / 99) * 200,
+    a = x(p.lo),
+    b = x(p.hi);
+  let s = `<rect class="cdc" x="0" y="20" width="200" height="14" rx="3"/><rect class="cdkeep" x="${a}" y="20" width="${Math.max(3, b - a)}" height="14" rx="3"/><text class="cdlab" x="${a}" y="46" text-anchor="${b - a < 24 ? "end" : "middle"}">${p.lo}</text><text class="cdlab" x="${Math.max(b, a + 3)}" y="46" text-anchor="${b - a < 24 ? "start" : "middle"}">${p.hi}</text>`;
+  if (p.ask) {
+    const q = x(p.ask + 0.5);
+    s += `<path class="cdbad" d="M${q} 16V38"/><text class="cdlab" x="${Math.min(170, Math.max(30, q))}" y="11" text-anchor="middle">bigger than ${p.ask}?</text>`;
+  }
+  return { w: 224, h: 50, x: -12, s };
+}
+const CODE_PIC = { grid: codeGrid, cards: codeCards, beads: codeBeads, spin: codeSpin, bar: codeBar };
+function codePic(p, says) {
+  if (!p) return "";
+  const d = CODE_PIC[p.k](p),
+    k = d.k || 1.6;
+  return `<svg class="cdsvg" width="${Math.round((d.w + 4) * k)}" viewBox="${(d.x || 0) - 2} ${(d.y || 0) - 2} ${d.w + 4} ${d.h + 4}" role="img" aria-label="${esc(says)}">${d.s}</svg>`;
+}
+function codePage(B) {
+  return strmPage(B, "coding", {
+    first: `<span class="eyebrow">This is what you will do</span>${codePic(B.cover, B.name)}<p>${esc(B.about)}</p><p class="sm"><b>The idea:</b> ${esc(B.idea)}</p>`,
+    key: "",
+    steps: B.steps.map((s) => codePic(s.pic, s.t)),
+    last: `<span class="eyebrow">Go further</span>`,
+    more: B.print
+      ? `<button class="btn soft" data-act="strmprint" data-id="${esc(B.id)}">Print the sheet</button>`
+      : "",
+  });
+}
+// the sheet to print and cut up: the cards and empty grids of one activity. It opens as its own document, so its
+// few styles travel with it
+function codePrintDoc(B) {
+  return `<!doctype html><meta charset="utf-8"><title>${esc(B.name)} · DeepKids</title><style>${FSVARS}@page{size:A4;margin:12mm}body{font:15px/1.5 system-ui,sans-serif;margin:0}h1{font-size:22px}svg{display:block;width:100%;height:auto;max-height:200mm;margin:6mm 0 12mm}.cdc,.cdcard{fill:#fff;stroke:#222;stroke-width:.6}.cdx{fill:#444}.cdf{fill:#444}.cdstart{fill:#222}.cdarrow{fill:none;stroke:#222;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.cdt{font:700 var(--fs-5) sans-serif}.cdlab{font:var(--fs-1) sans-serif}</style><h1>${esc(B.name)}</h1>${B.print.map((x) => `<p>${esc(x.t)}</p>${codePic(x.pic, x.t)}`).join("")}`;
+}
+
+/* The Stream screen: choose a stream and a level, see the two things to make, open one. */
+const STREAMS = [
+  {
+    k: "origami",
+    name: "Origami",
+    about:
+      "Paper folding. No scissors, no glue. Any thin paper works: a page from an old notebook or magazine, or newspaper.",
+    all: oriAll,
+    pic: oriDone,
+    page: oriPage,
+  },
+  {
+    k: "coding",
+    name: "Coding",
+    about:
+      "Coding without a computer. Games with paper, cards and beads that show how a computer works. No screen needed.",
+    all: codeAll,
+    pic: (B) => codePic(B.cover, B.name),
+    page: codePage,
+  },
+];
+const strmNow = () => STREAMS.find((s) => s.k === ui.strm) || STREAMS[0];
+// the level whose cards are showing: the one tapped, or else the child's own
+const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
+// one thing to make, opened: what it is, then every step with its picture, then what to try next
+function strmPage(B, k, o) {
+  const n = B.steps.length,
+    name = STREAMS.find((s) => s.k === k).name;
+  return `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All ${name.toLowerCase()}</button><h1>${esc(B.name)}</h1><p class="sm muted">${name} · Level ${B.level} · ${n} steps · You need: ${esc(B.need)}</p></section>
+   <section class="sec"><div class="card">${o.first}</div>${o.key}
+   ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
+   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p></div>
+   <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
 }
 function viewStream() {
-  const B = oriAll().find((b) => b.id === ui.ori);
-  if (B) return oriBuildPage(B);
-  const lv = oriLevel();
-  return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make with your hands, a little harder at each level. Origami is the first stream. More are coming.</p></section>
-   <section class="sec"><div class="sech"><h2 class="fs6">Origami</h2></div><p class="sm muted">Paper folding. No scissors, no glue. Any thin paper works: a page from an old notebook or magazine, or newspaper.</p>
-   <div class="orilv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="orilvl" data-l="${l}">${l}</button>`).join("")}</div></div>
-   <div class="grid2">${oriAll()
+  for (const s of STREAMS) {
+    const B = s.all().find((b) => b.id === ui.strmOpen);
+    if (B) return s.page(B);
+  }
+  const lv = strmLevel(),
+    now = strmNow();
+  return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. More streams are coming.</p></section>
+   <section class="sec"><div class="seg">${STREAMS.map((s) => `<button aria-pressed="${s === now}"${s === now ? " disabled" : ""} data-act="strmpick" data-k="${s.k}">${s.name}</button>`).join("")}</div>
+   <p class="sm muted">${now.about}</p>
+   <div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>
+   <div class="grid2">${now
+     .all()
      .filter((b) => b.level === lv)
      .map(
        (b) =>
-         `<button class="oricard" data-act="oriopen" data-id="${esc(b.id)}">${oriDone(b)}<b>${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
+         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${now.pic(b)}<b>${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
      )
      .join("")}</div></section>`;
 }
 
 /* What this file's buttons do, by their data-act name */
 Object.assign(ACT, {
-  orilvl(b) {
-    ui.oriLvl = +b.dataset.l;
+  strmpick(b) {
+    ui.strm = b.dataset.k;
     sfx("tap");
     render();
   },
-  oriopen(b) {
+  strmlvl(b) {
+    ui.strmLvl = +b.dataset.l;
+    sfx("tap");
+    render();
+  },
+  strmopen(b) {
     navPush();
-    ui.ori = b.dataset.id;
+    ui.strmOpen = b.dataset.id;
     sfx("tap");
     render();
     scrollTo(0, 0);
   },
-  oriback() {
+  strmback() {
     goBack();
+  },
+  strmprint(b) {
+    printDoc(codePrintDoc(codeAll().find((x) => x.id === b.dataset.id)));
   },
 });
 
@@ -21149,7 +21386,8 @@ const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="se
 const navSnap = () => ({
   tab,
   lt: ui.lt,
-  ori: ui.ori,
+  strm: ui.strm,
+  strmOpen: ui.strmOpen,
   pv: ui.pv,
   pday: ui.pday,
   tday: ui.tday,
@@ -21175,7 +21413,8 @@ function navBack() {
   navRestoring = true;
   tab = s.tab;
   ui.lt = s.lt;
-  ui.ori = s.ori;
+  ui.strm = s.strm;
+  ui.strmOpen = s.strmOpen;
   ui.pv = s.pv;
   ui.pday = s.pday;
   ui.tday = s.tday;
@@ -22213,7 +22452,7 @@ document.getElementById("nav").addEventListener("click", (e) => {
   playEnter();
   if (tab !== b.dataset.tab) navPush();
   tab = b.dataset.tab;
-  ui.ori = null; // the Stream tab opens on its list, not on the build last looked at
+  ui.strmOpen = null; // the Stream tab opens on its list, not on the thing last looked at
   sfx("tap");
   render();
   scrollTo(0, 0);

@@ -74,7 +74,8 @@ const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="se
 const navSnap = () => ({
   tab,
   lt: ui.lt,
-  ori: ui.ori,
+  strm: ui.strm,
+  strmOpen: ui.strmOpen,
   pv: ui.pv,
   pday: ui.pday,
   tday: ui.tday,
@@ -100,7 +101,8 @@ function navBack() {
   navRestoring = true;
   tab = s.tab;
   ui.lt = s.lt;
-  ui.ori = s.ori;
+  ui.strm = s.strm;
+  ui.strmOpen = s.strmOpen;
   ui.pv = s.pv;
   ui.pday = s.pday;
   ui.tday = s.tday;
