@@ -34,7 +34,8 @@
    ],
    "one_view": "The four steps are observed everywhere and are not in dispute. The cards that follow show that real water takes many more paths than a simple ring.",
    "art": "Six labelled boxes for sea, air, ice, ground, rivers and lakes, and living bodies, joined by arrows named evaporation, condensation, precipitation and collection.",
-   "context": "This card names the stores and the four steps, so the later cards can put numbers on them."
+   "context": "This card names the stores and the four steps, so the later cards can put numbers on them.",
+   "perspectives": []
   },
   {
    "concept": "The air is a very small store, yet all rain passes through it",
@@ -48,7 +49,8 @@
    ],
    "one_view": "These amounts come from many decades of weather balloon and satellite measurements, and estimates from different teams agree closely.",
    "art": "A globe wrapped in a thin blue band labelled '25 millimetres', beside a rain gauge showing one metre for a year.",
-   "context": "This card separates how much a store holds from how much flows through it, which the next card turns into a sum."
+   "context": "This card separates how much a store holds from how much flows through it, which the next card turns into a sum.",
+   "perspectives": []
   },
   {
    "concept": "How long water stays in a store: divide the store by the flow",
@@ -65,7 +67,8 @@
    ],
    "one_view": "Residence time is a definition and a sum. The numbers are averages, and single molecules may stay much less or much longer.",
    "art": "A bucket with a tap above and a hole below, labelled 10 litres and 2 litres a minute, beside a bar chart of residence times from days to hundreds of thousands of years.",
-   "context": "This card gives the main tool of this lesson: a sum that says how long water stays in each store."
+   "context": "This card gives the main tool of this lesson: a sum that says how long water stays in each store.",
+   "perspectives": []
   },
   {
    "concept": "The Sun lifts about 480,000 cubic kilometres of water a year, and most of it from the sea",
@@ -79,7 +82,8 @@
    ],
    "one_view": "The amounts are measured from satellites and ocean buoys, and the Sun's role is not disputed. The word 'energy' is used here in its working sense, and physics has no final account of what energy is.",
    "art": "Sun rays striking a wide sea with thin arrows of vapour rising, and salt crystals drawn left behind in a shallow pan at the shore.",
-   "context": "This card names the engine of the cycle and gives the size of the yearly lift."
+   "context": "This card names the engine of the cycle and gives the size of the yearly lift.",
+   "perspectives": []
   },
   {
    "concept": "Water vapour carries heat up into the sky and gives it back when it condenses",
@@ -93,7 +97,8 @@
    ],
    "one_view": "The heat taken in and given out is measured exactly, and its role in storms is agreed.",
    "art": "A drop on the sea taking in a red arrow of heat as it rises as vapour, and giving out the same red arrow inside a cloud high above.",
-   "context": "This card shows that moving water also moves heat, which is why the cycle shapes the weather."
+   "context": "This card shows that moving water also moves heat, which is why the cycle shapes the weather.",
+   "perspectives": []
   },
   {
    "concept": "The sea loses more water to the air than it gets back as rain, and the land gets the difference",
@@ -107,7 +112,8 @@
    ],
    "one_view": "Different research teams give totals that differ by a few per cent. All agree that the transfer from sea to land equals the return flow.",
    "art": "A balance sheet drawn as two columns, sea and land, with evaporation arrows up, rain arrows down, one arrow of 40 blowing from sea to land and one river arrow of 40 flowing back.",
-   "context": "This card balances the Earth's water accounts and shows that rivers exist because of one small difference."
+   "context": "This card balances the Earth's water accounts and shows that rivers exist because of one small difference.",
+   "perspectives": []
   },
   {
    "concept": "Plants lift water from the soil into the air through their leaves",
@@ -166,7 +172,8 @@
    ],
    "one_view": "The budget is a matter of counting, since water is not made or destroyed in these steps. Measuring each part for a real place is hard, and that is where the uncertainty lies.",
    "art": "A raindrop above a hillside with four arrows: over the surface to a stream, into the soil, up a root, and down to deeper ground, with a sum written beside them.",
-   "context": "This card opens up the word 'collection' and gives the sum that every water planner uses."
+   "context": "This card opens up the word 'collection' and gives the sum that every water planner uses.",
+   "perspectives": []
   },
   {
    "concept": "Groundwater: the slow river under our feet",
@@ -203,7 +210,8 @@
    ],
    "one_view": "The amounts of ice and the shrinking of most glaciers are measured by satellites and field teams, and are agreed.",
    "art": "A glacier running down a mountain valley with snow falling on its top end, meltwater streaming from its lower end, and a year scale along its length.",
-   "context": "This card adds the slowest surface store, and shows how it evens out the flow of India's northern rivers."
+   "context": "This card adds the slowest surface store, and shows how it evens out the flow of India's northern rivers.",
+   "perspectives": []
   },
   {
    "concept": "Living bodies are stores and paths of the water cycle",
@@ -222,7 +230,8 @@
     }
    ],
    "art": "A child, an elephant, a tree and an earthworm, each with a small blue arrow going in and another coming out, all joined to a larger ring of arrows through sea and sky.",
-   "context": "This card puts living beings, the reader included, inside the water cycle."
+   "context": "This card puts living beings, the reader included, inside the water cycle.",
+   "one_view": "That living bodies hold and pass on water is measured and agreed. The one study named here is a credit to researchers who counted diagrams, not a rival view."
   },
   {
    "concept": "Is today's water the same water that dinosaurs drank? Mostly, but molecules are also broken and remade",
@@ -232,7 +241,8 @@
    "examples": [
     "The oxygen you breathe in was once part of water molecules that a plant or a tiny green sea being split.",
     "The kangaroo rats of North American deserts may never drink. They live largely on the water their bodies make from dry seeds.",
-    "Burning also makes water. A cold steel plate held for a moment in the gases above a gas stove, by a grown-up, mists over."
+    "A cold steel plate held in front of your mouth mists over. Part of that water was made inside your body from food and oxygen.",
+    "A cold steel plate held in front of your mouth mists over. Part of that water was made inside your body from food and oxygen."
    ],
    "perspectives": [
     {
@@ -259,7 +269,8 @@
    ],
    "one_view": "The method was worked out by Willi Dansgaard and others in the 1950s and 1960s. It is used worldwide and is not in dispute.",
    "art": "A cloud moving inland dropping rain, with the first raindrops drawn slightly larger and labelled 'heavier' and the last ones over a mountain labelled 'lighter'.",
-   "context": "This card explains how the claims in the earlier cards can be checked: water carries labels."
+   "context": "This card explains how the claims in the earlier cards can be checked: water carries labels.",
+   "perspectives": []
   },
   {
    "concept": "Water breaks rock by freezing in cracks and by slowly dissolving it",
@@ -273,7 +284,8 @@
    ],
    "one_view": "Both kinds of weathering are observed and measured, and geologists agree on them.",
    "art": "A limestone hill cut open to show rain soaking down, a cave with dripping water and stone icicles, and a magnified crack with ice wedging rock apart.",
-   "context": "This card begins the second half of the lesson: what moving water does to the land."
+   "context": "This card begins the second half of the lesson: what moving water does to the land.",
+   "perspectives": []
   },
   {
    "concept": "Moving water carries the land to the sea and builds new land there",
@@ -288,7 +300,8 @@
    ],
    "one_view": "Erosion and deposition are measured directly in rivers, and geologists agree on how they work. The lesson on rivers follows one river's work in detail.",
    "art": "A river running from steep hills to a flat delta, with large stones drawn in the upper course, sand in the middle and fine mud at the sea, and a brown plume spreading under the water.",
-   "context": "This card shows water moving the broken rock, and joins the water cycle to the slow making of plains and deltas."
+   "context": "This card shows water moving the broken rock, and joins the water cycle to the slow making of plains and deltas.",
+   "perspectives": []
   },
   {
    "concept": "Ice and waves shape land too",
@@ -302,7 +315,8 @@
    ],
    "one_view": "The work of glaciers and waves is observed and measured. The Chennai case is a well-documented result of harbour building.",
    "art": "Two valleys side by side, one V-shaped with a river and one U-shaped with a glacier, and a coast with a harbour wall, a wide beach on one side and a worn shore on the other.",
-   "context": "This card completes the shaping of land with the two forms of water the last card left out."
+   "context": "This card completes the shaping of land with the two forms of water the last card left out.",
+   "perspectives": []
   },
   {
    "concept": "People now move a large share of the Earth's fresh water",
@@ -544,7 +558,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about two thousand years, most scholars in Europe followed the Greek view that rain could not possibly fill the rivers. It fitted what they saw. A river such as the Seine flows all summer, long after rain has stopped, and carries a great deal of water. So they held that sea water creeps through channels under the land, loses its salt, and rises in the mountains as springs. In 1580 Bernard Palissy, a French potter who knew no Latin, argued in a book that springs come from rain that has soaked into the ground. Few scholars listened. In 1674 Pierre Perrault measured it. He caught rain for three years near the head of the Seine and worked out the total falling on the land that drains to the river. It was about six times what the river carried away. Edme Mariotte repeated the work on a larger scale and agreed. In 1687 Edmond Halley measured how fast water evaporates from a pan, and showed that the Sun lifts more than enough from the sea to supply the rain. Writers in India and China had stated the circle long before. These three men were the first to test it with numbers.",
+  "story": "For about two thousand years, most scholars in Europe followed the Greek view that rain could not possibly fill the rivers. It fitted what they saw. A river such as the Seine flows all summer, long after rain has stopped, and carries a great deal of water. So they held that sea water creeps through channels under the land, loses its salt, and rises in the mountains as springs. In 1580 Bernard Palissy, a French potter who knew no Latin, argued in a book that springs come from rain that has soaked into the ground. Few scholars listened. In 1674 Pierre Perrault measured it. He caught rain for three years near the head of the Seine and worked out the total falling on the land that drains to the river. It was about six times what the river carried away. Edme Mariotte repeated the work on a larger scale and agreed. In 1687 Edmond Halley measured how fast water evaporates from a pan, and showed that the Sun lifts more than enough from the sea to supply the rain. Writers in India and China had stated the circle long before. These men were the first to test it with numbers.",
   "who": "Bernard Palissy, Pierre Perrault, Edme Mariotte, Edmond Halley",
   "when": "1580 to 1687",
   "wrong_idea": "Rain is too little to feed the rivers, so rivers must be fed by sea water rising through the inside of the Earth."
@@ -649,7 +663,7 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses three equal steel or plastic tumblers, tap water, a spoon of cooking oil, a marker or strip of paper to mark levels, and a bunch of leafy sprigs with stems (mint, coriander with roots, tulsi, curry leaf or money plant). Tumbler A has water, sprigs and a thin layer of oil. Tumbler B has water and oil only. Tumbler C has open water. They stand in bright light away from a fan for two days, and the fall in level is measured in millimetres. The child does not know beforehand whether the sprig or the open water will lose more, and results differ with the leaf area and the dampness of the air. The deep truth relies only on A falling while B does not, which is robust if the oil covers the whole surface. Use a narrow tumbler so that a small loss shows as several millimetres, and at least ten leafy stems. If the sprigs wilt in the first hours, cut the stems again under water. The stove-plate example in the dinosaur card is marked for a grown-up. No family shape is assumed.",
+  "note": "Deep fields only. The main investigation uses three equal steel or plastic tumblers, tap water, a spoon of cooking oil, a marker or strip of paper to mark levels, and a bunch of leafy sprigs with stems (mint, coriander with roots, tulsi, curry leaf or money plant). Tumbler A has water, sprigs and a thin layer of oil. Tumbler B has water and oil only. Tumbler C has open water. They stand in bright light away from a fan for two days, and the fall in level is measured in millimetres. The child does not know beforehand whether the sprig or the open water will lose more, and results differ with the leaf area and the dampness of the air. The deep truth relies only on A falling while B does not, which is robust if the oil covers the whole surface. Use a narrow tumbler so that a small loss shows as several millimetres, and at least ten leafy stems. If the sprigs wilt in the first hours, cut the stems again under water. The dinosaur card uses a breath-on-a-cold-plate example, with no flame anywhere in the lesson. No family shape is assumed.",
   "main_investigation": "The Leaf Pump Test: three tumblers over two days (sprigs with oil seal, oil seal alone, open water) to find how fast water leaves through leaves compared with open water.",
   "verify": [
    "Shares of Earth's water: about 97 per cent in the sea, the air about one part in a hundred thousand, about 13,000 cubic kilometres in the air, about 1,340 million in the sea, 25 mm if all fell at once, about one metre of rain a year averaged over the globe.",
@@ -686,7 +700,2469 @@
    "Story: Talakaveri about eight kilometres above Bhagamandala, the stone tank, Kaveri about 800 km to Poompuhar, Talakaveri's monsoon rain compared with five years of Bengaluru's rain."
   ],
   "flashcard_words": [
-   "water cycle", "store", "evaporation", "water vapour", "condensation", "precipitation", "collection", "cubic kilometre", "residence time", "flow", "energy", "cyclone", "transpiration", "stomata", "moisture recycling", "water budget", "infiltration", "run-off", "groundwater", "water table", "aquifer", "spring", "glacier", "molecule", "atom", "hydrogen", "oxygen", "carbon dioxide", "weathering", "limestone", "cave", "erosion", "deposition", "silt", "delta", "sediment", "dam", "johad", "comet", "asteroid", "meteorite", "mineral", "volcano", "hydrogeologist"
+   "water cycle",
+   "store",
+   "evaporation",
+   "water vapour",
+   "condensation",
+   "precipitation",
+   "collection",
+   "cubic kilometre",
+   "residence time",
+   "flow",
+   "energy",
+   "cyclone",
+   "transpiration",
+   "stomata",
+   "moisture recycling",
+   "water budget",
+   "infiltration",
+   "run-off",
+   "groundwater",
+   "water table",
+   "aquifer",
+   "spring",
+   "glacier",
+   "molecule",
+   "atom",
+   "hydrogen",
+   "oxygen",
+   "carbon dioxide",
+   "weathering",
+   "limestone",
+   "cave",
+   "erosion",
+   "deposition",
+   "silt",
+   "delta",
+   "sediment",
+   "dam",
+   "johad",
+   "comet",
+   "asteroid",
+   "meteorite",
+   "mineral",
+   "volcano",
+   "hydrogeologist"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Water cycle",
+   "meaning": "The movement of water between the sea, the air, the ground, ice and living bodies.",
+   "example": "Water from the Arabian Sea rises into the air, falls on the Western Ghats, and runs back to the sea in a river.",
+   "art": "A simple labelled drawing of this scene: water from the Arabian Sea rises into the air, falls on the Western Ghats, and runs back to the sea in a river."
+  },
+  {
+   "term": "Store",
+   "meaning": "A place where water stays for a time, such as the sea, the air, ice, the ground, rivers or a living body.",
+   "example": "A water tank on a roof is a small store, and the sea is the biggest store.",
+   "art": "A simple labelled drawing of this scene: a water tank on a roof is a small store, and the sea is the biggest store."
+  },
+  {
+   "term": "Evaporation",
+   "meaning": "The change of liquid water into water vapour, which happens at the surface of the water.",
+   "example": "A wet towel on a line dries because its water evaporates into the air.",
+   "art": "A simple labelled drawing of this scene: a wet towel on a line dries because its water evaporates into the air."
+  },
+  {
+   "term": "Water vapour",
+   "meaning": "Water as a gas. It is in the air all around you, and you cannot see it.",
+   "example": "The air above a wet road holds water vapour that came from the road.",
+   "art": "A simple labelled drawing of this scene: the air above a wet road holds water vapour that came from the road."
+  },
+  {
+   "term": "Condensation",
+   "meaning": "The change of water vapour into liquid drops when the vapour is cooled.",
+   "example": "Drops on the outside of a cold water bottle form by condensation.",
+   "art": "A simple labelled drawing of this scene: drops on the outside of a cold water bottle form by condensation."
+  },
+  {
+   "term": "Precipitation",
+   "meaning": "Water falling from the sky as rain, snow or hail.",
+   "example": "A monsoon shower is precipitation, and so is snow on the high Himalaya.",
+   "art": "A simple labelled drawing of this scene: a monsoon shower is precipitation, and so is snow on the high Himalaya."
+  },
+  {
+   "term": "Collection",
+   "meaning": "Fallen water gathering again in rivers, lakes, the ground, ice and the sea.",
+   "example": "A puddle after rain is a small, short collection.",
+   "art": "A simple labelled drawing of this scene: a puddle after rain is a small, short collection."
+  },
+  {
+   "term": "Cubic kilometre",
+   "meaning": "The amount of space in a cube that is one kilometre long, one kilometre wide and one kilometre high.",
+   "example": "The sea holds more than a thousand million cubic kilometres of water.",
+   "art": "A simple labelled drawing of this scene: the sea holds more than a thousand million cubic kilometres of water."
+  },
+  {
+   "term": "Residence time",
+   "meaning": "The average time that water stays in a store. It is the amount in the store divided by the flow through it.",
+   "example": "A tank that holds 100 litres and has 10 litres flowing through it each day keeps its water for about 10 days.",
+   "art": "A simple labelled drawing of this scene: a tank that holds 100 litres and has 10 litres flowing through it each day keeps its water for about 10 days."
+  },
+  {
+   "term": "Flow",
+   "meaning": "The amount of water that moves through a place in a given time.",
+   "example": "A tap that fills a litre bottle in 10 seconds has a flow of 6 litres a minute.",
+   "art": "A simple labelled drawing of this scene: a tap that fills a litre bottle in 10 seconds has a flow of 6 litres a minute."
+  },
+  {
+   "term": "Energy",
+   "meaning": "The thing that makes things move or change, such as heat and light. Science has no final account of what energy is, but it can measure how much of it changes hands.",
+   "example": "Sunlight gives the energy that lifts water from the sea into the air.",
+   "art": "A simple labelled drawing of this scene: sunlight gives the energy that lifts water from the sea into the air."
+  },
+  {
+   "term": "Cyclone",
+   "meaning": "A huge spinning storm over a warm sea, with strong wind and heavy rain.",
+   "example": "A cyclone over the Bay of Bengal weakens quickly after it crosses the coast.",
+   "art": "A simple labelled drawing of this scene: a cyclone over the Bay of Bengal weakens quickly after it crosses the coast."
+  },
+  {
+   "term": "Transpiration",
+   "meaning": "The loss of water vapour from the leaves of a plant.",
+   "example": "A leafy twig inside a clear plastic bag mists up because of transpiration.",
+   "art": "A simple labelled drawing of this scene: a leafy twig inside a clear plastic bag mists up because of transpiration."
+  },
+  {
+   "term": "Stomata",
+   "meaning": "Tiny pores in a leaf, mostly on the underside, that open to let air in and water vapour out.",
+   "example": "A leaf can carry thousands of stomata on each square centimetre.",
+   "art": "A simple labelled drawing of this scene: a leaf can carry thousands of stomata on each square centimetre."
+  },
+  {
+   "term": "Moisture recycling",
+   "meaning": "Rain that forms from water that evaporated from land or from plants, and not straight from the sea.",
+   "example": "Water that a forest gives off can fall again as rain further inland.",
+   "art": "A simple labelled drawing of this scene: water that a forest gives off can fall again as rain further inland."
+  },
+  {
+   "term": "Water budget",
+   "meaning": "A sum for one place that says where the rain went: run-off plus water returned to the air plus water stored.",
+   "example": "If 1,000 millimetres of rain fall and 300 run off and 600 return to the air, 100 are stored.",
+   "art": "A simple labelled drawing of this scene: if 1,000 millimetres of rain fall and 300 run off and 600 return to the air, 100 are stored."
+  },
+  {
+   "term": "Infiltration",
+   "meaning": "Rain soaking into the soil.",
+   "example": "Rain soaks in under a forest and runs off a tarred road.",
+   "art": "A simple labelled drawing of this scene: rain soaks in under a forest and runs off a tarred road."
+  },
+  {
+   "term": "Run-off",
+   "meaning": "Rain that runs over the surface of the ground instead of soaking in.",
+   "example": "On a tarred road nearly all the rain becomes run-off within minutes.",
+   "art": "A simple labelled drawing of this scene: on a tarred road nearly all the rain becomes run-off within minutes."
+  },
+  {
+   "term": "Groundwater",
+   "meaning": "Water that fills the gaps between grains of soil and the cracks in rock under the ground.",
+   "example": "A well is a hole dug down to reach groundwater.",
+   "art": "A simple labelled drawing of this scene: a well is a hole dug down to reach groundwater."
+  },
+  {
+   "term": "Water table",
+   "meaning": "The level under the ground below which all the gaps are full of water.",
+   "example": "When many pumps lift water, the water table falls and shallow wells run dry.",
+   "art": "A simple labelled drawing of this scene: when many pumps lift water, the water table falls and shallow wells run dry."
+  },
+  {
+   "term": "Aquifer",
+   "meaning": "A layer of sand or rock under the ground that holds water and lets it pass.",
+   "example": "Farmers in many parts of India pump water out of an aquifer for their fields.",
+   "art": "A simple labelled drawing of this scene: farmers in many parts of India pump water out of an aquifer for their fields."
+  },
+  {
+   "term": "Spring",
+   "meaning": "A place where groundwater comes out onto the surface.",
+   "example": "The small tank at Talakaveri is fed by a spring.",
+   "art": "A simple labelled drawing of this scene: the small tank at Talakaveri is fed by a spring."
+  },
+  {
+   "term": "Glacier",
+   "meaning": "A large body of ice built from many years of snow, which flows slowly downhill.",
+   "example": "The Gangotri glacier in Uttarakhand feeds the river Bhagirathi.",
+   "art": "A simple labelled drawing of this scene: the Gangotri glacier in Uttarakhand feeds the river Bhagirathi."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together.",
+   "example": "A water molecule is one oxygen atom joined to two hydrogen atoms.",
+   "art": "A simple labelled drawing of this scene: a water molecule is one oxygen atom joined to two hydrogen atoms."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The smallest piece of a simple substance, such as hydrogen or oxygen.",
+   "example": "A balloon of hydrogen gas is made of billions of hydrogen atoms.",
+   "art": "A simple labelled drawing of this scene: a balloon of hydrogen gas is made of billions of hydrogen atoms."
+  },
+  {
+   "term": "Hydrogen",
+   "meaning": "A very light gas. Its atoms are the lightest of all.",
+   "example": "Water is made of hydrogen and oxygen.",
+   "art": "A simple labelled drawing of this scene: water is made of hydrogen and oxygen."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "The gas in the air that living beings breathe in.",
+   "example": "A fish takes in the oxygen that is mixed in the water.",
+   "art": "A simple labelled drawing of this scene: a fish takes in the oxygen that is mixed in the water."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas in the air that dissolves a little in rain and makes it a very weak acid.",
+   "example": "Fizzy drinks have carbon dioxide dissolved in them.",
+   "art": "A simple labelled drawing of this scene: fizzy drinks have carbon dioxide dissolved in them."
+  },
+  {
+   "term": "Weathering",
+   "meaning": "The breaking down of rock where it stands, by freezing water, by acid rain or by roots.",
+   "example": "A crack in a cliff widens each winter as water freezes in it.",
+   "art": "A simple labelled drawing of this scene: a crack in a cliff widens each winter as water freezes in it."
+  },
+  {
+   "term": "Limestone",
+   "meaning": "A rock made mostly of the shells of very old sea beings, which rain slowly dissolves.",
+   "example": "The Borra Caves in Andhra Pradesh were made in limestone.",
+   "art": "A simple labelled drawing of this scene: the Borra Caves in Andhra Pradesh were made in limestone."
+  },
+  {
+   "term": "Cave",
+   "meaning": "A large hollow in the ground or in a hillside.",
+   "example": "Water dissolving limestone for thousands of years can hollow out a cave.",
+   "art": "A simple labelled drawing of this scene: water dissolving limestone for thousands of years can hollow out a cave."
+  },
+  {
+   "term": "Erosion",
+   "meaning": "The carrying away of soil and broken rock by water, wind or ice.",
+   "example": "A river in flood carries mud away from its banks.",
+   "art": "A simple labelled drawing of this scene: a river in flood carries mud away from its banks."
+  },
+  {
+   "term": "Deposition",
+   "meaning": "The laying down of soil and sand where moving water slows.",
+   "example": "A river drops sand on a bend where the water flows slowly.",
+   "art": "A simple labelled drawing of this scene: a river drops sand on a bend where the water flows slowly."
+  },
+  {
+   "term": "Silt",
+   "meaning": "Very fine mud carried by a river.",
+   "example": "The brown colour of a river in the monsoon is silt.",
+   "art": "A simple labelled drawing of this scene: the brown colour of a river in the monsoon is silt."
+  },
+  {
+   "term": "Delta",
+   "meaning": "A fan of new land that a river builds where it meets the sea.",
+   "example": "The Kaveri delta around Thanjavur is made of soil carried down from the hills.",
+   "art": "A simple labelled drawing of this scene: the Kaveri delta around Thanjavur is made of soil carried down from the hills."
+  },
+  {
+   "term": "Sediment",
+   "meaning": "Pieces of rock, sand and mud that water has carried and laid down.",
+   "example": "The layers of sand and mud at the bottom of a lake are sediment.",
+   "art": "A simple labelled drawing of this scene: the layers of sand and mud at the bottom of a lake are sediment."
+  },
+  {
+   "term": "Dam",
+   "meaning": "A wall built across a river to hold water back.",
+   "example": "A dam holds monsoon water for the dry months.",
+   "art": "A simple labelled drawing of this scene: a dam holds monsoon water for the dry months."
+  },
+  {
+   "term": "Johad",
+   "meaning": "A small earth dam in a dry place in Rajasthan, which catches rain so that it sinks into the ground.",
+   "example": "Villagers in Alwar built thousands of johads, and wells filled again.",
+   "art": "A simple labelled drawing of this scene: villagers in Alwar built thousands of johads, and wells filled again."
+  },
+  {
+   "term": "Comet",
+   "meaning": "A ball of ice and dust that travels round the Sun.",
+   "example": "A comet grows a long glowing tail when it gets near the Sun.",
+   "art": "A simple labelled drawing of this scene: a comet grows a long glowing tail when it gets near the Sun."
+  },
+  {
+   "term": "Asteroid",
+   "meaning": "A rocky body, much smaller than a planet, that travels round the Sun.",
+   "example": "Many asteroids lie in a belt between Mars and Jupiter.",
+   "art": "A simple labelled drawing of this scene: many asteroids lie in a belt between Mars and Jupiter."
+  },
+  {
+   "term": "Meteorite",
+   "meaning": "A piece of rock or metal from space that has landed on the Earth.",
+   "example": "Some meteorites hold water locked inside their minerals.",
+   "art": "A simple labelled drawing of this scene: some meteorites hold water locked inside their minerals."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid, natural substance that rock is made of.",
+   "example": "Salt, quartz and limestone are minerals.",
+   "art": "A simple labelled drawing of this scene: salt, quartz and limestone are minerals."
+  },
+  {
+   "term": "Volcano",
+   "meaning": "An opening in the ground where hot melted rock, gas and steam come out.",
+   "example": "A volcano can bring up water that was once sea water.",
+   "art": "A simple labelled drawing of this scene: a volcano can bring up water that was once sea water."
+  },
+  {
+   "term": "Hydrogeologist",
+   "meaning": "A scientist who studies water under the ground.",
+   "example": "A hydrogeologist tells a village how deep to dig a well.",
+   "art": "A simple labelled drawing of this scene: a hydrogeologist tells a village how deep to dig a well."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. It pulls everything on the Earth downwards.",
+   "example": "Gravity pulls rain down from clouds and pulls rivers down towards the sea.",
+   "art": "A simple labelled drawing of this scene: gravity pulls rain down from clouds and pulls rivers down towards the sea."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Leaf Pump Test: how fast does water leave through leaves?",
+   "mins": 40,
+   "days": 3,
+   "question": "Three tumblers hold the same amount of water. One has leafy sprigs and a layer of oil on the water, one has only oil on the water, and one has open water. Which loses the most water in two days, and how much of the loss goes through the leaves?",
+   "predict": "Before you set up, guess. Which tumbler will lose the most water in two days: the one with sprigs, the one with oil only, or the open one? Say why you think so.",
+   "fair_test": "The three tumblers are the same size, hold the same starting amount of water and stand together in the same bright place, away from a fan. Only one thing changes at a time. Tumbler A has sprigs and oil. Tumbler B has the same oil and no sprigs. Tumbler C has no oil and no sprigs. The oil seals the water so that nothing can evaporate from the top, so any fall in A must have gone through the leaves. The level is measured the same way each time.",
+   "results_table": [
+    "Tumbler",
+    "Level at the start (marked line)",
+    "Fall after 1 day (millimetres)",
+    "Fall after 2 days (millimetres)"
+   ],
+   "materials": [
+    {
+     "item": "three tall, narrow tumblers or clear plastic cups of the same size, about 5 to 6 centimetres wide",
+     "qty": 3,
+     "buy": "b-clear-cups"
+    },
+    {
+     "item": "at least 10 leafy stems from a market bunch of mint, coriander, tulsi, curry leaf or money plant, each with several leaves",
+     "qty": 10
+    },
+    {
+     "item": "tap water, about 150 millilitres for each tumbler",
+     "qty": 3
+    },
+    {
+     "item": "cooking oil, about 2 teaspoons",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen or rubber bands, and a ruler with millimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "scissors, for a grown-up to cut the stems",
+     "qty": 1
+    },
+    {
+     "item": "a bright windowsill with no fan and no hot, direct sun",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Fill the tumblers, add the sprigs to A, pour the oil on A and B, mark the levels and put all three on a bright windowsill."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Measure how far the level has fallen in each tumbler. Look at the sprigs."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Measure again and work out the result: how much water left through the leaves."
+    }
+   ],
+   "record": "Fill in the table. Draw the three tumblers with their marked lines. Work out how far A fell more than B, because that is the fall due to the leaves. Then write one sentence each for what you thought, what you saw and why.",
+   "context": "In this experiment you measure how much water a bunch of leaves lets go into the air, and compare it with open water. This shows that living beings are part of the path of water, as rivers and clouds are.",
+   "setup": [
+    {
+     "art": "Three tall narrow tumblers in a row labelled A, B and C, each with water up to a marked line.",
+     "caption": "1. Label the tumblers A, B and C. Fill each to the same height with water and mark the level with a pen line."
+    },
+    {
+     "art": "Ten leafy stems standing in tumbler A with their leaves above the rim.",
+     "caption": "2. Cut the stems again, under water, and stand them in tumbler A. Their leaves stay above the rim."
+    },
+    {
+     "art": "A thin layer of oil floating on the water in tumblers A and B, and none in C.",
+     "caption": "3. Pour a thin layer of oil on the water in A and B, so that no part of the surface is open. Leave C open."
+    },
+    {
+     "art": "Three tumblers on a bright windowsill, with pen lines at the starting levels and a ruler beside them.",
+     "caption": "4. Put the three tumblers together in a bright place. After a day and two days, measure how far each level has dropped."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 9,
+     "do": "Day 1. Label three tumblers A, B and C. Pour the same amount of tap water into each, about 150 millilitres, or up to a height of about 6 centimetres. With a marker, draw a line on the outside of each tumbler at the water level. Ask a grown-up to cut at least 10 leafy stems, each with several leaves, from a market bunch. Use stems about 15 centimetres long, and cut each stem again, slanting, under water. Stand all the stems in tumbler A, with their leaves above the rim.",
+     "say": "We are going to find out if leaves let water go. Tumbler A gets the leafy stems. Tumbler B has no leaves. Tumbler C stays open. Why do you think we use three tumblers and not one?",
+     "kid": "Label three tumblers. Fill each to the same line. Put the leafy stems in A.",
+     "adult": true,
+     "parent": "Cutting the stems again under water stops air from blocking their tubes. Use stems from a market bunch, not from a potted plant that your child looks after. If you have fewer than 10 stems, use a narrower tumbler. The fewer the leaves, the smaller the fall. The comparison is still fair."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both on the results page.",
+     "say": "Which tumbler do you think will lose the most water? Why do you think so?",
+     "kid": "Guess which tumbler loses the most water. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where could the water go from a tumbler?",
+       "good": [
+        "It could evaporate from the top.",
+        "It could leave through the leaves of the stems."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. Many children guess the open tumbler C, because they can see the open surface."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Pour about one teaspoon of cooking oil slowly onto the water in A, around the stems. A thin layer should cover the whole surface. Pour the same amount into B. Make sure that no gap is left near the stems or at the edge. Leave C open. Put all three on a bright windowsill, not in hot sun and not in front of a fan. Draw a line at the starting water level, and write the time.",
+     "say": "The oil floats on the water and makes a lid. What do you think the lid does? Why does tumbler C get no oil?",
+     "kid": "Pour a thin layer of oil on A and B. Leave C open. Put all three in a bright place.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the layer of oil stop?",
+       "good": [
+        "It stops water from evaporating from the top.",
+        "It means any water that leaves A must go through the leaves."
+       ]
+      }
+     ],
+     "parent": "If a gap shows in the oil, add a little more. Oil that seals the surface is the whole secret of this test. Keep all three tumblers together on the same sill. If the sprigs start to droop in the first hours, cut the stems again under water."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Day 2, one day later. Measure with the ruler how far the water level in each tumbler has fallen below its starting line. Write the numbers in millimetres. Look at the leaves of A.",
+     "say": "Which tumbler has gone down the most so far? Which has not gone down at all?",
+     "kid": "Measure how far each level has fallen. Write the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which tumbler fell the most, and which did not fall?",
+       "good": [
+        "A fell the most, with the leaves. B did not fall, because the oil sealed it.",
+        "C fell a little, from evaporation."
+       ]
+      }
+     ],
+     "parent": "Expect a clear fall in A of about 5 to 15 millimetres in a day, a fall in C of 1 to 3 millimetres, and almost none in B. The numbers depend on the number of leaves and on the dampness of the air. If A fell less than 2 millimetres, add more stems or use a narrower tumbler and start again."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Day 3, two days after the start. Measure again, and write the second set of numbers. Work out how much more A fell than B. That is the fall caused by the leaves.",
+     "say": "A and B both have an oil lid. So what is the difference between them? What does the difference tell us?",
+     "kid": "Measure again. Work out how much more A fell than B.",
+     "adult": false,
+     "parent": "If B also fell by a few millimetres, the oil layer has a gap or is too thin. Add more oil and run the test again for a day.",
+     "check": {
+      "t": "mcq",
+      "q": "Tumbler B, with oil and no stems, did not fall. Tumbler A, with oil and stems, did. What does this show?",
+      "options": [
+       "The water in A evaporated from the oil.",
+       "The water in A left through the stems and leaves.",
+       "The oil in A soaked up the water."
+      ],
+      "a": 1,
+      "why": "The oil lid stopped evaporation from the top in both tumblers. The only difference is the stems. So the water that A lost must have gone up through the stems and out into the air."
+     }
+    },
+    {
+     "id": "s6",
+     "mins": 9,
+     "do": "Write what you thought, what you saw and why. Say how much water the leaves moved, compared with open water. Say what the test cannot tell. Put the stems in the compost or use them in cooking. Wipe the oil out of the tumblers with paper and put the paper in the bin. Then wash them.",
+     "say": "Tell me: what did you think, what did you see, and why? Which lost more, the leaves or the open water? What does that mean for a whole tree?",
+     "kid": "Write three sentences: what I thought, what I saw and why. Say which lost more water, leaves or open water.",
+     "adult": false,
+     "parent": "What the test cannot tell: it shows that leaves move water, but not how much a real tree moves, which depends on the size of the tree and the dampness of the air. A large tree can give off more than 100 litres on a hot day. The test also does not show how the water rises. That is a different question.",
+     "think": "If ten small stems lost that much, what might a forest of big trees lose in a day?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Rain in a Bowl: make a small water cycle and taste the rain",
+   "mins": 30,
+   "days": 1,
+   "question": "A bowl of warm salty water is covered by a cold plate. Where do drops form, what happens to them, and are they salty like the water below?",
+   "predict": "Before you cover the bowl, guess. Will drops form on the plate? Will they taste salty? Say why you think so.",
+   "fair_test": "The bowl, the amount of water, the salt and the plate stay the same. Then you try it again with no ice on the plate, using fresh warm water, to see if the cold is what makes the drops. The same drop-watching is done each time, at the same minutes.",
+   "results_table": [
+    "Cover",
+    "Minutes until the first drops show on the underside",
+    "Did the drops fall back into the bowl?",
+    "Taste of a drop (salty or not)"
+   ],
+   "materials": [
+    {
+     "item": "a wide steel bowl or pan",
+     "qty": 1
+    },
+    {
+     "item": "warm tap water, as warm as a bath, poured by a grown-up (never boiling water)",
+     "qty": 1
+    },
+    {
+     "item": "2 tablespoons of salt",
+     "qty": 1
+    },
+    {
+     "item": "a steel plate or a pan lid that covers the bowl",
+     "qty": 1
+    },
+    {
+     "item": "5 or 6 ice cubes, or a bag of ice",
+     "qty": 6
+    },
+    {
+     "item": "a clean spoon, a clock, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Draw the bowl with the plate and ice on top, and add arrows for evaporation, condensation and rain. Write what you thought, what you saw and why.",
+   "context": "In this experiment you make a small water cycle in a bowl. The warm water evaporates, the cold plate makes it condense, and drops fall back like rain. You find that the rain is fresh even when the water below is salty.",
+   "setup": [
+    {
+     "art": "A wide steel bowl half full of warm water with salt stirred in, standing on a table.",
+     "caption": "1. A grown-up pours warm tap water into a wide bowl. Stir in 2 tablespoons of salt until it is gone."
+    },
+    {
+     "art": "A steel plate covering the bowl with ice cubes piled on top of it.",
+     "caption": "2. Cover the bowl with a steel plate. Put the ice cubes on top of the plate."
+    },
+    {
+     "art": "The underside of the plate, with small drops joining into larger drops and falling back into the bowl.",
+     "caption": "3. After a few minutes, a grown-up lifts the plate. Look at the underside for drops, and watch them fall."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "A grown-up pours about 2 litres of warm tap water into the bowl, about 4 centimetres deep. Never use boiling water. Stir in 2 tablespoons of salt until you cannot see any. Put the bowl on a table where it will not be knocked.",
+     "say": "We are making a small sea. Warm water is like the sun-warmed sea. What do you think will happen to the water above the sea?",
+     "kid": "A grown-up pours warm water in the bowl. Stir in the salt.",
+     "adult": true,
+     "parent": "Use water from the tap that is as warm as a comfortable bath, about 45 degrees. Hot water is not needed, and a child should never carry it."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both on the results page.",
+     "say": "Will drops form on the plate? Will they taste salty? Why do you think so?",
+     "kid": "Guess if drops will form, and if they will taste salty. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the salt go when water evaporates?",
+       "good": [
+        "The salt stays behind in the bowl.",
+        "Only the water, a gas called vapour, goes up."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Cover the bowl with the plate. Put the ice cubes on the plate. Set the clock. Look at the underside of the plate every 2 minutes, by tilting the plate slightly with a grown-up's help. Write the time when you first see drops on the underside.",
+     "say": "The plate is like the cold high air. What do you think the warm water below will do when it meets the cold plate?",
+     "kid": "Cover the bowl and add ice. Look under the plate every 2 minutes. Write when drops first show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where do the drops on the plate come from?",
+       "good": [
+        "From water vapour that rose from the warm water and cooled against the plate.",
+        "The plate does not leak, so the water came from the bowl through the air."
+       ]
+      }
+     ],
+     "parent": "Drops usually show within 3 to 8 minutes. If nothing shows by 10 minutes, the water may be too cool. A grown-up replaces it with a little warmer tap water. Do the lifting of the plate with care, because the steam can warm the fingers."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "After about 10 minutes, a grown-up lifts the plate and tilts it so you can see the underside. Look at the drops. Watch them join, grow and fall back into the bowl. Dab one drop with a clean spoon and taste it. Do not taste the water in the bowl. Then do a second try with fresh warm water and a plate with no ice. Look after the same number of minutes. Are there fewer drops?",
+     "say": "The drops joined and fell back, like rain. Is a drop from the plate salty like the bowl, or not?",
+     "kid": "Look at the drops under the plate. Taste one drop from a clean spoon.",
+     "adult": true,
+     "parent": "Do not let a child taste the bowl water. A clean steel plate and a clean spoon are safe for a drop.",
+     "check": {
+      "t": "mcq",
+      "q": "The drops from the plate were not salty, though the water in the bowl is. Why?",
+      "options": [
+       "Only the water evaporated, and the salt stayed behind.",
+       "The cold plate removed the salt.",
+       "Salt cannot dissolve in warm water."
+      ],
+      "a": 0,
+      "why": "Salt does not evaporate. When water turns to vapour, the salt is left in the bowl. This is why rain from the sea is fresh water, and why salt pans leave salt behind."
+     }
+    },
+    {
+     "id": "s5",
+     "mins": 3,
+     "do": "Write what you thought, what you saw and why. Say what the test cannot tell. A grown-up pours the water down the sink. Wash the bowl and plate.",
+     "say": "Tell me: what did you think, what did you see, and why? In which steps of the water cycle did you see each part?",
+     "kid": "Write three sentences: what I thought, what I saw and why. Name the steps you saw.",
+     "adult": false,
+     "parent": "What the test cannot tell: it shows evaporation, condensation and collection in a small space, but not how heat, wind and a whole sky change the cycle. The Sun heats the sea over weeks. The bowl does it in minutes.",
+     "think": "Where in the real cycle is the cold plate?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The Earth in a bottle: where is all the water?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you pour a litre of water to stand for all the water on Earth, and share it out into its stores. You see how little is in the air and the rivers compared with the sea.",
+   "materials": [
+    {
+     "item": "a 1 litre bottle or jug of water",
+     "qty": 1
+    },
+    {
+     "item": "a measuring jug or cup with millilitres",
+     "qty": 1
+    },
+    {
+     "item": "3 small bowls, a teaspoon and a clean dropper or a straw",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Pour out a litre and share it among the stores, then count drops for the smallest stores."
+    }
+   ],
+   "record": "Draw a table with a row for each store: the sea, ice and underground water, and everything else. Write the amount you poured in each.",
+   "setup": [
+    {
+     "art": "A one litre jug of water standing beside three small bowls labelled sea, ice and ground, and the rest.",
+     "caption": "1. Treat one litre as all the Earth's water. Set out three bowls: sea, ice and underground water, and 'the rest'."
+    },
+    {
+     "art": "A measuring jug pouring a large share into the sea bowl and a small spoonful into the ice bowl.",
+     "caption": "2. Pour about 970 millilitres into the sea bowl. Put about 30 millilitres in the ice and ground bowl."
+    },
+    {
+     "art": "A dropper touching the water in the last bowl, with only a few tiny drops in it.",
+     "caption": "3. The rest is only a few drops. Count them with a dropper."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Fill the bottle with exactly one litre of water. Say that this is all the water on the Earth. Ask the child to guess how much is in the sea. Pour out about 970 millilitres into the first bowl, and call it the sea.",
+     "say": "This litre is all the Earth's water. How much do you think is in the sea? Let us see.",
+     "kid": "Pretend the litre is all the Earth's water. Pour out the share you think is the sea.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How much of the litre did you guess for the sea?",
+       "good": [
+        "Many people guess half or less. The sea holds nearly all of it.",
+        "The sea holds about 97 parts in every 100."
+       ]
+      }
+     ],
+     "parent": "The figures are about right: nearly 97 parts in 100 are in the sea. Most of the rest is ice and water under the ground. Lakes, rivers, soil, the air and living bodies together hold only a tiny share."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Pour about 30 millilitres, which is two spoonfuls, into the second bowl. Say that this is the ice and the water under the ground. Look at what is left in the bottle, which is almost nothing. Use the dropper to move just a few drops into the third bowl and call it lakes, rivers, soil and living bodies.",
+     "say": "Two spoonfuls hold all the ice and all the water under the ground. What is left for the lakes, the rivers and your body?",
+     "kid": "Pour two spoonfuls for ice and the ground. Put a few drops in the last bowl.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is the air's water in this model?",
+       "good": [
+        "It is about one fifth of a single drop.",
+        "The air holds very little at one time, but a lot passes through it in a year."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Look at the three bowls. Say how a very small store, such as the air, can still bring rain all year. Pour the water back in the bottle and use it for the plants.",
+     "say": "How can the air have so little and still give us rain every year?",
+     "kid": "Look at the three bowls. Say how a tiny store can give rain every year.",
+     "adult": false,
+     "think": "If the air's water is one fifth of a drop in this model, what does that tell you about how fast water moves through the air?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Where does the rain go? Road, soil and sponge",
+   "mins": 30,
+   "days": 1,
+   "context": "In this activity you pour the same rain on a road-like sheet, a towel and a sponge, and measure how much runs off. You write a water budget for each, and see why a city floods faster than a forest.",
+   "materials": [
+    {
+     "item": "a plastic or steel tray, tilted on a book",
+     "qty": 1,
+     "buy": "b-tray"
+    },
+    {
+     "item": "a plastic bag or sheet, a folded towel and a kitchen sponge, each cut to fit the tray",
+     "qty": 3,
+     "buy": "b-sponge"
+    },
+    {
+     "item": "a measuring cup, and a mug for pouring",
+     "qty": 1
+    },
+    {
+     "item": "a second tray or large bowl at the lower end to catch run-off",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water and a clock",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Pour 250 millilitres of 'rain' onto each of the three surfaces, catch the run-off, and write a water budget for each."
+    }
+   ],
+   "record": "A table with three rows: road, towel, sponge. Write how much rain you poured, how much ran off, and how much stayed in. Draw a budget bar for each.",
+   "setup": [
+    {
+     "art": "A tilted tray with a plastic sheet on it and a catching bowl at the lower end.",
+     "caption": "1. Tilt a tray on a book. Lay a plastic sheet on it, and put a catching bowl below the lower end."
+    },
+    {
+     "art": "A mug pouring water slowly over a folded towel on the tray, with water dripping into the bowl.",
+     "caption": "2. Pour 250 millilitres of 'rain' slowly over the towel. Catch the run-off."
+    },
+    {
+     "art": "Three measuring cups side by side, with different levels of run-off from the sheet, towel and sponge.",
+     "caption": "3. Compare the three run-offs, and work out how much stayed in each surface."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Tilt the tray on a book. Lay the plastic sheet on the tray, and put the catching bowl at the lower end. Measure 250 millilitres of water. Ask your child to guess how much will run off the sheet, the towel and the sponge.",
+     "say": "This is rain falling on a road, a field and a forest floor. Which do you think will let the most run off?",
+     "kid": "Set up the tray. Guess which surface lets the most water run off.",
+     "adult": false,
+     "parent": "The plastic sheet stands for a tarred road or a roof, the towel for a field, and the sponge for a forest floor with its soft litter. It is a model, not the real thing."
+    },
+    {
+     "id": "a2s2",
+     "mins": 15,
+     "do": "Pour the 250 millilitres slowly over the sheet, taking about 20 seconds. Measure what is in the catching bowl. Write it down. Empty the bowl. Do the same with the folded towel on the tray, and then with the sponge. Wring out nothing. Measure the run-off each time.",
+     "say": "Is the run-off the same for each? How much stayed in the towel? How much stayed in the sponge?",
+     "kid": "Pour the rain on each surface. Measure what runs off.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which surface kept the most water, and which lost the most?",
+       "good": [
+        "The sponge kept the most. The plastic sheet lost almost all of it to run-off.",
+        "The towel was in between."
+       ]
+      },
+      {
+       "q": "What could happen to the water that stayed in the sponge?",
+       "good": [
+        "It could sink down to groundwater.",
+        "It could evaporate or be taken up by roots."
+       ]
+      }
+     ],
+     "parent": "Expect almost 250 millilitres of run-off from the plastic, 50 to 150 from the towel and 0 to 50 from the sponge. Numbers depend on the cloth. If the sponge is dry and thick, it soaks up all the rain. Pour slowly, so that the water does not spill over the sides."
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "For each surface write a water budget: rain poured equals run-off plus water stored. For example, 250 poured, 200 ran off, so 50 stayed in. Say which surface is most like a city street, and which is most like a forest floor.",
+     "say": "The rain that fell must go somewhere. Can you write where it went, with numbers?",
+     "kid": "Write rain poured, run-off and stored for each surface. The numbers must add up.",
+     "adult": false,
+     "think": "What could a city do to make streets act more like the sponge?",
+     "check": {
+      "t": "mcq",
+      "q": "250 millilitres fell on the towel and 100 millilitres ran off. How much stayed in?",
+      "options": [
+       "150 millilitres.",
+       "100 millilitres.",
+       "350 millilitres."
+      ],
+      "a": 0,
+      "why": "Rain poured equals run-off plus stored. So stored is 250 minus 100, which is 150 millilitres."
+     }
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Make a river and a delta on a tray",
+   "mins": 30,
+   "days": 1,
+   "context": "In this activity you pour water over a slope of damp soil and watch it carve a channel, carry grains and build a small delta. It shows how moving water cuts valleys and lays down new land.",
+   "materials": [
+    {
+     "item": "a large tray or a washing tub",
+     "qty": 1,
+     "buy": "b-tray"
+    },
+    {
+     "item": "about 2 kilograms of soil or sand from a plant pot or a building site, slightly damp",
+     "qty": 1
+    },
+    {
+     "item": "a mug of water and a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a book to tilt the tray",
+     "qty": 1
+    },
+    {
+     "item": "a small stone or two, and a plastic cup",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil, and a phone to take photographs",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Build a slope of soil, pour water slowly from the top, and watch the channel and the delta form. Do it a second time with faster water."
+    }
+   ],
+   "record": "Draw the tray from above before and after. Mark the channel, the place where grains were dropped, and the delta. Write what changed when the water flowed faster.",
+   "setup": [
+    {
+     "art": "A tray tilted on a book with a smooth slope of damp soil filling the high end and a pool of clear water at the low end.",
+     "caption": "1. Spread damp soil in the high end of the tilted tray and smooth it. Leave the low end empty."
+    },
+    {
+     "art": "A mug pouring water in a thin stream at the top of the soil slope, with a channel starting to cut down it.",
+     "caption": "2. Pour a thin stream of water at the top. Watch the water cut a channel and carry grains."
+    },
+    {
+     "art": "A fan of brown soil spread out in the low end of the tray, where the stream slows.",
+     "caption": "3. Look at the low end. The grains the stream dropped make a delta."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Put the tray on a table or on the floor of the bathroom, with one end raised on a book. Pack the damp soil in a smooth slope in the high end, about 3 centimetres deep. Leave the low end empty. Put a plastic cup under the lower edge if the tray has a drain.",
+     "say": "This tray is a hill, and the empty end is the sea. What do you think the water will do to the soil?",
+     "kid": "Raise one end of the tray. Pack damp soil in a slope at the high end.",
+     "adult": false,
+     "parent": "Use a bathroom floor or a big tub, since this is messy. Soil from a plant pot works. If it is too dry it will crumble. Dampen it until it holds together."
+    },
+    {
+     "id": "a3s2",
+     "mins": 12,
+     "do": "Pour water slowly from a mug at the top of the slope, in a thin stream. Watch where the water goes. Notice the channel it cuts, the grains that move, and where they stop. Pour for about 2 minutes, and take a photograph or draw the tray.",
+     "say": "Where is the water cutting the most? Where do the grains stop? Why do they stop there?",
+     "kid": "Pour a thin stream at the top. Watch the channel and the grains. Draw what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the water drop its grains, and why?",
+       "good": [
+        "Where the stream slows at the low end, because slow water cannot carry grains.",
+        "It drops the heavy grains first, and the fine mud last."
+       ]
+      },
+      {
+       "q": "What does the new land at the low end look like?",
+       "good": [
+        "A fan shape, which is a delta.",
+        "It is made of the soil from the hill."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 10,
+     "do": "Pour again, faster, from a higher mug. Look at how the channel and the delta change. Say which is cut deeper, and which carries bigger grains. Put the soil back in the pot.",
+     "say": "What changed when the water went faster? What do you think a river does in the monsoon?",
+     "kid": "Pour faster. Look at what changes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a river in flood carry more mud?",
+       "good": [
+        "Fast water can lift bigger pieces.",
+        "More rain means more run-off to carry soil."
+       ]
+      }
+     ],
+     "think": "If a dam held back the water, what would happen to the delta?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The water in my day: a six-day diary of the water we use",
+   "days": 6,
+   "mins": 75,
+   "context": "In this project you follow how much water a person uses in a day, and where it comes from and goes. You see that people are part of the path of the water cycle.",
+   "materials": [
+    {
+     "item": "a 1 litre bottle and a mug",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a bucket, if the family bathes with one",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Measure how many litres a mug holds, and how fast the tap fills a litre bottle. Make the diary page."
+    },
+    {
+     "day": 2,
+     "mins": 12,
+     "what": "Keep the diary for one day: count mugs, buckets or minutes of tap for drinking, washing, cooking and cleaning."
+    },
+    {
+     "day": 3,
+     "mins": 12,
+     "what": "Keep the diary for a second day."
+    },
+    {
+     "day": 4,
+     "mins": 12,
+     "what": "Keep the diary for a third day."
+    },
+    {
+     "day": 5,
+     "mins": 12,
+     "what": "Keep the diary for a fourth day."
+    },
+    {
+     "day": 6,
+     "mins": 12,
+     "what": "Add up your litres each day. Draw a bar chart and trace where your family's water comes from and goes."
+    }
+   ],
+   "record": "A table with a column for each day and a row for each use. Write the litres. At the end, a bar chart of the four days, and a drawing of your water's path from the sea to your tap and back.",
+   "setup": [
+    {
+     "art": "A child filling a one litre bottle from a tap while timing it with a phone stopwatch.",
+     "caption": "1. Time how long the tap takes to fill a 1 litre bottle. This tells you the litres in each minute."
+    },
+    {
+     "art": "A diary page with columns for drinking, washing, cooking and cleaning, and rows for each day.",
+     "caption": "2. Rule a diary page with a row for each use of water, and a column for each day."
+    },
+    {
+     "art": "A bar chart of four days beside a drawing of an arrow from sea to cloud to river to tap to drain to sea.",
+     "caption": "3. On day 6, draw a bar chart and a picture of the path of your water."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Day 1. Measure how many litres a mug holds, by filling it from a litre bottle. Time how many seconds your tap takes to fill the 1 litre bottle. Work out litres a minute. Rule a diary page.",
+     "say": "How much water do you think your family uses in a day? We will find out. Which use do you think is the biggest?",
+     "kid": "Measure your mug in litres. Time the tap for a litre. Make a diary page.",
+     "adult": false,
+     "parent": "If the family uses a bucket for bathing, measure the bucket in litres with a litre bottle. A mug is usually between 0.3 and 0.5 litres. These are estimates, and that is fine."
+    },
+    {
+     "id": "p1s2",
+     "mins": 12,
+     "do": "Day 2. Through the day, note each use of water. Count mugs for drinking, and mugs or tap minutes for washing and cooking. Count buckets for bathing. Turn the numbers into litres in the evening.",
+     "say": "Every time you use water today, write it in the diary. Which use is the biggest so far?",
+     "kid": "Write each use of water in the diary. In the evening, turn the numbers into litres.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does this water come from, and where will it go?",
+       "good": [
+        "It comes from a river, a lake, a well or a borehole, through pipes.",
+        "It goes down the drain to a river and the sea."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 12,
+     "do": "Day 3. Keep the diary again. Add the litres for the day.",
+     "say": "Is today the same as yesterday? What changed?",
+     "kid": "Keep the diary. Add the litres.",
+     "adult": false
+    },
+    {
+     "id": "p1s4",
+     "mins": 12,
+     "do": "Day 4. Keep the diary again. Add the litres for the day.",
+     "say": "What is the biggest use? What could be smaller?",
+     "kid": "Keep the diary. Add the litres.",
+     "adult": false
+    },
+    {
+     "id": "p1s5",
+     "mins": 12,
+     "do": "Day 5. Keep the diary a fourth time. Add the litres for the day.",
+     "say": "Look at all your days. Which day used the most, and why?",
+     "kid": "Keep the diary. Add the litres.",
+     "adult": false
+    },
+    {
+     "id": "p1s6",
+     "mins": 12,
+     "do": "Day 6. Add up each day's litres. Draw a bar chart of the four days. Draw a picture of the path of your family's water from the sea to the tap and back. Find the water source of your area, such as a river, a reservoir or a well, and write its name.",
+     "say": "Where does your family's water start, and where does it go? Which stores and steps does it pass through?",
+     "kid": "Draw the bar chart. Draw the path of your water from the sea to your tap and back.",
+     "adult": false,
+     "parent": "What the project cannot tell: a four-day diary is only a small sample, and the numbers are estimates. Uses change with the season. The water that leaves a home goes to a drain, and what happens next depends on whether the city treats it.",
+     "check": {
+      "t": "mcq",
+      "q": "Your family uses 400 litres in a day, and 25 litres of it is for drinking. What fraction is for drinking?",
+      "options": [
+       "One sixteenth.",
+       "One fourth.",
+       "One fortieth."
+      ],
+      "a": 0,
+      "why": "25 out of 400 is 25 divided by 400, which is one sixteenth. Most household water is used for washing and cleaning, not drinking."
+     }
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The soaking courtyard: stop a yard from flooding after rain",
+   "mins": 40,
+   "days": 1,
+   "context": "This is a design problem. A tarred courtyard floods because rain cannot soak in and runs off. Your job is to build a model courtyard that keeps the most rain from running off.",
+   "problem": "Build a model courtyard on a tray that holds back or soaks up as much as possible of 500 millilitres of 'rain', so that the least runs off in 30 seconds. There is more than one good answer.",
+   "constraints": [
+    "Use only things you can find at home.",
+    "Pour the rain from the same mug, at the same height and in the same time every time.",
+    "Measure the run-off in a cup at the low end.",
+    "Test at least three designs and one plain sheet for comparison.",
+    "Write down what you used and the run-off for each."
+   ],
+   "materials": [
+    "a tray tilted on a book",
+    "a plastic sheet for the plain courtyard",
+    "sponges, towels, stones, gravel, pebbles, soil, a plastic cup, cardboard strips",
+    "a measuring cup and a mug",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A tilted tray with a plain plastic sheet and a catching cup at the low end.",
+     "caption": "1. Test the plain sheet first. Pour 500 millilitres in 30 seconds and measure the run-off. This is your comparison."
+    },
+    {
+     "art": "A tray with a sponge layer and low cardboard ridges across it, catching the water.",
+     "caption": "2. Build a design that soaks or holds the rain, and test it the same way."
+    },
+    {
+     "art": "A tray with a shallow pit filled with pebbles at the low end, and a catching cup below it.",
+     "caption": "3. Try a more surprising design, such as a pit or steps."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Make a plain courtyard on the tilted tray with the plastic sheet. Put a catching cup at the low end. Pour 500 millilitres from the mug over 30 seconds, evenly across the top. Measure the run-off and write it down.",
+     "say": "How much of the rain ran off? This is what a tarred courtyard does. Where would it go in a real city?",
+     "kid": "Test the plain sheet. Pour 500 millilitres in 30 seconds. Measure the run-off.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a tarred courtyard flood quickly?",
+       "good": [
+        "Rain cannot soak in, so almost all of it runs off at once.",
+        "The run-off all reaches the drains together."
+       ]
+      }
+     ],
+     "parent": "Expect almost all 500 millilitres to run off the plastic. If you use a smaller tray, use less rain, such as 250 millilitres, and keep it the same for every test."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Try the usual fixes one at a time. Test a sponge layer, a layer of towel, a layer of soil or sand, and a layer of gravel. Pour the same rain in the same way each time. Measure the run-off for each. Write down the results.",
+     "say": "Which layer let the least run off? Why do you think so?",
+     "kid": "Test a sponge, a towel, soil and gravel. Measure the run-off each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of your fixes worked best, and what did it do?",
+       "good": [
+        "A sponge or soil layer soaked up the rain.",
+        "Gravel let the rain sink between the stones."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try surprising designs. Make low cardboard ridges across the tray, to slow the water down. Make a shallow pit at the low end, filled with gravel, to catch what runs off. Make steps like a terrace. Test each with the same rain and measure the run-off.",
+     "say": "Slowing the water gives it more time to soak in. Which design slows it the most? Which one catches the most?",
+     "kid": "Try ridges, a pit and steps. Measure the run-off for each.",
+     "adult": false,
+     "parent": "These match real ideas. Small earth dams called johads catch monsoon run-off so it can sink in. Terraces on hillsides slow water down."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Rank all the designs from least run-off to most. Say which idea each one used: soak it up, slow it down, or catch it. Write which you would use in a real courtyard.",
+     "say": "Which design would you build in a real courtyard? Does a different design suit a school roof or a village field?",
+     "kid": "Rank your designs. Say which idea each one used.",
+     "adult": false,
+     "think": "Could one design hold water for a dry season, and not only reduce the flood?"
+    }
+   ],
+   "general": [
+    "Cover the tray with a layer of soil, sand or gravel that rain can soak into.",
+    "Put a sponge-like layer, such as soil mixed with leaves, under the rain.",
+    "Build a pit or a tank at the low end to hold the run-off, so it can sink in slowly."
+   ],
+   "creative": [
+    "Make low ridges across the slope, so the water slows and has time to soak in, as terraces do.",
+    "Build a pit filled with gravel, which holds water in the gaps and lets it sink down.",
+    "Plant a strip of grass or small plants across the slope, whose roots open the soil.",
+    "Leave gaps between paving stones so that rain can sink between them."
+   ],
+   "your_turn": "Invent your own way to keep a courtyard from flooding, and test it beside the plain sheet. What mattered most: soaking, slowing or catching? Where in your own neighbourhood could your idea work?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Long Way Round: a dice game about a drop's journey",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough, and one child can play alone.",
+   "context": "This is a dice game. Each player is a drop of water that starts in the sea and travels through the stores of the water cycle. Each roll of the die sends you somewhere new. The player who visits the most different stores wins.",
+   "setup": [
+    {
+     "art": "Seven store cards laid out in a ring on a table, with a die in the middle.",
+     "caption": "1. Cut out the 7 store cards and lay them in a ring on the table. Give each player a journey sheet and a pencil."
+    },
+    {
+     "art": "A player's finger resting on the card for the sea, with a die about to be rolled.",
+     "caption": "2. Everyone starts on the Sea card. Put a small marker, such as a bottle cap, on the Sea card. Tick Sea on your journey sheet."
+    },
+    {
+     "art": "A player moving a marker from the Sea card to the Air card after a roll of 4.",
+     "caption": "3. On your turn, roll the die and look up the number on the card you are standing on. Move to the store it names, and tick it."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "7 store cards. Roll one die and follow the line for your number.",
+     "items": [
+      "SEA. 1: stay in the sea, carried by a current. 2: stay in the sea, mixed deep down. 3: the Sun warms you and you evaporate. Go to AIR. 4: evaporate. Go to AIR. 5: evaporate. Go to AIR. 6: stay in the sea. Salt does not evaporate with you.",
+      "AIR. 1: rain falls on the sea. Go to SEA. 2: rain falls on the sea. Go to SEA. 3: rain falls on land. Go to SOIL AND PLANTS. 4: rain falls into a river. Go to RIVER. 5: you fall as snow on a mountain. Go to GLACIER. 6: the monsoon wind blows you inland. Go to SOIL AND PLANTS.",
+      "SOIL AND PLANTS. 1: a leaf lets you go as vapour. Go to AIR. 2: the Sun dries the soil. Go to AIR. 3: you sink down. Go to GROUNDWATER. 4: you run off. Go to RIVER. 5: a living being drinks you. Go to LIVING BODY. 6: you stay in the damp soil for the season. Stay here.",
+      "RIVER. 1: you flow on. Go to SEA. 2: you flow on. Go to SEA. 3: you flow on. Go to SEA. 4: you soak into the river bed. Go to GROUNDWATER. 5: a living being drinks you. Go to LIVING BODY. 6: a dam holds you for the dry months. Stay here.",
+      "GROUNDWATER. 1: you creep slowly sideways. Stay here. 2: you creep slowly sideways. Stay here. 3: you come out at a spring. Go to RIVER. 4: you come out at a spring. Go to RIVER. 5: a tree root draws you up. Go to SOIL AND PLANTS. 6: you seep out under the sea floor. Go to SEA.",
+      "GLACIER. 1: you stay frozen in the ice. Stay here. 2: you stay frozen in the ice. Stay here. 3: summer melts you. Go to RIVER. 4: summer melts you. Go to RIVER. 5: you pass from ice straight to vapour. Go to AIR. 6: meltwater soaks into the ground. Go to GROUNDWATER.",
+      "LIVING BODY. 1: you leave in a breath. Go to AIR. 2: you leave as sweat. Go to AIR. 3: you leave in urine. Go to SOIL AND PLANTS. 4: you are drunk by a being who lives nearby. Stay here. 5: the body keeps you for some days. Stay here. 6: you are washed away. Go to RIVER."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Journey sheet, to copy by hand for each player: seven boxes to tick and twelve lines for rolls",
+     "items": [
+      "Tick a box when you first reach each store: Sea, Air, Soil and plants, River, Groundwater, Glacier, Living body.",
+      "Twelve lines, one for each roll. On each line write the number you rolled and the store you went to."
+     ]
+    }
+   ],
+   "rules": [
+    "Everyone starts at the Sea. Tick Sea on your journey sheet.",
+    "On your turn, roll the die. Find your number on the card for the store you are in. Do what it says. Go to the store it names, or stay where you are.",
+    "Tick the new store on your journey sheet if you have not been there yet. Write your roll and your store on the next line.",
+    "Each roll is a long wait of different lengths. A roll that says stay means you wait for the next turn.",
+    "Each player takes 12 rolls. If you are in the Living body store, say whose body you are in. It can be yours, a tree's, a bird's or anyone's.",
+    "The player with the most ticked stores after 12 rolls wins. If two players have the same number, they both win.",
+    "With 2, 3 or 4 players, take turns in order. With 1 player, try to visit all 7 stores in 12 rolls, and write down how many rolls it took.",
+    "A drop in the Glacier has the hardest journey, so ticking it is something to be proud of. Any player who does it says one thing the Glacier does for rivers."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 7 store cards and copy the journey sheet for each player. Lay the cards in a ring. Read all seven cards aloud together before you start, so everyone sees how the stores join.",
+     "say": "Every card is a place water can be. The numbers say where a drop goes next. Which store do you think is hardest to reach? Why?",
+     "kid": "Cut out the cards. Read them together. Lay them in a ring.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. A bottle cap or a button makes a good marker. Keep markers away from children under 5."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game for 12 rolls each. After each roll, say aloud which step of the water cycle you just did: evaporation, condensation, precipitation or collection, or something else such as transpiration.",
+     "say": "You rolled a 4 on the Sea card. What happens to you? Which step of the water cycle is it? Where do you go next?",
+     "kid": "Roll the die. Find your number on the card. Move to the store. Say the step you did.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which store did you leave fastest, and which did you stay in longest?",
+       "good": [
+        "The air was left quickly, and the sea and the glacier were left slowly.",
+        "The slow stores hold the water longest."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the ticked stores. Say which store you did not reach, and what you would need to roll to reach it. Say one thing the game leaves out.",
+     "say": "Which store did you never visit? What would a drop have to do to get there?",
+     "kid": "Count your ticks. Say which store you missed.",
+     "adult": false,
+     "think": "The game has no 'start' and no 'end' for the water. Where would a real drop start?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Stores, steps and how long water stays (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know the stores and steps of the water cycle, how long water stays, and where rain goes.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which step turns water vapour into the tiny drops of a cloud?",
+     "opts": [
+      "Evaporation",
+      "Condensation",
+      "Collection"
+     ],
+     "a": 1,
+     "why": "Condensation is vapour cooling into drops. Evaporation is the opposite change.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each step to what it does.",
+     "pairs": [
+      [
+       "evaporation",
+       "liquid water becomes water vapour"
+      ],
+      [
+       "condensation",
+       "vapour becomes tiny drops"
+      ],
+      [
+       "precipitation",
+       "water falls from the sky"
+      ],
+      [
+       "collection",
+       "fallen water gathers in rivers, lakes, ground and sea"
+      ]
+     ],
+     "a": "as given",
+     "why": "These are the four main steps that move water between the stores.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each item into stores and steps.",
+     "cats": [
+      "Store",
+      "Step"
+     ],
+     "items": [
+      [
+       "the sea",
+       "Store"
+      ],
+      [
+       "evaporation",
+       "Step"
+      ],
+      [
+       "a glacier",
+       "Store"
+      ],
+      [
+       "precipitation",
+       "Step"
+      ],
+      [
+       "groundwater",
+       "Store"
+      ],
+      [
+       "condensation",
+       "Step"
+      ]
+     ],
+     "a": "as given",
+     "why": "A store is a place where water stays for a time. A step moves water from one store to another.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A tank holds 12 litres and 3 litres flow through it each minute, so each litre stays about ____ minutes.",
+     "a": [
+      "4"
+     ],
+     "why": "Residence time is the amount divided by the flow. 12 divided by 3 is 4.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A pond holds 4,000 litres. Each day 100 litres flow through. About how many days does a litre stay?",
+     "a": "40",
+     "why": "4,000 divided by 100 is 40 days.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Most of the heat that drives the water cycle comes from the Sun.",
+     "a": true,
+     "why": "True. Sunlight heats the sea and the land, and that heat lifts water into the air as vapour.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Water runs downhill from a mountain to the sea. What pulls it down?",
+     "opts": [
+      "The Sun",
+      "The wind",
+      "Gravity"
+     ],
+     "a": 2,
+     "why": "Gravity pulls everything downwards, so water flows downhill.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why was oil put on the water in two of the three tumblers in the Leaf Pump Test?",
+     "lines": 3,
+     "a": "The oil sealed the surface so that no water could evaporate from the top. Then any fall in the level had to be water that left through the leaves. The open tumbler shows how much leaves 'pump' compared with open water.",
+     "why": "A fair test blocks the other ways the water could go, so the one you want to measure shows clearly.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Only plants move water in the water cycle, and no other living beings do.",
+     "a": false,
+     "why": "False. Every living being takes water in and gives it out. Your breath, sweat and urine are part of the path.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for a raindrop that soaks in on a hillside.",
+     "a": [
+      "Rain falls on the hillside",
+      "The water soaks into the soil",
+      "It sinks down to groundwater",
+      "It creeps sideways under the hill",
+      "It comes out at a spring",
+      "The spring feeds a river that runs to the sea"
+     ],
+     "why": "Each step leads to the next. Water can spend months or years under the ground between falling and reaching the river.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the water cycle in a few sketches. Label the four steps, and include a plant and a person as part of the path.",
+     "a": "A sea with an arrow up to a cloud, labelled evaporation. The cloud, labelled condensation. Rain, labelled precipitation. A river and ground, labelled collection. A plant and a person with arrows for water in and out.",
+     "why": "Living beings are part of the path of water. A diagram that leaves them out leaves out part of the cycle.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a city with tarred roads flood sooner than a forest after the same rain?",
+     "opts": [
+      "Rain cannot soak in, so it runs off at once",
+      "Tar makes more rain",
+      "Forests make rain stop"
+     ],
+     "a": 0,
+     "why": "The forest soil takes rain in and releases it slowly. Tar and concrete send it straight to the drains.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Where does the Kaveri begin?",
+     "views": [
+      {
+       "who": "A map-maker (an imagined view)",
+       "says": "The Kaveri begins at the stone tank at Talakaveri, because that is where the river is named and first seen."
+      },
+      {
+       "who": "A water scientist (an imagined view)",
+       "says": "The water of the Kaveri was rain, cloud, sea and soil before the tank. There is no first point in a cycle."
+      }
+     ],
+     "ask": "Which view is more helpful, and for what purpose?",
+     "a": "Answers vary. A strong answer says that both are useful: the map-maker gives people a place to find and name, and the scientist shows that the water has no start. It might say that a name can begin where the thing does not.",
+     "why": "Both views are true in their own way. One is about naming, and the other is about what happens to the water.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the soil of a river delta rich?",
+     "opts": [
+      "The sea makes it",
+      "The river carried it down from the hills and laid it there",
+      "Rain falls on a delta more than anywhere else"
+     ],
+     "a": 1,
+     "why": "A river carries soil and rock from its whole length and drops it where it slows, at the sea. The delta is made of the hills.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Name one way people have changed the water cycle, and say what it did.",
+     "lines": 3,
+     "a": "For example: dams hold monsoon water for dry months. Pumps lift groundwater faster than rain refills it, so the water table falls. Roads and roofs make rain run off instead of soaking in. A good answer names one change and what it moved.",
+     "why": "Each change moves water from one store or path to another.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Budgets, plants and rivers (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet asks you to use residence time, water budgets and the work of rivers on new places.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A lake holds 5,000 cubic metres of water. Each day 100 cubic metres flow through. How many days does an average drop stay?",
+     "a": "50",
+     "why": "5,000 divided by 100 is 50 days.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which store holds its water the longest?",
+     "opts": [
+      "A river",
+      "The air",
+      "Deep ice in a polar ice sheet"
+     ],
+     "a": 2,
+     "why": "Ice deep in a polar ice sheet can hold water for hundreds of thousands of years. A river holds water for weeks, and the air for days.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "In a field, 1,000 millimetres of rain fall. 250 run off and 600 return to the air. The water stored is ____ millimetres.",
+     "a": [
+      "150"
+     ],
+     "why": "The paths must add up to the rain. 250 plus 600 is 850, and 1,000 minus 850 is 150.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A large forest is cut down. What may happen to rain in places downwind?",
+     "opts": [
+      "It may fall less, because the trees no longer give off vapour",
+      "It must fall more",
+      "Nothing changes, because rain comes only from the sea"
+     ],
+     "a": 0,
+     "why": "Much of the rain over land is water that plants gave off earlier. Fewer trees means less vapour to be carried on the wind.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each event as weathering, erosion or deposition.",
+     "cats": [
+      "Weathering",
+      "Erosion",
+      "Deposition"
+     ],
+     "items": [
+      [
+       "ice splits a crack in a cliff",
+       "Weathering"
+      ],
+      [
+       "a river rolls pebbles downstream",
+       "Erosion"
+      ],
+      [
+       "sand is dropped where the river slows",
+       "Deposition"
+      ],
+      [
+       "weak acid in rain dissolves limestone",
+       "Weathering"
+      ],
+      [
+       "mud is carried to the sea",
+       "Erosion"
+      ]
+     ],
+     "a": "as given",
+     "why": "Weathering breaks rock where it stands. Erosion carries pieces away. Deposition lays them down.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each place to the work of water there.",
+     "pairs": [
+      [
+       "the Borra Caves in Andhra Pradesh",
+       "rain dissolving limestone"
+      ],
+      [
+       "the Sundarbans",
+       "a delta built from river mud"
+      ],
+      [
+       "high valleys in Ladakh",
+       "glaciers that scraped the land"
+      ],
+      [
+       "the red cliffs at Varkala",
+       "sea waves cutting back the land"
+      ]
+     ],
+     "a": "as given",
+     "why": "Water shapes land by dissolving, carrying, scraping and cutting.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Water takes in heat when it evaporates and gives out heat when it condenses.",
+     "a": true,
+     "why": "True. The heat travels hidden in the vapour. When the vapour condenses into cloud, that heat is released into the air.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A tree on a hot afternoon closes her pores for a while. Why might she do this?",
+     "opts": [
+      "To stop the Sun's light",
+      "To lose less water when the soil is dry",
+      "To take in more rain"
+     ],
+     "a": 1,
+     "why": "Open pores lose water. Closing them saves water, but also slows the making of food.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A well in a village went dry after neighbours installed more pumps. Explain what happened to the water table.",
+     "lines": 3,
+     "a": "The pumps lifted water out of the ground faster than rain could refill the gaps. So the water table fell below the bottom of the well, and the well ran dry.",
+     "why": "Water leaves the ground by pumping and enters by rain. If more leaves than enters, the level falls.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the shortest stay of water to the longest.",
+     "a": [
+      "Air",
+      "River",
+      "Soil near the surface",
+      "Deep Antarctic ice"
+     ],
+     "why": "The air holds water for days, a river for weeks, shallow soil for a month or two, and deep ice for hundreds of thousands of years.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a water budget for a small field. Use arrows for rain in, run-off, return to the air and water stored.",
+     "a": "A field. An arrow for rain coming down. An arrow for run-off to a stream. An arrow up for water returning to the air. A box for stored water.",
+     "why": "A budget shows each path, and the paths add up to the rain.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should a big dam be built on a river?",
+     "views": [
+      {
+       "who": "An engineer who designs dams (an imagined view)",
+       "says": "A dam holds monsoon water for the dry months and can make electricity. Many towns and farms need that water."
+      },
+      {
+       "who": "A villager whose fields would be flooded (an imagined view)",
+       "says": "A dam drowns land and homes. The people who lose the most may not be the people who gain."
+      }
+     ],
+     "ask": "How could a fair decision be made when the water cycle joins everyone on the river?",
+     "a": "Answers vary. A strong answer says that people who are affected should help to decide, that costs and gains should be shared fairly, and that smaller options such as tanks or johads can be compared.",
+     "why": "Both views have real costs and gains. No single view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "How can scientists tell where the water of a river first came from?",
+     "opts": [
+      "The taste of the water",
+      "The colour of the water",
+      "The share of heavy water molecules acts as a label"
+     ],
+     "a": 2,
+     "why": "Water from different places and processes carries a slightly different share of heavy molecules. Measuring the share tells where the water began.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "All the rain over land comes straight from evaporation from the sea.",
+     "a": false,
+     "why": "False. A large share of the rain over land is water that evaporated from land or was given off by plants.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'We drink the same water that the dinosaurs drank.' Say what is true and what is not.",
+     "lines": 3,
+     "a": "The atoms of hydrogen and oxygen are very old, so in that sense it is true. But water molecules are broken and made again by living beings, so many molecules are not the same ones.",
+     "why": "Atoms last, but molecules are broken and made again by plants and other living beings.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty sums and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to find the flaw in a claim, make your own budgets and sums, and name what scientists still do not know.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A student says, 'The air holds so little water that rain can fall only a few times a year.' What is wrong?",
+     "opts": [
+      "The small store is emptied and refilled many times in a year",
+      "The air holds no water",
+      "Rain falls only from the sea"
+     ],
+     "a": 0,
+     "why": "A small store with a large flow through it changes quickly. The same air store can be emptied many times in a year.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "The air holds 1,000 units of water. Each year 36,500 units pass through it. About how many days does a unit stay? Use 365 days in a year.",
+     "a": "10",
+     "why": "1,000 divided by 36,500 is one thirty-sixth of a year. 365 divided by 36.5 is 10 days.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A water budget works only for a country, and cannot be written for one field.",
+     "a": false,
+     "why": "False. A budget can be written for a field, a lake, a town or the whole Earth. The paths must always add up to the rain.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "In the Leaf Pump Test, tumbler A fell 12 millimetres, B fell 0 and C fell 2. How much of A's fall came through the leaves?",
+     "opts": [
+      "10 millimetres",
+      "12 millimetres",
+      "14 millimetres"
+     ],
+     "a": 1,
+     "why": "The oil sealed A, so none of its fall was evaporation from the top. All 12 millimetres went through the leaves. C only shows what open water does.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Evaporation, transpiration, sweating, condensation.",
+     "a": "Condensation, because it turns vapour into drops and gives out heat. The other three put water into the air as vapour.",
+     "why": "Evaporation, transpiration and sweating all move water from a liquid to the air. Condensation goes the other way.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A stream on one slope runs brown in July and is dry in March. A stream on a forested slope runs clear for most of the year. Explain the difference.",
+     "lines": 3,
+     "a": "Soil and leaves in the forest take in rain and release it slowly as groundwater and springs. On the bare slope, rain runs off at once and carries soil, so little is stored for the dry months.",
+     "why": "Infiltration stores rain. Run-off sends it away quickly.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put the work of a river in order, from the hills to the sea.",
+     "a": [
+      "It cuts a V-shaped valley in the hills",
+      "It carries pebbles and silt downstream",
+      "It slows on the plain and drops sand",
+      "It spreads mud over flat land",
+      "It builds a delta at the sea"
+     ],
+     "why": "Fast water cuts and carries. Slow water drops. At the sea, the load builds new land.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each store to about how long water stays.",
+     "pairs": [
+      [
+       "the air",
+       "about ten days"
+      ],
+      [
+       "a river",
+       "a few weeks"
+      ],
+      [
+       "shallow soil",
+       "one or two months"
+      ],
+      [
+       "the sea",
+       "thousands of years"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each store has a different size and flow, so each has its own stay.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why do scientists use heavy molecules as a label for water?",
+     "opts": [
+      "Heavy molecules are easy to see",
+      "Heavy molecules never evaporate",
+      "The share of them differs from place to place and by process"
+     ],
+     "a": 2,
+     "why": "Light molecules evaporate a little more easily, and heavy ones fall sooner. So the share records where the water has been.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Where did the Earth's water come from?",
+     "views": [
+      {
+       "who": "A scientist who points to comets (an imagined view)",
+       "says": "Comets are balls of ice. Some of their water may have fallen on the young Earth."
+      },
+      {
+       "who": "A scientist who points to asteroids (an imagined view)",
+       "says": "The water in some meteorites has the same heavy hydrogen share as sea water, so asteroids may be the source."
+      }
+     ],
+     "ask": "What other evidence would help to decide?",
+     "a": "Answers vary. A strong answer says that more samples from comets and asteroids are needed, and that the water may have come from more than one source. It notes that some water may be as old as the Sun.",
+     "why": "Scientists still argue about this. No view is marked right, because each has evidence.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which change moves water from underground to the sea and has added to the rise of sea level?",
+     "opts": [
+      "Pumping groundwater out in huge amounts",
+      "Planting trees",
+      "Building johads"
+     ],
+     "a": 0,
+     "why": "Water pumped from the ground eventually drains and evaporates and falls into the sea. Johads and trees keep water in the ground.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a way for a school roof to keep rain from running off, so it can soak into the ground.",
+     "a": "A roof with a gutter that leads to a pit or a trench filled with gravel next to the building, with an arrow for rain sinking into the ground.",
+     "why": "Soaking in refills the water table. This idea is called rainwater harvesting.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the Earth's water that nobody can answer yet. Say how someone might begin to find out.",
+     "lines": 3,
+     "a": "A good question is one scientists have not settled, such as where the Earth's water first came from, or whether a deep water cycle runs through the inside of the Earth. A good start is to measure the water in space rocks or in deep minerals.",
+     "why": "A real open question has no agreed answer yet. The way to begin is to measure and compare.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Rivers only take material from the land to the sea, and never build new land.",
+     "a": false,
+     "why": "False. Rivers build deltas, flood plains and beaches out of the sand and mud that they carry and drop.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Water takes in heat when it ____ and gives out heat when it ____.",
+     "a": [
+      "evaporates",
+      "condenses"
+     ],
+     "why": "The heat that lifts water into the air travels in the vapour, and it is given out in the cloud.",
+     "outcome": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A puddle disappears on a hot afternoon, and no one touches it. Which step moved its water?",
+   "opts": [
+    "Evaporation into the air",
+    "Precipitation onto the road",
+    "Collection in a river"
+   ],
+   "a": 0,
+   "why": "The Sun's heat lifted the water from the puddle into the air as vapour. If you chose precipitation, remember that precipitation is falling water.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a step that moves water from one store to another?",
+   "opts": [
+    "A glacier",
+    "Condensation",
+    "The sea"
+   ],
+   "a": 1,
+   "why": "Condensation moves water from the air store to cloud drops. A glacier and the sea are stores, which are the places where water stays.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A tank holds 600 litres. Each day 20 litres flow in and 20 flow out. How long does an average litre stay?",
+   "opts": [
+    "20 days",
+    "120 days",
+    "30 days"
+   ],
+   "a": 2,
+   "why": "Residence time is the amount in the store divided by the flow. 600 divided by 20 is 30 days.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Lake X and Lake Y each hold 1,000 units of water. Lake X has 10 units flowing through each year and Lake Y has 100. Which holds its water for a shorter time?",
+   "opts": [
+    "Lake Y",
+    "Lake X",
+    "They are the same"
+   ],
+   "a": 0,
+   "why": "Residence time is the amount divided by the flow. X gives 100 years and Y gives 10 years. A larger flow through the same store means a shorter stay.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Rain falls from a cloud and runs down a hill to a river. Which pulls the water down?",
+   "opts": [
+    "The Sun",
+    "Gravity",
+    "The wind"
+   ],
+   "a": 1,
+   "why": "Gravity pulls rain down and pulls rivers downhill. The Sun gives the energy that lifts water up as vapour.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What gives the energy that lifts water from the sea into the air?",
+   "opts": [
+    "Gravity",
+    "The salt in the sea",
+    "Sunlight"
+   ],
+   "a": 2,
+   "why": "Water needs heat to evaporate, and almost all of it comes from sunlight.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "In the leaf test, the tumbler with oil and sprigs lost water, and the tumbler with oil only did not. What does this show?",
+   "opts": [
+    "The water left through the sprigs",
+    "Oil soaks up water",
+    "Leaves add water to a tumbler"
+   ],
+   "a": 0,
+   "why": "The oil stopped evaporation in both tumblers. The only difference was the sprigs, so the water that was lost went out through them.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why was oil poured on the water in the leaf test?",
+   "opts": [
+    "To feed the sprigs",
+    "To stop water evaporating from the top",
+    "To make the water warmer"
+   ],
+   "a": 1,
+   "why": "With the surface sealed, any fall in the level must be water that went through the leaves.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "The same rain falls on a tarred road and on a forest floor. Which has more run-off, and why?",
+   "opts": [
+    "The forest, because trees push water off",
+    "They are the same",
+    "The road, because rain cannot soak in"
+   ],
+   "a": 2,
+   "why": "Soil and leaf litter take in rain through infiltration. Tar is hard, so the rain runs off.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A field gets 800 millimetres of rain. 200 run off and 500 return to the air. How much is stored?",
+   "opts": [
+    "100 millimetres",
+    "300 millimetres",
+    "1,500 millimetres"
+   ],
+   "a": 0,
+   "why": "The paths must add up to the rain. 200 plus 500 is 700, and 800 minus 700 is 100.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A river is fast in the hills and slow on the plain. Where does it lay down sand and mud?",
+   "opts": [
+    "Where it is fastest",
+    "Where it slows, on the plain",
+    "Only at the source"
+   ],
+   "a": 1,
+   "why": "Fast water can carry heavy pieces. When it slows, it drops them. This is how plains and deltas are built.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A valley is wide and U-shaped. What most likely carved it?",
+   "opts": [
+    "A small stream",
+    "A cyclone",
+    "A glacier"
+   ],
+   "a": 2,
+   "why": "A glacier scrapes and widens its valley. A river makes a narrow valley shaped like a V.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What can happen if farmers pump groundwater faster than rain refills it?",
+   "opts": [
+    "The water table falls and wells run dry",
+    "The water table rises",
+    "Nothing, because the ground makes new water"
+   ],
+   "a": 0,
+   "why": "The gaps in the ground empty faster than rain fills them. Wells must be dug deeper, and some run dry.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A city covers its soil with roads and roofs. After a heavy shower, what usually happens?",
+   "opts": [
+    "Less run-off",
+    "More run-off and a greater risk of flooding",
+    "The rain soaks in faster"
+   ],
+   "a": 1,
+   "why": "Hard surfaces stop rain from soaking in, so it all reaches the drains at once.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about the Earth's water is still unsettled?",
+   "opts": [
+    "Whether rain falls from clouds",
+    "Whether rivers flow to the sea",
+    "Where the water first came from, such as comets, asteroids or the young Earth"
+   ],
+   "a": 2,
+   "why": "Rain and rivers are measured and agreed. How the Earth got its water has three answers, and each has evidence.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Someone says, 'We drink the same water that dinosaurs drank.' What is the best reply?",
+   "opts": [
+    "The atoms are very old, but living beings break and make water molecules",
+    "It is exactly true for every molecule",
+    "It is false, because water is made new each year"
+   ],
+   "a": 0,
+   "why": "Atoms last. Plants split water molecules and living beings make new ones. So the atoms are old and the molecules are not all the same.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "Rainwater harvesting is now required for many new buildings in Chennai and Bengaluru. Roof water is led to a pit or a tank, so it sinks into the ground and refills the water table. Look for the pipe from a roof that leads into a pit near a building.",
+  "Weather services and farmers use the water cycle to plan: the monsoon is water vapour carried inland from the Arabian Sea and the Bay of Bengal. Look at a daily rainfall map on the website of the India Meteorological Department, and notice where the rain is falling.",
+  "Salt pans at Thoothukudi in Tamil Nadu and in Kutch in Gujarat use the Sun to evaporate sea water in shallow beds, leaving the salt behind to be raked up. Notice that the salt stays and only the water leaves.",
+  "A town's drinking water usually comes from a river, a reservoir or a well. Ask where your own tap water comes from, and trace the path back to the rain.",
+  "Hospitals and farmers use the idea of residence time. Water in shallow wells is renewed in years, while water deep in an aquifer may be thousands of years old. A farmer who pumps deep water is using water that rain will not replace in a lifetime.",
+  "Cities build drains and lakes to deal with run-off. A city of roofs and tar can flood after a rain that a forest would have soaked up. Look at where the water goes on your street after a heavy shower."
+ ],
+ "spotted": [
+  {
+   "text": "After a rain, look at a muddy puddle on the road, and at a sandy patch beside it. Notice how quickly the water sinks in on the sand and how long it stays on the road.",
+   "art": "A muddy road puddle beside a sandy patch where the water is sinking in."
+  },
+  {
+   "text": "Look at the drops on the outside of a cold bottle from the fridge, and at the mist on a mirror after a bath. Notice that the drops come from the air, and that they dry again.",
+   "art": "A cold steel bottle with drops on the outside, beside a misted mirror."
+  },
+  {
+   "text": "Look at the colour of a river or a drain after rain. Notice that it carries brown mud. Ask where the mud came from and where it will be dropped.",
+   "art": "A brown river in flood beside a green bank with a few trees."
+  },
+  {
+   "text": "Watch a tree on a hot afternoon, and a patch of bare ground beside it. Notice that the soil under the tree is cooler and damper, because the tree has taken in water and shade.",
+   "art": "A tree standing over a shaded damp patch of ground, with dry bare ground beyond."
+  },
+  {
+   "text": "On a windy day, hang a wet cloth outside. Notice how fast it dries, compared with the same cloth indoors. The wind carries off the vapour.",
+   "art": "A wet cloth on a line blowing in the wind, with a dry cloth beside it."
+  },
+  {
+   "text": "Look at where your family's wastewater goes: the drain outside the kitchen or the bathroom. Notice that the water leaves the house and joins a drain, then a stream or a river.",
+   "art": "A drain outside a house leading to a small stream."
+  }
+ ],
+ "ask_kids": [
+  "Where do you think the water in your cup was a year ago? What path might it have taken to get to you?",
+  "If a drop of water could write down its journey, which places would it name? Which would you like to see?",
+  "Which would hold its water longer: a puddle, a river or a deep well? Why do you think so?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the river never get lost?",
+   "a": "It always followed the current instructions."
+  },
+  {
+   "j": "What did the cloud say to the sea?",
+   "a": "'I will be back. I am just taking a little of you with me.'"
+  },
+  {
+   "j": "Why did the raindrop go to school?",
+   "a": "It wanted to be a little more well-rounded."
+  },
+  {
+   "j": "What did the delta say to the river?",
+   "a": "'Thanks for dropping in, and thanks for dropping off all that mud.'"
+  },
+  {
+   "j": "Why is groundwater so good at keeping secrets?",
+   "a": "It takes years to come out."
+  },
+  {
+   "j": "Why did the water cycle never go on holiday?",
+   "a": "It had no start and no finish, so there was nowhere to go and nowhere to come back from."
+  },
+  {
+   "j": "What did the tree say to the cloud?",
+   "a": "'I will send up a little water now, and you can send it back later.'"
+  },
+  {
+   "j": "Why did the glacier get a job at the river?",
+   "a": "It was good at slow, steady work and paid out every summer."
+  },
+  {
+   "j": "How do you know the sea is friendly?",
+   "a": "It always waves."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A lake holds 90,000 cubic metres of water, and 1,500 cubic metres flow through it each day. How many days does an average drop stay in the lake? A second lake holds the same amount but has 6,000 cubic metres flowing through each day. How long does water stay there?",
+   "answer": "60 days in the first lake. 15 days in the second.",
+   "explain": "Residence time is the amount divided by the flow. 90,000 divided by 1,500 is 60 days. 90,000 divided by 6,000 is 15 days. The same store with a flow four times larger keeps its water four times less long.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem uses residence time to compare two lakes of the same size.",
+   "why_maths": "Dividing a store by its flow gives the stay. This sum works for a bucket, a lake, the air and the sea."
+  },
+  {
+   "problem": "India gets about 1,170 millimetres of rain in a year, and about three-quarters of it falls from June to September. How many millimetres fall in those four months, and how many in the other eight months? Which is greater, the monthly amount in the monsoon, or in the other months?",
+   "answer": "About 878 millimetres in the four monsoon months, and about 293 in the other eight. The monsoon months have about 220 a month and the other months about 37 a month.",
+   "explain": "Three-quarters of 1,170 is 877.5. The rest is 1,170 minus 877.5, which is 292.5. 877.5 divided by 4 is about 220, and 292.5 divided by 8 is about 37. So the monsoon months get about six times as much rain each month.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L5",
+   "how": "a2",
+   "context": "This problem shows how unevenly India's rain is spread through the year.",
+   "why_maths": "Fractions and rates show how uneven the rain is. It explains why storing water, in tanks, dams and the ground, matters for the dry months."
+  },
+  {
+   "problem": "One millimetre of rain falls on a field that is 100 metres long and 100 metres wide. How many litres of water is that? A school roof of 200 square metres gets 50 millimetres of rain in a storm. How many litres does it catch?",
+   "answer": "10,000 litres on the field. 10,000 litres on the roof.",
+   "explain": "1 millimetre is 0.001 metre. The field is 100 times 100, which is 10,000 square metres. 10,000 times 0.001 is 10 cubic metres, and 1 cubic metre is 1,000 litres, so 10,000 litres. The roof is 200 times 0.05 metres, which is 10 cubic metres, so 10,000 litres.",
+   "math_unit": "math.area-perimeter.volume.L5",
+   "context": "This problem turns a depth of rain into a volume of water that can be caught from a roof.",
+   "why_maths": "Rainfall is measured as a depth. Area times depth gives the volume, which is what a tank must hold."
+  },
+  {
+   "problem": "Suppose 3 of every 100 litres of the Earth's water are fresh, and about two-thirds of that fresh water is ice. How many litres of ice are there in every 100 litres of all water? How many in every 1,000 litres, and how many litres of fresh water are not ice?",
+   "answer": "2 litres of ice in every 100. 20 in every 1,000. 1 litre in 100, and 10 in 1,000, are fresh water that is not ice.",
+   "explain": "Two-thirds of 3 is 2. So 2 litres in 100 are ice, and 2 times 10 is 20 litres in 1,000. The fresh water that is not ice is 3 minus 2, which is 1 litre in 100, or 10 in 1,000.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "a1",
+   "context": "This problem uses a fraction of a fraction to find how much of the Earth's water is ice.",
+   "why_maths": "A fraction of a fraction is the sum used to split any total into its stores."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.water.L5",
+  "title": "Every Drop Goes Somewhere",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The water cycle and the stores of the Earth's water",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the stores and steps of the water cycle, and how little of the water is in the air.",
+   "check": "No video chosen yet. Pick an accurate short explainer that shows more than the four-step ring, such as groundwater, ice and living beings, and preview it before use."
+  },
+  {
+   "title": "How rivers shape land: erosion and deposition",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see rivers cut valleys and build deltas, and how a river carries mud to the sea.",
+   "check": "No video chosen yet. Pick one that shows a delta forming, and preview it before use."
+  },
+  {
+   "title": "Transpiration: how plants move water into the air",
+   "channel": "to be chosen",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how water rises through a plant and leaves through the pores of the leaves.",
+   "check": "No video chosen yet. Pick one that shows water leaving through the leaves, and preview it before use."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-clear-cups",
+   "item": "Tall narrow clear plastic cups or small clear bottles, 3 or more",
+   "kind": "material",
+   "why": "For the Leaf Pump Test. A pack of cups costs about Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+cups",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use three steel tumblers of the same size and measure the depth with a skewer, or three narrow glass-free jars."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "To measure how far the water level falls. About Rs 10 to 30.",
+   "url": "any stationery shop",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, mark a strip of paper in millimetres against a school ruler."
+  },
+  {
+   "id": "b-tray",
+   "item": "A shallow plastic tray or a large tub",
+   "kind": "material",
+   "why": "For the rain run-off, river and courtyard tasks. About Rs 60 to 200.",
+   "url": "https://www.amazon.in/s?k=plastic+tray",
+   "used_in": [
+    "a2",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Instead, use a steel plate with a rim, a baking tin or the lid of a large box."
+  },
+  {
+   "id": "b-sponge",
+   "item": "Kitchen sponges, a pack of 3",
+   "kind": "material",
+   "why": "The soil-like surface in the run-off tasks. About Rs 20 to 50.",
+   "url": "any provision shop",
+   "used_in": [
+    "a2",
+    "ch1"
+   ],
+   "plan": "Instead, use a thick folded towel or a layer of dry soil."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing for the game and the worksheets",
+   "kind": "service",
+   "why": "The 7 game cards, the journey sheets and three worksheets, about 10 sheets. Rs 2 to 5 a sheet at any print shop.",
+   "url": "any print shop or stationery shop",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the 7 cards and the journey sheet by hand onto paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What do we call water when it is a gas?",
+   "a": "Water vapour."
+  },
+  {
+   "q": "What do we call the change from vapour to drops?",
+   "a": "Condensation."
+  },
+  {
+   "q": "Name two things that fall from the sky as precipitation.",
+   "a": "Rain, snow or hail."
+  },
+  {
+   "q": "Where is most of the Earth's water?",
+   "a": "In the sea."
+  },
+  {
+   "q": "What gives the energy to lift water from the sea into the air?",
+   "a": "Sunlight."
+  },
+  {
+   "q": "What happens to the salt when sea water evaporates?",
+   "a": "The salt stays behind."
+  }
+ ],
+ "warm": {
+  "words": [
+   "STORE",
+   "FLOWS",
+   "RIVER",
+   "DELTA",
+   "CLOUD"
+  ],
+  "quiz": [
+   [
+    "The sea holds most of the Earth's water.",
+    true,
+    "Nearly all of it is in the sea."
+   ],
+   [
+    "The air is a large store of water.",
+    false,
+    "It is a very small store, but a lot passes through it."
+   ],
+   [
+    "Plants take part in the water cycle.",
+    true,
+    "They lift water from the soil into the air."
+   ],
+   [
+    "Salt evaporates with the water from the sea.",
+    false,
+    "The salt stays behind."
+   ],
+   [
+    "Water stays longest in a river.",
+    false,
+    "A river holds water for weeks. Deep ice holds it far longer."
+   ],
+   [
+    "A forest floor lets more rain soak in than a tarred road.",
+    true,
+    "Soil and leaves take the rain in."
+   ],
+   [
+    "The Sun gives the energy that lifts water into the air.",
+    true,
+    "Evaporation needs heat."
+   ],
+   [
+    "The water cycle has a first step.",
+    false,
+    "A cycle has no first point."
+   ],
+   [
+    "Rivers build new land at the sea.",
+    true,
+    "They drop mud and sand to make a delta."
+   ],
+   [
+    "Groundwater is an underground lake.",
+    false,
+    "It fills gaps in sand and rock, like water in a sponge."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Sea",
+     "Glacier",
+     "Groundwater",
+     "Evaporation"
+    ],
+    "Evaporation",
+    "The first three are stores. Evaporation is a step."
+   ],
+   [
+    [
+     "Rain",
+     "Snow",
+     "Hail",
+     "Vapour"
+    ],
+    "Vapour",
+    "The first three fall from the sky. Vapour is an invisible gas."
+   ],
+   [
+    [
+     "Erosion",
+     "Deposition",
+     "Weathering",
+     "Condensation"
+    ],
+    "Condensation",
+    "The first three change land. Condensation changes vapour into drops."
+   ],
+   [
+    [
+     "Dam",
+     "Johad",
+     "Tank",
+     "Cyclone"
+    ],
+    "Cyclone",
+    "The first three are made by people to store water."
+   ],
+   [
+    [
+     "Sunlight",
+     "Gravity",
+     "Heat",
+     "Salt"
+    ],
+    "Salt",
+    "Sunlight, gravity and heat power the cycle. Salt does not."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "e2"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

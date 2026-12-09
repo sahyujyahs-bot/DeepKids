@@ -693,5 +693,2665 @@
    "inner ear",
    "structure"
   ]
+ },
+ "terms": [
+  {
+   "term": "Force",
+   "meaning": "A push or a pull. A force can start a thing moving, stop it, change its direction or change its shape.",
+   "example": "A push on a swing and a pull on a door are forces.",
+   "art": "A child pushing a swing and another pulling a door, with an arrow beside each."
+  },
+  {
+   "term": "Push",
+   "meaning": "A force that moves a thing away from you.",
+   "example": "Pushing a stalled scooter forward is a push.",
+   "art": "A child with both hands on the back of a scooter and an arrow pointing forward."
+  },
+  {
+   "term": "Pull",
+   "meaning": "A force that moves a thing towards you.",
+   "example": "Pulling a bucket up from a well is a pull.",
+   "art": "A person hauling a rope with a bucket rising from a well."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit for measuring a force. A newton is about the pull of the Earth on a small lemon of 100 grams.",
+   "example": "A force of 200 newtons is about the push of one strong person on a cart.",
+   "art": "A small lemon on a spring balance showing about 1 newton."
+  },
+  {
+   "term": "Arrow (for a force)",
+   "meaning": "A drawing of a force. It starts on the object, points the way the force acts, and is longer for a bigger force.",
+   "example": "On a drawing of a hanging mango, one arrow points down for the Earth's pull and one points up for the stalk's pull.",
+   "art": "A mango on a stalk with a long arrow down and a long arrow up of the same length."
+  },
+  {
+   "term": "Net force",
+   "meaning": "The single force that would have the same effect as all the forces on an object put together.",
+   "example": "A cart pushed right with 300 newtons and left with 100 newtons has a net force of 200 newtons to the right.",
+   "art": "A cart with two arrows and a third larger arrow beside it showing the net force."
+  },
+  {
+   "term": "Balanced forces",
+   "meaning": "Forces on an object that add up to a net force of zero. Each force is still there.",
+   "example": "A mango hanging still has the Earth's pull down and the stalk's pull up, and they balance.",
+   "art": "A mango with two equal arrows, one up and one down, and a small equals sign."
+  },
+  {
+   "term": "Unbalanced forces",
+   "meaning": "Forces on an object that add up to a net force that is not zero. The object's motion changes.",
+   "example": "A ball dropped from the hand speeds up because the Earth's pull is bigger than the air's push.",
+   "art": "A ball falling with a long arrow down and a short arrow up."
+  },
+  {
+   "term": "Steady speed",
+   "meaning": "A speed that does not change. A thing at a steady speed in a straight line has balanced forces on it.",
+   "example": "A train running at 100 kilometres per hour on a straight track.",
+   "art": "A train on a straight track with a speedometer needle that does not move."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two things that touch, which holds back sliding.",
+   "example": "The grip between a shoe and the ground is friction, and it lets you walk without slipping.",
+   "art": "A shoe on the ground with small arrows showing the grip."
+  },
+  {
+   "term": "Drag",
+   "meaning": "The push of air or water that holds back a thing moving through it.",
+   "example": "A cyclist feels the push of the air on her chest. That is drag.",
+   "art": "A cyclist with arrows of air pushing back against her chest."
+  },
+  {
+   "term": "Top speed",
+   "meaning": "The speed at which the forces on a moving thing come into balance, so that it stops speeding up.",
+   "example": "A cyclist who pushes with 30 newtons reaches a top speed when the air pushes back with 30 newtons.",
+   "art": "A cyclist with an arrow forward and an equal arrow back."
+  },
+  {
+   "term": "Tension",
+   "meaning": "The stretching force inside a thing that is pulled at both ends.",
+   "example": "The rope in a tug of war is in tension, and so is a cable of a bridge.",
+   "art": "A rope between two hands with arrows pulling both ends outward."
+  },
+  {
+   "term": "Compression",
+   "meaning": "The squashing force inside a thing that is pushed from both ends.",
+   "example": "A pillar of a bridge is in compression because the bridge presses down on it.",
+   "art": "A pillar with arrows pressing down from the top and up from the bottom."
+  },
+  {
+   "term": "Tug of war",
+   "meaning": "A contest in which two teams pull on the opposite ends of a rope.",
+   "example": "Vadamvali, the Onam tug of war in Kerala, is a tug of war.",
+   "art": "Two teams leaning back on a long rope, with a flag at the centre."
+  },
+  {
+   "term": "Grip",
+   "meaning": "How strongly two surfaces hold against sliding. Grip is a kind of friction.",
+   "example": "A rubber mat gives more grip than a smooth towel on a tiled floor.",
+   "art": "A rubber mat and a towel on a tile floor, with arrows showing more grip on the mat."
+  },
+  {
+   "term": "Newton's pair",
+   "meaning": "Two forces that two things exert on each other. They are equal and opposite, always, and they act on different things.",
+   "example": "The Earth pulls a coconut down, and the coconut pulls the Earth up.",
+   "art": "A coconut and the Earth with two equal arrows between them."
+  },
+  {
+   "term": "Weight",
+   "meaning": "The pull of the Earth on a thing.",
+   "example": "A bag of rice has a weight, and you feel it as a pull downward on your hand.",
+   "art": "A bag of rice on a hand with a downward arrow."
+  },
+  {
+   "term": "Balance scale",
+   "meaning": "A beam held at its middle with a pan at each end. It is level when the pulls on the two pans are equal.",
+   "example": "A shopkeeper puts vegetables in one pan and metal weights in the other.",
+   "art": "A balance scale with vegetables in one pan and weights in the other."
+  },
+  {
+   "term": "Stable balance",
+   "meaning": "A balance that comes back by itself after a small push.",
+   "example": "A marble at the bottom of a steel bowl rolls back to the bottom if you nudge it.",
+   "art": "A marble at the bottom of a bowl with a small arrow pushing it back."
+  },
+  {
+   "term": "Unstable balance",
+   "meaning": "A balance that falls apart after a small push.",
+   "example": "A pencil standing on its sharp point tips over at the slightest lean.",
+   "art": "A pencil on its point beginning to fall, with an arrow showing the tip."
+  },
+  {
+   "term": "Margin of safety",
+   "meaning": "The extra strength a builder puts into a part, so that it can carry much more than the greatest load it will have.",
+   "example": "A bridge cable that can carry several times the load of the traffic has a margin of safety.",
+   "art": "A bridge cable with a load arrow and a much longer strength arrow."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part of a living body that detects something, such as a lean, a stretch or a press.",
+   "example": "Sensors in the ear detect the lean of your head and help you keep your balance.",
+   "art": "A child standing with small glowing dots at the ear, eyes and feet."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things because of their mass, which holds us on the Earth. Science has no final answer to what gravity is.",
+   "example": "Gravity pulls a mango down from a tree.",
+   "art": "A mango falling from a tree toward the ground, with a downward arrow."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each patch of a surface.",
+   "example": "Air pressure pushes about 10 newtons on every square centimetre of your skin.",
+   "art": "A hand with tiny arrows pressing on the skin."
+  },
+  {
+   "term": "Particle",
+   "meaning": "One of the very small bits that all matter is made of. Particles are too small to see.",
+   "example": "Air is made of particles that strike every surface.",
+   "art": "A dot of dust with tiny particles striking it from all sides."
+  },
+  {
+   "term": "Inner ear",
+   "meaning": "The part of the ear deep inside the head. It has sensors that detect the lean and the motion of your head.",
+   "example": "The sensors of the inner ear help you stay upright when you walk along a narrow wall.",
+   "art": "A cut-away head with a small spiral and canals deep inside the ear."
+  },
+  {
+   "term": "Structure",
+   "meaning": "Something built of many parts that hold each other up, such as a bridge or a house.",
+   "example": "A bridge is a structure, and so is a tree.",
+   "art": "A bridge with arrows on its cables and pillars."
+  },
+  {
+   "term": "Rubber band",
+   "meaning": "A loop of stretchy material. The more force pulls it, the more it stretches, so it can show a force.",
+   "example": "A thick rubber band tied into a rope shows how hard the rope pulls.",
+   "art": "A rubber band tied in a rope with a pointer at its length."
+  },
+  {
+   "term": "Direction",
+   "meaning": "The way something points or moves. A force has a size and a direction.",
+   "example": "A push to the right and a push to the left have the same size and opposite directions.",
+   "art": "Two arrows of the same length pointing in opposite ways."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of one thing round another, held by gravity.",
+   "example": "The Moon is in orbit round the Earth, and the Earth is in orbit round the Sun.",
+   "art": "The Earth with the Moon circling it on a dotted path."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge family of stars, gas and dust held together by gravity.",
+   "example": "Our Sun is one of the stars of a galaxy called the Milky Way.",
+   "art": "A spiral of stars with a small dot marking the Sun."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What makes things move, heat up or change. Science can measure it and has no final answer to what energy is.",
+   "example": "A moving cyclist has energy, and so does a hot cup of tea.",
+   "art": "A cyclist and a cup of hot tea, each with small arrows."
+  },
+  {
+   "term": "Velocity",
+   "meaning": "A speed together with the direction of travel.",
+   "example": "A bus going 40 kilometres per hour north has a different velocity from one going 40 kilometres per hour south.",
+   "art": "Two buses on a road with arrows pointing opposite ways."
+  },
+  {
+   "term": "Inertia",
+   "meaning": "The way a thing keeps its motion, whether still or moving, until a force changes it.",
+   "example": "Passengers lean forward when a bus brakes, because their bodies keep moving.",
+   "art": "Passengers in a bus leaning forward as it brakes."
+  },
+  {
+   "term": "Relativity",
+   "meaning": "Einstein's theory that space, time and gravity are linked, and that gravity is the bending of space and time.",
+   "example": "In relativity, a falling mango follows its natural path through bent space and time.",
+   "art": "A heavy ball on a stretched sheet with a small ball curving round it."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "A very small amount, and the name of the science of the very small, of atoms and the particles inside them.",
+   "example": "Light comes in tiny packets of energy called quanta.",
+   "art": "A beam of light drawn as small separate packets."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Sitting Tug of War: who really wins?",
+   "mins": 40,
+   "days": 1,
+   "question": "Two people sit on a smooth floor and pull a rope. A rubber band in the rope near each end shows how hard the rope pulls. Does the rope pull both people equally, and what decides who slides?",
+   "predict": "Guess before you start: will the two bands stretch the same, or will the band at the sliding person's end stretch more? Who will slide, the stronger person or the one on the towel? Say why you think so.",
+   "fair_test": "The two pullers pull slowly and steadily, with hands only on the rope and feet off the floor. The rope and the two bands from one packet stay the same. Only the seat changes: a folded towel for one puller and a rubber mat for the other. The seats are swapped half-way, so you can tell the seat from the person. Each setting is tried three times, because one try can be a fluke.",
+   "results_table": [
+    "Round",
+    "Who sat on the towel",
+    "Band at the towel puller's end (cm)",
+    "Band at the mat puller's end (cm)",
+    "Who slid?"
+   ],
+   "materials": [
+    {
+     "item": "a cotton dupatta or soft rope about 2 metres long",
+     "qty": 1
+    },
+    {
+     "item": "2 identical thick rubber bands from the same packet",
+     "qty": 2,
+     "buy": "b-bands"
+    },
+    {
+     "item": "a folded cotton towel",
+     "qty": 1
+    },
+    {
+     "item": "a rubber or yoga mat, or a rubber doormat",
+     "qty": 1,
+     "buy": "b-mat"
+    },
+    {
+     "item": "a smooth tiled or polished floor with about 4 metres of space",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with centimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a third person to read the bands, or a phone to film them",
+     "qty": 1
+    },
+    {
+     "item": "a plastic bottle of water of 1 litre to check the bands",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "safety": "Sit on the floor, so nobody can fall backwards. Pull slowly and steadily. Never wind the rope round a hand or a wrist. Keep faces and hands away from the bands, because a band can snap and sting. Stop if a band is stretched to more than double its length, and use a thicker band.",
+   "context": "In this experiment you hold a sitting tug of war with a rubber band in the rope near each puller. The bands show how hard the rope pulls each of you, and you find out what really decides who wins.",
+   "setup": [
+    {
+     "art": "A cotton rope with a thick rubber band tied into it near each end, laid on a tiled floor.",
+     "caption": "1. Tie a band into the rope near each end, so the whole pull passes through each band."
+    },
+    {
+     "art": "Two people sitting on a tiled floor facing each other, one on a folded towel and one on a rubber mat.",
+     "caption": "2. One puller sits on the towel and the other on the mat. Feet are off the floor."
+    },
+    {
+     "art": "A third person kneeling beside one band with a ruler, reading its length while the rope is pulled slowly.",
+     "caption": "3. Pull slowly. A third person reads the length of each band."
+    },
+    {
+     "art": "The two pullers now with their seats swapped, and the puller on the towel sliding forward.",
+     "caption": "4. Swap seats and repeat."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Hang the 1 litre bottle from each band in turn, by a loop of string. Measure each band's stretched length with a ruler. The two lengths should match within a few millimetres. If they do not, pick two other bands from the same packet.",
+     "say": "We are going to use the bands as force meters. Both must stretch the same for the same pull, or the test is not fair.",
+     "kid": "Hang the bottle from each band. Measure each band. Pick a matching pair.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do both bands need to match?",
+       "good": [
+        "If they differ, a different stretch would not mean a different force.",
+        "So we can tell that equal stretch means equal pull."
+       ]
+      }
+     ],
+     "parent": "A bottle of 1 litre weighs about 10 newtons. Bands from the same packet are usually alike, and bands of different make stretch differently. Look for cracks, and throw away any cracked band."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Tie one band into the rope about 30 centimetres from each end. Pass a loop of the rope through the band, so the whole pull passes through it. Measure each band's relaxed length. Place the towel and the mat about 2 metres apart, with the rope slack between them. Each puller holds an end of the rope with both hands.",
+     "say": "The rope's pull must go through each band, so each band feels the whole pull on its puller. How far apart should we sit?",
+     "kid": "Tie a band into each end of the rope. Measure each relaxed band. Set the seats about 2 metres apart.",
+     "adult": false,
+     "parent": "Make sure the rope can be stretched taut before the pullers reach the end of the floor. Sit on a smooth, clear floor with no furniture nearby."
+    },
+    {
+     "id": "s3",
+     "mins": 3,
+     "do": "Ask your child to guess whether the two bands will stretch the same, and who will slide. Write the guesses on the table sheet. Do not correct them.",
+     "say": "Will the two bands stretch the same? Who will slide? Why do you think so?",
+     "kid": "Guess how the bands will stretch and who will slide. Write your guess.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do you think the two bands will stretch the same?",
+       "good": [
+        "Either answer with a reason. Some think the winner's band stretches less.",
+        "Any guess with a reason about who is pulling harder."
+       ]
+      },
+      {
+       "q": "Who do you think will slide, and why?",
+       "good": [
+        "The person on the towel, because the towel slips.",
+        "Or the weaker person, if the guess is about strength."
+       ]
+      }
+     ],
+     "parent": "Write down the exact words. Many people guess that the winner's band stretches less, or that the stronger person wins."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Round 1: puller A sits on the towel and puller B on the mat, both with feet off the floor. Both hold the rope with both hands. Pull slowly, a little harder each second, until someone slides. The third person reads the length of both bands at the moment of sliding. Write who slid. Do this three times.",
+     "say": "Pull slowly. Which band is stretched more? Who slides?",
+     "kid": "Sit on your seats. Pull slowly on the rope. Look at both bands. See who slides.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did the two bands compare when someone slid?",
+       "good": [
+        "The two bands stretched by the same amount.",
+        "They matched to within a few millimetres."
+       ]
+      },
+      {
+       "q": "Who slid, and which seat were they on?",
+       "good": [
+        "The puller on the towel slid.",
+        "The one on the seat with less grip."
+       ]
+      }
+     ],
+     "parent": "Expect the puller on the towel to slide, and the two bands to match within a few millimetres. Pulling slowly matters, because a fast jerk makes the bands differ for an instant. If the mat puller slides too, use a thicker mat. If neither slides, use a thinner towel."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Swap seats. Now puller A is on the mat and puller B is on the towel. Pull slowly as before, three times. Read both bands and write who slid.",
+     "say": "Now the seats have swapped. Who slides this time? What does that tell you?",
+     "kid": "Swap seats. Pull slowly again. See who slides now.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Who slid after the seats were swapped?",
+       "good": [
+        "The puller who was now on the towel.",
+        "The slide followed the seat and not the person."
+       ]
+      }
+     ],
+     "parent": "The sliding should swap with the seat. This is what shows that the seat decides, and not the person."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Talk about it. If the rope pulled both people equally, what decided who was dragged? What did each puller's seat have to do with it? Who is the third player in every tug of war?",
+     "say": "The rope pulled both of us the same. So what made one of us slide? Who is the third player?",
+     "kid": "Say what decided who slid. Say who the third player is.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What decided who was dragged?",
+       "good": [
+        "The grip between each puller and the floor.",
+        "The ground pushing back harder on one of us."
+       ]
+      },
+      {
+       "q": "Who is the third player in every tug of war?",
+       "good": [
+        "The ground, or the Earth.",
+        "The floor each team stands on."
+       ]
+      }
+     ],
+     "parent": "The ground is the third player. Each puller is pulled forward by the rope and pushed back by the ground's grip. The puller whose grip is smaller than the rope's pull is dragged.",
+     "think": "If both pullers sat on rubber mats, who would slide?"
+    },
+    {
+     "id": "s7",
+     "mins": 4,
+     "do": "Write three lines: what I think, what I saw and why. Then write one thing that the test cannot tell us.",
+     "say": "What did you think? What did the bands show? Why did one of you slide?",
+     "kid": "Write what you thought, what you saw and why.",
+     "adult": false,
+     "parent": "The test cannot tell us the size of the pull in newtons, because the bands were not measured against known weights. It also cannot tell us how teams of many people behave."
+    }
+   ],
+   "record": "Fill in the table for six rounds, three before the swap and three after. Write one sentence each for what you think, what you saw and why. Draw the sideways forces on the sliding puller.",
+   "think": "If you tied a rubber band near the middle of the rope too, what would it show?"
+  },
+  {
+   "id": "e2",
+   "title": "Hang it and measure: how does a rubber band show a force?",
+   "mins": 25,
+   "days": 1,
+   "question": "A bottle hangs still from a rubber band. How much does the band stretch for one bottle, two bottles and three, and what happens when two bands share the load?",
+   "predict": "Guess how far the band will stretch with one, two and three bottles. Guess what two bands side by side will do with two bottles. Say why you think so.",
+   "fair_test": "The same band, the same hook, the same bottles and the same ruler are used throughout. Only the number of bottles changes. Each number is measured three times, because one measurement can be a fluke. The bottles hang still before each reading.",
+   "results_table": [
+    "Bottles hanging",
+    "One band: stretched length (cm)",
+    "Stretch beyond the relaxed length (cm)",
+    "Two bands side by side: stretched length (cm)"
+   ],
+   "materials": [
+    {
+     "item": "a thick rubber band, and a second matching one",
+     "qty": 2,
+     "buy": "b-bands"
+    },
+    {
+     "item": "three plastic bottles of 500 millilitres, filled with water",
+     "qty": 3
+    },
+    {
+     "item": "string loops, a bag handle or a loop of thread to hang the bottles",
+     "qty": 1
+    },
+    {
+     "item": "a sturdy hook, a door handle or a cupboard handle at head height",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with centimetres, taped to the wall or held beside the band",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a card to mark the end of the band",
+     "qty": 1
+    }
+   ],
+   "safety": "Hang the bottles only from a sturdy handle, and stand clear of the bottles in case a band slips. Keep feet and faces away from the band. Stop if a band stretches to more than double its relaxed length. Pour the water out afterwards.",
+   "context": "In this experiment you hang bottles from a rubber band and measure how far it stretches. You find that a band shows a force, that forces in the same direction add up, and that a still bottle still has forces on it.",
+   "setup": [
+    {
+     "art": "A thick rubber band hanging from a cupboard handle with a ruler beside it and a card marking the lower end.",
+     "caption": "1. Hang the band from a handle. Mark its relaxed length."
+    },
+    {
+     "art": "One bottle hanging from the band, with the band stretched and a ruler beside it.",
+     "caption": "2. Hang one bottle. Measure the stretched length."
+    },
+    {
+     "art": "Three bottles hanging in a bag from the same band, with the band stretched further.",
+     "caption": "3. Add a second bottle, then a third. Measure each time."
+    },
+    {
+     "art": "Two bands side by side holding two bottles, each stretched by a smaller amount.",
+     "caption": "4. Hang two bottles from two bands side by side. Measure."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 5,
+     "do": "Hang the band from the handle. Tape the ruler beside it with zero at the top. Measure the relaxed length of the band from the handle to the lower end, and mark it with the card.",
+     "say": "A rubber band stretches when it is pulled. Let us use it as a force meter. How long is it when nothing pulls it?",
+     "kid": "Hang the band. Measure its relaxed length.",
+     "adult": false,
+     "parent": "A thick band of about 6 centimetres is best. Thin bands stretch too much."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask your child to guess the stretch for one, two and three bottles. Write the guesses in the table.",
+     "say": "If one bottle stretches the band by 2 centimetres, how far will three stretch it? Why do you think so?",
+     "kid": "Guess the stretch for one, two and three bottles.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far will two bottles stretch the band compared with one?",
+       "good": [
+        "About twice as far, because the pull is twice as big.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "Write the words. Many guesses are that the stretch doubles when the load doubles."
+    },
+    {
+     "id": "e2s3",
+     "mins": 9,
+     "do": "Hang one bottle by its loop from the band. Wait until it hangs still. Read the stretched length. Measure three times. Then hang two bottles, and then three, and read each. Write all the readings.",
+     "say": "What does the band show for one bottle? For two? For three? Is the stretch in step with the number of bottles?",
+     "kid": "Hang one bottle and read the band. Add a second and a third. Write each reading.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How did the stretch change as you added bottles?",
+       "good": [
+        "It grew each time, roughly in step with the number of bottles.",
+        "More bottles stretched the band further."
+       ]
+      }
+     ],
+     "parent": "Expect a stretch of about 1 to 3 centimetres for one bottle, about twice that for two, and still more for three, but not exactly in step. Rubber bands are not perfectly regular. If the band stretches past double its relaxed length, stop at two bottles."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Take the second band. Hang two bottles from two bands side by side, so each band holds one bottle's share. Read each band. Compare with the single band that held one bottle and the single band that held two.",
+     "say": "Two bands share the load. How far does each one stretch now?",
+     "kid": "Hang two bottles from two bands side by side. Read each band.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How far did each band stretch when two bands shared two bottles?",
+       "good": [
+        "About as far as one band with one bottle.",
+        "Each band stretched about the same as with one bottle."
+       ]
+      }
+     ],
+     "parent": "Each band should stretch about as much as the single band stretched with one bottle. The forces add up, and the two upward pulls together balance the weight of two bottles."
+    },
+    {
+     "id": "e2s5",
+     "mins": 3,
+     "do": "Write three lines: what I think, what I saw and why. Draw the bottle with an arrow for each force on it.",
+     "say": "The bottle hangs still. What forces are on it? Which force does the band exert?",
+     "kid": "Write what you thought, what you saw and why. Draw the forces.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What are the two forces on the hanging bottle?",
+       "good": [
+        "The Earth pulls it down and the band pulls it up.",
+        "The weight and the band's pull, which are equal."
+       ]
+      }
+     ],
+     "parent": "The bottle has the Earth's pull down and the band's pull up, equal and balanced. The test cannot tell the size in newtons, since the band was not checked against known weights."
+    }
+   ],
+   "record": "Fill in the table for three readings at each number of bottles. Draw the bottle and the two forces on it. Write one sentence each for what you think, what you saw and why.",
+   "think": "The bottle is not moving. How can the band be stretched so much when 'nothing is happening'?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Balance It: a card game about net force",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a game in which each round shows an object with forces already on it. You play the helper card that brings the net force closest to zero, and say what the object will do.",
+   "setup": [
+    {
+     "art": "A table with 12 object cards in a pile, face down, and 28 helper cards shuffled beside them.",
+     "caption": "1. Cut out the 12 object cards and the 28 helper cards. Shuffle the helper cards."
+    },
+    {
+     "art": "Each of three players holding five helper cards in a fan.",
+     "caption": "2. Deal 5 helper cards to each player. Put the rest face down as the draw pile."
+    },
+    {
+     "art": "A turned-up object card in the middle with the forces written on it, and the players putting one helper card face down.",
+     "caption": "3. Turn up one object card. Everyone chooses one helper card and puts it face down."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 object cards. The front lists the forces on the object. The back says the net force now, the card that balances it and what happens",
+     "items": [
+      {
+       "f": "A stalled autorickshaw. A driver pushes it right with 200 newtons. A passenger pushes it right with 250 newtons. Friction pushes it left with 300 newtons.",
+       "b": "Net force now: 150 newtons to the right. Best card: Left 150. With it the net force is zero. Without it, the auto would speed up to the right."
+      },
+      {
+       "f": "A trolley of vegetables. One helper pushes it right with 300 newtons. A friend pushes it left with 100 newtons.",
+       "b": "Net force now: 200 newtons to the right. Best card: Left 200. With it the net force is zero, and the trolley would stay still or keep moving steadily."
+      },
+      {
+       "f": "A boat at a jetty. The current pushes it right with 250 newtons. The rope pulls it left with 100 newtons.",
+       "b": "Net force now: 150 newtons to the right. Best card: Left 150. With it the boat stays where it is."
+      },
+      {
+       "f": "A cyclist on a flat road. She pushes forward, to the right, with 150 newtons. The air pushes her left with 100 newtons.",
+       "b": "Net force now: 50 newtons to the right. Best card: Left 50. With it, she would ride at a steady speed and not speed up."
+      },
+      {
+       "f": "A bucket on a rope. The Earth pulls it down with 100 newtons. A hand pulls it up with 50 newtons.",
+       "b": "Net force now: 50 newtons down. Best card: Up 50. With it the bucket hangs still."
+      },
+      {
+       "f": "A child's tug-of-war team. The rope pulls the team right with 250 newtons. The ground pushes the team left with 150 newtons.",
+       "b": "Net force now: 100 newtons to the right. Best card: Left 100. This is the extra grip the team needs not to be dragged."
+      },
+      {
+       "f": "A carrom striker sliding right across the board. Friction pushes it left with 50 newtons.",
+       "b": "Net force now: 50 newtons to the left. Best card: Right 50. With it the net force is zero and the striker would keep sliding at a steady speed."
+      },
+      {
+       "f": "A heavy box on the floor. The Earth pulls it down with 300 newtons. The floor pushes it up with 200 newtons.",
+       "b": "Net force now: 100 newtons down. Best card: Up 100. In real life, the floor pushes up until the box stays still."
+      },
+      {
+       "f": "A kite held steady. The wind pushes it right with 200 newtons. The string pulls it left with 150 newtons.",
+       "b": "Net force now: 50 newtons to the right. Best card: Left 50. With it the kite stays in place."
+      },
+      {
+       "f": "A rickshaw on a road. The puller pulls it right with 300 newtons. Friction pushes it left with 250 newtons. The wind pushes it left with 50 newtons.",
+       "b": "Net force now: zero. Best card: Pass, add nothing. The rickshaw keeps going at a steady speed, so adding a card would unbalance it."
+      },
+      {
+       "f": "A pot hanging from a rope. The Earth pulls it down with 150 newtons. The rope pulls it up with 100 newtons.",
+       "b": "Net force now: 50 newtons down. Best card: Up 50. With it, the pot hangs still."
+      },
+      {
+       "f": "A cart stuck in mud. A bullock pulls it right with 200 newtons. The mud pulls it left with 350 newtons.",
+       "b": "Net force now: 150 newtons to the left. Best card: Right 150. With it the net force is zero and the cart stays still."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "28 helper cards: 24 force cards and 4 pass cards",
+     "items": [
+      "Left 50",
+      "Left 50",
+      "Left 100",
+      "Left 100",
+      "Left 150",
+      "Left 150",
+      "Left 200",
+      "Left 200",
+      "Left 250",
+      "Right 50",
+      "Right 50",
+      "Right 100",
+      "Right 100",
+      "Right 150",
+      "Right 200",
+      "Right 250",
+      "Up 50",
+      "Up 50",
+      "Up 100",
+      "Up 100",
+      "Up 150",
+      "Down 50",
+      "Down 100",
+      "Down 150",
+      "Pass, add nothing",
+      "Pass, add nothing",
+      "Pass, add nothing",
+      "Pass, add nothing"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: twelve rows, one for each object card, with a column for each player's points",
+     "items": [
+      "Rows 1 to 12: object number, then each player's points.",
+      "Total points for each player at the bottom."
+     ]
+    }
+   ],
+   "rules": [
+    "Deal 5 helper cards to each player and keep them hidden. Put the 12 object cards in a pile and the rest of the helper cards face down as the draw pile.",
+    "The youngest player turns up the top object card and reads the forces aloud. Do not read the back. Everyone works out the net force in their head or on paper.",
+    "Each player chooses one helper card and puts it face down. Then all turn their cards over together.",
+    "Add each player's card to the forces on the object. Work out the new net force for each player.",
+    "A player whose card makes the net force exactly zero scores 3 points. A player whose card leaves a net force of 50 newtons scores 1 point. Anyone else scores 0.",
+    "A player who also says in one sentence what the object will now do scores 1 more point. If the net force is zero, the object stays still or keeps a steady speed. If it is not zero, it speeds up, slows down or turns towards the net force.",
+    "Read the back of the object card. Put the played cards in the discard pile. Everyone draws back up to 5. If the draw pile runs out, shuffle the discard pile and use it.",
+    "If the forces on the object are already balanced, the best card is Pass. A player who plays Pass scores 3 points. Any other card unbalances it.",
+    "Play all 12 object cards. The player with the most points wins. Players tied at the top share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 object cards and the 28 helper cards. Write the front and the back of each object card. Shuffle the helper cards and deal 5 to each player.",
+     "say": "In this game each object has forces on it already. Your helper card brings the net force towards zero. Which card balances it?",
+     "kid": "Cut out the cards. Deal five helper cards each.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. For a child under 8, play with only the objects that have two forces and use a pencil for the sums."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the 12 rounds. Each round, read the forces and work out the net force. Then choose a helper card, reveal it, score and say what the object will do.",
+     "say": "Add the forces that point right and the forces that point left. Which helper card makes the net force zero?",
+     "kid": "Work out the net force. Pick a helper card. Say what the object will do.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A trolley is pushed right with 300 newtons and left with 100 newtons. Which card balances it, and why?",
+       "good": [
+        "Left 200, because 300 minus 100 leaves 200 to the right.",
+        "Left 200 gives a net force of zero."
+       ]
+      }
+     ],
+     "parent": "If a child finds the sums hard, do them together on paper. Draw an arrow for each force first.",
+     "think": "Is there ever a round where the best card is to add nothing?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Talk about one object card where a player chose a different card and said why.",
+     "say": "Which card was hardest? What did you learn about adding forces?",
+     "kid": "Add your points. Say which round was hardest and why.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Find the forces: five arrows for five things",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you list and draw every force on five everyday things that are not moving. It shows that even a still thing has more than one force on it.",
+   "materials": [
+    {
+     "item": "paper, a pencil and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a school bag, a book on a table and a hanging bag or mango in a net",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw the forces on five things, then check each drawing with the rule that a still thing has equal forces both ways."
+    }
+   ],
+   "record": "Keep the five drawings. Under each, write the size of the two forces in the order up, down, left and right.",
+   "setup": [
+    {
+     "art": "A school bag on a hook with an arrow down for the Earth and an arrow up for the hook.",
+     "caption": "1. Draw the bag and one arrow for each force on it."
+    },
+    {
+     "art": "A book on a table with an arrow down and an arrow up of the same length.",
+     "caption": "2. Draw a book on a table with the two forces."
+    },
+    {
+     "art": "A kite held by a child with three arrows: wind, Earth and string.",
+     "caption": "3. Draw a kite with three forces."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Choose a school bag hanging from a hook. Draw it. Draw an arrow that starts on the bag for each force on it. Label each: the Earth's pull and the hook's pull. Make the two arrows the same length. Do the same for a book lying on a table.",
+     "say": "What pushes or pulls on the bag? What stops it falling? How long should each arrow be?",
+     "kid": "Draw the hanging bag with an arrow for each force. Do the same for a book on a table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What stops the bag from falling?",
+       "good": [
+        "The hook pulls up as hard as the Earth pulls down.",
+        "A force from the hook."
+       ]
+      }
+     ],
+     "parent": "Both arrows on a still thing should match. Many children draw only the Earth's pull, so ask what stops the thing from falling."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Now draw three harder things: a boat tied to a jetty, a kite held in the wind, and a person standing on a floor. Draw an arrow for every force on each. Write the name of the thing that exerts each force.",
+     "say": "How many forces are on the boat? On the kite? On you?",
+     "kid": "Draw a boat, a kite and a person. Add an arrow for each force.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many forces did you find on the kite?",
+       "good": [
+        "Three: the wind, the Earth and the string.",
+        "At least three."
+       ]
+      }
+     ],
+     "parent": "A boat at a jetty has four: the Earth's pull, the water's push up, the current's push and the rope's pull. A kite has the wind's push, the Earth's pull and the string's pull. A person has the Earth's pull and the floor's push."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Check each drawing. Are the arrows on each still thing balanced, so that they cancel in each direction? If you find a drawing that does not cancel, decide if it is moving or if an arrow is missing.",
+     "say": "Which drawings balance? What would you add to those that do not?",
+     "kid": "Check each drawing. Find the one with a missing arrow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a missing arrow tell you about the thing?",
+       "good": [
+        "Either the thing would be moving, or a force is missing from the drawing.",
+        "That a force is hiding."
+       ]
+      }
+     ],
+     "think": "What is the force that you almost always forget to draw?"
+    }
+   ],
+   "think": "What is the force that you almost always forget to draw?"
+  },
+  {
+   "id": "a2",
+   "title": "Palms and lemon: balanced, yet straining hard",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you press your palms together, then press a lemon between them. It shows that balanced forces can be very large, and that a balanced thing can still be squashed.",
+   "materials": [
+    {
+     "item": "a lemon or a small orange",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Press palms together for 20 seconds, then press a lemon, and notice what each tells you."
+    }
+   ],
+   "record": "Write: what did I feel? What moved? What was the lemon doing?",
+   "setup": [
+    {
+     "art": "A child pressing both palms together in front of the chest with equal arrows from each hand.",
+     "caption": "1. Press your palms together."
+    },
+    {
+     "art": "A lemon pressed between two palms with arrows from each side and a squashed shape.",
+     "caption": "2. Press a lemon between your palms."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Press your palms together in front of your chest, as hard as you can, for 20 seconds. Look at your arms and feel your hands. Nothing moves. Say aloud: how big is each push, and is anything happening?",
+     "say": "Is anything happening? How much is each hand pushing? Which hand wins?",
+     "kid": "Press your palms together hard for 20 seconds. Feel what happens in your arms.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which hand is winning?",
+       "good": [
+        "Neither, because the two pushes are equal.",
+        "Neither wins."
+       ]
+      }
+     ],
+     "parent": "The two pushes are equal and opposite, so the hands do not move. The arms still tire, because each push is real."
+    },
+    {
+     "id": "a2s2",
+     "mins": 6,
+     "do": "Hold a lemon between your palms and press. Press gently, then harder, then as hard as you can for 10 seconds. Look at the lemon. Does it move? Does it change shape? Feel its skin as you press.",
+     "say": "The lemon does not move. But is anything happening to it?",
+     "kid": "Press the lemon between your palms, gently and then hard. Look at the lemon.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens to a lemon when the forces on it are balanced but large?",
+       "good": [
+        "It stays in place and is squashed, and it may break.",
+        "It is squeezed even though it does not move."
+       ]
+      }
+     ],
+     "parent": "The lemon is balanced and yet it is squashed. If it bursts, gather it for the kitchen. Wash your hands afterwards."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Talk about it. Is 'balanced' the same as 'nothing is happening'? Where else are forces balanced and large at once: a rope in a tug of war, the legs of a chair, a mango on its stalk?",
+     "say": "What would happen to the rope, the chair and the stalk if the load grew larger?",
+     "kid": "Say where else large forces balance. What breaks first?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is balanced the same as 'no forces'?",
+       "good": [
+        "No. The forces are still there, and they can stretch or squash the thing.",
+        "Balanced means the forces add up to zero."
+       ]
+      }
+     ],
+     "think": "What would you look for to know if something is balanced but under strain?"
+    }
+   ],
+   "think": "What would you look for to know if something is balanced but under strain?"
+  },
+  {
+   "id": "a3",
+   "title": "Falling paper circles: when does a falling thing stop speeding up?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you drop paper circles and time their fall. You find out how air pushes back on a falling thing until the forces balance and it stops speeding up.",
+   "materials": [
+    {
+     "item": "paper circles about 10 centimetres across, 8 of them, cut from A4 paper",
+     "qty": 8,
+     "buy": "b-paper"
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a clear height of about 2 metres, such as a tall cupboard top or a staircase",
+     "qty": 1
+    },
+    {
+     "item": "tape, scissors for a grown-up, a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Drop 1, 2 and 4 paper circles stuck together, three times each, and time the fall."
+    }
+   ],
+   "record": "Write the three times for each number of circles. Write which was fastest and why you think so.",
+   "setup": [
+    {
+     "art": "A pile of eight paper circles, one stacked set of two and one stacked set of four held with tape.",
+     "caption": "1. Cut 8 circles. Stack and tape sets of 1, 2 and 4."
+    },
+    {
+     "art": "A child standing on a stool-free floor holding a circle at head height, ready to drop it, with a second child holding a stopwatch.",
+     "caption": "2. Drop each set from the same height and time its fall."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "A grown-up cuts eight paper circles about 10 centimetres across. Tape circles into stacks, flat, with the edges together: one stack of 2 and one stack of 4. Keep a single circle. Mark a drop height of about 2 metres on a wall with a strip of tape.",
+     "say": "Which do you think will fall fastest: one circle, two stuck together or four? Why? Does a heavier thing always fall faster?",
+     "kid": "A grown-up cuts the circles. Stack 2 and 4 with tape. Guess which falls fastest.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which stack do you think will fall fastest?",
+       "good": [
+        "Any guess with a reason. Many guess the heaviest.",
+        "A guess about weight or about the air."
+       ]
+      }
+     ],
+     "parent": "Stand on the floor, not on a chair. Drop each stack flat, as level as you can. Do not drop from a staircase with others below."
+    },
+    {
+     "id": "a3s2",
+     "mins": 12,
+     "do": "Drop each set three times from the same height, held flat with the fingertips and let go without pushing. A second person times the fall from the let-go to the floor. Write the nine times. Mix up the order, so that one set is not always first.",
+     "say": "Which one hit the floor first? Did the heaviest stack fall much faster?",
+     "kid": "Drop each set three times. Time every fall.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you notice about the times as the circles got heavier?",
+       "good": [
+        "They fell a little faster, though not four times faster.",
+        "The heavier stack was only slightly quicker."
+       ]
+      }
+     ],
+     "parent": "Expect the four-circle stack to be a little quicker than the single circle, but not four times quicker. Paper circles flutter, so keep them flat and drop again if one tips. The air pushes up on a falling circle harder as it speeds up, until the push balances the weight."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Draw the forces on a falling circle at the start of its fall, and again when it has fallen for a moment and stopped speeding up. Say why a larger weight needs a larger push of the air to balance it.",
+     "say": "At the start the Earth pulls and the air hardly pushes. What changes as it speeds up?",
+     "kid": "Draw two pictures of the circle: just let go, and falling steadily.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a falling circle stop speeding up?",
+       "good": [
+        "The air pushes up harder as it falls faster, until it matches the weight.",
+        "The forces on it balance."
+       ]
+      }
+     ],
+     "parent": "The Earth's pull is the weight. At first the air's push is small, so the circle speeds up. The faster it goes the harder the air pushes up, until the push equals the weight. Then the speed stops growing. A heavier stack needs a higher speed to reach this balance.",
+     "think": "What would a skydiver do to change the balance?"
+    }
+   ],
+   "think": "What would a skydiver do to change the balance?"
+  },
+  {
+   "id": "a4",
+   "title": "Stable and unstable: pencil, marble and your own sway",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you try three kinds of balance: a pencil, a marble in a bowl and your own body on one leg. It shows that a balance can come back after a push or fall apart.",
+   "materials": [
+    {
+     "item": "a pencil, a steel bowl and a marble or a small round bead",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "an open space with a soft mat or carpet",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Stand a pencil on its flat end and then on its point. Nudge a marble in a bowl and on an upturned bowl. Then stand on one leg with eyes open and with eyes shut."
+    }
+   ],
+   "record": "Write which balances came back after a nudge and which fell apart. Write how many times you wobbled in 10 seconds with eyes open and shut.",
+   "setup": [
+    {
+     "art": "A pencil standing on its flat end beside one lying on its side after falling from its point.",
+     "caption": "1. Stand a pencil on its flat end, and then try to stand it on its point."
+    },
+    {
+     "art": "A marble in a steel bowl and a marble on top of an upturned bowl.",
+     "caption": "2. Nudge a marble in a bowl, and then on an upturned bowl."
+    },
+    {
+     "art": "A child standing on one leg with eyes closed, arms out.",
+     "caption": "3. Stand on one leg with eyes open, then closed."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 7,
+     "do": "Stand a pencil on its flat end on the table. Nudge it gently. Then try to stand it on its sharp point for a second. Say what happens. Put a marble in a steel bowl and nudge it, then put the bowl upside down and try to balance the marble on its top.",
+     "say": "Which of these comes back after a nudge? Which falls?",
+     "kid": "Stand a pencil on its flat end and on its point. Nudge a marble in a bowl.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which balance comes back after a nudge?",
+       "good": [
+        "The marble in the bowl.",
+        "The one with a low, wide base."
+       ]
+      }
+     ],
+     "parent": "Balancing on the point may work for an instant. The slightest lean brings a net force that tips it further. The marble in the bowl rolls back."
+    },
+    {
+     "id": "a4s2",
+     "mins": 8,
+     "do": "Stand on one leg on the carpet, arms out. Count how many times you wobble in 10 seconds with eyes open. Then close your eyes and count again. Do each three times, and rest between tries. A second person stands close, ready to steady you.",
+     "say": "Why do you wobble more with your eyes shut? What is helping you balance?",
+     "kid": "Stand on one leg. Count wobbles with eyes open, then shut.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do you wobble more with your eyes shut?",
+       "good": [
+        "Your eyes were a sensor that helped you balance, and it is gone.",
+        "One of the sensors was taken away."
+       ]
+      }
+     ],
+     "parent": "Expect more wobbles with eyes shut. Sensors in the eyes, the inner ear and the feet all help. Taking one away makes the others work harder. Keep a hand ready, and stop if you feel dizzy."
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Talk about it. What is the difference between the balance of a statue and your own balance? What does a living being do that a pencil cannot?",
+     "say": "Does the pencil fix itself? Do you?",
+     "kid": "Say how your body keeps its balance.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does your body do that a pencil cannot?",
+       "good": [
+        "It senses each lean and the muscles push back to restore balance.",
+        "It corrects itself again and again."
+       ]
+      }
+     ],
+     "think": "A tree bent again and again by the wind grows a thicker trunk. Is that the same kind of balancing?"
+    }
+   ],
+   "think": "A tree bent again and again by the wind grows a thicker trunk. Is that the same kind of balancing?"
+  },
+  {
+   "id": "a5",
+   "title": "A coat-hanger balance: weigh a potato with coins",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you build a balance scale from a coat hanger and two cups, and weigh a small thing against coins. It shows that weighing is balancing one pull against another.",
+   "materials": [
+    {
+     "item": "a metal or wooden coat hanger",
+     "qty": 1
+    },
+    {
+     "item": "two paper or plastic cups the same size",
+     "qty": 2
+    },
+    {
+     "item": "string and tape",
+     "qty": 1
+    },
+    {
+     "item": "a hook, a door handle or a rod to hang the hanger from",
+     "qty": 1
+    },
+    {
+     "item": "10 to 20 one-rupee coins, or washers of the same size",
+     "qty": 1
+    },
+    {
+     "item": "a small potato, a lemon and an onion",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Build the balance, check that it is level, and weigh three things by counting coins."
+    }
+   ],
+   "record": "Write each thing and the number of coins that balanced it. Write which is heaviest.",
+   "setup": [
+    {
+     "art": "A coat hanger hanging from a hook with a cup on a string at each end.",
+     "caption": "1. Hang a cup from each end of the hanger."
+    },
+    {
+     "art": "A potato in one cup and coins in the other, with the hanger level.",
+     "caption": "2. Put a thing in one cup and coins in the other until the hanger is level."
+    },
+    {
+     "art": "A list of three things with the number of coins beside each.",
+     "caption": "3. Write the coin count for each thing."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a5s1",
+     "mins": 8,
+     "do": "Hang the coat hanger from a hook or door handle by its middle. Tie a cup with string to each end, the same distance from the middle. Check that the hanger is level with both cups empty. If it tilts, stick a small piece of tape on the lighter side until it is level.",
+     "say": "The balance is level when the pulls on both ends are equal. Is yours level?",
+     "kid": "Hang the hanger. Tie a cup to each end. Check that it is level.",
+     "adult": false,
+     "parent": "The cups need to hang the same distance from the middle. A stable hanger with a hook at its middle swings back to level."
+    },
+    {
+     "id": "a5s2",
+     "mins": 8,
+     "do": "Put the potato in one cup. Add coins to the other cup one at a time until the hanger is level again. Count the coins. Do the same for the lemon and the onion. Write each count.",
+     "say": "How many coins balance the potato? Is the lemon heavier?",
+     "kid": "Weigh each thing against coins. Count the coins.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does it mean when the hanger is level?",
+       "good": [
+        "The pull of the coins on one cup equals the pull of the thing on the other.",
+        "The two weights are equal."
+       ]
+      }
+     ],
+     "parent": "If no number of coins is exactly right, write the nearest. Coins of one kind weigh the same, so the count is a fair measure."
+    },
+    {
+     "id": "a5s3",
+     "mins": 4,
+     "do": "Talk about it. Why does the balance not need a number for the weight of a coin? Long ago, the cities of the Indus Valley used stone cubes in doubling steps, 1, 2, 4, 8, 16, 32 and 64, as weights. Why might doubling steps be a clever choice?",
+     "say": "Which would you rather have, ten coins of one size or a few weights in doubling steps? Why?",
+     "kid": "Say why doubling weights are clever.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is a set of doubling weights clever?",
+       "good": [
+        "Any amount can be made from a few weights.",
+        "A few weights balance many amounts."
+       ]
+      }
+     ],
+     "parent": "With doubling weights, you can make any whole number up to 127 using each weight once or not at all. This is binary counting, which computers use too.",
+     "think": "If you had no coins, what else could you use as a standard?"
+    }
+   ],
+   "think": "If you had no coins, what else could you use as a standard?"
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Do plants lean on their own strain? Brushed and still seedlings",
+   "days": 12,
+   "mins": 95,
+   "context": "In this project you sow two pots of moong seedlings. You stroke one pot's seedlings gently each day, as wind would, and leave the other still. You compare how tall and how thick the plants grow, and find out how living beings respond to being pushed.",
+   "materials": [
+    {
+     "item": "two small pots, cut plastic bottles or steel katoris with a hole made by a grown-up",
+     "qty": 2
+    },
+    {
+     "item": "soil or garden compost",
+     "qty": 1
+    },
+    {
+     "item": "2 tablespoons of whole moong seeds",
+     "qty": 1,
+     "buy": "b-moong"
+    },
+    {
+     "item": "a ruler with millimetres and a strip of paper for measuring thickness",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a sunny windowsill or a sheltered balcony",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "In the evening, soak the moong seeds in water."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Fill two pots with soil. Sow 6 seeds in each, about 1 centimetre deep. Water gently. Put both on the same windowsill. Label one Stroked and the other Still."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Water both pots a little. Look for the first shoots."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Water if the soil is dry. The seedlings should show by now."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Keep the 4 healthiest seedlings in each pot and gently remove the others. Measure the height of each remaining seedling in millimetres from the soil. Write them down."
+    },
+    {
+     "day": 6,
+     "mins": 5,
+     "what": "Start the daily stroke. Stroke each Stroked seedling 20 times with the flat of a ruler held sideways, gently, from the base to the top. Do not stroke the Still pot."
+    },
+    {
+     "day": 7,
+     "mins": 5,
+     "what": "Stroke the Stroked pot 20 times. Water if the soil is dry."
+    },
+    {
+     "day": 8,
+     "mins": 5,
+     "what": "Stroke 20 times."
+    },
+    {
+     "day": 9,
+     "mins": 5,
+     "what": "Stroke 20 times."
+    },
+    {
+     "day": 10,
+     "mins": 5,
+     "what": "Stroke 20 times."
+    },
+    {
+     "day": 11,
+     "mins": 5,
+     "what": "Stroke 20 times for the last time."
+    },
+    {
+     "day": 12,
+     "mins": 15,
+     "what": "Measure the height of every seedling and the thickness of each stem with a thin paper strip. Compare the two pots. Draw a table and a bar graph."
+    }
+   ],
+   "record": "Make a table: pot, seedling, height on day 5, height on day 12, growth in millimetres and stem thickness. Draw a bar graph of the average growth of each pot.",
+   "setup": [
+    {
+     "art": "Two pots of soil on a windowsill, one labelled Stroked and one Still, each with six moong seeds being sown.",
+     "caption": "1. Day 2: sow 6 seeds in each pot and label them."
+    },
+    {
+     "art": "A ruler held sideways stroking the tops of seedlings gently.",
+     "caption": "2. From day 6, stroke the seedlings in one pot 20 times a day."
+    },
+    {
+     "art": "A ruler measuring a seedling from the soil to the tip, and a paper strip wrapped round the stem.",
+     "caption": "3. Day 12: measure height and stem width."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 40,
+     "do": "Days 1 to 4. Soak the seeds in water overnight. Next day, fill two pots with soil and sow 6 seeds in each, about 1 centimetre deep. Water gently. Label one Stroked and one Still. Put them side by side on the same windowsill. Water when the soil feels dry.",
+     "say": "Seeds are alive. They sense the water and the warmth, and they grow when it is time. Will stroking change how they grow?",
+     "kid": "Soak the seeds. Sow 6 in each pot. Label the pots. Water gently.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What should be the same in the two pots?",
+       "good": [
+        "The seeds, soil, light, water and warmth, so that only the stroking differs.",
+        "Everything except the stroking."
+       ]
+      }
+     ],
+     "parent": "Moong sprouts quickly in warm weather. If seeds do not sprout in 4 days, use fresh seeds. Keep both pots in the same light, warmth and water, so that only the stroking differs.",
+     "think": "If they sprouted at different times, how would you know the stroking was not the cause?",
+     "wait": "Leave the seeds to sprout for 4 days"
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Day 5. Keep the 4 healthiest seedlings in each pot. Gently pull out the rest. Measure the height of each seedling from the soil to the top in millimetres, and write the numbers. Start the daily strokes on day 6.",
+     "say": "We have measured every seedling. Now one pot will be stroked, as the wind would push them. What do you think will happen?",
+     "kid": "Keep 4 seedlings in each pot. Measure each. Guess what stroking will do.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the stroking will do to the seedlings?",
+       "good": [
+        "Any guess with a reason. Some think they will grow taller or thicker.",
+        "They may grow shorter or thicker, as trees do in wind."
+       ]
+      }
+     ],
+     "parent": "The measurements on day 5 are the starting point. Stroking should be gentle and use the flat of a ruler, not a finger. Do not bend the seedlings over or break them."
+    },
+    {
+     "id": "p1s3",
+     "mins": 30,
+     "do": "Days 6 to 11. Each day, stroke every seedling in the Stroked pot 20 times from the base to the top with the flat of a ruler, held sideways. Do nothing to the Still pot. Water both pots a little if the soil is dry. Write one line each day about what you see.",
+     "say": "Keep the same gentle stroke every day. Do the seedlings look different yet?",
+     "kid": "Stroke the seedlings in one pot. Leave the other. Write what you see each day.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do the two pots look different yet?",
+       "good": [
+        "Answers vary. A small difference is normal.",
+        "A guess from what you can see."
+       ]
+      }
+     ],
+     "parent": "Stroke at the same time each day. Do not stroke the Still pot by accident when watering. The effect may be small in six days, and a small effect is still a result."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Day 12. Measure the height of every seedling in millimetres. Wrap a thin paper strip once round a stem, mark where the ends meet and measure the strip, to find the thickness of the stem. Work out the growth of each seedling and the average of each pot. Draw a bar graph. Write what you found and what could make your answer wrong.",
+     "say": "Which pot grew taller? Which stems are thicker? Is the difference big enough to matter?",
+     "kid": "Measure height and thickness. Work out the averages. Draw a graph.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could make your answer wrong?",
+       "good": [
+        "Only four seedlings, or one pot having more light.",
+        "A small sample, or a difference that is only chance."
+       ]
+      }
+     ],
+     "parent": "If your numbers are close, say so. Four seedlings in each pot is a small sample, and a difference of a few millimetres could be chance. Scientists repeat tests many times. Many trees and seedlings grown in wind or touched often grow shorter and thicker, but your small test may not show it.",
+     "think": "If plants sense the strain in their own wood, what else might a tree sense?"
+    }
+   ],
+   "think": "If plants sense the strain in their own wood, what else might a tree sense?"
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Hold the load: a paper bridge across 25 centimetres",
+   "mins": 40,
+   "context": "This is a design problem. You build a bridge from paper and tape across a gap, and find how much load it carries before it fails. It is a test of putting forces in balance.",
+   "problem": "Build a bridge from four sheets of A4 paper and tape that spans a gap of 25 centimetres between two stacks of books. It must hold a small bag with as many cups of rice as possible before it bends or falls. There is more than one good answer.",
+   "constraints": [
+    "Use at most 4 sheets of A4 paper and one short roll of tape.",
+    "The bridge must span a gap of 25 centimetres between two stacks of books, and rest on each stack by no more than 3 centimetres.",
+    "The load is a bag of rice, added one steel cup at a time and hung from the middle.",
+    "Test your bridge twice, and write down the number of cups it held each time."
+   ],
+   "materials": [
+    "4 sheets of A4 paper",
+    "a roll of tape",
+    "two stacks of books of the same height",
+    "a small cloth bag and a steel cup, with a bag of rice",
+    "a ruler and scissors for a grown-up to use"
+   ],
+   "setup": [
+    {
+     "art": "Two stacks of books with a 25-centimetre gap and a flat sheet of paper lying across it.",
+     "caption": "1. Set two stacks of books 25 centimetres apart. Try one flat sheet first."
+    },
+    {
+     "art": "A paper folded like a concertina across the gap with a small bag of rice hanging from its middle.",
+     "caption": "2. Fold or roll the paper to make it stronger and hang the bag of rice."
+    },
+    {
+     "art": "A paper bridge with a tube of rolled paper beneath and a thread strung from stack to stack.",
+     "caption": "3. Try a tube, a truss or a thread to hold the load."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Lay one flat sheet across the gap. Hang the empty bag from its middle and add rice a steel cup at a time. Write how many cups it holds before it sags and falls. This is your baseline.",
+     "say": "The flat sheet sags at once. Where are the forces? Which parts are stretched and which squashed?",
+     "kid": "Lay one flat sheet across the gap. Add cups of rice until it fails.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a flat sheet sag under so little?",
+       "good": [
+        "It bends, so its top is squashed and its bottom is stretched.",
+        "It has no depth to resist bending."
+       ]
+      }
+     ],
+     "parent": "A flat sheet usually fails with zero or one cup. This is the problem. The sheet bends because its top is squashed and its bottom is stretched."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Try the usual fixes. Fold a sheet like a concertina. Roll a sheet into a tube and tape it. Fold the edges up to make a deeper beam. Test each and write the cups held.",
+     "say": "Which fix carries the most cups? Why would a tube or a fold be stronger than a flat sheet?",
+     "kid": "Fold, roll and test three bridges. Write the cups each held.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of your fixes carried the most?",
+       "good": [
+        "Answers come from the tests. A tube or a deep fold is usually best.",
+        "The one with depth."
+       ]
+      }
+     ],
+     "parent": "General solutions: a concertina fold, a rolled tube and a beam with turned-up edges. Each puts material far from the middle, where it resists bending, and gives the paper a depth."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 15,
+     "do": "Try a surprising fix. Use a thread strung from stack to stack under the paper, as a cable. Make two tubes and join them with cross-pieces. Hang the bag from a paper triangle. Draw your own idea, build it and test it.",
+     "say": "Where is the tension in your bridge, and where is the compression?",
+     "kid": "Try a thread cable, two tubes with cross-pieces or a triangle. Test your own idea.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is the tension in your best bridge?",
+       "good": [
+        "In the thread or in the bottom side of the beam.",
+        "In the part that is being stretched."
+       ]
+      }
+     ],
+     "parent": "Creative solutions: a cable bridge with a thread, a truss of triangles, a hanging bridge with towers of rolled paper. In a cable, the thread is in tension. In a tube or a tower, the paper is in compression.",
+     "think": "Which bridge would you trust to carry a person, and why?"
+    }
+   ],
+   "general": [
+    "Fold the paper like a concertina, so that it has depth.",
+    "Roll the paper into a tube and tape the seam.",
+    "Turn up the edges to make a deeper beam."
+   ],
+   "creative": [
+    "Run a thread from stack to stack under the paper as a cable, and let the thread carry the pull.",
+    "Join two tubes with cross-pieces of folded paper, so that triangles carry the load.",
+    "Build two towers of rolled paper and hang the deck from them with thread."
+   ],
+   "your_turn": "Draw your own bridge and show where it is in tension and where it is in compression. How many cups did it hold, and what would you change?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Forces, net force and balance (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can find the forces on a thing, add them, and say what balanced and unbalanced forces do.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A school bag hangs still from a hook. Which arrows do you draw on the bag?",
+     "opts": [
+      "One arrow down for the Earth's pull",
+      "One arrow up for the hook's pull",
+      "One arrow down and one arrow up, the same length"
+     ],
+     "a": 2,
+     "why": "A still thing has more than one force on it. The Earth pulls the bag down and the hook pulls it up. The two arrows are equal, so the forces balance.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Two people push a cart forward, one with 150 newtons and one with 100 newtons. The net force is ____ newtons.",
+     "a": [
+      "250"
+     ],
+     "why": "Forces in the same direction add: 150 + 100 = 250 newtons.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A cart is pushed right with 300 newtons and left with 120 newtons. The net force is ____ newtons to the right.",
+     "a": [
+      "180"
+     ],
+     "why": "Forces in opposite directions take away: 300 − 120 = 180 newtons, to the right.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "If the forces on an object are balanced, then no force acts on it.",
+     "a": false,
+     "why": "False. Each force is still there. Balanced means that they add up to zero, and they can still stretch or squash the object.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A cyclist rides at a steady speed on a flat road. What is true of the forces on her?",
+     "opts": [
+      "Her push forward is bigger than the push back",
+      "Her push forward equals the pushes back",
+      "No force pushes back on her"
+     ],
+     "a": 1,
+     "why": "A steady speed means the net force is zero. If her push were bigger, she would speed up. The air and the road push back, so they do not vanish.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each object by its forces.",
+     "cats": [
+      "Balanced",
+      "Unbalanced"
+     ],
+     "items": [
+      [
+       "a book resting on a table",
+       "Balanced"
+      ],
+      [
+       "a ball speeding up as it falls",
+       "Unbalanced"
+      ],
+      [
+       "a car moving at a steady speed on a straight road",
+       "Balanced"
+      ],
+      [
+       "a cricket ball slowing down on the grass",
+       "Unbalanced"
+      ],
+      [
+       "a mango hanging still on a stalk",
+       "Balanced"
+      ]
+     ],
+     "a": "as given",
+     "why": "Balanced forces add up to zero, so the motion does not change. A thing speeding up or slowing down has unbalanced forces.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "Net force",
+       "The single force with the same effect as all the forces together"
+      ],
+      [
+       "Balanced",
+       "The net force is zero"
+      ],
+      [
+       "Newton",
+       "The unit for measuring a force"
+      ],
+      [
+       "Friction",
+       "The rubbing that holds back sliding"
+      ]
+     ],
+     "a": "as given",
+     "why": "These four words are used throughout the lesson, and each one names an idea you can test.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for a cyclist who starts from rest and pedals steadily.",
+     "a": [
+      "She pushes forward and the air hardly pushes back",
+      "She speeds up, and the air pushes back harder",
+      "The net force shrinks as the pushes get closer in size",
+      "The pushes become equal and her speed stops changing"
+     ],
+     "why": "The air pushes back harder as she goes faster. When the pushes match, the net force is zero and her top speed is reached.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says the team that wins a tug of war pulled the rope harder. How could you test this?",
+     "lines": 3,
+     "a": "A rubber band tied into the rope near each team shows how hard the rope pulls that team. The bands stretch by the same amount, so the rope pulls both teams equally. The winner is the team whose feet grip the ground better.",
+     "why": "A strong answer says that the rope pulls both teams equally and describes a way to test it, such as the rubber bands.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a kite held steady in the wind. Draw an arrow for each force on it and label each.",
+     "a": "Three arrows starting on the kite: the wind pushing, the Earth pulling down and the string pulling back towards the hand. The arrows are drawn so that they balance.",
+     "why": "A kite held still has balanced forces, so the arrows must cancel. A strong drawing labels each force with the thing that exerts it.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Should tug-of-war teams be sorted by their total weight?",
+     "views": [
+      {
+       "who": "A coach (an imagined view)",
+       "says": "Yes. A heavier team presses harder on the ground and gets more grip, so teams of the same weight make a fair contest."
+      },
+      {
+       "who": "A village organiser (an imagined view)",
+       "says": "No. Everyone should be able to join the village contest, and a pull is also about skill and teamwork, not weight alone."
+      }
+     ],
+     "ask": "Which view do you find stronger, and what would you want to find out?",
+     "a": "Answers vary. A strong answer says that weight gives more grip, so the coach has a point. It also says that a fair contest depends on who can take part, and it does not mark one view right.",
+     "why": "Both views are about fairness in different ways. Neither is wrong, and a good answer weighs them.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A rope pulls team A forward, and the ground pushes team A backward. These two forces are...",
+     "opts": [
+      "Equal and opposite only while team A's motion is not changing",
+      "The same force",
+      "Newton's pair, which are always equal"
+     ],
+     "a": 0,
+     "why": "Both forces are on the same team, so they are a balanced pair, not Newton's pair. They match only when the team's motion is not changing.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A thing moving at a steady speed in a straight line must always have a net force pushing it forward.",
+     "a": false,
+     "why": "False. A steady speed means the net force is zero. A force is needed to change the motion, not to keep a steady motion going.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Four friends each pull a rope the same way with 300 newtons. What is the total pull on the rope in newtons?",
+     "a": "1200",
+     "why": "Forces in the same direction add: 4 × 300 = 1,200 newtons.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Science can say what a force does, but nobody has a final answer to what a force ____.",
+     "a": [
+      "is"
+     ],
+     "why": "This is a place where science runs out. We see what forces do, and we do not agree on what a force finally is.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Adding forces, pairs and strain (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet asks you to add several forces, tell pairs of forces apart and explain strain and top speed.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A box has 400 newtons pushing it right, and 150 and 100 newtons pushing it left. What is the net force?",
+     "opts": [
+      "150 newtons to the right",
+      "350 newtons to the right",
+      "650 newtons to the right"
+     ],
+     "a": 0,
+     "why": "The forces to the left add up to 250 newtons. 400 − 250 = 150 newtons to the right.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A bucket weighs 80 newtons and is lifted with a pull of 95 newtons. The net force is ____ newtons upward.",
+     "a": [
+      "15"
+     ],
+     "why": "95 − 80 = 15 newtons upward. The net force is not zero, so the bucket speeds up.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A skydiver who has fallen at a steady speed for a while has unbalanced forces on her.",
+     "a": false,
+     "why": "False. A steady speed means the air's push up equals her weight, so the forces are balanced.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A cyclist wants a higher top speed with the same effort. What would help most?",
+     "opts": [
+      "Wait, and the speed will rise by itself",
+      "Crouch low, so the air pushes back less",
+      "Use a heavier cycle"
+     ],
+     "a": 1,
+     "why": "The top speed is where the air's push back matches the push forward. Reducing the air's push moves the balance to a higher speed.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each pair of forces to its kind.",
+     "pairs": [
+      [
+       "The rope pulls team A, and team A pulls the rope",
+       "Newton's pair, on two objects"
+      ],
+      [
+       "The Earth pulls a coconut down, and the stalk pulls it up",
+       "A balanced pair, on one object"
+      ],
+      [
+       "The Earth pulls the coconut, and the coconut pulls the Earth",
+       "Newton's pair, on two objects"
+      ],
+      [
+       "A rope pulls team A forward, and the ground pushes it back, and team A is still",
+       "A balanced pair, on one object"
+      ]
+     ],
+     "a": "as given",
+     "why": "Ask of any pair: are both forces on the same object? If they are, the pair can balance. If not, it is Newton's pair.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each pair by where the two forces act.",
+     "cats": [
+      "Both on one object",
+      "On two different objects"
+     ],
+     "items": [
+      [
+       "the Earth's pull on a mango and the stalk's pull on the mango",
+       "Both on one object"
+      ],
+      [
+       "your foot pushes the floor and the floor pushes your foot",
+       "On two different objects"
+      ],
+      [
+       "a rope pulls team A and the ground pushes team A",
+       "Both on one object"
+      ],
+      [
+       "a swimmer pushes the water and the water pushes the swimmer",
+       "On two different objects"
+      ],
+      [
+       "a bullock pulls a cart and the cart pulls the bullock",
+       "On two different objects"
+      ]
+     ],
+     "a": "as given",
+     "why": "A pair that cancels must act on one object. Newton's pairs act on two objects, so they never cancel each other.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order for a raindrop reaching a steady speed.",
+     "a": [
+      "The raindrop starts to fall",
+      "The raindrop speeds up",
+      "The air's push up grows",
+      "The pushes are equal and the speed stops changing"
+     ],
+     "why": "The air pushes harder as the speed rises. When the push equals the Earth's pull, the net force is zero.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Forces of 70 and 40 newtons push a box left, and 90 newtons pushes it right. Find the net force. What does the box do from rest?",
+     "lines": 3,
+     "a": "The two forces to the left add up to 110 newtons. 110 − 90 = 20 newtons to the left. The box starts to move to the left, and speeds up for as long as the net force lasts.",
+     "why": "A strong answer adds the forces in each direction, subtracts, names the direction and says what the box does.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "In the sitting tug of war, the puller on the towel slid, whoever sat there. What decides the contest?",
+     "lines": 3,
+     "a": "The rope pulled both pullers equally. The grip between each puller and the floor decided who slid. The seat with less grip lost, whoever sat there, so the contest was decided by the ground and not by strength alone.",
+     "why": "A strong answer says that the rope pull was equal and that the grip with the floor decided the result.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw the forces on the cart and on the bullock, in two separate drawings, for the moment the cart starts to move.",
+     "a": "The cart: the bullock's pull forward is bigger than the friction pulling back. The bullock: the ground's push forward on the hooves is bigger than the cart's pull back. Each force is drawn on one thing only.",
+     "why": "The puzzle of the bullock and the cart is solved by drawing the forces on one thing at a time.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Is a force something real in the world, or a way of keeping accounts?",
+     "views": [
+      {
+       "who": "Isaac Newton and many engineers",
+       "says": "A force is a real push or pull. We can feel it, stretch a band with it and calculate with it, and the sums work."
+      },
+      {
+       "who": "Ernst Mach, Heinrich Hertz and Frank Wilczek",
+       "says": "Nobody has seen a force, only its effects. A force may be a helpful way of keeping accounts of motion."
+      }
+     ],
+     "ask": "Which view do you find stronger, and what could you do to check?",
+     "a": "Answers vary. A strong answer says that both views agree on the sums. They differ on what a force finally is. This is an open question, and neither view is marked right.",
+     "why": "Scientists still disagree about this. Both views use real evidence.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A mango grows heavier on its stalk and does not fall yet. What happens to the pulls on the mango?",
+     "opts": [
+      "Neither pull grows",
+      "Only the Earth's pull grows",
+      "Both pulls grow equally, and the stalk may snap"
+     ],
+     "a": 2,
+     "why": "The mango is still, so the stalk's pull equals the Earth's pull. As the Earth's pull grows, so does the stalk's, until the stalk cannot bear it.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Five children each pull with 250 newtons. The team's ground grip is 1,100 newtons. What is the net force on the team?",
+     "a": "150",
+     "why": "5 × 250 = 1,250 newtons forward. 1,250 − 1,100 = 150 newtons, so the team is dragged forward.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A tree growing in a windy place grows a thicker trunk because their wood senses the strain.",
+     "a": true,
+     "why": "True. Trees bent often by wind grow shorter and thicker. The strain on the wood is a force that the tree senses.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "With your eyes shut you sway more, because one of the ____ that help you balance has been removed.",
+     "a": [
+      "sensors"
+     ],
+     "why": "The eyes, the inner ear and the feet all sense a lean. Taking one away makes the others work harder.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to find flaws in claims about forces, to work with strain and bridges and to think about questions that are not settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says, 'A ball that keeps rolling must have a force pushing it, or it would stop.' Which reply is best?",
+     "opts": [
+      "A rolling ball always needs a push",
+      "A ball is a ball, and balls always roll",
+      "With zero net force it keeps rolling steadily"
+     ],
+     "a": 2,
+     "why": "A steady motion needs no net force. A ball slows down on a floor because friction pushes back, and without it, the ball would keep going.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "True or false: the rope's pull on team A and team A's pull on the rope cancel, so the rope stays still.",
+     "a": false,
+     "why": "False. These two forces act on two different things, so they can never cancel. The rope stays still when the pulls on the rope itself balance.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A team's best grip is 800 newtons and the rope pulls it with 900. The net force dragging the team is ____ newtons.",
+     "a": [
+      "100"
+     ],
+     "why": "900 − 800 = 100 newtons towards the rope's other end, so the team is dragged.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A rope pulled with 1,000 newtons at each end stays still, yet breaks. Why does net force zero not keep it safe?",
+     "opts": [
+      "Balanced forces still stretch the rope",
+      "Net force zero means that no force acts on it",
+      "A rope cannot break while it is still"
+     ],
+     "a": 0,
+     "why": "Each end pull is still there, and each one stretches the rope. Balanced does not mean unstrained.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Explain why a skydiver reaches a top speed and cannot fall faster and faster for ever.",
+     "lines": 4,
+     "a": "At first the Earth's pull is bigger than the air's push, so she speeds up. The faster she falls, the harder the air pushes up. At some speed the air's push equals her weight. The net force is zero and her speed stops growing.",
+     "why": "A strong answer says that the air's push grows with speed until it equals the weight.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the smallest net force to the largest.",
+     "a": [
+      "200 newtons right and 200 newtons left",
+      "100 newtons right and 90 newtons left",
+      "10 newtons right and 20 newtons right",
+      "50 newtons left alone"
+     ],
+     "why": "The nets are 0, 10, 30 and 50 newtons. Forces in the same direction add, and forces in opposite directions take away.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to what it shows.",
+     "pairs": [
+      [
+       "A bridge cable",
+       "Tension, a stretching force"
+      ],
+      [
+       "A stone pillar of a bridge",
+       "Compression, a squashing force"
+      ],
+      [
+       "A star such as the Sun",
+       "Gravity pulling in balanced by hot matter pushing out"
+      ],
+      [
+       "A person standing on one leg",
+       "Sensors correcting small leans again and again"
+      ]
+     ],
+     "a": "as given",
+     "why": "Balance is found in a bridge, a living body and a star. In each, some forces pull or push one way and others balance them.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? The Earth's pull on a coconut, the stalk's pull, the coconut's pull on the Earth, the wind's push.",
+     "a": "The coconut's pull on the Earth, because it acts on the Earth. The other three all act on the coconut.",
+     "why": "To find the net force on the coconut, count only the forces on the coconut. Forces that it exerts on other things are left out.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A bridge cable can carry far more than the traffic it holds. Why do builders do this, and what is this called?",
+     "lines": 3,
+     "a": "Builders add a margin of safety. A bridge may carry a heavier load than expected, and cables weaken with age and weather. Making each part several times stronger than the largest expected load keeps the forces balanced even in the worst case.",
+     "why": "A strong answer says that the margin is extra strength for loads, wear and mistakes.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Is gravity a force?",
+     "views": [
+      {
+       "who": "Isaac Newton, in 1687",
+       "says": "Gravity is a force. The Earth pulls things down, and the sums for falling and orbiting work with it."
+      },
+      {
+       "who": "Albert Einstein, in 1915",
+       "says": "Gravity is not a force but a bending of space and time. Things in free fall follow their natural path."
+      }
+     ],
+     "ask": "Which view do you think is more useful, and when? What would you want to test?",
+     "a": "Answers vary. A strong answer says that Newton's sums work for most uses. It says that Einstein's picture is accepted for the deepest questions. It says that science has no final account of what gravity is.",
+     "why": "Both views are used today for different purposes. No view should be marked right.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A friend presses a lemon between her palms and says nothing is happening. How can you show she is wrong?",
+     "lines": 3,
+     "a": "Look at the lemon. It is squashed and may burst. Look at her arms: they shake and tire. The two pushes are equal and opposite, so the lemon does not move, and each push is still real and strong.",
+     "why": "A strong answer points to the squashing of the lemon and the strain in the arms.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw the forces on one tug-of-war team and on the rope, in two separate drawings.",
+     "a": "The team: the rope pulls it forward and the ground's grip pushes it back. The rope: each team pulls one end, and the two end pulls are equal. Each force is drawn on one thing only.",
+     "why": "The rope pulls both teams equally. The team is balanced when the ground's grip matches the rope's pull.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A skydiver falling flat at a steady speed curls into a ball. What happens next?",
+     "opts": [
+      "Nothing changes",
+      "She speeds up until a new, larger steady speed is reached",
+      "She slows down to a stop"
+     ],
+     "a": 1,
+     "why": "A smaller body gives the air less to push on, so the air's push is smaller and the forces are unbalanced. She speeds up until the push matches her weight again.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A 60 newton box is held still by 3 equal ropes pulling straight up. How many newtons does each rope pull?",
+     "a": "20",
+     "why": "The three pulls must add to 60 newtons, so each is 60 ÷ 3 = 20 newtons.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write one question about forces that nobody can answer yet. Say how someone might begin to test it.",
+     "lines": 3,
+     "a": "Answers vary. A good question might be what a force really is, or whether gravity is a force like the others. Another is what a tree senses when the wind strains the trunk. A good test starts with careful measurements.",
+     "why": "A strong answer asks a real open question and gives a test that could be tried.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A bag hangs still from a hook on a wall. Which statement about the forces on the bag is right?",
+   "opts": [
+    "No force acts on it, because it is still",
+    "Only the Earth's pull acts on it",
+    "The Earth pulls it down and the hook pulls it up"
+   ],
+   "a": 2,
+   "why": "A still thing has forces on it. The two forces on the bag are equal and opposite, so the bag stays still. If you chose no force, remember that balanced does not mean absent.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two children push a scooter with 120 and 80 newtons. A third pushes back with 50. What is the net force?",
+   "opts": [
+    "250 newtons forward",
+    "150 newtons forward",
+    "50 newtons forward"
+   ],
+   "a": 1,
+   "why": "The forward pushes add up to 200 newtons. Taking away the 50 pushing back leaves 150 newtons forward. If you chose 250, you added the push back instead of taking it away.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A box has 60 newtons pushing it right and 60 newtons pushing it left. What is the net force?",
+   "opts": [
+    "Zero",
+    "120 newtons",
+    "60 newtons"
+   ],
+   "a": 0,
+   "why": "The two forces are equal and opposite. The net force is the bigger minus the smaller, which is zero. The box stays still or keeps its steady speed.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A tug-of-war rope is held still by two straining teams. What does 'balanced' tell you about the rope?",
+   "opts": [
+    "No force acts on the rope",
+    "The rope is not stretched",
+    "The two end pulls are equal and it is stretched"
+   ],
+   "a": 2,
+   "why": "The two end pulls are equal, so the net force on the rope is zero. The rope is still stretched, because each pull is real.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "You press a lemon between your palms and it does not move. What is happening?",
+   "opts": [
+    "No force acts on the lemon",
+    "The pushes are equal and opposite, and the lemon is squashed",
+    "Only your stronger hand is pushing"
+   ],
+   "a": 1,
+   "why": "The two pushes are equal, so the lemon stays in place. They are still large enough to squash it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A train runs at a steady 90 kilometres per hour on straight track. What is true of the forces along the track?",
+   "opts": [
+    "The engine's pull equals the drag, and the net force is zero",
+    "The engine's pull is greater than the drag",
+    "No force acts along the track"
+   ],
+   "a": 0,
+   "why": "A steady speed in a straight line means the net force is zero. The engine's pull still acts, and it matches the drag.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In a tug of war the rope pulls both teams equally. What decides which team is dragged?",
+   "opts": [
+    "Which team shouts louder",
+    "Which end of the rope is longer",
+    "Which team's feet grip the ground better"
+   ],
+   "a": 2,
+   "why": "Each team is pulled forward by the rope and pushed back by the ground. The team whose grip is smaller than the pull is dragged.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two children sit on a floor and pull a rope, one on a towel and one on a mat. Who slides, and why?",
+   "opts": [
+    "The child on the towel, because it gives less grip",
+    "The child on the mat, because it is bumpy",
+    "Both slide the same"
+   ],
+   "a": 0,
+   "why": "The rope pulls both equally. The towel gives less grip, so its puller slides first. The swap of seats would swap the slide.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A coconut hangs still on a palm. Which force is Newton's pair of the Earth's pull on the coconut?",
+   "opts": [
+    "The stalk's pull on the coconut",
+    "The coconut's pull on the Earth",
+    "The wind's push on the coconut"
+   ],
+   "a": 1,
+   "why": "Newton's pair is two forces between two things. The Earth pulls the coconut, and the coconut pulls the Earth. The stalk's pull is a different force on the same coconut.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A raindrop falls at a steady speed. What does that say about the forces on it?",
+   "opts": [
+    "The Earth's pull has stopped",
+    "Only the air's push acts on it",
+    "The air's push up equals the Earth's pull down"
+   ],
+   "a": 2,
+   "why": "A steady speed means the net force is zero. The air's push grows as the drop speeds up, until it equals the pull.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A cable of a bridge is in tension. What does tension mean?",
+   "opts": [
+    "The cable is being pulled and stretched",
+    "The cable is being squashed",
+    "The cable is moving"
+   ],
+   "a": 0,
+   "why": "Tension is the stretching force in something that is pulled at both ends. A squashing force is called compression.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Nobody has seen a force itself. How do we know that forces exist?",
+   "opts": [
+    "We have photographed forces",
+    "We see what they do, such as a stretch",
+    "We can only guess"
+   ],
+   "a": 1,
+   "why": "We know a force by its effects. Newton's sums work well, and what a force is in itself is still an open question.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "A bridge such as the Bandra-Worli Sea Link in Mumbai stands because the pull of every cable balances the weight of the road and traffic below. Builders make each part several times stronger than the largest expected load.",
+  "The living root bridges of Meghalaya are made by Khasi and Jaintia people, who guide the roots of rubber fig trees across a stream. The roots grow thicker where the pull is greatest.",
+  "Tug-of-war contests, such as vadamvali at Onam in Kerala, are decided by grip. Pullers lean back and dig their heels into the ground, so that the ground can push back harder.",
+  "A shopkeeper's balance scale is level when the pulls on the two pans are equal. The cities of Harappa and Dholavira used stone weights in doubling steps for the same purpose.",
+  "A bus is built with its heavy engine and chassis low down, so that on a tilted road the Earth's pull turns it back upright. This is a stable balance.",
+  "A skydiver's parachute makes the air's push on her much bigger than her weight. She slows down until a new, much lower steady speed is reached.",
+  "A person's inner ear, eyes and feet are sensors for balance. A doctor can test a child's balance by asking them to stand on one leg with eyes open and then shut."
+ ],
+ "spotted": [
+  {
+   "text": "At a bus stop or a school gate, look at a bag hanging from a hook. Notice the two forces: the pull of the Earth down and the pull of the hook up. Ask what would happen if the hook broke.",
+   "art": "A school bag on a hook with an arrow up and an arrow down."
+  },
+  {
+   "text": "Watch a person on a cycle ride along a flat road. Notice that when she stops pedalling, she slows down. Notice what happens when she pedals harder and when she crouches low.",
+   "art": "A cyclist on a flat road with arrows for the push forward and the air pushing back."
+  },
+  {
+   "text": "When you walk, notice how your foot grips the ground. Try walking in socks on a smooth floor and in chappals. Notice which gives more grip, and where you are likely to slip.",
+   "art": "A child walking on a smooth floor in socks and on a doormat in chappals."
+  },
+  {
+   "text": "At a jetty or a canal bank, look at a boat tied up with a rope. Notice the rope pulling one way and the current pushing the other. Notice that the boat stays in place, so the forces are balanced.",
+   "art": "A boat tied at a jetty with a taut rope and arrows for the current and the pull of the rope."
+  },
+  {
+   "text": "Look at a bridge or a flyover from the side. Find a pillar that is being squashed and a cable or rod that is being stretched. Notice that every part is still, and every part is carrying a force.",
+   "art": "A cable-stayed bridge with the cables marked with arrows pulling up and the pillar marked with arrows pushing down."
+  },
+  {
+   "text": "Watch a rain shower from a window. Notice that raindrops hit the ground at a speed that does not change, however high the cloud. Notice that big drops land harder than drizzle.",
+   "art": "Raindrops of different sizes falling from a grey cloud with arrows of different lengths."
+  }
+ ],
+ "ask_kids": [
+  "Name three things in your room that are not moving. For each, say what forces are on them.",
+  "If you could stand on a slippery floor and a grippy mat in a tug of war, which would you choose, and why?",
+  "A rope is stretched between two teams and does not move. Is anything happening in the rope?",
+  "If nobody has ever seen a force, how do we know there are forces?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the rope say to the two teams?",
+   "a": "'I treat you both exactly the same. It is the ground you should talk to!'"
+  },
+  {
+   "j": "Why did the mango hang on to its stalk?",
+   "a": "It was a balanced relationship."
+  },
+  {
+   "j": "Why was the bridge so calm in a storm?",
+   "a": "It knew how to take the strain."
+  },
+  {
+   "j": "What did the rubber band say to the heavy bottle?",
+   "a": "'You are putting me under a lot of pressure.'"
+  },
+  {
+   "j": "What did the parachute say to the skydiver?",
+   "a": "'I have got you covered. Now we only have to agree on a speed.'"
+  },
+  {
+   "j": "What did one force say to the other?",
+   "a": "'I will not push you around if you do not push me.'"
+  },
+  {
+   "j": "Why did the pencil on its point fall over?",
+   "a": "It had a very unstable relationship with the table."
+  },
+  {
+   "j": "Why was the lemon not worried when the child pressed it between her palms?",
+   "a": "It said, 'I am stressed, but I am staying balanced.'"
+  },
+  {
+   "j": "Why did the scale stay level?",
+   "a": "Both of its pans had the same weight on their minds."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In a tug of war, the rope pulls each team with 900 newtons. Team A's feet can get 1,000 newtons of grip from the ground. Team B's feet can get only 850. Find the net force on each team, and say which team is dragged and in which direction.",
+   "answer": "Team A: the grip, 1,000, is more than the pull, 900. So the net force is zero and A holds. Team B: 900 − 850 = 50 newtons towards the rope's other end, so B is dragged.",
+   "explain": "A team's grip pushes back only as hard as needed, up to its best grip. A needs 900 and has 1,000 available, so A holds. B can give only 850, so 900 − 850 = 50 newtons is left over. The team is dragged towards the centre line.",
+   "math_unit": "math.addition-subtraction.mental-strategies.L4",
+   "how": "e1",
+   "context": "This problem uses the pull of a tug of war and the grip of each team to find the net force.",
+   "why_maths": "A net force is found by adding the forces in one direction and taking away the forces in the other. This is the sum that tells us whether a team is dragged."
+  },
+  {
+   "problem": "A shopkeeper has weights of 1, 2, 4, 8, 16, 32 and 64 units. Show how to balance a lump that weighs 45 units, using each weight at most once. Then find the greatest weight that can be balanced with all seven.",
+   "answer": "45 = 32 + 8 + 4 + 1. The greatest is 1 + 2 + 4 + 8 + 16 + 32 + 64 = 127 units.",
+   "explain": "Take the biggest weight that is not too large, 32. 45 − 32 = 13. Take 8. 13 − 8 = 5. Take 4. 5 − 4 = 1. Take 1. The seven weights sum to 127, which is one less than the next doubling, 128. Every whole number up to 127 can be made.",
+   "math_unit": "math.algebra.balance-and-missing-numbers.L3",
+   "context": "This problem shows how a balance scale and doubling weights can weigh any whole amount.",
+   "why_maths": "A balance gives an exact equality, and the doubling steps are a pattern that lets few weights make many totals. This is the idea behind binary numbers."
+  },
+  {
+   "problem": "A cyclist pushes forward with 30 newtons. The air pushes back with 4 newtons at 5 kilometres per hour, 15 at 10, 30 at 15 and 54 at 20. Find the net force at each speed, and say what her top speed is for this push.",
+   "answer": "The net forces are 26, 15, 0 and −24 newtons. Her top speed is 15 kilometres per hour, where the net force is zero.",
+   "explain": "30 − 4 = 26. 30 − 15 = 15. 30 − 30 = 0. 30 − 54 = −24, which would slow her down. The net force is positive while she speeds up and reaches zero at 15 kilometres per hour. She cannot go faster with this push, since beyond that the air pushes back more than she pushes forward.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses a table of air push against speed to find the speed at which the forces balance.",
+   "why_maths": "A table of values lets us spot where a quantity crosses zero. Top speed is found by seeing where the net force becomes zero, which shows a pattern and not only a measurement."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.forces.L4",
+  "title": "Grip and Glide",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Balanced and unbalanced forces",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see forces added as arrows, and to see what happens when the net force is zero.",
+   "check": "Search for a short explainer on balanced and unbalanced forces for children. A parent should preview it."
+  },
+  {
+   "title": "Terminal velocity: why a falling thing stops speeding up",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the push of the air grows until it equals the weight of a falling thing.",
+   "check": "Search for a short explainer on terminal velocity with a skydiver. A parent should preview it."
+  },
+  {
+   "title": "Living root bridges of Meghalaya",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a bridge that grows stronger where the pull is greatest, made by Khasi and Jaintia people.",
+   "check": "Search for a documentary clip on the living root bridges of Meghalaya. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-bands",
+   "item": "A packet of thick rubber bands, 4 to 6 centimetres across",
+   "kind": "material",
+   "why": "The bands are the force meters in both experiments. They must come from the same packet so that they stretch alike. About Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=thick+rubber+bands+packet",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "Cut the same length of thick elastic from a sewing shop, or ask a neighbour for matching bands from one packet."
+  },
+  {
+   "id": "b-mat",
+   "item": "A rubber or yoga mat, or a rubber doormat",
+   "kind": "material",
+   "why": "For the seat with more grip in the Sitting Tug of War. About Rs 150 to 300 for a yoga mat, or a doormat from home.",
+   "url": "https://www.amazon.in/s?k=yoga+mat",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A rubber-backed doormat or a rubber bathmat from home also works. A non-slip shelf liner is another option."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with centimetres and millimetres",
+   "kind": "tool",
+   "why": "To read the bands, the heights of seedlings and other lengths. About Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1"
+   ],
+   "plan": "A strip of paper marked at every centimetre against a school ruler works instead."
+  },
+  {
+   "id": "b-paper",
+   "item": "A pack of A4 paper",
+   "kind": "material",
+   "why": "For the falling circles and the paper bridge. About Rs 5 to 10 a sheet, or Rs 250 to 400 for a ream.",
+   "url": "https://www.amazon.in/s?k=A4+paper+ream",
+   "used_in": [
+    "a3",
+    "ch1"
+   ],
+   "plan": "Use any paper you have at home, such as an old notebook, cut to size."
+  },
+  {
+   "id": "b-moong",
+   "item": "Whole moong seeds, 100 grams",
+   "kind": "material",
+   "why": "For the stroked seedlings project. About Rs 15 to 30 from any grocery shop.",
+   "url": "https://www.amazon.in/s?k=whole+green+moong+100g",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Chana, methi or any whole pulse from the kitchen works too."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and the three worksheets",
+   "kind": "printing",
+   "why": "Balance It has 12 object cards and 28 helper cards. A few sheets of plain paper at a print shop cost about Rs 2 to 5 a page.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto small pieces of paper. The worksheets can be answered on a plain sheet."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a force?",
+   "a": "A push or a pull."
+  },
+  {
+   "q": "What can a force do to a still ball?",
+   "a": "Start it moving, or squash it a little."
+  },
+  {
+   "q": "A box is pushed with 20 newtons from the left and 20 newtons from the right. Does it move?",
+   "a": "No. The two pushes are equal and opposite, so they cancel."
+  },
+  {
+   "q": "Why does a ball roll along a floor and slow down?",
+   "a": "Friction between the ball and the floor pushes against its motion."
+  },
+  {
+   "q": "What is the unit for measuring a force?",
+   "a": "The newton."
+  },
+  {
+   "q": "Which pulls a dropped mango down, the Earth or the air?",
+   "a": "The Earth. The air pushes up a little."
+  }
+ ],
+ "warm": {
+  "words": [
+   "FORCE",
+   "PULLS",
+   "GRIPS",
+   "WEIGH",
+   "STILL"
+  ],
+  "quiz": [
+   [
+    "A force is a push or a pull.",
+    true,
+    "Forces can start, stop, turn or squash a thing."
+   ],
+   [
+    "A still book on a table has no forces on it.",
+    false,
+    "The Earth pulls it down and the table pushes it up, and they balance."
+   ],
+   [
+    "Forces in the same direction add up.",
+    true,
+    "Two pushes of 100 newtons to the right act like one push of 200 newtons."
+   ],
+   [
+    "Balanced forces mean that nothing is happening to the thing.",
+    false,
+    "The forces are still there, and they can stretch or squash the thing."
+   ],
+   [
+    "A thing at a steady speed in a straight line has balanced forces on it.",
+    true,
+    "The net force is zero, so its motion does not change."
+   ],
+   [
+    "In a tug of war the rope pulls the winning team harder.",
+    false,
+    "The rope pulls both teams equally. The grip of each team on the ground decides."
+   ],
+   [
+    "A rubber mat gives more grip than a smooth towel on tiles.",
+    true,
+    "Rubber holds against sliding better."
+   ],
+   [
+    "A balance scale is level when the two pans have equal pulls.",
+    true,
+    "This is how a shopkeeper weighs without measuring a force directly."
+   ],
+   [
+    "A marble on top of an upturned bowl is in stable balance.",
+    false,
+    "A small nudge makes the marble roll off, which is an unstable balance."
+   ],
+   [
+    "Scientists agree on what a force finally is.",
+    false,
+    "Science has no final answer to what a force is, though the sums work well."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Newton",
+     "Metre",
+     "Gram",
+     "Second"
+    ],
+    "Newton",
+    "A newton measures a force. The other three measure length, mass and time."
+   ],
+   [
+    [
+     "Tension",
+     "Compression",
+     "Friction",
+     "Colour"
+    ],
+    "Colour",
+    "The other three are forces or kinds of force. Colour is not."
+   ],
+   [
+    [
+     "Rope",
+     "Wire",
+     "Cable",
+     "Pillar"
+    ],
+    "Pillar",
+    "The rope, wire and cable are pulled in tension. A pillar is squashed."
+   ],
+   [
+    [
+     "Marble in a bowl",
+     "Pencil on its flat end",
+     "Pencil on its point",
+     "Doll with a round base"
+    ],
+    "Pencil on its point",
+    "The other three come back after a nudge. The pencil on its point falls over."
+   ],
+   [
+    [
+     "Skydiver",
+     "Raindrop",
+     "Cyclist",
+     "Mango on a stalk"
+    ],
+    "Mango on a stalk",
+    "The first three can reach a top speed. The mango hangs still on its stalk."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a4",
+   "a5",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }

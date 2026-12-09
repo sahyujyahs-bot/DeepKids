@@ -3,7 +3,7 @@
  "title": "Nature in towns and cities: how a city changes heat, water and light, who adapts, and how to design a greener town",
  "level": 4,
  "summary": {
-  "text": "Rain falls on a forest and soaks in. The same rain falls on a city street and floods the corner within an hour. What did the city change? In this lesson you pour a cup of rain over a model of paved ground and find out where the water goes, and where a patch of soil helps most. Then you look at the other conditions a city changes, such as heat, light at night and food. You meet the animals and plants who avoid cities, those who adapt and those who thrive, and you weigh real plans and real arguments about making towns greener.",
+  "text": "Rain falls on a forest and soaks in, but the same rain on a city street floods the corner within an hour. What did the city change? In this lesson you pour a cup of rain over a model of paved ground and find out where the water goes, and where a patch of soil helps most. Then you look at the other conditions a city changes, such as heat, light at night and food. You meet the animals and plants who avoid cities, those who adapt and those who thrive, and you weigh real plans and real arguments about making towns greener.",
   "art": "A tilted steel plate with a folded towel at the lower edge, a child pouring water through a sieve at the top, and a bowl catching the run-off."
  },
  "intro": {
@@ -669,10 +669,2367 @@
    "William Cronon 1995. Michael Soulé's position. Michael McKinney on biotic homogenisation.",
    "Purananuru 192, Sutta Nipata 1.8, Tirukkural 322 and Aristotle's Politics 1.8 (paraphrases).",
    "Herbert Sukopp's work in West Berlin in the 1970s. Kettlewell's moth work in the 1950s.",
-   "Story: olive ridley nesting months, volunteer walks since 1988, hatchlings heading to the brightest low horizon, amber shaded lamps, sea turtles older than a hundred million years."
+   "Story: olive ridley nesting months, volunteer walks since 1988, hatchlings heading to the brightest low horizon, amber shaded lamps, sea turtles older than a hundred million years.",
+   "Strips of cloth at the lower edge of a tilted plate reduce run-off more than strips at the upper edge, by a clear amount.",
+   "Ice on black card melting before ice on white card in direct sun.",
+   "Malabar trogon as a forest bird who avoids built-up areas, used in the sort items."
   ],
   "flashcard_words": [
-   "city", "urban", "habitat", "condition", "urban heat island", "run-off", "groundwater", "catchment", "tank", "artificial light", "nocturnal", "migrate", "generalist", "specialist", "urban avoider", "urban adapter", "urban exploiter", "learning", "social learning", "evolution", "inherited", "generation", "predator", "coexistence", "population", "decline", "scavenger", "carcass", "transpiration", "water vapour", "sponge city", "rainwater harvesting", "rain garden", "sewage", "wetland", "algae", "bacteria", "native plant", "introduced plant", "mini-forest", "wildlife crossing", "citizen science", "hectare"
+   "city",
+   "urban",
+   "habitat",
+   "condition",
+   "urban heat island",
+   "run-off",
+   "groundwater",
+   "catchment",
+   "tank",
+   "artificial light",
+   "nocturnal",
+   "migrate",
+   "generalist",
+   "specialist",
+   "urban avoider",
+   "urban adapter",
+   "urban exploiter",
+   "learning",
+   "social learning",
+   "evolution",
+   "inherited",
+   "generation",
+   "predator",
+   "coexistence",
+   "population",
+   "decline",
+   "scavenger",
+   "carcass",
+   "transpiration",
+   "water vapour",
+   "sponge city",
+   "rainwater harvesting",
+   "rain garden",
+   "sewage",
+   "wetland",
+   "algae",
+   "bacteria",
+   "native plant",
+   "introduced plant",
+   "mini-forest",
+   "wildlife crossing",
+   "citizen science",
+   "hectare"
+  ],
+  "checked": "The Paved Ground Test uses 9 dry cloth pieces so that every pour meets a dry piece. The upper and lower strips are 10 centimetres wide, and if their results are close the test is repeated with a wider, thicker strip and a slower pour. The sun test needs a sunny day and is outside the spine. The window count runs over six mornings with a fixed method, and a count of zero is a result. In the game, a perfect match for all 16 problems exists with the 18 fix cards."
+ },
+ "terms": [
+  {
+   "term": "City",
+   "meaning": "A place where many people live close together, with most of the ground covered by buildings and roads.",
+   "example": "Chennai is a city of many lakh people.",
+   "art": "A simple labelled drawing for this card: chennai is a city of many lakh people."
+  },
+  {
+   "term": "Urban",
+   "meaning": "Belonging to a city or town.",
+   "example": "Urban birds are the birds of towns and cities.",
+   "art": "A simple labelled drawing for this card: urban birds are the birds of towns and cities."
+  },
+  {
+   "term": "Habitat",
+   "meaning": "The place where a living being finds food, water, shelter and what she needs to raise young.",
+   "example": "A pond is the habitat of a frog.",
+   "art": "A simple labelled drawing for this card: a pond is the habitat of a frog."
+  },
+  {
+   "term": "Condition",
+   "meaning": "One thing about a place that can be measured, such as how hot, how wet or how bright it is.",
+   "example": "The condition of a tar road at 3 in the afternoon is very hot.",
+   "art": "A simple labelled drawing for this card: the condition of a tar road at 3 in the afternoon is very hot."
+  },
+  {
+   "term": "Urban heat island",
+   "meaning": "A city that is hotter than the countryside around it, most of all in the evening and at night.",
+   "example": "The middle of a large city may be several degrees hotter at night than the villages outside.",
+   "art": "A simple labelled drawing for this card: the middle of a large city may be several degrees hotter at night than the villages outside."
+  },
+  {
+   "term": "Run-off",
+   "meaning": "Rainwater that flows over the surface of the ground instead of soaking in.",
+   "example": "After rain, run-off streams along a tar road into the drain.",
+   "art": "A simple labelled drawing for this card: after rain, run-off streams along a tar road into the drain."
+  },
+  {
+   "term": "Groundwater",
+   "meaning": "Water held underground in soil and rock, which wells and borewells draw from.",
+   "example": "A borewell reaches groundwater that fell as rain years ago.",
+   "art": "A simple labelled drawing for this card: a borewell reaches groundwater that fell as rain years ago."
+  },
+  {
+   "term": "Catchment",
+   "meaning": "All the ground from which rainwater drains towards one low place, such as a lake or a drain.",
+   "example": "Rain from the hills on all sides of a lake is the lake's catchment.",
+   "art": "A simple labelled drawing for this card: rain from the hills on all sides of a lake is the lake's catchment."
+  },
+  {
+   "term": "Tank",
+   "meaning": "A lake made by people by raising an earth bank across low ground to hold rainwater. It is called eri in Tamil and kere in Kannada.",
+   "example": "A village tank fills in the monsoon and feeds the fields below.",
+   "art": "A simple labelled drawing for this card: a village tank fills in the monsoon and feeds the fields below."
+  },
+  {
+   "term": "Artificial light",
+   "meaning": "Light from lamps, signs, vehicles and buildings, and not from the Sun, Moon or stars.",
+   "example": "A street lamp gives artificial light all night.",
+   "art": "A simple labelled drawing for this card: a street lamp gives artificial light all night."
+  },
+  {
+   "term": "Nocturnal",
+   "meaning": "Active at night and resting in the day.",
+   "example": "Bats and many moths are nocturnal.",
+   "art": "A simple labelled drawing for this card: bats and many moths are nocturnal."
+  },
+  {
+   "term": "Migrate",
+   "meaning": "To travel a long way and back with the seasons.",
+   "example": "Many birds migrate at night.",
+   "art": "A simple labelled drawing for this card: many birds migrate at night."
+  },
+  {
+   "term": "Generalist",
+   "meaning": "A living being who can eat many kinds of food and live in many kinds of places.",
+   "example": "A house crow is a generalist.",
+   "art": "A simple labelled drawing for this card: a house crow is a generalist."
+  },
+  {
+   "term": "Specialist",
+   "meaning": "A living being who depends on a few kinds of food or one kind of place.",
+   "example": "A forest bird who eats only leaf-litter insects is a specialist.",
+   "art": "A simple labelled drawing for this card: a forest bird who eats only leaf-litter insects is a specialist."
+  },
+  {
+   "term": "Urban avoider",
+   "meaning": "A kind of living being who disappears as a place becomes built up.",
+   "example": "Many forest birds are urban avoiders.",
+   "art": "A simple labelled drawing for this card: many forest birds are urban avoiders."
+  },
+  {
+   "term": "Urban adapter",
+   "meaning": "A kind of living being who manages in the green or half-built parts of a city.",
+   "example": "A palm squirrel is an urban adapter in gardens.",
+   "art": "A simple labelled drawing for this card: a palm squirrel is an urban adapter in gardens."
+  },
+  {
+   "term": "Urban exploiter",
+   "meaning": "A kind of living being who does better in the city than outside it.",
+   "example": "The rock pigeon is an urban exploiter.",
+   "art": "A simple labelled drawing for this card: the rock pigeon is an urban exploiter."
+  },
+  {
+   "term": "Learning",
+   "meaning": "A lasting change in what an animal does, caused by what she has met.",
+   "example": "A macaque who has watched others opens a tiffin box.",
+   "art": "A simple labelled drawing for this card: a macaque who has watched others opens a tiffin box."
+  },
+  {
+   "term": "Social learning",
+   "meaning": "Learning by watching others.",
+   "example": "A young crow copies how an older crow opens a packet.",
+   "art": "A simple labelled drawing for this card: a young crow copies how an older crow opens a packet."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "Change over many generations in the inherited features of a kind of living being.",
+   "example": "If sticky-toed lizards leave more young, later generations have stickier toes.",
+   "art": "A simple labelled drawing for this card: if sticky-toed lizards leave more young, later generations have stickier toes."
+  },
+  {
+   "term": "Inherited",
+   "meaning": "Passed from parents to young in their bodies, and not learned.",
+   "example": "The colour of a moth's wings is inherited.",
+   "art": "A simple labelled drawing for this card: the colour of a moth's wings is inherited."
+  },
+  {
+   "term": "Generation",
+   "meaning": "All the individuals born at about the same time, between their parents and their young.",
+   "example": "A moth's young are the next generation.",
+   "art": "A simple labelled drawing for this card: a moth's young are the next generation."
+  },
+  {
+   "term": "Predator",
+   "meaning": "An animal who hunts other animals for food.",
+   "example": "A leopard is a predator.",
+   "art": "A simple labelled drawing for this card: a leopard is a predator."
+  },
+  {
+   "term": "Coexistence",
+   "meaning": "Different beings living in the same place over a long time.",
+   "example": "Leopards and people share the edge of a forest in coexistence.",
+   "art": "A simple labelled drawing for this card: leopards and people share the edge of a forest in coexistence."
+  },
+  {
+   "term": "Population",
+   "meaning": "All the individuals of one kind living in one area.",
+   "example": "The house sparrow population of a city is all the sparrows who live in that city.",
+   "art": "A simple labelled drawing for this card: the house sparrow population of a city is all the sparrows who live in that city."
+  },
+  {
+   "term": "Decline",
+   "meaning": "A fall in number over time.",
+   "example": "A decline in sparrows means fewer each year.",
+   "art": "A simple labelled drawing for this card: a decline in sparrows means fewer each year."
+  },
+  {
+   "term": "Scavenger",
+   "meaning": "An animal who eats the bodies of animals that are already dead.",
+   "example": "A vulture is a scavenger.",
+   "art": "A simple labelled drawing for this card: a vulture is a scavenger."
+  },
+  {
+   "term": "Carcass",
+   "meaning": "The body of a dead animal.",
+   "example": "A vulture cleans a cattle carcass.",
+   "art": "A simple labelled drawing for this card: a vulture cleans a cattle carcass."
+  },
+  {
+   "term": "Transpiration",
+   "meaning": "The release of water vapour from the leaves of a plant.",
+   "example": "A large tree releases many litres of water vapour on a hot day.",
+   "art": "A simple labelled drawing for this card: a large tree releases many litres of water vapour on a hot day."
+  },
+  {
+   "term": "Water vapour",
+   "meaning": "Water as an invisible gas in the air.",
+   "example": "Wet clothes dry because the water becomes water vapour.",
+   "art": "A simple labelled drawing for this card: wet clothes dry because the water becomes water vapour."
+  },
+  {
+   "term": "Sponge city",
+   "meaning": "A city designed so that most rain soaks into the ground or is stored, and little runs off.",
+   "example": "A rain garden at the low end of a road is part of a sponge city.",
+   "art": "A simple labelled drawing for this card: a rain garden at the low end of a road is part of a sponge city."
+  },
+  {
+   "term": "Rainwater harvesting",
+   "meaning": "Collecting rain from roofs and the ground and leading it into storage or into the soil.",
+   "example": "A pit that takes roof water into the ground is rainwater harvesting.",
+   "art": "A simple labelled drawing for this card: a pit that takes roof water into the ground is rainwater harvesting."
+  },
+  {
+   "term": "Rain garden",
+   "meaning": "A dip planted with tough plants at the low end of a road or car park, that soaks up run-off.",
+   "example": "Water from a road flows into a rain garden and sinks in.",
+   "art": "A simple labelled drawing for this card: water from a road flows into a rain garden and sinks in."
+  },
+  {
+   "term": "Sewage",
+   "meaning": "Used water from toilets, kitchens and drains.",
+   "example": "Sewage must be cleaned before it goes into a river.",
+   "art": "A simple labelled drawing for this card: sewage must be cleaned before it goes into a river."
+  },
+  {
+   "term": "Wetland",
+   "meaning": "Land covered by shallow water for all or much of the year.",
+   "example": "The East Kolkata Wetlands are ponds beside the city.",
+   "art": "A simple labelled drawing for this card: the East Kolkata Wetlands are ponds beside the city."
+  },
+  {
+   "term": "Algae",
+   "meaning": "Small living beings who live in water and make their own food from light.",
+   "example": "Green water in a pond is full of algae.",
+   "art": "A simple labelled drawing for this card: green water in a pond is full of algae."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Living beings of a single cell, too small to see without a microscope.",
+   "example": "Bacteria in a wetland pond help to break down waste.",
+   "art": "A simple labelled drawing for this card: bacteria in a wetland pond help to break down waste."
+  },
+  {
+   "term": "Native plant",
+   "meaning": "A plant who has lived in a region for a very long time, without being brought by people.",
+   "example": "Neem and banyan are native to India.",
+   "art": "A simple labelled drawing for this card: neem and banyan are native to India."
+  },
+  {
+   "term": "Introduced plant",
+   "meaning": "A plant brought by people from another region.",
+   "example": "The gulmohar tree was brought to India from Madagascar.",
+   "art": "A simple labelled drawing for this card: the gulmohar tree was brought to India from Madagascar."
+  },
+  {
+   "term": "Mini-forest",
+   "meaning": "A small plot planted very thickly with many kinds of trees.",
+   "example": "A mini-forest of native trees can stand on a plot the size of a tennis court.",
+   "art": "A simple labelled drawing for this card: a mini-forest of native trees can stand on a plot the size of a tennis court."
+  },
+  {
+   "term": "Wildlife crossing",
+   "meaning": "A bridge or tunnel built so that animals can cross a road safely.",
+   "example": "A rope bridge between trees helps macaques cross a road.",
+   "art": "A simple labelled drawing for this card: a rope bridge between trees helps macaques cross a road."
+  },
+  {
+   "term": "Citizen science",
+   "meaning": "Research in which people who are not professional scientists collect observations that scientists then use.",
+   "example": "A child who counts birds from one window every Sunday takes part in citizen science.",
+   "art": "A simple labelled drawing for this card: a child who counts birds from one window every Sunday takes part in citizen science."
+  },
+  {
+   "term": "Hectare",
+   "meaning": "A unit of land area. One hectare is a square of 100 metres by 100 metres.",
+   "example": "A football ground is about one hectare.",
+   "art": "A simple labelled drawing for this card: a football ground is about one hectare."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Paved Ground Test: where does the rain go?",
+   "mins": 35,
+   "days": 1,
+   "question": "A cup of rain falls on a tilted plate. How much water runs off the bare plate, off a plate covered by a towel, and off a plate with one narrow strip of towel at the top or at the bottom?",
+   "predict": "Before each set-up, guess how much water will reach the bowl, compared with the bare plate. Will a strip at the top or at the bottom of the slope catch more? Say why you think so.",
+   "fair_test": "Every pour uses the same cup of water and the same sieve. The sieve is held 10 centimetres above the upper half of the plate for about 10 seconds. The plate sits on the same book, and the cloth is dry. Only the cloth changes. Each set-up is poured three times, because one pour can be a fluke, and the middle result is used.",
+   "results_table": [
+    "Set-up",
+    "Pour 1 (water level in the cup, mm)",
+    "Pour 2 (mm)",
+    "Pour 3 (mm)",
+    "Middle value (mm)"
+   ],
+   "materials": [
+    {
+     "item": "a flat steel plate or tray, as flat as you can find",
+     "qty": 1
+    },
+    {
+     "item": "a hardback book or a pile of books about 2 centimetres high",
+     "qty": 1
+    },
+    {
+     "item": "a large bowl to catch the water",
+     "qty": 1
+    },
+    {
+     "item": "a sieve or tea strainer",
+     "qty": 1
+    },
+    {
+     "item": "a clear plastic cup or jar with straight sides",
+     "qty": 1,
+     "buy": "b-cup"
+    },
+    {
+     "item": "9 dry pieces of old thick cotton cloth or towel: 3 as big as the plate, folded in two, and 6 strips about 10 centimetres wide and as long as the plate is wide",
+     "qty": 9
+    },
+    {
+     "item": "water in a jug",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a strip of tape",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a tray, or a bathroom floor, to work on",
+     "qty": 1
+    }
+   ],
+   "safety": "Work over a tray or on a bathroom floor, and wipe up water at once so that nobody slips.",
+   "record": "Fill in the table. Write the run-off from each set-up as a depth in the cup, in millimetres. Say which set-up let the most water through, which the least, and where a small green patch does the most.",
+   "context": "In this experiment you pour a cup of rain over a model of paved ground and measure the run-off. You find where a small patch of soil and plants does the most good.",
+   "setup": [
+    {
+     "art": "A steel plate tilted on a hardback book with a bowl at its lower edge and a jug of water beside it.",
+     "caption": "1. Prop one edge of the plate on a book and put the bowl at the lower edge."
+    },
+    {
+     "art": "A hand holding a sieve 10 centimetres above the upper half of the plate while water pours through.",
+     "caption": "2. Pour one cup of water through the sieve over the upper half for about 10 seconds."
+    },
+    {
+     "art": "A towel laid over the whole plate, and another towel strip across the top edge of a second plate.",
+     "caption": "3. Cover the plate with a towel. Then try one strip at the top edge."
+    },
+    {
+     "art": "A cup with tape marks at different heights beside a ruler, one mark for each set-up.",
+     "caption": "4. Pour the run-off back into the cup and mark the level with tape."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Prop one edge of the plate on a book, about 2 centimetres high, over a tray. Put the bowl under the low edge, so that water falling off the plate drops into it. Mark the cup with a short strip of tape at its top as the starting level. Write down your child's guess for each set-up and the reason.",
+     "say": "This plate is a hillside, and the water is rain. What do you think will reach the bowl if the plate is bare? What if it is covered by a towel? A towel is like soil with plants. Why do you think so?",
+     "kid": "Set up the plate on a book with a bowl at its low edge. Guess what will happen, and say why.",
+     "adult": false,
+     "parent": "The plate must tilt gently, about 2 centimetres, so that the water takes a moment to cross it. Do not correct the guess. If the plate has a raised rim, tilt it a little more and let the water drop from its lowest point of the rim into the bowl."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Bare plate first. Fill the cup with water to the tape line. Hold the sieve 10 centimetres above the upper half of the plate. Pour the cup slowly through the sieve over about 10 seconds. Pour the water in the bowl back into the cup. Mark its level with tape and measure the depth in millimetres. Empty the cup. Do this three times.",
+     "say": "Pour the cup like rain. Where does the water go? How much is left in the bowl? Is it nearly the same as the cup you poured?",
+     "kid": "Pour a cup of rain through the sieve on the bare plate. Pour the run-off back into the cup. Mark the level.",
+     "adult": false,
+     "parent": "Expect nearly all the water to reach the bowl, with only a little left on the plate and in the sieve. This is the model of tar and concrete. Wipe the plate dry between pours."
+    },
+    {
+     "id": "s3",
+     "mins": 7,
+     "do": "Cover the whole plate with one dry cloth, folded in two. Pour a cup through the sieve over the upper half, in the same way. Pour the run-off back into the cup and mark the level. Use a new dry cloth for each pour, and do three pours.",
+     "say": "Now the plate has a towel on it. It is soil with plants. Where did the water go this time? Was the bowl as full?",
+     "kid": "Cover the plate with a dry cloth. Pour a cup. Mark the level. Use a new cloth each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the rest of the water go, if it did not reach the bowl?",
+       "good": [
+        "Into the towel, which soaked it up.",
+        "It stayed in the cloth."
+       ]
+      }
+     ],
+     "parent": "The towel should hold most of the water, and only a little should reach the bowl. The towel stands for soil with plants, which soaks rain in and passes it down to the groundwater. If water is still reaching the bowl quickly, use a thicker cloth folded in four."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Take the bare plate again. Lay one dry strip across the upper edge of the plate. Pour a cup through the sieve over the strip and the plate below it, in the same way. Pour the run-off back into the cup and mark the level. Use a new dry strip each time, and do three pours.",
+     "say": "The strip is a small green patch near the top of the slope. How much of the water will it catch? Is it a lot or a little?",
+     "kid": "Put a dry strip at the top edge. Pour a cup. Mark the run-off level.",
+     "adult": false,
+     "parent": "At the top, the strip meets only the rain that falls on the strip. Most of the water runs past below it. The result is only a small drop compared with the bare plate."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Now lay one dry strip across the lower edge of the plate, just above where the water falls into the bowl. Pour a cup in the same way. Pour the run-off back into the cup and mark the level. Use a new dry strip each time, and do three pours.",
+     "say": "The same strip, at the bottom of the slope. Will it catch more than the strip at the top, or less? Why?",
+     "kid": "Put a dry strip at the lower edge. Pour a cup. Mark the run-off level.",
+     "adult": false,
+     "parent": "At the bottom, the strip meets all the water that runs down from the whole plate. It should catch more than the strip at the top did. If the two results are within a few millimetres of each other, use a wider, thicker strip and pour more slowly, and try again. A small difference is also a result."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Look at the four marked levels, or the four middle values. Put the four set-ups in order from most run-off to least. Say where the small green patch did the most, and why. Draw one picture of a hill, a street at the bottom and where you would put the soil.",
+     "say": "Where does a patch of soil do the most good: at the top of a slope or at the bottom? What did your numbers show?",
+     "kid": "Put the four set-ups in order. Say where a small patch of green does the most.",
+     "adult": false,
+     "parent": "This is what scientists mean by a catchment. Soft ground does the most where water gathers. The test cannot tell us how much soil a real street needs, because the real ground and rain are very different. Ask what else you would test, such as the tilt of the plate, a wider strip or a harder rain.",
+     "think": "If the patch of soil does more at the bottom of the slope, who lives at the bottom of the slope in a real town?",
+     "check": {
+      "t": "mcq",
+      "q": "The same strip caught more water at the lower edge than at the upper edge. Why?",
+      "options": [
+       "The lower strip met the water from the whole plate above",
+       "The lower strip is made of a different cloth",
+       "Water runs uphill to reach it"
+      ],
+      "a": 0,
+      "why": "At the lower edge the strip meets all the water running down, and at the upper edge it meets only the water that falls on the strip. The cloth was the same, and water does not run uphill."
+     }
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Dark, white and green: which surface melts ice fastest in the sun?",
+   "mins": 25,
+   "days": 1,
+   "question": "Why is a city hotter than the land around it? Does ice melt faster on a dark surface than on a white one, or on dry soil or damp soil?",
+   "predict": "Before you start, guess which of the four surfaces will melt its ice cube first and which last. Say why you think so.",
+   "fair_test": "All four surfaces sit side by side in the same sun and start together. Each ice cube has the same size and sits on its own piece of plastic wrap. Only the surface changes. The ice is checked every 5 minutes for up to 40 minutes.",
+   "results_table": [
+    "Surface",
+    "Minutes for the ice to melt",
+    "Ice left at 40 minutes (whole, half, quarter, sliver)"
+   ],
+   "materials": [
+    {
+     "item": "4 ice cubes of the same size from one tray",
+     "qty": 4
+    },
+    {
+     "item": "a sheet of black paper or card",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of white paper or card",
+     "qty": 1
+    },
+    {
+     "item": "2 steel plates or trays of garden or pot soil, one dry and one damp",
+     "qty": 2
+    },
+    {
+     "item": "4 pieces of clear plastic wrap, each about 10 centimetres square",
+     "qty": 4
+    },
+    {
+     "item": "a clock or a phone",
+     "qty": 1
+    }
+   ],
+   "safety": "A grown-up takes the ice from the freezer. Do not look straight at the Sun. Work in a sunny spot where there is no risk of falling, such as a flat roof with a wall or a sunny balcony.",
+   "record": "Fill in the table. Rank the four surfaces from first to melt to last. Write one sentence for what you think, what you saw and why.",
+   "context": "In this experiment you test four surfaces in the sun with ice cubes. You find out why a tar road and a bare roof make a city hot, and how damp soil with plants differs.",
+   "setup": [
+    {
+     "art": "A black card, a white card, a plate of dry soil and a plate of damp soil in a row in a sunny place.",
+     "caption": "1. Put the four surfaces in a row in the same sunny spot."
+    },
+    {
+     "art": "Four ice cubes on four squares of plastic wrap, one on each surface.",
+     "caption": "2. Put one ice cube on a square of plastic wrap on each surface."
+    },
+    {
+     "art": "A clock and a table of times, with someone looking at the ice every 5 minutes.",
+     "caption": "3. Check the ice every 5 minutes and write down when it is gone."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "On a sunny day, pick a sunny spot with direct sun for the next 40 minutes. Lay four surfaces side by side. Use the black card and the white card. Add a plate of dry soil, and a plate of soil made damp with a few spoons of water. Write down your child's guess and reason for the order in which the ice will melt.",
+     "say": "Which surface do you think will melt the ice first? Think of a tar road and the soil under a tree. Why do you think so?",
+     "kid": "Lay four surfaces side by side in the sun. Guess which melts the ice first, and why.",
+     "adult": false,
+     "parent": "If you cannot get direct sun on this day, wait for another day. The test does not work in shade or on a cloudy day, because the surfaces will not differ much. If you have no sun for a week, skip this test, as it is not needed for the lesson."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "A grown-up takes four ice cubes from one tray in a cold bowl. Put each ice cube on its own square of plastic wrap and put one on each surface. Write the start time.",
+     "say": "Put one cube on each surface at the same time. Let us see which melts first.",
+     "kid": "Put one ice cube on each surface at the same time. Write the start time.",
+     "adult": true,
+     "parent": "The squares of wrap keep the ice from touching the soil and the paper. Place the cubes within one minute of each other."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Check every 5 minutes for up to 40 minutes. Write down the time each cube has no ice left. If any ice is left at 40 minutes, write whole, half, quarter or sliver.",
+     "say": "Is any ice gone yet? Which one? Write the time.",
+     "kid": "Check the ice every 5 minutes. Write when each cube is gone.",
+     "adult": false,
+     "parent": "The black surface usually melts its ice first, and the white surface later. The dry soil is usually between, and the damp soil is usually slower than the dry soil. The order of white and damp soil can vary. Any order you see is the result, so write it down.",
+     "wait": "Check every 5 minutes for up to 40 minutes"
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Put the surfaces in order from first to melt to last. Say what each surface stands for. The black card is tar and the white card is a white roof. The dry soil is bare ground and the damp soil is ground with plants. Say why a city centre is hotter at night.",
+     "say": "Which surface is most like a city road? Which is most like a park? What does the order tell you?",
+     "kid": "Put the surfaces in order. Say what each stands for.",
+     "adult": false,
+     "parent": "The test shows how much heat each surface takes in during the day. It does not show how fast each gives the heat back at night, which is why city nights stay hot. Ask what else you would test, such as the same surfaces at night.",
+     "think": "If a white roof keeps rooms cooler, why do many cities still paint roofs dark?",
+     "check": {
+      "t": "mcq",
+      "q": "The ice melted fastest on the black card. What does this suggest about a tar road?",
+      "options": [
+       "It takes in more of the Sun's heat",
+       "It gives out more cold",
+       "It makes the Sun brighter"
+      ],
+      "a": 0,
+      "why": "A dark surface takes in more of the sunlight as heat, so ice on it melts sooner. A tar road does the same. A dark surface does not give out cold and it does not change the Sun."
+     }
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "A hood for the lamp: light the path and spare the sky",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you test a torch with and without a cardboard hood in a dark room. You find out how a shaded lamp lights a path and spares the sky above, as a beach lamp does for turtles.",
+   "materials": [
+    {
+     "item": "a battery torch (not a phone)",
+     "qty": 1
+    },
+    {
+     "item": "a piece of cardboard or thick paper, about 20 centimetres by 20 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "paper tape",
+     "qty": 1
+    },
+    {
+     "item": "scissors, used by a grown-up for under 8s",
+     "qty": 1
+    },
+    {
+     "item": "a dark room or a room at night with the curtains drawn, and a white wall or ceiling",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Compare a bare torch with a hooded torch in a dark room. See where the light goes, then design a better hood."
+    }
+   ],
+   "record": "Draw the torch and its light for both cases. Write where the light went when the torch was bare and when it had a hood. Write which one would trouble a moth, and which one lights the floor best.",
+   "safety": "Do not shine the torch at anyone's eyes. Cut the cardboard with care. A grown-up cuts for children under 8.",
+   "setup": [
+    {
+     "art": "A bare torch on a table in a dark room, lighting the ceiling and the walls as well as the floor.",
+     "caption": "1. Put a bare torch on a table in a dark room and look at where the light goes."
+    },
+    {
+     "art": "A cardboard cone taped round the torch, with the light falling in a tight circle on the floor.",
+     "caption": "2. Make a hood of cardboard that points the light down."
+    },
+    {
+     "art": "A child with a pencil drawing both torches and their light on paper.",
+     "caption": "3. Draw where the light goes in each case."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Draw the curtains and turn off the room lights. Put a torch standing on its end on a table, pointing up. Notice where the light goes. Point it at the floor. Notice the same.",
+     "say": "Look at the ceiling and the walls. Where does the light from a bare torch go? Does any go up?",
+     "kid": "Switch on the torch in a dark room. Look at where the light goes.",
+     "adult": false,
+     "parent": "A bare lamp throws light in all directions, including up into the sky. Do not shine the light into eyes."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Make a hood from cardboard that fits round the torch and points the light down. A grown-up cuts the cardboard if needed. Tape it on so that the light comes out only at the bottom. Try the torch with the hood on, pointing down at the floor. Look at the walls and ceiling.",
+     "say": "What did the hood do to the light on the ceiling? Is the floor still lit? What would a moth do near the hooded lamp?",
+     "kid": "Make a hood. Tape it to the torch. Look at the floor, walls and ceiling.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What changed on the ceiling when you used the hood?",
+       "good": [
+        "It got darker, because the light is pointed down.",
+        "Much less light reached it."
+       ]
+      }
+     ],
+     "parent": "A shaded lamp pointing down lights the road or the path and sends much less light up. Near turtle nesting beaches, lamps with hoods and amber light are used."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Draw both torches and where their light goes. Make one more change to the hood and test it. For example, make the hole smaller or the cone longer. Say which shape lights the floor well and leaves the wall dark.",
+     "say": "Which hood is best? What would you change for a real street, so people can still see the road?",
+     "kid": "Draw both torches. Change the hood once more. Say which is best.",
+     "adult": false,
+     "think": "A lamp that helps people walk and also harms turtles. Can one lamp do both jobs?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Follow the water: where does your roof or courtyard drain?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you pour water at the highest point of a terrace, courtyard or balcony and follow the trail it takes. You find where rain runs and where it could soak in.",
+   "materials": [
+    {
+     "item": "a jug of water, about 2 litres",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a shallow tray or old cloth to wipe up",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Pour water at the highest point of a floor with a slope and follow the trail to the drain. Draw a map of the trail."
+    }
+   ],
+   "record": "Draw a simple map of the floor. Mark where you poured, the path of the water, and where it ended. Mark one spot where soil or a plant pot could soak up some water.",
+   "safety": "Work only on a floor with a wall or rail round it, and wipe up spilt water at once so nobody slips.",
+   "setup": [
+    {
+     "art": "A balcony floor with a jug at its highest corner and a small drain at the lowest corner.",
+     "caption": "1. Find the highest corner and the drain of a terrace, courtyard or balcony."
+    },
+    {
+     "art": "A trail of water running along the floor from the jug to the drain, drawn with arrows.",
+     "caption": "2. Pour a thin stream of water and follow the trail."
+    },
+    {
+     "art": "A paper map of the floor with arrows and a mark for a pot of soil near the drain.",
+     "caption": "3. Draw the map and mark where soil could soak up water."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Choose a floor with a slope, such as a balcony, a terrace or a courtyard. Look for the highest point and the lowest point or drain. Draw a quick map and guess the path the water will take. Write the guess.",
+     "say": "If rain fell here, where would it go? Where is the lowest point?",
+     "kid": "Find the highest point and the lowest point. Guess the path water will take.",
+     "adult": false,
+     "parent": "A flat balcony may have only a slight slope. You can see it by where puddles stay after a mopping. A courtyard or a terrace has a clearer slope."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Pour a thin stream of water from the jug at the highest point. Walk beside the water as it runs. Mark each turn on the map with an arrow. Note any place where the water pauses, spreads or sinks. Note where it ends.",
+     "say": "Follow the water. Does it go where you guessed? Where does it slow down?",
+     "kid": "Pour a thin stream at the highest point. Follow it. Draw arrows on your map.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the water end, and what happened to it there?",
+       "good": [
+        "It went into the drain.",
+        "It made a puddle at the lowest corner."
+       ]
+      }
+     ],
+     "parent": "Keep the stream thin, and pour no more than the jug. If the floor is very flat, tip the jug a little and watch."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Look at your map. Mark one place where a pot of soil or a patch of plants could soak up some water. Try one near the highest point and one near the lowest. Say which place would catch more, and why.",
+     "say": "If one pot of soil could take the water, where would you put it? What did you learn about the strip of towel?",
+     "kid": "Mark where a pot of soil would soak up the most water. Say why.",
+     "adult": false,
+     "parent": "A pot at the low end meets the water from the whole slope. A pot at the high end meets only the water that falls on it. This is the same as the towel strips.",
+     "think": "Where does the water from your roof end up, and who meets it next?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Six mornings at one window: a count that others could repeat",
+   "days": 6,
+   "mins": 65,
+   "context": "In this project you count the living beings you see from one window for 10 minutes each morning for six days, using a fixed method. It is a small piece of citizen science.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a clock or a phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a field guide or a bird book, or any bird picture chart (optional)",
+     "qty": 1,
+     "buy": "b-birds"
+    },
+    {
+     "item": "a window, balcony or doorstep with a view of some sky, trees or ground",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose the spot and the time. Draw a table. Count for 10 minutes."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Count for 10 minutes at the same time and place."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Count again."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Count again."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Count again."
+    },
+    {
+     "day": 6,
+     "mins": 10,
+     "what": "Count again, then add up and say what the count shows."
+    }
+   ],
+   "record": "For each morning write the date, the weather and the numbers in these rows: birds (and the kinds you know), insects, squirrels or lizards, and trees or big plants in view. On day 6 add up and find the commonest being.",
+   "setup": [
+    {
+     "art": "A table drawn on paper with six columns for six mornings and four rows for birds, insects, squirrels or lizards, and plants.",
+     "caption": "1. Day 1: draw a table with six columns for the mornings."
+    },
+    {
+     "art": "A child at a window with a notebook and a timer, looking out at a tree and the sky.",
+     "caption": "2. Every morning: sit at the same spot and count for 10 minutes."
+    },
+    {
+     "art": "A bar chart of the six counts beside the notebook.",
+     "caption": "3. Day 6: add up and draw a bar chart."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose one window, balcony or doorstep, and a time of day when you can sit for 10 minutes on six days in a row, such as just after breakfast. Write the rules on the first page: same spot, same time, 10 minutes by the timer, and count each being only once if you can tell. Draw the table. Count for 10 minutes today.",
+     "say": "Scientists who count must use the same method each time, so that someone else could repeat it. What are our rules? Let us write them down before we count.",
+     "kid": "Choose a spot and a time. Write the rules. Count for 10 minutes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why must we count at the same place and time every day?",
+       "good": [
+        "So that the counts can be compared.",
+        "So that a change in numbers means something."
+       ]
+      }
+     ],
+     "parent": "The rules matter more than the numbers. A day with zero birds is a real result and must be written. Do not count beings who were counted already in the same 10 minutes. If you cannot tell the kinds, write birds and insects, or give your own names such as small brown bird."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "At the same time and place, count for 10 minutes. Write the numbers and the weather.",
+     "say": "Is it the same as yesterday? What is different?",
+     "kid": "Count for 10 minutes at the same time and place. Write the numbers.",
+     "adult": false,
+     "wait": "Come back tomorrow at the same time"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Count for 10 minutes. Write the numbers and the weather.",
+     "say": "Did the weather change what you saw?",
+     "kid": "Count again. Write the numbers and the weather.",
+     "adult": false,
+     "wait": "Come back tomorrow at the same time"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Count for 10 minutes. Write the numbers and the weather.",
+     "say": "Which being has been the commonest so far?",
+     "kid": "Count again.",
+     "adult": false,
+     "wait": "Come back tomorrow at the same time"
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Count for 10 minutes. Write the numbers and the weather.",
+     "say": "Is anyone new today? Is anyone missing who came before?",
+     "kid": "Count again.",
+     "adult": false,
+     "wait": "Come back tomorrow at the same time"
+    },
+    {
+     "id": "p1s6",
+     "mins": 10,
+     "do": "Count for 10 minutes. Then add up each row for the six days. Find the commonest being. Draw a bar chart of the six daily bird counts. Say what the count shows and what it cannot show.",
+     "say": "What is the commonest being in your window? Is it a generalist or a specialist? What would you need to count to say if the number is going up or down?",
+     "kid": "Count the last morning. Add up the six days. Draw a bar chart. Say what the count shows.",
+     "adult": false,
+     "parent": "Six days cannot show a trend, but a count that is repeated over years can. A wider count, using the same method in many places, is how researchers learn about whole cities. Do not worry if the numbers are small.",
+     "think": "What could you not tell from your window about who lives in your town?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Make a sponge model: stop the flood on a tilted plate",
+   "mins": 40,
+   "context": "This is a design problem. You use a tilted plate and a cup of rain as a model of a flooding street, and build a sponge from things at home to cut the run-off by half or more.",
+   "problem": "Build a model of a street that cuts the run-off from one cup of rain to half of the bare plate, using only things from home.",
+   "constraints": [
+    "Use only things from home, such as cloth, sand, soil, a sponge, small stones, cardboard or dough.",
+    "Use the same plate, the same tilt, the same cup and the same sieve as in the Paved Ground Test.",
+    "The model must fit on the plate, and the water must still be able to leave by the low edge if it overflows.",
+    "Pour three times and use the middle result."
+   ],
+   "materials": [
+    {
+     "item": "the plate, book, bowl, cup and sieve from the Paved Ground Test",
+     "qty": 1
+    },
+    {
+     "item": "a sponge, a cloth, a cup of sand or soil, small stones, cardboard strips, atta dough or clay",
+     "qty": 1
+    },
+    {
+     "item": "water in a jug",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and tape",
+     "qty": 1
+    },
+    {
+     "item": "a tray or a bathroom floor to work on",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A bare tilted plate with a bowl at the low edge, as in the first test.",
+     "caption": "1. Start with the bare plate and note how much water runs off."
+    },
+    {
+     "art": "A tilted plate with a dip of soil at the low edge and a cardboard ridge across the slope.",
+     "caption": "2. Build your sponge on the plate with materials from home."
+    },
+    {
+     "art": "A cup with tape marks for the bare plate and for the sponge model, side by side.",
+     "caption": "3. Pour three times and compare the run-off with the bare plate."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Pour a cup through the sieve on the bare plate three times. Mark the middle run-off on the cup with tape. This is the number to beat. The goal is half of this or less.",
+     "say": "How much water runs off the bare plate? That is the flood. How could we hold some of it back?",
+     "kid": "Pour three times on the bare plate. Mark the middle run-off. This is the number to beat.",
+     "adult": false,
+     "parent": "Use the middle result of three pours, as in the first test. Wipe the plate dry between pours."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 22,
+     "do": "Think of three ways to hold water back. Build one. Put it on the plate. Pour a cup through the sieve. Pour the run-off back into the cup and mark the level. Try a second idea if the first does not reach half. Change one thing at a time.",
+     "say": "What would catch the water, hold it or slow it? Where on the slope will your idea do the most?",
+     "kid": "Build a sponge on the plate. Pour a cup. Measure the run-off. Try a second idea.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part of your model did the most work, and why?",
+       "good": [
+        "The part at the low edge, because it met all the water.",
+        "The cloth, because it soaked up water."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Compare your best result with the bare plate. Work out how much less water ran off. Say how a real street could do the same, and who would decide where to put it.",
+     "say": "Did you reach half? What would you change?",
+     "kid": "Compare your best model with the bare plate. Say how a real street could do it.",
+     "adult": false,
+     "parent": "A good answer is not one design. Many sponges can work, and some can be built in real streets, such as rain gardens, paving blocks with gaps and soak pits."
+    }
+   ],
+   "general": [
+    "Put a thick cloth or a layer of soil across the low edge of the plate, because water from the whole slope arrives there.",
+    "Make small cardboard ridges across the slope, so that the water slows and soaks into a cloth behind each ridge.",
+    "Cut a shallow dip near the low edge and fill it with sand, as a soak pit takes water into the ground."
+   ],
+   "creative": [
+    "Make a row of small cups sunk into dough on the slope, so that each cup is a tiny tank that fills before the next one.",
+    "Put a sponge at the low edge and a cloth at the high edge, and see if two small patches beat one large one.",
+    "Make the plate bumpy with dough, so that the water zig-zags and has more time to soak into the cloth."
+   ],
+   "your_turn": "Design a sponge of your own. Where on the slope did you put it, and what would a real street need to do the same?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Town Planners: a game of 16 problems and 18 fixes",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough, and the game also works alone.",
+   "context": "This is a team game. You are the planners of a town, and you match fixes to its problems. Each fix can solve more than one problem, but it can be used only once, so the team must plan.",
+   "setup": [
+    {
+     "art": "Sixteen problem cards laid face up in four rows of four on a table.",
+     "caption": "1. Cut out the cards. Lay the 16 problem cards face up in four rows."
+    },
+    {
+     "art": "Eighteen fix cards spread face up beside the problems, with the checker's pile nearby.",
+     "caption": "2. Spread the 18 fix cards face up where everyone can see them."
+    },
+    {
+     "art": "A fix card placed on a problem card, with another player turning over the back to check.",
+     "caption": "3. Take turns to put a fix on a problem. Another player checks the back."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 problem cards (back shows the fixes that fit)",
+     "items": [
+      {
+       "f": "After heavy rain the road outside floods within an hour.",
+       "b": "Fixes that fit: Rain garden at the low end of a road; Paving blocks with gaps; Soak pit at the lowest corner; Restore a tank."
+      },
+      {
+       "f": "Summer nights stay hot because tar and concrete give back the day's heat.",
+       "b": "Fixes that fit: Street trees with wide crowns; White roof paint; Roof garden or creepers on walls."
+      },
+      {
+       "f": "Baby sea turtles crawl inland towards a bright lamp on the beach road.",
+       "b": "Fixes that fit: Shaded amber lamp that points down; Switch off lamps nobody needs."
+      },
+      {
+       "f": "Night insects circle a bright street lamp until they are tired.",
+       "b": "Fixes that fit: Shaded amber lamp that points down; Switch off lamps nobody needs."
+      },
+      {
+       "f": "Birds fly into a glass window and fall to the ground.",
+       "b": "Fixes that fit: Dots or stripes on the outside of the glass."
+      },
+      {
+       "f": "Macaques cross a road between two trees and risk being hit by vehicles.",
+       "b": "Fixes that fit: Rope or pipe bridge over the road."
+      },
+      {
+       "f": "Borewells in the area have to be drilled deeper every few years.",
+       "b": "Fixes that fit: Rainwater harvesting pit for roof water; Soak pit at the lowest corner; Restore a tank."
+      },
+      {
+       "f": "A neighbourhood lake fills with sewage and smells.",
+       "b": "Fixes that fit: Planted pond that cleans waste water; Restore a tank."
+      },
+      {
+       "f": "Sparrow chicks starve because there are few insects to feed them.",
+       "b": "Fixes that fit: Native flowering and fruiting trees; An untidy corner of leaf litter and wild plants; A mini-forest of native trees."
+      },
+      {
+       "f": "A clipped lawn feeds almost no living beings.",
+       "b": "Fixes that fit: An untidy corner of leaf litter and wild plants; Native flowering and fruiting trees; A mini-forest of native trees."
+      },
+      {
+       "f": "A school's roof is so hot that the classrooms below are hard to bear.",
+       "b": "Fixes that fit: White roof paint; Roof garden or creepers on walls."
+      },
+      {
+       "f": "A big flock of fed pigeons covers a building with droppings.",
+       "b": "Fixes that fit: Native flowering and fruiting trees; A mini-forest of native trees."
+      },
+      {
+       "f": "Nobody knows which birds live in the colony.",
+       "b": "Fixes that fit: Weekly bird count by children."
+      },
+      {
+       "f": "A leopard walks at night near a colony where rubbish lies open.",
+       "b": "Fixes that fit: Keep rubbish bins closed."
+      },
+      {
+       "f": "An old tank has its inlet channels blocked and stays dry.",
+       "b": "Fixes that fit: Restore a tank."
+      },
+      {
+       "f": "Low-cost homes under tin roofs are too hot to sit in.",
+       "b": "Fixes that fit: White roof paint; Roof garden or creepers on walls."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "18 fix cards (back shows the problems it can help)",
+     "items": [
+      {
+       "f": "Rain garden at the low end of a road",
+       "b": "Helps with: Road floods."
+      },
+      {
+       "f": "Paving blocks with gaps",
+       "b": "Helps with: Road floods."
+      },
+      {
+       "f": "Soak pit at the lowest corner",
+       "b": "Helps with: Road floods, Deep borewells."
+      },
+      {
+       "f": "Restore a tank",
+       "b": "Helps with: Road floods, Deep borewells, Sewage in lake, Dry tank."
+      },
+      {
+       "f": "Street trees with wide crowns",
+       "b": "Helps with: Hot nights."
+      },
+      {
+       "f": "White roof paint",
+       "b": "Helps with: Hot nights, Hot school roof, Hot low-cost homes."
+      },
+      {
+       "f": "Roof garden or creepers on walls",
+       "b": "Helps with: Hot nights, Hot school roof, Hot low-cost homes."
+      },
+      {
+       "f": "Shaded amber lamp that points down",
+       "b": "Helps with: Turtles misled, Insects at lamps."
+      },
+      {
+       "f": "Dots or stripes on the outside of the glass",
+       "b": "Helps with: Birds hit glass."
+      },
+      {
+       "f": "Rope or pipe bridge over the road",
+       "b": "Helps with: Macaques on road."
+      },
+      {
+       "f": "Rainwater harvesting pit for roof water",
+       "b": "Helps with: Deep borewells."
+      },
+      {
+       "f": "Planted pond that cleans waste water",
+       "b": "Helps with: Sewage in lake."
+      },
+      {
+       "f": "Native flowering and fruiting trees",
+       "b": "Helps with: Starving sparrow chicks, Bare lawn, Pigeon flocks."
+      },
+      {
+       "f": "An untidy corner of leaf litter and wild plants",
+       "b": "Helps with: Starving sparrow chicks, Bare lawn."
+      },
+      {
+       "f": "Keep rubbish bins closed",
+       "b": "Helps with: Leopard and rubbish."
+      },
+      {
+       "f": "Weekly bird count by children",
+       "b": "Helps with: Unknown birds."
+      },
+      {
+       "f": "Switch off lamps nobody needs",
+       "b": "Helps with: Turtles misled, Insects at lamps."
+      },
+      {
+       "f": "A mini-forest of native trees",
+       "b": "Helps with: Starving sparrow chicks, Bare lawn, Pigeon flocks."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the 16 problem cards face up. Spread the 18 fix cards face up. All the players work as one team of town planners.",
+    "Take turns. On your turn, choose one fix card and put it on one problem card. Say aloud why it fits.",
+    "Another player reads the back of the problem card to check. If the fix is on the list, the problem is solved and the team scores 1 leaf. Keep both cards together.",
+    "If the fix is not on the list, nothing is solved. The fix goes to the tricky pile and cannot be used again.",
+    "Each fix can be used only once, so a fix that fits several problems must be saved for the problem that has no other fix.",
+    "The game ends when every problem has a fix that fits, or when all 18 fixes have been used. Count the leaves. 12 or more leaves is a good town. 14 or more is a green town. All 16 is a master plan.",
+    "Look at the tricky pile together. For each wrong match, say what the fix really does and what problem it would suit."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Cut out the 16 problem cards and the 18 fix cards. Lay the problem cards in four rows. Spread the fix cards in rows. Draw a space for the tricky pile.",
+     "say": "These are the problems of a town. These are the fixes. Each fix can be used only once, so think about which problems have only one possible fix.",
+     "kid": "Cut out the cards. Lay out the problems and the fixes.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Put the cards in an envelope after the game. The back of each card has the answers, so another player always reads it."
+    },
+    {
+     "id": "g1s2",
+     "mins": 4,
+     "do": "Play one practice turn. The grown-up puts Shaded amber lamp that points down on the problem about turtles. The child reads the back to check. Talk about why it fits, and what it does not fix.",
+     "say": "Say why you chose the fix. Does the back agree?",
+     "kid": "Play a practice turn. Check the back of the card.",
+     "adult": false,
+     "parent": "The practice turn counts in the real game, so leave the cards where they are."
+    },
+    {
+     "id": "g1s3",
+     "mins": 15,
+     "do": "Play until every problem has a fix that fits or all 18 fixes are used. Count the leaves. Then look at the tricky pile. Pick one wrong match and say what that fix really does.",
+     "say": "Which fix was the most useful? Which problem was the hardest to fix?",
+     "kid": "Play until all fixes are used. Count the leaves. Look at the tricky pile.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which fix solved the most different problems, and why?",
+       "good": [
+        "White roof paint or trees, because both cool the heat.",
+        "A fix that changes a condition like heat or water."
+       ]
+      }
+     ],
+     "parent": "Because each fix can be used once, it pays to save a fix that is the only answer to one problem. Discuss as a team before placing a card. A child playing alone takes all the turns."
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Heat, water, light and food in a city (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know the four conditions a city changes, why paved ground floods and how living beings meet a city.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these is a condition that a city changes?",
+     "opts": [
+      "How lit the night is",
+      "The distance to the Moon",
+      "The number of stars in the galaxy"
+     ],
+     "a": 0,
+     "why": "Heat, water, light at night and food are changed by city buildings, lamps and people. The Moon and the galaxy are not changed by a city.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Rain that flows over the ground instead of soaking in is called ____ .",
+     "a": [
+      "run-off",
+      "runoff"
+     ],
+     "why": "Sealed ground cannot soak water in, so rain runs off over the surface.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A city is hotter at night mostly because roads and walls give back the heat they took in during the day.",
+     "a": true,
+     "why": "True. Tar, concrete and brick store the Sun's heat and give it back for hours after sunset.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each living being by how she meets a city.",
+     "cats": [
+      "Avoider",
+      "Adapter",
+      "Exploiter"
+     ],
+     "items": [
+      [
+       "A forest bird who eats only leaf-litter insects",
+       "Avoider"
+      ],
+      [
+       "A tailorbird who nests in garden shrubs",
+       "Adapter"
+      ],
+      [
+       "A palm squirrel in a garden",
+       "Adapter"
+      ],
+      [
+       "A rock pigeon on a building ledge",
+       "Exploiter"
+      ],
+      [
+       "A house crow who eats scraps",
+       "Exploiter"
+      ],
+      [
+       "A frog who needs a clean, flowing stream",
+       "Avoider"
+      ]
+     ],
+     "a": "as given",
+     "why": "Avoiders vanish as ground is built over. Adapters manage where gardens and old trees remain. Exploiters do best in the most built-up parts.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each thing a city adds to the condition it changes.",
+     "pairs": [
+      [
+       "A tar road",
+       "Heat"
+      ],
+      [
+       "A paved yard",
+       "Water"
+      ],
+      [
+       "A street lamp",
+       "Light at night"
+      ],
+      [
+       "Bins and dumps",
+       "Food"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each new surface or object changes one of the four conditions for living beings.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the most rain running off to the least.",
+     "a": [
+      "A sealed tar road",
+      "A paved yard with gaps between the blocks",
+      "A lawn",
+      "A forest floor with leaf litter"
+     ],
+     "why": "Water soaks in more where the ground is soft and covered with plants and leaf litter.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A friend says a big park on the hill will stop the flood on the low street. What do you reply?",
+     "lines": 3,
+     "a": "Water runs down to low ground, so the low street also needs soft ground itself, such as a rain garden or paving with gaps. A park on the hill helps, but the water from the whole slope still arrives below.",
+     "why": "A strong answer says that low ground meets the water from the whole slope, and that soft ground at the low place does the most.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a street in heavy rain. Show water running along tar and sinking into a rain garden at the low end.",
+     "a": "A sloping street with arrows for run-off, a dip with plants at the low end and labels for tar, rain garden and drain.",
+     "why": "The picture shows that soft ground placed where water gathers soaks up the run-off.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "A neighbourhood has one empty plot. It can become a neat clipped lawn or an untidy wild corner.",
+     "views": [
+      {
+       "who": "A resident who likes neat lawns (imagined)",
+       "says": "A tidy lawn is easy to walk on, and it looks cared for."
+      },
+      {
+       "who": "A school ecology club (imagined)",
+       "says": "A wild corner gives many insects, birds and small animals a home, and it needs no watering."
+      }
+     ],
+     "ask": "Which would you choose, and what would you want to find out first?",
+     "a": "Answers vary. A strong answer weighs use by people and by other beings, and asks who already lives on the plot and where its water goes.",
+     "why": "Both sides care about something real. A lawn gives people room to play. A wild corner feeds more living beings.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A village is 27 degrees at night and a city centre 32. How many degrees hotter is the city?",
+     "a": "5",
+     "why": "32 − 27 = 5 degrees. This extra heat is the urban heat island.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which plan keeps an old tank useful?",
+     "opts": [
+      "Fill the middle and pave it",
+      "Cover the whole tank with a lid",
+      "Clear the silt and open the inlet channels"
+     ],
+     "a": 2,
+     "why": "A tank works by catching rain from its catchment and holding it. Filling or covering it stops that.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A city has no food for wild animals.",
+     "a": false,
+     "why": "False. Bins, dumps, markets and fruit trees all give food. That is why generalists such as crows do well.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "An animal who eats many kinds of food and lives in many places is called a ____ .",
+     "a": [
+      "generalist"
+     ],
+     "why": "Generalists such as crows, rats and street dogs find food almost anywhere in a city.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which one is a skill learned in one lifetime?",
+     "opts": [
+      "A lizard is born with longer toes",
+      "A macaque opens a tiffin box after watching others",
+      "A moth is born with dark wings"
+     ],
+     "a": 1,
+     "why": "Learning is a lasting change in what an animal does, caused by what she has met. Features she is born with are inherited.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Rain garden, soak pit, white roof, paving blocks with gaps.",
+     "a": "White roof. It cools by reflecting sunlight. The other three soak rain into the ground.",
+     "why": "Three of the plans handle water, and the white roof handles heat.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Cities, change and plans (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks how city living beings learn and change, how design helps, and how to weigh a choice.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A school compound has two soak pits, one at its highest corner and one at its lowest. Which takes in more rain?",
+     "opts": [
+      "The one on the lowest corner",
+      "The one on the highest corner",
+      "They take in the same"
+     ],
+     "a": 0,
+     "why": "The lowest corner meets rain from the whole compound, and the highest corner meets only the rain that falls on it.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A bird who learns to open a bottle top will have young who are born already able to open one.",
+     "a": false,
+     "why": "False. A skill learned in one lifetime is not passed on in the body. Young birds may copy it by watching.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A tree cools the air by releasing water as ____ from her leaves.",
+     "a": [
+      "vapour",
+      "water vapour"
+     ],
+     "why": "Turning liquid water into vapour uses up heat, as sweat does on skin.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A bird who eats only insects from forest leaf litter is most likely in a paved city to be",
+     "opts": [
+      "An exploiter, because there is much food",
+      "A generalist, because she eats insects",
+      "An avoider, because her food is missing"
+     ],
+     "a": 2,
+     "why": "A specialist who depends on forest food finds little on a pavement.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each plan by the problem it mainly fixes.",
+     "cats": [
+      "Cools the city",
+      "Handles rain",
+      "Helps animals to move and sleep"
+     ],
+     "items": [
+      [
+       "A street lined with big trees",
+       "Cools the city"
+      ],
+      [
+       "A white-painted roof",
+       "Cools the city"
+      ],
+      [
+       "A rain garden at the low end of a road",
+       "Handles rain"
+      ],
+      [
+       "Paving blocks with gaps",
+       "Handles rain"
+      ],
+      [
+       "A rope bridge over a road for macaques",
+       "Helps animals to move and sleep"
+      ],
+      [
+       "A shaded lamp that points down",
+       "Helps animals to move and sleep"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each plan changes one condition: heat, water, or light and safe passage.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each animal to the old rule she brings to a city.",
+     "pairs": [
+      [
+       "Rock pigeon",
+       "Nests on ledges, as wild pigeons nest on cliffs"
+      ],
+      [
+       "Night moth",
+       "Steers by the light of the sky"
+      ],
+      [
+       "House crow",
+       "Eats many kinds of food"
+      ],
+      [
+       "Palm squirrel",
+       "Climbs trees and eats fruit and nuts"
+      ]
+     ],
+     "a": "as given",
+     "why": "No animal gets new instructions when a city is built. Each meets the city with ways of living from an older world.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the least to the most run-off from a plot of the same size.",
+     "a": [
+      "A forest floor",
+      "A garden of soil with plants",
+      "A paved yard with gaps in the blocks",
+      "A fully tarred yard"
+     ],
+     "why": "The more of the ground that is sealed, the less soaks in and the more runs off.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "City lizards have longer toe pads than forest lizards. Give two ways to test if this is inherited.",
+     "lines": 3,
+     "a": "Raise young of both groups side by side in the same conditions and compare their toe pads. Compare city and forest lizards in many cities, to see if the same change appears each time.",
+     "why": "Differences may come from growing up in different conditions. Only side-by-side raising tests inheritance.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a lamp that lights a path but sends little light up. Label where the light goes.",
+     "a": "A lamp with a hood or shade over the top, a cone of light on the ground below, and a label that says light goes down only.",
+     "why": "A shaded lamp lights the path and spares the sky, so night insects, birds and turtles are less misled.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "A person feeds pigeons every morning. A neighbour is troubled by the droppings.",
+     "views": [
+      {
+       "who": "The person who feeds the pigeons (imagined)",
+       "says": "A hungry animal in front of me has a claim on me. Feeding is kindness."
+      },
+      {
+       "who": "The neighbour (imagined)",
+       "says": "Large flocks leave droppings that are hard to clean and may harm health. Feeding in crowded places should stop."
+      }
+     ],
+     "ask": "What could both of them agree to try?",
+     "a": "Answers vary. A strong answer looks for steps that respect both, such as feeding in a place away from homes or planting trees that feed many kinds.",
+     "why": "Both views care about something real. No one view is marked right.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A child counts birds from one window for 15 minutes every Sunday. Why is this a real record?",
+     "opts": [
+      "Children always see more birds than adults",
+      "The method is fixed, so the counts can be compared",
+      "Any count helps, even if the method changes each week"
+     ],
+     "a": 1,
+     "why": "A count is useful when others can repeat the method. A changing method makes the numbers hard to compare.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "One millimetre of rain on one square metre is one litre. A 50 square metre roof gets 20 millimetres. How many litres?",
+     "a": "1000",
+     "why": "50 × 20 = 1,000 litres.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Pigeons nest on building ledges because a ledge is like the cliffs where wild rock pigeons nest.",
+     "a": true,
+     "why": "True. The ledge matches an old nesting place, so no new skill was needed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A white roof cools the rooms below because",
+     "opts": [
+      "It gives out cold air",
+      "It stores more heat",
+      "It reflects more sunlight away"
+     ],
+     "a": 2,
+     "why": "A light surface sends more sunlight back, so less heat is taken in.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "How can a family help to find out which birds live near their home?",
+     "lines": 3,
+     "a": "They can count birds from one window or the roof for 10 minutes at the same time on many days, and put the counts into a shared list such as a citizen science site.",
+     "why": "A strong answer names a fixed method and sharing the results.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Hard cases and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to use what you know in harder cases, and to think about questions that nobody has fully answered.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A new colony is built on the dry bed of an old tank. Why does it flood in the rains?",
+     "opts": [
+      "Rain falls only on old tank beds",
+      "Rain still reaches that low ground, with nowhere else to stand",
+      "Tanks make rain by themselves"
+     ],
+     "a": 1,
+     "why": "Water runs to low ground. A filled tank bed is still the lowest place in its catchment.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Dark tar takes in more of the Sun's heat than shaded soil with plants.",
+     "a": true,
+     "why": "True. Plants also shade the ground and release water vapour, which carries heat away.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Many cities end up with the same kinds of living beings. Ecologists call this biotic ____ .",
+     "a": [
+      "homogenisation",
+      "homogenization"
+     ],
+     "why": "Homogenisation means becoming alike. Pigeons, rats and some roadside plants are found in cities everywhere.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A tough introduced tree survives beside a road. Why might a city forester plant her?",
+     "opts": [
+      "She feeds more insects than any native tree",
+      "Introduced trees never need water",
+      "She gives shade and cooling where a native tree might die"
+     ],
+     "a": 2,
+     "why": "In a hard spot, a living tree that shades and cools can do more than a native tree who dies. Many ask for a mix.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Give one reason for and one reason against feeding street dogs.",
+     "lines": 3,
+     "a": "For: a hungry animal in front of you has a claim on you, and fed dogs may be calmer. Against: more dogs can mean more bites and disease, so sterilising and vaccinating dogs may help more.",
+     "why": "A strong answer gives a real reason for each side and may say what could work for both.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these places in order from where avoiders disappear first to where exploiters are most numerous.",
+     "a": [
+      "A forest edge",
+      "A village",
+      "A suburb with gardens",
+      "A crowded city centre"
+     ],
+     "why": "As ground is built over, avoiders drop out first and exploiters such as pigeons and crows reach their highest numbers in the centre.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each example by whether it is learning in one lifetime or evolution over generations.",
+     "cats": [
+      "Learning in one lifetime",
+      "Evolution over generations"
+     ],
+     "items": [
+      [
+       "A macaque learns to open a tap by watching others",
+       "Learning in one lifetime"
+      ],
+      [
+       "Sticky-toed lizards leave more young on smooth walls, so each generation has stickier toes",
+       "Evolution over generations"
+      ],
+      [
+       "A crow learns to wait at the kerb",
+       "Learning in one lifetime"
+      ],
+      [
+       "Dark moths are hidden on sooty bark and leave more young",
+       "Evolution over generations"
+      ]
+     ],
+     "a": "as given",
+     "why": "Learning changes what one animal does. Evolution changes the inherited features of a whole population over generations.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why can soft ground still fail in the heaviest storms?",
+     "opts": [
+      "The soil fills up, so a dense city also needs drains and pumps",
+      "Soil cannot hold any water",
+      "Storms never reach soft ground"
+     ],
+     "a": 0,
+     "why": "Soft ground helps in ordinary rain, and in the rarest storms it fills up.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Which trees should a city plant?",
+     "views": [
+      {
+       "who": "Supporters of native planting (real)",
+       "says": "Many leaf-eating insects eat only the plants they have lived with, so native trees feed more insects, and so more birds."
+      },
+      {
+       "who": "City foresters (real)",
+       "says": "A tough tree who survives by a road gives shade and cooling, so a mix of native and introduced trees is best."
+      }
+     ],
+     "ask": "What would you want to know about your own street before deciding?",
+     "a": "Answers vary. A strong answer asks which trees survive there, which insects and birds come, and what shade is needed.",
+     "why": "No view is marked right. Scientists and foresters still argue about the right mix.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A moth circles a lamp until she is tired. Is she making a mistake? Say why, or why not.",
+     "lines": 3,
+     "a": "Her way of steering by the sky worked for millions of years. A lamp is new, so the old way now leads her wrong. It is neither right nor wrong in itself, but it fits an older world.",
+     "why": "A strong answer separates a mistake from an old way that no longer fits.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a hilly town with a lake at its lowest point. Show where the rain from four streets goes.",
+     "a": "A map with four streets running downhill with arrows to the lake at the bottom, and a label for the catchment.",
+     "why": "Rain runs downhill into one low place, so the whole slope is the lake's catchment.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "In full sun a road surface is 52 degrees. A shaded road is 10 degrees cooler. What is the shaded road?",
+     "a": "42",
+     "why": "52 − 10 = 42 degrees.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Soft ground means a city never needs drains.",
+     "a": false,
+     "why": "False. In the heaviest storms the soil fills up, and big drains and pumps are still needed.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Write one question about nature in cities that nobody can answer yet. Say how you might begin to find out.",
+     "lines": 3,
+     "a": "For example: Will city lizards become a new kind? A scientist could compare the DNA of city and forest lizards over many years.",
+     "why": "A good answer asks something that is really open and suggests a first step.",
+     "outcome": 7
+    },
+    {
+     "t": "odd",
+     "p": "Which is NOT a condition that a city changes? Heat, water, phases of the Moon, light at night.",
+     "a": "Phases of the Moon. A city cannot change them. Heat, water and night light are changed by buildings, roads and lamps.",
+     "why": "The Moon follows its own path. The city changes only the conditions on the ground.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which four conditions does a city change most?",
+   "opts": [
+    "Soil colour, wind, salt and sound",
+    "Heat, water, light at night and food",
+    "Air, rocks, rivers and clouds"
+   ],
+   "a": 1,
+   "why": "These four are changed by tar, roofs, lamps, bins and dumps.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Rain runs off bare tar at once, and soaks into soil. What is the reason?",
+   "opts": [
+    "Soil pushes water away",
+    "Tar is cooler than soil",
+    "Tar is sealed, so water cannot soak in"
+   ],
+   "a": 2,
+   "why": "Soft ground takes water in and tar does not.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "On a slope, where does a small patch of soil soak up the most water?",
+   "opts": [
+    "At the low end, where water from the whole slope arrives",
+    "At the high end, where it is driest",
+    "In the middle, always"
+   ],
+   "a": 0,
+   "why": "The patch at the bottom meets all the water that runs down.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a city centre hotter at night than the fields around it?",
+   "opts": [
+    "Streetlights warm the whole sky",
+    "Roads and walls give back the heat they stored in the day",
+    "Fields are heated by the Moon"
+   ],
+   "a": 1,
+   "why": "Tar, concrete and brick store heat and release it for hours.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "How does a tree cool a street?",
+   "opts": [
+    "By shade and by releasing water vapour from her leaves",
+    "By giving off cold air all day",
+    "By turning tar white"
+   ],
+   "a": 0,
+   "why": "Shade keeps heat out, and turning water to vapour uses heat.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "An animal is most numerous in the most built-up part of a city. What is she called?",
+   "opts": [
+    "An urban avoider",
+    "An urban adapter",
+    "An urban exploiter"
+   ],
+   "a": 2,
+   "why": "Exploiters do better in cities than outside. Avoiders vanish early, and adapters stay in gardens and parks.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do generalists such as crows do well in cities?",
+   "opts": [
+    "They need only one kind of food",
+    "They eat many kinds of food and use many places",
+    "They are always the biggest animals"
+   ],
+   "a": 1,
+   "why": "A city gives scraps, fruit and insects, which suits animals who are not choosy.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A macaque opens a tiffin box after watching others do it. What is this?",
+   "opts": [
+    "Learning, as a lasting change in what she does",
+    "A change in her inherited features",
+    "An accident that harms her"
+   ],
+   "a": 0,
+   "why": "Learning is a change in behaviour from experience. Inherited changes happen over generations.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "On sooty bark, dark moths are hidden from birds and pale moths are eaten. What happens over many generations?",
+   "opts": [
+    "Each pale moth turns dark as she grows",
+    "Birds learn to eat only dark moths",
+    "Dark moths leave more young, so dark becomes commoner"
+   ],
+   "a": 2,
+   "why": "The colour is inherited, and the moths who are better hidden leave more young.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which fact argues against cities being for people alone?",
+   "opts": [
+    "Cities are made of tar and concrete",
+    "City trees, tanks and wetlands cool, drain and clean the city for people",
+    "Rare kinds live in forests"
+   ],
+   "a": 1,
+   "why": "Many things that nature does in a city help people too. The other facts do not argue against the claim.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A town plans either a lawn or a grove of native trees. Which fact favours the grove?",
+   "opts": [
+    "A lawn needs frequent watering and feeds very few living beings",
+    "A lawn is easy to walk on",
+    "A lawn is cheap to plant"
+   ],
+   "a": 0,
+   "why": "A grove feeds many kinds. The other facts favour the lawn.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which design change lets rain soak in where it falls?",
+   "opts": [
+    "A wider tar road",
+    "Bigger concrete roofs",
+    "A rain garden or paving blocks with gaps"
+   ],
+   "a": 2,
+   "why": "Soft or gapped ground takes in water. Sealed ground sheds it.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A lamp lights a beach road. Which change helps turtles and still lights the road?",
+   "opts": [
+    "A brighter white lamp",
+    "A shaded amber lamp that points down",
+    "Switching off every lamp for ever"
+   ],
+   "a": 1,
+   "why": "A lamp that sends light down and not up or out to sea lights the road without misleading hatchlings.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why must a citizen count follow a fixed method?",
+   "opts": [
+    "So that others can repeat it and compare",
+    "So that the counts are always high",
+    "So that only experts can join"
+   ],
+   "a": 0,
+   "why": "A count is useful when the method stays the same.",
+   "outcome": 7
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Pour 200 millilitres of water on a bare plate. 180 millilitres reach the bowl. Pour 200 millilitres on a plate covered by a towel. 70 millilitres reach the bowl. How much did the towel hold back, and what share of the rain is that?",
+   "answer": "110 millilitres. That is 55 out of every 100, or just over half.",
+   "explain": "180 − 70 = 110 millilitres held back by the towel compared with the bare plate. 110 ÷ 200 = 0.55, which is 55 per cent of the cup.",
+   "how": "e1",
+   "math_unit": "math.fractions.percentages.L4",
+   "context": "This problem uses numbers from a plate test like the Paved Ground Test to work out the share of water that soft ground holds back.",
+   "why_maths": "A share of the whole shows how big the effect of soft ground is. It lets you compare plates and streets of different sizes."
+  },
+  {
+   "problem": "One millimetre of rain on one square metre is one litre. A school roof is 400 square metres. A storm brings 60 millimetres. How many litres fall on the roof? A recharge pit holds 2,000 litres. How many pits would take all the water?",
+   "answer": "24,000 litres. 12 pits.",
+   "explain": "400 × 60 = 24,000 litres. 24,000 ÷ 2,000 = 12 pits.",
+   "math_unit": "math.measurement.volume.L4",
+   "context": "This problem works out how much water a roof gathers in a storm, as rainwater harvesting does.",
+   "why_maths": "Knowing how much water a roof gathers lets planners size a pit or a tank, and shows why one roof can flood a street."
+  },
+  {
+   "problem": "On one hot night, six places along a line from a village to the city centre are at 25, 26, 27, 29, 30 and 32 degrees. Find the difference between the village and the centre, and the average temperature of the six places.",
+   "answer": "7 degrees warmer in the centre. The average is about 28.2 degrees.",
+   "explain": "32 − 25 = 7. The sum is 25 + 26 + 27 + 29 + 30 + 32 = 169. 169 ÷ 6 is about 28.2.",
+   "math_unit": "math.data.averages.L4",
+   "context": "This problem reads a line of readings across a city to find the urban heat island.",
+   "why_maths": "A difference between the centre and the edge shows the size of the heat island, and an average sums up a whole line of readings."
+  },
+  {
+   "problem": "A child counts birds from one window for 10 minutes on six mornings. The counts are 12, 15, 9, 14, 11 and 13. Find the average and the difference between the highest and lowest counts. Why must the method stay the same?",
+   "answer": "The average is about 12.3. The range is 6. The method must stay the same so that a change in the numbers means a change in the birds, and not in the counting.",
+   "explain": "The sum is 74, and 74 ÷ 6 is about 12.3. The highest is 15 and the lowest is 9, so 15 − 9 = 6.",
+   "how": "p1",
+   "math_unit": "math.data.averages.L4",
+   "context": "This problem uses six daily counts like those of the window project.",
+   "why_maths": "An average and a range tell you the usual count and how much it varies, which is how scientists tell a real trend from a normal ups and downs."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "After a rain, watch where water stands on the road and where it soaks in at the foot of a tree. Notice which spot is lowest, and which ground stays dry.",
+   "art": "A street with a puddle at the low end and dry soil under a tree."
+  },
+  {
+   "text": "At night, look at a wall lamp or a street lamp. Notice the insects that gather, and who is waiting nearby to eat them.",
+   "art": "A wall lamp at night with moths circling and a gecko on the wall."
+  },
+  {
+   "text": "Find a big fig or banyan tree in fruit. Stand under her for five minutes and notice who comes to eat.",
+   "art": "A fig tree with fruit and birds, a squirrel and a bat among the branches."
+  },
+  {
+   "text": "Notice a building ledge with pigeons. Think how the ledge is like a cliff, and what the pigeons need from the city.",
+   "art": "A row of pigeons on a ledge of a tall building."
+  },
+  {
+   "text": "Look at the names of streets or areas in your town. Some may come from an old tank or pond, such as eri, kere or kulam. Ask where the water was.",
+   "art": "A street sign with the word tank in it beside a small pond."
+  }
+ ],
+ "applications": [
+  "Many Indian states ask for rainwater harvesting in new buildings, so that roof water goes into the ground and not onto the street. Look at a building near you for a recharge pit or a tank on the roof.",
+  "White-painted roofs are used on thousands of low-cost homes in some Indian cities to keep rooms cooler. Look at roofs near you from a high floor. See which are dark and which are light, and ask which rooms feel hotter.",
+  "The East Kolkata Wetlands use sunlight, algae and fish to clean much of the city's waste water. Ask at a library or search online for how a wetland cleans water.",
+  "Citizen science projects such as eBird and SeasonWatch collect counts of birds and trees from ordinary people. A count from your window can be a record that others use.",
+  "Rope bridges and shaded lamps are used in some places to help macaques cross roads and to spare turtle beaches. Ask what is done near a forest or a beach in your area."
+ ],
+ "ask_kids": [
+  "Where does the rain from your roof go, and who meets that water next?",
+  "If a street lamp is wrong for a moth and right for a person walking home, what would you change about the lamp?",
+  "Which animal near your home eats what people throw away? Is she an avoider, an adapter or an exploiter?",
+  "A tank in your town was filled to build houses. Where would the rain go now?",
+  "If you were given an empty plot to make a home for the most kinds of living beings, what would you leave alone first?",
+  "When you count birds from a window, what would you need to count to say if birds are increasing or decreasing?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the gecko wait beside the street lamp?",
+   "a": "Because the lamp always has takeaway."
+  },
+  {
+   "j": "What is the difference between a tar road and a sponge?",
+   "a": "A sponge takes the water in without a fight."
+  },
+  {
+   "j": "Why did the moth go round and round the lamp?",
+   "a": "It was following a bright idea."
+  },
+  {
+   "j": "Why did the pigeon love the tall building?",
+   "a": "It was the nearest thing to a cliff, and he had always wanted a penthouse."
+  },
+  {
+   "j": "What do you call a tree who gives free shade and free cool air?",
+   "a": "A tree-conditioner."
+  },
+  {
+   "j": "What did the rain garden say to the flood?",
+   "a": "Come on in, I have room."
+  },
+  {
+   "j": "Why were the tanks of old Bengaluru like good friends?",
+   "a": "When one was full, it passed the extra water to the next."
+  },
+  {
+   "j": "What did the crow say to the closed bin?",
+   "a": "I will be back for lunch, with a plan."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name the four conditions a city changes.",
+   "a": "Heat, water, light at night and food."
+  },
+  {
+   "q": "What do we call rain that flows over the ground instead of soaking in?",
+   "a": "Run-off."
+  },
+  {
+   "q": "Is a city hotter or cooler than the land around it at night?",
+   "a": "Hotter."
+  },
+  {
+   "q": "What is an animal who eats many kinds of food called?",
+   "a": "A generalist."
+  },
+  {
+   "q": "Name one way trees cool a street.",
+   "a": "By shade, or by releasing water vapour from their leaves."
+  },
+  {
+   "q": "What is research by people who are not professional scientists called?",
+   "a": "Citizen science."
+  }
+ ],
+ "warm": {
+  "words": [
+   "TARRY",
+   "RAINS",
+   "LAMPS",
+   "TREES",
+   "TANKS"
+  ],
+  "quiz": [
+   [
+    "Rain soaks into tar and concrete as it does into soil.",
+    false,
+    "Tar and concrete are sealed, so the water runs off."
+   ],
+   [
+    "A city is hotter than the land around it, mostly at night.",
+    true,
+    "Roads and walls give back the heat that they stored in the day."
+   ],
+   [
+    "A lamp may confuse a moth who steers by the sky.",
+    true,
+    "The moth steers by a distant light, and a lamp is too near."
+   ],
+   [
+    "All animals do badly in cities.",
+    false,
+    "Some do better there, such as crows and pigeons."
+   ],
+   [
+    "A tree cools the air only by shade.",
+    false,
+    "She also releases water vapour from her leaves."
+   ],
+   [
+    "Water runs to low ground, so a patch of soil at the low end soaks up more.",
+    true,
+    "It meets the water from the whole slope above."
+   ],
+   [
+    "A fixed method is needed for a count that others can repeat.",
+    true,
+    "Then the counts can be compared."
+   ],
+   [
+    "A city is part of nature only if people are not in it.",
+    false,
+    "People are animals, and scientists and thinkers still argue whether a city is natural."
+   ],
+   [
+    "Old Indian towns were built around tanks and groves.",
+    true,
+    "Many towns used tanks, trees and groves for water and shade."
+   ],
+   [
+    "Every living kind learns the same way in a city.",
+    false,
+    "Some learn by watching, some by chance, and some do not manage at all."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Rain garden",
+     "Soak pit",
+     "White roof",
+     "Paving with gaps"
+    ],
+    "White roof",
+    "The first, second and fourth soak up rain. A white roof cools."
+   ],
+   [
+    [
+     "Crow",
+     "Pigeon",
+     "Rat",
+     "Malabar trogon"
+    ],
+    "Malabar trogon",
+    "The first three do well in cities. A forest bird avoids built-up places."
+   ],
+   [
+    [
+     "Heat",
+     "Water",
+     "Light at night",
+     "Phases of the Moon"
+    ],
+    "Phases of the Moon",
+    "A city cannot change the Moon."
+   ],
+   [
+    [
+     "Tank",
+     "Wetland",
+     "Rain garden",
+     "Tar road"
+    ],
+    "Tar road",
+    "The first three hold or soak up water. A tar road sheds it."
+   ],
+   [
+    [
+     "Learning",
+     "Social learning",
+     "Inherited colour",
+     "Copying others"
+    ],
+    "Inherited colour",
+    "The others are about what animals learn. Inherited colour is born in the body."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "song": {
+  "topic_level": "sci.habitats.L4",
+  "title": "Every Corner Has a Crowd",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The urban heat island: why cities are hotter than the countryside",
+   "channel": "",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 6,
+   "why": "To see why tar, concrete and a lack of plants make a city hot at night.",
+   "check": "No address yet. Find a short clip from a science or school channel. Check that it names stored heat and the cooling of trees."
+  },
+  {
+   "title": "How a sponge city soaks up the rain",
+   "channel": "",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 6,
+   "why": "To see rain gardens, paving with gaps and soak pits used in streets, as in the lesson.",
+   "check": "No address yet. Find a clip from a design or news channel. Check that it says soft ground helps in ordinary rain and that big drains are still needed."
+  },
+  {
+   "title": "Olive ridley turtle hatchlings and beach lamps",
+   "channel": "",
+   "youtube": "",
+   "status": "find-id",
+   "mins": 5,
+   "why": "To see how hatchlings follow the brightest low horizon, and how shaded lamps help.",
+   "check": "No address yet. Find a clip from a conservation group or nature channel. Check that it shows a coast that is lit with amber or shaded lamps, and does not touch the turtles."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-cup",
+   "item": "A clear plastic cup, jar or measuring jug with straight sides",
+   "kind": "tool",
+   "why": "To see and mark the water level for the Paved Ground Test. A measuring jug costs about ₹30 to ₹100.",
+   "url": "https://www.amazon.in/s?k=measuring+jug+plastic",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use a clear plastic bottle with the top cut off by a grown-up, with the same cup used every time."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "To measure the depth of the water in the cup in millimetres. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Make a scale of paper marks at every centimetre against a school ruler."
+  },
+  {
+   "id": "b-torch",
+   "item": "A battery torch",
+   "kind": "tool",
+   "why": "For the hood and lamp activity. A small torch costs about ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=small+torch+led",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Borrow a torch from a neighbour. Do not use a phone, because its light is spread too widely."
+  },
+  {
+   "id": "b-birds",
+   "item": "A pocket book on common Indian birds, or a bird picture chart",
+   "kind": "book",
+   "why": "To name the birds you count from a window. Prices vary. A library may have one.",
+   "url": "https://www.amazon.in/s?k=common+birds+of+india+book",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Give your own names such as small brown bird and write them down. Or use the Indian Biodiversity Portal website."
+  },
+  {
+   "id": "b-tape",
+   "item": "Paper or masking tape",
+   "kind": "material",
+   "why": "To mark levels on the cup and fasten the cardboard hood. About ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "a1",
+    "ch1"
+   ],
+   "plan": "Draw lines with a pen on a strip of paper held on the cup with a rubber band."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and worksheets",
+   "kind": "service",
+   "why": "The problem and fix cards are best on thick paper. At a print shop it costs about ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=a4+card+paper",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy each card by hand onto a paper slip."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "a2",
+   "e2",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1",
+   "a2"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

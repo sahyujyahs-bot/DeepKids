@@ -638,7 +638,2316 @@
    "The 2023 room-temperature superconductor claim (LK-99) was not confirmed."
   ],
   "flashcard_words": [
-   "circuit", "circuit diagram", "symbol", "cell", "terminal", "battery", "lamp", "switch", "LED", "model", "topology", "complete circuit", "series circuit", "parallel", "electron", "electric charge", "current", "ampere", "voltage", "volt", "resistance", "ohm", "resistor", "fuse", "conventional current", "ion", "drift speed", "field", "energy", "superconductor", "electrocyte", "integrated circuit", "proton"
+   "circuit",
+   "circuit diagram",
+   "symbol",
+   "cell",
+   "terminal",
+   "battery",
+   "lamp",
+   "switch",
+   "LED",
+   "model",
+   "topology",
+   "complete circuit",
+   "series circuit",
+   "parallel",
+   "electron",
+   "electric charge",
+   "current",
+   "ampere",
+   "voltage",
+   "volt",
+   "resistance",
+   "ohm",
+   "resistor",
+   "fuse",
+   "conventional current",
+   "ion",
+   "drift speed",
+   "field",
+   "energy",
+   "superconductor",
+   "electrocyte",
+   "integrated circuit",
+   "proton"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Circuit",
+   "meaning": "A path that electricity can go round, from one end of a cell, through the parts, and back to the other end.",
+   "example": "A torch has a circuit: the cell, the switch, the lamp and the metal strips that join them.",
+   "art": "A torch opened up, showing a cell, a switch and a lamp joined by metal strips in a loop."
+  },
+  {
+   "term": "Wire",
+   "meaning": "A thin strand of metal, often covered in plastic, that carries electricity from one part to the next.",
+   "example": "The metal strip inside a remote's battery box is a short wire.",
+   "art": "A coil of copper wire with plastic coating and a bare end."
+  },
+  {
+   "term": "Circuit diagram",
+   "meaning": "A drawing of a circuit that uses a symbol for each part and a straight line for each wire. It shows what is joined to what.",
+   "example": "A friend can build the circuit in a school book from its diagram, without ever seeing the real wires.",
+   "art": "A neat square diagram of a cell, a switch and a lamp drawn with symbols."
+  },
+  {
+   "term": "Symbol",
+   "meaning": "A small agreed sign that stands for one thing, so that everyone who reads it understands the same.",
+   "example": "A circle with a cross inside is the symbol for a lamp in a circuit diagram.",
+   "art": "Four circuit symbols in a row: cell, lamp, switch and wire."
+  },
+  {
+   "term": "Cell",
+   "meaning": "One unit that pushes electricity round a circuit, such as one AA cell from a remote or clock.",
+   "example": "A torch needs two cells, and you can see the plus end by the small bump.",
+   "art": "A single AA cell with the plus end marked and its symbol of a long and a short line."
+  },
+  {
+   "term": "Terminal",
+   "meaning": "One of the two ends of a cell where the circuit joins it, called the plus end and the minus end.",
+   "example": "The bump on top of an AA cell is its plus terminal. The flat bottom is the minus terminal.",
+   "art": "An AA cell with arrows to its plus bump and its flat minus end."
+  },
+  {
+   "term": "Battery",
+   "meaning": "Two or more cells joined together. People also call a single cell a battery in daily talk.",
+   "example": "Two AA cells in a toy form a battery of 3 volts.",
+   "art": "Two AA cells in a holder joined plus to minus, with their symbols below."
+  },
+  {
+   "term": "Lamp",
+   "meaning": "A part that gives light when electricity goes through its thin wire, called a filament.",
+   "example": "The small bulb in a torch is a lamp.",
+   "art": "A small torch lamp with its thin glowing wire shown inside the glass."
+  },
+  {
+   "term": "Filament",
+   "meaning": "The very thin wire inside a lamp. It holds back the current so strongly that it glows.",
+   "example": "In a torch lamp the filament is thinner than a hair and glows orange when the cells push through it.",
+   "art": "A close drawing of a torch lamp, with its tiny coil of wire glowing."
+  },
+  {
+   "term": "Switch",
+   "meaning": "A part that opens or closes a gap in the circuit. Closed means the path is joined. Open means there is a gap.",
+   "example": "Pressing a torch button closes its switch and the lamp lights.",
+   "art": "A paper-clip switch shown open and then closed over two foil strips."
+  },
+  {
+   "term": "LED",
+   "meaning": "A small light that works with a tiny current. It only works when the cell's plus end joins its longer leg.",
+   "example": "A tiny light on a phone charger is often an LED.",
+   "art": "A coloured LED with one long leg and one short leg."
+  },
+  {
+   "term": "Model",
+   "meaning": "Something made to stand for a real thing or idea. It keeps what matters for one question and leaves out the rest.",
+   "example": "A toy train is a model of a train. A circuit diagram is a model of a circuit.",
+   "art": "A toy model car next to a real car."
+  },
+  {
+   "term": "Topology",
+   "meaning": "The way things are joined to each other, with no regard to their shape or size. Two drawings with the same joins have the same topology.",
+   "example": "A metro map and the real route have the same topology: the same stations in the same order, though the real track curves.",
+   "art": "A curvy railway line and a straight metro-style line with the same stops."
+  },
+  {
+   "term": "Complete circuit",
+   "meaning": "A circuit with an unbroken path from one end of the cell, through the parts, back to the other end. Only a complete circuit has a current.",
+   "example": "A lamp lights only when the loop of cell, wire and lamp has no gap.",
+   "art": "A finger tracing an unbroken loop on a circuit diagram."
+  },
+  {
+   "term": "Series circuit",
+   "meaning": "A circuit with only one path, where the parts are joined one after another like beads on a ring of string.",
+   "example": "Two lamps joined end to end in one loop with a cell make a series circuit.",
+   "art": "Two lamps and a cell in a single square loop."
+  },
+  {
+   "term": "Parallel",
+   "meaning": "A way of joining parts so that the current has more than one path to take. This lesson only meets it in one line, to show what a series circuit is not.",
+   "example": "A line that splits into two paths and joins again is not a series circuit.",
+   "art": "A circuit diagram where the line splits into two paths."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle in the metal of a wire that carries electric charge and can move along the wire.",
+   "example": "Each torch wire holds a huge number of electrons, even when the torch is off.",
+   "art": "A zoomed picture of a wire with many small dots among the atoms."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "The property of tiny particles that makes them push or pull on each other with electric forces. Science can measure charge very exactly, but has no simpler explanation of what charge is.",
+   "example": "Electrons carry the kind of charge named minus. Rubbed plastic can attract small paper bits because of charge.",
+   "art": "Small paper bits jumping to a rubbed comb."
+  },
+  {
+   "term": "Current",
+   "meaning": "The amount of electric charge that passes a point in a wire each second. A current only flows round a complete circuit.",
+   "example": "The same current passes before the lamp, in the lamp and after the lamp.",
+   "art": "A wire with electrons drifting along it, and a marked point where they pass."
+  },
+  {
+   "term": "Ampere",
+   "meaning": "The unit for current. A small torch lamp takes about a quarter of an ampere.",
+   "example": "A phone charger might say 1 ampere on its label.",
+   "art": "An ammeter dial showing 0.25."
+  },
+  {
+   "term": "Voltage",
+   "meaning": "How hard a cell pushes charge round a circuit, and how much energy each bit of charge can give to a part.",
+   "example": "One AA cell has a voltage of 1.5 volts.",
+   "art": "A cell with an arrow pushing charge round a loop."
+  },
+  {
+   "term": "Volt",
+   "meaning": "The unit for voltage. One AA cell gives 1.5 volts.",
+   "example": "Two AA cells in a row give 3 volts.",
+   "art": "A row of two AA cells with the number 3 V."
+  },
+  {
+   "term": "Resistance",
+   "meaning": "How strongly a part holds back the current. A thin wire has more than a thick wire of the same metal.",
+   "example": "The thin wire in a lamp has so much resistance that it glows.",
+   "art": "A thick wire and a thin wire side by side, with the thin one glowing."
+  },
+  {
+   "term": "Ohm",
+   "meaning": "The unit for resistance.",
+   "example": "A short thick copper wire has a resistance of far less than one ohm.",
+   "art": "A resistor with colour bands and the word ohm."
+  },
+  {
+   "term": "Resistor",
+   "meaning": "A small part made to hold back current by a set amount.",
+   "example": "A resistor in a toy keeps a small light from getting too much current.",
+   "art": "A small resistor with coloured bands between two wires."
+  },
+  {
+   "term": "Fuse",
+   "meaning": "A thin wire put in a circuit on purpose that melts and breaks the loop if too much current flows.",
+   "example": "A fuse in an appliance melts before a fault can damage the appliance. Never open an appliance yourself.",
+   "art": "A fuse with a thin wire inside a glass tube."
+  },
+  {
+   "term": "Conventional current",
+   "meaning": "The direction that circuit diagrams use for current by agreement: from the plus end, round the loop, to the minus end.",
+   "example": "An arrow on a diagram leaves the plus end of the cell, though the electrons in the wire move the other way.",
+   "art": "A circuit diagram with an arrow going one way and a small electron dot going the other."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or a small cluster of atoms that has gained or lost electrons, so it carries a charge.",
+   "example": "In the salty water inside a living cell, ions carry the charge, not electrons.",
+   "art": "A salty drop with plus and minus labelled dots."
+  },
+  {
+   "term": "Drift speed",
+   "meaning": "The slow average speed at which electrons move along a wire. In a torch wire it is far less than a millimetre each second.",
+   "example": "Electrons drift slower than a snail, yet the lamp lights as the switch closes.",
+   "art": "A snail beside a wire with a few slow dots."
+  },
+  {
+   "term": "Field",
+   "meaning": "A region of space where a force would act on something placed there, such as the pull around a magnet.",
+   "example": "Iron filings line up around a magnet because of its magnetic field.",
+   "art": "Iron filings making curved lines around a bar magnet."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word we use for what makes things happen and can be moved from one place to another. Science has no final definition of energy, only working rules for how much of it there is and where it goes.",
+   "example": "A cell gives energy to a lamp, and the lamp gives it out as light and warmth.",
+   "art": "A cell, wires and a glowing lamp with arrows of light and warmth."
+  },
+  {
+   "term": "Superconductor",
+   "meaning": "A material that, when cooled enough, has no resistance at all to a current.",
+   "example": "A superconducting loop can keep a current going for a long time without a cell.",
+   "art": "A cold metal ring in a lab with a glowing label."
+  },
+  {
+   "term": "Electrocyte",
+   "meaning": "A flat living cell, found in electric eels, that gives a small voltage. Thousands are stacked in series.",
+   "example": "An electric eel has thousands of electrocytes along their body.",
+   "art": "An electric eel with a stack of flat cells along their body."
+  },
+  {
+   "term": "Integrated circuit",
+   "meaning": "A very small circuit, with huge numbers of tiny parts, made all together on one piece of silicon. It is also called a chip.",
+   "example": "The chip in a phone has billions of tiny parts.",
+   "art": "A computer chip beside a fingertip for size."
+  },
+  {
+   "term": "Proton",
+   "meaning": "A tiny particle in the centre of an atom that carries the opposite kind of charge to an electron.",
+   "example": "Every atom of copper has protons in its centre.",
+   "art": "An atom with a ring of electrons around a centre of protons."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Fix the Loop: a card game about gaps and series",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which you find the gap or the fault in a loop, or say what it will do. It practises tracing a loop and thinking about what a series circuit does.",
+   "setup": [
+    {
+     "art": "Twelve cards cut from a printed sheet, each showing a loop written as a chain of parts, shuffled and put face down.",
+     "caption": "1. Cut out the 12 loop cards. Put the pile face down in the middle."
+    },
+    {
+     "art": "A table with a pile of loop cards, a tricky pile beside it and a sheet of paper for scoring.",
+     "caption": "2. Leave space for a tricky pile. Each player keeps their won cards in a row in front of them."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 loop cards",
+     "items": [
+      {
+       "f": "Loop 1. Plus end of one cell, closed switch, one lamp, back to the minus end. Will the lamp light? Why?",
+       "b": "Yes. The path is unbroken, so the loop is complete. Trace it with a finger and you come back to the cell."
+      },
+      {
+       "f": "Loop 2. Plus end of one cell, open switch, one lamp, back to the minus end. Will the lamp light? Why?",
+       "b": "No. The open switch is a gap in the only path."
+      },
+      {
+       "f": "Loop 3. One cell, one lamp, then the switch on the minus side of the lamp, and the switch is open. Does the lamp light a little at first?",
+       "b": "No. The whole loop is dark at once. The switch breaks the only path, wherever it sits."
+      },
+      {
+       "f": "Loop 4. Two cells joined plus to minus, then one lamp and a closed switch. Is the lamp brighter or dimmer than with one cell?",
+       "b": "Brighter. The two pushes add up, so the voltage is 3 volts instead of 1.5."
+      },
+      {
+       "f": "Loop 5. One cell, two lamps of the same kind and a closed switch, all in one loop. Compared with one lamp on the same cell, how bright is each lamp?",
+       "b": "Dimmer. The push is shared between the two lamps, so each gets about 0.75 volts."
+      },
+      {
+       "f": "Loop 6. A loop of three lamps and two cells. One lamp has a broken filament inside. What do the other two do?",
+       "b": "They go dark too. A broken filament is a gap in the only path."
+      },
+      {
+       "f": "Loop 7. Two cells, plus end touching plus end, then a lamp. Will the lamp light?",
+       "b": "No. The two cells push against each other and cancel out."
+      },
+      {
+       "f": "Loop 8. Three cells in a row, all facing the same way, and three lamps of the same kind. How much push does each lamp get?",
+       "b": "1.5 volts each. The battery gives 4.5 volts and the three lamps share it equally."
+      },
+      {
+       "f": "Loop 9. A diagram shows the cell on the left and a lamp on the right. A friend draws it again with the cell on top. Are they the same circuit?",
+       "b": "Yes, if the same parts are joined to the same parts. The place on the page does not matter."
+      },
+      {
+       "f": "Loop 10. A diagram shows a line from the cell that splits into two paths. Is it a series circuit?",
+       "b": "No. A series circuit has only one path, and this line has a split."
+      },
+      {
+       "f": "Loop 11. Foil strip joins a cell's plus end to a lamp. A second strip from the lamp should reach the minus end but stops 1 centimetre short. What do you do?",
+       "b": "Press the strip against the minus end or add a bit of tape. A tiny gap stops the whole loop."
+      },
+      {
+       "f": "Loop 12. The diagram arrow leaves the plus end of the cell. Which way do the electrons in the wire move?",
+       "b": "The other way, from the minus end towards the plus end. The arrow is an old agreement and every sum still works."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Take turns being the Reader and the Answerer. The Reader turns the top loop card and reads the front aloud. The Reader keeps the back hidden.",
+    "The Answerer has 30 seconds to say what happens and why. The Answerer may draw the loop on paper and trace it with a finger.",
+    "The Reader reads the back. If the answer and the reason are right, the Answerer keeps the card. If one part is wrong, the card goes to the tricky pile.",
+    "For 2 players, the parent is the Reader every turn. For 3 or 4 players, the player on the Answerer's left is the Reader, and the roles move one place round after each card.",
+    "The game ends after all 12 cards have been read once. With 2, 3 or 4 players, the turns are shared as evenly as the cards allow.",
+    "The player with the most cards wins. If players tie, they share the win.",
+    "Then everyone reads the tricky pile together. Nobody scores for it. Each player says one way to remember the answer."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 loop cards and read the rules aloud. Put the pile face down and make a place for the tricky pile.",
+     "say": "Today we practise tracing loops. One person reads, one person answers. The answer needs a reason, so say why.",
+     "kid": "Cut out the cards. Read the rules. Put the pile in the middle.",
+     "adult": false,
+     "parent": "For a child under 8, a grown-up cuts out the cards. Keep them in a bowl or an envelope for next time."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play all 12 cards. After each card, say the reason in one sentence. Let the Answerer draw the loop on paper if it helps.",
+     "say": "Draw the loop and put a finger on the long line of the cell. Where does your finger go next?",
+     "kid": "Read a card. Answer and give the reason. Draw the loop if you want to.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A card says the lamp will not light. How can you tell without building it?",
+       "good": [
+        "Trace the loop with a finger and find the gap or the open switch.",
+        "Look for a part that is not joined to the next part."
+       ]
+      }
+     ],
+     "parent": "If both answers are worth defending, as on card 5 where a child may say 'half as bright', accept it and read the back together.",
+     "think": "Which card surprised you most?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Read the tricky pile together. Ask each player to say one way to remember the answer. Add up the cards and name the winner.",
+     "say": "Which cards were tricky? What would you tell a friend so they get it right next time?",
+     "kid": "Read the tricky cards. Say how you would remember each one. Count your cards.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Order Test: does the place of a lamp or a switch in a loop change what happens?",
+   "mins": 40,
+   "days": 1,
+   "question": "In a loop with two cells, a paper-clip switch and two lamps of the same kind, is the first lamp brighter than the second? Does it matter where the switch sits?",
+   "predict": "First draw the loop as a diagram. Then guess which lamp will be brighter, and where the switch must go to turn the lamps off. Say why you think so.",
+   "fair_test": "The cells, the foil strips, the lamps and the dim room stay the same. Only one thing changes at a time: first the place of the switch in three positions, then the places of the two lamps. Each position is tried three times, because one try can be a fluke. A difference that follows a lamp when the lamps swap places belongs to that lamp. A difference that stays in the same place belongs to the place in the loop.",
+   "results_table": [
+    "Where the switch is",
+    "Closed: first lamp (0 to 3)",
+    "Closed: second lamp (0 to 3)",
+    "Open: both lamps (0 to 3)",
+    "After swapping the lamps: first place",
+    "After swapping the lamps: second place"
+   ],
+   "materials": [
+    {
+     "item": "2 AA cells, new or nearly new",
+     "qty": 2,
+     "buy": "b-cells"
+    },
+    {
+     "item": "2 small torch lamps of the same kind, marked 2.5 volts or less. A spare lamp helps.",
+     "qty": 3,
+     "buy": "b-lamps"
+    },
+    {
+     "item": "2 lamp holders (or the foil method in step 3)",
+     "qty": 2,
+     "buy": "b-holders"
+    },
+    {
+     "item": "kitchen foil cut into 6 strips about 15 centimetres long and folded to 1 centimetre wide",
+     "qty": 6
+    },
+    {
+     "item": "a 2-cell holder, or tape to hold two cells end to end",
+     "qty": 1,
+     "buy": "b-cellholder"
+    },
+    {
+     "item": "2 metal paper clips and a piece of card about 20 by 30 centimetres",
+     "qty": 2
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "paper, a ruler and a pencil for the diagram and results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use only AA cells. Never use a socket or mains plug. Never join the two ends of a cell or battery with foil or a wire alone. The foil and cell get hot in seconds. Always keep a lamp in the loop. If any foil feels warm, open the switch at once. Keep cells away from children under 5.",
+   "record": "Fill in the table. Use 0 for dark, 1 for dim, 2 for medium and 3 for bright. Then write what you think, what you saw and why. Draw the loop once more with the switch in your favourite place.",
+   "context": "In this investigation you draw a circuit as a diagram, predict from the diagram, then build the circuit to test your prediction. You find out if the first lamp gets more, and whether a switch only works on the parts after it.",
+   "setup": [
+    {
+     "art": "A hand-drawn circuit diagram on paper with two cell symbols, a switch symbol and two lamp symbols joined in a square loop.",
+     "caption": "1. Draw the loop as a diagram before you touch anything."
+    },
+    {
+     "art": "Two AA cells taped end to end in a holder, with foil strips going from their outer ends to two lamp holders on a card.",
+     "caption": "2. Build the loop from the diagram, with the switch left open."
+    },
+    {
+     "art": "A paper clip pivoting on a pin between two foil strips, shown open and closed.",
+     "caption": "3. Make the switch from a paper clip and two foil strips, then press it closed."
+    },
+    {
+     "art": "The same card shown three times with the paper-clip switch in three different places in the loop.",
+     "caption": "4. Move the switch to three places in the loop, then swap the two lamps."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Draw a circuit diagram on paper. Use the symbols for two cells joined plus to minus, a switch, lamp A and lamp B, all in one loop. Make the corners square and use a ruler.",
+     "say": "Draw the loop for a friend who has never seen it. Which parts are joined to which? Use the symbols.",
+     "kid": "Draw two cell symbols, a switch and two lamps in one loop. Use straight lines.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which part comes first in the loop, going away from the plus end?",
+       "good": [
+        "It depends on where you start. A loop has no first part.",
+        "Whichever part you put your finger on first."
+       ]
+      }
+     ],
+     "parent": "Check the cell symbols: the long line is the plus end. If the child draws the lamps in a different order, that is fine."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask for the prediction. Write the guess and the reason at the top of the results page. Do not say who is right.",
+     "say": "Which lamp do you think will be brighter, A or B? Where should the switch go to turn both off? Why do you think so?",
+     "kid": "Guess which lamp will be brighter. Guess where the switch should go. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might the first lamp be brighter?",
+       "good": [
+        "Because the current reaches it first and the second lamp gets what is left.",
+        "Because it is nearer the cell."
+       ]
+      },
+      {
+       "q": "Why might they be the same?",
+       "good": [
+        "Because the loop is joined all the way round.",
+        "Because the current is the same in every part of the loop."
+       ]
+      }
+     ],
+     "parent": "Both guesses are fine at this stage. The lamps will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Check that each lamp works. Put each lamp in its holder on its own with just one cell and two foil strips. If you use the foil method, wrap one strip tightly round the metal side of the lamp. Press the tip onto another strip and tape it down. Then build the full loop on the card and tape it down. Keep the switch open.",
+     "say": "First we test each lamp on its own, with one cell. If a lamp stays dark, swap it for the spare.",
+     "kid": "Test each lamp with one cell. Then build the loop from your diagram. Keep the switch open.",
+     "adult": true,
+     "parent": "Adult step. A lamp on one cell glows dimly or brightly, depending on its rating. A lamp that stays dark on one cell is broken. If lamps are hard to light, the foil is often not touching the metal tip. Press and tape firmly."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Dim the room. Put the switch between the plus end of the battery and lamp A. Close it. Look at both lamps and score each from 0 to 3. Open the switch and look again. Do this three times. Then put the switch between lamp A and lamp B, and repeat. Then put it after lamp B at the minus end, and repeat. Keep the switch closed for no longer than 20 seconds each time.",
+     "say": "Close the switch and look at both lamps. Score each lamp from 0 to 3. Then open it. Do this for each switch place.",
+     "kid": "Dim the room. Close the switch and score each lamp. Open it and score again. Try three switch places.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did moving the switch change which lamp was brighter?",
+       "good": [
+        "No. Both lamps looked the same in all three places.",
+        "The lamps stayed equal and the switch always turned both off."
+       ]
+      },
+      {
+       "q": "When the switch was open, was any lamp still lit?",
+       "good": [
+        "No. Both went dark, wherever the switch was."
+       ]
+      }
+     ],
+     "parent": "Result you should see: the two lamps look equally bright in every position, and both go dark when the switch is open. With 2.5 volt lamps the glow is a dim orange, so use a dim room and cup your hand around the lamp. If neither glows, add a third cell. If a lamp is faint and the other is brighter, go on to the swap."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Swap the two lamps, so lamp A is now in the second place. Close the switch and score both again. Do this three times. Check if any difference moved with the lamp or stayed in the same place.",
+     "say": "Swap the lamps. Is the brighter lamp still the brighter one? Or is it the lamp in the same place?",
+     "kid": "Swap the two lamps. Close the switch and score both lamps again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If one lamp looked a bit brighter before, what did the swap show?",
+       "good": [
+        "The brightness followed the lamp, so that lamp is a little different from the other.",
+        "The difference stayed in the same place, so the place makes the difference."
+       ]
+      }
+     ],
+     "parent": "Lamps that look the same can differ a little. If a brighter lamp stays brighter after the swap, the difference belongs to the lamp. If both are equal, the place in the loop makes no difference."
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "Trace the loop on your diagram with a finger, starting at a different part each time. Ask the child to write what they think, what they saw and why. Take the cells out of the holder and put them away.",
+     "say": "Start your finger on a different part. Does the answer about the lamps ever change? What does your result say about which part comes first?",
+     "kid": "Trace the loop from a different part each time. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a loop have instead of a first part and a last part?",
+       "good": [
+        "Every part is joined to two others, so each one acts on all the others at once.",
+        "It has no first part, because the finger can start anywhere."
+       ]
+      }
+     ],
+     "parent": "What the test cannot tell us: the lamps are equally bright, but we cannot see what the lamp takes from the loop, since the current is the same before and after it. Scientists explain this with different models, such as water in pipes or a rope loop. They still argue about which teaches best. Ask what else the child would test."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Adding lamps: do the other lamps change when one more joins the loop?",
+   "mins": 30,
+   "days": 1,
+   "question": "On the same two cells, one lamp, two lamps and three lamps of the same kind are joined in one loop. How does each lamp's brightness change?",
+   "predict": "Guess how bright one lamp will be, then each lamp when there are two, then three. Say why you think so. Then guess what happens when you unscrew one lamp from the loop.",
+   "fair_test": "The two cells, the foil and the lamps stay the same. Only the number of lamps in the loop changes. Each loop is tried three times, because one try can be a fluke. The room is dim every time, and each loop is closed for no longer than 20 seconds.",
+   "results_table": [
+    "Number of lamps in the loop",
+    "Brightness of each lamp (0 to 3)",
+    "What I saw when I unscrewed one lamp"
+   ],
+   "materials": [
+    {
+     "item": "2 AA cells and a 2-cell holder, or tape",
+     "qty": 2,
+     "buy": "b-cells"
+    },
+    {
+     "item": "3 small torch lamps of the same kind, marked 2.5 volts or less",
+     "qty": 3,
+     "buy": "b-lamps"
+    },
+    {
+     "item": "3 lamp holders (or the foil method from the first investigation)",
+     "qty": 3,
+     "buy": "b-holders"
+    },
+    {
+     "item": "kitchen foil strips about 15 centimetres long and folded to 1 centimetre wide",
+     "qty": 8
+    },
+    {
+     "item": "a paper-clip switch from the first investigation",
+     "qty": 1
+    },
+    {
+     "item": "sticky tape, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Use only AA cells. Never use a socket or mains plug. Never join the two ends of a cell or battery with foil or a wire alone, because it gets hot in seconds. Always keep a lamp in the loop. Keep cells away from children under 5.",
+   "record": "Draw three diagrams, one for each loop. Fill in the table. Then write what you think, what you saw and why.",
+   "context": "In this investigation you add lamps one at a time to a loop and watch what happens to the brightness of each lamp. You find out that the push of the cells is shared among the lamps, and that one gap stops all of them.",
+   "setup": [
+    {
+     "art": "Three small circuit diagrams on paper in a row: one with one lamp, one with two lamps and one with three lamps, all with two cells and a switch.",
+     "caption": "1. Draw the three loops as diagrams first."
+    },
+    {
+     "art": "Two cells in a holder and one lamp glowing on a card, then the same card with two lamps in the loop, each dimmer.",
+     "caption": "2. Build one lamp, then add a second and a third lamp one at a time."
+    },
+    {
+     "art": "A hand unscrewing one lamp from a three-lamp loop, with the other two lamps dark.",
+     "caption": "3. Unscrew one lamp from the loop and see what the others do."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Draw three diagrams: the two cells with one lamp, with two lamps and with three lamps, each with a switch and each in one loop. Ask for a prediction for each.",
+     "say": "Draw the three loops. Which will glow brightest, and which will glow dimmest? Why do you think so?",
+     "kid": "Draw three loops with one, two and three lamps. Guess how bright each lamp will be.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think happens to each lamp when more lamps join the same cells?",
+       "good": [
+        "Each lamp gets less of the push, so each glows dimmer.",
+        "The cells have to share their push among more lamps."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. Write it down."
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "do": "Build the loop with one lamp. Dim the room, close the switch for no more than 20 seconds, and score the lamp from 0 to 3. Open the switch, add a second lamp to the loop, and score both lamps. Then add a third lamp and score all three. Do each three times.",
+     "say": "Add one lamp at a time. After each one, look at the lamps. Do they get brighter, stay the same or get dimmer?",
+     "kid": "Build one lamp. Score it. Add a second lamp and score both. Add a third and score all.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What happened to the first lamp when you added a second?",
+       "good": [
+        "It got dimmer. It shared the push with the new lamp."
+       ]
+      },
+      {
+       "q": "Was a lamp in the middle different from the lamp at the end?",
+       "good": [
+        "No. They looked the same, because the current is the same all round."
+       ]
+      }
+     ],
+     "parent": "Adult step because of the cells. With 2.5 volt lamps the second lamp may glow only faintly, and the third lamp may not look lit in a bright room. A faint glow still counts as 1. If the three lamps stay dark, add a third cell and try again. Thin foil strips that are not pressed firmly cause most failures."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "With the three-lamp loop glowing, unscrew one lamp, or lift its foil strip. Look at the other two. Put the lamp back. Then take away the lamp and join its two strips together with a short foil strip instead. Look again.",
+     "say": "Unscrew one lamp. What do the other two lamps do? Why? Then join the gap with a strip. What happens now?",
+     "kid": "Unscrew one lamp. Look at the others. Put it back. Then close the gap with foil.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did the other lamps go out when one lamp was taken away?",
+       "good": [
+        "The loop has only one path, so a gap anywhere stops the current everywhere.",
+        "The unscrewed lamp left a gap in the only path."
+       ]
+      },
+      {
+       "q": "Why do the other two come back with a foil strip in the gap?",
+       "good": [
+        "The strip joins the loop again, so the path is complete."
+       ]
+      }
+     ],
+     "parent": "Result: all lamps go dark when one is removed. With the gap joined by foil, the two lamps glow again, a little brighter than before, since the push is now shared by two lamps instead of three."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Look at your table. Ask the child to write what they think, what they saw and why. Take the cells out and put everything away.",
+     "say": "What did adding lamps do to the brightness of each lamp? What did a gap do? How does your diagram show that?",
+     "kid": "Look at your table. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would the test tell you about a long string of festival lights where one bulb has failed?",
+       "good": [
+        "That all of them in the same single loop would go dark.",
+        "That one gap breaks a series loop, so it is hard to find the broken bulb."
+       ]
+      }
+     ],
+     "parent": "What the test cannot tell us: it cannot say how many volts are across each lamp, or what the current is, because we have no meter. We used brightness as a clue. Ask the child how a meter might help."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Draw the way from your door to your bed: a map keeps only the joins",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity shows that a drawing can leave out almost everything and still work. It gets you ready for circuit diagrams by making a diagram of a place, with rooms as boxes and doors as lines.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 2
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a few coloured pencils",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw the route as a picture, then as a plain map of boxes and lines, then compare."
+    }
+   ],
+   "record": "Keep both drawings. Under the second, write one sentence about what it keeps and one about what it leaves out.",
+   "setup": [
+    {
+     "art": "A child's detailed picture of the route from the front door to a bed, with furniture and colours.",
+     "caption": "1. Draw the route as a picture first, with everything you see."
+    },
+    {
+     "art": "A plain map of boxes for rooms and straight lines for doors, with no furniture and no colours.",
+     "caption": "2. Draw it again with only boxes for rooms and lines for doors."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Ask your child to draw the way from the front door to a bed as a picture. Let them add furniture, colours and the real shapes of the rooms.",
+     "say": "Imagine a visitor who has never been here. Draw the way from the front door to the bed, as it really looks.",
+     "kid": "Draw the way from the front door to your bed. Draw it as you see it.",
+     "adult": false,
+     "parent": "Any home works: a one-room home, a flat or a house. If the route is short, start at the street gate instead."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Now ask for a second drawing. Use only boxes for rooms and straight lines for doors or paths between them. No colours, no furniture, no true sizes.",
+     "say": "Now draw it again, with only boxes and straight lines. Which parts of the first drawing did you leave out?",
+     "kid": "Draw it again with only boxes and lines. Leave out colours and furniture.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Would a visitor still find the bed with the second drawing?",
+       "good": [
+        "Yes, because it keeps which room joins which."
+       ]
+      },
+      {
+       "q": "What did you leave out, and did it matter?",
+       "good": [
+        "Colour, size and furniture. It did not matter for finding the way."
+       ]
+      }
+     ],
+     "think": "What could the first picture do that the second cannot?"
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Show a map from a metro or railway station, with stops in a straight line, if one is handy. Ask how it differs from the real track.",
+     "say": "A metro map shows stops in neat lines, though the real track bends. What does it keep? What does it leave out?",
+     "kid": "Look at a metro or railway line map. What is kept? What is left out?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How is a circuit diagram like a metro map?",
+       "good": [
+        "It shows what is joined to what and leaves out the true shapes and lengths."
+       ]
+      }
+     ],
+     "parent": "If you have no metro map, look at a bus route board or draw your own route to school as boxes and lines."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Finger-trace six loops on paper and find which ones will light",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity practises reading a circuit diagram by tracing the loop with a finger, which finds a gap before any wire is touched.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 3
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw six small diagrams from the descriptions, trace each, and say which will light."
+    }
+   ],
+   "record": "Write 'light' or 'dark' under each diagram, and the reason in one line.",
+   "setup": [
+    {
+     "art": "Six small circuit diagrams on paper, each with a cell, a lamp and sometimes a switch, drawn with symbols.",
+     "caption": "1. Draw each loop from its description."
+    },
+    {
+     "art": "A finger tracing a loop from the long line of a cell around to the short line.",
+     "caption": "2. Trace with a finger. If it comes back without a lift, the loop is complete."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 10,
+     "do": "Read the six descriptions aloud, one at a time. The child draws each with symbols. 1: cell, closed switch, lamp. 2: cell, open switch, lamp. 3: cell, lamp, with a line that stops 1 centimetre short of the cell. 4: two cells plus to minus, lamp, closed switch. 5: two cells with plus end facing plus end, lamp. 6: cell, lamp, lamp, closed switch.",
+     "say": "I will tell you a loop. You draw it with symbols. Then we trace each one with a finger.",
+     "kid": "Draw each loop from the description. Use the symbols and a ruler.",
+     "adult": false,
+     "parent": "Have the child draw each one big enough to trace. Number the diagrams 1 to 6."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "For each diagram, ask the child to put a finger on the long line of the cell. They follow the line through each part. Does the finger return to the short line? Ask them to say 'light' or 'dark', and why.",
+     "say": "Put your finger on the long line of the cell. Follow the line. Do you come back to the short line without lifting?",
+     "kid": "Trace each loop with a finger. Say light or dark. Give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which of the six loops will light, and which will not?",
+       "good": [
+        "Loops 1, 4 and 6 light. Loops 2, 3 and 5 stay dark. Loop 2 has an open switch, loop 3 has a gap, and in loop 5 the two cells push against each other."
+       ]
+      },
+      {
+       "q": "Which light dimmer than a single lamp on one cell?",
+       "good": [
+        "Loop 6, because two lamps share the push of one cell."
+       ]
+      }
+     ],
+     "think": "If you could add one part to loop 3 to fix it, what would you add?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The rope loop: act out a circuit with your hands",
+   "mins": 20,
+   "days": 1,
+   "context": "This is a model of a circuit that you can feel. A loop of rope stands for the loop of electrons, and the hands that grip stand for lamps. You find what the model shows and where it fails.",
+   "materials": [
+    {
+     "item": "a loop of soft rope or thick cotton string, about 3 metres round, tied in a ring",
+     "qty": 1
+    },
+    {
+     "item": "3 or 4 people, such as a parent, a child and a neighbour or friend",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the loop, move the rope, let one person grip, then let one person let go."
+    }
+   ],
+   "record": "Draw the rope loop as a diagram: one box for the cell and one for each lamp. Write one thing the model shows and one thing it gets wrong.",
+   "setup": [
+    {
+     "art": "Three people standing in a triangle holding a ring of rope in their loose hands.",
+     "caption": "1. Stand in a ring with the rope held loosely in one hand each."
+    },
+    {
+     "art": "One person pulling the rope round with the others gripping lightly, the gripping hand shown warm.",
+     "caption": "2. One person pulls the rope. The others grip a little."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Stand in a ring. Everyone holds the rope loosely in one hand. One person, who plays the cell, pulls the rope round steadily. The others let it slide through their hands.",
+     "say": "You are the cell. Pull the rope round steadily. Everyone else, let it slide. Does the rope move at the same speed everywhere?",
+     "kid": "Stand in a ring. One person pulls the rope. Others let it slide.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is any person first in the loop?",
+       "good": [
+        "No. Every person is joined to two others, and the rope moves everywhere together."
+       ]
+      },
+      {
+       "q": "How fast does the rope move past each person?",
+       "good": [
+        "The same speed, because the rope is one full loop."
+       ]
+      }
+     ],
+     "parent": "If only two people are home, each person uses both hands: one hand pulls and the other hand grips."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Now one person grips the rope a little as it slides. That person plays a lamp. Feel the warmth on their hand. Ask the cell to pull just as hard as before.",
+     "say": "Grip the rope a little. What do you feel in your hand? What do you notice about the rope speed for everyone else?",
+     "kid": "One person grips the rope lightly. Feel the hand. Check the rope speed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the warm hand stand for in the model?",
+       "good": [
+        "A lamp, because holding back the rope turns movement into heat and light."
+       ]
+      },
+      {
+       "q": "Does the rope slow down only after the gripping hand?",
+       "good": [
+        "No. The whole rope slows down together."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 8,
+     "do": "One person lets go of the rope completely. What happens to the rope for everyone else? Then ask the group where the model gets circuits wrong.",
+     "say": "One person lets go. What happens to the rope? What would a gap in a wire do? Where does this model fail?",
+     "kid": "One person lets go. What happens to the rope? Say where the model fails.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does letting go stand for?",
+       "good": [
+        "A gap in the loop, so the whole loop stops."
+       ]
+      },
+      {
+       "q": "Where does the rope model fail?",
+       "good": [
+        "Ropes do not light up, rope moves in the open, and real electrons are everywhere in the wire at once with no one pulling them by hand."
+       ]
+      }
+     ],
+     "think": "If every model gets something wrong, why do scientists keep using them?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A circuit diagram book of three battery things at home",
+   "days": 4,
+   "mins": 70,
+   "context": "In this project you find three things at home that run on cells, draw the circuit diagram for each, and test one idea about them. You make a small book of diagrams that a stranger could build from.",
+   "materials": [
+    {
+     "item": "three things at home that use AA cells, such as a torch, a clock, a toy or a TV remote",
+     "qty": 3
+    },
+    {
+     "item": "paper folded into a small book and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a coin or flat screwdriver for the battery box, used only by a grown-up",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose three things that use cells and find where the cells go."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "With a grown-up, look at how the cells face and draw each circuit diagram."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Trace each diagram and test what happens when one cell faces the wrong way in a torch."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Finish the book, swap it with a friend and see if they can read it."
+    }
+   ],
+   "record": "A book with three pages. Each page has the name of the thing, the diagram, the number of cells and a line about what is left out of the diagram. One last page records the torch test.",
+   "setup": [
+    {
+     "art": "Three battery-powered things on a table: a torch, a small clock and a toy car, each with the battery box open.",
+     "caption": "1. Day 1: choose three things and find where the cells sit."
+    },
+    {
+     "art": "An open notebook with one circuit diagram drawn for the torch.",
+     "caption": "2. Day 2: draw one diagram for each thing."
+    },
+    {
+     "art": "A torch with one of its two cells turned the wrong way round and the lamp dark.",
+     "caption": "3. Day 3: turn one cell round in the torch and see what happens."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Pick three things that use AA cells and have a battery box that opens with a lid or a sliding cover. Do not open anything with a button cell, or any box that needs a screwdriver.",
+     "say": "Find three things at home that use AA cells. Where do the cells go? How many cells does each take?",
+     "kid": "Find three things that use cells. Find where the cells go.",
+     "adult": true,
+     "parent": "If you have no battery things, borrow a torch from a neighbour. Or use the Order Test circuit, with the switch before, between and after the lamps, as your three diagrams. A missed day is fine. The days need not follow one another."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "With a grown-up, open each battery box. Look at the plus and minus signs pressed into the box. Draw the circuit diagram for each: the cells in a row, the switch and the lamp or motor.",
+     "say": "Look inside. The plus and minus signs show which way each cell faces. How many cells are there? Draw the diagram.",
+     "kid": "Open the box with a grown-up. Draw the cells, the switch and the lamp.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why do the cells in a torch all face the same way?",
+       "good": [
+        "Each cell adds 1.5 volts when joined plus to minus. A cell turned round takes 1.5 volts away."
+       ]
+      }
+     ],
+     "parent": "Use a motor or a clock as a box labelled 'motor' or 'clock' if you do not know what is inside. A clock is just a box in the diagram."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Trace each diagram with a finger. Then in the torch, take out one of two cells, turn it round and put it back. Close the switch and note what happens. Then put it back the right way. Do not do this with any other thing.",
+     "say": "Turn one cell round in the torch. Does the lamp light? Turn it back. Does the lamp light now?",
+     "kid": "Turn one cell round in the torch. Does it light? Turn it back.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What did the backward cell do to the push of the battery?",
+       "good": [
+        "It pushed against the other cell, so the push cancelled out and the lamp stayed dark."
+       ]
+      }
+     ],
+     "parent": "The lamp stays dark. A single AA cell turned round in a torch of two cells gives no push in all. This is safe, since the lamp is in the loop."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Swap the book with a friend or another family member. Ask them to say what each diagram shows, and which part of the real thing is left out. Put the cells back in the right way.",
+     "say": "Give your book to a friend. Can they tell which thing each page shows? What did your diagram leave out?",
+     "kid": "Give your book to a friend. Can they read it? What is left out?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can someone who has never seen the torch tell how it works from your diagram?",
+       "good": [
+        "Yes, if the cells, switch and lamp are joined in a loop with the right symbols."
+       ]
+      }
+     ],
+     "think": "Which thing in your book would be hardest to draw as a diagram, and why?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A two-key lamp: a lamp that lights only when two switches are closed together",
+   "mins": 35,
+   "context": "This is a design problem. A small lamp must light only when two people both close their own switches, like a cupboard that needs two keys. You use what you know about series loops to solve it.",
+   "problem": "Make a lamp that lights only when two different people close two different switches at the same time. If only one switch is closed, the lamp stays dark.",
+   "constraints": [
+    "Use no more than two AA cells, one lamp and any number of foil strips and paper clips.",
+    "The two switches must sit at least 30 centimetres apart, so two people can work them.",
+    "Keep a lamp in the loop at all times. Never close the two ends of a cell with foil only."
+   ],
+   "materials": [
+    {
+     "item": "2 AA cells in a holder",
+     "qty": 2,
+     "buy": "b-cells"
+    },
+    {
+     "item": "1 small torch lamp in a holder",
+     "qty": 1,
+     "buy": "b-lamps"
+    },
+    {
+     "item": "foil strips about 15 centimetres long",
+     "qty": 8
+    },
+    {
+     "item": "paper clips and clothes pegs",
+     "qty": 4
+    },
+    {
+     "item": "card, sticky tape, paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A diagram on paper with two switch symbols and one lamp in a single loop with two cells.",
+     "caption": "1. Draw your idea as a diagram first."
+    },
+    {
+     "art": "Two paper-clip switches 30 centimetres apart on a card, both in the same loop as a lamp.",
+     "caption": "2. Build the loop and test each switch alone, then both together."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Read the problem. Ask the child to draw a diagram that has two switches in the loop. Ask for a prediction: what will the lamp do with one switch closed, with both closed?",
+     "say": "The lamp must be on only if two switches are closed. How could you join the two switches in the loop? Draw it first.",
+     "kid": "Draw a loop with two switches and a lamp. Guess what the lamp does.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where in the loop can each switch go?",
+       "good": [
+        "Anywhere in the loop, since in a series loop the place of a switch does not matter."
+       ]
+      }
+     ],
+     "parent": "If the child draws two separate loops, trace each with a finger together and ask which one has the lamp."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Build the loop. Test with both switches open, with one closed, with the other closed and with both closed. Write down what the lamp does each time.",
+     "say": "Test every combination. Write what the lamp does. Does it match your guess?",
+     "kid": "Build the loop. Test all four switch states. Write what the lamp does.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What does the lamp do in each of the four tests?",
+       "good": [
+        "Dark, dark, dark, lit. It lights only when both switches are closed."
+       ]
+      },
+      {
+       "q": "Why does one closed switch not do anything?",
+       "good": [
+        "The other switch is still a gap in the only path."
+       ]
+      }
+     ],
+     "parent": "Adult step because of the cells. Do not close both ends of a cell without the lamp. If the lamp does not light even with both closed, press the foil firmly on the cells and test the lamp alone first."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Think of a different way to make the same two-key effect. Try one idea, such as a lid and a drawer, or a clothes peg that holds a foil strip. Test it.",
+     "say": "Can you build a two-key lamp in a different way? A lid? A drawer? A peg? Try one.",
+     "kid": "Try a different way to make two keys. Test it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did you change, and did the lamp still need both keys?",
+       "good": [
+        "A different switch shape, but still two switches in one loop in series."
+       ]
+      }
+     ],
+     "think": "When would you want a lamp that needs two keys, and when would you want one that needs only one of two?"
+    }
+   ],
+   "general": [
+    "Join two paper-clip switches in one series loop with the lamp and the cells. The lamp lights only when both are closed.",
+    "Put one switch on the plus side and the other on the minus side of the lamp. The place of each switch does not matter."
+   ],
+   "creative": [
+    "Make a lid switch with foil on the lid and on the box, and a drawer switch in the same loop. The lamp lights only when the lid and the drawer are both closed.",
+    "Use two clothes pegs, each holding two foil strips apart until pressed. Two people must press at the same time."
+   ],
+   "your_turn": "Design your own two-key lamp from things at home. Draw its diagram first, then build it. What did you change from the usual way, and why does your way still need both keys?"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-cells",
+   "item": "AA cells, a pack of 4 (new, not rechargeable)",
+   "kind": "material",
+   "why": "Two cells power every loop in the Order Test and the lamps test. New cells give the brightest glow.",
+   "url": "https://www.amazon.in/s?k=AA+battery+4+pack",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "About 40 to 80 rupees at any provision store. The cells in a remote or a clock are fine if they are not flat."
+  },
+  {
+   "id": "b-lamps",
+   "item": "Small torch lamps, 2.5 volts or less, pack of 5 to 10",
+   "kind": "material",
+   "why": "The two lamps of the same kind that you put in series. Spare lamps help if one is faulty.",
+   "url": "https://www.amazon.in/s?k=torch+bulb+2.5v+pack",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "About 30 to 60 rupees at an electrical or hardware shop. Instead, take the lamps from two old torches of the same kind."
+  },
+  {
+   "id": "b-holders",
+   "item": "Small lamp holders (E10), pack of 3",
+   "kind": "tool",
+   "why": "They hold a lamp so you can press foil to the two contacts without taping.",
+   "url": "https://www.amazon.in/s?k=e10+lamp+holder",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "About 15 to 20 rupees each at an electrical shop. Instead use the foil method in step 3 of the Order Test."
+  },
+  {
+   "id": "b-cellholder",
+   "item": "A holder for two AA cells",
+   "kind": "tool",
+   "why": "It joins the cells plus to minus and keeps them from rolling.",
+   "url": "https://www.amazon.in/s?k=2+aa+battery+holder",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "About 15 to 30 rupees at an electrical shop. Instead tape two cells end to end plus to minus with sticky tape."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 12 loop cards and the three worksheets",
+   "kind": "printing",
+   "why": "The card game and the worksheets are printed once.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "About 10 to 20 rupees at a print shop. Instead, copy the cards by hand on plain paper."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Symbols, loops and diagrams (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can read and draw circuit symbols, trace a loop with a finger and say what a series circuit is.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "In a diagram, which part is drawn as a gap in the line with a small lifted line?",
+     "opts": [
+      "A lamp",
+      "A switch",
+      "A cell"
+     ],
+     "a": 1,
+     "why": "The lifted line is like an open gate. A lamp is a circle with a cross, and a cell is a long line and a short line.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Two or more cells joined in a row make a ____.",
+     "a": [
+      "battery"
+     ],
+     "why": "In science a battery is a group of cells. In daily talk people call one cell a battery too.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "If you replace the closed switch in a working loop with a plain wire, the lamp stays lit.",
+     "a": true,
+     "why": "A closed switch is already a joined path. A plain wire joins it just the same.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Tracing a loop, your finger reaches a line that ends in the air. What does this tell you?",
+     "opts": [
+      "The loop has a gap, so the lamp will not light",
+      "The lamp will light, but only dimly",
+      "The cell must be flat"
+     ],
+     "a": 0,
+     "why": "A line that ends in the air is a gap. The finger cannot get back to the cell, so no current flows. A flat cell is a different fault that a diagram would not show.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by how many paths there are.",
+     "cats": [
+      "One path only",
+      "More than one path"
+     ],
+     "items": [
+      [
+       "Beads on one string tied in a ring",
+       "One path only"
+      ],
+      [
+       "A road that splits into two lanes round an island and joins again",
+       "More than one path"
+      ],
+      [
+       "Two lamps joined end to end with one cell",
+       "One path only"
+      ],
+      [
+       "A line on a diagram that splits into two at a corner",
+       "More than one path"
+      ],
+      [
+       "A cell, a closed switch and a lamp in a ring",
+       "One path only"
+      ]
+     ],
+     "a": "as given",
+     "why": "A series circuit has one path, like beads on a ring. A split gives the current a choice of paths, and then it is not a series circuit.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each symbol to the part it stands for.",
+     "pairs": [
+      [
+       "a long line and a short line side by side",
+       "a cell"
+      ],
+      [
+       "a circle with a cross inside",
+       "a lamp"
+      ],
+      [
+       "a gap with a lifted line",
+       "an open switch"
+      ],
+      [
+       "a plain straight line",
+       "a wire"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each symbol is an agreement, so that everyone who reads a diagram sees the same part.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for fixing a lamp that stays dark.",
+     "a": [
+      "Trace the loop on the diagram with a finger",
+      "Find the gap or the open switch",
+      "Check the real wire or cell at that place",
+      "Close the switch and look at the lamp"
+     ],
+     "why": "Paper comes first, because a finger on a diagram finds a gap before you touch any wire. Then check the real thing at the place the diagram points to.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Two cell symbols sit in a row, plus to minus. What does this drawing show?",
+     "opts": [
+      "Two lamps",
+      "One cell",
+      "A battery of two cells in series"
+     ],
+     "a": 2,
+     "why": "Cell symbols in a row, plus to minus, show a battery. Its pushes add up.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A lamp stays dark. Describe how you would find the fault using the diagram and your finger.",
+     "lines": 3,
+     "a": "Trace the loop from the long line of the cell. Look for an open switch, a line that stops short or a part that is not joined to the next. Then check the real wires at that place.",
+     "why": "A good answer traces the loop on paper first and looks for a gap, then checks the real thing.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw the circuit diagram for one cell, one lamp and a closed switch in a loop.",
+     "a": "A square loop with a cell symbol, a lamp symbol and a switch symbol drawn closed, joined by straight lines with no gap.",
+     "why": "A diagram uses symbols and straight lines, and shows only what is joined to what.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A model that leaves things out is a bad model.",
+     "a": false,
+     "why": "Every model leaves things out. A good model keeps what matters for one question.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "How many paths does the current have in a series circuit?",
+     "opts": [
+      "Two",
+      "One",
+      "As many as there are parts"
+     ],
+     "a": 1,
+     "why": "A series circuit is one loop. If you chose two, you may be thinking of a loop with a split.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "What should a circuit diagram show?",
+     "views": [
+      {
+       "who": "Anika, a student (an imagined view)",
+       "says": "A good diagram shows every wire the way it bends, so I can see the real thing."
+      },
+      {
+       "who": "Tomás, an engineer (an imagined view)",
+       "says": "A good diagram shows only what is joined to what, so it is easy to read."
+      }
+     ],
+     "ask": "Which would you use to find a fault, and which to copy the exact wiring of a gadget?",
+     "a": "Answers vary. A strong answer says the plain diagram suits finding a fault, because it shows the joins, and a picture of the real wires suits copying a gadget exactly.",
+     "why": "Both views are fair. They answer different questions, and no view is marked right.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "In a series loop, one gap stops ____ of the parts.",
+     "a": [
+      "all",
+      "every one"
+     ],
+     "why": "There is only one path, so a gap anywhere stops the current at every part.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Three AA cells are joined plus to minus in a row. How many volts do they push with?",
+     "opts": [
+      "1.5 volts",
+      "3 volts",
+      "4.5 volts"
+     ],
+     "a": 2,
+     "why": "Each cell gives 1.5 volts and the pushes add: 1.5 + 1.5 + 1.5 = 4.5.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Predicting and explaining series loops (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to predict brightness, compare two models and use numbers about voltage and resistance.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Four same lamps sit in one loop on a 6 volt battery. About how many volts does each lamp get?",
+     "opts": [
+      "6 volts",
+      "3 volts",
+      "1.5 volts"
+     ],
+     "a": 2,
+     "why": "The push is shared out equally among identical lamps: 6 ÷ 4 = 1.5 volts each.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Two lamps of 3 ohms each sit in one series loop. The total resistance is ____ ohms.",
+     "a": [
+      "6"
+     ],
+     "why": "In series the resistances add: 3 + 3 = 6.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "In a series loop, the first lamp uses up some current, so the second lamp gets less.",
+     "a": false,
+     "why": "The current is the same at every point. A meter reads the same before and after each lamp.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "The total resistance of a loop is doubled on the same battery. About what happens to the current?",
+     "opts": [
+      "It drops to about half",
+      "It doubles",
+      "It stays the same"
+     ],
+     "a": 0,
+     "why": "More resistance holds back the current. Twice the resistance gives about half the current.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these loops from the dimmest lamps to the brightest. All lamps are the same kind.",
+     "a": [
+      "One cell, two lamps",
+      "Two cells, two lamps",
+      "Two cells, one lamp"
+     ],
+     "why": "Each lamp in A gets 0.75 volts, in B 1.5 volts and in C 3 volts. More push and fewer lamps to share it means a brighter glow.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each fault to its fix.",
+     "pairs": [
+      [
+       "The switch is open",
+       "close the switch"
+      ],
+      [
+       "One cell faces the wrong way",
+       "turn the cell round"
+      ],
+      [
+       "A foil strip does not touch the cell",
+       "press the strip on firmly"
+      ],
+      [
+       "The thin wire in the lamp has broken",
+       "replace the lamp"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each fault makes a gap or a push that works against another push, and each fix repairs it.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by what it does in a series loop.",
+     "cats": [
+      "Same all round the loop",
+      "Shared out or added up"
+     ],
+     "items": [
+      [
+       "the current at every point",
+       "Same all round the loop"
+      ],
+      [
+       "the push of the cells, divided among the lamps",
+       "Shared out or added up"
+      ],
+      [
+       "the total resistance, found by adding",
+       "Shared out or added up"
+      ],
+      [
+       "the number of paths",
+       "Same all round the loop"
+      ]
+     ],
+     "a": "as given",
+     "why": "The current has one path, so it is the same all round. The push is divided among the parts, and the resistances add.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Water or rope: which model explains why every lamp dims when you add another? Say what it gets wrong.",
+     "lines": 3,
+     "a": "Either model can do it. In the rope model the extra gripping hand slows the whole rope. In the water model a narrower pipe slows the whole flow. A choice fails where a cut pipe spills and a cut wire does not, or where a rope does not light up.",
+     "why": "A strong answer picks a model, uses it on this question and names one place it fails.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A thick copper wire and a lamp's thin wire share one loop. Which one glows?",
+     "opts": [
+      "The thick wire",
+      "The thin wire",
+      "Both equally"
+     ],
+     "a": 1,
+     "why": "The thin wire has far more resistance, so the electrons bump into more atoms in it. It heats and glows.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Electrons drift along a torch wire faster than a person walks.",
+     "a": false,
+     "why": "The drift is far less than a millimetre each second. The lamp lights quickly because the push travels round the loop and all the electrons start together.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw two different diagrams of one circuit with a cell, two lamps and a switch. Say what is joined to what.",
+     "a": "Two drawings with different layouts, for example cell on the left and cell on top. Both list the cell's plus end joined to the switch, the switch to lamp A, lamp A to lamp B, and lamp B to the minus end.",
+     "why": "Same joins mean the same circuit, however the lines are laid out.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A diagram shows a line from the cell that splits into two paths and joins again. Which is true?",
+     "opts": [
+      "It is a series circuit",
+      "It has no loop",
+      "It is not a series circuit"
+     ],
+     "a": 2,
+     "why": "A series circuit has one path only. A split gives the current more than one path.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Which model of a circuit should a class meet first?",
+     "views": [
+      {
+       "who": "Ms Nandini, a physics teacher (an imagined view)",
+       "says": "The water model. Everyone knows water in pipes, and it shows that the flow is the same all the way round."
+      },
+      {
+       "who": "Ms Rukhsar, a physics teacher (an imagined view)",
+       "says": "The rope model. It shows that the whole loop moves at once and that the part that grips gets hot."
+      }
+     ],
+     "ask": "Which would you pick for the question 'why does the lamp light at once?' Could you use both?",
+     "a": "Answers vary. A strong answer says the rope loop shows the whole loop moving at once, and the water model shows the flow being the same. Using both and naming where each fails is good.",
+     "why": "Each model answers some questions well and others badly. Neither is marked right.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "How many 1.5 volt cells joined in a row give 9 volts?",
+     "a": "6",
+     "why": "9 ÷ 1.5 = 6. Each cell adds 1.5 volts.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Name one thing a diagram leaves out. Describe a time when that thing would matter.",
+     "lines": 3,
+     "a": "A good answer names one such as wire length, colour, or the shape of the wire. It says when it matters: a very long wire adds resistance, and colour matters for telling wires apart.",
+     "why": "A diagram is a model for one question. It can fail when the question changes.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Models, arrows and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to judge models, think about the arrow of a diagram and write your own open questions.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Zara says the lamp nearer the cell is brighter, because the electrons get to it first. What is wrong with this?",
+     "opts": [
+      "Electrons start to drift everywhere in the loop at once",
+      "Lamps never differ in brightness",
+      "Electrons never reach lamps"
+     ],
+     "a": 0,
+     "why": "The wire is already full of electrons all round the loop. When the switch closes they all start together, so the current is the same at every point.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A model that gives a wrong answer to one question is useless for every question.",
+     "a": false,
+     "why": "A model can fail on one question and answer another well. The water model fails on cut wires and still shows that the flow is the same all round.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Two 3-ohm lamps and a switch of almost no resistance sit in one series loop. The total is about ____ ohms.",
+     "a": [
+      "6"
+     ],
+     "why": "3 + 3 + 0 = 6. The switch adds almost nothing.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which question does the water model of a circuit answer best?",
+     "opts": [
+      "What does the thin wire in a lamp look like?",
+      "What is electric charge?",
+      "Why is the flow the same all the way round?"
+     ],
+     "a": 2,
+     "why": "Water in a full loop of pipes moves the same amount at every point. The model says nothing about what charge is.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A computer chip has billions of parts. How could anyone check that its diagram is right?",
+     "lines": 3,
+     "a": "Engineers draw blocks with their own symbols and join the blocks in larger diagrams. Computers then trace every loop, as a finger does, and check that the joins are what they should be.",
+     "why": "The same idea scales up: keep what is joined to what, and let a machine trace the loops.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in the order they happen when you close a switch in a torch.",
+     "a": [
+      "You close the switch",
+      "The push travels round the loop",
+      "Electrons all along the loop start to drift together",
+      "The lamp's thin wire heats and glows"
+     ],
+     "why": "The push travels round the loop at a large part of the speed of light, so the electrons everywhere start together. Then the thin wire heats and glows.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each model to the thing it shows best.",
+     "pairs": [
+      [
+       "a circuit diagram",
+       "what is joined to what"
+      ],
+      [
+       "water in pipes",
+       "the same flow all round the loop"
+      ],
+      [
+       "a rope loop",
+       "the whole loop moving at once, with a gripping hand that heats"
+      ],
+      [
+       "a stack of cells",
+       "how voltages add up"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each model is made to answer one question, so each shows one thing well.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Three AA cells sit in a torch, but one faces the wrong way. About how much push do they give together?",
+     "opts": [
+      "4.5 volts",
+      "1.5 volts",
+      "0 volts"
+     ],
+     "a": 1,
+     "why": "Two cells push one way, 1.5 + 1.5 = 3 volts, and the backward cell pushes against them with 1.5. 3 − 1.5 = 1.5 volts.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is not a model of a circuit: a diagram, the water loop, the rope loop or a real torch?",
+     "a": "The real torch circuit. The other three stand for it and the real one is the thing itself.",
+     "why": "A model stands for something else. The real circuit is what the models are about.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Which way should a diagram's current arrow point?",
+     "views": [
+      {
+       "who": "Dr Lakshmi, an engineer (an imagined view)",
+       "says": "Keep the old arrow from plus to minus. All books and sums use it, and every answer comes out right."
+      },
+      {
+       "who": "Arjun, a student (an imagined view)",
+       "says": "Draw the real direction of the electrons, so nobody has to remember a backwards rule."
+      }
+     ],
+     "ask": "Which would you choose? What does each choice cost?",
+     "a": "Answers vary. A strong answer notes that changing the arrow would break old books and many diagrams, while keeping it forces learners to remember a backwards rule. Both choices work for every sum.",
+     "why": "The choice is about agreement and not about nature. No view is marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Write one question about circuits or charge that nobody can answer yet. Say how someone might begin to look.",
+     "lines": 3,
+     "a": "A good answer is a real open question, such as what electric charge is, or why an electron and a proton have exactly opposite charges. It names a way to start, such as more careful measurements or a new theory.",
+     "why": "Science grows from open questions. A good question can be tested or argued from evidence.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a loop with two cells, three lamps and two switches. The lamps light only when both switches are closed.",
+     "a": "One loop with two cell symbols in a row, three lamp symbols and two switch symbols, all in a single path with no split.",
+     "why": "Two switches in one series loop work like two keys: both must be closed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A fuse is joined in series with a lamp, not beside it. Why?",
+     "opts": [
+      "All the current passes the fuse, so it breaks the only path",
+      "It is cheaper",
+      "A fuse only works when it is next to a lamp"
+     ],
+     "a": 0,
+     "why": "In series, every bit of current passes through the fuse. When the thin wire melts, the whole loop opens.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A current started in a loop of superconductor can keep flowing for a long time without a cell.",
+     "a": true,
+     "why": "A superconductor has no resistance, so nothing slows the current. This is why the material interests engineers.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "An electrocyte gives about 0.15 volts. How many in series give 150 volts?",
+     "a": "1000",
+     "why": "150 ÷ 0.15 = 1000. In series the voltages add.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A friend's diagram shows a long thin line beside a short thick line. What is it?",
+   "opts": [
+    "A lamp, with its thin wire",
+    "A cell, with the long line as its plus end",
+    "An open switch"
+   ],
+   "a": 1,
+   "why": "A cell is drawn as a long line and a short line. The long line is the plus end. A lamp is a circle with a cross.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A diagram shows a switch on the minus side of a lamp, and the switch is open. What does the lamp do?",
+   "opts": [
+    "Stays dark, because the loop has a gap",
+    "Lights for a moment, then goes out",
+    "Lights, because the current reaches the lamp before the switch"
+   ],
+   "a": 0,
+   "why": "The loop has only one path, and the open switch breaks it. If you chose the third answer, you may be reading the loop as a line with a start and an end.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "You redraw a circuit with the cell on the right. How do you check it is the same circuit?",
+   "opts": [
+    "Check the wires are the same length",
+    "Check the lines are the same colour",
+    "Check the same parts are joined to the same parts"
+   ],
+   "a": 2,
+   "why": "The joins make the circuit. Length, colour and place on the page do not.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A diagram of a torch leaves out the colour of the wires. Why is that fine?",
+   "opts": [
+    "A diagram has to show every detail",
+    "Colour does not change what the circuit does",
+    "Colour cannot be drawn with a pencil"
+   ],
+   "a": 1,
+   "why": "A diagram keeps what matters for the question and leaves out the rest. Colour does not change the loop.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Three same lamps sit in one series loop. Lamp 2 breaks inside. What do lamps 1 and 3 do?",
+   "opts": [
+    "Lamp 1 stays lit and lamp 3 goes dark",
+    "Both get brighter",
+    "Both go dark"
+   ],
+   "a": 2,
+   "why": "A broken lamp is a gap in the only path, so the current stops everywhere.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says the lamp nearer the plus end of a series loop gets more current. What would a meter show?",
+   "opts": [
+    "The same current in both lamps",
+    "More current in the lamp nearer the plus end",
+    "More current in the lamp nearer the minus end"
+   ],
+   "a": 0,
+   "why": "The current is the same at every point of a series loop. No lamp uses any up.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Two lamps of the same kind glow on two AA cells. A third identical lamp joins the same loop. What happens?",
+   "opts": [
+    "The first two lamps get brighter",
+    "All three lamps glow dimmer",
+    "The first two lamps stay as bright as before"
+   ],
+   "a": 1,
+   "why": "The push of the cells is now shared by three lamps, so each gets less energy each second.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two AA cells sit plus end to plus end, and a lamp joins the two minus ends. Why is the lamp dark?",
+   "opts": [
+    "Cells cannot work without a switch",
+    "The cells use each other up",
+    "The two pushes work against each other and cancel"
+   ],
+   "a": 2,
+   "why": "Cells add their pushes only when joined plus to minus. Facing each other, the pushes cancel.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "The water model of a circuit is wrong in one way. Which?",
+   "opts": [
+    "A cut water pipe spills but a cut wire does not",
+    "Water cannot go round a loop",
+    "Water pipes have no flow"
+   ],
+   "a": 0,
+   "why": "The model shows the same flow all round, but a cut wire does not spill. Every model fails somewhere.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A student says the rope model fails to light a lamp, so it is useless. What is the best reply?",
+   "opts": [
+    "Right, so we should throw it away",
+    "A model must be exactly like the real thing",
+    "A model can answer one question well and fail on another"
+   ],
+   "a": 2,
+   "why": "A model is made for one question. The rope model shows the whole loop moving at once and a gripping hand heating.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "On a diagram the arrow leaves the plus end of the cell. Which way do the electrons in the metal wire go?",
+   "opts": [
+    "The same way as the arrow",
+    "The opposite way, towards the plus end",
+    "Both ways at once"
+   ],
+   "a": 1,
+   "why": "The arrow is an old agreement. Electrons carry the kind of charge called minus, so they move the other way.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "The lamp lights the moment you close a switch, though electrons drift under a millimetre each second. Why?",
+   "opts": [
+    "The wire is full of electrons, which all start together",
+    "The first electron races to the lamp",
+    "The lamp has its own electrons stored"
+   ],
+   "a": 0,
+   "why": "The push travels round the loop quickly, and every electron in the loop starts at once.",
+   "outcome": 6
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A battery of four AA cells (6 volts) pushes through 1, 2, 3, 4, 5 and 6 identical lamps in one series loop. Make a table of the volts each lamp gets. What pattern do you see? If a lamp needs at least 1 volt to glow, how many lamps can the battery light?",
+   "answer": "6, 3, 2, 1.5, 1.2 and 1 volts. The volts per lamp fall as the number of lamps rises. Six lamps is the most.",
+   "explain": "Each lamp gets 6 divided by the number of lamps. That gives 6, 3, 2, 1.5, 1.2 and 1. Beyond six lamps each gets under 1 volt.",
+   "math_unit": "math.patterns.number-patterns.L5",
+   "how": "e2",
+   "context": "This problem uses the voltage of a battery and the number of lamps in a loop to find a pattern of sharing.",
+   "why_maths": "The push of the cells is shared out equally among the lamps, so division gives each lamp's share. The pattern shows why more lamps mean a dimmer glow."
+  },
+  {
+   "problem": "One lamp on a cell has a resistance of 4 ohms. Three of the same lamps join in one series loop on the same battery. How much more resistance is there, and about how does the current change?",
+   "answer": "Three times more resistance, 12 ohms instead of 4. The current falls to about one third.",
+   "explain": "In series the resistances add: 4 + 4 + 4 = 12 ohms. 12 is 3 times 4. On the same battery, three times the resistance gives about one third of the current.",
+   "math_unit": "math.patterns.number-patterns.L5",
+   "how": "e2",
+   "context": "This problem compares a loop with one lamp and a loop with three lamps on the same battery.",
+   "why_maths": "Resistances add in series, and the current is in the opposite proportion to the total resistance. This is a real ratio of the concept, not a count."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Open the battery cover of a TV remote with a grown-up. Look for the plus and minus signs stamped in the box. Notice which way each cell faces, and that the cells all face along the same line.",
+   "art": "A TV remote with its back cover off, two AA cells in a row and plus and minus signs in the plastic."
+  },
+  {
+   "text": "Look at the route chart of a metro or railway line at a station, or the bus stop board. Notice that the stops sit in straight lines though the real route bends, and that the chart keeps only which stop comes next.",
+   "art": "A metro line chart at a station platform, with stops in a straight line."
+  },
+  {
+   "text": "Look at the symbols printed on a school science book page or a toy's instruction sheet. Find a cell, a lamp and a switch, and see what is drawn and what is left out.",
+   "art": "A science book page with a small circuit diagram next to a photograph of the real circuit."
+  },
+  {
+   "text": "Press a torch switch on and off a few times. Notice that the lamp lights the moment you press, with no wait. Ask why, if the electrons are so slow.",
+   "art": "A torch being switched on in a dim room with a beam of light on the wall."
+  },
+  {
+   "text": "Look at a battery toy, such as a hand-held fan or a toy car. Count the cells, and see which way each one faces. Notice that they sit in a row, plus to minus.",
+   "art": "A toy car with its battery box open and three cells in a row."
+  },
+  {
+   "text": "Look at a map of your neighbourhood in an atlas or on a signboard. Notice what is left out, and what is kept so that you can still find your way.",
+   "art": "A simple street map with boxes for blocks and lines for roads."
+  }
+ ],
+ "applications": [
+  "Torches and remotes: the cells sit in a row, plus to minus, and the box shows which way each faces. A cell put in backwards cancels part of the push, so the device does not work. Check this the next time your torch will not light.",
+  "Metro maps, such as the Chennai Metro or Delhi Metro chart at a station, keep only which stop joins which, like a circuit diagram. This is why you can find your way though the real track curves.",
+  "A fuse in an appliance plug is put in series on purpose. If too much current flows, the thin wire melts and opens the loop. Never open a plug or an appliance yourself. Ask an electrician.",
+  "Older festival light strings that plug into the wall were often wired in series, so one failed bulb darkened the whole string. An electrician finds the fault by testing bulb by bulb. Never touch a string that is plugged in.",
+  "Some mixer-grinders will not run unless the jar is locked on and the lid is closed. Two switches in series work like the two-key lamp from the challenge. Never open the mixer yourself.",
+  "Chip designers use diagrams with blocks, each block with its own symbol. Computers then trace every loop, as your finger does, before a chip is made with billions of parts."
+ ],
+ "ask_kids": [
+  "If you drew the way from your bed to the kitchen as boxes and lines, what would you leave out? Why would that be fine?",
+  "A torch is dark. What would you check first, and why?",
+  "If every model leaves something out, is a model a kind of lie? What do you think?",
+  "Where in your day is there a loop with no first part?",
+  "Which would you trust more, a photo of a circuit or its diagram, if you wanted to find a fault? Why?"
+ ],
+ "jokes": [
+  {
+   "j": "What did the cell say to the lamp?",
+   "a": "'I get a charge out of you!'"
+  },
+  {
+   "j": "Why do the cells in a torch never argue?",
+   "a": "They all face the same way."
+  },
+  {
+   "j": "Why did the lamp stay dark when two cells faced each other?",
+   "a": "They were in a pushing match, and neither would give in."
+  },
+  {
+   "j": "What did one paper-clip switch say to the other?",
+   "a": "'Let us keep an open mind.' Then they both closed."
+  },
+  {
+   "j": "Five lamps sat in one loop. One went out, and the other four sighed.",
+   "a": "'We were all in this together.'"
+  },
+  {
+   "j": "What do you call a lamp that tells jokes?",
+   "a": "A light-hearted lamp."
+  },
+  {
+   "j": "Why did the circuit diagram refuse to draw the wires to scale?",
+   "a": "It said, 'I do joins, not rulers.'"
+  },
+  {
+   "j": "Who comes first in a loop?",
+   "a": "Nobody. Next question, please."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.electricity.L5",
+  "title": "Draw the Loop",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A video of series circuits with two lamps in one loop",
+   "channel": "A science teaching channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see two lamps in one loop and how adding a lamp dims the others.",
+   "check": "Pick a short video that builds a series loop with lamps and cells. Check that it does not use mains."
+  },
+  {
+   "title": "A video on circuit diagrams and symbols",
+   "channel": "A science teaching channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how to read circuit symbols and trace a loop with a finger.",
+   "check": "Pick a short video that draws a cell, lamp and switch as symbols and compares the diagram to the real circuit."
+  },
+  {
+   "title": "How electric eels make electricity",
+   "channel": "A science channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the stacked electrocytes of an electric eel working like cells in series.",
+   "check": "Pick a short video about electric eels. Check that it says thousands of electrocytes are joined in series."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is a circuit diagram?",
+   "a": "A drawing that uses a symbol for each part and a straight line for each wire, and shows what is joined to what."
+  },
+  {
+   "q": "Which line of the cell symbol is the plus end?",
+   "a": "The long thin line."
+  },
+  {
+   "q": "What kind of circuit has only one path?",
+   "a": "A series circuit."
+  },
+  {
+   "q": "How many volts do two AA cells give when joined in a row?",
+   "a": "3 volts, because 1.5 + 1.5 = 3."
+  },
+  {
+   "q": "Name one thing a circuit diagram leaves out on purpose.",
+   "a": "The colour of the wires, their true length or the way they bend."
+  },
+  {
+   "q": "What does an open switch do to a series loop?",
+   "a": "It makes a gap, so nothing in the loop works."
+  }
+ ],
+ "warm": {
+  "words": [
+   "CELLS",
+   "LOOPS",
+   "VOLTS",
+   "LAMPS",
+   "WIRES"
+  ],
+  "quiz": [
+   [
+    "A volt measures how hard a cell pushes charge round a circuit.",
+    true,
+    "Voltage is the push of the cell. One AA cell gives 1.5 volts."
+   ],
+   [
+    "An ampere measures how much charge passes a point each second.",
+    true,
+    "This is the current, and a torch lamp takes about a quarter of an ampere."
+   ],
+   [
+    "A longer wire needs a longer line on a diagram.",
+    false,
+    "Diagram lines show joins only. Their length is not the length of the wire."
+   ],
+   [
+    "The same circuit can have two diagrams that look different.",
+    true,
+    "Same joins mean same circuit, wherever the lines are placed."
+   ],
+   [
+    "In science, a battery is two or more cells joined together.",
+    true,
+    "One cell alone is a cell. People often call it a battery in daily talk."
+   ],
+   [
+    "The current is used up as it goes through a lamp.",
+    false,
+    "The same current leaves the lamp as enters it. The lamp changes the energy, not the number of electrons."
+   ],
+   [
+    "A fuse is made to melt and open the circuit if too much current flows.",
+    true,
+    "The thin wire melts and makes a gap, which protects the other parts."
+   ],
+   [
+    "A cell put in backwards in a torch helps the other cells push harder.",
+    false,
+    "It pushes against them, so the total push gets smaller."
+   ],
+   [
+    "Electrons in a metal wire move from the plus end to the minus end.",
+    false,
+    "They move from the minus end towards the plus end, the opposite of the diagram arrow."
+   ],
+   [
+    "In a series circuit, the parts come one after another.",
+    true,
+    "The parts of a series circuit come one after another in one loop."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Cell",
+     "Lamp",
+     "Switch",
+     "Rubber band"
+    ],
+    "Rubber band",
+    "A cell, a lamp and a switch have symbols in a diagram. A rubber band does not."
+   ],
+   [
+    [
+     "Volt",
+     "Ampere",
+     "Ohm",
+     "Metre"
+    ],
+    "Metre",
+    "Volts, amperes and ohms measure electrical things. A metre measures length."
+   ],
+   [
+    [
+     "Water loop",
+     "Rope loop",
+     "Circuit diagram",
+     "Torch lamp"
+    ],
+    "Torch lamp",
+    "The first three are models. The torch lamp is a real part."
+   ],
+   [
+    [
+     "Beads on a ring",
+     "A roundabout",
+     "A series loop",
+     "A railway line with two ends"
+    ],
+    "A railway line with two ends",
+    "The others are loops with no first part. A line with two ends has a start and a finish."
+   ],
+   [
+    [
+     "Lamp",
+     "Fuse",
+     "Resistor",
+     "Cell"
+    ],
+    "Cell",
+    "The lamp, the fuse and the resistor all hold back current. The cell is the part that pushes."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "a2",
+   "a3",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "a2"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

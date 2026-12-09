@@ -722,5 +722,2511 @@
    "silo",
    "sand timer"
   ]
+ },
+ "terms": [
+  {
+   "term": "Solid",
+   "meaning": "Matter that keeps its own shape and its own volume when it is moved from place to place.",
+   "example": "A steel spoon is the same shape in the drawer and in the bowl.",
+   "art": "A steel spoon in a drawer and the same spoon in a bowl, with a tick beside each."
+  },
+  {
+   "term": "Liquid",
+   "meaning": "Matter that keeps its volume but has no shape of its own. It flows, and its top is level when it rests.",
+   "example": "Water poured from a glass into a plate takes the shape of the plate.",
+   "art": "A glass of water being poured into a wide plate, with the same amount of water in both."
+  },
+  {
+   "term": "Gas",
+   "meaning": "Matter that has no shape or volume of its own and spreads to fill a closed container. It can be squashed.",
+   "example": "The air in a balloon spreads through a whole room when the balloon is let go.",
+   "art": "A balloon bursting in a room with small dots of air spreading to all four corners."
+  },
+  {
+   "term": "Volume",
+   "meaning": "The amount of room a thing takes up.",
+   "example": "A glass of milk has a volume of about 200 millilitres.",
+   "art": "A measuring jug with a line at 200 millilitres and milk up to the line."
+  },
+  {
+   "term": "Flow",
+   "meaning": "To move by sliding, with each part moving past the parts beside it.",
+   "example": "Water flows from a tap. Honey flows too, only more slowly.",
+   "art": "Water running from a tap and honey dripping from a spoon."
+  },
+  {
+   "term": "Level",
+   "meaning": "Flat and even, like the ground. The top of a liquid at rest is level.",
+   "example": "The water in a tilted glass still has a flat top that is level with the ground.",
+   "art": "A tilted glass of water with a dotted flat line across the water."
+  },
+  {
+   "term": "Particle",
+   "meaning": "One of the very small bits that all matter is made of. Particles are far too small to see.",
+   "example": "Ice, water and steam are made of the same particles.",
+   "art": "A glass of water zoomed in to a crowd of tiny dots."
+  },
+  {
+   "term": "Grain",
+   "meaning": "One small solid piece, such as a grain of rice or a crystal of salt.",
+   "example": "One grain of rice on your palm keeps its shape.",
+   "art": "A single grain of rice on a palm beside a pinch of salt under a magnifying glass."
+  },
+  {
+   "term": "Powder",
+   "meaning": "A crowd of grains so fine that you can hardly see each one.",
+   "example": "Atta and turmeric are powders.",
+   "art": "A heap of atta on a plate with a spoon and a pinch of turmeric."
+  },
+  {
+   "term": "Granular material",
+   "meaning": "A large crowd of small solid grains that you can see, such as rice, sand or gravel.",
+   "example": "Sand on a beach, wheat in a godown and gravel on a railway track are granular materials.",
+   "art": "A beach, a sack of wheat and a railway track, each with a magnified circle showing the grains."
+  },
+  {
+   "term": "Heap",
+   "meaning": "A pile that stands up in a cone shape. Grains can make a heap and water cannot.",
+   "example": "Rava poured onto a plate builds a heap with a sloping side.",
+   "art": "A cone of rava on a plate with a spoon pouring it from above."
+  },
+  {
+   "term": "Angle of repose",
+   "meaning": "The steepest angle, measured from level ground, at which the side of a heap of loose grains stays still.",
+   "example": "A heap of dry sugar can hold a side at about 35 degrees before grains slide.",
+   "art": "A heap with a protractor against its side and the angle marked with an arc."
+  },
+  {
+   "term": "Degree",
+   "meaning": "A unit for measuring angles. A square corner is 90 degrees, and a flat line is 180 degrees.",
+   "example": "The corner of a book is 90 degrees.",
+   "art": "A book corner with a small square mark and 90 degrees written beside it."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two things that touch, which holds them back from sliding.",
+   "example": "The grip between touching grains is friction, and it holds up the side of a heap.",
+   "art": "Two grains of rice touching on a heap with small arrows showing the grip."
+  },
+  {
+   "term": "Avalanche",
+   "meaning": "A sudden slide of grains, snow or rocks down a slope.",
+   "example": "When a rava heap grows too steep, a small avalanche of grains runs down its side.",
+   "art": "A rava heap with a stream of grains sliding down one side."
+  },
+  {
+   "term": "Elastic",
+   "meaning": "A solid that springs back to its own shape when the push is taken away.",
+   "example": "A rubber band returns to its shape after you stretch it.",
+   "art": "A rubber band stretched between two fingers and the same band relaxed."
+  },
+  {
+   "term": "Plastic (able to be shaped)",
+   "meaning": "In science, a solid that stays in a new shape after you press it. This word has nothing to do with plastic bags.",
+   "example": "A thumb pressed into chapati dough leaves a dent that stays.",
+   "art": "A thumb pressing a dent into a ball of dough."
+  },
+  {
+   "term": "Brittle",
+   "meaning": "A solid that snaps with hardly any bending.",
+   "example": "A stick of chalk bent a little breaks in two.",
+   "art": "A stick of chalk snapping with a small crack line."
+  },
+  {
+   "term": "Paste",
+   "meaning": "A thick, soft mixture of tiny solid pieces in a little liquid.",
+   "example": "Toothpaste and cornflour mixed with water are pastes.",
+   "art": "A tube of toothpaste squeezing a ridge onto a brush."
+  },
+  {
+   "term": "Jamming",
+   "meaning": "When grains in a mixture are driven together so that they lock and cannot slide.",
+   "example": "A cornflour paste that is hit hard jams for a moment and feels like a board.",
+   "art": "A hand slapping a bowl of paste and the grains drawn locked in a close crowd."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "A black, sticky material once used to seal boats and roads. It shatters under a hammer and slowly drips if left for years.",
+   "example": "A lump of pitch in a funnel in Australia has dripped nine times since 1927.",
+   "art": "A glass funnel with a black lump and a drop hanging at the tip."
+  },
+  {
+   "term": "Glacier",
+   "meaning": "A large body of ice that forms where more snow falls than melts and that creeps slowly downhill.",
+   "example": "The Gangotri glacier in Uttarakhand is about 30 kilometres long.",
+   "art": "A river of ice between two mountain walls, with a small figure for scale."
+  },
+  {
+   "term": "Mantle",
+   "meaning": "The thick layer of hot solid rock below the thin crust of the Earth. It flows very slowly over millions of years.",
+   "example": "The slow flow of the mantle carries continents a few centimetres a year.",
+   "art": "A cut-away Earth with a thin crust on top and a thick layer of orange rock below."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A solid whose particles sit in neat, repeating rows.",
+   "example": "A crystal of sugar has flat faces because its particles are in rows.",
+   "art": "A sugar crystal with flat faces and rows of dots inside."
+  },
+  {
+   "term": "Glass",
+   "meaning": "A hard material whose particles are jumbled like a liquid's, with no neat rows. Scientists still argue about which state it is.",
+   "example": "A window pane and a coloured bangle from Firozabad are glass.",
+   "art": "A window pane beside a row of glass bangles."
+  },
+  {
+   "term": "Foam",
+   "meaning": "Many bubbles of gas held in a liquid or a solid.",
+   "example": "Soap lather and fermented idli batter are foams.",
+   "art": "A hand holding a peak of soap lather with tiny bubbles marked in a circle."
+  },
+  {
+   "term": "Gel",
+   "meaning": "A liquid held inside a fine net of solid, so that it wobbles and keeps its shape.",
+   "example": "Curd is a gel. Milk proteins make a net that holds the watery part.",
+   "art": "A bowl of set curd with a spoon, and a magnified circle showing a net."
+  },
+  {
+   "term": "Liquid crystal",
+   "meaning": "A state in which particles flow past each other and yet all point the same way.",
+   "example": "The screen of a phone or a calculator uses liquid crystals.",
+   "art": "A phone screen and a magnified circle with rod-shaped particles pointing in one direction."
+  },
+  {
+   "term": "Plasma",
+   "meaning": "A gas so energetic that its atoms lose electrons. It glows and carries electric current.",
+   "example": "The glow inside a tube light and a flash of lightning are plasma.",
+   "art": "A tube light glowing with a magnified circle of loose dots and bigger dots."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very tiny particle that circles the centre of an atom and carries electric charge.",
+   "example": "In plasma, some electrons have been torn away from their atoms.",
+   "art": "An atom drawn as a centre with a small dot circling it."
+  },
+  {
+   "term": "State of matter",
+   "meaning": "A way of sorting materials by how they behave. Science has no final agreed list.",
+   "example": "Solid, liquid and gas are three states. Plasma and liquid crystal are others.",
+   "art": "Five jars labelled solid, liquid, gas, plasma and liquid crystal."
+  },
+  {
+   "term": "Matter",
+   "meaning": "Whatever things are made of. Science can measure what matter does. What matter finally is has no agreed answer.",
+   "example": "A stone, water, air and a flame are all kinds of matter.",
+   "art": "A stone, a glass of water, a balloon and a candle flame in a row."
+  },
+  {
+   "term": "Silo",
+   "meaning": "A tall tower on a farm or a port where grain is stored and poured out from the bottom.",
+   "example": "The sloping floor of a silo is built at a steeper angle than the angle of repose.",
+   "art": "A tall grain tower with a cone-shaped bottom and grain pouring out."
+  },
+  {
+   "term": "Sand timer",
+   "meaning": "A closed glass with sand that runs through a small hole at a steady rate, so it measures time.",
+   "example": "A small sand timer in a board game runs for about one minute.",
+   "art": "A glass with sand in the top half running to the bottom half."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A small group of atoms joined together. Water is made of molecules, each with two hydrogen atoms and one oxygen atom.",
+   "example": "A drop of water holds a huge number of water molecules.",
+   "art": "A water molecule drawn as one large dot with two smaller dots attached."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each patch of a surface.",
+   "example": "Deep water pushes harder on the hole of a bottle than shallow water does.",
+   "art": "Two bottles with holes, the deeper water squirting farther from one."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Tilt and Heap Test: is rice a liquid?",
+   "mins": 40,
+   "days": 1,
+   "question": "Rice pours like water and takes the shape of a tumbler. Is rice a liquid, or does it behave unlike water in ways that show it is a pile of solids?",
+   "predict": "Before you start, guess for rice: will it stand in a heap on a plate, or spread flat like water? Will its top stay level when the tumbler is tilted? Will water run into a tumbler that looks full of rice? Say why you think so.",
+   "fair_test": "Each material is poured in the same way, with the same spoon, the same height of about 5 centimetres, the same slow speed and the same plate. Each heap is made three times, because one heap can be a fluke. Only the material changes from heap to heap.",
+   "results_table": [
+    "Material",
+    "Width of the heap across its base (cm)",
+    "Height of the heap (cm)",
+    "Height divided by half the width",
+    "Heap or flat pool?",
+    "Top when the tumbler is tilted: level or leaning?"
+   ],
+   "materials": [
+    {
+     "item": "raw rice, about half a cup",
+     "qty": 1
+    },
+    {
+     "item": "sugar, about half a cup",
+     "qty": 1
+    },
+    {
+     "item": "rava (sooji), about half a cup",
+     "qty": 1
+    },
+    {
+     "item": "atta, about half a cup",
+     "qty": 1
+    },
+    {
+     "item": "water in a small cup",
+     "qty": 1
+    },
+    {
+     "item": "a large flat steel plate or thali",
+     "qty": 1
+    },
+    {
+     "item": "5 clear plastic tumblers, or steel tumblers for the heap and clear ones for the tilt",
+     "qty": 5,
+     "buy": "b-tumblers"
+    },
+    {
+     "item": "a spoon and a measuring teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a ruler with centimetres",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a thick book to raise one side of a tumbler by 2 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a light coin or a button",
+     "qty": 1
+    },
+    {
+     "item": "a small tray or paper to catch spills",
+     "qty": 1
+    }
+   ],
+   "safety": "This test needs no heat. Never taste or cook the grains used here once they have been wet or touched by many hands. Put the wet rice in the dustbin or compost, and wipe up spilt grains from the floor, since they make it slippery.",
+   "context": "In this experiment you heap and tilt rice, sugar, rava and atta beside water. You find three tests that tell a pile of solid grains from a liquid, and you measure how steep a heap can stand.",
+   "setup": [
+    {
+     "art": "Five small piles of rice, sugar, rava and atta, and a cup of water, beside a steel plate and a ruler.",
+     "caption": "1. Set out the four dry materials, the water and the plate."
+    },
+    {
+     "art": "A spoon pouring rava slowly onto the middle of a plate from about 5 centimetres above, making a cone.",
+     "caption": "2. Pour each material slowly onto the same spot, until the heap is about four fingers wide."
+    },
+    {
+     "art": "A ruler standing beside a rava heap, one hand measuring the height and another the width across the base.",
+     "caption": "3. Measure the width across the base and the height of each heap."
+    },
+    {
+     "art": "A clear tumbler half full of rice, tilted by a book under one side, with a dotted line showing the top leaning, next to a tumbler of water with a level top.",
+     "caption": "4. Half-fill a clear tumbler, raise one side by 2 centimetres and look at the top."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "Set out the plate, the four dry materials in separate small bowls, the cup of water and the ruler. Draw the results table on paper with one row for each material and for water.",
+     "say": "We are going to test rice, sugar, rava and atta beside water. The question is whether a pile of grains behaves like a liquid.",
+     "kid": "Put the four materials, the water and the plate on the table. Draw the table.",
+     "adult": false,
+     "parent": "Spread newspaper or a tray under the plate. The test is clean, but grains roll off the plate."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child to guess for rice and then for water: will it stand in a heap or spread flat? Will its top stay level when the tumbler is tilted? Write the guesses in the table and do not correct them.",
+     "say": "What do you think rice will do on the plate? What will water do? Why do you think so?",
+     "kid": "Guess what rice and water will do. Write your guesses.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will rice make a heap like water or spread flat?",
+       "good": [
+        "A heap, because the grains cannot flow like water.",
+        "Any guess with a reason about grains or pouring."
+       ]
+      }
+     ],
+     "parent": "Write down the words your child uses. The guess matters more than being right."
+    },
+    {
+     "id": "s3",
+     "mins": 13,
+     "do": "Test 1, the heap. Pour rice from a spoon about 5 centimetres above the plate, slowly, onto one spot. Stop when the heap is about four fingers wide. Measure the width across the base and the height. Divide the height by half the width. Place a light coin on top. Repeat with sugar, rava and atta. Then pour 3 spoons of water on the plate. Make each heap three times and wipe the plate between them.",
+     "say": "Which materials stand in a heap? What does the water do? Which heap is steepest?",
+     "kid": "Pour each material in the same slow way. Measure the width and the height. Pour some water too.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which material made the steepest heap, and which the flattest?",
+       "good": [
+        "Answers come from the table. Atta or sugar are often steepest and rice flatter.",
+        "Any honest answer from the measurements."
+       ]
+      },
+      {
+       "q": "What did the water do on the plate?",
+       "good": [
+        "It spread into a flat pool and could not make a heap.",
+        "It would not stand in a heap."
+       ]
+      }
+     ],
+     "parent": "The numbers tell the steepness. A result of 0.5 means about 27 degrees, 0.7 means about 35 degrees and 1.0 means 45 degrees. Expect sugar and rava to make clean cones, rice a lower and less tidy cone, and atta uneven steeper sides. Record atta as it is. On a very humid day sugar may clump, so use dry rava or rice as a backup."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Test 2, the tilt. Half-fill a clear tumbler with rice. Put a thick book under one side so the tumbler leans by about 2 centimetres. Look at the top of the rice from the side. Do the same with sugar, rava, atta and water. Then lean the rice tumbler a little more, very slowly, and watch for the moment when the top slides.",
+     "say": "Water kept its top flat. What does the top of the rice do when the tumbler leans? What happens when it leans further?",
+     "kid": "Lean the tumbler. Look at the top. Is it level? Lean it further until something slides.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the top of the rice do when the tumbler leans?",
+       "good": [
+        "It stays sloped and leans with the tumbler, until it slides.",
+        "It does not stay level like water."
+       ]
+      }
+     ],
+     "parent": "The top of the grains leans with the tumbler. At some point a sheet of grains slides. That slide is the steepest slope. Move slowly, because a quick tilt makes the grains jump."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Test 3, the gaps. Fill a clear tumbler to the brim with rice and level it with the ruler. Pour water slowly from a teaspoon into the tumbler, counting each spoon, until water starts to reach the rim. Do the same with a tumbler of water and try to add a spoon.",
+     "say": "The tumbler looks full of rice. Do you think any water will go in? How many spoons?",
+     "kid": "Fill a tumbler to the brim with rice. Add water a spoon at a time. Count the spoons.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the water go in the tumbler of rice?",
+       "good": [
+        "Into the gaps of air between the grains.",
+        "Down between the grains."
+       ]
+      }
+     ],
+     "parent": "A tumbler of about 200 millilitres usually takes about 10 to 14 teaspoons of water. So about a quarter to a third of the tumbler is air between the grains. The tumbler of water takes none. If the rice drinks some of the water, the count is a little higher, and that is fine."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Write three lines: what I think, what I saw and why. Then say what the three tests could not tell us.",
+     "say": "Which tests did rice fail as a liquid? What did the tests not tell us about other materials?",
+     "kid": "Write what you thought, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the three tests not tell us?",
+       "good": [
+        "What to call materials that pass some tests and fail others.",
+        "How to sort things like toothpaste or paste."
+       ]
+      }
+     ],
+     "parent": "The tests do not tell us what to call toothpaste, cornflour paste or glass, which pass some tests and fail others. They also do not tell us the exact angle, since our measurement is rough.",
+     "think": "Why is it not enough to say that a liquid is 'something that pours'?"
+    },
+    {
+     "id": "s7",
+     "mins": 1,
+     "do": "Put the wet rice in the dustbin or compost. Wipe the plate and the tumblers. Sweep any grains from the floor.",
+     "say": "Clear up, so no grains stay on the floor.",
+     "kid": "Put the grains in the bin and wipe the plate.",
+     "adult": false
+    }
+   ],
+   "record": "Fill in the table for each material, three heaps each. Circle the middle value of the three for each measurement. Write one sentence each for what you think, what you saw and why.",
+   "think": "If rice fails all three tests as a liquid, what is rice made of that water is not?"
+  },
+  {
+   "id": "e2",
+   "title": "Slow finger, fast jab: when does a paste act like a solid?",
+   "mins": 25,
+   "days": 1,
+   "question": "A thick paste of cornflour and water sits in a bowl. Does it act the same when you push it slowly and when you hit it fast?",
+   "predict": "Guess what will happen when you push a finger slowly into the paste, and when you jab it fast. Say why you think so.",
+   "fair_test": "The same bowl of paste, the same finger and the same hand are used for every try. Only the speed of the push changes: slow, then fast. Each push is done three times, because one try can be a fluke. The paste is stirred between tries.",
+   "results_table": [
+    "Try",
+    "Slow or fast?",
+    "What the finger did",
+    "Solid or liquid?"
+   ],
+   "materials": [
+    {
+     "item": "cornflour (corn starch), about 1 cup",
+     "qty": 1,
+     "buy": "b-cornflour"
+    },
+    {
+     "item": "water, about half a cup",
+     "qty": 1
+    },
+    {
+     "item": "a steel bowl or a wide plastic tub",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "newspaper to cover the table",
+     "qty": 1
+    },
+    {
+     "item": "a cloth for wiping hands",
+     "qty": 1
+    }
+   ],
+   "safety": "Do not put the paste down the sink, because it can settle and block the pipe. Wipe the table and put the paste in the dustbin. Wash hands in a bowl first.",
+   "context": "In this experiment you push a cornflour paste slowly and then fast. You find out that one material can act like a liquid for a slow push and like a solid for a fast one.",
+   "setup": [
+    {
+     "art": "A steel bowl with a cup of cornflour, a cup of water beside it and a spoon, on a newspaper-covered table.",
+     "caption": "1. Put a cup of cornflour in the bowl and add water a spoon at a time."
+    },
+    {
+     "art": "A finger sinking slowly into thick white paste in a bowl.",
+     "caption": "2. Push one finger in slowly. It sinks like into thick cream."
+    },
+    {
+     "art": "A hand jabbing the paste quickly, with the paste standing firm and small motion lines.",
+     "caption": "3. Jab the paste fast with a finger. It feels firm."
+    },
+    {
+     "art": "A hand squeezing a firm ball of paste and then opening the hand, with the paste running between the fingers.",
+     "caption": "4. Squeeze a ball. Open the hand and watch the ball run."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Put about one cup of cornflour in the bowl. Add water a spoon at a time and stir each time with the spoon. Use about half a cup of water in all. Stop when the mixture is as thick as set curd and still drips from the spoon.",
+     "say": "We are making a paste from tiny solid grains of starch and water. What do you think it will do?",
+     "kid": "Add water to the cornflour a spoon at a time. Stir until it drips from the spoon like thick cream.",
+     "adult": false,
+     "parent": "The right thickness matters. If the paste is runny, add a spoonful of cornflour. If it is as stiff as dough, add a teaspoon of water. Arrowroot or potato starch also works. Plain maida does not."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask your child to guess what will happen with a slow push and a fast jab, and why. Write the guesses in the table.",
+     "say": "Will a slow finger and a fast jab give the same result? Why?",
+     "kid": "Guess what the slow finger and the fast jab will do. Write your guesses.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will the slow and the fast push give the same result?",
+       "good": [
+        "Any guess with a reason, such as 'the paste is the same, so yes'.",
+        "A guess that the speed might matter."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. It sets up the surprise."
+    },
+    {
+     "id": "e2s3",
+     "mins": 7,
+     "do": "Push a finger slowly into the paste, about 3 centimetres in 3 seconds. Then pull it out and jab the surface fast. Then slap the surface with a flat hand. Do each three times and write what the finger or hand felt. Stir between the tries.",
+     "say": "Slow finger first. Then a quick jab. Which one sinks? Which one stops?",
+     "kid": "Push slowly, then jab fast. Say what your finger feels each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the slow finger do, and what did the fast jab do?",
+       "good": [
+        "The slow finger sank, and the fast jab stopped at the surface.",
+        "The paste acted like a liquid for the slow push and like a solid for the fast one."
+       ]
+      }
+     ],
+     "parent": "Expected: the slow finger sinks and the fast jab stops as if on a board. If the jab sinks, the paste is too runny. If the slow finger will not sink, the paste is too stiff."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Scoop a handful and squeeze it quickly into a ball. Hold the ball up and open your hand. Watch the ball run between your fingers and drip back into the bowl.",
+     "say": "The ball was firm in your hand. What happens when you stop pressing?",
+     "kid": "Squeeze a ball. Open your hand. Watch what happens.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the ball run when you open your hand?",
+       "good": [
+        "The grains unlock when the push stops, so the paste can flow.",
+        "Because the squeeze held the grains locked."
+       ]
+      }
+     ],
+     "parent": "The firm ball needs the squeeze. When the squeeze ends, the grains unlock and the paste runs. Wipe hands on newspaper first."
+    },
+    {
+     "id": "e2s5",
+     "mins": 3,
+     "do": "Write three lines: what I think, what I saw and why. Say one thing that this test cannot tell us.",
+     "say": "Is the paste a solid or a liquid? What does the test not tell us about glass?",
+     "kid": "Write what you thought, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the paste a solid or a liquid?",
+       "good": [
+        "Either, depending on how it is pushed.",
+        "It acts as a liquid for a slow push and a solid for a fast one."
+       ]
+      }
+     ],
+     "parent": "The test cannot tell us why the grains lock. Scientists have an idea, called jamming, and are still studying it."
+    },
+    {
+     "id": "e2s6",
+     "mins": 1,
+     "do": "Wipe the table with newspaper. Put the paste in the dustbin, never down the sink.",
+     "say": "Put the paste in the dustbin and wipe your hands.",
+     "kid": "Put the paste in the bin. Wipe the bowl.",
+     "adult": false
+    }
+   ],
+   "record": "Fill in the table for three slow pushes, three fast jabs and one squeezed ball. Write one sentence each for what you think, what you saw and why.",
+   "think": "If one paste can act as a solid and a liquid, can 'solid' and 'liquid' be names of materials at all?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Three Clues: a card game about what state a material is in",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a game in which a material is described by three clues, read one at a time. You choose a verdict card as early as you dare, and early correct guesses score more.",
+   "setup": [
+    {
+     "art": "A table with 12 material cards in a face-down pile, and each player holding a set of six verdict cards.",
+     "caption": "1. Cut out the 12 material cards. Each player copies the six verdict cards onto slips of paper."
+    },
+    {
+     "art": "A player reading the first clue from a material card, and the other players placing a verdict slip face down.",
+     "caption": "2. Read one clue. Players who are ready put a verdict slip face down."
+    },
+    {
+     "art": "All players turning their slips over and a score sheet on the table.",
+     "caption": "3. After the third clue, everyone must place a slip. Turn them over together and score."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 material cards. The front has three clues. The back says the best verdict, a second verdict that also works, and why",
+     "items": [
+      {
+       "f": "Clue 1: You can pour me from a sack. Clue 2: One of me on your palm keeps my shape. Clue 3: A pile of me stands in a heap with a sloping top. What am I? (Rice)",
+       "b": "Best: A pile of solid grains. Also works: Solid, since every grain is a solid. A pile of grains fails the heap, tilt and gap tests as a liquid."
+      },
+      {
+       "f": "Clue 1: I take the shape of the jug. Clue 2: My top is level when I rest. Clue 3: I cannot stand in a heap. What am I? (Water in a steel jug)",
+       "b": "Best: Liquid. Also works: none. A liquid keeps its volume, flows and has a level top."
+      },
+      {
+       "f": "Clue 1: I have no shape of my own. Clue 2: I fill whatever holds me. Clue 3: Squeeze the bottle that holds me and I pack into less room. What am I? (Air in a bottle)",
+       "b": "Best: Gas. Also works: none. A gas fills any container and can be squashed."
+      },
+      {
+       "f": "Clue 1: I sit in a ridge on a brush. Clue 2: I flowed out of a tube a moment ago. Clue 3: I hold my shape under my own small weight. What am I? (Toothpaste)",
+       "b": "Best: Solid or liquid, depending on the push or the wait. Also works: A mixed or in-between state. A small push leaves it solid, and a big push makes it flow."
+      },
+      {
+       "f": "Clue 1: A slow finger sinks into me. Clue 2: A quick slap stops dead on my top. Clue 3: Squeezed into a ball, I run when you open your hand. What am I? (Cornflour paste)",
+       "b": "Best: Solid or liquid, depending on the push or the wait. Also works: none. Slow gives a liquid and fast gives a solid."
+      },
+      {
+       "f": "Clue 1: A hammer shatters me into sharp pieces. Clue 2: I feel as hard as stone. Clue 3: Left in a funnel for years, I drip. What am I? (Pitch)",
+       "b": "Best: Solid or liquid, depending on the push or the wait. Also works: Solid. Over a second it is a solid and over years it flows."
+      },
+      {
+       "f": "Clue 1: I am made of small bubbles. Clue 2: A peak of me stands up in your hand. Clue 3: I am air in a little soapy water. What am I? (Soap foam)",
+       "b": "Best: A mixed or in-between state. Also works: none. Foam is gas held in a liquid and behaves like neither."
+      },
+      {
+       "f": "Clue 1: Turn my pot over gently and I stay. Clue 2: Stir me and I pour. Clue 3: A net of milk protein holds my watery part. What am I? (Curd)",
+       "b": "Best: A mixed or in-between state. Also works: Solid or liquid, depending on the push or the wait. Curd is a gel, a liquid held in a net."
+      },
+      {
+       "f": "Clue 1: I am hard and I shatter. Clue 2: My particles are jumbled, not in neat rows. Clue 3: Scientists still argue about my state. What am I? (Window glass)",
+       "b": "Best: Solid. Also works: A mixed or in-between state. Scientists argue about this one, so both can be defended."
+      },
+      {
+       "f": "Clue 1: I keep my shape when moved from drawer to bowl. Clue 2: I do not flow or spread. Clue 3: Bend me hard and I stay bent. What am I? (A steel spoon)",
+       "b": "Best: Solid. Also works: none. A solid keeps its shape unless the push is big enough."
+      },
+      {
+       "f": "Clue 1: I am ice you could stand on. Clue 2: I creep downhill by metres each year. Clue 3: Cracks open in my cold top layer. What am I? (A glacier)",
+       "b": "Best: Solid or liquid, depending on the push or the wait. Also works: Solid. A glacier is solid ice that flows slowly under its own weight."
+      },
+      {
+       "f": "Clue 1: I glow. Clue 2: I carry electric current. Clue 3: My atoms have lost some electrons. What am I? (The glow in a tube light)",
+       "b": "Best: A mixed or in-between state. Also works: Gas, since plasma begins as a heated gas. Plasma is a separate state, not a mix of solid and liquid."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "6 verdict cards, to copy onto slips once for every player",
+     "items": [
+      "Solid",
+      "Liquid",
+      "Gas",
+      "A pile of solid grains",
+      "Solid or liquid, depending on the push or the wait",
+      "A mixed or in-between state"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: twelve rows, one for each material card, with a column for each player's points",
+     "items": [
+      "Rows 1 to 12: material number, then each player's points.",
+      "Total points for each player at the bottom."
+     ]
+    }
+   ],
+   "rules": [
+    "Each player makes six verdict slips, one for each verdict card. Put the 12 material cards in a pile face down.",
+    "The youngest player takes the top material card and reads Clue 1 aloud. Do not read the back.",
+    "Players who are ready may put one verdict slip face down. Players who are not ready wait.",
+    "Read Clue 2. Players who have not yet placed a slip may place one now.",
+    "Read Clue 3. Everyone who has not yet placed a slip must now place one.",
+    "Turn the slips over together. Read the back of the card aloud.",
+    "A player with the best verdict scores 3 points if they placed after Clue 1, 2 points after Clue 2 and 1 point after Clue 3. A player with the verdict that also works scores 1 point. Anyone else scores 0.",
+    "If a player can explain why their verdict is as good as the best one, the other players may vote to give them 1 point. The vote must be about how the material behaves, and each person votes once.",
+    "Play all 12 cards. The player with the most points wins. Players tied at the top share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 material cards. Copy the six verdict cards onto slips of paper, one set for each player. Write the front on one side and the back on the other.",
+     "say": "We are going to decide what state each material is in. You may guess early, and you score more if you are right.",
+     "kid": "Cut out the cards and make your six slips.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Read the back only after the slips are turned over."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the 12 rounds. Read one clue at a time. Players choose when to place a slip. Turn them over together, read the back, then score and talk.",
+     "say": "Clue 1. Do you know yet, or will you wait for Clue 2? Which verdict fits what you have heard?",
+     "kid": "Listen to the clue. Place a slip when you are ready. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is it risky to place a slip after only one clue?",
+       "good": [
+        "The first clue may fit more than one material, so you may be wrong.",
+        "You score more, but you may choose before you know enough."
+       ]
+      }
+     ],
+     "think": "Is there a material for which you would never choose after Clue 1?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Talk about one card where two verdicts were both worth defending.",
+     "say": "Which card had two good answers? Which verdict did you play, and why?",
+     "kid": "Add your points. Pick one material that two verdicts could fit.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Shake it up: the marble that rises through rice",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you bury a marble at the bottom of a jar of rice and shake the jar. It shows a rule that grains break and a liquid never does: the big piece moves up.",
+   "materials": [
+    {
+     "item": "a clear plastic jar or a steel dabba with a lid, about 1 litre",
+     "qty": 1
+    },
+    {
+     "item": "raw rice to fill about two thirds of the jar",
+     "qty": 1
+    },
+    {
+     "item": "a large marble or a small steel ball",
+     "qty": 1
+    },
+    {
+     "item": "a folded towel on the table",
+     "qty": 1
+    },
+    {
+     "item": "a cup of water and a small stone or second marble",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Bury a marble in rice, tap the jar, and see where the marble goes. Then do the same in water."
+    }
+   ],
+   "record": "Draw the jar before and after, with the marble at its place. Write how many taps it took.",
+   "setup": [
+    {
+     "art": "A clear jar two thirds full of rice with a marble pressed to the bottom, on a folded towel.",
+     "caption": "1. Bury a marble at the bottom of a jar two thirds full of rice."
+    },
+    {
+     "art": "A hand tapping the closed jar on a folded towel, with small motion lines.",
+     "caption": "2. Close the lid and tap the jar on the towel, firmly and steadily."
+    },
+    {
+     "art": "The same jar with the marble now sitting at the top of the rice.",
+     "caption": "3. Look at where the marble has gone after 30 taps."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Fill the jar about two thirds full of rice. Press the marble into the rice at the very bottom, so that it is buried. Close the lid firmly.",
+     "say": "A marble is heavy. In water, a heavy marble sinks. What do you think it will do in rice when we shake the jar?",
+     "kid": "Bury the marble at the bottom. Close the lid. Guess where it will go.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where do you think the marble will end up after the shaking?",
+       "good": [
+        "Any guess with a reason. Some think it stays at the bottom because it is heavy.",
+        "A guess about heavy things sinking."
+       ]
+      }
+     ],
+     "parent": "Use a lid that fits well, or hold a hand over a dabba's lid. The marble should be buried under at least three finger-widths of rice."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Tap the closed jar down on the folded towel, about 2 taps each second, 30 times. Check the marble. Tap another 30 times and look again. Stop when the marble reaches the top.",
+     "say": "Tap, tap, tap. Look through the side of the jar. Where is the marble now?",
+     "kid": "Tap the jar 30 times. Look at the marble. Tap 30 more times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the marble do, and what did the grains do round it?",
+       "good": [
+        "It rose to the top, and the grains moved under it.",
+        "The big piece moved up."
+       ]
+      }
+     ],
+     "parent": "Expect the marble to rise slowly, and to reach the top after about 30 to 90 taps. If it has not moved after 90 taps, use a larger marble or a smaller jar. Each tap opens small gaps, and rice grains fall into the gap under the marble but the marble cannot fall into a gap under a grain."
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Now put the same marble in a cup of water and shake. Think about what a liquid does with a heavy marble. Talk about it, and write one sentence on what the rice did and the water did not.",
+     "say": "What is the difference between how rice and water treat a heavy marble?",
+     "kid": "Compare: in rice the marble rose. What would it do in water?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the marble sink in water but rise in shaken rice?",
+       "good": [
+        "Grains can fall under it and keep jacking it up, but water pushes up on it in the same way from all sides.",
+        "A pile of grains does not behave like a liquid."
+       ]
+      }
+     ],
+     "parent": "The marble sinks in water, and stays down. In a crowd of grains, the marble was pushed up by the shaking.",
+     "think": "What would happen with a bag of mixed nuts that had been carried on a bus?"
+    }
+   ],
+   "think": "What would happen with a bag of mixed nuts that had been carried on a bus?"
+  },
+  {
+   "id": "a2",
+   "title": "Sort the kitchen shelf: solid, liquid, grains or it depends?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you sort twelve things from the kitchen into four groups and argue about the ones that will not fit. It shows that the names solid and liquid are tools for sorting, and not always exact.",
+   "materials": [
+    {
+     "item": "twelve kitchen things such as rice, sugar, atta, honey, ghee, curd, jam, toothpaste, ketchup, a steel spoon, a bar of soap and a cup of water",
+     "qty": 12
+    },
+    {
+     "item": "paper slips and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "four sheets of paper marked Solid, Liquid, Pile of grains and It depends",
+     "qty": 4
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Sort twelve things into four groups, argue about the odd ones and write one rule for each group."
+    }
+   ],
+   "record": "Write each thing under its group. Mark with a star the ones you argued about.",
+   "setup": [
+    {
+     "art": "Four sheets of paper on a table with titles Solid, Liquid, Pile of grains and It depends, and a spoon, a jar of honey and a bag of rice beside them.",
+     "caption": "1. Make four group sheets."
+    },
+    {
+     "art": "Twelve kitchen things being placed on the sheets by two people, with one thing held up between two sheets.",
+     "caption": "2. Place each thing on a sheet. Hold up the ones you cannot place."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Gather twelve things from the kitchen shelf. Do not open the honey, the jam or the ketchup. Place each one on a sheet: Solid, Liquid, Pile of grains or It depends. Do this alone first, and then compare with another person.",
+     "say": "Where would you put each one? Do the other person's choices differ from yours?",
+     "kid": "Put each thing on a sheet. Notice the ones you cannot place.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which thing was hardest to place, and why?",
+       "good": [
+        "Honey, curd, ghee or toothpaste, because each acts like a solid in one way and a liquid in another.",
+        "Anything that flows slowly or holds a shape."
+       ]
+      }
+     ],
+     "parent": "Honey, ghee, ketchup and toothpaste are the likely arguments. Leave sealed containers sealed. Wash hands afterwards if you touched sticky things."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Take each starred thing and try the tests with a tiny amount, or ask what the test would be. Does it keep its volume? Does its top stay level? Does it stand in a heap? Does it flow only if pushed? Write one test result under each.",
+     "say": "What test would settle it? Which one tells you most?",
+     "kid": "Pick a starred thing. Choose a test. Say what you would see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which test did you use for the thing you argued about?",
+       "good": [
+        "The tilt test or the push test.",
+        "A test that makes the material show how it behaves."
+       ]
+      }
+     ],
+     "parent": "Use the tests of the lesson: heap, tilt and gaps, and the push test with toothpaste. Do not taste anything or pour anything into the sink."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Write one rule for each group, in your own words. Then write one thing that your four groups leave out.",
+     "say": "What rule would you give for each group? What is left out?",
+     "kid": "Write one rule for each group. Write one thing that does not fit.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does your rule for 'solid' leave out?",
+       "good": [
+        "Things that flow slowly, such as pitch, or that bend and stay bent, such as dough.",
+        "Anything that changes with a push or a wait."
+       ]
+      }
+     ],
+     "think": "If three friends sorted this shelf, would they all agree?"
+    }
+   ],
+   "think": "If three friends sorted this shelf, would they all agree?"
+  },
+  {
+   "id": "a3",
+   "title": "A little water, a lot of water: when does a heap stand tallest?",
+   "mins": 30,
+   "days": 1,
+   "context": "In this activity you add a little water, and then more, to a dry powder and watch the heap change from loose to firm to flowing. It shows how water in the gaps can make a heap stronger or make it run.",
+   "materials": [
+    {
+     "item": "kolam flour or rice flour, about 2 cups",
+     "qty": 1,
+     "buy": "b-kolam"
+    },
+    {
+     "item": "a measuring teaspoon and a small cup of water",
+     "qty": 1
+    },
+    {
+     "item": "4 small bowls or steel katoris",
+     "qty": 4
+    },
+    {
+     "item": "a steel plate",
+     "qty": 1
+    },
+    {
+     "item": "a small steel cup or tumbler for moulding",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Make four bowls of flour with 0, 1, 3 and 8 spoons of water. Make a heap or a tower from each. Measure and compare."
+    }
+   ],
+   "record": "Make a table: spoons of water, shape made (heap, tower, lump or flow), height in centimetres. Say which was strongest.",
+   "setup": [
+    {
+     "art": "Four small bowls each with half a cup of flour, labelled 0, 1, 3 and 8 spoons of water.",
+     "caption": "1. Put half a cup of flour in each of four bowls and add 0, 1, 3 and 8 spoons of water."
+    },
+    {
+     "art": "A hand pressing damp flour into a steel cup and turning it onto a plate to make a tower.",
+     "caption": "2. Press each flour into the cup and turn it out onto a plate."
+    },
+    {
+     "art": "Four shapes on the plate: a flat heap, a standing tower, a lumpy mass and a puddle.",
+     "caption": "3. Compare the four shapes."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Put half a cup of flour in each of four bowls. Add 0 spoons of water to the first, 1 to the second, 3 to the third and 8 to the fourth. Stir each with a spoon until the water is spread through. Guess which bowl will make the tallest tower.",
+     "say": "Which bowl do you think will build the tallest tower? Why? Is more water always stronger?",
+     "kid": "Add 0, 1, 3 and 8 spoons of water to four bowls. Stir. Guess which will stand tallest.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which bowl do you think will build the tallest tower?",
+       "good": [
+        "Any guess with a reason. The one with a little water is often right.",
+        "A guess about water holding grains together."
+       ]
+      }
+     ],
+     "parent": "The 1 spoon bowl should feel slightly damp, and the 3 spoon bowl should hold together in a lump. The 8 spoon bowl should be a thick runny batter. If every bowl looks the same, add 2 more spoons to the third and fourth."
+    },
+    {
+     "id": "a3s2",
+     "mins": 12,
+     "do": "Press the flour from the first bowl firmly into the steel cup, turn it onto the plate and lift the cup. Measure the height of what stands. Do the same with the other three bowls. Wipe the cup between them.",
+     "say": "Look at what the cup leaves behind. Which keeps its shape? Which falls down? Which flows?",
+     "kid": "Press each flour into the cup and turn it out. Measure what stays standing.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which bowl stood tallest, and which flowed?",
+       "good": [
+        "Answers come from the plate. The one with a little water usually stood tallest, and the one with the most water flowed.",
+        "Any honest answer from the plate."
+       ]
+      }
+     ],
+     "parent": "The dry flour falls into a low heap and the damp flour stands as a tower. The wetter one slumps or runs. A tower of about 5 centimetres is usual for the 1 or 3 spoon bowl. If none stands, press harder."
+    },
+    {
+     "id": "a3s3",
+     "mins": 10,
+     "do": "Write what the water did in each bowl. Say why a little water might hold flour grains together and a lot might let them slide. Draw a picture of two grains with a tiny bridge of water between them.",
+     "say": "A tiny bridge of water pulls two grains together. What happens when all the gaps are full of water?",
+     "kid": "Draw two grains with a bridge of water between them. Say why a lot of water makes the flour flow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a lot of water make the flour flow?",
+       "good": [
+        "The water fills the gaps and holds the grains apart, so they slide.",
+        "The little bridges are gone."
+       ]
+      }
+     ],
+     "parent": "A thin skin of water between two grains pulls them together. When water fills every gap, the grains are held apart and can slide. This is why landslides come after days of heavy rain.",
+     "think": "Where in a monsoon might a hillside change from a firm wall to a flowing mass?"
+    }
+   ],
+   "think": "Where in a monsoon might a hillside change from a firm wall to a flowing mass?"
+  },
+  {
+   "id": "a4",
+   "title": "Rava timer and water timer: which one runs steadily?",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you time rava and water running out of the same paper cup. You find out that grains run at a steady rate, and water does not.",
+   "materials": [
+    {
+     "item": "2 paper cups of the same size",
+     "qty": 2
+    },
+    {
+     "item": "a sharp pencil point or a pin, for a grown-up to use",
+     "qty": 1
+    },
+    {
+     "item": "rava, about 1 cup",
+     "qty": 1
+    },
+    {
+     "item": "water, about 1 cup",
+     "qty": 1
+    },
+    {
+     "item": "a stopwatch on a phone",
+     "qty": 1
+    },
+    {
+     "item": "a small tape strip to cover the hole",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a steel bowl to catch what runs out",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make a hole in a cup, time how long each half of the rava takes to run out, then do the same with water."
+    }
+   ],
+   "record": "Write four times: first half of the rava, second half of the rava, first half of the water, second half of the water.",
+   "setup": [
+    {
+     "art": "A paper cup with a small hole near the bottom covered by a strip of tape, standing over a steel bowl.",
+     "caption": "1. A grown-up pierces a small hole near the bottom of each cup. Cover it with tape."
+    },
+    {
+     "art": "A cup of rava marked halfway, with a hand about to peel off the tape.",
+     "caption": "2. Fill with rava, mark the half-way line, peel off the tape and start the clock."
+    },
+    {
+     "art": "The same cup with water, running in a thinner and thinner stream.",
+     "caption": "3. Do the same with water."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 8,
+     "do": "A grown-up uses a sharp pencil point to pierce a hole about 4 millimetres wide near the bottom of each cup. Cover each hole with a tape strip. Draw a pencil line half-way up the inside of each cup. Fill one cup with rava to the top and one with water.",
+     "say": "Which do you think will run out at a steady rate? Why?",
+     "kid": "A grown-up makes the holes. You draw the half-way line.",
+     "adult": true,
+     "parent": "A pencil point turned a few times makes a hole of the right size. Too small a hole makes the rava jam, and too large a hole empties it too fast to time."
+    },
+    {
+     "id": "a4s2",
+     "mins": 10,
+     "do": "Stand the cup of rava over the bowl. Peel off the tape and start the stopwatch. Stop it when the rava level reaches the half-way line. Keep the clock running until the cup is empty and note the second time. Do this twice and write both times. Rava should run at about the same rate throughout.",
+     "say": "Is the second half as quick as the first half?",
+     "kid": "Start the clock when you peel off the tape. Stop at half-way. Stop at empty.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the second half of the rava take about as long as the first?",
+       "good": [
+        "Yes, about the same, since the stream stays steady.",
+        "The two times were close."
+       ]
+      }
+     ],
+     "parent": "Expect the two times to be close, within a quarter of each other. If the rava jams in an arch over the hole, tap the side of the cup."
+    },
+    {
+     "id": "a4s3",
+     "mins": 7,
+     "do": "Do the same with the cup of water. Start the clock when you peel off the tape. Stop at the half-way line and again when the cup is empty. Compare the two halves. Write which one was steady.",
+     "say": "What do you notice about the water stream near the end?",
+     "kid": "Time the water in the same way. Compare the halves.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which one would make a better timer, and why?",
+       "good": [
+        "The rava, because it runs at a steady rate.",
+        "Sand and rava keep time evenly, while water slows."
+       ]
+      }
+     ],
+     "parent": "The water runs faster at first, when it is deep, and slower at the end. Rava runs steadily because grains pass their weight sideways to the cup wall. This is why sand timers use sand.",
+     "think": "Why would a clock that slows down not be a good clock?"
+    }
+   ],
+   "think": "Why would a clock that slows down not be a good clock?"
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The slow slump: do dough balls flow if you wait?",
+   "days": 3,
+   "mins": 55,
+   "context": "In this project you make dough balls with different amounts of water and measure how they sink and spread over a day. You find out that something soft can act as a solid for minutes and flow over hours.",
+   "materials": [
+    {
+     "item": "atta, about 3 cups",
+     "qty": 1
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "three steel plates or lids",
+     "qty": 3
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a pencil and a notebook",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make a stiff dough and a soft dough. Roll one ball of each, set them on plates and measure the height and the width at the start, at 30 minutes and at 3 hours."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Measure the same balls again, about 24 hours later, and note any crust or crack."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Draw a graph of height against time for each ball and write what you found."
+    }
+   ],
+   "record": "Make a table: time, height and width for each ball. Draw a graph of height against time for each ball on one page.",
+   "setup": [
+    {
+     "art": "Two balls of dough of the same size on steel plates, one stiff and one soft, with a ruler beside each.",
+     "caption": "1. Make a stiff and a soft dough ball of the same size and set them on plates."
+    },
+    {
+     "art": "A ruler measuring the height of a dough ball and its width across.",
+     "caption": "2. Measure the height and the width of each ball."
+    },
+    {
+     "art": "A graph with time across and height going down for two dough balls, one steeper than the other.",
+     "caption": "3. Draw a graph of height against time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Mix 1 cup of atta with 5 tablespoons of water for a stiff dough. Mix 1 cup of atta with 8 tablespoons of water for a soft one. Knead each for a minute. Roll a ball of the same size from each, about as big as a lemon. Put each on its own plate. Measure the height and the width. Measure them again after 30 minutes and after 3 hours.",
+     "say": "Is dough a solid? Will a soft ball keep its shape? Will the stiff one? Guess what each will do over the day.",
+     "kid": "Make a stiff and a soft dough. Roll two equal balls. Measure them now, in 30 minutes and in 3 hours.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which ball do you think will slump faster, and why?",
+       "good": [
+        "The soft one, because it has more water between the grains.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "The numbers depend on the weather, so only the comparison matters. In hot weather the surface dries into a crust. Cover the plates with an upturned bowl if the air is very dry, and write that down."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "The next day, measure both balls again. Write the height and the width. Note any crust or crack.",
+     "say": "Look at the two balls. Which has spread more? Is either one still a ball?",
+     "kid": "Measure the height and width again. Write what changed.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which ball changed shape more over a day?",
+       "good": [
+        "The soft ball, which spread and slumped.",
+        "The one with more water."
+       ]
+      }
+     ],
+     "parent": "The soft ball is usually flatter and wider than the stiff one. The stiff ball has often kept most of its height. If both look the same, press the stiff ball gently and the soft ball gently."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Draw one graph of height against time for each ball. Write which ball was a better solid and which flowed more. Write one thing that could make your answer wrong.",
+     "say": "What does the graph say about a soft solid? Was the dough a solid or a liquid?",
+     "kid": "Draw the graph. Write what you found and one thing that could make it wrong.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Was the dough a solid or a liquid?",
+       "good": [
+        "It acted as a solid for minutes and began to flow over hours, and the soft one flowed more.",
+        "It depends on how long you watch."
+       ]
+      }
+     ],
+     "parent": "The test cannot tell us why the wetter dough flows more. A warmer room or a drier day would change the result. Compare with the pitch drip in the lesson, which takes years.",
+     "think": "If you watched a dough ball for a year, what might you see?"
+    }
+   ],
+   "think": "If you watched a dough ball for a year, what might you see?"
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Hold the hill: a slope that stays up in the rain",
+   "mins": 40,
+   "context": "This is a design problem. A small hill of loose flour has a pebble house on top, and rain comes. You design a slope that holds the house up when water is poured on it.",
+   "problem": "Build a hill of about 10 centimetres in a tray with a pebble or a block on top, using only what is in the kitchen. Pour 3 spoons of water slowly down the side, one spoon at a time. Your hill must keep the house on top. There is more than one good answer.",
+   "constraints": [
+    "Use only rava, rice flour, kolam flour or dry rice for the hill, plus things that are not the hill, such as sticks, thread and paper.",
+    "The house must start on top, and stay there after all three spoons of water.",
+    "You may use up to half a cup of water to damp the hill before the test. The test itself pours 3 spoons of water.",
+    "Test your hill twice, and write the result each time."
+   ],
+   "materials": [
+    "a tray or a large plate with a rim",
+    "about 3 cups of rava or rice flour",
+    "ice-cream sticks, a little thread, paper and a few small stones",
+    "a spoon and a cup of water",
+    "a small block or a pebble for the house"
+   ],
+   "setup": [
+    {
+     "art": "A tray with a cone of flour and a pebble house on top.",
+     "caption": "1. Build a hill on a tray with a pebble on top."
+    },
+    {
+     "art": "A hand pouring a spoon of water slowly down the side of the hill.",
+     "caption": "2. Pour water one spoon at a time down the side."
+    },
+    {
+     "art": "The same hill with sticks pushed in along the slope and a thread net over it.",
+     "caption": "3. Try a way to hold the slope."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Build a plain hill of dry flour about 10 centimetres tall in the tray. Put the pebble house on the top. Pour one spoon of water slowly down one side. Watch what happens and write it down. Do it twice, with a new hill each time.",
+     "say": "What happens to the house when the water runs down? Why does it slide?",
+     "kid": "Build a plain hill. Pour a spoon of water. Write what happens.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the water do to the plain hill?",
+       "good": [
+        "It wetted the grains and the side slid.",
+        "It made the slope slip."
+       ]
+      }
+     ],
+     "parent": "Expect the plain hill to slump, with a small slide near the water. The house may tilt or slide. This is the problem to solve."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Try the usual fixes one at a time. Make the slope gentler, so that it is lower than the steepest slope for that flour. Make steps like a terrace. Damp the hill with 2 spoons of water before the test so the grains stick. Cut a groove down the side for the water to run in. Test each fix with a fresh hill.",
+     "say": "Which fix keeps the house up? Which one fails?",
+     "kid": "Try a gentler slope, steps, damp flour and a groove. Test each with a spoon of water.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which fix helped the most?",
+       "good": [
+        "Answers come from the tests. A gentle slope or a channel often work.",
+        "The one that kept the house on top."
+       ]
+      }
+     ],
+     "parent": "General solutions: a flatter slope, terraces, a little water to damp the grains, and a channel to carry rain away. These match what real road builders do. A hill with a very gentle slope is the safest."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 15,
+     "do": "Try a surprising fix. Push ice-cream sticks into the slope like roots, or lay a thread net over it. Press a layer of paper under the top, like a hard roof. Draw one idea of your own, build it and test it.",
+     "say": "Which idea gives the hill roots, as plants do? Which one keeps the house up best?",
+     "kid": "Push sticks or lay a net. Test it. Try an idea of your own.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do roots help to hold a slope?",
+       "good": [
+        "They tie the grains together so that they cannot slide.",
+        "They hold the soil in a net."
+       ]
+      }
+     ],
+     "parent": "Creative solutions: sticks as roots, a net of thread, a paper roof for the top and a stone wall at the foot. Plants hold a hillside in the same way, which is why cutting trees on hills can bring landslides.",
+     "think": "Which of your fixes would work on a real hillside, and which would not?"
+    }
+   ],
+   "general": [
+    "Make the slope gentler than the steepest slope the flour can hold.",
+    "Cut steps or terraces into the hill so that the water runs more slowly.",
+    "Dig a channel so that rain runs off the hill instead of through it."
+   ],
+   "creative": [
+    "Push sticks or a thread net into the slope as 'roots'.",
+    "Make a hard roof on the top of the hill from paper or card, so that the water runs off it.",
+    "Build a small wall of stones at the foot of the slope so that it cannot slide outwards."
+   ],
+   "your_turn": "Draw your own hill and describe what holds it up. What made the biggest difference to the house, and how do you know?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Behaviours, heaps and in-between materials (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how solids, liquids and gases behave, and the tests that tell a pile of grains from a liquid.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A closed bottle of air and a closed bottle of water are both squeezed. Which gives in, and why?",
+     "opts": [
+      "The water bottle, because water is a liquid",
+      "Neither, because both are full",
+      "The air bottle, because gas particles can be pushed closer"
+     ],
+     "a": 2,
+     "why": "A gas can be squashed into less room. A liquid can hardly be squashed. If you chose neither, remember that air in a bottle is not packed tight.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Rice pours, so a single grain of rice must be a liquid.",
+     "a": false,
+     "why": "False. One grain keeps its shape and its volume, so it is a solid. A pile pours because the grains slide over each other.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Sugar is poured slowly onto a plate. Which result shows that it is not a liquid?",
+     "opts": [
+      "It makes a heap with a sloping side",
+      "It is white",
+      "It can be poured"
+     ],
+     "a": 0,
+     "why": "A liquid at rest cannot stand in a heap. It spreads flat. A heap with a sloping side is a sign of grains.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A heap is 3 centimetres high and 12 centimetres wide at its base. Height divided by half the width is ____.",
+     "a": [
+      "0.5"
+     ],
+     "why": "Half the width is 6 centimetres. 3 ÷ 6 = 0.5, which is a slope of about 27 degrees.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each result by what it tells you.",
+     "cats": [
+      "Acts like a liquid",
+      "Acts like a pile of solid grains"
+     ],
+     "items": [
+      [
+       "the top stays level when the tumbler tilts",
+       "Acts like a liquid"
+      ],
+      [
+       "it stands in a heap on a plate",
+       "Acts like a pile of solid grains"
+      ],
+      [
+       "water poured into the full tumbler runs into gaps",
+       "Acts like a pile of solid grains"
+      ],
+      [
+       "it spreads into a flat pool on a plate",
+       "Acts like a liquid"
+      ],
+      [
+       "the top leans when the tumbler tilts",
+       "Acts like a pile of solid grains"
+      ]
+     ],
+     "a": "as given",
+     "why": "A liquid at rest has a level top, spreads flat and has no gaps. A pile of grains stands in a heap, keeps a sloping top and has air between the grains.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each material to how it acts.",
+     "pairs": [
+      [
+       "Toothpaste",
+       "Holds a ridge, then flows when squeezed"
+      ],
+      [
+       "Cornflour paste",
+       "Sinks for a slow finger and stops a fast one"
+      ],
+      [
+       "Pitch",
+       "Shatters under a hammer and drips over years"
+      ],
+      [
+       "Curd",
+       "Holds its shape in a pot and pours when stirred"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these acts as a solid or a liquid depending on the size, the speed or the length of the push.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order as dry sand is poured slowly onto one spot.",
+     "a": [
+      "The heap grows and its sides get steeper",
+      "The sides reach their steepest slope",
+      "A small avalanche of grains slides down",
+      "The heap grows wider and keeps the same slope"
+     ],
+     "why": "The heap steepens up to a limit. Then grains slide, and the heap grows wider with the same slope.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says rice is a liquid because it pours. Give two tests that show otherwise.",
+     "lines": 3,
+     "a": "Pour rice onto a plate and it stands in a heap, where water would spread flat. Tilt a half-full tumbler and the top of rice leans, where the top of water stays level. A tumbler full of rice also takes water into the gaps between grains, where a tumbler full of water takes none.",
+     "why": "A strong answer gives two of the three tests and says what a liquid would do instead.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw two tumblers, both tilted. One holds water and one holds rice. Show the top of each.",
+     "a": "The water tumbler has a flat, level top that stays level with the ground while the glass leans. The rice tumbler has a top that leans with the glass.",
+     "why": "The water keeps its top level. The rice top leans and then slides when the slope is too steep.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Should a pile of grains count as a state of matter of its own?",
+     "views": [
+      {
+       "who": "Physicists who study sand and grain (an imagined view)",
+       "says": "A pile of sand can act as a solid, a liquid or a gas, and it follows rules of its own. That is enough to call it a separate kind of matter."
+      },
+      {
+       "who": "Chemists and most textbooks (an imagined view)",
+       "says": "The three states are about how particles hold each other. A pile of grains is made of solid grains, so no new name is needed."
+      }
+     ],
+     "ask": "Which view do you find stronger, and what would you want to find out?",
+     "a": "Answers vary. A strong answer weighs the way the pile acts against the fact that each grain is a solid, and does not mark one side right.",
+     "why": "Scientists still disagree. Both views use real evidence, and no view should be marked right.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A solid never changes its shape, however hard it is pushed.",
+     "a": false,
+     "why": "False. A solid keeps its shape until the push is big enough. Then it can bend and spring back, stay bent or snap.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Chalk bends a little and snaps. Dough keeps a dent from a thumb. A rubber band springs back. Which is brittle?",
+     "opts": [
+      "The rubber band",
+      "The dough",
+      "The chalk"
+     ],
+     "a": 2,
+     "why": "Brittle means breaking with almost no bending. The band is elastic and the dough is plastic.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is a state of matter beyond solid, liquid and gas?",
+     "opts": [
+      "Ice",
+      "Plasma, such as the glow inside a tube light",
+      "Steam"
+     ],
+     "a": 1,
+     "why": "Ice is a solid and steam is a gas. Plasma is a gas so energetic that its atoms lose electrons, and it glows.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A 200 millilitre tumbler of rice takes 60 millilitres of water into its gaps. What percent of the tumbler is air between grains?",
+     "a": "30",
+     "why": "60 ÷ 200 = 0.3, which is 30 percent. The gaps are what make a heap different from a liquid.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Nobody has an agreed final list of the ____ of matter.",
+     "a": [
+      "states"
+     ],
+     "why": "This is a place where science runs out. The count depends on how people choose to sort materials.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Slopes, sand timers and states between (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet asks you to work with slopes and rates, and to explain why some materials sit between solid and liquid.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Heap A is 4 centimetres high and 10 wide. Heap B is 3 high and 10 wide. Which has the steeper slope?",
+     "opts": [
+      "Heap B",
+      "Heap A",
+      "Both are the same"
+     ],
+     "a": 1,
+     "why": "With the same width, the taller heap has a bigger height divided by half the width, so it is steeper. A is 0.8 and B is 0.6.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A heap is 5 centimetres high and 10 centimetres wide. Height divided by half the width is ____.",
+     "a": [
+      "1"
+     ],
+     "why": "5 ÷ 5 = 1, which is a slope of about 45 degrees.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Adding a lot of water to sand always makes a stronger wall.",
+     "a": false,
+     "why": "False. A little water makes small bridges that pull grains together. A lot fills the gaps and lets the grains slide, as in mud.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A sand timer runs at a steady rate, but a tin of water with a hole does not. What explains the sand?",
+     "opts": [
+      "The grains pass much of their weight sideways to the walls",
+      "Sand is lighter than water",
+      "The sand timer's hole is bigger"
+     ],
+     "a": 0,
+     "why": "The grains near the hole hardly feel how many lie above. In water, the deeper water pushes harder on the hole.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each material to how it behaves.",
+     "pairs": [
+      [
+       "Ketchup in an upturned bottle",
+       "Stays until it is shaken, then flows"
+      ],
+      [
+       "Pitch in a funnel",
+       "Solid to a hammer, drips over years"
+      ],
+      [
+       "A glacier",
+       "Solid ice that creeps downhill"
+      ],
+      [
+       "The Earth's mantle",
+       "Solid rock that flows over millions of years"
+      ]
+     ],
+     "a": "as given",
+     "why": "A solid can flow if the push is big enough or the wait is long enough.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each material by what makes it change.",
+     "cats": [
+      "Flows when pushed hard enough",
+      "Goes firm when hit fast",
+      "Flows only after a long wait"
+     ],
+     "items": [
+      [
+       "toothpaste in its tube",
+       "Flows when pushed hard enough"
+      ],
+      [
+       "ketchup in a bottle",
+       "Flows when pushed hard enough"
+      ],
+      [
+       "cornflour paste",
+       "Goes firm when hit fast"
+      ],
+      [
+       "pitch in a funnel",
+       "Flows only after a long wait"
+      ],
+      [
+       "a glacier",
+       "Flows only after a long wait"
+      ]
+     ],
+     "a": "as given",
+     "why": "Toothpaste and ketchup need a big push. Cornflour paste does the opposite, and stiffens when hit fast. Pitch and ice need time.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the least energy to the most.",
+     "a": [
+      "Ice",
+      "Water",
+      "Steam",
+      "Plasma"
+     ],
+     "why": "Heating takes matter from solid to liquid to gas. With still more energy, atoms lose electrons and the gas becomes plasma.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A friend says beach sand is a solid, and the same sand in an hourglass is a liquid. What would you say?",
+     "lines": 4,
+     "a": "The sand is the same in both places. Each grain is a solid. The pile holds up a walker when it is still. It runs when it is disturbed. So it acts as a solid or a liquid depending on how it is pushed. Some physicists call this a state of its own.",
+     "why": "A strong answer says that the grains are the same and that the behaviour depends on the push.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Rava makes a steeper heap than small glass beads. Give a reason and say how you could test it.",
+     "lines": 4,
+     "a": "Rava grains are rough and grip each other, so they hold a steeper slope. Smooth round beads roll over each other and make a flatter heap. A test is to heap both from the same height and compare the height divided by half the width.",
+     "why": "A strong answer gives friction as a reason and a fair test with the same pouring.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw two grains of flour with a tiny bridge of water between them. Then draw them when water fills all the gaps.",
+     "a": "The first drawing has two grains with a thin skin of water joining them, pulling them together. The second has the grains held apart in water so they can slide.",
+     "why": "A little water pulls grains together, and a lot of water holds them apart.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is glass a solid or a liquid?",
+     "views": [
+      {
+       "who": "A glassmaker (an imagined view)",
+       "says": "Glass is hard, keeps its shape and shatters. For everything I make, it is a solid."
+      },
+      {
+       "who": "A physicist who studies jumbled particles (an imagined view)",
+       "says": "The particles of glass are jumbled like a liquid's, and nobody fully understands why. Calling it a plain solid hides an open puzzle."
+      }
+     ],
+     "ask": "Which view do you find more convincing, and what would you test?",
+     "a": "Answers vary. A strong answer says both views use real evidence, that glass behaves like a solid in daily use and that its jumbled particles are still debated.",
+     "why": "Scientists still argue about glass. Neither view should be marked right.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why is there no final count of the states of matter?",
+     "opts": [
+      "Nobody has studied enough materials",
+      "Matter has three states and the rest are mistakes",
+      "The list depends on what each sorter chooses to notice"
+     ],
+     "a": 2,
+     "why": "A state is a way of sorting by behaviour. Different sorters notice different things, so the lists differ.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A sand timer lets 60 grams run through in 60 seconds at a steady rate. How many grams run through in 15 seconds?",
+     "a": "15",
+     "why": "Steady means the same amount each second, which is 1 gram. In 15 seconds, 15 grams run through.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "The deeper the rava in a cup, the faster it runs out of a small hole in the bottom.",
+     "a": false,
+     "why": "False. Grains pass their weight to the walls, so the rate hardly depends on depth. Water does speed up with depth.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A rubber band springs back to its shape, so it is ____. Chalk snaps with hardly any bending, so it is brittle.",
+     "a": [
+      "elastic"
+     ],
+     "why": "Elastic means springing back. Plastic means staying in a new shape. Brittle means snapping.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open puzzles (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to find flaws in claims about states of matter and to think about questions that are not settled.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says rice took the tumbler's shape, so rice is a liquid. Which reply is best?",
+     "opts": [
+      "Rice is white, so it cannot be a liquid",
+      "Water takes that shape too, so that test cannot decide",
+      "One grain keeps its shape, so the pile is solid grains"
+     ],
+     "a": 2,
+     "why": "Taking the shape of a container is true of grains and of liquids, so it cannot decide. One grain passes every test for a solid.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A material that flows over years cannot also shatter when it is hit with a hammer.",
+     "a": false,
+     "why": "False. Pitch does both. Over a second it is a brittle solid, and over years it drips.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A heap is 20 centimetres wide, and its height divided by half the width is 0.7. Its height is ____ centimetres.",
+     "a": [
+      "7"
+     ],
+     "why": "Half the width is 10 centimetres. 0.7 × 10 = 7 centimetres.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "One flour makes steeper heaps than another. Which reason fits best?",
+     "opts": [
+      "Its grains grip each other more",
+      "The flatter flour is heavier",
+      "The steeper flour is hotter"
+     ],
+     "a": 0,
+     "why": "The grip between touching grains is friction. More grip lets a steeper side stay still.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A person can run across a tank of cornflour paste, but sinks if they stand still. Explain why, using what you found.",
+     "lines": 4,
+     "a": "A fast footstep hits the paste suddenly, and the grains jam into a firm layer that holds the runner up. A slow, still push gives the grains time to slide round each other, so the paste flows and the person sinks.",
+     "why": "A strong answer says that fast pushes jam the grains and slow pushes let them flow.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of time taken to be seen, from the quickest to the slowest.",
+     "a": [
+      "A cornflour paste going firm under a slap",
+      "A thumb dent staying in dough",
+      "A dough ball spreading on a plate",
+      "A glacier creeping downhill"
+     ],
+     "why": "A paste firms in a moment. A dent appears at once. A dough ball spreads over hours, and a glacier takes years.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each question to the test that answers it.",
+     "pairs": [
+      [
+       "Is this a pile of grains?",
+       "The heap, tilt and gap tests"
+      ],
+      [
+       "Does this paste jam?",
+       "Hit it fast and see if it stiffens"
+      ],
+      [
+       "Does this material flow over years?",
+       "Watch it for a very long time"
+      ],
+      [
+       "How steep can this heap stand?",
+       "Measure its height and width"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each question needs a test that makes the material show the behaviour in question.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Toothpaste, curd, soap foam, a steel spoon.",
+     "a": "The steel spoon, because it keeps its shape and does not flow. The other three are soft materials that hold a shape and also flow.",
+     "why": "The odd one is the plain solid. The other three sit between the usual states.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A landslide often comes after days of heavy rain. Use the idea of water in the gaps to explain why.",
+     "lines": 4,
+     "a": "A little water makes tiny bridges that hold the grains of a hillside together. After days of rain, the gaps fill with water. The bridges are gone, the water holds the grains slightly apart, and the soil can flow like mud.",
+     "why": "A strong answer says that little water strengthens, and a lot weakens, and names the full gaps.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should a crowd of living beings, such as people leaving a stadium, be called a solid or a liquid?",
+     "views": [
+      {
+       "who": "A crowd safety planner (an imagined view)",
+       "says": "A crowd flows through wide gates like a liquid and jams at narrow ones like grains. I treat it as a flowing material when I plan exits."
+      },
+      {
+       "who": "A person in the crowd (an imagined view)",
+       "says": "Each of us decides where to go. A crowd is a group of beings who make choices, so calling it a liquid leaves out what matters."
+      }
+     ],
+     "ask": "Which view helps more, and when? What does each leave out?",
+     "a": "Answers vary. A strong answer says that the flow model helps with planning. It also says that the model leaves out feelings and choices, and that the second view reminds us that people are not grains.",
+     "why": "Both views are useful and neither is marked right. Living beings sense and decide, so a model of grains is only a model.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Write one question about solids, liquids and gases that nobody can answer yet. Say how someone might begin to test it.",
+     "lines": 3,
+     "a": "Answers vary. A good question might be what glass is, or how many states of matter there are. Another is whether one set of laws covers how grains flow. A good test starts with careful measurements and comparisons.",
+     "why": "A strong answer asks a real open question and gives a test that could be tried.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a heap with its side at the steepest slope it can hold. Show where grains avalanche if you add more.",
+     "a": "A cone with a straight sloping side. An arrow at the top shows grains added. A stream of grains slides down the side and the cone grows wider but keeps the same slope.",
+     "why": "The slope stays the same. Extra grains slide, and the heap gets wider.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A man says there are exactly three states of matter because his book says so. Which reply is best?",
+     "opts": [
+      "He is right, because books are always right",
+      "The book lists the usual three. Scientists study more states too",
+      "The book is wrong, because there are exactly seven"
+     ],
+     "a": 1,
+     "why": "The usual three are a good start. Scientists name many more, such as plasma and liquid crystals, and have no agreed final count.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A paper cup of rava runs out in 40 seconds at a steady rate. How many seconds does the first quarter take?",
+     "a": "10",
+     "why": "Steady means the same amount each second, so a quarter takes a quarter of the time, 40 ÷ 4 = 10 seconds.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "One material, such as sand, can act as a solid, a liquid and a gas without any change in temperature.",
+     "a": true,
+     "why": "True. Sand holds you up on a beach, runs from a bucket and flies in a sandstorm. How it is disturbed makes the difference.",
+     "outcome": 5
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which test best shows that something is a gas and not a liquid?",
+   "opts": [
+    "It flows when poured",
+    "It takes the shape of its container",
+    "It can be squashed into much less room"
+   ],
+   "a": 2,
+   "why": "Liquids also flow and take the shape of a container. Only a gas can be squeezed into a much smaller volume. If you chose flowing, remember that water flows too.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a sack of rice pour, although every grain is a solid?",
+   "opts": [
+    "The grains melt as they fall",
+    "Separate grains tumble and slide over each other",
+    "Rice turns to liquid inside the sack"
+   ],
+   "a": 1,
+   "why": "Each grain keeps its own shape. The pile pours because the grains move past each other. Nothing melts, and the grains stay solid.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A tumbler is full to the brim with sand, and another with water. Which can still take more water?",
+   "opts": [
+    "The tumbler of sand, because of the gaps",
+    "The tumbler of water",
+    "Neither can take any more"
+   ],
+   "a": 0,
+   "why": "Water runs down into the air gaps between sand grains. A tumbler full of water has no gaps. If you chose neither, picture the air between the grains.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A mason checks that two far-apart points are level by looking at water in a clear tube. Why does this work?",
+   "opts": [
+    "Water is heavy",
+    "Water flows to the ends of the tube",
+    "The top of water at rest is level"
+   ],
+   "a": 2,
+   "why": "A liquid at rest has a level top, however far apart the ends. Grains would keep a sloping top instead.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A few drops of water are mixed into dry sand, and the heap now stands steeper. What is the best reason?",
+   "opts": [
+    "The water makes each grain heavier",
+    "Tiny bridges of water pull neighbouring grains together",
+    "The water makes the sand hotter"
+   ],
+   "a": 1,
+   "why": "A thin bridge of water pulls two grains together and gives a steeper stable slope. Too much water would fill the gaps and make the sand flow.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A silo must empty grain through a hole at the bottom. Why is its floor steeper than the heap's steepest slope?",
+   "opts": [
+    "The grains then slide down towards the hole by themselves",
+    "Steep floors make grains lighter",
+    "It stops the grains from being solid"
+   ],
+   "a": 0,
+   "why": "A slope steeper than the angle of repose cannot hold still, so the grains slide and the silo empties.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A thumb pressed into dough leaves a dent that stays. Chalk snaps. A rubber band springs back. Which word fits the dough?",
+   "opts": [
+    "Elastic",
+    "Brittle",
+    "Able to be shaped, called plastic"
+   ],
+   "a": 2,
+   "why": "Dough stays in its new shape. A rubber band is elastic and chalk is brittle.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Ketchup stays in an upturned bottle, then rushes out when the bottle is tapped. How is it best described?",
+   "opts": [
+    "Solid until the push is big enough, then it flows",
+    "A thick liquid that never acts like a solid",
+    "A gas"
+   ],
+   "a": 0,
+   "why": "Some soft materials hold their shape under a small force and flow under a big one. This depends on the push.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A person runs across a tank of cornflour paste without sinking, but one who stands still sinks. Why?",
+   "opts": [
+    "Running makes a person lighter",
+    "Fast footsteps jam the grains into a firm layer",
+    "The paste is lighter than water"
+   ],
+   "a": 1,
+   "why": "A sudden push locks the grains together for a moment. A slow push gives them time to slide, so the paste flows.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a state of matter in addition to solid, liquid and gas?",
+   "opts": [
+    "Hot air",
+    "Cold water",
+    "Plasma, found in lightning and in stars"
+   ],
+   "a": 2,
+   "why": "Hot air is a gas and cold water is a liquid. Plasma is a gas so energetic that its atoms lose electrons.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A liquid crystal can flow while its particles line up. What does this say about the three usual states?",
+   "opts": [
+    "They cannot describe every material",
+    "Liquid crystals are an error",
+    "Every material is a liquid crystal"
+   ],
+   "a": 0,
+   "why": "Some materials sit between the usual states, so the three are a useful start and not the whole list.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these questions has science not yet answered?",
+   "opts": [
+    "Whether rice can pour",
+    "What glass is, and why cooling liquid gets stuck",
+    "Whether water has a level top"
+   ],
+   "a": 1,
+   "why": "The first and third are settled by simple tests. What glass is remains an open argument.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Grain silos, sand timers and the sloping floors of hoppers all use the rules of grains. A silo's floor slopes steeper than the steepest slope the grain can hold, so the grain slides out.",
+  "Road and railway builders check the angle of repose of the soil and gravel they pile. A bank of gravel for a railway line is built no steeper than a slope that stays still, and drains are cut to carry rain away.",
+  "Landslide warnings in the Western Ghats and the Himalayas use rainfall. Days of rain fill the gaps in the soil, and the hillside can change from a firm slope into a flowing mass.",
+  "Potters in Manamadurai, Khurja and many other places shape clay while it is plastic. After firing in a kiln, the same clay is brittle, and a fall can break the pot.",
+  "The screen of a phone, a watch or a calculator uses liquid crystals. They flow like a liquid while their particles line up. An electric push can then turn the light on and off.",
+  "A tube light and a neon sign glow because the gas inside has become plasma. The same state fills the Sun and the stars.",
+  "Many Indian rivers, including the Kaveri and the Yamuna, are dug for sand faster than they bring it. Sand is a granular material used in all concrete, so the question of who the river bed belongs to touches every new building."
+ ],
+ "spotted": [
+  {
+   "text": "Pour rice from a sack or a tin into a bowl and watch the stream. Notice the heap with its sloping side and the small slides down it. Water poured onto a plate never makes a heap.",
+   "art": "A hand pouring rice from a steel tin into a bowl, with a cone-shaped heap and small slides down its side."
+  },
+  {
+   "text": "In the monsoon, look at the salt in a shaker and the kolam flour in a tin. Notice that damp air makes them clump into lumps. A few grains of raw rice in the shaker take up the damp and help.",
+   "art": "A salt shaker with lumps of salt and a few rice grains inside, beside a tin of damp kolam flour."
+  },
+  {
+   "text": "Squeeze toothpaste onto a brush and watch the ridge. Notice that it holds its shape under its own weight and flows when you squeeze. Tilt an upturned ketchup bottle gently, then tap it, and watch what changes.",
+   "art": "A ridge of toothpaste on a brush beside a tilted ketchup bottle with a blob starting to fall."
+  },
+  {
+   "text": "At a construction site, a sand pile or a gravel heap stands in a cone. Notice the slope of the sides and how workers dig a flat base round it. Watch from the road and do not go near the pile.",
+   "art": "A pile of sand beside a building under construction, with a cone-shaped heap and a flat dug base."
+  },
+  {
+   "text": "Look at set curd in its pot and at idli batter in a bowl. Notice that the curd holds a shape and pours when stirred. Notice the tiny bubbles in the batter that make idlis soft.",
+   "art": "A pot of set curd with a spoon lifting a wobbling piece, and a bowl of batter with a surface of tiny bubbles."
+  },
+  {
+   "text": "After rain, look at a heap of earth or a bank by the roadside, and at the streaks where rain water has run. Notice where the soil has slid and where it has stayed. A heap that is too steep has slid down.",
+   "art": "A bank of red earth by a road after rain, with streaks of water and a small slide of mud at the foot."
+  }
+ ],
+ "ask_kids": [
+  "Think of three things at home that pour. Which of them are liquids, and which are piles of tiny solids?",
+  "If you could shrink small enough to stand on a grain of rice, would the pile look like a solid, a liquid or something else?",
+  "A sandcastle stands when the sand is damp and falls when it is dry or too wet. Why do you think so?",
+  "Who decides what counts as a solid or a liquid, the material or the person sorting it?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the rice not want to be called a liquid?",
+   "a": "It said, 'I may pour, but I am grain and proud!'"
+  },
+  {
+   "j": "What did the cornflour paste say to the finger that jabbed it?",
+   "a": "'Ouch! I am a solid when you are in a hurry.'"
+  },
+  {
+   "j": "Why was the sand timer such a good friend?",
+   "a": "It always ran steadily, and it never ran out on anyone before its time."
+  },
+  {
+   "j": "What did the heap of sand say when it got too steep?",
+   "a": "'I am sliding out of here!'"
+  },
+  {
+   "j": "Why did the toothpaste refuse to leave the tube?",
+   "a": "It said, 'I will not move unless you push me hard enough!'"
+  },
+  {
+   "j": "Why can a glacier not be a good racer?",
+   "a": "It creeps along, and it is much too cool to hurry."
+  },
+  {
+   "j": "What did the marble say to the rice at the bottom of the jar?",
+   "a": "'Move over! I am going up for a better view.'"
+  },
+  {
+   "j": "Why was the curd so good at keeping secrets?",
+   "a": "It only spills when it is stirred."
+  },
+  {
+   "j": "What did the iceberg say to the glacier?",
+   "a": "'Do not rush. We both flow in our own time.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Three heaps of different flours are measured. Heap A is 3 centimetres high and 12 centimetres wide. Heap B is 4 centimetres high and 10 centimetres wide. Heap C is 5 centimetres high and 20 centimetres wide. For each, divide the height by half the width. Which heap is steepest? Which is flattest?",
+   "answer": "A is 0.5, B is 0.8 and C is 0.5. B is steepest. A and C are equally flat, although C is taller.",
+   "explain": "Half the width of A is 6, and 3 ÷ 6 = 0.5. Half the width of B is 5, and 4 ÷ 5 = 0.8. Half the width of C is 10, and 5 ÷ 10 = 0.5. The steepest is the one with the biggest number. A and C have the same slope, since C is just a larger copy.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses heap measurements to find the steepness of each heap.",
+   "why_maths": "Height alone does not give steepness. The ratio of height to half the width does, and two heaps of different sizes can have the same slope."
+  },
+  {
+   "problem": "A tumbler of 250 millilitres filled with rice takes 80 millilitres of water into its gaps. What fraction and what percent of the tumbler is gap? If a 5 litre bucket is filled with the same rice, how much water would go into its gaps?",
+   "answer": "The gaps are 80 out of 250, which is about 32 percent. The bucket would take about 1.6 litres.",
+   "explain": "80 ÷ 250 = 0.32, which is 32 percent. 32 percent of 5 litres is 0.32 × 5 = 1.6 litres. The same share of gaps holds for any amount of the same rice.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the water that fills the gaps of rice to find what share of the pile is air.",
+   "why_maths": "A share stays the same when the amount of rice changes. This is how a scientist uses a small test to predict a big one."
+  },
+  {
+   "problem": "A sand timer lets 60 grams of sand run through in 60 seconds at a steady rate. A cup of water with a hole runs out 100 millilitres in the first 10 seconds and 50 millilitres in the next 10 seconds. How many grams of sand run through in 25 seconds? What does the water's rate do?",
+   "answer": "The sand gives 25 grams. The water's rate falls from 10 millilitres a second to 5 millilitres a second.",
+   "explain": "Sand: 60 ÷ 60 = 1 gram a second, so 25 seconds gives 25 grams. Water: 100 ÷ 10 = 10 millilitres a second at first, and 50 ÷ 10 = 5 millilitres a second next. The water slows as it gets shallower, and the sand does not.",
+   "math_unit": "math.time.duration.L4",
+   "context": "This problem compares a steady rate of sand with a changing rate of water.",
+   "why_maths": "A steady rate gives a straight line on a graph and lets us predict any time. A changing rate does not, and this is why sand makes a good timer."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.states.L4",
+  "title": "What Water Takes",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Cornflour and water: a liquid that acts like a solid",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a paste stiffen under a fast hit and flow under a slow push.",
+   "check": "Search for a short clip of cornflour paste on a speaker or a tank. A parent should preview it for length and safety."
+  },
+  {
+   "title": "The pitch drop experiment",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a material that shatters under a hammer and drips over years.",
+   "check": "Search for the University of Queensland pitch drop experiment. A parent should preview it."
+  },
+  {
+   "title": "What is a Bose-Einstein condensate?",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet a state of matter at the coldest end, and the Indian physicist Satyendra Nath Bose's part in it.",
+   "check": "Search for a short explainer on Bose-Einstein condensates that names S. N. Bose. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-tumblers",
+   "item": "6 clear plastic tumblers",
+   "kind": "material",
+   "why": "The tilt test and the gap test need clear tumblers so you can see the top and the gaps. About Rs 30 to 60 for a pack of six.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+tumbler+pack",
+   "used_in": [
+    "e1",
+    "a1"
+   ],
+   "plan": "A clear plastic bottle with the top cut off by a grown-up works instead. Steel tumblers work for the heap test."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with centimetres and millimetres",
+   "kind": "tool",
+   "why": "To measure the width and height of every heap. About Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e1",
+    "a3",
+    "p1"
+   ],
+   "plan": "A strip of paper marked at every centimetre against a school ruler works instead."
+  },
+  {
+   "id": "b-cornflour",
+   "item": "Cornflour (corn starch), 200 grams",
+   "kind": "material",
+   "why": "For the slow finger, fast jab test. About Rs 30 to 60 from any grocery shop.",
+   "url": "https://www.amazon.in/s?k=cornflour+200g",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Arrowroot powder or potato starch works too. Plain maida does not stiffen in the same way."
+  },
+  {
+   "id": "b-kolam",
+   "item": "Rice flour or kolam flour, 500 grams",
+   "kind": "material",
+   "why": "For the little-water-a-lot-of-water activity. About Rs 30 to 50.",
+   "url": "https://www.amazon.in/s?k=rice+flour+500g",
+   "used_in": [
+    "a3",
+    "ch1"
+   ],
+   "plan": "Fine rava or dry sand also works for the challenge."
+  },
+  {
+   "id": "b-tape",
+   "item": "Clear tape",
+   "kind": "material",
+   "why": "To cover the hole in the paper cup in the rava timer activity. About Rs 20.",
+   "url": "https://www.amazon.in/s?k=clear+tape+small",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "A small ball of kitchen paper pressed into the hole also works."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and the three worksheets",
+   "kind": "printing",
+   "why": "Three Clues has 12 material cards and 6 verdict cards. A few sheets of plain paper at a print shop cost about Rs 2 to 5 a page.",
+   "url": "",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand onto small slips of paper. The worksheets can be answered on a plain sheet."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What shape does water take when you pour it from a glass into a plate?",
+   "a": "The shape of the plate. Water has no shape of its own."
+  },
+  {
+   "q": "Name one solid, one liquid and one gas from your kitchen.",
+   "a": "Any three, such as a spoon, milk and the air in a balloon."
+  },
+  {
+   "q": "What happens to a balloon of air if you squeeze it?",
+   "a": "It gets smaller, because the air can be squashed into less room."
+  },
+  {
+   "q": "What is a particle?",
+   "a": "One of the very small bits that all matter is made of."
+  },
+  {
+   "q": "Which stays in its own shape in a drawer and in a bowl: a spoon or a spoonful of milk?",
+   "a": "The spoon, because a solid keeps its shape."
+  },
+  {
+   "q": "Why does a stone sink in water?",
+   "a": "The stone is heavier for its size than the water it pushes aside."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SOLID",
+   "GRAIN",
+   "HEAPS",
+   "FLOWS",
+   "PASTE"
+  ],
+  "quiz": [
+   [
+    "A single grain of salt keeps its own shape.",
+    true,
+    "One grain passes every test for a solid."
+   ],
+   [
+    "Water can stand in a heap on a plate.",
+    false,
+    "Water spreads into a flat pool, because it flows."
+   ],
+   [
+    "Air can be squashed into a smaller space.",
+    true,
+    "The particles of a gas are far apart and can be pushed closer."
+   ],
+   [
+    "The top of tilted rice stays level, just as water does.",
+    false,
+    "The top of grains leans with the tumbler. Only a liquid at rest has a level top."
+   ],
+   [
+    "A glass full of water has air gaps inside.",
+    false,
+    "A tumbler of water has no gaps to take more water. A tumbler of rice has air between the grains."
+   ],
+   [
+    "A rubber band is elastic.",
+    true,
+    "It springs back to its shape when the push is taken away."
+   ],
+   [
+    "Chalk bends a lot before it snaps.",
+    false,
+    "Chalk is brittle. It snaps with hardly any bending."
+   ],
+   [
+    "Plasma is a state of matter.",
+    true,
+    "It is a gas so energetic that its atoms lose electrons, as in a tube light."
+   ],
+   [
+    "Glass is made of particles in neat rows.",
+    false,
+    "The particles of glass are jumbled. Salt and ice have neat rows."
+   ],
+   [
+    "Everyone agrees on the exact number of states of matter.",
+    false,
+    "Science has no final agreed list. The count depends on how materials are sorted."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Rice",
+     "Sugar",
+     "Atta",
+     "Water"
+    ],
+    "Water",
+    "Rice, sugar and atta are piles of solid grains. Water is a liquid."
+   ],
+   [
+    [
+     "Toothpaste",
+     "Ketchup",
+     "Curd",
+     "A steel spoon"
+    ],
+    "A steel spoon",
+    "The first three are soft materials that flow when pushed hard enough. The spoon keeps its shape."
+   ],
+   [
+    [
+     "Ice",
+     "Glass",
+     "Salt",
+     "Steam"
+    ],
+    "Steam",
+    "The first three are solids. Steam is a gas."
+   ],
+   [
+    [
+     "Heap",
+     "Tilt",
+     "Gap",
+     "Colour"
+    ],
+    "Colour",
+    "Heap, tilt and gap are the three tests for grains. Colour is not."
+   ],
+   [
+    [
+     "Rubber band",
+     "Chalk",
+     "Dough",
+     "Elastic"
+    ],
+    "Elastic",
+    "The first three are materials. Elastic, with plastic and brittle, names how a solid behaves."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "e2",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "a4",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }

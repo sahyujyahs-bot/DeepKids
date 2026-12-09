@@ -710,7 +710,2489 @@
    "Kerala floods of August 2018: fishing workers' rescues, and failures of power, phones and ATMs."
   ],
   "flashcard_words": [
-   "community", "interdependence", "division of labour", "institution", "local government", "panchayat", "ward", "tax", "anganwadi", "ration shop", "ASHA", "sanitation", "barter", "money", "price", "value", "debt", "cowrie", "coin", "note", "Reserve Bank of India", "trust", "bank", "deposit", "account", "savings", "loan", "interest", "self-help group", "cooperative", "ATM", "PIN", "OTP", "QR code", "UPI", "record", "cashless", "unpaid care work", "economy"
+   "community",
+   "interdependence",
+   "division of labour",
+   "institution",
+   "local government",
+   "panchayat",
+   "ward",
+   "tax",
+   "anganwadi",
+   "ration shop",
+   "ASHA",
+   "sanitation",
+   "barter",
+   "money",
+   "price",
+   "value",
+   "debt",
+   "cowrie",
+   "coin",
+   "note",
+   "Reserve Bank of India",
+   "trust",
+   "bank",
+   "deposit",
+   "account",
+   "savings",
+   "loan",
+   "interest",
+   "self-help group",
+   "cooperative",
+   "ATM",
+   "PIN",
+   "OTP",
+   "QR code",
+   "UPI",
+   "record",
+   "cashless",
+   "unpaid care work",
+   "economy"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Community",
+   "meaning": "A group of living beings who share a place or a purpose and depend on each other.",
+   "example": "The people of one lane, who share a road, a water tap and the same festival drums, are a community.",
+   "art": "A lane of houses with neighbours talking at their doors."
+  },
+  {
+   "term": "Interdependence",
+   "meaning": "Depending on each other, so that each one needs the work of the others.",
+   "example": "A plate of idlis needs farmers, salt workers, drivers, shopkeepers and the cook.",
+   "art": "A web of people linked by lines to one plate of idlis."
+  },
+  {
+   "term": "Division of labour",
+   "meaning": "Splitting a big job into parts so that each person does one part and gets quick at it.",
+   "example": "In a lunch box service, one person collects the boxes, one carries them and one delivers them.",
+   "art": "Three people passing a box along a line."
+  },
+  {
+   "term": "Institution",
+   "meaning": "A lasting arrangement that goes on serving a community when the people in it change.",
+   "example": "A school keeps teaching for a hundred years though every teacher changes.",
+   "art": "A school building with a timetable on the wall."
+  },
+  {
+   "term": "Local government",
+   "meaning": "The group chosen by the people of a place to decide how shared things are looked after, such as roads and street lights.",
+   "example": "In a village the panchayat looks after the well and the road.",
+   "art": "A group of elected people meeting under a tree."
+  },
+  {
+   "term": "Panchayat",
+   "meaning": "The elected council of a village in India. It looks after shared work in the village.",
+   "example": "The panchayat decides where to mend the village road.",
+   "art": "Members of a panchayat meeting at a village office."
+  },
+  {
+   "term": "Ward",
+   "meaning": "A small area of a town or city that elects one member to the local council.",
+   "example": "Your lane may be part of a ward with its own councillor.",
+   "art": "A town map divided into numbered wards."
+  },
+  {
+   "term": "Tax",
+   "meaning": "Money that the law asks people to give the government, to pay for things shared by all.",
+   "example": "A small part of the price of many things bought in a shop goes to tax, which pays for roads and schools.",
+   "art": "A coin being dropped into a jar labelled roads, schools and clinics."
+  },
+  {
+   "term": "Anganwadi",
+   "meaning": "A centre in a village or lane that looks after young children, gives them a meal, and helps mothers and babies.",
+   "example": "Small children play and eat a meal at the anganwadi each day.",
+   "art": "A small centre with children sitting in a circle."
+  },
+  {
+   "term": "Ration shop",
+   "meaning": "A shop where families can usually buy certain foods, such as rice and wheat, at fixed low prices.",
+   "example": "A family may collect rice from the ration shop each month.",
+   "art": "A queue at a ration shop with sacks of grain."
+  },
+  {
+   "term": "ASHA",
+   "meaning": "A trained woman from the village who visits homes to help mothers and babies and takes people to the health centre. The word stands for Accredited Social Health Activist.",
+   "example": "An ASHA may visit a new baby and check how she is feeding.",
+   "art": "A woman with a bag visiting a family at their door."
+  },
+  {
+   "term": "Sanitation",
+   "meaning": "Taking away waste and keeping water clean so that people stay well.",
+   "example": "Sanitation workers clear the waste of the town before most people wake.",
+   "art": "A sanitation worker with a broom and cart at dawn."
+  },
+  {
+   "term": "Barter",
+   "meaning": "Swapping goods directly, with no money.",
+   "example": "A weaver gives a potter a towel and gets a pot.",
+   "art": "Two traders swapping a towel and a pot."
+  },
+  {
+   "term": "Money",
+   "meaning": "Anything that everyone in a community agrees to accept in exchange for anything else.",
+   "example": "Notes and coins are money, because every shopkeeper agrees to accept them.",
+   "art": "A hand giving a note to a shopkeeper for a bag of rice."
+  },
+  {
+   "term": "Price",
+   "meaning": "The amount of money asked for something.",
+   "example": "A coconut at a stall may have a price of 25 rupees.",
+   "art": "A price board in a market showing prices in rupees."
+  },
+  {
+   "term": "Value",
+   "meaning": "How much something matters or how much we want it. A price is one way of measuring value, and it does not cover everything that matters.",
+   "example": "A river gives water and sends no bill, but it matters very much.",
+   "art": "A river with a price tag that says 'priceless'."
+  },
+  {
+   "term": "Debt",
+   "meaning": "Money or goods that one person owes another.",
+   "example": "A neighbour who borrows rice owes a debt until she gives it back.",
+   "art": "Two neighbours with a bowl of rice passed between them."
+  },
+  {
+   "term": "Cowrie",
+   "meaning": "A small shell once used as money in many places. In parts of Bengal and Odisha, cowries were paid for small things.",
+   "example": "A handful of cowries could buy a small thing in an old market.",
+   "art": "A handful of cowrie shells."
+  },
+  {
+   "term": "Coin",
+   "meaning": "A small piece of metal stamped with a mark to show its worth.",
+   "example": "The oldest coins made in India were small silver pieces with marks punched in them.",
+   "art": "An old silver coin with punched marks."
+  },
+  {
+   "term": "Note",
+   "meaning": "A piece of printed paper that stands for a sum of money.",
+   "example": "A hundred rupee note is printed on special paper and costs only a few rupees to make.",
+   "art": "A hundred rupee note held up to the light."
+  },
+  {
+   "term": "Reserve Bank of India",
+   "meaning": "The bank that controls the notes and looks after the rules for other banks in India. It is not a bank where families keep their money.",
+   "example": "Every note carries a promise from the Reserve Bank and the signature of its governor.",
+   "art": "The front of a building with a flag and the word Reserve Bank."
+  },
+  {
+   "term": "Trust",
+   "meaning": "Being sure that someone else will do what is expected, such as accepting a note.",
+   "example": "A shopkeeper takes your note because she trusts that the next person will take it too.",
+   "art": "Two hands exchanging a note and a bag of rice."
+  },
+  {
+   "term": "Bank",
+   "meaning": "A place that keeps people's money safe, lends part of it to others and keeps a record of each family's account.",
+   "example": "Many families put money in a bank so it is safer than at home.",
+   "art": "A bank counter with a teller and a customer."
+  },
+  {
+   "term": "Deposit",
+   "meaning": "Money that a person puts into a bank to keep it safe.",
+   "example": "A family makes a deposit of money from the sale of vegetables.",
+   "art": "A hand handing money across a bank counter."
+  },
+  {
+   "term": "Account",
+   "meaning": "A record in a bank of how much money is yours.",
+   "example": "A bank account is like a page in the bank's books with your name at the top.",
+   "art": "A page of a ledger with a name and a number."
+  },
+  {
+   "term": "Savings",
+   "meaning": "Money kept to use later, and not spent now.",
+   "example": "A family puts a little aside each month for a festival.",
+   "art": "A clay pot with a slit for coins."
+  },
+  {
+   "term": "Loan",
+   "meaning": "Money that a person borrows and promises to pay back with some extra.",
+   "example": "A farmer takes a loan to buy seed and pays it back after the harvest.",
+   "art": "A farmer and a banker shaking hands over a paper."
+  },
+  {
+   "term": "Interest",
+   "meaning": "The extra money a borrower pays for a loan. A bank usually pays a smaller part to the people whose savings it lent.",
+   "example": "In a made-up example, a loan of 100 rupees for a year might cost 10 rupees extra. Real rates change, so check the current ones.",
+   "art": "A loan note with a small circled extra amount."
+  },
+  {
+   "term": "Self-help group",
+   "meaning": "A group of neighbours, often women, who each put in a small sum every week and lend the pool to members.",
+   "example": "Ten women in a village put in 50 rupees each week and lend the pool to one of them in turn.",
+   "art": "Ten women in a circle with a small box of money."
+  },
+  {
+   "term": "Cooperative",
+   "meaning": "A business or bank that is owned and run by its members, who share the work and the gain.",
+   "example": "A dairy cooperative is owned by the farmers who give milk to it.",
+   "art": "Farmers bringing milk cans to a village centre."
+  },
+  {
+   "term": "ATM",
+   "meaning": "A machine that gives cash from a bank account at any hour. The name stands for automated teller machine.",
+   "example": "A person puts in a card and a PIN, and the machine counts out notes.",
+   "art": "An ATM with a keypad and a slot for notes."
+  },
+  {
+   "term": "PIN",
+   "meaning": "A secret number, often four digits, that you type to prove a card or a payment is yours. Never tell it to anyone.",
+   "example": "A grown-up covers the keypad when typing a PIN at an ATM.",
+   "art": "A hand covering a keypad."
+  },
+  {
+   "term": "OTP",
+   "meaning": "A number sent to a phone that can be used only once, to prove that the right person is acting. Never tell it to anyone.",
+   "example": "A bank may send an OTP when you log in. No bank worker will ask you for it.",
+   "art": "A phone showing a message of six digits with a lock."
+  },
+  {
+   "term": "QR code",
+   "meaning": "A square pattern of small black and white blocks that a phone camera can read.",
+   "example": "A shop shows a QR code on the counter so a customer can pay by scanning it.",
+   "art": "A QR code on a shop counter."
+  },
+  {
+   "term": "UPI",
+   "meaning": "A system in India that lets people send money between bank accounts by phone, in seconds. The rules and limits can change.",
+   "example": "A grown-up scans a shop's code, types the amount and sends the money by UPI.",
+   "art": "A phone scanning a code at a shop."
+  },
+  {
+   "term": "Record",
+   "meaning": "A written or stored note of what happened or who owns what.",
+   "example": "A bank's records show how much money each account holds.",
+   "art": "A page of numbers in a bank's book."
+  },
+  {
+   "term": "Cashless",
+   "meaning": "Paying without notes or coins, such as with a phone or card.",
+   "example": "A family can buy vegetables cashless by scanning the stall's code.",
+   "art": "A phone held next to a vegetable stall."
+  },
+  {
+   "term": "Unpaid care work",
+   "meaning": "Work that looks after other people or a home and gets no pay, such as cooking, cleaning and caring for children or the old.",
+   "example": "The cooking at home that gets you breakfast is unpaid care work, and it is real work.",
+   "art": "A person cooking at home with children nearby."
+  },
+  {
+   "term": "Economy",
+   "meaning": "All the ways that a community makes, shares, buys and sells what it needs. It has no single agreed definition.",
+   "example": "A market, a bank, a farm and a home kitchen are each part of the economy.",
+   "art": "A busy market with farmers, shoppers and a bank."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Safe, Trick or Emergency? A card game about money and safety",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game about staying safe with a PIN, an OTP, an ATM and phone payments. A grown-up always handles the real money. Each card is a made-up situation, and you decide what it is and what to do.",
+   "setup": [
+    {
+     "art": "Twelve situation cards cut from a sheet and shuffled into a pile, face down.",
+     "caption": "1. Cut out the 12 situation cards and shuffle them."
+    },
+    {
+     "art": "Three slips of paper on the table labelled Safe, Trick and Emergency, with a score sheet beside them.",
+     "caption": "2. Write the words Safe, Trick and Emergency on three slips and put them in the middle."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 situation cards",
+     "items": [
+      {
+       "f": "A shopkeeper shows a code on the counter. A grown-up scans it and pays for the biscuits. Safe, Trick or Emergency?",
+       "b": "Safe. Scanning a shop's own code to pay is usual. The grown-up checks the amount and waits for the shop to confirm."
+      },
+      {
+       "f": "A caller says you have won a prize and asks for the numbers that just came in a message. Safe, Trick or Emergency?",
+       "b": "Trick. Those numbers are a one-time password. No bank worker needs it. End the call and tell a grown-up."
+      },
+      {
+       "f": "A message says a prize waits for you if you scan a code and type a PIN. Safe, Trick or Emergency?",
+       "b": "Trick. Receiving money does not need your PIN. A PIN is usually asked for only when you send money."
+      },
+      {
+       "f": "A card gets stuck at an ATM, and a stranger offers to help by looking at the keypad. Safe, Trick or Emergency?",
+       "b": "Trick. Cover the keypad and never tell your PIN. Step away and ask the bank, or a guard in the room."
+      },
+      {
+       "f": "A person who says she is from the bank asks you to say your PIN aloud to check your account. Safe, Trick or Emergency?",
+       "b": "Trick. No bank worker asks for a PIN. End the call and tell a grown-up."
+      },
+      {
+       "f": "A neighbour has fallen in the street and cannot get up. People are standing around. Safe, Trick or Emergency?",
+       "b": "Emergency. Call 112 first, or ask a grown-up to. 112 is the emergency number. Do not wait for someone else to call."
+      },
+      {
+       "f": "A message says your account will close today unless you click a link and type your details. Safe, Trick or Emergency?",
+       "b": "Trick. Do not click. A grown-up can check with the bank in a way they already trust, such as the number on the bank's own card."
+      },
+      {
+       "f": "A stranger says they sent you money by mistake and asks you to send it back to a new number. Safe, Trick or Emergency?",
+       "b": "Trick, so stop. Ask a grown-up to check the account first. If money was taken by a trick, a grown-up can call the cyber fraud helpline, 1930, soon. Check the number is still right."
+      },
+      {
+       "f": "A grown-up looks at the bank statement each week to see what went in and out. Safe, Trick or Emergency?",
+       "b": "Safe. Checking records often is a good habit. It helps to spot a mistake or a trick early."
+      },
+      {
+       "f": "A child sees smoke coming out of a neighbour's window. Safe, Trick or Emergency?",
+       "b": "Emergency. Tell a grown-up and get out. Call 112. Do not go inside."
+      },
+      {
+       "f": "A grown-up pays an auto driver by scanning his code and waits for the sound or the screen to confirm. Safe, Trick or Emergency?",
+       "b": "Safe. Waiting for the confirmation is a good habit, so both sides know that the payment is done."
+      },
+      {
+       "f": "An advert says: send some money now and we will double it in a week. Safe, Trick or Emergency?",
+       "b": "Trick. Real banks and groups do not promise to double money fast. Ask a grown-up and do not send anything."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Take turns being the Reader and the Answerer. The Reader turns the top card and reads the front aloud. The Reader keeps the back hidden.",
+    "The Answerer says Safe, Trick or Emergency, and says what a grown-up should do next.",
+    "The Reader reads the back. If the label is right, the Answerer scores 1 point. If the next step is also right or well defended, the Answerer scores 1 more.",
+    "For 2 players, the parent is the Reader every turn. For 3 or 4 players, the player on the left of the Answerer is the Reader, and the roles move one place round after each card.",
+    "The game ends after all 12 cards have been read once. Everyone has had turns as evenly as the cards allow.",
+    "The player with the most points wins. If players tie, they share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards and read the rules aloud. Write Safe, Trick and Emergency on three slips. Remind the family that the child never makes a real payment in this game.",
+     "say": "Today we practise staying safe with money. A grown-up handles the real money. We only talk about what to do.",
+     "kid": "Cut out the cards. Read the rules. Put the pile in the middle.",
+     "adult": false,
+     "parent": "For a child under 8, a grown-up cuts out the cards. Rules and numbers can change, so check the current ones with your bank."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play all 12 cards. After each card, ask the Answerer what the grown-up should do next. Let the group decide if a different next step is also good.",
+     "say": "Which label is it? What should a grown-up do next? Why do you think so?",
+     "kid": "Read a card. Say Safe, Trick or Emergency. Say what a grown-up should do.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is it a trick when a caller asks for the OTP?",
+       "good": [
+        "Because the OTP is only for the person who owns the account, and no bank worker needs it.",
+        "It lets the caller take money from the account."
+       ]
+      }
+     ],
+     "parent": "Card 8 and card 4 have more than one good next step. Accept any that the group can defend.",
+     "think": "Which card would you tell a friend about, and why?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Ask each player to say one safety rule they will remember. Write the number 112 on a piece of paper and put it near the family phone.",
+     "say": "Which rule will you remember? Where will we keep the emergency number?",
+     "kid": "Add up your points. Say one safety rule you will remember.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Swap Market Test: can six traders all get what they want by swapping, and what changes when tokens come in?",
+   "mins": 40,
+   "days": 1,
+   "question": "Six traders each have one good and want another. No two can swap directly. How many get what they want by swaps alone, and how many get what they want when everyone agrees to accept tokens?",
+   "predict": "Guess how many of the six traders will get what they want when only direct swaps are allowed. Then guess how many when tokens that all of them accept are added. Say why you think so.",
+   "fair_test": "The same six trader cards, the same goods and the same players are used in both rounds. Only one thing changes: whether tokens are allowed. Each round is done twice, because one try can be a fluke. The players swap which traders they play in the second try.",
+   "results_table": [
+    "Round",
+    "Swaps or trades made",
+    "Traders who got what they wanted",
+    "Traders stuck"
+   ],
+   "materials": [
+    {
+     "item": "6 pieces of card or paper about 10 by 6 centimetres for the trader cards",
+     "qty": 6
+    },
+    {
+     "item": "6 small pieces of paper for goods cards, or 6 small objects",
+     "qty": 6
+    },
+    {
+     "item": "6 bottle caps or paper discs as tokens",
+     "qty": 6,
+     "buy": "b-sticky"
+    },
+    {
+     "item": "a pen",
+     "qty": 1
+    },
+    {
+     "item": "paper for the results table",
+     "qty": 1
+    },
+    {
+     "item": "2 or more players: with two, each plays three traders",
+     "qty": 2
+    }
+   ],
+   "safety": "Bottle caps are a choking risk for children under 5. Use paper discs if a young child is nearby, and put the caps away after the game.",
+   "record": "Fill in the table for every round. Write one sentence about what the tokens did, and what the traders needed to trust. Then write what you think, what you saw and why.",
+   "context": "In this experiment you play six traders who each have something another wants. You find out how swapping works when no pair of traders can swap directly, and what changes when tokens are accepted by all.",
+   "setup": [
+    {
+     "art": "Six trader cards in a ring on a table, each with a name, a good they have and a good they want.",
+     "caption": "1. Write six trader cards and lay them in a ring."
+    },
+    {
+     "art": "Six goods cards, one beside each trader card.",
+     "caption": "2. Put each trader's good beside her card."
+    },
+    {
+     "art": "Six bottle caps in a pile, ready for the second round.",
+     "caption": "3. Keep the caps in a pile and use them only in round two."
+    },
+    {
+     "art": "A table of results with columns for swaps made and traders who are stuck.",
+     "caption": "4. Draw the results table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Write six trader cards. Card 1: Pushpa, a weaver in Kanchipuram. She has a towel. She wants a pot. Card 2: Ruksana, a potter. She has a pot. She wants fish. Card 3: Mercy, a fisher in Kochi. She has fish. She wants rice. Card 4: Bhagya, a farmer in Thanjavur. She has rice. She wants salt. Card 5: Lalitha, a salt worker in Thoothukudi. She has salt. She wants honey. Card 6: Raju, a honey collector in the Nilgiri hills. He has honey. He wants a towel. Lay the cards in a ring with each good beside its trader.",
+     "say": "First we write six traders. Each has one thing and wants one other thing. Read the cards aloud. Can any two of them swap with each other?",
+     "kid": "Write the six trader cards. Lay them in a ring.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can any two traders swap directly, so that each gets what she wants?",
+       "good": [
+        "No. In every pair, one person has what the other wants, but not the other way round."
+       ]
+      }
+     ],
+     "parent": "If only two people play, each plays three traders: one person takes cards 1, 3 and 5, and the other takes cards 2, 4 and 6."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask for the prediction and the reason. Write both at the top of the results page.",
+     "say": "How many of the six traders do you think will get what they want by swaps alone? Why do you think so?",
+     "kid": "Guess how many traders will get what they want. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would a trader need for a swap to work?",
+       "good": [
+        "Someone who has what she wants and who wants what she has, at the same time."
+       ]
+      }
+     ],
+     "parent": "Do not give the answer. The cards will show it."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Round one: direct swaps only. Players talk for four minutes and try to find any swap in which both sides get the goods they want. Count the swaps made and the traders who got what they wanted. Do it twice, swapping which player plays which trader the second time.",
+     "say": "Try to find a swap. Talk to each other. How many swaps can you make?",
+     "kid": "Play round one. Try to swap. Count the swaps and the stuck traders.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many swaps did you manage, and why?",
+       "good": [
+        "None. Each trader had something the next one wanted, and the next one had nothing for her."
+       ]
+      },
+      {
+       "q": "If Pushpa and Ruksana did meet, how many towels should one pot cost?",
+       "good": [
+        "There is no agreed answer. In barter, the pair must argue about the rate."
+       ]
+      }
+     ],
+     "parent": "Expected result: no swaps are possible, so all six traders are stuck. This is the first problem of barter. The second problem is that the two sides must agree on a rate."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Round two: give each trader one token. A trader may sell her good to anyone for one token, and may buy the good she wants for one token. Everyone agrees to accept tokens for any good. Let each trader trade in any order. Count the trades made and the traders who got what they wanted. Do it twice.",
+     "say": "Now everyone accepts tokens. Each trader sells for one token and buys for one token. How many get what they want?",
+     "kid": "Play round two with tokens. Sell for one token. Buy for one token. Count how many get what they want.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened this time, and what do the tokens do?",
+       "good": [
+        "All six trades worked, and every trader ended with one token again.",
+        "The tokens passed from hand to hand, so no one needed a perfect partner."
+       ]
+      }
+     ],
+     "parent": "Expected result: six trades, all six traders happy, and each trader ends with one token. The same six tokens went round. Ask what the tokens are worth to Raju, who cannot eat them."
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Trust test: play round two again, but this time Lalitha, the salt worker, refuses to accept tokens for her salt. Count the trades made and the traders stuck. Then ask the child to write what they think, what they saw and why.",
+     "say": "What changes when one trader refuses the tokens? What does money need from everyone?",
+     "kid": "Play round two again. Lalitha refuses tokens. Count who is stuck.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed when one trader would not accept the tokens, and what does this say about money?",
+       "good": [
+        "The trader who wanted her salt got stuck. Money works only if everyone agrees to accept it."
+       ]
+      },
+      {
+       "q": "Did the tokens change at all between the rounds?",
+       "good": [
+        "No. Only the agreement of the players changed."
+       ]
+      }
+     ],
+     "parent": "Expected result: usually five trades and one trader stuck. What the test cannot tell us: it is a game with six made-up traders, so it cannot show how money really began. Historians still argue about that. Ask what else the child would test."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The paper cone line: is a team with one job each faster than one person doing all the jobs?",
+   "mins": 30,
+   "days": 1,
+   "question": "Does a line of two or three people, each doing only one step, make paper cones faster than one person making every step?",
+   "predict": "Guess whether the line will be faster, the same or slower than one person alone. Guess by how much. Say why you think so.",
+   "fair_test": "The same paper squares, the same tape and the same steps are used each time. Only the way the work is shared changes. The one-person round is done twice, once before the line and once after, because a person gets better with practice. Six cones are made in every round, and each cone must stand up by itself.",
+   "results_table": [
+    "Round",
+    "Time for 6 cones (seconds)",
+    "Time for one cone (seconds)",
+    "Cones that stood up"
+   ],
+   "materials": [
+    {
+     "item": "18 squares of newspaper about 20 centimetres wide, cut ahead by a grown-up",
+     "qty": 18
+    },
+    {
+     "item": "sticky tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "2 or 3 people",
+     "qty": 2
+    },
+    {
+     "item": "a table big enough for the squares and a space to pass work along",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Work out the time for one cone by dividing by 6. Then write what you think, what you saw and why.",
+   "context": "In this experiment you make paper cones in two ways: alone doing every step, and in a line with one step each. You find out how dividing the work changes the speed.",
+   "setup": [
+    {
+     "art": "A stack of 18 newspaper squares on a table, with tape and a pencil.",
+     "caption": "1. A grown-up cuts 18 squares. Put them in a stack."
+    },
+    {
+     "art": "One person alone rolling a square into a cone, taping the seam and folding the top.",
+     "caption": "2. Round one: one person makes all steps for 6 cones."
+    },
+    {
+     "art": "Three people in a line, one rolling, one taping and one folding the top.",
+     "caption": "3. Round two: the line makes 6 cones, one step each."
+    },
+    {
+     "art": "The first person making 6 cones alone again.",
+     "caption": "4. Round three: one person makes 6 cones alone again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "A grown-up cuts 18 squares of newspaper about 20 centimetres wide. Show how to make one cone. Step A: roll the square into a cone. Step B: tape the seam. Step C: fold the top edge down and write a number on it. Make one cone together as practice.",
+     "say": "We will make paper cones. There are three steps. Roll it. Tape it. Fold the top. Try one together first.",
+     "kid": "Learn the three steps. Make one cone for practice.",
+     "adult": true,
+     "parent": "Adult step because of scissors. For two people, Step A and B are one job, and Step C is the other job."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask for the prediction and the reason. Write both at the top of the page.",
+     "say": "Will the line be faster than one person alone? How much faster? Why do you think so?",
+     "kid": "Guess if the line will be faster. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might the line be faster?",
+       "good": [
+        "Each person does one job over and over and gets quick at it.",
+        "They can all work at the same time."
+       ]
+      }
+     ],
+     "parent": "Do not give the answer."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Round one: one person alone makes 6 cones, doing all three steps for each. Time the whole round with the stopwatch. Check that every cone stands up. Write the time.",
+     "say": "Make six cones, all three steps each. The stopwatch runs. Go.",
+     "kid": "Make 6 cones alone. Someone times you.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How long did one cone take, on average?",
+       "good": [
+        "The time for six, divided by six. For example, 120 seconds divided by 6 is 20 seconds each."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Round two: the line. Person one does Step A for all six squares and passes each cone on. Person two does Step B. Person three does Step C. With two people, one does Step A and B and the other does Step C. Time the whole round. Check every cone stands up. Write the time.",
+     "say": "Now each person does one step only and passes the cone on. Start the stopwatch. Go.",
+     "kid": "Make 6 cones in a line. Each person does one step.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Was the line faster? By how much?",
+       "good": [
+        "Usually faster once the passing runs smoothly, for example 20 or 30 seconds less in total.",
+        "The time for one cone fell."
+       ]
+      }
+     ],
+     "parent": "Expected result: the line is usually faster than the first alone round, though the first few cones may be slow while the line gets going. If the line is slower, that is a result too. Look for where one person waits for another."
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "Round three: one person alone again makes 6 cones. Time it. Compare with round one. Ask why this time may be faster than round one.",
+     "say": "One person alone, a second time. Is it quicker than the first alone round? Why?",
+     "kid": "Make 6 cones alone again. Compare with the first time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why compare the line with the second alone round too?",
+       "good": [
+        "Because the person got better with practice, so the second round is a fairer comparison."
+       ]
+      }
+     ],
+     "parent": "Expected result: the second alone round is often faster than the first. A fair comparison uses both."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Look at the table. Ask the child to write what they think, what they saw and why.",
+     "say": "What did dividing the work do? What did the line need from everyone?",
+     "kid": "Look at your table. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would happen to the line if one person stopped working?",
+       "good": [
+        "The others would have nothing to do. Each needs the others."
+       ]
+      }
+     ],
+     "parent": "What the test cannot tell us: six cones are too few to prove it. A real workshop has many more cones, and still only shows what happens in that place. Ask what else the child would test."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "One plate, hundreds of hands: draw the web behind your breakfast",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity shows how many people stand behind one meal. You draw a web with the plate in the middle and the people who worked for it around it, and see how far the web grows.",
+   "materials": [
+    {
+     "item": "a large sheet of paper or chart paper",
+     "qty": 1,
+     "buy": "b-chart"
+    },
+    {
+     "item": "coloured pens",
+     "qty": 1,
+     "buy": "b-pens"
+    },
+    {
+     "item": "your last meal or a picture of it",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw the plate, then add people one ring at a time and count them."
+    }
+   ],
+   "record": "Keep the web. Write at the bottom how many people you drew and how many of them you have met.",
+   "setup": [
+    {
+     "art": "A plate of idlis in the middle of a large sheet with lines going out to people.",
+     "caption": "1. Draw the plate in the middle of the sheet."
+    },
+    {
+     "art": "A web with rings of people: the cook, the shopkeeper, the driver, the farmer.",
+     "caption": "2. Add the people ring by ring, going back from the cook."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 10,
+     "do": "Ask your child to draw the last meal they ate in the middle of the sheet. Ask who made it, and draw that person with a line to the meal. Then ask who gave that person the ingredients, and add the next ring.",
+     "say": "What did you eat last? Who made it? Who got the ingredients for them? Draw each person and join them with a line.",
+     "kid": "Draw your last meal in the middle. Add the people who made it, ring by ring.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Who is in the second ring, behind the person who cooked?",
+       "good": [
+        "The shopkeeper who sold the ingredients, or the vendor at the market, or someone at home who bought them."
+       ]
+      }
+     ],
+     "parent": "Any meal is fine. If the cook is a grown-up in your home, start there. If a child at home helped, add them too."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Keep going outwards: who grew the grain or vegetable, who carried it, who made the sack or the lorry's tyres, who built the road. Count the people. Ask how many the child has met.",
+     "say": "Keep going outwards. Who grew it? Who carried it? Who made what they used? How many people are there now?",
+     "kid": "Keep adding people. Count them. How many have you met?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many of the people in your web have you met?",
+       "good": [
+        "A very few. Most of them are strangers who worked for us."
+       ]
+      }
+     ],
+     "think": "What would happen to the meal if one ring of the web stopped working?"
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Ask the child to circle the people whose work is easy to see. Then ask them to underline the people whose work is hard to see. Ask who is thanked and who is not.",
+     "say": "Whose work do we see? Whose work do we not see? How could you say thank you?",
+     "kid": "Circle the people you can see. Underline those you cannot see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Whose work do we often forget to thank?",
+       "good": [
+        "The people who grow, carry, clean and cook, because we do not see them at work."
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Our lane's institutions: draw a map and find who works and who pays",
+   "mins": 30,
+   "days": 1,
+   "context": "This activity maps the lasting arrangements near your home, such as a school, a health centre and a post office. You find out what each does and who pays for it. It follows the idea that a neighbourhood is held together by institutions.",
+   "materials": [
+    {
+     "item": "a large sheet of paper",
+     "qty": 1,
+     "buy": "b-chart"
+    },
+    {
+     "item": "pens",
+     "qty": 1,
+     "buy": "b-pens"
+    },
+    {
+     "item": "a grown-up to walk with you, or a window with a view of the lane",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Walk or look, draw the map, and find out who works at and who pays for three of the places."
+    }
+   ],
+   "record": "Draw the map with at least five places. For three places write what it does and who pays.",
+   "setup": [
+    {
+     "art": "A hand-drawn map of a lane with boxes for a school, a health centre, a ration shop and a post office.",
+     "caption": "1. Draw your lane as boxes and lines."
+    },
+    {
+     "art": "A child asking a shopkeeper a question while a grown-up stands by.",
+     "caption": "2. With a grown-up, ask one person what their place does and who pays."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 12,
+     "do": "With a grown-up, walk along your lane for ten minutes, or look from a window or a terrace. Ask your child to note the places that serve many people. These are schools, health centres, anganwadis, ration shops, post offices and the panchayat or ward office. Add a library, a place of worship and any well or tap. Draw them as boxes on a map.",
+     "say": "Walk along your lane with a grown-up. Which places serve many people? Draw each as a box.",
+     "kid": "Walk or look. Draw each place as a box on your map.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which places on your map would still work if the person in charge left?",
+       "good": [
+        "A school, a post office or a health centre, because each has rules and a post that is filled again."
+       ]
+      }
+     ],
+     "parent": "Keep to places you already know. If a walk is not possible, draw from memory or look at a map of your area on a phone. Never go to a place alone."
+    },
+    {
+     "id": "a2s2",
+     "mins": 13,
+     "do": "Pick three places. With a grown-up, ask one person at each place or at home what it does and who pays for it. For example, the school may be paid for by tax. A small shop may be paid for by the customers. Write one line for each.",
+     "say": "Pick three places. Ask what each does and who pays for it. Write one line each.",
+     "kid": "Choose three places. Find out what they do and who pays.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How are the places that tax pays for different from a shop?",
+       "good": [
+        "Tax pays for places that everyone may use, and the shop is paid by the people who buy."
+       ]
+      },
+      {
+       "q": "Who does the work that nobody notices at these places?",
+       "good": [
+        "Cleaners, helpers and gatekeepers, whose work keeps the place running."
+       ]
+      }
+     ],
+     "think": "Which place on your map would you most miss if it closed?"
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Write a thank-you note to one person who serves your lane. Do not name anyone who does not wish to be named. Ask a grown-up to hand it over.",
+     "say": "Write a short thank-you note to one person who serves your lane. What do you want to say?",
+     "kid": "Write a thank-you note to someone who serves your lane.",
+     "adult": false,
+     "parent": "Include people whose work is often not noticed, such as a sanitation worker, a gatekeeper or a delivery worker."
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The paper bank: deposit, loan and interest with pretend rupees",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity lets you act out a bank with paper slips as pretend rupees. You find out how a bank keeps savings, lends money and why it asks for interest. No real money is used.",
+   "materials": [
+    {
+     "item": "30 small paper slips as pretend rupees, each marked 1",
+     "qty": 30,
+     "buy": "b-sticky"
+    },
+    {
+     "item": "a pencil and paper for two account pages",
+     "qty": 1
+    },
+    {
+     "item": "3 players: a family, a borrower and the bank",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Open an account, lend to a borrower, take interest back and share it."
+    }
+   ],
+   "record": "Write each person's slips at the start and at the end.",
+   "setup": [
+    {
+     "art": "Three players with a pile of slips each, a bank with a page for each account.",
+     "caption": "1. Hand out the slips: 10 to the family, 5 to the borrower and none to the bank."
+    },
+    {
+     "art": "The family putting slips into the bank and the bank writing the account.",
+     "caption": "2. The family deposits 10 slips and the bank writes the amount in an account page."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Give 10 slips to the family, 5 to the borrower and none to the bank. The family deposits all 10 slips with the bank. The bank writes '10' on the family's account page. Say that the bank is only a pretend one and the numbers are made up.",
+     "say": "The family puts 10 slips in the bank. The bank writes it down. Where is the family's money now?",
+     "kid": "The family gives 10 slips to the bank. The bank writes the account page.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the family's money safer in the bank than at home?",
+       "good": [
+        "It cannot be lost in a fire, a flood or by a thief at home, and the bank has a record of it."
+       ]
+      }
+     ],
+     "parent": "Real accounts and rates vary, so say plainly that these numbers are made up."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "The borrower asks the bank for a loan of 8 slips to buy seed or cloth. The bank lends 8 slips and writes the loan page. After one 'year', the borrower pays back 9 slips: the 8 and 1 extra. That extra slip is the interest. The bank gives the family 1 slip as a share of the interest and writes it on the family's page.",
+     "say": "The borrower borrows 8 slips and pays back 9. Where did the extra one come from? Who gets it?",
+     "kid": "The borrower takes a loan of 8 slips. Pay back 9 later. The extra is interest.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the bank do with the family's money?",
+       "good": [
+        "It lent most of it to the borrower, who used it to make something."
+       ]
+      },
+      {
+       "q": "Why does the bank ask for interest?",
+       "good": [
+        "It pays for the bank's work and risk, and gives a share to the family."
+       ]
+      }
+     ],
+     "parent": "Real interest rates change over time, so say that these are made up. Check current rates with a bank."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Count the slips each person has at the end. Ask who gained and why. Ask what would happen if all families asked for all their money on the same day.",
+     "say": "Count the slips. Who gained? What would happen if all families came for their money on the same day?",
+     "kid": "Count the slips. Say who gained.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What might go wrong if everyone asked for all their money at once?",
+       "good": [
+        "The bank has lent most of it out, so it would not have enough on hand."
+       ]
+      }
+     ],
+     "think": "Why do you think banks have rules, and a body that watches over them?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "ATM and phone payment role-play: the notes stay and the records change",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity acts out an ATM and a phone payment on paper. You find out that no note travels when a phone payment is made, and that the banks only change their records. No real money or real phone payment is used.",
+   "materials": [
+    {
+     "item": "2 sheets of paper for two bank ledgers",
+     "qty": 2
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "paper slips as pretend rupees",
+     "qty": 10,
+     "buy": "b-sticky"
+    },
+    {
+     "item": "3 or 4 players",
+     "qty": 3
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Act out a cash withdrawal and a phone payment, and look at the two ledgers."
+    }
+   ],
+   "record": "Write each ledger before and after each action.",
+   "setup": [
+    {
+     "art": "Two ledger pages, one for Bank A with Asha's account and one for Bank B with Bilal's account.",
+     "caption": "1. Draw two ledger pages with a balance for each person."
+    },
+    {
+     "art": "A player acting as an ATM giving out slips and writing the new balance.",
+     "caption": "2. One player acts as an ATM."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 10,
+     "do": "Draw two ledger pages. Bank A holds Asha's account with 200 pretend rupees. Bank B holds Bilal's account with 100. Asha acts as a customer. A player acts as the ATM. Asha taps a pretend PIN on a paper keypad, while another player covers it. The ATM asks Bank A if the PIN is right and if the account has enough. Bank A says yes. The ATM gives 50 slips, and Bank A changes Asha's account to 150.",
+     "say": "Asha takes 50 rupees from the ATM. What changes in Bank A's ledger? Where did the 50 go?",
+     "kid": "Act out the ATM. Change the ledger for the withdrawal.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happened to Asha's record in the bank when she took cash?",
+       "good": [
+        "It went down by 50, from 200 to 150."
+       ]
+      }
+     ],
+     "parent": "Use the names or any made-up ones. A real PIN is never said aloud."
+    },
+    {
+     "id": "a4s2",
+     "mins": 10,
+     "do": "Now a phone payment: Asha pays Bilal 80 rupees by phone. Nobody hands over any slips. Asha's phone sends a message through a system called UPI. Bank A lowers Asha's account by 80 and Bank B raises Bilal's account by 80. Write both ledgers again.",
+     "say": "Asha sends Bilal 80 by phone. No note moves. What changes in the two ledgers?",
+     "kid": "Act out the phone payment. Change both ledgers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed in each bank, and what did not move?",
+       "good": [
+        "Bank A lowered Asha's record by 80 and Bank B raised Bilal's record by 80. No note moved."
+       ]
+      },
+      {
+       "q": "What is the total of the two accounts before and after?",
+       "good": [
+        "The same. Only who it belongs to changed."
+       ]
+      }
+     ],
+     "parent": "UPI rules, limits and fees can change. Say that this is a simple picture. Real systems have many checks."
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Ask the players what a thief would need to steal money from these ledgers. Write four safety rules together. Never share a PIN or an OTP. Cover the keypad. Check the payment. Ask a grown-up before sending money to a stranger.",
+     "say": "What would a thief need? How do we keep it safe? Write four rules.",
+     "kid": "Say what a thief would need. Write four safety rules.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a thief today want your secrets and not your purse?",
+       "good": [
+        "Because the money is records in a bank, and secrets such as a PIN let someone change the records."
+       ]
+      }
+     ],
+     "think": "If an emergency happens near you, which number do you remember first?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Five helpers in five days: find out who serves your lane",
+   "days": 5,
+   "mins": 85,
+   "context": "In this project you spend five days finding out about five different people who serve your lane. You learn what they do, who pays for it, and how you can say thank you. You end with a card for the fridge about staying safe with money.",
+   "materials": [
+    {
+     "item": "a notebook",
+     "qty": 1
+    },
+    {
+     "item": "pens",
+     "qty": 1,
+     "buy": "b-pens"
+    },
+    {
+     "item": "a grown-up who walks with you",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of card for the fridge card",
+     "qty": 1,
+     "buy": "b-chart"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "List ten people who serve your lane and choose five."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Ask one helper, with a grown-up, what their day is like."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Ask a second helper and draw both jobs."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Write thank-you notes for both."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Make a fridge card with four money-safety rules and the emergency number 112."
+    }
+   ],
+   "record": "A notebook page for each helper: who, what they do, who pays, what is hard about it, and how you said thank you. The fridge card is the last page.",
+   "setup": [
+    {
+     "art": "A notebook page with a list of ten people who serve the lane, five circled.",
+     "caption": "1. Day 1: list ten helpers and circle five."
+    },
+    {
+     "art": "A child with a grown-up talking to a shopkeeper at a stall.",
+     "caption": "2. Days 2 and 3: with a grown-up, ask two helpers about their day."
+    },
+    {
+     "art": "A fridge card with four rules and the number 112 written big.",
+     "caption": "3. Day 5: write the fridge card."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "List ten people who serve your lane. Include some whose work you see and some whose work you do not. Examples are a milk seller, a bus conductor, a sanitation worker and a gatekeeper. Circle five.",
+     "say": "Who serves your lane? Think about the people you see and the people you do not. Write ten and circle five.",
+     "kid": "List ten helpers. Circle five.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Who did you almost forget?",
+       "good": [
+        "The people whose work happens early in the morning or out of sight."
+       ]
+      }
+     ],
+     "parent": "This project has days that do not depend on each other. A missed day can be done later. If you cannot find five, choose people from a story or from the school."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "With a grown-up, choose one helper who is willing to talk. Ask three questions: what is your day like, what is hard about your work, and who pays for it? Write the answers. Skip any question they do not wish to answer.",
+     "say": "Ask one helper three questions. What is your day like? What is hard? Who pays?",
+     "kid": "Ask a helper three questions. Write the answers.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What did you learn that you did not know?",
+       "good": [
+        "That a job has many parts, and that some are hard or dull and still matter."
+       ]
+      }
+     ],
+     "parent": "Always go with a grown-up. Never press anyone who does not want to talk. Do not ask about caste or personal matters."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Choose a second helper and ask the same three questions with a grown-up. Draw both jobs on one page. Draw lines from each job to the people who depend on it.",
+     "say": "Ask a second helper. Draw both jobs. Join each to the people who need it.",
+     "kid": "Ask a second helper. Draw both jobs on one page.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Who would miss each helper if they did not come for a week?",
+       "good": [
+        "Many families, shops and children, and so everyone in the lane."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Write a thank-you note for each of the two helpers. A grown-up helps hand them over. Do not name anyone who does not wish to be named.",
+     "say": "Write a thank-you note to each helper. What do you want to say?",
+     "kid": "Write two thank-you notes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is one thing the helpers' work has in common?",
+       "good": [
+        "It is needed by many people, and often not noticed."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Make a fridge card. Write four safety rules in big letters. Never tell anyone your PIN or OTP. Cover the keypad. A PIN is for sending and never for receiving. Ask a grown-up before sending money to a stranger. Write 112, the emergency number, at the top. A grown-up checks that the numbers are still right.",
+     "say": "Make a fridge card with four rules. Put the emergency number 112 at the top.",
+     "kid": "Make a fridge card. Write the emergency number first.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which rule would you tell a friend first?",
+       "good": [
+        "Never tell anyone your PIN or OTP."
+       ]
+      }
+     ],
+     "parent": "Rules and numbers can change, so a grown-up should check with the bank. 112 is the emergency number in India.",
+     "think": "Who else would you share the card with?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A token money for the village fair: design one that all traders trust and nobody can copy",
+   "mins": 35,
+   "context": "This is a design problem. A village fair has twenty traders who want to swap goods through paper tokens. You must design tokens that every trader trusts and that are hard to copy, using the idea that trust makes money work. No real money is used.",
+   "problem": "Design a paper token money for a fair so that every trader will accept it, and a visitor cannot easily make more at home.",
+   "constraints": [
+    "Use paper, card, pens and stamps made from a potato or rubber. No real money is used.",
+    "There must be a way to tell a real token from a copy.",
+    "The fair has twenty traders and about a hundred visitors, so the tokens must be quick to check."
+   ],
+   "materials": [
+    {
+     "item": "card or coloured paper",
+     "qty": 1,
+     "buy": "b-sticky"
+    },
+    {
+     "item": "pens and a pencil",
+     "qty": 1,
+     "buy": "b-pens"
+    },
+    {
+     "item": "a potato, cut in half by a grown-up, and ink or a washable pen for a stamp",
+     "qty": 1
+    },
+    {
+     "item": "paper and a ruler",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A hand-drawn token with a number, a signature box and a stamp mark.",
+     "caption": "1. Draw a token with a value, a number and a place for a mark."
+    },
+    {
+     "art": "A table with a pile of tokens, a stamp and a notebook for the fair officer.",
+     "caption": "2. Decide who stamps and who keeps the record."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Read the problem. Ask the child to list the things that make a token trusted and the ways a visitor might copy it. Ask them to draw their first token.",
+     "say": "What makes a trader accept a token? How could someone cheat? Draw your first token.",
+     "kid": "List what makes a token trusted. List how someone could cheat. Draw a token.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do traders need to be sure of?",
+       "good": [
+        "That the token is real, and that the next person will take it."
+       ]
+      }
+     ],
+     "parent": "Notes that Indian banks print have special marks and papers so that copies are hard. You do not need to know them for this."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Build ten tokens with marks that are hard to copy. Use a number, a signature, a potato stamp and a torn corner. Try to copy one another's tokens. Write which marks are easy and which are hard to copy.",
+     "say": "Make ten tokens with marks that are hard to copy. Can a friend copy yours?",
+     "kid": "Make ten tokens. Try to copy a friend's. Write which marks are hard to copy.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which mark was hardest to copy, and why?",
+       "good": [
+        "A mark that mixes several things, such as a number, a stamp and a signature, because the copier must get all of them right."
+       ]
+      }
+     ],
+     "parent": "Adult step because of the knife for the potato stamp."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Think of a way to run the fair with no tokens at all. Ask whether a record book that all traders can read could do the job. Compare.",
+     "say": "Could the fair run with a record book and no tokens? What would the traders need to trust?",
+     "kid": "Think of a way to run the fair with no tokens at all. Say what the traders need to trust.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the same about tokens and a record book?",
+       "good": [
+        "Both need all the traders to trust them, and both need a way to stop cheating."
+       ]
+      }
+     ],
+     "think": "Which would you prefer at a real fair: tokens or a record book, and why?"
+    }
+   ],
+   "general": [
+    "Number each token, sign it and stamp it, and keep a list of numbers at the fair officer's table.",
+    "Use paper of one special colour and punch a mark that visitors cannot easily make."
+   ],
+   "creative": [
+    "Tear each token in half with one half kept by the officer, so a token is real only if the halves match.",
+    "Give each trader a record book and let them write down every sale, so tokens are not needed."
+   ],
+   "your_turn": "Design your own token money or record system for a fair. Draw it, try to cheat it with a friend, and say what you changed to make it harder to cheat."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-chart",
+   "item": "Chart paper, 4 sheets",
+   "kind": "material",
+   "why": "For the plate web, the lane map and the fridge card.",
+   "url": "https://www.amazon.in/s?k=chart+paper+sheets",
+   "used_in": [
+    "a1",
+    "a2",
+    "p1"
+   ],
+   "plan": "About 5 to 10 rupees each at a stationery shop. Instead tape together old newspaper sheets or use the back of a calendar."
+  },
+  {
+   "id": "b-pens",
+   "item": "A pack of sketch pens",
+   "kind": "material",
+   "why": "For the maps, the web, the fridge card and the thank-you notes.",
+   "url": "https://www.amazon.in/s?k=sketch+pens+set",
+   "used_in": [
+    "a1",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "About 40 to 80 rupees at a stationery shop. Instead use any pencils and crayons from a school bag."
+  },
+  {
+   "id": "b-sticky",
+   "item": "Coloured paper or sticky notes, one pack",
+   "kind": "material",
+   "why": "They make the tokens, the paper rupees and the card for the trader game.",
+   "url": "https://www.amazon.in/s?k=sticky+notes+pack",
+   "used_in": [
+    "e1",
+    "a3",
+    "a4",
+    "ch1"
+   ],
+   "plan": "About 20 to 40 rupees at a stationery shop. Instead cut plain paper into small squares."
+  },
+  {
+   "id": "b-tape",
+   "item": "A roll of sticky tape",
+   "kind": "tool",
+   "why": "It joins the paper cones in the assembly line test.",
+   "url": "https://www.amazon.in/s?k=cello+tape+roll",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "About 10 to 20 rupees at a stationery shop. Instead use a little glue or a staple from a grown-up."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 12 situation cards and the three worksheets",
+   "kind": "printing",
+   "why": "The card game and the worksheets are printed once.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "About 10 to 20 rupees at a print shop. Instead copy the cards by hand on plain paper."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "People, places and money (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say how people in a community depend on each other, what institutions do, and what barter, money and banks are.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A plate of rice needs a farmer, a miller, a lorry driver and a shopkeeper. What does this show?",
+     "opts": [
+      "Each person could do every job alone",
+      "People in a community depend on each other's work",
+      "Only the cook matters"
+     ],
+     "a": 1,
+     "why": "Many people's work is needed for one plate. This is interdependence.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Swapping goods directly, with no money, is called ____.",
+     "a": [
+      "barter"
+     ],
+     "why": "Barter is a direct swap. It needs two people who each want what the other has.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "An institution stops working when the people in it change.",
+     "a": false,
+     "why": "An institution is a lasting arrangement. A school keeps going when teachers change, since the posts are filled again.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one as an institution or a kind act by one person.",
+     "cats": [
+      "Institution",
+      "Kind act by one person"
+     ],
+     "items": [
+      [
+       "A school with a timetable and a headteacher's post",
+       "Institution"
+      ],
+      [
+       "A neighbour who teaches children letters on her verandah",
+       "Kind act by one person"
+      ],
+      [
+       "A panchayat with elected members",
+       "Institution"
+      ],
+      [
+       "A friend who shares her lunch",
+       "Kind act by one person"
+      ],
+      [
+       "An anganwadi centre that runs every day",
+       "Institution"
+      ]
+     ],
+     "a": "as given",
+     "why": "An institution has a purpose, rules and posts that are filled again, so it goes on when people change.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each need to the place that usually serves it.",
+     "pairs": [
+      [
+       "learning to read",
+       "a school"
+      ],
+      [
+       "sending a letter or parcel",
+       "a post office"
+      ],
+      [
+       "a street light that is out",
+       "the local government"
+      ],
+      [
+       "check-ups for a young baby",
+       "an anganwadi or health centre"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each place is an institution that serves many families and is usually paid for by tax or fees.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Which is not one of the jobs of money?",
+     "opts": [
+      "Measuring prices",
+      "Passing from hand to hand",
+      "Growing into more notes by itself"
+     ],
+     "a": 2,
+     "why": "Money measures, passes from hand to hand and can be saved. It does not grow by itself without a bank, a loan or work.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order to show how a bank uses savings.",
+     "a": [
+      "A family puts money in the bank",
+      "The bank lends part of it to a borrower",
+      "The borrower pays back with interest",
+      "The bank shares part of the interest with the family"
+     ],
+     "why": "Savings are lent, repaid with interest, and the bank shares a part of the extra with the family.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain in two sentences why three traders who each want what the next one has get stuck without money.",
+     "lines": 3,
+     "a": "Each trader has something the next wants, but nobody has what she wants herself in a pair. With money, each can sell to the next for tokens and buy from the other with the same tokens.",
+     "why": "A good answer names the match problem and shows how an agreed token solves it.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a web with a cup of tea in the middle and at least five people or places behind it.",
+     "a": "A cup of tea in the middle. Lines go to a tea picker, a driver, a shopkeeper, a milk seller and a farmer.",
+     "why": "A web shows that one cup needs many hands, most of them unseen.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Is a hundred rupee note worth something because of what it is made of, or because people trust it?",
+     "views": [
+      {
+       "who": "A goldsmith (an imagined view)",
+       "says": "Gold is worth something because it is rare and lasts. A thing's own worth matters."
+      },
+      {
+       "who": "A bank clerk (an imagined view)",
+       "says": "A note is only paper. It works because everyone trusts that the next person will accept it."
+      }
+     ],
+     "ask": "Which fits a hundred rupee note, and which fits a gold coin? Could both be partly true?",
+     "a": "Answers vary. A strong answer says the note works through trust, since it costs a few rupees to make. A gold coin has some worth in itself and still needs trust to work as money.",
+     "why": "Both views have some truth. They answer different parts of what makes something money.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why do families put money in a bank and not only keep it at home?",
+     "opts": [
+      "Home money grows if it stays still",
+      "A bank is usually safer from theft, fire and flood",
+      "A bank never needs any rules"
+     ],
+     "a": 1,
+     "why": "A bank keeps a record and a safe place. Money kept at home can be lost or stolen.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "When a phone payment is made, a note travels from one bank to the other.",
+     "a": false,
+     "why": "Only records change. One bank lowers a number and the other raises one.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A PIN or an OTP is something you never ____ with anyone.",
+     "a": [
+      "share",
+      "tell"
+     ],
+     "why": "A PIN or an OTP is a secret for one person. No bank worker will ask for it.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A person is badly hurt on the road. What should a grown-up do first?",
+     "opts": [
+      "Call the emergency number and ask for help",
+      "Post a message and wait for a reply",
+      "Wait to see if someone else calls"
+     ],
+     "a": 0,
+     "why": "The emergency number brings help quickly. Waiting for someone else may waste time.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A school book says people bartered and then invented money. What would a careful reader ask?",
+     "opts": [
+      "How many pages the book has",
+      "Whether the book is printed on cotton paper",
+      "Whether there is evidence of a society that lived mainly by barter"
+     ],
+     "a": 2,
+     "why": "A good reader checks the evidence for a story, even a popular one.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Money, banks and staying safe (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to explain how money, banks, ATMs and phone payments work, and to choose safe steps.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why can a family not make wealth just by printing a hundred notes at home?",
+     "opts": [
+      "Home printers use too much ink",
+      "Notes work only if everyone agrees to accept them",
+      "Notes are always made of gold"
+     ],
+     "a": 1,
+     "why": "A note is worth what people agree it is worth. Copies that nobody accepts are only paper.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A made-up bank pays 3 rupees on 100 saved and charges 10 on 100 lent. It keeps ____ rupees on each 100.",
+     "a": [
+      "7"
+     ],
+     "why": "10 − 3 = 7. Real rates change, so the numbers are only an example.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A bank keeps every rupee you deposit in a box with your name on it.",
+     "a": false,
+     "why": "A bank lends most of the money it holds. It keeps a record of what is yours.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "An 80 rupee payment goes from one person's bank account to another's by phone. What happens to the two records?",
+     "opts": [
+      "One goes down by 80 and the other goes up by 80",
+      "Both go up by 80",
+      "Neither changes until a note is moved"
+     ],
+     "a": 0,
+     "why": "The total stays the same. The payment moves ownership of the money between records.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of an ATM cash withdrawal in order.",
+     "a": [
+      "The person puts in a card and types the PIN",
+      "The machine asks the bank's computer",
+      "The bank checks the PIN and the account",
+      "The machine counts out the notes",
+      "The bank lowers the account record"
+     ],
+     "why": "The bank's computer checks. The machine only passes on the answer, and the record goes down when the cash is given.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each situation to the safest step.",
+     "pairs": [
+      [
+       "A caller asks for an OTP",
+       "Never share it, and end the call"
+      ],
+      [
+       "A stranger watches you at an ATM",
+       "Cover the keypad and step away to find help"
+      ],
+      [
+       "A link says your account will close",
+       "Do not click, and check with the bank another way"
+      ],
+      [
+       "A person says they sent money by mistake",
+       "Ask a grown-up to check before sending back"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each step keeps the secret and gives time to check before money moves.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each example by the job of money it shows.",
+     "cats": [
+      "Measures",
+      "Passes from hand to hand",
+      "Stores"
+     ],
+     "items": [
+      [
+       "A price board at a stall",
+       "Measures"
+      ],
+      [
+       "Handing a note to a shopkeeper",
+       "Passes from hand to hand"
+      ],
+      [
+       "Keeping the money you earned today for next week",
+       "Stores"
+      ],
+      [
+       "Saying a coconut costs half as much as a mango",
+       "Measures"
+      ]
+     ],
+     "a": "as given",
+     "why": "Money is a measure, a way to swap and a store. One note can do all three jobs.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A school book says money was invented to fix barter. Give one reason to doubt it and one reason to believe it.",
+     "lines": 3,
+     "a": "A reason to believe: barter has real problems and money solves them. A reason to doubt: historians who looked for a society living mainly by barter did not find one. Money may have begun with debts and gifts.",
+     "why": "A strong answer gives evidence on both sides and says what is still open.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw how one family's savings and a farmer's loan are joined through a bank.",
+     "a": "A family with an arrow of savings into a bank. An arrow from the bank to a farmer as a loan. An arrow back with a little extra as interest.",
+     "why": "The bank joins people who save with people who need to borrow.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should cash fade away?",
+     "views": [
+      {
+       "who": "Ms Fatima, a shopkeeper (an imagined view)",
+       "says": "Phone payments are quick, need no change and leave a record, so cash is not needed."
+      },
+      {
+       "who": "Ms Kamala, a retired teacher (an imagined view)",
+       "says": "Some elders and people with no phone or no signal would be left out, so cash must stay."
+      }
+     ],
+     "ask": "What would you do for people who cannot use phones?",
+     "a": "Answers vary. A strong answer keeps both: phone payments suit many, and cash or help stays for those who need it.",
+     "why": "Both views have real reasons. People still disagree, so neither is marked right.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Cowries, stamped silver and paper notes have all served as money. What did they share?",
+     "opts": [
+      "Banks made them",
+      "They were all silver",
+      "People agreed to accept them"
+     ],
+     "a": 2,
+     "why": "Money is whatever everyone agrees to accept, whatever it is made of.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "If the work of one group in a community stops, the others are not affected.",
+     "a": false,
+     "why": "Each group depends on the others. If transport or sanitation stops, many others soon feel it.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a community collect tax?",
+     "opts": [
+      "To make notes",
+      "To pay for shared things such as roads, schools and lights",
+      "Only to pay the police"
+     ],
+     "a": 1,
+     "why": "Tax pays for places and services that everyone may use.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "Among 10 goods in a barter market, each pair of goods needs its own swap rate. How many pairs are there?",
+     "a": "45",
+     "why": "10 × 9 ÷ 2 = 45. With money, each good has one price, so only 10 prices are needed.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write a four-rule card for staying safe with a PIN and phone payments. Add the emergency number.",
+     "lines": 3,
+     "a": "Never tell anyone a PIN or OTP. Cover the keypad. Ask a grown-up before sending money to a stranger. Check that a payment went through. Call 112 in an emergency.",
+     "why": "A good card is short and says what to do.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Trust, safety and open questions about money (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to think about trust, safety and the open debate on where money came from.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Why might a person with no phone signal be left out when a shop takes only phone payments?",
+     "opts": [
+      "They cannot send the payment",
+      "Phones always work everywhere",
+      "They do not need food"
+     ],
+     "a": 0,
+     "why": "Phone payments need a phone and a signal. This is one reason people still disagree about giving up cash.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A note is worth a hundred rupees because it holds a hundred rupees' worth of cotton.",
+     "a": false,
+     "why": "The paper costs a few rupees. The note works because people trust that the next person will accept it.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "The extra money a borrower pays back to a bank is called ____.",
+     "a": [
+      "interest"
+     ],
+     "why": "Interest is the price of using someone else's money for a time.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which is a fair way to describe the debate about where money came from?",
+     "opts": [
+      "Everyone agrees money replaced barter",
+      "Everyone agrees money did not replace barter",
+      "Barter has problems, but historians disagree about how money began"
+     ],
+     "a": 2,
+     "why": "The problems of barter are real. The question of how money began is still debated.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Pick something you used today and list five people behind it whom you have never met.",
+     "lines": 3,
+     "a": "A strong answer names a real thing and five roles. Examples are a farmer, a driver, a toolmaker, a shopkeeper and a road builder.",
+     "why": "A good list reaches beyond the people we see.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of a farmer's loan in order.",
+     "a": [
+      "The farmer asks the bank for a loan",
+      "The bank checks and agrees",
+      "The farmer buys seed and grows a crop",
+      "The farmer sells the crop",
+      "The farmer repays with interest"
+     ],
+     "why": "A loan is used first and repaid later, with extra. The bank takes a risk until it is repaid.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each saving group to its description.",
+     "pairs": [
+      [
+       "a self-help group",
+       "neighbours put in small sums each week and lend to members"
+      ],
+      [
+       "a post office savings account",
+       "a place run by the government to save money safely"
+      ],
+      [
+       "a cooperative bank",
+       "a bank owned by its own members"
+      ],
+      [
+       "a large bank",
+       "keeps accounts and lends deposits to many people"
+      ]
+     ],
+     "a": "as given",
+     "why": "Communities have built several ways to save and lend, and each fits different needs.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A message says your account will close unless you click a link. What is the safest step?",
+     "opts": [
+      "Click quickly to save the account",
+      "Do not click. Tell a grown-up and check with the bank",
+      "Reply with your PIN"
+     ],
+     "a": 1,
+     "why": "Real banks do not threaten to close accounts by a link. Checking another way gives time to think.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which cannot be money in a lane: a coin, a note, a shell only you accept, or a token all traders accept?",
+     "a": "A shell only you accept, because money needs the agreement of the whole community.",
+     "why": "Money works only when many people accept it.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Where did money come from?",
+     "views": [
+      {
+       "who": "A school-book teacher (an imagined view)",
+       "says": "People swapped goods, found it hard and invented money to make swapping easy."
+      },
+      {
+       "who": "A historian of old societies (an imagined view)",
+       "says": "I could not find a society that lived mainly by barter. Money may have grown from debts, gifts and records."
+      }
+     ],
+     "ask": "What evidence would you want before you decide?",
+     "a": "Answers vary. A strong answer asks for evidence from old records and from societies studied today.",
+     "why": "Both views take the problems of barter seriously. Historians still debate which is better.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A child says 'my money is in the ATM'. Explain what is really true.",
+     "lines": 3,
+     "a": "The money is a record in the bank, and the ATM only checks the record and gives out notes. The record then goes down.",
+     "why": "This shows that money today is mostly records.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a ring of five traders who each want what the next one has, and show where a token goes.",
+     "a": "A ring of five people with arrows for goods in one direction and a token moving in the other, from each buyer to each seller.",
+     "why": "A ring can be solved by tokens that pass from hand to hand.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A bank worker may ask for your PIN to fix a problem.",
+     "a": false,
+     "why": "No bank worker needs your PIN. If someone asks for it, the call is probably a trick.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why did different places use different things as money?",
+     "opts": [
+      "Because money works wherever people agree to accept it",
+      "Because only silver can be money",
+      "Because governments forbade shells"
+     ],
+     "a": 0,
+     "why": "People in different places agreed on different things, such as cowries or coins.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A group of 12 members each puts in 50 rupees a week. How many rupees after 4 weeks?",
+     "a": "2400",
+     "why": "12 × 50 = 600 each week. 600 × 4 = 2400.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "If all the lorry drivers stopped for a week, what would happen to a town's shops?",
+   "opts": [
+    "Nothing, because shops are unchanged",
+    "The shelves would slowly empty, since goods would not arrive",
+    "Only the drivers would notice"
+   ],
+   "a": 1,
+   "why": "Goods reach shops because many people do linked jobs. Stopping one link stops the others.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A tailor cannot grow food and a farmer cannot sew. How can both eat and wear clothes?",
+   "opts": [
+    "They exchange the work of their hands, by swaps or money",
+    "The tailor must learn to farm",
+    "The farmer must stop farming"
+   ],
+   "a": 0,
+   "why": "Dividing the work and exchanging what is made lets each person be good at one job.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What makes a school an institution, when one kind neighbour teaching children is not?",
+   "opts": [
+    "A school has a bigger building",
+    "A school has more children",
+    "A school keeps its rules when the people in it change"
+   ],
+   "a": 2,
+   "why": "A neighbour's teaching stops when she moves. A school has posts that are filled again.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A potter wants fish, but the fisher wants cloth. Which problem of barter is this?",
+   "opts": [
+    "No one will agree on a price",
+    "Each person must want what the other has, at the same time",
+    "Pots break easily"
+   ],
+   "a": 1,
+   "why": "Barter needs a partner who has what you want and wants what you have.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a shopkeeper take a note that she cannot eat?",
+   "opts": [
+    "The note is made of gold",
+    "Notes cost nothing to make",
+    "She trusts that the next person will take it too"
+   ],
+   "a": 2,
+   "why": "Money works through shared trust. The paper itself is worth little.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A bank lends most of the money families put in. Why can it still let each family take money out?",
+   "opts": [
+    "Usually, most families do not ask for all their money together",
+    "The bank keeps every note in a box",
+    "The government prints more notes each time"
+   ],
+   "a": 0,
+   "why": "Banks keep some money on hand and follow rules about it. If everyone asked at once, it would be a problem.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "When a shopkeeper receives a phone payment of 50 rupees, what has really changed?",
+   "opts": [
+    "A 50 rupee note has travelled through the air",
+    "Two banks have changed their records, one down and one up",
+    "The phone has made 50 rupees"
+   ],
+   "a": 1,
+   "why": "Phone payments are messages that change records. No note moves.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A caller says you have won a prize and asks for the OTP that just arrived. What should the family do?",
+   "opts": [
+    "Tell them, to get the prize",
+    "Tell them only half the number",
+    "Never share it, end the call and tell a grown-up"
+   ],
+   "a": 2,
+   "why": "An OTP lets the caller act on your account. Banks and prizes never need it from you.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "At an ATM, a stranger offers to help when a card gets stuck. What should be done?",
+   "opts": [
+    "Cover the keypad, give no PIN, ask the bank or a guard",
+    "Say the PIN so he can fix it",
+    "Hand over the card"
+   ],
+   "a": 0,
+   "why": "A PIN is a secret for one person only. Ask for help from someone who works for the bank.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Barter has real problems, and money solves them. Does this show that money began as a fix for barter?",
+   "opts": [
+    "Yes, anything that solves a problem was invented for it",
+    "Not necessarily. A fix need not be why a thing began",
+    "Only if historians agree"
+   ],
+   "a": 1,
+   "why": "Solving a problem does not prove the thing began for that reason. This is why the debate is open.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "A mango costs 20 rupees and a cup of tea costs 10 rupees. What can you say?",
+   "opts": [
+    "A mango is worth two cups of tea, since both have prices",
+    "A cup of tea is the better thing to have",
+    "Prices cannot compare different things"
+   ],
+   "a": 0,
+   "why": "Money measures. One price list lets us compare many different goods.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why can an ATM give cash to someone it has never met?",
+   "opts": [
+    "It knows everyone's face",
+    "It keeps every family's money inside",
+    "It asks the bank if the PIN and account are right"
+   ],
+   "a": 2,
+   "why": "The ATM is a link to the bank's records. It gives cash only after the bank agrees.",
+   "outcome": 5
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In a barter market, every pair of goods needs its own swap rate. Make a table for 2, 3, 4, 5 and 6 goods. How many rates are needed, and how many prices would money need? What pattern do you see?",
+   "answer": "1, 3, 6, 10 and 15 rates. Money needs only 2, 3, 4, 5 and 6 prices. The rates grow faster than the goods.",
+   "explain": "For n goods, the rates are n × (n − 1) ÷ 2. For 4 goods, 4 × 3 ÷ 2 = 6. The prices are just n. The pairs rise by 2, 3, 4 and 5 each time.",
+   "math_unit": "math.money.money-in-life.L4",
+   "how": "e1",
+   "context": "This problem counts the swap rates that barter needs, and compares them with the prices that money needs.",
+   "why_maths": "Counting pairs shows why barter gets harder with every new good. Money cuts the number of rates to one price for each good."
+  },
+  {
+   "problem": "A bank account holds 200 rupees. Its owner sends 80 rupees by phone to a friend whose account holds 100. Find both new balances and the total of the two accounts before and after.",
+   "answer": "120 and 180. The total is 300 before and after.",
+   "explain": "200 − 80 = 120. 100 + 80 = 180. Before: 200 + 100 = 300. After: 120 + 180 = 300.",
+   "math_unit": "math.money.money-in-life.L4",
+   "how": "a4",
+   "context": "This problem follows a phone payment through two records.",
+   "why_maths": "A payment moves an amount from one record to another, so the total does not change. This is why a thief needs to change records and not just copy them."
+  },
+  {
+   "problem": "In a made-up example, a bank pays 3 rupees on every 100 saved in a year and charges 10 rupees on every 100 lent. A family saves 500 rupees for one year. How much interest does the family get? A farmer borrows 500 rupees for a year. How much interest does the farmer pay? What is the difference?",
+   "answer": "15 rupees for the family, 50 rupees for the farmer. The difference is 35 rupees.",
+   "explain": "500 is 5 hundreds. 5 × 3 = 15. 5 × 10 = 50. 50 − 15 = 35. Real rates change, so the numbers are only an example.",
+   "math_unit": "math.money.money-in-life.L4",
+   "how": "a3",
+   "context": "This problem uses made-up interest rates to find what a bank pays and what it charges.",
+   "why_maths": "Interest is a rate on each hundred, so multiplying by the number of hundreds finds the amount. The gap pays for the bank's work and risks."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "On the way to school or the shop, count the places that serve many families. Look for a school, a health centre, a post office or a ration shop. Notice who works there and how the place keeps going when people change.",
+   "art": "A lane with a school, a post office and a shop, each marked with a small flag."
+  },
+  {
+   "text": "Watch a shop at the market. Notice what the shopkeeper does when someone pays by note, by coin or by scanning a code. Notice that all three work only because both sides agree to accept them.",
+   "art": "A shopkeeper at a vegetable stall with a code on the counter and a tray of notes."
+  },
+  {
+   "text": "Look at a hundred rupee note with a grown-up. Notice the words that promise to pay, the signature and the marks that are hard to copy. Notice that the paper costs only a little to make.",
+   "art": "A hundred rupee note held up to the light."
+  },
+  {
+   "text": "Look at an ATM from the outside. Notice the keypad shield, the notice about not sharing a PIN and the camera. Ask which of these keeps the user safe.",
+   "art": "An ATM with a shielded keypad and a notice board."
+  },
+  {
+   "text": "Listen for the sound that a shop makes after a phone payment. Notice that the shop waits for it before handing over the goods.",
+   "art": "A shopkeeper with a small speaker that announces a payment."
+  },
+  {
+   "text": "In the early morning, notice who is already at work: the milk seller, the person who sweeps the lane, the newspaper seller. Notice that the lane depends on them before most people wake.",
+   "art": "A lane at dawn with a milk seller and a sanitation worker at work."
+  }
+ ],
+ "applications": [
+  "A school in any village is paid for mostly by tax, as are the road and the street lights. Next time you see a street light, ask who decided where to put it. In a village this is usually the panchayat, and in a town the ward member or the city council.",
+  "A self-help group in many villages lets neighbours save a little each week and lend to each other. Ask a grown-up if they know one near you, and ask how members decide who borrows first.",
+  "A shop's code at the counter lets a customer pay by phone. The payment changes two bank records, so the shop usually announces it, and the buyer's bank and the shop's bank both keep a record. Check that the sound or screen confirms the payment before the goods leave.",
+  "An ATM gives cash at any hour, so a family can take money out after the bank closes. Always cover the keypad and never share your PIN. If the card gets stuck, ask the bank or a guard in the room for help.",
+  "A lunch box delivery service, a post office and a school bus all divide work into small steps that many people do. Each has a plan that goes on when a person is away.",
+  "A savings account lets a family keep money for a festival or fees. Ask a grown-up what a savings account at a bank or a post office is for, and what rules the bank follows."
+ ],
+ "ask_kids": [
+  "Think of your favourite food. Who do you think worked to bring it to you? How many of them have you met?",
+  "What would happen in your lane if the sanitation workers stopped for a week? What does that tell you about whose work matters?",
+  "If you could trade your toy for a toy you wanted, what would you need to find? What would make it easier?",
+  "Why do you think a shopkeeper trusts a note? What if nobody trusted it tomorrow?",
+  "Who in your lane do you think does hard work that people do not notice?"
+ ],
+ "jokes": [
+  {
+   "j": "Why was the barter market so quiet?",
+   "a": "Nobody wanted what anybody else had."
+  },
+  {
+   "j": "What did the hundred rupee note say to the shopkeeper?",
+   "a": "'Trust me, I am worth it!' Then she asked the next person to trust it too."
+  },
+  {
+   "j": "Does your money sleep at the bank?",
+   "a": "No. It goes out to work, and comes home with a little extra."
+  },
+  {
+   "j": "Why did the PIN stay silent at the party?",
+   "a": "Because it was a secret."
+  },
+  {
+   "j": "How many people does it take to make an idli?",
+   "a": "A whole lane of strangers, and one very hungry child."
+  },
+  {
+   "j": "How do honeybees run a hive?",
+   "a": "Everybody gets a job, and nobody has to swap honey for wax."
+  },
+  {
+   "j": "What did the cowrie shell say when someone paid with a note?",
+   "a": "'In my day, we were the money!'"
+  },
+  {
+   "j": "A caller asked me for my OTP. What did I say?",
+   "a": "'Sorry, wrong number. It is one time only, and not for you.'"
+  }
+ ],
+ "song": {
+  "topic_level": "sci.community.L4",
+  "title": "The Hands Behind the Plate",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A short video on how a bank works for children",
+   "channel": "An education channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a bank keeps savings and lends money to others.",
+   "check": "Pick a short video that matches this lesson, with no brand named and no promise of high interest."
+  },
+  {
+   "title": "A short video on how a phone payment moves between two banks",
+   "channel": "An education channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see that no note moves and that two records change.",
+   "check": "Pick a video for children or families that shows the idea simply. Check that no brand is advertised."
+  },
+  {
+   "title": "A short video on the history of money and barter",
+   "channel": "A history channel",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet the idea of cowries, coins and notes, and the debate about where money came from.",
+   "check": "Pick a video that treats the barter story as debated, or use it to discuss the claim."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is barter?",
+   "a": "Swapping goods directly, with no money."
+  },
+  {
+   "q": "What is an institution?",
+   "a": "A lasting arrangement that goes on serving a community when the people in it change."
+  },
+  {
+   "q": "Name two jobs that money does.",
+   "a": "It measures prices and passes from hand to hand. It can also be saved."
+  },
+  {
+   "q": "What is interest?",
+   "a": "The extra money a borrower pays for a loan."
+  },
+  {
+   "q": "Why must a PIN stay secret?",
+   "a": "It lets someone act on your account, so only you should know it."
+  },
+  {
+   "q": "Which number does a grown-up call first in an emergency?",
+   "a": "112."
+  }
+ ],
+ "warm": {
+  "words": [
+   "MONEY",
+   "TRUST",
+   "LOANS",
+   "TOKEN",
+   "HELPS"
+  ],
+  "quiz": [
+   [
+    "A community is a group who depend on each other.",
+    true,
+    "Sharing a place or a purpose, and relying on each other, is what makes a community."
+   ],
+   [
+    "A school stops teaching when its teacher moves away.",
+    false,
+    "A school is an institution, and the post is filled again."
+   ],
+   [
+    "Tax pays for roads, street lights and many schools.",
+    true,
+    "People give a share of money to pay for things used by all."
+   ],
+   [
+    "Money works only if people agree to accept it.",
+    true,
+    "A note is mostly paper. The agreement gives it worth."
+   ],
+   [
+    "Barter needs two people who want what the other has, at the same time.",
+    true,
+    "This is the main problem of barter."
+   ],
+   [
+    "An ATM keeps every family's money in the machine.",
+    false,
+    "The ATM links to the bank's records and gives out cash."
+   ],
+   [
+    "A bank usually lends part of the money that families put in.",
+    true,
+    "The lent money is paid back with interest."
+   ],
+   [
+    "No bank worker needs your PIN.",
+    true,
+    "If someone asks for it, it is a trick."
+   ],
+   [
+    "A phone payment sends a paper note through the air.",
+    false,
+    "Only the banks' records change."
+   ],
+   [
+    "Unpaid work at home is not real work.",
+    false,
+    "Cooking and caring are real work that holds a community together, even though nobody pays for it."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "School",
+     "Post office",
+     "Health centre",
+     "One kind neighbour"
+    ],
+    "One kind neighbour",
+    "The first three are institutions. A kind neighbour is a person, and the help stops if she moves."
+   ],
+   [
+    [
+     "Cowrie",
+     "Coin",
+     "Note",
+     "Rumour"
+    ],
+    "Rumour",
+    "The first three have all served as money. A rumour is not accepted in exchange for goods."
+   ],
+   [
+    [
+     "Deposit",
+     "Loan",
+     "Interest",
+     "Hammer"
+    ],
+    "Hammer",
+    "The first three are money words in a bank. A hammer is a tool."
+   ],
+   [
+    [
+     "PIN",
+     "OTP",
+     "Password",
+     "Shop's name board"
+    ],
+    "Shop's name board",
+    "The first three must stay secret. A name board is meant to be seen."
+   ],
+   [
+    [
+     "Panchayat",
+     "Ward member",
+     "City council",
+     "Weekly market"
+    ],
+    "Weekly market",
+    "The first three are kinds of local government. A weekly market is a gathering of traders."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a4",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "a4"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

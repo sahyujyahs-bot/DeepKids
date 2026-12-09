@@ -3,7 +3,7 @@
  "title": "Dissolving and solutions: what is soluble, what is not, and how to get a mixture apart again",
  "level": 5,
  "summary": {
-  "text": "Sand and salt have been stirred into one glass of water. A paper filter will stop one of them and let the other through. Why? In this lesson you rescue both, the sand by filtering and the salt by evaporating, and you learn the words solute, solvent and solution. You find that every way of separating works on one difference between the parts, and that soluble and insoluble are two ends of a long scale. Then you follow solutions into salt pans, kidneys, bronze statues and the sea.",
+  "text": "Sand and salt have been stirred into one glass of water. Why will a paper filter stop one of them and let the other through? In this lesson you rescue both, the sand by filtering and the salt by evaporating, and you learn the words solute, solvent and solution. You find that every way of separating works on one difference between the parts, and that soluble and insoluble are two ends of a long scale. Then you follow solutions into salt pans, kidneys, bronze statues and the sea.",
   "art": "A glass of cloudy water with sand at the bottom, a funnel lined with paper catching the sand, and a plate of clear liquid drying in sunlight with white salt crystals at its edge."
  },
  "intro": {
@@ -196,7 +196,8 @@
     }
    ],
    "art": "A strip of paper standing in a shallow dish of water, with a black dot near the bottom and separate bands of blue, pink and yellow climbing above it.",
-   "context": "This card gives a method for the hardest case: two dissolved substances mixed together."
+   "context": "This card gives a method for the hardest case: two dissolved substances mixed together.",
+   "one_view": "Only one view exists. How a solvent carries colours at different speeds along paper is well tested and not disputed."
   },
   {
    "concept": "Separating a mixture of three: choosing the methods and putting them in order",
@@ -656,7 +657,2336 @@
    "Madhvacharya, Udupi, 13th century CE."
   ],
   "flashcard_words": [
-   "mixture", "dissolve", "solute", "solvent", "solution", "soluble", "insoluble", "solubility", "mass", "volume", "suspension", "colloid", "property", "sieving", "winnowing", "sedimentation", "decanting", "alum", "filtration", "filter", "residue", "filtrate", "evaporation", "salt pan", "distillation", "vapour", "chromatography", "dye", "membrane", "reverse osmosis", "alloy", "bronze", "brass", "molecule", "atom", "ion", "electric charge", "physical change", "chemical change", "kidney", "dialysis", "mineral", "pure", "concentration"
+   "mixture",
+   "dissolve",
+   "solute",
+   "solvent",
+   "solution",
+   "soluble",
+   "insoluble",
+   "solubility",
+   "mass",
+   "volume",
+   "suspension",
+   "colloid",
+   "property",
+   "sieving",
+   "winnowing",
+   "sedimentation",
+   "decanting",
+   "alum",
+   "filtration",
+   "filter",
+   "residue",
+   "filtrate",
+   "evaporation",
+   "salt pan",
+   "distillation",
+   "vapour",
+   "chromatography",
+   "dye",
+   "membrane",
+   "reverse osmosis",
+   "alloy",
+   "bronze",
+   "brass",
+   "molecule",
+   "atom",
+   "ion",
+   "electric charge",
+   "physical change",
+   "chemical change",
+   "kidney",
+   "dialysis",
+   "mineral",
+   "pure",
+   "concentration"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Mixture",
+   "meaning": "Two or more different things put together, each of which keeps its own nature.",
+   "example": "A glass of sand and water is a mixture, and so is a pot of dal with spices.",
+   "art": "A glass with sand and water, with the sand settling at the bottom."
+  },
+  {
+   "term": "Dissolve",
+   "meaning": "To spread through a liquid, particle by particle, until the pieces are too small to see.",
+   "example": "Sugar dissolves in tea, and you cannot see it any more.",
+   "art": "A spoon of sugar stirred into tea, with the crystals shrinking until none are left."
+  },
+  {
+   "term": "Solute",
+   "meaning": "The substance that dissolves in a solution.",
+   "example": "In salt water, the salt is the solute.",
+   "art": "Salt crystals going into water with a label marked solute."
+  },
+  {
+   "term": "Solvent",
+   "meaning": "The substance that a solute dissolves in.",
+   "example": "In sugar water, the water is the solvent.",
+   "art": "A glass of water with a label marked solvent."
+  },
+  {
+   "term": "Solution",
+   "meaning": "A mixture in which one substance is spread evenly through another, particle by particle. A solution looks the same throughout.",
+   "example": "Rasam is a solution of salt, tamarind and spice flavours in water, together with bits that do not dissolve.",
+   "art": "A clear glass with evenly coloured water."
+  },
+  {
+   "term": "Soluble",
+   "meaning": "A word for something that dissolves well in a solvent.",
+   "example": "Sugar is soluble in water.",
+   "art": "Sugar going into water and vanishing."
+  },
+  {
+   "term": "Insoluble",
+   "meaning": "A word for something that dissolves so little that we do not notice.",
+   "example": "Sand is insoluble in water, so it sinks and stays as sand.",
+   "art": "Sand falling in water and lying at the bottom."
+  },
+  {
+   "term": "Solubility",
+   "meaning": "How much of a substance dissolves in a fixed amount of a solvent.",
+   "example": "Salt has a high solubility in water, and chalk has a very low one.",
+   "art": "A row of tumblers with different amounts of a powder left at the bottom."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff there is in something. We measure it in grams or kilograms.",
+   "example": "A kilogram of rice has a mass of one kilogram, and the mass stays the same if it is dissolved or cooked.",
+   "art": "A kitchen scale with a bowl of rice."
+  },
+  {
+   "term": "Volume",
+   "meaning": "How much space something takes up. We measure it in millilitres or litres.",
+   "example": "A glass holds 200 millilitres of water, which is its volume.",
+   "art": "A measuring jug filled to the 200 mark."
+  },
+  {
+   "term": "Suspension",
+   "meaning": "A cloudy mixture in which pieces large enough to settle are spread through a liquid.",
+   "example": "Muddy water is a suspension. The mud sinks if you leave it still.",
+   "art": "A glass of muddy water with the mud settling."
+  },
+  {
+   "term": "Colloid",
+   "meaning": "A mixture in which the pieces are too small to settle but large enough to scatter a beam of light.",
+   "example": "Milk in water is a colloid. A torch beam shows up in it.",
+   "art": "A torch beam passing through a glass of milky water."
+  },
+  {
+   "term": "Property",
+   "meaning": "Something that you can notice or measure about a material, such as its size, colour or how it dissolves.",
+   "example": "Being attracted by a magnet is a property of an iron nail.",
+   "art": "Three objects with labels for colour, weight and magnet."
+  },
+  {
+   "term": "Sieving",
+   "meaning": "Passing a mixture through a mesh so the larger pieces stay on top and the smaller pieces fall through.",
+   "example": "A chalni sieves atta so the bran stays in the sieve.",
+   "art": "A hand holding a chalni with flour falling through."
+  },
+  {
+   "term": "Winnowing",
+   "meaning": "Using a breeze or a flat basket to blow away the light bits, such as husk, from the heavier grain.",
+   "example": "Women in many villages winnow rice in a flat soop, tossing it so the husk blows away.",
+   "art": "A woman tossing grain in a flat basket with husk blowing off to the side."
+  },
+  {
+   "term": "Sedimentation",
+   "meaning": "Letting heavier pieces in a liquid sink and settle to the bottom.",
+   "example": "Mud settles in a bucket of water left still for an hour.",
+   "art": "A bucket with mud forming a layer at the bottom."
+  },
+  {
+   "term": "Decanting",
+   "meaning": "Gently pouring off the clearer liquid above the settled pieces.",
+   "example": "You pour off the water above the settled sand and leave the sand in the glass.",
+   "art": "A tilting glass with clear water pouring out and sand left behind."
+  },
+  {
+   "term": "Alum",
+   "meaning": "A mineral salt, called phitkari in many homes, that makes tiny pieces of mud clump together and sink.",
+   "example": "A pinch of alum stirred into a pot of muddy water helps it clear.",
+   "art": "A pinch of white crystals falling into a jar of muddy water."
+  },
+  {
+   "term": "Filtration",
+   "meaning": "Passing a mixture through a material with tiny holes, so larger pieces are caught and smaller ones pass.",
+   "example": "A coffee filter catches coffee grounds and lets the coffee pass.",
+   "art": "A cone of paper with a mixture poured in and clear liquid dripping out."
+  },
+  {
+   "term": "Filter",
+   "meaning": "A material with tiny holes used to catch the larger pieces in a mixture.",
+   "example": "A paper tissue, a cloth or a metal mesh can each be a filter.",
+   "art": "A paper cone sitting in a funnel."
+  },
+  {
+   "term": "Residue",
+   "meaning": "What stays behind on the filter.",
+   "example": "The coffee grounds are the residue in a filter coffee.",
+   "art": "Sand sitting on a filter paper."
+  },
+  {
+   "term": "Filtrate",
+   "meaning": "The liquid that passes through the filter.",
+   "example": "The coffee decoction that drips down is the filtrate.",
+   "art": "A drop falling from a filter into a glass."
+  },
+  {
+   "term": "Evaporation",
+   "meaning": "A liquid turning slowly into a gas at its surface and leaving, so that anything dissolved in it stays behind.",
+   "example": "Wet clothes dry because the water evaporates.",
+   "art": "A plate of water with arrows rising from the surface."
+  },
+  {
+   "term": "Salt pan",
+   "meaning": "A shallow, wide pool where sea water is left to evaporate in the Sun until salt is left.",
+   "example": "On the coast of Tamil Nadu and Gujarat, many families work in salt pans.",
+   "art": "A flat field of squares with white salt heaps."
+  },
+  {
+   "term": "Distillation",
+   "meaning": "Evaporating a liquid and then cooling the gas so that it turns back into liquid in a separate pot. It catches the water as well as the solute.",
+   "example": "A lid on a pot of boiling rasam collects drops of water that are not salty.",
+   "art": "A pot, a tube and a second pot with arrows showing vapour and drops."
+  },
+  {
+   "term": "Vapour",
+   "meaning": "A liquid's gas, such as the water vapour in the air.",
+   "example": "The mist above a pot of tea is water vapour that has cooled into tiny drops.",
+   "art": "Steam above a cup of tea."
+  },
+  {
+   "term": "Chromatography",
+   "meaning": "A way of separating dissolved colours by letting a solvent carry them up paper. Each colour travels at its own speed.",
+   "example": "A black pen mark on paper spreads into several colours when water climbs it.",
+   "art": "A paper strip with a dot of ink and rainbow bands above it."
+  },
+  {
+   "term": "Dye",
+   "meaning": "A coloured substance that dissolves and colours cloth or paper.",
+   "example": "Turmeric and indigo are dyes that have been used in India for centuries.",
+   "art": "A bowl of yellow water with a white cloth turning yellow."
+  },
+  {
+   "term": "Membrane",
+   "meaning": "A thin skin or sheet with tiny holes that let some things through and hold others back.",
+   "example": "A thin skin of an onion is a membrane that you can see under a lens.",
+   "art": "A thin sheet with small dots and arrows passing through some holes."
+  },
+  {
+   "term": "Reverse osmosis",
+   "meaning": "A way of making fresh water from salty water by pushing it under high pressure through a membrane that holds back most dissolved salts.",
+   "example": "Some ships and islands make drinking water from sea water by reverse osmosis.",
+   "art": "Salty water on one side of a membrane and fresh water on the other."
+  },
+  {
+   "term": "Alloy",
+   "meaning": "A solid made by mixing metals together, a solid solution.",
+   "example": "Brass is an alloy of copper and zinc.",
+   "art": "A brass pot with two colours of balls mixed in a zoomed circle."
+  },
+  {
+   "term": "Bronze",
+   "meaning": "An alloy of copper and tin, used for statues and bells.",
+   "example": "The Chola bronze statues of Tamil Nadu are made of bronze.",
+   "art": "A small bronze statue with a magnified circle of mixed balls."
+  },
+  {
+   "term": "Brass",
+   "meaning": "An alloy of copper and zinc.",
+   "example": "Brass is used for lamps, bells and taps.",
+   "art": "A brass lamp on a shelf."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together.",
+   "example": "A water molecule is two hydrogen atoms joined to one oxygen atom.",
+   "art": "Three joined balls shaped like a water molecule."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny particle that everything is made of. Atoms are far too small to see.",
+   "example": "A grain of salt holds billions of billions of atoms.",
+   "art": "A grain of salt with a magnified circle of tiny balls."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or a group of atoms that has gained or lost electrons and so carries an electric charge.",
+   "example": "When salt dissolves, it breaks into charged particles called ions.",
+   "art": "Small balls marked plus and minus floating in water."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property of some tiny particles that makes them pull or push on each other. Charge can be positive or negative.",
+   "example": "A rubbed comb picks up small bits of paper because of electric charge.",
+   "art": "A comb lifting paper bits with plus and minus signs."
+  },
+  {
+   "term": "Physical change",
+   "meaning": "A change in which no new substance is made.",
+   "example": "Ice melting is a physical change. It is still water.",
+   "art": "Ice melting into water."
+  },
+  {
+   "term": "Chemical change",
+   "meaning": "A change in which new substances are made.",
+   "example": "Iron rusting is a chemical change, because rust is a new substance.",
+   "art": "A nail turning into a rusty nail."
+  },
+  {
+   "term": "Kidney",
+   "meaning": "One of two organs that filter the blood, take out wastes and extra water as urine, and keep what the body needs.",
+   "example": "Your two kidneys are each about the size of a fist.",
+   "art": "A pair of bean-shaped organs in a body outline."
+  },
+  {
+   "term": "Dialysis",
+   "meaning": "A treatment in which a machine filters the blood of a person whose kidneys do not work well.",
+   "example": "A dialysis machine does the job of the kidneys for some people with kidney failure.",
+   "art": "A machine with tubes and a person resting beside it."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid, non-living substance found in rocks and soil, and in small amounts in water and in food.",
+   "example": "Salt is a mineral, and so is the white scale inside a kettle.",
+   "art": "A rock with white and grey crystals."
+  },
+  {
+   "term": "Pure",
+   "meaning": "A word with two meanings. In chemistry it means only one substance with nothing else in it. In everyday talk it often means clean and safe.",
+   "example": "Drinking water is called pure in the shop, but chemists would call it a solution.",
+   "art": "A glass of clear water with a question mark."
+  },
+  {
+   "term": "Concentration",
+   "meaning": "How much of a solute there is in a fixed amount of a solution.",
+   "example": "Sweet tea has a higher concentration of sugar than lightly sweet tea.",
+   "art": "Two glasses, one with a lot of colour and one with a little."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard a gas or a liquid pushes on each bit of the surface it touches.",
+   "example": "Reverse osmosis pushes water through a membrane under high pressure.",
+   "art": "A pump with arrows pushing water through a thin sheet."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "A word for the very small world of electrons and atoms, where the rules differ from the rules for things we can see.",
+   "example": "Scientists use quantum physics to explain exactly how salt breaks into ions in water.",
+   "art": "A tiny atom drawn inside a magnifying circle."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Sand and Salt Rescue: get the sand back by filtering and the salt back by evaporating",
+   "mins": 50,
+   "question": "Sand and salt are stirred into water. How can you get the sand back, and how can you get the salt back?",
+   "predict": "Guess what the filter will catch and what will pass through. Say why you think so.",
+   "fair_test": "The sand, the salt and the water are measured in spoons and are the same each time. The two plates have the same amount of liquid, spread to the same thin layer, and sit side by side in the same place. Only the liquid on them changes: the clear liquid and plain tap water. If you have time, repeat with a second pair of plates, because one try can be a fluke.",
+   "results_table": [
+    "Plate",
+    "What was on it",
+    "After 1 day",
+    "After 2 days",
+    "What was left when dry"
+   ],
+   "materials": [
+    {
+     "item": "1 level spoon of clean fine sand (or sooji or rice flour)",
+     "qty": 1,
+     "buy": "b-sand"
+    },
+    {
+     "item": "1 level spoon of salt",
+     "qty": 1
+    },
+    {
+     "item": "2 clean tumblers",
+     "qty": 2
+    },
+    {
+     "item": "a coffee filter or clean paper tissue",
+     "qty": 1,
+     "buy": "b-coffee-filters"
+    },
+    {
+     "item": "a cut plastic bottle top as a funnel, or a tea strainer",
+     "qty": 1
+    },
+    {
+     "item": "2 dark plates or steel plates",
+     "qty": 2
+    },
+    {
+     "item": "a spoon, tap water and a measuring spoon for 2 tablespoons",
+     "qty": 3
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Draw the two plates when they are dry. Write what you think, what you saw and why.",
+   "context": "In this test you rescue sand with a filter and salt by letting water evaporate. It shows that each way of separating uses one difference between the parts.",
+   "safety": "A grown-up cuts the plastic bottle. Never taste the sand mixture, the filtered water or the plates.",
+   "setup": [
+    {
+     "art": "A cut plastic bottle top as a funnel with a paper cone inside, over a tumbler.",
+     "caption": "1. A grown-up cuts the bottle. Fold a filter cone and put it in the funnel."
+    },
+    {
+     "art": "A tumbler of water with sand settled at the bottom and a spoon beside it.",
+     "caption": "2. Stir sand and salt into water. Let it settle for 5 minutes."
+    },
+    {
+     "art": "A hand pouring the liquid into the paper cone, with clear drops falling into a second tumbler.",
+     "caption": "3. Pour the liquid through the filter. The sand stays and the clear liquid passes."
+    },
+    {
+     "art": "Two dark plates on a sunny windowsill, one with white crystals and one with a faint mark.",
+     "caption": "4. Put two spoons of clear liquid on one plate and two of tap water on another. Wait for the Sun."
+    }
+   ],
+   "days": 4,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 30,
+     "what": "Make the filter, stir, filter and put the plates in the Sun."
+    },
+    {
+     "day": 2,
+     "mins": 3,
+     "what": "Look at the plates."
+    },
+    {
+     "day": 3,
+     "mins": 3,
+     "what": "Look at the plates again. If the liquid has not gone, wait one more day."
+    },
+    {
+     "day": 4,
+     "mins": 14,
+     "what": "Look closely, draw the crystals and write the claim, evidence and reasoning."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "A grown-up cuts the top off a clean plastic bottle, about a hand's width below the neck. Turn it upside down in a tumbler as a funnel. Fold a coffee filter or a clean paper tissue into a cone and set it inside the funnel. Wet it with a few drops of tap water so that it clings to the sides. Put a second clean tumbler under the funnel. If you have no bottle, hold the cone in a tea strainer over the tumbler.",
+     "say": "We have a mixture to rescue. We will not taste anything from it. The filter is a wall with tiny holes. What do you think will go through the holes and what will stay?",
+     "kid": "A grown-up cuts the bottle. Fold a filter cone and put it in the funnel.",
+     "adult": true,
+     "parent": "The grown-up uses the scissors. Use clean things. Do not taste the sand mixture or the filtered water. If the paper tears when wet, use a double layer. The mixture is for the test only."
+    },
+    {
+     "id": "e1s2",
+     "mins": 6,
+     "do": "Ask for the prediction. Then put one level spoon of clean fine sand and one level spoon of salt into half a glass of tap water. That is about 100 millilitres. Stir for one minute. Look at it, and write what you see. Do not taste it.",
+     "say": "Sand and salt in water. What do you see? What happens to the salt? What happens to the sand? What do you think the filter will catch?",
+     "kid": "Stir sand and salt into half a glass of water. Say what you see. Do not taste it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you think the filter will catch, and what will pass through?",
+       "good": [
+        "The sand will be caught, and the water and maybe the salt will pass.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "If you have no sand, use a spoon of semolina (sooji) or fine rice flour. Both are insoluble in cold water. Write the guess and do not correct it."
+    },
+    {
+     "id": "e1s3",
+     "mins": 10,
+     "do": "Let the glass stand for 5 minutes, without stirring. Look at the bottom. Then pour the liquid above the sand gently into the filter, leaving most of the sand in the glass. Pour in the last bit of sand and water as well. Watch the clear liquid drip into the second tumbler. If the liquid in the tumbler is cloudy, pour it through the filter again, using a fresh filter.",
+     "say": "Where is the sand now? What is dripping out? Is it clear? Where do you think the salt is?",
+     "kid": "Wait 5 minutes. Pour the liquid through the filter. Watch what drips out.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What stayed on the filter and what went through?",
+       "good": [
+        "The sand stayed and the clear liquid went through.",
+        "Whatever the child sees. The sand stays, and the water goes through."
+       ]
+      }
+     ],
+     "parent": "Pouring off the settled liquid first is called decanting. Pouring the sand in last stops it clogging the holes. If the liquid is still cloudy, the filter has a hole. Use two layers."
+    },
+    {
+     "id": "e1s4",
+     "mins": 6,
+     "do": "Spread two tablespoons of the clear liquid on a dark plate or a steel plate. Make a thin layer about 2 or 3 millimetres deep. Spread two tablespoons of plain tap water on a second plate of the same kind. Label them 'salt water' and 'tap water'. Set both plates side by side on a sunny or breezy windowsill. Keep them out of reach of children under five and of pets. Write the time.",
+     "say": "What do you think will be left on each plate when the water has gone? Will they look the same? Why do you think so?",
+     "kid": "Put two spoons of the clear liquid on one plate and two spoons of tap water on another. Put them in the Sun.",
+     "adult": false,
+     "think": "Where does the water go? Where does the salt go, if it is still in the clear liquid?",
+     "parent": "Do not use a fan or any heater. Never taste what is on the plates. In dry weather the water leaves in about a day. In humid weather it can take two or three days. If it is very humid, spread the liquid thinner over a bigger plate."
+    },
+    {
+     "id": "e1s5",
+     "mins": 3,
+     "do": "Look at both plates. Write what you see. Do not touch the liquid.",
+     "say": "Is there still water on the plates? Do they look different from each other yet?",
+     "kid": "Look at both plates. Write what you see.",
+     "adult": false,
+     "wait": "Wait one day"
+    },
+    {
+     "id": "e1s6",
+     "mins": 3,
+     "do": "Look at both plates again. If one still has liquid on it, wait one more day.",
+     "say": "Has the water gone? What is left on each plate?",
+     "kid": "Look again. What is left on each plate?",
+     "adult": false,
+     "wait": "Wait one more day"
+    },
+    {
+     "id": "e1s7",
+     "mins": 14,
+     "do": "When both plates are dry, look closely at the salt plate and the tap-water plate. Use a magnifying glass if you have one. Draw what you see on each. Write the 'what I think, what I saw, why' lines. Talk about what the test cannot tell us. We did not weigh anything, so we cannot say how much salt there was. We also do not know if tiny amounts were lost on the filter. Then talk about the surprise: the filter let the salt through, and evaporation brought it back. Put the sand to dry and throw the plates' marks away with a wet cloth.",
+     "say": "The sand was caught by the filter and the salt was not. Then the Sun took away the water and left the salt. So how many different things were in that glass of water, one or three? What does it depend on?",
+     "kid": "Look at both plates. Draw what is left. Write what you think, what you saw and why.",
+     "adult": false,
+     "think": "Is a glass of salt water one thing or two things, if the filter says one and the Sun says two?",
+     "parent": "Salt is dissolved, so it is in pieces far smaller than the holes in the filter. Evaporation works on a different difference: the water turns to gas and the salt does not. The tap-water plate shows a faint mark, because drinking water has tiny amounts of dissolved minerals in it. If no crystals show after four days in a humid place, move the plates nearer an open window. Or repeat with one more spoon of salt."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Solution, suspension or colloid: a torch beam and a wait",
+   "mins": 28,
+   "question": "Salt water, muddy water and milky water all look different. How can a torch beam, a wait and a filter tell them apart?",
+   "predict": "Guess in which tumbler you will see the torch beam and which tumbler will settle. Say why you think so.",
+   "fair_test": "The three tumblers hold the same amount of water, and are the same kind of tumbler. The torch is held in the same way against each one, in the same darkened room. Only the thing mixed in changes. Repeat the torch test twice, because one look can be a fluke.",
+   "results_table": [
+    "Tumbler",
+    "Beam visible?",
+    "After 20 minutes",
+    "After the filter"
+   ],
+   "materials": [
+    {
+     "item": "3 clear tumblers",
+     "qty": 3
+    },
+    {
+     "item": "1 level spoon of salt",
+     "qty": 1
+    },
+    {
+     "item": "1 spoon of soil from a plant pot (or crushed chalk or rice flour)",
+     "qty": 1
+    },
+    {
+     "item": "5 drops of milk",
+     "qty": 1
+    },
+    {
+     "item": "a phone torch or a battery torch",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "3 coffee filters or paper tissues",
+     "qty": 3,
+     "buy": "b-coffee-filters"
+    },
+    {
+     "item": "a dark cloth and a spoon",
+     "qty": 2
+    }
+   ],
+   "record": "Fill in the table. Draw the three tumblers with the torch beam. Write what you think, what you saw and why.",
+   "context": "In this test salt water, muddy water and milky water are checked with a torch beam, a wait and a filter. It shows how solutions, suspensions and colloids differ.",
+   "setup": [
+    {
+     "art": "Three tumblers on a tray in front of a dark cloth: clear salt water, brown muddy water and milky water.",
+     "caption": "1. Make three mixtures in three tumblers."
+    },
+    {
+     "art": "A torch held against a tumbler of milky water with a bright beam visible across it.",
+     "caption": "2. Shine a torch from the side through each tumbler."
+    },
+    {
+     "art": "A paper filter in a funnel with milky liquid passing through and mud staying behind.",
+     "caption": "3. Wait 20 minutes, then filter each one."
+    }
+   ],
+   "days": 1,
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "Set out three clear tumblers on a tray. In the first, stir one level spoon of salt into 200 millilitres of water until you cannot see it. In the second, stir one spoon of soil from a plant pot into 200 millilitres of water. In the third, put 200 millilitres of water and add five drops of milk, stirring. Label them salt water, muddy water and milk water. Stand a dark cloth behind the tumblers.",
+     "say": "These are three mixtures with water. Which do you think will let a torch beam show up inside? Which will settle? Why do you think so?",
+     "kid": "Make salt water, muddy water and milk water in three tumblers. Put a dark cloth behind them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "In which tumbler will you be able to see the torch beam, and why?",
+       "good": [
+        "The muddy or milky ones, because they have bigger pieces.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "Use clean spoons for each. If no soil, stir in a spoon of crushed chalk or fine rice flour instead. Do not drink any of the three."
+    },
+    {
+     "id": "e2s2",
+     "mins": 7,
+     "do": "Darken the room. Hold a phone torch, or a battery torch, against the side of each tumbler in turn, with the beam pointing across the tumbler. Look from the side against the dark cloth. Write down whether you can see the beam inside each one. Look at the bottom of each tumbler too.",
+     "say": "Where does the beam show up inside the tumbler? Where does it not show? What does that tell you about the pieces in the water?",
+     "kid": "Shine the torch through each tumbler from the side. Write where you can see the beam.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "In which tumblers did the beam show up?",
+       "good": [
+        "The milk water clearly and the muddy water too, but hardly in the salt water.",
+        "Whichever the child sees. The beam shows up when there are bigger pieces."
+       ]
+      }
+     ],
+     "parent": "You will see a bright path in the milk water and a grainy path in the muddy water. You will see hardly any path in the salt water. The pieces in the milk and mud are big enough to scatter light, and the pieces in salt water are too small. This is a way to see the size of particles without a microscope."
+    },
+    {
+     "id": "e2s3",
+     "mins": 3,
+     "do": "Leave all three tumblers still for 20 minutes. Look at them again. Write what has changed.",
+     "say": "Which tumbler has changed? Where did the mud go?",
+     "kid": "Leave the tumblers for 20 minutes. Look at each and write what changed.",
+     "adult": false,
+     "wait": "Wait 20 minutes",
+     "ask": [
+      {
+       "q": "Which tumbler has changed and how?",
+       "good": [
+        "The muddy water has cleared at the top and the mud has settled.",
+        "The mud sank, and the other two look the same."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s4",
+     "mins": 10,
+     "do": "Pour each tumbler through a clean paper filter, one at a time, into a clean tumbler. Use a fresh filter each time. Look at what drips out, and shine the torch through it again. Write whether the filter changed each liquid. Wash the tumblers and throw the filters away.",
+     "say": "Which liquid is changed by the filter? Which is not? What does that say about the size of the pieces?",
+     "kid": "Filter each tumbler. Look at what drips out. Shine the torch again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which liquid did the filter change?",
+       "good": [
+        "The muddy water, which came out clearer.",
+        "Only the muddy one. The milk water and the salt water look the same."
+       ]
+      }
+     ],
+     "think": "Is the salt water one thing or many things, if the torch and the filter cannot find the salt?",
+     "parent": "The filter catches the mud, which is a suspension, but not the milk, which is a colloid, or the salt. The only way to get the salt back is evaporation. The test cannot tell us the size of the pieces, only which side of a few limits they fall."
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Separator's Table: a card game about choosing how to separate a mixture",
+   "mins": 35,
+   "context": "This is a talking game about separating mixtures. Players choose the tool that uses the right difference between the parts, and learn why a filter cannot catch dissolved salt.",
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 mixture cards, with the answers on the back",
+     "items": [
+      {
+       "f": "1. Sand has been stirred into a glass of water. You want the sand back.",
+       "b": "Works, 2 points: settle and pour off, filter. Works in part, 1 point: evaporate (the sand is left, but the water is lost). Does not work, 0 points: magnet, chromatography paper. Why: Sand does not dissolve, so it sinks. Filtering catches it. Evaporating leaves it, but throws the water away."
+      },
+      {
+       "f": "2. Salt has dissolved in a glass of water. You want the salt back.",
+       "b": "Works, 2 points: evaporate the water. Works in part, 1 point: distil (it also catches the water, but it is a grown-up's job). Does not work, 0 points: filter, settle and pour off. Why: Dissolved salt is far too small for a filter and never settles. Evaporation lets the water leave and the salt stays."
+      },
+      {
+       "f": "3. Tea leaves are floating in a cup of tea. You want the tea without the leaves.",
+       "b": "Works, 2 points: filter. Works in part, 1 point: sieve, if the sieve has small enough holes. Does not work, 0 points: evaporate, magnet. Why: The leaves are large and the tea passes through the holes. Evaporating would take away the tea."
+      },
+      {
+       "f": "4. Rice grains are mixed with light husk. You want to clean the rice.",
+       "b": "Works, 2 points: winnow. Does not work, 0 points: filter, evaporate, magnet. Why: Husk is lighter than rice, so a breeze blows it away. This is the difference winnowing uses."
+      },
+      {
+       "f": "5. Iron nails are mixed with dry sand. You want to take out the nails.",
+       "b": "Works, 2 points: magnet. Works in part, 1 point: sieve with big holes. Does not work, 0 points: evaporate, chromatography paper. Why: Iron is attracted by a magnet and sand is not. A sieve works only if the nails are bigger than the holes."
+      },
+      {
+       "f": "6. Mud is mixed in a bucket of rainwater. You want the water clear.",
+       "b": "Works, 2 points: settle and pour off, filter. Works in part, 1 point: distil (gives clear water but is a grown-up's job and uses a lot of fuel). Does not work, 0 points: evaporate, magnet. Why: Mud is a suspension. It settles and a filter catches it. Evaporation would leave the mud and lose the water."
+      },
+      {
+       "f": "7. Sugar has dissolved in a glass of water. You want the sugar back.",
+       "b": "Works, 2 points: evaporate the water. Does not work, 0 points: filter, sieve, settle and pour off. Why: Dissolved sugar passes through any filter and never settles. Evaporation leaves the sugar behind."
+      },
+      {
+       "f": "8. A black felt-pen dot is on paper. You want to know which colours are in it.",
+       "b": "Works, 2 points: chromatography paper. Does not work, 0 points: filter, evaporate, magnet. Why: A solvent carrying the ink up the paper separates the colours, because each travels at its own speed."
+      },
+      {
+       "f": "9. Sand, salt and water are mixed in one glass. You want the sand first.",
+       "b": "Works, 2 points: settle and pour off, filter. Does not work, 0 points: evaporate first (the sand and salt would be mixed together on the plate). Why: Take out the insoluble sand first. Then evaporate the clear liquid to get the salt."
+      },
+      {
+       "f": "10. Wheat flour holds bits of bran. You want a smooth flour.",
+       "b": "Works, 2 points: sieve. Works in part, 1 point: winnow (the bran is only a little lighter). Does not work, 0 points: evaporate, chromatography paper. Why: A sieve with fine holes lets the flour pass and holds back the larger bran. This is a chalni job."
+      },
+      {
+       "f": "11. A boat is out on the sea. You want fresh water from sea water.",
+       "b": "Works, 2 points: distil (it catches the water). Works in part, 1 point: evaporate (but the water escapes as vapour unless it is caught). Does not work, 0 points: filter, sieve. Why: A filter cannot take out dissolved salt. Catching and cooling the vapour gives the water, which is distillation."
+      },
+      {
+       "f": "12. Chalk powder has been shaken in a glass of water. You want the chalk back.",
+       "b": "Works, 2 points: settle and pour off, filter. Works in part, 1 point: evaporate (the chalk is left, but the water is lost). Does not work, 0 points: magnet, winnow. Why: Chalk hardly dissolves, so it settles and a filter catches it."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "8 tool cards",
+     "items": [
+      "Sieve. Pieces bigger than the holes stay on top.",
+      "Settle and pour off. Let heavier pieces sink, then pour the liquid gently away.",
+      "Filter. A paper or cloth with tiny holes catches larger pieces.",
+      "Evaporate. Let the water leave as vapour and keep what stays.",
+      "Distil. Evaporate, then cool the vapour back into water in a second pot. This is a grown-up's job.",
+      "Magnet. It pulls out iron things.",
+      "Chromatography paper. A solvent carries colours up paper at different speeds.",
+      "Winnow. A breeze or a flat basket blows light bits away."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: 12 rows, one for each round, with a column for each player",
+     "items": [
+      "Rounds 1 to 12. Write the Caller's name, then each player's points.",
+      "Total for each player at the end."
+     ]
+    }
+   ],
+   "rules": [
+    "There are 12 mixture cards and 8 tool cards. Each round uses one mixture card, so there are 12 rounds.",
+    "The Caller reads the mixture and keeps the back secret. The other players each put a finger on one tool card at the same time.",
+    "A tool marked 'works' scores 2 points. A tool marked 'works in part' scores 1 point. A tool marked 'does not work' scores 0.",
+    "The Caller scores 1 point each round.",
+    "The Caller changes every round to the player on the left. With 2, 3 or 4 players, each person is the Caller 6, 4 or 3 times.",
+    "Two players can put a finger on the same tool. Nobody is out.",
+    "After the answer is read, the Caller reads the 'why' aloud and players say which difference the tool used.",
+    "The player with the most points after round 12 wins. A tie is a shared win."
+   ],
+   "setup": [
+    {
+     "art": "A table with a row of eight tool cards face up and a pile of twelve mixture cards face down.",
+     "caption": "1. Lay the 8 tool cards in a row. Put the 12 mixture cards in a pile."
+    },
+    {
+     "art": "Three players with a finger each on a tool card while a fourth reads a mixture card.",
+     "caption": "2. The Caller reads a mixture. On three, each player puts a finger on a tool card."
+    },
+    {
+     "art": "A score sheet with twelve rows and a pencil.",
+     "caption": "3. The Caller reads the back. Write the points."
+    }
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Cut out the 12 mixture cards and the 8 tool cards. Lay the 8 tool cards face up in a row in the middle. Shuffle the mixture cards and put them in a pile face down. Read the 8 tool cards aloud together. Nobody makes any of the mixtures. It is a talking game.",
+     "say": "Every way of separating a mixture uses one difference between the parts. For each mixture card, we will choose the tool that uses the right difference.",
+     "kid": "Lay the 8 tool cards in a row. Put the 12 mixture cards in a pile.",
+     "adult": false,
+     "parent": "Each tool uses one difference: size, weight, being pulled by a magnet, dissolving, boiling and cooling, or travelling speed. The back of each mixture card says which difference matters."
+    },
+    {
+     "id": "g1s2",
+     "mins": 24,
+     "do": "Play 12 rounds, one mixture card each round. The Caller turns over the top mixture card and reads the front aloud, keeping the back hidden. On the count of three, every other player puts a finger on one tool card, in secret. The Caller then reads the back. A tool marked 'works' scores 2 points. A tool marked 'works in part' scores 1 point. A tool marked 'does not work' scores 0. The Caller scores 1 point each round for reading it out. Then the Caller changes to the player on the left. Each player is the Caller 6 times with 2 players, 4 times with 3 players and 3 times with 4 players.",
+     "say": "Which difference could you use to part these? Put your finger on the tool that uses it. Be ready to say why.",
+     "kid": "Put a finger on the tool that you think separates the mixture. Score 2, 1 or 0.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a filter not work for dissolved salt?",
+       "good": [
+        "The salt pieces are tiny and slip through the holes.",
+        "The salt passes through with the water."
+       ]
+      },
+      {
+       "q": "Which tool uses the difference of size?",
+       "good": [
+        "The sieve and the filter.",
+        "Both hold back larger pieces."
+       ]
+      }
+     ],
+     "parent": "If players argue, let both explain. A good reason is more important than the point. The game ends after round 12. The player with the most points wins. A tie is a shared win."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Then ask each player which difference they used the most, and which card surprised them. Ask them to think of one mixture in your own kitchen and which tool they would use.",
+     "say": "Which tool did you use most? Which mixture could you not part with any tool on the table? What would you need?",
+     "kid": "Add up your points. Say which tool you used most.",
+     "adult": false,
+     "think": "Which mixture on the table would need two tools, and in what order?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "How much will dissolve? A scale from chalk to sugar",
+   "mins": 25,
+   "context": "This activity counts how many spoons of four powders dissolve in 100 millilitres of water. It shows soluble and insoluble as two ends of one scale.",
+   "materials": [
+    {
+     "item": "4 tumblers and tap water at room temperature",
+     "qty": 4
+    },
+    {
+     "item": "chalk dust (or fine rice flour), baking soda, salt and sugar",
+     "qty": 4
+    },
+    {
+     "item": "a teaspoon and a pencil",
+     "qty": 2
+    },
+    {
+     "item": "paper for counting",
+     "qty": 1
+    }
+   ],
+   "record": "Write the number of spoons that dissolved in each tumbler. Draw the line from insoluble to soluble with the four things on it.",
+   "setup": [
+    {
+     "art": "Four tumblers of water in a row labelled chalk, baking soda, salt and sugar with a teaspoon beside them.",
+     "caption": "1. Set out four tumblers with the same amount of water."
+    },
+    {
+     "art": "A spoon stirring a tumbler where white powder remains at the bottom.",
+     "caption": "2. Add one spoon at a time and stir. Count the spoons that dissolve."
+    },
+    {
+     "art": "A line drawn on paper with insoluble at one end and soluble at the other and four things marked on it.",
+     "caption": "3. Put the four things on a line from insoluble to soluble."
+    }
+   ],
+   "days": 1,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Set out four tumblers, count the spoons that dissolve, and draw the line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Set out four tumblers and put 100 millilitres of tap water at room temperature in each, which is half a small tumbler. Label them chalk, baking soda, salt and sugar. Crush a stick of chalk to fine dust with the back of a spoon. Use one level teaspoon each time. Put a pencil mark on a paper for each tumbler to count spoons.",
+     "say": "Four things, all white. Which do you think will dissolve most? Which least? Put them in a guessed order first.",
+     "kid": "Set out four tumblers of water. Guess the order of how much each will dissolve.",
+     "adult": false,
+     "parent": "Use the same water, the same spoon and the same stirring for all four. If you have no chalk, use fine rice flour for the insoluble end of the scale."
+    },
+    {
+     "id": "a1s2",
+     "mins": 14,
+     "do": "Add one level spoon of chalk dust to the chalk tumbler and stir for 30 seconds. Look at the bottom. If none of it has gone, write 0 spoons. Do the same for the other three tumblers. If the whole spoon disappears, add another spoon and stir for 30 seconds. Go on until some stays at the bottom after stirring, or until you have added 12 spoons. Count the spoons that fully dissolved in each tumbler. Write the numbers.",
+     "say": "Which dissolved most? Which least? Does the order match your guess?",
+     "kid": "Add a spoon at a time and stir. Count how many spoons dissolve in each tumbler.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "In which tumbler did the most dissolve and in which the least?",
+       "good": [
+        "The most in the sugar and the least in the chalk, which hardly dissolved.",
+        "Whichever the counts show."
+       ]
+      }
+     ],
+     "parent": "The counts will usually run chalk, then baking soda, then salt, then sugar. The numbers change with the water's warmth. The order stays. Stop at 12 spoons for sugar. If it has not stopped by 12, write '12 or more'."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Put the four substances in a line from least soluble to most soluble on paper, with the number of spoons beside each. Draw a line with 'insoluble' at one end and 'soluble' at the other. Put each substance on the line. Pour the water down the sink.",
+     "say": "Is there a place where soluble stops and insoluble begins? Where would you put the line?",
+     "kid": "Draw a line with insoluble at one end and soluble at the other. Put the four things on it.",
+     "adult": false,
+     "think": "If chalk dissolves a tiny, tiny bit, is it insoluble?",
+     "parent": "Soluble and insoluble are the ends of one scale. Nothing is completely unable to dissolve, and nothing dissolves without limit in a fixed amount of water."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "One black dot, many colours: chromatography with paper and water",
+   "mins": 20,
+   "context": "In this activity a black pen dot is split into its colours by water climbing paper. It shows that a mixture of dissolved things can be separated by speed.",
+   "materials": [
+    {
+     "item": "a coffee filter or blotting paper strip",
+     "qty": 1,
+     "buy": "b-coffee-filters"
+    },
+    {
+     "item": "2 washable felt-tip pens, one black and one brown",
+     "qty": 2,
+     "buy": "b-felt-pens"
+    },
+    {
+     "item": "a tumbler, a pencil and water",
+     "qty": 3
+    }
+   ],
+   "record": "Stick or draw the dry strips. Write the number of colours and which colour travelled farthest.",
+   "setup": [
+    {
+     "art": "A paper strip with a black dot hanging from a pencil over a tumbler with a little water.",
+     "caption": "1. Hang the strip so its end just touches the water."
+    },
+    {
+     "art": "The paper strip with bands of blue, red and yellow above the dot.",
+     "caption": "2. After about 10 minutes, look at the bands of colour."
+    }
+   ],
+   "days": 1,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the dot, hang the strip, wait, and look at the colours."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Tear or cut a coffee filter into a strip about 2 centimetres wide and 10 centimetres long. With a washable black felt-tip pen, make a thick dot in the middle of the strip, about 2 centimetres from one end. Lay a pencil across the top of a tumbler. Pour about one centimetre of water into the tumbler. Hang the strip from the pencil with its dotted end just touching the water, so that the dot is above the water.",
+     "say": "The ink is a mixture of colours. How could water show us the colours? Where will the colours go?",
+     "kid": "Make a black dot near the end of a paper strip. Hang the strip so its end touches the water.",
+     "adult": false,
+     "parent": "Use a water-based pen, such as a washable marker. A permanent marker or a ball pen will not move in water. If the dot touches the water, the ink washes into the tumbler, so start again. If you have no pen, use a colourful sugar-coated sweet. Wet it and dab it on the paper."
+    },
+    {
+     "id": "a2s2",
+     "mins": 12,
+     "do": "Wait for about 10 minutes, as the water rises up the paper. Watch the dot spread into bands of colour. When the water has nearly reached the pencil, take out the strip, lay it on a plate and let it dry. Look at the colours. Try a second pen of another black or a brown and compare the bands.",
+     "say": "How many colours came out of the black dot? Which went farthest? Do two black pens give the same colours?",
+     "kid": "Watch the water rise. When it stops, lay the strip flat. Count the colours.",
+     "adult": false,
+     "wait": "Wait about 10 minutes",
+     "ask": [
+      {
+       "q": "How many colours did the black ink have in it?",
+       "good": [
+        "Several, such as blue, yellow and red.",
+        "Whatever the child sees, as long as it is more than one."
+       ]
+      }
+     ],
+     "think": "Why did the colours not all travel at the same speed?",
+     "parent": "Each colour is dissolved by the water and carried upwards. Each holds on to the paper a different amount, so each travels at its own speed. The test shows colours but cannot name the substances."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The Salt Pan Model: which dries first, a wide plate or a narrow glass?",
+   "mins": 55,
+   "days": 6,
+   "context": "This project runs for six days. Salt water in three containers of different shapes dries slowly. It shows why salt makers use wide, shallow pans.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Pour salt water into three containers and mark the levels."
+    },
+    {
+     "day": 2,
+     "mins": 6,
+     "what": "Measure how far the water has dropped."
+    },
+    {
+     "day": 3,
+     "mins": 6,
+     "what": "Measure again and look for crystals."
+    },
+    {
+     "day": 4,
+     "mins": 6,
+     "what": "Measure again."
+    },
+    {
+     "day": 5,
+     "mins": 6,
+     "what": "Measure again."
+    },
+    {
+     "day": 6,
+     "mins": 16,
+     "what": "Measure the last time, draw the graph and write the result."
+    }
+   ],
+   "materials": [
+    {
+     "item": "3 containers: a wide steel plate, a small katori and a tall narrow glass",
+     "qty": 3
+    },
+    {
+     "item": "salt, water and a tablespoon",
+     "qty": 3
+    },
+    {
+     "item": "a ruler, a pencil and tape",
+     "qty": 3
+    },
+    {
+     "item": "paper for the table and graph",
+     "qty": 1
+    }
+   ],
+   "record": "Keep a table with the three containers across and six days down. Write how far the water dropped each day. Draw a graph on day 6.",
+   "setup": [
+    {
+     "art": "Three containers on a windowsill: a wide plate, a small katori and a tall narrow glass, each with the same amount of salt water.",
+     "caption": "1. Day 1: pour the same amount of salt water into three containers."
+    },
+    {
+     "art": "A ruler measuring the drop in the water level in the narrow glass.",
+     "caption": "2. Days 2 to 5: measure how far the water has dropped."
+    },
+    {
+     "art": "A graph with three lines, the steepest for the wide plate.",
+     "caption": "3. Day 6: draw the graph and write which dried first."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Make salt water by stirring one spoon of salt into half a glass of water. Pour 25 millilitres, which is two tablespoons, into each of three containers. Use a wide steel plate, a small katori and a tall narrow glass. Mark the level on the outside of the katori and the glass with a pencil or a piece of tape. Place all three side by side on a sunny or breezy windowsill, away from the reach of children under five and pets. Draw a plan of the three containers.",
+     "say": "Sea water is dried in wide, shallow pans. Which of these three containers will dry first? Which last? Why do you think so?",
+     "kid": "Put two spoons of salt water in each of three containers. Mark the water level. Put them in the Sun.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which container will dry first, and why?",
+       "good": [
+        "The wide plate, because more of the water touches the air.",
+        "Any guess with a reason."
+       ]
+      }
+     ],
+     "parent": "The three containers must hold the same amount of salt water and sit in the same place. Do not use a fan or heat. The order of drying stays the same in any weather, but the number of days changes."
+    },
+    {
+     "id": "p1s2",
+     "mins": 6,
+     "do": "Look at the three containers. Measure with a ruler how far the water has dropped on the glass and the katori. For the plate, look at whether the water has gone. Write the results. Take a photo.",
+     "say": "Which is drying fastest? Is the plate still wet?",
+     "kid": "Measure how far the water has dropped. Write the numbers.",
+     "adult": false,
+     "wait": "Wait one day"
+    },
+    {
+     "id": "p1s3",
+     "mins": 6,
+     "do": "Measure and write again. Look for white crystals around the edge of the plate.",
+     "say": "What do you see on the plate? Has the katori changed?",
+     "kid": "Measure again. Look for white crystals.",
+     "adult": false,
+     "wait": "Wait one day"
+    },
+    {
+     "id": "p1s4",
+     "mins": 6,
+     "do": "Measure and write again.",
+     "say": "Is the order still the same as yesterday?",
+     "kid": "Measure again.",
+     "adult": false,
+     "wait": "Wait one day"
+    },
+    {
+     "id": "p1s5",
+     "mins": 6,
+     "do": "Measure and write again.",
+     "say": "Which container still has water in it?",
+     "kid": "Measure again.",
+     "adult": false,
+     "wait": "Wait one day"
+    },
+    {
+     "id": "p1s6",
+     "mins": 16,
+     "do": "Measure the last time. Make a graph with days across and the water dropped, in millimetres, up, with a line for each container. Write which dried first, second and last. Say what the shape and size of the container did. Look at the salt in each container and draw it.",
+     "say": "Why do salt makers use wide, shallow pans? What would happen if they used deep pots?",
+     "kid": "Draw a graph for the three containers. Write which dried first and why.",
+     "adult": false,
+     "think": "If the Sun were stronger or the air were more humid, would the order change?",
+     "parent": "The wider the surface, the more water can escape each hour, because evaporation happens at the surface. The order stays the same in any weather. If the glass has not dried by day 6, note how much is left and stop. The test cannot tell us how fast a real pan dries, because the weather is different."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Clear the muddy water: a filter you can build",
+   "mins": 35,
+   "context": "This is a design challenge. You build a filter and use settling and alum to clear muddy water, using things from the kitchen. The cleared water is not for drinking.",
+   "problem": "Make a glass of muddy water look clear, using only things from the kitchen. The water must not be for drinking.",
+   "constraints": [
+    "Use only things from the kitchen. No heating and no boiling.",
+    "Start each test with the same amount of the same muddy water.",
+    "Try at least three ways, and keep one glass as the control with no treatment.",
+    "Give each result a clarity mark from 0 to 4 and write the time it took."
+   ],
+   "materials": [
+    "a jug, 1 litre of water and 3 spoons of pot-plant soil",
+    "4 tumblers",
+    "alum (phitkari), a coffee filter, a paper tissue, a clean cloth, a tea strainer and cotton wool",
+    "paper slips and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "Four tumblers of muddy water in a row, one labelled control.",
+     "caption": "1. Pour four glasses of muddy water. Keep one as the control."
+    },
+    {
+     "art": "A funnel filter with layers of cloth, cotton and paper above a clean tumbler.",
+     "caption": "2. Build a filter with layers, coarse first and fine last."
+    },
+    {
+     "art": "A row of tumblers of water from muddy to clear with marks 0 to 4.",
+     "caption": "3. Mark each result from 0 to 4."
+    }
+   ],
+   "general": [
+    "Let the water stand and pour off the clearer liquid, which is settling and decanting.",
+    "Stir in a pinch of alum, wait 20 minutes and pour off the clear water.",
+    "Pour the water through a coffee filter or a layer of cloth.",
+    "Combine two steps: settle and decant first, then filter."
+   ],
+   "creative": [
+    "Build a layered filter with a tea strainer first, then cloth, then cotton wool, then a coffee filter.",
+    "Use two filters one after the other, with a wait between them.",
+    "Run the water down a long strip of cloth hanging over the edge of the jug, so it drips slowly into a second jug.",
+    "Combine alum, settling and a filter, and see if the three together beat each alone."
+   ],
+   "your_turn": "Design your own water clearing set for a village or a flat. Which step does the most? What does it still not take out? How would a grown-up make the water safe to drink?",
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Make muddy water. Stir 3 spoons of soil from a plant pot into 1 litre of water in a clean jug. Pour a glass of the muddy water into each of four tumblers. Write 1 to 4 on paper slips. Keep one tumbler as the control, which will do nothing.",
+     "say": "This water is not clear. How could you make it clear using only things from the kitchen? Which would you try first?",
+     "kid": "Stir soil into water. Pour four glasses. Keep one as the control.",
+     "adult": false,
+     "parent": "This is not for drinking. Filtering does not take out germs or dissolved substances. Use clean cloths and tumblers. Use a pot-plant soil, not soil from a drain."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual ways. In tumbler 2, leave the water still and watch for 20 minutes. In tumbler 3, stir in a pinch of alum, called phitkari, for one minute and leave it still. In tumbler 4, pour the water through a clean coffee filter or a paper tissue into a clean tumbler. Write what you see at 5, 10 and 20 minutes.",
+     "say": "Which way clears the water fastest? Which way clears it best? What does each way use to work?",
+     "kid": "Try letting it settle, alum and a filter. Look at 5, 10 and 20 minutes.",
+     "adult": false,
+     "wait": "Wait 20 minutes",
+     "ask": [
+      {
+       "q": "Which way worked fastest and which best?",
+       "good": [
+        "The filter is the fastest, and the alum or the wait gives clear water over time.",
+        "Whichever the child sees."
+       ]
+      }
+     ],
+     "parent": "Alum is a common household crystal, which is used to clear water. It makes tiny mud pieces clump together and sink. Do not drink the water, even if it looks clear."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Now invent your own. Make a filter from layers: for example a tea strainer, then a folded cloth, then cotton wool, then a coffee filter. Try two different layer orders. Or combine settling, then alum, then a filter. Write how long each takes, and look at how clear the water is. Give each a clarity mark from 0 for muddy to 4 for clear.",
+     "say": "Which order of layers worked best? Why do you think finer layers should come last?",
+     "kid": "Build a filter with at least three layers. Try two orders. Give the water a mark from 0 to 4.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why should the layer with the largest holes come first?",
+       "good": [
+        "It catches the big pieces and keeps the fine layer from clogging.",
+        "Large holes first, small holes last."
+       ]
+      }
+     ],
+     "parent": "A fine layer first gets blocked quickly. A coarse layer first catches the big pieces, so the fine layer works longer. There is more than one good answer."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Compare all your results. Rank the ways from best to worst. Say which way you would use and why. Pour all the water on a plant or down the drain.",
+     "say": "Is any of the water now fine to drink? What is still in the clear water?",
+     "kid": "Rank your ways. Say which is best.",
+     "adult": false,
+     "think": "The clear water can still hold germs and dissolved things. What would you need to do to drink it safely?",
+     "parent": "Clear does not mean safe. Dissolved substances and germs pass through cloth and paper. Water for drinking must be treated, for example by a grown-up boiling it. The child does not do this."
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Solutions, filters and evaporation (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks the words solute, solvent and solution, the three kinds of mixture, and how to separate sand and salt.",
+   "items": [
+    {
+     "t": "fill",
+     "p": "A cook stirs jaggery into water. The jaggery is the ____ and the water is the solvent.",
+     "a": [
+      "solute"
+     ],
+     "why": "The solute is the substance that dissolves, and the solvent is what it dissolves in.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Soluble and insoluble are two ends of a scale, with many materials in between.",
+     "a": true,
+     "why": "True. Some things dissolve a lot, some a little and some hardly at all. There is no sharp line between the two words.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each mixture with water.",
+     "cats": [
+      "Solution",
+      "Suspension",
+      "Colloid"
+     ],
+     "items": [
+      [
+       "sugar stirred into water",
+       "Solution"
+      ],
+      [
+       "muddy water in a bucket",
+       "Suspension"
+      ],
+      [
+       "five drops of milk in a glass of water",
+       "Colloid"
+      ],
+      [
+       "salt stirred into water",
+       "Solution"
+      ],
+      [
+       "sand stirred into water",
+       "Suspension"
+      ],
+      [
+       "a little atta stirred in and left to settle",
+       "Suspension"
+      ]
+     ],
+     "a": "as given",
+     "why": "A solution never settles and does not scatter light. A suspension settles. A colloid does not settle but scatters a torch beam.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Sand and salt are in water. Which pass through a paper filter?",
+     "opts": [
+      "Only the sand",
+      "The water and the dissolved salt",
+      "Nothing at all"
+     ],
+     "a": 1,
+     "why": "Sand is too big and stays on the paper. The dissolved salt is in pieces far smaller than the holes, so it passes with the water.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order to get both the sand and the salt from sand and salt in water.",
+     "a": [
+      "Stir and let the sand settle",
+      "Pour the liquid through a filter",
+      "Collect the sand left on the filter",
+      "Leave the clear liquid on a plate until the water has gone"
+     ],
+     "why": "Take out the insoluble sand first. Then the clear liquid can be dried to leave the salt.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each tool to the difference it uses.",
+     "pairs": [
+      [
+       "a sieve",
+       "the size of the pieces"
+      ],
+      [
+       "a magnet",
+       "being pulled by the magnet"
+      ],
+      [
+       "evaporation",
+       "water leaves as a gas and salt does not"
+      ],
+      [
+       "winnowing",
+       "how heavy the pieces are"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each method works on one difference. Choosing the method means finding a difference.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "When salty water dries on a plate, the water leaves as a ____.",
+     "a": [
+      "gas",
+      "vapour"
+     ],
+     "why": "Evaporation turns the water into a gas, water vapour, and leaves the salt behind.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A coffee filter can catch salt that has dissolved in water.",
+     "a": false,
+     "why": "False. Dissolved salt is in pieces far smaller than the holes, so it passes through with the water.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A torch beam shows clearly in milky water but hardly in salt water. What does this say about the pieces?",
+     "lines": 3,
+     "a": "The pieces in milk are larger, large enough to scatter the light so we see the beam. The pieces in salt water are too small to scatter light, so the beam is hard to see.",
+     "why": "A strong answer says that bigger pieces scatter light and smaller ones do not, and links this to the milk and salt.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a filter with sand and salt water being poured in. Show what stays and what passes.",
+     "a": "A paper cone with sand on it, and clear drops falling below it. A label: sand stays, water and dissolved salt pass.",
+     "why": "The drawing shows that a filter sorts by size.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is dissolving salt in water a physical change or a chemical change?",
+     "views": [
+      {
+       "who": "A chemist who says physical (an imagined view)",
+       "says": "No new substance is made, because you get the same salt back by evaporating the water."
+      },
+      {
+       "who": "A chemist who says it is on the border (an imagined view)",
+       "says": "The salt breaks into charged pieces and each piece is pulled on by water, so it is more than only mixing."
+      }
+     ],
+     "ask": "Which would you choose, and what would you want to find out?",
+     "a": "Answers vary. A strong answer sees that both agree you can get the salt back, and differ on what happens to its pieces.",
+     "why": "Chemists do not fully agree where to draw the line between physical and chemical. Both views have good reasons.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is a solid solution?",
+     "opts": [
+      "Muddy water",
+      "Sugar in tea",
+      "A brass tap, which is zinc mixed into copper"
+     ],
+     "a": 2,
+     "why": "An alloy is a solid solution of one metal in another. Muddy water is a suspension, and sugar in tea is a liquid solution.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "Sneha stirs 40 grams of sugar into 200 grams of water until it all dissolves. How many grams is the solution?",
+     "a": "240",
+     "why": "The mass of a solution is the solvent's mass plus the solute's mass. 200 + 40 = 240 grams.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Chromatography separates colours because each one travels at its own ____ along the paper.",
+     "a": [
+      "speed"
+     ],
+     "why": "A solvent carries each dissolved colour at a different speed, so they spread out into bands.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A bowl holds iron nails, sand and salt water. Write the steps to get all three back.",
+     "lines": 4,
+     "a": "Use a magnet to take out the nails. Let the sand settle and filter it out. Evaporate the clear liquid to get the salt.",
+     "why": "A strong answer puts the steps in order, and gives the difference each step uses.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Choosing the right difference (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet asks you to choose a method by the difference it uses, and to work out the mass of a solution.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A glass is cloudy, never settles overnight, and paper does not clear it. What can you say?",
+     "opts": [
+      "Its pieces are too small to settle or to be caught",
+      "It must be a suspension",
+      "It must be pure water"
+     ],
+     "a": 0,
+     "why": "Pieces that settle would have sunk. A filter would catch bigger ones. So the pieces are very small, as in a colloid.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "To get salt out of sea water, you let the ____ leave.",
+     "a": [
+      "water"
+     ],
+     "why": "Evaporation lets the water go as a gas, and the salt stays.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Insoluble means that nothing at all dissolves.",
+     "a": false,
+     "why": "False. Even chalk dissolves a tiny amount. Insoluble means that it dissolves so little that we do not notice.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each separating method to how it parts a mixture.",
+     "pairs": [
+      [
+       "settling and pouring off",
+       "heavier pieces sink"
+      ],
+      [
+       "filtering",
+       "the size of the pieces"
+      ],
+      [
+       "distilling",
+       "a liquid turns to gas and back"
+      ],
+      [
+       "chromatography",
+       "speed along paper"
+      ]
+     ],
+     "a": "as given",
+     "why": "Every way of separating a mixture uses one difference between its parts.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each by what a coffee filter does to it.",
+     "cats": [
+      "Stays on the filter",
+      "Passes through"
+     ],
+     "items": [
+      [
+       "sand grains",
+       "Stays on the filter"
+      ],
+      [
+       "tea leaves",
+       "Stays on the filter"
+      ],
+      [
+       "dissolved salt",
+       "Passes through"
+      ],
+      [
+       "dissolved sugar",
+       "Passes through"
+      ],
+      [
+       "small pebbles",
+       "Stays on the filter"
+      ],
+      [
+       "the water",
+       "Passes through"
+      ]
+     ],
+     "a": "as given",
+     "why": "A filter holds back pieces larger than its holes. Dissolved things are far smaller than the holes.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which order separates a mix of iron nails, sand and salt water?",
+     "opts": [
+      "Filter, then magnet, then evaporate",
+      "Magnet, then filter, then evaporate the clear liquid",
+      "Evaporate, then magnet, then filter"
+     ],
+     "a": 1,
+     "why": "The magnet takes out the nails first. The filter then holds the sand. The clear liquid is dried last to give the salt.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Sieve, filter, magnet, chalni.",
+     "a": "Magnet. The sieve, the filter and the chalni sort by size. The magnet sorts by being pulled.",
+     "why": "A sieve, a filter and a chalni all hold back larger pieces. A magnet uses a different difference.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why can even a very fine paper not catch dissolved salt?",
+     "lines": 3,
+     "a": "Dissolved salt is spread as tiny particles, far smaller than the holes of any paper. They slip through with the water.",
+     "why": "A strong answer says that dissolved pieces are far smaller than the holes, not that the paper is faulty.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a shallow tray of salt water in the Sun. Show what leaves and what stays.",
+     "a": "A wide tray with arrows going up for water vapour and crystals of salt at the bottom.",
+     "why": "The picture shows that water leaves as vapour and the salt stays behind.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "A seller says a home RO water purifier is needed in every home.",
+     "views": [
+      {
+       "who": "A seller of water purifiers (an imagined view)",
+       "says": "RO removes dissolved things that boiling and filters cannot, including some harmful ones."
+      },
+      {
+       "who": "A water scientist (an imagined view)",
+       "says": "RO throws away a lot of water and also removes useful minerals. Where the supply is already good, it may not be needed."
+      }
+     ],
+     "ask": "Which view would you want to check, and how?",
+     "a": "Answers vary. A strong answer asks for the water's test results, and compares what RO takes out with what the family needs.",
+     "why": "Both have a point. The right choice depends on what is in the water at that place.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A few drops of milk make water look milky. Which test tells a colloid from a solution?",
+     "opts": [
+      "Taste it",
+      "Weigh it",
+      "Shine a torch beam through it"
+     ],
+     "a": 2,
+     "why": "A colloid scatters a beam of light, so the beam shows up. A solution hardly does.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "50 grams of sugar dissolves in 200 grams of water. What is the mass of the solution, in grams?",
+     "a": "250",
+     "why": "Mass is kept: 200 + 50 = 250 grams. The volume may be less than the volumes added, but the mass adds exactly.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Air is a solution of gases.",
+     "a": true,
+     "why": "True. A solution can be a gas, a liquid or a solid. Air is several gases mixed evenly.",
+     "outcome": 7
+    },
+    {
+     "t": "fill",
+     "p": "In sea water, salt is the solute and water is the ____.",
+     "a": [
+      "solvent"
+     ],
+     "why": "The solvent is the substance in which the solute dissolves.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "A cup of sweet black tea has leaves, sugar and water. How would you get the leaves, and then the sugar?",
+     "lines": 3,
+     "a": "Pour the tea through a strainer to catch the leaves. Then let the water evaporate from the tea to leave the sugar.",
+     "why": "A strong answer puts filtering before evaporating and names what each step takes out.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty ideas and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to spot faulty reasoning and to think about questions that scientists still argue about.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says a fine enough paper would catch salt out of salt water. What is wrong?",
+     "opts": [
+      "Dissolved salt is far smaller than any paper's holes",
+      "Salt is too light to be caught",
+      "Paper cannot be wetted by salt water"
+     ],
+     "a": 0,
+     "why": "Dissolved salt has spread out into tiny pieces. These pass through the holes in any paper.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A substance that is insoluble in water is insoluble in every solvent.",
+     "a": false,
+     "why": "False. Nail polish does not dissolve in water, but it dissolves in nail polish remover.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Fine white salt is mixed with coloured dry sand. Which plan gets the salt out?",
+     "opts": [
+      "Pull it out with a magnet",
+      "Use a sieve with large holes",
+      "Stir into water, filter, and evaporate the clear liquid"
+     ],
+     "a": 2,
+     "why": "Salt dissolves and sand does not. After filtering, evaporation gives the salt.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A tray of water 1 centimetre deep dries in 2 days. At 3 centimetres deep it takes about ____ days.",
+     "a": [
+      "6"
+     ],
+     "why": "The surface is the same, so water leaves at the same rate each day. Three times as much water takes three times as long, 2 × 3 = 6 days.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Every way of separating uses one difference. Name the difference used by a sieve, a magnet and evaporation.",
+     "lines": 3,
+     "a": "A sieve uses size. A magnet uses being pulled by a magnet. Evaporation uses the way the water turns to gas while the dissolved solid does not.",
+     "why": "A strong answer names a different difference for each and says why that method works on it.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of chromatography in order.",
+     "a": [
+      "Make a dot of ink near the end of a paper strip",
+      "Stand the strip with its end in a little water",
+      "Let the water climb up the paper",
+      "Look at the bands of colour"
+     ],
+     "why": "The dot must be above the water, so the ink is carried up and not washed away.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each mixture to what a torch beam shows.",
+     "pairs": [
+      [
+       "salt water",
+       "the beam is hardly visible"
+      ],
+      [
+       "milk in water",
+       "the beam shows and nothing settles"
+      ],
+      [
+       "muddy water",
+       "the beam shows and the pieces settle in time"
+      ]
+     ],
+     "a": "as given",
+     "why": "The size of the pieces decides what a beam shows and whether they settle.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A pinch of alum helps muddy water clear by making tiny pieces clump together and sink.",
+     "a": true,
+     "why": "True. The clumps are heavier than single pieces, so they sink to the bottom and the water above clears.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why are salt pans made wide and shallow?",
+     "opts": [
+      "Deep pans cost more to dig",
+      "More surface lets the water leave faster",
+      "Salt only forms in shallow water"
+     ],
+     "a": 1,
+     "why": "Water leaves from the top surface. A wide surface lets more water go each hour.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is a glass of sea water one thing or many things?",
+     "views": [
+      {
+       "who": "Someone who says one thing (an imagined view)",
+       "says": "It looks the same in every drop, and a filter cannot take anything out of it."
+      },
+      {
+       "who": "Someone who says many things (an imagined view)",
+       "says": "Evaporation shows that it holds water and salt and more, which separate easily."
+      }
+     ],
+     "ask": "Which would you choose, and what test could change your mind?",
+     "a": "Answers vary. A strong answer sees that the count depends on which test you use.",
+     "why": "Neither view is wrong. The count depends on which difference you test for.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw three boxes in order to separate sand, salt and water. Label what each box does.",
+     "a": "Box 1: settle and filter, which holds the sand. Box 2: evaporate the clear liquid, which leaves the salt. Box 3: catch the vapour if the water is wanted too.",
+     "why": "Each box uses one difference. The order matters because the sand must go first.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Two spoons of salt make 100 millilitres of salt water. How many spoons make 500 millilitres as strong?",
+     "a": "10",
+     "why": "500 is 5 times 100, so you need 5 times as much salt. 2 × 5 = 10 spoons.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write one question about dissolving that nobody can fully answer yet. How might someone test it?",
+     "lines": 3,
+     "a": "Answers vary. For example: what is liquid water like inside, or is dissolving salt a chemical change. A good answer says what to measure or compare.",
+     "why": "A good question has a way for a test to start, even if it cannot finish.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A fog scatters a torch beam, yet its tiny drops do not fall. Which is it closest to?",
+     "opts": [
+      "A colloid",
+      "A solution",
+      "A solid"
+     ],
+     "a": 0,
+     "why": "Pieces too small to fall that still scatter light make a colloid.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Salt water, sugar water, muddy water, brass.",
+     "a": "Muddy water. The others are solutions. Muddy water is a suspension, because the mud settles.",
+     "why": "Salt water, sugar water and brass are solutions. Muddy water has pieces that settle.",
+     "outcome": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Sugar is stirred into tea until it vanishes. Which part is the solvent?",
+   "opts": [
+    "The sugar",
+    "The tea, which is mostly water",
+    "The spoon"
+   ],
+   "a": 1,
+   "why": "The solvent is what the solute dissolves in. If you chose the sugar, remember that sugar is the part that dissolves, the solute.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Chalk powder hardly dissolves in water, but sugar dissolves a lot. How do we describe this?",
+   "opts": [
+    "Chalk is a solid and sugar is not",
+    "Chalk is soluble and sugar is insoluble",
+    "Chalk dissolves so little that it sits at the insoluble end"
+   ],
+   "a": 2,
+   "why": "Soluble and insoluble are the ends of a scale. Both chalk and sugar are solids, so that is not the difference.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A glass of water stays cloudy for hours, and a torch beam shows as a line. What is it likely to be?",
+   "opts": [
+    "A colloid, such as water with drops of milk",
+    "A solution such as salt water",
+    "A suspension that settles in minutes"
+   ],
+   "a": 0,
+   "why": "A beam that shows and no settling means pieces that are small enough to stay up but large enough to scatter light.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why does filtering salt water not take out the salt?",
+   "opts": [
+    "The salt is too heavy",
+    "The salt is too big for the paper",
+    "The dissolved salt is in pieces far smaller than the holes"
+   ],
+   "a": 2,
+   "why": "Dissolved salt has spread into tiny pieces. They pass through the holes with the water.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cook leaves a bowl of salty water on a sunny windowsill for days. What is left?",
+   "opts": [
+    "Salt, as the water goes",
+    "Nothing, the salt goes too",
+    "Tiny drops of salty water"
+   ],
+   "a": 0,
+   "why": "Evaporation lets the water leave as a gas. The salt does not turn to gas, so it stays.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "You must separate sand, salt and water. Which order works?",
+   "opts": [
+    "Evaporate first, then filter",
+    "Filter first, then evaporate the clear liquid",
+    "Sieve first, then settle"
+   ],
+   "a": 1,
+   "why": "The sand must go first. Evaporating first would leave sand and salt mixed on the plate.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A magnet pulls iron nails out of sand. Which difference does this use?",
+   "opts": [
+    "Only the nails are pulled by a magnet",
+    "The nails are heavier",
+    "The nails dissolve"
+   ],
+   "a": 0,
+   "why": "Each way of separating uses one difference between the parts. Here the difference is being pulled by a magnet.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is a solution that is not a liquid?",
+   "opts": [
+    "Mud in water",
+    "Milk",
+    "Air, a mix of gases"
+   ],
+   "a": 2,
+   "why": "A solution can be a gas, a liquid or a solid. Air is several gases mixed evenly.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Muddy water is left still for an hour and the mud settles. What kind of mixture is it?",
+   "opts": [
+    "A solution",
+    "A suspension",
+    "A colloid"
+   ],
+   "a": 1,
+   "why": "A suspension has pieces large enough to settle. A solution and a colloid do not settle.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these would a coffee filter catch?",
+   "opts": [
+    "Sugar dissolved in tea",
+    "Salt dissolved in water",
+    "Tea leaves in tea"
+   ],
+   "a": 2,
+   "why": "The leaves are large and are held back. Dissolved things pass through.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Chromatography separates ink colours by which difference?",
+   "opts": [
+    "Their weight",
+    "How fast each travels along the paper",
+    "Whether they are magnetic"
+   ],
+   "a": 1,
+   "why": "A solvent carries each colour up the paper at its own speed, so they spread into bands.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about dissolving do scientists still argue about?",
+   "opts": [
+    "Whether dissolving salt is a physical or a chemical change",
+    "Whether sand dissolves in water",
+    "Whether water can dissolve sugar"
+   ],
+   "a": 0,
+   "why": "Chemists do not agree where to draw the line for salt. The other two are clearly settled.",
+   "outcome": 7
+  }
+ ],
+ "applications": [
+  "South Indian filter coffee is made by pouring hot water through ground coffee in a metal filter. The dissolved coffee passes through the holes and the grounds stay, which is filtering. Look at the filter with a grown-up.",
+  "A tea strainer catches the leaves and lets the tea through, and a chalni sieves atta so the bran stays in the sieve. Each is a wall of holes that sorts by size.",
+  "On the coasts of Gujarat and Tamil Nadu, sea water is let into shallow pans and left in the Sun. The water evaporates and salt is left, which workers rake up.",
+  "Many homes keep a pinch of alum, called phitkari, to clear muddy water in a pot. It makes the mud clump and sink, and the clear water is poured off. Clear water is not always safe to drink.",
+  "Oral rehydration solution, sold as ORS, is salt and sugar dissolved in clean water in the right amounts. It helps children and adults who have lost water from the body to recover.",
+  "Your kidneys filter your blood, take out wastes and extra water as urine, and put back what the body needs. A dialysis machine does this job when the kidneys cannot.",
+  "Brass lamps, bells and taps are made of an alloy, which is a solid solution of zinc in copper. Chola bronze statues in Tamil Nadu are made from another alloy, of copper and tin."
+ ],
+ "spotted": [
+  {
+   "text": "After a day out in the heat, look at a dark shirt that has dried. Notice the white lines of salt left when the sweat evaporated.",
+   "art": "A dark shirt with white salt lines across the back."
+  },
+  {
+   "text": "Look inside a kettle or at the tap in your kitchen for white scale. Notice that it is minerals that were dissolved in the water and were left when the water dried.",
+   "art": "A tap with a white crust around its base."
+  },
+  {
+   "text": "Watch the coffee or tea being made at home. Notice the bit that stays in the filter or strainer and the liquid that passes through.",
+   "art": "A steel coffee filter with grounds and dark coffee dripping below."
+  },
+  {
+   "text": "After rain, look at a puddle drying on the road. Notice the ring of dust left at its edge, and see if the water leaves a faint mark.",
+   "art": "A drying puddle with a pale ring around it."
+  },
+  {
+   "text": "Next time rice is drained in your kitchen, watch the water that runs through the holes and the grains that stay. Notice the cloudy colour of the water, and what is dissolved in it.",
+   "art": "A colander with rice and cloudy water falling into a pan."
+  },
+  {
+   "text": "Stir a spoon of sugar into water and a spoon of sand into another. Notice which one disappears and which sinks, and what it shows about dissolving.",
+   "art": "Two tumblers, one clear and one with sand at the bottom."
+  }
+ ],
+ "ask_kids": [
+  "If you stir sugar into tea until it vanishes, where do you think it has gone? How could you check?",
+  "Why do you think a tea strainer can hold back leaves but not the tea?",
+  "If a glass of sea water stays in the Sun for many days, what will be in the glass at the end?",
+  "Is the water that you drink at home one thing or many things? What would change your mind?",
+  "Think of something that dissolves in water and something that does not. How would you describe the difference?",
+  "A friend says muddy water is a solution. What would you ask to find out if that is true?",
+  "How would you get both the sand and the salt back from a glass of sandy salt water?",
+  "Why do you think people dry clothes in the Sun and not in the shade? What leaves the cloth?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the salt feel so lonely in the glass?",
+   "a": "Everyone who stirred it always said, 'Where did it go?'"
+  },
+  {
+   "j": "What did the filter say to the sand?",
+   "a": "'You are too big to get through, but I admire your size.'"
+  },
+  {
+   "j": "What did the sieve say to the atta?",
+   "a": "'Go on through, and tell the bran I hold nothing against it.'"
+  },
+  {
+   "j": "Why was the sugar so good at hide and seek?",
+   "a": "It dissolves into the crowd and nobody can find it."
+  },
+  {
+   "j": "Why did the muddy water go to the doctor?",
+   "a": "It said it was feeling cloudy, and a bit unsettled."
+  },
+  {
+   "j": "Why did the coffee filter win a prize?",
+   "a": "It always let the good stuff through and kept the grounds out."
+  },
+  {
+   "j": "What did the salt say after a week in the Sun?",
+   "a": "'I am not drying up. I am just getting my crystals together.'"
+  },
+  {
+   "j": "How did the magnet become a great detective?",
+   "a": "It could pick out the iron from any crowd."
+  },
+  {
+   "j": "How does a sieve tell the truth?",
+   "a": "It lets everything small pass, and holds the big stuff back."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A solution is made by dissolving 35 grams of sugar in 200 grams of water. What is the mass of the solution? Then 25 grams are poured out. What mass of sugar was in the 25 grams, if the sugar is spread evenly?",
+   "answer": "235 grams. About 3.7 grams of sugar.",
+   "explain": "The mass of the solution is 200 + 35 = 235 grams. The sugar is 35 out of 235 of it. In 25 grams, the sugar is 25 × 35 ÷ 235, which is about 3.7 grams.",
+   "math_unit": "math.addition-subtraction.L5",
+   "context": "This problem adds the masses of a solvent and a solute and then shares the solute out.",
+   "why_maths": "A solution keeps its mass, and being even means every spoonful holds the same share of solute."
+  },
+  {
+   "problem": "A glass of salt water has 200 grams of water and 10 grams of salt. What fraction of the solution is salt? Write it as a percentage.",
+   "answer": "10 out of 210, which is about 4.8 per cent.",
+   "explain": "The solution has a mass of 200 + 10 = 210 grams. The salt is 10 ÷ 210, which is about 0.048, or about 4.8 per cent.",
+   "math_unit": "math.fractions.L5",
+   "context": "This problem finds the share of a solution that is the solute.",
+   "why_maths": "A share, called concentration, tells us how strong a solution is, so we can compare two glasses."
+  },
+  {
+   "problem": "Three trays of the same salt water start with 30 millilitres each. One loses 5 millilitres each day, one loses 2 millilitres each day and one loses 1 millilitre each day. How many days does each take to dry? Which tray is the widest?",
+   "answer": "6 days, 15 days and 30 days. The first tray, which loses most each day.",
+   "explain": "30 ÷ 5 = 6, 30 ÷ 2 = 15 and 30 ÷ 1 = 30 days. Water leaves from the top surface, so the tray that loses most each day has the widest surface.",
+   "math_unit": "math.division.L5",
+   "how": "p1",
+   "context": "This problem uses the rates at which three trays dry to find which dries first.",
+   "why_maths": "The days taken are the amount divided by the rate, and the rate depends on the width of the surface."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.states.L5",
+  "title": "Particles on the Move",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Solutions, suspensions and colloids",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the three kinds of mixture and the torch beam test.",
+   "check": "Search for a short video on solutions, suspensions and colloids. Not yet chosen or watched. A parent should preview it."
+  },
+  {
+   "title": "Making salt from sea water in India",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see sea water drying in shallow salt pans.",
+   "check": "Search for a short video on salt pans in Gujarat or Tamil Nadu. Not yet chosen or watched. A parent should preview it."
+  },
+  {
+   "title": "Paper chromatography with a pen",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see ink split into colours as water climbs the paper.",
+   "check": "Search for a short video on paper chromatography. Not yet chosen or watched. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-sand",
+   "item": "A small bag of clean fine sand",
+   "kind": "material",
+   "why": "For the Sand and Salt Rescue. About Rs 20 to Rs 50 at a hardware, aquarium or plant shop.",
+   "url": "https://www.amazon.in/s?k=fine+sand+for+plants",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a spoon of semolina (sooji) or fine rice flour."
+  },
+  {
+   "id": "b-coffee-filters",
+   "item": "A pack of paper coffee filters, or a few paper napkins",
+   "kind": "material",
+   "why": "For the filters in three tests. About Rs 100 to Rs 250 a pack.",
+   "url": "https://www.amazon.in/s?k=paper+coffee+filter+cones",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2"
+   ],
+   "plan": "Use a clean white paper tissue folded into a cone."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small battery torch (optional)",
+   "kind": "tool",
+   "why": "To shine a beam through the mixtures. About Rs 100 to Rs 300.",
+   "url": "https://www.amazon.in/s?k=small+led+torch",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use the torch of a phone."
+  },
+  {
+   "id": "b-felt-pens",
+   "item": "Washable felt-tip pens, a small pack",
+   "kind": "material",
+   "why": "For the colour-splitting strip. About Rs 50 to Rs 150. The ink must be water-based.",
+   "url": "https://www.amazon.in/s?k=washable+felt+tip+pens",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use sugar-coated colourful sweets."
+  },
+  {
+   "id": "b-alum",
+   "item": "A small piece of alum (phitkari)",
+   "kind": "material",
+   "why": "To clear muddy water in the design challenge. About Rs 10 to Rs 30 at a grocery or medical shop.",
+   "url": "https://www.amazon.in/s?k=alum+phitkari",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use settling and a filter without alum."
+  },
+  {
+   "id": "b-measuring-spoons",
+   "item": "A set of measuring spoons",
+   "kind": "tool",
+   "why": "To measure the same amount in the tests. About Rs 60 to Rs 150.",
+   "url": "https://www.amazon.in/s?k=measuring+spoons+set",
+   "used_in": [
+    "e1",
+    "a1",
+    "p1"
+   ],
+   "plan": "Use one ordinary teaspoon and level it each time."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing the 12 mixture cards, 8 tool cards and score sheet",
+   "kind": "printing",
+   "why": "The game needs 20 cards cut out. About Rs 10 to Rs 20 at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+ream",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand on to 20 paper slips."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "In salt water, which is the solute and which is the solvent?",
+   "a": "The salt is the solute and the water is the solvent."
+  },
+  {
+   "q": "What does insoluble mean?",
+   "a": "It dissolves so little that we do not notice."
+  },
+  {
+   "q": "What is left on a filter paper after muddy water is poured through?",
+   "a": "The mud, which is the residue."
+  },
+  {
+   "q": "What leaves when salt water evaporates?",
+   "a": "The water, as a gas. The salt stays."
+  },
+  {
+   "q": "Which mixture lets you see a torch beam inside it, milk in water or salt in water?",
+   "a": "Milk in water."
+  },
+  {
+   "q": "Name one thing a sieve can separate.",
+   "a": "For example atta from bran, or large grains from small."
+  },
+  {
+   "q": "Is air a solution?",
+   "a": "Yes. It is a solution of gases."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SALTS",
+   "WATER",
+   "SIEVE",
+   "SUGAR",
+   "SOLID"
+  ],
+  "quiz": [
+   [
+    "Salt that has dissolved in water can be caught by a paper filter.",
+    false,
+    "Dissolved salt is in pieces far smaller than the holes, so it passes through."
+   ],
+   [
+    "Sand stirred in water will settle if left still.",
+    true,
+    "Sand does not dissolve and is heavier than water, so it sinks."
+   ],
+   [
+    "When salt water dries, the salt turns to gas and leaves.",
+    false,
+    "The water turns to gas and leaves. The salt stays behind."
+   ],
+   [
+    "A torch beam shows up clearly in a glass of milky water.",
+    true,
+    "The pieces in milky water are big enough to scatter light."
+   ],
+   [
+    "Soluble and insoluble are two sharp boxes with nothing in between.",
+    false,
+    "They are two ends of a scale, with many materials in between."
+   ],
+   [
+    "A magnet can separate iron nails from sand.",
+    true,
+    "Iron is pulled by a magnet and sand is not."
+   ],
+   [
+    "Muddy water is a solution.",
+    false,
+    "The mud settles, so muddy water is a suspension."
+   ],
+   [
+    "The solvent is the substance in which the solute dissolves.",
+    true,
+    "In sugar water, the water is the solvent and the sugar is the solute."
+   ],
+   [
+    "Brass is a solid solution of two metals.",
+    true,
+    "Brass is copper with zinc mixed evenly into it."
+   ],
+   [
+    "Wide, shallow trays dry salt water more slowly than deep narrow ones.",
+    false,
+    "A wide surface lets water leave faster, so shallow wide trays dry first."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Salt water",
+     "Sugar water",
+     "Brass",
+     "Muddy water"
+    ],
+    "Muddy water",
+    "Salt water, sugar water and brass are solutions. Muddy water is a suspension."
+   ],
+   [
+    [
+     "Sieve",
+     "Filter",
+     "Magnet",
+     "Chalni"
+    ],
+    "Magnet",
+    "A sieve, a filter and a chalni sort by size. A magnet sorts by being pulled."
+   ],
+   [
+    [
+     "Sand",
+     "Chalk",
+     "Salt",
+     "Mud"
+    ],
+    "Salt",
+    "Sand, chalk and mud hardly dissolve. Salt dissolves."
+   ],
+   [
+    [
+     "Settling",
+     "Filtering",
+     "Evaporating",
+     "Stirring"
+    ],
+    "Stirring",
+    "Settling, filtering and evaporating separate parts. Stirring mixes."
+   ],
+   [
+    [
+     "Solute",
+     "Solvent",
+     "Solution",
+     "Magnet"
+    ],
+    "Magnet",
+    "Solute, solvent and solution are words about dissolving. A magnet is a tool."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

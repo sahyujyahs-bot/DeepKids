@@ -3,7 +3,7 @@
  "title": "Heat and temperature: conductors, insulators, and how to keep things hot or cold",
  "level": 5,
  "summary": {
-  "text": "A steel plate and a wooden board have been in the same room all night, so they are at the same temperature. Why does the steel feel colder? And which one will melt an ice cube faster? In this lesson you test materials that let heat through quickly, called conductors, and materials that let it through slowly, called insulators. You find out what your skin is really sensing, why trapped air is behind most insulators, and how a flask, a thick mud wall and a penguin's feathers all do the same job. No insulator stops heat for ever, and you ask what that means.",
+  "text": "A steel plate and a wooden board have been in the same room all night, so they are at the same temperature. Why does the steel feel colder, and which one will melt an ice cube faster? In this lesson you test materials that let heat through quickly, called conductors, and materials that let it through slowly, called insulators. You find out what your skin is really sensing, why trapped air is behind most insulators, and how a flask, a thick mud wall and a penguin's feathers all do the same job. No insulator stops heat for ever, and you ask what that means.",
   "art": "An ice cube on a steel plate and an ice cube on a wooden board side by side on a table, with a child's hand hovering above and a room thermometer on the wall."
  },
  "intro": {
@@ -65,7 +65,7 @@
    "perspectives": [
     {
      "who": "John Locke, in An Essay Concerning Human Understanding, book 2, chapter 8, written in 1690",
-     "explanation": "Hold one hand in hot water and one in cold, then put both into the same lukewarm water. It feels cold to one hand and hot to the other. Locke argued that hot and cold as we feel them are not in the water. They arise in us."
+     "explanation": "Put one hand in cool water and one in comfortably warm water, then put both into the same bowl of room-temperature water. It feels warm to one hand and cool to the other. Locke argued that hot and cold as we feel them are not in the water. They arise in us."
     },
     {
      "who": "The Tarka-sangraha of Annambhatta, a 17th-century textbook of the Nyaya and Vaisheshika schools, written in South India",
@@ -109,7 +109,7 @@
    "description": "Touch cannot be trusted, so let us look inside the materials. Everything is made of tiny particles called atoms, and they are always jiggling. Hotter means the jiggling is faster. When one end of a rod is heated, the atoms there jiggle faster and knock their neighbours, which knock theirs. In wood or plastic this is the only way heat travels, and it is slow. A metal has something more. Each atom has even tinier particles called electrons, and in a metal some electrons are loose. They wander through the whole piece. At the hot end they pick up speed, and they carry it quickly to the cold end. The same loose electrons carry electricity.",
    "examples": [
     "Copper and aluminium are used for electric wires and for cooking pots. One reason covers both uses: loose electrons.",
-    "A plastic ruler and a steel ruler held at one end over a hot cup behave very differently. The steel passes the heat to your fingers, and the plastic hardly does. A grown-up should hold them."
+    "A plastic ruler and a steel ruler left with one end in a hot cup behave very differently. The steel passes the heat along to the other end, and the plastic hardly does."
    ],
    "perspectives": [
     {
@@ -651,7 +651,2164 @@
    "Bhagavad Gita 2.14. Heraclitus B126. Chandogya Upanishad 6.2.3 (tejas, water and sweat)."
   ],
   "flashcard_words": [
-   "heat", "temperature", "conduction", "conductor", "insulator", "sensor", "capsaicin", "menthol", "atom", "electron", "thermal conductivity", "diamond", "trapped air", "thermocol", "surface area", "convection", "radiation", "vacuum", "vacuum flask", "reflect", "fur", "blubber", "huddle", "blood vessel", "shivering", "sweat", "rat-trap bond", "air gap", "vaccine", "cold chain", "aerogel", "caloric", "energy", "friction"
+   "heat",
+   "temperature",
+   "conduction",
+   "conductor",
+   "insulator",
+   "sensor",
+   "capsaicin",
+   "menthol",
+   "atom",
+   "electron",
+   "thermal conductivity",
+   "diamond",
+   "trapped air",
+   "thermocol",
+   "surface area",
+   "convection",
+   "radiation",
+   "vacuum",
+   "vacuum flask",
+   "reflect",
+   "fur",
+   "blubber",
+   "huddle",
+   "blood vessel",
+   "shivering",
+   "sweat",
+   "rat-trap bond",
+   "air gap",
+   "vaccine",
+   "cold chain",
+   "aerogel",
+   "caloric",
+   "energy",
+   "friction"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Heat",
+   "meaning": "Energy on its way from a hotter thing to a colder thing. Heat is not a substance that sits inside things.",
+   "example": "Heat flows from a hot cup of tea into the cooler air and into your hands.",
+   "art": "A steaming cup with wavy arrows going out to the air and to two hands."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "A number that says how hot or cold something is. A thermometer reads it.",
+   "example": "Tea at 70 degrees Celsius is hotter than milk at 30 degrees Celsius.",
+   "art": "A thermometer standing in a cup, with the number marked."
+  },
+  {
+   "term": "Thermometer",
+   "meaning": "A tool that measures temperature. It does not rely on how things feel.",
+   "example": "A kitchen thermometer in a glass of water shows the same number whether you feel the glass or not.",
+   "art": "A thin glass thermometer in a tumbler of water."
+  },
+  {
+   "term": "Conduction",
+   "meaning": "The way heat passes through a material, from the hotter part to the colder part, with the material itself staying where it is.",
+   "example": "A steel spoon in a hot dal gets warm at the handle, because heat is conducted along the spoon.",
+   "art": "A spoon in a pot with wavy arrows moving up the handle."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "A material that lets heat pass through it quickly.",
+   "example": "Steel, copper and aluminium are conductors, which is why pans are made of them.",
+   "art": "A steel pan with arrows of heat going quickly through its base."
+  },
+  {
+   "term": "Insulator",
+   "meaning": "A material that lets heat pass through it only slowly.",
+   "example": "A wooden handle on a pan is an insulator, so the handle stays cooler than the pan.",
+   "art": "A pan with a wooden handle and a small arrow stopping in the handle."
+  },
+  {
+   "term": "Material",
+   "meaning": "What something is made of, such as steel, wood, glass or cotton.",
+   "example": "A spoon can be made from steel, wood or plastic. These are three materials.",
+   "art": "Three spoons in a row, one steel, one wood and one plastic."
+  },
+  {
+   "term": "Metal",
+   "meaning": "A shiny material that is a good conductor of heat and electricity, such as iron, copper and aluminium.",
+   "example": "A steel tumbler, a copper vessel and an aluminium foil are all metals.",
+   "art": "Three metal objects in a row."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part that picks up something from the world and sends a signal about it. Your body has thousands of kinds.",
+   "example": "Sensors in your skin pick up heat leaving or entering, and also pressure, pain and touch.",
+   "art": "A fingertip with small dots and arrows going to a nerve."
+  },
+  {
+   "term": "Capsaicin",
+   "meaning": "A chemical in chillies that switches on the same skin and mouth sensors that heat does.",
+   "example": "Eating a green chilli makes your mouth feel hot, though the chilli is at room temperature.",
+   "art": "A green chilli beside a mouth with small flame-shaped marks."
+  },
+  {
+   "term": "Menthol",
+   "meaning": "A chemical in mint that switches on the cold sensors in skin and mouth.",
+   "example": "Mint candy feels cool in your mouth because menthol switches on the cold sensors.",
+   "art": "A mint leaf beside a mouth with small snowflake marks."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny particle that all materials are made of. Atoms are far too small to see.",
+   "example": "A steel spoon is made of billions of billions of atoms of iron and a few other kinds.",
+   "art": "A spoon with a magnified circle showing tiny balls packed together."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle that moves around the middle of an atom. In a metal some electrons are free to move through the whole piece.",
+   "example": "The free electrons in a copper wire carry electricity and also carry heat quickly.",
+   "art": "A grid of balls with small dots moving freely between them."
+  },
+  {
+   "term": "Thermal conductivity",
+   "meaning": "A number that tells how fast heat passes through a material when the size and the temperatures are kept the same.",
+   "example": "Copper has a much higher thermal conductivity than wood, so heat goes through copper much faster.",
+   "art": "Two bars of the same size, one copper and one wood, with big and small arrows."
+  },
+  {
+   "term": "Diamond",
+   "meaning": "A clear form of carbon that is the hardest natural material and conducts heat very well.",
+   "example": "A diamond feels cold to the touch, because it takes heat from your skin quickly.",
+   "art": "A cut diamond with arrows of heat going through it."
+  },
+  {
+   "term": "Trapped air",
+   "meaning": "Air held still in tiny pockets, so it cannot carry heat away.",
+   "example": "A woollen shawl keeps you warm because of the air trapped between its fibres.",
+   "art": "A close-up of wool fibres with small pockets of air marked."
+  },
+  {
+   "term": "Thermocol",
+   "meaning": "A light white plastic foam full of tiny air pockets. It is used to keep things hot or cold.",
+   "example": "A thermocol box keeps ice cream from melting on a bus ride.",
+   "art": "A white thermocol box with a lid beside a tub of ice cream."
+  },
+  {
+   "term": "Surface area",
+   "meaning": "The size of the outside of an object, added up over all its faces.",
+   "example": "A flat tray has more surface area than a ball of the same weight, so it gives out heat faster.",
+   "art": "A flat sheet and a ball of clay of the same weight."
+  },
+  {
+   "term": "Convection",
+   "meaning": "The way heat is carried by a moving liquid or gas, which warms up in one place and flows to another.",
+   "example": "Warm air rises above a stove and carries heat to the ceiling.",
+   "art": "Arrows curling upwards from a pot and sinking at the sides."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Heat that travels as invisible rays and needs no material to cross. The warmth of the Sun is one.",
+   "example": "You feel warmth from a fire on your face from a few steps away, even in still air.",
+   "art": "The Sun with rays going to a child's face."
+  },
+  {
+   "term": "Vacuum",
+   "meaning": "A space with almost nothing in it, not even air.",
+   "example": "Between the two walls of a vacuum flask there is almost no air, so little heat can cross.",
+   "art": "A flask cut open with an empty gap between two walls."
+  },
+  {
+   "term": "Vacuum flask",
+   "meaning": "A bottle with two walls and almost no air between them, which keeps hot things hot and cold things cold.",
+   "example": "A steel flask keeps chai warm through a long train journey.",
+   "art": "A steel flask cut open to show the double wall."
+  },
+  {
+   "term": "Reflect",
+   "meaning": "To bounce back instead of soaking in.",
+   "example": "Shiny foil reflects most of the heat rays that fall on it.",
+   "art": "Rays of the Sun bouncing off a sheet of foil."
+  },
+  {
+   "term": "Fur",
+   "meaning": "The thick hair that covers many mammals and holds air close to their skin.",
+   "example": "A sheep's wool and a cat's fur are both fur that holds trapped air.",
+   "art": "A close-up of fur with small air pockets."
+  },
+  {
+   "term": "Blubber",
+   "meaning": "A thick layer of fat under the skin of whales, seals and some other sea animals, which keeps their heat in.",
+   "example": "A seal in cold water stays warm because of her blubber.",
+   "art": "A seal cut open to show the layer of fat."
+  },
+  {
+   "term": "Huddle",
+   "meaning": "To crowd close together. Many animals do this to share their body heat.",
+   "example": "Emperor penguins huddle together in a winter storm, and take turns being on the edge.",
+   "art": "A tight group of penguins with arrows moving inwards."
+  },
+  {
+   "term": "Blood vessel",
+   "meaning": "A tube that carries blood around the body. Those near the skin can widen to give out heat or narrow to save it.",
+   "example": "Your face turns red after running, because the blood vessels near the skin have widened.",
+   "art": "A cross-section of skin with a wide and a narrow vessel."
+  },
+  {
+   "term": "Shivering",
+   "meaning": "Quick small movements of the muscles that make heat when the body is cold.",
+   "example": "You shiver after a cold bath, and your muscles make heat as they shake.",
+   "art": "A child wrapped in a towel with small wavy lines on her arms."
+  },
+  {
+   "term": "Sweat",
+   "meaning": "The salty water that comes out of the skin. As it dries it takes heat from the body.",
+   "example": "After a game of kabaddi your skin is wet with sweat, and a breeze cools you.",
+   "art": "A child with drops on the forehead and a breeze arrow."
+  },
+  {
+   "term": "Rat-trap bond",
+   "meaning": "A way of laying bricks on their edge so that an air gap is left inside the wall. It uses fewer bricks and slows heat.",
+   "example": "Many houses in Kerala designed by the architect Laurie Baker use rat-trap bond.",
+   "art": "A wall cut open to show bricks on edge with a hollow gap."
+  },
+  {
+   "term": "Air gap",
+   "meaning": "A gap of still air between two layers, which slows heat.",
+   "example": "Double-glazed windows have an air gap between two panes.",
+   "art": "Two panes of glass with a gap marked between them."
+  },
+  {
+   "term": "Vaccine",
+   "meaning": "A medicine that teaches the body to recognise a germ before it meets the germ. Many vaccines must be kept cold.",
+   "example": "A vaccine is carried in a cool box to a village health centre.",
+   "art": "A small vial inside a cool box with ice packs."
+  },
+  {
+   "term": "Cold chain",
+   "meaning": "A line of cold stores, boxes and vehicles that keeps something cold from where it is made to where it is used.",
+   "example": "A cold chain carries vaccines from a factory to a village clinic without letting them warm.",
+   "art": "A line of fridge, truck, box and clinic with a cold-blue arrow joining them."
+  },
+  {
+   "term": "Aerogel",
+   "meaning": "A very light solid that is mostly air held in tiny pockets, and one of the best insulators ever made.",
+   "example": "A thin sheet of aerogel can protect a space probe from heat or cold.",
+   "art": "A transparent bluish block sitting on a flower without crushing it."
+  },
+  {
+   "term": "Caloric",
+   "meaning": "An old idea that heat was a weightless fluid that flowed from hot things to cold things. It was tested and replaced.",
+   "example": "Caloric was an idea in the 1700s that explained why a hot thing warms a cold thing, but not why rubbing makes heat.",
+   "art": "A thought bubble of a fluid pouring from a hot block into a cold block."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A number that scientists keep count of when things change. Heat is energy on the move. Science has no final answer to what energy is.",
+   "example": "A cup of tea gives out energy as heat as it cools.",
+   "art": "A cup with an arrow marked energy leaving it."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two things that touch. It makes heat.",
+   "example": "Rub your palms together fast and they get warm, because of friction.",
+   "art": "Two hands rubbing with small heat lines between them."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small piece of a material. Atoms and molecules are particles.",
+   "example": "Heat makes the particles in a spoon jiggle faster.",
+   "art": "A row of small balls jiggling on a spoon."
+  },
+  {
+   "term": "Insulation",
+   "meaning": "Anything used to slow heat, such as thick walls, wool or a layer of air.",
+   "example": "A coir mat on a terrace is insulation against the heat of the Sun.",
+   "art": "A house with a layer drawn on its roof."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "A word for the very small world of electrons and atoms, where the rules differ from the rules for things we can see.",
+   "example": "Scientists use quantum physics to explain why some materials conduct heat in unusual ways.",
+   "art": "A tiny atom drawn inside a magnifying circle."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "The bouncing back of light or heat rays from a surface.",
+   "example": "A shiny foil on a roof gives reflection of the Sun's heat rays.",
+   "art": "A ray hitting foil and bouncing off at the same angle."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard a gas or a liquid pushes on each bit of the surface it touches.",
+   "example": "A pressure cooker holds steam at a higher pressure than the air outside.",
+   "art": "A pressure cooker with arrows pushing out from the steam inside."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Cold Plate Puzzle: steel feels colder than wood, so which melts an ice cube faster?",
+   "mins": 36,
+   "question": "Steel feels colder than wood although both are at room temperature. Which surface melts an ice cube faster, the steel, the wood or a folded cloth?",
+   "predict": "Guess which surface will melt an ice cube fastest and which slowest. Say why you think so.",
+   "fair_test": "The ice cubes come from the same tray, are the same size and are put down at the same moment. All three surfaces have been in the same room for at least an hour, so they start at the same temperature. The three are kept apart, away from a fan and a window in the sun. Only the surface changes. Repeat once with the places swapped, because one try can be a fluke.",
+   "results_table": [
+    "Surface",
+    "How it feels to the palm",
+    "Ice left at 5 minutes",
+    "Ice left at 10 minutes",
+    "Ice left at 15 minutes",
+    "Ice left at 20 minutes"
+   ],
+   "materials": [
+    {
+     "item": "a thick steel plate or lid (or a heavy tawa upside down)",
+     "qty": 1
+    },
+    {
+     "item": "a wooden board (or a plastic chopping board)",
+     "qty": 1
+    },
+    {
+     "item": "a thick dry kitchen towel folded in four",
+     "qty": 1
+    },
+    {
+     "item": "3 ice cubes of the same size from one tray, with a plate to catch drips",
+     "qty": 3
+    },
+    {
+     "item": "a phone or clock",
+     "qty": 1
+    },
+    {
+     "item": "paper slips and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table with marks from 4 to 0. Put the three surfaces in order from fastest melting to slowest. Write what you think, what you saw and why.",
+   "context": "In this test you feel a steel plate and a wooden board, then see which of three surfaces melts an ice cube fastest. It shows what your skin really tells you.",
+   "setup": [
+    {
+     "art": "A steel plate, a wooden board and a folded towel in a row on a table, with a child's two palms on the steel and the wood.",
+     "caption": "1. Lay the three surfaces out for an hour. Feel the steel and the wood."
+    },
+    {
+     "art": "Three ice cubes on three surfaces, with a phone clock beside them.",
+     "caption": "2. Put one ice cube of the same size on each at the same moment. Start the clock."
+    },
+    {
+     "art": "A table with a row of cubes of different sizes and marks beside them.",
+     "caption": "3. Mark each cube from 4 to 0 at 5, 10, 15 and 20 minutes."
+    }
+   ],
+   "days": 1,
+   "flow": [
+    {
+     "id": "e1s1",
+     "mins": 8,
+     "do": "Choose a thick steel plate or a thick steel lid. Choose a wooden board. If you have no wooden board, use a plastic chopping board. Fold a dry kitchen towel or a thick cloth in four. Lay all three in a row on a table in one room. Leave them there for at least one hour, or overnight, so that all three are at the temperature of the room. Put an ice tray in the freezer. Keep the table away from a fan and a window in the sun. Label three slips of paper: steel, wood, towel.",
+     "say": "These three have been in this room for a long time. A thermometer would read the same on all three. Do you think they will feel the same?",
+     "kid": "Lay the steel, the wood and the folded cloth in a row. Leave them for an hour.",
+     "adult": false,
+     "parent": "If the steel is a thin plate, the result is smaller. Use the thickest metal thing you have, such as an upturned heavy tawa, a pressure cooker lid or a thick steel plate. If the room is cold, everything takes longer, but the order of the results stays the same. If you have a thermometer, put it on each surface to show that all three are the same."
+    },
+    {
+     "id": "e1s2",
+     "mins": 4,
+     "do": "Put one palm on the steel and the other on the wood at the same time. Wait for five seconds. Then touch the folded cloth. Ask for the guess and the reason before the ice is brought. Write both on the results page, and do not correct the guess.",
+     "say": "Which feels colder? Now guess which one will melt an ice cube fastest, and which slowest. Why do you think so?",
+     "kid": "Touch all three. Say which feels coldest. Guess which will melt ice fastest and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which will melt the ice fastest, and why?",
+       "good": [
+        "The one that feels coldest or the one that feels warmest are both fair guesses with a reason.",
+        "Any guess with a reason. The test will show."
+       ]
+      }
+     ],
+     "parent": "Many children guess the cold-feeling steel will melt the ice slowest, because it feels coldest. Others guess the opposite. Both are good guesses. This is the puzzle."
+    },
+    {
+     "id": "e1s3",
+     "mins": 6,
+     "do": "Take three ice cubes of the same size from the same tray, all at the same moment. Place one on the steel, one on the wood and one on the folded cloth, at the same moment. Put each in the middle of its surface. Spread the three apart so they do not touch each other. Start the clock and write the start time.",
+     "say": "Three ice cubes of the same size, from the same tray. They are put down at the same time. What is the only thing that is different?",
+     "kid": "Put one ice cube on each. Start the clock.",
+     "adult": false,
+     "think": "Why must the cubes be from the same tray and put down together?",
+     "parent": "Use a plate under the board and cloth if the table would get wet. Do not use the freezer door or cubes of different sizes. If the cubes are very small, use bigger ones, or repeat with two cubes together. A cube taken straight from a very cold freezer will wait a few seconds before it starts to melt on every surface. That is the same for all three."
+    },
+    {
+     "id": "e1s4",
+     "mins": 2,
+     "do": "After 5 minutes, look at each cube. Give each cube a mark. Use 4 if it is still whole, 3 for about three-quarters left, 2 for half and 1 for a quarter. Use 0 if it is gone. Write the marks in the table. Look at the puddle around each cube.",
+     "say": "Which cube has changed most? Which has changed least?",
+     "kid": "At 5 minutes mark each cube from 4 to 0.",
+     "adult": false,
+     "wait": "Wait 5 minutes",
+     "ask": [
+      {
+       "q": "Which cube has melted the most so far?",
+       "good": [
+        "The one on the steel, in most homes.",
+        "Whichever the child sees. The marks are what count."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s5",
+     "mins": 2,
+     "do": "After 10 minutes, mark each cube again.",
+     "say": "Is the order the same as at 5 minutes?",
+     "kid": "At 10 minutes mark each cube again.",
+     "adult": false,
+     "wait": "Wait until 10 minutes"
+    },
+    {
+     "id": "e1s6",
+     "mins": 2,
+     "do": "After 15 minutes, mark each cube again.",
+     "say": "Which cube will be gone first?",
+     "kid": "At 15 minutes mark each cube again.",
+     "adult": false,
+     "wait": "Wait until 15 minutes"
+    },
+    {
+     "id": "e1s7",
+     "mins": 2,
+     "do": "After 20 minutes, mark each cube for the last time. If any cube is still whole, wait until 30 minutes and mark again. Put the three slips in a row, from the cube that melted fastest to the cube that melted slowest.",
+     "say": "Which surface melted its cube fastest? Which slowest? Does that match your guess?",
+     "kid": "At 20 minutes mark the cubes a last time. Put the slips in order from fastest to slowest.",
+     "adult": false,
+     "wait": "Wait until 20 minutes",
+     "ask": [
+      {
+       "q": "Which surface melted the ice fastest and which slowest?",
+       "good": [
+        "The steel fastest, the wood next and the cloth slowest.",
+        "Whichever order the marks show."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e1s8",
+     "mins": 10,
+     "do": "Dry the table. Fill in the 'what I think, what I saw, why' lines. Then talk about the puzzle: the steel felt colder, and the steel also melted the ice fastest. If the steel were really colder, its ice would last longer. Ask what the steel was doing to your hand and to the ice, and what the test cannot tell us. We did not measure any temperature, so we cannot say how much faster heat moved. Repeat once with fresh cubes, swapping the places of the three, if there is time.",
+     "say": "Your palm and the ice cube both have heat to give, and the steel moves heat away from both quickly. What does 'cold' tell you about the steel, and what does it tell you about your hand?",
+     "kid": "Write what you think, what you saw and why. Say what the steel was doing to your hand.",
+     "adult": false,
+     "think": "If you could add a fourth surface, which would you choose and what would you expect?",
+     "parent": "Steel is a conductor and wood and cloth are insulators. Steel takes heat from the warm ice cube's surroundings and from your hand quickly. The cube on steel sits on a surface that keeps passing heat to it. The test does not show how the steel does it, and it does not give a number. Repeating with swapped places checks that the result belongs to the material, not to the spot on the table."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Two Hands, One Bowl: can your skin read the temperature of water?",
+   "mins": 19,
+   "question": "Your skin tells you how hot or cold the water is. Is that true, or does it tell you something else?",
+   "predict": "Guess what each hand will feel in the middle bowl after one hand was in cold water and the other in warm. Say why you think so.",
+   "fair_test": "The three bowls are filled to the same depth, and each hand is held in for the same one minute. Both hands go into the middle bowl at the same moment. Only the earlier bowl changes. Swap the hands and repeat, because one try can be a fluke and a hand may be better at sensing one way.",
+   "results_table": [
+    "Hand",
+    "Earlier bowl",
+    "What the hand felt in the middle bowl",
+    "Try 2: hands swapped"
+   ],
+   "materials": [
+    {
+     "item": "3 wide bowls",
+     "qty": 3
+    },
+    {
+     "item": "ice cubes",
+     "qty": 4
+    },
+    {
+     "item": "tap water: cold, room-temperature and comfortably warm",
+     "qty": 3
+    },
+    {
+     "item": "a towel",
+     "qty": 1
+    },
+    {
+     "item": "a phone or clock",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table. Draw the two hands and write one sentence each for what you think, what you saw and why.",
+   "context": "In this test your two hands feel the same bowl of water after waiting in different bowls. It shows that your skin senses its own change of temperature, and not the temperature of the thing you touch.",
+   "safety": "The grown-up fills the warm bowl with water that is only comfortably warm, never hot. A child never handles hot water.",
+   "setup": [
+    {
+     "art": "Three bowls in a row labelled cold, room and warm, with a towel beside them.",
+     "caption": "1. A grown-up fills three bowls."
+    },
+    {
+     "art": "A child with the left hand in the cold bowl and the right hand in the warm bowl.",
+     "caption": "2. Hold one hand in the cold and one in the warm for one minute."
+    },
+    {
+     "art": "A child with both hands in the middle bowl and a puzzled face.",
+     "caption": "3. Put both hands in the middle bowl at once. What does each hand say?"
+    }
+   ],
+   "days": 1,
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "A grown-up sets out three wide bowls in a row. In the left bowl put cold tap water and 3 or 4 ice cubes. In the middle bowl put tap water at room temperature. In the right bowl put tap water that feels comfortably warm to the back of the hand, no hotter than that. Fill each about 10 centimetres deep, so a hand can lie flat under the water. Label them cold, room and warm. Put a towel beside the bowls.",
+     "say": "Three bowls, three temperatures. Predict what you will feel when one hand has been in the cold, one in the warm, and then both go in the middle bowl. Why do you think so?",
+     "kid": "A grown-up fills three bowls: cold, room and warm. Put a towel beside them.",
+     "adult": true,
+     "parent": "Never use hot water. Warm means about the warmth of a baby's bath, which is safe for a child's hand. If the cold bowl is too cold to bear, take the ice out and use cold tap water. If the warm bowl cools in the first minute, ask the grown-up to refill it."
+    },
+    {
+     "id": "e2s2",
+     "mins": 2,
+     "do": "Ask for the prediction and the reason. Write both on the results page.",
+     "say": "When both hands are in the middle bowl, what will each hand tell you? Will it be the same? Why do you think so?",
+     "kid": "Say what each hand will feel in the middle bowl. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will both hands tell you the same thing about the middle bowl?",
+       "good": [
+        "Many children say yes. Some say no, one hand will feel warm and one cold.",
+        "Any guess with a reason."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2s3",
+     "mins": 6,
+     "do": "Put the left hand in the cold bowl and the right hand in the warm bowl. Keep them there for one minute by the clock. Then take both hands out at once and shake off the water. Put both hands in the middle bowl at the same moment. Notice what each hand tells you in the first ten seconds. Write what the left hand feels and what the right hand feels. Dry your hands on the towel. Repeat with the hands swapped, left hand in the warm bowl and right hand in the cold bowl.",
+     "say": "Both hands are in the same water now. What does each one say?",
+     "kid": "Hold one hand in cold and one in warm for a minute. Then put both in the middle bowl. What does each hand feel?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did each hand say about the same water?",
+       "good": [
+        "The hand that was in the cold said warm, and the hand that was in the warm said cold.",
+        "The two hands disagreed, though the water was the same."
+       ]
+      }
+     ],
+     "parent": "You will feel the middle water as warm with the cold hand and cool with the warm hand. A thermometer would read the middle bowl as the same on both sides. If you have a thermometer, put it in the middle bowl while you do this."
+    },
+    {
+     "id": "e2s4",
+     "mins": 5,
+     "do": "Write the claim, evidence and reasoning. Draw the two hands in the middle bowl. Add arrows showing heat flowing into one hand and out of the other. Pour the water down the sink and dry the bowls.",
+     "say": "If your skin told you the temperature of the water, the two hands would agree. What do they seem to tell you instead?",
+     "kid": "Draw the two hands in the middle bowl. Draw the heat arrows.",
+     "adult": false,
+     "think": "How does this help to explain why steel feels cold?",
+     "parent": "The skin's sensors report how the skin's own temperature is changing. In the cold-then-middle hand, heat flows into the skin, so it feels warm. In the warm-then-middle hand, heat flows out, so it feels cool. The test shows that touch is not a thermometer. It does not tell us what the sensors are, which is a question scientists still study."
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Wall Builders: a card game about stopping heat with three layers",
+   "mins": 35,
+   "context": "This is a card game about insulation. You build a three-layer wall for each weather card, and score points for slowing heat. It shows why trapped air, thick walls and shiny surfaces are used.",
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "16 material cards",
+     "items": [
+      "Thermocol sheet. Slows heat: 5 stars. Why: it is mostly tiny pockets of still air.",
+      "Wool blanket. Slows heat: 4 stars. Why: air is trapped between the fibres.",
+      "Coir mat. Slows heat: 3 stars. Why: air is trapped between the rough fibres.",
+      "Bubble wrap. Slows heat: 3 stars. Why: every bubble holds still air.",
+      "Still-air gap, 3 centimetres wide. Slows heat: 3 stars. Why: the air in a small gap cannot flow much.",
+      "Thick mud brick. Slows heat: 3 stars. Why: a thick wall takes hours to heat through.",
+      "Folded newspaper. Slows heat: 2 stars. Why: there is air between the sheets.",
+      "Wooden plank. Slows heat: 2 stars. Why: wood is an insulator.",
+      "Cotton cloth. Slows heat: 2 stars. Why: air sits in the weave.",
+      "Cardboard. Slows heat: 2 stars. Why: it has air in its folds.",
+      "Glass pane. Slows heat: 1 star. Why: glass lets heat through faster than wood does.",
+      "Stone slab. Slows heat: 1 star. Why: stone carries heat better than brick or wood.",
+      "Shiny aluminium foil. Slows heat: 1 star. Why: it reflects heat rays, but it carries heat well.",
+      "Thin brick. Slows heat: 1 star. Why: it is a thin layer.",
+      "Thin steel sheet. Slows heat: 0 stars. Why: steel is a conductor.",
+      "Copper sheet. Slows heat: 0 stars. Why: copper is a very good conductor."
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "8 weather cards",
+     "items": [
+      "Round 1. Noon in Jaisalmer, the roof is in strong sun. Keep the heat out. Bonus: +2 if foil is the outer layer, +1 if you use mud brick.",
+      "Round 2. A cold night in Ooty. Keep the warmth in. Bonus: +1 for wool or coir.",
+      "Round 3. An ice cream box on a four-hour bus ride. Keep the cold in. Bonus: +2 if thermocol is one of your layers.",
+      "Round 4. Vaccines on a long road to a village clinic in Odisha. Keep the cold in. Bonus: +1 for foil as the inner layer.",
+      "Round 5. A tea flask on a winter train through Punjab. Keep the warmth in. Bonus: +1 for foil as the inner layer.",
+      "Round 6. A beach hut at noon in Kovalam. Keep the heat out. Bonus: +2 if foil is the outer layer.",
+      "Round 7. A classroom in Chennai in an April afternoon with no fan. Keep the heat out. Bonus: +1 for mud brick.",
+      "Round 8. A mountain hut with snow outside near Manali. Keep the warmth in. Bonus: +1 for wool and +1 for thermocol."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: 8 rows, one for each round, with a column for each player's total",
+     "items": [
+      "Rounds 1 to 8. Write each player's wall total and the round winner.",
+      "Total round points for each player at the end."
+     ]
+    }
+   ],
+   "rules": [
+    "There are 16 material cards and 8 weather cards. Each weather card is one round, so there are 8 rounds.",
+    "Each player gets 4 material cards and builds a wall of 3 layers, from outside to inside.",
+    "A wall scores the stars of its three layers, plus the bonus on the weather card.",
+    "A still-air gap in the middle layer scores 2 extra points, because air between two layers is hard for heat to cross.",
+    "A player who explains aloud why one layer works scores 1 extra point, once each round.",
+    "The highest score wins the round and takes 1 point. Tied players each take 1 point.",
+    "After each round, shuffle all 16 material cards again.",
+    "The player with the most points after round 8 wins. If there is a tie, the players share the win."
+   ],
+   "setup": [
+    {
+     "art": "A table with a pile of sixteen material cards and eight weather cards in order.",
+     "caption": "1. Put the material cards in a pile. Put the weather cards in order."
+    },
+    {
+     "art": "Two players each laying three face-down cards in a row with a weather card above.",
+     "caption": "2. Read the weather. Each player lays three cards in a row, from outside to inside."
+    },
+    {
+     "art": "A score sheet with eight rows and a pencil.",
+     "caption": "3. Turn the cards over. Add the stars and the bonuses."
+    }
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 6,
+     "do": "Cut out the 16 material cards and the 8 weather cards. Shuffle the material cards and put them face down in a pile. Put the weather cards in a pile in order, round 1 on top. Read three of the material cards aloud with the child, and ask which would stop heat best.",
+     "say": "Heat always moves from hotter to colder. A good wall makes it hard for heat to get through. We will build a wall with three layers for each weather card.",
+     "kid": "Cut out the cards. Put the material cards in a pile and the weather cards in order.",
+     "adult": false,
+     "parent": "The stars are game values to help you play. They are not exact measurements of any real material. Real walls depend on thickness as well as material."
+    },
+    {
+     "id": "g1s2",
+     "mins": 24,
+     "do": "Play 8 rounds. Each round, turn over the top weather card and read it aloud. Deal 4 material cards to each player. Each player chooses 3 of the 4 and puts them in a row from outside to inside, face down. Then everyone turns the cards over together. Score the wall. Add the stars and the weather bonus. Add 2 if the still-air gap is the middle layer. Add 1 if you say aloud, in one sentence, why one layer slows heat. The highest score wins the round and takes 1 point. Tied players each take 1 point. Put all cards back and shuffle for the next round.",
+     "say": "Look at the weather card. What does your wall have to do, keep heat in or keep heat out? Which three layers do that best? Why?",
+     "kid": "Read the weather. Choose three layers and lay them in a row. Add up the stars.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does an air gap between two layers help?",
+       "good": [
+        "Still air carries heat badly, so heat has to cross it slowly.",
+        "Air that cannot move is an insulator."
+       ]
+      },
+      {
+       "q": "Why is a steel sheet a bad layer for any weather?",
+       "good": [
+        "Steel is a conductor, so heat passes through quickly.",
+        "It slows heat very little."
+       ]
+      }
+     ],
+     "parent": "With 2, 3 or 4 players, the 16 cards are enough (4 cards each for 4 players). The game ends after round 8. The player with the most points wins. If there is a tie, there is a shared win."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the round points. Then ask each player which layer they used most, and which surprised them. Ask: why does no wall ever stop heat completely?",
+     "say": "Which layer helped most? Which would you use for your own home? Does the wall that keeps heat out also keep heat in?",
+     "kid": "Add up your points. Say which layer you used most.",
+     "adult": false,
+     "think": "A good wall slows heat in both directions. How could that be useful in both summer and winter?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Feel and rank eight things: which feels coldest?",
+   "mins": 15,
+   "context": "This activity ranks eight everyday things by how cold they feel and then shows that they are all at the same temperature. It sorts them into conductors and insulators.",
+   "materials": [
+    {
+     "item": "8 household things: steel spoon, wooden spoon, plastic lid, glass tumbler, tile, foil, cloth and thermocol or cardboard",
+     "qty": 8
+    },
+    {
+     "item": "paper slips and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Write the guessed order and the felt order side by side. Circle the things that changed places. Draw two circles for conductors and insulators.",
+   "setup": [
+    {
+     "art": "Eight household things in a row on a table: a steel spoon, a wooden spoon, a plastic lid, a glass, a tile, foil, cloth and thermocol.",
+     "caption": "1. Lay the eight things out in a row for an hour."
+    },
+    {
+     "art": "A child's fingertips touching a steel spoon, with a stopwatch showing three seconds.",
+     "caption": "2. Touch each for three seconds. Which feels coldest?"
+    }
+   ],
+   "days": 1,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Lay out the things for an hour first, then rank them by feel and sort them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Gather eight things from the home that have been in the same room for an hour. Use a steel spoon, a wooden spoon, a plastic lid and a glass tumbler. Add a tile, a folded sheet of foil, a woollen or cotton cloth, and a piece of thermocol or thick cardboard. Lay them in a row on a table. Write 1 to 8 on slips for the ranking.",
+     "say": "These eight things have been in this room for the same time. Which do you think will feel coldest? Which warmest? Put them in your guessed order first.",
+     "kid": "Lay the eight things in a row. Guess the order, coldest to warmest.",
+     "adult": false,
+     "parent": "If you do not have all eight, use as many as you can, at least five. Keep the things away from sun, a fan or a stove."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Touch each thing with the pads of your fingers for about three seconds, and put the next one down after. Then put them in a new row, from the one that feels coldest to the one that feels warmest. Compare it with the guessed order.",
+     "say": "Which feels coldest? Which feels warmest? Did you guess right?",
+     "kid": "Touch each thing for three seconds. Put them in order from coldest-feeling to warmest-feeling.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which things felt coldest, and what are they made of?",
+       "good": [
+        "The steel, the foil and the tile or glass, which are metals or stone-like things.",
+        "The ones that took heat from the fingers fastest."
+       ]
+      },
+      {
+       "q": "Are the things really at different temperatures?",
+       "good": [
+        "No. They have been in the same room, so a thermometer would read the same.",
+        "They are at the room's temperature."
+       ]
+      }
+     ],
+     "parent": "Metals feel coldest, then glass and stone, then plastic and wood, then cloth and thermocol. The test shows how fast each takes heat from your fingers. It does not measure their temperature."
+    },
+    {
+     "id": "a1s3",
+     "mins": 3,
+     "do": "Sort the eight things into two groups on paper, conductors and insulators. Put the group that feels colder on one side and the group that feels warmer on the other. Write one sentence on what 'feels cold' really tells you.",
+     "say": "What does 'feels cold' tell us about the thing, and what does it tell us about your fingers?",
+     "kid": "Sort the things into conductors and insulators. Write one sentence.",
+     "adult": false,
+     "think": "Which would you pick for the handle of a pan, and why?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Fluffy or flat? Finding the trapped air",
+   "mins": 15,
+   "context": "In this activity you squash and measure fluffy things to find the air trapped in them. It shows why wool, a quilt, bubble wrap and thermocol keep heat in.",
+   "materials": [
+    {
+     "item": "a woollen sweater or thick cloth",
+     "qty": 1
+    },
+    {
+     "item": "a cotton quilt or a pillow",
+     "qty": 1
+    },
+    {
+     "item": "a piece of bubble wrap",
+     "qty": 1,
+     "buy": "b-bubble-wrap"
+    },
+    {
+     "item": "a piece of thermocol",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a heavy book",
+     "qty": 2
+    }
+   ],
+   "record": "Write the thickness of the sweater fluffy and flat, and the number of times thicker. Draw the cut-open sweater with small circles for the trapped air.",
+   "setup": [
+    {
+     "art": "A woollen sweater with a ruler beside it, and a heavy book pressing on another part of it.",
+     "caption": "1. Measure the sweater fluffy. Then press it flat under a book and measure again."
+    },
+    {
+     "art": "A hand pressing a pillow, a piece of bubble wrap and a block of thermocol.",
+     "caption": "2. Press the pillow, the bubble wrap and the thermocol. See which squash."
+    }
+   ],
+   "days": 1,
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Measure the sweater fluffy and flat, press the other things, and draw the trapped air."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Take a woollen sweater or a thick cloth. Take a cotton quilt (razai) or a pillow, a piece of bubble wrap and a piece of thermocol. Put a ruler beside the sweater and note its thickness without squashing it, in centimetres. Put a heavy book on the sweater for one minute. Measure again with the book in place. Press the pillow and the bubble wrap with your hand and watch them squash. Try to press the thermocol and see how little it squashes.",
+     "say": "Which of these squash a lot when you press them? What is in the space that has been squashed?",
+     "kid": "Measure the sweater fluffy and then flat. Press the pillow, the bubble wrap and the thermocol.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What was squashed out when the sweater went flat?",
+       "good": [
+        "The air that was trapped between the fibres.",
+        "Pockets of air."
+       ]
+      }
+     ],
+     "parent": "The squashing shows that much of a fluffy thing is air, held still between fibres. Thermocol is also mostly air in tiny closed bubbles, which is why it squashes only a little before it breaks."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Work out how many times as thick the fluffy sweater was as the flat one. Then think about a razai. In many parts of India a cotton fluffer, called a dhunia, beats old cotton. It becomes soft and airy before it is made into a quilt. Ask why a fluffed razai is warmer than a pressed one. Draw a sweater cut open, with the trapped air shown as small circles.",
+     "say": "When the cotton is fluffed, there is more air trapped in it. Why would this keep you warmer?",
+     "kid": "Work out how many times thicker the fluffy sweater is. Draw a sweater cut open.",
+     "adult": false,
+     "think": "Is the air or the wool doing the work of keeping you warm?",
+     "parent": "A sweater does not make heat. It slows the heat of the body on its way out. Still air carries heat badly, so more still air between fibres means slower heat loss."
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Cool homes: how do people keep rooms cool without electricity?",
+   "mins": 75,
+   "days": 4,
+   "context": "This project runs for four days. You study how three buildings near you slow heat, ask people how they keep rooms cool, and design a cool house on paper.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose three buildings, make the table and draw each."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Look at each building and fill in the table."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Ask two people three questions."
+    },
+    {
+     "day": 4,
+     "mins": 20,
+     "what": "Design a cool house on paper and say which feature matters most."
+    }
+   ],
+   "materials": [
+    {
+     "item": "paper, a pencil and a ruler or a tape",
+     "qty": 1
+    },
+    {
+     "item": "a phone or camera for photos, if you have one",
+     "qty": 1
+    }
+   ],
+   "record": "Keep the table for the three buildings, the answers of the two people, and the drawing of the cool house.",
+   "setup": [
+    {
+     "art": "A table on paper with three rows for buildings and columns for wall thickness, colour, shade and air gap.",
+     "caption": "1. Day 1: make a table for three buildings."
+    },
+    {
+     "art": "A child with a tape across a window opening in a thick wall.",
+     "caption": "2. Day 2: measure the wall at a door or window opening."
+    },
+    {
+     "art": "A child asking a neighbour a question on a shaded verandah.",
+     "caption": "3. Day 3: ask two people how they keep rooms cool."
+    },
+    {
+     "art": "A house drawn on paper with five labels for cooling features.",
+     "caption": "4. Day 4: design a house and label five features."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose three buildings you can visit or see: your own home, an older house or a school nearby, and a shop, temple or office. Make a table with a row for each building. The columns are: wall thickness, wall colour, what shades the roof or windows, and any air gap or jaali, which is a carved screen with holes. Add a column for your guess of how long the room stays cool after sunset. Draw each building from the front.",
+     "say": "Think of a room that stays cool on a hot afternoon. What do you think keeps it cool? What would you look for?",
+     "kid": "Choose three buildings. Draw each. Make the table.",
+     "adult": false,
+     "parent": "No one should climb or go onto a roof. Look from the ground or from a window. If you do not know three buildings, use photos from a family album or a book. The aim is to look at how the building slows heat, with thick walls, shade, air gaps, light colours and trees."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Visit or look at each building. Measure the wall thickness at a door or window opening, using a hand-span or a tape. Note the colour of the outer wall and the roof. Note the shade from trees or a verandah, and any air gap, hollow bricks or jaali. Write them in the table. Take a photo or draw each wall.",
+     "say": "Which building has the thickest wall? Which is painted a light colour? Which has the most shade?",
+     "kid": "Measure the wall thickness at a door or window. Write the colour and the shade.",
+     "adult": false,
+     "wait": "Wait one day"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Ask two people who know the buildings, such as a neighbour, a shopkeeper or an older person if you have one, three questions. How do you keep this room cool? What did people do in the days before fans? Which room is the coolest in the afternoon, and why? Write the answers in the child's own words.",
+     "say": "What did they say? Does it match what you saw?",
+     "kid": "Ask two people three questions. Write what they say.",
+     "adult": false,
+     "wait": "Wait one day",
+     "parent": "Be kind and brief. Listen for ideas such as thick walls, a courtyard, lime wash, shade trees, wet curtains and opening windows at night."
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "Draw a house that stays cool without electricity. Label five features. For each, say which of the four things it changes: the material, the thickness, the area or the temperature difference. Add what you learned from the people you asked. Say which feature you think matters most, and what you still do not know.",
+     "say": "Which feature slows heat most, in your view? Which would you build first? What would you want to measure?",
+     "kid": "Draw a cool house with five labels. Say which feature matters most.",
+     "adult": false,
+     "think": "Would the same house suit a cold place such as the hills?",
+     "parent": "Builders disagree about which matters most in which climate, and the project cannot settle this. A good answer says what the child saw and what they would test, for example with thermometers on two walls."
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Keep an ice cube whole for as long as you can",
+   "mins": 40,
+   "context": "This is a design challenge. You build a box from kitchen things to keep an ice cube from melting. Then you compare it with a plain cube.",
+   "problem": "Keep an ice cube from melting for as long as you can, using only things from the kitchen, and no electricity.",
+   "constraints": [
+    "Use only things from the kitchen or recycling.",
+    "The ice cube must start the same size as the control cube, and from the same tray.",
+    "Open the box only once each hour, and only for a moment.",
+    "Measure the time or the amount left at the end, and compare with the plain cube."
+   ],
+   "materials": [
+    "2 ice cubes of the same size, a steel katori and a plate",
+    "a steel dabba, a plastic box and a bigger box with a lid",
+    "newspaper, cloth, foil, bubble wrap and thermocol, if you have them",
+    "a clock and paper to record"
+   ],
+   "setup": [
+    {
+     "art": "A steel katori with an ice cube on a plate, beside a clock.",
+     "caption": "1. Start the control: one ice cube in a katori in the room."
+    },
+    {
+     "art": "An ice cube in a katori inside a dabba packed around with crumpled newspaper, inside a bigger box.",
+     "caption": "2. Build a box with layers around the second cube."
+    },
+    {
+     "art": "A table with two cups of water at different levels beside two katoris.",
+     "caption": "3. After 3 hours, compare what is left of the two cubes."
+    }
+   ],
+   "general": [
+    "Wrap the katori in cloth or a wool sock, and put it in a lidded box.",
+    "Put the cube in a steel dabba, and the dabba in a bigger box. Fill the space between them with crumpled newspaper to hold air.",
+    "Line the inside of a box with foil, shiny side in, and put a layer of folded cloth under the cube.",
+    "Put the cube in a thermocol box with the lid on."
+   ],
+   "creative": [
+    "Make a box inside a box inside a box, with a gap of still air between each pair.",
+    "Put the whole bundle inside a pillow or a quilt, so that the trapped air does some of the work.",
+    "Wrap the cube in bubble wrap, put it in a dabba, put the dabba in a bag of dry rice, and shut the bag.",
+    "Put your box in the coolest, shadiest part of the house, such as a corner of the floor away from a window."
+   ],
+   "your_turn": "Design your own best box and test it against a plain cube. Which layer do you think did most work? What would you test next, and what would you want to know about how long heat takes to get through?",
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Take the plain test first. Put one ice cube in a steel katori on a plate, in the room. Start the clock. Note how long it takes to melt completely. This is the control, and the number to beat. If it takes less than 20 minutes in your room, use a bigger cube or two together.",
+     "say": "How long do you think a plain cube will last in this room? What will your design have to do to beat it?",
+     "kid": "Put one ice cube in a katori in the room. Start the clock.",
+     "adult": false,
+     "parent": "The control and the designs must start at the same moment with cubes of the same size and from the same tray."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Make a box or a bundle for a second cube, from things in the kitchen. You may use a steel dabba, a plastic box or a bigger box with a lid. You may also use newspaper, cloth, foil, bubble wrap and thermocol, if you have them. Put the cube in the same kind of katori inside your design. Close it. Start the clock. Do not open it until the first check. Draw your design from the side.",
+     "say": "Which of these will stop the heat? Where will the air be? What do you want on the outside, and what do you want inside?",
+     "kid": "Make a box with layers. Put an ice cube inside. Start the clock.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which layer of your design will slow heat most, and why?",
+       "good": [
+        "The thermocol or a layer holding trapped air, because still air carries heat badly.",
+        "Any layer with a reason."
+       ]
+      }
+     ],
+     "parent": "Give the first design only two or three layers. The challenge has more than one good answer, so let the child pick."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 6,
+     "do": "Look at the control. When the control has melted, write the time. After 1 hour, open your box quickly, look and close it. Write what is left. After 2 hours, open it quickly again, look and close it.",
+     "say": "How is your design doing against the plain cube? How long is it better?",
+     "kid": "Look at the control. Peek at your cube after 1 and 2 hours. Write what is left.",
+     "adult": false,
+     "wait": "Wait 1 hour, then 2 hours",
+     "parent": "Every opening lets heat in. Open the box only for a moment. If the cube is still whole after 3 hours, stop and measure how much is left."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 13,
+     "do": "At 3 hours, open the box and measure what is left of the cube. Pour the water into a cup and look at the level against the control's water. Write the results. Compare your design with the plain cube. Think of two changes that you would make next, and say why.",
+     "say": "Which layer worked best? What would you change? Did the heat ever stop completely?",
+     "kid": "Open the box. Measure what is left. Write two changes you would make.",
+     "adult": false,
+     "wait": "Wait until 3 hours",
+     "think": "Why does no design keep the cube for ever?",
+     "parent": "Heat always gets in in the end, since no insulator stops heat completely. A good design makes the cube last much longer than the control."
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Conductors, insulators and trapped air (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can sort conductors and insulators, say why steel feels cold, and explain trapped air and thickness.",
+   "items": [
+    {
+     "t": "sort",
+     "p": "Sort each material by how fast heat passes through it.",
+     "cats": [
+      "Conductor",
+      "Insulator"
+     ],
+     "items": [
+      [
+       "a steel spoon",
+       "Conductor"
+      ],
+      [
+       "a wooden spoon",
+       "Insulator"
+      ],
+      [
+       "a copper vessel",
+       "Conductor"
+      ],
+      [
+       "a plastic lid",
+       "Insulator"
+      ],
+      [
+       "aluminium foil",
+       "Conductor"
+      ],
+      [
+       "a woollen cloth",
+       "Insulator"
+      ]
+     ],
+     "a": "as given",
+     "why": "Metals pass heat quickly. Wood, plastic and wool hold heat back, because wood and plastic are poor conductors and wool holds air.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Steel and plastic spoons lie in one room all night. A child says the steel is colder. What is better?",
+     "opts": [
+      "The steel is at a lower temperature",
+      "The steel takes heat from fingers faster",
+      "The plastic gives out heat"
+     ],
+     "a": 1,
+     "why": "Both are at room temperature. Steel only feels colder because it takes heat from your fingers faster. Choosing the first means trusting touch as a thermometer.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A material that lets heat pass through it quickly is called a ____.",
+     "a": [
+      "conductor"
+     ],
+     "why": "A conductor lets heat pass quickly. An insulator lets it pass slowly.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Still air is a poor conductor of heat.",
+     "a": true,
+     "why": "True. Air carries heat badly when it cannot move. That is why most insulators hold air in small pockets.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to the air that keeps it warm.",
+     "pairs": [
+      [
+       "a woollen shawl",
+       "air between the fibres"
+      ],
+      [
+       "thermocol",
+       "tiny closed air pockets"
+      ],
+      [
+       "a bird's feathers",
+       "air between the feathers"
+      ],
+      [
+       "bubble wrap",
+       "air in each bubble"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each of these keeps heat in with trapped air. The material around the air only holds the air still.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these walls in order, from the slowest heat flow to the fastest. They have the same area and the same temperatures.",
+     "a": [
+      "A mud wall 30 centimetres thick",
+      "A mud wall 10 centimetres thick",
+      "A mud wall 1 centimetre thick",
+      "A thin steel sheet"
+     ],
+     "why": "The thicker the wall, the slower heat gets through. A thin steel sheet is a conductor and lets heat through fastest.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What helps carry heat quickly through a metal?",
+     "opts": [
+      "Electrons that are free to move",
+      "Pockets of trapped air",
+      "Tiny hairs on the surface"
+     ],
+     "a": 0,
+     "why": "A metal has loose electrons that carry heat through the whole piece. Trapped air slows heat instead.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A thermometer laid on a steel plate and on a wooden board in the same room would read nearly the same.",
+     "a": true,
+     "why": "True. Both have been in the room for hours, so both are at the room's temperature. Steel only feels colder.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A friend says that steel is simply colder than wood. How can you show this is not quite right?",
+     "lines": 3,
+     "a": "Leave both in the room for an hour. A thermometer reads the same on both. The steel feels colder only because it moves heat out of your finger faster.",
+     "why": "A strong answer says that touch senses how fast the skin loses heat, and that a thermometer would show the same temperature for both.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw the sleeve of a woollen jumper cut open. Show where the air is and which way your body's heat goes.",
+     "a": "A cut-open sleeve with wool fibres and small circles of air between them. An arrow from the body, slowing as it crosses the sleeve.",
+     "why": "The picture shows that the air does the slowing, and the wool holds the air in place.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "A town in a hot place needs new houses.",
+     "views": [
+      {
+       "who": "A builder who follows older ways (an imagined view)",
+       "says": "Build thick walls from mud or brick. They take many hours to heat and stay cool through the afternoon."
+      },
+      {
+       "who": "A builder who likes new materials (an imagined view)",
+       "says": "Build thin walls with a layer of insulating foam. It is quicker to build and uses less space."
+      }
+     ],
+     "ask": "Which would you pick for your town? What would you want to find out first?",
+     "a": "Answers vary. A strong answer notices that both slow heat, in different ways. It asks about cost, climate, how long the house will last and who will live in it.",
+     "why": "Builders do disagree about which matters most in which climate. No answer is right for every place.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these is not one of the three ways heat travels?",
+     "opts": [
+      "Convection",
+      "Conduction",
+      "Contraction"
+     ],
+     "a": 2,
+     "why": "The three ways are conduction through materials, convection in moving air or liquid, and radiation as heat rays. Contraction is a material getting smaller.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A wall passes 60 units of heat an hour. The same wall made 3 times as thick passes how many?",
+     "a": "20",
+     "why": "Three times as thick means heat gets through about a third as fast. 60 ÷ 3 = 20 units.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "No insulator stops heat completely. It only ____ it.",
+     "a": [
+      "slows"
+     ],
+     "why": "Even the best insulator lets some heat through in the end. It slows the heat, which is why a flask's tea cools over a day.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Heat is called energy on the move. Why do scientists still say they do not fully know what energy is?",
+     "lines": 2,
+     "a": "Energy is a number that scientists can calculate and that always stays the same in total. Nobody has said what it is made of or what it is, apart from how it behaves.",
+     "why": "A strong answer separates what we can calculate from what we cannot say, and does not claim more is known than is.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Three ways heat travels and the flask (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet goes from conduction to convection and radiation, and shows how a flask answers all three.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Diamond has no loose electrons, yet it conducts heat very well. What does this show?",
+     "opts": [
+      "Electrons are not the only way heat moves in a solid",
+      "Diamond is a metal",
+      "Heat does not need atoms"
+     ],
+     "a": 0,
+     "why": "In a solid, heat also moves as atoms jostle their neighbours. In a diamond the atoms are stiff and orderly, so this works very well.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Mint candy feels cool because menthol switches on the ____ sensors of the mouth.",
+     "a": [
+      "cold"
+     ],
+     "why": "Menthol switches on the same sensors as real cold, so we feel cool with no change of temperature.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A vacuum flask works because almost no air is left between its two walls.",
+     "a": true,
+     "why": "True. Heat cannot be carried by air that is not there, so conduction and convection across the gap are very slow.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each word to what it means.",
+     "pairs": [
+      [
+       "conduction",
+       "heat passing through a solid"
+      ],
+      [
+       "convection",
+       "heat carried by moving air or water"
+      ],
+      [
+       "radiation",
+       "heat rays that cross empty space"
+      ],
+      [
+       "a shiny coat",
+       "bounces heat rays back"
+      ]
+     ],
+     "a": "as given",
+     "why": "A flask has an answer for each of the three ways heat travels.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each example by how the heat moves.",
+     "cats": [
+      "Conduction",
+      "Convection",
+      "Radiation"
+     ],
+     "items": [
+      [
+       "a steel spoon's handle getting warm",
+       "Conduction"
+      ],
+      [
+       "warm air rising above a stove",
+       "Convection"
+      ],
+      [
+       "warmth on your face from a fire a few steps away",
+       "Radiation"
+      ],
+      [
+       "an ice cube melting on a steel plate",
+       "Conduction"
+      ],
+      [
+       "warm water rising in a pot",
+       "Convection"
+      ],
+      [
+       "the Sun warming your skin across empty space",
+       "Radiation"
+      ]
+     ],
+     "a": "as given",
+     "why": "Conduction needs touching, convection needs a moving liquid or gas, and radiation needs nothing at all in between.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A thin wall and a thick wall are the same material and area. On a hot day, which statement is true?",
+     "opts": [
+      "The thin wall lets less heat in",
+      "The thick wall lets less heat in",
+      "They let in the same heat"
+     ],
+     "a": 1,
+     "why": "A thicker layer slows heat more, so the thick wall lets less in.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Wool, feathers, thermocol, copper.",
+     "a": "Copper. The other three hold still air and slow heat. Copper is a conductor.",
+     "why": "Wool, feathers and thermocol are insulators because of trapped air. Copper carries heat quickly.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Your box kept ice for 3 hours. A friend says a perfect box would keep it for ever. How do you reply?",
+     "lines": 3,
+     "a": "No box can stop heat completely. Heat can cross as rays, and every support or lid conducts a little. A better box only slows the heat more.",
+     "why": "A strong answer says that insulators slow heat and never stop it, and gives a reason such as rays or a support.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a vacuum flask cut open. Label where heat tries to cross, and how each way is slowed.",
+     "a": "Two walls with an almost empty gap, a shiny coat on the inner wall, and a tight stopper. Labels: conduction and convection blocked by the gap, radiation reflected by the shine, air escape blocked by the stopper.",
+     "why": "A flask is built to answer all three ways heat travels, one by one.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "What is heat?",
+     "views": [
+      {
+       "who": "A physicist who says heat is energy passing from hot to cold (an imagined view)",
+       "says": "That is the working meaning. It lets cooks, engineers and scientists make correct predictions."
+      },
+      {
+       "who": "A physicist who says this only moves the question (an imagined view)",
+       "says": "Nobody can say what energy is. So the definition of heat is only as good as our word for energy."
+      }
+     ],
+     "ask": "Which view do you find stronger, and what would you ask?",
+     "a": "Answers vary. A strong answer sees that both agree on what heat does, and differ on whether that is a full answer.",
+     "why": "Both accept the working meaning. They differ on whether science has said what energy is. That part is still open.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A flask's inner wall is shiny. Which way of heat travelling does the shine slow?",
+     "opts": [
+      "Conduction",
+      "Convection",
+      "Radiation"
+     ],
+     "a": 2,
+     "why": "A shiny surface bounces heat rays back. Conduction and convection are slowed by the gap.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A wall of 5 square metres passes 40 units of heat. The same kind of wall of 15 square metres passes how many?",
+     "a": "120",
+     "why": "15 is 3 times 5, so three times as much heat gets through. 40 × 3 = 120 units.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A material that carries electricity well always carries heat well too.",
+     "a": false,
+     "why": "False. In most metals the two go together, but in a few unusual materials they do not, and scientists are still studying why.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "Thermocol keeps ice cream cold because it is mostly ____.",
+     "a": [
+      "air"
+     ],
+     "why": "Thermocol is full of tiny pockets of still air, which carries heat badly.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Choose one: keep soup hot or ice cold on a long journey. Name three layers and say why.",
+     "lines": 3,
+     "a": "Answers vary. For example: a steel flask, then wool, then a box with a lid. A strong answer names trapped air or a gap, a shiny layer or thick layer, and says what each does.",
+     "why": "Good answers match each layer to a reason: trapped air, thickness, reflecting heat rays or a gap.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty ideas and open questions about heat (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks you to spot faulty reasoning, to weigh different choices and to think about what science does not yet know.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A friend says: if steel is not colder than wood, it must feel the same. What is faulty?",
+     "opts": [
+      "Feel depends on how fast heat leaves your skin, not only on temperature",
+      "Steel is always colder",
+      "Wood is a conductor"
+     ],
+     "a": 0,
+     "why": "Touch reports what is happening to your skin. Two things at one temperature can feel very different if one moves heat faster.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A woollen blanket makes heat for the sleeper.",
+     "a": false,
+     "why": "False. The sleeper's body makes the heat. The blanket slows heat on its way out.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Two houses have the same walls, but A has twice the wall area of B. Which loses heat faster at night?",
+     "opts": [
+      "House B",
+      "House A",
+      "Both the same"
+     ],
+     "a": 1,
+     "why": "Heat leaves through every bit of surface, so twice the area loses twice as much.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "If the temperature difference across a wall doubles, the heat through it ____.",
+     "a": [
+      "doubles"
+     ],
+     "why": "A bigger difference pushes more heat through, in proportion.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why would a material with free electrons carry heat faster than one with none?",
+     "lines": 3,
+     "a": "The free electrons move through the whole piece and carry energy with them, as well as the jostling of atoms. A material without them only has the jostling.",
+     "why": "A strong answer names free electrons moving through the piece and carrying energy in addition to the jostling atoms.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a flask to what it does.",
+     "pairs": [
+      [
+       "the almost empty gap",
+       "blocks conduction and convection"
+      ],
+      [
+       "the shiny inner wall",
+       "reflects heat rays"
+      ],
+      [
+       "the tight stopper",
+       "stops warm air escaping at the top"
+      ],
+      [
+       "the outer shell",
+       "protects the double wall"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part blocks one way for heat to leave. Together they slow heat a great deal, though not completely.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from what happens first to what happens last, when a warm hand touches cold steel.",
+     "a": [
+      "Heat flows from the hand into the steel",
+      "The skin's temperature drops",
+      "Sensors in the skin report the change",
+      "You say the steel feels cold"
+     ],
+     "why": "The feeling follows the heat flow. Your sensors report what the skin is doing, not the steel's temperature.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A box with very thick insulating walls will keep an ice cube for ever.",
+     "a": false,
+     "why": "False. Heat still creeps in, by radiation through a gap or through the lid and supports. A thick wall only slows it.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "The old idea said heat is a fluid. What is hard for that idea to explain?",
+     "opts": [
+      "Hot things cool down",
+      "Heat flows from hot to cold",
+      "Rubbing seems to make heat without limit"
+     ],
+     "a": 2,
+     "why": "A fluid would run out. But rubbing a drill in a cannon seemed to make heat for as long as the drill turned, so heat looked more like motion.",
+     "outcome": 7
+    },
+    {
+     "t": "perspective",
+     "p": "A school wants to keep classrooms cool.",
+     "views": [
+      {
+       "who": "A teacher who wants trees and white roofs (an imagined view)",
+       "says": "Shade and a reflective roof slow heat, cost little and need no electricity."
+      },
+      {
+       "who": "A head teacher who wants thick new walls (an imagined view)",
+       "says": "Walls with an air gap slow heat all day, and last for many years."
+      },
+      {
+       "who": "A parent who wants fans (an imagined view)",
+       "says": "Fans help right now, but they only move air and use power."
+      }
+     ],
+     "ask": "Which would you try first, and what would you test?",
+     "a": "Answers vary. A strong answer notices that each changes a different thing, such as the heat reaching the roof or the speed through a wall. It suggests a test.",
+     "why": "All three change how heat reaches or leaves a room. The best choice depends on cost, time and what can be tested.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a cold box for vaccines with three layers. Label what each layer does.",
+     "a": "A box with an outer layer, a middle layer of trapped air or foam, and a shiny inner layer. Labels say that the middle layer slows conduction and the shiny layer reflects rays.",
+     "why": "Each layer is chosen to slow one way heat travels.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A roof passes 100 units of heat an hour. A cover cuts half the roof's heat to a quarter. How many units now?",
+     "a": "62.5",
+     "why": "Each half carried 50 units. One half still carries 50, and the covered half carries 50 ÷ 4 = 12.5. 50 + 12.5 = 62.5 units.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Write one question about heat or energy that science cannot yet answer fully. How might someone start to test it?",
+     "lines": 3,
+     "a": "Answers vary. For example: what is energy, or why some materials break the rule linking electricity and heat. A good answer says what to measure or compare.",
+     "why": "A good question can be started with a test, even if it will not be finished.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A bird fluffs her feathers on a cold morning. What does this do?",
+     "opts": [
+      "Traps more air, so less heat leaves her body",
+      "Lets her body make more air",
+      "Makes the air around her warmer"
+     ],
+     "a": 0,
+     "why": "Fluffed feathers hold more still air, which slows heat leaving her body.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Wood, plastic, wool, copper.",
+     "a": "Copper. The other three are insulators. Copper is a conductor.",
+     "why": "Wood, plastic and wool slow heat. Copper carries heat very quickly.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A pan has a steel body and a plastic handle. Why is the handle plastic?",
+   "opts": [
+    "Plastic is heavier than steel",
+    "Plastic is an insulator, so the handle stays cooler",
+    "Plastic makes heat for the cook"
+   ],
+   "a": 1,
+   "why": "Plastic passes heat slowly, so the handle stays comfortable. If you chose heavier, the question is about heat, not weight.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A tile floor and a woollen mat stay in one room all night. In the morning, which is true?",
+   "opts": [
+    "The tile is at a lower temperature",
+    "The mat is at a higher temperature",
+    "The tile feels colder because it takes heat from a foot faster"
+   ],
+   "a": 2,
+   "why": "Both are at room temperature. Tile is a better conductor, so heat leaves your foot faster.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why do metals conduct heat so well?",
+   "opts": [
+    "Loose electrons carry heat quickly through the piece",
+    "Metals are always hotter than other things",
+    "Metals have no atoms in them"
+   ],
+   "a": 0,
+   "why": "A metal has electrons that move freely, and they carry energy through the whole piece. All materials are made of atoms.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a woollen shawl warm on a cold evening?",
+   "opts": [
+    "Wool makes its own heat",
+    "Wool is a hot material",
+    "Air trapped between the fibres slows heat leaving the body"
+   ],
+   "a": 2,
+   "why": "Your body makes the heat. The shawl holds still air, which carries heat badly, so the heat leaves slowly.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A wall is made twice as thick, with the same material and area. What happens to the heat through it?",
+   "opts": [
+    "It goes down",
+    "It stays the same",
+    "It goes up"
+   ],
+   "a": 0,
+   "why": "A thicker layer slows heat more. If you chose the same, remember that thickness is one of the four things that decide the flow.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which part of a vacuum flask blocks conduction and convection?",
+   "opts": [
+    "The shiny coat on the inner wall",
+    "The almost empty gap between the walls",
+    "The plastic cup on top"
+   ],
+   "a": 1,
+   "why": "With almost no air in the gap, there is little to carry heat across. The shiny coat deals with heat rays.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A box keeps an ice cube for 4 hours, and then it melts. What does this show?",
+   "opts": [
+    "No insulator stops heat completely. It only slows it",
+    "The box made the ice melt",
+    "A tighter lid would stop heat altogether"
+   ],
+   "a": 0,
+   "why": "Heat crept in all along, at a slow rate. A better box slows it more, but never stops it.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about heat has no agreed answer yet?",
+   "opts": [
+    "Whether steel conducts better than wood",
+    "Whether heat flows from hot to cold",
+    "What energy actually is"
+   ],
+   "a": 2,
+   "why": "We can calculate energy, but science has no final answer to what it is. The other two are well tested.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Chilli makes a mouth feel hot, though the chilli is at room temperature. Why?",
+   "opts": [
+    "The chilli is at a very high temperature",
+    "A chemical in it switches on the mouth's heat sensors",
+    "The mouth makes more heat"
+   ],
+   "a": 1,
+   "why": "Capsaicin switches on the same sensors as real heat. So touch can be fooled, and is not a thermometer.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Two walls are the same material and thickness. One is 4 square metres, the other is 8. Which lets through more heat?",
+   "opts": [
+    "The wall of 4 square metres",
+    "They let through the same",
+    "The wall of 8 square metres"
+   ],
+   "a": 2,
+   "why": "Heat leaves through every bit of surface. Twice the area lets through twice the heat.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why do birds and animals puff up their feathers and fur in the cold?",
+   "opts": [
+    "To let air flow freely through",
+    "To trap more still air",
+    "To make more heat in the skin"
+   ],
+   "a": 1,
+   "why": "Fluffed feathers hold more still air, which carries heat badly, so heat leaves more slowly.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which pair are both good insulators?",
+   "opts": [
+    "Thermocol and wool",
+    "Copper and steel",
+    "Aluminium and glass"
+   ],
+   "a": 0,
+   "why": "Both thermocol and wool hold still air. Copper, steel and aluminium are conductors.",
+   "outcome": 0
+  }
+ ],
+ "applications": [
+  "A cooking pan has a steel or aluminium base that passes heat quickly into the food. It has a wooden or plastic handle that holds heat back. Look at the pans in your kitchen with a grown-up and name the conductor and the insulator on each.",
+  "A steel flask keeps chai hot through a long train ride from Chennai to Delhi. Its gap of almost no air, its shiny inner wall and its stopper each slow heat.",
+  "In many parts of India a cotton carder, called a dhunia, fluffs the cotton of a razai so that it traps more still air. A fluffed quilt keeps heat in better than the same cotton pressed flat.",
+  "Vaccines are carried to villages in insulated boxes with ice packs, so that the cold lasts for the whole journey. This is a cold chain, built from the same layers of trapped air and shiny surfaces as a flask.",
+  "In hot cities such as Ahmedabad, roofs are painted white or covered with reflective tiles. More of the Sun's heat rays then bounce back. The room under the roof stays cooler without electricity.",
+  "Oven gloves and fire fighters' suits use thick layers of insulating cloth, so heat takes a long time to reach the skin. They slow heat and do not stop it, so they should not be held in a flame or on a hot pan for long.",
+  "Many homes in Kerala designed by the architect Laurie Baker use bricks laid so that an air gap is left inside the wall. The gap slows heat and the wall uses fewer bricks."
+ ],
+ "spotted": [
+  {
+   "text": "On a cool morning touch a steel gate and a wooden door in the same place. Notice that the steel feels colder, though both are at the temperature of the air, because steel takes heat from your hand faster.",
+   "art": "A child with one hand on a steel gate and one on a wooden door."
+  },
+  {
+   "text": "Look at a sparrow or a crow on a cold morning in the hills or in winter in North India. Notice that she puffs up her feathers, which holds a thicker layer of air next to her body.",
+   "art": "A puffed-up sparrow on a wire in the morning light."
+  },
+  {
+   "text": "Look at the handle of a pressure cooker or a pan, and at the pan itself. Notice that the handle is made of a different material from the body, and say why.",
+   "art": "A pressure cooker with a black plastic handle."
+  },
+  {
+   "text": "Walk on a tile floor and then a mat in bare feet. Notice that the tile feels cooler, though the two are at the same temperature.",
+   "art": "Bare feet stepping from a tile floor to a woollen mat."
+  },
+  {
+   "text": "Look at the walls of an old house in a village or a town. Notice how thick they are, and compare them with the thin wall of a new building next door.",
+   "art": "A thick old wall beside a thin new wall."
+  },
+  {
+   "text": "Look at a chai seller's flask or a tiffin carrier. Notice the double wall and the tight lid, and think of what each part is for.",
+   "art": "A steel flask and a stack of tiffin boxes on a stall."
+  }
+ ],
+ "ask_kids": [
+  "When you touch a steel plate and a wooden board, which feels colder? What does that tell you about your hand?",
+  "What would you choose for a handle on a hot pan, and why?",
+  "Which would keep ice longer, a thick cloth wrapped round it or the ice left in a steel bowl? How would you check?",
+  "Why do you think your quilt feels warmer after it has been fluffed?",
+  "If heat always moves from hotter to colder, where is the heat of your own body going now?",
+  "What would a perfect insulator be like? Do you think one can exist?",
+  "Why do you think the walls of old houses in hot towns are so thick?",
+  "What do you think energy is? How would you explain it to a friend?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the ice cube love sitting on the steel plate?",
+   "a": "Because steel is a great conductor, and the ice cube loved a good melting party."
+  },
+  {
+   "j": "What did the wooden spoon say to the steel spoon in the hot dal?",
+   "a": "'You are such a hot-head. I will just keep my cool.'"
+  },
+  {
+   "j": "Why did the woollen sweater always get invited to winter parties?",
+   "a": "It had a lot of trapped air, and it made everyone feel held."
+  },
+  {
+   "j": "What did the thermocol box say to the ice cream on the bus?",
+   "a": "'Do not worry. I am an air-tight friend, and I will not let the heat in.'"
+  },
+  {
+   "j": "What do you call a flask that is bad at keeping tea hot?",
+   "a": "A tea-pot-hole."
+  },
+  {
+   "j": "Why did the steel gate feel cold to the child in the morning?",
+   "a": "It was only being friendly and taking a little heat from her hand, but she thought it was being cold."
+  },
+  {
+   "j": "How did the sparrow answer when the crow asked why she was so puffed up?",
+   "a": "'I am wearing my best air-conditioning, and it comes with feathers.'"
+  },
+  {
+   "j": "Why did the copper vessel win every race?",
+   "a": "It never had trouble passing the heat along."
+  },
+  {
+   "j": "What did the vacuum flask say to the room?",
+   "a": "'I have nothing in me at all, and that is why I am so good at my job.'"
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In the Cold Plate Puzzle, an ice cube melts in 12 minutes on steel. It takes 30 minutes on wood and 45 minutes on a folded towel. How many times as fast does it melt on steel than on wood? What is the melting rate in cubes each hour on each surface?",
+   "answer": "2.5 times as fast. Steel 5 cubes an hour, wood 2 cubes an hour, towel 1.33 cubes an hour.",
+   "explain": "30 ÷ 12 = 2.5, so steel is 2.5 times as fast as wood. In 60 minutes, steel melts 60 ÷ 12 = 5 cubes. Wood melts 60 ÷ 30 = 2 cubes. The towel melts 60 ÷ 45, which is about 1.33 cubes.",
+   "math_unit": "math.division.L5",
+   "how": "e1",
+   "context": "This problem turns three melting times from the Cold Plate Puzzle into speeds that can be compared.",
+   "why_maths": "A melting time is hard to compare. A rate in cubes an hour lets us say how many times faster one surface is."
+  },
+  {
+   "problem": "A wall 10 centimetres thick lets 60 units of heat through each hour. How many units get through a wall of the same material and area that is 30 centimetres thick? And one that is 5 centimetres thick?",
+   "answer": "20 units for the 30 centimetre wall. 120 units for the 5 centimetre wall.",
+   "explain": "Heat flow goes down as thickness goes up, so it is in proportion to 1 ÷ thickness. 3 times the thickness gives one third of the heat, 60 ÷ 3 = 20. Half the thickness gives twice the heat, 60 × 2 = 120.",
+   "math_unit": "math.algebra.L5",
+   "context": "This problem uses the idea that heat flow falls as a wall gets thicker.",
+   "why_maths": "The thickness rule is a proportion, so the same sum works for any wall."
+  },
+  {
+   "problem": "A flat roof has two halves. One half lets through 50 units of heat each hour. A shiny cover on that half cuts its heat by three quarters. How much heat now goes through the whole roof, if the other half still lets through 50 units?",
+   "answer": "62.5 units.",
+   "explain": "A cut of three quarters leaves one quarter, so 50 ÷ 4 = 12.5. The other half stays at 50. 50 + 12.5 = 62.5 units, which is 37.5 units less than 100.",
+   "math_unit": "math.fractions.L5",
+   "context": "This problem adds the heat through two parts of a roof after one part is covered.",
+   "why_maths": "Covering only part of a roof only changes part of the heat, so the parts are worked out separately and then added."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.energy.L5",
+  "title": "Where Did It Come From?",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a vacuum flask works",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the double wall, the vacuum and the shiny coat that block conduction, convection and radiation.",
+   "check": "Search for a short video explaining a vacuum flask. Not yet chosen or watched. A parent should preview it."
+  },
+  {
+   "title": "Why does metal feel colder than wood?",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see that touch senses how fast heat leaves the skin, not temperature.",
+   "check": "Search for a short video on why metal feels cold. Not yet chosen or watched. A parent should preview it."
+  },
+  {
+   "title": "Insulation and trapped air",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how air held still in wool, feathers and foam slows heat.",
+   "check": "Search for a short video on insulation and trapped air. Not yet chosen or watched. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-thermometer",
+   "item": "A kitchen or room thermometer (optional)",
+   "kind": "tool",
+   "why": "To show that the steel plate, the wood and the cloth are at the same temperature. About Rs 150 to Rs 400.",
+   "url": "https://www.amazon.in/s?k=digital+kitchen+thermometer",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "Skip it. The test works without one, and the ice cubes show the result."
+  },
+  {
+   "id": "b-thermocol",
+   "item": "A piece of thermocol sheet or a small thermocol box",
+   "kind": "material",
+   "why": "For the design challenge and the wall game. About Rs 20 to Rs 80 at a stationery or packaging shop. Boxes from packed fruit or medicines also work.",
+   "url": "https://www.amazon.in/s?k=thermocol+sheet",
+   "used_in": [
+    "ch1",
+    "a2"
+   ],
+   "plan": "Use a cardboard box lined with crumpled newspaper."
+  },
+  {
+   "id": "b-bubble-wrap",
+   "item": "A small roll or a few sheets of bubble wrap",
+   "kind": "material",
+   "why": "To press and measure trapped air, and to build the box. Often found in parcels. About Rs 30 to Rs 100.",
+   "url": "https://www.amazon.in/s?k=bubble+wrap+roll",
+   "used_in": [
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use a quilt or a thick towel instead."
+  },
+  {
+   "id": "b-foil",
+   "item": "Aluminium foil, a small roll",
+   "kind": "material",
+   "why": "For the touch ranking and the design challenge. About Rs 50 to Rs 100.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll",
+   "used_in": [
+    "a1",
+    "ch1"
+   ],
+   "plan": "Use the shiny inside of a chips packet."
+  },
+  {
+   "id": "b-printing",
+   "item": "Printing the 16 material cards, 8 weather cards and score sheet",
+   "kind": "printing",
+   "why": "The wall game needs 24 cards cut out. About Rs 10 to Rs 30 at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+ream",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand on to 24 paper slips."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which feels colder to touch in the same room, a steel plate or a wooden board?",
+   "a": "The steel plate, because it takes heat from your hand faster."
+  },
+  {
+   "q": "What is a conductor of heat?",
+   "a": "A material that lets heat pass through it quickly."
+  },
+  {
+   "q": "Name two insulators found in a kitchen.",
+   "a": "For example a wooden spoon and a plastic lid."
+  },
+  {
+   "q": "Which way does heat flow between two things at different temperatures?",
+   "a": "From the hotter one to the colder one."
+  },
+  {
+   "q": "What does trapped air do in a woollen jumper?",
+   "a": "It slows heat leaving the body."
+  },
+  {
+   "q": "Does an insulator make heat?",
+   "a": "No. It only slows heat on its way."
+  },
+  {
+   "q": "What are the three ways heat travels?",
+   "a": "Conduction, convection and radiation."
+  }
+ ],
+ "warm": {
+  "words": [
+   "METAL",
+   "STEEL",
+   "FLASK",
+   "WALLS",
+   "HEATS"
+  ],
+  "quiz": [
+   [
+    "A thermometer reads a steel plate and a wooden board in one room as nearly the same.",
+    true,
+    "Both have been in the room for hours, so both are at the room's temperature."
+   ],
+   [
+    "Steel feels colder than wood because it is at a lower temperature.",
+    false,
+    "It feels colder because it takes heat from your skin faster, not because it is colder."
+   ],
+   [
+    "Still air is a poor conductor of heat.",
+    true,
+    "Air that cannot move carries heat badly, which is why wool and thermocol work."
+   ],
+   [
+    "An insulator can stop heat completely.",
+    false,
+    "Even the best insulator only slows heat. Heat creeps through in the end."
+   ],
+   [
+    "A thicker wall of the same material lets less heat through.",
+    true,
+    "A thicker layer slows heat more, so less gets through each hour."
+   ],
+   [
+    "A vacuum flask has a lot of air between its two walls.",
+    false,
+    "It has almost no air, so little heat can cross by conduction or convection."
+   ],
+   [
+    "A shiny surface bounces heat rays back.",
+    true,
+    "Shiny surfaces reflect most heat rays and take in little."
+   ],
+   [
+    "A blanket makes heat for the sleeper.",
+    false,
+    "The body makes the heat. The blanket only slows it."
+   ],
+   [
+    "Chilli can switch on the heat sensors in the mouth.",
+    true,
+    "A chemical in chilli fits the sensor, so the mouth feels hot with no extra heat."
+   ],
+   [
+    "Heat moves from the colder thing to the hotter one.",
+    false,
+    "Heat always moves from the hotter thing to the colder thing."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Steel",
+     "Copper",
+     "Aluminium",
+     "Wool"
+    ],
+    "Wool",
+    "Steel, copper and aluminium are metals that conduct heat well. Wool holds air."
+   ],
+   [
+    [
+     "Thermocol",
+     "Feathers",
+     "Wool",
+     "Copper"
+    ],
+    "Copper",
+    "Thermocol, feathers and wool trap air. Copper conducts heat quickly."
+   ],
+   [
+    [
+     "Conduction",
+     "Convection",
+     "Radiation",
+     "Reflection"
+    ],
+    "Reflection",
+    "Conduction, convection and radiation are the three ways heat travels."
+   ],
+   [
+    [
+     "Thick wall",
+     "Air gap",
+     "Shiny foil",
+     "Steel sheet"
+    ],
+    "Steel sheet",
+    "A thick wall, an air gap and shiny foil slow heat. A steel sheet lets it through."
+   ],
+   [
+    [
+     "Penguin",
+     "Seal",
+     "Camel",
+     "Pan handle"
+    ],
+    "Pan handle",
+    "A penguin, a seal and a camel are animals with ways to manage heat. A handle is a part of a pan."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

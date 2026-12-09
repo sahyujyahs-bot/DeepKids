@@ -691,7 +691,2497 @@
    "The Charvaka comparison of awareness with the intoxicating power of fermented ingredients."
   ],
   "flashcard_words": [
-   "gas", "particle", "atom", "molecule", "mixture", "compound", "nitrogen", "oxygen", "argon", "noble gas", "helium", "carbon dioxide", "water vapour", "aerosol", "bacteria", "cyanobacteria", "rust", "pressure", "air pressure", "pascal", "barometer", "atmosphere", "gravity", "boiling point", "pressure cooker", "troposphere", "stratosphere", "ozone", "ultraviolet light", "mesosphere", "meteor", "thermosphere", "ionosphere", "aurora", "exosphere", "Kármán line", "temperature", "heat", "energy", "element"
+   "gas",
+   "particle",
+   "atom",
+   "molecule",
+   "mixture",
+   "compound",
+   "nitrogen",
+   "oxygen",
+   "argon",
+   "noble gas",
+   "helium",
+   "carbon dioxide",
+   "water vapour",
+   "aerosol",
+   "bacteria",
+   "cyanobacteria",
+   "rust",
+   "pressure",
+   "air pressure",
+   "pascal",
+   "barometer",
+   "atmosphere",
+   "gravity",
+   "boiling point",
+   "pressure cooker",
+   "troposphere",
+   "stratosphere",
+   "ozone",
+   "ultraviolet light",
+   "mesosphere",
+   "meteor",
+   "thermosphere",
+   "ionosphere",
+   "aurora",
+   "exosphere",
+   "Kármán line",
+   "temperature",
+   "heat",
+   "energy",
+   "element"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Gas",
+   "meaning": "Matter that spreads out to fill any space it is given. A gas is made of particles that fly about freely.",
+   "example": "Steam from a cooking pot and the air in a balloon are gases.",
+   "art": "A balloon with dots of gas particles flying inside."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A piece of matter too small to see. Gases, liquids and solids are all made of particles.",
+   "example": "A drop of water holds more particles than anyone can count.",
+   "art": "A drop of water zoomed in to show many small dots."
+  },
+  {
+   "term": "Atom",
+   "meaning": "One of the tiny building pieces that all matter is made of. Atoms join to make molecules.",
+   "example": "A grain of salt holds an enormous number of atoms.",
+   "art": "A tiny sphere drawn with a ring around it."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "Two or more atoms joined together. Most of the gases in air are made of molecules.",
+   "example": "An oxygen molecule is two oxygen atoms joined together.",
+   "art": "Two joined balls labelled oxygen."
+  },
+  {
+   "term": "Mixture",
+   "meaning": "Different substances mixed together, each keeping its own nature, so they can be pulled apart again.",
+   "example": "Rice, dal and salt stirred together are a mixture. Air is a mixture of gases.",
+   "art": "A bowl of rice, dal and salt next to a jar of air with coloured dots."
+  },
+  {
+   "term": "Compound",
+   "meaning": "A substance whose atoms are joined into new molecules, so it cannot be pulled apart by cooling or sifting. Water and carbon dioxide are compounds.",
+   "example": "Water is made of hydrogen and oxygen joined together, and is not a mixture of them.",
+   "art": "A water molecule with one big ball and two small balls."
+  },
+  {
+   "term": "Nitrogen",
+   "meaning": "The gas that makes up most of the air, about 78 parts in 100. Living beings need nitrogen atoms, but most cannot take them from the gas.",
+   "example": "The air you breathe in is mostly nitrogen, and it goes out again unchanged.",
+   "art": "A jar with 78 of 100 small dots coloured blue."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "The gas that joins with iron when it rusts and that your cells use to get energy from food. It is about 21 parts in 100 of dry air.",
+   "example": "A fire and a breathing person both use oxygen.",
+   "art": "A person breathing in beside a rusting nail."
+  },
+  {
+   "term": "Argon",
+   "meaning": "A gas that makes up about 1 part in 100 of air. It joins with almost nothing.",
+   "example": "Argon is used in some light bulbs because it does not react with the hot wire.",
+   "art": "A jar with one small dot labelled argon."
+  },
+  {
+   "term": "Noble gas",
+   "meaning": "A gas that hardly ever joins with other things. Argon and helium are noble gases.",
+   "example": "A noble gas in a bulb does not react with the hot wire.",
+   "art": "Three gas jars labelled helium, argon and neon."
+  },
+  {
+   "term": "Helium",
+   "meaning": "A very light noble gas. It was first found in the Sun's light before it was found on Earth.",
+   "example": "A helium balloon floats up because the gas is lighter than air.",
+   "art": "A balloon floating up with a ribbon."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas that is only about 4 parts in 10,000 of air. Plants take it in to build sugar, and it holds some heat.",
+   "example": "Every breath you breathe out has more carbon dioxide than the breath you took in.",
+   "art": "A green leaf with an arrow taking in a gas from the air."
+  },
+  {
+   "term": "Water vapour",
+   "meaning": "Water as an invisible gas. The amount in the air changes from hour to hour.",
+   "example": "The outside of a chilled steel tumbler gets wet because water vapour in the air turns back into drops.",
+   "art": "A cold steel tumbler with drops on the outside."
+  },
+  {
+   "term": "Aerosol",
+   "meaning": "Tiny drops or specks of dust, smoke or salt that float in the air.",
+   "example": "A beam of sunlight through a window shows many floating specks.",
+   "art": "A sunbeam in a room with small floating dots."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living beings, each made of one cell. Some live in the soil and take nitrogen from the air.",
+   "example": "Some bacteria live in small lumps on the roots of pulses and make nitrogen usable for plants.",
+   "art": "Small lumps on the roots of a pulse plant."
+  },
+  {
+   "term": "Cyanobacteria",
+   "meaning": "A kind of bacteria that, like plants, use sunlight and water and release oxygen. They were the first to fill the air with oxygen.",
+   "example": "Some pond scum is made of cyanobacteria.",
+   "art": "A green pond with a magnified view of tiny cells."
+  },
+  {
+   "term": "Rust",
+   "meaning": "The reddish-brown coating that forms when iron joins with oxygen and water.",
+   "example": "An old iron gate left in the rain gets a coat of rust.",
+   "art": "An iron gate with rust patches."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "The push of a gas or a liquid on each part of a surface, such as one square centimetre.",
+   "example": "A pumped bicycle tyre has more pressure inside it than the air outside.",
+   "art": "A tyre with arrows pushing outward on its walls."
+  },
+  {
+   "term": "Air pressure",
+   "meaning": "The push of air on everything it touches. It comes from the air molecules hitting the surface.",
+   "example": "At the sea, air presses with about the weight of one kilogram on each square centimetre.",
+   "art": "Air molecules hitting a hand on all sides."
+  },
+  {
+   "term": "Pascal",
+   "meaning": "The unit of pressure. One pascal is a very small pressure, so air pressure at sea level is about a hundred thousand pascals.",
+   "example": "A weather report may give pressure in a unit related to the pascal.",
+   "art": "A weather map with a pressure number."
+  },
+  {
+   "term": "Barometer",
+   "meaning": "An instrument that measures air pressure.",
+   "example": "A weather station has a barometer to show when the pressure is rising or falling.",
+   "art": "A round barometer with a needle."
+  },
+  {
+   "term": "Atmosphere",
+   "meaning": "The layer of air that surrounds the Earth and is held by gravity.",
+   "example": "Weather happens in the lowest part of the atmosphere.",
+   "art": "The Earth as a ball with a thin blue ring."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. It holds the air to the Earth. Science can say how gravity works, but has no final answer on why.",
+   "example": "When you drop a spoon, gravity pulls it down.",
+   "art": "A dropped spoon with an arrow pointing down."
+  },
+  {
+   "term": "Boiling point",
+   "meaning": "The temperature at which a liquid boils into gas. It depends on the air pressure above it.",
+   "example": "Water boils at 100 degrees Celsius at the sea, and at a lower temperature on a mountain.",
+   "art": "A pot of boiling water on a stove."
+  },
+  {
+   "term": "Pressure cooker",
+   "meaning": "A pot with a tight lid that holds in steam, so the pressure rises and the water boils at a higher temperature.",
+   "example": "A pressure cooker whistles when steam escapes, and cooks rice and dal faster.",
+   "art": "A pressure cooker with steam coming out of a valve."
+  },
+  {
+   "term": "Troposphere",
+   "meaning": "The lowest layer of the atmosphere, where weather happens. The air gets colder as you climb in it.",
+   "example": "Clouds, rain and the flight of birds all take place in the troposphere.",
+   "art": "A mountain, clouds and a bird in the lowest layer."
+  },
+  {
+   "term": "Stratosphere",
+   "meaning": "The layer above the troposphere. It has the ozone that absorbs ultraviolet light, so it gets warmer with height.",
+   "example": "Aeroplanes cruise near the bottom of the stratosphere.",
+   "art": "A plane flying above clouds in a clear layer."
+  },
+  {
+   "term": "Ozone",
+   "meaning": "A form of oxygen, with three atoms joined together. A layer of it in the stratosphere absorbs ultraviolet light from the Sun.",
+   "example": "The ozone layer protects living beings from too much ultraviolet light.",
+   "art": "A thin layer of ozone drawn as a purple band."
+  },
+  {
+   "term": "Ultraviolet light",
+   "meaning": "A kind of light that human eyes cannot see. A lot of it can harm skin and eyes.",
+   "example": "Sunscreen helps to protect your skin from ultraviolet light.",
+   "art": "A sunbeam with an invisible part drawn dotted."
+  },
+  {
+   "term": "Mesosphere",
+   "meaning": "The layer above the stratosphere. It is the coldest part of the atmosphere, and meteors glow in it.",
+   "example": "A shooting star glows in the mesosphere.",
+   "art": "A meteor streaking down through a dark layer."
+  },
+  {
+   "term": "Meteor",
+   "meaning": "A small piece of rock or metal from space that glows as it rushes into the air. It is also called a shooting star.",
+   "example": "On a clear night you may see a meteor flash across the sky.",
+   "art": "A shooting star across a night sky."
+  },
+  {
+   "term": "Thermosphere",
+   "meaning": "The layer above the mesosphere. Its few particles move very fast, so its temperature is very high, but there is far too little air to feel hot.",
+   "example": "The space station travels through the thermosphere.",
+   "art": "A space station in a thin, dark layer."
+  },
+  {
+   "term": "Ionosphere",
+   "meaning": "A region of charged particles high in the atmosphere that bounces some radio waves.",
+   "example": "Old long-distance radio worked by bouncing waves off the ionosphere.",
+   "art": "A radio wave bouncing off a high layer."
+  },
+  {
+   "term": "Aurora",
+   "meaning": "Coloured lights in the night sky near the poles, made when fast particles from the Sun hit gas high in the air.",
+   "example": "The northern lights are an aurora.",
+   "art": "A green and purple glow over a snowy hill."
+  },
+  {
+   "term": "Exosphere",
+   "meaning": "The outermost part of the atmosphere, where particles are so far apart that they rarely meet. It fades into space.",
+   "example": "A particle in the exosphere may travel far before it meets another.",
+   "art": "A few dots far apart fading into dark space."
+  },
+  {
+   "term": "Kármán line",
+   "meaning": "A line at 100 kilometres above sea level that many scientists and groups use as the edge of space. It is a choice and not a physical edge.",
+   "example": "A rocket that crosses the Kármán line is said to have reached space.",
+   "art": "A rocket crossing a dotted line high above Earth."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "A measure of how fast the particles in something are moving, on average. It is shown on a thermometer.",
+   "example": "A cup of hot tea has a higher temperature than a cup of cold water.",
+   "art": "A thermometer in a cup of tea."
+  },
+  {
+   "term": "Heat",
+   "meaning": "The energy that moves from a hotter thing to a colder thing. It is not the same as temperature.",
+   "example": "Heat flows from a hot dosa pan into a cold plate.",
+   "art": "Arrows going from a hot pan to a cold plate."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word we use for what makes things happen and can move from one place to another. Science has no final definition of energy, only rules for how much there is and where it goes.",
+   "example": "Sunlight gives energy to plants, and food gives energy to you.",
+   "art": "Sunlight arrows going to a plant and a person."
+  },
+  {
+   "term": "Element",
+   "meaning": "A basic kind of matter made of one kind of atom only, such as oxygen or iron. The word also names the four or five basic things in old accounts of the world.",
+   "example": "Iron is an element. Water is not, because it is made of two kinds of atom.",
+   "art": "A periodic table with oxygen and iron marked."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Sky Line: a card game about how high things are",
+   "mins": 20,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game about heights above the sea. You build a line of 10 height cards from the lowest to the highest and try to place each card in the right spot.",
+   "setup": [
+    {
+     "art": "Ten cards cut from a sheet and shuffled, with the front faces up in a line on the table and one card starting the line.",
+     "caption": "1. Cut out the 10 cards and shuffle them."
+    },
+    {
+     "art": "Each player holding a few cards with only the front face showing, and a tricky pile beside the line.",
+     "caption": "2. Deal the cards. Turn up the top card to start the line."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "10 height cards",
+     "items": [
+      {
+       "f": "A beach in Chennai",
+       "b": "0 kilometres. This is sea level, where the air presses hardest."
+      },
+      {
+       "f": "Ooty, a hill town",
+       "b": "About 2.2 kilometres up. The air pressure is about three-quarters of that at sea level."
+      },
+      {
+       "f": "Leh, a town in Ladakh",
+       "b": "About 3.5 kilometres up. The air pressure is about two-thirds of that at sea level."
+      },
+      {
+       "f": "The top of Mount Everest",
+       "b": "About 8.8 kilometres up. The air pressure is about one-third of that at sea level."
+      },
+      {
+       "f": "An aeroplane at its cruising height",
+       "b": "About 11 kilometres up, near the bottom of the stratosphere."
+      },
+      {
+       "f": "The part of the stratosphere with most of the ozone",
+       "b": "About 25 kilometres up. The ozone layer takes in ultraviolet light."
+      },
+      {
+       "f": "A weather balloon at the moment it bursts",
+       "b": "About 30 kilometres up. The balloon swells as the air outside thins."
+      },
+      {
+       "f": "The line used by many scientists as the edge of space",
+       "b": "100 kilometres up. It is the Kármán line, a choice and not a physical edge."
+      },
+      {
+       "f": "The International Space Station",
+       "b": "About 400 kilometres up, in the thermosphere."
+      },
+      {
+       "f": "The start of the exosphere",
+       "b": "About 600 kilometres up. The air is so thin that the particles rarely meet."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Deal cards face down, with the numbers hidden. With 2 players, deal 4 cards each. With 3 players, deal 3 each. With 4 players, deal 2 each. Turn the top card of the rest face up to start the line. Put what is left face down as a pile.",
+    "On your turn, pick a card from your hand and read the front aloud. Put it in the line where you think it belongs, from lowest at the left to highest at the right.",
+    "Turn over the cards on both sides of yours to see their numbers. If your card fits between them, it stays in the line, and the numbers stay face up.",
+    "If it does not fit, put the card on the tricky pile. Then draw one card from the pile, if there is one.",
+    "The first player to place all their cards wins. If the pile is empty and nobody has finished, the player with the fewest cards left wins.",
+    "At the end, read the tricky pile aloud, with the numbers, and talk about the surprises."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 4,
+     "do": "Cut out the 10 cards and read the rules aloud. Deal the cards as the rules say and start the line.",
+     "say": "We build a line of heights above the sea. Put the card where you think it belongs. Then we check.",
+     "kid": "Cut out the cards. Read the rules. Start the line.",
+     "adult": false,
+     "parent": "For a child under 8, a grown-up cuts out the cards. Say that heights are about and may differ a little from other books."
+    },
+    {
+     "id": "g1s2",
+     "mins": 12,
+     "do": "Play until someone has placed all their cards or the pile is empty. After each card, ask the player to say why they put it there.",
+     "say": "Where does this card go? Is it higher or lower than the others? What clue made you think so?",
+     "kid": "Read your card. Put it in the line. Check it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cards were hard to place, and why?",
+       "good": [
+        "The ones near each other, such as the ozone and the weather balloon.",
+        "The ones where I had no idea of the height."
+       ]
+      }
+     ],
+     "parent": "Any placement that is right after checking stays. If both of two cards could fit in a gap, check both numbers.",
+     "think": "Which card surprised you most?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 4,
+     "do": "Read the tricky pile aloud with the numbers. Ask which height is hardest to imagine.",
+     "say": "Which height is hardest to imagine? What could you compare it with?",
+     "kid": "Read the tricky cards. Say which height is hardest to picture.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The One-Fifth Test: what does rusting iron take out of the air?",
+   "mins": 50,
+   "days": 4,
+   "question": "Wet steel wool is sealed in a tumbler of air over water. Does the water rise, how far, and does it stop?",
+   "predict": "Guess whether the water in the tumbler with steel wool will rise, stay put or fall, and how far. Say why you think so. Guess what will happen in the tumbler with no steel wool.",
+   "fair_test": "Two clear tumblers of the same kind stand mouth down in dishes with the same amount of water, in the same place. One has wet steel wool and one has none. Only the steel wool differs. The level is read at the same time each day, because heating and cooling of the trapped air shift it a little. Each reading is taken twice, because one reading can be wrong.",
+   "results_table": [
+    "Day",
+    "Time of reading",
+    "Height of trapped air in the tumbler with steel wool (centimetres)",
+    "Height of trapped air in the tumbler without steel wool (centimetres)"
+   ],
+   "materials": [
+    {
+     "item": "a pad of plain grey steel wool, the kind for polishing from a hardware or paint shop. Not the shiny stainless kitchen scrubber, because it will not rust.",
+     "qty": 1,
+     "buy": "b-steelwool"
+    },
+    {
+     "item": "2 clear straight-sided plastic tumblers of the same kind",
+     "qty": 2,
+     "buy": "b-tumblers"
+    },
+    {
+     "item": "2 plates or dishes with a rim",
+     "qty": 2
+    },
+    {
+     "item": "vinegar, about half a cup",
+     "qty": 1
+    },
+    {
+     "item": "2 rubber bands",
+     "qty": 2
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water",
+     "qty": 1
+    },
+    {
+     "item": "a marker or pencil for the results",
+     "qty": 1
+    },
+    {
+     "item": "20 or more new iron nails and a little water, as a backup",
+     "qty": 20,
+     "buy": "b-nails"
+    }
+   ],
+   "safety": "Steel wool has sharp fibres, so a grown-up handles it and washes their hands afterwards. Use plastic tumblers only. Keep vinegar away from eyes. Put the set-up where nobody will knock it, and wipe up spills.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Rinse the wool, wedge it in a tumbler, stand both tumblers in dishes, mark and measure the starting level."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Read both levels at the same time as on day 1. Top up the dish water to 2 centimetres."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Read both levels again at the same time. Top up the dish water."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Read both levels, work out the fraction, record what you think, what you saw and why. If the rise is under 1 centimetre in a tumbler of about 10 centimetres, leave it two more days."
+    }
+   ],
+   "record": "Fill in the table for each day. On day 4, work out the rise divided by the height at the start. Then write what you think, what you saw and why.",
+   "context": "In this experiment you trap air in a tumbler with wet, rusting steel wool and watch the water level for four days. You find out how much of the air the rusting takes, and what that says about air being a mixture.",
+   "setup": [
+    {
+     "art": "A pad of grey steel wool soaking in vinegar in a plate, then rinsed under a tap.",
+     "caption": "1. A grown-up rinses the steel wool in vinegar for one minute, then in water."
+    },
+    {
+     "art": "The damp steel wool wedged in the bottom of a clear tumbler, with a second empty tumbler beside it.",
+     "caption": "2. Wedge the damp wool in the bottom of one tumbler. The other stays empty."
+    },
+    {
+     "art": "Both tumblers standing mouth down in two dishes with 2 centimetres of water, with a rubber band at the water level inside each.",
+     "caption": "3. Stand both tumblers upside down in dishes of water. Mark the water level with a rubber band."
+    },
+    {
+     "art": "A ruler beside a tumbler showing the water risen one-fifth of the way.",
+     "caption": "4. Each day, read the water level at the same time with a ruler."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "A grown-up pulls the steel wool into a loose pad about the size of a fist. Put it in a plate and cover it with vinegar for one minute. Rinse it well under the tap. Squeeze it so that it is damp and not dripping. Wedge it into the bottom of one tumbler with a pencil. It must stay put when the tumbler is turned over. Leave the other tumbler empty.",
+     "say": "The vinegar takes off a coating, so the iron can start to rust. Why do you think we wet the wool? What will happen to it?",
+     "kid": "Ask a grown-up to rinse the wool in vinegar and then water.",
+     "adult": true,
+     "parent": "Adult step because of sharp fibres. Use only plain grey wool. If the wool is the shiny stainless kind, it will not rust and the test will fail. If you cannot find steel wool, use 20 or more new iron nails, wetted and pressed into the bottom of the tumbler. This takes about a week and the rise is smaller."
+    },
+    {
+     "id": "s2",
+     "mins": 15,
+     "do": "Pour water about 2 centimetres deep into two dishes. Turn the tumbler with the wool upside down and stand it in a dish. Do the same with the empty tumbler in the second dish. Make sure each tumbler is straight. Put a rubber band round each tumbler at the level of the water inside. Measure the height of trapped air with a ruler, from the bottom of the tumbler to the water level inside. Write it as Day 1.",
+     "say": "The air inside is trapped. Mark where the water is now. Which tumbler do you think will change, and why?",
+     "kid": "Stand both tumblers upside down in dishes. Mark the water level.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we keep a second tumbler with no steel wool?",
+       "good": [
+        "To see if the water rises anyway, so we know the steel wool made the change."
+       ]
+      },
+      {
+       "q": "What do you think the iron will do to the air?",
+       "good": [
+        "It will join with something in the air and take it out, so the water rises to fill the space."
+       ]
+      }
+     ],
+     "parent": "Do not tell the answer. The tumbler without wool is the comparison. Keep both tumblers in one place away from heat. Write down the time of day."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "On Day 2, at the same time as on Day 1, read both levels with the ruler. Top up the water in the dishes to 2 centimetres, since some will have gone. Record the readings. Look at the wool.",
+     "say": "Read the two levels. Has anything changed? What colour is the wool now?",
+     "kid": "Read both levels with a ruler. Top up the dishes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you notice about the steel wool?",
+       "good": [
+        "It is turning orange and brown. That is rust."
+       ]
+      }
+     ],
+     "parent": "Result so far: the water in the wool tumbler has usually risen a little, and the empty tumbler's water has not. In cold weather it is slower. In hot weather it is faster.",
+     "wait": "Leave it for 1 day"
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "On Day 3, at the same time again, read both levels, top up the dishes and record. Say if the rise is faster or slower than yesterday.",
+     "say": "Read both levels again. Is the water still rising? Is it rising as fast?",
+     "kid": "Read both levels again. Top up the dishes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the water still rising as fast as yesterday?",
+       "good": [
+        "It is rising more slowly, because there is less and less of the gas left to take."
+       ]
+      }
+     ],
+     "parent": "If you miss a day, read at the next chance and write the real time on the table. The result does not spoil. The water will hold its height once the rust has taken what it can.",
+     "wait": "Leave it for 1 more day"
+    },
+    {
+     "id": "s5",
+     "mins": 15,
+     "do": "On Day 4, read both levels. Work out the rise as a fraction of the height at the start. For example, a rise of 2 centimetres in 10 centimetres is two tenths, which is one fifth. Compare the tumblers. Ask the child to write what they think, what they saw and why. Then tip out the water and wash the tumblers. A grown-up throws the wool away.",
+     "say": "Read both levels. How far did the water rise? Did it rise in the empty tumbler? What does that tell you about air?",
+     "kid": "Read the levels. Work out the rise. Write what you think, what you saw and why.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What fraction of the air did the rusting take, and why did the rise stop?",
+       "good": [
+        "About one fifth. The rust took the oxygen, and the rest of the air stayed because the iron did not join with it."
+       ]
+      },
+      {
+       "q": "What does this tell us about air?",
+       "good": [
+        "Air is a mixture. One gas, oxygen, joins with iron, and the others do not."
+       ]
+      }
+     ],
+     "parent": "Expected result: the water rises to about one-sixth to one-fifth of the starting height and stops. The steel wool takes up some room, so the fraction can look a little different. The empty tumbler shows little change. If the rise is under a tenth after four days, leave it two more days or try the nails. What the test cannot tell us: it does not name the other gases, or say why the rest of the air stays. Ask what else the child would test, such as a tumbler of a different size."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Three-Hole Bottle: does the push get bigger with depth?",
+   "mins": 30,
+   "days": 1,
+   "question": "Water in a bottle with three holes at different heights shoots out of each hole. Which jet lands farthest, and what does this say about the pressure at different depths?",
+   "predict": "Guess which of the three jets will land farthest from the bottle. Say why you think so. Then guess what would change if the bottle stood on the floor and not on a bucket.",
+   "fair_test": "The same bottle, the same holes and the same water level are used for each try. Only the hole's height changes, since the holes are on one bottle. The bottle is filled to the same line each time and tried three times, because one try can be a fluke.",
+   "results_table": [
+    "Hole",
+    "Height of the hole above the bottom (centimetres)",
+    "Distance the jet lands (centimetres), try 1",
+    "Try 2",
+    "Try 3"
+   ],
+   "materials": [
+    {
+     "item": "a clear 1 litre plastic bottle with its cap",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a pointed tool for holes, handled by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "an upturned bucket or a stool about 30 centimetres high",
+     "qty": 1
+    },
+    {
+     "item": "a bathroom floor or a big tray, and a jug of water",
+     "qty": 1
+    },
+    {
+     "item": "a ruler or a tape measure",
+     "qty": 1
+    },
+    {
+     "item": "a strip of old newspaper, or a cloth, to show where the water lands",
+     "qty": 1
+    },
+    {
+     "item": "a pen",
+     "qty": 1
+    }
+   ],
+   "safety": "Wet floors are slippery, so do this in a bathroom with a grown-up, and mop up afterwards. A grown-up makes the holes with a pointed tool.",
+   "record": "Fill in the table. Draw the bottle, the three holes and the three jets. Then write what you think, what you saw and why.",
+   "context": "In this experiment you watch the jets from three holes in a water bottle and see which goes farthest. You find out how pressure changes with depth, which helps you understand the push of the air above us.",
+   "setup": [
+    {
+     "art": "A plastic bottle with three holes in a vertical line at 3, 9 and 15 centimetres from the bottom, each covered by tape.",
+     "caption": "1. A grown-up makes three holes in a line and covers them with tape."
+    },
+    {
+     "art": "The bottle full of water, standing on an upturned bucket in a bathroom, with a newspaper strip on the floor.",
+     "caption": "2. Fill the bottle with water and stand it on the bucket."
+    },
+    {
+     "art": "Three jets of water arching out, with the lowest jet landing farthest.",
+     "caption": "3. Pull off the tape and watch where each jet lands."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "A grown-up makes three holes about 4 millimetres wide, one above the other in a straight line. Place them at 3, 9 and 15 centimetres up from the bottom of the bottle. Cover all three holes with tape. Mark a line on the bottle 20 centimetres above the bottom.",
+     "say": "The holes are at three heights. Which jet do you think will go farthest, and why?",
+     "kid": "A grown-up makes the three holes. Cover them with tape.",
+     "adult": true,
+     "parent": "Adult step because of the sharp tool. Turn the tool like a drill rather than pushing hard. Keep the holes the same size."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Stand the bucket in a bathroom so that the holes face the long part of the floor. Fill the bottle with water up to the 20 centimetre line, and screw the cap on loosely. Stand it at the edge of the bucket. Lay a strip of paper along the floor.",
+     "say": "Make a guess and write it down. Which hole do you think will shoot water the farthest?",
+     "kid": "Fill the bottle. Stand it on the bucket. Write your guess.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which jet do you think will go farthest, and why?",
+       "good": [
+        "The lowest hole, because the most water presses on it.",
+        "The top hole, because it is highest up."
+       ]
+      }
+     ],
+     "parent": "The bucket matters. On the floor the lowest jet may not land farthest, because it falls only a short way before it hits the ground."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Pull off all three pieces of tape at the same time. Watch the jets. Look at where each lands on the paper. Mark the landing spots with a pen. Measure the distance from the bottle. Do three tries, refilling to the line each time.",
+     "say": "Pull off the tape. Which jet goes farthest? Mark the wet spots. Measure how far each went.",
+     "kid": "Pull off the tape. Mark where each jet lands. Measure.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which jet landed farthest, and which landed the shortest?",
+       "good": [
+        "The lowest jet landed farthest and the top jet landed the shortest, with a bucket under the bottle."
+       ]
+      },
+      {
+       "q": "What do you think pushes the water out harder at the bottom?",
+       "good": [
+        "The weight of all the water above it."
+       ]
+      }
+     ],
+     "parent": "Expected result: with the bottle about 30 centimetres up, the lowest jet usually goes farthest and the top jet the shortest. Dry the floor afterwards."
+    },
+    {
+     "id": "s4",
+     "mins": 7,
+     "do": "Try one more run with the bottle on the floor. Compare the jets. Ask the child to write what they think, what they saw and why. Ask what this tells us about air.",
+     "say": "What changed on the floor? What does depth do to pressure? What do you think happens at the bottom of the air?",
+     "kid": "Try the bottle on the floor. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the water say about the air above us?",
+       "good": [
+        "At the bottom of a deep layer, the push is larger, so the air near the ground presses hardest."
+       ]
+      }
+     ],
+     "parent": "On the floor, the middle jet may go farthest. This shows that the landing distance depends on both the push and the height of the fall. What the test cannot tell us: air can be squeezed and water cannot, so air changes with height in a different way. Ask the child how to test that."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The hundred jars: draw the recipe of dry air",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity shows the recipe of dry air as a picture of 100 small squares. You colour the squares for each gas and see how much of the air is each one.",
+   "materials": [
+    {
+     "item": "squared paper, or plain paper with a ruler",
+     "qty": 1
+    },
+    {
+     "item": "three colours of pencil or crayon",
+     "qty": 3,
+     "buy": "b-pens"
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Draw a square of 10 by 10 small squares and colour it by the recipe of air."
+    }
+   ],
+   "record": "Keep the picture. Write under it how many squares each gas has.",
+   "setup": [
+    {
+     "art": "A square drawn with ten rows of ten small squares, each of the 100 squares empty.",
+     "caption": "1. Draw a square of 10 by 10 small squares."
+    },
+    {
+     "art": "The 100 squares coloured: 78 in blue, 21 in red and 1 in green.",
+     "caption": "2. Colour 78 blue for nitrogen, 21 red for oxygen and 1 green for argon."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Draw a big square on paper and divide it into 10 rows of 10 small squares. This makes 100 squares. Say that the air in any room is like this square, split into shares.",
+     "say": "Imagine 100 equal pieces of dry air. Draw 100 small squares, 10 rows with 10 in each row.",
+     "kid": "Draw a square of 10 by 10 small squares.",
+     "adult": false,
+     "parent": "If you use plain paper, draw ten lines across and ten lines down. Take your time. The picture does not need to be neat."
+    },
+    {
+     "id": "a1s2",
+     "mins": 12,
+     "do": "Colour 78 squares blue for nitrogen. Colour 21 squares red for oxygen. Colour 1 square green for argon. Say that everything else, including carbon dioxide, is a tiny part of the last square. Ask what you notice.",
+     "say": "Colour 78 squares for nitrogen. Colour 21 for oxygen. Colour 1 for argon. Which part is biggest?",
+     "kid": "Colour 78 blue, 21 red and 1 green.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which gas is the biggest part of air, and which part do we use for breathing?",
+       "good": [
+        "Nitrogen is the biggest part. Oxygen is about a fifth, and our cells use it."
+       ]
+      },
+      {
+       "q": "Where is the carbon dioxide?",
+       "good": [
+        "It is such a tiny part that it fits in a corner of the last square, only about 4 parts in 10,000."
+       ]
+      }
+     ],
+     "think": "Why do you think air is almost the same over the sea and over a desert?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Catch the water in the air: a chilled steel tumbler",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity catches water vapour, the invisible water in air, as drops on a cold steel tumbler. You find out that the air holds water that you cannot see.",
+   "materials": [
+    {
+     "item": "a steel tumbler",
+     "qty": 1
+    },
+    {
+     "item": "cold water from the fridge and a few ice cubes",
+     "qty": 1
+    },
+    {
+     "item": "a table in a room with air that feels still",
+     "qty": 1
+    },
+    {
+     "item": "a dry cloth",
+     "qty": 1
+    },
+    {
+     "item": "a timer or a phone clock",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Fill the tumbler with cold water and ice, wait and watch the outside, then wipe and repeat near a window."
+    }
+   ],
+   "record": "Write how many minutes it took for drops to show on the outside. Write what the air was like that day.",
+   "setup": [
+    {
+     "art": "A dry steel tumbler on a table, filled with cold water and ice cubes.",
+     "caption": "1. Dry the outside of the tumbler. Fill it with cold water and a few ice cubes."
+    },
+    {
+     "art": "Tiny drops on the outside of the tumbler, with a clock beside it.",
+     "caption": "2. Wait and watch the outside. Note when drops appear."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Wipe the outside of a steel tumbler until it is dry. Put the tumbler on a table. Fill it with cold water and a few ice cubes. Start the timer. Ask your child to look at the outside every minute and note when drops appear.",
+     "say": "Is the outside dry now? Fill the tumbler with cold water and ice. Watch the outside. When do drops appear?",
+     "kid": "Dry the tumbler. Fill it with cold water. Watch the outside.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the drops on the outside come from?",
+       "good": [
+        "The tumbler is not leaking. The water came from the air, as water vapour that turned back into drops on the cold steel."
+       ]
+      }
+     ],
+     "parent": "In a very dry room it may take 15 minutes or more. Add more ice, or try near a bathroom, where the air holds more water. A steel tumbler works best. A plastic one works more slowly."
+    },
+    {
+     "id": "a2s2",
+     "mins": 12,
+     "do": "Wipe the outside dry again. Now put the tumbler near a kitchen where something is being cooked, or near a bathroom after a bath. Note how long it takes for drops to show. Compare the two times and write what you notice.",
+     "say": "Try the tumbler in a damper place. Do drops come faster or slower? What does that tell you about the air?",
+     "kid": "Try the tumbler in a damper place. Does it get wet faster?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where did the drops come faster, and why?",
+       "good": [
+        "Where the air was damper, since it holds more water vapour there."
+       ]
+      },
+      {
+       "q": "Is the air you cannot see completely empty?",
+       "good": [
+        "No. It holds water vapour, dust and other gases."
+       ]
+      }
+     ],
+     "parent": "Do not hold anything hot near the child. Keep the tumbler away from the stove.",
+     "think": "When it rains in the monsoon, where does the water come from?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The card that holds the water: air pushes up too",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity shows that the air presses up and sideways as well as down. A card holds water in an upside-down tumbler. You find out why.",
+   "materials": [
+    {
+     "item": "a plastic tumbler",
+     "qty": 1
+    },
+    {
+     "item": "a stiff flat card or a plastic lid, larger than the mouth of the tumbler",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water",
+     "qty": 1
+    },
+    {
+     "item": "a sink or a big bowl",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Fill a tumbler, cover it with a card, turn it over and see what happens."
+    }
+   ],
+   "record": "Draw the tumbler, the card and arrows for the air. Write why the water stays.",
+   "setup": [
+    {
+     "art": "A plastic tumbler filled to the brim with water, with a flat card on top.",
+     "caption": "1. Fill the tumbler to the very top and lay the card flat on it."
+    },
+    {
+     "art": "A hand holding the card while the tumbler is turned over a sink.",
+     "caption": "2. Hold the card, turn the tumbler over and let go."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Do this over a sink or a big bowl. Fill a plastic tumbler right to the brim with water. Lay a flat, stiff card on top so that no air bubble is left under it. Hold the card with one hand and turn the tumbler over with the other.",
+     "say": "Fill the tumbler to the brim. Put the card on top. Turn it upside down over the sink. Do you think the card will stay?",
+     "kid": "Fill the tumbler. Put the card on. Turn it over the sink.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do you think the card will fall off, and why?",
+       "good": [
+        "Some say it will fall because of the water's weight. Some say it will stay because of the air."
+       ]
+      }
+     ],
+     "parent": "Guess first and do not explain. Do this over the sink, because it may spill."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Let go of the card, keeping the other hand under the tumbler. See what happens. Try it again with a card that has a crease. Then tilt the tumbler to the side, slowly, and watch the card.",
+     "say": "Let go of the card. What happens? Why does the card stay? Tilt it sideways. Does it still stay?",
+     "kid": "Let go of the card. Watch. Tilt the tumbler.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the card stay, though the water is heavy?",
+       "good": [
+        "The air presses up on the card, harder than the water pulls it down."
+       ]
+      },
+      {
+       "q": "What happens when you tilt it sideways?",
+       "good": [
+        "The card still stays. The air presses sideways too."
+       ]
+      }
+     ],
+     "parent": "Result: the card stays in most tries. If it falls, the tumbler was not full, or the card was bent, or air got in. Try again with a smaller tumbler. The water's weight is small compared with the push of the air under the card.",
+     "think": "If air pushes up, down and sideways, what would make it push less at the top of a mountain?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "The sky on a strip: a scale chart of the atmosphere",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity draws the layers of the atmosphere to a scale on a long strip of paper, with 1 centimetre for each 10 kilometres. You see how thin the weather layer is and how far up the other layers lie.",
+   "materials": [
+    {
+     "item": "a long strip of paper, at least 70 centimetres, from taped sheets or a roll",
+     "qty": 1,
+     "buy": "b-chart"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "pencils or pens in several colours",
+     "qty": 1,
+     "buy": "b-pens"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Mark heights on the strip at the given scale and draw the layers in colour."
+    }
+   ],
+   "record": "Keep the strip. Write on it the name of each layer and its start height.",
+   "setup": [
+    {
+     "art": "A long paper strip with a line at the bottom for the sea and marks every centimetre.",
+     "caption": "1. Mark the strip with a line at the bottom and a mark for each centimetre."
+    },
+    {
+     "art": "Coloured bands for the troposphere, stratosphere and mesosphere on the strip, with the space station marked higher.",
+     "caption": "2. Colour the layers and mark the heights."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 10,
+     "do": "Lay the strip flat. Draw a line near the bottom for sea level and write 0. Each centimetre stands for 10 kilometres. Mark these heights above the line. Mount Everest is about 9 millimetres. The top of the troposphere is about 1.2 to 1.7 centimetres. The Kármán line is at 10 centimetres. The space station is at 40 centimetres. The start of the exosphere is at 60 centimetres.",
+     "say": "Each centimetre is 10 kilometres. Mark the heights. How high is Mount Everest on your strip? How high is the space station?",
+     "kid": "Draw a line for sea level. Mark each height on the strip.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How high does the weather layer reach on your strip?",
+       "good": [
+        "Only about a centimetre and a half. It is a very thin layer."
+       ]
+      }
+     ],
+     "parent": "All heights are rounded. The top of the troposphere is about 17 kilometres in the tropics, which includes most of India, and lower near the poles."
+    },
+    {
+     "id": "a4s2",
+     "mins": 15,
+     "do": "Colour the troposphere blue. Colour the stratosphere purple, from about 1.2 to 5 centimetres. Colour the mesosphere from 5 to 8.5 centimetres, and the thermosphere above that. Write the name of each layer. On this scale the Earth's radius would be 640 centimetres, more than 6 metres.",
+     "say": "Colour the layers. Which one is the thinnest? How thick is the weather layer compared with the Earth's size?",
+     "kid": "Colour each layer. Write its name.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does the strip tell you about where we live?",
+       "good": [
+        "We live in a very thin layer at the bottom of a very tall atmosphere."
+       ]
+      },
+      {
+       "q": "Where does the strip end, and where does space begin?",
+       "good": [
+        "There is no clear end. The air thins out slowly, and any line is a choice."
+       ]
+      }
+     ],
+     "parent": "At this scale the Earth would not fit in a room. Say that it is a model and that real layers are not sharp bands. A good question to leave open: where should the line for space be?",
+     "think": "Why is the air near the ground much denser than the air high up?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A week of air watching: water vapour and floating dust",
+   "days": 7,
+   "mins": 95,
+   "context": "In this project you watch two changing parts of the air for a week. You check each day how soon a chilled steel tumbler gets wet, and you trap floating dust on sticky tape. You find out that air is never the same two days in a row.",
+   "materials": [
+    {
+     "item": "a steel tumbler",
+     "qty": 1
+    },
+    {
+     "item": "cold water and ice cubes",
+     "qty": 1
+    },
+    {
+     "item": "a timer or phone clock",
+     "qty": 1
+    },
+    {
+     "item": "a card and a strip of clear sticky tape",
+     "qty": 1,
+     "buy": "b-tape"
+    },
+    {
+     "item": "a magnifying glass or a phone camera",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Do the tumbler test and put out the dust card on a window ledge."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Do the tumbler test."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Do the tumbler test."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Do the tumbler test and look at the dust card."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Do the tumbler test."
+    },
+    {
+     "day": 6,
+     "mins": 10,
+     "what": "Do the tumbler test."
+    },
+    {
+     "day": 7,
+     "mins": 20,
+     "what": "Do the tumbler test, look at the dust card again and write what you found."
+    }
+   ],
+   "record": "A table with a row for each day: the weather, the number of minutes until drops show on the tumbler, and a note about the dust. On the last day, write what you found about the air.",
+   "setup": [
+    {
+     "art": "A card with a strip of sticky tape, sticky side up, on a window ledge.",
+     "caption": "1. Day 1: stick tape, sticky side up, to a card and put it on a window ledge."
+    },
+    {
+     "art": "A steel tumbler with cold water and a clock, drops forming on the outside.",
+     "caption": "2. Each day: time how long drops take to show on the tumbler."
+    },
+    {
+     "art": "A magnifying glass over the tape showing tiny specks.",
+     "caption": "3. Days 4 and 7: look at the tape with a magnifier."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Tape a card to a window ledge with a strip of clear sticky tape on it, sticky side up. Wipe a steel tumbler dry. Fill it with cold water and ice. Time how many minutes pass before drops show on the outside. Write the weather and the time. If drops do not show in 15 minutes, write '15 plus'.",
+     "say": "Today we start watching the air. Put out the dust card. Time the tumbler. Write down the weather.",
+     "kid": "Put out the dust card. Time the tumbler. Write the weather.",
+     "adult": false,
+     "parent": "Do the test at about the same time each day. If you miss a day, write 'missed' and carry on. You need at least four readings. If the tape drops off, put a fresh strip. If you have no steel tumbler, use a metal bowl or a metal pot lid on a cold plate."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "Do the tumbler test again, at the same place and time. Write the weather and the time for drops to show.",
+     "say": "Do the tumbler test. Is the time the same as yesterday? What is the weather like?",
+     "kid": "Do the tumbler test. Write the time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the time the same as yesterday?",
+       "good": [
+        "It may be different. The air holds different amounts of water on different days."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Do the tumbler test again. Write the weather and the time for drops to show. If it rained, write that.",
+     "say": "Do the tumbler test. What do you notice about days with rain and dry days?",
+     "kid": "Do the tumbler test. Write the weather.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Do drops come faster on damp days or on dry days?",
+       "good": [
+        "Faster on damp days, since the air holds more water vapour."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Do the tumbler test. Then look at the dust card with a magnifier or a phone camera. Look for specks, fibres and tiny dots. Draw what you see. Do not touch the tape.",
+     "say": "Look at the tape with a magnifier. What do you see stuck on it? Where did it come from?",
+     "kid": "Do the tumbler test. Look at the tape with a magnifier.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is stuck on the tape, and where did it come from?",
+       "good": [
+        "Specks of dust, soot or pollen that were floating in the air."
+       ]
+      }
+     ],
+     "parent": "Some days there may be very little. That is a result too. Look again on Day 7."
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Do the tumbler test. Write the weather and the time for drops to show.",
+     "say": "Do the tumbler test. Write the time.",
+     "kid": "Do the tumbler test. Write the time.",
+     "adult": false
+    },
+    {
+     "id": "p1s6",
+     "mins": 10,
+     "do": "Do the tumbler test. Write the weather and the time for drops to show. Look at your table so far and ask what pattern you see.",
+     "say": "Do the tumbler test. Look at your table. What pattern do you see?",
+     "kid": "Do the tumbler test. Look at your table for a pattern.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What pattern do you see in your table?",
+       "good": [
+        "The time changes with the weather. Damp days are faster."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s7",
+     "mins": 20,
+     "do": "Do the tumbler test. Look at the dust card again and compare with Day 4. Ask the child to write what they found about the air this week. Then take down the dust card and tidy up.",
+     "say": "Do the last test. Compare the dust on the tape with Day 4. What did you find about the air?",
+     "kid": "Do the last test. Look at the tape again. Write what you found.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does your week of watching say about the parts of air that change?",
+       "good": [
+        "Water vapour and dust change from day to day, though nitrogen and oxygen stay the same."
+       ]
+      }
+     ],
+     "parent": "What the test cannot tell us: a week in one place shows only that place. Ask what you would find in a different city or at a different time of year.",
+     "think": "Where do you think the water vapour and the dust in your air came from?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The suction lifter: lift a light book using only air pressure",
+   "mins": 30,
+   "context": "This is a design problem. You must lift a light object from a smooth table without gripping it, using only the push of the air. You use what you know about air pressure.",
+   "problem": "Lift a hardback book or a flat steel plate of about 1 kilogram from a smooth table. Use only air pressure. Use no glue, no tape and no hand gripping the object.",
+   "constraints": [
+    "Use only a plunger, a rubber suction cup or your own parts. No glue, no tape and no hands gripping the book.",
+    "The object must be lifted at least 10 centimetres and held for 5 seconds.",
+    "Keep the load at about 1 kilogram or less. Work over a bed or a folded blanket, to protect feet and floors."
+   ],
+   "materials": [
+    {
+     "item": "a clean rubber plunger or a rubber suction cup",
+     "qty": 1,
+     "buy": "b-plunger"
+    },
+    {
+     "item": "a hardback book or a steel plate, with a smooth cover",
+     "qty": 1
+    },
+    {
+     "item": "a smooth tabletop",
+     "qty": 1
+    },
+    {
+     "item": "a wet cloth",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A rubber plunger pressed flat on the cover of a hardback book on a smooth table.",
+     "caption": "1. Press the plunger down flat on a smooth surface."
+    },
+    {
+     "art": "The plunger lifting the book a hand's width off the table.",
+     "caption": "2. Lift and see if the book comes with it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Read the problem. Ask the child to guess how much air must be pushed out to lift the book. Try the plunger on the cover with a quick press. Lift gently. Note what happens.",
+     "say": "The plunger pushes air out. What do you think holds it to the book? Try it. Does the book lift?",
+     "kid": "Press the plunger on the book. Lift gently. Does it come with you?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What holds the book to the plunger?",
+       "good": [
+        "The air outside presses on the book and the plunger, and there is little air inside to push back."
+       ]
+      }
+     ],
+     "parent": "Work over a bed or a folded blanket. Lift only a little above it."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 12,
+     "do": "Try the usual fixes. Wet the rim of the plunger with a wet cloth. Press harder. Try a smoother spot, a plate, or a tile. Count how long the book is held. Record which works best.",
+     "say": "Try wetting the rim. Try pressing harder. Which fix lifts the book highest and for longest?",
+     "kid": "Try fixes. Wet the rim. Press harder. Count the seconds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which fix worked best, and why?",
+       "good": [
+        "Wetting the rim, because it seals the gap and keeps air out."
+       ]
+      }
+     ],
+     "parent": "A few tries each. If the plunger will not hold at all, the surface may be rough or the rim dry."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Think of a way to lift a heavier load with the same idea. Draw it. At about 1 kilogram on each square centimetre, how much could 20 square centimetres hold? Try one idea.",
+     "say": "If air pushes with about one kilogram on every square centimetre, how much could a plunger of 20 square centimetres hold? Why does it hold much less?",
+     "kid": "Work out how much a plunger could hold. Try one new idea.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a real plunger hold much less than the number you worked out?",
+       "good": [
+        "Some air gets in, the seal is not perfect and the inside is not empty."
+       ]
+      }
+     ],
+     "think": "How do you think a fly walks on the ceiling, or a gecko, if not by air pressure?"
+    }
+   ],
+   "general": [
+    "Wet the rim of a plunger or a suction cup, press it flat on a smooth surface and lift.",
+    "Press two plungers on opposite sides of a smooth object and lift.",
+    "Use a larger plunger to cover more area and hold more weight."
+   ],
+   "creative": [
+    "Press a wet piece of rubber from an old cycle tube, cut by a grown-up, on a smooth plate. Try to lift the plate by it.",
+    "Make a suction cup from a flexible rubber ball cut in half by a grown-up, and test its holding time."
+   ],
+   "your_turn": "Design your own suction lifter from what you have. Draw it, test it and say how long it held. What did you change to make it hold longer, and what does it tell you about the air?"
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-steelwool",
+   "item": "Plain grey steel wool, one pad",
+   "kind": "material",
+   "why": "The rusting iron for the One-Fifth Test. It must be plain steel wool, not a shiny stainless kitchen scrubber.",
+   "url": "https://www.amazon.in/s?k=steel+wool+polishing+grade",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "About 30 to 60 rupees at a hardware or paint shop. Instead use 20 or more new iron nails, which rust more slowly and give a smaller rise."
+  },
+  {
+   "id": "b-tumblers",
+   "item": "Two clear straight-sided plastic tumblers",
+   "kind": "material",
+   "why": "They hold the trapped air in the One-Fifth Test, with one as the comparison.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+tumbler+set",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "About 20 to 40 rupees for a set. Instead use two clear plastic cups or two cut-off bottles of the same size."
+  },
+  {
+   "id": "b-nails",
+   "item": "New iron nails, 20 or more",
+   "kind": "material",
+   "why": "The backup if steel wool cannot be found. They rust slowly, in about a week.",
+   "url": "https://www.amazon.in/s?k=iron+nails+small",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "About 10 to 20 rupees at a hardware shop. Instead use a handful of iron pins or paper clips that are not coated."
+  },
+  {
+   "id": "b-tape",
+   "item": "Masking tape and clear sticky tape",
+   "kind": "tool",
+   "why": "For covering the holes of the three-hole bottle and for the dust card.",
+   "url": "https://www.amazon.in/s?k=masking+tape+roll",
+   "used_in": [
+    "e2",
+    "p1"
+   ],
+   "plan": "About 20 to 40 rupees at a stationery shop. Instead use a strip of sticky paper or cloth tape."
+  },
+  {
+   "id": "b-plunger",
+   "item": "A new small rubber sink plunger or a suction cup",
+   "kind": "tool",
+   "why": "For the suction lifter, to hold a light book with air pressure.",
+   "url": "https://www.amazon.in/s?k=small+rubber+plunger",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "About 30 to 80 rupees at a hardware shop. Instead use a rubber suction hook from a bathroom."
+  },
+  {
+   "id": "b-pens",
+   "item": "A pack of coloured pencils or pens",
+   "kind": "material",
+   "why": "For the hundred jars and the sky strip.",
+   "url": "https://www.amazon.in/s?k=colour+pencils+set",
+   "used_in": [
+    "a1",
+    "a4"
+   ],
+   "plan": "About 40 to 80 rupees at a stationery shop. Instead use any pencils and crayons from a school bag."
+  },
+  {
+   "id": "b-chart",
+   "item": "Chart paper, 2 sheets",
+   "kind": "material",
+   "why": "For the sky strip. Taped sheets make a strip of 70 centimetres.",
+   "url": "https://www.amazon.in/s?k=chart+paper",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "About 5 to 10 rupees each at a stationery shop. Instead tape together old newspaper or notebook pages."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 10 height cards and the three worksheets",
+   "kind": "printing",
+   "why": "The card game and the worksheets are printed once.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "About 10 to 20 rupees at a print shop. Instead copy the cards by hand on plain paper."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Air as a mixture, and what its pressure does (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say what air is made of, what each gas does and how air pressure works.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which is true of dry air?",
+     "opts": [
+      "It is mostly nitrogen, with about a fifth oxygen",
+      "It is mostly oxygen",
+      "It is a single gas"
+     ],
+     "a": 0,
+     "why": "Dry air is a mixture. Most of it is nitrogen, about a fifth is oxygen and a small part is other gases.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Air is a ____ of gases, and not a single gas.",
+     "a": [
+      "mixture"
+     ],
+     "why": "A mixture can be pulled apart again, for example by cooling air until it turns to liquid.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The oxygen in the air was put there by living beings.",
+     "a": true,
+     "why": "Plants, seaweeds and tiny beings in the sea have been releasing oxygen for a very long time. Without them it would have been used up.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why can most living beings not use nitrogen gas from the air directly?",
+     "opts": [
+      "It is too heavy to breathe",
+      "Its two atoms grip each other too firmly to split",
+      "There is not enough of it"
+     ],
+     "a": 1,
+     "why": "Only certain bacteria can split nitrogen gas. Other living beings get nitrogen atoms from food that was made with their help.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each job to the gas that does it.",
+     "cats": [
+      "Oxygen",
+      "Carbon dioxide",
+      "Water vapour"
+     ],
+     "items": [
+      [
+       "Joins with iron to make rust",
+       "Oxygen"
+      ],
+      [
+       "Plants build sugar from it",
+       "Carbon dioxide"
+      ],
+      [
+       "Wets the outside of a cold steel tumbler",
+       "Water vapour"
+      ],
+      [
+       "Your cells use it to get energy from food",
+       "Oxygen"
+      ],
+      [
+       "Holds heat that would leave the Earth",
+       "Carbon dioxide"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each gas has its own job. The gases are mixed, but each one keeps its own nature.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each word to its meaning.",
+     "pairs": [
+      [
+       "pressure",
+       "the push on each part of a surface"
+      ],
+      [
+       "molecule",
+       "two or more atoms joined together"
+      ],
+      [
+       "barometer",
+       "an instrument for measuring air pressure"
+      ],
+      [
+       "mixture",
+       "different things mixed, which can be pulled apart"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each word names one idea in the lesson. Using the right word helps you think clearly.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these layers in order from the ground up.",
+     "a": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+     ],
+     "why": "The layers are marked off by how temperature changes with height. Weather happens in the lowest one.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Using molecules, explain why a bicycle tyre feels hard when it is pumped.",
+     "lines": 3,
+     "a": "More air molecules are squeezed into the same space, so more of them hit the inside of the tyre each second. The many hits add up to a bigger push, which feels hard.",
+     "why": "A good answer says that pressure comes from many molecules hitting a surface. The more molecules, the more hits.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a table with arrows to show air pressing on its top and from underneath.",
+     "a": "A table with arrows pointing down on its top and arrows pointing up on its underside, the same size, to show the pushes balance.",
+     "why": "The air presses from all sides, so the pushes balance and the table does not break.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is air one of the basic ingredients of the world, or a mixture of gases?",
+     "views": [
+      {
+       "who": "A teacher of the old five elements (an imagined view)",
+       "says": "Air is one of the basic things. It is felt, it fills space, and living beings stop living without it."
+      },
+      {
+       "who": "A chemist (an imagined view)",
+       "says": "Air is a mixture of several gases. Cooling it separates them, and each gas has its own nature."
+      }
+     ],
+     "ask": "Which view fits the evidence from the steel wool test? Can the old view still teach us anything?",
+     "a": "Answers vary. A strong answer says the steel wool test shows a part of air joins with iron and the rest does not. That supports the mixture view. The old view still points to real things: air takes up room and living beings need it.",
+     "why": "The old view was an honest first guess that fits what a person can feel. Tests later showed that air has parts.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which is true at the top of a mountain?",
+     "opts": [
+      "There is less air above, so the pressure is lower",
+      "The pressure is higher than at sea level",
+      "The air is a different recipe"
+     ],
+     "a": 0,
+     "why": "Less air above means less weight pressing down. The recipe of the air stays almost the same.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "The recipe of dry air is almost the same over the sea and over a desert.",
+     "a": true,
+     "why": "The gases are mixed evenly by moving molecules, so the recipe hardly changes from place to place.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Air pressure comes from molecules ____ a surface.",
+     "a": [
+      "hitting",
+      "striking",
+      "bumping"
+     ],
+     "why": "Each hit is tiny. Billions of hits each second add up to a steady push.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why do we not feel the air pressing on us?",
+     "opts": [
+      "Air is too light to press",
+      "We stop sensing it after a while",
+      "Air inside and around our bodies press with the same strength"
+     ],
+     "a": 2,
+     "why": "The fluids and air inside the body push out as hard as the air outside pushes in.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "At Ooty the air pressure is about three-quarters of sea level. If sea level is 100 units, how many is Ooty?",
+     "a": "75",
+     "why": "Three-quarters of 100 is 75, because 100 ÷ 4 = 25 and 25 × 3 = 75.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Pressure, height and the layers (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to explain why pressure changes with height, how a pressure cooker works and what marks each layer.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A factory cools air to a liquid, then warms it slowly. The gases boil off one by one. What does this show?",
+     "opts": [
+      "Air is a mixture, pulled apart without changing the gases",
+      "Air is a single gas that changes",
+      "The factory made new gases"
+     ],
+     "a": 0,
+     "why": "Each gas has its own boiling point. Because the gases come out unchanged, air is a mixture.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Carbon dioxide is only about 4 parts in ____ of air.",
+     "a": [
+      "10,000",
+      "10000"
+     ],
+     "why": "It is a very small part, yet plants build their bodies from it and it holds some heat.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "If the molecules in a closed box moved more slowly, the pressure would drop.",
+     "a": true,
+     "why": "Slower molecules hit the walls less often and with less force.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A sealed, empty plastic bottle is closed on a mountain top and carried down to the sea. What happens?",
+     "opts": [
+      "It bulges outward",
+      "It is squeezed inward",
+      "It stays the same"
+     ],
+     "a": 1,
+     "why": "The air outside is pressing harder at the sea than the air inside, which was sealed at lower pressure.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these places in order, from the highest air pressure to the lowest.",
+     "a": [
+      "The beach in Chennai",
+      "Ooty",
+      "Leh",
+      "The top of Mount Everest"
+     ],
+     "why": "Each place is higher than the one before, so there is less air above it and less pressure.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each layer to its feature.",
+     "pairs": [
+      [
+       "troposphere",
+       "weather happens, and the air gets colder as you climb"
+      ],
+      [
+       "stratosphere",
+       "ozone takes in ultraviolet light and warms the air"
+      ],
+      [
+       "mesosphere",
+       "the coldest part of the atmosphere"
+      ],
+      [
+       "thermosphere",
+       "very high temperature, but too little air to feel hot"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each layer is marked off by how temperature changes with height.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each part of the air by how it behaves.",
+     "cats": [
+      "Steady from place to place",
+      "Changes from hour to hour"
+     ],
+     "items": [
+      [
+       "the share of nitrogen",
+       "Steady from place to place"
+      ],
+      [
+       "water vapour",
+       "Changes from hour to hour"
+      ],
+      [
+       "dust and smoke",
+       "Changes from hour to hour"
+      ],
+      [
+       "the share of oxygen",
+       "Steady from place to place"
+      ]
+     ],
+     "a": "as given",
+     "why": "The main gases stay in the same shares, while water vapour and floating particles come and go.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Explain how a pressure cooker uses the idea that water boils at a higher temperature under higher pressure.",
+     "lines": 3,
+     "a": "The lid holds the steam in, so the pressure rises. Water then needs to be hotter to boil, so the food cooks at a higher temperature and faster.",
+     "why": "A good answer says that more pressure raises the boiling point, and hotter water cooks faster.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw ten molecules in a box with arrows for their paths. Show where they push on the walls.",
+     "a": "A box with ten dots, arrows in different directions, and short arrows at the walls where molecules hit and push.",
+     "why": "Many fast molecules hitting the walls make the pressure.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is the air kept steady by living beings acting like one self-regulating system?",
+     "views": [
+      {
+       "who": "A scientist who follows the Gaia idea (an imagined view)",
+       "says": "Living beings and the air changed each other over a long time. The air stays suitable for life because of this loop."
+      },
+      {
+       "who": "A critic of the Gaia idea (an imagined view)",
+       "says": "Living beings affect the air, but they do not act like one system that aims to keep things steady. Nature has no goal."
+      }
+     ],
+     "ask": "What evidence would help to settle this?",
+     "a": "Answers vary. A strong answer asks for long records of air and life, and for tests that show if the air would stay steady without living beings.",
+     "why": "Scientists still discuss this, so neither view is marked right.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why is the stratosphere warmer higher up?",
+     "opts": [
+      "It is nearer the ground",
+      "Clouds trap the heat",
+      "Ozone takes in ultraviolet light and warms the air"
+     ],
+     "a": 2,
+     "why": "The ozone layer heats the stratosphere from inside.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "An astronaut in the thermosphere would be burned, because the temperature there is over 1,000 degrees Celsius.",
+     "a": false,
+     "why": "The particles there are so few and far apart that they carry hardly any heat to a body.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A cook in Leh uses a pressure cooker. Why?",
+     "opts": [
+      "It makes the air thicker",
+      "It raises the pressure, so the water boils hotter and cooks faster",
+      "It cools the food"
+     ],
+     "a": 1,
+     "why": "Where the air presses less, water boils at a lower temperature. A pressure cooker raises it again.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A palm is about 60 square centimetres. Air presses about 1 kilogram on each. What weight presses on a palm?",
+     "a": "60",
+     "why": "60 × 1 = 60 kilograms. The air also presses from underneath, so your hand is not squashed.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the edge of the atmosphere that nobody can answer exactly.",
+     "lines": 3,
+     "a": "A real open question, such as where space should begin, or how far the air reaches. A good answer adds an idea for how to look.",
+     "why": "Open questions are where science keeps growing.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Evidence, models and the edge of the air (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to use evidence about air, explain odd cases and weigh views on where air ends.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Nitrogen from air was a little heavier than nitrogen made by chemists. What is the best explanation?",
+     "opts": [
+      "Air nitrogen carried a heavier gas mixed in",
+      "Air nitrogen was wet",
+      "The scales were broken"
+     ],
+     "a": 0,
+     "why": "Careful weighing led to the finding of argon. A small difference is a clue and not always an error.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Without living beings, free oxygen in the air would probably have been used up long ago.",
+     "a": true,
+     "why": "Oxygen joins with many things, such as iron, so it would be used up unless living beings kept making it.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "If the number of molecules in a closed box doubles at the same temperature, the pressure roughly ____.",
+     "a": [
+      "doubles"
+     ],
+     "why": "Twice as many molecules hit the walls each second.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a suction hook stay on a smooth tile?",
+     "opts": [
+      "The tile is sticky",
+      "The hook weighs more than the air",
+      "Air outside pushes the hook on, with little air inside"
+     ],
+     "a": 2,
+     "why": "The push of the air from outside holds it. If air leaks in, it falls.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain why your ears feel blocked on a bus going up a hill.",
+     "lines": 3,
+     "a": "As the bus climbs, the air outside has less pressure. The air trapped in the ear is at higher pressure and pushes out on the eardrum until it pops open and the pressures match.",
+     "why": "A good answer says that the outside pressure falls as you climb and the trapped air pushes out.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these steps in order to explain why a balloon swells as it rises.",
+     "a": [
+      "The balloon rises into thinner air",
+      "The pressure outside the balloon falls",
+      "The air inside pushes out harder than the air outside pushes in",
+      "The balloon stretches and gets bigger"
+     ],
+     "why": "The balloon swells until the push from inside matches the push from outside.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each planet to a fact about its air.",
+     "pairs": [
+      [
+       "Venus",
+       "mostly carbon dioxide, with far more pressure than on Earth"
+      ],
+      [
+       "Mars",
+       "mostly carbon dioxide, but very thin"
+      ],
+      [
+       "Earth",
+       "mostly nitrogen, with oxygen made by living beings"
+      ]
+     ],
+     "a": "as given",
+     "why": "Earth's recipe is unusual among the rocky planets we know.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about the edge of the atmosphere is fair?",
+     "opts": [
+      "There is no sharp edge, so the line is a choice",
+      "The edge is exactly at 100 kilometres",
+      "The atmosphere ends at the clouds"
+     ],
+     "a": 0,
+     "why": "The air thins out gradually, so groups choose a line for their own purposes.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Which is odd as a part of air that changes hourly: water vapour, dust, smoke or the share of nitrogen?",
+     "a": "The share of nitrogen, because it stays almost the same, while the others come and go.",
+     "why": "The big gases stay in steady shares. Water vapour and floating particles change.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Where does space begin?",
+     "views": [
+      {
+       "who": "A group that uses 100 kilometres (an imagined view)",
+       "says": "A clear number is useful, and 100 kilometres is a round line that works for rules and records."
+      },
+      {
+       "who": "A scientist who studies the thin upper air (an imagined view)",
+       "says": "The air fades slowly and reaches much farther, so no single line is natural."
+      }
+     ],
+     "ask": "Which would you use for a rule about rockets? Which for a science book?",
+     "a": "Answers vary. A strong answer says a round line is useful for rules, and that science books should say that it is a choice.",
+     "why": "The edge is a choice. Both views are useful in their own way.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why is it wrong to say that air pushes only down?",
+     "lines": 3,
+     "a": "The air presses from all sides at once. A card holds water in an upside-down tumbler because air presses up on it. A table and a person are not crushed because air presses up as hard as down.",
+     "why": "A good answer gives evidence for the push in every direction.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the layers as a ladder from the ground up and write whether each gets colder or warmer with height.",
+     "a": "Troposphere colder with height, stratosphere warmer, mesosphere colder, thermosphere hotter by the thermometer.",
+     "why": "The layers are marked off by the changes of temperature with height.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "Water at the top of Mount Everest boils at a higher temperature than at sea level.",
+     "a": false,
+     "why": "The air presses less there, so water boils at a lower temperature.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "The air in a sealed rigid can is heated. Why does the pressure rise?",
+     "opts": [
+      "The molecules get bigger",
+      "The molecules move faster, so they hit the walls harder and often",
+      "There are more molecules"
+     ],
+     "a": 1,
+     "why": "The number of molecules stays the same. Faster molecules push harder.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Pressure about halves every 5.5 kilometres you climb. About how many kilometres up is it a quarter?",
+     "a": "11",
+     "why": "Half of half is a quarter, so two steps of 5.5 kilometres is 11 kilometres.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Wet steel wool in a sealed tumbler makes the water rise a fifth of the way, then stop. What does this show?",
+   "opts": [
+    "Air is one substance that is used up bit by bit",
+    "Air has several gases, and only one of them joins with iron",
+    "The iron got tired"
+   ],
+   "a": 1,
+   "why": "The rusting took one gas, and the rest of the air was not touched by the iron. So air is a mixture.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which shows that air is a mixture and not a compound?",
+   "opts": [
+    "The gases come apart by cooling, unchanged",
+    "It looks the same everywhere",
+    "It is invisible"
+   ],
+   "a": 0,
+   "why": "A mixture can be pulled apart without changing what is in it. Seeing the same thing everywhere does not prove it.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which gas do plants mainly use, with sunlight and water, to build sugar?",
+   "opts": [
+    "Argon",
+    "Nitrogen",
+    "Carbon dioxide"
+   ],
+   "a": 2,
+   "why": "Plants take in carbon dioxide through tiny openings in their leaves. Most of a tree's dry weight is carbon from the air.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Nitrogen is most of the air, yet most living beings cannot take it from the gas. What do certain bacteria do?",
+   "opts": [
+    "They make oxygen from it",
+    "They split it so that other living beings can build proteins",
+    "They turn it into water"
+   ],
+   "a": 1,
+   "why": "The atoms of nitrogen are gripped tightly. Certain bacteria can split them and make nitrogen usable.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What explains the push of air on the walls of a balloon?",
+   "opts": [
+    "Air molecules sit still on the walls",
+    "Air weighs nothing, so it pushes up",
+    "Fast-moving molecules hit the walls again and again"
+   ],
+   "a": 2,
+   "why": "One hit is tiny. Billions of hits each second add up to a steady push.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "If you pump more air into a closed bottle, why does the pressure rise?",
+   "opts": [
+    "More molecules hit the walls each second",
+    "The molecules get bigger",
+    "Gravity pulls harder on the bottle"
+   ],
+   "a": 0,
+   "why": "More molecules in the same space means more hits on the walls.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A table has air pressing on its top with a very large push. Why does it not break?",
+   "opts": [
+    "The table is strong enough to ignore air",
+    "Air presses up from below as hard as from above",
+    "Air presses only from above on tables"
+   ],
+   "a": 1,
+   "why": "The two pushes balance, so there is no net push to break it.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a card hold water in an upside-down full tumbler?",
+   "opts": [
+    "The card is sticky",
+    "Water is too light to fall",
+    "Air presses up harder than the water's weight pulls down"
+   ],
+   "a": 2,
+   "why": "The air presses in every direction. Under the card it is pushing up.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A sealed bag of crisps swells when taken to a high place. Why?",
+   "opts": [
+    "Less air outside presses, so the air inside pushes out",
+    "The mountain air is hotter",
+    "The crisps give out a gas"
+   ],
+   "a": 0,
+   "why": "Higher up there is less air above, so the pressure outside falls. The air inside is still at the old pressure.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does rice take longer to cook in an open pot in Leh?",
+   "opts": [
+    "The air there is dirty",
+    "Water boils at a lower temperature there",
+    "The rice is different there"
+   ],
+   "a": 1,
+   "why": "Where the air presses less, water boils sooner and at a lower temperature, so the food cooks more slowly.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What marks one layer of the atmosphere off from the next?",
+   "opts": [
+    "The gases differ in each layer",
+    "Clouds in each layer",
+    "How temperature changes with height"
+   ],
+   "a": 2,
+   "why": "The gases stay mixed in the same way for about 100 kilometres. The layers are marked by temperature.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why do scientists disagree about where air ends and space begins?",
+   "opts": [
+    "The air thins out gradually, so any edge is a choice",
+    "Space begins at the Sun",
+    "Nobody has measured it"
+   ],
+   "a": 0,
+   "why": "There is no sharp edge, so groups choose a line for their own purposes.",
+   "outcome": 6
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A room is 5 metres long, 4 metres wide and 3 metres high. It holds about 60 cubic metres of air, and a cubic metre is 1,000 litres. About how many litres of oxygen are in the room if oxygen is 21 parts in 100? About how many litres of nitrogen if nitrogen is 78 parts in 100?",
+   "answer": "About 12,600 litres of oxygen and about 46,800 litres of nitrogen.",
+   "explain": "The room holds 5 × 4 × 3 = 60 cubic metres, which is 60,000 litres. Oxygen: 60,000 × 21 ÷ 100 = 12,600. Nitrogen: 60,000 × 78 ÷ 100 = 46,800.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem turns the recipe of dry air into real amounts in a room.",
+   "why_maths": "A recipe is a set of shares of a whole. Finding a share of a quantity is the maths scientists use to describe a mixture."
+  },
+  {
+   "problem": "The air presses with about 1 kilogram's weight on each square centimetre at the sea. A table top is 100 centimetres by 100 centimetres. About how much weight does the air press with on the table top, in kilograms and in tonnes?",
+   "answer": "About 10,000 kilograms, which is about 10 tonnes.",
+   "explain": "The area is 100 × 100 = 10,000 square centimetres. 10,000 × 1 = 10,000 kilograms. One tonne is 1,000 kilograms, so this is about 10 tonnes.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e2",
+   "context": "This problem works out the size of the air's push on a table from the push on one square centimetre.",
+   "why_maths": "Pressure is a push for each unit of area, so multiplying by the area finds the whole push. This shows why air pressure is so large and why balance matters."
+  },
+  {
+   "problem": "In the One-Fifth Test, a tumbler holds 10 centimetres of trapped air at the start. After four days the water has risen to 8 centimetres of air. What fraction of the air was taken, and is it close to one fifth?",
+   "answer": "A rise of 2 centimetres, which is 2 out of 10, or one fifth. Yes, it is the same as one fifth.",
+   "explain": "10 − 8 = 2 centimetres of air were taken. 2 out of 10 is 2 ÷ 10 = 0.2, which is one fifth. The steel wool takes up some room, so real results can differ a little.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem turns the readings of the test into a fraction.",
+   "why_maths": "A fraction of the starting height lets you compare tumblers of different sizes and see that the same share of air is taken each time."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Take a sealed packet of chips or biscuits on a bus up a hill, with a grown-up, or look at one at a hill station. Notice how the packet swells, and ask why.",
+   "art": "A puffed packet of crisps beside a bus window at a hill station."
+  },
+  {
+   "text": "Listen for the whistle of a pressure cooker at home. Notice that steam is let out when the pressure is high. Keep away from the hot steam.",
+   "art": "A pressure cooker on a stove with a whistle and a plume of steam."
+  },
+  {
+   "text": "Watch a bicycle tyre being pumped at a roadside repair stall. Notice that the tyre gets harder as more air goes in, and the pump gets warm.",
+   "art": "A cycle repair stall with a hand pump and a child watching."
+  },
+  {
+   "text": "Look at a chilled steel tumbler on a hot day. Notice the drops on the outside and think of where they came from.",
+   "art": "A cold steel tumbler of lassi with drops running down the outside."
+  },
+  {
+   "text": "In a beam of sunlight through a window, watch the specks floating. Notice that they move on their own, and that the air is not empty.",
+   "art": "A sunbeam through a window with floating specks."
+  },
+  {
+   "text": "On a flight or a hill road, notice your ears popping. Notice that pressure outside is changing.",
+   "art": "A child swallowing and holding an ear on a hill road."
+  }
+ ],
+ "applications": [
+  "A pressure cooker raises the pressure inside the pot, so water boils at a higher temperature and food cooks faster. At hill stations, where water boils at a lower temperature, it is especially useful. Ask a grown-up to show you the weight valve and the safety valve, and keep away from the steam.",
+  "A bicycle pump pushes more air into a tyre. More molecules mean more hits on the inside, so the tyre gets harder. Notice the pump warming up as you pump.",
+  "Weather balloons are sent up from stations across India to measure the air at different heights. They swell as the air outside thins and burst high up. The measurements go into the weather forecast.",
+  "Aeroplane cabins are kept at a higher pressure than the thin air outside, so that passengers can breathe comfortably. If you feel your ears pop in a plane or on a hill road, your body is matching its inside pressure to the outside.",
+  "A suction hook or a plunger works because the air outside pushes it against a smooth surface when little air is left inside. If a hook falls, air has got in.",
+  "The ozone layer takes in much of the Sun's ultraviolet light. People have agreed to stop making the chemicals that harmed it. This is one case of the world acting together on a problem in the air."
+ ],
+ "ask_kids": [
+  "Where do you think the water drops on a cold tumbler come from? What would you do to find out?",
+  "If air presses on you with the weight of a heavy load, why do you not feel it?",
+  "How would you explain to a friend that air is not empty?",
+  "Why do you think the air near the ground is thicker than the air high up?",
+  "If you could ask one question about the edge of the air, what would it be?"
+ ],
+ "jokes": [
+  {
+   "j": "I would tell you a joke about nitrogen.",
+   "a": "But it would get no reaction."
+  },
+  {
+   "j": "Why did the steel wool stay home from the party?",
+   "a": "It was feeling a bit rusty."
+  },
+  {
+   "j": "How does a pressure cooker greet its friends?",
+   "a": "It whistles while it works."
+  },
+  {
+   "j": "Why did the card not fall off the tumbler?",
+   "a": "It had the whole sky behind it."
+  },
+  {
+   "j": "What did the Ooty tea say to the Chennai tea?",
+   "a": "'You are in hot water. I boil a bit earlier.'"
+  },
+  {
+   "j": "Why was argon so calm at the meeting?",
+   "a": "It never reacts to anything."
+  },
+  {
+   "j": "What did the balloon say as it went up the mountain?",
+   "a": "'It is a lot less crowded up here. I think I can stretch out.'"
+  },
+  {
+   "j": "Why is the troposphere always so busy?",
+   "a": "All the weather happens there, so it never gets a day off."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.air.L5",
+  "title": "The Ocean Above Us",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A video on what air is made of, for children",
+   "channel": "A science teaching channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the recipe of air and the idea that air is a mixture of gases.",
+   "check": "Pick a short video that shows the shares of nitrogen and oxygen and does not give a wrong share."
+  },
+  {
+   "title": "A video of the steel wool and tumbler test for oxygen in air",
+   "channel": "A science teaching channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the One-Fifth Test done by someone else, with the water rising in the tumbler.",
+   "check": "Pick a video that uses steel wool and a tumbler of water. Check that it does not use a flame."
+  },
+  {
+   "title": "A video on the layers of the atmosphere",
+   "channel": "A science or space agency channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the layers in order, and how far up each lies.",
+   "check": "Pick a video that names the layers by temperature and is careful about where the atmosphere ends."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is air a mixture of?",
+   "a": "Several gases, mostly nitrogen and oxygen, with a little argon, carbon dioxide and water vapour."
+  },
+  {
+   "q": "Which gas rusts iron?",
+   "a": "Oxygen."
+  },
+  {
+   "q": "What makes air pressure?",
+   "a": "Air molecules hitting a surface again and again."
+  },
+  {
+   "q": "Does air pressure go up or down as you climb?",
+   "a": "Down, since there is less air above you."
+  },
+  {
+   "q": "Which layer of the atmosphere has the weather?",
+   "a": "The troposphere."
+  },
+  {
+   "q": "Is there a sharp edge to the atmosphere?",
+   "a": "No. It thins out gradually and any line is a choice."
+  }
+ ],
+ "warm": {
+  "words": [
+   "PRESS",
+   "VAPOR",
+   "OZONE",
+   "LAYER",
+   "ARGON"
+  ],
+  "quiz": [
+   [
+    "Air is a single gas.",
+    false,
+    "Air is a mixture of several gases."
+   ],
+   [
+    "Oxygen is the biggest part of dry air.",
+    false,
+    "Nitrogen is the biggest part, at about 78 in 100."
+   ],
+   [
+    "Plants take in carbon dioxide to build sugar.",
+    true,
+    "They join it with water, using sunlight."
+   ],
+   [
+    "The share of water vapour in the air changes from hour to hour.",
+    true,
+    "It can be almost nothing over a cold desert and a few parts in 100 on a sticky afternoon."
+   ],
+   [
+    "Air pressure comes from molecules that are standing still.",
+    false,
+    "The molecules fly fast and hit the surface again and again."
+   ],
+   [
+    "The air presses on a table from below as well as from above.",
+    true,
+    "That is why the table does not break."
+   ],
+   [
+    "Pressure is higher at the top of Mount Everest than at the sea.",
+    false,
+    "There is less air above, so the pressure is lower."
+   ],
+   [
+    "The troposphere is the layer where weather happens.",
+    true,
+    "It is the lowest layer."
+   ],
+   [
+    "The Kármán line is a physical wall between air and space.",
+    false,
+    "It is a line chosen by many people. The air thins out gradually."
+   ],
+   [
+    "Argon joins easily with other gases.",
+    false,
+    "It is a noble gas that hardly joins with anything."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Nitrogen",
+     "Oxygen",
+     "Argon",
+     "Dust"
+    ],
+    "Dust",
+    "The first three are gases. Dust is a floating solid."
+   ],
+   [
+    [
+     "Troposphere",
+     "Stratosphere",
+     "Mesosphere",
+     "Rainbow"
+    ],
+    "Rainbow",
+    "The first three are layers of the atmosphere. A rainbow is light seen in rain."
+   ],
+   [
+    [
+     "Pressure cooker",
+     "Bicycle pump",
+     "Barometer",
+     "Spoon"
+    ],
+    "Spoon",
+    "The first three have to do with pressure. A spoon does not."
+   ],
+   [
+    [
+     "Chennai beach",
+     "Leh",
+     "Ooty",
+     "Space station"
+    ],
+    "Space station",
+    "The first three are places on the ground. The space station is high above."
+   ],
+   [
+    [
+     "Cyanobacteria",
+     "Plants",
+     "Seaweed",
+     "Iron nail"
+    ],
+    "Iron nail",
+    "The first three release oxygen. An iron nail takes it in when it rusts."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "a2",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a3",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a4",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "a3"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

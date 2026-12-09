@@ -3,7 +3,7 @@
  "title": "Perception as prediction: why you feel and see what your brain expects, why people perceive differently, and how far we can trust our senses",
  "level": 5,
  "summary": {
-  "text": "Two boxes weigh exactly the same on a kitchen scale. Lift them, and the small one feels heavier. Where did the extra weight come from? In this lesson you find out that your brain does not wait for the senses and then copy what they send. Your brain predicts what is out there, and the senses report how far the prediction was off. You see why two people can look at one picture and see different colours, and you work out when a sense can be trusted and how to check it.",
+  "text": "Two boxes weigh exactly the same on a kitchen scale. Lift them, and the small one feels heavier, so where did the extra weight come from? In this lesson you find out that your brain does not wait for the senses and then copy what they send. Your brain predicts what is out there, and the senses report how far the prediction was off. You see why two people can look at one picture and see different colours, and you work out when a sense can be trusted and how to check it.",
   "art": "A child holding a small box in one hand and a large box in the other, looking puzzled, with a kitchen scale beside them showing the same number for both."
  },
  "intro": {
@@ -761,7 +761,2405 @@
    "Udana 6.4, the blind people and the elephant. Brihadaranyaka Upanishad 3.4.2."
   ],
   "flashcard_words": [
-   "sensor", "signal", "nerve", "sensing", "perception", "retina", "prediction", "prediction error", "predictive processing", "hypothesis", "illusion", "size-weight illusion", "expectation", "placebo effect", "phantom limb", "interoception", "cone", "colour vision deficiency", "aphantasia", "Umwelt", "ultraviolet", "attention", "blind spot", "afterimage", "instrument", "inference", "pramana", "pratyaksha", "hard problem", "consciousness", "evolution", "virtual reality"
+   "sensor",
+   "signal",
+   "nerve",
+   "sensing",
+   "perception",
+   "retina",
+   "prediction",
+   "prediction error",
+   "predictive processing",
+   "hypothesis",
+   "illusion",
+   "size-weight illusion",
+   "expectation",
+   "placebo effect",
+   "phantom limb",
+   "interoception",
+   "cone",
+   "colour vision deficiency",
+   "aphantasia",
+   "Umwelt",
+   "ultraviolet",
+   "attention",
+   "blind spot",
+   "afterimage",
+   "instrument",
+   "inference",
+   "pramana",
+   "pratyaksha",
+   "hard problem",
+   "consciousness",
+   "evolution",
+   "virtual reality"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Sensor",
+   "meaning": "A cell that reacts to one kind of event, such as light, pressure or heat, and sends a signal about it.",
+   "example": "A cell in the skin of your finger reacts when you press a hot dosa pan by mistake and sends a signal along a nerve.",
+   "art": "A fingertip with tiny sensor cells under the skin."
+  },
+  {
+   "term": "Signal",
+   "meaning": "A pattern of tiny electrical pulses sent along a nerve. A pulse from the eye is the same kind of pulse as one from the ear.",
+   "example": "When you touch cold water, pulses run from your hand towards your brain.",
+   "art": "A nerve with small pulses running along it."
+  },
+  {
+   "term": "Nerve",
+   "meaning": "A bundle of long thin cells that carries signals between the sensors, the brain and the rest of the body.",
+   "example": "The nerve from your eye to your brain carries the pulses made by the light that lands on the back of your eye.",
+   "art": "A line from an eye to a brain with pulses along it."
+  },
+  {
+   "term": "Brain",
+   "meaning": "The organ in the head that receives signals, makes guesses about the world and sends signals back to the body.",
+   "example": "When you catch a ball, your brain guesses where it will be and tells your hand where to go.",
+   "art": "A drawing of a brain with nerves coming in and going out."
+  },
+  {
+   "term": "Sensing",
+   "meaning": "Receiving signals from the world or from inside the body. A sensor cell does sensing.",
+   "example": "A cell in your ear senses a shake of the air and sends a signal.",
+   "art": "A sensor cell with an arrow for a signal."
+  },
+  {
+   "term": "Perception",
+   "meaning": "The brain's best guess about what caused the signals. You perceive a mango, a voice or a cold floor, not the pulses.",
+   "example": "You never meet pulses. You perceive that a friend is calling you.",
+   "art": "A friend's face with a guess bubble above a brain."
+  },
+  {
+   "term": "Retina",
+   "meaning": "The thin sheet of sensors at the back of the eye where light lands as a flat picture.",
+   "example": "A one rupee coin held at arm's length and the Moon can land as pictures of the same size on the retina.",
+   "art": "A cross-section of an eye with light landing on the retina."
+  },
+  {
+   "term": "Prediction",
+   "meaning": "A guess about what will happen or what is there, made before the signals come in.",
+   "example": "Before you lift a big box, your brain predicts it will be heavy.",
+   "art": "A hand reaching for a box with a thought bubble of heavy."
+  },
+  {
+   "term": "Prediction error",
+   "meaning": "The difference between what the brain predicted and what the senses report.",
+   "example": "You lift a big box that turns out light and your arm jerks up. The jerk is the brain correcting a prediction error.",
+   "art": "A box and a hand with arrows showing guess and reality."
+  },
+  {
+   "term": "Predictive processing",
+   "meaning": "A leading idea that the brain mainly predicts, and the senses mainly report the surprises. Scientists still study and debate it.",
+   "example": "Reading past a repeated word can be explained by a strong prediction.",
+   "art": "A brain sending a guess down to the eye."
+  },
+  {
+   "term": "Hypothesis",
+   "meaning": "A guess that can be tested.",
+   "example": "'The box will feel heavier' is a hypothesis you can test with a scale.",
+   "art": "A question mark above two boxes."
+  },
+  {
+   "term": "Illusion",
+   "meaning": "A case where what you perceive is not what is there. An illusion shows a rule your brain uses.",
+   "example": "Two equal lines look different because of the fins on their ends.",
+   "art": "Two equal lines with fins that look unequal."
+  },
+  {
+   "term": "Size-weight illusion",
+   "meaning": "The effect that a small thing feels heavier than a bigger thing of the same weight.",
+   "example": "A small steel dabba feels heavier than a big plastic box with the same weight of rice.",
+   "art": "A small box and a large box on a scale."
+  },
+  {
+   "term": "Expectation",
+   "meaning": "What you think will happen, from what you learned before.",
+   "example": "You expect a big box to weigh more than a small one.",
+   "art": "A child looking at a big box with a thought bubble."
+  },
+  {
+   "term": "Placebo effect",
+   "meaning": "A real change in how someone feels after a pretend treatment, because they expect it to help.",
+   "example": "A tablet with no medicine can ease pain in some people who believe it will help.",
+   "art": "A plain tablet and a smiling face."
+  },
+  {
+   "term": "Phantom limb",
+   "meaning": "The feeling that an arm or leg is still there after it has been lost. It can feel real and sometimes hurts.",
+   "example": "Some people who have lost an arm still feel their fingers moving.",
+   "art": "An outline of an arm with a faint dotted hand."
+  },
+  {
+   "term": "Interoception",
+   "meaning": "Sensing from inside the body, such as the heart, the stomach and the breath.",
+   "example": "You notice your heart beating hard before you run on stage.",
+   "art": "A heart and a stomach with signal lines to a brain."
+  },
+  {
+   "term": "Cone",
+   "meaning": "A colour sensor in the retina. Most people have three kinds.",
+   "example": "The three kinds of cone help you tell a green leaf from a red hibiscus.",
+   "art": "A retina with three kinds of cone in different colours."
+  },
+  {
+   "term": "Colour vision deficiency",
+   "meaning": "A difference in the cones so that some colours, often certain reds and greens, are harder to tell apart. It is a different way of seeing and not an illness.",
+   "example": "Some people find a red hibiscus and a green leaf look more alike than most people do.",
+   "art": "Two colour patches that look different to most people and alike to others."
+  },
+  {
+   "term": "Aphantasia",
+   "meaning": "A difference in which a person sees no picture in the mind's eye when they think of something. It is one normal difference between people.",
+   "example": "Think of a red hibiscus. Some people see a clear picture and some see none, though they can still describe the flower.",
+   "art": "A person thinking of a flower with a blank thought bubble."
+  },
+  {
+   "term": "Umwelt",
+   "meaning": "A German word for the world as one kind of animal senses it. Each kind of animal has their own.",
+   "example": "A bee senses patterns on flowers in ultraviolet light that people cannot see.",
+   "art": "A bee, a dog and a person each in a bubble showing a different view of one garden."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "A kind of light that human eyes cannot see, but that some animals, such as bees, can.",
+   "example": "Some flowers have patterns that show only in ultraviolet light.",
+   "art": "A flower with a hidden pattern shown dotted."
+  },
+  {
+   "term": "Attention",
+   "meaning": "Choosing what to notice and what to ignore out of everything that the senses report.",
+   "example": "In a noisy market, you listen to one friend and ignore the rest.",
+   "art": "A child looking at one stall in a busy market."
+  },
+  {
+   "term": "Blind spot",
+   "meaning": "A small place in each eye where the nerve leaves, with no sensors. The brain fills the gap with its guess.",
+   "example": "You normally never notice the blind spot, because the brain fills it in.",
+   "art": "An eye with a gap where the nerve leaves."
+  },
+  {
+   "term": "Afterimage",
+   "meaning": "A ghost picture you see after looking hard at a bright shape and then at a white wall.",
+   "example": "After you stare at a pink square, you see a pale green square on a white wall.",
+   "art": "A pink square and then its pale green ghost on a white wall."
+  },
+  {
+   "term": "Instrument",
+   "meaning": "A tool that measures something without expecting a result, such as a ruler or a scale.",
+   "example": "A kitchen scale does not expect a small box to feel heavy. It just shows the weight.",
+   "art": "A kitchen scale with two boxes."
+  },
+  {
+   "term": "Inference",
+   "meaning": "A conclusion reached by reasoning from clues. Your brain makes quick inferences all the time.",
+   "example": "From a wet road and dark clouds, you infer that it rained.",
+   "art": "A wet road and clouds with an arrow to a thought bubble."
+  },
+  {
+   "term": "Cross-check",
+   "meaning": "Testing a perception with another way of knowing, such as another sense, another person or an instrument.",
+   "example": "You see a bent stick in water, so you lift it out and run a finger along it.",
+   "art": "A bent-looking stick in a tumbler and a hand holding it out."
+  },
+  {
+   "term": "Pramana",
+   "meaning": "A Sanskrit word for a way of getting knowledge that can be trusted. Indian thinkers argued about which ways count.",
+   "example": "Seeing, reasoning and trusted words were each named as ways of knowing by different schools.",
+   "art": "An old palm-leaf manuscript beside a modern notebook."
+  },
+  {
+   "term": "Pratyaksha",
+   "meaning": "The Sanskrit word for perception. Every school of Indian thought counted it as a way of knowing, but they argued about its limits.",
+   "example": "Seeing a lamp and knowing it is lit is pratyaksha.",
+   "art": "A lamp with a pair of eyes looking at it."
+  },
+  {
+   "term": "Hard problem",
+   "meaning": "The question of why there is an inner experience, such as the look of red or the taste of mango, when the brain does its work. Science has no answer yet.",
+   "example": "A machine might predict and compare, but we do not know why we feel the taste of a mango.",
+   "art": "A mango with a question mark in a thought bubble."
+  },
+  {
+   "term": "Consciousness",
+   "meaning": "A word for being aware, for having an inner experience. Science has no final definition of it and scientists still debate what it is and what has it.",
+   "example": "You are conscious of the taste of tea as you drink it. Whether a bee or a plant has any inner experience is something people still argue about.",
+   "art": "A cup of tea with a glow of awareness around it."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change in kinds of living beings over many generations, as those who live and raise young pass on what helped.",
+   "example": "Over a very long time, animals who judged cliff edges well raised more young.",
+   "art": "A row of animals changing slowly over time."
+  },
+  {
+   "term": "Virtual reality",
+   "meaning": "A computer-made world that you see through a headset. It works by giving your senses signals that your brain takes as real.",
+   "example": "A headset can make you feel you are standing on a high ledge, though you are in a room.",
+   "art": "A child wearing a headset in a living room."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Check It! A card game about testing what you perceive",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game about how to check a perception. Each card gives a situation where something looks, sounds or feels odd. The players choose the best way to check it.",
+   "setup": [
+    {
+     "art": "Twelve situation cards cut from a sheet and shuffled into a pile, face down.",
+     "caption": "1. Cut out the 12 situation cards and shuffle them."
+    },
+    {
+     "art": "Three labels on the table: another sense, another person, an instrument, and a score sheet.",
+     "caption": "2. Write the three kinds of check on slips of paper and put them in the middle."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 situation cards",
+     "items": [
+      {
+       "f": "A stick looks bent where it enters water in a clear plastic tumbler. Which check do you use first?",
+       "b": "Best: another sense. Lift the stick out and run a finger along it. A friend would also see it bent, so asking a friend adds little. A ruler in the water also looks bent."
+      },
+      {
+       "f": "Your phone seems to buzz in your pocket, but you are not sure. Which check?",
+       "b": "Best: an instrument. Take the phone out and look at its screen. Another person has no way to know what your pocket did. Looking is also another sense, so you could defend that too."
+      },
+      {
+       "f": "Two lines look different in length because of fins on their ends. Which check?",
+       "b": "Best: an instrument. Measure both with a ruler. Another person would be fooled in the same way, so asking adds little."
+      },
+      {
+       "f": "A shirt looks green to you and teal to a friend in the same shop light. Which check?",
+       "b": "Two answers are worth defending. Another person shows that people differ, and the shirt in daylight outside is another look. An instrument such as a printed colour card can settle which colour card it matches."
+      },
+      {
+       "f": "A small steel box and a big plastic box seem to weigh different amounts. Which check?",
+       "b": "Best: an instrument. A scale does not expect a big box to be heavy."
+      },
+      {
+       "f": "In a noisy market you think you heard your name. Which check?",
+       "b": "Best: another person. Ask whoever stood beside you, without saying what you heard. An instrument is hard to use, and your own sense is the one in doubt."
+      },
+      {
+       "f": "A far hill looks small and flat. Which check?",
+       "b": "Best: an instrument such as a map or a photo with a known size. A friend who knows the hill is also a good check."
+      },
+      {
+       "f": "After spinning, the room seems to keep turning. Which check?",
+       "b": "Best: another sense. Stand still and touch the wall, since your eyes and your balance sensors disagree. An instrument does not help here."
+      },
+      {
+       "f": "At dusk a coil on the path looks like a snake. Which check?",
+       "b": "Any check can work. A lamp gives your eyes a better signal. A friend may see it differently. A stick poked from far away uses touch. All are good."
+      },
+      {
+       "f": "Two friends disagree about which of two bells rang louder. Which check?",
+       "b": "Best: an instrument such as a phone with a sound meter, or a third person who did not hear the argument. Each is a separate check from the two friends."
+      },
+      {
+       "f": "A mirror makes a room look like it goes on behind the wall. Which check?",
+       "b": "Best: another sense. Touch the glass and walk around it. Seeing from another angle adds a second view."
+      },
+      {
+       "f": "Soup tastes bland to you, but a friend says it is salty. Which check?",
+       "b": "Two answers are worth defending. Ask a third person, or taste after a sip of water. If you have a cold, your nose may be blocked, which changes how your brain judges taste."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Take turns being the Reader and the Answerer. The Reader turns the top card and reads the front aloud. The Reader keeps the back hidden.",
+    "The Answerer picks one of the three checks: another sense, another person or an instrument. The Answerer says what the check would show.",
+    "The Reader reads the back. If the Answerer chose the best check, the Answerer scores 2 points. If the Answerer chose another check and gave a reason the group accepts, the Answerer scores 1. Otherwise 0.",
+    "For 2 players, the parent is the Reader every turn. For 3 or 4 players, the player on the left of the Answerer is the Reader, and the roles move one place round after each card.",
+    "The game ends after all 12 cards have been read once. Everyone has had turns as evenly as the cards allow.",
+    "The player with the most points wins. If players tie, they share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards and read the rules aloud. Put the pile face down. Write the three kinds of check on slips of paper.",
+     "say": "Today we test our guesses. When something looks odd, how can we check it? There are three ways.",
+     "kid": "Cut out the cards. Read the rules. Put the pile in the middle.",
+     "adult": false,
+     "parent": "For a child under 8, a grown-up cuts out the cards. Keep them in a bowl or an envelope for next time."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play all 12 cards. After each card, ask the Answerer for one reason. Let the group decide if a different check is worth 1 point.",
+     "say": "What would that check show? Would it be a separate check, or would it fool you in the same way?",
+     "kid": "Read a card. Pick a check. Say what it would show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is asking a friend not a good check if she is standing in the same place and looking at the same picture?",
+       "good": [
+        "She is fooled in the same way, so her answer is not a separate check."
+       ]
+      }
+     ],
+     "parent": "Several cards have more than one good answer. Accept any check the group can defend.",
+     "think": "Which card would you change, and why?"
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Ask each player which situation in daily life they will check next time.",
+     "say": "Which of these situations happens to you? What check will you use?",
+     "kid": "Add up your points. Say one thing you will check this week.",
+     "adult": false
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Heavy Small Box Test: do the eyes change what the hands feel?",
+   "mins": 40,
+   "days": 1,
+   "question": "A small box and a large box weigh the same. Which one feels heavier with eyes open, and which one feels heavier with eyes shut and the boxes hidden in matching bags?",
+   "predict": "Guess which box will feel heavier when you can see both. Then guess what will change when your eyes are shut and the boxes are in matching bags. Say why you think so.",
+   "fair_test": "Two boxes have the same weight. The same two bags, the same hands and the same way of lifting are used every time. Only one thing changes: whether the person can see the sizes. The boxes swap hands between tries, because one hand may feel stronger. Each person does 4 tries, 2 with eyes open and 2 with eyes shut, because one try can be a fluke.",
+   "results_table": [
+    "Person",
+    "Eyes open, try 1",
+    "Eyes open, try 2 (boxes swapped)",
+    "Eyes shut, try 1",
+    "Eyes shut, try 2 (boxes swapped)"
+   ],
+   "materials": [
+    {
+     "item": "a small closed container with a lid, such as a steel dabba of about 500 millilitres",
+     "qty": 1,
+     "buy": "b-boxes"
+    },
+    {
+     "item": "a large closed box with a lid, at least three times as big, such as a plastic storage box",
+     "qty": 1,
+     "buy": "b-boxes"
+    },
+    {
+     "item": "about 1 kilogram of rice or dal",
+     "qty": 1,
+     "buy": "b-rice"
+    },
+    {
+     "item": "a kitchen scale, or a coat hanger and two pieces of string",
+     "qty": 1,
+     "buy": "b-scale"
+    },
+    {
+     "item": "2 cloth bags of the same size with handles, big enough for the large box",
+     "qty": 2,
+     "buy": "b-bags"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "at least 2 people: one lifts and one sets up the boxes",
+     "qty": 2
+    }
+   ],
+   "safety": "Keep the boxes under 600 grams in all. Lift gently and sit down to do the lifting. Wash hands after handling food.",
+   "record": "Fill in the table for each person. Write 'small', 'large' or 'same' for the box that felt heavier. Then count how many answers said 'small' with eyes open and how many with eyes shut. Write what you think, what you saw and why.",
+   "context": "In this experiment you make two boxes of different size weigh the same. Then you find out which box feels heavier with eyes open and with eyes shut. You test whether what you see changes what you feel.",
+   "setup": [
+    {
+     "art": "A small steel box and a large plastic box on a kitchen scale, each showing 400 grams.",
+     "caption": "1. Fill both boxes with rice until the scale shows nearly the same weight."
+    },
+    {
+     "art": "A coat hanger hung from a door handle with a small box on one end and a large box on the other, level.",
+     "caption": "2. No scale? Hang both boxes from a coat hanger and add rice until the hanger sits level."
+    },
+    {
+     "art": "Two matching cloth bags, one with each box inside, with their tops folded so that the box sizes show.",
+     "caption": "3. Put each box in a matching bag with the top folded down so that the sizes can be seen."
+    },
+    {
+     "art": "The same bags with the tops folded closed and a person with eyes shut lifting a bag in each hand.",
+     "caption": "4. Close the bags. Ask the person to shut their eyes and lift both bags."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "Fill the small box with rice and shut the lid. Put it on the scale. Fill the large box until the scale shows the same weight, to within 10 grams. Between 300 and 500 grams each is right. If you have no scale, hang both boxes from a coat hanger with string. Add rice to the lighter one until the hanger hangs level. Stop it from rattling by putting crumpled newspaper in the large box.",
+     "say": "First we make the two boxes weigh the same. How can you be sure that they do?",
+     "kid": "Fill the boxes until the scale shows the same weight.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "How could you be sure the boxes weigh the same without lifting them?",
+       "good": [
+        "Read the scale, or see the hanger sit level.",
+        "Check that the hanger hangs level."
+       ]
+      }
+     ],
+     "parent": "Weigh the whole box with its lid. If the boxes are of different material, do not worry. Only the total weight matters. Keep the weight a secret from the person who will lift."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Ask for the prediction. Write the guess and the reason at the top of the page. Do not say that the boxes weigh the same.",
+     "say": "Which box do you think will feel heavier when you can see both? Will anything change with eyes shut? Why?",
+     "kid": "Guess which box will feel heavier. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might the big box feel heavier?",
+       "good": [
+        "Because big things usually weigh more.",
+        "It looks like it holds more."
+       ]
+      }
+     ],
+     "parent": "Do not tell the person that the boxes are equal. The test should not be spoiled."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Put each box in a bag. Fold the bag tops down so that the sizes can be seen. The lifter sits down and lifts one bag in each hand by the handles, then says which feels heavier. Write the answer. Swap the boxes between hands and try again.",
+     "say": "Lift the two bags by the handles. Which one feels heavier? Take your time.",
+     "kid": "Lift both bags. Say which feels heavier. Swap hands and try again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which box did most people say felt heavier with eyes open?",
+       "good": [
+        "Most people say the small box, though the two weigh the same.",
+        "The small one felt heavier to most."
+       ]
+      }
+     ],
+     "parent": "Expected result: most people say the small box feels heavier, though a few say the large one or say they feel the same. Both boxes weigh the same, so any difference you feel comes from your brain and not the boxes."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Fold the bag tops closed so that the sizes cannot be seen. The lifter shuts their eyes. Hand them the two bags by the handles. They say which feels heavier. Write the answer. Swap the bags between hands and try again.",
+     "say": "Shut your eyes and lift the two bags. Which feels heavier now? Do they feel nearly the same?",
+     "kid": "Shut your eyes. Lift both bags. Say which feels heavier.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed when your eyes were shut and the sizes were hidden?",
+       "good": [
+        "The difference got smaller, and the boxes felt nearly equal.",
+        "Without seeing the size, the brain had less to expect."
+       ]
+      }
+     ],
+     "parent": "Expected result: the difference shrinks a lot, and the boxes feel nearly equal to most people. It may not vanish for everyone. If the illusion does not show with eyes open, make the size difference bigger and lift more slowly. Now swap jobs so that everyone has a turn lifting."
+    },
+    {
+     "id": "s5",
+     "mins": 9,
+     "do": "Count the answers. How many said 'small' with eyes open? How many with eyes shut? Ask the child to write what they think, what they saw and why. Tip out the rice into a container for cooking, or into a bowl for birds if it is dry and clean.",
+     "say": "Which box did most people say felt heavier when they could see? What changed with eyes shut? What does this say about what you feel?",
+     "kid": "Count the answers for eyes open and eyes shut. Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does this test say about heaviness: is it only in the box?",
+       "good": [
+        "No. Part of what you feel is made by your brain's guess.",
+        "The box did not change. What you knew about its size changed what you felt."
+       ]
+      }
+     ],
+     "parent": "What the test cannot tell us: with two or three people it only hints. It cannot show if the expectation is learned or born with, and scientists still discuss why the brain does this. Ask the child what else they would test, such as a different pair of boxes or a different person."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Dents and bumps: does the brain assume light comes from above?",
+   "mins": 25,
+   "days": 1,
+   "question": "Six shaded circles on paper look like dents or bumps. What happens to them when you turn the paper upside down?",
+   "predict": "Guess whether circles with a dark top look like dents or bumps. Then guess what happens when you turn the page upside down. Say why you think so.",
+   "fair_test": "The same paper, the same pencil shading and the same light stay the same. Only the way up changes. Three people look, because one person can be unusual.",
+   "results_table": [
+    "Person",
+    "Circle with a dark top: dent or bump",
+    "Circle with a dark bottom: dent or bump",
+    "After turning the page upside down: dark-top circle",
+    "After turning the page upside down: dark-bottom circle"
+   ],
+   "materials": [
+    {
+     "item": "a sheet of white paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, or a grey crayon",
+     "qty": 1
+    },
+    {
+     "item": "a coin or a katori to draw round",
+     "qty": 1
+    },
+    {
+     "item": "3 or more people to look",
+     "qty": 3
+    }
+   ],
+   "record": "Fill in the table, one row for each person. Then write what you think, what you saw and why. Draw one circle that looks like a dent and one that looks like a bump.",
+   "context": "In this experiment you draw shaded circles and ask people what they look like. You find out which rule your brain uses to turn a flat shaded drawing into a dent or a bump.",
+   "setup": [
+    {
+     "art": "A sheet of paper with six circles drawn round a coin in two rows of three.",
+     "caption": "1. Draw six circles with a coin."
+    },
+    {
+     "art": "The top half of three circles shaded dark and the bottom half of three other circles shaded dark.",
+     "caption": "2. Shade the top half of the first three circles. Shade the bottom half of the next three."
+    },
+    {
+     "art": "A person looking at the page and pointing at a circle, with a thought bubble of a dent.",
+     "caption": "3. Ask each person what each circle looks like. Then turn the page upside down."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Draw six circles about the size of a one rupee coin, in two rows of three. In the first row, shade the top half of each circle dark with a pencil. Let the shading fade toward the middle. In the second row, shade the bottom half in the same way.",
+     "say": "Draw six circles with a coin. Shade the top of the first three and the bottom of the other three.",
+     "kid": "Draw six circles. Shade the top of three. Shade the bottom of three.",
+     "adult": false,
+     "parent": "Make the shading smooth, from dark at the edge to white at the middle. Use a soft pencil."
+    },
+    {
+     "id": "s2",
+     "mins": 4,
+     "do": "Ask for the prediction and the reason. Write them down. Then ask each person, one at a time, if each circle looks like a dent or a bump. Ask for no explanation.",
+     "say": "Does each circle look like a dent in the paper, or a bump standing out of the paper?",
+     "kid": "Look at each circle. Say dent or bump.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which circles look like dents, and which like bumps?",
+       "good": [
+        "Most people see the dark-top circles as dents and the dark-bottom circles as bumps."
+       ]
+      }
+     ],
+     "parent": "Ask each person on their own, so that they do not copy one another. A person who sees something different is part of the result. Write it down."
+    },
+    {
+     "id": "s3",
+     "mins": 5,
+     "do": "Turn the page upside down. Ask each person again about each circle. Write down the answers.",
+     "say": "Now the page is upside down. What does each circle look like now? Did anything change?",
+     "kid": "Turn the page upside down. Look again. Say dent or bump.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changed when the page turned?",
+       "good": [
+        "The dents became bumps and the bumps became dents, though the drawing did not change."
+       ]
+      },
+      {
+       "q": "What rule might your brain be using?",
+       "good": [
+        "That light comes from above, so a dark top means a dent and a dark bottom means a bump."
+       ]
+      }
+     ],
+     "parent": "Expected result: for most people the first row looks like dents and the second like bumps, and turning the page swaps them. It works for most people and not all. If light were a torch from below, the rule would give the opposite."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Tilt the page on its side and look again. Then ask what could be the rule, and whether it was learned or born. Ask the child to write what they think, what they saw and why.",
+     "say": "If the page is on its side, what do the circles look like? Where does your brain think the light is?",
+     "kid": "Tilt the page on its side. What do you see now? Write what you think, what you saw and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why would a brain have a rule that light comes from above?",
+       "good": [
+        "For a very long time the Sun and the sky have lit things from above.",
+        "It was right nearly every time, so it is a good guess."
+       ]
+      }
+     ],
+     "parent": "What the test cannot tell us: it does not show if the rule is learned or born with. Scientists still discuss this. An extra for a family with a window: photograph an idli plate or an egg tray lit from the side. Look at the photo, then turn the phone upside down."
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Catch your brain filling in: a repeated word and a sentence in noise",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity lets you catch your brain guessing in two ways. It fills in a repeated word when you read, and it fills in missing sounds when you listen in noise.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 2
+    },
+    {
+     "item": "a phone or a radio that plays music or speech, or a running tap",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Read five sentences with a repeated word, then listen to sentences through noise."
+    }
+   ],
+   "record": "Write which sentences you read wrongly, and how many words you heard in the noisy sentence.",
+   "setup": [
+    {
+     "art": "Five sentences written on paper, each with one word repeated, such as 'the the'.",
+     "caption": "1. A grown-up writes five sentences, each with a repeated word."
+    },
+    {
+     "art": "A child holding a paper and listening to a friend through the sound of a running tap.",
+     "caption": "2. Listen to a friend speak a sentence while a tap runs or music plays."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Write five short sentences, each with one word repeated. One example is: I saw a bird in the the sky. Ask your child to read each one aloud, quickly and once. Then ask them to read it slowly with a finger under each word. Count how many repeats they missed.",
+     "say": "Read each sentence aloud, quickly. Then read it again with a finger under each word. What did you miss the first time?",
+     "kid": "Read each sentence quickly. Then read it again slowly, with a finger.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did you read past the repeated word?",
+       "good": [
+        "Your brain expected one word, so it showed you one.",
+        "It guessed what should be there."
+       ]
+      }
+     ],
+     "parent": "Use sentences about your own life. Do not tell the child that a word is repeated until after the quick read."
+    },
+    {
+     "id": "a1s2",
+     "mins": 12,
+     "do": "Turn on a running tap, or play music at medium loudness. Stand about 3 metres away. A second person speaks four short sentences in a normal voice. The listener says what they heard. Try one sentence that makes sense. Try one that makes no sense. One example is: The sofa drinks the clouds. Compare how many words the listener gets in each.",
+     "say": "Listen to your helper through the noise. Say what you heard. Which sentence was easier, the sensible one or the silly one?",
+     "kid": "Listen through the noise. Say what you heard. Try a sensible and a silly sentence.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which sentence was easier to hear, and why?",
+       "good": [
+        "The sensible one, because the brain could fill in the missing sounds with what makes sense.",
+        "The silly one gave the brain no good guess."
+       ]
+      }
+     ],
+     "parent": "Result: most people hear more of a sentence that makes sense. The brain fills in gaps with its best guess, which is useful in a market and fails with strange sentences.",
+     "think": "When might your brain's good guess get a word wrong?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The bent stick: check what you see in three ways",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity makes a perception that looks wrong and checks it in three ways: with another sense, with another person and with an instrument.",
+   "materials": [
+    {
+     "item": "a clear plastic tumbler, filled about three quarters with water",
+     "qty": 1
+    },
+    {
+     "item": "a pencil or a straight stick",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a friend or family member",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "See the bent pencil, then check it by touch, by asking someone and by using a ruler."
+    }
+   ],
+   "record": "Make a three-row table. Write the check, what it showed and whether it was a separate check.",
+   "setup": [
+    {
+     "art": "A pencil in a clear tumbler of water, looking bent at the water line.",
+     "caption": "1. Stand the pencil in the tumbler of water and look from the side."
+    },
+    {
+     "art": "A hand pulling out the pencil and a finger along it, then a ruler beside it.",
+     "caption": "2. Check by touch, then by asking someone, then with a ruler."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Half fill a clear plastic tumbler with water and stand a pencil in it, leaning against the side. Look at it from the side, at the water line. Ask your child what they see and what they think is true about the pencil.",
+     "say": "Look at the pencil from the side. Does it look straight or bent? What do you think is true about the pencil?",
+     "kid": "Look at the pencil at the water line. Is it straight or bent?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you see, and what do you think is really true?",
+       "good": [
+        "It looks bent at the water line, but I think it is straight."
+       ]
+      }
+     ],
+     "parent": "Wipe up any water spills at once to stop slipping."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Check the first way: lift the pencil out and run a finger along it. Check the second way: ask another person, without telling them your answer first, what they see. Check the third way: lay the pencil on a ruler and look at it along the ruler's edge. Fill in the table.",
+     "say": "Check it three ways. Which check was a separate check from the first look?",
+     "kid": "Lift the pencil out and feel it. Ask someone else. Use the ruler. Fill in the table.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which check was weakest, and why?",
+       "good": [
+        "Asking someone who looks from the same place, because they see it bent too.",
+        "Looking again from the same place, since it uses the same eyes."
+       ]
+      },
+      {
+       "q": "Which check settled the question?",
+       "good": [
+        "Lifting it out and feeling it, or the ruler, because both use something besides the eyes."
+       ]
+      }
+     ],
+     "parent": "The bend is real in the picture the eye gets, since light bends where it leaves the water. The pencil is straight. Both are true, and that is a good thing to talk about."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Ask which check you would use first for a bent stick. Then ask which check for the size of a far hill.",
+     "say": "When would you use another sense, another person or an instrument?",
+     "kid": "Say when you would use each kind of check.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do scientists like instruments?",
+       "good": [
+        "An instrument does not have expectations like a brain, so it is not fooled in the same way."
+       ]
+      }
+     ],
+     "think": "Can you think of a time when all three checks would be fooled together?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The ghost square: an afterimage",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity makes your brain show you a colour that is not on the paper. It shows that what you see depends on your sensors getting tired, as well as on the world.",
+   "materials": [
+    {
+     "item": "a sheet of white paper",
+     "qty": 2
+    },
+    {
+     "item": "a bright pink, red or orange crayon, or a thick marker",
+     "qty": 1,
+     "buy": "b-pens"
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a plain white wall",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Stare at a coloured square, then at a white wall, and write what appears."
+    }
+   ],
+   "record": "Draw the square you stared at, and the colour of the ghost square you saw on the wall.",
+   "setup": [
+    {
+     "art": "A bright pink square about 5 centimetres wide with a small dot in the middle on white paper.",
+     "caption": "1. Draw a bright square with a dot in the centre."
+    },
+    {
+     "art": "A child looking at the dot, then at a white wall where a pale green square appears.",
+     "caption": "2. Stare at the dot for 30 seconds, then look at a white wall."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Draw a square about 5 centimetres wide and colour it in with a bright pink or red crayon. Put a small dot in the middle with a pencil. Hold the paper under a good light, not in direct Sun.",
+     "say": "Draw a bright square with a dot in the middle. Colour it in with your brightest crayon.",
+     "kid": "Draw a square. Colour it bright pink. Put a dot in the middle.",
+     "adult": false,
+     "parent": "Never stare at the Sun or at a bright lamp. A coloured paper in ordinary room light is enough."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Ask your child to stare at the dot for 30 seconds, without moving their eyes. Count slowly. Then ask them to look at a plain white wall, or a blank sheet of paper, and blink. Ask what they see and what colour it is.",
+     "say": "Stare at the dot and count to thirty. Then look at the white wall and blink. What do you see?",
+     "kid": "Stare at the dot for 30 seconds. Then look at the white wall. What do you see?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What colour was the ghost square, and was it really on the wall?",
+       "good": [
+        "A pale green or blue-green square. It was not on the wall. It was made by the eyes and brain."
+       ]
+      },
+      {
+       "q": "What do you think made it appear?",
+       "good": [
+        "The sensors for pink got tired, so the other colours won when I looked at white.",
+        "My eyes and brain, not the wall."
+       ]
+      }
+     ],
+     "parent": "Result for most people: a pale blue-green square, the opposite colour to the one you stared at. If it does not show, stare for longer, and blink on the wall. This is a rule of the sensors and brain, and it shows that perceiving is made inside you.",
+     "think": "Where is the ghost square: on the wall, or in you?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Nose-pinch taste: do taste and smell work together?",
+   "mins": 15,
+   "days": 1,
+   "context": "This activity shows that what you call taste is a mix of signals from the tongue and the nose, joined by the brain.",
+   "materials": [
+    {
+     "item": "an apple, peeled and cut into small cubes",
+     "qty": 1
+    },
+    {
+     "item": "a small peeled raw potato, cut into cubes the same size as the apple",
+     "qty": 1
+    },
+    {
+     "item": "a clean plate and a cloth to cover the eyes, or just closed eyes",
+     "qty": 1
+    },
+    {
+     "item": "a helper who serves the pieces",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Taste cubes with your nose pinched and eyes shut, then with your nose free."
+    }
+   ],
+   "record": "Write what you guessed each time and what it really was.",
+   "setup": [
+    {
+     "art": "A plate of small cubes of apple and potato, mixed up, with a helper.",
+     "caption": "1. A helper cuts and mixes the cubes."
+    },
+    {
+     "art": "A child with closed eyes and a pinched nose chewing a cube.",
+     "caption": "2. Close your eyes, pinch your nose and chew one cube."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 5,
+     "do": "With an adult, peel the apple and the potato. Cut them into tiny cubes of the same size, about the size of a fingertip. Skip the activity if anyone is allergic. The helper mixes the cubes on a plate and serves them. Use only a clean, peeled, raw piece of potato with no green parts.",
+     "say": "A helper will give you tiny cubes. You will guess which is which. Are you ready?",
+     "kid": "The helper cuts tiny cubes of apple and potato. Mix them up.",
+     "adult": true,
+     "parent": "Use only small pieces to avoid choking. Skip raw potato if the child dislikes it and use a pear and a slice of cucumber instead."
+    },
+    {
+     "id": "a4s2",
+     "mins": 10,
+     "do": "The child closes their eyes and pinches their nose. The helper gives a cube. The child chews and guesses what it is. Do four cubes. Then do four cubes with the nose free. Count how many guesses were right each way.",
+     "say": "Pinch your nose, shut your eyes, chew and guess. Which was it? Now try with your nose free.",
+     "kid": "Pinch your nose and shut your eyes. Chew and guess. Then try with your nose free.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Was it easier with your nose pinched or free?",
+       "good": [
+        "Easier with my nose free, because smell adds to taste.",
+        "Pinched, the apple and the potato were harder to tell apart."
+       ]
+      },
+      {
+       "q": "What does this say about what you call taste?",
+       "good": [
+        "It is a mix of the tongue and the nose that the brain joins into one guess."
+       ]
+      }
+     ],
+     "parent": "Result: with the nose pinched, many people find apple and raw potato hard to tell apart. Many people cannot tell them apart, though some can. This is why food seems tasteless when your nose is blocked by a cold.",
+     "think": "Which other senses join together in everyday life?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A week of catching my brain guessing: a perception diary",
+   "days": 7,
+   "mins": 105,
+   "context": "In this project you spend a week looking for one moment each day when your brain guesses, and you record it. At the end you check one of the guesses in three ways.",
+   "materials": [
+    {
+     "item": "a small notebook for the diary",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a piece of coloured cloth or a coloured shirt",
+     "qty": 1
+    },
+    {
+     "item": "a phone torch",
+     "qty": 1
+    },
+    {
+     "item": "a window with daylight",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Read a newspaper heading or a sign slowly and fast, and note any word you missed."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Notice a time when you heard something that was not there, or filled in a word in noise."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Look at one coloured cloth in daylight, under a room light and under a phone torch, and note how its colour seems to change."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Ask three people what they see in the mind's eye when they think of a hibiscus or a mango."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Choose one odd perception from the week and check it in three ways."
+    },
+    {
+     "day": 6,
+     "mins": 15,
+     "what": "Draw a poster that shows one guess your brain makes."
+    },
+    {
+     "day": 7,
+     "mins": 10,
+     "what": "Share the diary and say what you would still like to find out."
+    }
+   ],
+   "record": "A diary with a page for each day: what happened, what you guessed was there, what was true and what check you used.",
+   "setup": [
+    {
+     "art": "A small notebook open to a page headed Day 1, with a headline and a pencil mark where a word was missed.",
+     "caption": "1. Day 1: catch a missed word."
+    },
+    {
+     "art": "A coloured cloth laid in daylight beside a window and then under a room light.",
+     "caption": "2. Day 3: look at one cloth under three lights."
+    },
+    {
+     "art": "Three people in a row describing what they see in their minds when thinking of a hibiscus.",
+     "caption": "3. Day 4: ask three people what they picture."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose a short line from a newspaper or a signboard. Read it quickly. Read it slowly with a finger. Note any word that you missed or changed. If there is no printed text, read from a book or an app.",
+     "say": "Read it fast, then slow. Did your brain change a word? Write it in your diary.",
+     "kid": "Read fast, then slow. Write any word you missed.",
+     "adult": false,
+     "parent": "Any day may be skipped and done later. The days do not depend on each other, except that Day 7 uses the diary."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "During the day, notice one time when you filled in a sound or a word. It might be a bus announcement, a phone buzz, or a friend speaking in a crowd. Write what you thought you heard and what it really was.",
+     "say": "Think back. When did you hear something and then find it was different? Write it down.",
+     "kid": "Write about one time you heard something that was different.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did your brain use to fill in the gap?",
+       "good": [
+        "What would make sense, or what it expected."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Put a coloured cloth or shirt in daylight near a window. Look at it and note its colour in words. Then look at it under a room light. Then look at it under a phone torch. Note how the colour seems to change. If you have no tube light, use daylight and the torch only.",
+     "say": "Look at the same cloth in three lights. Does the colour look the same? Write what you see.",
+     "kid": "Look at one cloth in three lights. Write its colour each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a cloth look different in different light?",
+       "good": [
+        "The light that reaches the eye changes, and the brain has to guess the cloth's colour as well as the light."
+       ]
+      }
+     ],
+     "parent": "Different people may name the colours differently. That is part of the result and is not a mistake."
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Ask three people, one at a time, what they see in their mind when they think of a hibiscus. Do not suggest an answer. Some may say a clear picture, some a faint picture and some none. Write what each person says, without rating them. Skip this step if anyone does not wish to answer.",
+     "say": "Ask each person what they see in their mind when they think of a hibiscus. Write what they say.",
+     "kid": "Ask three people what they see when they think of a flower. Write their words.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did everyone see the same thing in the mind's eye?",
+       "good": [
+        "No. People differ, and neither way is wrong."
+       ]
+      }
+     ],
+     "parent": "Everyone's answer is fine. Do not rank them. Never test a child's eyes or colour vision with this project."
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Choose one odd moment from the week. Check it in three ways: with another sense, with another person and with an instrument if there is one. Fill in the three rows in your diary.",
+     "say": "Pick one odd moment. Check it three ways. Which check did the best job?",
+     "kid": "Pick one odd moment. Check it three ways.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which check did the best job for your moment?",
+       "good": [
+        "An answer that names a check and gives a reason, such as the instrument, since it was not fooled."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s6",
+     "mins": 15,
+     "do": "Draw a poster for one guess that your brain makes, such as 'light comes from above' or 'a bigger box is heavier'. Draw what you see, what is true and the rule your brain used.",
+     "say": "Draw one guess your brain makes. Show what you see, what is true and the rule.",
+     "kid": "Draw a poster of one guess your brain makes.",
+     "adult": false,
+     "parent": "A poster needs only a few lines and words."
+    },
+    {
+     "id": "p1s7",
+     "mins": 10,
+     "do": "Share the diary with someone. Ask what the child would still like to find out about how perceiving works. Write one open question on the last page.",
+     "say": "What would you like to find out? Write one question on the last page.",
+     "kid": "Share your diary. Write one question that you still have.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is one thing that nobody can yet explain about perceiving?",
+       "good": [
+        "Why there is an inner experience at all, or what red looks like to another person."
+       ]
+      }
+     ],
+     "think": "After a week of catching your brain guessing, how much do you trust what you see?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Fair parcels: weigh by hand when size would fool you",
+   "mins": 35,
+   "context": "This is a design problem. A shop gives out parcels of different sizes. Customers should compare the weights fairly by hand, with no scale, so that size does not fool them.",
+   "problem": "Find a way to tell by hand which of two parcels is heavier. The parcels differ in size, and size must not change the answer.",
+   "constraints": [
+    "Use no scale and no phone.",
+    "The two parcels must be a small box and a large box that weigh different amounts by about 100 grams.",
+    "Each way must work for a person with no practice."
+   ],
+   "materials": [
+    {
+     "item": "a small box and a large box with lids",
+     "qty": 2,
+     "buy": "b-boxes"
+    },
+    {
+     "item": "rice or dal",
+     "qty": 1,
+     "buy": "b-rice"
+    },
+    {
+     "item": "2 matching cloth bags with handles",
+     "qty": 2,
+     "buy": "b-bags"
+    },
+    {
+     "item": "a coat hanger and string",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a pencil for a balance",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A small box and a large box each with different amounts of rice inside.",
+     "caption": "1. Make the two parcels with a difference of about 100 grams, but do not tell the testers which is heavier."
+    },
+    {
+     "art": "A ruler balanced on a pencil with a bag at each end.",
+     "caption": "2. Build a balance with a ruler and a pencil, or hang both from a coat hanger."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Make the two parcels with about 100 grams of difference, without telling the tester. Lift them as usual and note which one the tester picks as heavier. Repeat with three people.",
+     "say": "Which parcel feels heavier, with eyes open? Is the answer right?",
+     "kid": "Lift both parcels. Say which is heavier. Check with the scale at the end.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the answer you get by lifting always right?",
+       "good": [
+        "No. A bigger parcel may feel lighter than a smaller one that weighs the same or even less."
+       ]
+      }
+     ],
+     "parent": "Weigh with a scale at the end to check. Adult help for the scale."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Try the usual fixes one at a time. Put both parcels in matching bags and shut your eyes. Hang both on a coat hanger and see which end drops. Build a balance with a ruler and a pencil. Record which way gives the right answer most often.",
+     "say": "Try each fix. Which one gets the right answer most often?",
+     "kid": "Try the fixes. Write which gets the right answer each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which fix got the right answer most often, and why?",
+       "good": [
+        "The balance or the hanger, because it does not depend on what the brain expects."
+       ]
+      }
+     ],
+     "parent": "Three tries each, since one try can be a fluke."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Invent your own fix. Test it three times. Compare it with the usual fixes.",
+     "say": "Can you invent a new way? How will you test that it works?",
+     "kid": "Invent a new way. Test it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did your way change, and why does it work?",
+       "good": [
+        "It took away what the brain expects from size, or it did not use the hands."
+       ]
+      }
+     ],
+     "think": "Is there a case where you would trust your hands more than a balance?"
+    }
+   ],
+   "general": [
+    "Put both parcels in matching bags, shut your eyes and lift by the handles.",
+    "Hang both on a coat hanger or from a ruler balanced on a pencil and see which end drops."
+   ],
+   "creative": [
+    "Make a see-saw from a ruler on a pencil and let the parcels do the comparing, with no hands needed.",
+    "Place each parcel on the same sponge and see which squashes it more."
+   ],
+   "your_turn": "Design your own way to compare parcels of different sizes by weight. Draw it, test it three times and say what you did about the brain's guess."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-scale",
+   "item": "A small digital kitchen scale",
+   "kind": "tool",
+   "why": "It lets you make two boxes weigh exactly the same, and check the parcels in the fair-parcels challenge.",
+   "url": "https://www.amazon.in/s?k=kitchen+scale+digital",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "About 300 to 600 rupees. Instead use a coat hanger with two strings, and add rice until the hanger sits level."
+  },
+  {
+   "id": "b-boxes",
+   "item": "A small lidded steel dabba and a large lidded plastic box",
+   "kind": "material",
+   "why": "Two closed boxes of very different size that you fill to the same weight.",
+   "url": "https://www.amazon.in/s?k=steel+dabba+small",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Most homes have both. Any two closed containers, one at least three times the size of the other, will do."
+  },
+  {
+   "id": "b-bags",
+   "item": "Two matching cloth bags with handles",
+   "kind": "material",
+   "why": "They hide the size of each box so the hands get no clue.",
+   "url": "https://www.amazon.in/s?k=cloth+bag+jhola",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "About 30 to 60 rupees. Instead use two matching pillow covers with the tops tied."
+  },
+  {
+   "id": "b-rice",
+   "item": "1 kilogram of rice or dal",
+   "kind": "material",
+   "why": "It fills the boxes. After the test it can be cooked.",
+   "url": "https://www.amazon.in/s?k=rice+1+kg",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "About 50 to 80 rupees from a provision store. Instead use sand in a sealed bag, or dry beans."
+  },
+  {
+   "id": "b-pens",
+   "item": "A pack of bright markers or crayons",
+   "kind": "material",
+   "why": "They give the bright colours for the ghost-square activity and for the shaded circles.",
+   "url": "https://www.amazon.in/s?k=crayons+set",
+   "used_in": [
+    "a3",
+    "e2"
+   ],
+   "plan": "About 40 to 80 rupees. Instead use any bright pink or red pencil from a school bag."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 12 situation cards and the three worksheets",
+   "kind": "printing",
+   "why": "The card game and the worksheets are printed once.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "About 10 to 20 rupees at a print shop. Instead copy the cards by hand on plain paper."
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Sensing, guessing and checking (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can tell sensing from perceiving, spot the brain's guesses and name ways to check what you see.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these is a sensor?",
+     "opts": [
+      "A thought about a mango",
+      "The word 'red'",
+      "A cell in the skin that reacts to pressure"
+     ],
+     "a": 2,
+     "why": "A sensor is a cell that reacts to one kind of event and sends a signal. A thought and a word are made later, by the brain.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A tiny electrical message sent along a nerve is called a ____.",
+     "a": [
+      "signal",
+      "pulse"
+     ],
+     "why": "A signal is a pattern of pulses. Nothing in a pulse is bright, loud or red.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A near coin and the far Moon can make pictures of the same size on the retina.",
+     "a": true,
+     "why": "The retina gets a flat picture. A small near thing and a huge far thing can fill the same part of it, so the brain has to guess.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A phone seems to buzz in your pocket, but it did not. What happened?",
+     "opts": [
+      "Your brain's prediction supplied the buzz",
+      "The phone secretly buzzed",
+      "Your pocket made a sound"
+     ],
+     "a": 0,
+     "why": "A strong guess can win against a weak signal. The brain expected a buzz and filled it in.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one as sensing or perceiving.",
+     "cats": [
+      "Sensing",
+      "Perceiving"
+     ],
+     "items": [
+      [
+       "A skin cell reacting to cold",
+       "Sensing"
+      ],
+      [
+       "Knowing the coil on the path is a rope",
+       "Perceiving"
+      ],
+      [
+       "Light landing on the retina",
+       "Sensing"
+      ],
+      [
+       "Hearing a friend's sentence through engine noise",
+       "Perceiving"
+      ],
+      [
+       "A pulse running along the optic nerve",
+       "Sensing"
+      ]
+     ],
+     "a": "as given",
+     "why": "Sensing is receiving signals. Perceiving is the brain's best guess about what caused them.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each situation to the guess the brain seems to be using.",
+     "pairs": [
+      [
+       "a shaded circle looks like a dent",
+       "light comes from above"
+      ],
+      [
+       "a small box feels heavier",
+       "bigger things weigh more"
+      ],
+      [
+       "you understand a word in noise",
+       "what would make sense"
+      ],
+      [
+       "a rubber hand feels like yours",
+       "touch and sight at once belong together"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each illusion shows a rule that works well nearly always and slips only in a special case.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "On the leading idea, put these steps in order.",
+     "a": [
+      "The brain makes a guess",
+      "The senses send signals",
+      "The brain compares signal and guess",
+      "The guess is kept or changed"
+     ],
+     "why": "The brain predicts first, the senses report, and the difference between them is used to update the guess.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why might two people perceive the same thing differently?",
+     "opts": [
+      "One of them is careless",
+      "Their bodies, their past and their questions differ",
+      "The thing changes when two people look"
+     ],
+     "a": 1,
+     "why": "Different sensors, different learning and different questions can each change the guess. Care is not the issue.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Describe one test you could do at home to catch your brain guessing.",
+     "lines": 3,
+     "a": "A good answer names a test, such as dents and bumps, the repeated word, two boxes of equal weight or an afterimage. It says what you expect and what would show the guess.",
+     "why": "A good test makes a prediction and shows the brain's rule at work.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw one circle that looks like a dent and one that looks like a bump. Say which side is dark.",
+     "a": "A circle with a dark top that looks like a dent, and a circle with a dark bottom that looks like a bump. The brain assumes that light comes from above.",
+     "why": "The shading carries the clue and the brain's rule turns it into a shape.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If two people have healthy eyes, they always see colours in the same way.",
+     "a": false,
+     "why": "Cones, lighting guesses and past experience can differ. Some people find certain reds and greens harder to tell apart.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which check does not need another person or an instrument?",
+     "opts": [
+      "Using another sense, such as touch",
+      "Asking a friend for their view",
+      "Measuring with a ruler"
+     ],
+     "a": 0,
+     "why": "Touch is another sense that you already have. The others use a person or a tool.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Can we trust our eyes?",
+     "views": [
+      {
+       "who": "Mrs Kalyani, a farmer (an imagined view)",
+       "says": "I trust my eyes for my crops every day. They are right almost every time."
+      },
+      {
+       "who": "Ms Revathi, a pilot (an imagined view)",
+       "says": "In thick cloud I trust my instruments, because my eyes and body senses can be fooled."
+      }
+     ],
+     "ask": "When would you trust each view? Could both be right?",
+     "a": "Answers vary. A strong answer says both are right in their own settings. Eyes and body are good in everyday life. Instruments are safer in special cases where the brain's rules slip.",
+     "why": "The two views fit different situations. Neither is marked right.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A ruler or a scale used to check something is called an ____.",
+     "a": [
+      "instrument"
+     ],
+     "why": "An instrument does not expect a result, so it is not fooled in the same way as a brain.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Which question about perceiving has no answer yet?",
+     "opts": [
+      "Where do pulses run?",
+      "How does light land on the retina?",
+      "Why is there an experience of red at all?"
+     ],
+     "a": 2,
+     "why": "Science can follow the signals, but cannot yet say why an experience goes with them. This is called the hard problem.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Predictions, differences and checks (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to explain why the brain predicts, why people differ and how to check a perception.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A person lifts a big box that looks full but is empty, and it flies up. What does this show?",
+     "opts": [
+      "The box was lighter than air",
+      "The brain predicted a heavy load and sent too much effort",
+      "Hands cannot sense weight"
+     ],
+     "a": 1,
+     "why": "The brain predicts the weight from the size and gets the effort wrong when the guess is wrong.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A flat picture on the retina can come from a small near thing or a ____ far thing.",
+     "a": [
+      "big",
+      "large",
+      "huge"
+     ],
+     "why": "Size and distance both change the picture, so the picture alone cannot say which is which.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "In a rattling auto-rickshaw, a person who understands a whole sentence has heard every sound in it.",
+     "a": false,
+     "why": "The brain fills the gaps with what would make sense, so you understand more than you heard.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why is an instrument a useful check?",
+     "opts": [
+      "It has no expectations, so it is not fooled like a brain",
+      "It is always right",
+      "It senses better than any animal"
+     ],
+     "a": 0,
+     "why": "An instrument has no expectations. It can still be used wrongly, so it is a check and not a proof.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each check by its kind.",
+     "cats": [
+      "Another sense",
+      "Another person",
+      "An instrument"
+     ],
+     "items": [
+      [
+       "Running a finger along the stick",
+       "Another sense"
+      ],
+      [
+       "Asking a friend without telling her your answer",
+       "Another person"
+      ],
+      [
+       "Measuring two lines with a ruler",
+       "An instrument"
+      ],
+      [
+       "Weighing two boxes on a scale",
+       "An instrument"
+      ],
+      [
+       "Touching the glass to see if it is a mirror",
+       "Another sense"
+      ]
+     ],
+     "a": "as given",
+     "why": "A good check is separate from the first look. It uses something other than the same eyes and the same brain.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each difference to what it changes.",
+     "pairs": [
+      [
+       "three cones with one shifted",
+       "which reds and greens look alike"
+      ],
+      [
+       "aphantasia",
+       "whether a picture appears in the mind's eye"
+      ],
+      [
+       "past experience",
+       "what the brain expects"
+      ],
+      [
+       "a pounding heart before an exam",
+       "which feeling the brain may predict"
+      ]
+     ],
+     "a": "as given",
+     "why": "Bodies, past and situation can each change the guess.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a rubber hand feel like your own?",
+     "opts": [
+      "Rubber has nerves",
+      "Hands are all the same",
+      "The brain joins touch and sight that happen together as one event"
+     ],
+     "a": 2,
+     "why": "When the brush strokes both hands at once, the brain guesses that both belong to one body.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Two friends name one cloth's colour differently. Give two reasons, and say how you would find out more.",
+     "lines": 3,
+     "a": "Two reasons such as different lighting guesses, different cones or different past experience. A check such as seeing the cloth in daylight or asking a third person.",
+     "why": "A good answer gives separate reasons and uses a check that does not depend on the same eyes.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw four black shapes with mouths facing inward. Say what makes a white square appear.",
+     "a": "Four black pac-man shapes at the corners of a square, with the mouths turned in. The brain guesses missing edges and shows a white square that is not drawn.",
+     "why": "The brain fills in edges that fit the most likely world.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Does where you grow up change what you see?",
+     "views": [
+      {
+       "who": "A researcher who studies eyes in different places (an imagined view)",
+       "says": "Seeing straight lines and corners every day trains the brain, so people in different places may read some pictures differently."
+      },
+      {
+       "who": "A researcher who studies tests (an imagined view)",
+       "says": "The differences found may come from how people were tested and from their eyes and not from their surroundings."
+      }
+     ],
+     "ask": "What would you test to settle it?",
+     "a": "Answers vary. A strong answer suggests testing the same people in more than one way, or comparing children of many places with the same careful method.",
+     "why": "Scientists still disagree, and each view fits some of the evidence.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which describes interoception?",
+     "opts": [
+      "Seeing in ultraviolet light",
+      "Sensing from inside the body, such as the heart",
+      "Hearing quiet sounds"
+     ],
+     "a": 1,
+     "why": "Interoception is sensing the inside of the body, for example the heart, stomach and breath.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Science can already explain why there is an experience of red.",
+     "a": false,
+     "why": "Science can follow the signals but has no answer yet to why an experience goes with them.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A bee senses patterns on flowers in ultraviolet light that people cannot see. What can we say?",
+     "opts": [
+      "Each kind of animal senses a different slice of the world",
+      "People see more than bees do",
+      "Bees imagine the patterns"
+     ],
+     "a": 0,
+     "why": "Each animal has their own Umwelt, built from their own sensors and brain.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "Eyes open: 9 of 10 said the small box was heavier. Eyes shut: 4 of 10. How many fewer answers?",
+     "a": "5",
+     "why": "9 − 4 = 5. Hiding the sizes cut the 'small box' answers a lot.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write one question about perceiving that nobody can answer yet.",
+     "lines": 3,
+     "a": "A real open question, such as what red looks like to another person. Or why an inner experience goes with the signals. Add one idea for how to begin.",
+     "why": "Open questions are where science is still growing.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Trusting the senses and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to weigh two views on trusting the senses and to think about what science cannot yet explain.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A photo of a temple dome lit from below looks like a bowl. Why?",
+     "opts": [
+      "The brain assumes light comes from above",
+      "Domes cannot be lit from below",
+      "Photos are always wrong"
+     ],
+     "a": 0,
+     "why": "The shading fits a hollow if light comes from above. The rule that usually helps slips in this case.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If the brain is guessing, a good guess is the same as a lucky one.",
+     "a": false,
+     "why": "A good guess uses what the brain has learned and is corrected by the signals. A lucky guess does neither.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "In the leading idea, the senses mainly report the ____ between the guess and what is there.",
+     "a": [
+      "surprise",
+      "difference",
+      "error",
+      "prediction error"
+     ],
+     "why": "This idea says the brain predicts, and the signals show where the guess was off.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does food seem tasteless when your nose is blocked by a cold?",
+     "opts": [
+      "The tongue stops working",
+      "Taste comes partly from smell, and the brain joins both",
+      "Food loses its flavour"
+     ],
+     "a": 1,
+     "why": "The brain joins the tongue's and the nose's signals into one guess, so a blocked nose changes the taste.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A friend says the left speaker is louder. Design a check using two kinds of check.",
+     "lines": 3,
+     "a": "A good answer uses an instrument such as a phone sound meter. It also asks another person who listens without being told. Or it swaps the speakers to see if the louder one follows the speaker or the side.",
+     "why": "A fair check separates the speaker from the place and does not depend on one brain.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from light to seeing a mango.",
+     "a": [
+      "Light lands on the retina",
+      "Sensors send pulses along the nerve",
+      "The brain compares the pulses with its guess",
+      "You see the mango"
+     ],
+     "why": "Sensing comes first, then the brain's guess, and the perceiving at the end.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each being to what they sense.",
+     "pairs": [
+      [
+       "a bee",
+       "patterns on flowers in ultraviolet light"
+      ],
+      [
+       "a dog",
+       "a world full of smells"
+      ],
+      [
+       "a person with aphantasia",
+       "no picture in the mind's eye, though they can describe things"
+      ],
+      [
+       "a person with colour vision deficiency",
+       "some reds and greens that look alike"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each being senses and perceives a different world, with their own sensors and brain. None is the true one.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Someone says: 'Senses only show what helps us live, so we can never know the true world.' What is a fair reply?",
+     "opts": [
+      "Illusions prove senses are always wrong",
+      "There is nothing to say",
+      "Roughly true pictures may help survival, and the debate is open"
+     ],
+     "a": 2,
+     "why": "Some scientists think that roughly true senses help survival. Others think useful pictures can differ from true ones. The debate is still open.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out as a check: ask a friend, use a ruler, use a scale, ask your brain again?",
+     "a": "Asking your own brain again, because it uses the same perceiver and is not a separate check.",
+     "why": "A good check does not use the same guess that you want to test.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Can a mistaken perception feel just like a true one?",
+     "views": [
+      {
+       "who": "A philosopher (an imagined view)",
+       "says": "Yes. The rope looked like a snake and felt real, so we may all be making a larger mistake right now."
+      },
+      {
+       "who": "A scientist (an imagined view)",
+       "says": "Yes, but many checks, many people and instruments can catch most mistakes."
+      }
+     ],
+     "ask": "What would convince you that your perceiving is mostly right?",
+     "a": "Answers vary. A strong answer says that checks across senses, people and instruments agree most of the time, and admits that no check can step outside perceiving altogether.",
+     "why": "Both views are honest. This question is still open.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A machine can predict, compare and correct. Why does this leave a puzzle about us?",
+     "lines": 3,
+     "a": "The machine does these things with no obvious inner experience. We do them and also have the look of red and the taste of mango, and science cannot yet say why.",
+     "why": "This is the hard problem. Science can follow the signals, but not yet why experience goes with them.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a small near coin and the huge far Moon so that both make the same size picture on a retina.",
+     "a": "An eye with a small coin near and the Moon far, and lines from both reaching the same part of the retina.",
+     "why": "The size on the retina depends on the angle, so both can be the same.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A tablet with no medicine eases a person's pain. What does this suggest?",
+     "opts": [
+      "The brain's prediction of relief changes what is felt",
+      "The tablet had hidden medicine",
+      "Every tablet works"
+     ],
+     "a": 0,
+     "why": "The brain's guess about relief changes the pain signals it uses. This is called the placebo effect.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Because science cannot yet explain inner experience, it can say nothing true about the brain.",
+     "a": false,
+     "why": "Science knows a great deal about signals, prediction and checking. It also knows where its knowledge ends.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "Three kinds of check: sense, person, instrument. How many different pairs of two kinds can you choose?",
+     "a": "3",
+     "why": "The pairs are sense and person, sense and instrument, person and instrument.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Pulses from the eye and the ear are the same kind. Where do 'bright' and 'loud' come from?",
+   "opts": [
+    "From the pulses themselves",
+    "From the brain's guess about what caused them",
+    "From the nerve, which colours them"
+   ],
+   "a": 1,
+   "why": "Nothing in a pulse is bright or loud. The brain's best guess about the cause is what you perceive.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which is perceiving and not just sensing?",
+   "opts": [
+    "Knowing the shape on the path is a rope",
+    "A pulse running along a nerve",
+    "A cell reacting to pressure"
+   ],
+   "a": 0,
+   "why": "Sensing receives signals. Perceiving is the guess about what caused them.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two equal-weight boxes feel different when seen, and equal when hidden in matching bags. What does that show?",
+   "opts": [
+    "The scale was wrong",
+    "Hands cannot tell weight",
+    "What we expect from size changes what we feel"
+   ],
+   "a": 2,
+   "why": "The boxes did not change. What you knew about their size changed what you felt.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Zoya reads 'Paris in the the spring' and sees one 'the'. Why?",
+   "opts": [
+    "Her eyes took in only one word",
+    "Her brain expected one 'the' and showed her one",
+    "She was careless"
+   ],
+   "a": 1,
+   "why": "The brain guessed the usual sentence and the guess won over a small signal. Care is not the issue.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "At dusk a coil of rope on the path looks like a snake. What explains this best?",
+   "opts": [
+    "The eyes took in no light at all",
+    "Ropes and snakes look the same in every light",
+    "A weak signal let a strong guess win"
+   ],
+   "a": 2,
+   "why": "In dim light the signal is weak, so the brain's guess matters more. A lamp gives a better signal.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can't the brain just read the picture on the retina without guessing?",
+   "opts": [
+    "Near small things and far big things give one picture",
+    "The retina is always upside down",
+    "The brain is too slow"
+   ],
+   "a": 0,
+   "why": "The retina's picture does not carry size and distance, so the brain has to guess from clues.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two people look at one picture and name different colours. Which is a possible reason?",
+   "opts": [
+    "One of them is lying",
+    "Their brains guessed the lighting differently",
+    "Colours do not exist"
+   ],
+   "a": 1,
+   "why": "The brain must guess the light before it names a colour. Two brains may guess differently.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says she sees nothing when she is asked to picture a hibiscus. What is the best reply?",
+   "opts": [
+    "You are not trying",
+    "You must be unwell",
+    "People differ in their inner pictures, and that is one normal difference"
+   ],
+   "a": 2,
+   "why": "Some people have no picture in the mind's eye and can still describe things well. This is a difference and not a fault.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "You see a stick that looks bent in water. Which check uses an instrument?",
+   "opts": [
+    "Laying a ruler along the stick and measuring",
+    "Running a finger along the stick",
+    "Asking a friend what she sees"
+   ],
+   "a": 0,
+   "why": "A ruler does not expect the stick to be bent. The finger is another sense and the friend is another person.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why ask a friend what she sees without telling her your answer first?",
+   "opts": [
+    "To save time",
+    "So that she copies you",
+    "So that her answer is a separate check"
+   ],
+   "a": 2,
+   "why": "If she hears your answer first, her answer may only repeat it.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why do many scientists think senses are roughly true?",
+   "opts": [
+    "Illusions never happen",
+    "Animals who often misjudged edges and food left fewer young",
+    "Every animal senses the same world"
+   ],
+   "a": 1,
+   "why": "Over a very long time, animals who judged their world well raised more young. Some scientists still argue for a different view.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A machine can predict, compare and correct. What does science still not explain about us?",
+   "opts": [
+    "Why an inner experience goes with the signals at all",
+    "How a retina catches light",
+    "How nerves carry pulses"
+   ],
+   "a": 0,
+   "why": "Science can follow the signals but has no answer yet to why there is an experience that goes with them.",
+   "outcome": 6
+  }
+ ],
+ "maths": [
+  {
+   "problem": "In a home test, 8 of 10 answers said the small box was heavier with eyes open. With eyes shut and the boxes in bags, 3 of 10 said so. Write each as a percentage. By how many percentage points did the shut eyes lower it, and by what fraction of the first result is that?",
+   "answer": "80 percent and 30 percent. A drop of 50 percentage points, which is five eighths of the first result.",
+   "explain": "8 out of 10 is 80 percent. 3 out of 10 is 30 percent. 80 − 30 = 50 points. 50 out of 80 is 5 out of 8.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem uses the answers from the box test to compare two sets of results.",
+   "why_maths": "Comparing two sets of answers needs percentages and fractions, since the groups may differ in size. This is how scientists tell if a change is large."
+  },
+  {
+   "problem": "A brain guesses a box weighs 400 grams. The box really weighs 300 grams. Each time you lift it, your guess moves halfway to the real weight. What is your guess after 1, 2, 3 and 4 lifts? How many lifts bring your guess within 10 grams of the real weight?",
+   "answer": "350, 325, 312.5 and 306.25 grams. Four lifts bring it within 10 grams.",
+   "explain": "The gap starts at 100. After each lift the gap halves: 50, 25, 12.5, 6.25. The guess is 300 plus the gap. After lift 4 the gap is 6.25, which is under 10. After lift 3 the gap is 12.5, which is not. So four lifts are enough.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "how": "e1",
+   "context": "This problem shows how a brain can correct a prediction error step by step, by halving the gap each time.",
+   "why_maths": "Halving a gap again and again is the maths of learning from error. It shows why a guess gets better quickly at first and then slowly."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Read a shop signboard on the way past, fast. Then read it slowly. Notice whether you missed a repeated word or a changed letter, and why your brain let it through.",
+   "art": "A child looking at a signboard from a moving auto-rickshaw."
+  },
+  {
+   "text": "At a bus stop, notice how you hear an announcement in the noise. Notice which words you really heard and which you filled in from what made sense.",
+   "art": "A crowded bus stop with a speaker on a pole."
+  },
+  {
+   "text": "Look at the same shirt or sari by a window and under a room light. Notice that its colour seems to change a little, and that you still call it the same colour.",
+   "art": "A folded sari seen in window light and under a lamp."
+  },
+  {
+   "text": "Look at a flat painting of steps or a road on a wall or floor. Notice that the brain turns the shading into depth, though the surface is flat.",
+   "art": "A child looking at a painted flat crossing that seems to rise from the road."
+  },
+  {
+   "text": "When you wake in a dark room, notice how a bag on a chair can look like a person for a moment. Notice what changed when you turned on a light.",
+   "art": "A shape on a chair in a dark room, then lit by a lamp."
+  },
+  {
+   "text": "Notice how soup or tea tastes when you have a cold. Notice that the nose changes what you call taste.",
+   "art": "A child with a cold holding a cup of tea."
+  }
+ ],
+ "applications": [
+  "A phone screen has only red, green and blue lights. When red and green glow side by side, your cones send the same signals as yellow light would, so you see yellow. Look at a phone screen with a magnifier or a drop of water to see the dots.",
+  "A film is a row of still pictures shown about 24 times each second. Your brain joins them and you see smooth movement. Look at a cinema or television and think what is really on the screen.",
+  "A painted crossing on a road, drawn with shading and angles to look raised, can make drivers slow down. It uses the brain's rule that shaded shapes are bumps. Look for such a crossing or a painted speed hump near a school.",
+  "Pilots in thick cloud trust their instruments over their body's sense of balance, since the body can be fooled. Ask a pilot, or read how pilots learn this in training.",
+  "A virtual reality headset gives your senses signals that your brain takes as real. It can make you feel you are on a high ledge in a room. Notice that your heart may beat faster, though you are safe.",
+  "A doctor testing a new medicine compares it with a tablet that has no medicine, because the placebo effect changes how people feel. This is why careful medical tests give a pill without medicine to some of the people."
+ ],
+ "ask_kids": [
+  "When you wake up and see a shape in a dark room, what do you do to check it?",
+  "If your brain guesses so much, how can you tell when to trust it?",
+  "What do you think a bee's world looks like? What would you have to imagine?",
+  "Is the red of a hibiscus the same red to your friend? How could you ever find out?",
+  "What would you like to ask a scientist who studies the brain?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the small box feel so important?",
+   "a": "Because it was heavier than it looked."
+  },
+  {
+   "j": "What did the brain say to the retina?",
+   "a": "'Thanks for the picture. I will take it from here, and I will guess the rest.'"
+  },
+  {
+   "j": "What do you call a brain that checks its guesses three ways?",
+   "a": "A scientist."
+  },
+  {
+   "j": "Why did the pencil look bent in the water?",
+   "a": "It was bending the truth a little, until a finger set it straight."
+  },
+  {
+   "j": "Why did the brain take the rope for a snake?",
+   "a": "It said, 'Better to jump for a rope than to stand still for a snake.'"
+  },
+  {
+   "j": "What did the ruler say to the sceptical brain?",
+   "a": "'I measure, you guess. Let us compare notes.'"
+  },
+  {
+   "j": "Why was the scale never fooled by a big box?",
+   "a": "It never judged a box by its size."
+  },
+  {
+   "j": "What did the afterimage say to the white wall?",
+   "a": "'I am just passing through. I am not really here.'"
+  },
+  {
+   "j": "Two boxes weighed the same, and the small one felt heavier. Why did the big one sulk?",
+   "a": "It said, 'I weigh just as much. People always take me lightly.'"
+  }
+ ],
+ "song": {
+  "topic_level": "sci.senses.L5",
+  "title": "A Guess at the World",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "A video on the size-weight illusion or a lifting trick with two boxes",
+   "channel": "A science teaching channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the two-box test done by someone else, with the weights shown on a scale.",
+   "check": "Pick a short video that shows two boxes of different size and the same weight on a scale. Check that the answer given is the lesson's."
+  },
+  {
+   "title": "A video about optical illusions and how the brain guesses",
+   "channel": "A science channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see more illusions and hear scientists explain that the brain predicts.",
+   "check": "Pick a short video that explains illusions as the brain's guesses and shows at least one shading illusion. Check it for age-appropriate content."
+  },
+  {
+   "title": "A video on how animals sense the world differently, such as bees seeing ultraviolet",
+   "channel": "A natural history channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet the idea that each kind of animal builds a world of their own.",
+   "check": "Pick a short video that shows ultraviolet flower patterns. Check that it names a real study or a clear picture."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is the difference between sensing and perceiving?",
+   "a": "Sensing is receiving signals. Perceiving is the brain's best guess about what caused them."
+  },
+  {
+   "q": "Name two things your brain used to guess in the lesson.",
+   "a": "For example light from above, bigger things weigh more, what makes sense in a sentence."
+  },
+  {
+   "q": "Which check uses a tool such as a ruler or a scale?",
+   "a": "An instrument."
+  },
+  {
+   "q": "What is a hypothesis?",
+   "a": "A guess that can be tested."
+  },
+  {
+   "q": "What does an afterimage show?",
+   "a": "That what you see is made inside you, since a colour appears on a white wall."
+  },
+  {
+   "q": "What is the hard problem?",
+   "a": "Why there is an inner experience at all, which science cannot yet answer."
+  }
+ ],
+ "warm": {
+  "words": [
+   "SIGHT",
+   "GUESS",
+   "CHECK",
+   "SENSE",
+   "PULSE"
+  ],
+  "quiz": [
+   [
+    "A signal in a nerve is a pattern of tiny electrical pulses.",
+    true,
+    "The pulse from an eye is the same kind of pulse as one from an ear."
+   ],
+   [
+    "The retina is a sheet of sensors at the back of the eye.",
+    true,
+    "Light lands on it as a flat picture."
+   ],
+   [
+    "The brain only copies what the senses send.",
+    false,
+    "The brain predicts and uses the senses to find what the guess missed."
+   ],
+   [
+    "A placebo can change how a person feels.",
+    true,
+    "Expecting relief can change the pain signals the brain uses."
+   ],
+   [
+    "An instrument such as a ruler is fooled by illusions just as the eyes are.",
+    false,
+    "A ruler does not expect one line to be longer, so it is not fooled in the same way."
+   ],
+   [
+    "Every person sees a picture in the mind's eye when they imagine a flower.",
+    false,
+    "Some people see a clear picture, some a faint one and some none. These are differences, not faults."
+   ],
+   [
+    "A bee senses some patterns that people cannot see.",
+    true,
+    "Bees sense ultraviolet light, which human eyes do not."
+   ],
+   [
+    "A strong guess can win against a weak signal.",
+    true,
+    "This is why a rope at dusk can look like a snake."
+   ],
+   [
+    "The blind spot is a place with extra sensors.",
+    false,
+    "It is a small place with no sensors, where the nerve leaves, and the brain fills it in."
+   ],
+   [
+    "Afterimages are made by the wall.",
+    false,
+    "They are made in the eyes and brain after you stare at a bright shape."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Retina",
+     "Nerve",
+     "Brain",
+     "Cone"
+    ],
+    "Brain",
+    "The retina, the nerve and the cone carry or catch signals. The brain makes the guess."
+   ],
+   [
+    [
+     "Ruler",
+     "Scale",
+     "Thermometer",
+     "Friend's guess"
+    ],
+    "Friend's guess",
+    "The first three are instruments. A friend's guess is a person's perception."
+   ],
+   [
+    [
+     "Illusion",
+     "Prediction",
+     "Expectation",
+     "Hypothesis"
+    ],
+    "Illusion",
+    "The others are kinds of guess. An illusion is what shows when a guess slips."
+   ],
+   [
+    [
+     "Bee",
+     "Dog",
+     "Person",
+     "Stone"
+    ],
+    "Stone",
+    "The first three have sensors. A stone does not."
+   ],
+   [
+    [
+     "Dent",
+     "Bump",
+     "Shaded circle",
+     "Light from above"
+    ],
+    "Light from above",
+    "The first three are what you see. The last is the rule your brain uses."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "g1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "a4",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "a2"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
