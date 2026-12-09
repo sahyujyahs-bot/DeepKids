@@ -1,0 +1,62 @@
+{
+ "unit": "sci.weather.wind-and-air.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.p",
+   "value": "Power rises with the cube of wind speed. Wind goes from 3 to 6 metres a second. How many times more power?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "Hot air rises in a cool room and in a warm room. Where does it rise faster?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.opts",
+   "value": [
+    "The flame pushes the bag up",
+    "Heated air in the bag is lighter than cooler air outside",
+    "Hot air has no weight at all"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts",
+   "value": [
+    "The air above us weighs almost nothing",
+    "We are too heavy to be crushed",
+    "It presses on us from all sides, and we push back"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.15.opts",
+   "value": [
+    "Fans hidden in the walls",
+    "Hot air leaves the open court and cooler air is drawn in",
+    "The walls pull in cold from the ground"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "Coriolis worked out the mathematics for spinning machines such as water wheels. He never applied it to weather. Ferrel, a self-taught American schoolteacher, applied it to the winds and corrected Hadley's sums."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.1",
+   "value": "In 1963 the weather scientist Edward Lorenz changed the starting numbers of his computer model by a tiny amount. It gave a completely different forecast. That is one reason why forecasts run out after about two weeks."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.against",
+   "value": "A sink drains in seconds. The spin effect over that size and time is thousands of times weaker than the leftover motion of the water. In 1962 Ascher Shapiro detected the effect only in a wide tank left still for a full day and drained very slowly."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.record",
+   "value": "Make a table of readings for morning, noon and evening. Write the wind direction (from the north, south, east or west) and how strong it is (still, light, strong)."
+  }
+ ]
+}

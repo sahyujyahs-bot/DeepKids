@@ -193,7 +193,7 @@
     },
     {
      "who": "Gaspard-Gustave Coriolis in 1835, and William Ferrel in 1856",
-     "explanation": "Coriolis worked out the mathematics for spinning machines such as water wheels, and never applied it to weather. Ferrel, a self-taught American schoolteacher, applied it to the winds and corrected Hadley's sums."
+     "explanation": "Coriolis worked out the mathematics for spinning machines such as water wheels. He never applied it to weather. Ferrel, a self-taught American schoolteacher, applied it to the winds and corrected Hadley's sums."
     }
    ],
    "art": "A globe with a faster arrow at the Equator and a slower arrow at Delhi's latitude, and a wind arrow leaving the Equator northward and curving to the right.",
@@ -255,7 +255,7 @@
    "description": "The monsoon looks like a sea breeze that takes a year for one cycle. Land hot, wind from the sea. Land cool, wind to the sea. This picture is in most school books. But it has problems. The land is hottest in May, before the rains, and cools once they begin, yet the monsoon grows stronger in July. And the heat released when vapour condenses into rain adds far more energy than the hot ground does. So scientists have looked for better accounts. They agree on the measurements. They differ on which cause to put first.",
    "examples": [
     "In May, Nagpur may reach 46 degrees with no monsoon wind. In July it is near 32 degrees and the monsoon is at full strength.",
-    "Computer models with the Himalaya removed, but the high plateau behind them kept, give a weaker Indian monsoon."
+    "A 2010 computer model with the high Tibetan Plateau flattened, but the Himalaya and other narrow mountains kept, still gave a strong monsoon. A model with all the mountains removed gave a much weaker one."
    ],
    "perspectives": [
     {
@@ -325,8 +325,8 @@
      "explanation": "A termite mound works as a chimney. Hot air from the nest rises out of the top, and fresh air is drawn in at the base."
     },
     {
-     "who": "Scott Turner and Rupert Soar, who measured air inside living mounds in Namibia in the 2000s",
-     "explanation": "They found no steady chimney flow. The air in the tunnels sloshes in and out as the wind gusts and as the day heats and cools. It is more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood."
+     "who": "Scott Turner, Rupert Soar and other researchers, who measured air inside living mounds in Namibia",
+     "explanation": "They found no steady chimney flow. The Sun heats one side of the mound and then another as the day goes on. The air in the tunnels circulates one way at night and the other way by day. It is more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood."
     }
    ],
    "art": "A cut-away courtyard house with cool air entering low and hot air leaving from the open court, beside a cut-away termite mound with tunnels and small two-way arrows.",
@@ -385,7 +385,7 @@
    "description": "This lesson has explained why winds blow and which way. It cannot tell you when the next gust will hit your kite. Real wind is full of swirls, large ones that break into smaller ones and smaller still. This is called turbulence. The equations that govern flowing air were written down in the 1840s. For smooth flow they can be solved. For swirling flow nobody can solve them, and nobody has even proved that solutions always exist. A prize of one million dollars has waited for that proof since 2000. Forecasters use huge computers to get close. They cannot get it exactly.",
    "examples": [
     "Watch incense smoke in still air. It rises in a smooth thread for a hand's width, then breaks suddenly into curls.",
-    "In 1963 the weather scientist Edward Lorenz found that a tiny change in the starting numbers of his computer model gave a completely different forecast. This is one reason why forecasts run out after about two weeks.",
+    "In 1963 the weather scientist Edward Lorenz changed the starting numbers of his computer model by a tiny amount. It gave a completely different forecast. That is one reason why forecasts run out after about two weeks.",
     "The bumps felt in an aeroplane are swirls of this kind in the air."
    ],
    "perspectives": [
@@ -467,7 +467,7 @@
    "claim": "Water swirls down a drain one way in the northern half of the Earth and the other way in the southern half.",
    "who": "Showmen at Equator-line tourist stops, and many popular books",
    "for": "The Earth's spin really does turn large, slow flows such as cyclones in opposite ways in the two halves.",
-   "against": "A sink drains in seconds, and the spin effect over that size and time is thousands of times weaker than the leftover motion of the water. In 1962 Ascher Shapiro detected the effect only in a wide tank left still for a full day and drained very slowly.",
+   "against": "A sink drains in seconds. The spin effect over that size and time is thousands of times weaker than the leftover motion of the water. In 1962 Ascher Shapiro detected the effect only in a wide tank left still for a full day and drained very slowly.",
    "status": "rejected",
    "context": "This belief stretches a true idea to a size where it does not work. It is here because many children have heard it."
   }
@@ -572,7 +572,7 @@
   },
   "three": {
    "who_am_i": "You breathe about twenty thousand times a day. Each breath is a small wind, made as all winds are made, by a difference in pressure. The air you breathe out joins the loops of the sky. Understanding wind shows that your breath and the monsoon are one kind of movement.",
-   "what_is_life": "Falcons, dragonflies, spiders, seeds and sailors all travel on the wind, and every breathing being shares one air. Knowing how that air circulates shows how closely living beings are joined, across seas, by something none of them can see.",
+   "what_is_life": "Falcons, dragonflies, spiders, seeds and sailors all travel on the wind. Every breathing being shares one air. Knowing how that air circulates shows how closely living beings are joined, across seas, by something none of them can see.",
    "what_is_this_world": "A sea breeze, a monsoon and a trade wind look like different things with different names. Each is the same loop at a different size, driven by the same Sun. The world repeats one pattern at many scales, and names can hide that."
   },
   "thread": "This lesson took one small idea, heavier air sliding under lighter air. It found the idea in a room, on a beach, over a continent and round the planet. At every size the motion closed into a loop, and people named only the part they could feel. The breath in the child's own chest is one more such loop. Consciousness is the ground from which the air, the Sun's heat and the one who feels the wind all arise. The wind is a plain example of parts that look separate and cannot exist alone. The science shows the loops. It does not prove the ground, and the other view below says so.",
@@ -667,36 +667,20 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses a clear plastic box or large clear plastic container of room-temperature tap water, ice cubes, and two colours (food colour, ink from a sketch-pen refill, or cold strong tea as one colour). No flame, no mains electricity and no hot water. Ice is placed at one end. A drop of the first colour goes on the ice and a drop of the second colour is placed gently at the surface at the far end. The child predicts which way each colour will move, then watches for 10 to 15 minutes from the side. The fair-test part repeats with ice in the middle and with no ice. The water must be still before the colours go in, so wait two minutes after filling and keep the box away from a fan. The deep truth uses blue for the bottom flow and red for the top flow, and the stopping of both when the ice has melted. The colours used in the written investigation must match, or the deep truth wording must be adjusted. Card examples that mention sunshine are observations and not core steps. No family shape is assumed in any card. The story's grandmother and cousin are made-up characters.",
+  "note": "Deep fields only. The main investigation uses a clear plastic box or large clear plastic container of room-temperature tap water, ice cubes, and two colours (food colour, ink from a sketch-pen refill, or cold strong tea as one colour). No flame, no mains electricity and no hot water. Ice is placed at one end. A drop of the first colour goes on the ice and a drop of the second colour is placed gently at the surface at the far end. The child predicts which way each colour will move, then watches for 10 to 15 minutes from the side. The fair-test part repeats with ice in the middle and with no ice. The water must be still before the colours go in, so wait two minutes after filling and keep the box away from a fan. The deep truth uses blue for the bottom flow and red for the top flow, and the stopping of both when the ice has melted. The colours used in the written investigation must match, or the deep truth wording must be adjusted. Card examples that mention sunshine are observations and not core steps. No family shape is assumed in any card. The story's grandmother and cousin are made-up characters.\n\nFact check 8 Dec 2026: 24 items checked by web search (Boos and Kuang 2010, Koteswaram 1958, Findlater 1969, Morley and Robert 2018, the Periplus and Hippalus, Ibn Majid 1490, Eastgate Centre and the Turner and Soar mound work, Torricelli 1644, Amur falcons, and others). 19 were fine, 2 corrected (what the 2010 mountain model removed and kept; how air moves in a termite mound), 3 softened (Torricelli's 'most scholars', Lorenz's two weeks, Eastgate's savings), 0 removed. 11 items left unverified, listed above.",
   "main_investigation": "The Ice Corner Test: ice at one end of a clear box of still water, with two colours, to find which way the bottom water and the top water move, compared with ice in the middle and no ice.",
   "verify": [
-   "Wind speeds of about 10 km per hour for a light breeze and about 70 for a storm that breaks branches.",
-   "Tamil wind names thendral (south), vaadai (north), kondal (east), kodai (west), and their use in Sangam poetry.",
-   "Aristotle's account of wind as a dry exhalation, Meteorologica book 2.",
-   "Air about 1.2 kg per cubic metre. About 10 tonnes of air above each square metre. Pressure about half at 5.5 km. Torricelli's 1644 letter and the 'sea of air' wording.",
-   "Air expanding by about one-tenth from 20 to 50 degrees Celsius.",
-   "Round candle flame in orbit.",
-   "Sea breeze: ground 10 degrees or more hotter than the sea surface, 10 to 25 km per hour, 20 to 50 km inland, return flow at about 1 km. Chennai sea breeze timing and temperature drop.",
-   "Fishers of Tamil Nadu and Kerala using land and sea breezes. Chilika lake breezes.",
-   "Frost pooling in valley floors in Munnar and the Nilgiris.",
-   "Spin speeds of about 1,670 km per hour at the Equator and about 1,470 at Delhi. Hadley 1735, Coriolis 1835 (water wheels), Ferrel 1856 as a self-taught schoolteacher.",
-   "Hadley cell sinking at about 30 degrees, and the Thar lying partly in that belt. Simpson and Riehl 1958.",
-   "'Mausim' as the Arabic source of 'monsoon'. Onset over Kerala about 1 June and all-India cover by about 8 July. Edavappathi. Findlater 1969 and jet speeds of 50 to 100 km per hour at about 1.5 km. Three-quarters of India's rain in June to September.",
-   "Tamil Nadu getting about half its yearly rain from the north-east monsoon. Chennai's wettest month November. Thulavarsham.",
-   "Nagpur at about 46 degrees in May and about 32 in July. Halley 1686. Gadgil 2003. Boos and Kuang 2010. Hermann Flohn in the 1950s on the Tibetan Plateau.",
-   "Jet streams at 9 to 14 km and 150 to 400 km per hour. The westerly jet moving north of the Himalaya around early June. Koteswaram 1958. Ooishi's balloons, the 1926 Esperanto report. Delhi to Tokyo flight time difference.",
-   "High clouds over Tamil Nadu moving from the east in the monsoon months while surface wind is westerly.",
-   "Western Ghats about 1,600 km long. Aralvaimozhi pass and Muppandal wind farm. Palghat Gap about 30 km wide. The Aadi wind saying. Turbine heads turning by vane and motor. Wind power rising with the cube of speed.",
-   "Hawa Mahal built 1799 with 953 windows. Chettinad courtyard houses. Iranian wind catchers. Eastgate Centre, Harare, 1996, Mick Pearce. Turner and Soar's measurements in Namibia.",
-   "Muziris pepper trade about 2,000 years ago and Roman coins in South India. Chola voyages to South-east Asia. The Periplus and Hippalus. Ahmad ibn Majid's book of about 1490 CE. Dhows still trading.",
-   "Amur falcons gathering in Nagaland in October and crossing the Arabian Sea non-stop. Charles Anderson 2009 on globe skimmer dragonflies and the Maldives. Pied cuckoo arriving with the monsoon. Sahara dust reaching the Amazon. Morley and Robert 2018.",
-   "Flow equations from the 1840s. The million-dollar prize since 2000. Lorenz 1963 and about two weeks. Richardson 1922. Roddam Narasimha's work on turbulence becoming smooth and on monsoon clouds.",
-   "Venus's high air circling in about four Earth days. Jupiter's spin under ten hours and the Great Red Spot watched for at least 150 years. Neptune winds of about 2,000 km per hour, one flyby in 1989. Mars dust devils cleaning rover panels.",
-   "Agreed: lowest layer 16 to 18 km deep over India. Everest pressure about one-third. Somali Current reversal. Krakatoa 1883 and Pinatubo 1991 dust spreading, mixing between the two halves of the Earth in about a year.",
-   "Challenging: Bollasina 2011 and Ramanathan 2005, partial recovery of rain since about 2002. Shapiro 1962 sink experiment.",
-   "About twenty thousand breaths a day.",
-   "Brihadaranyaka Upanishad 3.7.2 wording. Chandogya Upanishad 4.3.1 to 4.3.3 wording, and Raikva as a cart-driver teaching Janashruti. Ecclesiastes 1:6 wording.",
-   "Story: Muppandal near Kanyakumari, turbines facing west in June and north-east in November."
+   "Ooishi's balloon observations and his 1926 report in Esperanto (Lewis 2003 is the listed source).",
+   "R. Charles Anderson 2009 on globe skimmer dragonflies crossing the western Indian Ocean: a proposal, as the unit words it.",
+   "Hadley 1735 as an English lawyer, Ferrel 1856 as a self-taught teacher, Coriolis 1835 for water wheels.",
+   "Shapiro 1962 bath-tub vortex experiment details.",
+   "Edavappathi and Thulavarsham as month names for the monsoon arrivals in Kerala.",
+   "Tamil wind names thendral, vaadai, kondal, kodai and their use in Sangam poetry.",
+   "Muziris pepper trade and Roman coins; Chola voyages; dhow trade today.",
+   "Chennai sea breeze timing and temperature drop; Kozhikode and Visakhapatnam flags; frost pooling at Munnar.",
+   "Wind speeds, Findlater jet speeds of 50 to 100 km per hour, and flight-time difference Delhi to Tokyo.",
+   "Roddam Narasimha's work and Neptune winds as worded.",
+   "Home-scale results of e1 (blue within a minute, creeping in 3 to 8 minutes), the balloon size in e2, and a4 cooling numbers depend on the family's box, room and materials."
   ],
   "flashcard_words": [
    "wind",
@@ -1397,7 +1381,7 @@
      "what": "Make the vane, set it outside in an open place, find north, and note the wind direction at three times in the day."
     }
    ],
-   "record": "A table with three rows, for morning, noon and evening. Write the wind direction (from the north, south, east or west) and how strong it is (still, light, strong).",
+   "record": "Make a table of readings for morning, noon and evening. Write the wind direction (from the north, south, east or west) and how strong it is (still, light, strong).",
    "setup": [
     {
      "art": "A drinking straw with a paper arrow tail at one end and a card triangle at the other, pinned on a pencil.",
@@ -2342,7 +2326,7 @@
      "p": "A hot-air balloon rises when the air in its bag is heated. Why?",
      "opts": [
       "The flame pushes the bag up",
-      "The heated air in the bag is lighter than the same amount of cooler air outside",
+      "Heated air in the bag is lighter than cooler air outside",
       "Hot air has no weight at all"
      ],
      "a": 1,
@@ -2462,7 +2446,7 @@
     },
     {
      "t": "count",
-     "p": "Power rises with the cube of wind speed. The wind goes from 3 to 6 metres a second. How many times more power?",
+     "p": "Power rises with the cube of wind speed. Wind goes from 3 to 6 metres a second. How many times more power?",
      "a": "8",
      "why": "The speed doubles. 2 times 2 times 2 is 8.",
      "outcome": 7
@@ -2563,7 +2547,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A fire makes hot air in a cool room, and a second fire makes it in a warm room. Where does the hot air rise faster?",
+     "p": "Hot air rises in a cool room and in a warm room. Where does it rise faster?",
      "opts": [
       "In the warm room",
       "In the cool room",
@@ -2746,7 +2730,7 @@
    "opts": [
     "The air above us weighs almost nothing",
     "We are too heavy to be crushed",
-    "It presses on us equally from all sides, and our bodies push back"
+    "It presses on us from all sides, and we push back"
    ],
    "a": 2,
    "why": "The air presses on every side of us and inside us, so the pushes balance. The weight is real, about the same as a child in a small room.",
@@ -2913,7 +2897,7 @@
    "p": "A courtyard house stays cooler than a closed box house. What moves the air through it?",
    "opts": [
     "Fans hidden in the walls",
-    "Hot air rises out of the open court and cooler air is drawn in",
+    "Hot air leaves the open court and cooler air is drawn in",
     "The walls pull in cold from the ground"
    ],
    "a": 1,

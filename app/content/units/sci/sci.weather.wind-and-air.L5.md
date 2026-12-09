@@ -138,7 +138,7 @@ A sea breeze travels a few tens of kilometres and goes nearly straight. A wind t
 - e.g. The winds round a cyclone in the Bay of Bengal turn anticlockwise. Round a cyclone south of the Equator they turn clockwise.
 - e.g. Water draining from a sink is far too small and quick to be turned this way. The direction of its swirl depends on the shape of the basin and how the water was moving.
 - **George Hadley, an English lawyer, in 1735:** Hadley was the first to explain the steady winds near the Equator by joining two things: heating at the Equator and the spin of the Earth.
-- **Gaspard-Gustave Coriolis in 1835, and William Ferrel in 1856:** Coriolis worked out the mathematics for spinning machines such as water wheels, and never applied it to weather. Ferrel, a self-taught American schoolteacher, applied it to the winds and corrected Hadley's sums.
+- **Gaspard-Gustave Coriolis in 1835, and William Ferrel in 1856:** Coriolis worked out the mathematics for spinning machines such as water wheels. He never applied it to weather. Ferrel, a self-taught American schoolteacher, applied it to the winds and corrected Hadley's sums.
 ### The largest loops circle the Earth: air rises near the Equator and sinks near the deserts · *defined*
 **Definition:** A Hadley cell is a loop of air. It rises near the Equator and flows away high up. It sinks at about 30 degrees of latitude and returns along the surface as the trade winds.
 
@@ -165,7 +165,7 @@ After September the Sun's strongest heating moves south. The land of Asia cools 
 
 The monsoon looks like a sea breeze that takes a year for one cycle. Land hot, wind from the sea. Land cool, wind to the sea. This picture is in most school books. But it has problems. The land is hottest in May, before the rains, and cools once they begin, yet the monsoon grows stronger in July. And the heat released when vapour condenses into rain adds far more energy than the hot ground does. So scientists have looked for better accounts. They agree on the measurements. They differ on which cause to put first.
 - e.g. In May, Nagpur may reach 46 degrees with no monsoon wind. In July it is near 32 degrees and the monsoon is at full strength.
-- e.g. Computer models with the Himalaya removed, but the high plateau behind them kept, give a weaker Indian monsoon.
+- e.g. A 2010 computer model with the high Tibetan Plateau flattened, but the Himalaya and other narrow mountains kept, still gave a strong monsoon. A model with all the mountains removed gave a much weaker one.
 - **Edmond Halley, in a paper of 1686:** Halley mapped the winds of the tropical seas. He proposed that the monsoon is caused by the Sun heating the land of Asia more than the ocean. It was the first scientific account, and it is the sea-breeze picture.
 - **Sulochana Gadgil of the Indian Institute of Science, Bengaluru, in a review of 2003 and earlier papers:** Gadgil argued that the monsoon is the Earth's rain belt moving north over India with the seasons. On her view the land and sea difference helps to pull the belt north, but the monsoon is part of a pattern that circles the globe.
 - **William Boos and Zhiming Kuang, in 2010:** For decades many scientists held that the heated Tibetan Plateau acts as the engine. Boos and Kuang's model showed that the Himalaya matter mainly as a wall. They keep cold, dry air from the north out of India, so that hot, damp air can build up.
@@ -192,7 +192,7 @@ The first loop in this lesson can be built into a house. Give hot air a way out 
 - e.g. An exhaust fan in a kitchen is fixed high on the wall, where the hot air gathers.
 - e.g. The Eastgate Centre, an office block in Harare, Zimbabwe, opened in 1996. Its architect, Mick Pearce, modelled its air passages on termite mounds, and it uses much less electricity for cooling than its neighbours.
 - **Mick Pearce and many writers on design:** A termite mound works as a chimney. Hot air from the nest rises out of the top, and fresh air is drawn in at the base.
-- **Scott Turner and Rupert Soar, who measured air inside living mounds in Namibia in the 2000s:** They found no steady chimney flow. The air in the tunnels sloshes in and out as the wind gusts and as the day heats and cools. It is more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood.
+- **Scott Turner, Rupert Soar and other researchers, who measured air inside living mounds in Namibia:** They found no steady chimney flow. The Sun heats one side of the mound and then another as the day goes on. The air in the tunnels circulates one way at night and the other way by day. It is more like a lung than a chimney. The building works well, they say, but the termites' own method is different and less well understood.
 ### Sailors crossed the Indian Ocean on the monsoon winds for over two thousand years · *defined*
 **Definition:** Because the monsoon winds reverse on a known calendar, a sailing ship could cross the ocean with one wind and return with the other.
 
@@ -215,7 +215,7 @@ People are not the only animals who read the wind. Each October, Amur falcons, s
 
 This lesson has explained why winds blow and which way. It cannot tell you when the next gust will hit your kite. Real wind is full of swirls, large ones that break into smaller ones and smaller still. This is called turbulence. The equations that govern flowing air were written down in the 1840s. For smooth flow they can be solved. For swirling flow nobody can solve them, and nobody has even proved that solutions always exist. A prize of one million dollars has waited for that proof since 2000. Forecasters use huge computers to get close. They cannot get it exactly.
 - e.g. Watch incense smoke in still air. It rises in a smooth thread for a hand's width, then breaks suddenly into curls.
-- e.g. In 1963 the weather scientist Edward Lorenz found that a tiny change in the starting numbers of his computer model gave a completely different forecast. This is one reason why forecasts run out after about two weeks.
+- e.g. In 1963 the weather scientist Edward Lorenz changed the starting numbers of his computer model by a tiny amount. It gave a completely different forecast. That is one reason why forecasts run out after about two weeks.
 - e.g. The bumps felt in an aeroplane are swirls of this kind in the air.
 - **Lewis Fry Richardson, in 1922:** Richardson described turbulence as big whirls feeding little whirls, down to the smallest, where the motion ends as heat. His picture still guides the subject.
 - **Roddam Narasimha, of Bengaluru, from the 1970s:** Narasimha studied how a turbulent flow can become smooth again, and how bursts of turbulence carry heat up from the ground and build monsoon clouds. He argued that much of the Indian weather happens at these small, hard scales.
@@ -249,7 +249,7 @@ Test the ideas of this lesson somewhere else. Mars has thin air and a day about 
   Against: Rain has partly recovered since about 2002 though the haze remains. Natural swings in ocean temperature may explain part of the change.
 - **Water swirls down a drain one way in the northern half of the Earth and the other way in the southern half.** (Showmen at Equator-line tourist stops, and many popular books; *rejected*)  
   For: The Earth's spin really does turn large, slow flows such as cyclones in opposite ways in the two halves.  
-  Against: A sink drains in seconds, and the spin effect over that size and time is thousands of times weaker than the leftover motion of the water. In 1962 Ascher Shapiro detected the effect only in a wide tank left still for a full day and drained very slowly.
+  Against: A sink drains in seconds. The spin effect over that size and time is thousands of times weaker than the leftover motion of the water. In 1962 Ascher Shapiro detected the effect only in a wide tank left still for a full day and drained very slowly.
 
 ## Roots
 You have made a loop of moving water with ice, and followed the same loop through breezes, the monsoon and the winds of the Earth. Now we ask what wind tells us about ourselves and the world.
@@ -259,7 +259,7 @@ You have made a loop of moving water with ice, and followed the same loop throug
 *Evidence:* Both colours moved at the same time, in opposite directions, at different depths, with nobody stirring. When the ice was gone and the water was all at one temperature, both stopped.
 
 - *who am i:* You breathe about twenty thousand times a day. Each breath is a small wind, made as all winds are made, by a difference in pressure. The air you breathe out joins the loops of the sky. Understanding wind shows that your breath and the monsoon are one kind of movement.
-- *what is life:* Falcons, dragonflies, spiders, seeds and sailors all travel on the wind, and every breathing being shares one air. Knowing how that air circulates shows how closely living beings are joined, across seas, by something none of them can see.
+- *what is life:* Falcons, dragonflies, spiders, seeds and sailors all travel on the wind. Every breathing being shares one air. Knowing how that air circulates shows how closely living beings are joined, across seas, by something none of them can see.
 - *what is this world:* A sea breeze, a monsoon and a trade wind look like different things with different names. Each is the same loop at a different size, driven by the same Sun. The world repeats one pattern at many scales, and names can hide that.
 
 This lesson took one small idea, heavier air sliding under lighter air. It found the idea in a room, on a beach, over a continent and round the planet. At every size the motion closed into a loop, and people named only the part they could feel. The breath in the child's own chest is one more such loop. Consciousness is the ground from which the air, the Sun's heat and the one who feels the wind all arise. The wind is a plain example of parts that look separate and cannot exist alone. The science shows the loops. It does not prove the ground, and the other view below says so.
@@ -438,7 +438,7 @@ The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up
 
 ## Activities
 ### a1 · Make a wind vane and read the wind for three days (30 min)
-- **record:** A table with three rows, for morning, noon and evening. Write the wind direction (from the north, south, east or west) and how strong it is (still, light, strong).
+- **record:** Make a table of readings for morning, noon and evening. Write the wind direction (from the north, south, east or west) and how strong it is (still, light, strong).
 - **a1s1 (12 min) · grown-up needed**  
   *Parent does:* A grown-up cuts a card triangle for the head and a big card square for the tail. Slit each end of the straw and push them in. The tail should be larger than the head. Balance the straw on the sharp end of a pencil that stands in a lump of clay. Or push a pin through the middle of the straw into the pencil's rubber end. The straw must swing freely.  
   *Parent says:* The big tail catches the wind and swings round until the head points into the wind. Why do you think the tail is bigger than the head?  
@@ -601,8 +601,8 @@ The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up
 13. (perspective) Is wind a thing that travels, or part of a loop?  
    **Answer:** Answers vary. A strong answer says the loop view fits the test. The bottom flow and the top flow went in opposite directions and could not exist without each other. It may add that the traveller view is still a useful way to say what we feel on our skin.. *Why:* Both views describe something real. The loop shows the whole movement, and the traveller describes only the part that touches us.
 14. (mcq) A hot-air balloon rises when the air in its bag is heated. Why?  
-   Options: The flame pushes the bag up / The heated air in the bag is lighter than the same amount of cooler air outside / Hot air has no weight at all  
-   **Answer:** The heated air in the bag is lighter than the same amount of cooler air outside. *Why:* Heated air spreads out, so it is lighter for its size. The heavier cooler air outside holds it up, as water holds up a cork.
+   Options: The flame pushes the bag up / Heated air in the bag is lighter than cooler air outside / Hot air has no weight at all  
+   **Answer:** Heated air in the bag is lighter than cooler air outside. *Why:* Heated air spreads out, so it is lighter for its size. The heavier cooler air outside holds it up, as water holds up a cork.
 15. (write) Name one way that a living being uses the wind, and say how.  
    **Answer:** For example, a seed with fine hairs is carried away by the wind. A young spider lets out a silk thread and is lifted. A bird of prey rides rising warm air without flapping.. *Why:* Many living beings use moving air to travel or to save effort.
 ### Pressure, spin and the monsoons (stretch) (stretch, 15 questions)
@@ -620,7 +620,7 @@ The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up
    **Answer:** Mumbai → South-west monsoon; Chennai → North-east monsoon; Kochi → South-west monsoon; Nagapattinam → North-east monsoon. *Why:* The west coast gets its main rain from the south-west wind. Tamil Nadu's east coast gets its main rain from the north-east wind.
 6. (fill) Wind blows from high pressure towards ____ pressure.  
    **Answer:** ['low']. *Why:* Air is pushed from where the squeeze is greater to where it is less.
-7. (count) Power rises with the cube of wind speed. The wind goes from 3 to 6 metres a second. How many times more power?  
+7. (count) Power rises with the cube of wind speed. Wind goes from 3 to 6 metres a second. How many times more power?  
    **Answer:** 8. *Why:* The speed doubles. 2 times 2 times 2 is 8.
 8. (mcq) An office block in Harare copies termite mounds. What idea does it borrow?  
    Options: Walls made of mud / Hidden fans in every room / Passages that let warm air leave and cooler air come in  
@@ -641,7 +641,7 @@ The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up
 15. (write) Explain how a courtyard house uses the stack effect to stay cooler.  
    **Answer:** The sun heats the open court, and hot air rises out of it. Cooler air from the shaded rooms is drawn in to replace it. So air flows through the house.. *Why:* Rising hot air must be replaced by cooler air from somewhere. A house can be built to make this happen.
 ### Reasoning about air and open questions (challenge) (challenge, 15 questions)
-1. (mcq) A fire makes hot air in a cool room, and a second fire makes it in a warm room. Where does the hot air rise faster?  
+1. (mcq) Hot air rises in a cool room and in a warm room. Where does it rise faster?  
    Options: In the warm room / In the cool room / The same in both  
    **Answer:** In the cool room. *Why:* Hot air is pushed up by the heavier air around it. The cooler the room, the heavier that air is, and the stronger the push.
 2. (count) Cold air: 1.2 kilograms a cubic metre. Hot air: 1.1. How much lighter is 36 cubic metres of hot air?  
@@ -686,8 +686,8 @@ The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up
    Options: It sags, because warm air is heavier / It puffs out, because the warmed air takes up more room / It stays the same, because air has no weight  
    **Answer:** It puffs out, because the warmed air takes up more room. *Why:* Warm air spreads out and takes up more room. The extra air pushes up into the balloon. Nothing is added to the bottle.
 2. (mcq) Air has weight and presses on us, yet we are not crushed. Why?  
-   Options: The air above us weighs almost nothing / We are too heavy to be crushed / It presses on us equally from all sides, and our bodies push back  
-   **Answer:** It presses on us equally from all sides, and our bodies push back. *Why:* The air presses on every side of us and inside us, so the pushes balance. The weight is real, about the same as a child in a small room.
+   Options: The air above us weighs almost nothing / We are too heavy to be crushed / It presses on us from all sides, and we push back  
+   **Answer:** It presses on us from all sides, and we push back. *Why:* The air presses on every side of us and inside us, so the pushes balance. The weight is real, about the same as a child in a small room.
 3. (mcq) A hot dish in a cool kitchen sends a column of warm air upwards. What lifts the warm air?  
    Options: Cooler, heavier air pushing in under it / The warm air's own wish to rise / The hot dish pushing it  
    **Answer:** Cooler, heavier air pushing in under it. *Why:* Gravity pulls the cooler, heavier air down and in. That slides under the warm air and lifts it, as water lifts a cork.
@@ -728,8 +728,8 @@ The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up
    Options: The wind is squeezed through the gap and speeds up / Gaps are warmer / Hills block all wind elsewhere  
    **Answer:** The wind is squeezed through the gap and speeds up. *Why:* The same air must pass through a smaller opening, so it moves faster. A turbine gets far more power from faster wind.
 16. (mcq) A courtyard house stays cooler than a closed box house. What moves the air through it?  
-   Options: Fans hidden in the walls / Hot air rises out of the open court and cooler air is drawn in / The walls pull in cold from the ground  
-   **Answer:** Hot air rises out of the open court and cooler air is drawn in. *Why:* This is the stack effect. Hot air leaves high up, and cooler air must enter lower down.
+   Options: Fans hidden in the walls / Hot air leaves the open court and cooler air is drawn in / The walls pull in cold from the ground  
+   **Answer:** Hot air leaves the open court and cooler air is drawn in. *Why:* This is the stack effect. Hot air leaves high up, and cooler air must enter lower down.
 
 ## Applications
 - The wind farm at Muppandal, near Kanyakumari in Tamil Nadu, stands at a gap in the Western Ghats where the south-west monsoon wind is squeezed through. Notice that the turbines turn to face the wind, whichever way it blows.
