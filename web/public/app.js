@@ -12850,6 +12850,46 @@ function codeDraw(p) {
         .join(""),
   };
 }
+/* A system drawn as boxes and arrows: nodes are [across, down, words], links are [from, to] by their place in
+   the list, with "+" (more of this gives more of that) or "-" (more gives less) where the drawing teaches signs.
+   Each arrow bends a little to one side, so that two arrows running opposite ways between the same boxes show
+   as a loop. */
+function codeWeb(p) {
+  const half = (n) => [Math.max(24, n[2].length * 5.4 + 10) / 2, 8],
+    // how far from a box's middle its edge lies, going in the direction (ux, uy)
+    edge = (n, ux, uy) => Math.min(half(n)[0] / Math.abs(ux || 1e-9), half(n)[1] / Math.abs(uy || 1e-9));
+  return {
+    w: p.w,
+    h: p.h,
+    k: Math.min(2, 300 / p.w),
+    s:
+      p.links
+        .map(([a, b, sign]) => {
+          const A = p.nodes[a],
+            B = p.nodes[b],
+            len = Math.hypot(B[0] - A[0], B[1] - A[1]),
+            ux = (B[0] - A[0]) / len,
+            uy = (B[1] - A[1]) / len,
+            from = edge(A, ux, uy) + 1,
+            to = len - edge(B, ux, uy) - 7,
+            x1 = A[0] + ux * from,
+            y1 = A[1] + uy * from,
+            x2 = A[0] + ux * to,
+            y2 = A[1] + uy * to,
+            cx = (x1 + x2) / 2 - uy * 9,
+            cy = (y1 + y2) / 2 + ux * 9,
+            turn = (Math.atan2(y2 - cy, x2 - cx) * 180) / Math.PI - 90;
+          return `<path class="cdarrow cdfine" d="M${x1.toFixed(1)} ${y1.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${x2.toFixed(1)} ${y2.toFixed(1)}"/><polygon class="cdhead" points="-3.5,-1 3.5,-1 0,6" transform="translate(${x2.toFixed(1)} ${y2.toFixed(1)}) rotate(${turn.toFixed(0)})"/>${sign ? `<text class="cdt" x="${(cx - uy * 9).toFixed(1)}" y="${(cy + ux * 9 + 6).toFixed(1)}" text-anchor="middle">${sign === "-" ? "−" : "+"}</text>` : ""}`;
+        })
+        .join("") +
+      p.nodes
+        .map(
+          (n) =>
+            `<rect class="cdcard" x="${n[0] - half(n)[0]}" y="${n[1] - 8}" width="${half(n)[0] * 2}" height="16" rx="8"/><text class="cdlab" x="${n[0]}" y="${n[1] + 4}" text-anchor="middle">${esc(n[2])}</text>`,
+        )
+        .join(""),
+  };
+}
 const CODE_PIC = {
   grid: codeGrid,
   cards: codeCards,
@@ -12865,6 +12905,7 @@ const CODE_PIC = {
   count: codeCount,
   sikku: codeSikku,
   draw: codeDraw,
+  web: codeWeb,
 };
 function codePic(p, says) {
   if (!p) return "";
@@ -12919,6 +12960,12 @@ const STREAMS = [
     k: "paper",
     name: "Paper engineering",
     about: "Paper that spins, pops up, carries weight and surprises. Scissors, glue and old paper are all you need.",
+  },
+  {
+    k: "systems",
+    name: "Systems thinking",
+    about:
+      "Seeing how things are joined: chains, webs, loops and bottlenecks. Games and drawings about the world you live in.",
   },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];

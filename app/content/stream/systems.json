@@ -1,0 +1,1747 @@
+[
+ {
+  "id": "parts",
+  "name": "Parts and wholes",
+  "level": 1,
+  "idea": "A whole thing can do what none of its parts can do alone. The parts have to work together.",
+  "need": "a ballpoint pen that clicks (or a torch), paper and a pencil",
+  "about": "Take a pen to pieces, the kind that clicks. No single piece can write. So where does the writing come from?",
+  "cover": {
+   "k": "web",
+   "w": 200,
+   "h": 130,
+   "nodes": [
+    [
+     100,
+     65,
+     "a pen that writes"
+    ],
+    [
+     30,
+     12,
+     "refill"
+    ],
+    [
+     100,
+     12,
+     "spring"
+    ],
+    [
+     170,
+     12,
+     "body"
+    ],
+    [
+     40,
+     118,
+     "button"
+    ],
+    [
+     160,
+     118,
+     "cap"
+    ]
+   ],
+   "links": [
+    [
+     1,
+     0
+    ],
+    [
+     2,
+     0
+    ],
+    [
+     3,
+     0
+    ],
+    [
+     4,
+     0
+    ],
+    [
+     5,
+     0
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Unscrew the pen and lay every part on the paper. Draw around each part and give it a name.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "refill",
+      "spring",
+      "body",
+      "button",
+      "cap"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Next to each part, write or say what that part does. What is the spring for? Guess first, then look closely."
+   },
+   {
+    "t": "Put the pen together but leave out the spring. Try to use the pen. What goes wrong? Try again leaving out a different part."
+   },
+   {
+    "t": "Draw the pen as a system: the parts around the outside, and in the middle what they do together.",
+    "pic": {
+     "k": "web",
+     "w": 200,
+     "h": 130,
+     "nodes": [
+      [
+       100,
+       65,
+       "a pen that writes"
+      ],
+      [
+       30,
+       12,
+       "refill"
+      ],
+      [
+       100,
+       12,
+       "spring"
+      ],
+      [
+       170,
+       12,
+       "body"
+      ],
+      [
+       40,
+       118,
+       "button"
+      ],
+      [
+       160,
+       118,
+       "cap"
+      ]
+     ],
+     "links": [
+      [
+       1,
+       0
+      ],
+      [
+       2,
+       0
+      ],
+      [
+       3,
+       0
+      ],
+      [
+       4,
+       0
+      ],
+      [
+       5,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Put the whole pen back together and write one sentence with it: what can the whole pen do that no part can do alone?"
+   }
+  ],
+  "after": "Find the parts of something larger: a bicycle, a kitchen, a cricket team. Then a living whole: a banyan tree cannot make seeds without one tiny kind of wasp who lives inside the figs, and the wasp cannot live without the tree. Who is a part of whom?"
+ },
+ {
+  "id": "chain",
+  "name": "What happens next?",
+  "level": 1,
+  "idea": "One thing leads to another. If you follow the chain, you can see what is coming.",
+  "need": "two or more people, paper and a pencil",
+  "about": "A game with no winner. Someone says a thing that happens, and the next person says what happens because of it. The chain can go a very long way.",
+  "cover": {
+   "k": "web",
+   "w": 224,
+   "h": 108,
+   "nodes": [
+    [
+     58,
+     12,
+     "no rain"
+    ],
+    [
+     166,
+     12,
+     "the tank dries"
+    ],
+    [
+     166,
+     54,
+     "fields get no water"
+    ],
+    [
+     58,
+     54,
+     "less rice grows"
+    ],
+    [
+     58,
+     96,
+     "rice costs more"
+    ]
+   ],
+   "links": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "The first person says something that could happen. The next person says: and so… Keep going round. Each new thing must really follow from the one before.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "No rain comes.",
+      "And so the tank dries.",
+      "And so the fields get no water.",
+      "And so…"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw your chain. Put each happening in a box and join the boxes with arrows. An arrow means: this leads to that.",
+    "pic": {
+     "k": "web",
+     "w": 224,
+     "h": 108,
+     "nodes": [
+      [
+       58,
+       12,
+       "no rain"
+      ],
+      [
+       166,
+       12,
+       "the tank dries"
+      ],
+      [
+       166,
+       54,
+       "fields get no water"
+      ],
+      [
+       58,
+       54,
+       "less rice grows"
+      ],
+      [
+       58,
+       96,
+       "rice costs more"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    }
+   },
+   {
+    "t": "One happening can lead to two things at once. Find a box in your chain where that is true, and draw a second arrow from it.",
+    "pic": {
+     "k": "web",
+     "w": 224,
+     "h": 108,
+     "nodes": [
+      [
+       58,
+       12,
+       "no rain"
+      ],
+      [
+       166,
+       12,
+       "the tank dries"
+      ],
+      [
+       166,
+       54,
+       "fields get no water"
+      ],
+      [
+       50,
+       54,
+       "herons fly away"
+      ],
+      [
+       166,
+       96,
+       "less rice grows"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now go backwards from your first box. What happened before it? And before that?"
+   },
+   {
+    "t": "Play again with a happy start: a new well, a rainy week, a library opening on your street."
+   }
+  ],
+  "after": "Look at the end of your longest chain. Would anyone have guessed it from the first box? Who is touched by your chain besides people: which animals, plants, rivers?"
+ },
+ {
+  "id": "stringweb",
+  "name": "The string web",
+  "level": 2,
+  "idea": "In a living system everyone is joined to everyone else, mostly through others. Pull one thread and far corners feel it.",
+  "need": "a ball of string or wool, five or more people (soft toys can stand in), paper for name cards",
+  "about": "Become a pond. Each person is one of the beings who live in and around the water, and the string shows who needs whom.",
+  "cover": {
+   "k": "web",
+   "w": 210,
+   "h": 167,
+   "nodes": [
+    [
+     105,
+     9,
+     "sun"
+    ],
+    [
+     105,
+     48,
+     "water plants"
+    ],
+    [
+     40,
+     88,
+     "snails"
+    ],
+    [
+     105,
+     88,
+     "tadpoles"
+    ],
+    [
+     172,
+     88,
+     "small fish"
+    ],
+    [
+     60,
+     130,
+     "frogs"
+    ],
+    [
+     150,
+     130,
+     "heron"
+    ],
+    [
+     105,
+     155,
+     "mud and tiny beings"
+    ]
+   ],
+   "links": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     2,
+     6
+    ],
+    [
+     7,
+     1
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Make a name card for each being of the pond and hand them out: sun, water plants, snails, tadpoles, small fish, frogs, a heron, and the mud with its tiny beings who turn dead things back into food for plants.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "sun",
+      "water plants",
+      "snails",
+      "tadpoles",
+      "small fish",
+      "frogs",
+      "heron",
+      "mud and tiny beings"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Stand in a circle. The sun holds the end of the string and passes the ball to someone who needs the sun. That being passes the ball to someone who needs them, or whom they need. Say the reason aloud each time."
+   },
+   {
+    "t": "Keep going until everyone holds the string at least twice. You have made a web.",
+    "pic": {
+     "k": "web",
+     "w": 210,
+     "h": 167,
+     "nodes": [
+      [
+       105,
+       9,
+       "sun"
+      ],
+      [
+       105,
+       48,
+       "water plants"
+      ],
+      [
+       40,
+       88,
+       "snails"
+      ],
+      [
+       105,
+       88,
+       "tadpoles"
+      ],
+      [
+       172,
+       88,
+       "small fish"
+      ],
+      [
+       60,
+       130,
+       "frogs"
+      ],
+      [
+       150,
+       130,
+       "heron"
+      ],
+      [
+       105,
+       155,
+       "mud and tiny beings"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       6
+      ],
+      [
+       2,
+       6
+      ],
+      [
+       7,
+       1
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now the water plants tug the string gently. Everyone who feels the tug tugs too. How far does it travel?"
+   },
+   {
+    "t": "Imagine one being disappears: that person lets go of the string. What happens to the web? Who is in trouble first? Who is in trouble later?"
+   }
+  ],
+  "after": "There is no top and no bottom in the web, and no being who is only useful or only a pest. Make a web for another place: a banyan tree, a paddy field, a tide pool, the soil under your feet. Where do you stand in a web?"
+ },
+ {
+  "id": "journey",
+  "name": "Where from, where to?",
+  "level": 2,
+  "idea": "Nothing starts in the shop and nothing ends in the bin. Everything comes from somewhere and goes somewhere.",
+  "need": "paper and a pencil, and something from your kitchen",
+  "about": "Pick one ordinary thing, a roti or a glass of tap water, and follow its whole journey: back to where it began, and forward to where it goes after you.",
+  "cover": {
+   "k": "web",
+   "w": 224,
+   "h": 108,
+   "nodes": [
+    [
+     58,
+     12,
+     "wheat field"
+    ],
+    [
+     166,
+     12,
+     "harvest"
+    ],
+    [
+     166,
+     54,
+     "mill"
+    ],
+    [
+     58,
+     54,
+     "flour in a shop"
+    ],
+    [
+     58,
+     96,
+     "your kitchen"
+    ],
+    [
+     166,
+     96,
+     "roti"
+    ]
+   ],
+   "links": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     4,
+     5
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Start with a roti on your plate. Ask: where was it just before this? And before that? Go back as far as you can, and draw each stop.",
+    "pic": {
+     "k": "web",
+     "w": 224,
+     "h": 108,
+     "nodes": [
+      [
+       58,
+       12,
+       "wheat field"
+      ],
+      [
+       166,
+       12,
+       "harvest"
+      ],
+      [
+       166,
+       54,
+       "mill"
+      ],
+      [
+       58,
+       54,
+       "flour in a shop"
+      ],
+      [
+       58,
+       96,
+       "your kitchen"
+      ],
+      [
+       166,
+       96,
+       "roti"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ]
+    }
+   },
+   {
+    "t": "At every stop, ask who and what was needed: people, animals, soil, rain, sun, diesel, electricity. Add them beside the stop. Ask a grown-up when you are stuck."
+   },
+   {
+    "t": "Now go forwards. Half a roti is left over. Where does it go next? And after that?",
+    "pic": {
+     "k": "web",
+     "w": 224,
+     "h": 66,
+     "nodes": [
+      [
+       58,
+       12,
+       "leftover roti"
+      ],
+      [
+       166,
+       12,
+       "the bin"
+      ],
+      [
+       166,
+       54,
+       "a truck"
+      ],
+      [
+       58,
+       54,
+       "the dump"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Draw a second way forward from the same leftover: to a cow, to the crows and sparrows, or into compost. Where does each path end?"
+   },
+   {
+    "t": "Look at the whole journey. Which path makes a circle, coming back to a field? Which path is a line that just stops?"
+   }
+  ],
+  "after": "Follow a glass of tap water in the same way: back to the cloud, and forward down the drain. Then follow a plastic wrapper. Which of the three journeys can go round and round? Which cannot?"
+ },
+ {
+  "id": "loops",
+  "name": "Loops that grow, loops that settle",
+  "level": 3,
+  "idea": "When a chain bends round and feeds itself, it becomes a loop. Some loops make things grow faster and faster. Others bring things back to steady.",
+  "need": "a bowl of beans or pebbles, paper and a pencil",
+  "about": "Chains are simple: this leads to that. The surprises in the world come from loops, where the end of a chain reaches back and changes its own beginning.",
+  "cover": {
+   "k": "web",
+   "w": 200,
+   "h": 105,
+   "nodes": [
+    [
+     100,
+     12,
+     "you practise"
+    ],
+    [
+     156.2,
+     93,
+     "you get better"
+    ],
+    [
+     51.9,
+     93,
+     "you enjoy it more"
+    ]
+   ],
+   "links": [
+    [
+     0,
+     1,
+     "+"
+    ],
+    [
+     1,
+     2,
+     "+"
+    ],
+    [
+     2,
+     0,
+     "+"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "A growing loop. Read it round: the more you practise, the better you get; the better you get, the more you enjoy it; the more you enjoy it, the more you practise. A plus sign means: more of this gives more of that.",
+    "pic": {
+     "k": "web",
+     "w": 200,
+     "h": 105,
+     "nodes": [
+      [
+       100,
+       12,
+       "you practise"
+      ],
+      [
+       156.2,
+       93,
+       "you get better"
+      ],
+      [
+       51.9,
+       93,
+       "you enjoy it more"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1,
+       "+"
+      ],
+      [
+       1,
+       2,
+       "+"
+      ],
+      [
+       2,
+       0,
+       "+"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Feel a growing loop with beans. A secret is told to one person. Each minute, everyone who knows tells one new person. Lay out beans: 1, then 2, then 4, then 8. How many rounds until a school of 500 knows?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1",
+      "2",
+      "4",
+      "8",
+      "16",
+      "?"
+     ]
+    }
+   },
+   {
+    "t": "A growing loop can run the other way too. The less you practise, the worse it feels, and the less you practise. It is the same loop."
+   },
+   {
+    "t": "A settling loop. The hungrier you are, the more you eat. The more you eat, the less hungry you are. A minus sign means: more of this gives less of that. The loop brings you back to steady.",
+    "pic": {
+     "k": "web",
+     "w": 200,
+     "h": 60,
+     "nodes": [
+      [
+       50,
+       30,
+       "hunger"
+      ],
+      [
+       150,
+       30,
+       "eating"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1,
+       "+"
+      ],
+      [
+       1,
+       0,
+       "-"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Feel a settling loop: stand on one leg with your eyes open. Notice the tiny wobbles. Each lean is answered by a push the other way."
+   },
+   {
+    "t": "Sort these into growing or settling: a rumour, thirst and drinking, a snowball rolling downhill, sweating when you are hot, money earning interest in a bank.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "a rumour",
+      "thirst and drinking",
+      "a snowball rolling downhill",
+      "sweating when you are hot",
+      "money earning interest"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Nothing in the world grows for ever. Every growing loop meets a settling loop somewhere. What stops the secret from spreading? What stops a herd of deer from growing without end?"
+ },
+ {
+  "id": "bottleneck",
+  "name": "The bottleneck game",
+  "level": 3,
+  "idea": "A chain is only as fast as its slowest link. Speeding up any other link changes nothing.",
+  "need": "four people (or four cups and one person moving between them), a big bowl of beans, a clock",
+  "about": "A factory line made of people and beans. Everyone works hard, and still very little comes out of the end. Find out why, and fix it.",
+  "cover": {
+   "k": "web",
+   "w": 220,
+   "h": 30,
+   "nodes": [
+    [
+     24,
+     14,
+     "Asha"
+    ],
+    [
+     82,
+     14,
+     "Bilal"
+    ],
+    [
+     140,
+     14,
+     "Chitra"
+    ],
+    [
+     198,
+     14,
+     "Dev"
+    ]
+   ],
+   "links": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     2,
+     3
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Sit in a row. Beans travel from the bowl, through each person in turn, to a cup at the end. On each clap, each person may pass beans to the next.",
+    "pic": {
+     "k": "web",
+     "w": 220,
+     "h": 30,
+     "nodes": [
+      [
+       24,
+       14,
+       "Asha"
+      ],
+      [
+       82,
+       14,
+       "Bilal"
+      ],
+      [
+       140,
+       14,
+       "Chitra"
+      ],
+      [
+       198,
+       14,
+       "Dev"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ]
+    }
+   },
+   {
+    "t": "The rule: everyone may pass three beans on each clap, except the third person, who may pass only one. Play for twenty claps.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Asha: 3 beans a clap",
+      "Bilal: 3 beans a clap",
+      "Chitra: 1 bean a clap",
+      "Dev: 3 beans a clap"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Stop and look. Where have the beans piled up? How many reached the cup at the end?"
+   },
+   {
+    "t": "Try to fix it by making the first person faster: five beans on each clap. Play twenty claps. Did more beans reach the end, or did the pile grow?"
+   },
+   {
+    "t": "Now help the slow link: the third person may pass three. Play again and count.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Asha: 3 beans a clap",
+      "Bilal: 3 beans a clap",
+      "Chitra: 3 beans a clap",
+      "Dev: 3 beans a clap"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "The narrow place is called a bottleneck, after the neck of a bottle, which decides how fast the water pours."
+   }
+  ],
+  "after": "Find the bottleneck in your morning: is it the bathroom, the breakfast, or finding your shoes? Find one on your street. What happens just before a bottleneck? What happens just after?"
+ },
+ {
+  "id": "bucket",
+  "name": "The leaking bucket",
+  "level": 4,
+  "idea": "How much there is of something depends on two flows: how fast it comes in and how fast it goes out.",
+  "need": "a plastic bottle or old bucket, a nail (a grown-up makes the hole), a tap, a marker pen",
+  "about": "A bucket with a hole near the bottom, under a running tap. Will it overflow, run empty, or do something else? Most people guess wrong.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 120,
+   "items": [
+    [
+     "soft",
+     "M50 62H130L122 110H58Z"
+    ],
+    [
+     "cut",
+     "M44 30L58 110H122L136 30"
+    ],
+    [
+     "red",
+     "M90 4V26M84 20L90 28L96 20"
+    ],
+    [
+     "red",
+     "M124 100H158M150 94L160 100L150 106"
+    ]
+   ],
+   "text": [
+    [
+     120,
+     14,
+     "water in"
+    ],
+    [
+     150,
+     118,
+     "water out"
+    ],
+    [
+     90,
+     88,
+     "how much is in"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Ask a grown-up to make a hole, as wide as a pencil lead, near the bottom of a plastic bottle with its top cut off. Do this outside or in a sink.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 120,
+     "items": [
+      [
+       "soft",
+       "M50 62H130L122 110H58Z"
+      ],
+      [
+       "cut",
+       "M44 30L58 110H122L136 30"
+      ],
+      [
+       "red",
+       "M90 4V26M84 20L90 28L96 20"
+      ],
+      [
+       "red",
+       "M124 100H158M150 94L160 100L150 106"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       14,
+       "water in"
+      ],
+      [
+       150,
+       118,
+       "water out"
+      ],
+      [
+       90,
+       88,
+       "how much is in"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Before you start, guess: with the tap running gently, will the water rise until it overflows?"
+   },
+   {
+    "t": "Run the tap at a gentle, steady trickle. Watch the level. It rises, then slows, then stops at one height. Mark that height with the pen."
+   },
+   {
+    "t": "Why does it stop? Deeper water pushes harder, so more water leaves through the hole. The level settles where the water going out equals the water coming in.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "more in than out: the level rises",
+      "more out than in: the level falls",
+      "in equals out: the level stays"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Open the tap a little more. Guess the new level, then watch and mark it. Then ask the grown-up for a second hole, and try again."
+   },
+   {
+    "t": "Draw the bucket with its two arrows. Write on it the three things you could change: the water in, the water out, and how much is in the bucket to begin with.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 120,
+     "items": [
+      [
+       "soft",
+       "M50 62H130L122 110H58Z"
+      ],
+      [
+       "cut",
+       "M44 30L58 110H122L136 30"
+      ],
+      [
+       "red",
+       "M90 4V26M84 20L90 28L96 20"
+      ],
+      [
+       "red",
+       "M124 100H158M150 94L160 100L150 106"
+      ]
+     ],
+     "text": [
+      [
+       120,
+       14,
+       "water in"
+      ],
+      [
+       150,
+       118,
+       "water out"
+      ],
+      [
+       90,
+       88,
+       "how much is in"
+      ]
+     ]
+    }
+   }
+  ],
+  "after": "Many things are buckets: the people in a shop, the money in a piggy bank, the rubbish in a lane, the trees in a forest. For each, what flows in and what flows out? In Tamil Nadu, people long ago built chains of tanks called eri, where the overflow of one tank fills the next. Draw two buckets joined like that."
+ },
+ {
+  "id": "iceberg",
+  "name": "The iceberg",
+  "level": 4,
+  "idea": "What we notice is only the tip. Under it lie the pattern, the way things are set up, and what people believe.",
+  "need": "paper and a pencil, and one small problem from your own week",
+  "about": "Only a small part of an iceberg shows above the sea. Problems are like that. Take one thing that went wrong this week and dive under it, one layer at a time.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 150,
+   "items": [
+    [
+     "soft",
+     "M100 4L150 44H50Z"
+    ],
+    [
+     "paper",
+     "M50 44H150L184 144H16Z"
+    ],
+    [
+     "red",
+     "M0 44H200"
+    ],
+    [
+     "thin",
+     "M38 78H162M27 111H173"
+    ]
+   ],
+   "text": [
+    [
+     100,
+     34,
+     "what happened"
+    ],
+    [
+     100,
+     66,
+     "what keeps happening"
+    ],
+    [
+     100,
+     99,
+     "how things are set up"
+    ],
+    [
+     100,
+     132,
+     "what people believe"
+    ],
+    [
+     24,
+     40,
+     "water line"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Draw an iceberg with a water line and four layers. In the tip, write one thing that happened. Example: I was late for class on Monday.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 150,
+     "items": [
+      [
+       "soft",
+       "M100 4L150 44H50Z"
+      ],
+      [
+       "paper",
+       "M50 44H150L184 144H16Z"
+      ],
+      [
+       "red",
+       "M0 44H200"
+      ],
+      [
+       "thin",
+       "M38 78H162M27 111H173"
+      ]
+     ],
+     "text": [
+      [
+       100,
+       34,
+       "what happened"
+      ],
+      [
+       100,
+       66,
+       "what keeps happening"
+      ],
+      [
+       100,
+       99,
+       "how things are set up"
+      ],
+      [
+       100,
+       132,
+       "what people believe"
+      ],
+      [
+       24,
+       40,
+       "water line"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Dive one layer. Is this a one-time thing, or does it keep happening? Example: I am late on most Mondays, and hardly ever on other days."
+   },
+   {
+    "t": "Dive again. How are things set up so that this keeps happening? Example: on Sundays we sleep late, my bag is not packed, and the Monday bus leaves earlier."
+   },
+   {
+    "t": "Dive to the bottom. What do people believe that keeps things set up this way? Example: mornings will sort themselves out.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Tip: late on Monday",
+      "Pattern: late most Mondays",
+      "Set-up: late Sunday, bag not packed",
+      "Belief: mornings sort themselves out"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now choose where to act. Scolding yourself on Monday morning works on the tip. What would a change at the third layer look like? At the fourth?"
+   }
+  ],
+  "after": "Do an iceberg for something bigger: the lane floods each monsoon, or a bird you used to see has gone. The lower you go, the harder a change is to make, and the longer it lasts. Different people will write different things in the bottom layer. Ask two people and compare."
+ },
+ {
+  "id": "backfire",
+  "name": "Fixes that backfire",
+  "level": 5,
+  "idea": "A quick fix can ease a problem now and feed it later. The harm comes after a delay, so people do not connect the two.",
+  "need": "paper and a pencil, and a grown-up to talk with",
+  "about": "Scratch a mosquito bite and it feels better at once. A minute later it itches more. The same trap catches families, farmers and whole governments.",
+  "cover": {
+   "k": "web",
+   "w": 210,
+   "h": 91,
+   "nodes": [
+    [
+     105,
+     12,
+     "the problem"
+    ],
+    [
+     35.7,
+     79,
+     "a quick fix"
+    ],
+    [
+     150.0,
+     79,
+     "a side effect, later"
+    ]
+   ],
+   "links": [
+    [
+     0,
+     1,
+     "+"
+    ],
+    [
+     1,
+     0,
+     "-"
+    ],
+    [
+     1,
+     2,
+     "+"
+    ],
+    [
+     2,
+     0,
+     "+"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Here is the shape of the trap. The problem calls for a quick fix. The fix shrinks the problem, which is the minus sign. But the fix also sets off a side effect that arrives later and makes the problem grow.",
+    "pic": {
+     "k": "web",
+     "w": 210,
+     "h": 91,
+     "nodes": [
+      [
+       105,
+       12,
+       "the problem"
+      ],
+      [
+       35.7,
+       79,
+       "a quick fix"
+      ],
+      [
+       150.0,
+       79,
+       "a side effect, later"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1,
+       "+"
+      ],
+      [
+       1,
+       0,
+       "-"
+      ],
+      [
+       1,
+       2,
+       "+"
+      ],
+      [
+       2,
+       0,
+       "+"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fill in the shape for the mosquito bite. What is the problem, the quick fix and the side effect that comes later?",
+    "pic": {
+     "k": "web",
+     "w": 210,
+     "h": 91,
+     "nodes": [
+      [
+       105,
+       12,
+       "the bite itches"
+      ],
+      [
+       35,
+       79,
+       "scratching"
+      ],
+      [
+       155.4,
+       79,
+       "the skin gets sore"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1,
+       "+"
+      ],
+      [
+       1,
+       0,
+       "-"
+      ],
+      [
+       1,
+       2,
+       "+"
+      ],
+      [
+       2,
+       0,
+       "+"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fill it in for homework: you stay up late to finish. What is the side effect the next day, and how does it feed the problem?"
+   },
+   {
+    "t": "A real one from many Indian villages and cities. When a well runs dry, people dig a deeper borewell. It works. But every deeper well draws the ground water down further, for everyone.",
+    "pic": {
+     "k": "web",
+     "w": 210,
+     "h": 91,
+     "nodes": [
+      [
+       105,
+       12,
+       "the well runs dry"
+      ],
+      [
+       35,
+       79,
+       "dig deeper"
+      ],
+      [
+       155.4,
+       79,
+       "ground water sinks"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1,
+       "+"
+      ],
+      [
+       1,
+       0,
+       "-"
+      ],
+      [
+       1,
+       2,
+       "+"
+      ],
+      [
+       2,
+       0,
+       "+"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mark the delay on each drawing: which arrow is slow? The delay is what hides the trap."
+   },
+   {
+    "t": "For each of your three drawings, think of a slower fix that does not feed the problem. For the wells, ask a grown-up what a recharge pit or a village tank does."
+   }
+  ],
+  "after": "Find a fix that backfires in the news this week, or in your own home. People are not foolish to choose quick fixes: the relief is real and it comes at once. What would help a person, or a town, wait for the slower fix?"
+ },
+ {
+  "id": "mapsystem",
+  "name": "Map a system you live in",
+  "level": 5,
+  "idea": "If you can draw a system, you can find the place where a small change makes a large difference.",
+  "need": "a large sheet of paper, pencils, a week",
+  "about": "Put together everything from this stream. Choose a real system that you are part of, map it, and try one change. The scientist Donella Meadows spent her life looking for such places to intervene, and wrote that they are rarely where people first push.",
+  "cover": {
+   "k": "web",
+   "w": 214,
+   "h": 181,
+   "nodes": [
+    [
+     107,
+     9,
+     "food comes home"
+    ],
+    [
+     107,
+     48,
+     "cooking and eating"
+    ],
+    [
+     57.3,
+     88,
+     "peels and leftovers"
+    ],
+    [
+     170,
+     88,
+     "wrappers"
+    ],
+    [
+     50,
+     130,
+     "compost"
+    ],
+    [
+     170,
+     130,
+     "the bin"
+    ],
+    [
+     50,
+     169,
+     "soil and plants"
+    ],
+    [
+     170,
+     169,
+     "the dump"
+    ]
+   ],
+   "links": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     2,
+     4
+    ],
+    [
+     2,
+     5
+    ],
+    [
+     3,
+     5
+    ],
+    [
+     4,
+     6
+    ],
+    [
+     5,
+     7
+    ],
+    [
+     6,
+     0
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose a system you live inside: your kitchen's waste, the water in your home, the traffic at your gate, your family's mornings.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Parts",
+      "Links",
+      "Loops",
+      "Buckets",
+      "Bottleneck",
+      "One change"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "List the parts. Include the beings who are not people: the crows, the street dogs, the soil, the neem tree, the tiny beings in the compost."
+   },
+   {
+    "t": "Draw the links with arrows. Here is one family's kitchen waste.",
+    "pic": {
+     "k": "web",
+     "w": 214,
+     "h": 181,
+     "nodes": [
+      [
+       107,
+       9,
+       "food comes home"
+      ],
+      [
+       107,
+       48,
+       "cooking and eating"
+      ],
+      [
+       57.3,
+       88,
+       "peels and leftovers"
+      ],
+      [
+       170,
+       88,
+       "wrappers"
+      ],
+      [
+       50,
+       130,
+       "compost"
+      ],
+      [
+       170,
+       130,
+       "the bin"
+      ],
+      [
+       50,
+       169,
+       "soil and plants"
+      ],
+      [
+       170,
+       169,
+       "the dump"
+      ]
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       2,
+       5
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       4,
+       6
+      ],
+      [
+       5,
+       7
+      ],
+      [
+       6,
+       0
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Mark what you have learned to see. Is there a loop? A bucket that fills, and what flows in and out of it? A bottleneck? A quick fix that backfires?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "a loop?",
+      "a bucket, with its in and out?",
+      "a bottleneck?",
+      "a fix that backfires?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose one change, as small as you can make it, at a place where you think it will matter. Say what you expect to happen."
+   },
+   {
+    "t": "Try it for one week, and write down each day what you see. Then draw the map again. What did the system do that you did not expect?"
+   }
+  ],
+  "after": "A system often pushes back against a change. Did yours? Who else would need to agree for your change to last? Show your two maps to them and listen to how they see it. They live in the same system and may see parts you missed."
+ }
+]

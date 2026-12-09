@@ -1,4 +1,4 @@
-// Stream: the fifth tab, after Library. Each stream (origami, coding without a computer, secret codes, kolam, paper engineering) has two things to make at
+// Stream: the fifth tab, after Library. Each stream (origami, coding without a computer, secret codes, kolam, paper engineering, systems thinking) has two things to make at
 // each of the five levels; one opens with what it is and then every step; Back returns to the list. Prints what it saw.
 //   node app/tests/stream.js http://127.0.0.1:8765/app.html [folder for screenshots]
 const { chromium } = require("playwright");
@@ -46,7 +46,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   const picks = await p.$$eval('[data-act="strmpick"]', (L) => L.map((x) => x.textContent.trim()));
   check(
     "the Stream screen offers its streams (" + picks.join(", ") + ")",
-    picks.join() === "Origami,Coding,Secret codes,Kolam,Paper engineering",
+    picks.join() === "Origami,Coding,Secret codes,Kolam,Paper engineering,Systems thinking",
   );
   const own = await p.evaluate(() => S.levels.sci);
   check(
@@ -55,7 +55,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   );
   const ids = await p.evaluate(() => Object.values(DATA.stream).flatMap((L) => L.map((x) => x.id)));
   check("every thing to make has its own id", new Set(ids).size === ids.length);
-  for (const k of ["origami", "coding", "codes", "kolam", "paper"]) {
+  for (const k of ["origami", "coding", "codes", "kolam", "paper", "systems"]) {
     await p.click(`[data-act="strmpick"][data-k="${k}"]:not([disabled])`, { timeout: 500 }).catch(() => {}); // the one showing is not a button to press
     await p.waitForTimeout(100);
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-${k}.png` });
