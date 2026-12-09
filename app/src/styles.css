@@ -8720,9 +8720,20 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 .strmlv .seg {
   flex: 1;
 }
-/* the streams to choose from: more than fit on one line, so they wrap */
-.strmpick {
-  flex-wrap: wrap;
+/* the streams to choose from, one card each: its picture on the left, its name and what it is on the right */
+.strmlist {
+  display: grid;
+  gap: 12px;
+}
+.strmcard.strmrow {
+  grid-template-columns: 84px 1fr;
+  column-gap: 14px;
+  align-items: center;
+}
+.strmcard.strmrow svg {
+  grid-row: span 2;
+  height: 84px;
+  margin: 0;
 }
 .strmcard {
   display: grid;

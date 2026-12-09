@@ -43,21 +43,35 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   check("all five tab names fit on a phone", fits);
   await p.click('#nav [data-tab="stream"]');
   await p.waitForTimeout(200);
-  const picks = await p.$$eval('[data-act="strmpick"]', (L) => L.map((x) => [x.dataset.k, x.textContent.trim()]));
+  const picks = await p.$$eval('[data-act="strmpick"]', (L) =>
+    L.map((x) => [x.dataset.k, x.querySelector("b").textContent]),
+  );
   check(
     "the Stream screen offers every stream there is content for (" + picks.map((x) => x[1]).join(", ") + ")",
     picks.length >= 6 && picks.map((x) => x[0]).join() === (await p.evaluate(() => Object.keys(DATA.stream).join())),
   );
-  const own = await p.evaluate(() => S.levels.sci);
   check(
-    "it opens on the child's own level (" + own + ")",
-    (await p.getAttribute('[data-act="strmlvl"][aria-pressed="true"]', "data-l")) === String(own),
+    "each stream's card has a picture and says what the stream is",
+    await p.$$eval('[data-act="strmpick"]', (L) =>
+      L.every(
+        (x) =>
+          x.querySelector("svg :is(polygon, rect, circle, text, path)") &&
+          x.querySelector("span").textContent.length > 30,
+      ),
+    ),
   );
+  if (SHOTS) await p.screenshot({ path: `${SHOTS}/streams.png`, fullPage: true });
+  const own = await p.evaluate(() => S.levels.sci);
   const ids = await p.evaluate(() => Object.values(DATA.stream).flatMap((L) => L.map((x) => x.id)));
   check("every thing to make has its own id", new Set(ids).size === ids.length);
   for (const [k] of picks) {
-    await p.click(`[data-act="strmpick"][data-k="${k}"]:not([disabled])`, { timeout: 500 }).catch(() => {}); // the one showing is not a button to press
+    await p.click(`[data-act="strmpick"][data-k="${k}"]`);
     await p.waitForTimeout(100);
+    if (k === picks[0][0])
+      check(
+        "a stream opens on the child's own level (" + own + ")",
+        (await p.getAttribute('[data-act="strmlvl"][aria-pressed="true"]', "data-l")) === String(own),
+      );
     if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-${k}.png` });
     const steps = [];
     for (let l = 1; l <= 5; l++) {
@@ -106,10 +120,13 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
         check(
           `${id}: Back returns to the ${k} list, on level ${l}`,
           (await p.getAttribute('[data-act="strmlvl"][aria-pressed="true"]', "data-l")) === String(l) &&
-            (await p.getAttribute('[data-act="strmpick"][aria-pressed="true"]', "data-k")) === k,
+            (await p.textContent("#main h1")) === picks.find((x) => x[0] === k)[1],
         );
       }
     }
+    await p.click('[data-act="strmall"]');
+    await p.waitForTimeout(100);
+    check(`${k}: All streams returns to the ten cards`, (await p.$$('[data-act="strmpick"]')).length === picks.length);
     if (k === "origami") {
       const perLevel = [0, 2, 4, 6, 8].map((i) => steps[i] + steps[i + 1]);
       check(
