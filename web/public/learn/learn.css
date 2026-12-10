@@ -101,4 +101,7 @@ ul.bklist { list-style: none; margin: 14px 0; padding: 0; display: grid; gap: 12
   body.mid .qlist { columns: 2; column-gap: 28px; }
 }
 /* The start page, /homeschooling-in-india/ */
+table.cmp { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 15px; }
+table.cmp th, table.cmp td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+table.cmp thead th { border-bottom: 2px solid var(--rule); }
 .startmore { margin-top: 36px; }
