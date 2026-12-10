@@ -97,6 +97,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     commit();
     location.reload;
   });
+  await p.waitForTimeout(1200); // the save above settles (it lands on Today) before the next screen is opened
   // 4. desktop: the track switch and the tab bars fit
   await p.setViewportSize({ width: 1280, height: 800 });
   await p.evaluate(() => {
