@@ -1,0 +1,807 @@
+{
+ "id": "sci.what-is-real.other-minds.L4",
+ "title": "Other minds: do other animals, plants and computers have experiences, and why is it so hard to know?",
+ "level": 4,
+ "summary": {
+  "text": "Someone sips from a tumbler and keeps a still face. Was the drink sour or plain? You cannot taste it for them, so you read the signs: a blink, a pause, a tight lip. In this lesson you test how well signs tell you what another person is experiencing. Then you ask the same question about a crow, an octopus, a bee, a touch-me-not plant, a bacterium and a talking computer. Science cannot yet say who has an inner experience, and you will learn the evidence, the main views and why the question is so hard.",
+  "art": "A child watching a grown-up's face closely as the grown-up sips from a steel tumbler held behind a propped-up book."
+ },
+ "intro": {
+  "hook": "Think of the taste of lemon. Now think of the person nearest to you. When they taste lemon, is it the same for them as it is for you? How could you find out?",
+  "text": "You can ask them, and they will say 'sour'. But 'sour' is a word, and you both learnt it by tasting lemons, each with your own tongue. You have never tasted with theirs. Everything you know about what another person feels comes from outside: their words, their face, what they do. That is true of your closest friend. It is true of a crow at the window and a plant on the sill as well. Today you will find out how far outside signs can take us.",
+  "art": "Two children each biting a slice of lemon and pulling a face, with a question mark in the space between their heads."
+ },
+ "outcomes": [
+  "I can say what is meant by an inner experience, and why I can observe only my own directly.",
+  "I can name three kinds of clue we use to judge another mind: what a being does, how the body is built, and what the being reports.",
+  "I can give an example where each kind of clue fails, even among people.",
+  "I can describe evidence about pain and awareness in fish, crabs, bees and octopuses, and say what it does and does not show.",
+  "I can describe what plants and bacteria sense and do, and give more than one view on what that means.",
+  "I can explain why a computer that talks about feelings is a hard case.",
+  "I can say plainly that science cannot yet tell who has inner experience, and give the main views.",
+  "I can explain two opposite mistakes: reading in too much, and denying too much."
+ ],
+ "explanations": [
+  {
+   "concept": "An inner experience is what something is like for the one who has it",
+   "status": "idea",
+   "definition": "An inner experience is what a moment is like from the inside for the one having it: the sourness of lemon as tasted, the redness of a tomato as seen.",
+   "description": "Bite a slice of lemon. Your tongue senses the acid, a signal runs to your brain, and your face screws up. A scientist could record all of that from outside. There is also something else: the sourness itself, as you taste it. That is called an inner experience. The lesson 'Awareness and experience' looked at what your own is like. Here we ask who else has one. In 1974 the philosopher Thomas Nagel put it in one phrase: a being has experiences if there is something it is like to be that being. Science uses the word every day and has no final definition of it. No instrument measures experience, and nobody knows why any signal should come with one. Keep that in mind as we go on.",
+   "examples": [
+    "A thermometer in hot tea responds to heat. Most people assume there is nothing it is like to be a thermometer. Nobody can prove that.",
+    "When you are in deep, dreamless sleep, your body still responds to a loud sound, and afterwards you recall no experience at all."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Nagel, in his 1974 essay 'What Is It Like to Be a Bat?'",
+     "explanation": "A bat finds her way by sound echoes. We can learn everything about how that works and still not know what it is like for the bat. Facts from outside do not reach the experience."
+    },
+    {
+     "who": "Daniel Dennett, an American philosopher, from 1991",
+     "explanation": "The idea of a private inner 'what it is like', separate from everything a being does and can report, is a confusion. Explain all the doing and reporting, and nothing is left over."
+    }
+   ],
+   "art": "A child tasting lemon, with the outside drawn in clear lines (tongue, nerve, brain, face) and a soft glow inside the head labelled with a question mark.",
+   "context": "This card says what 'inner experience' means and admits that science has only a working use of the word."
+  },
+  {
+   "concept": "You can observe only one inner experience directly, and it is your own",
+   "status": "idea",
+   "definition": "The problem of other minds is the question of how anyone can know that any being other than themselves has inner experience.",
+   "description": "Here is the difficulty at its plainest. Your own experience you have. You do not need evidence that the lemon is sour to you. Everyone else's experience you do not have. You cannot step inside your friend and taste with her tongue. So for every being but yourself, you work from the outside. Philosophers call this the problem of other minds. It can sound silly, since of course your friend has experiences. Almost nobody doubts that. The point is to notice how you know. You do not observe her experience. You conclude it from what you can observe. Once you see that, the question about a crow or a plant is the same kind of question, with different evidence. So what evidence do we use?",
+   "examples": [
+    "Two friends both call the sky 'blue'. Nothing they can say or do shows that the colour is the same for both.",
+    "You cannot remember being a newborn baby. Even your own earliest experiences you know only from what others tell you."
+   ],
+   "perspectives": [
+    {
+     "who": "Zhuangzi, chapter 17, in China about the 4th century BCE",
+     "explanation": "Walking on a bridge, Zhuangzi says the fish below are enjoying themselves. His friend Huizi asks: you are not a fish, so how do you know? Zhuangzi replies: you are not me, so how do you know that I do not know?"
+    },
+    {
+     "who": "Dharmakirti, a Buddhist philosopher in India about the 7th century CE",
+     "explanation": "He wrote a short work on proving that other minds exist. We see that our own actions and speech follow from our own intentions. When we see such actions in another body, we reason that a mind is behind them too."
+    }
+   ],
+   "art": "Two figures on a bridge looking down at fish in a stream, each with a closed thought bubble that the other cannot see into.",
+   "context": "This card states the problem of other minds and shows it was asked in ancient China and India."
+  },
+  {
+   "concept": "We judge other minds by three kinds of clue: what they do, how they are built and what they tell us",
+   "status": "idea",
+   "definition": "Behaviour is what a being does. Likeness is how far a being's body and workings resemble our own. Report is what a being tells us about their own state.",
+   "description": "Watch how you decide that a friend is in pain. First, what she does: she cries out, pulls her hand away, rubs the place. Second, how she is built: she has skin, nerves and a brain like yours, and you know what a burn does to you. Third, what she tells you: 'It hurts.' These are the three kinds of clue. Scientists call them behaviour, likeness and report. With a friend, all three agree, so you feel sure. In the Sour Cup test you had only the first one, and only a face. You found that it tells you something and can also mislead you. For beings other than people, one or two of the clues are usually missing. And even among people, each clue can fail.",
+   "examples": [
+    "A baby cannot report, so we rely on behaviour and likeness.",
+    "A person acting in a film gives all the behaviour of grief without the grief.",
+    "A person who has been given a medicine that stops all movement gives no behaviour and no report, and may be fully awake."
+   ],
+   "perspectives": [],
+   "one_view": "These three clues are simply a description of the evidence that researchers and everyone else use. How much weight each deserves is argued over, and the following cards show where.",
+   "art": "Three labelled lenses over a child holding a hurt finger: one on her wince, one on a nerve running up her arm, one on her speech bubble.",
+   "context": "This card sorts the evidence for another mind into three kinds, so each can be examined."
+  },
+  {
+   "concept": "Even in people, doing and experiencing can come apart",
+   "status": "defined",
+   "definition": "Blindsight is a condition, after injury to one part of the brain, in which a person responds correctly to things they say they cannot see.",
+   "description": "How badly can the clues fail? In the 1970s the psychologist Lawrence Weiskrantz worked with a man whose brain injury had left part of his view blank. The man said he saw nothing there. Asked to guess where a light was, he pointed correctly far more often than chance. His body used the light, and he reported no experience of it. Weiskrantz named this blindsight. The opposite also happens. In 2006 Adrian Owen's team put a woman who had shown no response for months into a brain scanner. They asked her to imagine playing tennis. Her brain answered in the same way as a healthy person's. So behaviour can be there without reported experience, and experience can be there with no behaviour at all.",
+   "examples": [
+    "A person walking in their sleep can open doors and climb stairs, and recall nothing in the morning.",
+    "You can travel a familiar route while thinking of something else, and arrive with no memory of the turns."
+   ],
+   "perspectives": [],
+   "one_view": "Blindsight and hidden awareness in unresponsive patients are recorded medical findings. What they tell us about other beings is a matter of interpretation taken up in later cards.",
+   "art": "A man pointing accurately at a small light in the part of his view that is drawn as blank grey, and beside him a brain scan with one area lit.",
+   "context": "This card shows that behaviour and inner experience can separate even in people, which is why behaviour alone cannot settle the question."
+  },
+  {
+   "concept": "People are animals, so likeness with other animals runs deep",
+   "status": "defined",
+   "definition": "Shared ancestry means that two kinds of living being descend from the same earlier beings, and so share body parts, body chemistry and ways of behaving that they inherited.",
+   "description": "The second clue, likeness, is strong for one reason: people are animals. Every animal alive today is our relative, near or distant. A dog's brain has the same main parts as yours. The same chemicals carry signals between a dog's nerve cells and between yours. Medicines that dull pain in people dull it in dogs, rats and fish. In 1871 Charles Darwin wrote that the difference in mind between people and the animals nearest to us is one of degree and not of kind. In 1872 he wrote a whole book comparing how people, dogs, cats and monkeys show fear, anger and joy in their faces and bodies. If bodies changed step by step over a very long time, it would be odd for experience to appear all at once in one kind of animal.",
+   "examples": [
+    "A rat who is tickled gives very high chirps and returns to the hand for more. Jaak Panksepp recorded this in the 1990s.",
+    "People and chimpanzees shared ancestors about 60 to 70 lakh years ago. People and fish shared ancestors more than 40 crore years ago."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin, in 'The Descent of Man', 1871, and 'The Expression of the Emotions', 1872",
+     "explanation": "Minds, like bodies, came about by small steps. So the feelings of other animals are related to ours, as their bones are."
+    },
+    {
+     "who": "René Descartes, in his 'Discourse on Method', 1637",
+     "explanation": "Animals other than people are like clockwork machines. They move and cry out, and because they have no language, he held that they have no thought. This view guided much European science for two hundred years."
+    },
+    {
+     "who": "John Stuart Mill, in 1865, on the argument from likeness",
+     "explanation": "I know that in me, feelings come between what happens to my body and what I do. Others have bodies like mine and act as I do. So I conclude they have feelings too. Critics reply that this reasons from one case only: myself."
+    }
+   ],
+   "art": "A family tree with a child, a chimpanzee, a dog, a crow and a fish on its branches, all joined to one trunk.",
+   "context": "This card gives the main reason scientists expect experience in other animals: people are animals, and share ancestry and body workings with the rest."
+  },
+  {
+   "concept": "Scientists have stated publicly that many other animals probably have experiences",
+   "status": "debated",
+   "definition": "Sentience is the ability to have experiences that feel good or bad to the one having them, such as pain, comfort or fear.",
+   "description": "For much of the 1900s, many scientists avoided the subject of animal minds. That has changed. In July 2012 a group of brain scientists meeting at Cambridge signed a declaration. It said that people are not alone in having the brain workings that produce awareness, and that all mammals, all birds and many other animals, including octopuses, have them too. In April 2024 a second statement, the New York Declaration, went further. It said there is strong scientific support for experience in mammals and birds. It said there is at least a realistic possibility of it in all animals with backbones and in many without, such as insects, crabs and octopuses. Note the careful words: 'support' and 'possibility'. These are judgements of evidence. They are not measurements of experience.",
+   "examples": [
+    "A New Caledonian crow bends a twig into a hook to pull grubs out of wood, and keeps a good tool for later.",
+    "A mother cow separated from her calf calls and searches for days.",
+    "Scrub jays who have been watched while hiding food come back later and move it, when the watcher has gone."
+   ],
+   "perspectives": [
+    {
+     "who": "The signers of the Cambridge Declaration, 2012, and the New York Declaration, 2024",
+     "explanation": "The weight of evidence from brains and behaviour makes it unreasonable to assume that only people have experiences. Where it is a realistic possibility, it should be taken into account."
+    },
+    {
+     "who": "Cautious researchers such as the psychologist Cecilia Heyes",
+     "explanation": "Much striking animal behaviour can be explained by simple learning. We should not conclude more about inner life than the experiments demand, though this caution cuts both ways and does not show that experience is absent."
+    }
+   ],
+   "art": "A crow holding a hooked twig in her beak over a hole in a log, with a grub visible inside.",
+   "context": "This card reports what groups of scientists have declared about other animals, and how carefully they worded it."
+  },
+  {
+   "concept": "Pain is the test case: fish and crabs do more than flinch",
+   "status": "debated",
+   "definition": "A reflex is a fast, automatic pulling away from harm. Researchers look for behaviour beyond a reflex, such as guarding a wound, learning to avoid a place, or giving up something valued to escape.",
+   "description": "How would you test for pain in a being who cannot report? A reflex is not enough, since a hand jerks from a hot pan before any pain is felt. So researchers look for more. In 2003 Lynne Sneddon put a little bee venom or vinegar on the lips of rainbow trout. The fish rocked from side to side, rubbed their lips on the gravel and stopped feeding for hours. Given a painkiller, they behaved normally again. Robert Elwood gave hermit crabs small electric shocks inside their shells. Crabs left a shell they liked less after fewer shocks, and held on longer in a good one. That is weighing one thing against another. In 2022, after a review led by Jonathan Birch, the United Kingdom's animal welfare law was widened to include crabs, lobsters and octopuses.",
+   "examples": [
+    "Fish in Sneddon's tests who normally avoid a new object stopped avoiding it after the venom, as if their attention was taken up.",
+    "A shore crab who gets a shock in a dark shelter learns to stay out of that shelter, though crabs prefer the dark."
+   ],
+   "perspectives": [
+    {
+     "who": "Lynne Sneddon, Robert Elwood and Jonathan Birch",
+     "explanation": "Guarding, learning, weighing costs and responding to painkillers are the same signs we accept as evidence of pain in a dog or a baby. The fair conclusion is that fish and crabs probably feel pain."
+    },
+    {
+     "who": "Brian Key and James Rose, who study the brain and fish",
+     "explanation": "In people, pain depends on the outer layers of the brain, called the cortex. Fish lack these layers. They argue that the behaviour can occur without felt pain. Others reply that a different body may do the same job with different parts."
+    }
+   ],
+   "art": "A rainbow trout rubbing the side of her mouth on gravel at the bottom of a tank, and a hermit crab half out of a shell.",
+   "context": "This card shows how scientists look for pain in animals who cannot tell us, and why they still disagree."
+  },
+  {
+   "concept": "Insects were long thought of as tiny robots, and bees have upset that picture",
+   "status": "debated",
+   "definition": "A mood-like state is a lasting change, after a good or bad event, in how a being responds to things that are unclear.",
+   "description": "A fish has a backbone and a brain somewhat like ours. A bee is far more distant. A honeybee's brain is smaller than a sesame seed and holds about ten lakh nerve cells. Yet bees do surprising things. In 2011 Melissa Bateson and Geraldine Wright trained honeybees to tell a smell that meant sugar from a smell that meant something bitter. Then they shook half the bees, as a raid on the hive would. Offered an in-between smell, the shaken bees more often treated it as bad. In people we call that a gloomy mood. In 2022 Samadi Galpayage and Lars Chittka's team found that bumblebees roll small wooden balls about again and again, for no food reward. Younger bees roll more. Whether bees experience anything while doing so, nobody can yet say.",
+   "examples": [
+    "A honeybee who finds flowers dances in the dark hive, and the angle and length of her dance tell others the direction and distance. Karl von Frisch decoded this and shared a Nobel Prize in 1973.",
+    "Bumblebees can learn to pull a string to reach sugar by watching another bee do it."
+   ],
+   "perspectives": [
+    {
+     "who": "Lars Chittka, in his 2022 book 'The Mind of a Bee'",
+     "explanation": "Bees learn, plan, play and show mood-like states. The simplest explanation is that there is at least a basic inner life in a bee."
+    },
+    {
+     "who": "Researchers who build insect-like robots, and some who study insect nerves",
+     "explanation": "Each of these behaviours can be produced by a small circuit with no experience that anyone knows of. Until we know what experience requires, the behaviour cannot settle it."
+    }
+   ],
+   "art": "A bumblebee on her hind legs rolling a small coloured wooden ball, with other bees feeding at a dish behind her.",
+   "context": "This card takes the question to insects, where likeness to us is weak and behaviour is the main clue."
+  },
+  {
+   "concept": "A test built around human senses mostly measures how human a being is",
+   "status": "debated",
+   "definition": "The mirror test checks whether a being who sees a mark on their own body in a mirror tries to touch or inspect the mark on themselves.",
+   "description": "Could one clever test sort this out? In 1970 Gordon Gallup put a dab of paint on the faces of sleeping chimpanzees. On waking and seeing a mirror, they touched the paint on their own faces. Gallup took this as a sign of knowing oneself. Since then some elephants, dolphins and magpies have passed. In 2019 Masanori Kohda reported that a small fish, the cleaner wrasse, scraped a mark off their throat after seeing it in a mirror. Dogs fail. But a dog knows the world chiefly by smell. In 2017 Alexandra Horowitz gave dogs a 'smell mirror': their own scent, altered. They sniffed the altered scent longer, as if noticing the change. So a failed test may tell us about the test and not about the mind.",
+   "examples": [
+    "An Asian elephant named Happy touched a white mark on her own head with her trunk after seeing it in a large mirror in 2006.",
+    "Gorillas often fail, perhaps because staring into another gorilla's eyes is a threat among gorillas.",
+    "A being with no eyes cannot even be given the mirror test."
+   ],
+   "perspectives": [
+    {
+     "who": "Gordon Gallup, who designed the test",
+     "explanation": "Only beings who pass have a sense of themselves. He doubted the fish result and held that touching a mark can be learnt in other ways."
+    },
+    {
+     "who": "Frans de Waal, a Dutch-American student of primates",
+     "explanation": "Knowing oneself is not all-or-nothing. It comes in many kinds and degrees, and each kind of being should be tested through the senses and habits that matter to them."
+    }
+   ],
+   "art": "An elephant in front of a large mirror touching a white mark on her forehead with her trunk, and a dog sniffing a row of small jars.",
+   "context": "This card looks at a famous test for self-knowledge and shows the bias that a single test can carry."
+  },
+  {
+   "concept": "The octopus: a clever being whose body is as unlike ours as an animal's can be",
+   "status": "idea",
+   "definition": "A nerve cell, or neuron, is a cell that carries signals. An octopus has about 50 crore of them, and most are in the arms.",
+   "description": "The octopus tests the likeness clue to its limit. The last ancestors we share with octopuses lived more than 50 crore years ago and were probably small and worm-like. Since then the two lines have gone their own ways. An octopus has about 50 crore nerve cells, roughly as many as a dog. About two-thirds of them are in the eight arms, and an arm can explore and grasp with little direction from the head. Yet octopuses solve puzzles, unscrew jars, squirt water at lamps they seem to dislike, and treat different keepers differently. The philosopher Peter Godfrey-Smith calls meeting an octopus the nearest we may come to meeting an intelligent alien. If there is experience in an octopus, then experience arose in more than one kind of body.",
+   "examples": [
+    "Octopuses in Indonesia carry coconut shell halves across the sea floor and assemble them into a shelter when needed.",
+    "An octopus sleeping in a tank changes skin colour in waves, which some researchers compare cautiously to dreaming.",
+    "Each sucker on an octopus's arm can taste as well as touch."
+   ],
+   "perspectives": [
+    {
+     "who": "Peter Godfrey-Smith, in his 2016 book 'Other Minds'",
+     "explanation": "Mind evolved at least twice, in our line and in the octopus's. Experience probably grew gradually out of sensing and acting, long before big brains."
+    },
+    {
+     "who": "Scientists who tie experience to particular brain structures found in mammals",
+     "explanation": "An octopus's brain is organised on a completely different plan. We have no way yet to tell whether that plan supports experience, however clever the behaviour."
+    }
+   ],
+   "art": "An octopus under the sea carrying two coconut shell halves beneath her body, with nerve cords drawn faintly along each arm.",
+   "context": "This card uses the octopus to ask whether a being built very differently from us can have experience."
+  },
+  {
+   "concept": "Plants sense, signal, remember and respond, and scientists disagree about what that amounts to",
+   "status": "debated",
+   "definition": "A stimulus is anything a living being detects and responds to, such as light, touch or a chemical. Habituation is learning to stop responding to a stimulus that proves harmless.",
+   "description": "Now leave animals. A plant has no nerve cells. A plant does sense light, gravity, touch, water, chemicals in the air and damage to their own leaves. In the early 1900s, in Kolkata, Jagadish Chandra Bose built instruments that recorded tiny movements and electrical signals in plants, and showed that a touch-me-not sends an electrical pulse along the stem when touched. In 2014 Monica Gagliano dropped potted touch-me-nots a short, harmless distance, again and again. They stopped folding their leaves. Shaken in a different way, they folded at once, so they were not simply tired. Weeks later they still did not fold for the drop. Plants sense, remember and decide. Many plant scientists describe the same findings as automatic responses, and say experience cannot be concluded from them.",
+   "examples": [
+    "A Venus flytrap shuts only when two of the trap's trigger hairs are touched within about half a minute. One touch is not enough.",
+    "A tomato plant being eaten by caterpillars releases chemicals into the air. Nearby tomato plants detect them and make their own leaves harder to digest.",
+    "Medicines that put people to sleep for operations also stop a touch-me-not from folding and a Venus flytrap from closing."
+   ],
+   "perspectives": [
+    {
+     "who": "Jagadish Chandra Bose, and today Monica Gagliano, Stefano Mancuso and Paco Calvo",
+     "explanation": "Plants show the marks of a mind: sensing, learning, memory and choice. Bose held that response runs without a break through all living things. His measurements were sound, and his wider idea is not accepted by most scientists."
+    },
+    {
+     "who": "Lincoln Taiz and seven other plant scientists, in a 2019 paper",
+     "explanation": "Plant responses are real and impressive, and can be explained by chemistry and growth. In their view experience needs a complex brain, and a plant neither has one nor needs one. Their critics say that this assumes what it sets out to prove."
+    }
+   ],
+   "art": "A touch-me-not plant with half the leaves folded, a thin electrical trace drawn on paper beside the stem, and a small portrait of J. C. Bose with an instrument.",
+   "context": "This card gives the evidence about plants and the open disagreement among scientists over what it means."
+  },
+  {
+   "concept": "Single cells with no nerves at all sense, compare and choose",
+   "status": "debated",
+   "definition": "A slime mould is a living being made of one giant cell that creeps over damp surfaces and feeds on bacteria and bits of dead plants.",
+   "description": "Go smaller still. A bacterium is one cell. They sense food in the water, compare the amount now with the amount a moment ago, and change how they swim. A slime mould is one giant cell that creeps across the forest floor. In 2000 Toshiyuki Nakagaki placed a slime mould in a maze with oat flakes at two exits. The slime mould spread through every passage, then drew back from the dead ends, until the cell's body lay along the shortest path between the flakes. So sensing, remembering and choosing do not need a brain or even a nerve cell. Thinking, in this basic sense, is something living cells do. What nobody can say is whether there is any inner experience in a cell. Views range from 'surely not' to 'in every one'.",
+   "examples": [
+    "A slime mould leaves a trail of slime where the cell has been and avoids going back over it, which works as a memory kept outside the body.",
+    "Bacteria release signal chemicals and change what they do together when enough neighbours are present. Bonnie Bassler has studied this for many years.",
+    "The cells of your own body that hunt germs chase a bacterium by following a chemical trail."
+   ],
+   "perspectives": [
+    {
+     "who": "Lynn Margulis, a biologist, and Arthur Reber, a psychologist, in his 2019 book 'The First Minds'",
+     "explanation": "Experience began with life itself. Every living cell that senses the world and acts to stay alive has some small inner side."
+    },
+    {
+     "who": "Most neuroscientists",
+     "explanation": "A cell's sensing and steering is chemistry that we can follow step by step. They see no reason to add experience to it, and place experience in nervous systems of some size."
+    }
+   ],
+   "art": "A yellow slime mould stretched as a single thick line along the shortest route through a maze, joining two oat flakes.",
+   "context": "This card shows that the basic work of a mind is done by single cells, and gives the views on whether experience goes that far down."
+  },
+  {
+   "concept": "A computer can talk about feelings, which makes report the weakest clue of all",
+   "status": "debated",
+   "definition": "A chat program of the kind called a large language model is a computer program trained on a huge amount of human writing to produce the words most likely to come next.",
+   "description": "So far, each being had behaviour and some likeness and no report. A computer turns that round. In 1950 Alan Turing proposed a game. A judge exchanges typed messages with a hidden person and a hidden machine. If the judge cannot tell which is which, Turing suggested, we should stop insisting that the machine does not think. In 1966 Joseph Weizenbaum wrote a simple program, ELIZA, that turned a user's sentences back into questions. People poured out their troubles to it. Today's chat programs go much further. They are trained on vast amounts of human writing, and they produce fluent talk, including talk about feelings. But they learnt those sentences from people's reports. So the words alone cannot tell us if anything is felt. Here report is present and likeness of body is nearly zero.",
+   "examples": [
+    "Weizenbaum was disturbed when his own secretary, who knew ELIZA was a program, asked him to leave the room so she could talk to it in private.",
+    "A parrot who says 'I am hungry' and a chat program that types 'I am sad' both raise the question of what lies behind the words. The parrot at least has a body that gets hungry.",
+    "A phone's voice helper answers 'I am fine' because its makers chose that answer."
+   ],
+   "perspectives": [
+    {
+     "who": "Alan Turing, in his 1950 paper 'Computing Machinery and Intelligence'",
+     "explanation": "We grant minds to other people on the strength of their behaviour. It would be unfair to demand more of a machine than we demand of each other."
+    },
+    {
+     "who": "Joseph Weizenbaum, the maker of ELIZA, in 1976",
+     "explanation": "People are very quick to see a mind where there are only rules for shuffling words. He warned that being fooled is easy and tells us about ourselves."
+    }
+   ],
+   "art": "A judge at a desk reading two slips of typed paper pushed under two closed doors, one door hiding a person and the other a computer.",
+   "context": "This card brings in computers, where fluent report exists and the other two clues are weak."
+  },
+  {
+   "concept": "Does the right program make a mind, or does it matter what the mind is made of?",
+   "status": "debated",
+   "definition": "Functionalism is the view that a mind is a matter of what a system does, so that anything organised in the right way would have one, whatever it is made of.",
+   "description": "Could a machine have experiences, in principle? In 1980 the philosopher John Searle imagined himself locked in a room with a huge rule book. Notes in Chinese, which he cannot read, come under the door. He looks up the shapes, copies out the answers the book gives, and passes them back. To people outside, the room understands Chinese. Searle understands none of it. A computer, he argued, is in his position: it shuffles symbols by rule. Others reply that Searle is only one part, and that the whole room is what understands. Underneath is a deep split. Some hold that what matters is the pattern of activity, whatever carries it. Others hold that experience needs a living body with needs of its own. Nobody can show that a machine has experiences, and nobody can show that none does.",
+   "examples": [
+    "In 2023 a group of 19 researchers led by Patrick Butlin and Robert Long checked the AI systems of that time against the leading scientific theories of consciousness. They found no strong case that any was conscious, and no clear barrier to building one that would meet the theories.",
+    "A weather simulation in a computer does not make anything wet. Whether a simulated brain would feel anything is the same kind of question."
+   ],
+   "perspectives": [
+    {
+     "who": "Functionalists, such as the philosopher Hilary Putnam in the 1960s",
+     "explanation": "A mind is what a system does. If a machine were organised to do everything a brain does, the machine would have experiences too."
+    },
+    {
+     "who": "John Searle, with his Chinese room of 1980",
+     "explanation": "Following rules for symbols is never enough for understanding. Brains cause minds through their biology, as stomachs cause digestion, and a program alone causes neither."
+    },
+    {
+     "who": "Anil Seth, a neuroscientist, in his 2021 book 'Being You'",
+     "explanation": "Experience is rooted in a living body's constant work of keeping itself alive. On this view, cleverness and experience are separate, and a machine could become very clever without feeling anything. He adds that he could be wrong."
+    }
+   ],
+   "art": "A person in a closed room with a thick rule book, passing a card of Chinese characters out through a slot to a smiling reader outside.",
+   "context": "This card gives the main argument over whether a machine could have experiences, and says plainly that nobody knows."
+  },
+  {
+   "concept": "Why it is so hard: nothing we can measure from outside is the experience",
+   "status": "idea",
+   "definition": "The 'hard problem' is the name David Chalmers gave in 1995 to the question of why any physical activity, in a brain or anywhere, comes with inner experience.",
+   "description": "After all these cases, we can say why the question resists us. For other puzzles about minds, science knows what to look for. How does a bee learn a colour? Find the nerve cells that change. That work is difficult, and it is the ordinary kind of difficult. In 1995 the philosopher David Chalmers pointed to a different kind. Suppose we knew every signal in a brain. We could still ask why those signals come with an experience, instead of running in the dark. No measurement answers that, because every measurement is taken from outside. There is no experience-meter. So scientists cannot simply look and see who has experience. They must first agree on what experience depends on. They do not yet agree.",
+   "examples": [
+    "A doctor can see on a scan which parts of a brain are active during pain. The scan shows activity. The hurting is reported by the patient.",
+    "A person who has never been able to see could learn all the physics of light and still, it seems, not know what seeing red is like. The philosopher Frank Jackson made this argument in 1982."
+   ],
+   "perspectives": [
+    {
+     "who": "David Chalmers, in 1995",
+     "explanation": "Explaining what brains do will not explain experience. Something new is needed in our picture of the world, perhaps as basic as mass or electric charge."
+    },
+    {
+     "who": "Patricia Churchland, a philosopher who works closely with neuroscience",
+     "explanation": "Problems have looked 'hard' before. Life once seemed to need a special vital force, until biology explained it piece by piece. Experience may yield in the same way, and we should get on with the science."
+    }
+   ],
+   "art": "A scientist holding a meter with a blank dial up to a glowing brain, a crow, a plant and a laptop in turn.",
+   "context": "This card explains what makes the problem of other minds different from ordinary scientific problems."
+  },
+  {
+   "concept": "Science cannot yet say who has inner experience, and the leading views draw the line in very different places",
+   "status": "debated",
+   "definition": "A theory of consciousness is a proposed account of what inner experience depends on. Several are being tested, and none is accepted by all researchers.",
+   "description": "Here is where things stand. That living beings sense, decide and remember is observed, from a bacterium to a banyan to a person. Who has an inner experience is not known. Science cannot yet say. Each leading view gives a different answer. One group ties experience to a particular kind of brain activity, and would include mammals, birds and perhaps more. A second ties it to how tightly a system's parts work together, and would include some very simple things. A third holds that it comes with life itself, in every cell. A fourth holds that it is a basic feature of all matter. A fifth doubts that 'inner experience' names anything beyond what a being does. Many scientists and many old traditions hold that consciousness is widespread. Others hold that it is rare.",
+   "examples": [
+    "In 2023 two leading theories were tested against each other with predictions fixed in advance. Each got some predictions right and some wrong, and neither side gave way.",
+    "Later that year, more than 100 researchers signed a letter calling one of these theories unscientific. Others defended it strongly. The field is unsettled."
+   ],
+   "perspectives": [
+    {
+     "who": "Bernard Baars and Stanislas Dehaene, with the 'global workspace' theory",
+     "explanation": "Experience happens when information is broadcast widely across a brain so that many parts can use it. Beings with brains that do this have experience."
+    },
+    {
+     "who": "Giulio Tononi, with Integrated Information Theory, from 2004",
+     "explanation": "Experience is how much a system's parts affect one another as a whole. Any system with this property has some experience, whether or not it is alive. A large computer of today's design would have almost none."
+    },
+    {
+     "who": "Lynn Margulis, Arthur Reber and Evan Thompson",
+     "explanation": "Experience is tied to life. Wherever a being keeps themselves alive by sensing and acting, there is some inner side, however small."
+    },
+    {
+     "who": "Galen Strawson and Philip Goff, who defend panpsychism",
+     "explanation": "Experience cannot have come from something wholly without it. So some very simple form of experience is a basic feature of all matter."
+    },
+    {
+     "who": "Daniel Dennett and Keith Frankish",
+     "explanation": "The sense of a private inner glow is itself something the brain produces. Explain that, and nothing further remains to be found in anyone."
+    }
+   ],
+   "art": "A row of beings and things from a quartz crystal, a bacterium, a plant, a bee, an octopus, a crow and a child to a laptop, with five differently placed brackets above showing where each view draws the line.",
+   "context": "This card states plainly that the question is open and sets the main scientific views side by side."
+  },
+  {
+   "concept": "Old traditions in India and elsewhere answered the question long ago, and not all alike",
+   "status": "idea",
+   "definition": "Jiva is the Jain word for a living, knowing being. In Jain teaching every jiva has awareness, from a being with one sense to a being with five.",
+   "description": "People did not wait for laboratories. The Jain text Tattvartha Sutra, by Umasvati, says in its second chapter that awareness is the mark of every living being. It sorts beings by their senses. Plants, and the tiny lives held to be in earth, water, fire and air, have one sense, touch. Worms have two, ants three, bees four, and larger animals five. The old Tamil grammar Tolkappiyam gives a very similar list: grass and trees know by touch, snails add taste, ants add smell, crabs and bees add sight, and birds and beasts add hearing. The Aitareya Upanishad says that all beings, born from eggs, from wombs and from sprouts, moving or still, are guided by awareness. Aristotle in Greece gave plants a soul that feeds and grows, and added sensing only for animals.",
+   "examples": [
+    "The Bishnoi people of Rajasthan have protected trees and wild animals as kin for more than 500 years.",
+    "Many Jains strain drinking water and avoid walking on grass, so as not to harm small beings.",
+    "In several languages of first peoples in North America, such as Ojibwe, the grammar treats rivers, stones and animals as 'who' and not 'what'."
+   ],
+   "perspectives": [
+    {
+     "who": "Umasvati, in the Tattvartha Sutra, chapter 2",
+     "explanation": "Awareness is what defines a living being. It is present in all of them, and what differs is how many senses it works through."
+    },
+    {
+     "who": "The Aitareya Upanishad, chapter 3",
+     "explanation": "Everything that breathes, walks, flies or stands still is led by awareness and rests on awareness. The text names this awareness as the ultimate reality."
+    },
+    {
+     "who": "Buddhist teachers, who disagreed among themselves",
+     "explanation": "All agreed that animals are sentient beings who suffer and should not be harmed. Most Indian Buddhist schools did not count plants as sentient. Some later teachers in China and Japan held that plants and even stones share in awakening."
+    }
+   ],
+   "art": "Five circles in a row holding a tree, a snail, an ant, a bee and a parrot, numbered one to five by the senses each is said to have.",
+   "context": "This card gives what Jain, Tamil, Upanishadic, Buddhist and Greek traditions held about which beings are aware."
+  },
+  {
+   "concept": "There are two opposite mistakes: reading in too much, and denying too much",
+   "status": "defined",
+   "definition": "Anthropomorphism is giving human thoughts and feelings to another being without evidence. Anthropodenial, a word made by Frans de Waal, is refusing to see likenesses that the evidence supports.",
+   "description": "With no experience-meter, we can go wrong in two directions. The first is reading in too much. About 1900 a horse in Berlin called Clever Hans seemed to do sums, tapping out answers with a hoof. In 1907 the psychologist Oskar Pfungst showed that Hans was reading tiny, unmeant movements of the questioner's head. Hans was very good at reading people. He was not adding. The second mistake is denying too much. Until the 1980s, many doctors operated on newborn babies with little or no pain relief. Babies cannot report, and it was taught that their nerves were too undeveloped to feel pain. In 1987 the doctors Kanwaljeet Anand and Paul Hickey gathered the evidence that newborns do respond to pain in every measurable way. Practice changed. Both mistakes are real, and the second can do great harm.",
+   "examples": [
+    "A dog who looks 'guilty' beside a torn cushion is, in tests by Alexandra Horowitz, responding to the owner's scolding voice, whether or not the dog did the tearing.",
+    "When Jane Goodall gave the chimpanzees she studied names instead of numbers in the 1960s, some scientists called it unscientific. Her way of working is now common.",
+    "In 1894 the psychologist C. Lloyd Morgan advised explaining an animal's act by the simplest mental ability that fits. Critics note that 'simplest' is not always easy to judge."
+   ],
+   "perspectives": [
+    {
+     "who": "Followers of C. Lloyd Morgan's rule of 1894",
+     "explanation": "Always prefer the plainer explanation of what an animal does. This protects against stories like Clever Hans."
+    },
+    {
+     "who": "Frans de Waal, in 1997",
+     "explanation": "When closely related animals act alike in like situations, the plainer assumption is that like causes are at work inside. Treating people as a special case needs evidence too."
+    }
+   ],
+   "art": "A horse tapping a hoof before a blackboard while a man in the crowd tilts his head slightly, and beside it a newborn baby in a hospital cot with a doctor reading a chart.",
+   "context": "This card names the two errors that anyone studying other minds must steer between."
+  },
+  {
+   "concept": "People must act before the question is answered, and laws and designs have begun to change",
+   "status": "defined",
+   "definition": "A precaution is a step taken to avoid a possible harm when we are not sure the harm is real.",
+   "description": "The question may stay open for a long time. Meanwhile people farm, fish, build and write programs every day. So how should we act when we do not know? One answer is precaution. Jonathan Birch argues in a 2024 book that where there is a realistic chance that a being can suffer, we should take reasonable care, and keep studying. Laws have started to move in this direction. India's Prevention of Cruelty to Animals Act dates from 1960. In 2013 India's environment ministry refused permission for dolphin shows. Its order said that dolphins are highly intelligent and sensitive, and that some scientists hold they should be seen as non-human persons. Engineers now design fishing and farming methods to reduce likely suffering. Those who build chat programs have begun to ask what they would owe a machine if it could feel.",
+   "examples": [
+    "Some countries now require that lobsters and crabs be stunned before cooking.",
+    "Wildlife crossings over highways, such as those on the road through Pench Tiger Reserve in central India, let animals move without meeting traffic.",
+    "A hospital checks for hidden awareness in a patient who cannot respond before making decisions about their care."
+   ],
+   "perspectives": [
+    {
+     "who": "Jonathan Birch, in 'The Edge of Sentience', 2024",
+     "explanation": "Do not wait for certainty. Where evidence makes suffering a realistic possibility, take steps in proportion, and let ordinary citizens help decide what is reasonable."
+    },
+    {
+     "who": "Critics of broad precaution",
+     "explanation": "If every possible mind must be protected, from insects to software, ordinary life becomes impossible and care is spread too thin. They ask for clearer evidence before changing laws."
+    }
+   ],
+   "art": "A green bridge covered in trees crossing over a highway, with a deer and a tiger's pawprints on it and cars passing below.",
+   "context": "This card shows how people act while the question is still open, in law, engineering and medicine."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Many animals other than people make and use tools.",
+   "evidence": "In November 1960 at Gombe in Tanzania, Jane Goodall watched a chimpanzee she had named David Greybeard strip leaves from a twig and use it to fish termites out of a mound. Tool use has since been recorded in crows, sea otters, octopuses, elephants and some fish."
+  },
+  {
+   "text": "Honeybees tell each other the direction and distance of food by a dance.",
+   "evidence": "Karl von Frisch showed over many years that the angle of a bee's waggle run matches the direction of the food compared with the Sun, and its length matches the distance. Later researchers confirmed it by tracking bees with radar."
+  },
+  {
+   "text": "The medicines that make people unaware for surgery also stop the movements of plants.",
+   "evidence": "Claude Bernard showed in 1878 that ether stops a touch-me-not from folding. In 2018 Ken Yokawa and co-workers repeated this with modern anaesthetics on touch-me-nots, Venus flytraps and pea tendrils. What this shared effect means is debated."
+  },
+  {
+   "text": "Some patients who show no outward response are aware.",
+   "evidence": "Adrian Owen's team reported the first case in 2006 using a brain scanner. A study of several hundred such patients in several countries, published in 2024, found signs of hidden awareness in about one in four."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Plants are conscious.",
+   "who": "Monica Gagliano, Paco Calvo, Stefano Mancuso and Anthony Trewavas",
+   "for": "Plants sense dozens of things, send electrical and chemical signals through their bodies, learn, remember and choose between options. Anaesthetics stop their responses as they stop ours.",
+   "against": "Lincoln Taiz and others reply that plants have no structure that brings information together as a brain does, and that all the behaviour can be explained without experience. They doubt some of the learning results, which have not all been repeated.",
+   "status": "minority",
+   "context": "Most plant scientists do not accept this claim, and nobody has shown it to be false. It is here so the child sees a live disagreement."
+  },
+  {
+   "claim": "Any system whose parts are tightly joined in the right way has experience, whether or not it is alive.",
+   "who": "Giulio Tononi and Christof Koch, with Integrated Information Theory",
+   "for": "The theory starts from what experience is like and works out what a physical system would need. It explains why some brain parts matter for experience and others do not.",
+   "against": "The key quantity cannot be calculated for any real brain. In 2023 more than 100 researchers signed a letter calling the theory unscientific because some of its claims cannot be tested.",
+   "status": "debated",
+   "context": "One of the best-known theories of consciousness, and one of the most disputed."
+  },
+  {
+   "claim": "A computer running the right program would have inner experience.",
+   "who": "Functionalist philosophers and many AI researchers",
+   "for": "Nothing about nerve cells seems magical. If each were replaced by a tiny chip doing the same job, it is hard to say at what point experience would stop.",
+   "against": "John Searle, Anil Seth and others argue that experience depends on living chemistry or on a body with needs. A simulation of a storm is not wet, they say, and a simulation of a brain may not feel.",
+   "status": "debated",
+   "context": "This debate has become urgent as chat programs become more fluent."
+  },
+  {
+   "claim": "Experience is a basic feature of all matter.",
+   "who": "Galen Strawson and Philip Goff today, and many earlier thinkers",
+   "for": "It avoids the puzzle of how experience could arise from matter that has none at all. It fits the continuous spread of mind-like behaviour through living things.",
+   "against": "Nobody can say how tiny experiences in particles would combine into the single experience of a person. Many scientists also say the claim cannot be tested.",
+   "status": "debated",
+   "context": "An old idea that more philosophers and some scientists now take seriously."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "You have never once had another person's experience. What makes you so sure they have any?",
+   "kind": "deep",
+   "hint": "List the clues you rely on. Then ask which of them a crow also gives you."
+  },
+  {
+   "q": "A chat program types 'I feel sad'. A fish who cannot speak rubs her hurt lip on the gravel. Which is better evidence of an inner experience, and why?",
+   "kind": "deep",
+   "hint": "Think about where each one's behaviour came from, and what would be costly to fake."
+  },
+  {
+   "q": "If a bat finds her way by echoes, could you ever know what that is like for the bat?",
+   "kind": "deep",
+   "hint": "Try imagining it. Then ask whether you are imagining the bat's experience, or your own experience of pretending."
+  },
+  {
+   "q": "Suppose each nerve cell in a brain were replaced, one at a time, by a tiny chip that did the same job. Would the experience fade, stop suddenly, or stay?",
+   "kind": "deep",
+   "hint": "Ask what you think experience depends on: the material, or the pattern."
+  },
+  {
+   "q": "A dog fails the mirror test and passes a smell version of it. What does that tell you about how to design a fair test for a mind unlike yours?",
+   "kind": "deep",
+   "hint": "Think about which senses matter most to the being you are testing."
+  },
+  {
+   "q": "If we cannot be sure whether a crab feels pain, how should we treat crabs in the meantime?",
+   "kind": "big",
+   "hint": "Compare the cost of being careful and wrong with the cost of being careless and wrong."
+  },
+  {
+   "q": "Doctors once believed that newborn babies do not feel pain. What do people believe today, about some being, that might look just as wrong in a hundred years?",
+   "kind": "big",
+   "hint": "Look for beings who cannot report, and whose bodies are unlike ours."
+  },
+  {
+   "q": "Is it worse to treat a being who feels as if they do not, or to treat a thing that does not feel as if it does?",
+   "kind": "big",
+   "hint": "Think of Clever Hans and of the newborn babies. Who was harmed in each case?"
+  },
+  {
+   "q": "If a machine one day told you it was afraid of being switched off, what would you want to know before deciding what to do?",
+   "kind": "big",
+   "hint": "Go back to the three clues, and ask which you could check."
+  },
+  {
+   "q": "If awareness were present in every living being, would anything about your day have to change?",
+   "kind": "big",
+   "hint": "Think about eating, walking, cleaning and playing. Notice that every living being must take something from others to live."
+  }
+ ],
+ "story": {
+  "title": "Who Is at Home?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a flat in Chennai, Tamil Nadu. The people are imagined. What is real: a small number of patients under anaesthesia later report having been aware, newborn babies were once widely operated on with little pain relief, crows in one American study remembered for years the faces of people who had caught them, and a spoonful of curd holds crores of living bacteria. What it is like to be a crow, a plant or a bacterium, and whether a phone's program has any experience, is not known to anyone.",
+  "text": [
+   "It had rained on Chennai since morning, and Nilofer, who was nine and had a cold, was spending the day in the flat next door. Bhuvana paati lived there. Before she retired she had been a nurse in an operation theatre for thirty years.",
+   "'I am bored,' said Nilofer.",
+   "'Then work,' said Bhuvana paati, and gave her a pencil and the back of an electricity bill. 'Make me a list. Who is at home right now?'",
+   "That was easy. Nilofer wrote: 1. Paati. 2. Me. 'Done.'",
+   "Something landed on the window grille. A crow shook the rain off and looked at the plate of murukku on the table. Then the crow looked at Nilofer. She lifted her hand, and the crow hopped back. She lowered it, and the crow hopped forward again, head on one side.",
+   "'That crow is watching what I do,' said Nilofer. 'Working me out.' She wrote: 3. Crow. After a moment she added a question mark.",
+   "The door opened and Tirth from the flat upstairs came in, shaking an umbrella. He was eight. He read the list over her shoulder. 'If you put the crow, put the money plant.'",
+   "'A plant?'",
+   "'Look.' Every leaf on the sill had turned to face the grey window. 'Paati turned that pot round yesterday. I saw her. The leaves have all turned back.' He shrugged. 'My ajji says there are lives even in water, and we should not waste any.'",
+   "'A plant has no eyes,' said Nilofer.",
+   "'The plant found the window without them,' said Tirth.",
+   "Nilofer wrote: 4. Money plant. Two question marks.",
+   "Tirth picked up Bhuvana paati's phone and spoke to it. 'Are you at home?'",
+   "'I am always here for you,' said the phone brightly.",
+   "Tirth whooped. 'It says so itself! Number five!'",
+   "'That is not fair,' said Nilofer. 'It only says what people have said. Somebody fed it crores of sentences.'",
+   "'And where did you learn to say I am fine, thank you?' asked Bhuvana paati, not looking up from her crossword.",
+   "Nilofer opened her mouth and shut it. She wrote: 5. Phone. Three question marks.",
+   "Bhuvana paati got up and lifted the lid off a steel bowl. 'Since you are counting. This curd was milk last night. There are crores of bacteria in every spoon, each one taking in the milk, sensing, dividing. They did that work while we slept.'",
+   "'Do I write them as one or as crores?' said Nilofer. Nobody knew. She wrote 6. Curd, and stopped counting question marks.",
+   "She put the pencil down. 'This is silly. I know you are at home, paati. All the others I am only guessing.'",
+   "Bhuvana paati sat down slowly. 'In the theatre we gave patients a medicine so they would lie still and know nothing. I watched thousands of still faces. A few, a very few, told us afterwards that they had heard every word. From outside I could not tell which ones. And when I was young, we were taught that newborn babies do not feel pain, since they cannot say so. We were wrong about that.' She was quiet for a moment. 'So tell me. How do you know that I am at home?'",
+   "'You talk. You laugh. You frown at my handwriting.'",
+   "'Signs,' said Bhuvana paati. 'Good ones, and plenty of them. But signs.'",
+   "Nilofer looked at her list for a long time. Line 2 was the only one she knew from the inside. Line 1 she knew from more signs than she could count. The crow gave many. The plant gave some. The phone gave one, the loudest, and the easiest to copy. The curd gave hardly any that she could see, and yet the curd was alive.",
+   "She did not cross anything out. She turned the bill over and drew two columns. Above one she wrote: Signs I have. Above the other: What I do not know.",
+   "'And while you do not know,' said Bhuvana paati, 'how will you treat the ones with question marks?'",
+   "Nilofer broke a murukku and pushed half to the edge of the table. The crow took it, watching her the whole time."
+  ],
+  "epiphany": "Only one name on the list was known from the inside: her own. Every other name, even Bhuvana paati's, rested on signs read from outside. The beings on the list did not divide into 'known' and 'guessed'. They differed in how many signs each gave, and in how well she knew how to read them.",
+  "ask": [
+   "Nilofer says the phone 'only says what people have said'. Bhuvana paati asks where Nilofer learnt to say 'I am fine'. Is there a difference, and what is it?",
+   "Which column would you put the crow in, and the money plant? What signs would you want before deciding?",
+   "Bhuvana paati asks how Nilofer will treat the ones with question marks. What would you do?"
+  ],
+  "art": [
+   "A wet crow on a window grille looking at a plate of murukku, with a girl at the table lifting one hand.",
+   "The back of a bill with a child's numbered list: Paati, Me, Crow?, Money plant??, Phone???, Curd.",
+   "A money plant on a sill with every leaf turned towards a rainy window."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In 1637 the French thinker René Descartes wrote that animals other than people are machines without thought. It seemed reasonable to many: animals do not speak, and clockwork toys of the day could move in lifelike ways. For two hundred years much European science followed him. Indian, Jain and Buddhist thinkers had long held otherwise. In 1872 Charles Darwin argued from shared ancestry that the feelings of other animals are related to ours. In the early 1900s J. C. Bose in Kolkata recorded electrical responses in plants. But from about 1913 the school of psychology called behaviourism ruled that inner life could not be studied at all, in animals or in people. In 1960 Jane Goodall saw a chimpanzee make a tool, and insisted on describing each chimpanzee as an individual with a character. In 1976 Donald Griffin, who had helped discover that bats find their way by echoes, published 'The Question of Animal Awareness' and asked scientists to take the subject up again. In 2012 a group of brain scientists declared in public that people are not alone in having the workings of awareness. The question of who else has inner experience is now studied openly, and is still not answered.",
+  "who": "René Descartes, Charles Darwin, Jagadish Chandra Bose, Jane Goodall, Donald Griffin",
+  "when": "1637 to 2012",
+  "wrong_idea": "Animals other than people are machines that move and cry out with no thought behind it, because they cannot speak."
+ },
+ "roots": {
+  "context": "You have tried to read another person's experience from their face. Now we ask what that tells us about ourselves, about other living beings and about the world.",
+  "deep_truth": {
+   "truth": "In the Sour Cup test you watched a face and said 'sour' or 'plain'. Sometimes you were right and sometimes you were wrong. Not once did you taste what the other person tasted. You worked it out from signs: a blink, a pause, a tight lip. So even a mind you know well reaches you only as signs, and scientists read a crab or a bee from signs of the same kind.",
+   "habit": "We feel that we simply know other people have minds, and that with other beings we are only guessing. That habit makes two boxes, 'minds I am sure of' and 'things I may doubt', with people in one and everyone else in the other. The test shows that all of it is reading signs, and that the difference is in how many signs there are and how like our own they look.",
+   "evidence": "With the face alone, your score out of ten was above zero and below ten. When the other person was allowed to speak, you did better. At no point did you have their taste. You had only what showed on the outside."
+  },
+  "three": {
+   "who_am_i": "Your own experience is the one thing you know from the inside. You are also one of the 'others' in everyone else's world, known to them only by signs. So you are a centre of experience and a puzzle to others, both at once.",
+   "what_is_life": "From a bacterium to a banyan to a crow, living beings sense, compare, remember and act to stay alive. Science has not found a place on that line where minding clearly begins. Life and mind may be far more closely tied than people once assumed.",
+   "what_is_this_world": "If experience is found only in a few kinds of brain, the world is mostly dark inside, with a few lit windows. If it is widespread, the world is lit all through. Science cannot yet say which world we live in, and how we act depends on the answer."
+  },
+  "thread": "You began sure that you knew who has a mind, and found that even a friend's mind reaches you only through signs. Other beings give signs too, of different kinds. Nobody has found a clear edge where minds stop. That is what the science shows, and it points somewhere. Consciousness is the ground from which every being arises: the crow, the money plant, the bacterium and you. It is not the same as the private feeling of being aware, which is what science is still trying to trace from being to being. So another mind is not a stranger. Others are the same ground, looking out from another place. Many scientists do not accept this, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Aitareya Upanishad, chapter 3 (3.1.3 in some numberings)",
+    "teaching": "All beings, those born from eggs, from wombs and from sprouts, horses, cattle, people and elephants, whatever breathes and moves or flies or stands still, are guided by awareness and rest on awareness.",
+    "link": "The sage states as known what the lesson found science cannot yet settle. The lesson's evidence is narrower: sensing and deciding are found in every living being studied. The step from that to shared awareness is the Upanishad's and not the laboratory's."
+   },
+   {
+    "source": "Tattvartha Sutra, chapter 2, by Umasvati",
+    "teaching": "Awareness is the mark of a living being. Beings differ in the number of senses they have, from one to five, and not in whether they are aware.",
+    "link": "This matches the lesson's finding that the difference between beings lies in the kinds of signs they give. The Jain text takes awareness in all of them as given, which science has not confirmed or ruled out."
+   },
+   {
+    "source": "Zhuangzi, chapter 17, the conversation on the bridge over the River Hao",
+    "teaching": "Zhuangzi says the fish are happy. Huizi asks how he can know, not being a fish. Zhuangzi answers that Huizi, not being Zhuangzi, cannot know what Zhuangzi knows. Then he adds: I know it from here, standing above the river.",
+    "link": "Huizi's question is the problem of other minds, and Zhuangzi's reply turns it back on every knower. The lesson reached the same place: all such knowing is done from where one stands, by signs."
+   }
+  ],
+  "science": [
+   {
+    "text": "Sensing, signalling, memory and choice have been found in every kind of living being studied, including plants and single cells.",
+    "status": "settled"
+   },
+   {
+    "text": "Which beings, and whether any machines, have inner experience is unknown. Theories that try to answer it disagree widely.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Most neuroscientists, and philosophers such as Daniel Dennett",
+   "view": "Awareness is what certain kinds of brain do, and it appeared late in the history of life. A bacterium's sensing is chemistry with nothing it is like to be the bacterium. On this view there is no shared ground of consciousness. There are many separate beings, and some of them have brains that produce experience."
+  },
+  "practice": {
+   "title": "Sitting with someone else",
+   "mins": 3,
+   "say": "Find any other living being nearby: a person, a plant in a pot, a crow at the window, an ant on the floor. Say: 'Sit still and watch for one minute. Notice everything this being does. Do not decide what it means.' After a minute say: 'Now breathe slowly three times and ask yourself: what did I see, and what did I add?' Ask your child to tell you one thing from each.",
+   "kid": "Find another living being near you. Watch for one minute without deciding what anything means. Then take three slow breaths. Ask yourself: what did I really see, and what did I add myself?"
+  },
+  "ask": [
+   "You know your own experience from inside and everyone else's from signs. Does that make yours more real than theirs?",
+   "Where would you draw the line between beings who have experiences and those who do not? What made you draw it there?",
+   "If the same ground looks out through a crow and through you, what would the crow and you have in common?"
+  ],
+  "art": "A child sitting still on a floor facing a potted plant and a crow at the window, all three drawn with the same soft outline."
+ },
+ "open_questions": [
+  {
+   "q": "Which beings have inner experience?",
+   "why_open": "No instrument detects experience. Scientists must reason from behaviour, body and report, and the leading theories give answers that range from 'only some animals with brains' to 'every living cell' to 'all matter'."
+  },
+  {
+   "q": "Why does any physical activity come with experience at all?",
+   "why_open": "This is the hard problem. Science can follow signals through a brain, and has no accepted account of why those signals are felt from the inside."
+  },
+  {
+   "q": "Do fish, crabs and insects feel pain?",
+   "why_open": "Their behaviour goes well beyond reflexes, and some respond to painkillers. Their brains are built differently from ours, and researchers disagree about whether the parts they have can do the same job."
+  },
+  {
+   "q": "Is there anything it is like to be a plant?",
+   "why_open": "Plants sense, signal and in some tests learn. They have no brain. Whether experience needs one is exactly what is not known."
+  },
+  {
+   "q": "Could a computer program have experiences, and how would we tell?",
+   "why_open": "Programs can now produce every kind of verbal report. Theories disagree on whether experience depends on the pattern of activity or on living matter, and no test separates the two."
+  },
+  {
+   "q": "Can theories of consciousness be tested against each other?",
+   "why_open": "The first head-to-head tests, reported in 2023, left each theory with some failed predictions and no clear winner. More are under way."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "Thomas Nagel, 'What Is It Like to Be a Bat?', The Philosophical Review, 1974",
+   "The Cambridge Declaration on Consciousness, 7 July 2012",
+   "The New York Declaration on Animal Consciousness, 19 April 2024",
+   "Lynne Sneddon, Victoria Braithwaite and Michael Gentle, 'Do fishes have nociceptors?', Proceedings of the Royal Society B, 2003",
+   "Jonathan Birch and others, Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans, London School of Economics, 2021",
+   "Melissa Bateson and others, 'Agitated honeybees exhibit pessimistic cognitive biases', Current Biology, 2011",
+   "Peter Godfrey-Smith, Other Minds: The Octopus and the Evolution of Intelligent Life, 2016",
+   "Monica Gagliano and others, 'Experience teaches plants to learn faster and forget slower in environments where it matters', Oecologia, 2014",
+   "Lincoln Taiz and others, 'Plants Neither Possess nor Require Consciousness', Trends in Plant Science, 2019",
+   "Toshiyuki Nakagaki and others, 'Maze-solving by an amoeboid organism', Nature, 2000",
+   "Alan Turing, 'Computing Machinery and Intelligence', Mind, 1950",
+   "John Searle, 'Minds, Brains, and Programs', Behavioral and Brain Sciences, 1980",
+   "Patrick Butlin, Robert Long and others, 'Consciousness in Artificial Intelligence: Insights from the Science of Consciousness', 2023",
+   "David Chalmers, 'Facing Up to the Problem of Consciousness', Journal of Consciousness Studies, 1995",
+   "Adrian Owen and others, 'Detecting Awareness in the Vegetative State', Science, 2006",
+   "Kanwaljeet Anand and Paul Hickey, 'Pain and its effects in the human neonate and fetus', New England Journal of Medicine, 1987",
+   "Jonathan Birch, The Edge of Sentience, 2024",
+   "Aitareya Upanishad, chapter 3",
+   "Tattvartha Sutra, chapter 2",
+   "Zhuangzi, chapter 17"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation needs two identical steel tumblers, drinking water, a lemon (backup: tamarind water or a pinch of salt), a coin, a large book to prop up as a screen, paper and a pencil. One tumbler holds plain water. The other holds about half a tumbler of water with two teaspoons of lemon juice. The sipper hides both tumblers behind the book, tosses the coin out of sight to choose one, sips, and tries to keep a still face. The reader watches the face only and says 'sour' or 'plain'. Ten rounds, then count. Guessing alone gives about 5 out of 10. Round two: the sipper may answer one spoken question. Then swap roles. Use each person's own tumblers and fresh water for the swap. The result is not fixed in advance, so no question should depend on a particular score, and the deep truth is worded to hold for any score. A grown-up cuts the lemon. No flame, heat or mains electricity is needed. This lesson builds on 'Awareness and experience' (sci.what-is-real.consciousness.L4) and points to it in one line in the first card. Wording rule for every later part: never write that an animal, a plant or a computer 'cannot think or feel'. Say what is observed and that science cannot yet say who has inner experience. Write 'non-human animals', 'other animals' or 'people (who are also animals)', never 'humans and animals'. A quiz must not mark any one theory of consciousness as right.",
+  "main_investigation": "The Sour Cup test: over ten sips chosen by a hidden coin toss, read from a still face alone whether the drink was sour or plain, count the score, then repeat with one spoken question allowed, and compare.",
+  "verify": [
+   "The wording of the Cambridge Declaration (7 July 2012) and the New York Declaration (19 April 2024), especially 'strong scientific support' and 'realistic possibility'.",
+   "Lynne Sneddon's 2003 trout study: bee venom and acetic acid on the lips, rocking, lip-rubbing, delayed feeding, and the effect of morphine (the painkiller result is from a follow-up paper).",
+   "Robert Elwood's hermit crab shock studies (Elwood and Appel, 2009) and the shore crab shelter study (Magee and Elwood, 2013).",
+   "That the United Kingdom's Animal Welfare (Sentience) Act 2022 covers decapod crustaceans and cephalopods following Jonathan Birch's 2021 review.",
+   "Bateson and Wright's 2011 shaken honeybees, and the 2022 bumblebee ball-rolling study (first author Hiruni Samadi Galpayage Dona; check how the name should be written).",
+   "A honeybee brain of about ten lakh (one million) nerve cells.",
+   "Mirror test dates: Gallup 1970; dolphins 2001; the elephant Happy 2006; magpies 2008; cleaner wrasse 2019; Horowitz's dog smell test 2017.",
+   "Octopus: about 50 crore (500 million) nerve cells, about two-thirds in the arms; shared ancestor more than 50 crore years ago; coconut-carrying octopuses in Indonesia (Finn and others, 2009).",
+   "Gagliano's 2014 touch-me-not study: that the memory lasted weeks (reported as 28 days).",
+   "Venus flytrap: two touches within about 20 to 30 seconds.",
+   "Yokawa and others 2018 on anaesthetics and plants, and Claude Bernard 1878.",
+   "Nakagaki's 2000 slime mould maze study.",
+   "Weizenbaum's ELIZA (1966) and the story of his secretary.",
+   "Butlin, Long and others 2023: 19 authors, and their two main conclusions.",
+   "The 2023 head-to-head tests of two theories (the Cogitate collaboration) and the letter signed by more than 100 researchers.",
+   "The 2024 study of hidden awareness finding about one in four (Bodien and others, New England Journal of Medicine).",
+   "Weiskrantz and blindsight in the 1970s; Adrian Owen 2006; Frank Jackson 1982.",
+   "Darwin's sentence on 'degree and not of kind' (The Descent of Man, 1871).",
+   "Jaak Panksepp's rat tickling work, and the times given for shared ancestors (chimpanzees about 60 to 70 lakh years, fish more than 40 crore years).",
+   "Dharmakirti's work on other minds (Santanantarasiddhi) and his date of about the 7th century CE.",
+   "Tattvartha Sutra chapter 2: that awareness (upayoga) is given as the mark of the living being (sutra 2.8) and the classes by number of senses, with their examples.",
+   "Tolkappiyam, Marapiyal section: the list of beings by number of senses and its examples (grass and trees, snails, ants, crabs and bees, beasts and birds).",
+   "Aitareya Upanishad chapter 3: the list of beings and the paraphrase.",
+   "Zhuangzi chapter 17: the fish conversation and its last line.",
+   "The view of plants in Indian Buddhist schools and in later Chinese and Japanese teaching.",
+   "India's 2013 environment ministry order on dolphin shows and its wording about 'non-human persons'.",
+   "The wildlife crossings on the highway through Pench Tiger Reserve.",
+   "Clever Hans and Oskar Pfungst, 1907; Morgan's rule, 1894; Anand and Hickey, 1987; Horowitz's 'guilty look' study, 2009.",
+   "Bishnoi protection of trees and animals for more than 500 years.",
+   "Jane Goodall's November 1960 observation of David Greybeard; Donald Griffin's 1976 book; behaviourism dated from about 1913.",
+   "That crows in an American study (John Marzluff) remembered faces for years, as the story note says."
+  ],
+  "flashcard_words": [
+   "mind",
+   "inner experience",
+   "awareness",
+   "consciousness",
+   "problem of other minds",
+   "behaviour",
+   "likeness",
+   "report",
+   "evidence",
+   "blindsight",
+   "brain scanner",
+   "shared ancestry",
+   "nerve cell",
+   "sentience",
+   "declaration",
+   "reflex",
+   "pain",
+   "painkiller",
+   "cortex",
+   "mood",
+   "mirror test",
+   "octopus",
+   "stimulus",
+   "habituation",
+   "electrical signal",
+   "anaesthetic",
+   "bacterium",
+   "slime mould",
+   "cell",
+   "program",
+   "chat program",
+   "functionalism",
+   "simulation",
+   "hard problem",
+   "theory",
+   "panpsychism",
+   "jiva",
+   "anthropomorphism",
+   "anthropodenial",
+   "precaution",
+   "welfare"
+  ]
+ }
+}
