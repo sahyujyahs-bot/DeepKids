@@ -23,6 +23,21 @@ function lensCard(u) {
 // every lens as a chip, the family's own first
 const lensChips = () =>
   `<span class="eyebrow">Learn through something they love</span><span class="row chips">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))].map((L) => `<button class="chip" data-act="lens" data-k="${L.k}">${esc(L.name)}</button>`).join("")}</span>`;
+// Streams → Learn through what you love: every lens as a card, the family's own first
+const LENSCARD = {
+  name: "Learn through what you love",
+  about: "Cricket, cooking, music and more: things to notice in what you already love, and the lesson behind each.",
+  pic: { k: "cards", c: ["🏏", "🍳", "🎵"] },
+};
+function lensList() {
+  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>
+   <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
+     .map(
+       (L) =>
+         `<button class="menurow" data-act="lens" data-k="${L.k}"><span class="fs6">${lensMine().includes(L) ? "★" : "☆"}</span><span><b>${esc(L.name)}</b><br><span class="xs muted">${esc(L.about.split(". ")[0].replace(/\.$/, ""))} · ${L.moments.length} things to notice</span></span>${icon("next")}</button>`,
+     )
+     .join("")}</section>`;
+}
 // the family's moments that are neither tried nor turned down
 const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
 // on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
