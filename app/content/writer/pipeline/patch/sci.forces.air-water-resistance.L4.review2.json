@@ -1,0 +1,20 @@
+{
+ "unit": "sci.forces.air-water-resistance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A ball of kitchen foil sinks in a bucket, yet the same foil opened into a little boat floats. So what changed? In this lesson you find the two ways that air and water push on things. They push back on anything moving through them and push up on anything sitting in them. You use these two pushes to explain parachutes, streamlined shapes, boats and balloons."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.item",
+   "value": "two tall jugs of the same size, steel or plastic, each 10 centimetres wide and at least 4 centimetres taller than the bottle"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.10.item",
+   "value": "two sheets of kitchen foil, each about 12 centimetres square"
+  }
+ ]
+}

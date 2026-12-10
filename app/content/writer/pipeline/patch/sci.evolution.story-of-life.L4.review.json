@@ -1,0 +1,205 @@
+{
+ "unit": "sci.evolution.story-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.definition",
+   "value": "The Earth is roughly 450 crore years old. The oldest agreed traces of life are roughly 350 crore years old. One crore is ten million."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "How far back does that line go? Rocks keep the record. The Earth formed roughly 450 crore years ago. The oldest traces of life that most scientists accept are roughly 350 crore years old. Numbers this big are hard to picture, so we use a rope. Cut a rope 4 and a half metres long. Let each millimetre stand for 10 lakh years. One end is the birth of the Earth, and the other end is today. Life's first agreed traces sit 1 metre from the start. All of written history, about 5,000 years, is thinner than a hair at the very end. The rest of this lesson hangs events on this rope, each one measured back from the 'today' end."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "Some scientists read signs of life in rocks roughly 370 crore years old from Greenland. Others think those marks were made without life."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.concept",
+   "value": "For roughly 200 crore years every living being was a single cell, and those cells invented most of life's chemistry"
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "Cyanobacteria are bacteria who make food from sunlight, water and a gas from the air, and give off oxygen. Roughly 240 crore years ago, oxygen began to build up in the air for the first time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Fossils that may be red seaweeds, roughly 160 crore years old, were found in rocks at Chitrakoot in central India and reported in 2017."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Through the whole story we have followed bodies. What about minds? In the 1960s and 1970s, Julius Adler, Howard Berg and others studied how a bacterium finds food. The bacterium swims, senses how much sugar is around, and compares this with a few seconds earlier. If things are getting better, they keep going. If not, they tumble and try a new direction. That is sensing, remembering and deciding, done by one cell with no nerves. Some scientists take this to mean that thinking is a basic process of life, and that brains are one later kind of equipment for it. On that view, minds were not added near the end of the story but were there from the first cells. Many scientists describe the same facts differently and call them automatic chemical responses. What a bacterium experiences, if anything, nobody can yet measure."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.0",
+   "value": "A touch-me-not plant who is dropped gently many times stops folding their leaves, and still remembers weeks later. Monica Gagliano reported this in 2014, though some scientists question how to read her result."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.perspectives.1.explanation",
+   "value": "Experience needs a nervous system of some richness. A bacterium responds, as a thermostat does, and has no experience."
+  },
+  {
+   "op": "set",
+   "path": "explanations.21.examples.1",
+   "value": "Plant breeders have long done a slower version: farmers in India chose and saved seeds over thousands of years to make tens of thousands of kinds of rice."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "The Earth and the other rocky bodies of the Solar System formed roughly 450 crore years ago."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In 1956 Clair Patterson measured lead atoms in meteorites and got an age of roughly 455 crore years. Rocks brought back from the Moon and many later measurements agree."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "William Ratcliff's yeast went from single cells to clumps in about 60 days. Richard Lenski's bacteria have been recorded changing since 1988. Samples were frozen at every stage so that others can check."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.claim",
+   "value": "The oldest fossils of living cells are roughly 346 crore years old, from the Apex rocks of Western Australia."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Until the 1950s, most books said that life began with the animals of the Cambrian rocks. The older rocks seemed empty. Some geologists even called them Azoic, which means 'without life'. It was a fair reading of what they saw, because nobody had found a fossil there. Charles Darwin admitted in 1859 that he could not explain it. Then, in 1953, the American geologist Stanley Tyler was looking at thin slices of a black rock from the shore of Lake Superior in Canada. Under the microscope he saw tiny threads and balls. He showed them to Elso Barghoorn, who studied fossil plants. In 1954 they reported that these were fossil bacteria, roughly 190 crore years old. The fossils had been missed because they were too small to see without a microscope. After that, people searched older and older rocks. In 1967 Lynn Margulis showed how cells had merged. In 1977 Carl Woese used the letters of RNA to draw the first family tree of all cells. Each step pushed the story further back, into a time that had been thought empty."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Copy Chain Test, the last drawings had lost things the first drawing did have, and usually had things the first never had. Nobody planned either change. Each person copied only the drawing just before theirs. Life's story was made in this way, copy after copy, with gains and losses arriving together. So the first cells were not heading towards whales, flowers or us."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "When the first and last drawings were laid side by side, the child could circle the parts that had gone and, in most chains, new parts too. No one in the chain had chosen them."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Sit comfortably and close your eyes. Put one hand on your chest. Feel one breath go in and out. Now think: someone gave me life, and someone gave them life. Count back ten steps slowly, one for each breath. Then let the line run on by itself. Let it go further than you can count, past our human ancestors, past small furry mammals, past fishes, down to a single cell in an old sea. Take one more breath. That line has reached you without one break. Open your eyes."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Copy Chain Test. The grown-up draws a simple animal with about ten clear parts (for example a fish with fins, an eye, scales, a tail and three stripes) and hides it. Person 1 looks at the drawing for 10 seconds, the drawing is hidden, and they draw it from memory on a new slip. Person 2 sees only Person 1's slip for 10 seconds and draws their own. Go on for 8 slips (two people take turns, four slips each). Before starting, the child guesses what the eighth drawing will look like and why. At the end, lay slip 1 and slip 8 side by side. Circle in red what slip 8 has that slip 1 lacks, and in blue what slip 1 had that slip 8 has lost. Run it three times with three different starting drawings, because one chain can be a fluke. Expected: every chain shows blue circles (lost parts), most chains also show red ones (new parts), and the three chains change in different ways. Backup if a careful copier changes nothing: cut the look time to 5 seconds or use the other hand. The test shows change by copying only. It does not show selection, and the write-up should say so."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.1",
+   "value": "Oldest agreed traces of life roughly 348 crore years (Dresser Formation, Pilbara), and the disputed 370 crore year Greenland structures (Nutman 2016, challenged 2018)."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.7",
+   "value": "Great Oxidation roughly 240 crore years ago, and the ages of India's banded iron formations (some are older, about 270 to 300 crore years)."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.14",
+   "value": "Chitrakoot fossils, roughly 160 crore years, reported 2017 (Bengtson)."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.34",
+   "value": "Clair Patterson 1956, roughly 455 crore years."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.37",
+   "value": "Tyler seeing the Gunflint fossils in 1953 and the 1954 report, roughly 190 crore years."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Before the child comes, draw three simple animals, each on its own sheet, each with about ten clear parts that can be counted. For example, a fish with two fins, an eye, a mouth, scales, a tail and three stripes. Make a beetle with six legs, two feelers, a head, a shell line and two spots. Make a bird with a beak, an eye, a wing, three tail feathers, two legs and a crest. Keep all three hidden. Tear the paper into 24 slips, in three piles of eight, and number each pile 1 to 8."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Keep the look time to exactly 10 seconds. Do not let anyone see the original after slip 1. If a careful copier changes nothing at all, cut the look time to 5 seconds, or draw with the other hand. Let the slips be what they are. Do not correct anyone's drawing. If a chain shows only lost parts and nothing new, run it again with a 5-second look, because a quick guess at a blurry part is how new shapes creep in. If a chain still shows nothing new, write that down: it is a result, and nobody planned it either way."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.0.b",
+   "value": "Roughly 450 crore years ago."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.b",
+   "value": "Roughly 350 crore years ago."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.2.b",
+   "value": "Roughly 240 crore years ago."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.3.b",
+   "value": "At least roughly 160 crore years ago."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.6",
+   "value": "Every player takes the same number of turns: 8 each with 2 players, 5 each with 3 players, and 4 each with 4 players. Put the cards that are left over away. After the last turn, the game ends. The player with the most points wins. Players with the same score share the win."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.do",
+   "value": "Play until every player has had the same number of turns, as in the rules. Each player draws, places, says why and checks. Write a mark on the score sheet for each correct card."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.do",
+   "value": "Lay the rope on the floor. Tie or tape a flag at one end that says TODAY, and a flag at the other end that says EARTH FORMS. Tell your child that one centimetre of rope is one crore years, which is ten million years. Write each event on a flag: first flowers, the last non-bird dinosaurs, first animals, first land plants, the oxygen build-up, first cells."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.parent",
+   "value": "Work from the TODAY end, and say the numbers aloud. If the room is too short, lay the rope round a corner or hang it along a wall. The whole rope is 450 centimetres for roughly 450 crore years."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "A year on the rope: the first animals arrive around the middle of November, and flowers in the second half of December. Our own kind of human arrives on the last evening, about half an hour before midnight."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "Bodies differ, and no body is the 'right' one. This activity is about the plan that people share with other animals, not about how any person looks."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "The Copy Chain Test showed change by copying. What did it not test?"
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "On a rope where 1 centimetre stands for 1 crore years, how far from the 'today' end are the first flowers, about 13 crore years ago? How far is the oxygen build-up, roughly 240 crore years ago, in metres?"
+  },
+  {
+   "op": "set",
+   "path": "maths.1.answer",
+   "value": "Roughly 100 crore, which is a billion."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.safety",
+   "text": " Use packet milk. If you use raw milk, a grown-up boils it first and lets it cool until it is just warm."
+  }
+ ]
+}

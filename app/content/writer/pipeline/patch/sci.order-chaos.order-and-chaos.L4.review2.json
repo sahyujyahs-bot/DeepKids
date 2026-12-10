@@ -1,0 +1,12 @@
+{
+ "unit": "sci.order-chaos.order-and-chaos.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A crystal of salt is all order. Nothing in it changes, so nothing in it can respond. Boiling water is all disorder. Any pattern in it is gone in a moment. A living being has to hold a shape and also change in answer to the world. Science has working tests for life, such as growing and using energy, and no final definition of it. In the late 1980s Christopher Langton and Stuart Kauffman suggested that living systems work best in the narrow zone between the two. Langton called it the edge of chaos. It is an attractive idea, and it is hard to test. A healthy heartbeat is often given as an example. It is not perfectly even. The gap between beats changes a little all the time, which lets the heart answer a sudden need."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

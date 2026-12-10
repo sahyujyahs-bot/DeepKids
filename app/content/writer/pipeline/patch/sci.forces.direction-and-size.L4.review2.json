@@ -1,0 +1,45 @@
+{
+ "unit": "sci.forces.direction-and-size.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "People who think of strength as a plain amount"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.3.item",
+   "value": "a light bag holding roughly 300 grams, such as a small packet of salt or sugar tied in a handkerchief"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.schedule.1.what",
+   "value": "Drain the seeds, set them between damp tissue on a plate, stand it upright and mark which way is down."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.a",
+   "value": "The length of an arrow only means a size if the scale is the same. Imagine one arrow drawn at 1 centimetre for 10 newtons and another at 1 centimetre for 100 newtons. Then a 3 centimetre arrow could be a smaller force than a 2 centimetre arrow. The picture would mislead."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.perspectives.1.explanation",
+   "value": "Many European scholars distrusted negative numbers for centuries. They called them absurd or false. They accepted them fully only when such numbers proved useful for directions, debts and positions on a line."
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.p",
+   "value": "A boy pushes a door with 5 newtons, first one way and then the other. What is the same, and what is different?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "Pushes of 30 and 40 newtons move a cart forward. The ground rubs back with 20. What is the net force?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.2",
+   "value": "A simple picture that leaves out how the push is shared"
+  }
+ ]
+}

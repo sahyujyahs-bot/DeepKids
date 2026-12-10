@@ -1,0 +1,35 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A compass needle is kept level, so it shows only half of the story. The Earth's field lines also tilt into the ground. A needle hung so it can swing up and down, as well as round, shows this. Near the magnetic poles such a needle points almost straight down. At the magnetic equator it lies level. This angle is called dip. The magnetic equator passes close to the southern tip of India, and records show it drifting south for more than a century. In northern India the dip is roughly 45 degrees. So the field in your room in Delhi points north and also steeply downwards. Near Thiruvananthapuram it runs almost level."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "India's first rocket station began at Thumba, near Thiruvananthapuram, in 1963. Thumba then lay very close to the magnetic equator. Scientists wanted to study the electric currents that flow high in the air there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "As the passage is usually read, it lists the movement of a needle towards a magnet among the motions whose cause is 'adrishta', meaning unseen. The writer did not pretend to know the cause. He gave it a name that marks it as not yet known."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.12.b",
+   "value": "B. A chip measures the field directly, with no moving needle."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.15.f",
+   "value": "A spoon on a table is not moved by the Earth's field. Why? A Steel is not magnetic. B Spoons are too small. C The field is weak, and friction beats it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.one_view",
+   "value": "Dip is measured by instruments at observatories, and the numbers are agreed. The line where dip is zero moves slowly as the field changes."
+  }
+ ]
+}

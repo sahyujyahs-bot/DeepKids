@@ -1,0 +1,40 @@
+{
+ "unit": "sci.forces.air-water-resistance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Water pushes back so hard that shape matters even more than in air. Look at a mackerel, a dolphin and a penguin. A mackerel is a fish, a dolphin is a mammal, and a penguin is a bird. They are only distant relatives, yet their bodies have nearly the same outline. It is rounded in front, widest about a third of the way back, and narrow at the tail. Over millions of years, those who slipped through water more easily caught more food and escaped more often. Boat builders reached the same outline by trying. The racing snake boats of Kerala, called chundan vallam, are more than 30 metres long and only about 1.3 metres wide. About a hundred people row one boat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "A cormorant's feathers let water in. That makes the bird denser, so they can chase fish under water more easily. Afterwards they stand with wings spread to dry."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.who",
+   "value": "James Gray in 1936, and later Max Kramer, who built rubber coatings copied from dolphin skin and reported them in 1960"
+  },
+  {
+   "op": "set",
+   "path": "story.text.6",
+   "value": "'While the pot kept water out, it took up a big space in the canal,' she said. 'The water pushed up on all that space. A boat is a pot with a pointed nose. Our race boat, with a hundred rowers, weighs as much as many tonnes of water. So the boat sinks in until it has pushed aside that many tonnes of water. Then the water holds it. That is the water you want to send away.'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A teardrop shape meets about ten times less resistance than a ball of the same width (check a table of drag coefficients).",
+    "Vaisheshika Sutra: gurutva as the cause of falling and dravatva as the cause of flowing (book 5; check a translation before adding verse numbers).",
+    "George Stokes's 1851 result for slow, small things.",
+    "A grape sinks in plain water and floats in strongly salted water (test once at home, and name a backup such as a small tomato)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep fields only. The cards run in one line: air is a material, its push against motion, what changes that push (area, speed, shape), the parachute, the same in water, then the second push (upthrust), where it comes from, its size, floating, ships, salt water, air, living beings, design, and what is not known. No step needs flame, hot water or mains electricity. The hot-air balloon is described only, never made. Fact check 8 Dec 2026: 16 items checked. 10 fine (dandelion study, Nakatsu and the kingfisher, skydiver speeds, Gray's paradox and later work, Labrosse 1799, Plimsoll 1876, Dead Sea, Montgolfier 1783, Gaganyaan parachute tests, Kramer now dated 1960), 3 corrected or softened (snake boat width now about 1.3 metres, the story's ten tonnes made 'many tonnes', cormorant feathers now 'let water in'), 0 removed, 4 still unverified."
+  }
+ ]
+}

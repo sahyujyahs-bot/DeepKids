@@ -58,7 +58,7 @@
    "description": "The steel sum had three parts, and each part matters. A rod twice as long grows twice as much. A rise of 20 degrees gives twice the growth of a rise of 10 degrees. The third part is the material's own number, and here materials differ a lot. For each degree, in millionths of the length, the numbers are about these. Aluminium 23. Brass 19. Steel 12. Concrete 10 to 12. Window glass 9. Laboratory glass, called borosilicate glass, 3. So an aluminium rod grows nearly twice as much as a steel rod of the same length. Engineers call this number the coefficient of expansion.",
    "examples": [
     "A tight steel lid on a glass jar loosens under hot water partly because steel grows more than glass for the same heating.",
-    "An aluminium window frame 2 metres long grows by nearly 2 millimetres between a cold night and a hot afternoon, so fitters leave a small gap round it.",
+    "An aluminium window frame 2 metres long grows by nearly 2 millimetres between a cold night and a hot afternoon. So fitters leave a small gap round it.",
     "A brass vessel and a steel vessel of the same size, heated together, will not stay the same size as each other."
    ],
    "perspectives": [],
@@ -179,7 +179,7 @@
    "examples": [
     "An electric kettle that clicks off when the water boils uses a small bimetallic disc that snaps from one curve to the other.",
     "Some oven and fridge dial thermometers have a coiled bimetallic strip that winds tighter or looser and turns the pointer.",
-    "In about 1726 the English clockmaker John Harrison built a pendulum from rods of brass and steel, arranged so that their growths cancelled and the clock kept time in summer and winter."
+    "In about 1726 the English clockmaker John Harrison built a pendulum from rods of brass and steel. He arranged the rods so that their growths cancelled. The clock then kept time in summer and winter."
    ],
    "perspectives": [],
    "one_view": "How a bimetallic strip bends follows directly from the two metals' measured numbers. There is no second view of it.",
@@ -207,9 +207,9 @@
    "definition": "For the same rise in temperature, a liquid usually grows in volume several times more than a solid does.",
    "description": "All the materials so far were solids. Particles in a liquid are not held in fixed places, so they move apart more easily. Water at room temperature grows in volume by about 2 parts in 10,000 for each degree. That is about six times the growth of a steel block. Petrol grows about four times as much as water. A thermometer depends on this difference. Its glass bulb grows when heated, which should make the liquid level fall. But the liquid inside grows much more than the glass, so the level climbs. What you read on a thermometer is the liquid's growth minus the bulb's growth.",
    "examples": [
-    "A litre of petrol measured on a hot afternoon holds slightly less petrol than a litre measured on a cold morning, because the same petrol takes more room when hot.",
+    "A litre of petrol measured on a hot afternoon holds slightly less petrol than a litre measured on a cold morning. The same petrol takes more room when hot.",
     "A steel water tank filled to the brim with cold water in the morning can overflow a little by afternoon.",
-    "Cooking oil filled to the very top of a vessel and then heated by a grown-up rises and can spill, which is one reason oil is never filled to the brim."
+    "Cooking oil filled to the very top of a vessel and then heated by a grown-up rises and can spill. That is one reason oil is never filled to the brim."
    ],
    "perspectives": [],
    "one_view": "These are measured values. Each liquid has its own number, and water has an odd stretch near freezing that comes in a later card.",
@@ -219,12 +219,12 @@
   {
    "concept": "Gases grow most of all, and every gas grows by the same share",
    "status": "defined",
-   "definition": "At steady pressure, a gas grows by about 1 part in 273 of its volume at 0 degrees Celsius for each degree of heating. This holds for all common gases and is known as Charles's law.",
-   "description": "In a gas the particles are far apart and hardly hold on to each other at all. So a gas grows much more than a liquid. Air heated from 20 to 40 degrees grows by about 7 parts in 100, if it is free to push outward. The surprise is that the kind of gas makes almost no difference. Solids each have their own number. Air, oxygen, hydrogen and carbon dioxide all grow by nearly the same share: about 1 part in 273 of their volume at 0 degrees, for each degree. The French scientist Jacques Charles found this in about 1787. Joseph Gay-Lussac measured it carefully and published it in 1802.",
+   "definition": "At steady pressure, a gas grows by about 1 part for every 273 parts of its volume at 0 degrees Celsius for each degree of heating. This holds for all common gases and is known as Charles's law.",
+   "description": "In a gas the particles are far apart and hardly hold on to each other at all. So a gas grows much more than a liquid. Air heated from 20 to 40 degrees grows by about 7 parts out of every 100, if it is free to push outward. The surprise is that the kind of gas makes almost no difference. Solids each have their own number. Air, oxygen, hydrogen and carbon dioxide all grow by nearly the same share. It is about 1 part for every 273 parts of their volume at 0 degrees, for each degree. The French scientist Jacques Charles found this in about 1787. Joseph Gay-Lussac measured it carefully and published it in 1802.",
    "examples": [
     "A football pumped hard in the cool morning feels harder at noon, because its air is trying to grow and the leather holds it in.",
     "Tyre makers give the right pressure for cold tyres, since the same air presses harder after a long hot drive.",
-    "A hot-air balloon rises because the heated air inside has grown, so some has spilled out and what is left weighs less than the cool air around."
+    "A hot-air balloon rises because the heated air inside has grown, so some has spilled out. What is left weighs less than the cool air around."
    ],
    "perspectives": [
     {
@@ -243,10 +243,10 @@
    "concept": "Run the gas rule backwards and you reach the coldest possible temperature",
    "status": "defined",
    "definition": "Absolute zero is the lowest possible temperature, about minus 273 degrees Celsius. The kelvin scale counts temperature upward from there.",
-   "description": "The gas rule holds a hidden message. A gas at 0 degrees loses 1 part in 273 of its volume for each degree it cools. Cool it by 273 degrees, and the sum says its volume would reach nothing at all. No gas really does this, because every gas turns into a liquid before then. But the sum points to a real floor. At about minus 273 degrees Celsius the particles would have almost no jiggle left to lose. Nothing can be colder. In 1848 William Thomson, later called Lord Kelvin, proposed a temperature scale that starts from this floor. On the kelvin scale, ice melts at about 273 and a hot Chennai afternoon is about 313.",
+   "description": "The gas rule holds a hidden message. A gas at 0 degrees loses 1 part for every 273 parts of its volume for each degree it cools. Cool it by 273 degrees, and the sum says its volume would reach nothing at all. No gas really does this, because every gas turns into a liquid before then. But the sum points to a real floor. At about minus 273 degrees Celsius the particles would have almost no jiggle left to lose. Nothing can be colder. In 1848 William Thomson, later called Lord Kelvin, proposed a temperature scale that starts from this floor. On the kelvin scale, ice melts at 273 and a hot Chennai afternoon is near 313.",
    "examples": [
     "The coldest natural places measured in deep space are still about 1 to 3 degrees above absolute zero.",
-    "In laboratories, including at the Tata Institute of Fundamental Research in Mumbai, atoms have been cooled to within a tiny part of a degree of absolute zero."
+    "Laboratories in India and elsewhere cool atoms to within a tiny part of a degree of absolute zero."
    ],
    "perspectives": [],
    "one_view": "Absolute zero has been approached very closely and never reached, and the laws of heat say it cannot be reached exactly. Physicists agree on its value.",
@@ -259,7 +259,7 @@
    "definition": "Liquid water is at its smallest volume at about 4 degrees Celsius. Heated from 0 to 4 degrees, it shrinks. Above 4 degrees, it grows like other liquids.",
    "description": "The rule that heating makes things grow has now worked for solids, liquids and gases. Here is the first exception, and it is the most familiar liquid of all. Take water that has just melted, at 0 degrees. Heat it gently. Up to about 4 degrees the water gets smaller. Above 4 degrees it turns round and grows like any other liquid. The reason is the open, cage-like pattern that water particles hold in ice. Some of that pattern lasts in very cold water and keeps the particles spaced out. Gentle heating breaks those cages, and the particles pack closer. The lesson on the properties of water goes into this fully.",
    "examples": [
-    "In a frozen Himalayan lake such as Pangong Tso, the water at the bottom stays at about 4 degrees, because water at that temperature is the heaviest and sinks.",
+    "In a frozen freshwater lake in the high Himalaya, the water at the bottom stays at about 4 degrees, because water at that temperature is the heaviest and sinks.",
     "Fish and other beings in the lake live through the winter in that layer of liquid water under the ice."
    ],
    "perspectives": [],
@@ -271,9 +271,9 @@
    "concept": "Some solids shrink when heated, and a stretched rubber band is one of them",
    "status": "defined",
    "definition": "Negative thermal expansion means getting smaller as the temperature rises. A few materials do this over a wide range of temperatures.",
-   "description": "Water is not the only rule-breaker. Hang a weight from a rubber band so that the band is stretched. Heat the band, and it gets shorter and lifts the weight. Rubber is made of very long, thin molecules that are pulled nearly straight when the band is stretched. Heat makes each molecule wriggle harder. A wriggling chain curls up, and its ends come closer. There are hard solids that shrink as well. In 1996 a team led by Arthur Sleight in the United States reported that a ceramic called zirconium tungstate shrinks steadily from near absolute zero up to about 770 degrees. Its particles are joined like hinged rods, and harder jiggling folds the hinges inward.",
+   "description": "Water is not the only rule-breaker. Hang a weight from a rubber band so that the band is stretched. Heat the band, and it gets shorter and lifts the weight. Rubber is made of very long, thin molecules that are pulled nearly straight when the band is stretched. Heat makes each molecule wriggle harder. A wriggling chain curls up, and its ends come closer. There are hard solids that shrink as well. In 1996 a team led by Arthur Sleight in the United States reported something new. A ceramic called zirconium tungstate shrinks steadily from near absolute zero up to about 770 degrees. Its particles are joined like hinged rods, and harder jiggling folds the hinges inward.",
    "examples": [
-    "Hold a wide rubber band stretched against your upper lip and you feel it change temperature as it stretches and relaxes. Heat and length are tied together in rubber.",
+    "Stretch a wide, thick rubber band quickly and hold it against your upper lip: it feels a little warmer. Let it relax and it feels cooler. Check first that the band is not old or cracked, hold it away from your eyes, and skip this if anyone has a latex allergy. Heat and length are tied together in rubber.",
     "Makers mix a shrinking ceramic with an ordinary growing one to get a material whose size hardly changes with heat. Such mixes are used in telescope mirrors."
    ],
    "perspectives": [
@@ -297,7 +297,7 @@
    "examples": [
     "Rice and dal grow large in the cooker mostly because they take in water, though they are also hot.",
     "A sheet of paper curls when one side gets damp, because that side has swollen and the dry side has not.",
-    "Stone cutters in parts of India once split rock by driving dry wooden wedges into a row of holes and wetting them, so the swelling wood cracked the stone."
+    "In some places, stone cutters have split rock by driving dry wooden wedges into a row of holes and wetting them. The swelling wood cracks the stone."
    ],
    "perspectives": [],
    "one_view": "Both causes are well measured. For wood, the swelling from damp air is many times larger than its growth from heat.",
@@ -322,10 +322,10 @@
    "concept": "The ruler grows too, so every length needs a temperature beside it",
    "status": "defined",
    "definition": "A measuring tool expands and shrinks like any other object. An exact length is therefore stated at an agreed temperature.",
-   "description": "Every length in this lesson was measured with something. That something also grows when heated. A steel tape laid along a steel rail on a hot day has grown by the same share as the rail, so it gives the same reading as on a cold day. The people who mapped India met this problem. In 1802 William Lambton began the Great Trigonometrical Survey near Madras, now Chennai, by measuring a base line about 12 kilometres long with a steel chain. His team kept the chain shaded and noted its temperature, then corrected each reading by calculation. For the same reason, the world's standard metre bar of 1889 counted as one metre only at 0 degrees Celsius. Since 1983 the metre has been defined by how far light travels in a fixed time.",
+   "description": "Every length in this lesson was measured with something. That something also grows when heated. A steel tape laid along a steel rail on a hot day has grown by the same share as the rail. So it gives the same reading as on a cold day. The people who mapped India met this problem. In 1802 William Lambton began the Great Trigonometrical Survey near Madras, now Chennai, by measuring a base line about 12 kilometres long with a steel chain. His team kept the chain shaded and noted its temperature, then corrected each reading by calculation. For the same reason, the world's standard metre bar of 1889 counted as one metre only at 0 degrees Celsius. Since 1983 the metre has been defined by how far light travels in a fixed time.",
    "examples": [
     "A tailor's cloth tape and a carpenter's steel tape can disagree slightly on a hot day. For a shirt or a shelf the difference is too small to matter.",
-    "Radhanath Sikdar, the mathematician who was the survey's chief computer, is credited with working out in 1852 that Peak XV, now called Mount Everest or Sagarmatha, was the highest mountain then measured.",
+    "Radhanath Sikdar was the survey's chief computer, the person who did its calculations. He is credited with working out in 1852 that Peak XV was the highest mountain then measured. Peak XV is now called Mount Everest or Sagarmatha.",
     "Engineering drawings state lengths at 20 degrees Celsius, by international agreement."
    ],
    "perspectives": [
@@ -345,7 +345,7 @@
    "concept": "Thunder is the sound of air expanding very fast",
    "status": "defined",
    "definition": "A lightning flash heats a thin channel of air so quickly that the air expands faster than sound can carry the push away. The result is a shock that we hear as thunder.",
-   "description": "Most expansion in this lesson was slow. The fastest expansion most people ever witness comes with a thunderstorm. A lightning flash heats a channel of air about as thick as a finger to roughly 30,000 degrees Celsius, in less than a thousandth of a second. Recall the gas rule: hotter air needs far more room. This air needs many times more room at once, so it bursts outward. That sudden push travels through the air as a sound wave. Close by it is a sharp crack. From far away it is a long rumble, because sound from different parts of the long flash reaches you at different times. If you hear thunder, go indoors and stay away from open ground and tall trees.",
+   "description": "Most expansion in this lesson was slow. The fastest expansion most people ever witness comes with a thunderstorm. A lightning flash heats a channel of air about as thick as a finger. It reaches roughly 30,000 degrees Celsius in less than a thousandth of a second. Recall the gas rule: hotter air needs far more room. This air needs many times more room at once, so it bursts outward. That sudden push travels through the air as a sound wave. Close by it is a sharp crack. From far away it is a long rumble, because sound from different parts of the long flash reaches you at different times. If you hear thunder, go indoors and stay away from open ground and tall trees.",
    "examples": [
     "Count the seconds between the flash and the thunder and divide by 3. The answer is roughly how many kilometres away the flash was.",
     "A paper bag blown up and burst between the hands makes a small crack of the same kind: air pushing outward suddenly."
@@ -382,7 +382,7 @@
   {
    "claim": "The daily heating and cooling of the Sun can, by itself, crack rocks in a desert.",
    "who": "Geologists of the 1800s, and again Martha Eppes and her colleagues since about 2010",
-   "for": "Desert rocks are often found split, with cracks that tend to line up with the path of the Sun. Instruments fixed to boulders have recorded tiny cracking sounds at the times of day when the rock's temperature changes fastest.",
+   "for": "Desert rocks are often found split, with cracks that tend to line up with the path of the Sun. A boulder in the desert can swing by 30 or more degrees between a cold dawn and a sunny noon. Instruments fixed to boulders have recorded tiny cracking sounds at the times of day when the rock's temperature changes fastest.",
    "against": "In 1936 David Griggs heated and cooled a block of granite in a laboratory many thousands of times and found no damage when the rock was dry. Many geologists concluded that water, salt and plant roots do the real work.",
    "status": "debated",
    "context": "Geologists still disagree about how much of the cracking of desert rocks, such as those of the Thar, is caused by heat alone. Each side has measurements."
@@ -485,21 +485,21 @@
   "story": "People used expansion long before they explained it. Wheel-makers fitted hot iron tyres, and in about the 3rd century BCE Philo of Byzantium described a flask of air that pushed bubbles out through a tube when the Sun heated it. Around 1600 CE, in Italy, Galileo and others turned that effect into the first instruments for comparing hot and cold. Explaining the growth was harder. In the 1780s Antoine Lavoisier, working with Marie-Anne Paulze Lavoisier, who kept and illustrated the laboratory records, described heat as a weightless fluid named caloric. It soaked into a body and pushed its particles apart. This fitted what everyone saw. In 1798 Count Rumford watched cannons being bored in Munich. The metal went on getting hot for as long as the drill turned, and a stored fluid should have run out. In the 1840s James Joule measured how much heat a given amount of motion makes. Heat was then understood as the motion of particles, and expansion as particles needing more room.",
   "who": "Philo of Byzantium, Galileo Galilei, Antoine Lavoisier, Marie-Anne Paulze Lavoisier, Benjamin Thompson (Count Rumford), James Joule",
   "when": "About the 3rd century BCE to the 1840s",
-  "wrong_idea": "Heat is a weightless fluid, caloric, that flows into a body and swells it. It was believable because hot things do grow, heat does seem to flow, and heating changes a thing's weight too little to notice."
+  "wrong_idea": "Many scientists once thought heat was a fluid called caloric, which soaked into a body and pushed it larger. It was believable because hot things do grow, heat does seem to flow, and heating changes a thing's weight too little to notice."
  },
  "roots": {
   "context": "You have watched a liquid and a gas grow when heated, and worked out how much a rail grows. Now we ask what a size is, and what that tells us about ourselves and the world.",
   "deep_truth": {
    "truth": "In the straw test, the level climbed when the bottle was heated and fell when it cooled. No water was added, and no particle got bigger. The steel tape you would measure with changes in the same way. So every size you have ever measured was a size at one temperature. A thing does not own its size the way it owns its particles.",
    "habit": "We say 'the rail is 13 metres long' as if the length were stamped into the rail and stayed there. That way of speaking makes each object look finished and cut off from its surroundings. The lesson shows that the length keeps changing with the heat the object shares with everything around it.",
-   "evidence": "In the Straw Thermometer Race the same water and the same air stood at different levels in bath-hot water and in cold water, and went back when the bottles were swapped."
+   "evidence": "In the Straw Thermometer Race the same water and the same air stood at different levels in bath-hot water and in cold water. Both went back when the bottles were swapped."
   },
   "three": {
    "who_am_i": "Your body is made of the same shaking particles as the rail. Your bones and teeth grow and shrink by tiny amounts with every hot drink and cold wind. The outline you call 'me' is never quite the same from one minute to the next, and yet you are here through all of it.",
    "what_is_life": "A living being holds a steady temperature or follows the weather, and either way their body must fit together while every part changes size. A tooth and its roots, a shell and the snail inside, a tree and their bark all manage this. Life is not a fixed shape. Life is a way of keeping together while changing.",
    "what_is_this_world": "A rail's length depends on the Sun, the air and the ground it rests on. To state the length exactly, you have to mention things that are not the rail. The world is not a set of separate objects with fixed sizes. Each thing's size is part of a constant exchange of heat with everything else."
   },
-  "thread": "We began by asking how much a hot thing grows, and ended by finding that the ruler grows too. No measuring rod stands outside the world it measures. Heat passes between the rail, the tape, the air and your hand all the time, and each one's size follows. So the line where one object ends is a little softer than it looks. Consciousness is the ground from which all these changing things arise, and it is the one thing in the story that is not measured against something else. Many scientists do not accept that last step, and their view is given below.",
+  "thread": "We began by asking how much a hot thing grows, and ended by finding that the ruler grows too. No measuring rod stands outside the world it measures. Heat passes between the rail, the tape, the air and your hand all the time, and each one's size follows. So the line where one object ends is a little softer than it looks. Consciousness is the ground from which all these changing things arise. It is the one thing in the story that is not measured against something else. Many scientists do not accept that last step, and their view is given below.",
   "teachings": [
    {
     "source": "Dhammapada, verse 277",
@@ -786,7 +786,7 @@
   {
    "term": "Kelvin",
    "meaning": "A temperature scale that starts at absolute zero. Add 273 to a Celsius temperature to get kelvin.",
-   "example": "A 27 degree Celsius room is about 300 kelvin.",
+   "example": "A room at 27 degrees Celsius is close to 300 kelvin.",
    "art": "Two thermometers side by side, one in Celsius and one in kelvin."
   },
   {
@@ -1265,7 +1265,7 @@
    "title": "Sums, solids, liquids and gases (stretch)",
    "tier": "stretch",
    "mins": 30,
-   "context": "This sheet uses the growth sum for new cases. Steel grows 12 millionths of its length for each degree, and aluminium grows 23. Gases grow 1 part in 273 of their volume at 0 degrees for each degree.",
+   "context": "This sheet uses the growth sum for new cases. Steel grows 12 millionths of its length for each degree, and aluminium grows 23. Gases grow 1 part for every 273 parts of their volume at 0 degrees for each degree.",
    "items": [
     {
      "t": "mcq",
@@ -1437,7 +1437,7 @@
      "t": "count",
      "p": "A gas fills 273 millilitres at 0 degrees. How many millilitres does it grow in a 10 degree rise?",
      "a": "10",
-     "why": "It grows 1 part in 273 for each degree. 273 millilitres × 10 ÷ 273 = 10 millilitres.",
+     "why": "It grows 1 part for every 273 parts for each degree. 273 millilitres × 10 ÷ 273 = 10 millilitres.",
      "outcome": 3
     },
     {
@@ -1866,10 +1866,10 @@
     {
      "id": "s3",
      "mins": 9,
-     "do": "Make the air bottle. Pour coloured water into the second bottle until it is half full. Make a dough seal on a straw as before, but push the straw in so its lower end is under the water. Press the dough firmly in the neck. Now blow gently into the top of the straw until the water in the straw stands about 3 centimetres above the dough. At once close the top with a finger, and then take your finger away. Watch for 30 seconds. If the level stays, mark it as 0, and draw lines at every centimetre above it, with paper tape as before. If the level slowly falls, the seal leaks, so press the dough and try again.",
+     "do": "Make the air bottle. Pour coloured water into the second bottle until it is half full. Make a dough seal on a straw as before, but push the straw in so that its lower end is under the water. Press the dough firmly into the neck. Blow gently into the top of the straw, then take your mouth away. The water climbs up the straw. If it stands less than 3 centimetres above the dough, blow gently once more. Watch for 30 seconds. If the level stays, mark it as 0, and draw lines at every centimetre above it, with paper tape as before. If the level slowly falls, the seal leaks, so press the dough and try again.",
      "say": "Half of this bottle is air. What do you think the air will do when it is warmed?",
-     "kid": "Fill the bottle halfway. Seal the straw into it. Blow gently so the water rises 3 centimetres up the straw. Mark it as zero.",
-     "adult": false,
+     "kid": "Fill the bottle halfway. Seal the straw into it. Blow gently, then take your mouth away, so the water rises about 3 centimetres up the straw. Mark it as zero.",
+     "adult": true,
      "ask": [
       {
        "q": "Why do we blow, and why must the level stay still for 30 seconds?",
@@ -1884,9 +1884,9 @@
     {
      "id": "s4",
      "mins": 10,
-     "do": "A grown-up prepares the hot bath: about 3 centimetres of bath-hot water in a wide flat tray, which is comfortable for a hand to rest in. Stand both bottles upright in the tray side by side, so that the water covers only the bottom of each bottle. Start the timer at once. Draw a Stop line on each straw 3 centimetres below its top. Read the level on each straw at 30 seconds, 1, 2, 3, 4 and 5 minutes, and write the rises in the table. If the level in a straw reaches its Stop line, lift both bottles out together at once, write the time, and carry on with step 5.",
+     "do": "A grown-up prepares the hot bath: about 3 centimetres of bath-hot water in a wide flat tray, comfortable for a hand to rest in. Stand both bottles upright in the tray side by side, so that the water covers only the bottom of each bottle. Start the timer at once. Draw a Stop line on each straw 3 centimetres below its top. Read the level on each straw at 30 seconds, then at 1, 2, 3, 4 and 5 minutes. Write the rises in the table. If the air bottle's level reaches its Stop line, lift that bottle out onto a dry tray and write the time. Keep reading the water bottle until 5 minutes, then go on to step 5.",
      "say": "Which level moves first? Which is moving faster now? Is either level reaching the Stop line?",
-     "kid": "A grown-up pours the hot bath. Stand both bottles in it. Read both levels every minute. Lift both out if one reaches the Stop line.",
+     "kid": "A grown-up pours the hot bath. Stand both bottles in it. Read both levels every minute. If the air level reaches the Stop line, lift that bottle out and keep reading the water bottle.",
      "adult": true,
      "ask": [
       {
@@ -1897,7 +1897,7 @@
        ]
       }
      ],
-     "parent": "Only the grown-up pours and carries the hot water. A shallow bath is on purpose: the bottles sit on the bottom and do not float or tip, and the bath does not cool quickly. If nothing moves in 2 minutes, the bath is probably too cool: the grown-up should add hotter water, still comfortable to a hand. If water spills at the top of a straw, wipe up the spill. If you see bubbles at the dough seal, lift the bottle out and press the dough again. The plastic bottle also grows a little. So the level you see is the growth of the water minus the growth of the bottle."
+     "parent": "Only the grown-up pours and carries the hot water. A shallow bath is on purpose: the bottles sit on the bottom and do not float or tip, and the bath does not cool quickly. The air level usually climbs far faster than the water level, so it may reach its Stop line within a few minutes. The water bottle needs the full 5 minutes, and that difference is the result. If the air level has not moved in 2 minutes, the bath is probably too cool. The grown-up should add hotter water, still comfortable to a hand. If water spills at the top of a straw, wipe up the spill. If you see bubbles at the dough seal, lift the bottle out and press the dough again. The plastic bottle also grows a little. So the level you see is the growth of the water minus the growth of the bottle."
     },
     {
      "id": "s5",
@@ -1924,7 +1924,7 @@
      "say": "Which grew more, and about how many times more? Why would air grow more than water? What else would you test?",
      "kid": "Write three sentences: what I think, what I saw, and why.",
      "adult": false,
-     "parent": "A real result: in 5 minutes the water level rises about 1 to 3 centimetres. The air level rises several times as far, about 6 to 15 centimetres, or to its Stop line. The test cannot say how much room each grew by, because we did not measure the straw's width. The bottles also grew. It cannot tell whether other liquids or gases follow the same pattern. Scientists agree that gases grow far more than liquids, and tests with oil or other gases would check this.",
+     "parent": "A real result, as a guide only. In 5 minutes the water level usually rises about 1 to 2 centimetres, sometimes less. Only the bottom of the bottle sits in the bath. The air level usually rises several times as far, about 6 to 15 centimetres, or to its Stop line, which you note with its time. The test cannot say how much room each grew by, because we did not measure the straw's width. The bottles also grew. It cannot tell whether other liquids or gases follow the same pattern. Scientists agree that gases grow far more than liquids, and tests with oil or other gases would check this.",
      "think": "Which would you trust more to measure a tiny change in temperature, the water thermometer or the air thermometer? What else would you put in the bottle to test?"
     }
    ],
@@ -2018,7 +2018,7 @@
     {
      "id": "s2",
      "mins": 8,
-     "do": "Lay 10 seeds end to end in a straight line along the ruler, touching each other, and read the length in millimetres. Do this three times with different seeds and use the middle value. Write it as the start length for row A. Do the same for rows B and C, with their own 10 seeds. Put row A in a dry bowl. Put row B in a bowl and cover with water about two finger-widths deep. Put row C in the dry bowl with a lid.",
+     "do": "Lay 10 seeds end to end in a straight line along the ruler, touching each other, and read the length in millimetres. Lift them, lay the same 10 again, and read again. Do this three times and use the middle value. Write it as the start length for row A. Do the same for rows B and C, each with its own 10 seeds. Put row A in a dry bowl. Put row B in a bowl and cover it with water about two finger-widths deep. Put row C in a dry bowl with a lid.",
      "say": "Why do we lay the seeds end to end and measure the whole row? Why do we put in 10 seeds and not one?",
      "kid": "Measure a row of 10 dry seeds. Do the same for the other two rows. Put row B in water.",
      "adult": false,
@@ -2046,7 +2046,7 @@
     {
      "id": "s4",
      "mins": 12,
-     "do": "Lift the lid and lay each row end to end against the ruler, and read its length. Take the dry row A and the warmed row C out first, then the soaked row B, after you pour off the water. Measure each three times with different seeds, and use the middle value. Write the lengths in the table and work out the change.",
+     "do": "Lift the lid and lay each row end to end against the ruler, and read its length. Measure the dry row A and the warmed row C first. Then pour the water off row B, pat the seeds dry and measure that row. Lay each row down three times and use the middle value. Write the lengths in the table and work out the change.",
      "say": "Which row grew most? By how many millimetres? Did the warmed row grow at all?",
      "kid": "Measure all three rows. Work out how much each changed.",
      "adult": false,
@@ -2059,7 +2059,7 @@
        ]
       }
      ],
-     "parent": "A real result: a row of 10 moong seeds is about 55 to 65 millimetres when dry. After soaking it is about 80 to 100 millimetres. The dry row and the warmed row should differ by 1 millimetre or less, which is the error of reading. Heat does swell seeds a tiny amount, by far less than a ruler can read."
+     "parent": "A real result, as a guide only: a row of 10 moong seeds is roughly 40 to 55 millimetres when dry (chana is longer). After a long soak the soaked row is usually several millimetres longer, often more than 10. The dry row and the warmed row should differ by 1 millimetre or less, which is the error of reading. Heat does swell seeds a tiny amount, by far less than a ruler can read."
     },
     {
      "id": "s5",
@@ -2355,7 +2355,7 @@
    "title": "A day in the life of a straw thermometer",
    "days": 3,
    "mins": 80,
-   "context": "In this project you keep one sealed air-bottle thermometer through a whole day and night, and draw a graph of its level. You find out how much a bottle of air changes with the warmth of an ordinary room.",
+   "context": "In this project you keep one sealed air-bottle thermometer through a whole day and night, and draw a graph of its level. You find out how much a bottle of air changes with the temperature of an ordinary room.",
    "materials": [
     {
      "item": "the air bottle and straw from the straw thermometer race, or a new one made the same way",
@@ -2448,7 +2448,7 @@
        ]
       }
      ],
-     "parent": "Each reading takes only a few minutes. A fan, an air conditioner or sun on the bottle will spoil the readings, so keep the bottle in the same place."
+     "parent": "Each reading takes only a few minutes. If you miss a reading, leave a gap and write 'missed'. Three or four readings are enough for a graph. A fan, an air conditioner or sun on the bottle will spoil the readings, so keep the bottle in the same place."
     },
     {
      "id": "p1s3",
@@ -2516,7 +2516,7 @@
        ]
       }
      ],
-     "parent": "Hands warm a bottle by only a few degrees, so the rise may be small. That is the problem to solve."
+     "parent": "Hands warm a bottle by only a few degrees, so the rise may be small. That is the problem to solve. Cup the bottle gently. Squeezing it changes its size and moves the level too."
     },
     {
      "id": "ch1s2",
@@ -2575,7 +2575,7 @@
     "Film the straw with a phone and zoom in on the marker, so a small movement looks large.",
     "Use two bottles joined by a thin tube, so the difference between them shows."
    ],
-   "your_turn": "Design your own way to make a small warming easy to read. Draw it, build it and test it three times. Say how you know your rise is caused by the warmth of your hands and not by something else."
+   "your_turn": "Design your own way to make a small warming easy to read. Draw it, build it and test it three times. Say how you know your rise is caused by the heat of your hands and not by something else."
   }
  ],
  "games": [
@@ -2693,7 +2693,7 @@
     "Shuffle the 12 problem cards face down. Turn 4 face up in the middle. Deal 4 fix cards to each player and put the rest face down as the draw pile.",
     "On your turn, play one fix card from your hand next to one problem card. Say in a sentence why you think the fix solves the problem.",
     "The player on your left turns the problem card over and reads the back. If your fix is listed on the back, you win both cards and score 1 point. The group may also agree that it is good, if you give a reason.",
-    "If your fix does not solve the problem, the fix card goes into the tricky pile, and the problem stays. Nobody scores.",
+    "If your fix does not solve the problem, the fix card goes into the tricky pile, and the problem stays. Nobody scores. Turn the problem card face up again. Everyone has now heard its back, and remembering it is part of the learning.",
     "After your turn, draw a fix card if the draw pile has any. If you won a problem, turn the next problem card face up so that 4 are always showing, if any are left.",
     "A problem with two good fixes can be solved by only one of them. The first player to play a good fix wins it, so listen to the group when a fix is argued.",
     "The game ends when the problem pile and the middle are empty. It also ends when the draw pile and every hand are empty.",

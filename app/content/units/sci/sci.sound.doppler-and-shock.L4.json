@@ -3,7 +3,7 @@
  "title": "Sirens and the Doppler effect: why warning sounds save lives, and why a siren's note falls as it passes",
  "level": 4,
  "summary": {
-  "text": "An ambulance comes down the road, and as it passes you the note of its siren falls. The driver did not touch anything, so what changed? In this lesson you first find out why warning sounds such as sirens and fire alarms save lives. Then you swing a steady sound round on a string and hear its note rise and fall. You learn how motion squeezes and stretches sound waves, how bats, doctors and weather forecasters use this, and what happens when something travels faster than its own sound.",
+  "text": "An ambulance comes down the road, and as it passes you the note of its siren falls. The driver did not touch anything, so what changed? In this lesson you first find out why warning sounds such as sirens and fire alarms save lives. Then you swing a steady sound round on a string and hear its note rise and fall. You learn how motion squeezes and stretches sound waves, how bats, doctors and forecasters use this, and what happens when something outruns its own sound.",
   "art": "A street with an ambulance passing a child, sound waves drawn close together in front of the ambulance and far apart behind it."
  },
  "intro": {
@@ -25,7 +25,7 @@
    "concept": "A warning sound is a sound made on purpose to tell everyone nearby: danger, act now",
    "status": "defined",
    "definition": "A warning sound is a sound that is made to alert people to a danger or an emergency, so that they act at once.",
-   "description": "Some sounds are made for one job only: to tell everyone who hears them that something needs action now. A fire alarm says, 'Leave the building.' An ambulance siren says, 'Make way, someone needs a hospital quickly.' A train horn at a level crossing says, 'Stay off the track.' A cyclone siren on the coast says, 'Go to the shelter.' Each one has its own pattern, so that people know which danger it is without being told. And each one stands for a set of actions that people have agreed on and practised beforehand. A warning sound works only if people know what to do when they hear it.",
+   "description": "Some sounds are made for one job only: to tell everyone who hears them that something needs action now. A fire alarm means 'Leave the building.' An ambulance siren means 'Make way, someone needs a hospital quickly.' A train horn at a level crossing means 'Stay off the track.' A cyclone siren on the coast means 'Go to the shelter.' Each one has its own pattern. So people know which danger it is without being told. And each one stands for a set of actions that people have agreed on and practised beforehand. A warning sound works only if people know what to do when they hear it.",
    "examples": [
     "When a fire alarm rings, walk to the nearest stairs, never use the lift, and gather at the place your building has chosen.",
     "When you hear a siren behind you on the road, the grown-up driving moves to the side and slows down so the ambulance can pass.",
@@ -73,15 +73,15 @@
    "definition": "Pitch is how high or low a sound is. Frequency is the number of vibrations each second, measured in hertz. A warning sound is designed with a loudness, pitch and pattern that people notice quickly.",
    "description": "Not every loud sound makes a good warning. Designers think about three things. The first is loudness, enough to be heard over traffic. The second is pitch, which is how high or low a sound is. Pitch depends on frequency, the number of vibrations each second, counted in hertz. Human ears are sharpest between about 2,000 and 5,000 hertz. The third is change. A steady hum is soon ignored, so a siren wails up and down. But millions of people are deaf or hard of hearing. So good warning systems add flashing lights, and pads that shake a pillow or a wrist.",
    "examples": [
-    "A common ambulance siren sweeps up and down between about 500 and 1,800 hertz, again and again.",
+    "A common ambulance siren sweeps up and down between roughly 500 and 1,800 hertz, again and again.",
     "Low sounds pass through car doors and walls better than high ones, so some sirens add a deep rumble.",
     "A phone can be set to flash and shake for emergency alerts, as well as ring.",
     "A warning that is too loud, too often, harms hearing and teaches people to stop listening."
    ],
    "perspectives": [
     {
-     "who": "Dorothy Bruck, an Australian sleep researcher, in studies from about 2001",
-     "explanation": "She tested which alarm sounds wake sleeping people. Many children slept through the usual high beep of a smoke alarm. A lower, rougher tone of about 520 hertz woke far more of them, and also more adults who were hard of hearing."
+     "who": "Dorothy Bruck, an Australian sleep researcher, in studies from the late 1990s",
+     "explanation": "She tested which alarm sounds wake sleeping people. Many children slept through the usual high beep of a smoke alarm. A lower, rougher tone of roughly 520 hertz woke far more of them, and also more adults who were hard of hearing."
     },
     {
      "who": "Luc Arnal and colleagues, in a study of 2015",
@@ -102,7 +102,7 @@
    "description": "People did not invent the warning sound. A great many animals give alarm calls. In Indian forests, langur monkeys in the treetops bark when they spot a tiger or a leopard. Chital deer feeding below lift their heads and run. The deer are using a warning made by another kind of animal. Some alarm calls say more than 'danger'. Vervet monkeys in East Africa have one call for a leopard, another for an eagle and a third for a snake. On hearing them, the other monkeys climb a tree, look up, or stand and look down at the grass.",
    "examples": [
     "A squirrel's sharp, repeated chip from a branch often means a cat or a snake is near.",
-    "Babblers, the brown birds who move in noisy groups in many Indian gardens, post one bird as a lookout who calls when a hawk appears.",
+    "Babblers, the brown birds who move in noisy groups in many Indian gardens, usually have one bird sit higher as a lookout while the others feed. All of them give loud alarm calls when a cat or a snake comes.",
     "The fork-tailed drongo, a bird of southern Africa, sometimes gives a false alarm call. Other animals drop their food and flee, and the drongo takes the food."
    ],
    "perspectives": [
@@ -121,7 +121,7 @@
   {
    "concept": "A siren also tells you if it is coming or going: its note is higher on the way in and lower on the way out",
    "status": "defined",
-   "definition": "The pitch of a moving siren, as heard by someone standing still, is higher while the siren approaches and lower while it moves away.",
+   "definition": "The pitch of a moving siren, as heard by someone standing still, is higher while the siren approaches and lower while it moves away. A siren of 1,000 hertz on a van at 60 kilometres per hour sounds like roughly 1,050 hertz coming and 950 going.",
    "description": "Now listen more closely to one warning sound. Stand safely back from a road and wait for an ambulance or a fast motorbike to pass. As it comes towards you, the note is higher. At the moment it passes, the note slides down. As it goes away, the note stays lower. This is true of the siren, the engine and the horn alike. So the sound carries a second message that nobody put there. The first message is 'emergency'. The second is 'I am coming towards you' or 'I have passed you'. Your ears pick up both.",
    "examples": [
     "Racing cars on television make a long 'neeee-owww' as they pass the camera.",
@@ -137,7 +137,7 @@
    "concept": "Once a sound wave leaves the siren, it travels at the air's speed, however fast the siren is moving",
    "status": "defined",
    "definition": "A sound wave is a pattern of squeezes passed from one bit of air to the next. Its speed depends on the air, and not on the speed of the thing that made it.",
-   "description": "To explain the falling note, you need one fact that surprises most people. Throw a ball from a moving scooter, and the ball goes faster, because the scooter's speed is added. Sound is not like the ball. A siren shakes the air beside it. That bit of air pushes the next, and so on outwards. This travelling pattern of squeezes is a sound wave. How fast it is passed along depends on the air, mostly on the air's temperature. In air at about 20 degrees Celsius it is about 340 metres each second. A siren on a racing ambulance and a siren standing still send out waves that travel at exactly the same speed.",
+   "description": "To explain the falling note, you need one fact that surprises most people. Throw a ball from a moving scooter, and the ball goes faster, because the scooter's speed is added. Sound is not like the ball. A siren shakes the air beside it. That bit of air pushes the next bit, and that pushes the one after it. This travelling pattern of squeezes is a sound wave. How fast it is passed along depends on the air, mostly on the air's temperature. In air at about 20 degrees Celsius it is about 340 metres each second. A siren on a racing ambulance and a siren standing still send out waves that travel at exactly the same speed.",
    "examples": [
     "Sound travels a little faster on a hot afternoon in Chennai than on a cold morning in Shimla, because hotter air passes the squeezes along faster.",
     "A shout from a moving train does not reach the platform any sooner than a shout from a standing train at the same spot.",
@@ -151,10 +151,10 @@
   {
    "concept": "A moving siren crowds its waves together in front and spreads them out behind",
    "status": "defined",
-   "definition": "The Doppler effect is the change in the frequency of a wave that a listener receives when the source and the listener are moving towards or away from each other.",
-   "description": "Put the two facts together. The siren sends out waves at a steady rate. Each wave, once made, spreads at 340 metres each second from the spot where it was made. But the ambulance has moved forward before it sends the next one. So in front of the ambulance, each new wave starts a little closer behind the last. The waves are crowded together. More of them reach a listener ahead each second, and more waves each second means a higher pitch. Behind the ambulance, each new wave starts further from the last. Fewer reach a listener there each second, so the pitch is lower. This is called the Doppler effect.",
+   "definition": "The Doppler effect is a change in the frequency a listener receives. It happens when the source and the listener move towards or away from each other.",
+   "description": "Put the two facts together. The siren sends out waves at a steady rate. Each wave, once made, spreads at 340 metres each second from the spot where it was made. But the ambulance has moved forward before it sends the next one. So in front of the ambulance, each new wave starts a little closer behind the last. The waves are crowded together. So more waves reach a listener ahead each second. More waves each second means a higher pitch. Behind the ambulance, each new wave starts further from the last. Fewer reach a listener there each second, so the pitch is lower. This is called the Doppler effect.",
    "examples": [
-    "An ambulance at 60 kilometres per hour moves at about a twentieth of the speed of sound. A siren note of 1,000 hertz is heard as about 1,050 in front and about 950 behind.",
+    "An ambulance at 60 kilometres per hour moves at about a twentieth of the speed of sound. A siren note of 1,000 hertz is heard as roughly 1,050 in front and roughly 950 behind.",
     "Walk forward while dropping a pebble every two steps. The pebbles land evenly. Now picture each pebble rolling ahead at a fixed speed after landing. The ones in front of you bunch up.",
     "A duck swimming across a pond has ripples crowded in front and spread out behind."
    ],
@@ -176,7 +176,7 @@
    "perspectives": [
     {
      "who": "John Neuhoff and Michael McBeath, American psychologists, in a study of 1996",
-     "explanation": "They played listeners sounds like a passing vehicle. Most people reported the pitch rising during the approach, though the instruments showed it steady. A sound growing louder is heard by many of us as rising in pitch too. The researchers named this the Doppler illusion."
+     "explanation": "They played listeners a sound that grew louder, like an approaching vehicle, but stayed at one steady pitch. Most people said the pitch rose. A sound growing louder is heard by many of us as rising in pitch too. The researchers named this the Doppler illusion."
     },
     {
      "who": "Physicists",
@@ -184,7 +184,7 @@
     }
    ],
    "art": "An ambulance with three listeners, the driver inside, a person ahead and a person behind, each with a small pitch graph: level for the driver, level and high for the one ahead, level and low for the one behind.",
-   "context": "This card makes clear that the source does not change, and corrects the common belief that the pitch climbs during the approach."
+   "context": "This card shows that the driver, the person ahead and the person behind hear one siren in three ways. It also corrects the belief that the pitch climbs during the approach."
   },
   {
    "concept": "The same thing happens if the siren stands still and you move",
@@ -204,10 +204,10 @@
   {
    "concept": "The faster the motion, the bigger the change, so the change can be used to measure speed",
    "status": "defined",
-   "definition": "For speeds much less than the speed of sound, the fractional change in frequency is about equal to the speed of approach divided by the speed of sound.",
-   "description": "How big is the change? For everyday speeds there is a simple rule. Divide the speed of the source by the speed of sound. That fraction is about how much the pitch goes up in front and down behind. An ambulance at a twentieth of the speed of sound shifts its note by about a twentieth each way. A train at 100 kilometres per hour moves at about a twelfth of the speed of sound, so its horn shifts by about a twelfth each way. Now turn the rule round. If you measure how much a note has shifted, you can work out how fast the thing is moving, without ever seeing it.",
+   "definition": "For speeds much less than the speed of sound, the share by which the frequency changes is about the speed of approach divided by the speed of sound.",
+   "description": "How big is the change? For everyday speeds there is a simple rule. Divide the speed of the source by the speed of sound. That fraction is about how much the pitch goes up in front and down behind. An ambulance at a twentieth of the speed of sound shifts its note by about a twentieth each way. A train at 100 kilometres per hour moves at about a twelfth of the speed of sound. So its horn shifts by about a twelfth each way. Now turn the rule round. If you measure how much a note has shifted, you can work out how fast the thing is moving, without ever seeing it.",
    "examples": [
-    "A train horn of 1,000 hertz at 100 kilometres per hour is heard at about 1,090 hertz approaching and about 925 going away.",
+    "A train horn of 1,000 hertz at 100 kilometres per hour is heard at about 1,090 hertz approaching and roughly 925 going away.",
     "A person walking past while humming shifts the note by less than one part in 200, which almost nobody can hear.",
     "A musician with a trained ear can judge a passing train's speed roughly from the size of the fall in its horn."
    ],
@@ -228,7 +228,7 @@
    "perspectives": [
     {
      "who": "Hans-Ulrich Schnitzler, a German biologist, in 1968",
-     "explanation": "He recorded flying horseshoe bats and found that they lower the pitch of their calls as they speed up, so the returning echoes stay at one pitch. This showed the bats are responding to the Doppler change itself."
+     "explanation": "He recorded flying horseshoe bats. He found that they lower the pitch of their calls as they speed up, so the returning echoes stay at one pitch. This showed the bats are responding to the Doppler change itself."
     },
     {
      "who": "Thomas Nagel, a philosopher, in an essay of 1974 called 'What is it like to be a bat?'",
@@ -246,7 +246,7 @@
    "examples": [
     "The India Meteorological Department runs Doppler weather radars at Chennai, Kolkata, Visakhapatnam and other places. They bounce radio waves off raindrops and show how fast the winds inside a cyclone are moving.",
     "Automatic doors in shops use a small Doppler sensor that responds to a person walking towards the door.",
-    "A fast bowler's ball at 140 kilometres per hour changes the frequency of the radar's waves by only about one part in four million, and the set measures it easily."
+    "A fast bowler's ball at 140 kilometres per hour changes the frequency of the radar's waves by only about one part in four million. The set still measures it easily."
    ],
    "perspectives": [],
    "one_view": "Doppler radar is everyday engineering, and its readings are checked against other ways of measuring speed.",
@@ -257,7 +257,7 @@
    "concept": "Doctors use the Doppler change in echoes to hear blood moving and a baby's heart before birth",
    "status": "defined",
    "definition": "Ultrasound is sound too high in pitch for people to hear. Doppler ultrasound measures the change in pitch of ultrasound echoes from moving blood to find how fast and which way the blood flows.",
-   "description": "The same idea works inside a body. A small probe pressed on the skin sends in ultrasound, which is sound far too high for anyone to hear. The sound bounces off blood cells as they move along a blood vessel. Blood moving towards the probe sends back a slightly higher echo. Blood moving away sends back a lower one. A machine turns that tiny change into a picture, or into a whooshing sound that people can hear. So a doctor or a midwife can check that blood is flowing through a narrowed vessel, or listen to the heartbeat of a baby who is not yet born, without any cut.",
+   "description": "The same idea works inside a body. A small probe pressed on the skin sends in ultrasound, which is sound far too high for anyone to hear. The sound bounces off blood cells as they move along a blood vessel. Blood moving towards the probe sends back a slightly higher echo. Blood moving away sends back a lower one. A machine turns that tiny change into a picture, or into a whooshing sound that people can hear. So a doctor or a midwife can check blood flowing through a narrowed vessel. They can also listen to the heartbeat of a baby who is not yet born. No cut is needed.",
    "examples": [
     "At many check-ups before a birth, a hand-held Doppler device lets the family hear the baby's heartbeat as a fast, steady whoosh.",
     "On a scan screen, blood flowing towards the probe is usually coloured red and blood flowing away blue. The colours show direction, and have nothing to do with the colour of the blood."
@@ -295,13 +295,13 @@
    "definition": "A shock wave is a sudden, sharp jump in air pressure made when waves pile up on one another. Supersonic means faster than sound.",
    "description": "Go back to the crowded waves in front of the ambulance. The faster the source, the more crowded they are. What if the source moves as fast as the sound itself? Then each new wave is made right on top of the last, because the source has kept up with it. The waves in front can no longer get ahead. They pile into a single thin wall of squeezed air called a shock wave. Faster than sound is called supersonic. A supersonic aeroplane leaves all its own sound behind. So nobody on the ground hears it coming. The rule that makes sirens work, that the sound outruns the danger, has failed.",
    "examples": [
-    "At sea level sound travels about 1,200 kilometres per hour. A passenger jet cruises at about 900. Fighter aircraft such as India's Tejas can fly faster than sound.",
+    "At sea level sound travels about 1,200 kilometres per hour. A passenger jet cruises at roughly 900 kilometres per hour. Fighter aircraft such as India's Tejas can fly faster than sound.",
     "The speed of a fast aircraft is given as a Mach number. Mach 1 is the speed of sound and Mach 2 is twice that.",
     "A bullet from most rifles is supersonic, so it arrives before the sound of the shot."
    ],
    "perspectives": [
     {
-     "who": "Ernst Mach, an Austrian physicist, with the photographer Peter Salcher, in 1887",
+     "who": "Ernst Mach, an Austrian physicist, with the physicist Peter Salcher, in 1887",
      "explanation": "They took the first photographs of a supersonic bullet in flight and of the V-shaped shock wave trailing from it. The Mach number is named after him."
     },
     {
@@ -331,10 +331,10 @@
    "concept": "Can supersonic flight be made quiet enough to allow over land? Engineers and communities disagree",
    "status": "debated",
    "definition": "A low-boom aircraft is shaped so that its shock waves do not merge into one sharp bang. Whether the remaining sound is acceptable to those who live under the flight path is disputed.",
-   "description": "For fifty years the boom has kept supersonic passenger flight away from land. Engineers are now trying to change that. A long, thin aircraft with a carefully shaped nose can stop its separate shock waves from joining into one. The sound on the ground is then meant to be a soft thump. An experimental aircraft built for this, the X-59, first flew in 2025. But a quieter boom is still a new sound laid over towns, farms and forests. People will be asked how much it disturbs them. Nobody can ask the birds, the cattle or the whales, and their hearing differs from ours.",
+   "description": "For fifty years the boom has kept supersonic passenger flight away from land. Engineers are now trying to change that. A long, thin aircraft with a carefully shaped nose can stop its separate shock waves from joining into one. The sound on the ground is then meant to be a soft thump. An experimental aircraft built for this, the X-59, first flew on 28 October 2025. But a quieter boom is still a new sound laid over towns, farms and forests. People will be asked how much it disturbs them. Nobody can ask the birds, the cattle or the whales, and their hearing differs from ours.",
    "examples": [
     "Supersonic aircraft burn much more fuel for each passenger than ordinary jets.",
-    "Tests in the 1960s over Oklahoma City in the United States made eight booms a day for six months. Thousands of residents complained, and the tests ended early."
+    "Tests in the 1960s over Oklahoma City in the United States made eight booms a day for six months. Many residents complained, and lawsuits followed."
    ],
    "perspectives": [
     {
@@ -343,7 +343,7 @@
     },
     {
      "who": "Community groups and many environmental scientists",
-     "explanation": "They point to the extra fuel and the heat-trapping gases it produces. They add that tests on a few towns cannot show the effect of many flights every day, or the effect on wildlife and on people who are already under strain from noise."
+     "explanation": "They point to the extra fuel and the heat-trapping gases it produces. They add that tests on a few towns cannot show the effect of many flights every day. They also cannot show the effect on wildlife, or on people who are already under strain from noise."
     },
     {
      "who": "Biologists who study animals and noise",
@@ -361,17 +361,17 @@
   },
   {
    "text": "High notes and low notes travel through air at the same speed.",
-   "evidence": "If they did not, the high and low notes of a band heard from across a field would arrive at different times and the music would be scrambled. It is not. Careful measurements confirm that, for sounds people can hear, the speed in air does not depend on pitch."
+   "evidence": "If they did not, the high and low notes of a band would arrive at different times when heard from across a field. The music would be scrambled. It is not. Careful measurements confirm that, for sounds people can hear, the speed in air does not depend on pitch."
   },
   {
    "text": "The Doppler change in a satellite's radio signal can be used to find where the satellite is, and where the listener is.",
-   "evidence": "In 1957 two American physicists, William Guier and George Weiffenbach, tracked the first satellite, Sputnik, from the rise and fall in the frequency of its radio beeps as it passed over. Turned round, the method let a ship find its own position from a satellite's signal, and this became the first satellite navigation system."
+   "evidence": "In 1957 two American physicists, William Guier and George Weiffenbach, tracked the first satellite, Sputnik. They used the rise and fall in the frequency of its radio beeps as it passed over. Turned round, the method let a ship find its own position from a satellite's signal, and this became the first satellite navigation system."
   }
  ],
  "challenging": [
   {
    "claim": "Supersonic passenger flight over land should be allowed again if the boom is made soft enough.",
-   "who": "NASA engineers and several aircraft companies, since about 2016",
+   "who": "NASA engineers and several aircraft companies, in recent years",
    "for": "A reshaped aircraft can turn the bang into a thump that tests suggest many people hardly notice. Journey times could be halved.",
    "against": "Supersonic aircraft burn far more fuel per passenger. The effects of frequent thumps on wildlife, on sleep and on people who live under the routes have not been studied over years.",
    "status": "debated",
@@ -380,8 +380,8 @@
   {
    "claim": "Ambulances should use their sirens far less often than they do.",
    "who": "A group of emergency medicine organisations in the United States, in a joint statement of 2022, and some ambulance services elsewhere",
-   "for": "Studies found that lights and sirens save only a minute or two on most journeys, and that this changes the outcome for a small share of patients. Ambulances using sirens are in more crashes. Loud sirens also harm the hearing of crews.",
-   "against": "For a stopped heart, a blocked airway or heavy bleeding, a minute matters greatly. In the dense, slow traffic of many Indian cities, a siren may save far more than two minutes. Crews cannot always know in advance which patient is which.",
+   "for": "Studies found that lights and sirens save from under a minute to under four minutes on average. That changes the outcome for only a small share of patients. Ambulances using sirens are in more crashes. Loud sirens also harm the hearing of crews.",
+   "against": "For a stopped heart, a blocked airway or heavy bleeding, a minute matters greatly. In the dense, slow traffic of many Indian cities, a siren may save far more than that. Crews cannot always know in advance which patient is which.",
    "status": "debated",
    "context": "Nobody doubts that sirens save lives. The disagreement is about when to use them, and the evidence comes mostly from countries whose roads are unlike India's."
   },
@@ -396,7 +396,7 @@
   {
    "claim": "The red shift of far galaxies is a Doppler effect, just like a siren's.",
    "who": "Emory Bunn and David Hogg, in a paper of 2009, against the usual textbook account",
-   "for": "They argue that the red shift can be treated correctly as the sum of many small Doppler shifts along the light's path, and that speaking of 'stretching space' confuses students.",
+   "for": "They argue that the red shift can be treated correctly as the sum of many small Doppler shifts along the light's path. They say that speaking of 'stretching space' confuses students.",
    "against": "Most cosmologists reply that in Einstein's theory the galaxies are not moving through space in the ordinary sense. The space between them grows, and the light waves grow with it. The two descriptions give the same numbers.",
    "status": "debated",
    "context": "Both sides agree on every measurement. They disagree about which picture is the truer description, and that depends on what space is, which is not settled."
@@ -424,14 +424,14 @@
    "hint": "Think of the supersonic aircraft, and then of dangers that are slow but that nobody notices."
   },
   {
-   "q": "A chital deer runs when a langur barks. The deer is using a warning made by another kind of animal. What warnings do people receive from other living beings, and do we listen?",
+   "q": "A chital deer runs when a langur barks, though a langur is another kind of animal. What warnings do people receive from other living beings, and do we listen?",
    "kind": "big",
    "hint": "Think of birds going quiet, frogs disappearing from a pond, or a dog who will not go into a room."
   },
   {
    "q": "A siren helps one person in danger and disturbs thousands who are not. How loud should a warning be allowed to be, and who should decide?",
    "kind": "big",
-   "hint": "Imagine you are the patient. Then imagine you are a baby asleep beside the road, or a bird nesting in a tree above it."
+   "hint": "Imagine you are the patient. Then imagine you are a baby asleep beside the road, or a bird nesting in a tree above the road."
   },
   {
    "q": "A fire alarm that only rings does not reach a person who is deaf. If a warning leaves some people out, is it still a good warning?",
@@ -486,7 +486,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Before railways, nothing that made a steady note moved fast enough for people to notice its pitch change. A note was thought to belong to its instrument, and that was that. In 1842 Christian Doppler, an Austrian teacher of mathematics working in Prague, argued on paper that the frequency of any wave must change when its source or its watcher moves. He was thinking about the colours of stars. Many scientists doubted him. One was a young Dutch scientist, Christophorus Buys Ballot, who set out to test the idea with sound. In 1845 he borrowed a steam locomotive on the new line near Utrecht. He put horn players on an open wagon and told them to hold one note. Beside the track stood musicians with a trained ear for pitch. As the train rushed by, they wrote down the note they heard. It was higher on the approach and lower afterwards, by about the amount Doppler's sums gave. Buys Ballot accepted the effect for sound, and went on doubting what Doppler said about stars. In that he was right. In 1848 the French physicist Hippolyte Fizeau showed how the effect could really be found in starlight: in the shifted positions of dark lines.",
+  "story": "Before railways, nothing that made a steady note moved fast enough for people to notice its pitch change. A note was thought to belong to its instrument, and that was that. In 1842 Christian Doppler, an Austrian teacher of mathematics working in Prague, argued on paper that a wave's frequency must change when its source or its watcher moves. He was thinking about the colours of stars. Many scientists doubted him. One was a young Dutch scientist, Christophorus Buys Ballot, who set out to test the idea with sound. In 1845 he borrowed a steam locomotive on the new line near Utrecht. He put horn players on an open wagon and told them to hold one note. Beside the track stood musicians with a trained ear for pitch. As the train rushed by, they wrote down the note they heard. It was higher on the approach and lower afterwards, by about the amount Doppler's sums gave. Buys Ballot accepted the effect for sound, and went on doubting what Doppler said about stars. In that he was right. In 1848 the French physicist Hippolyte Fizeau showed how the effect could really be found in starlight: in the shifted positions of dark lines.",
   "who": "Christian Doppler, Christophorus Buys Ballot, Hippolyte Fizeau",
   "when": "1842 to 1848",
   "wrong_idea": "People held that the pitch of a note belongs to the thing that makes it and is the same for every listener. It was believable because, before trains, no steady note ever passed a listener fast enough for the change to be heard."
@@ -584,24 +584,17 @@
   ]
  },
  "playtest": {
-  "note": "Checked as if done in a city flat or on a terrace, in any season. A phone playing a steady tone of about 1,000 to 2,000 hertz, swung in a level circle on a cord about one metre long at about two turns each second, moves at about 12 metres each second. That shifts the note by about 3 to 4 per cent each way, which a listener four steps away hears as a clear wobble. The person swinging hears the note nearly steady. The phone goes inside a sock knotted shut, inside a cloth bag tied to a strong cord, and a grown-up swings it over open floor or a bed with everyone else at least four big steps away. Keep the volume moderate. Roadside listening is offered only as an extra, from a balcony or well back from the road with a grown-up, because it depends on what passes. The lesson gives 112 first as the emergency number. It assumes no family shape. No pointer is made to any other lesson.",
+  "note": "Checked as if done in a city flat or on a terrace, in any season. A phone playing a steady tone of about 1,000 to 2,000 hertz, swung in a level circle on a cord about one metre long at about two turns each second, moves at about 12 metres each second. That shifts the note by about 3 to 4 per cent each way, which a listener four steps away hears as a clear wobble. The person swinging hears the note nearly steady. The phone goes inside a sock knotted shut, inside a cloth bag tied to a strong cord, and a grown-up swings it over open floor or a bed with everyone else at least four big steps away. Keep the volume moderate. Roadside listening is offered only as an extra, from a balcony or well back from the road with a grown-up, because it depends on what passes. The lesson gives 112 first as the emergency number. It assumes no family shape. No pointer is made to any other lesson. Fact check 8 Dec 2026: 20 items listed; 8 checked against sources (Bruck 520 hertz studies, babbler lookouts, Bengaluru boom statement, X-59 first flight 28 October 2025, Oklahoma City tests, Odisha 1999 and Phailin figures, the 2022 joint statement on sirens, Gola) ; 2 corrected (Oklahoma tests were not ended early; Bruck's work began in the late 1990s); 2 softened (babbler lookout, minutes saved by sirens). The rest are left for a person to confirm.",
   "main_investigation": "The Swinging Sound Test: a grown-up swings a steady sound in a level circle while the child listens from four big steps away, level with the circle. The child first predicts, then tests three times each: does the note change for the listener, does it change for the person swinging, does a faster swing make a bigger change, and does a shorter cord make a smaller one. The child and the grown-up then swap ears by recording from both places with a second phone and playing the two recordings back. Backup if no tone app is to hand: a steady alarm-clock beep, a key-finder buzzer or a small battery buzzer in the sock. Backup if the wobble is hard to hear: use a higher steady tone, swing faster, and listen with eyes shut.",
   "verify": [
    "A common ambulance siren sweeps between about 500 and 1,800 hertz (check a siren maker's data sheet).",
    "Human hearing is sharpest between about 2,000 and 5,000 hertz.",
-   "Dorothy Bruck's findings on children sleeping through high-pitched alarms and the 520 hertz signal (check her 2001 review and later papers with Ian Thomas).",
    "Luc Arnal and others, 2015, on roughness in screams and alarms.",
    "Langur alarm calls and chital deer responding to them (check field studies of the langur and chital association in central Indian forests).",
    "Fork-tailed drongo false alarm calls (check Tom Flower's papers of 2011 and 2014).",
-   "Babblers posting a lookout (check studies of sentinel behaviour in babblers, best documented in Arabian and pied babblers, so soften if not shown for Indian jungle babblers).",
    "Rufous horseshoe bat in the Western Ghats and Schnitzler's 1968 finding.",
-   "Doppler weather radars at Chennai, Kolkata and Visakhapatnam (check the India Meteorological Department radar page).",
    "A 140 kilometres per hour ball shifts a radar's frequency by about one part in four million (twice the ball's speed divided by the speed of light, check the arithmetic).",
    "Neuhoff and McBeath, 1996, the Doppler illusion.",
-   "The Bengaluru boom of 20 May 2020 and the Indian Air Force statement.",
-   "The X-59 first flew in 2025 (check the NASA page for the date).",
-   "The 1964 Oklahoma City sonic boom tests: eight booms a day for six months, ended early.",
-   "Odisha 1999 super cyclone deaths of about ten thousand, and Cyclone Phailin 2013 deaths of fewer than fifty with about a million people moved.",
    "The 2022 joint statement on lights and sirens by United States emergency medical organisations.",
    "Guier and Weiffenbach tracking Sputnik by Doppler shift in 1957.",
    "Jacqueline Cochran, first woman to fly faster than sound, 1953.",
@@ -965,7 +958,7 @@
      "qty": 1
     }
    ],
-   "safety": "Only a grown-up swings, and nothing is thrown. The swinger stands in an open space, away from windows, shelves and furniture, and swings low, about hip height, over an open floor or a bed. Everyone else stands at least four big steps away and never in front of the swing. Swing about two turns each second, never faster. Check that the knots and the bag are strong before every swing. Keep the volume moderate to protect ears. If the phone is precious, use a key-finder buzzer or a small battery buzzer in the sock instead.",
+   "safety": "Only a grown-up swings, and nothing is thrown. The swinger stands in an open space, away from windows, shelves and furniture, and swings low, about hip height, over an open floor or a bed. Everyone else stands at least four big steps away and never in front of the swing. Swing about two turns each second, never faster. Check that the knots and the bag are strong before every swing. Keep the volume moderate to protect ears. If a knot slips, the bag flies off at speed. So the swinging space is clear of breakable things and of people for at least four big steps all round, and the swinger checks the knots again after every three swings. If the phone is precious, use a key-finder buzzer or a small battery buzzer in the sock instead.",
    "record": "Fill in the table for every test. Write one sentence about what the listener hears and one about what the person swinging hears. This test cannot tell you how fast the phone moved, or how animals hear it. What else would you test?",
    "context": "In this experiment you swing a steady sound in a circle and listen to how the note changes. You find out who hears the change and how the speed and the cord length alter it.",
    "setup": [
@@ -994,7 +987,7 @@
      "say": "A sound is coming from this bag. Will the sound change if the bag moves in a circle? Guess before you hear it.",
      "kid": "Ask a grown-up to tie the phone in the bag. Stand on the taped spot, four big steps away.",
      "adult": true,
-     "parent": "You do the swinging, the knots and the checking. If the tone app is missing, use a steady alarm-clock beep, a key-finder buzzer or a small battery buzzer in the sock. A tone of 1,000 to 2,000 hertz is easiest to hear changing. Keep the volume moderate."
+     "parent": "You do the swinging, the knots and the checking. If the tone app is missing, use a steady alarm-clock beep, a key-finder buzzer or a small battery buzzer in the sock. A tone of 1,000 to 2,000 hertz is easiest to hear changing. Keep the volume moderate. If the tone is too faint through the sock, take the phone out of the sock and keep it in the cloth bag only."
     },
     {
      "id": "s2",
@@ -1012,7 +1005,7 @@
        ]
       }
      ],
-     "parent": "Expected result: a steady note when still, and a wobble when swung, with the note higher as the bag comes towards the listener and lower as it goes away, twice each second. The listener should be about level with the circle. If you hear no wobble, swing slightly faster, use a higher tone, and listen with your eyes shut."
+     "parent": "Expected result: a steady note when still, and a wobble when swung. The note is higher as the bag comes towards the listener and lower as it goes away, twice each second. The listener should be about level with the circle. If you hear no wobble, swing slightly faster, use a higher tone, and listen with your eyes shut."
     },
     {
      "id": "s3",
@@ -1048,7 +1041,7 @@
        ]
       }
      ],
-     "parent": "Expected result: the fast swing makes a bigger wobble. The faster the source moves, the more the waves are crowded in front and stretched behind. Never swing faster than two turns each second."
+     "parent": "Expected result: the fast swing makes a bigger wobble. The faster the source moves, the more the waves are crowded in front and stretched behind. Stay at two turns each second at most."
     },
     {
      "id": "s5",
@@ -1560,7 +1553,7 @@
       },
       {
        "f": "A langur barks at a tiger. The chital deer below: A Run. B Ignore it. C Bark back.",
-       "b": "A. The deer use a warning made by another kind of animal."
+       "b": "A. The deer respond to a call given by another kind of animal."
       },
       {
        "f": "A siren comes towards you. You hear a note that is: A Lower than the true note. B The same as the true note. C Higher than the true note.",
@@ -1721,12 +1714,12 @@
   },
   {
    "t": "mcq",
-   "p": "A siren's sound reaches you in 2 seconds, and the ambulance reaches you in 40. What does the siren give you?",
+   "p": "A siren's sound reaches you in 4 seconds, and the ambulance reaches you in 80. What does the siren give you?",
    "opts": [
     "Nothing, because both arrive",
-    "About 2 seconds, the time sound takes",
+    "About 4 seconds, the time sound takes",
     "A louder road",
-    "About 38 seconds to move aside"
+    "About 76 seconds to move aside"
    ],
    "a": 3,
    "why": "The sound runs far ahead of the vehicle, and the gap is time to act. That time is why a warning sound saves lives.",
@@ -2035,7 +2028,7 @@
       }
      ],
      "ask": "Which would you choose for a quiet street at night? Could both be fair?",
-     "a": "Answers vary. A strong answer sees that both sides want people to be safe, and suggests a loud siren on busy roads and a softer one on quiet streets.",
+     "a": "Answers vary. A strong answer sees that both sides want people to be safe. It may suggest a loud siren on busy roads and a softer one on quiet streets.",
      "why": "Both views are real trade-offs between speed and harm.",
      "outcome": 2
     },
@@ -2077,8 +2070,8 @@
     },
     {
      "t": "odd",
-     "p": "Odd one out, and why? A fire alarm, a cyclone siren, a song on the radio, a reversing lorry's beep.",
-     "a": "A song on the radio, because it is not made to warn people of a danger. The other three are warnings.",
+     "p": "Odd one out, and why? A smoke alarm's chirp, a cyclone siren, a lullaby, a reversing lorry's beep.",
+     "a": "A lullaby, because it is not made to warn people of a danger. The other three are warnings.",
      "why": "A warning sound is made on purpose to tell people to act.",
      "outcome": 0
     }
@@ -2093,7 +2086,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "An ambulance moves at a twentieth of the speed of sound. A siren note of 1,000 hertz is heard in front at about:",
+     "p": "An ambulance moves at a twentieth of the speed of sound. A 1,000 hertz siren is heard in front at about:",
      "opts": [
       "1,050 hertz",
       "950 hertz",
@@ -2212,8 +2205,8 @@
     },
     {
      "t": "draw",
-     "p": "Draw a supersonic plane with a cone of shock waves behind it. Mark two people on the ground, one the cone has passed and one it has not yet reached.",
-     "a": "A plane with a V-shaped cone trailing behind, a person beyond the cone's edge who hears nothing and a person under the cone who hears the boom.",
+     "p": "Draw a supersonic plane with a cone of shock waves behind it. Mark two people on the ground. The cone has passed one and not yet reached the other.",
+     "a": "A plane with a V-shaped cone trailing behind. One person is beyond the cone's edge and hears nothing. One person is under the cone and hears the boom.",
      "why": "The boom is heard only where the edge of the cone sweeps over a listener.",
      "outcome": 6
     },
@@ -2387,7 +2380,7 @@
     },
     {
      "t": "odd",
-     "p": "Odd one out, and why? A person ahead of a siren, a walker nearing a bell, an ambulance driver, a traveller nearing a crossing bell.",
+     "p": "Odd one out, and why? A person ahead of a siren, a walker nearing a bell, an ambulance driver, a traveller nearing a crossing.",
      "a": "The driver of the ambulance, because the driver hears no change. The others are moving towards or away from the sound and hear a change.",
      "why": "The change is heard only when the gap between source and listener is changing.",
      "outcome": 3
@@ -2402,12 +2395,12 @@
       "To save breath"
      ],
      "a": 2,
-     "why": "Her own speed raises the pitch of every echo, so she lowers the call to bring the echoes back to the pitch where her hearing is sharpest.",
+     "why": "Her own speed raises the pitch of every echo. So she lowers the call, and the echoes come back at the pitch where her hearing is sharpest.",
      "outcome": 5
     },
     {
      "t": "draw",
-     "p": "Draw the waves in front of and behind a phone swung in a circle, as seen from above, with a listener at the side.",
+     "p": "Draw a phone swung in a circle, seen from above. Show the waves in front of and behind it, and a listener at the side.",
      "a": "A circle with the phone at one point, close rings ahead of its path and wide rings behind, and a listener beside the circle.",
      "why": "The waves are crowded in front of a moving source and spread out behind it.",
      "outcome": 4
@@ -2616,8 +2609,8 @@
   },
   {
    "problem": "A train horn sounds a steady 1,000 hertz. The train moves at about a twelfth of the speed of sound. About what notes do you hear as it comes towards you and as it goes away?",
-   "answer": "About 1,083 hertz as it comes and about 917 hertz as it goes away.",
-   "explain": "A twelfth of 1,000 is about 83. So in front the note is 1,000 + 83 = 1,083 hertz. Behind, it is 1,000 - 83 = 917 hertz.",
+   "answer": "About 1,083 hertz as it comes and about 917 hertz as it goes away. The exact sum gives about 1,090 and 925.",
+   "explain": "A twelfth of 1,000 is about 83. So in front the note is 1,000 + 83 = 1,083 hertz. Behind, it is 1,000 - 83 = 917 hertz. The rule is a quick guide, and the exact sum is a little different.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
    "how": "e1",
    "context": "This problem uses the rule that the shift is the speed of the source divided by the speed of sound.",
@@ -2656,7 +2649,7 @@
   "In many hospitals, a Doppler ultrasound helps a doctor check blood flow in the legs or the heart of a baby before birth, with no cuts.",
   "Police speed guns and the speed shown after each ball in a cricket match use the Doppler change in radio waves to measure speed.",
   "Astronomers measure the speed of stars and galaxies from the red or blue shift in their light, which showed that most distant galaxies are moving away.",
-  "Fighter aircraft such as India's Tejas can fly faster than sound, and flights over land are planned so that the sonic boom falls away from towns."
+  "Fighter aircraft such as India's Tejas can fly faster than sound, and supersonic flights over land are kept to places away from towns."
  ],
  "jokes": [
   {
@@ -2668,8 +2661,8 @@
    "a": "A fall-setto."
   },
   {
-   "j": "Why did the girl bring a ladder to the fire drill?",
-   "a": "She heard the alarm was going up."
+   "j": "Why was the siren such a good singer?",
+   "a": "It could hit the high notes coming and the low notes going."
   },
   {
    "j": "What did the listener say after a supersonic jet flew overhead?",

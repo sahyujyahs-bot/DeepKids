@@ -1,0 +1,57 @@
+{
+ "unit": "sci.order-chaos.chance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.one_view",
+   "value": "Everyone who uses probability shares this meaning. What a probability really describes is argued over, and that argument has its own card later."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.one_view",
+   "value": "Mathematics proves that random samples and random draws give fair estimates, and people use them daily. Some people cannot be sampled fairly, such as those who will not answer. That is a practical limit, not a different view."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "It asks us to accept that the particles and the choices of what to measure were matched in advance in just the right way. Most physicists think this cannot be tested, and that it would undermine every experiment."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "People thought carefully about chance long before the sums were written down. The Mahabharata tells the story of King Nala in its Vana Parva, the Book of the Forest. Nala is driving the chariot of King Rituparna. They pass a vibhitaka tree, whose hard nuts were used as dice. Rituparna looks at the tree and states how many leaves and fruits are on the tree, working from two of its branches. Nala stops the chariot, cuts down a branch, counts, and finds the number right. Rituparna says his skill with numbers is one with his skill at dice, and he teaches Nala both. Counting a part to learn about the whole is sampling. Some historians of probability point to this story as joining dice and sampling many centuries before Europe did."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.7.parent",
+   "value": "Why about 7? For 50 tosses, a result within about 7 of the middle happens roughly 9 times in 10. That holds even after allowing for the wobble in your first 100 tosses. The range is not a promise. About one family in ten lands just outside it even when everything is fair."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "A fairly chosen sample of about a thousand people can describe a large group, such as a whole country. It gets within a few parts in a hundred."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "The same team worked out in 2007 that a coin tossed by hand lands the same way up as it started. The figure is roughly 51 times out of 100."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Count out roughly 100 grains once, to see how big a pile that is. Hold them in your cupped hand high above the middle and let them fall onto the paper. Do not aim. Pick out any grain that lies off the paper and take it away. Count the grains inside the square and the grains inside the circle. A grain on the circle's line counts as inside."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "A die has not shown a 6 in 12 rolls. A friend says 'a 6 must be due'. What does the die remember?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "A cap landed open 45 times in 100 tosses. A friend predicts exactly 22 open in the next 50. Why is a range better?"
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

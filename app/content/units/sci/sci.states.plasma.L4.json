@@ -3,7 +3,7 @@
  "title": "Plasma, the fourth state: what lightning, a tube light and the Sun have in common",
  "level": 4,
  "summary": {
-  "text": "Heat ice and it becomes water. Heat water and it becomes steam. What do you get if you keep on heating the steam? In this lesson you learn that atoms can be pulled apart into charged pieces, and that a gas made of such pieces is a fourth state called plasma. You split the light of different lamps with an old CD to see the mark that a glowing plasma leaves, and you follow plasma from a tube light to lightning, the Sun and most of the visible universe.",
+  "text": "Heat ice and it becomes water. Heat water and it becomes steam. What do you get if you keep on heating the steam? In this lesson you learn that atoms can be pulled apart into charged pieces, and that a gas made of such pieces is a fourth state called plasma. You split the light of different lamps with an old CD to see the mark that a glowing plasma leaves. Then you follow plasma from a tube light to lightning, the Sun and most of the visible universe.",
   "art": "A row of four pictures joined by arrows: an ice cube, a tumbler of water, steam from a vessel, and a glowing tube light beside a lightning flash and the Sun."
  },
  "intro": {
@@ -13,7 +13,7 @@
  },
  "outcomes": [
   "I can say what an atom is made of, and what it means for an atom to lose an electron.",
-  "I can say what plasma is: a gas in which many atoms have been split into free electrons and ions.",
+  "I can say what plasma is: a state of matter in which loose charges, ions and free electrons, fill a gas.",
   "I can name two ways to make a plasma, by great heat and by electricity, and give an example of each.",
   "I can name three things a plasma does that an ordinary gas does not: it glows, it carries electric current, and magnets steer it.",
   "I can split a lamp's light with a CD and tell a glowing gas from a glowing solid by the pattern of colours.",
@@ -75,7 +75,7 @@
   {
    "concept": "Plasma is a gas in which many atoms have been split into ions and free electrons",
    "status": "defined",
-   "definition": "Plasma is a state of matter made of free electrons and ions, often mixed with neutral atoms, in which the charged particles are numerous enough to change how the whole behaves.",
+   "definition": "Plasma is a state of matter made of free electrons and ions, often mixed with neutral atoms. It has enough charged particles to change how the whole behaves.",
    "description": "Now we can answer the opening question. Keep giving energy to a gas, and its atoms come apart into ions and free electrons. A gas in which a good share of the atoms have been split like this is called plasma. It is counted as the fourth state of matter. The plasma as a whole is still neutral, because the positive ions and the negative electrons balance. But the charges are now loose, and loose charges behave very differently from whole atoms. In 1879 the English scientist William Crookes studied a glowing gas in a glass tube and called it 'radiant matter', a fourth state. In 1928 the American chemist Irving Langmuir gave it the name plasma.",
    "examples": [
     "The glowing gas inside a lit tube light is plasma. When the light is switched off, the ions and electrons join up again and it is an ordinary gas.",
@@ -107,11 +107,11 @@
    "description": "The third power, the glow, carries information. In a plasma, electrons keep being knocked about and caught again. Each time an electron settles back into an atom, the atom gives out a small flash of light. The colour of that flash depends on the kind of atom. Neon gives mostly red and orange. Sodium gives a strong yellow-orange. Mercury gives violet, blue and green. So the light of a glowing gas, spread out into its colours, shows a few separate bright bands. A hot solid, such as the wire in an old bulb, gives a smooth rainbow with no gaps. The pattern of bands is called a spectrum, and it works like a fingerprint for the element.",
    "examples": [
     "Spill a little salty water on a gas flame, and the flame flashes yellow-orange. Salt holds sodium, and that is sodium's colour. Only a grown-up should be near the flame.",
-    "In the CD Rainbow Test, a tube light's reflection in a CD breaks into separate coloured images, while a torch bulb gives one smooth smear of rainbow.",
-    "On 18 August 1868, during a total eclipse of the Sun watched from Guntur in Andhra Pradesh, the French astronomer Pierre Janssen recorded a yellow band in the Sun's light that matched no known element. The element was later named helium, after the Greek word for the Sun."
+    "In the CD Rainbow Test, a tube light's reflection in a CD breaks into separate coloured images. A torch bulb gives one smooth smear of rainbow.",
+    "On 18 August 1868, during a total eclipse of the Sun watched from Guntur in Andhra Pradesh, the French astronomer Pierre Janssen saw a yellow band in the Sun's light. It matched no known element. The element was later named helium, after the Greek word for the Sun."
    ],
    "perspectives": [],
-   "one_view": "That each element gives its own set of colours was shown by Gustav Kirchhoff and Robert Bunsen in about 1860 and has been confirmed for every element since.",
+   "one_view": "Gustav Kirchhoff and Robert Bunsen showed in about 1860 CE that each element gives its own set of colours. It has been confirmed for every element since.",
    "art": "Two strips side by side: a smooth rainbow labelled 'hot solid' and a dark strip with a few separate bright lines labelled 'glowing gas', with a small CD catching light from a tube.",
    "context": "This card explains the glow of a plasma and shows that the colours identify the element, which is what the CD test looks for."
   },
@@ -128,7 +128,7 @@
    "perspectives": [
     {
      "who": "The Rig Veda and later Indian tradition",
-     "explanation": "Lightning is the vajra, the weapon of Indra, who brings the rains. The hymns join lightning to the monsoon storm. That link is real: in India most lightning comes with the storms before and during the rains."
+     "explanation": "The vajra is the weapon of Indra, who brings the rains, and it is often understood as lightning. The hymns join lightning to the monsoon storm. That link is real: in India most lightning comes with the storms before and during the rains."
     },
     {
      "who": "Atmospheric scientists today, including those at the Indian Institute of Tropical Meteorology in Pune",
@@ -202,7 +202,7 @@
    "concept": "Reading a star by its light: Meghnad Saha and Cecilia Payne",
    "status": "defined",
    "definition": "The spectrum of a star, read with Saha's ionisation equation, tells how hot the star is and which elements it holds.",
-   "description": "How can anyone say what the Sun is made of without going there? By its light. Recall that each element gives its own colours. Astronomers had spread out the light of thousands of stars and found many patterns. They could not explain why stars differed. In 1920 Meghnad Saha, a young physicist in Calcutta, worked out an equation. It tells how many atoms of an element are ionised at a given temperature and pressure. With it, a star's pattern could be read as a thermometer. In 1925 Cecilia Payne used Saha's equation in her research at Harvard. She found that stars are made almost wholly of hydrogen and helium. Her seniors thought this impossible, and she was pressed to call her result doubtful. Within a few years it was confirmed.",
+   "description": "How can anyone say what the Sun is made of without going there? By its light. Recall that each element gives its own colours. Astronomers had spread out the light of thousands of stars and found many patterns. They could not explain why stars differed. In 1920 Meghnad Saha, a young physicist from Calcutta, worked out an equation. It tells how many atoms of an element are ionised at a given temperature and pressure. With it, a star's pattern could be read as a thermometer. In 1925 Cecilia Payne used Saha's equation in her research at Harvard. She found that stars are made almost wholly of hydrogen and helium. Her seniors thought this impossible, and she was pressed to call her result doubtful. Within a few years it was confirmed.",
    "examples": [
     "A blue-white star such as Sirius is hotter than the yellow Sun, and a red star such as Betelgeuse is cooler. Saha's equation explains the different patterns in their light.",
     "The astronomer Annie Jump Cannon and her colleagues at Harvard sorted the light of several hundred thousand stars by eye. Payne built on that catalogue."
@@ -226,7 +226,7 @@
    "definition": "The corona is the thin outer plasma of the Sun. It is at more than a million degrees, while the surface below it is at about 5,500 degrees. The cause of this is not settled.",
    "description": "Reading the Sun's light gave a result that still has no agreed explanation. Above the Sun's bright surface is a thin outer layer of plasma called the corona. It can be seen as a pale crown during a total eclipse. Its light shows atoms that have lost many electrons, which happens only above a million degrees. So the corona is hundreds of times hotter than the surface beneath it. That is like finding the air a metre above a stove hotter than the burner. Heat should not flow from the cooler surface to the hotter corona. Something else must carry energy up. India's Aditya-L1 spacecraft, launched in 2023, watches the corona from a point 1.5 million kilometres from Earth to help find out.",
    "examples": [
-    "In 1941 the Swedish astronomer Bengt Edlén showed that a green glow in the corona, once thought to be a new element, came from iron atoms that had lost 13 electrons."
+    "In 1941 the Swedish astronomer Bengt Edlén showed that a green glow in the corona came from iron atoms that had lost 13 electrons. People had thought it was a new element."
    ],
    "perspectives": [
     {
@@ -271,7 +271,7 @@
    "description": "The aurora is a rare sight in India. But a thin plasma lies above every country, every day. High up, the Sun's ultraviolet light and X-rays knock electrons off atoms of the air. The result is a layer of very thin plasma called the ionosphere. Because plasma holds free charges, it bends radio waves back towards the ground. That is how a radio station can be heard far beyond the horizon, most of all at night. Signals from navigation satellites must pass through this layer, and it slows and bends them, so receivers have to correct for it. In 1963 India's first rocket was launched from Thumba in Kerala. The place was chosen because the Earth's magnetic equator passes close by, and a strong electric current flows in the ionosphere above it.",
    "examples": [
     "In 1924 Edward Appleton in England bounced radio waves off the ionosphere and measured its height.",
-    "Sisir Kumar Mitra began the study of the ionosphere in India at the University of Calcutta in the 1930s and wrote a major book on the upper air.",
+    "Sisir Kumar Mitra began the study of the ionosphere in India at the University of Calcutta in the 1930s. He wrote a major book on the upper air.",
     "A returning spacecraft heats the air in front of it into plasma. For a few minutes the plasma blocks its radio signals, and the crew cannot talk to the ground."
    ],
    "perspectives": [],
@@ -295,13 +295,14 @@
     }
    ],
    "art": "A night sky full of stars and a glowing nebula above a small blue Earth, with a label pointing to the sky saying 'plasma' and a label pointing to Earth saying 'solid, liquid, gas'.",
-   "context": "This card adds up the plasmas met so far and finds that plasma is the common state of visible matter."
+   "context": "This card adds up the plasmas met so far and finds that plasma is the common state of visible matter.",
+   "one_view": "That stars and the thin gas between them are plasma has been measured with light and radio. What is open is how much of all matter is plasma, because nobody knows what dark matter is."
   },
   {
    "concept": "The whole universe was once plasma, and hotter still, even the nucleus comes apart",
    "status": "defined",
    "definition": "For about its first 380,000 years the universe was a hot plasma. In its first millionth of a second it was hotter still, a 'quark-gluon plasma' in which even the parts of the nucleus were loose.",
-   "description": "Follow the heating one more step. We split molecules into atoms, and atoms into ions and electrons. With far more energy, the nucleus itself comes apart into protons and neutrons. At more than a trillion degrees, protons and neutrons come apart into smaller pieces called quarks. That soup is named quark-gluon plasma. Physicists make tiny drops of it by smashing heavy nuclei together, at CERN in Europe and at a laboratory in the United States. The evidence is that the young universe passed through these stages in reverse as it cooled. For about its first 380,000 years it was a glowing plasma that light could not cross. Then electrons and nuclei joined into atoms, and light travelled freely for the first time.",
+   "description": "Follow the heating one more step. We split molecules into atoms, and atoms into ions and electrons. With far more energy, the nucleus itself comes apart into protons and neutrons. At more than a trillion degrees, protons and neutrons come apart into smaller pieces called quarks. That soup is named quark-gluon plasma. Physicists make tiny drops of it by smashing heavy nuclei together, at CERN in Europe and at a laboratory in the United States. The evidence is that the young universe passed through these stages in reverse as it cooled. For about its first 380,000 years it was a glowing plasma that light could not cross. Then electrons and nuclei joined into atoms, and light travelled freely for the first time. In this card, 'time' means what clocks measure. Science cannot yet say what time is, or what happened before the hot stage.",
    "examples": [
     "That first free light still arrives from every direction of the sky as faint microwaves. It was detected in 1964.",
     "Indian teams, including one at the Variable Energy Cyclotron Centre in Kolkata, built detectors for the experiment at CERN that studies quark-gluon plasma."
@@ -315,7 +316,7 @@
    "concept": "Is plasma really a fourth state, and are there only four?",
    "status": "debated",
    "definition": "The number of states of matter depends on what is counted as a state. Four is a common and useful count, not a final one.",
-   "description": "We have followed matter from ice to quarks. So how many states are there? Ice melts at exactly 0 degrees, and water boils at one fixed temperature for a given pressure. Those changes are sharp. The change from gas to plasma is not sharp. A gas becomes more and more ionised as it is heated, with no single temperature where it turns over. Some scientists therefore say plasma is a gas in a special condition. And there are other candidates for a state. In 1924 Satyendra Nath Bose in Dhaka found a new way to count particles of light. Albert Einstein extended it and predicted that atoms cooled almost to absolute zero would merge into a single shared state. It was first made in 1995 and is called a Bose-Einstein condensate.",
+   "description": "We have followed matter from ice to quarks. So how many states are there? Ice melts at exactly 0 degrees, and water boils at one fixed temperature for a given pressure. Those changes are sharp. The change from gas to plasma is not sharp. A gas becomes steadily more ionised as it is heated, with no single temperature where it turns over. Some scientists therefore say plasma is a gas in a special condition. And there are other candidates for a state. In 1924 Satyendra Nath Bose in Dhaka found a new way to count particles of light. Albert Einstein extended it and predicted that atoms cooled almost to absolute zero would merge into a single shared state. It was first made in 1995 and is called a Bose-Einstein condensate.",
    "examples": [
     "The screen of many phones and watches uses liquid crystals, whose particles flow like a liquid but line up like a solid.",
     "Window glass is rigid like a solid, but its particles are jumbled like a liquid's. Scientists still discuss how to class it."
@@ -340,7 +341,7 @@
   {
    "concept": "Holding a plasma with magnets, to make the Sun's energy on Earth",
    "status": "defined",
-   "definition": "A tokamak is a ring-shaped machine that holds a very hot plasma away from its walls with strong magnetic fields, so that nuclei in the plasma can fuse.",
+   "definition": "A tokamak is a ring-shaped machine that holds a very hot plasma away from its walls with strong magnetic fields. Then nuclei in the plasma can fuse.",
    "description": "Engineers want to use fusion, the Sun's source of energy, to make electricity. The Sun squeezes its plasma with its huge gravity. On Earth we cannot, so the plasma must be far hotter: about 150 million degrees. No material can hold anything that hot. Here the second power of plasma is the answer. Magnets steer plasma, so a magnetic field can hold it in mid-air inside a ring-shaped chamber, away from the walls. Such a machine is called a tokamak, a name from Russia, where it was invented in the 1950s. The Institute for Plasma Research in Gandhinagar, Gujarat, runs India's tokamaks. India is also a partner in ITER, a very large tokamak being built in the south of France.",
    "examples": [
     "In December 2022 a laboratory in California used 192 laser beams, without magnets, to squeeze a tiny fuel pellet. For the first time the fusion gave out more energy than the laser light that struck the pellet, about one and a half times as much.",
@@ -355,9 +356,9 @@
    "concept": "Plasma at work: cutting steel, making computer chips and pushing spacecraft",
    "status": "defined",
    "definition": "Because plasma is very energetic and can be steered by electric and magnetic fields, it is used to cut, weld, coat, clean and propel.",
-   "description": "Fusion power is still being worked on. Other uses of plasma are all around you now. The blinding blue-white light at a roadside welding shop is an electric arc, a plasma at several thousand degrees that melts steel so two pieces can join. Never look at it, because its ultraviolet light burns the eyes. A plasma cutter blows a thin jet of plasma that slices thick steel plate. The chips in a phone are carved with plasma: ions steered by electric fields remove material in lines far finer than a hair. Cool plasmas clean and sterilise medical tools without heat. And many satellites move with ion engines, which push ions of xenon gas out at great speed.",
+   "description": "Fusion power is still being worked on. Other uses of plasma are all around you now. The blinding blue-white light at a roadside welding shop is an electric arc. It is a plasma at several thousand degrees that melts steel so two pieces can join. Never look at it, because its ultraviolet light burns the eyes. A plasma cutter blows a thin jet of plasma that slices thick steel plate. The chips in a phone are carved with plasma: ions steered by electric fields remove material in lines far finer than a hair. Cool plasmas clean and sterilise medical tools without heat. And many satellites move with ion engines, which push ions of xenon gas out at great speed.",
    "examples": [
-    "An ion engine pushes about as hard as the weight of a sheet of paper on your hand, but it can push for years and uses very little fuel.",
+    "An ion engine pushes about as hard as the weight of a sheet of paper on your hand. But it can push for years and uses very little fuel.",
     "The fine wiring inside a phone's processor could not be made without plasma etching.",
     "Older flat televisions called plasma screens lit each dot of the picture with a tiny cell of glowing plasma."
    ],
@@ -455,7 +456,7 @@
   "read_aloud": true,
   "note": "A made-up story set in the fishing village of Thumba, near Thiruvananthapuram in Kerala, on 21 November 1963. Rosamma, Lissy, Anto and Sister Clara are imagined. What is real: India's first rocket was launched from Thumba that evening, the village had given up its land and its church for the rocket station, and the rocket released sodium vapour high above the Earth, which glowed orange in the evening sky and was seen from far away. Salt in a fire does colour the flame yellow-orange, because salt contains sodium.",
   "text": [
-   "The sea at Thumba was flat and pink that evening, and nobody had gone out in the boats. Everyone stood on the sand, facing inland for once, towards the coconut trees where the church used to be the church.",
+   "The sea at Thumba was flat and pink that evening, and nobody had gone out in the boats. Everyone stood on the sand, facing inland for once, towards the coconut trees where the church used to stand.",
    "Lissy, who was nine, stood beside Rosamma. Rosamma had sold fish on this beach for forty years. She was the oldest person Lissy knew, and she was not pleased.",
    "'They took a church to make a firework,' said Rosamma.",
    "'It is not a firework, ammachi,' said Lissy. 'Sister Clara told us at school. It is a rocket. It goes up past the air to find out what is there.'",
@@ -495,7 +496,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For centuries people counted three states of matter. Lightning was a kind of fire, and the Sun was a burning or glowing ball. The idea fitted what could be seen: everything on Earth is solid, liquid or gas. In the 1850s the German glassblower Heinrich Geissler made sealed glass tubes with most of the air pumped out. Electricity passed through them made the thin gas glow. In 1879 William Crookes studied such tubes and argued that the glowing gas was a fourth state, which he called radiant matter. In 1897 J. J. Thomson found the electron in the same kind of tube, which showed that atoms can be split into charged parts. In 1920 Meghnad Saha in Calcutta worked out how heat ionises a gas, and in 1925 Cecilia Payne used his equation to show that stars are ionised hydrogen and helium. In 1928 Irving Langmuir named the state plasma. So the glow in a laboratory tube and the light of the stars were found to be the same kind of matter.",
+  "story": "For centuries people counted three states of matter. Lightning was a kind of fire, and the Sun was a burning or glowing ball. The idea fitted what could be seen: everything on Earth is solid, liquid or gas. In the 1850s the German glassblower Heinrich Geissler made sealed glass tubes with most of the air pumped out. Electricity passed through them made the thin gas glow. In 1879 William Crookes studied such tubes and argued that the glowing gas was a fourth state, which he called radiant matter. In 1897 J. J. Thomson found the electron in the same kind of tube, which showed that atoms can be split into charged parts. In 1920 Meghnad Saha, a physicist from Calcutta, worked out how heat ionises a gas. In 1925 Cecilia Payne used his equation to show that stars are mostly hydrogen and helium, much of it ionised. In 1928 Irving Langmuir named the state plasma. So the glow in a laboratory tube and the light of the stars were found to be the same kind of matter.",
   "who": "Heinrich Geissler, William Crookes, J. J. Thomson, Meghnad Saha, Cecilia Payne, Irving Langmuir",
   "when": "The 1850s to 1928",
   "wrong_idea": "Matter has only three states, and the Sun and stars are made of the same mix of elements as the Earth, only hotter. It was believable because nothing on the ground is in a fourth state for long, and the Sun's light does show the marks of iron, calcium and sodium."
@@ -503,13 +504,13 @@
  "roots": {
   "context": "You have split the light of lamps and learned that a glowing gas of loose charges is a fourth state of matter. Now we ask what the word 'ordinary' means, and what plasma tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the CD Rainbow Test, the tube light's glow broke into separate bands of colour. Each glowing gas gives its own bands. Starlight carries such bands too, and they show that stars are glowing plasma. Stars hold most of the matter we can see. So the solids, liquids and gases around you are the rare forms of matter, and the tube light on the wall holds the common one.",
+   "truth": "In the CD Rainbow Test, the tube light's glow broke into separate bands of colour. Each glowing gas gives its own bands. Starlight carries such bands too, so we can read what stars hold. The same readings show that stars are plasma. Stars hold most of the matter we can see. So the solids, liquids and gases around you are the less common forms of matter in the universe. The tube light on the wall holds the common one.",
    "habit": "We call solid, liquid and gas the three ordinary states, and plasma the strange fourth one. The label 'ordinary' quietly means 'ordinary where I happen to live'. It treats our own small, cool planet as the measure of all matter.",
    "evidence": "The separate colour bands seen in the CD from a tube light or a compact fluorescent lamp, set beside the smooth rainbow from a torch bulb. The same method, used on starlight by Saha and Payne, gave the make-up of the stars."
   },
   "three": {
-   "who_am_i": "Almost every atom in your body, apart from the hydrogen, was put together inside a star, in plasma. Your atoms have been plasma for far longer than they have been part of a solid and liquid body. You are a cool, quiet arrangement of matter that has mostly been a glowing one.",
-   "what_is_life": "Life as we know it needs atoms that keep their electrons, because only whole atoms can join into the long molecules that living beings are built from. That happens in the few cool places of the universe. Yet every living being on Earth runs on light from a plasma. Life is cool matter living on the energy of hot matter.",
+   "who_am_i": "Almost every atom in your body, apart from the hydrogen, was put together inside a star, in plasma. You are a cool, quiet arrangement of matter whose atoms began in a glowing one.",
+   "what_is_life": "Life as we know it needs atoms that keep their electrons. Only whole atoms can join into the long molecules in living beings. That happens in the few cool places of the universe. Nearly every living being on Earth runs on light from a plasma, the Sun. A few, in deep sea vents, run on chemicals from the Earth's own heat. Life is cool matter living on the energy of hot matter.",
    "what_is_this_world": "The same atom gives the same colours on a kitchen flame, in a tube light and in a star too far away to reach. That is how we learned that the far universe is made of the same elements as our own hands. The world is one material in many states, and our part of it is not a separate kind."
   },
   "thread": "This lesson began with a count: three states, then a fourth. Each step outward made the count look more local. The edge between gas and plasma turned out to be gradual. The state we listed last turned out to be the commonest. And the light of a lamp and of a star turned out to be read in the same way. What looked like separate kinds of matter are one matter given more or less energy. Consciousness is the ground from which that one matter arises, in every state. Many scientists do not accept this last step, and their view is given below.",
@@ -1875,7 +1876,7 @@
      "qty": 1
     }
    ],
-   "safety": "Never look at the Sun, or at the Sun's reflection in a CD. A CD can focus light into the eyes. Look only at lamps in a room, at the CD and not straight at the lamp, and look away if a lamp is too bright. Do not touch a lamp that is on, and do not climb to reach one. A grown-up switches the lamps on and off. Use an unbroken disc, because a cracked disc has sharp edges.",
+   "safety": "Never look at the Sun, or at the Sun's reflection in a CD. A CD can bounce sunlight straight into the eyes. Look only at lamps in a room, at the CD and not straight at the lamp, and look away if a lamp is too bright. Do not touch a lamp that is on, and do not climb to reach one. A grown-up switches the lamps on and off. Use an unbroken disc, because a cracked disc has sharp edges.",
    "record": "Fill in the table. Draw a colour strip for each lamp, a smooth rainbow for some and a dark strip with a few bright bands for others. Then write three sentences: what I think, what I saw and why.",
    "context": "In this experiment you use an old CD to spread the light of different lamps into colours. You find out which lamps give a smooth rainbow and which give separate bands, and what the bands tell us about the glow inside the lamp.",
    "setup": [
@@ -1918,7 +1919,7 @@
     {
      "id": "s2",
      "mins": 8,
-     "do": "Choose a room with the tube light or CFL and dim other light, for example by closing a curtain. A grown-up switches on the lamp. Stand 2 to 3 metres from it. Hold the CD at chest height with the shiny side towards the lamp. Tilt the CD slowly until you see the lamp's bright reflection on it. Tilt a little more and look for a band of colours beside the reflection. Practise with the torch first: put it on a shelf 2 metres away, facing you, switched on, and never shine it into anyone's eyes.",
+     "do": "Choose a room with the tube light or CFL and dim other light, for example by closing a curtain. A grown-up switches on the lamp. Stand 2 to 3 metres from it. Hold the CD at chest height with the shiny side towards the lamp. Tilt the CD slowly until you see the lamp's bright reflection on it. Tilt a little more and look for a band of colours beside the reflection. Practise with the torch first. Put it on a shelf 2 metres away, switched on, and look only at the CD. Never shine it into anyone's eyes.",
      "say": "Look at the CD, not at the lamp. Can you see a rainbow beside the bright spot? Move the CD a little. What changes?",
      "kid": "Hold the CD up. Tilt it until you see the lamp's reflection. Look for colours beside it.",
      "adult": true,
@@ -1936,7 +1937,7 @@
     {
      "id": "s3",
      "mins": 10,
-     "do": "Look at each lamp in the CD three times: the torch, the LED bulb or tube, and the tube light or CFL. If you can see a window onto a street lamp at dusk, a grown-up can add that too. For each lamp, write whether you saw a smooth rainbow or separate bands, and draw its colour strip with the coloured pencils. If you want daylight, look in the CD at a white wall that sunlight lights, with the Sun well behind you. The colours will be faint and smeared.",
+     "do": "Look at each lamp in the CD three times: the torch, the LED bulb or tube, and the tube light or CFL. If you can see a street lamp from a window at dusk, a grown-up can add that too. For each lamp, write whether you saw a smooth rainbow or separate bands. Draw its colour strip with the coloured pencils.",
      "say": "Is it one smooth rainbow, or separate bands with dark gaps? Which colours do you see in the bands?",
      "kid": "Look at each lamp in the CD. Write 'smooth' or 'bands'. Draw its colours.",
      "adult": true,
@@ -2199,7 +2200,7 @@
        ]
       }
      ],
-     "parent": "The model is far from true to scale. If the nucleus were this size, the electrons would be hundreds of metres away. The beads show only the count."
+     "parent": "The model is far from true to scale. If the nucleus were this size, the electrons would be kilometres away. The beads show only the count."
     },
     {
      "id": "a1s2",
@@ -2318,7 +2319,7 @@
     {
      "id": "a2s3",
      "mins": 5,
-     "do": "Pick one lamp from each group and draw what you expect its colour strip to look like in the CD, from the CD Rainbow Test. Mark which you have already tested.",
+     "do": "Pick one lamp from each group. Draw the colour strip you expect to see in the CD, from the CD Rainbow Test. Mark which lamps you have already tested.",
      "say": "Which lamps have you seen in the CD? Which would you like to test next?",
      "kid": "Draw the strip you expect for one lamp from each group.",
      "adult": false,
@@ -2492,12 +2493,12 @@
        ]
       }
      ],
-     "parent": "Do not reach up high or unscrew anything. Read labels on spare tubes and bulbs."
+     "parent": "The four days need not be in a row. If you miss a day, do it the next day. Day 2 needs dusk. Do not reach up high or unscrew anything. Read labels on spare tubes and bulbs."
     },
     {
      "id": "p1s2",
      "mins": 25,
-     "do": "Day 2: at dusk, a grown-up stands with you at a window or a doorway. Look at the nearest street lamps and at any lit shop sign in your CD, holding the CD as you did in the test. Write what you see for each: smooth, bands or too faint. Draw the colour strip. Never go into the road, and never point the CD at the Sun.",
+     "do": "Day 2: at dusk, a grown-up stands with you at a window or a doorway. Look in your CD at the nearest street lamps and at any lit shop sign, held as you did in the test. Write what you see for each: smooth, bands or too faint. Draw the colour strip. Never go into the road, and never point the CD at the Sun.",
      "say": "Is the street lamp's colour one band or a smooth rainbow? What colour is the lamp itself?",
      "kid": "Look at the street lamps in the CD. Write what you see. Draw the strips.",
      "adult": true,
@@ -2524,7 +2525,7 @@
     {
      "id": "p1s4",
      "mins": 20,
-     "do": "Day 4: draw a bar chart on squared paper, with the kind of lamp across the bottom and the number of lamps up the side. Use a different colour for home and for your lane. Write one sentence on what you found, and one new question.",
+     "do": "Day 4: draw a bar chart on squared paper. Put the kind of lamp across the bottom and the number of lamps up the side. Use a different colour for home and for your lane. Write one sentence on what you found, and one new question.",
      "say": "Which bar is tallest? What surprised you? What would you like to find out next?",
      "kid": "Draw the bar chart. Write one sentence on what you found.",
      "adult": false,
@@ -2592,7 +2593,7 @@
     {
      "id": "ch1s2",
      "mins": 14,
-     "do": "Try the usual fix: make a thin slit. Cut a slit about 1 millimetre wide and 4 centimetres tall in a piece of black card. Stand it in front of the lamp, or put it in the end of a box. Look at the lamp's light through the slit in the CD. Black paper inside the box cuts stray light. Draw what you see.",
+     "do": "Try the usual fix: make a thin slit. Tape two straight-edged pieces of black card to a base, with a gap about 1 millimetre wide and 4 centimetres tall between them. Stand it in front of the lamp, or fix it in the end of a box. Look at the light from the slit in the CD. Black paper inside the box cuts stray light. Draw what you see.",
      "say": "Why would a thin slit make the bands sharper?",
      "kid": "Make a thin slit. Look at the lamp through it in the CD. Draw it.",
      "adult": true,
@@ -2605,7 +2606,7 @@
        ]
       }
      ],
-     "parent": "A grown-up should cut the slit, or a child may use scissors on thin card. Keep the slit narrow and straight."
+     "parent": "No blade is needed. Two straight card edges with a thin gap make the slit. Keep the gap narrow and straight, and the same width along its length."
     },
     {
      "id": "ch1s3",

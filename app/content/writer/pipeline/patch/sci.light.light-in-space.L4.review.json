@@ -1,0 +1,315 @@
+{
+ "unit": "sci.light.light-in-space.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "At night the space between the Sun and the Moon is full of sunlight, yet it looks black. Why can you see the Moon and not the light on its way there? In this lesson you shine a torch across a dark room and find out what it takes for light to be seen. Then you follow sunlight outwards: how it thins with distance, how each world sends some of it back, how it heats and pushes, and how it lights other worlds. You also learn why nobody should ever look at the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "The Sun is so wide that roughly 109 Earths would fit side by side across it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "He wrote that half of the globe of the Earth, of each planet and of each star is dark with its own shadow. The half facing the Sun is bright. For the Earth, the Moon and the planets this is right. For the stars it is not, since we now know they make their own light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "How much of the Sun's light does a planet get? The Sun shines in every direction at once: up, down and all round. A planet is a small target a long way off. The Earth is about 15 crore kilometres from the Sun and about 12,700 kilometres wide. From the Sun, the Earth would look like a grain of sand seen from the far wall of a classroom. So the Earth catches less than one part in two hundred crore of the Sun's light. All the planets together catch only a little more. Nearly all sunlight misses everything and travels on into space."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "Venus gets nearly twice the Earth's sunlight, and Uranus only about a 370th."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "He reasoned that light from a point spreads over the surface of an ever larger ball. This surface grows with the square of the distance. So the light on each part must fall in the same way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "A radio signal from the Earth to Mars takes between about 3 and 22 minutes. The time depends on where the two planets are in their paths round the Sun."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "When sunlight arrives at a ball, it can reach only the side facing the Sun. Light travels in straight lines and cannot bend round to the back. So every planet and every moon is always half lit and half dark. The lit half is the day side. The dark half is the night side. As the ball spins, places on its surface are carried from one side to the other, and that is sunrise and sunset. This is true of the Earth, of Mars, of the Moon and of every moon of Jupiter. Wherever there is a ball and one Sun, there is a day side and a night side."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "Venus as a thin crescent looks much larger in a telescope than Venus when nearly full. The crescent comes when Venus is on our side of the Sun and close to us."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.definition",
+   "value": "How bright a planet looks from Earth depends on four things. They are how much sunlight reaches it, how much it reflects, how big it is, and how far it is from us."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.one_view",
+   "value": "That light must enter the eye to be seen is agreed. The astronauts who went to the Moon photographed its black daytime sky."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "If the Moon sends sunlight to us, then the Earth must send sunlight to the Moon. It does. The dim grey part beside a thin crescent Moon is lit by sunlight that bounced off the Earth and travelled to the Moon. There it bounced again and came back to your eye. This is earthshine, and the Moon lessons show how to look for it. The new point here is that light can bounce more than once. Seen from the Moon, the Earth is about four times as wide as the Moon looks to us. It also reflects a larger share of its light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "India's Aditya-L1 spacecraft, launched in 2023, sits about 15 lakh kilometres from the Earth in a place with unbroken sunlight. From there it watches the Sun all the time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Sunlight does one more thing when it lands: it pushes. The push is tiny. Near the Earth, sunlight falls on a mirror the size of a badminton court. It pushes with a force about equal to the weight of a few grains of rice. On the ground nobody notices. But in space there is no air to slow things down, and the push never stops. A spacecraft with a very large, very light mirror, called a solar sail, slowly gathers speed with no fuel at all. The push also weakens with distance from the Sun, by the same spreading rule as the light."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "In 2010 the Japanese spacecraft IKAROS opened a square sail 14 metres across, thinner than a hair. It was the first to sail on sunlight between the planets."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Sunlight comes back changed, and the change can be read. Sunlight is a mix of colours, including many our eyes cannot see. Each material absorbs some colours more than others. So the light a world reflects has certain colours weakened or missing. Scientists spread the reflected light out into its colours, a spread called a spectrum, and look for the gaps. From 2008 India's Chandrayaan-1 spacecraft carried an instrument round the Moon to do this. In sunlight reflected from the Moon's soil, the pattern of gaps showed water bound into the dust across wide areas. Before that, most scientists had thought the Moon's surface was completely dry."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "So is it strictly true that planets make no light? Not quite. Anything that holds heat gives off a kind of light called infrared, which is beyond the red that our eyes can see. Every planet glows in infrared, by night as well as by day. Jupiter gives off nearly twice as much energy this way as it receives from the Sun. It is still slowly losing the heat of its making. Planets also make a little visible light. Lightning flashes on Jupiter and on Earth. Volcanoes glow on Io, a moon of Jupiter. And the night side of the Earth is dotted with the lamps of cities."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Instruments on satellites have measured the sunlight arriving above the Earth's air continuously since 1978. The readings rise and fall slightly with the number of dark spots on the Sun. The change is no more than about a tenth of one per cent."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "A flash of laser light sent to the Moon comes back about two and a half seconds later. Timing it shows the Moon is moving away."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Nobody disputes the puzzle. They dispute the answer. Some say the early air held far more heat-trapping gas. Others point to a darker Earth with less land and fewer clouds. Others suggest a young Sun that was heavier and brighter than the standard account allows. The evidence in old rocks does not yet pick one."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.context",
+   "value": "This debate depends on this lesson's science. A far world is lit so weakly, and its light returns so thinned, that a whole planet could be hiding in the dark."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.context",
+   "value": "This old idea is here because it was reasonable. The phases are the evidence against it, and a child can copy them with a ball and a torch."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.6.hint",
+   "value": "List who gains and who loses when a beach or a hill is lit all night. Is there a way to light it that is fair to more of them?"
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "To the eye, the Moon and the planets are lamps. For thousands of years many people took them to be exactly that, and it was a fair reading of what they saw. The first doubts came from the Moon's changing shape. About 450 BCE the Greek thinker Anaxagoras taught that the Moon is a body like the Earth, lit by the Sun. In 499 CE Aryabhata, in Bihar, wrote that the Earth, the Moon and the planets are each half bright and half dark. He explained eclipses by shadows. About 1000 CE, in Cairo, Ibn al-Haytham argued that the Moon's rough surface must scatter sunlight in all directions. But the planets stayed in doubt, because to the eye they are only points. In 1610 Galileo turned a telescope on Venus and saw phases like the Moon's. A body that shows phases is a dark ball lit from one side. In the 1860s astronomers spread the light of planets into colours and found the same pattern of dark lines as in sunlight. After that there was no doubt that the planets shine by light borrowed from the Sun."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the test the beam was invisible from the side in clean air. A white ball in the beam shone. The ball went dark the moment it was lifted out of the beam, while the torch stayed on."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "If the room is not dark enough to hide your hand, use a big cardboard carton laid on its side. Cut a viewing slit in the side and put the torch inside. If the beam is very wide, tape a short card tube round the front of the torch. A phone torch works well."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expected result: the patch is about twice as wide at two steps and three times as wide at three steps. The same light is spread over a larger area, so it looks dimmer. A torch with a tight, focused beam hardly spreads, so use a phone torch instead. The patch at two steps covers four times the area, so each part gets about a quarter of the light."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "Expected result: you see the lit phone and the lamp if it is on. The paper, the cloth, the spoon and the mirror may show a little from the phone's glow. They are much dimmer, because the phone lights them."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.record",
+   "value": "Make a table with four columns. Write the planet, its distance on the string, how many times as far as the Earth it is, and how strong its sunlight is compared with the Earth's."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "Mars about 12 minutes, Jupiter about 40 minutes, Neptune about 4 hours. A message needs about 4 hours to arrive, and the reply needs 4 more to return. So the round trip to Neptune is about 8 hours. The real numbers change as the planets move."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design problem. A lamp that sends light up and sideways wastes it and bothers living beings outside. So you design a shade that sends light only where it is needed."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Make a shade for a torch that lights a circle on a table about 30 centimetres across. It should send almost no light upwards or sideways. There is more than one good way to do it."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Never look at the Sun, even to see where it is. The shadow tells you. If the morning is cloudy, wait for the next sunny morning and carry on. The shadow moves because the Earth turns."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.parent",
+   "value": "Over a few days the shadows should be close to each other. On a cloudy morning, wait for the next sunny one."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you stand a stick on paper by a sunny window and mark its shadow at the same hours on four sunny mornings. The days need not be in a row. You find how the Sun's light moves, without ever looking at the Sun."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.7.a",
+   "value": "A torch with a near wall and a small patch. Then a far wall with a patch twice as wide and twice as tall, so four times the area."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.a",
+   "value": "The Sun, the Earth and the crescent Moon. A ray goes from the Sun to the Earth, then to the Moon's dark part, then to an eye on the Earth."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "Answers vary. A strong answer says both are true for different kinds of light. The line between a thing that shines and a thing that does not depends on the colour you can see."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.p",
+   "value": "Light takes 8 minutes to reach Earth. If the Sun went dark now, we would see it go dark after about ____ minutes."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.12.why",
+   "value": "The light already on its way keeps coming for 8 more minutes. The Sun is about 15 crore kilometres away, and light covers about 3 lakh kilometres each second."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.why",
+   "value": "True. Both are dark and send back only about a tenth of the light. The Moon looks bright at night because strong sunlight falls on it and our eyes are used to the dark."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.p",
+   "value": "At four times the distance from a lamp, the light on each part of a wall is a quarter as strong."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.11.why",
+   "value": "False. It is a sixteenth as strong, because the light covers sixteen times the area."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "A patch of light 5 times as wide covers ____ times the area."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.why",
+   "value": "5 x 5 = 25."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "The Earth's daytime sky is bright. The Moon's is black. Explain this. Use the idea that we see light only when it enters the eye."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.8.p",
+   "value": "Which is the odd one out, and why? Jupiter's infrared glow, lightning on Jupiter, a glowing volcano on Io, or sunlight on Jupiter's clouds."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "A spacecraft is 5 times as far from Earth as the Sun is. How many minutes for a message and its reply?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.2.p",
+   "value": "In a clean dark room you see the torch's spot on the wall but not the beam. Why?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.why",
+   "value": "Our eyes judge brightness against what is near. Strong sunlight on the Moon's dark grey ground looks brilliant against a black sky."
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.why",
+   "value": "Earthshine is sunlight that bounced twice, off the Earth and then off the Moon. In the same way, the Moon lights the Earth on a full-Moon night."
+  },
+  {
+   "op": "set",
+   "path": "warm.quiz.5.2",
+   "value": "It looks bright because strong sunlight falls on it and the sky around it is dark."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.13.b",
+   "value": "B. It is still there, with the Sun's light cut off for a while."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.14.f",
+   "value": "The Moon's ground is dark grey, yet it looks brilliant at night. Why? A Its rock is white. B It makes its own light. C Sunlight is strong and our eyes are used to the dark."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.14.b",
+   "value": "C. Even dark rock in full sunlight is bright, and our dark-adapted eyes make it look brilliant."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.22.f",
+   "value": "Looking at the Sun feels painless. What does that tell us? A It did no harm. B The eye heals at once. C Nothing, because the burn cannot be felt."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Solar street lamps and rooftop panels in many Indian towns turn sunlight into electricity during the day. In the monsoon, clouds block much of the sunlight, so a panel gives less power."
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.2",
+   "value": "What one question would you ask about the light the Moon sends? How could you find the answer?"
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "'It took about two and a half seconds for the last two trips,' said Revathi teacher."
+  },
+  {
+   "op": "set",
+   "path": "story.text.20",
+   "value": "'It would be night for them. And overhead they would see the Earth, nearly full, blue and white, four times as wide as our Moon. Brighter than any moonlight you have ever seen.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.who",
+   "value": "Anyone looking at the night sky with eyes alone"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.one_view",
+   "value": "This rule is geometry, and light meters confirm it at different distances. It is exact only for a small source in clear space. A long tube light close up, or a laser beam, does not follow it."
+  }
+ ]
+}
