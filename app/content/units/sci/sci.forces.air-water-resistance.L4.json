@@ -582,13 +582,12 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards run in one line: air is a material, its push against motion, what changes that push (area, speed, shape), the parachute, the same in water, then the second push (upthrust), where it comes from, its size, floating, ships, salt water, air, living beings, design, and what is not known. No step needs flame, hot water or mains electricity. The hot-air balloon is described only, never made. Fact check 8 Dec 2026: 16 items checked. 10 fine (dandelion study, Nakatsu and the kingfisher, skydiver speeds, Gray's paradox and later work, Labrosse 1799, Plimsoll 1876, Dead Sea, Montgolfier 1783, Gaganyaan parachute tests, Kramer now dated 1960), 3 corrected or softened (snake boat width now about 1.3 metres, the story's ten tonnes made 'many tonnes', cormorant feathers now 'let water in'), 0 removed, 4 still unverified.",
+  "note": "Deep fields only. The cards run in one line: air is a material, its push against motion, what changes that push (area, speed, shape), the parachute, the same in water, then the second push (upthrust), where it comes from, its size, floating, ships, salt water, air, living beings, design, and what is not known. No step needs flame, hot water or mains electricity. The hot-air balloon is described only, never made. Fact check 8 Dec 2026: 16 items checked. 10 fine (dandelion study, Nakatsu and the kingfisher, skydiver speeds, Gray's paradox and later work, Labrosse 1799, Plimsoll 1876, Dead Sea, Montgolfier 1783, Gaganyaan parachute tests, Kramer now dated 1960), 3 corrected or softened (snake boat width now about 1.3 metres, the story's ten tonnes made 'many tonnes', cormorant feathers now 'let water in'), 0 removed, 4 still unverified. Second fact check 10 Dec 2026: 1 confirmed (the Vaisheshika Sutra names heaviness as the cause of falling and fluidity as the cause of flowing, in Nandalal Sinha's translation), 0 corrected, 0 softened, 3 left.",
   "main_investigation": "The Hanging Bottle test. Hang a small plastic bottle (about 250 millilitres) filled with sand from a chain of two rubber bands. Measure the length of the bands in air, with the bottle fully under plain water, and then under very salty water. Guess first, try each three times. Then drop a foil ball and a foil boat of the same foil in the bucket. Backup if the band hardly changes: use thinner bands or a larger bottle. The result holds in any season.",
   "verify": [
-   "A teardrop shape meets about ten times less resistance than a ball of the same width (check a table of drag coefficients).",
-   "Vaisheshika Sutra: gurutva as the cause of falling and dravatva as the cause of flowing (book 5; check a translation before adding verse numbers).",
-   "George Stokes's 1851 result for slow, small things.",
-   "A grape sinks in plain water and floats in strongly salted water (test once at home, and name a backup such as a small tomato)."
+   "A teardrop shape meets about ten times less resistance than a ball of the same width: not re-searched in the second pass because the shared web search quota ran out (standard tables give about 0.47 for a ball and about 0.04 for a streamlined body).",
+   "George Stokes's 1851 result for slow, small things: not re-searched in the second pass because the shared web search quota ran out.",
+   "A grape sinks in plain water and floats in strongly salted water (test once at home; the steps already name a small tomato as backup)."
   ],
   "flashcard_words": [
    "force",

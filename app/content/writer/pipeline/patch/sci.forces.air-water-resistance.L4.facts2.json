@@ -1,0 +1,19 @@
+{
+ "unit": "sci.forces.air-water-resistance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A teardrop shape meets about ten times less resistance than a ball of the same width: not re-searched in the second pass because the shared web search quota ran out (standard tables give about 0.47 for a ball and about 0.04 for a streamlined body).",
+    "George Stokes's 1851 result for slow, small things: not re-searched in the second pass because the shared web search quota ran out.",
+    "A grape sinks in plain water and floats in strongly salted water (test once at home; the steps already name a small tomato as backup)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 1 confirmed (the Vaisheshika Sutra names heaviness as the cause of falling and fluidity as the cause of flowing, in Nandalal Sinha's translation), 0 corrected, 0 softened, 3 left."
+  }
+ ]
+}
