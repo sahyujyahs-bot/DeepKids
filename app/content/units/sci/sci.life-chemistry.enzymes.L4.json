@@ -1,0 +1,665 @@
+{
+ "id": "sci.life-chemistry.enzymes.L4",
+ "title": "Enzymes: the tiny workers who change your food, starting in your mouth",
+ "level": 4,
+ "summary": {
+  "text": "Chew a mouthful of plain rice for two whole minutes without swallowing. Many people find that it slowly begins to taste a little sweet. Nobody added sugar, so where did the sweetness come from? In this lesson you stir a little of your own saliva into thick porridge and watch what happens to it in a katori. You find out that saliva holds enzymes, tiny workers who cut starch into sugar, and that enzymes like them run every living cell.",
+  "art": "A child chewing with a thought bubble showing a long chain of beads being snipped into pairs, beside two katoris of porridge, one thick and one runny."
+ },
+ "intro": {
+  "hook": "A spoon that has been in someone's mouth is dipped back into a bowl of thick payasam or custard. An hour later the bowl has gone watery. Nobody added water. What did the spoon carry in?",
+  "text": "The spoon carried a trace of saliva. Saliva is the watery liquid your mouth makes all day. It wets food so that you can swallow. It also does something much more surprising: it changes what the food is made of. Today you will test this with your own saliva, in a katori, where you can watch it happen.",
+  "art": "A bowl of thick custard with a spoon standing in it, and the same bowl later with the spoon fallen over in thin liquid."
+ },
+ "outcomes": [
+  "I can explain why plain rice or roti can turn slightly sweet when chewed for a long time.",
+  "I can say what an enzyme is: a molecule made by living cells who speeds up one chemical change and is not used up.",
+  "I can explain with the idea of shape why amylase cuts starch but does not cut protein or fat.",
+  "I can predict what heat, cold and acid do to an enzyme, and say why.",
+  "I can name three places outside my body where enzymes are at work, such as a sprouting seed, a ripening banana and idli batter.",
+  "I can tell how scientists found that enzymes work outside living cells, and what enzymes are made of.",
+  "I can name two ways people use enzymes, and one thing about enzymes that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "Plain rice chewed for a long time turns slightly sweet, because saliva changes starch into sugar",
+   "status": "defined",
+   "definition": "Starch is a long chain of sugar units, made by plants, and is not sweet. Saliva can cut starch into small sugars, which are sweet.",
+   "description": "Take a mouthful of plain cooked rice or plain roti. Chew slowly for two minutes and do not swallow. At first there is hardly any taste. After a while, many people notice a faint sweetness. Rice is mostly starch. A starch molecule is a chain of hundreds or thousands of sugar units joined end to end. The chain is too big to fit the sweetness sensors on your tongue, so starch is not sweet. While you chew, something in your saliva cuts the chains into short pieces. The short pieces are sugars, and they do fit the sensors. So the sweetness was in the rice all along, locked up in the chains. The sweetness you get is faint, and some people notice it more than others. A later card explains why.",
+   "examples": [
+    "Shop bread in India usually has sugar added, so it is sweet from the first bite. Use plain rice, plain roti or a plain idli for this test.",
+    "A mouthful of dal or boiled egg does not turn sweet however long you chew, because they hold little starch.",
+    "Babies are often given food that a grown-up has mashed very soft. Long ago, in many parts of the world, grown-ups chewed food first for the same reason."
+   ],
+   "one_view": "That saliva turns starch into sugar has been measured since 1831, and scientists agree on it.",
+   "art": "A mouth in cut-away with a long bead chain labelled 'starch: not sweet' going in, and short pairs of beads labelled 'sugar: sweet' touching the tongue.",
+   "context": "This card starts from something the child can taste, and says what is happening: starch is being cut into sugar."
+  },
+  {
+   "concept": "The worker in saliva is amylase, a protein who cuts starch chains into pairs of sugar units",
+   "status": "defined",
+   "definition": "Amylase is a protein made by cells in the glands around your mouth. Amylase cuts the links in starch and releases a sugar called maltose, which is two glucose units joined together.",
+   "description": "What in the saliva does the cutting? Saliva is about 99 parts water in 100. The rest includes a protein called amylase. A protein is a long chain molecule folded into a particular shape. Small organs near your jaw and under your tongue, called salivary glands, make amylase and release them into your mouth. Your glands make about 1 litre of saliva a day. An amylase molecule lands on a starch chain, cuts a link, moves along and cuts again. The pieces that come off are mostly pairs of glucose units. A pair is called maltose. Maltose is about one-third as sweet as kitchen sugar, which is why the taste is faint. Amylase does not make anything new. They only cut apart what the rice plant had joined together.",
+   "examples": [
+    "The name amylase comes from 'amylum', the Latin word for starch.",
+    "Your mouth waters when you smell sambar boiling, because the glands start making saliva before the food arrives.",
+    "A second supply of amylase is made by the pancreas, an organ behind the stomach, and does most of the starch cutting further down the gut."
+   ],
+   "one_view": "Amylase has been purified, weighed and had their shape mapped, and scientists agree on what they do.",
+   "art": "A zoom into a drop of saliva showing a folded blob labelled 'amylase' sitting on a bead chain and snipping off a pair of beads.",
+   "context": "This card names the worker in saliva and says exactly what the worker does to starch."
+  },
+  {
+   "concept": "An enzyme is a molecule made by living cells who speeds up one chemical change and is not used up",
+   "status": "defined",
+   "definition": "An enzyme is a molecule, usually a protein, made by a living cell. An enzyme makes one particular chemical change happen much faster and comes out of it unchanged. A substance that does this is called a catalyst.",
+   "description": "Amylase is one member of a huge group of workers called enzymes. To see what an enzyme is, we need one new idea, a chemical change. In a chemical change, molecules are taken apart or joined, and new substances form. Milk turning to curd is a chemical change. So is starch turning to sugar. Many chemical changes can happen without help, but far too slowly to be of use. A pot of cooked starch, kept free of germs, would stay starch for years. An enzyme speeds up one such change. The enzyme holds the molecule, helps the link break and lets the pieces go. The enzyme is the same afterwards as before, and can do it again at once. A substance that speeds up a change without being used up is called a catalyst. Enzymes are the catalysts of living beings.",
+   "examples": [
+    "Scissors cut cloth and are still scissors afterwards. An enzyme is like that, though an enzyme works by shape and chemistry and has no blades.",
+    "A cut apple turns brown quickly because an enzyme in the apple speeds up a change that needs oxygen from the air.",
+    "The word enzyme was made up by the German scientist Wilhelm Kühne in 1877, from Greek words meaning 'in yeast'."
+   ],
+   "one_view": "This meaning of enzyme is used by scientists everywhere. What enzymes are made of, and whether they need living cells, was once argued, and those arguments come in later cards.",
+   "art": "Three frames: an enzyme blob with an empty pocket, the same blob holding a chain in the pocket, and the blob empty again with two cut pieces floating away.",
+   "context": "This card gives the main definition of the lesson, using amylase as the example."
+  },
+  {
+   "concept": "Enzymes make changes happen thousands to crores of times faster",
+   "status": "defined",
+   "definition": "The speed-up given by an enzyme can be measured by timing the same chemical change with and without the enzyme.",
+   "description": "How much faster is 'much faster'? Scientists measure it by timing a change with the enzyme and without. Your red blood cells hold an enzyme called carbonic anhydrase. They help to move a waste gas, carbon dioxide, from your body into your breath. One molecule of this enzyme can handle up to about 10 lakh molecules every second. Without the enzyme, the same change would happen so slowly that you could not breathe the gas out fast enough. Some enzymes do even more. In 1995 the American scientist Richard Wolfenden measured one change that cells need for building DNA. Without help, half of the molecules would take about 7.8 crore years to change. With the enzyme, the change takes a fraction of a second. So enzymes do not just help life along. Without them, the chemistry of a cell would not run at all.",
+   "examples": [
+    "A drop of saliva begins to thin a spoon of thick porridge within minutes. Without amylase, the porridge would stay thick until it spoiled.",
+    "Your liver holds an enzyme called catalase, who breaks up a harmful waste molecule. One catalase handles lakhs of molecules each second.",
+    "An enzyme does not make an impossible change happen. An enzyme only speeds up a change that could happen anyway."
+   ],
+   "one_view": "These speeds are measured in laboratories. The figures differ from enzyme to enzyme, and scientists agree on the method.",
+   "art": "Two clocks side by side: one labelled 'without the enzyme' showing a calendar of crores of years, one labelled 'with the enzyme' showing a stopwatch at less than a second.",
+   "context": "This card gives real numbers for how much an enzyme speeds up a change."
+  },
+  {
+   "concept": "Each enzyme has a pocket whose shape fits one kind of molecule, so each enzyme does one job",
+   "status": "defined",
+   "definition": "The active site is the pocket on an enzyme where the work is done. Only molecules of the right shape fit into it. The molecule an enzyme works on is called the substrate.",
+   "description": "Amylase cuts starch. Why does amylase not cut the protein in your dal, or the fat in your ghee, or your own tongue? The answer is shape. An enzyme is a chain folded into a lumpy ball, and on one side there is a pocket. The pocket of amylase fits a short stretch of a starch chain and nothing else. A protein chain or a fat molecule has the wrong shape and does not fit. In 1894 the German chemist Emil Fischer compared this to a lock and a key. One key opens one lock. This is why a cell needs a different enzyme for almost every chemical change. It is also why even a very small change in the shape of a molecule matters.",
+   "examples": [
+    "Cotton and paper are made of cellulose, which is the same glucose units as starch joined in a slightly different way. Amylase cannot cut cellulose. You could chew paper all day and it would never turn sweet.",
+    "The enzyme who cuts milk sugar, called lactase, does not cut kitchen sugar.",
+    "A puzzle piece that is one bump different does not go in."
+   ],
+   "one_view": "That enzymes work at a pocket fitted to their substrate is seen directly in X-ray pictures of thousands of enzymes. The next card gives a better picture of the fit than the lock and key.",
+   "art": "An enzyme with a notched pocket, a starch piece that slots in neatly, and a protein piece and a fat piece with the wrong outlines bouncing off.",
+   "context": "This card explains with shape why amylase cuts starch and leaves everything else in the mouth alone."
+  },
+  {
+   "concept": "The fit is more like a hand in a glove than a key in a lock",
+   "status": "defined",
+   "definition": "Induced fit is the idea that an enzyme changes shape a little as the substrate enters, closing around it. The lock and key idea treated the enzyme as rigid.",
+   "description": "The lock and key picture is a model, a simple picture that helps us think. Models get improved. A metal lock is stiff, but an enzyme is a folded chain that flexes and trembles all the time. In 1958 the American scientist Daniel Koshland suggested a better picture. When the right molecule arrives, the enzyme closes around it, the way a glove changes shape as a hand goes in. The closing squeezes and bends the molecule, and that strain helps the link to break. Later, pictures of enzymes with and without their substrate showed the two shapes, open and closed. Scientists still use both pictures. The lock and key explains why each enzyme is choosy. The glove explains how the enzyme does the work.",
+   "examples": [
+    "A cloth glove lying on a table has no hand shape. It takes the shape when a hand goes in.",
+    "Some poisons work because they fit an enzyme's pocket well enough to enter but do not come out, so the enzyme stays blocked."
+   ],
+   "perspectives": [
+    {
+     "who": "Emil Fischer, in 1894",
+     "explanation": "The enzyme and the substrate fit like a lock and a key. Each is rigid, and only the exact shape works."
+    },
+    {
+     "who": "Daniel Koshland, in 1958",
+     "explanation": "The enzyme is flexible. The substrate causes the enzyme to change shape and close, and this movement is part of how the work is done."
+    },
+    {
+     "who": "Scientists who film proteins moving, since the 1990s",
+     "explanation": "An enzyme keeps shifting between several shapes even when empty. The substrate picks out and holds the shape that fits. Both older pictures are partly right."
+    }
+   ],
+   "art": "On the left, a rigid lock with a key. On the right, an open hand-shaped enzyme closing gently around a molecule like a glove on a hand.",
+   "context": "This card shows how a scientific picture was improved, from a stiff lock to a flexible glove."
+  },
+  {
+   "concept": "An enzyme is used again and again, but each one can only work so fast",
+   "status": "defined",
+   "definition": "Because an enzyme is not used up, a small amount can change a large amount of substrate. The rate rises as more substrate is added, until every enzyme molecule is busy all the time.",
+   "description": "In the Katori Test, half a spoon of saliva thins a whole katori of porridge. That is possible because each amylase cuts, lets go and cuts again, thousands of times. But there is a limit. Think of a tea stall with two people making tea. With one customer a minute, they serve one tea a minute. With five customers, five teas. But the two of them cannot make more than, say, ten teas a minute. After that, more customers only make a longer queue. Enzymes behave in the same way. Add more starch, and the cutting goes faster, until every amylase is busy every moment. After that, only more enzyme helps. In 1913, in Berlin, the Canadian doctor Maud Menten and the German scientist Leonor Michaelis worked out the mathematics of this.",
+   "examples": [
+    "A graph of this rises steeply at first and then flattens into a level line.",
+    "Maud Menten was among the first women in Canada to earn a medical doctorate. She had to go abroad to do research, because few laboratories at home would take a woman.",
+    "Your body controls many chemical changes simply by making more or less of an enzyme."
+   ],
+   "one_view": "The Michaelis and Menten equation has been tested on thousands of enzymes and is used daily. Some enzymes with several working parts follow more complicated rules.",
+   "art": "A tea stall with two tea makers and a long queue, beside a small graph whose line rises and then goes flat, labelled 'all enzymes busy'.",
+   "context": "This card explains why a little saliva does a lot of work, and why there is still a top speed."
+  },
+  {
+   "concept": "Heat speeds an enzyme up, until too much heat unfolds the enzyme and the work stops",
+   "status": "defined",
+   "definition": "As the temperature rises, molecules move faster and an enzyme works faster. Above a certain temperature the enzyme's folded shape comes apart, and the enzyme stops working. Each enzyme has a temperature at which they work best.",
+   "description": "An enzyme works by shape, so anything that changes the shape changes the work. Take heat first. In the cold, molecules move slowly, and substrate bumps into enzyme less often. This is one reason food keeps longer in a fridge: the enzymes of the food and of microbes are slowed. As things get hotter, molecules move faster and the enzyme works faster. Your amylase works best near the temperature inside your body, about 37 degrees Celsius. Go on heating, and at about 60 degrees the folded chain of amylase shakes loose and tangles, as egg white does in a hot pan. The pocket is gone. Cooling does not bring the shape back. So boiled saliva would not thin porridge at all. That is why the porridge in the Katori Test must cool fully before the saliva goes in.",
+   "examples": [
+    "In 1966 Thomas Brock and his student Hudson Freeze found bacteria living in hot springs in the United States at about 70 degrees Celsius. The enzymes of these bacteria keep their shape in that heat.",
+    "An enzyme from those hot-spring bacteria is used in the PCR test, which copies DNA and was used around the world to test for COVID-19.",
+    "Fishes of icy seas have enzymes that work well near 0 degrees Celsius."
+   ],
+   "one_view": "The effect of temperature on enzymes is measured in every school and university laboratory, and scientists agree on it.",
+   "art": "A hill-shaped graph of 'work done' against temperature, with a snowflake at the low end, a body outline at the peak near 37, and an unravelled chain at the far right.",
+   "context": "This card explains what cold and heat do to enzymes, and why the porridge must be cool before saliva is added."
+  },
+  {
+   "concept": "Acid changes an enzyme's shape too, and each part of the gut has enzymes suited to it",
+   "status": "defined",
+   "definition": "Each enzyme works best at a certain level of acid. Amylase from saliva stops working in the strong acid of the stomach. Pepsin, a stomach enzyme who cuts proteins, works only in strong acid.",
+   "description": "Acid is the second thing that changes an enzyme's shape. Lemon juice and tamarind are weak acids. Your stomach makes a far stronger one. When you swallow, amylase goes down with the food and keeps cutting starch inside the swallowed lump for some minutes. Then the stomach acid soaks in, amylase loses their shape and the starch cutting stops. But the stomach has an enzyme of their own, called pepsin, who cuts proteins. Pepsin is the other way round and works only in strong acid. Much of this was learnt from one man. In 1822 Alexis St. Martin, a young French-Canadian boatman, was shot by accident. The wound healed with an opening into his stomach. For years an army doctor, William Beaumont, put food through the opening on a thread and pulled it out to see what had changed.",
+   "examples": [
+    "Alexis St. Martin was poor and could not read. He was paid little, the tests were unpleasant, and he left more than once. Without him, Beaumont would have had nothing to report.",
+    "After the stomach, the food meets a juice that cancels the acid. Then a fresh supply of amylase from the pancreas finishes cutting the starch.",
+    "Pepsin was named in 1836 by Theodor Schwann, and was the first enzyme found in animals."
+   ],
+   "one_view": "The effect of acid on amylase and pepsin is measured and agreed. How fairly St. Martin was treated is judged more harshly by historians today than it was in the 1800s.",
+   "art": "A simple gut map with the mouth marked 'amylase works', the stomach marked 'strong acid: amylase stops, pepsin works' and the small intestine marked 'acid cancelled: new amylase'.",
+   "context": "This card shows that acid switches enzymes off and on, and credits the man whose stomach taught doctors how."
+  },
+  {
+   "concept": "A team of different enzymes cuts each family of food molecules",
+   "status": "defined",
+   "definition": "Digestion uses many enzymes. Amylases cut starch, proteases cut proteins, lipases cut fats and lactase cuts milk sugar. Each cuts one kind of link.",
+   "description": "Since each enzyme fits one kind of molecule, a mixed meal needs a team. A plate of curd rice with a spoon of pickle holds starch, protein, fat and milk sugar. Amylases cut the starch into small sugars. Proteases, such as pepsin, cut proteins into their units, the amino acids. Lipases cut fats. Lactase cuts milk sugar. Most of these enzymes are made by the pancreas and by the wall of the small intestine. Only the small pieces can pass through the gut wall into the blood. So enzymes do not give you anything that was not in the food. They turn large molecules, which cannot enter your body, into small ones, which can. Trillions of microbes in your large intestine add their own enzymes and cut some of what yours cannot.",
+   "examples": [
+    "Many grown people make little lactase. For them, milk sugar goes uncut and causes gas. Curd is easier, because the curd bacteria have already cut much of it.",
+    "The liver makes bile, which is not an enzyme. Bile breaks fat into tiny drops so that lipase can reach more of it.",
+    "Cows and termites depend on their microbes' enzymes to cut cellulose."
+   ],
+   "one_view": "The digestive enzymes and where they act are well mapped and agreed. The full journey of food is taught in the digestion lessons.",
+   "art": "A plate of curd rice with four arrows to four small scissor-like enzymes, each cutting a different shape: a bead chain, a folded ribbon, a three-tailed blob and a pair of rings.",
+   "context": "This card places amylase in the team of digestive enzymes, each with one job."
+  },
+  {
+   "concept": "Enzymes are not only for digestion: every living cell runs on thousands of kinds",
+   "status": "defined",
+   "definition": "Every living cell makes its own enzymes. A human cell makes thousands of different kinds, and almost every chemical change in the cell has an enzyme of its own.",
+   "description": "So far we have met enzymes who work in the gut, outside the cells. Most enzymes work inside cells. Each of your cells makes thousands of different kinds. Some release the energy in glucose, step by step. Some copy DNA when a cell divides, adding about a thousand units each second in a bacterium and checking for mistakes. Some build new proteins, fats and starch-like stores. Some take worn-out molecules apart. Enzymes also defend you. In 1921 the Scottish scientist Alexander Fleming found an enzyme in tears, saliva and nose mucus who cuts open the walls of many bacteria. He named the enzyme lysozyme. This is as true of a bacterium, a mushroom or a mango tree as it is of you. If all the enzymes in a cell stopped, the cell would stop living within moments.",
+   "examples": [
+    "Fireflies glow because an enzyme called luciferase speeds up a change that gives off light.",
+    "Egg white is rich in lysozyme, which helps to protect the growing chick from bacteria.",
+    "Yellapragada Subbarow, born in Bhimavaram in Andhra Pradesh, helped to find the small molecules that enzymes use to pass energy around the cell."
+   ],
+   "one_view": "That cells run on enzymes is the base of the science called biochemistry, and scientists agree on it.",
+   "art": "A cell drawn as a busy workshop with many tiny different workers at benches: one copying a ladder-shaped DNA, one cutting a sugar, one stitching a chain.",
+   "context": "This card widens the idea from digestion to all of life: enzymes do nearly every job in every cell."
+  },
+  {
+   "concept": "A sprouting seed and a ripening banana use amylase too",
+   "status": "defined",
+   "definition": "Plants make amylase of their own. A sprouting seed uses amylase to turn stored starch into sugar for the young plant. A ripening fruit does the same, which makes the fruit sweet.",
+   "description": "Amylase is not special to mouths. A seed of ragi, wheat or moong holds a store of starch for the baby plant inside. Starch cannot travel through the seed, because it does not dissolve. So when the seed takes in water and wakes, the seed makes amylase. Amylase cuts the starch into sugars, and the sugars flow to the growing shoot. This is why sprouted moong tastes a little sweeter than dry moong. A green banana is full of starch. As the banana ripens, the banana's own amylase cuts the starch into sugars. Indian scientists put this to work. In the 1980s Tara Gopaldas and her team in Vadodara showed that a small spoon of flour from sprouted grain, stirred into a thick bowl of porridge, makes it thin within minutes. A small child can then swallow far more food.",
+   "examples": [
+    "Ragi malt, made from sprouted and dried ragi, is a traditional food for young children in Karnataka and Tamil Nadu.",
+    "Barley is sprouted to make malt, and the sweet malt drinks sold in shops begin this way.",
+    "Honey is sweet partly because bees add an enzyme who cuts the sugar of nectar into two smaller sugars."
+   ],
+   "one_view": "Plant amylases have been purified and studied since 1833, and scientists agree on what they do.",
+   "art": "A sprouting ragi seed in cut-away with small amylase blobs moving into the white starch store and a stream of sugar flowing to the shoot, beside a green and a yellow banana.",
+   "context": "This card shows the same enzyme at work in seeds and fruits, and an Indian use of that enzyme for feeding small children."
+  },
+  {
+   "concept": "The enzymes of microbes do the cooking in idli batter, curd and rice beer",
+   "status": "defined",
+   "definition": "Fermentation is the changing of food by the enzymes of microbes such as bacteria, yeasts and moulds. People have used it for thousands of years to make food softer, sourer, lighter or longer-lasting.",
+   "description": "People used enzymes long before they had a word for them, by keeping microbes. Idli batter is ground rice and urad dal left overnight. Bacteria and yeasts in the batter make enzymes that cut some of the starch and sugars. One of the things left over is a gas, which puffs up the batter and makes the idli soft. Curd is milk changed by the enzymes of bacteria. In Assam, Nagaland and other north-eastern states, women in many communities make flat starter cakes from rice flour and chosen leaves. Moulds and yeasts live in the cakes. Crumbled into cooked rice, the moulds' amylase turns the starch into sugar, and the yeasts turn the sugar into alcohol, to make rice beer for adults. In Japan a mould called koji does the same work for soy sauce and miso.",
+   "examples": [
+    "In 1894 the Japanese chemist Jokichi Takamine took amylase from koji mould and patented this enzyme in the United States as a medicine for digestion. This was one of the first enzymes ever sold.",
+    "Raw papaya holds an enzyme who cuts proteins. Cooks in India have long rubbed raw papaya paste on meat to make it tender.",
+    "Fresh pineapple makes the tongue tingle because a pineapple enzyme cuts proteins on the surface of your mouth."
+   ],
+   "perspectives": [
+    {
+     "who": "Cooks and brewers across Asia and Africa, for thousands of years",
+     "explanation": "They chose starters, timings, leaves and vessels by long testing, and passed the methods on by teaching. They controlled enzymes by skill without naming them."
+    },
+    {
+     "who": "Food scientists since the late 1800s",
+     "explanation": "They name the microbes and the enzymes, measure each step and can then make the same result every time in a factory. Some of the taste and variety of home methods is lost that way."
+    }
+   ],
+   "art": "A vessel of risen idli batter with bubbles, a bowl of curd and a round starter cake on a leaf, each with a zoom circle showing tiny microbes releasing enzymes.",
+   "context": "This card shows that kitchens across India and Asia have used microbes' enzymes for a very long time."
+  },
+  {
+   "concept": "Do enzymes need a living cell around them? Pasteur and Liebig argued, and Buchner's yeast juice settled it",
+   "status": "defined",
+   "definition": "Enzymes are made by living cells, but they go on working outside cells. This was shown in 1897, when juice from crushed yeast with no living cells in it still turned sugar into alcohol.",
+   "description": "The amylase in your katori worked far from your mouth. That fact was once at the centre of a great argument. In the 1850s the French scientist Louis Pasteur showed that sugar turns into alcohol only when living yeast cells are present. He concluded that this change is an act of life and needs a whole living cell. The German chemist Justus von Liebig disagreed. He held that it was ordinary chemistry, done by some substance. Neither could prove his case. In 1897 the German chemist Eduard Buchner ground yeast with sand until no cell was left whole, and squeezed out the juice. He added sugar to the juice, only to keep it from spoiling. The juice began to bubble. The sugar was turning into alcohol with no living cell present. The workers had been enzymes all along.",
+   "examples": [
+    "A Russian doctor, Maria Manasseina, reported a similar result in 1871. Her methods were doubted at the time, and historians still discuss how much credit she is owed.",
+    "Washing powder with enzymes cleans clothes in a bucket, with no living cell present.",
+    "Pasteur was right that the yeast must be alive to make the enzymes. Liebig was right that the enzymes then do chemistry."
+   ],
+   "perspectives": [
+    {
+     "who": "Louis Pasteur, from 1857",
+     "explanation": "Fermentation happens only with living, growing yeast. It is a work of life and cannot be separated from the living cell."
+    },
+    {
+     "who": "Justus von Liebig, from 1839",
+     "explanation": "Fermentation is a chemical breaking-down, passed on by a substance in the yeast. No special force of life is needed."
+    },
+    {
+     "who": "Eduard Buchner, in 1897",
+     "explanation": "Juice pressed from dead, broken yeast ferments sugar. The living cell makes the enzymes, and the enzymes do the work, inside the cell or outside."
+    }
+   ],
+   "art": "A mortar with yeast and sand being ground, a cloth press dripping clear juice into a flask, and the flask bubbling after sugar is added.",
+   "context": "This card tells a famous argument between scientists and the experiment that ended it, which the Katori Test repeats in a small way."
+  },
+  {
+   "concept": "What is an enzyme made of? Mostly protein, as James Sumner showed, but a few are made of RNA",
+   "status": "defined",
+   "definition": "Most enzymes are proteins. A small number are made of RNA, the chain molecule who also carries instructions in cells. RNA enzymes are called ribozymes.",
+   "description": "After Buchner, the next question was what enzymes are. In the 1920s the famous German chemist Richard Willstätter said enzymes were not proteins. He thought proteins were only carriers for some small unknown substance. James Sumner, an American, thought otherwise. Sumner had lost an arm at seventeen, and his teachers had told him that a one-armed man could not be a chemist. He spent nine years purifying one enzyme from jack beans. In 1926 he obtained the enzyme as crystals, and the crystals were pure protein. Few believed him for years. He received the Nobel Prize in 1946. Then came a twist. In the early 1980s Thomas Cech and Sidney Altman found enzymes made of RNA and not of protein. In 2009 Venkatraman Ramakrishnan, Ada Yonath and Thomas Steitz were honoured for mapping the ribosome, the cell's protein-building machine. The part of the ribosome that joins amino acids is RNA.",
+   "examples": [
+    "Venkatraman Ramakrishnan was born in Chidambaram in Tamil Nadu and studied in Vadodara.",
+    "Many enzymes need a small helper to work, such as an atom of iron or zinc, or a vitamin. This is one reason your body needs vitamins and minerals in tiny amounts.",
+    "Because the ribosome's working centre is RNA, many scientists think RNA enzymes are older than protein enzymes."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Willstätter, in the 1920s",
+     "explanation": "Enzymes are small unknown molecules, and the protein found with them is only a carrier. His purest samples showed enzyme action with no protein he could detect, because the amounts were too small for his tests."
+    },
+    {
+     "who": "James Sumner in 1926, and John Northrop in 1929",
+     "explanation": "Enzymes are themselves proteins. Crystals of pure protein carry the full enzyme action."
+    },
+    {
+     "who": "Thomas Cech and Sidney Altman, in the early 1980s",
+     "explanation": "Not all enzymes are proteins. Some RNA molecules fold into shapes with pockets and speed up chemical changes."
+    }
+   ],
+   "art": "A one-armed scientist holding up a flask of tiny crystals, and beside him a folded RNA strand with a pocket, labelled 'an enzyme made of RNA'.",
+   "context": "This card says what enzymes are made of, through a scientist who was doubted and a later surprise."
+  },
+  {
+   "concept": "People make different amounts of amylase, and scientists argue about what that means",
+   "status": "debated",
+   "definition": "People carry different numbers of copies of the instruction for making salivary amylase, from about 2 to about 15. More copies usually means more amylase in saliva.",
+   "description": "The first card said that some people taste the sweetness of chewed rice more than others. Here is one reason. The instruction for making salivary amylase sits in your DNA. Most instructions come as two copies, one from each birth parent. This one has been copied extra times, and people have anywhere from about 2 to about 15 copies. In 2007 George Perry and his team compared groups of people. Groups whose ancestors ate much starch, such as farmers of grain, had more copies on average than groups whose ancestors ate little. Chimpanzees have 2. The team concluded that eating starch had favoured extra copies. Others ask if the copies make any difference to health now. Some studies found that people with few copies gain weight more easily. Larger studies did not find this.",
+   "examples": [
+    "Dogs have more copies of an amylase instruction than wolves do. A 2013 study suggested this arose as dogs began to live on scraps from farming people.",
+    "Cats make almost no amylase in their saliva.",
+    "The number of copies you have says nothing about how clever or strong you are. It is one small difference among thousands."
+   ],
+   "perspectives": [
+    {
+     "who": "George Perry, Nathaniel Dominy and colleagues, in 2007",
+     "explanation": "Extra copies were favoured in peoples who lived on starchy foods. It is an example of diet shaping human DNA within the last several thousand years."
+    },
+    {
+     "who": "Mario Falchi and colleagues, in 2014",
+     "explanation": "People with fewer copies were more likely to be heavy, so the copy number matters for health today."
+    },
+    {
+     "who": "Christina Usher, Steven McCarroll and colleagues, in 2015",
+     "explanation": "With more careful counting of copies in thousands of people, the link with body weight disappeared. The earlier result may have come from errors in measuring."
+    }
+   ],
+   "art": "Three children chewing rice, with small labels above them showing 2, 6 and 12 copies and different numbers of amylase blobs in each mouth.",
+   "context": "This card explains why the chewing test differs between people, and gives an open argument about what the difference means."
+  },
+  {
+   "concept": "Many medicines work by blocking one enzyme",
+   "status": "defined",
+   "definition": "An inhibitor is a molecule that fits an enzyme and stops the enzyme from working. Many medicines are inhibitors of one particular enzyme.",
+   "description": "If a molecule of the right shape fits an enzyme's pocket, so can a molecule of nearly the right shape. A molecule that enters the pocket and stays there blocks the enzyme. Doctors use this. When you are hurt, an enzyme in your cells makes molecules that signal pain and swelling. In 1971 the British scientist John Vane showed that aspirin blocks that enzyme. The medicine penicillin blocks an enzyme that bacteria need to build their cell walls. Your cells have no such walls and no such enzyme, so penicillin harms the bacteria and not you. This is the key to a good medicine: block an enzyme the germ needs and you do not. Because medicines block enzymes in your own body too, the dose matters. Take a medicine only when the grown-up who cares for you gives it.",
+   "examples": [
+    "People chewed willow bark for pain for thousands of years. Aspirin is a changed form of a substance in that bark.",
+    "Some weed-killers block an enzyme found in plants and not in animals.",
+    "Germs can change so that a medicine no longer fits their enzyme. This is one way a medicine stops working."
+   ],
+   "one_view": "How these medicines block their enzymes has been seen in X-ray pictures of the enzyme with the medicine in the pocket, and scientists agree on it.",
+   "art": "An enzyme with a medicine molecule stuck in the pocket like a plug, and the usual substrate bouncing off outside.",
+   "context": "This card shows a use of the shape idea: medicines that fit an enzyme's pocket and block it."
+  },
+  {
+   "concept": "Engineers put enzymes to work in washing powder, food factories and plastic recycling",
+   "status": "defined",
+   "definition": "Industrial enzymes are enzymes made in large amounts, usually by growing microbes in tanks, and used to do a job outside living cells.",
+   "description": "Since enzymes work outside cells, they can be made in one place and used in another. Look at a packet of washing powder. Many list enzymes. Proteases cut the proteins in egg, blood and sweat stains. Amylases cut starchy stains such as rice and gravy. They work in cool water, which saves fuel. In food factories, amylase turns the starch of tapioca and maize into glucose syrup for sweets. In Bengaluru in 1978, Kiran Mazumdar-Shaw started the company Biocon in a rented shed. One of her first products was papain, the protein-cutting enzyme of papaya. In 2016 Shosuke Yoshida and his team in Japan found bacteria at a bottle recycling site who make an enzyme that cuts the plastic of drink bottles. Engineers are now improving such enzymes, hoping to break old plastic back into its units and make new bottles from them.",
+   "examples": [
+    "The American engineer Frances Arnold improves enzymes by making thousands of slightly changed copies, testing them and keeping the best. She received the Nobel Prize in 2018.",
+    "Cheese makers once needed an enzyme from calves' stomachs. Most now use the same enzyme made by microbes.",
+    "The faded look of some jeans is made with an enzyme who cuts a little of the cotton's cellulose."
+   ],
+   "one_view": "These uses are working industries and their results are measured. How well plastic-cutting enzymes will work on a large scale is not yet known.",
+   "art": "A washing powder box with a zoom showing tiny enzymes nibbling a food stain on cloth, a papaya with drops of milky sap, and a plastic bottle being cut into small units.",
+   "context": "This card shows how the idea of the lesson is used in homes, factories and recycling."
+  },
+  {
+   "concept": "How do enzymes manage to be so fast? Scientists do not fully agree, and cannot yet design one as good",
+   "status": "debated",
+   "definition": "Scientists can describe what an enzyme does step by step. They disagree about which features give enzymes their great speed, and enzymes designed by people are still much slower than natural ones.",
+   "description": "We have said that the pocket holds, bends and strains the substrate. Is that the whole explanation for a speed-up of crores of times? Scientists are not sure. One group, led by Arieh Warshel, calculates that the electric charges arranged round the pocket do almost all the work. In 1989 Judith Klinman found that in some enzymes a hydrogen particle crosses a barrier that it should not have the energy to climb. It passes through, in a way that only very small particles can. Physicists call this tunnelling. This is a measured behaviour of tiny particles and has nothing to do with minds. Others think the trembling of the whole enzyme helps. Here is a test of how much we understand: can we build one? In 2008 David Baker's team designed enzymes on a computer. They worked, but far more slowly than natural ones.",
+   "examples": [
+    "Baker's designed enzymes got much faster after rounds of Frances Arnold's method of copying with changes and choosing the best.",
+    "Computer programs can now predict the folded shape of a protein from the order of the units in their chain. Predicting how fast an enzyme will work is still much harder.",
+    "Natural enzymes have been tested and improved by life for more than 300 crore years."
+   ],
+   "perspectives": [
+    {
+     "who": "Arieh Warshel, who received the Nobel Prize in 2013",
+     "explanation": "The fixed arrangement of electric charges in the pocket explains the speed. Nothing more exotic is needed."
+    },
+    {
+     "who": "Judith Klinman, from 1989",
+     "explanation": "In some enzymes, tunnelling of hydrogen is part of how the change happens, and the enzyme's movements help to bring it about."
+    },
+    {
+     "who": "David Baker and other protein designers",
+     "explanation": "We will know that we understand enzymes when we can design one from nothing that matches a natural one. We are not there yet."
+    }
+   ],
+   "art": "A hill with a ball rolling over the top labelled 'the usual way' and a dotted line passing straight through the hill labelled 'tunnelling', with an enzyme pocket drawn around it.",
+   "context": "This card says where the science of enzymes runs out: nobody can yet fully explain or match their speed."
+  },
+  {
+   "concept": "Ayurveda speaks of agni, a fire in the body that transforms food",
+   "status": "idea",
+   "definition": "Agni, in the old Indian medical tradition of Ayurveda, is the power in the body that changes food into the body's own material. It is a concept of that tradition and is not the same thing as an enzyme.",
+   "description": "People asked how food becomes body long before enzymes were known. The Charaka Samhita is one of the chief old texts of Ayurveda. Its chapter on digestive disorders, Chikitsasthana chapter 15, teaches that a fire called agni cooks the food we eat and turns it into the body. The text names thirteen kinds of agni. One is in the gut. Others belong to each kind of body tissue. When agni is weak, the text says, food stays half-changed and illness follows. There are real likenesses to this lesson. Agni transforms food without being the food. Agni works in the gut and also in every tissue. But agni is a power that a doctor judges from a patient's hunger and health. An enzyme is a molecule that can be purified, weighed and put in a bottle. The two belong to different ways of knowing.",
+   "examples": [
+    "Ayurveda advises eating the main meal at midday, when agni is said to be strongest.",
+    "European doctors before the 1700s also spoke of digestion as a kind of cooking by the body's heat."
+   ],
+   "perspectives": [
+    {
+     "who": "Charaka Samhita, Chikitsasthana chapter 15",
+     "explanation": "Life, strength, health and energy depend on agni. Food feeds the body only when agni has transformed it."
+    },
+    {
+     "who": "René de Réaumur in France in 1752, and Lazzaro Spallanzani in Italy in the 1780s",
+     "explanation": "They put meat in small tubes with holes and had birds, and Spallanzani himself, swallow them. The meat dissolved without being ground or heated. So digestion is done by a juice, a chemical action, and not by cooking."
+    },
+    {
+     "who": "Biochemists today",
+     "explanation": "The changing of food is done by named enzymes, each a molecule with a known shape. Nothing like a single fire is found, though the enzymes together do what the old texts gave to agni."
+    }
+   ],
+   "art": "A palm-leaf manuscript page with a small flame drawn inside the outline of a seated person, beside a modern drawing of an enzyme with a pocket.",
+   "context": "This card gives an old Indian account of how food is transformed, with its source, and says honestly how it differs from the enzyme idea."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Enzymes are named after the molecule they work on, with the ending '-ase'.",
+   "evidence": "In 1833 Anselme Payen and Jean-François Persoz in France took a starch-cutting substance from sprouted barley and called it diastase. Later scientists borrowed the ending for every enzyme: lactase for lactose, lipase for lipids, which are fats, and protease for proteins."
+  },
+  {
+   "text": "A human baby's body makes little amylase in the first months and much more by the end of the first year.",
+   "evidence": "Measurements of babies' saliva and gut juices in several countries show amylase rising through the first year. This is one reason first foods for babies are thin and are given in small amounts."
+  },
+  {
+   "text": "An enzyme's working shape is decided by the order of the units in their chain.",
+   "evidence": "In the 1950s Christian Anfinsen unfolded an enzyme with chemicals until the enzyme stopped working. When he gently removed the chemicals, the chain folded back unaided and worked again. A few small enzymes can do this, though most cooked proteins cannot."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Eating raw foods is healthier because the enzymes in raw food help to digest it in your gut.",
+   "who": "Edward Howell, an American doctor, in the 1940s, and many raw-food writers since",
+   "for": "Raw fruits and sprouts do contain working enzymes, and cooking destroys them.",
+   "against": "Most food enzymes are themselves proteins. Stomach acid unfolds them and proteases cut them up like any other protein. Careful studies have not shown that they add to the body's own digestion. Cooking also makes starch and protein easier for your own enzymes to reach.",
+   "status": "minority",
+   "context": "This claim is common in shops and on websites. It is here so that the child can test a claim against what they know about acid and enzymes."
+  },
+  {
+   "claim": "The extra copies of the amylase instruction spread among people because of farming.",
+   "who": "George Perry and colleagues in 2007",
+   "for": "Groups with starchy diets have more copies on average, and farming greatly raised the starch people ate.",
+   "against": "Studies of ancient DNA published since 2020 suggest that extra copies were already present several hundred thousand years ago, long before farming, perhaps from eating cooked roots and tubers. The timing is not settled.",
+   "status": "debated",
+   "context": "This is being argued now, with new evidence from ancient bones. It shows how a good idea gets revised."
+  },
+  {
+   "claim": "Only a whole living cell can carry out the chemical changes of life.",
+   "who": "Louis Pasteur and other vitalists in the 1800s",
+   "for": "For decades nobody could get fermentation without living yeast, however they tried.",
+   "against": "Eduard Buchner's cell-free yeast juice in 1897, and every purified enzyme since, show the changes happening with no living cell present.",
+   "status": "rejected",
+   "context": "This was a leading view held by one of the greatest scientists of his time. It is here to show that a great scientist can be wrong on one point."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Your amylase thinned the porridge in a katori, far from your mouth. Was that you digesting, or not?",
+   "kind": "deep",
+   "hint": "Think about what you mean by 'you': your body, what your body makes, or what you decide to do."
+  },
+  {
+   "q": "An enzyme fits one molecule and ignores millions of others. Is that choosing?",
+   "kind": "deep",
+   "hint": "Compare it with a magnet picking up a pin, an ant picking up a grain, and you picking a mango. Where do you draw lines, and why?"
+  },
+  {
+   "q": "You never decided to make saliva when you smelt the sambar. How much of what your body does is done without your deciding?",
+   "kind": "deep",
+   "hint": "List ten things your body is doing at this moment, and tick the ones you chose."
+  },
+  {
+   "q": "A ragi seed makes amylase to feed their own sprout. People use that amylase to feed their babies. Is that sharing, borrowing or taking?",
+   "kind": "big",
+   "hint": "Think about what happens to the seed, and whether the seed has any say."
+  },
+  {
+   "q": "Alexis St. Martin was poor, and the tests on his stomach went on for years. Doctors learnt a great deal. Was it right?",
+   "kind": "big",
+   "hint": "Ask what a fair agreement between the two men would have needed."
+  },
+  {
+   "q": "Cooks made idli, curd and rice beer for thousands of years without knowing about enzymes. Can you really know how to do something without knowing why it works?",
+   "kind": "big",
+   "hint": "Think of riding a cycle, and then of explaining how a cycle stays up."
+  },
+  {
+   "q": "If people can one day design enzymes better than natural ones, what should those enzymes be made to do first, and who should decide?",
+   "kind": "big",
+   "hint": "Think of plastic, hunger and medicine, and of who gains from each."
+  },
+  {
+   "q": "Enzymes work the same way in a bacterium, a banana and a child. What does that tell you about how different you are from a banana?",
+   "kind": "deep",
+   "hint": "Count what is shared, and then ask what is left over."
+  }
+ ],
+ "story": {
+  "title": "The Pinch That Thinned the Porridge",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a village in Tumakuru district, Karnataka. The people are imagined. What is real: a small spoon of flour from sprouted ragi makes thick porridge runny within minutes, because the sprouted grain holds amylase. Tara Gopaldas and her team in Vadodara studied and taught this in the 1980s. Thinning porridge with water gives a small child less food in each spoon. Very young babies make little amylase of their own. Ragi mudde is traditionally swallowed in small pieces without chewing.",
+  "text": [
+   "The baby would not eat. Ravi, her father, held the spoon to her mouth for the sixth time, and for the sixth time she pushed the grey porridge out with her tongue.",
+   "Bhoomika, who was ten and lived next door, watched from the doorway. 'It is too thick,' she said. 'Look, the spoon stands up in it.'",
+   "'I know it is thick,' said Ravi. He was twenty-four and had not slept. 'So I will add water.'",
+   "'Do not add water.' Shanthamma had come in behind Bhoomika, with her register under her arm. She ran the anganwadi and visited every house that had a baby. 'Her stomach is the size of your fist, Ravi. Fill it with water and there is no room for food. She will be hungry again in an hour.'",
+   "'Then what? Thick, she spits it out. Thin, it is only water.'",
+   "Shanthamma took a small steel box from her bag. Inside was a pale brown flour. 'Ragi. The same ragi as your porridge. But this ragi was soaked, tied in a cloth for two days until it sprouted, dried in the shade and ground.' She took a pinch, less than a quarter spoon, and dropped it into the bowl. 'The porridge has cooled enough to touch? Good. Stir, Bhoomika. Count slowly.'",
+   "Bhoomika stirred. At twenty the spoon moved more easily. At sixty the porridge slid off the spoon in a ribbon. By two hundred it poured like buttermilk.",
+   "'You put water in the flour,' said Ravi.",
+   "'It is dry flour. Feel it.' Shanthamma held out the box. 'Nothing has been added to the bowl except that pinch. Every bit of ragi that was in the bowl is still in the bowl.'",
+   "Kempamma, who was Ravi's neighbour on the other side and nearly eighty, had come to see what the noise was. 'We always gave the small ones sprouted ragi,' she said. 'My mother said sprouting wakes the grain. A sleeping grain is heavy. A woken grain is light.'",
+   "'Your mother was right about what to do,' said Shanthamma. 'Here is how it happens. Ragi is full of starch, which is long chains. The chains tangle and hold water, and that makes porridge thick. When a seed sprouts, the seed makes a cutter called amylase, to cut the chains into sugar for the new shoot. The cutters are still in this flour. In the bowl they do what they were made for. They cut the chains, and the tangle falls apart.'",
+   "'The seed made the cutter for the seed,' said Bhoomika.",
+   "'Yes.'",
+   "'But the cutter is working for the baby.'",
+   "'The cutter fits starch, and works wherever there is starch and water and not too much heat. Whose starch makes no difference.' Shanthamma tasted a drop from the spoon. 'And now it is a little sweet.'",
+   "Ravi tried once more. The baby opened her mouth, swallowed, and opened it again.",
+   "Bhoomika was thinking. 'We have this cutter too. In our spit. Teacher said so.'",
+   "'You do. This little one will, in some months. Today the seed is lending theirs.'",
+   "'Then why do we swallow mudde without chewing? Everybody says not to chew.'",
+   "Kempamma laughed. 'Because that is how mudde is eaten.'",
+   "'You have more of the same cutter further down, after your stomach,' said Shanthamma. 'A baby has very little anywhere. That is the difference.'",
+   "Ravi scraped the bowl. It was empty. He looked at the steel box as if it held something far more costly than flour.",
+   "'How much is that?' he asked.",
+   "'Nothing. I will show you how to sprout your own. It takes two days and a wet cloth.'",
+   "Bhoomika looked at the baby, who was now asleep, and at the dry brown flour. A seed had made a tool for their own sprout. The tool was now in a child, cutting starch for her."
+  ],
+  "epiphany": "An enzyme does one job on one kind of molecule, and does it for whoever brings that molecule. The tool a seed makes to feed their own sprout works just as well in a bowl or in a baby.",
+  "ask": [
+   "Kempamma says sprouting wakes the grain. Shanthamma says amylase cuts the starch. Are these two explanations, or one explanation in two languages?",
+   "Nothing was added to the bowl except a pinch of flour, yet the porridge changed completely. What exactly was different afterwards?",
+   "The seed 'lent' the baby an enzyme. What do you think of that word?"
+  ],
+  "art": [
+   "A tired young father holding a spoon to a baby who is turning her face away from a bowl of thick grey porridge.",
+   "An anganwadi worker dropping a pinch of pale flour from a small steel box into the bowl while a girl stirs.",
+   "The girl lifting the spoon and the porridge pouring off it in a thin ribbon, with an old woman watching from the door.",
+   "The baby asleep on the father's shoulder beside an empty bowl and the open steel box."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a very long time, doctors in India, Greece and Europe explained digestion as a kind of cooking. The body's heat softened the food, they said, and the stomach ground it. It fitted what people felt, because the body is hot and the stomach does churn. In 1752 the French scientist René de Réaumur had a pet kite swallow small metal tubes of meat with holes in them. The meat came back partly dissolved, though nothing could have ground it. Digestion was a chemical action. In 1831 the German chemist Erhard Leuchs mixed saliva with cooked starch and found that sugar appeared. In 1833, in France, Anselme Payen and Jean-François Persoz took a white powder from sprouted barley that turned starch paste into sugar within minutes. It still worked when dried and stored, and stopped when boiled. They called it diastase. It was the first enzyme to be separated. In 1897 Eduard Buchner showed that juice from crushed yeast ferments sugar with no living cell present. In 1926 James Sumner crystallised an enzyme and showed that the crystals were protein.",
+  "who": "René de Réaumur, Erhard Leuchs, Anselme Payen, Jean-François Persoz, Eduard Buchner, James Sumner",
+  "when": "1752 to 1926",
+  "wrong_idea": "Digestion is cooking and grinding: the body's heat softens food and the stomach mashes it. It fitted the feeling of a hot, churning stomach, and was shown wrong when food sealed in tubes dissolved without being ground."
+ },
+ "roots": {
+  "context": "We have been learning how enzymes change food, in the mouth, in a seed and in a katori. Now we ask who is doing the work when a body digests.",
+  "deep_truth": {
+   "truth": "In the Katori Test, half a spoon of your saliva turned thick porridge runny in a bowl on the table. The amylase did their work outside your body, with no mouth around them. When you added fresh porridge, they did it again. You did not decide any of this, and you could not have stopped it by wishing. So much of what we call 'my body doing something' is done by tiny workers who carry on wherever they are.",
+   "habit": "We say 'I digest my food', as if digestion were one act by one doer called 'I'. That label draws a firm line round the self as the one in charge. The test shows the work done by molecules who do not need the self present at all.",
+   "evidence": "The katori with saliva turned runny within about twenty minutes and the katori with plain water stayed thick. A second spoon of thick porridge added to the first katori also turned runny."
+  },
+  "three": {
+   "who_am_i": "At this moment, thousands of kinds of enzymes are working in every one of your cells. You did not start them and you cannot name most of them. What you call 'I' rests on a vast amount of work that goes on without your deciding. Knowing this makes the 'I' look less like a ruler and more like one part of a very large working community.",
+   "what_is_life": "A ragi seed, a curd bacterium and a child all cut starch with the same kind of tool. Life does the same few things, by the same means, in every living being. What differs is the body the work is done in.",
+   "what_is_this_world": "An enzyme works by the fit between two shapes. Neither shape does anything alone. Much of what happens in the world happens like this: in the meeting of two things, and in neither thing separately."
+  },
+  "thread": "This lesson found that the sweetness of chewed rice is made by a worker you never meet. That worker still works outside you, and a seed's copy of the same worker does the same job. So doing is spread much wider than the one who says 'I did it'. The line between what I do and what happens in me turned out to be hard to draw. Consciousness is the ground from which the enzyme, the starch and the one who tastes the sweetness all arise, and the 'I' is one of the shapes that ground takes. Many scientists see only chemistry here, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita 3.27",
+    "teaching": "All actions are carried out by the qualities of nature. A person confused by the sense of 'I' thinks: I am the doer.",
+    "link": "The Gita speaks of every action a person takes. The lesson gives one small, checkable case: digestion is carried out by enzymes, and the feeling 'I digest' is added on top. The science does not prove the Gita's wider claim, but it fits this one example."
+   },
+   {
+    "source": "Tao Te Ching, chapter 11",
+    "teaching": "Clay is shaped into a pot, and it is the empty space inside that makes the pot useful. We gain from what is there, and we use what is not there.",
+    "link": "An enzyme does their work at a pocket, an empty space of exactly the right shape. The chain of the protein exists to hold that emptiness in place. This is a likeness, and Lao Tzu was not writing about molecules."
+   },
+   {
+    "source": "Charaka Samhita, Chikitsasthana chapter 15",
+    "teaching": "The body's life, strength and health rest on agni, the transforming fire, which changes food into the body.",
+    "link": "The old physicians saw that food becomes body only through a transforming power that is not itself the food. Enzymes are what modern chemistry finds when it looks for that power, though the two ideas are not the same."
+   }
+  ],
+  "science": [
+   {
+    "text": "Enzymes made by a cell work the same way outside the cell, as Buchner showed in 1897.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the sensing and fitting done by molecules and cells involves any experience is unknown.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Jacques Loeb, in 'The Mechanistic Conception of Life', 1912, and most biochemists since",
+   "view": "A living being is a chemical machine. Enzymes are molecules following the laws of chemistry, and nobody is 'doing' anything, in the cell or behind it. On this view the sense of being a doer is something brains produce, and there is no deeper ground to look for."
+  },
+  "practice": {
+   "title": "The work I did not do",
+   "mins": 3,
+   "say": "Sit still and close your eyes. Think of a food you love, perhaps a lemon or hot sambar. Notice your mouth filling with saliva. You did not order that. Now notice your breath going in and out, and your heart beating. You did not order those either. For five slow breaths, simply watch your body doing its work without you. Then ask quietly: who is doing all this?",
+   "kid": "Close your eyes and think of a food you love. Feel your mouth water. You did not tell it to. Watch your breath and your heartbeat for five slow breaths. Then ask yourself: who is doing all this?"
+  },
+  "ask": [
+   "If your enzymes work without you, in what sense are they yours?",
+   "The amylase worked in a katori. If a part of you can do its work outside you, where is the edge of you?",
+   "An empty pocket is what makes an enzyme useful. Where else is an empty space the useful part?"
+  ],
+  "art": "A child sitting with eyes closed, with a faint see-through view of tiny workers busy inside the mouth, chest and stomach."
+ },
+ "open_questions": [
+  {
+   "q": "What gives enzymes their enormous speed?",
+   "why_open": "Electric charges in the pocket, the bending of the substrate, the trembling of the whole protein and tunnelling have each been measured in some enzymes. Scientists disagree about how much each one adds, and the answer may differ from enzyme to enzyme."
+  },
+  {
+   "q": "Can people design an enzyme from nothing that is as good as a natural one?",
+   "why_open": "Designed enzymes work, but usually thousands of times more slowly than natural ones until they are improved by trial and choosing. Nobody yet knows which details of natural enzymes the designs are missing."
+  },
+  {
+   "q": "Which came first in the history of life, RNA enzymes or protein enzymes?",
+   "why_open": "The RNA core of the ribosome suggests that RNA came first. But no one has found or made an RNA enzyme who can copy themselves fully, and no traces survive from that time."
+  },
+  {
+   "q": "Does having more copies of the amylase instruction make any difference to a person's health?",
+   "why_open": "Studies have given opposite answers. Counting the copies exactly is hard, and diet, gut microbes and other instructions all play a part at the same time."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy and writing rules: the molecules that do life's work are never 'it', thinking and sensing are basic to life, credit the underdogs, India first, say where science runs out."
+  ],
+  "science": [
+   "Anselme Payen and Jean-François Persoz, 'Mémoire sur la diastase', Annales de Chimie et de Physique (1833).",
+   "Eduard Buchner, 'Alkoholische Gährung ohne Hefezellen', Berichte der Deutschen Chemischen Gesellschaft (1897).",
+   "Leonor Michaelis and Maud Menten, 'Die Kinetik der Invertinwirkung', Biochemische Zeitschrift (1913).",
+   "James B. Sumner, 'The isolation and crystallization of the enzyme urease', Journal of Biological Chemistry (1926).",
+   "Daniel Koshland, 'Application of a theory of enzyme specificity to protein synthesis', PNAS (1958).",
+   "William Beaumont, Experiments and Observations on the Gastric Juice and the Physiology of Digestion (1833).",
+   "Tara Gopaldas and colleagues, studies on amylase-rich food for young children, M. S. University of Baroda (1980s), including Food and Nutrition Bulletin (1988).",
+   "George Perry and colleagues, 'Diet and the evolution of human amylase gene copy number variation', Nature Genetics (2007).",
+   "Christina Usher and colleagues, 'Structural forms of the human amylase locus and their relationships to SNPs, haplotypes and obesity', Nature Genetics (2015).",
+   "Erik Axelsson and colleagues, 'The genomic signature of dog domestication reveals adaptation to a starch-rich diet', Nature (2013).",
+   "Agnieszka Radzicka and Richard Wolfenden, 'A proficient enzyme', Science (1995).",
+   "Yuan Cha, Christopher Murray and Judith Klinman, 'Hydrogen tunneling in enzyme reactions', Science (1989).",
+   "Shosuke Yoshida and colleagues, 'A bacterium that degrades and assimilates poly(ethylene terephthalate)', Science (2016).",
+   "Thomas Brock and Hudson Freeze, 'Thermus aquaticus gen. n. and sp. n.', Journal of Bacteriology (1969)."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The cards go from the taste in the mouth, to amylase, to what an enzyme is, how fast, why each does one job, the improved picture of fit, reuse and top speed, then heat and acid, the gut team, all cells, seeds and fruits, microbes in the kitchen, the Pasteur and Liebig argument, what enzymes are made of, why people differ, medicines, engineering, the open question of speed, and agni. The full journey of digestion is left to the digestion lessons and the three families of food molecules to the molecules lesson. Safety: the child handles only cooled porridge and their own saliva. A grown-up cooks the porridge and lets it cool fully. No flame, mains electricity, hot water or iodine is used by the child. Nothing from the katoris is eaten afterwards. Each child uses only their own saliva and their own katori. The chewing test uses plain cooked rice or plain roti and not shop bread, which is sweetened. The sweetness is faint and some children will not notice it, so the lesson must not promise it.",
+  "main_investigation": "The Katori Test. A grown-up cooks 2 tablespoons of rice flour or ragi flour in 1 cup of water, stirring, until it is a thick paste that holds a line drawn by a spoon, and then lets it cool completely to room temperature. Put 2 tablespoons into each of two katoris, A and B. The child guesses what saliva will do to the porridge and says why. The child thinks of a sour food to make the mouth water, collects about half a teaspoon of their own saliva in a spoon and stirs it well into A. Stir half a teaspoon of plain water into B, with the same number of stirs. Every 5 minutes for 20 minutes, lift a spoonful from each and count how many seconds it takes to slide off the tilted spoon. Do the whole test three times on three days, because one try can be a fluke. Expected: A becomes runny within 10 to 20 minutes and B stays thick. Then add 1 more tablespoon of thick porridge to A and stir: it also thins within about 20 minutes, which shows that the amylase was not used up. Backup if A stays thick: the porridge was still hot, or too little saliva went in, so cool it longer, use a full teaspoon of saliva and wait 30 minutes with the katori standing in a bowl of lukewarm tap water. Optional step for a grown-up only: one drop of weak iodine on a smear from each katori on a steel plate, never tasted and thrown away afterwards. This may show B darker than A, but it is not reliable, because uncut starch often remains in A.",
+  "verify": [
+   "The Katori Test itself: thinning time with half a teaspoon of saliva in 2 tablespoons of cooled rice-flour or ragi porridge at Indian room temperatures, and the second thinning. Play-test in a cool room as well.",
+   "Saliva about 1 litre a day and about 99 parts water.",
+   "Maltose about one-third as sweet as kitchen sugar.",
+   "Erhard Leuchs 1831, and Payen and Persoz 1833.",
+   "Wilhelm Kühne coining 'enzyme' in 1877.",
+   "Carbonic anhydrase handling up to about 10 lakh molecules a second, and catalase lakhs to crores a second.",
+   "Radzicka and Wolfenden 1995: about 7.8 crore years (78 million) without the enzyme.",
+   "Fischer 1894 and Koshland 1958.",
+   "Maud Menten's biography: among the first Canadian women with a medical doctorate, research abroad.",
+   "Salivary amylase losing shape at about 60 degrees Celsius, and working best near 37.",
+   "Brock and Freeze: found 1966, about 70 degrees Celsius, and the PCR link.",
+   "Alexis St. Martin: shot in 1822, his background and literacy, and the terms under which he worked.",
+   "Schwann naming pepsin in 1836.",
+   "DNA copying at about a thousand units a second in bacteria.",
+   "Fleming finding lysozyme in 1921 (published 1922).",
+   "Subbarow's birthplace and his part in finding ATP and phosphocreatine.",
+   "Tara Gopaldas, Vadodara, 1980s, amylase-rich food.",
+   "Honey bees adding an enzyme who splits nectar sugar.",
+   "Starter cakes for rice beer in Assam and Nagaland being made mainly by women, and containing moulds with amylase.",
+   "Jokichi Takamine's 1894 patent.",
+   "Pasteur 1857, Liebig 1839, Buchner 1897 (adding sugar as a preservative), and Maria Manasseina's 1871 claim.",
+   "James Sumner: arm lost at seventeen, nine years of work, 1926, Nobel Prize 1946. Willstätter's position.",
+   "Cech and Altman in the early 1980s, and the 2009 Nobel Prize. Ramakrishnan born in Chidambaram and studied in Vadodara.",
+   "Amylase copies from about 2 to about 15 in people and 2 in chimpanzees (Perry 2007). Falchi 2014 and Usher 2015.",
+   "Dog amylase copies (Axelsson 2013), and cats making almost no salivary amylase.",
+   "John Vane 1971 and aspirin, and how penicillin works.",
+   "Biocon: 1978, Bengaluru, rented shed, papain.",
+   "Yoshida 2016.",
+   "Warshel (Nobel 2013), Klinman 1989, Baker's designed enzymes of 2008.",
+   "Charaka Samhita, Chikitsasthana 15: thirteen kinds of agni and the quoted sense.",
+   "Réaumur 1752 (a kite) and Spallanzani in the 1780s.",
+   "Bhagavad Gita 3.27 and Tao Te Ching 11 wording.",
+   "Babies' amylase levels through the first year.",
+   "Anfinsen's refolding experiment in the 1950s.",
+   "Edward Howell's food enzyme claim and its date.",
+   "Ancient DNA studies since 2020 on the age of the extra amylase copies.",
+   "Jacques Loeb 1912."
+  ],
+  "flashcard_words": [
+   "saliva", "salivary gland", "starch", "sugar", "glucose", "maltose", "molecule", "protein", "amylase", "enzyme", "chemical change", "catalyst", "substrate", "active site", "lock and key", "induced fit", "model", "rate", "temperature", "denature", "acid", "stomach", "pepsin", "pancreas", "protease", "lipase", "lactase", "digestion", "microbe", "cell", "DNA", "RNA", "ribozyme", "ribosome", "lysozyme", "sprout", "malt", "fermentation", "yeast", "mould", "inhibitor", "medicine", "energy", "tunnelling", "agni"
+  ]
+ }
+}
