@@ -492,6 +492,22 @@ function pageTabs(L, cur, attrs) {
   const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
   return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
 }
+// Page tabs in groups: G lists [name, [section keys], what it holds]; L is every section as [key, name].
+// A group with more than one section shows a small switch between them under the tabs.
+function groupTabs(G, L, cur, attrs, name = (v, n) => n) {
+  const sec = (v) => L.find((x) => x[0] === v),
+    mine = G.find((g) => g[1].includes(cur))[1];
+  return (
+    pageTabs(
+      G.map(([n, vs, d]) => [vs[0], n, d]),
+      mine[0],
+      attrs,
+    ) +
+    (mine.length > 1
+      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${name(v, sec(v)[1])}</button>`).join("")}</div>`
+      : "")
+  );
+}
 // a tap anywhere else closes the open drop-down of page tabs
 function tabMenuClose(e) {
   document.querySelectorAll(".tabmenu[open]").forEach((m) => {
@@ -10282,21 +10298,33 @@ function curatedFor(u) {
 const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
 const LIBT = [
-  ["topics", "Syllabus", "Every chapter of every board, by subject and class"],
-  ["liked", "Liked", "Every unit, chapter and paper you have hearted"],
-  ["shelf", "Books to read", "Book recommendations by age. Mark what you want to read and what you have read"],
-  ["read", "Read", "Free books and stories online, to read together"],
-  ["watch", "Watch", "Videos and shows worth watching"],
-  ["research", "Research Papers", "Real scientific papers, made easy to read as flashcards"],
-  ["games", "Games", "Quick games to play now, puzzles to play here, and every card and board game"],
-  ["science", "Curated Resources", "Free activities, simulations and videos, tagged to chapters"],
-  ["have", "Things at home", "Books, games and kits you own. Each goes into the plan on the day of the lesson it fits"],
+  ["topics", "Syllabus"],
+  ["shelf", "To read"],
+  ["read", "Read online"],
+  ["suggest", "Worth buying"],
+  ["watch", "Watch"],
+  ["games", "Games"],
+  ["science", "Resources"],
+  ["research", "Research papers"],
+  ["have", "Things at home"],
+  ["mine", "Notes"],
+  ["liked", "Liked"],
+];
+// The Library shows five tabs; the small switch under a tab moves between its sections.
+const LIBTABS = [
+  ["Syllabus", ["topics"], "Every chapter of every board, by subject and class"],
   [
-    "mine",
-    "Notes and study material",
-    "Your own notes and study material, put with the matching lessons, with quizzes and refreshers",
+    "Books",
+    ["shelf", "read", "suggest"],
+    "Book recommendations by age, free books to read online, and what is worth buying",
   ],
-  ["suggest", "Worth buying", "Books, games and kits picked for your child's age and syllabus"],
+  [
+    "Watch and play",
+    ["watch", "games", "science", "research"],
+    "Videos, games, free activities, and real research papers made easy",
+  ],
+  ["Yours", ["have", "mine"], "Things you have at home, and your own notes and study material"],
+  ["Liked", ["liked"], "Every unit, chapter and paper you have hearted"],
 ];
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
@@ -11183,7 +11211,7 @@ function viewNewUnits() {
 function viewLibrary() {
   const t = ui.lt || "topics",
     inv = S.inv || [];
-  let h = `<section class="sec pagetop"><h1>Library</h1>${pageTabs(LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
+  let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
   if (t === "shelf") h += shelfTab();
@@ -21824,10 +21852,10 @@ const SEGS = {
 };
 // Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
 const PLANTABS = [
-  ["Calendar", ["cal", "days"]],
-  ["Lessons", ["next", "finish", "refresh"]],
-  ["Shopping", ["shop"]],
-  ["Settings", ["family"]],
+  ["Calendar", ["cal", "days"], "Your month and each day, and where you add things"],
+  ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
+  ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
+  ["Settings", ["family"], "Subjects, days, timings and your plan's settings"],
 ];
 const seg = (k) => {
   ui.seg = ui.seg || {};
@@ -21838,21 +21866,7 @@ function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
   if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  const sec = (v) => SEGS.week.find((x) => x[0] === v),
-    mine = PLANTABS.find((t) => t[1].includes(cur))[1],
-    inner = mine
-      .map(sec)
-      .map(
-        ([v, n]) =>
-          `<button aria-pressed="${cur === v}" ${attrs(v)}>${S.unschool && v === "cal" ? "Each day" : n}</button>`,
-      );
-  return (
-    pageTabs(
-      PLANTABS.map(([n, vs]) => [vs[0], n, sec(vs[0])[2]]),
-      mine[0],
-      attrs,
-    ) + (mine.length > 1 ? `<div class="seg">${inner.join("")}</div>` : "")
-  );
+  return groupTabs(PLANTABS, SEGS.week, cur, attrs, (v, n) => (S.unschool && v === "cal" ? "Each day" : n));
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({

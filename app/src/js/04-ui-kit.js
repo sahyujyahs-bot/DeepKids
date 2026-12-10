@@ -251,6 +251,22 @@ function pageTabs(L, cur, attrs) {
   const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
   return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
 }
+// Page tabs in groups: G lists [name, [section keys], what it holds]; L is every section as [key, name].
+// A group with more than one section shows a small switch between them under the tabs.
+function groupTabs(G, L, cur, attrs, name = (v, n) => n) {
+  const sec = (v) => L.find((x) => x[0] === v),
+    mine = G.find((g) => g[1].includes(cur))[1];
+  return (
+    pageTabs(
+      G.map(([n, vs, d]) => [vs[0], n, d]),
+      mine[0],
+      attrs,
+    ) +
+    (mine.length > 1
+      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${name(v, sec(v)[1])}</button>`).join("")}</div>`
+      : "")
+  );
+}
 // a tap anywhere else closes the open drop-down of page tabs
 function tabMenuClose(e) {
   document.querySelectorAll(".tabmenu[open]").forEach((m) => {
