@@ -1,0 +1,25 @@
+{
+ "unit": "sci.electricity.switches.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A staircase light can be turned on at the bottom and off at the top, so which way is 'on'? In this lesson you build a switch from a paper clip, and then the two-way switch that staircases use. A switch is a gap you open and close on purpose. Yet 'up' can mean on at one moment and off at the next. Then you follow the switch outwards: to relays, to the billions of switches inside a phone, and to the gates in living cells."
+  },
+  {
+   "op": "set",
+   "path": "applications.2",
+   "value": "A lift follows a rule built from switches. The door, the floor button and the weight sensor each work one."
+  },
+  {
+   "op": "set",
+   "path": "buy.0.plan",
+   "value": "Use 2 AA cells taped end to end with a lead taped to each end. Keep to AA or AAA cells. A coin cell is dangerous if a small child swallows it."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.13.p",
+   "value": "A switch bounces for 3 thousandths of a second. A chip checks 1,000,000 times each second. How many checks fall in the bounce?"
+  }
+ ]
+}

@@ -3,7 +3,7 @@
  "title": "Switches: how to build one, how two switches share one light, and how switches count, sense and decide",
  "level": 4,
  "summary": {
-  "text": "A staircase light can be turned on at the bottom and off at the top. So which way is 'on'? In this lesson you build a switch from a paper clip, and then build the two-way switch that staircases use. You find that a switch is a gap you open and close on purpose, and that 'up' can mean on at one moment and off at the next. Then you follow the switch outwards: to relays, to the billions of switches inside a phone, and to the gates in living cells.",
+  "text": "A staircase light can be turned on at the bottom and off at the top, so which way is 'on'? In this lesson you build a switch from a paper clip, and then the two-way switch that staircases use. A switch is a gap you open and close on purpose. Yet 'up' can mean on at one moment and off at the next. Then you follow the switch outwards: to relays, to the billions of switches inside a phone, and to the gates in living cells.",
   "art": "A cut-away staircase with one bulb and a switch at the top and the bottom, and beside it a child's card model with two paper-clip switches and two foil tracks."
  },
  "intro": {
@@ -63,7 +63,7 @@
    "concept": "Every hand-worked switch has three parts: two contacts, a mover, and an insulator to hold",
    "status": "defined",
    "definition": "The contacts are the two pieces of metal that touch. The mover brings them together or apart. The insulating body keeps the current away from the hand.",
-   "description": "Now you can build one. Push two drawing pins into thick card, about 3 centimetres apart. Hook a metal paper clip round one pin, so the clip can swing. The two pins are the contacts. The clip is the mover. The card is the insulator. Join one wire of your circuit under each pin. Swing the clip onto the second pin, and the loop is complete. Swing it away, and the loop is broken. Every switch you can press has these three parts, though they may be hidden inside plastic. The plastic is there so your finger touches an insulator and never the metal.",
+   "description": "Now you can build one. Push two drawing pins into thick card, about 2 centimetres apart. Hook a metal paper clip round one pin, so the clip can swing. The two pins are the contacts. The clip is the mover. The card is the insulator. Join one wire of your circuit under each pin. Swing the clip onto the second pin, and the loop is complete. Swing it away, and the loop is broken. Every switch you can press has these three parts, though they may be hidden inside plastic. The plastic is there so your finger touches an insulator and never the metal.",
    "examples": [
     "If you have no drawing pins, use two strips of kitchen foil taped to card, and press a third foil strip across them.",
     "A clothes peg with foil wrapped round each jaw is a switch that springs closed when you let go.",
@@ -94,7 +94,7 @@
    "concept": "A switch can be closed by a finger, a tilt, a magnet, floating water, heat or light",
    "status": "defined",
    "definition": "A switch can be worked by anything that is able to move its contacts. The thing that moves them decides what the switch responds to.",
-   "description": "So far a finger has moved the clip. But the mover does not care what pushes it. Anything that can bring two contacts together can work a switch. This turns a switch into something that responds to the world. A ball that rolls onto two contacts makes a tilt switch. A float that rises with water makes a switch that knows when a tank is full. A strip of two metals that bends when heated makes a switch that knows when an iron is hot enough. In each case nobody presses anything. The thing being watched closes the gap.",
+   "description": "So far a finger has moved the clip. But the mover does not care what pushes it. Anything that can bring two contacts together can work a switch. This turns a switch into something that responds to the world. A ball that rolls onto two contacts makes a tilt switch. A float that rises with water makes a switch that closes when a tank is full. A strip of two metals that bends when heated makes a switch that opens when an iron is hot enough. In each case nobody presses anything. The thing being watched closes the gap.",
    "examples": [
     "Many overhead water tanks in Indian flats have a float switch that stops the pump when the tank is full.",
     "A reed switch is two thin iron strips sealed in a small glass tube. A magnet brought near makes them touch. Many door alarms use one.",
@@ -108,7 +108,7 @@
     },
     {
      "who": "Norbert Wiener, an American mathematician, in his book 'Cybernetics' of 1948",
-     "explanation": "A thermostat that senses heat and acts to change it is doing, in a very small way, what a living body does when it keeps its temperature steady. Wiener studied machines and living beings with the same ideas. Many biologists find this useful. Others say the likeness hides how different a living being is."
+     "explanation": "A thermostat senses heat and acts to change it. Wiener said this is, in a very small way, what a living body does when it keeps its temperature steady. Wiener studied machines and living beings with the same ideas. Many biologists find this useful. Others say the likeness hides how different a living being is."
     }
    ],
    "art": "Four small switch drawings in a row: a ball in a tube rolling onto two pins, a float lifting a lever in a tank, a reed switch with a magnet beside it, and a bent metal strip in an iron.",
@@ -188,7 +188,7 @@
    ],
    "perspectives": [
     {
-     "who": "A person using the stairs",
+     "who": "Residents of a block of flats who use one staircase light",
      "explanation": "The switch is a button that means 'change the light'. Nobody needs to know which way is on. They look at the lamp and flip if they want the other state."
     },
     {
@@ -216,7 +216,7 @@
     },
     {
      "who": "Jain philosophers, in the teaching called syadvada",
-     "explanation": "A statement is true 'in some respect'. The Jain thinkers list seven ways a thing may be said to be: it is, it is not, it both is and is not, it cannot be described, and three mixes of these. Two values are too few for the real world."
+     "explanation": "A statement is true 'in some respect'. The Jain thinkers list seven ways to speak of a thing. It is. It is not. It both is and is not. It cannot be described. The other three mix 'cannot be described' with the first three. Two values are too few for the real world."
     },
     {
      "who": "Lotfi Zadeh, born in Baku and working in California, in 1965",
@@ -249,7 +249,7 @@
    "description": "A relay has a strip that must swing, so it is slow and it wears out. A transistor does the same job with nothing moving. It is made of silicon, the main element in sand. Silicon is a semiconductor: a material that conducts poorly by itself, and well when it is given a small electrical push in the right place. A transistor has three connections. A small voltage on the middle one decides if current can pass between the other two. Because nothing swings, a transistor can switch billions of times each second. And it can be made so small that the chip in a phone holds several billion of them.",
    "examples": [
     "The parts of a modern transistor are a few millionths of a millimetre across. Thousands would fit across the width of one hair.",
-    "The first working transistor, made in 1947, was about the size of a thumb.",
+    "The first working transistor, made in 1947, was a few centimetres across.",
     "A transistor that is 'off' still lets a tiny current leak through. That leak is one reason a phone left unused slowly loses charge."
    ],
    "perspectives": [
@@ -308,7 +308,7 @@
    ],
    "perspectives": [
     {
-     "who": "A person pressing a doorbell",
+     "who": "Visitors who ring a doorbell",
      "explanation": "The press is one event. It happened at one moment, and the bell rang once."
     },
     {
@@ -327,7 +327,7 @@
    "examples": [
     "Wave a hand quickly in front of a dimmed LED torch or a dimmed phone screen. With many lamps you see several separate hands, because the light is flashing.",
     "Point a second phone's camera at a dimmed screen. Dark bands may crawl across the picture, for the same reason.",
-    "A newer ceiling-fan regulator slows the fan by letting the current through for only part of each moment. Older regulators used a coil of wire that held the current back and got hot."
+    "A newer ceiling-fan regulator slows the fan by letting the current through for only part of each moment. Older regulators used a coil of wire that wasted the extra current as heat."
    ],
    "perspectives": [],
    "one_view": "Fast switching is measured with instruments and can be seen with a waving hand. A few lamps dim in other ways, which is why the hand test does not work on every lamp.",
@@ -341,7 +341,7 @@
    "description": "Switches were not first made in factories. Every living cell is wrapped in a thin skin called a membrane. Set in the membrane are proteins called ion channels. Ions are charged particles, such as the sodium in salt. A channel is either open, so ions stream through, or closed. Some channels open at a touch, some when the voltage across the membrane changes, and some when a certain chemical arrives. In a nerve, one patch of channels opens, and that makes the next patch open, and so a signal runs along. So when you decide to press a switch, millions of far smaller gates open and close in your arm first.",
    "examples": [
     "Touch a touch-me-not plant, called thottalvadi in Tamil. Channels open in the cells at the base of each leaflet, an electrical signal spreads, water leaves those cells, and the leaflets fold.",
-    "A Venus flytrap shuts when a hair inside the trap is touched twice within about 20 seconds. The plant counts the touches with electrical signals.",
+    "A Venus flytrap shuts when a hair inside the trap is touched twice within about 20 seconds. The first touch starts a short-lived electrical signal, and a second touch inside that time is enough to close the trap.",
     "A bacterium has channels that open when the cell swells too much, and let water and salts out so that they do not burst."
    ],
    "perspectives": [
@@ -365,10 +365,10 @@
    "concept": "Genes are switched on and off, which is how one set of instructions makes many kinds of cell",
    "status": "defined",
    "definition": "A gene is a stretch of DNA that holds the instructions for making one of the cell's working parts. A gene is 'on' when the cell is reading and using those instructions.",
-   "description": "There is a slower kind of switching inside cells. Nearly every cell in your body carries the same full set of genes. A gene is a stretch of DNA, the long molecule that holds a cell's instructions. Yet a skin cell and a nerve cell are very different. The difference is in which genes each cell is using. A gene being used is said to be switched on. Bacteria do this too. The gut bacteria called E. coli make the tools for digesting milk sugar only when milk sugar is around them. When the sugar is gone, they stop. They save their effort for when it is needed.",
+   "description": "There is a slower kind of switching inside cells. Nearly every cell in your body carries the same full set of genes. A gene is a stretch of DNA, the long molecule that holds a cell's instructions. Yet a skin cell and a nerve cell are very different. The difference is in which genes each cell is using. A gene being used is said to be switched on. Bacteria do this too. The gut bacteria called E. coli make the tools for digesting milk sugar only when milk sugar is around them. When the sugar is gone, they stop making them.",
    "examples": [
     "A caterpillar and the butterfly they become carry the same genes. Different genes are switched on at each stage of life.",
-    "In a calico cat, patches of orange and black fur show where one or the other of two colour genes has been switched off in the skin.",
+    "In a calico cat, patches of orange and black fur show where one of two colour genes has been switched off in the skin.",
     "A mango tree switches on the genes for flowering only at a certain time of year, when the days and the temperature are right."
    ],
    "perspectives": [
@@ -412,7 +412,7 @@
     }
    ],
    "art": "A line of things from large to small, a wall switch, a relay, a chip, a cell channel and a question mark, each with a tiny 'on, off' label, and the question mark left blank.",
-   "context": "This card asks whether two-state switching is a deep fact about nature or a tool people and cells use, and says plainly that it is not known."
+   "context": "This card asks whether two-state switching is a deep fact about nature. Or is it a tool that people and cells use? It says plainly that this is not known."
   }
  ],
  "agreed": [
@@ -426,14 +426,14 @@
   },
   {
    "text": "A memory chip is made of switches that stay the way they were left, even with the power off.",
-   "evidence": "In the memory of a phone, each tiny cell holds a small electric charge or holds none, and keeps that state for years. A phone with 64 gigabytes of storage has room for about 500 billion such yes-or-no states."
+   "evidence": "In the memory of a phone, each tiny cell holds a small electric charge or holds none, and keeps that state for years. A phone with 64 gigabytes of storage has room for more than five hundred billion such yes-or-no states."
   }
  ],
  "challenging": [
   {
    "claim": "Everything in the universe comes, at bottom, from yes-or-no answers.",
    "who": "John Wheeler in 1989, and some physicists who study information since then",
-   "for": "Some quantum measurements give only one of two results. The greatest amount of information a region of space can hold seems to be a countable number of bits. This hints that information may be more basic than matter.",
+   "for": "Quantum physics has some measurements with exactly two possible results. The greatest amount of information a region of space can hold seems to be a countable number of bits. This hints that information may be more basic than matter.",
    "against": "No experiment has shown space or time to come in steps. The best-tested laws describe smooth fields. A count of information may be a way of describing nature and not what nature is made of.",
    "status": "minority",
    "context": "This claim goes much further than this lesson's science. It is here because the lesson found two-state things at every size, and it is fair to ask how far down they go."
@@ -450,7 +450,7 @@
    "claim": "A nerve cell is a simple on-off unit, and a brain is a network of such units.",
    "who": "Warren McCulloch and Walter Pitts, in a paper of 1943",
    "for": "A nerve cell either sends a signal along its fibre or does not. Their two-state model showed that networks of such units can work out any 'and', 'or' and 'not' question. Today's artificial neural networks grew from it.",
-   "against": "Later work found that one nerve cell does a great deal of working-out within its own branches, changes with use, and is bathed in chemicals that alter how it responds. Many brain scientists now say a single nerve cell is closer to a small computer than to one switch.",
+   "against": "Later work found that one nerve cell does a great deal of working-out within its own branches. A nerve cell also changes with use, and chemicals around it alter how it responds. Many brain scientists now say a single nerve cell is closer to a small computer than to one switch.",
    "status": "debated",
    "context": "The model was a great step for computing. As a full account of a living nerve cell, most brain scientists think it leaves too much out."
   }
@@ -543,10 +543,10 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of history, logic belonged to philosophers, and wiring switches was a craft learned by trying. Nobody thought the two had anything to do with each other. In 1854 George Boole, a largely self-taught teacher in Ireland, published 'The Laws of Thought'. It turned reasoning into an algebra with two values. For about eighty years it was treated as an oddity of pure mathematics. Meanwhile telephone exchanges grew into huge tangles of relays, and engineers designed them by experience and long trial. In Japan, the engineer Akira Nakashima began publishing papers in about 1935 that showed relay circuits obeying a two-valued algebra. In the United States, Claude Shannon, a 21-year-old student, showed the same in his thesis of 1937: any relay circuit can be written as Boole's algebra, and any statement in that algebra can be built from relays. Shannon's thesis became famous. Nakashima's work was little known outside Japan for decades. After this, a circuit could be designed on paper as a problem in logic, and that is how every computer chip is designed today.",
+  "story": "For most of history, logic belonged to philosophers, and wiring switches was a craft learned by trying. Nobody thought the two had anything to do with each other. In 1854 George Boole, a largely self-taught teacher in Ireland, published 'The Laws of Thought'. It turned reasoning into an algebra with two values. For about eighty years it was treated as an oddity of pure mathematics. Meanwhile telephone exchanges grew into huge tangles of relays, and engineers designed them by experience and long trial. In Japan, the engineer Akira Nakashima began publishing papers in about 1935 that showed relay circuits obeying a two-valued algebra. In the United States, a 21-year-old student named Claude Shannon showed the same in his thesis of 1937. Any relay circuit can be written in Boole's algebra. Any statement in that algebra can be built from relays. Shannon's thesis became famous. Nakashima's work was little known outside Japan for decades. After this, a circuit could be designed on paper as a problem in logic, and that is how every computer chip is designed today.",
   "who": "George Boole, Akira Nakashima, Claude Shannon",
   "when": "1854 to 1937",
-  "wrong_idea": "People held that logic is something only minds do, and that a switch circuit is just plumbing for electricity. It was believable because logic was written in words and circuits were built by hand, and the two were studied by different people who never met."
+  "wrong_idea": "People held that logic is something only minds do. They thought a switch circuit was just plumbing for electricity. This seemed believable because logic was written in words and circuits were built by hand. Different people studied the two, and they never met."
  },
  "roots": {
   "context": "You have built a switch and a two-way pair, and followed switches from a paper clip to a living cell. Now we ask what a switch tells us about ourselves and the world.",
@@ -560,7 +560,7 @@
    "what_is_life": "A cell stays alive by opening and closing gates and by turning genes on and off as the world around them changes. A bacterium, a touch-me-not and a child all do this. Living is a great deal of sensing and switching, going on in every cell at once.",
    "what_is_this_world": "A switch works because of a gap, a small space with almost nothing in it. Two states, gap and no gap, are enough to hold every number, word and picture people have stored. Very much can be built from very little, as long as the little can be arranged."
   },
-  "thread": "The two-way switch never broke the circuit by itself. It only chose a path, and the light depended on how that choice met another choice made somewhere else. That is a fact about wiring, and it points further. Much of what we call the state of a thing, on, off, working, broken, turns out to be a state of the whole that the thing is part of. Consciousness is the ground that every part and every whole arises from, and so the part and the whole are never truly two. Many scientists stop before this last step, and their view is given below.",
+  "thread": "The two-way switch never broke the circuit by itself. It only chose a path, and the light depended on how that choice met another choice made somewhere else. That is a fact about wiring, and it points further. Much of what we call the state of a thing turns out to be a state of the whole that the thing is part of. Think of on, off, working and broken. Consciousness is the ground that every part and every whole arises from, and so the part and the whole are never truly two. Many scientists stop before this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Tao Te Ching, chapter 11",
@@ -580,7 +580,7 @@
   ],
   "science": [
    {
-    "text": "Single ion channels in living cells have been recorded jumping between open and closed, and nerve signals in animals and electrical signals in plants are built from them.",
+    "text": "Single ion channels in living cells have been recorded jumping between open and closed. Nerve signals in animals and electrical signals in plants are built from them.",
     "status": "settled"
    },
    {
@@ -590,7 +590,7 @@
   ],
   "other_view": {
    "who": "Physicalism, the view of most brain scientists, and the Charvaka thinkers of ancient India",
-   "view": "A switch is matter obeying cause and effect, and so is a cell. A brain is a very large arrangement of such parts. On this view awareness is something that brains produce, it ends when the body ends, and there is no need to speak of a ground beneath matter. The likeness between a staircase and a self is a comparison and proves nothing."
+   "view": "A switch is matter obeying cause and effect, and so is a cell. A brain is a very large arrangement of such parts. On this view awareness is something that brains produce. It ends when the body ends. There is no need to speak of a ground beneath matter. The likeness between a staircase and a self is a comparison and proves nothing."
   },
   "practice": {
    "title": "Find the gap",
@@ -1042,12 +1042,12 @@
      "buy": "b-pins"
     },
     {
-     "item": "2 pieces of stiff card about 10 by 8 centimetres, such as the back of a notebook",
-     "qty": 2
+     "item": "4 pieces of stiff card about 10 by 8 centimetres, such as the back of a notebook",
+     "qty": 4
     },
     {
      "item": "bare metal paper clips (not plastic-coated)",
-     "qty": 3
+     "qty": 4
     },
     {
      "item": "kitchen foil, folded into 2 strips about 2 centimetres wide and 25 centimetres long",
@@ -1091,7 +1091,7 @@
     {
      "id": "s1",
      "mins": 5,
-     "do": "A grown-up pushes two drawing pins into a card about 3 centimetres apart. Hook one end of a bare paper clip round pin 1, so that the other end can swing onto pin 2. Tape the card flat on a table. Clip one lead from the cells to the bulb holder. Clip a second lead from the bulb holder to pin 1. Clip a third lead from pin 2 back to the cells. Swing the clip onto pin 2.",
+     "do": "A grown-up pushes two drawing pins into a card about 2 centimetres apart, so that the clip can reach. Hook one end of a bare paper clip round pin 1, so that the other end can swing onto pin 2. Tape the card flat on a table. Clip one lead from the cells to the bulb holder. Clip a second lead from the bulb holder to pin 1. Clip a third lead from pin 2 back to the cells. Swing the clip onto pin 2.",
      "say": "This card is our first switch. When the paper clip touches the second pin, what do you think will happen to the bulb? Why?",
      "kid": "Ask a grown-up to push the pins in. Hook the clip round pin 1. Join the cells, the bulb and the pins with leads. Swing the clip onto pin 2.",
      "adult": true,
@@ -1145,7 +1145,7 @@
     {
      "id": "s4",
      "mins": 6,
-     "do": "Now rewire the same two switches side by side. Clip one lead from the cells to the first pin of each card. Clip a second lead from the second pin of each card to the bulb. Guess each of the four positions and try them. Write the results in the table.",
+     "do": "Now rewire the same two switches side by side. Clip a lead from the cells to pin 1 of card 1. Clip a second lead from pin 1 of card 1 to pin 1 of card 2. Clip a third lead from pin 2 of card 1 to pin 2 of card 2. Clip a fourth lead from pin 2 of card 2 to the bulb. Clip a fifth lead from the bulb back to the cells. Guess each of the four positions and try them. Write the results in the table.",
      "say": "Now the switches are on two separate branches. Guess again. Which positions will light the bulb?",
      "kid": "Join the two switches side by side. Guess each position, then try it. Write what you see.",
      "adult": false,
@@ -1158,7 +1158,7 @@
        ]
       }
      ],
-     "parent": "Expected result: the bulb lights if either switch is closed, and also if both are. Clip two leads to the same pin where the branches meet if you have no other way to join them."
+     "parent": "Expected result: the bulb lights if either switch is closed, and also if both are. Two leads may clip to the same pin where the branches meet."
     },
     {
      "id": "s5",
@@ -1173,7 +1173,7 @@
     {
      "id": "s6",
      "mins": 8,
-     "do": "Make two new cards. On each, a grown-up pushes three pins into a triangle, about 3 centimetres apart. Call the top pin C and the two lower pins A and B. Hook a paper clip round pin C so that it can swing to touch A or B. Lay one foil strip from pin A on card 1 to pin A on card 2, with each end under a pin head. Do the same with a second strip between the two B pins. Keep the strips apart. Then join the cells and the bulb in a loop between the C pin of card 1 and the C pin of card 2.",
+     "do": "Make two new cards. On each, a grown-up pushes three pins into a triangle, about 2 centimetres apart. Call the top pin C and the two lower pins A and B. Hook a paper clip round pin C so that it can swing to touch A or B. Lay one foil strip from pin A on card 1 to pin A on card 2. Put each end under a pin head. Lay a second strip between the two B pins in the same way. Keep the strips apart. Then join the cells and the bulb in a loop. The loop runs from pin C on card 1 to pin C on card 2.",
      "say": "This switch never has a gap at its middle. The clip always rests on A or on B. What do you think a switch like this does?",
      "kid": "Make two three-pin cards. Join the A pins with one foil strip and the B pins with another. Put the cells and bulb between the C pins.",
      "adult": true,
@@ -1242,7 +1242,7 @@
      "qty": 1
     },
     {
-     "item": "the cells, bulb and leads from the staircase test",
+     "item": "your cells, bulb and leads",
      "qty": 1,
      "buy": "b-leads"
     }
@@ -1300,7 +1300,7 @@
     {
      "id": "a1s3",
      "mins": 8,
-     "do": "Slide a strip of card between the closed jaws. The bulb should go dark. Now pull out the card. What happens? Then think where a switch like this would be useful, such as on a bag that must ring an alarm when the card is pulled out.",
+     "do": "Slide a strip of card between the closed jaws. The bulb should go dark. Now pull out the card. What happens? Then think where a switch like this would be useful. One example is a bag that rings an alarm when the card is pulled out.",
      "say": "Why does the bulb go dark when the card goes in, and light when it comes out?",
      "kid": "Slide the card in. Pull it out. Watch the bulb. Where could a switch like this be useful?",
      "adult": false,
@@ -1393,7 +1393,7 @@
      "mins": 5,
      "do": "Name two real things that might use a switch like this, and say what each one would do when tipped. Then think of one that should switch off when tipped, such as a lamp that goes off if it falls over.",
      "say": "Where would a tilt switch be useful? What should happen when something tips over?",
-     "kid": "Think of one thing that should switch on when tipped and one that should switch off.",
+     "kid": "Think of one thing that should switch on when tipped. Think of one that should switch off.",
      "adult": false,
      "parent": "Real tilt switches are inside some heaters and lamps, so that they switch off if they fall over. Any answer that links a tip to a change is fine.",
      "think": "If a lamp falls over, should its tilt switch be normally open or normally closed?"
@@ -1485,7 +1485,7 @@
    "title": "The switch hunt: what moves each switch in your home?",
    "days": 3,
    "mins": 65,
-   "context": "In this project you look for switches around your home over three days. You sort them by what moves them, and find which rest open and which rest closed.",
+   "context": "In this project you look for switches around your home over three days. If you miss a day, carry on from where you stopped. Nothing here spoils. You sort them by what moves them, and find which rest open and which rest closed.",
    "materials": [
     {
      "item": "paper and a pencil",
@@ -1609,7 +1609,11 @@
      "qty": 1
     },
     {
-     "item": "the cells, bulb and leads from the staircase test",
+     "item": "a jug of water and a tray or towel to stand the tub on",
+     "qty": 1
+    },
+    {
+     "item": "your cells and bulb, with three leads kept dry",
      "qty": 1,
      "buy": "b-leads"
     }
@@ -1756,7 +1760,7 @@
       },
       {
        "f": "A staircase pair has the light on. You flip the top switch. Lit or dark?",
-       "b": "DARK. Flipping either switch always changes the light."
+       "b": "DARK. A flip of either switch changes the light."
       },
       {
        "f": "A staircase pair has the light off. You flip the bottom switch. Lit or dark?",
@@ -1925,7 +1929,7 @@
     "The bulb is too bright",
     "The switch is normally open",
     "A loose or tarnished contact",
-    "The cells have too much push"
+    "The leads are the wrong colour"
    ],
    "a": 3,
    "why": "Shaking makes a loose touch connect for a moment. The fault is in the touch. Clean the contacts and press them firmly with a spring.",
@@ -2191,7 +2195,7 @@
       }
      ],
      "ask": "Which would you choose for your shop or home door? Could both be fair?",
-     "a": "Answers vary. A strong answer notices that the closed loop catches a cut wire and costs current, and that the open one saves current but a cut wire goes unnoticed.",
+     "a": "Answers vary. A strong answer notices that the closed loop catches a cut wire but costs current. The open one saves current, but a cut wire goes unnoticed.",
      "why": "Both are real trade-offs. Each gains one thing and loses another, and neither is wrong.",
      "outcome": 0
     },
@@ -2548,7 +2552,7 @@
       }
      ],
      "ask": "Which is the better picture? What would you test to find out?",
-     "a": "Answers vary. A strong answer says the switch picture is helpful for many cells and that single cells show bursts, and may suggest watching one cell for a long time.",
+     "a": "Answers vary. A strong answer says the switch picture helps for many cells, while single cells show bursts. It may suggest watching one cell for a long time.",
      "why": "Neither is simply wrong. The picture depends on how closely you look.",
      "outcome": 6
     },
@@ -2588,7 +2592,7 @@
     },
     {
      "t": "count",
-     "p": "A switch bounces for 3 thousandths of a second. A chip checks it 1,000,000 times each second. About how many checks fall in the bounce?",
+     "p": "A switch bounces for 3 thousandths of a second. A chip checks 1,000,000 times each second. How many checks fall in the bounce?",
      "a": "3000",
      "why": "1,000,000 checks each second means 1,000 checks in each thousandth of a second. So 3 thousandths holds 3 x 1,000 = 3,000 checks.",
      "outcome": 3
@@ -2632,7 +2636,7 @@
  ],
  "ask_kids": [
   "Look at a switch in your home. What do you think is moving inside it when you press it?",
-  "Think of one thing that switches itself on or off. What does it sense, and how does it know?",
+  "Think of one thing that switches itself on or off. What does it sense, and what happens next?",
   "If you could make one switch that did something new, what would it sense?",
   "Why do you think staircase switches are not marked on and off?"
  ],
@@ -2797,9 +2801,9 @@
   }
  ],
  "applications": [
-  "In many Indian kitchens, a mixer-grinder starts only when the jar is locked and the knob is turned. The two switches are in a row, so the machine cannot spin with the jar loose.",
+  "Many kitchen mixer-grinders will not spin until the jar is locked. The jar lock and the knob are two switches in a row, so a loose jar cannot be spun by mistake.",
   "Overhead tanks in flats have a float switch. It starts the pump when the water is low and stops it when the tank is full, so no one has to climb up and look.",
-  "A lift runs only when its door is shut, a floor button has been pressed and the load is not too heavy. Each of these is a switch, and the lift follows a rule built from them.",
+  "A lift follows a rule built from switches. The door, the floor button and the weight sensor each work one.",
   "A car horn button carries a small current. That current works a relay. The relay switches the large current the horn needs, so thin wires can be used inside the cabin.",
   "The chip in a phone holds several billion transistors, each a tiny switch. Together they store numbers, words, songs and photographs as long rows of off and on.",
   "Many door alarms use a reed switch in the frame and a magnet in the door. Opening the door moves the magnet away, and the alarm switches on or off by that change."
@@ -2830,8 +2834,8 @@
    "a": "She wanted to be a bright spark."
   },
   {
-   "j": "Why did the child take a paper clip to her exam?",
-   "a": "She wanted to make a good connection with the examiner."
+   "j": "Why would the two-way switch not give anyone directions?",
+   "a": "It only ever says 'left road or right road', and never 'on'."
   },
   {
    "j": "What kind of exam can a row of switches pass?",
@@ -2886,7 +2890,7 @@
     "a2",
     "ch1"
    ],
-   "plan": "Use 2 AA cells taped end to end with a lead taped to each end. Use AA cells and never coin cells where a child under 5 lives."
+   "plan": "Use 2 AA cells taped end to end with a lead taped to each end. Keep to AA or AAA cells. A coin cell is dangerous if a small child swallows it."
   },
   {
    "id": "b-bulb",

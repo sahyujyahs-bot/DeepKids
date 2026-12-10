@@ -1,0 +1,35 @@
+{
+ "unit": "sci.electricity.switches.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.12.b",
+   "value": "DARK. A flip of either switch changes the light."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.4.item",
+   "value": "your cells, bulb and leads"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.7.item",
+   "value": "your cells and bulb, with three leads kept dry"
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Many kitchen mixer-grinders will not spin until the jar is locked. The jar lock and the knob are two switches in a row, so a loose jar cannot be spun by mistake."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "A thermostat senses heat and acts to change it. Wiener said this is, in a very small way, what a living body does when it keeps its temperature steady. Wiener studied machines and living beings with the same ideas. Many biologists find this useful. Others say the likeness hides how different a living being is."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A staircase light can be turned on at the bottom and off at the top. So which way is 'on'? In this lesson you build a switch from a paper clip, and then the two-way switch that staircases use. A switch is a gap you open and close on purpose. Yet 'up' can mean on at one moment and off at the next. Then you follow the switch outwards: to relays, to the billions of switches inside a phone, and to the gates in living cells."
+  }
+ ]
+}

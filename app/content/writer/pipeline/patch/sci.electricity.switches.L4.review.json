@@ -1,0 +1,152 @@
+{
+ "unit": "sci.electricity.switches.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "Now you can build one. Push two drawing pins into thick card, about 2 centimetres apart. Hook a metal paper clip round one pin, so the clip can swing. The two pins are the contacts. The clip is the mover. The card is the insulator. Join one wire of your circuit under each pin. Swing the clip onto the second pin, and the loop is complete. Swing it away, and the loop is broken. Every switch you can press has these three parts, though they may be hidden inside plastic. The plastic is there so your finger touches an insulator and never the metal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "So far a finger has moved the clip. But the mover does not care what pushes it. Anything that can bring two contacts together can work a switch. This turns a switch into something that responds to the world. A ball that rolls onto two contacts makes a tilt switch. A float that rises with water makes a switch that closes when a tank is full. A strip of two metals that bends when heated makes a switch that opens when an iron is hot enough. In each case nobody presses anything. The thing being watched closes the gap."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "A newer ceiling-fan regulator slows the fan by letting the current through for only part of each moment. Older regulators used a coil of wire that wasted the extra current as heat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "The first working transistor, made in 1947, was a few centimetres across."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A Venus flytrap shuts when a hair inside the trap is touched twice within about 20 seconds. The first touch starts a short-lived electrical signal, and a second touch inside that time is enough to close the trap."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "There is a slower kind of switching inside cells. Nearly every cell in your body carries the same full set of genes. A gene is a stretch of DNA, the long molecule that holds a cell's instructions. Yet a skin cell and a nerve cell are very different. The difference is in which genes each cell is using. A gene being used is said to be switched on. Bacteria do this too. The gut bacteria called E. coli make the tools for digesting milk sugar only when milk sugar is around them. When the sugar is gone, they stop making them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.who",
+   "value": "Residents of a block of flats who use one staircase light"
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.who",
+   "value": "Visitors who ring a doorbell"
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "A statement is true 'in some respect'. The Jain thinkers list seven ways to speak of a thing. It is. It is not. It both is and is not. It cannot be described. The other three mix 'cannot be described' with the first three. Two values are too few for the real world."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In the memory of a phone, each tiny cell holds a small electric charge or holds none, and keeps that state for years. A phone with 64 gigabytes of storage has room for more than five hundred billion such yes-or-no states."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Some quantum measurements, such as the spin of an electron, give one of exactly two results. The greatest amount of information a region of space can hold seems to be a countable number of bits. This hints that information may be more basic than matter."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Later work found that one nerve cell does a great deal of working-out within its own branches. A nerve cell also changes with use, and chemicals around it alter how it responds. Many brain scientists now say a single nerve cell is closer to a small computer than to one switch."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, logic belonged to philosophers, and wiring switches was a craft learned by trying. Nobody thought the two had anything to do with each other. In 1854 George Boole, a largely self-taught teacher in Ireland, published 'The Laws of Thought'. It turned reasoning into an algebra with two values. For about eighty years it was treated as an oddity of pure mathematics. Meanwhile telephone exchanges grew into huge tangles of relays, and engineers designed them by experience and long trial. In Japan, the engineer Akira Nakashima began publishing papers in about 1935 that showed relay circuits obeying a two-valued algebra. In the United States, a 21-year-old student named Claude Shannon showed the same in his thesis of 1937. Any relay circuit can be written in Boole's algebra. Any statement in that algebra can be built from relays. Shannon's thesis became famous. Nakashima's work was little known outside Japan for decades. After this, a circuit could be designed on paper as a problem in logic, and that is how every computer chip is designed today."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "People held that logic is something only minds do. They thought a switch circuit was just plumbing for electricity. This seemed believable because logic was written in words and circuits were built by hand. Different people studied the two, and they never met."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.materials.4.item",
+   "value": "the same cells, bulb and leads as in the staircase test"
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.1",
+   "value": "Think of one thing that switches itself on or off. What does it sense, and what happens next?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts.4",
+   "value": "The leads are the wrong colour"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "A grown-up pushes two drawing pins into a card about 2 centimetres apart, so that the clip can reach. Hook one end of a bare paper clip round pin 1, so that the other end can swing onto pin 2. Tape the card flat on a table. Clip one lead from the cells to the bulb holder. Clip a second lead from the bulb holder to pin 1. Clip a third lead from pin 2 back to the cells. Swing the clip onto pin 2."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Make two new cards. On each, a grown-up pushes three pins into a triangle, about 2 centimetres apart. Call the top pin C and the two lower pins A and B. Hook a paper clip round pin C so that it can swing to touch A or B. Lay one foil strip from pin A on card 1 to pin A on card 2, with each end under a pin head. Lay a second strip between the two B pins in the same way. Keep the strips apart. Then join the cells and the bulb in a loop. The loop runs from pin C on card 1 to pin C on card 2."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Now rewire the same two switches side by side. Clip a lead from the cells to pin 1 of card 1. Clip a second lead from pin 1 of card 1 to pin 1 of card 2. Clip a third lead from pin 2 of card 1 to pin 2 of card 2. Clip a fourth lead from pin 2 of card 2 to the bulb, and a fifth from the bulb back to the cells. Guess each of the four positions and try them. Write the results in the table."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expected result: the bulb lights if either switch is closed, and also if both are. Two leads may clip to the same pin where the branches meet."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.do",
+   "value": "Slide a strip of card between the closed jaws. The bulb should go dark. Now pull out the card. What happens? Then think where a switch like this would be useful. One example is a bag that rings an alarm when the card is pulled out."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you look for switches around your home over three days. If you miss a day, carry on from where you stopped. Nothing here spoils. You sort them by what moves them, and find which rest open and which rest closed."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.item",
+   "value": "4 pieces of stiff card about 10 by 8 centimetres, such as the back of a notebook"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.qty",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.5.qty",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Why would the two-way switch not give anyone directions?",
+    "a": "It only ever says 'left road or right road', and never 'on'."
+   }
+  },
+  {
+   "op": "insert",
+   "list": "challenges.0.materials",
+   "after": 5,
+   "item": {
+    "item": "a jug of water and a tray or towel to stand the tub on",
+    "qty": 1
+   }
+  }
+ ]
+}
