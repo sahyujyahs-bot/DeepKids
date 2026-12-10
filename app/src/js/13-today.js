@@ -603,7 +603,7 @@ const WEEK1 = [
   [
     "photo",
     "Save your child's work",
-    "Take a photo of a drawing, a model or a worksheet. It goes into Photos and files in Progress.",
+    "Take a photo of a drawing, a model or a worksheet. It goes into Life and work in Progress.",
     'data-act="uploads"',
   ],
   [

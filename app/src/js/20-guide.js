@@ -37,7 +37,7 @@ const GUIDE = {
     [
       ".segmain",
       "Plan has seven tabs",
-      "Planner, Calendar, Up next, To finish, Shopping, Refresher and Plan settings. Each is explained when you open it.",
+      "Calendar, Lessons, Shopping and Settings. Calendar also holds the Planner; Lessons holds Up next, To finish and the Refresher.",
     ],
     [".card.dump", "Plan your days", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
     [".fxfold", "To-dos and other plans", "Things to get ready for coming lessons, and your own to-dos."],

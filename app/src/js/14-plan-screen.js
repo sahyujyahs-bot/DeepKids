@@ -1,4 +1,4 @@
-/* Plan: Calendar, Up next, To finish, Shopping, Refresher, Plan settings, and the work lists behind them */
+/* Plan: Calendar (with the Planner), Lessons (Up next, To finish, Refresher), Shopping, Settings, and the work lists behind them */
 /* Day times: a usual routine, changes for a weekday, and changes for one date */
 const DTF = [
   ["prepAt", "Morning prep", "time"],
@@ -1442,7 +1442,7 @@ function shopView() {
        : `<p class="note">Nothing to buy or gather for ${SHOPR[r][0].toLowerCase()}.</p>`
    }</section>`;
 }
-// Plan: Calendar, Up next, To finish, Shopping, Refresher, and Plan settings
+// Plan: one section at a time; segBar groups them under four tabs
 function viewPlanner() {
   const k = seg("week"),
     head = pageHead("Plan") + segBar("week") + `</section>`;
@@ -1634,7 +1634,7 @@ function addParsed() {
   ].slice(-300);
   ui.dump = {};
   sfx("win");
-  toast(`Added ${n} to your plan · see Plan → Calendar → To-dos and other plans`);
+  toast(`Added ${n} to your plan · see Plan → Calendar → Planner`);
   commit();
 }
 const clock24 = (m) => String(Math.floor(m / 60) % 24).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
@@ -1687,7 +1687,7 @@ Object.assign(ACT, {
     S.extra = { ...(S.extra || {}), [s]: [...new Set([...((S.extra || {})[s] || []), k])] };
     sfx("ok");
     commit();
-    toast(`Added to the ${SUBJ[s]} queue as no. ${qPos(unitBy(k)) || "–"}. Find it in Plan → Lesson plan.`, 5000);
+    toast(`Added to the ${SUBJ[s]} queue as no. ${qPos(unitBy(k)) || "–"}. Find it in Plan → Lessons.`, 5000);
     if (sheet.open) renderSheet();
   },
   lt2(b, e, a, k) {

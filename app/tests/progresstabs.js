@@ -1,5 +1,5 @@
-/* Progress: Unschooling has Skills and life inside the overview and the school comparison as its own section; other
-   tracks keep the Skills and life tab. An interest lists its started topics (with Finish) and its finished ones. */
+/* Progress has four tabs on every track. Unschooling has Skills and life inside the overview and the school comparison
+   under School; other tracks have Skills and life under Life and work. An interest lists its started topics (with Finish) and its finished ones. */
 const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
 const { chromium } = require("playwright");
 (async () => {
@@ -53,16 +53,22 @@ const { chromium } = require("playwright");
     const un = name === "Unschooling",
       o = await see("overview"),
       l = await see(un ? "overview" : "life"),
-      c = await see("compare");
-    if (o.tabs.includes("Skills and life") === un) bad.push(name + ": Skills and life tab is wrong: " + o.tabs);
-    if (o.tabs.includes("School comparison") !== un) bad.push(name + ": School comparison tab is wrong: " + o.tabs);
+      c = await see("school"),
+      t = await see("time"),
+      w = await see("life");
+    if (o.tabs.join() !== "Overview,Time,Life and work,School") bad.push(name + ": the tabs are " + o.tabs);
+    if (!(t.text.includes("studied in all") && t.text.includes("History")))
+      bad.push(name + ": Time should hold the hours and the history");
+    if (!w.text.includes("Add photos, videos and files")) bad.push(name + ": Life and work should hold photos and files");
+    if (w.text.includes("Learning from life") === un) bad.push(name + ": Skills and life is in the wrong place");
+    if (!c.text.includes("Download transcript")) bad.push(name + ": School should hold the school report");
     if (o.text.includes("Lists and settings")) bad.push(name + ": Lists and settings is still in the overview");
     if (o.text.includes("How we compare with school") === un) bad.push(name + ": the comparison is in the wrong place");
     if (o.text.includes("Beyond the syllabus") === un) bad.push(name + ": Beyond the syllabus is in the wrong place");
     if (l.going !== 1 || l.done !== 1)
       bad.push(name + `: the interest should list 1 started (Finish) and 1 done, got ${l.going} and ${l.done}`);
-    if (un && !(c.on === "School comparison" && c.text.includes("Beyond the syllabus")))
-      bad.push(name + ": School comparison does not hold the comparison and Beyond the syllabus");
+    if (c.text.includes("Beyond the syllabus") !== un)
+      bad.push(name + ": School should hold the comparison and Beyond the syllabus for Unschooling only");
     await see(un ? "overview" : "life");
     await p.evaluate("document.querySelector('.intu.going .btn').click()");
     await p

@@ -192,7 +192,7 @@ function doneHistory() {
          (L.length > n
            ? `<button class="btn soft sm self-start" data-act="hmore">Show ${Math.min(25, L.length - n)} more</button>`
            : "")
-       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Ongoing.</p>`
+       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Lessons → To finish.</p>`
    }</section>`;
 }
 /* The school year as schools count it: it starts on the 1st of a month (April unless the parent says otherwise) */
@@ -276,17 +276,18 @@ function viewJourneyTabs() {
       .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
     // Unschooling: the subjects, then skills and life; the school comparison has its own section
     h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${S.unschool ? lifeTab() : ""}${rest}`;
-  } else if (k === "compare")
+  } else if (k === "time") h += `<section class="sec">${trackView()}</section>` + doneHistory();
+  else if (k === "life")
     h +=
-      (onTrackView() ||
-        `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
-      jPart("beyond");
-  else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
-  else if (k === "life") h += lifeTab();
-  else if (k === "work")
-    h += `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
-  else if (k === "history") h += doneHistory();
-  else h += `<section class="sec">${schoolView()}</section>`;
+      (S.unschool ? "" : lifeTab()) +
+      `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
+  else
+    h +=
+      (S.unschool
+        ? (onTrackView() ||
+            `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
+          jPart("beyond")
+        : "") + `<section class="sec">${schoolView()}</section>`;
   return h;
 }
 const TBOARDS = [

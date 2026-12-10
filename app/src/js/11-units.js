@@ -1697,7 +1697,7 @@ function fxNote(q, ok, key) {
       : `${icon("again")} Still on your refresher list. Read the explanation and try again later.`
     : ok
       ? ""
-      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
+      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Lessons → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
 }
 // under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on

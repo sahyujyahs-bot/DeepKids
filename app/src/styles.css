@@ -7558,6 +7558,25 @@ header.top #backTop {
 .segmain button {
   flex: 0 0 auto;
 }
+/* four tabs or fewer share the width: all in view on a phone, nothing to scroll */
+.segmain.fit {
+  padding-right: 4px;
+  mask-image: none;
+}
+.segmain.fit button {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0 6px;
+}
+@media (max-width: 400px) {
+  .segmain.fit button {
+    font-size: var(--fs-3) !important;
+  }
+}
+/* the small switch under a page's tabs, between the sections one tab holds */
+.pagetop > .seg:not(.segmain) {
+  margin-top: 2px;
+}
 /* beside the strip, below desktop width: a round button that drops a list of every tab with one line on what it holds */
 .pagetabs {
   position: relative;

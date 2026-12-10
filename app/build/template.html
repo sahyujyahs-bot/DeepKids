@@ -7564,6 +7564,25 @@ header.top #backTop {
 .segmain button {
   flex: 0 0 auto;
 }
+/* four tabs or fewer share the width: all in view on a phone, nothing to scroll */
+.segmain.fit {
+  padding-right: 4px;
+  mask-image: none;
+}
+.segmain.fit button {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0 6px;
+}
+@media (max-width: 400px) {
+  .segmain.fit button {
+    font-size: var(--fs-3) !important;
+  }
+}
+/* the small switch under a page's tabs, between the sections one tab holds */
+.pagetop > .seg:not(.segmain) {
+  margin-top: 2px;
+}
 /* beside the strip, below desktop width: a round button that drops a list of every tab with one line on what it holds */
 .pagetabs {
   position: relative;
@@ -9607,8 +9626,8 @@ const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18p
 function pageTabs(L, cur, attrs) {
   const tabs = (cls, inner) =>
     L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
+  if (L.length < 5) return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`; // a few tabs all fit on a phone
   const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
-  if (L.length < 5) return strip; // a few tabs all fit on a phone
   return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
 }
 // a tap anywhere else closes the open drop-down of page tabs
@@ -18318,7 +18337,7 @@ function fxNote(q, ok, key) {
       : `${icon("again")} Still on your refresher list. Read the explanation and try again later.`
     : ok
       ? ""
-      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
+      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Lessons → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
 }
 // under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on
@@ -22166,7 +22185,7 @@ function viewStream() {
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
-    return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
+    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
    <section class="sec strmlist">${STREAMS.map((s) => {
      const b = strmAll(s.k)[0];
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
@@ -23472,7 +23491,7 @@ const WEEK1 = [
   [
     "photo",
     "Save your child's work",
-    "Take a photo of a drawing, a model or a worksheet. It goes into Photos and files in Progress.",
+    "Take a photo of a drawing, a model or a worksheet. It goes into Life and work in Progress.",
     'data-act="uploads"',
   ],
   [
@@ -24070,7 +24089,7 @@ Object.assign(ACT, {
   },
 });
 
-/* Plan: Calendar, Up next, To finish, Shopping, Refresher, Plan settings, and the work lists behind them */
+/* Plan: Calendar (with the Planner), Lessons (Up next, To finish, Refresher), Shopping, Settings, and the work lists behind them */
 /* Day times: a usual routine, changes for a weekday, and changes for one date */
 const DTF = [
   ["prepAt", "Morning prep", "time"],
@@ -25514,7 +25533,7 @@ function shopView() {
        : `<p class="note">Nothing to buy or gather for ${SHOPR[r][0].toLowerCase()}.</p>`
    }</section>`;
 }
-// Plan: Calendar, Up next, To finish, Shopping, Refresher, and Plan settings
+// Plan: one section at a time; segBar groups them under four tabs
 function viewPlanner() {
   const k = seg("week"),
     head = pageHead("Plan") + segBar("week") + `</section>`;
@@ -25706,7 +25725,7 @@ function addParsed() {
   ].slice(-300);
   ui.dump = {};
   sfx("win");
-  toast(`Added ${n} to your plan · see Plan → Calendar → To-dos and other plans`);
+  toast(`Added ${n} to your plan · see Plan → Calendar → Planner`);
   commit();
 }
 const clock24 = (m) => String(Math.floor(m / 60) % 24).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
@@ -25759,7 +25778,7 @@ Object.assign(ACT, {
     S.extra = { ...(S.extra || {}), [s]: [...new Set([...((S.extra || {})[s] || []), k])] };
     sfx("ok");
     commit();
-    toast(`Added to the ${SUBJ[s]} queue as no. ${qPos(unitBy(k)) || "–"}. Find it in Plan → Lesson plan.`, 5000);
+    toast(`Added to the ${SUBJ[s]} queue as no. ${qPos(unitBy(k)) || "–"}. Find it in Plan → Lessons.`, 5000);
     if (sheet.open) renderSheet();
   },
   lt2(b, e, a, k) {
@@ -26867,7 +26886,7 @@ function doneHistory() {
          (L.length > n
            ? `<button class="btn soft sm self-start" data-act="hmore">Show ${Math.min(25, L.length - n)} more</button>`
            : "")
-       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Ongoing.</p>`
+       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Lessons → To finish.</p>`
    }</section>`;
 }
 /* The school year as schools count it: it starts on the 1st of a month (April unless the parent says otherwise) */
@@ -26951,17 +26970,18 @@ function viewJourneyTabs() {
       .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
     // Unschooling: the subjects, then skills and life; the school comparison has its own section
     h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${S.unschool ? lifeTab() : ""}${rest}`;
-  } else if (k === "compare")
+  } else if (k === "time") h += `<section class="sec">${trackView()}</section>` + doneHistory();
+  else if (k === "life")
     h +=
-      (onTrackView() ||
-        `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
-      jPart("beyond");
-  else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
-  else if (k === "life") h += lifeTab();
-  else if (k === "work")
-    h += `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
-  else if (k === "history") h += doneHistory();
-  else h += `<section class="sec">${schoolView()}</section>`;
+      (S.unschool ? "" : lifeTab()) +
+      `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
+  else
+    h +=
+      (S.unschool
+        ? (onTrackView() ||
+            `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
+          jPart("beyond")
+        : "") + `<section class="sec">${schoolView()}</section>`;
   return h;
 }
 const TBOARDS = [
@@ -30697,7 +30717,7 @@ const GUIDE = {
     [
       ".segmain",
       "Plan has seven tabs",
-      "Planner, Calendar, Up next, To finish, Shopping, Refresher and Plan settings. Each is explained when you open it.",
+      "Calendar, Lessons, Shopping and Settings. Calendar also holds the Planner; Lessons holds Up next, To finish and the Refresher.",
     ],
     [".card.dump", "Plan your days", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
     [".fxfold", "To-dos and other plans", "Things to get ready for coming lessons, and your own to-dos."],
@@ -30908,8 +30928,8 @@ function scrollBack(root, snap) {
 }
 const SEGS = {
   week: [
-    ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
     ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
+    ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
     [
       "next",
       "Up next",
@@ -30924,7 +30944,7 @@ const SEGS = {
     ["refresh", "Refresher", "Past topics your child goes back over, so they stick."],
     [
       "family",
-      "Plan settings",
+      "Settings",
       "Lesson times, subjects, your child's level, how fast each subject goes, and the refresher.",
     ],
   ],
@@ -30935,28 +30955,42 @@ const SEGS = {
   ],
   journey: [
     ["overview", "Overview", "How each subject is going, chapter by chapter"],
-    ["time", "Hours spent learning", "How many hours of learning, by day, week or month, and everything done"],
-    ["life", "Skills and life", "Classes, sports, music, art, and everything learned outside lessons"],
-    ["work", "Photos and files", "Photos, videos and files of what your child made, and what's still to do"],
-    [
-      "compare",
-      "School comparison",
-      "What a school would have covered by now, and what was learned beyond its syllabus",
-    ],
-    ["school", "School", "Report, entrance test and a folder to send to a school"],
-    ["history", "History", "Every lesson part, project and experiment finished, newest first"],
+    ["time", "Time", "Hours of learning by day, week or month, and everything finished, newest first"],
+    ["life", "Life and work", "Classes, skills and learning from life, and photos and files of what your child made"],
+    ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
   ],
 };
-// Unschooling keeps Skills and life inside the overview, and has the school comparison as a section of its own
-const segList = (k) => (k === "journey" ? SEGS[k].filter(([v]) => v !== (S.unschool ? "life" : "compare")) : SEGS[k]);
+// Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
+const PLANTABS = [
+  ["Calendar", ["cal", "days"]],
+  ["Lessons", ["next", "finish", "refresh"]],
+  ["Shopping", ["shop"]],
+  ["Settings", ["family"]],
+];
 const seg = (k) => {
   ui.seg = ui.seg || {};
-  const L = segList(k);
+  const L = SEGS[k];
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
 function segBar(k) {
-  const L = segList(k).map(([v, n, d]) => [v, S.unschool && v === "cal" ? "Each day" : n, d]);
-  return pageTabs(L, seg(k), (v) => `data-act="seg" data-k="${k}" data-v="${v}"`);
+  const cur = seg(k),
+    attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
+  if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
+  const sec = (v) => SEGS.week.find((x) => x[0] === v),
+    mine = PLANTABS.find((t) => t[1].includes(cur))[1],
+    inner = mine
+      .map(sec)
+      .map(
+        ([v, n]) =>
+          `<button aria-pressed="${cur === v}" ${attrs(v)}>${S.unschool && v === "cal" ? "Each day" : n}</button>`,
+      );
+  return (
+    pageTabs(
+      PLANTABS.map(([n, vs]) => [vs[0], n, sec(vs[0])[2]]),
+      mine[0],
+      attrs,
+    ) + (mine.length > 1 ? `<div class="seg">${inner.join("")}</div>` : "")
+  );
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -31078,7 +31112,7 @@ function settingsView() {
     S.still ? "Off" : "On",
     `<label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
   )}
-  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Plan settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
+  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
@@ -31199,7 +31233,7 @@ const NAV = [
   ["week", "Plan"],
   ["journey", "Progress"],
   ["library", "Library"],
-  ["stream", "Stream"],
+  ["stream", "Streams"],
 ];
 // The whole screen: the daily profile check, the main view (keeping its scroll place), then the
 // edit layer, the AI button and the way-finding bar
@@ -31306,7 +31340,7 @@ function fxCrumbs() {
       week: "Plan",
       journey: "Progress",
       library: "Library",
-      stream: "Stream",
+      stream: "Streams",
       newunits: "New units",
     },
     parts = [T[tab] || "Today"];

@@ -62,7 +62,7 @@ Rozha One (`--poster`) for page and unit titles only; Mukta (`--body`) for every
 | List row | `.tcard` on Today, `.trow`/`.unit` for topics, `.fxpart` in a unit, `.res` inside a card | small tinted icon or number square, name, one muted line; dashed rule between rows inside one card |
 | Chip | `.chip` | a round pill for one choice among several; chosen = ink |
 | Pill | `.pill` | a status word, not tappable |
-| Tabs (segmented switch) | `.seg` | soft track, chosen = white tab. A page's own tabs (`pageTabs()`) add `.segmain`: on a phone they stay on one line, scroll sideways and fade at the edges. With five or more tabs, a round arrow button beside the strip (below 900px) drops a list of every tab with one line on what it holds, so nothing is hidden off the edge |
+| Tabs (segmented switch) | `.seg` | soft track, chosen = white tab. A page's own tabs (`pageTabs()`) add `.segmain`: on a phone they stay on one line, scroll sideways and fade at the edges. With five or more tabs, a round arrow button beside the strip (below 900px) drops a list of every tab with one line on what it holds, so nothing is hidden off the edge. A page has at most five tabs where we can help it: Plan and Progress have four, shared across the width (`.segmain.fit`), and a Plan tab that holds several sections (Calendar and Planner; Up next, To finish and Refresher) shows a small switch between them under the tabs (`PLANTABS`) |
 | Main button | `.btn` | filled margin red; one per screen or card |
 | Second button | `.btn.line` (`.soft` is the same) | ink outline |
 | Quiet button | `.link` | peacock underlined text |
