@@ -54,7 +54,11 @@ const SEGS = {
   journey: [
     ["overview", "Overview", "How each subject is going, chapter by chapter"],
     ["time", "Time", "Hours of learning by day, week or month, and everything finished, newest first"],
-    ["life", "Life and work", "Classes, skills and learning from life, and photos and files of what your child made"],
+    [
+      "life",
+      "Skills and photos",
+      "Classes, skills and learning from life, and photos and files of what your child made",
+    ],
     ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
   ],
 };

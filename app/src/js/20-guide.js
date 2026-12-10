@@ -172,7 +172,7 @@ const GUIDEPAGE = {
     [
       ".segmain",
       "Progress has four tabs",
-      "Overview is each subject. Time is the hours and everything finished. Life and work is skills, photos and files. School is the report for a school.",
+      "Overview is each subject. Time is the hours and everything finished. Skills and photos is skills, photos and files. School is the report for a school.",
     ],
   ],
   library: [

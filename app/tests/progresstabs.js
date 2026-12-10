@@ -1,5 +1,5 @@
 /* Progress has four tabs on every track. Unschooling has Skills and life inside the overview and the school comparison
-   under School; other tracks have Skills and life under Life and work. An interest lists its started topics (with Finish) and its finished ones. */
+   under School; other tracks have Skills and life under Skills and photos. An interest lists its started topics (with Finish) and its finished ones. */
 const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
 const { chromium } = require("playwright");
 (async () => {
@@ -66,10 +66,10 @@ const { chromium } = require("playwright");
       c = await see("school"),
       t = await see("time"),
       w = await see("life");
-    if (o.tabs.join() !== "Overview,Time,Life and work,School") bad.push(name + ": the tabs are " + o.tabs);
+    if (o.tabs.join() !== "Overview,Time,Skills and photos,School") bad.push(name + ": the tabs are " + o.tabs);
     if (!(t.text.includes("studied in all") && t.text.includes("History")))
       bad.push(name + ": Time should hold the hours and the history");
-    if (!w.text.includes("Add photos, videos and files")) bad.push(name + ": Life and work should hold photos and files");
+    if (!w.text.includes("Add photos, videos and files")) bad.push(name + ": Skills and photos should hold photos and files");
     if (w.text.includes("Learning from life") === un) bad.push(name + ": Skills and life is in the wrong place");
     if (!c.text.includes("Download transcript")) bad.push(name + ": School should hold the school report");
     if (o.text.includes("Lists and settings")) bad.push(name + ": Lists and settings is still in the overview");
