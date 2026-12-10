@@ -962,7 +962,7 @@ function viewStream() {
      "",
    )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button></section>`;
   const lv = strmLevel();
-  return `<section class="sec pagetop"><button class="link" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
+  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
    ${strmLevelBar(lv)}
    <div class="grid2">${strmAll(now.k)

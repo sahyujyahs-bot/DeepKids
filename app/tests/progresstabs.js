@@ -56,11 +56,11 @@ const { chromium } = require("playwright");
         tab = "journey";
         render();
         document.querySelector('#main [data-act="profile"]').click();
-        const sh = document.querySelector(".intlist");
+        const sh = document.querySelector("#sheet .intlist");
         return {
           going: sh ? sh.querySelectorAll(".intu.going .btn").length : -1,
           done: sh ? sh.querySelectorAll(".intu.done").length : -1,
-          inProgress: !!document.querySelector("#main .intu"),
+          inProgress: !!document.querySelector("#main .introw"),
         };
       }),
       c = await see("school"),
@@ -81,7 +81,7 @@ const { chromium } = require("playwright");
       bad.push(name + ": School should hold the comparison and Beyond the syllabus for Unschooling only");
     if (l.inProgress) bad.push(name + ": the interests list should be in Profile, not in Progress");
     await p.evaluate(
-      "document.querySelector('#main [data-act=\"profile\"]').click(); document.querySelector('.intlist .intu.going .btn').click()",
+      "document.querySelector('#main [data-act=\"profile\"]').click(); document.querySelector('#sheet .intlist .intu.going .btn').click()",
     );
     await p
       .waitForSelector("#fxDlg[open], #fxDlg .fxlike", { timeout: 8000 })
