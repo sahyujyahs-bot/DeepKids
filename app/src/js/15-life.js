@@ -396,12 +396,13 @@ function profileView() {
   const I = intSt(),
     kid = esc(S.child || "Your child");
   setSheetTitle("Profile");
-  return `<section class="sec"><div class="sech"><h3>${kid}</h3>${kidBlob("", "happy", 'width="44" height="44"')}</div>
-   <button class="menurow" data-act="profedit"><span><b>Name, age and class</b><br><span class="xs muted">${kid}${S.age ? ", " + S.age : ""} · ${esc(trackName())}</span></span>${icon("next")}</button></section>
+  return `<section class="sec"><div class="sech"><h3>${kid}</h3></div>
+   <div class="card"><div class="field"><label for="sName">Child's name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
+   <button class="menurow" data-act="gotab" data-tab="week" data-seg="family">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Class, level and subjects</b><br><span class="xs muted">${esc(trackName())}${S.age ? " · age " + S.age : ""} · in Plan → Settings</span></span>${icon("next")}</button></section>
    <section class="sec"><div class="sech"><h3>What ${kid} loves</h3><span class="xs muted">${I.length}</span></div><p class="sm muted">These choose the lessons, things to make and trivia on Today.</p>
    <div class="intbox">${intAddRow()}</div>${I.length ? `<div class="card intlist">${I.map(intRow).join("")}</div>` : ""}<div class="intbox">${lensChips()}</div></section>
-   <section class="sec"><div class="sech"><h3>You</h3>${youBlob("", "happy", 'width="44" height="44"')}</div>
-   <button class="menurow" data-act="parent"><span><b>${pname() ? esc(pname()) : "About you"}</b><br><span class="xs muted">Your name, wake-up time and when you prepare</span></span>${icon("next")}</button></section>`;
+   <section class="sec"><div class="sech"><h3>You</h3></div>
+   <button class="menurow" data-act="parent">${youBlob("", "happy", 'width="40" height="40"')}<span><b>${pname() ? esc(pname()) : "About you"}</b><br><span class="xs muted">${S.parent?.saved || S.parent?.name ? `Wakes ${clock(toMins((S.alarm || {}).time || "06:30"))} · prep ${clock(toMins(dayDefaults().prepAt))} and ${clock(toMins(dayDefaults().eveAt))}` : "Your name, wake-up time and when you prepare"}</span></span>${icon("next")}</button></section>`;
 }
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
@@ -498,11 +499,6 @@ Object.assign(ACT, {
   profile() {
     sfx("flip");
     openSheet({ mode: "profile" });
-  },
-  profedit() {
-    ui.sopen = "you";
-    sfx("flip");
-    openSheet({ mode: "settings" });
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);

@@ -3769,6 +3769,9 @@ button.card:active,
   font: 700 var(--fs-4) var(--body);
   color: var(--muted);
 }
+.sethead {
+  margin: 18px 0 2px;
+}
 .sgrp summary {
   cursor: pointer;
   list-style: none;
