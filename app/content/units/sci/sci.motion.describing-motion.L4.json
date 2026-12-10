@@ -3,12 +3,12 @@
  "title": "Describing motion: where a thing is, how fast and which way it goes, and how that changes",
  "level": 4,
  "summary": {
-  "text": "Put a tumbler of water on a towel and pull the towel smoothly along a table. The water tilts as you start and tilts the other way as you stop, but while the tumbler moves steadily it lies as flat as when it stood still. Why? In this lesson you learn the exact words for any motion: position, velocity and acceleration. Then you find out which of the three a tumbler of water, a phone and your own body can sense.",
+  "text": "Put a tumbler of water on a towel and pull the towel smoothly along a table. The water tilts as you start and tilts the other way as you stop, but it lies flat while the tumbler moves steadily. Why? In this lesson you learn the exact words for any motion: position, velocity and acceleration. Then you find out which of the three a tumbler of water, a phone and your own body can sense.",
   "art": "A steel tumbler of water on a towel being pulled along a table, shown three times: water tilted back at the start, flat in the middle and tilted forward at the stop."
  },
  "intro": {
   "hook": "A friend phones and says, 'I saw a kite in the sky.' What three questions would you ask to know exactly what the kite was doing?",
-  "text": "You would probably ask where the kite was, how fast it was going and which way. Those three questions describe any motion at one moment. There is a fourth question that matters just as much: was any of that changing? A kite that hangs steady and a kite that dives are doing very different things. Today you will learn the exact word that goes with each question, and you will test which of them can be sensed from inside a moving thing.",
+  "text": "You would probably ask where the kite was, how fast it was going and which way. Those three questions describe any motion at one moment. There is a fourth question that matters just as much: was any of that changing? A kite that hangs steady and a kite that dives are doing very different things. Today you will learn the exact word that goes with each question. You will also test which of them can be sensed from inside a moving thing.",
   "art": "A kite in the sky over rooftops with four small labels around it: where? how fast? which way? is it changing?"
  },
  "outcomes": [
@@ -97,7 +97,7 @@
   {
    "concept": "Speed says how fast, and leaves out which way",
    "status": "defined",
-   "definition": "Speed is the distance travelled in each unit of time, such as metres per second. It has a size and no direction.",
+   "definition": "Speed is the distance travelled in each second, minute or hour, such as metres per second. It has a size and no direction.",
    "description": "Position answers 'where'. The next question is 'how fast'. The answer is speed: the distance a thing covers in each second, minute or hour. A walker covers about 1.5 metres each second. We write that as 1.5 metres per second. Speed is worked out from the distance travelled, with all the bends, and so it has no direction. That makes speed a half-answer. Say a boat leaves Kochi harbour at 20 kilometres per hour. Where will the boat be in one hour? You cannot say. The boat could be 20 kilometres out to sea, or 20 kilometres up the coast, or back in harbour after a loop. To know where a mover will be, speed is not enough.",
    "examples": [
     "A speedometer on a scooter shows the speed and says nothing about the direction.",
@@ -113,7 +113,7 @@
    "concept": "Velocity is speed together with direction",
    "status": "defined",
    "definition": "Velocity says how fast the position changes and in which direction. Two things have the same velocity only if both their speed and their direction are the same.",
-   "description": "Add the direction to the speed, and you have the full answer. It is called velocity. 'The boat is going at 20 kilometres per hour, due west.' Now you know that in one hour the boat will be 20 kilometres west of the harbour. Velocity tells you how position changes. Two autos pass each other on a road in Madurai, both at 30 kilometres per hour. One heads north and one heads south. Their speeds are equal. Their velocities are different, because the directions differ. If either the speed or the direction changes, the velocity has changed. Remember this point, because the cards on acceleration depend on it. On a drawing, velocity is shown by an arrow: longer for faster, pointing the way of travel.",
+   "description": "Add the direction to the speed, and you have the full answer. It is called velocity. Say the boat is going at 20 kilometres per hour, due west. Now you know the boat will be 20 kilometres west of the harbour in one hour. Velocity tells you how position changes. Two autos pass each other on a road in Madurai, both at 30 kilometres per hour. One heads north and one heads south. Their speeds are equal. Their velocities are different, because the directions differ. If either the speed or the direction changes, the velocity has changed. Remember this point, because the cards on acceleration depend on it. On a drawing, velocity is shown by an arrow: longer for faster, pointing the way of travel.",
    "examples": [
     "A weather report says a cyclone is moving north-west at 15 kilometres per hour. That is a velocity, and it lets towns in its path prepare.",
     "A ball thrown straight up has an upward velocity, then for an instant none, then a downward velocity.",
@@ -132,7 +132,7 @@
    "examples": [
     "Wet footprints on a dry floor are close together where someone walked and far apart where they ran.",
     "Drops falling from a leaking tanker lorry lie close together near a signal, where the lorry was slow.",
-    "A phone camera set to take a burst of pictures of a dropped ball shows the ball lower in each picture, and farther from the picture before."
+    "A phone camera set to take a burst of pictures of a dropped ball shows the ball lower in each picture. Each step down is bigger than the one before."
    ],
    "perspectives": [
     {
@@ -170,7 +170,7 @@
   {
    "concept": "Acceleration is how much the velocity changes in each second",
    "status": "defined",
-   "definition": "Acceleration is the change of velocity in each unit of time. A thing that gains 2 metres per second of speed every second has an acceleration of 2 metres per second, each second.",
+   "definition": "Acceleration is the change of velocity in one second. A cyclist who gains 2 metres per second every second has an acceleration of 2 metres per second each second.",
    "description": "The ball's speed was changing. The word for how quickly velocity changes is acceleration. Here are numbers. Meenakshi starts her cycle from rest. After 1 second she is going at 2 metres per second. After 2 seconds, 4 metres per second. After 3 seconds, 6. Each second she gains 2 metres per second. Her acceleration is 2 metres per second, each second. Notice that acceleration is not speed. A fast train at a steady 130 kilometres per hour has zero acceleration, because its velocity is not changing. A snail who starts to crawl has an acceleration, though the snail is slow. Position says where. Velocity says how position changes. Acceleration says how velocity changes.",
    "examples": [
     "A bus pulling away from a stop has a large acceleration and a small speed. The same bus on the highway has a large speed and almost no acceleration.",
@@ -190,7 +190,7 @@
    "examples": [
     "A carrom coin sliding across the board slows steadily, because the rubbing of the board gives it an acceleration against its motion.",
     "A ball thrown straight up slows on the way up and speeds up on the way down. Its acceleration points down the whole time.",
-    "A loaded goods train at full speed needs a kilometre or more to stop, because its brakes can take away only a little velocity each second."
+    "A loaded goods train at full speed needs a very long way to stop, because its brakes can take away only a little velocity each second."
    ],
    "perspectives": [],
    "one_view": "That slowing is an acceleration against the motion follows from the definition, and physicists agree on it.",
@@ -247,7 +247,7 @@
    "examples": [
     "In a smooth lift you feel the start and the stop, and nothing in between.",
     "With your eyes closed in a train on a smooth, straight track, you cannot tell how fast the train is going.",
-    "Spin round ten times and stop. The fluid in your inner ear keeps moving for a while, so you feel that you are still turning when you are not."
+    "Spin round ten times and then sit down. The fluid in your inner ear keeps moving for a while, so you feel that you are still turning when you are not."
    ],
    "perspectives": [
     {
@@ -285,10 +285,10 @@
   {
    "concept": "From acceleration you can work back to velocity and position",
    "status": "defined",
-   "definition": "If you know where a thing started, how fast it was going, and every acceleration since, you can calculate its velocity and position now. This is called dead reckoning, or inertial navigation when a machine does it.",
+   "definition": "Say you know where a thing started, how fast it was going, and each acceleration since. Then you can calculate its velocity and position now. Sailors call this dead reckoning. When a machine does it, it is called inertial navigation.",
    "description": "A sensor reports only acceleration. Is that enough to know where you are? Yes, if you keep careful accounts. Start from a known position and velocity. Each second, the acceleration tells you how much the velocity changed. Add that on. The new velocity tells you how much the position changed. Add that on too. Sailors did a simpler form of this for centuries, using speed, direction and time, and called it dead reckoning. Rockets, aeroplanes and submarines do it with acceleration sensors, many times a second. A submarine deep under water gets no satellite signals, and still knows where it is. Small errors pile up with every sum, so navigators correct the result whenever they can see a star, a coast or a satellite.",
    "examples": [
-    "A boat that sails due east at 10 kilometres per hour for 3 hours is 30 kilometres east of where it started, even with no land in sight.",
+    "A boat that sails due east at 10 kilometres per hour for 3 hours is 30 kilometres east of its start. This is true even with no land in sight.",
     "An ISRO rocket knows its own position during flight from its acceleration sensors, and compares it with tracking from the ground.",
     "Desert ants keep count of their steps and turns while searching for food, and then walk nearly straight home. Rüdiger Wehner studied this for decades in the Sahara."
    ],
@@ -306,10 +306,10 @@
    "concept": "Bodies are strained by acceleration, and high speed alone does no harm",
    "status": "defined",
    "definition": "A large acceleration means a large force on every part of a body. A steady velocity, however great, puts no such force on a body.",
-   "description": "Since bodies sense only acceleration, it is acceleration that can hurt. You are moving with the Earth at an enormous speed at this moment, and you are fine. A sudden stop from a much lower speed can injure. Engineers compare any acceleration with that of a falling stone, about 10 metres per second each second, and call that amount 1 g. Astronauts at launch feel about 3 to 4 g. They lie on their backs so that the blood is not pulled away from the head. A flea's jump starts with about 100 g, which a flea's small body withstands easily. Seat belts and airbags work by stretching a stop over a longer time. The same loss of velocity, spread over more time, is a smaller acceleration.",
+   "description": "Since bodies sense only acceleration, it is acceleration that can hurt. You are moving with the Earth at an enormous speed at this moment, and you are fine. A sudden stop from a much lower speed can injure. Engineers compare any acceleration with that of a falling stone, about 10 metres per second each second, and call that amount 1 g. Astronauts at launch feel about 3 to 4 g. They lie on their backs so that the blood is not pulled away from the head. A flea's jump starts with roughly 100 g, which a flea's small body withstands easily. Seat belts and airbags work by stretching a stop over a longer time. The same loss of velocity, spread over more time, is a smaller acceleration.",
    "examples": [
-    "A cheetah can go from rest to about 100 kilometres per hour in about 3 seconds, which is close to 1 g.",
-    "In August 2023 the Chandrayaan-3 lander shed about 6,000 kilometres per hour of velocity over nearly 20 minutes, and touched the Moon gently.",
+    "A cheetah can speed up from rest to about 90 kilometres per hour in a few seconds, an acceleration close to 1 g.",
+    "In August 2023 the Chandrayaan-3 lander shed about 6,000 kilometres per hour of horizontal speed in under 20 minutes, and touched the Moon gently.",
     "Jumping down from a chair, you bend your knees as you land. That stretches the stop over a longer time."
    ],
    "perspectives": [
@@ -330,7 +330,7 @@
    "examples": [
     "A driver who presses the brake gently and then more firmly gives a small jerk. A driver who stamps on the brake gives a large one.",
     "Designers of roller coasters shape each curve so that the jerk stays below what riders find comfortable.",
-    "Engineers who planned the path of the Hubble Space Telescope's pointing system used snap as well as jerk."
+    "After jerk comes snap, which is how quickly jerk changes. Few everyday problems need it."
    ],
    "perspectives": [
     {
@@ -339,7 +339,7 @@
     },
     {
      "who": "Some physicists and philosophers of physics",
-     "explanation": "The fact needs explaining. Laws that depended on jerk tend to give runaway results that do not match the world. That may be a clue about why nature is built this way. It is not yet a full answer."
+     "explanation": "The fact needs explaining. A law that depended on jerk would usually give runaway motions. In them, a thing keeps speeding up with nothing pushing it, and the world does not behave that way. That may be a clue about why nature is built this way. It is not yet a full answer."
     }
    ],
    "art": "A ladder with five rungs labelled from the bottom: position, velocity, acceleration, jerk, snap, with a question mark beside the rung for acceleration.",
@@ -349,7 +349,7 @@
    "concept": "Is there a real 'where', or only 'where compared with other things'?",
    "status": "debated",
    "definition": "Absolute space is the idea that there is a fixed stage on which everything has a true position. Relational space is the idea that there are only distances and directions between things.",
-   "description": "Every position needs a reference point. So here is a hard question. If you took away every other thing in the universe, would a single stone still be somewhere? Isaac Newton said yes. He held that space is like a huge, fixed, invisible stage, and that every thing has a true place on it. Gottfried Leibniz said no. He held that space is only the pattern of distances between things. With nothing else around, 'where' would have no meaning. They argued by letter in 1715 and 1716 and never agreed. Albert Einstein later showed that space bends and stretches near heavy things, so it is not a fixed stage. Physicists still argue about what space is.",
+   "description": "Every position needs a reference point. So here is a hard question. If you took away every other thing in the universe, would a single stone still be somewhere? Isaac Newton said yes. He held that space is like a huge, fixed, invisible stage, and that every thing has a true place on it. Gottfried Leibniz said no. He held that space is only the pattern of distances between things. With nothing else around, 'where' would have no meaning. Leibniz argued the point by letter with Samuel Clarke, a friend who spoke for Newton, in 1715 and 1716. They never agreed. Albert Einstein later showed that space bends and stretches near heavy things, so it is not a fixed stage. Physicists still argue about what space is.",
    "examples": [
     "You can say that a chair is 2 metres from the wall. You cannot point to the chair's place in space without mentioning anything else.",
     "The distance between far galaxies grows because space itself stretches, which a fixed stage could not do.",
@@ -380,7 +380,8 @@
    "examples": [
     "A photograph taken with a very short flash shows a flying ball perfectly sharp. From that one picture you cannot tell which way the ball was going.",
     "A blurred photograph of the same ball shows the direction of motion, and loses the exact position.",
-    "For a cricket ball, Heisenberg's limit is far too small ever to notice. For an electron in an atom, it decides how the atom is built."
+    "For a cricket ball, Heisenberg's limit is far too small ever to notice. For an electron in an atom, it decides how the atom is built.",
+    "Here we use the word time to mean what a clock counts. Science cannot yet say what time is underneath. Clocks in navigation satellites tick slightly faster than clocks on the ground, and the satellites correct for this."
    ],
    "perspectives": [
     {
@@ -389,7 +390,7 @@
     },
     {
      "who": "Bhaskara II, in the Siddhanta Shiromani, 1150 CE, and later Isaac Newton and Gottfried Leibniz in the 1600s",
-     "explanation": "Bhaskara used the idea of a planet's speed 'at that moment', found from its change of position over a very short time. Newton and Leibniz built this into a full method, called calculus. It gives an exact meaning to velocity at an instant, as the value that averages over shorter and shorter times approach."
+     "explanation": "Bhaskara used the idea of a planet's speed 'at that moment', found from its change of position over a very short time. Newton and Leibniz built this into a full method, called calculus. Take a stone dropped from rest. Its average speeds over 1 second, 0.1 second and 0.01 second after 3 seconds are 34.3, 29.9 and 29.45 metres per second. They settle on 29.4, the speed at that moment."
     },
     {
      "who": "Werner Heisenberg, 1927, and physicists since",
@@ -486,7 +487,7 @@
   "title": "The Game on the Night Train",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set on a night train from Chennai towards Kanyakumari. The people are imagined. What is real: a hanging bottle swings when a train starts, brakes or turns and hangs straight at steady speed, speed can be found by counting poles against a watch, and trains from Chennai cross the Kaveri just before Tiruchirappalli. The figure of 60 metres between masts is a round number that the engineer in the story uses.",
+  "note": "A made-up story set on a night train from Chennai towards Kanyakumari. The people are imagined. What is real: a hanging bottle swings when a train starts, brakes or turns and hangs straight at steady speed, speed can be found by counting poles against a watch, and trains from Chennai cross long river bridges near Tiruchirappalli. The figure of 60 metres between masts is a round number that the engineer in the story uses.",
   "text": [
    "The lights in the sleeper coach went off at ten. Ilakkiya, who was nine, lay on the lower berth and could not sleep. On the berth across from her, her friend Rafi, who was also nine, was wide awake too.",
    "'Let us play a game,' whispered Ilakkiya. 'Close your eyes. Say what the train is doing. No peeping.'",
@@ -503,10 +504,10 @@
    "The signal must have changed, because the train pulled forward. The bottle swung back towards the rear of the coach and stayed there, leaning. As the train reached its speed, the bottle came slowly back to straight. And there it hung, as still as it had been in the field.",
    "'The bottle cannot tell the field from full speed,' said Vasuki. 'It leans only while the speed or the direction is changing. Your body is a bottle on a hook. It reports changes. Nothing else.'",
    "'Then how does anybody know how fast we are going?' asked Rafi.",
-   "'You have to look out,' said Vasuki. 'Those masts that hold the wire are about sixty metres apart here. Count them for ten seconds.' She held up her watch. Rafi counted aloud. 'One, two, three, four, five.'",
+   "'You have to look out,' said Vasuki. 'Those masts that hold the wire are about sixty metres apart on this stretch. Count them for ten seconds.' She held up her watch. Rafi counted aloud. 'One, two, three, four, five.'",
    "'Five gaps is three hundred metres,' said Ilakkiya. 'In ten seconds. So thirty metres every second.'",
    "'About a hundred and eight kilometres an hour,' said Vasuki. 'You could not feel that. You had to borrow the masts and a watch.'",
-   "The tea seller came down the aisle with her steel can. Her name tag said Kamala. 'Tiruchi in six minutes,' she said. 'You will hear the long bridge over the Kaveri first.'",
+   "The tea seller came down the aisle with her steel can. Her name tag said Kamala. 'Tiruchi in six minutes,' she said. 'You will hear the long river bridge first.'",
    "'How do you know where we are?' asked Rafi. 'It is pitch dark.'",
    "'Twenty-two years on this train,' said Kamala. 'The bridge rumbles. The cutting before it echoes. The yard at Tiruchi clatters over the points. I know where I am by what is outside. Inside, every bit of the night is the same.'",
    "Ilakkiya lay back and thought. Three questions, and three different ways of knowing. Her body could tell her when the motion changed. The masts and a watch could tell her how fast. And only the world outside, the bridge and the cutting and the yard, could tell her where.",
@@ -529,7 +530,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For most of two thousand years, scholars followed Aristotle. He taught that each falling thing has a speed that suits its weight. It was believable, because a stone does beat a leaf, and a fall is over too quickly to watch the speed grow. Nobody had a way to record position against time. The first step was in thought. In the 1330s and 1340s CE, William Heytesbury and other scholars at Merton College in Oxford defined a steadily changing speed and proved a rule about it. About 1350 CE, Nicole Oresme in Paris drew such a motion as a picture, an early graph. Neither tested real falling. Galileo Galilei did. He rolled bronze balls down a grooved, sloping board to slow the motion, and timed them by weighing the water that ran from a vessel. The distances grew as 1, 4, 9, 16 while the times grew as 1, 2, 3, 4. He published this in 1638. In 1878 Eadweard Muybridge's row of cameras showed that fast motion could be recorded position by position, which is how motion has been studied ever since.",
+  "story": "For most of two thousand years, scholars followed Aristotle. He taught that each falling thing has a speed that suits its weight. It was believable, because a stone does beat a leaf, and a fall is over too quickly to watch the speed grow. Nobody had a way to record position against time. The first step was in thought. In the 1330s and 1340s CE, William Heytesbury and other scholars at Merton College in Oxford defined a steadily changing speed. They proved a rule about it. About 1350 CE, Nicole Oresme in Paris drew such a motion as a picture, an early graph. Neither tested real falling. Galileo Galilei did. He rolled bronze balls down a grooved, sloping board to slow the motion, and timed them by weighing the water that ran from a vessel. The distances grew as 1, 4, 9, 16 while the times grew as 1, 2, 3, 4. He published this in 1638. In 1878 Eadweard Muybridge's row of cameras showed that fast motion could be recorded position by position, which is how motion has been studied ever since.",
   "who": "Aristotle, William Heytesbury, Nicole Oresme, Galileo Galilei, Eadweard Muybridge",
   "when": "About 350 BCE to 1878",
   "wrong_idea": "A falling thing has one speed that depends on its weight. It was believable because heavy things do beat light ones through air, and nobody could record position at equal times. Galileo's slopes and water clock showed the speed growing steadily during the fall."
@@ -539,12 +540,12 @@
   "deep_truth": {
    "truth": "On the towel, the water lay flat while the tumbler stood still. It lay just as flat while the tumbler moved steadily. It tilted only when the tumbler started, stopped or turned. The balance organs in your ears work the same way. So what your body reports as 'moving' is only a change in motion.",
    "habit": "We sort the world into things that are moving and things that are still, and we trust our bodies to tell us which we are. The split feels like a plain fact. The test shows that the feeling separates changing motion from unchanging motion, and puts 'still' and 'steady' on the same side.",
-   "evidence": "In the Tilting Water test, the water surface was level in two rows of the table, 'standing still' and 'pulled steadily', and tilted in the rows for starting, stopping and pulling round a curve."
+   "evidence": "In the Tilting Water test, the water was level in two rows of the table, 'standing still' and 'pulled steadily'. It tilted in the rows for starting, stopping and pulling round a curve."
   },
   "three": {
    "who_am_i": "Your sense of being still is not a report that you are at rest. It is a report that nothing is changing. So the quiet feeling of sitting in a room tells you less than it seems to. You are a being who notices differences, and what stays the same slips out of your notice.",
    "what_is_life": "A fly's beating clubs, an octopus's stone and your inner ear all answer one question: how is my motion changing? Living beings stay upright and on course by sensing change and answering it. To be alive is to keep correcting.",
-   "what_is_this_world": "A position needs a reference point. A velocity needs a direction and something to measure against. Only acceleration can be found from inside. So most of what we say about where things are and how they move is a statement about things together, and not about any one thing alone."
+   "what_is_this_world": "A position needs a reference point. A velocity needs a direction and something to measure against. Only acceleration can be found from inside. So most of what we say about where things are and how they move is about things together. It is not about any one thing alone."
   },
   "thread": "This lesson began with three plain questions about a kite. Each answer turned out to need more than the kite. 'Where' needed a reference point that people had to agree on. 'How fast and which way' could not be felt from inside at all. Only a change of motion shows itself without help. So a thing's place and motion are not labels stuck on that thing. They are relations between that thing and the rest of the world. Consciousness is the ground from which the mover and the world they are measured against both arise. Most physicists do not take this last step, and their view is given below.",
   "teachings": [
@@ -556,7 +557,7 @@
    {
     "source": "Dhammapada, verse 277",
     "teaching": "All things that are put together are impermanent. One who sees this clearly, the Buddha says, turns away from suffering.",
-    "link": "The Buddha is teaching about clinging and release, not about tumblers of water. The lesson's science agrees with one small part: nothing we met had a fixed position by itself, and 'staying in place' was always a description measured against something else that also moves."
+    "link": "The Buddha is teaching about clinging and release, not about tumblers of water. The lesson's science agrees with one small part. Nothing we met had a fixed position by itself. 'Staying in place' was always a description measured against something else that also moves."
    }
   ],
   "science": [
@@ -576,8 +577,8 @@
   "practice": {
    "title": "Noticing only the changes",
    "mins": 3,
-   "say": "Sit comfortably and close your eyes. Stay as still as you can for five slow breaths. Notice that 'still' feels like nothing in particular. Now rock your head forward very slowly and stop. Feel the moment of starting and the moment of stopping. Do it once more, even more slowly, and see how slow you can go before you stop feeling the start. Then sit still again. The Earth is carrying you along the whole time. Notice that you cannot feel it, and wonder why.",
-   "kid": "Sit and close your eyes. Stay still for five slow breaths. Now rock your head forward very slowly and stop. Feel the start and the stop. Try again even more slowly. Then sit still. The Earth is carrying you along right now. Notice that you cannot feel it."
+   "say": "Sit comfortably and close your eyes. Stay as still as you can for five slow breaths. Notice that 'still' feels like nothing in particular. Now rock your head forward very slowly and stop. Feel the moment of starting and the moment of stopping. Do it once more, even more slowly, and see how slow you can go before you stop feeling the start. Then sit still again. The Earth is carrying you along the whole time. Notice that nothing in you reports it, and wonder why.",
+   "kid": "Sit and close your eyes. Stay still for five slow breaths. Now rock your head forward very slowly and stop. Feel the start and the stop. Try again even more slowly. Then sit still. The Earth is carrying you along right now. Notice that nothing in you reports it."
   },
   "ask": [
    "If your body cannot tell rest from steady motion, how do you know that you are ever at rest?",
@@ -622,32 +623,12 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards run in one line: what motion is, position, the reference point, path length against change of position, speed, velocity, recording motion as dots, then as a table and graph, acceleration as speeding up, as slowing down and as turning, falling as the standard example, what a body can sense, other sensors, working back to position, why acceleration strains bodies, the step beyond acceleration, and the two open arguments about position and instants. No step needs flame, heat or mains electricity. Nothing is dropped from a height by a child, and the fall numbers are given, not measured.",
+  "note": "Deep fields only. The cards run in one line: what motion is, position, the reference point, path length against change of position, speed, velocity, recording motion as dots, then as a table and graph, acceleration as speeding up, as slowing down and as turning, falling as the standard example, what a body can sense, other sensors, working back to position, why acceleration strains bodies, the step beyond acceleration, and the two open arguments about position and instants. No step needs flame, heat or mains electricity. Nothing is dropped from a height by a child, and the fall numbers are given, not measured. Fact check 8 Dec 2026: 23 items checked. 14 fine (von Frisch, Chennai's position, Brahmagupta and the Ujjain line, the 1884 conference, Muybridge, Oresme and Merton, Galileo's 1638 rule, fall figures, Einstein's dates, the sensor examples, Wehner's ants, Katherine Johnson, launch loads and the flea, Wilson's cheetah study, Dhammapada 277 and the Cratylus), 2 corrected (Chandrayaan-3 descent under 20 minutes; Leibniz argued with Samuel Clarke for Newton), 3 softened (goods train stopping distance, cheetah acceleration figure, the river and mast details in the story), 1 removed (the Hubble snap example), 3 still unverified.",
   "main_investigation": "The Tilting Water test. Stand a clear plastic tumbler, half full of water with a drop of ink or turmeric, on a towel on a smooth table or floor. Guess first, then watch the water surface while (a) it stands still, (b) the towel starts moving, (c) the towel is pulled steadily, (d) the towel stops, and (e) the towel is pulled round a curve. Do each three times and draw the surface each time. Backup if the water sloshes too much to read: use a taller, narrower container, pull more gently, or hang a key on a thread from a ruler held over the towel and watch the thread lean.",
   "verify": [
-   "Karl von Frisch and the honeybee dance giving distance and direction (1940s; Nobel Prize 1973).",
-   "Chennai at about 13 degrees north and 80 degrees east.",
-   "Indian astronomers using a meridian through Ujjain, and Brahmagupta working there in the 600s CE.",
-   "The 1884 International Meridian Conference, and France continuing with the Paris line for many years.",
-   "Muybridge's 1878 photographs showing all four hooves off the ground with legs gathered under.",
-   "Oresme's diagrams of about 1350 CE, and the Merton scholars (Heytesbury and others) in the 1330s and 1340s CE.",
-   "Galileo's odd-number rule, the bronze balls, the grooved board and the water clock ('Two New Sciences', 1638).",
-   "A loaded goods train needing a kilometre or more to stop (check an Indian Railways safety source).",
-   "Fall figures: 9.8 metres per second each second, and about 1.6 on the Moon.",
-   "Einstein 1905 and 1907 (the equivalence idea is usually dated 1907).",
-   "Octopus balance sacs (statocysts), housefly clubs (halteres) and jellyfish rim organs as described.",
-   "Rüdiger Wehner's work on desert ants counting steps and turns.",
-   "Katherine Johnson checking the orbital numbers for John Glenn's 1962 flight.",
-   "Astronaut launch loads of about 3 to 4 g, and a flea's jump of about 100 g.",
-   "Cheetah: rest to about 100 kilometres per hour in about 3 seconds, and Alan Wilson's 2013 Nature study in Botswana.",
-   "Chandrayaan-3: about 6,000 kilometres per hour shed over nearly 20 minutes on 23 August 2023 (check the ISRO descent timeline).",
-   "The Hubble Space Telescope example of using snap in pointing (remove if it cannot be confirmed).",
-   "Leibniz and Clarke letters dated 1715 to 1716, and Mach's reply to the bucket, 1883.",
    "Zeno's arrow as reported in Aristotle's 'Physics', book 6.",
    "Bhaskara II's 'speed at that moment' (tatkalika gati) in the Siddhanta Shiromani, 1150 CE.",
-   "Philoponus in the 500s CE on two unequal weights landing almost together.",
-   "Plato's 'Cratylus' 402a for the Heraclitus river saying, and Dhammapada verse 277.",
-   "Story details: masts about 60 metres apart, and the Kaveri bridge just before Tiruchirappalli on the route from Chennai."
+   "Philoponus in the 500s CE on two unequal weights landing almost together."
   ],
   "flashcard_words": [
    "motion",
@@ -885,7 +866,7 @@
    "title": "The Tilting Water test: which motions tilt the water?",
    "mins": 42,
    "days": 1,
-   "question": "A tumbler of water stands on a towel. Does the water surface tilt when the towel is still, when it starts, when it is pulled steadily, when it stops and when it is pulled round a curve?",
+   "question": "A tumbler of water stands on a towel. Does the water surface tilt when the towel is still, when it starts and when it is pulled steadily? Does it tilt when the towel stops, and when it is pulled round a curve?",
    "predict": "Before each of the five motions, guess whether the water will lie flat, tilt back or tilt forward. Say why you think so. Draw your guess.",
    "fair_test": "The same tumbler, the same amount of water, the same towel and the same table or floor are used each time. Only the motion of the towel changes. Each motion is tried three times, because one try can be a fluke. The surface is drawn each time.",
    "results_table": [
@@ -1137,7 +1118,7 @@
      "say": "The dots will show how the walker moved at every second. Where will the dots be close together, and where far apart?",
      "kid": "Mark the start. One person calls 'tick' each second. The walker drops a scrap at each tick.",
      "adult": false,
-     "parent": "Keep the walk slow and safe. The caller can use a phone stopwatch, or count 'one thousand one, one thousand two' aloud. Do not run."
+     "parent": "Keep the walk slow and safe, and pick up all the scraps afterwards so nobody slips. The caller can use a phone stopwatch, or count 'one thousand one, one thousand two' aloud. Do not run."
     },
     {
      "id": "e2s2",
@@ -1626,7 +1607,7 @@
     {
      "id": "p1s1",
      "mins": 20,
-     "do": "Mark a start with tape. Measure the length of one of your normal steps: walk 10 steps and divide the length by 10. Then walk a route: 6 steps forward, a right-angle turn to the right, 4 steps, a right-angle turn to the left, 3 steps. Use the book corner to turn. Count the steps. Do not mark the end. Draw the route on paper with a scale and find where you should end up, from the counts alone.",
+     "do": "Mark a start with tape. Measure the length of one of your normal steps: walk 10 steps and divide the length by 10. Then walk a route: 6 steps forward, a right-angle turn to the right, 4 steps, a right-angle turn to the left, 3 steps. Use the book corner to turn. Count the steps. Do not measure the end yet. Draw the route on paper with a scale and find where you should end up, from the counts alone. Then a helper marks where your heels ended with a strip of tape. Leave the tape until the next day, or write down the distance and direction from the start to the tape.",
      "say": "Without looking, can you work out where you are from only the steps and turns? That is dead reckoning.",
      "kid": "Measure one step. Walk a route of three legs. Draw where you should end.",
      "adult": false,
@@ -1645,7 +1626,7 @@
     {
      "id": "p1s2",
      "mins": 20,
-     "do": "Now check. Stand at the end of your walk and mark the place with tape. Measure the distance and direction from the start to the end, with the tape. Compare it with your prediction. Write the error in centimetres.",
+     "do": "Now check. Find the tape that marks where you ended. Measure the distance and direction from the start to the tape. If the tape has gone, use the numbers you wrote down. Compare it with your prediction. Write the error in centimetres.",
      "say": "How close was your prediction? Where did the error come from?",
      "kid": "Mark where you ended. Measure it. Work out the error.",
      "adult": false,
@@ -1699,16 +1680,16 @@
    "title": "Stop the cargo without a spill: a gentle stop for a moving car",
    "mins": 30,
    "context": "This is a design problem. A toy car carries a small cup of water down a ramp. Design a way to stop it so that little water spills.",
-   "problem": "Roll a toy car, carrying a bottle cap half full of water, down a ramp. Design a stopper for the bottom. Spill as little water as possible. There is more than one good answer.",
+   "problem": "Roll a toy car, carrying a small cup with 4 teaspoons of water, down a ramp. Design a stopper for the bottom. Spill as little water as possible. There is more than one good answer.",
    "constraints": [
     "The car starts from the same mark on the same ramp each time, and is never pushed.",
     "The stopper is made from things at home. It must not be held by hand.",
-    "Test each design three times and write how much water is left, in teaspoons.",
+    "Test each design three times and write how many teaspoons of water are left, out of 4.",
     "Mop up water spills at once."
    ],
    "materials": [
-    "a toy car that rolls freely, with a flat top where a bottle cap can be taped",
-    "a bottle cap half full of water",
+    "a toy car or small truck that rolls freely, with a flat top where a small cup can be taped",
+    "a small plastic or paper cup of about 60 millilitres, with 4 level teaspoons of water in it",
     "a hardback book for a ramp, and some books to raise it",
     "a sponge, a folded towel, some foam, sand or rubber bands",
     {
@@ -1736,7 +1717,7 @@
     {
      "id": "ch1s1",
      "mins": 8,
-     "do": "Make a ramp with a hardback book and some books. Tape a bottle cap to the roof of the toy car and fill it half full of water. Put a tray under the end of the ramp. Roll the car down the ramp and let it hit a hard stop, such as a book standing up. Measure how much water is left with a teaspoon. Do it three times.",
+     "do": "Make a ramp with a hardback book and some books. Tape a small cup to the roof of the toy car and put in 4 teaspoons of water. Put a tray under the end of the ramp. Roll the car down the ramp and let it hit a hard stop, such as a book standing up. Pour what is left into the teaspoon and write how much. Do it three times.",
      "say": "What happens to the water when the car stops suddenly?",
      "kid": "Roll the car into a hard stop. See how much water is left.",
      "adult": false,
@@ -1750,7 +1731,7 @@
        ]
       }
      ],
-     "parent": "The water should spill at a hard stop. Expect only a quarter to half of the water left."
+     "parent": "The water should spill at a hard stop. Expect only 1 to 2 teaspoons left."
     },
     {
      "id": "ch1s2",
@@ -1764,7 +1745,7 @@
        "q": "Why does a soft stopper save more water?",
        "good": [
         "It makes the car stop over a longer time.",
-        "The same loss of speed spread over more time is a smaller acceleration.",
+        "A longer stop means a smaller acceleration.",
         "The water is pushed less hard."
        ]
       }
@@ -1830,7 +1811,7 @@
      "title": "12 trail cards",
      "items": [
       "TRAIL. Dots each second at 0, 3, 6, 9, 12 metres from the start.",
-      "TRAIL. Dots each second at 16, 12, 8, 4, 0 metres from the door.",
+      "TRAIL. Dots each second at 6, 4.5, 3, 1.5, 0 metres from the door.",
       "TRAIL. Dots each second at 0, 1, 4, 9, 16 metres from the start.",
       "TRAIL. Dots each second at 0, 7, 12, 15, 16 metres from the start.",
       "TRAIL. Dots each second at 0, 0, 0, 0, 0 metres from the start.",
@@ -1838,7 +1819,7 @@
       "TRAIL. Dots each second at 0, 1, 3, 5, 6 metres from the start.",
       "TRAIL. Dots each second at 0, 5, 20, 45, 80 metres from the start, going down.",
       "TRAIL. Dots each second at equal gaps round a circle.",
-      "TRAIL. Dots each second at 0, 2, 4, 2, 0 metres from the door.",
+      "TRAIL. Dots each second at 0, 1.5, 3, 1.5, 0 metres from the door.",
       "TRAIL. Dots each second at 0, 1, 2, 3, 4 millimetres from the start.",
       "TRAIL. Dots each second at 0, 25, 50, 75, 100 metres from the start."
      ]
@@ -2054,7 +2035,7 @@
     },
     {
      "t": "write",
-     "p": "A walker goes round a block and ends at her own door. Her change of position is zero. Did she go nowhere? Explain.",
+     "p": "A walker goes round a block and ends at her own door. Her change of position is zero. Did she go nowhere?",
      "lines": 3,
      "a": "No. She walked a long way, and the distance travelled is the length of the whole path. The change of position is zero because the end is the same as the start. These are two different measures.",
      "why": "A strong answer says that distance counts the whole path, and the change of position counts only the start and the end.",
@@ -2146,7 +2127,7 @@
     },
     {
      "t": "fill",
-     "p": "A car speeds up from 0 to 30 metres per second in 6 seconds. Its acceleration is ____ metres per second each second.",
+     "p": "A car goes from 0 to 30 metres per second in 6 seconds. Its acceleration is ____ metres per second each second.",
      "a": [
       "5"
      ],
@@ -2300,9 +2281,9 @@
     },
     {
      "t": "count",
-     "p": "A train speeds up from 0 to 24 metres per second in 8 seconds. What is its acceleration in metres per second each second?",
+     "p": "A train goes from 0 to 24 metres per second in 8 seconds. What is its acceleration?",
      "a": "3",
-     "why": "24 ÷ 8 = 3. The train gains 3 metres per second in every second.",
+     "why": "24 ÷ 8 = 3. The train gains 3 metres per second in every second, so its acceleration is 3 metres per second each second.",
      "outcome": 4
     },
     {
@@ -2354,7 +2335,7 @@
     },
     {
      "t": "fill",
-     "p": "A bike slows from 12 metres per second to 0 in 4 seconds. Its acceleration is ____ metres per second each second, against the motion.",
+     "p": "A bike slows from 12 metres per second to 0 in 4 seconds. Its acceleration is ____ metres per second each second.",
      "a": [
       "3"
      ],
@@ -2378,7 +2359,7 @@
      "p": "A bus goes round a bend at a steady speed, and the passengers lean outwards. Explain using acceleration.",
      "lines": 3,
      "a": "The bus's direction is changing, so its velocity is changing, though its speed is steady. That is an acceleration towards the inside of the bend. The passengers' bodies tend to carry on straight, so they seem to lean towards the outside.",
-     "why": "A strong answer says that a change of direction is an acceleration, that it points to the inside, and that the lean is the body keeping its motion.",
+     "why": "A strong answer says that a change of direction is an acceleration and that it points to the inside. It also says the lean is the body keeping its motion.",
      "outcome": 5
     },
     {
@@ -2440,7 +2421,7 @@
      "t": "write",
      "p": "Write one question about position, velocity or acceleration that is still argued about. Say why it is hard to answer.",
      "lines": 3,
-     "a": "Answers vary. For example, whether space is a real stage or only the pattern of distances between things, or whether an electron has an exact position when nobody measures it. They are hard because we cannot take away every other thing and look.",
+     "a": "For example, is space a real stage, or only the pattern of distances between things? Or does an electron have an exact position when nobody measures it? These are hard because we cannot take away every other thing and look.",
      "why": "A strong answer is a real open question and says why testing it is hard.",
      "outcome": 7
     },
@@ -2465,7 +2446,7 @@
       }
      ],
      "ask": "Which view would you choose? What would you ask the other?",
-     "a": "Answers vary. A strong answer says that the second view lets us work out speeds, and that the question of what an instant is has been argued for over two thousand years.",
+     "a": "A strong answer says that the second view lets us work out speeds. It also says the question of what an instant is has been argued for over two thousand years.",
      "why": "The first view asks what motion is at an instant, and the second answers how to measure it. Quantum physics adds a limit for very small things.",
      "outcome": 7
     },
@@ -2480,7 +2461,7 @@
      "t": "mcq",
      "p": "Why do cricketers pull their hands back when they catch a fast ball?",
      "opts": [
-      "It makes the stop longer, so the acceleration and the sting are smaller",
+      "A longer stop means a smaller acceleration and less sting",
       "It makes the ball slower before it arrives",
       "The ball weighs less when hands move"
      ],
@@ -2672,7 +2653,7 @@
   {
    "problem": "A ball is 2 metres east and 1.5 metres north of the door. How far is it from the door in a straight line? Use the fact that 3, 4 and 5 fit a right-angled triangle, and so do half of them, 1.5, 2 and 2.5.",
    "answer": "2.5 metres.",
-   "explain": "The two sides are 1.5 and 2. 1.5 × 2 = 3 and 2.5 × 2.5 = 6.25. Check: 1.5 × 1.5 + 2 × 2 = 2.25 + 4 = 6.25. So the straight line is 2.5 metres.",
+   "explain": "3, 4 and 5 fit a right-angled triangle. Half of each, 1.5, 2 and 2.5, fit too. Check: 1.5 × 1.5 + 2 × 2 = 2.25 + 4 = 6.25, and 2.5 × 2.5 = 6.25. So the straight line is 2.5 metres.",
    "math_unit": "math.position.coordinates.L5",
    "context": "This problem gives a position with two directions at once and finds the straight distance from the reference point.",
    "why_maths": "A position given by east and north is a pair of numbers. The straight distance comes from the right-angled triangle they form."
@@ -2696,7 +2677,7 @@
   {
    "problem": "A toy car's position at 0, 1, 2, 3 and 4 seconds is 0, 1, 4, 9 and 16 metres. Find the gap in each second. Then find the gain of speed from one second to the next. What is the acceleration?",
    "answer": "The gaps are 1, 3, 5 and 7 metres. The speed gains 2 metres per second each second, so the acceleration is 2 metres per second each second.",
-   "explain": "The gaps are the differences: 1, 3, 5, 7. Each gap is 2 more than the one before. So the speed grows by 2 every second.",
+   "explain": "The gaps are the differences: 1, 3, 5, 7. The gaps grow by 2 each time. So the speed grows by 2 every second.",
    "math_unit": "math.data.line-graphs.L4",
    "context": "This problem turns a table of positions into a speed and an acceleration, which is the same work as reading a dot trail.",
    "why_maths": "The first differences of positions give speeds. The differences of those give the acceleration. It is a pattern that a graph shows as a curve."
@@ -2967,7 +2948,7 @@
    [
     "Distance travelled and change of position are the same thing.",
     false,
-    "Distance counts the whole path. The change of position counts only the start and the end."
+    "Distance counts the whole path. The change of position compares only where you started and where you ended."
    ],
    [
     "Speed and velocity mean the same thing.",

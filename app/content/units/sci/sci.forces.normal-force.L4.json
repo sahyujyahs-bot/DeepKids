@@ -596,26 +596,14 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards run in one line: the still book is pushed up, the name of that push, how a hard surface can push, how the push sizes itself, its limit, its direction, when it differs from weight, then the second half (you push the floor too), the law, the two usual doubts (unequal things, cancelling), the two pairs of a resting book, walking, swimming and rockets, other living beings, engineering, atoms, forces across a distance, and what a force is. No step needs flame, heat or mains electricity. The laser and mirror demonstration is described only and is not for a child to do.",
+  "note": "Deep fields only. The cards run in one line: the still book is pushed up, the name of that push, how a hard surface can push, how the push sizes itself, its limit, its direction, when it differs from weight, then the second half (you push the floor too), the law, the two usual doubts (unequal things, cancelling), the two pairs of a resting book, walking, swimming and rockets, other living beings, engineering, atoms, forces across a distance, and what a force is. No step needs flame, heat or mains electricity. The laser and mirror demonstration is described only and is not for a child to do. Fact check 8 Dec 2026: 19 items checked. 12 fine (norma and 'normal', Du Châtelet 1759, the New York Times editorial and 1969 correction, LVM3 640 tonnes, running force 2 to 3 times body weight, GW170817, the EmDrive tests and Tajmar's 2021 result, Atharva Veda 12.1.12, Thich Nhat Hanh's line, Huygens 1669, IKAROS 2010, Nichols and Hull with Lebedev), 0 corrected, 0 softened, 0 removed, 7 still unverified.",
   "main_investigation": "The Sliding Seat test. On a smooth tiled floor, the child sits on a folded towel with feet lifted and pushes (a) their own knees, (b) a wall, gently and then hard, (c) the wall with a bag of books on the lap, and (d) a light empty carton. Guess first each time, do each three times, and count the tiles slid. Backup for a rough floor: sit on a flattened carton or a smooth plastic sheet. Keep the space behind the child clear, and have a grown-up nearby.",
   "verify": [
-   "Latin 'norma' as a carpenter's square and the origin of 'normal' for 'at right angles' (check a dictionary of word origins).",
    "Vaisheshika Sutra: falling from heaviness in the absence of contact (commonly cited as 5.1.7; check a translation before adding a verse number).",
-   "Wallis, Wren and Huygens on collisions, 1668 to 1669, and Newton naming them (check the scholium to the laws of motion).",
-   "Du Châtelet's translation printed in 1759 and still the standard French version.",
-   "The New York Times editorial of January 1920 about Goddard and the correction of July 1969 (check the exact wording).",
-   "LVM3 lift-off mass of about 640 tonnes, and Chandrayaan-3 launched in July 2023 (check the ISRO page).",
-   "Ground push in running of about two to three times body weight (check a sports science source).",
    "Dyson and Lenard, 1967, on the exclusion principle and the stability of matter. Pauli's principle dated 1925.",
-   "GW170817: ripples and light arriving within about 2 seconds after about 130 million years.",
-   "IKAROS solar sail, Japan, 2010.",
    "Feynman Lectures, volume 1, chapter 12, on the circular definition of force (check chapter number).",
    "Mach 1883 and Hertz 1894 as described.",
    "Earth and Moon balance point about 4,700 kilometres from Earth's centre, and the mass ratio of about 81.",
-   "Lebedev, and Nichols and Hull, measuring the push of light around 1900.",
-   "EmDrive: Shawyer about 2001, the 2016 NASA laboratory paper, and Tajmar's 2021 result in Dresden.",
-   "Atharva Veda 12.1.12, 'the Earth is my mother, I am her child' (check a translation).",
-   "Thich Nhat Hanh's line about kissing the Earth with the feet (check it is in 'Peace Is Every Step').",
    "Earthworm bristles gripping the burrow, mushrooms pushing through tar, and roots turning at obstacles.",
    "Lift numbers: 300, 330 and 270 newtons are an illustration for a 30-kilogram child, not a measurement."
   ],

@@ -87,7 +87,7 @@ Since an electron is only held by attraction, a hard enough knock can pull it aw
 - e.g. At about 10,000 degrees Celsius most of the atoms in a hydrogen gas have lost their electron.
 - e.g. In dry weather, pulling off a nylon sweater in the dark can give tiny sparks. A strong electric push across a thin layer of air has ionised it for an instant.
 ### Plasma is a gas in which many atoms have been split into ions and free electrons · *defined*
-**Definition:** Plasma is a state of matter made of free electrons and ions, often mixed with neutral atoms, in which the charged particles are numerous enough to change how the whole behaves.
+**Definition:** Plasma is a state of matter made of free electrons and ions, often mixed with neutral atoms. It has enough charged particles to change how the whole behaves.
 
 Now we can answer the opening question. Keep giving energy to a gas, and its atoms come apart into ions and free electrons. A gas in which a good share of the atoms have been split like this is called plasma. It is counted as the fourth state of matter. The plasma as a whole is still neutral, because the positive ions and the negative electrons balance. But the charges are now loose, and loose charges behave very differently from whole atoms. In 1879 the English scientist William Crookes studied a glowing gas in a glass tube and called it 'radiant matter', a fourth state. In 1928 the American chemist Irving Langmuir gave it the name plasma.
 - e.g. The glowing gas inside a lit tube light is plasma. When the light is switched off, the ions and electrons join up again and it is an ordinary gas.
@@ -103,7 +103,7 @@ Why give plasma its own name? Because the loose charges change what the matter c
 
 The third power, the glow, carries information. In a plasma, electrons keep being knocked about and caught again. Each time an electron settles back into an atom, the atom gives out a small flash of light. The colour of that flash depends on the kind of atom. Neon gives mostly red and orange. Sodium gives a strong yellow-orange. Mercury gives violet, blue and green. So the light of a glowing gas, spread out into its colours, shows a few separate bright bands. A hot solid, such as the wire in an old bulb, gives a smooth rainbow with no gaps. The pattern of bands is called a spectrum, and it works like a fingerprint for the element.
 - e.g. Spill a little salty water on a gas flame, and the flame flashes yellow-orange. Salt holds sodium, and that is sodium's colour. Only a grown-up should be near the flame.
-- e.g. In the CD Rainbow Test, a tube light's reflection in a CD breaks into separate coloured images, while a torch bulb gives one smooth smear of rainbow.
+- e.g. In the CD Rainbow Test, a tube light's reflection in a CD breaks into separate coloured images. A torch bulb gives one smooth smear of rainbow.
 - e.g. On 18 August 1868, during a total eclipse of the Sun watched from Guntur in Andhra Pradesh, the French astronomer Pierre Janssen saw a yellow band in the Sun's light. It matched no known element. The element was later named helium, after the Greek word for the Sun.
 ### Lightning is air turned to plasma by a giant electric push · *defined*
 **Definition:** A lightning flash is a huge spark. A very large electric push between a cloud and the ground, or between clouds, ionises a path of air, and current flows through that path of plasma.
@@ -167,7 +167,7 @@ The corona is so hot that it does not stay put. It streams away from the Sun in 
 
 The aurora is a rare sight in India. But a thin plasma lies above every country, every day. High up, the Sun's ultraviolet light and X-rays knock electrons off atoms of the air. The result is a layer of very thin plasma called the ionosphere. Because plasma holds free charges, it bends radio waves back towards the ground. That is how a radio station can be heard far beyond the horizon, most of all at night. Signals from navigation satellites must pass through this layer, and it slows and bends them, so receivers have to correct for it. In 1963 India's first rocket was launched from Thumba in Kerala. The place was chosen because the Earth's magnetic equator passes close by, and a strong electric current flows in the ionosphere above it.
 - e.g. In 1924 Edward Appleton in England bounced radio waves off the ionosphere and measured its height.
-- e.g. Sisir Kumar Mitra began the study of the ionosphere in India at the University of Calcutta in the 1930s and wrote a major book on the upper air.
+- e.g. Sisir Kumar Mitra began the study of the ionosphere in India at the University of Calcutta in the 1930s. He wrote a major book on the upper air.
 - e.g. A returning spacecraft heats the air in front of it into plasma. For a few minutes the plasma blocks its radio signals, and the crew cannot talk to the ground.
 ### Most of the matter we can see in the universe is plasma · *defined*
 **Definition:** Stars, and the thin glowing gas between stars and between galaxies, are plasma. Together they hold most of the ordinary matter that telescopes can detect.
@@ -192,7 +192,7 @@ We have followed matter from ice to quarks. So how many states are there? Ice me
 - **Physicists who study phases of matter:** A state, or phase, is any arrangement with its own distinct behaviour. By that test there are dozens: several kinds of ice, magnets, superconductors, liquid crystals, superfluids, condensates. The number is not fixed and grows with research.
 - **The Taittiriya Upanishad 2.1, and Empedocles in Greece in the 5th century BCE:** The Upanishad lists space, air, fire, water and earth, each arising from the one before. Empedocles named earth, water, air and fire. Some people match earth, water, air and fire to solid, liquid, gas and plasma. The likeness is striking. The old lists were about the basic kinds of things, not about states that one substance passes through.
 ### Holding a plasma with magnets, to make the Sun's energy on Earth · *defined*
-**Definition:** A tokamak is a ring-shaped machine that holds a very hot plasma away from its walls with strong magnetic fields, so that nuclei in the plasma can fuse.
+**Definition:** A tokamak is a ring-shaped machine that holds a very hot plasma away from its walls with strong magnetic fields. Then nuclei in the plasma can fuse.
 
 Engineers want to use fusion, the Sun's source of energy, to make electricity. The Sun squeezes its plasma with its huge gravity. On Earth we cannot, so the plasma must be far hotter: about 150 million degrees. No material can hold anything that hot. Here the second power of plasma is the answer. Magnets steer plasma, so a magnetic field can hold it in mid-air inside a ring-shaped chamber, away from the walls. Such a machine is called a tokamak, a name from Russia, where it was invented in the 1950s. The Institute for Plasma Research in Gandhinagar, Gujarat, runs India's tokamaks. India is also a partner in ITER, a very large tokamak being built in the south of France.
 - e.g. In December 2022 a laboratory in California used 192 laser beams, without magnets, to squeeze a tiny fuel pellet. For the first time the fusion gave out more energy than the laser light that struck the pellet, about one and a half times as much.
@@ -200,8 +200,8 @@ Engineers want to use fusion, the Sun's source of energy, to make electricity. T
 ### Plasma at work: cutting steel, making computer chips and pushing spacecraft · *defined*
 **Definition:** Because plasma is very energetic and can be steered by electric and magnetic fields, it is used to cut, weld, coat, clean and propel.
 
-Fusion power is still being worked on. Other uses of plasma are all around you now. The blinding blue-white light at a roadside welding shop is an electric arc, a plasma at several thousand degrees that melts steel so two pieces can join. Never look at it, because its ultraviolet light burns the eyes. A plasma cutter blows a thin jet of plasma that slices thick steel plate. The chips in a phone are carved with plasma: ions steered by electric fields remove material in lines far finer than a hair. Cool plasmas clean and sterilise medical tools without heat. And many satellites move with ion engines, which push ions of xenon gas out at great speed.
-- e.g. An ion engine pushes about as hard as the weight of a sheet of paper on your hand, but it can push for years and uses very little fuel.
+Fusion power is still being worked on. Other uses of plasma are all around you now. The blinding blue-white light at a roadside welding shop is an electric arc. It is a plasma at several thousand degrees that melts steel so two pieces can join. Never look at it, because its ultraviolet light burns the eyes. A plasma cutter blows a thin jet of plasma that slices thick steel plate. The chips in a phone are carved with plasma: ions steered by electric fields remove material in lines far finer than a hair. Cool plasmas clean and sterilise medical tools without heat. And many satellites move with ion engines, which push ions of xenon gas out at great speed.
+- e.g. An ion engine pushes about as hard as the weight of a sheet of paper on your hand. But it can push for years and uses very little fuel.
 - e.g. The fine wiring inside a phone's processor could not be made without plasma etching.
 - e.g. Older flat televisions called plasma screens lit each dot of the picture with a tiny cell of glowing plasma.
 
@@ -228,12 +228,12 @@ Fusion power is still being worked on. Other uses of plasma are all around you n
 ## Roots
 You have split the light of lamps and learned that a glowing gas of loose charges is a fourth state of matter. Now we ask what the word 'ordinary' means, and what plasma tells us about ourselves and the world.
 
-**Deep truth.** In the CD Rainbow Test, the tube light's glow broke into separate bands of colour. Each glowing gas gives its own bands. Starlight carries such bands too, so we can read what stars hold. The same readings show that stars are plasma, and stars hold most of the matter we can see. So the solids, liquids and gases around you are the less common forms of matter in the universe, and the tube light on the wall holds the common one.  
+**Deep truth.** In the CD Rainbow Test, the tube light's glow broke into separate bands of colour. Each glowing gas gives its own bands. Starlight carries such bands too, so we can read what stars hold. The same readings show that stars are plasma. Stars hold most of the matter we can see. So the solids, liquids and gases around you are the less common forms of matter in the universe. The tube light on the wall holds the common one.  
 *Habit it breaks:* We call solid, liquid and gas the three ordinary states, and plasma the strange fourth one. The label 'ordinary' quietly means 'ordinary where I happen to live'. It treats our own small, cool planet as the measure of all matter.  
 *Evidence:* The separate colour bands seen in the CD from a tube light or a compact fluorescent lamp, set beside the smooth rainbow from a torch bulb. The same method, used on starlight by Saha and Payne, gave the make-up of the stars.
 
 - *who am i:* Almost every atom in your body, apart from the hydrogen, was put together inside a star, in plasma. You are a cool, quiet arrangement of matter whose atoms began in a glowing one.
-- *what is life:* Life as we know it needs atoms that keep their electrons. Only whole atoms can join into the long molecules that living beings are built from. That happens in the few cool places of the universe. Nearly every living being on Earth runs on light from a plasma, the Sun. A few, in deep sea vents, run on chemicals from the Earth's own heat. Life is cool matter living on the energy of hot matter.
+- *what is life:* Life as we know it needs atoms that keep their electrons. Only whole atoms can join into the long molecules in living beings. That happens in the few cool places of the universe. Nearly every living being on Earth runs on light from a plasma, the Sun. A few, in deep sea vents, run on chemicals from the Earth's own heat. Life is cool matter living on the energy of hot matter.
 - *what is this world:* The same atom gives the same colours on a kitchen flame, in a tube light and in a star too far away to reach. That is how we learned that the far universe is made of the same elements as our own hands. The world is one material in many states, and our part of it is not a separate kind.
 
 This lesson began with a count: three states, then a fourth. Each step outward made the count look more local. The edge between gas and plasma turned out to be gradual. The state we listed last turned out to be the commonest. And the light of a lamp and of a star turned out to be read in the same way. What looked like separate kinds of matter are one matter given more or less energy. Consciousness is the ground from which that one matter arises, in every state. Many scientists do not accept this last step, and their view is given below.
@@ -459,7 +459,7 @@ Lissy looked up for a long time. Then she said, 'Then somebody should tell me wh
   - Ask: Which kind of lamp is commonest at home? (good: Most homes now have mostly LED lamps.; Whatever the tally shows, written honestly.)
   - Note: Many families find mainly LED lamps. If you find no glowing-gas lamp, note where you might find one, such as a shop, a school or a street.
 - **a2s3 (5 min)**  
-  *Parent does:* Pick one lamp from each group and draw what you expect its colour strip to look like in the CD, from the CD Rainbow Test. Mark which you have already tested.  
+  *Parent does:* Pick one lamp from each group. Draw the colour strip you expect to see in the CD, from the CD Rainbow Test. Mark which lamps you have already tested.  
   *Parent says:* Which lamps have you seen in the CD? Which would you like to test next?  
   *Child mode:* Draw the strip you expect for one lamp from each group.
   - Think: Is a glowing gas lamp always a plasma? What would you need to know?
@@ -493,7 +493,7 @@ Lissy looked up for a long time. Then she said, 'Then somebody should tell me wh
   - Ask: How many lamps do you think are glowing-gas lamps? (good: Any guess with a reason, such as none, because new lamps are LED.; A few, such as tube lights and curly bulbs.)
   - Note: The four days need not be in a row. If you miss a day, do it the next day. Day 2 needs dusk. Do not reach up high or unscrew anything. Read labels on spare tubes and bulbs.
 - **p1s2 (25 min) · grown-up needed**  
-  *Parent does:* Day 2: at dusk, a grown-up stands with you at a window or a doorway. Look at the nearest street lamps and at any lit shop sign in your CD, holding the CD as you did in the test. Write what you see for each: smooth, bands or too faint. Draw the colour strip. Never go into the road, and never point the CD at the Sun.  
+  *Parent does:* Day 2: at dusk, a grown-up stands with you at a window or a doorway. Look in your CD at the nearest street lamps and at any lit shop sign, held as you did in the test. Write what you see for each: smooth, bands or too faint. Draw the colour strip. Never go into the road, and never point the CD at the Sun.  
   *Parent says:* Is the street lamp's colour one band or a smooth rainbow? What colour is the lamp itself?  
   *Child mode:* Look at the street lamps in the CD. Write what you see. Draw the strips.
   - Ask: What pattern does the street lamp give? (good: An orange lamp may give one strong orange band, which suggests sodium.; A white LED lamp gives a nearly smooth rainbow.)
@@ -504,7 +504,7 @@ Lissy looked up for a long time. Then she said, 'Then somebody should tell me wh
   *Child mode:* Test a tube light or a neon sign with the CD. Draw it.
   - Note: Ask the shopkeeper or the school before standing near a lit shop. A stairwell light is fine. If your family has no tube light and no shop is near, use the backup in the CD Rainbow Test.
 - **p1s4 (20 min)**  
-  *Parent does:* Day 4: draw a bar chart on squared paper, with the kind of lamp across the bottom and the number of lamps up the side. Use a different colour for home and for your lane. Write one sentence on what you found, and one new question.  
+  *Parent does:* Day 4: draw a bar chart on squared paper. Put the kind of lamp across the bottom and the number of lamps up the side. Use a different colour for home and for your lane. Write one sentence on what you found, and one new question.  
   *Parent says:* Which bar is tallest? What surprised you? What would you like to find out next?  
   *Child mode:* Draw the bar chart. Write one sentence on what you found.
   - Think: If every lamp in your lane were LED, where in the sky or on the Earth would you still find a plasma?

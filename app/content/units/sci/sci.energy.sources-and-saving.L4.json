@@ -80,7 +80,7 @@
   {
    "concept": "The first sources: muscles, wood fires, wind and falling water",
    "status": "defined",
-   "definition": "Before engines and electricity, people collected energy from food through their own muscles and those of other animals, from burning wood, and from moving air and water.",
+   "definition": "Before engines and electricity, people collected energy from food through the muscles of people and of other animals, from burning wood, and from moving air and water.",
    "description": "Units and watts are new. The need for energy is as old as life. For most of history, people had four sources. The first was food, turned into movement by muscles, their own and those of bullocks, horses and camels. The second was fire from wood and dried dung, for cooking and for heat. The third was wind, which pushed sailing boats across the Arabian Sea and the Bay of Bengal with the monsoon, and which farmers still use to blow the husk off threshed grain. The fourth was falling water. In the hills of Uttarakhand and Himachal Pradesh, small water mills called gharats have ground grain for centuries. A stream turns a wooden wheel, and the wheel turns a grinding stone.",
    "examples": [
     "A person working steadily all day gives about 75 to 100 watts, roughly the same as one ceiling fan takes.",
@@ -90,7 +90,7 @@
    "perspectives": [
     {
      "who": "Historians of technology, such as Vaclav Smil",
-     "explanation": "They describe human history as a series of new energy sources: fire, farm animals, water and wind, coal, oil, electricity. Each one allowed more people to live and to do more. On this view, the sources people have shape the lives they lead."
+     "explanation": "They describe the history of people as a series of new energy sources: fire, farm animals, water and wind, coal, oil, electricity. Each one allowed more people to live and to do more. On this view, the sources people have shape the lives they lead."
     },
     {
      "who": "Many Adivasi and farming communities in India",
@@ -104,7 +104,7 @@
    "concept": "A fuel is a substance that holds stored energy and gives it out as heat when it burns",
    "status": "defined",
    "definition": "A fuel is a material that releases its stored energy, mostly as heat, when it burns or reacts.",
-   "description": "Of the four old sources, fire grew the most. Wood is a fuel: a substance with energy stored in it, which comes out as heat on burning. People found other fuels that hold more energy in each kilogram. We can count them in the same units as electricity. A kilogram of dry wood gives about 4 to 5 units of heat. A kilogram of Indian coal gives about the same. A kilogram of cooking gas, or LPG, gives about 13 units. A litre of petrol gives about 9. So a full home cylinder, which holds about 14 kilograms of gas, stores about 180 units of heat. Fuels can be carried and kept, which is why they became so important.",
+   "description": "Of the four old sources, fire grew the most. Wood is a fuel: a substance with energy stored in it, which comes out as heat on burning. People found other fuels that hold more energy in each kilogram. We can count them in the same units as electricity. A kilogram of dry wood gives about 4 to 5 units of heat. A kilogram of Indian coal gives about the same. A kilogram of cooking gas, or LPG, gives about 13 units. A litre of petrol gives about 9. So a full home cylinder, which holds about 14 kilograms of gas, stores roughly 180 units of heat. Fuels can be carried and kept, which is why they became so important.",
    "examples": [
     "Dried dung cakes, firewood, charcoal, kerosene, coal, LPG, CNG, petrol and diesel are all fuels in use in India today.",
     "The fuel for your own body is food. A chapati and a spoon of ghee are fuels too, burned slowly inside your cells without a flame."
@@ -125,7 +125,7 @@
     "The lesson on energy and living things explains how a leaf catches sunlight."
    ],
    "perspectives": [],
-   "one_view": "The plant origin of coal is shown by the fossils inside it and by its chemistry, and is agreed. A small number of scientists once argued that oil formed deep in the Earth without life, but the evidence is against this for nearly all known oil.",
+   "one_view": "The plant origin of coal is shown by the fossils inside it and by its chemistry, and is agreed. A small number of scientists once argued that oil formed deep in the Earth without life. The evidence is against this for nearly all known oil.",
    "art": "A time strip in three panels: a swamp forest of giant ferns under the Sun, the same forest buried under layers of mud and rock, and a black coal seam with a leaf print in one lump.",
    "context": "This card traces the energy in fuels back to sunlight caught by plants and other living beings."
   },
@@ -135,9 +135,9 @@
    "definition": "Burning fuels releases carbon dioxide, which traps heat in the air, and smoke, which harms the lungs of those who breathe it.",
    "description": "Stored sunlight sounds harmless. But a fuel's energy cannot be taken without burning it, and burning has two costs. The first is smoke. In many homes food is cooked on wood or dung in a chulha, and the cook breathes the smoke for hours every day. Those cooks are mostly women, with small children beside them. Health researchers link this smoke to several lakh deaths in India each year. The second cost is a gas with no smell or colour, called carbon dioxide. It lets sunlight in and holds back heat that would leave the Earth. Fossil fuels took millions of years to form, and people have burned a large share of them in about 200 years. So this gas has built up, and the air and seas are heating.",
    "examples": [
-    "A gas stove gives far less smoke than a wood chulha for the same meal, which is why moving a kitchen to LPG or biogas protects the lungs of the cook.",
+    "A gas stove gives far less smoke than a wood chulha for the same meal. So moving a kitchen to LPG or biogas protects the lungs of the cook.",
     "Biogas is made when bacteria break down cow dung and kitchen waste in a closed tank. They give off a gas that burns with a clean blue flame.",
-    "Making one unit of electricity from Indian coal burns about 600 to 700 grams of coal and releases close to a kilogram of carbon dioxide."
+    "Making one unit of electricity from Indian coal burns roughly 600 to 700 grams of coal and releases close to a kilogram of carbon dioxide."
    ],
    "perspectives": [
     {
@@ -146,7 +146,7 @@
     },
     {
      "who": "India's negotiators at world climate meetings, and many economists in poorer countries",
-     "explanation": "They point out that most of the extra carbon dioxide in the air came from the rich countries, and that each person in India still uses far less energy than a person in Europe or North America. They argue that those who caused more should cut more and help pay."
+     "explanation": "They point out that most of the extra carbon dioxide in the air came from the rich countries. Each person in India still uses far less energy than a person in Europe or North America. They argue that those who caused more should cut more and help pay."
     }
    ],
    "art": "A woman cooking at a clay chulha with smoke filling a small kitchen and a child nearby, and beside it the same kitchen with a gas stove and clear air.",
@@ -178,7 +178,7 @@
     "A little more is lost as heat in the wires between the power station and your home."
    ],
    "perspectives": [],
-   "one_view": "The efficiency of power stations is measured and published. The best new coal stations reach a little over 40 parts in 100, and no design can reach 100.",
+   "one_view": "The efficiency of power stations is measured and published. The best new coal stations reach a little over 40 parts out of every 100, and no design can reach 100.",
    "art": "A flow picture: coal into a furnace, pipes of water turning to steam, a turbine and generator, then three equal blocks of energy leaving, one along the wires and two as heat from a cooling tower.",
    "context": "This card shows how a coal power station works and that two-thirds of the coal's heat never becomes electricity."
   },
@@ -203,7 +203,7 @@
     },
     {
      "who": "The Silent Valley movement in Kerala, in the 1970s and 1980s",
-     "explanation": "Scientists, teachers, writers including the poet Sugathakumari, and local people argued that a planned dam would drown a rare rainforest and the lion-tailed macaques and many others who live there. The project was dropped, and the forest became a national park in 1984."
+     "explanation": "Scientists, teachers, writers and local people argued that a planned dam would drown a rare rainforest. Among the writers was the poet Sugathakumari. The forest was home to lion-tailed macaques and many others. The project was dropped, and the forest became a national park in 1984."
     }
    ],
    "art": "A hillside cut-away with the Sun lifting vapour from the sea, rain falling on hills, a dam and lake, a pipe running steeply down to a turbine house, and a village at the edge of the lake.",
@@ -251,7 +251,7 @@
    "concept": "Wind, rivers, wood and coal are sunlight of different ages",
    "status": "defined",
    "definition": "Most of our energy sources hold energy that arrived from the Sun. They differ in how long ago that sunlight arrived and how it has been stored since.",
-   "description": "Put the last six cards side by side. Each source led back to the Sun. A solar panel takes sunlight that left the Sun about eight minutes ago. Wind is air that sunlight set moving in the last few days. The water behind a dam was lifted by sunlight in the last few weeks or months. Firewood holds sunlight from the last few years or decades. Coal holds sunlight from about 300 million years ago. So these are not five separate gifts. They are one supply, caught at different moments and stored in different ways. The older the store, the longer it took to fill. That is why coal burned today is not replaced in any time that matters to us.",
+   "description": "Put the sources from the last few cards side by side. Each source led back to the Sun. A solar panel takes sunlight that left the Sun about eight minutes ago. Wind is air that sunlight set moving in the last few days. The water behind a dam was lifted by sunlight in the last few weeks or months. Firewood holds sunlight from the last few years or decades. Coal holds sunlight from about 300 million years ago. So these are not five separate gifts. They are one supply, caught at different moments and stored in different ways. The older the store, the longer it took to fill. That is why coal burned today is not replaced in any time that matters to us.",
    "examples": [
     "A meal of rice and sambar holds sunlight from the last few months, caught by paddy, dal and vegetable plants.",
     "The petrol in a scooter and the sunlight on its seat came from the same star, many millions of years apart."
@@ -274,7 +274,7 @@
    "perspectives": [
     {
      "who": "Supporters of nuclear power, including many climate scientists",
-     "explanation": "A nuclear station releases almost no carbon dioxide while running, works day and night in any weather, and needs very little fuel and land. They count it among the safest sources for each unit of electricity made."
+     "explanation": "A nuclear station releases almost no carbon dioxide while running, works day and night in any weather, and needs very little fuel and land. They count it among the safest sources for the electricity it makes."
     },
     {
      "who": "Opponents, including the fishing communities who protested at Kudankulam from 2011",
@@ -302,7 +302,7 @@
   {
    "concept": "A unit saved at home saves about three units of coal heat",
    "status": "defined",
-   "definition": "Because a coal power station passes on only about a third of its heat as electricity, and a little more is lost in the wires, each unit not used at home avoids burning about three units' worth of coal.",
+   "definition": "A coal power station passes on only about a third of its heat as electricity, and a little more is lost in the wires. So each unit not used at home avoids burning about three units' worth of coal.",
    "description": "Storing energy is costly. Not needing it in the first place is cheaper. Recall that a coal station turns only about one unit of heat in three into electricity, and the wires lose a little more. Run that backwards. If your home uses one unit less, the station can burn about three units less of coal heat. So saving at the far end of the wire is multiplied. Lighting shows how much can be saved. An old glass bulb with a glowing wire took 60 watts. Most of that became heat, and only a little became light. An LED bulb gives the same light for about 9 watts. From 2015 a government scheme called UJALA sold more than 36 crore LED bulbs across India at low prices.",
    "examples": [
     "A newer kind of ceiling fan, with a motor called BLDC, moves the same air for about 30 watts instead of 75.",
@@ -318,7 +318,7 @@
    "concept": "Most of a home's energy goes into heating and cooling, so that is where saving counts most",
    "status": "defined",
    "definition": "Appliances that make things hot or cold take far more energy than those that give light or sound. The largest savings come from heating and cooling less, or losing less heat.",
-   "description": "Lights are easy to count, but they are now a small part of the bill. Look back at the watt numbers. The big ones were the iron, the water heater and the air conditioner. Anything that heats or cools takes a lot of energy. So the best savings are there. In the kitchen, a lid on the pot keeps heat in, and a pressure cooker cooks dal and rice with much less gas, often about half. Soaking dal and rice beforehand shortens the cooking. For an air conditioner, the Bureau of Energy Efficiency says that each degree higher on the setting saves about 6 parts in 100 of its electricity. A fan with the air conditioner at 26 degrees can feel as comfortable as 22 degrees without one.",
+   "description": "Lights are easy to count, but they are now a small part of the bill. Look back at the watt numbers. The big ones were the iron, the water heater and the air conditioner. Anything that heats or cools takes a lot of energy. So the best savings are there. In the kitchen, a lid on the pot keeps heat in, and a pressure cooker cooks dal and rice with much less gas, often about half. Soaking dal and rice beforehand shortens the cooking. For an air conditioner, the Bureau of Energy Efficiency says that each degree higher on the setting saves about 6 parts out of every 100 of its electricity. A fan with the air conditioner at 26 degrees can feel as comfortable as 22 degrees without one.",
    "examples": [
     "Heating a bucket of bath water with an electric rod takes about one unit. Bathing with half a bucket saves half a unit.",
     "A white-painted roof or a roof garden keeps the room below cooler, so the fan or air conditioner has less heat to move.",
@@ -359,7 +359,7 @@
    "concept": "Too little energy harms people as surely as too much burning does",
    "status": "defined",
    "definition": "Energy poverty means not having enough clean, reliable energy for cooking, light, cooling, pumping water and learning.",
-   "description": "Saving energy is good advice for a home that has plenty. Many homes do not. Energy use is very unequal. A person in the United States uses, on average, about ten times the electricity of a person in India. Inside India the gap is as wide. One home runs three air conditioners. Another has a single bulb and a fan, and cooks on firewood gathered by hand. A clinic without steady electricity cannot keep vaccines cold. A child without a light cannot study after dark. So the question for a country is larger than 'how do we use less?' It is also who has too little, who has more than they need, and which sources can close the gap without heating the Earth further.",
+   "description": "Saving energy is good advice for a home that has plenty. Many homes do not. Energy use is very unequal. A person in the United States uses, on average, many times the electricity of a person in India. Inside India the gap is as wide. One home runs three air conditioners. Another has a single bulb and a fan, and cooks on firewood gathered by hand. A clinic without steady electricity cannot keep vaccines cold. A child without a light cannot study after dark. So the question for a country is larger than 'how do we use less?' It is also who has too little and who has more than they need. And which sources can close the gap without heating the Earth further?",
    "examples": [
     "A vaccine fridge in a village health centre takes about one unit a day, and many lives depend on it never switching off.",
     "A solar lantern that costs a few hundred rupees can replace a kerosene lamp, with no smoke and no fuel to buy."
@@ -381,7 +381,7 @@
  "agreed": [
   {
    "text": "A wind turbine cannot collect all the energy of the wind that reaches it. The most it can take is a little under six parts in ten.",
-   "evidence": "If the blades took all the wind's energy, the air behind them would stop and block the air in front. In 1919 the German physicist Albert Betz worked out the largest share that can be taken, about 59 parts in 100. The English engineer Frederick Lanchester had reached the same figure in 1915. Modern turbines collect about 45 to 50."
+   "evidence": "If the blades took all the wind's energy, the air behind them would stop and block the air in front. In 1919 the German physicist Albert Betz worked out the largest share that can be taken, about 59 parts out of every 100. The English engineer Frederick Lanchester had reached the same figure in 1915. Modern turbines collect about 45 to 50."
   },
   {
    "text": "The amount of carbon dioxide in the air has risen by about half since people began burning coal on a large scale.",
@@ -518,23 +518,23 @@
   "three": {
    "who_am_i": "The energy that moves your hand this minute came from your last meal, and the meal held sunlight from the last few months. You are a place where sunlight passes through and does things for a while: thinks, runs, grows. You did not make that energy, and it does not stop with you.",
    "what_is_life": "Every living being is a collector. A leaf collects sunlight, a deer collects the leaf's store, a tiger collects the deer's, and bacteria and fungi collect what is left. Life is not a set of separate beings each with their own supply. Life is one stream of sunlight handed from being to being.",
-   "what_is_this_world": "A coal seam, a monsoon wind and a river are the same sunlight at different ages. Even the three sources that do not come from the Sun come from older stars, from the Earth's formation and from the Moon. Nothing on Earth runs on energy that began here. The world is joined to the sky by everything that moves in it."
+   "what_is_this_world": "A coal seam, a monsoon wind and a river are the same sunlight at different ages. Even the three sources that do not come from the Sun trace back to older stars, to the Earth's making and to the Moon's pull. Very little that moves on Earth runs on energy that began here. The world is joined to the sky by everything that moves in it."
   },
-  "thread": "We set out to list the sources of energy and found that the list kept shrinking. Coal turned into old forests, forests into sunlight, wind and rain into sunlight too. What looked like four givers was mostly one. And the Sun does not make energy either. It passes on energy that was in its atoms from the beginning. So there is no first source anywhere that we can point to, only a passing on. Consciousness is the ground from which that passing on arises, and it is not itself passed from anything. Many scientists do not accept this last step, and their view is given below.",
+  "thread": "We set out to list the sources of energy and found that the list kept shrinking. Coal turned into old forests, forests into sunlight, wind and rain into sunlight too. What looked like four givers was mostly one. And the Sun does not make energy either. It releases energy that was held in its atoms and in its own gravity. So there is no first source anywhere that we can point to, only a passing on. Consciousness is the ground from which that passing on arises, and it is not itself passed from anything. Many scientists do not accept this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Rig Veda 1.115.1",
     "teaching": "The Sun has risen, the eye of the powers of light. The Sun is the self of all that moves and all that stands still.",
-    "link": "The poet says the Sun is the inner self of every moving and unmoving thing. This lesson's science found a narrower fact that points the same way: nearly every movement on Earth, from wind to a running child, is driven by energy that came from the Sun."
+    "link": "The poet says the Sun is the inner self of every moving and unmoving thing. This lesson's science found a narrower fact that points the same way. Nearly every movement on Earth, from wind to a running child, is driven by energy that came from the Sun."
    },
    {
     "source": "Chandogya Upanishad 3.1",
-    "teaching": "The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, and the rays are the cells.",
-    "link": "Honey is food that has been gathered and stored. The text pictures the Sun as the store from which all beings feed. Coal and wood are, quite literally, stored sunlight that we feed our fires with."
+    "teaching": "The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, the air between is the honeycomb, and the rays are the bees.",
+    "link": "Honey is food that has been gathered and stored. The text pictures the Sun as the store from which all beings feed, and the rays as the ones who carry it. Coal and wood are, quite literally, stored sunlight that we feed our fires with."
    },
    {
     "source": "The Haudenosaunee Thanksgiving Address, spoken at gatherings of the Haudenosaunee peoples of North America",
-    "teaching": "The speaker greets and thanks, in turn, the waters, the plants, the winds, the thunder, the Sun as elder brother and the Moon as grandmother, and after each says that the people's minds are now one.",
+    "teaching": "The speaker greets and thanks, in turn, the waters, the plants, the winds, the thunder, the Sun as elder brother and the Moon as grandmother. After each, the people say that their minds are now one.",
     "link": "The address names as relatives the very things this lesson called sources: water, wind, plants, Sun and Moon. It treats taking from them as a relationship with duties. The science does not tell us how to feel about a source, but it does show that we depend on every one that the address names."
    }
   ],
@@ -555,8 +555,8 @@
   "practice": {
    "title": "One bite, traced back",
    "mins": 3,
-   "say": "Take one bite of your next meal and chew it slowly with your eyes closed. Ask: what plant is this from? Picture that plant standing in a field in the sunlight. Picture the light landing on the leaves, day after day, for months. Swallow. Now put a hand on your chest and feel it rise and fall. That sunlight is what is moving your hand. Stay with that for three slow breaths.",
-   "kid": "Take one bite of food and chew slowly with your eyes closed. Think of the plant it came from, standing in the Sun for months. Swallow. Put a hand on your chest and feel your breath. That sunlight is moving your hand now."
+   "say": "Take one bite of your next meal and chew it slowly with your eyes closed. Ask: what plant did this food come from? Picture that plant standing in a field in the sunlight. Picture the light landing on the leaves, day after day, for months. Swallow. Now put a hand on your chest and feel it rise and fall. That sunlight is what is moving your hand. Stay with that for three slow breaths.",
+   "kid": "Take one bite of food and chew slowly with your eyes closed. Think of the plant that this food came from, standing in the Sun for months. Swallow. Put a hand on your chest and feel your breath. That sunlight is moving your hand now."
   },
   "ask": [
    "If the energy in your body is passing through you, on the way from the Sun to somewhere else, in what sense is it yours?",
@@ -576,11 +576,11 @@
   },
   {
    "q": "Can used nuclear fuel be kept safe for the tens of thousands of years that it stays dangerous?",
-   "why_open": "Finland has built the first deep rock store, and most countries have none. No human structure or record has ever had to last that long, so the plans cannot be fully tested in advance."
+   "why_open": "Finland has built the first deep rock store, and most countries have none. No structure built by people has ever had to last that long, and no record has either, so the plans cannot be fully tested in advance."
   },
   {
    "q": "How much of the energy saved by better machines is taken back by people using them more?",
-   "why_open": "Measurements differ widely between rich and poor households, between countries and between kinds of use, and it is hard to know what people would have done without the better machine."
+   "why_open": "Measurements differ widely between rich and poor households, between countries and between kinds of use. It is also hard to know what people would have done without the better machine."
   }
  ],
  "sources": {
@@ -623,11 +623,11 @@
    "Tides of about 10 metres in the Gulf of Khambhat, and La Rance opening in 1966",
    "Kadamparai and Purulia as working pumped storage stations, and the return of about three-quarters of the energy",
    "UJALA scheme from 2015 with more than 36 crore LED bulbs",
-   "BLDC fans at about 30 watts, the Bureau of Energy Efficiency star label beginning in 2006, and its figure of about 6 parts in 100 saved for each degree on an air conditioner",
+   "BLDC fans at about 30 watts, the Bureau of Energy Efficiency star label beginning in 2006, and its figure of about 6 parts out of every 100 saved for each degree on an air conditioner",
    "A pressure cooker using about half the gas: studies vary, soften if no source is found",
    "Rebound of about a tenth to a third for homes and cars (Gillingham and others, 2016)",
    "Bhaskara II's mercury wheel dated about 1150 CE (Siddhanta Shiromani)",
-   "Betz 1919 and Lanchester 1915 for the wind limit of about 59 parts in 100",
+   "Betz 1919 and Lanchester 1915 for the wind limit of about 59 parts out of every 100",
    "Carbon dioxide at about 280 parts in a million before 1750 and above 420 now, and Keeling's record from 1958",
    "Geoneutrino results suggesting about half of the Earth's heat flow comes from radioactive atoms (KamLAND, Borexino)",
    "The Prashna Upanishad linking prana with the Sun, Rig Veda 1.115.1 and Chandogya Upanishad 3.1: check each wording against a translation",
@@ -1863,7 +1863,7 @@
      "qty": 1
     },
     {
-     "item": "2 steel tumblers or 2 stacks of books, to hold the axle ends",
+     "item": "2 stacks of books about 25 centimetres tall, and 2 plastic bags to wrap them in",
      "qty": 2
     },
     {
@@ -1882,7 +1882,7 @@
      "buy": "b-masking-tape"
     },
     {
-     "item": "a mug, and a bucket or a basin to catch the water",
+     "item": "a mug, and a bucket or a basin of water to refill it",
      "qty": 1
     },
     {
@@ -1895,7 +1895,7 @@
      "buy": "b-ruler"
     }
    ],
-   "safety": "Do this in the bathroom or at the sink, with the bucket under the wheel. Keep it away from sockets and switches. Wipe any water off the floor at once so that nobody slips. The axle ends must be blunt. The water is not for drinking, and afterwards it goes on plants or is used to mop.",
+   "safety": "Do this in the bathroom, on the floor near the drain, with the books wrapped in plastic bags. Keep it away from sockets and switches. Wipe any water off the floor at once so that nobody slips. The axle ends must be blunt. The water is not for drinking, and afterwards it goes on plants or is used to mop.",
    "record": "Fill in the table for each height. Draw your wheel with the thread and the clips. Then write three sentences: what I think, what I saw and why.",
    "context": "In this experiment you build a water wheel and use it to lift paper clips with a mug of water. You find out whether water that falls from higher lifts more. You see that a wheel only collects energy that was put into the water first.",
    "setup": [
@@ -1904,15 +1904,15 @@
      "caption": "1. Push six spoons into a clay ball, all facing the same way, and push a pencil through the middle."
     },
     {
-     "art": "The pencil resting on two upside-down steel tumblers over a bucket, with a thread wound round a taped ring on the pencil and a paper clip hook hanging down.",
-     "caption": "2. Rest the pencil on two tumblers over a bucket, with a taped ring for the thread to wind on."
+     "art": "The pencil resting on two bagged stacks of books, with the wheel hanging between them clear of the floor, a thread wound round a taped ring on the pencil and a paper clip hook hanging down.",
+     "caption": "2. Rest the pencil on two stacks of books, with a taped ring for the thread to wind on."
     },
     {
      "art": "A mug tipped over the wheel from 10 centimetres, with a few clips rising.",
      "caption": "3. Pour from 10 centimetres and count the clips that are lifted."
     },
     {
-     "art": "A mug tipped over the wheel from 50 centimetres, held by a child standing on a low stool, with many clips rising.",
+     "art": "A mug tipped over the wheel from 50 centimetres, held by a standing grown-up, with many clips rising.",
      "caption": "4. Pour from 50 centimetres and count again."
     }
    ],
@@ -1956,9 +1956,9 @@
     {
      "id": "s3",
      "mins": 8,
-     "do": "Set up the wheel. Stand two steel tumblers upside down about 25 centimetres apart on the floor, with the bucket between them. Rest the pencil ends on the tumblers so that the wheel hangs over the bucket and the spoons clear everything. Wrap a ring of masking tape 3 centimetres wide round the pencil, close to one tumbler, to make a small drum. Tie one end of the thread round the drum with a knot, and press a strip of tape over the knot. Bend a paper clip into a hook and tie it to the other end of the thread. Flick the wheel to check that it spins freely for at least 3 turns.",
+     "do": "Set up the wheel in the bathroom. Stand two stacks of books on the floor, each about 25 centimetres tall and 12 centimetres apart. Wrap each stack in a plastic bag. Rest the pencil ends on the stacks. The wheel hangs between them, and the spoons must clear the floor and the books. Wrap a ring of masking tape 3 centimetres wide round the pencil, close to one stack, to make a small drum. Tie one end of the thread round the drum with a knot, and press tape over the knot. Bend a paper clip into a hook and tie it to the other end of the thread. Flick the wheel to check that it spins freely for at least 3 turns.",
      "say": "Why do we make a tape drum for the thread? What would happen if the thread slid on a smooth pencil?",
-     "kid": "Set the pencil on the tumblers. Wind a tape ring on the pencil. Tie the thread to it.",
+     "kid": "Set the pencil on the book stacks. Wind a tape ring on the pencil. Tie the thread to it.",
      "adult": false,
      "ask": [
       {
@@ -1969,7 +1969,7 @@
        ]
       }
      ],
-     "parent": "Fix if the thread slips: add a second layer of tape and press the knot flat. Wind the thread two or three turns before you start, and tape the end down. Fix if the wheel does not spin freely: re-centre the clay, and check that the clay or spoons do not touch the tumblers. Test with 2 clips and a little pouring, to see the clips rise."
+     "parent": "Fix if the thread slips: add a second layer of tape and press the knot flat. Wind the thread two or three turns before you start, and tape the end down. Fix if the wheel does not spin freely: re-centre the clay, and check that the clay and the spoons do not touch the books. Test with 2 clips and a little pouring, to see the clips rise."
     },
     {
      "id": "s4",
@@ -1992,7 +1992,7 @@
     {
      "id": "s5",
      "mins": 12,
-     "do": "Test the high pour. Hold the string against the top of the wheel so that you can pour from 50 centimetres. A grown-up may stand on a low, steady stool to reach, or the child may hold a jug. Hang 10 clips on the hook first. If they rise at least 10 centimetres, add 10 more, and keep going. Stop when the clips do not rise 10 centimetres. Write the top score, then repeat it two more times.",
+     "do": "Test the high pour. Lay the 50 centimetre string from the top of the wheel upwards, and pour from its other end. A standing grown-up can reach this height, so nobody needs to climb. Hang 10 clips on the hook first. If they rise at least 10 centimetres, add 10 more, and keep going. Stop when the clips do not rise 10 centimetres. Write the top score, then repeat it two more times.",
      "say": "How many clips did it lift from 50 centimetres? How many times more than from 10 centimetres?",
      "kid": "Pour from 50 centimetres. Add clips each time. Find the most clips it can lift.",
      "adult": false,
@@ -2005,7 +2005,7 @@
        ]
       }
      ],
-     "parent": "A real result: the high pour lifts about 3 to 6 times as many clips as the low pour. It is often fewer than five times, because more water splashes out of the bowls. Never climb on anything wobbly. If you cannot stand safely, hold a jug on a table and pour from the edge of a cupboard instead."
+     "parent": "A real result, as a guide only: the high pour usually lifts about 2 to 5 times as many clips as the low pour. It is often fewer than five times, because more water splashes out of the bowls. If you use all 100 clips, write '100 or more'. Never climb on anything wobbly. If the pour is too high to reach, pour from the edge of a table onto a wheel set on the floor."
     },
     {
      "id": "s6",
@@ -2248,7 +2248,7 @@
        ]
       }
      ],
-     "parent": "Uranium atoms were made in exploding and colliding stars before the Sun existed."
+     "parent": "Uranium was made in stars that exploded or collided long before the Sun formed."
     },
     {
      "id": "a1s3",
@@ -2303,7 +2303,7 @@
     {
      "id": "a2s1",
      "mins": 8,
-     "do": "With a grown-up, find six appliances such as a fan, an LED bulb, an iron, a mixer, a television and a phone charger. Read the number with W beside it on each label. Write the name and the watts. Do not unplug or lift anything heavy. Some labels list 'power' or 'input'.",
+     "do": "With a grown-up, find six appliances, such as a fan, an LED bulb, an iron, a mixer, a television and a phone charger. Read the number with W beside it on each label. Write the name and the watts. Do not unplug or lift anything heavy. Some labels list 'power' or 'input'.",
      "say": "Which one do you think will have the most watts? Which the least?",
      "kid": "Find the label on six appliances. Write the watts.",
      "adult": false,
@@ -2421,7 +2421,7 @@
     {
      "id": "a3s2",
      "mins": 6,
-     "do": "Stand on a stool or chair, no more than 30 centimetres up, or hold the tray high. Pour a thin stream from the tray while the helper fans. Measure how far the grains and the bits landed from the line. Try three times.",
+     "do": "Stand and hold the tray at chest height. Pour a thin stream from the tray while the helper fans. Measure how far the grains and the bits landed from the line. Try three times.",
      "say": "Which landed nearest? Which landed farthest? What changed when the fan went faster?",
      "kid": "Pour a thin stream. Fan across it. See where each lands.",
      "adult": false,
@@ -2539,7 +2539,7 @@
       {
        "q": "How many units do you think your home uses in a day?",
        "good": [
-        "Any guess with a reason, to check against the readings.",
+        "Any guess with a reason, to check against the meter.",
         "More on hot days, when fans and coolers run."
        ]
       }
@@ -2562,7 +2562,7 @@
        ]
       }
      ],
-     "parent": "A reading is the total so far, so each day's use is the difference from the day before."
+     "parent": "A reading is the total so far, so each day's use is the difference from the day before. If you miss a day, read the meter the next day and share the two days' units equally between them. Write that you did so."
     },
     {
      "id": "p1s3",
@@ -2660,7 +2660,7 @@
     {
      "id": "ch1s3",
      "mins": 12,
-     "do": "Try a surprising change. Cut the top off a plastic bottle by asking a grown-up, to make a funnel, and use it to aim the whole stream at the cups. Or lean the wheel so that water falls on the bowls near the edge, where they push hardest. Or hang the clips from a pulley made from a bottle cap. Try each three times and write the clips.",
+     "do": "Try a surprising change. Ask a grown-up to cut the top off a plastic bottle to make a funnel. Use it to aim the whole stream at the cups. Or lean the wheel so that water falls on the bowls near the edge, where they push hardest. Or hang the clips from a pulley made from a bottle cap. Try each three times and write the clips.",
      "say": "Which design lifted the most? Which was the easiest to build?",
      "kid": "Try one new idea. Test it three times.",
      "adult": true,
@@ -2774,7 +2774,7 @@
    "rules": [
     "Shuffle the 33 cards. Deal 5 to each player. Put the rest face down as the draw pile.",
     "A trail is 3 cards with the same trail name: step 1, step 2 and step 3. A Sun wild card can stand for step 1 of any trail that begins with the Sun.",
-    "On your turn, ask one other player for a card by naming the trail and the step, such as 'Coal trail, step 2'. If they have it, they must give it to you, and you may ask again.",
+    "On your turn, ask one other player for a card by naming the trail and the step, such as 'Coal trail, step 2'. You must already hold at least one card of the trail you ask for. If they have the card, they must give it to you, and you may ask again.",
     "If they do not have it, say 'Fish', and draw one card from the draw pile. Your turn then ends.",
     "When you hold all three cards of a trail, lay them down in order, with step 1 first. Say the trail aloud from the end back to the beginning. Score 1 point.",
     "A trail that does not begin at the Sun scores 2 points. These are the nuclear, hot spring and tide trails.",
