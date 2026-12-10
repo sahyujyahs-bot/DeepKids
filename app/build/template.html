@@ -19316,6 +19316,21 @@ function lensCard(u) {
 // every lens as a chip, the family's own first
 const lensChips = () =>
   `<span class="eyebrow">Learn through something they love</span><span class="row chips">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))].map((L) => `<button class="chip" data-act="lens" data-k="${L.k}">${esc(L.name)}</button>`).join("")}</span>`;
+// Streams → Learn through what you love: every lens as a card, the family's own first
+const LENSCARD = {
+  name: "Learn through what you love",
+  about: "Cricket, cooking, music and more: things to notice in what you already love, and the lesson behind each.",
+  pic: { k: "cards", c: ["🏏", "🍳", "🎵"] },
+};
+function lensList() {
+  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>
+   <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
+     .map(
+       (L) =>
+         `<button class="menurow" data-act="lens" data-k="${L.k}"><span class="fs6">${lensMine().includes(L) ? "★" : "☆"}</span><span><b>${esc(L.name)}</b><br><span class="xs muted">${esc(L.about.split(". ")[0].replace(/\.$/, ""))} · ${L.moments.length} things to notice</span></span>${icon("next")}</button>`,
+     )
+     .join("")}</section>`;
+}
 // the family's moments that are neither tried nor turned down
 const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
 // on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
@@ -22395,16 +22410,17 @@ function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
   if (ui.strm === "trivia") return trivView();
+  if (ui.strm === "lens") return lensList();
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
-    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p><div class="intbox">${lensChips()}</div></section>
+    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
    <section class="sec strmlist">${STREAMS.map((s) => {
      const b = strmAll(s.k)[0];
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
    }).join(
      "",
-   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button></section>`;
+   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button></section>`;
   const lv = strmLevel();
   return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
