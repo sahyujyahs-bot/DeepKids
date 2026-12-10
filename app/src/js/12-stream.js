@@ -845,6 +845,11 @@ const STREAMS = [
     name: "Maths you can hold",
     about: "Shapes, numbers and patterns you cut, fold, knot and build. Paper, string and a few sticks are enough.",
   },
+  {
+    k: "shadow",
+    name: "Shadow and light",
+    about: "Play with light: shadows, mirrors, lenses and colours. A torch, a wall and a few boxes are enough.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
