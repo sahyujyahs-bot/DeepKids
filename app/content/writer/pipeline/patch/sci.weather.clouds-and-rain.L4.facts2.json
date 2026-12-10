@@ -1,0 +1,27 @@
+{
+ "unit": "sci.weather.clouds-and-rain.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.examples.2",
+   "value": "Some beetles of the Namib Desert in Africa climb a sand dune on foggy mornings. They stand head down, with their backs tilted up into the foggy wind. Fog gathers on their backs and runs down to their mouths."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.0",
+   "value": "In Kochi in July the dew point is often about 24 degrees Celsius, so a glass of cool water fogs at once."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Kochi's July dew point, now 'about 24 degrees Celsius': one weather-history table gave an average of 75 degrees Fahrenheit but did not clearly mark the month, and no weather-office figure was found. Searched 'Kochi July average dew point' and 'Kochi dew point July muggy'."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nSecond fact check 10 Dec 2026: 10 confirmed, 0 corrected, 1 softened, 1 left (Kochi's July dew point; the Namib beetle sentence was also made clearer: they stand head down with their backs tilted into the wind)."
+  }
+ ]
+}

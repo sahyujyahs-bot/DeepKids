@@ -304,7 +304,7 @@
    ],
    "perspectives": [
     {
-     "who": "John Venn in 1866 and Richard von Mises in 1919",
+     "who": "John Venn in the 1860s and Richard von Mises about 1919",
      "explanation": "A probability is the fraction that a long series of tries settles on. A single event that can never be repeated has no probability."
     },
     {
@@ -606,12 +606,11 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation needs one plastic bottle cap, a folded towel so the cap does not roll, paper and a pencil. Toss from about 30 cm with a flick so the cap turns over several times. Record in blocks of 10 up to 100, write the fraction after 10, 20, 50 and 100, predict a range for the next 50 and check. The result differs from cap to cap, so no card or question should depend on one value such as 0.62, which is given only as one family's example. If a cap lands the same way almost every time, use a wider or shallower cap. Finish with the covered-cap step, which the deep truth uses. A second investigation for the two-dice card needs two dice, or one die rolled twice, for 72 rolls. Under-5 safety: caps and dice are small parts.\n\nFact check 8 Dec 2026: 14 items checked: 9 fine (Buffon, Galileo, banana and potassium-40, Diaconis and the 350,757-flip study, Iwao, Aptamimamsa, Mahalanobis 1954, Ulam, Hanson), 1 corrected (Nala: Rituparna names the count and Nala cuts a branch and counts; no 'through the night'), 2 softened (Kerrich 1,000-toss figure removed; Indus dice 'more than 4,000 years'), 2 still unverified (roulette original report; the list of dates). The Ian Hacking attribution was softened to 'some historians'.",
+  "note": "Deep fields only. The main investigation needs one plastic bottle cap, a folded towel so the cap does not roll, paper and a pencil. Toss from about 30 cm with a flick so the cap turns over several times. Record in blocks of 10 up to 100, write the fraction after 10, 20, 50 and 100, predict a range for the next 50 and check. The result differs from cap to cap, so no card or question should depend on one value such as 0.62, which is given only as one family's example. If a cap lands the same way almost every time, use a wider or shallower cap. Finish with the covered-cap step, which the deep truth uses. A second investigation for the two-dice card needs two dice, or one die rolled twice, for 72 rolls. Under-5 safety: caps and dice are small parts.\n\nFact check 8 Dec 2026: 14 items checked: 9 fine (Buffon, Galileo, banana and potassium-40, Diaconis and the 350,757-flip study, Iwao, Aptamimamsa, Mahalanobis 1954, Ulam, Hanson), 1 corrected (Nala: Rituparna names the count and Nala cuts a branch and counts; no 'through the night'), 2 softened (Kerrich 1,000-toss figure removed; Indus dice 'more than 4,000 years'), 2 still unverified (roulette original report; the list of dates). The Ian Hacking attribution was softened to 'some historians'. Second fact check 10 Dec 2026: 1 confirmed, 0 corrected, 1 softened, 2 left. Kerrich's counts of 4 heads after 10 tosses and 44 after 100 are confirmed.",
   "main_investigation": "The Bottle Cap test: toss a cap 100 times to measure the chance of 'open side up', predict the next 50 tosses, check, and then ask what the chance is for a cap that has landed under a hand.",
   "verify": [
-   "The roulette run of 26 blacks at Monte Carlo on 18 August 1913 (widely repeated in textbooks; no original casino record found, so the unit says 'is reported').",
-   "Dates: Bayes's paper printed in 1763; Venn 1866; von Mises 1919; Everett 1957; Bohm 1952 (written from memory, not searched).",
-   "Kerrich's exact counts after 10 and 100 tosses (4 and 44; check his 1946 book)."
+   "The roulette run of 26 blacks at Monte Carlo on 18 August 1913 (widely repeated in textbooks; no original casino record found, so the unit says 'is reported'). Second pass: still only later retellings (a BBC article of 2015 is the usual source).",
+   "Venn's 'Logic of Chance' dated 1866 and von Mises's frequency theory dated 1919 (two lookups did not confirm either year; the unit now says 'in the 1860s' and 'about 1919'). Bayes 1763, de Broglie 1927, Bohm 1952 and Everett 1957 are confirmed."
   ],
   "flashcard_words": [
    "chance",

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.states.expanding-when-hot.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "The Eiffel Tower in Paris is made of iron and is about 330 metres tall. On a hot summer day it stands a little taller than in deep winter."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 4 confirmed, 0 corrected, 1 softened, 0 left."
+  }
+ ]
+}

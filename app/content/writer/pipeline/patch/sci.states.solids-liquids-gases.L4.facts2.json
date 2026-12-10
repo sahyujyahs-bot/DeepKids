@@ -1,0 +1,24 @@
+{
+ "unit": "sci.states.solids-liquids-gases.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Angle of repose of common dry grains between about 25 and 45 degrees; dune slip faces about 30 to 34 degrees; antlion pits near the angle of repose.",
+    "Quicksand: a person does not sink fully, and the fire ant raft findings (David Hu's group).",
+    "Knight, Jaeger and Nagel 1993; Waitukaitis and Jaeger 2012; Jaeger, Nagel and Behringer 1996; Liu and Nagel 1998; Janssen 1895 on silo wall loads. (Rosato and others 1987 is confirmed.)",
+    "Barnes and Walters 1985. (Bingham and the word rheology are confirmed: he proposed it in 1928 or 1929, so 'in the 1920s' is right.)",
+    "William Crookes 1879, Irving Langmuir 1928, Meghnad Saha 1920; S. N. Bose at Dhaka 1924; helium liquefying at about minus 269 degrees Celsius and solidifying at about 25 atmospheres (Keesom 1926); water at 11 km depth compressed by about 5 percent.",
+    "Plato, Cratylus 402a; Dhammapada 277; Empedocles' four roots; the Chinese five phases. (Taittiriya Upanishad 2.1, the order space, air, fire, water, earth, is confirmed.)",
+    "Joseph Black 1760s, Lavoisier 1789, Marie-Anne Paulze Lavoisier's records, Faraday 1823; India's plate moving about 5 cm a year; more than fifteen known forms of ice; Firozabad glass bangles.",
+    "Sand mining in the Kaveri and the Yamuna: illegal digging is widely reported, but no replenishment figure was found for these two rivers; big question 7 and the applications line say only that digging is reported and that, where measured, it often outpaces supply."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 1 confirmed (Reinitzer 1888 and Lehmann), 0 corrected, 0 softened, 8 left, 3 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is."
+  }
+ ]
+}

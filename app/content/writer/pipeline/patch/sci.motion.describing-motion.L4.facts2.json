@@ -1,0 +1,15 @@
+{
+ "unit": "sci.motion.describing-motion.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 3 confirmed (Zeno's arrow in Aristotle's Physics, book 6; Bhaskara II's speed at that moment; Philoponus on unequal weights), 0 corrected, 0 softened, 0 left."
+  }
+ ]
+}

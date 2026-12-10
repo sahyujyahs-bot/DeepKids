@@ -171,7 +171,7 @@ Nobody can see current, so people think with models. In the water model, a pump 
 - e.g. In the rope model, a second gripping hand anywhere on the loop slows the whole rope, as a second lamp in series does.
 - e.g. A third model uses a crowd walking a ring road with a narrow gate. It shows the same flow at every point, and it wrongly suggests that each walker decides alone.
 - **Oliver Lodge, a British physicist, in his book 'Modern Views of Electricity' of 1889:** He described mechanical models of electricity, using cords, beads and fluid, and argued that a model you can handle helps the mind to reason.
-- **Teachers at the Institute of Physics in Britain, in their guidance for schools:** They favour the rope loop, because it shows at once that nothing is used up and that energy is passed on by the whole loop. They advise using more than one model and asking pupils where each breaks down.
+- **Teachers at the Institute of Physics in Britain, in their guidance for schools:** They favour the rope loop, because it shows at once that nothing is used up and that energy is passed on by the whole loop. They advise choosing one model and using it steadily, and knowing where it is strong and where it is weak.
 ### The energy reaches the lamp through the space around the wires · *debated*
 **Definition:** In a circuit, energy travels from the cell to the lamp through the electric and magnetic fields in the space around the wires. The wires guide these fields.
 

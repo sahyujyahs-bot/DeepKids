@@ -7588,6 +7588,25 @@ header.top #backTop {
 .segmain button {
   flex: 0 0 auto;
 }
+/* four tabs or fewer share the width: all in view on a phone, nothing to scroll */
+.segmain.fit {
+  padding-right: 4px;
+  mask-image: none;
+}
+.segmain.fit button {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0 6px;
+}
+@media (max-width: 400px) {
+  .segmain.fit button {
+    font-size: var(--fs-3) !important;
+  }
+}
+/* the small switch under a page's tabs, between the sections one tab holds */
+.pagetop > .seg:not(.segmain) {
+  margin-top: 2px;
+}
 /* beside the strip, below desktop width: a round button that drops a list of every tab with one line on what it holds */
 .pagetabs {
   position: relative;
@@ -9161,9 +9180,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="a4245e92e35cab055e";window.DK_APPV="a4245e92e3";window.DK_DATAV="5cab2cff4f";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=a4245e92e35cab055e"></script>
+<script>window.DK_BUILD="18bfaba7e5cb6a055e";window.DK_APPV="18bfaba7e5";window.DK_DATAV="cb6aace3ce";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=18bfaba7e5cb6a055e"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=a4245e92e35cab055e"></script>
+<script src="/platform.js?v=18bfaba7e5cb6a055e"></script>
 </body>
 </html>

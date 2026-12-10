@@ -1,0 +1,40 @@
+{
+ "unit": "sci.light.light-in-space.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.2.who",
+   "value": "Ibn al-Haytham, in Cairo, in a work on the light of the Moon written in the early 1000s CE"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.2.explanation",
+   "value": "He argued that the Moon cannot be a smooth mirror, or we would see only a small bright image of the Sun on it. Each point of its lit surface must send sunlight out in every direction."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "To the eye, the Moon and the planets are lamps. For thousands of years many people took them to be exactly that, and it was a fair reading of what they saw. The first doubts came from the Moon's changing shape. About 450 BCE the Greek thinker Anaxagoras taught that the Moon is a body like the Earth, lit by the Sun. In 499 CE Aryabhata, in Bihar, wrote that the Earth, the Moon and the planets are each half bright and half dark. He explained eclipses by shadows. In the early 1000s CE, in Cairo, Ibn al-Haytham argued that every point of the Moon's lit surface sends sunlight out in all directions. But the planets stayed in doubt, because to the eye they are only points. In 1610 Galileo turned a telescope on Venus and saw phases like the Moon's. A body that shows phases is a dark ball lit from one side. In the 1860s astronomers spread the light of planets into colours and found the same pattern of dark lines as in sunlight. After that there was no doubt that the planets shine by light borrowed from the Sun."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.who",
+   "value": "Some scholars of the ancient world, including the Babylonian priest Berossus, who is reported to have taught that the Moon is a ball with one shining half"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "So is it strictly true that planets make no light? Not quite. Anything that holds heat gives off a kind of light called infrared, which is beyond the red that our eyes can see. Every planet glows in infrared, by night as well as by day. Jupiter gives off more energy this way than it receives from the Sun, between one and a half and two times as much. It is still slowly losing the heat of its making. Planets also make a little visible light. Lightning flashes on Jupiter and on Earth. Volcanoes glow on Io, a moon of Jupiter. And the night side of the Earth is dotted with the lamps of cities."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 13 confirmed, 1 corrected, 2 softened, 0 left."
+  }
+ ]
+}

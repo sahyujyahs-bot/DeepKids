@@ -188,7 +188,7 @@ Careful measurements of the field's strength began in the 1830s. Since then the 
 **Definition:** Magnetotactic bacteria are bacteria who build a chain of tiny magnetic crystals inside their one cell. The chain lines the cell up with the Earth's field.
 
 People are not the first makers of compass needles. In the mud of ponds and sea beds live bacteria who build a row of tiny magnetic crystals inside their one cell. The row works as a compass needle. The Earth's field turns the whole bacterium to line up with it, and the bacterium swims along that line. Remember the dip. In the north the field slants down into the ground, so these bacteria swim north and downwards. That takes them to the deeper mud, where there is the small amount of oxygen that suits them. Bacteria of this kind in the southern half of the world swim the opposite way along the field, which is also downwards.
-- e.g. Each crystal is far smaller than a bacterium, and a chain may hold about 10 to 20 of them.
+- e.g. Each crystal is far smaller than a bacterium, and a chain often holds about 15 to 20 of them.
 - e.g. Even after such a bacterium dies, the body still turns to line up with a magnet, because the chain of crystals is still there.
 - e.g. A drop of pond mud under a microscope, with a magnet beside it, shows them gathering at one edge of the drop. Is such a bacterium alive, and a needle not? Science has no final definition of life, only working ideas.
 - **Salvatore Bellini, an Italian doctor, in 1963, and Richard Blakemore, an American student, in 1975:** Bellini saw bacteria that always swam north and wrote reports that were not published for many years. Blakemore found them again without knowing of Bellini, and showed the chain of crystals.

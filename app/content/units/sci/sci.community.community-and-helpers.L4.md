@@ -86,7 +86,7 @@ Why does one person not do everything for themselves? Try to imagine growing you
 **Definition:** Many kinds of animals live in groups whose members do different jobs, share food and rely on one another.
 
 People are animals, and living in a community is far older than people. In a honeybee hive of tens of thousands, some bees feed the young and some build comb. Some guard the door and some fly out for nectar. A bee changes jobs as she grows older. A herd of Asian elephants is usually led by the oldest female. In dry years she leads the herd to water she visited long ago. Vampire bats in Central and South America feed on blood, and a bat who finds none for two or three nights may starve. Researchers saw bats give up part of their meal to a hungry roost mate.
-- e.g. In 1984 the American biologist Gerald Wilkinson reported that vampire bats share food mostly with relatives. They also share with roost mates who had shared with them before.
+- e.g. In 1984 the American biologist Gerald Wilkinson reported on vampire bats who share food. They share with relatives. They share just as much with roost mates who are likely to share back.
 - e.g. Weaver ants in a mango tree in Kerala hold leaf edges together in a chain. Other ants glue the edges with silk from their young.
 - e.g. A study of African elephants in a drought of 1993 found that herds led by older females lost fewer calves.
 - **Peter Kropotkin, a Russian naturalist, in 'Mutual Aid' of 1902:** After years of watching animals in Siberia, he argued that helping one another is as important in nature as competing. The groups that cooperate best, he wrote, are often the ones that last.
@@ -102,7 +102,7 @@ In a small village, everyone knows everyone. If you lend a neighbour rice, you b
 **Definition:** A community institution is an organisation with a set purpose, agreed rules and named roles. It goes on serving people even when the individuals working in it change.
 
 A kind neighbour may teach children to read. If she moves away, the teaching stops. A school is different. It has a purpose, rules, a timetable and posts that are filled again when someone leaves. So the school keeps teaching for a hundred years. That is what makes it an institution. Near most homes in India you can find a school, a health centre and an anganwadi for young children. You can also find a post office, a ration shop, a police station, a fire station, a library and a bank. Each one does a job that a family could not do alone, and each is open to everyone.
-- e.g. India has about one and a half lakh post offices, most of them in villages. Many also keep savings accounts.
+- e.g. India has more than one and a half lakh post offices, most of them in villages. Many also keep savings accounts.
 - e.g. An anganwadi gives young children a meal, play and health checks. The scheme began in 1975 and there are now more than 13 lakh centres.
 - e.g. A ration shop sells grain at a low fixed price to families who hold a ration card.
 - e.g. A public library lends the same book to hundreds of readers, one after another.
@@ -187,7 +187,7 @@ A big bank is not the only way to save. For a long time many poor families, and 
 **Definition:** An ATM, or Automated Teller Machine, is a machine linked to bank records. A person with a bank card and a secret number called a PIN can take cash out of their account at any time of day.
 
 A teller is the bank worker who hands out cash at the counter. An ATM is a machine that does this job. A person puts in their bank card and types a secret number, called a PIN, usually of four digits. The machine asks the bank's computer if the PIN is right and if the account holds enough money. If so, it counts out the notes, and the bank lowers the record of that account by the same amount. This takes under a minute and works day and night, as long as the machine has cash, power and a link to the bank. Banks set a limit on how much can be taken out in a day.
-- e.g. The first cash machine opened at a bank in London in 1967. India's first ATM was set up in Mumbai in 1987.
+- e.g. By the usual account, the first cash machine opened at a bank in London in 1967. India's first ATM is usually dated to 1987, in Mumbai.
 - e.g. India now has more than two lakh ATMs.
 - e.g. A person can use the ATM of another bank, because the banks' computers are linked. After a few free uses each month, a small fee may be charged.
 - e.g. At some machines a person can now take out cash by scanning a code with a phone app, with no card.

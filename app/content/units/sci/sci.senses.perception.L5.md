@@ -155,7 +155,7 @@ Shut your eyes and think of a red hibiscus. Do you see something? Is it sharp, f
 ### Does where you grow up change what you see? Scientists disagree · *debated*
 **Definition:** The cultural hypothesis says that some visual illusions fool people more or less depending on the surroundings they grew up in. The opposing view says these illusions come from how eyes and brains are built, and are much the same in everyone.
 
-In the arrow illusion, two equal lines look unequal because of the fins on their ends. In 1901 and 1902 the British researcher W. H. R. Rivers tested the Toda people of the Nilgiri hills. He reported that they were fooled less by the arrow illusion than people he tested in England. In the 1960s Marshall Segall's team tested nearly 2,000 people in many societies and found the same pattern. They suggested that people raised among straight walls and square corners learn to read such lines as edges in depth. Other scientists doubt this. The argument is still going on.
+In the arrow illusion, two equal lines look unequal because of the fins on their ends. In 1901 and 1902 the British researcher W. H. R. Rivers tested the Toda people of the Nilgiri hills. He reported that they were fooled less by the arrow illusion than people he tested in England. In the 1960s Marshall Segall's team tested well over a thousand people in many societies and found the same pattern. They suggested that people raised among straight walls and square corners learn to read such lines as edges in depth. Other scientists doubt this. The argument is still going on.
 - e.g. A traditional Toda house is shaped like half a barrel, with a curved roof and few sharp corners.
 - e.g. A room in a city flat has dozens of straight edges and right-angled corners in view at any moment.
 - e.g. Pigeons, fish and several other animals tested with the arrow illusion also respond as if the lines were unequal.
@@ -181,7 +181,7 @@ After meeting so many illusions, you may think the brain is easy to fool. The op
 **Definition:** Many technologies work by giving the senses only the signals the brain needs to make a guess, and leaving the rest out.
 
 A phone screen has only three colours of tiny lights: red, green and blue. When red and green dots glow side by side, your three kinds of cone send the same signals as real yellow light would. You see yellow. A film is a row of still pictures shown about 24 times each second, and the brain joins them into movement. A music file such as an MP3 is small because it leaves out quiet sounds that a louder sound would hide from you anyway. Each of these would fail for an animal with different senses. They are made to fit the guesses of human brains.
-- e.g. In 1861 the Scottish physicist James Clerk Maxwell showed the first colour photo, made from three pictures taken through red, green and blue glass.
+- e.g. In 1861 the Scottish physicist James Clerk Maxwell showed the first colour photo, made from three pictures taken through red, green and blue filters.
 - e.g. A bird with four kinds of cone would probably not see the colours on a television as true to life.
 - e.g. In 2016 two artists in Ahmedabad, Saumya Pandya Thakkar and Shakuntala Pandya, painted a road crossing so that its stripes look like raised blocks. The aim was to make drivers slow down.
 - e.g. Virtual reality headsets show each eye a slightly different picture, and the brain builds depth from the two.

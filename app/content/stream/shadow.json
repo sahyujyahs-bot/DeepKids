@@ -249,7 +249,7 @@
   "level": 2,
   "idea": "A flat shape between a light and a thin screen becomes a moving picture for people on the other side.",
   "need": "thick card (an old carton), scissors, sticks or straws, tape, a white cloth or thin white paper, a torch or lamp, string or pegs to hang the cloth",
-  "about": "In Andhra the art is tholu bommalata, in Karnataka togalu gombeyaata, in Kerala tholpavakoothu, in Odisha ravanachhaya: puppets of painted leather held against a lit cloth, telling stories through the night. Make card puppets and a screen, and tell a story of your own.",
+  "about": "In Andhra the art is tholu bommalata, in Karnataka togalu gombeyaata, in Kerala tholpavakoothu, in Odisha ravanachhaya: puppets of leather, many of them painted, held against a lit cloth, telling stories through the night. Make card puppets and a screen, and tell a story of your own.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -481,7 +481,7 @@
     "t": "Press the lit torch against your palm in the dark. What colour comes through your fingers? Your hand blocks most of the light, but not all."
    }
   ],
-  "after": "Why is a bathroom window made of cloudy glass? Why are curtains thick in some rooms and thin in others? Hold a leaf up to the sun and look at the veins: the leaf is using the light that does not come through. Add milk to a glass of water one drop at a time: when does it change families?"
+  "after": "Why is a bathroom window made of cloudy glass? Why are curtains thick in some rooms and thin in others? Hold a leaf up to the sun and look at the veins: the leaf is using much of the light that does not come through. Add milk to a glass of water one drop at a time: when does it change families?"
  },
  {
   "id": "periscope",
@@ -968,7 +968,7 @@
   "level": 5,
   "idea": "At the same moment, every upright thing and its shadow are in the same proportion. Measure one small pair, and you can work out a height that you cannot reach.",
   "need": "a straight stick about one metre long, a measuring tape, a sunny day, a tall tree, pole or building with a shadow on flat ground, paper, a pencil",
-  "about": "How tall is the tree outside? No ladder is needed. Thales of Miletus is said to have measured the Great Pyramid this way about 2,600 years ago, and surveyors in India used shadows for centuries.",
+  "about": "How tall is the tree outside? No ladder is needed. Thales of Miletus is said to have measured the Great Pyramid this way about 2,600 years ago, and astronomers in India measured with the shadow of an upright stick for centuries.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -1228,6 +1228,6 @@
     "t": "Test other discs: only red and green, only blue and yellow, half black and half white. Guess each result before you spin."
    }
   ],
-  "after": "Why did the water spread the colours? Each colour bends by a slightly different amount. Which bent most? Your disc probably went greyish, not white: why might paint behave differently from light? C. V. Raman, crossing the sea in 1921, asked why the water was blue, and his answer led to a Nobel Prize. Why is the sky blue at noon and red at sunset?"
+  "after": "Why did the water spread the colours? Each colour bends by a slightly different amount. Which bent most? Your disc probably went greyish, not white: why might paint behave differently from light? C. V. Raman, crossing the sea in 1921, asked why the water was blue, and the search for an answer led to a Nobel Prize. Why is the sky blue at noon and red at sunset?"
  }
 ]

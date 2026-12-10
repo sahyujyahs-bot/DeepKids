@@ -521,14 +521,14 @@
     "t": "Look at your wires. Why is the metal inside covered in plastic? Why are the handles of an electrician's tools covered in rubber?"
    }
   ],
-  "after": "The grey part of a pencil is graphite, which is not a metal, and yet it lets some electricity through. Is the bulb as bright as with the spoon? Your own body lets electricity through too, which is why wall sockets are deadly and small batteries are not. Dip the two wire ends in plain water, then stir in salt. Does anything change?"
+  "after": "The grey part of a pencil is graphite, which is not a metal, and yet it lets some electricity through. The bulb may glow only faintly or not at all: try a short pencil. Dip the two wire ends in salty water. The bulb stays dark, yet salt water does carry a little electricity, too little to light a bulb. So a dark bulb means not enough, not always none. Your own body carries electricity too: a small battery cannot push enough through you to feel, but a wall socket can push enough to kill."
  },
  {
   "id": "twolights",
   "name": "Two lights, two ways",
   "level": 3,
   "idea": "Two bulbs can share one path, or each can have a path of its own. The two ways behave very differently.",
-  "need": "two AA batteries in a holder (3 volts; a holder costs about 20 rupees), two torch bulbs of the same kind, about six pieces of wire, tape",
+  "need": "two AA batteries in a holder (3 volts; a holder costs about 20 rupees), two torch bulbs of the same kind, marked 2.5 or 3 volts (a 1.5-volt bulb would burn out on two batteries), about six pieces of wire, tape",
   "about": "There are two ways to join two bulbs to one battery. One way is how old strings of festival lights were wired. The other is how your home is wired. Build both and find out why. Use only small batteries. Never use a wall socket.",
   "cover": {
    "k": "draw",
@@ -941,14 +941,14 @@
     }
    }
   ],
-  "after": "Why do flat blades move almost no air? Look at a ceiling fan's blades from the side. Spin the motor's shaft fast with your fingers while its wires touch an LED's legs: a motor run backwards makes electricity. That is how a wind turbine and a dam work."
+  "after": "Why do flat blades move almost no air? Look at a ceiling fan's blades from the side. Wind a thread around the motor's shaft and pull it fast while the motor's wires touch an LED's legs. You may see a flicker (if not, swap the legs): a motor run backwards makes electricity. That is how a wind turbine and a dam work."
  },
  {
   "id": "steadyhand",
   "name": "The steady hand game",
   "level": 4,
   "idea": "A circuit can be closed by an accident as well as by a switch. A game can be built from a gap that the player must not close.",
-  "need": "two AA batteries in a holder, a small buzzer (3 volts, about 20 rupees) or a torch bulb, about half a metre of thick bare wire (a wire coat hanger or thick copper wire), ordinary wire, tape, a block of thermocol or a cardboard box",
+  "need": "two AA batteries in a holder, a small buzzer (3 volts, about 20 rupees) or a torch bulb, about half a metre of thick bare wire (a wire coat hanger with the paint sanded off, or thick copper wire), ordinary wire, tape, a block of thermocol or a cardboard box",
   "about": "Move a wire loop along a twisting track without touching. One touch and the buzzer sounds. Build the game, then make it hard enough to challenge the grown-ups. Use only small batteries. Never use a wall socket.",
   "cover": {
    "k": "draw",
@@ -1108,7 +1108,7 @@
   "name": "A torch you can really use",
   "level": 5,
   "idea": "Engineering is a loop: decide what is needed, plan, build, test, and improve. The first version is never the last.",
-  "need": "two AA batteries, a torch bulb or a bright white LED, wires, foil, tape, card or a cardboard tube, your paper clip switch or a new design, scissors",
+  "need": "two AA batteries, a torch bulb marked 2.5 or 3 volts or a bright white LED, wires, foil, tape, card or a cardboard tube, your paper clip switch or a new design, scissors",
   "about": "You know every part of a torch now: a battery, a light, a switch, a complete path. Design and build one that someone in your home would truly use in a power cut. Use only small batteries. Never use a wall socket.",
   "cover": {
    "k": "draw",
@@ -1245,7 +1245,7 @@
   "level": 5,
   "idea": "A solar panel turns light straight into electricity, with no moving parts and no fuel. How much it gives depends on how much light falls on it.",
   "need": "a small solar panel (3 to 6 volts, about 100 to 150 rupees), your toy motor with a fan or a card disc on its shaft, or an LED, wires, a protractor, card, a sunny day",
-  "about": "India is building some of the largest solar parks on Earth, and millions of homes and farm pumps here already run on sunlight. Replace your batteries with a panel, and measure what the sun can do. Never join a panel to a wall socket or to house wiring.",
+  "about": "India is building some of the largest solar parks on Earth, and lakhs of homes and farm pumps here already run on sunlight. Replace your batteries with a panel, and measure what the sun can do. Never join a panel to a wall socket or to house wiring.",
   "cover": {
    "k": "draw",
    "w": 200,
