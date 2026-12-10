@@ -9,7 +9,6 @@ addEventListener("pagehide", () => {
   }
 });
 window.addEventListener("dk-needs-credits", needsCredits);
-document.addEventListener("toggle", sgroupOpen, true); // a Settings group built on opening
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -245,32 +244,6 @@ document.addEventListener("change", async (e) => {
     S.mode = t.value;
     S.plus = t.value !== "books";
     sfx("tick");
-    commit();
-    return;
-  }
-  if (t.dataset.remf) {
-    REM()[t.dataset.remf] = t.value;
-    commit();
-    return;
-  }
-  if (t.dataset.remck) {
-    const R = REM(),
-      k = t.dataset.remck;
-    if (k === "notif" && t.checked && typeof Notification !== "undefined") {
-      Notification.requestPermission()
-        .then((p) => {
-          R.notif = p === "granted";
-          if (!R.notif) toast("Pop-ups were not allowed on this phone");
-          commit();
-        })
-        .catch(() => {
-          R.notif = false;
-          toast("Pop-ups aren't available here");
-          commit();
-        });
-      return;
-    }
-    R[k] = t.checked;
     commit();
     return;
   }

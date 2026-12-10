@@ -159,27 +159,13 @@ function updBack() {
     c.setAttribute("aria-label", bk ? "Back" : "Close");
   }
 }
-// a group's body can be given as a function: it is built when the group is opened, so a slow one does not hold up opening Settings
-const SGLAZY = {};
-function sgroupOpen(e) {
-  const d = e.target;
-  if (!d.matches?.(".sgrp[data-lazy]") || !d.open || d.dataset.done) return;
-  d.querySelector(".sgbody").innerHTML = SGLAZY[d.dataset.lazy]();
-  d.dataset.done = 1;
-  setSheetTitle("App settings"); // building a group can name the sheet after itself
-}
-// one folding box of settings; a long one is drawn only when it is opened
-const setGrp = (id, t, sub, body, open) => {
-  const now = open || ui.sopen === id || typeof body !== "function";
-  if (!now) SGLAZY[id] = body;
-  return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
-};
-// Profile → App settings: the switches, then the calendar link, reminders, what was asked, and the family's data
+// one folding box of settings
+const setGrp = (id, t, sub, body, open) =>
+  `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
+// Profile → App settings: the switches, then the calendar link, what was asked, and the family's data
 function appSetBody() {
-  const R = S.rem || {};
   return `<div class="card"><label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p></div>
   ${setGrp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
-  ${setGrp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
   ${setGrp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${setGrp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
 <p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your claude.ai account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
@@ -252,7 +238,6 @@ function renderSheetBody(top) {
     rfset: rfsetView,
     wfguide: wfGuideView,
     wsv: wsViewSheet,
-    rem: remView,
     iopts: ioptsView,
     evpre: evpreView,
     evdone: evdoneView,

@@ -97,28 +97,6 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     commit();
     location.reload;
   });
-  // 3. Settings opens without building the slow group; it is built when the group opens, and the sheet keeps its name
-  await p.evaluate(() => {
-    ui.prof = "app";
-    openSheet({ mode: "profile" });
-  });
-  await p.waitForTimeout(500);
-  const st = await p.evaluate(() => {
-    const g = document.querySelector('.sgrp[data-lazy="rem"]');
-    const before = g ? g.querySelector(".sgbody").innerHTML.length : -1;
-    if (g) g.open = true;
-    return { lazy: !!g, before };
-  });
-  await p.waitForTimeout(600);
-  const st2 = await p.evaluate(() => ({
-    after: document.querySelector('.sgrp[data-lazy="rem"] .sgbody')?.innerHTML.length,
-    title: document.querySelector("#sheetTitle, .sheettitle, dialog[open] h2")?.textContent || "",
-  }));
-  check(
-    "the Reminders group is built when it is opened (" + st.before + " -> " + st2.after + ")",
-    st.lazy && st.before === 0 && st2.after > 200,
-  );
-  await p.evaluate(() => document.querySelector("dialog[open]")?.close());
   // 4. desktop: the track switch and the tab bars fit
   await p.setViewportSize({ width: 1280, height: 800 });
   await p.evaluate(() => {
