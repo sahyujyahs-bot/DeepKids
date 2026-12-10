@@ -10370,32 +10370,27 @@ function curatedFor(u) {
 const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
 const LIBT = [
-  ["topics", "Syllabus"],
-  ["shelf", "To read"],
+  ["topics", "Lessons"],
   ["read", "Read online"],
   ["suggest", "Worth buying"],
   ["watch", "Watch"],
   ["games", "Games"],
-  ["science", "Resources"],
+  ["science", "Curated resources"],
   ["research", "Research papers"],
-  ["have", "Things at home"],
+  ["have", "HomeShelf"],
   ["mine", "Notes"],
   ["liked", "Liked"],
 ];
 // The Library shows five tabs; the small switch under a tab moves between its sections.
 const LIBTABS = [
-  ["Syllabus", ["topics"], "Every chapter of every board, by subject and class"],
   [
-    "Books",
-    ["shelf", "read", "suggest"],
-    "Book recommendations by age, free books to read online, and what is worth buying",
+    "Knowledge Base",
+    ["topics", "games", "research"],
+    "Every unit and chapter, our own games, and real research papers made easy",
   ],
-  [
-    "Watch and play",
-    ["watch", "games", "science", "research"],
-    "Videos, games, free activities, and real research papers made easy",
-  ],
-  ["Yours", ["have", "mine"], "Things you have at home, and your own notes and study material"],
+  ["Books", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
+  ["Curated", ["watch", "science"], "Videos and free activities we have picked from around the world"],
+  ["Yours", ["have", "mine"], "HomeShelf (what you have at home), and your own notes and study material"],
   ["Liked", ["liked"], "Every unit, chapter and paper you have hearted"],
 ];
 function resChapters(r) {
@@ -11286,7 +11281,6 @@ function viewLibrary() {
   let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
-  if (t === "shelf") h += shelfTab();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();
@@ -11316,7 +11310,7 @@ function viewLibrary() {
   }
   if (t === "suggest") {
     const have = new Set(inv.map((i) => i.name.toLowerCase()));
-    h += `<section class="sec"><p class="sm muted">Picked for ${esc(S.child || "your child")}'s age and syllabus. Links go to the shop or maker; check the price there.</p>${Object.keys(
+    h += `${shelfTab()}<section class="sec"><div class="sech"><h3>Games, kits and more books</h3></div><p class="sm muted">Picked for ${esc(S.child || "your child")}'s age and lessons. Links go to the shop or maker; check the price there.</p>${Object.keys(
       CATS,
     )
       .map((c) => {
@@ -11883,7 +11877,7 @@ function myBooksTab() {
     f = ui.mbFiles || [],
     subj = ui.mbSubj || S.subjects[0] || "sci";
   const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
-    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under Things at home.</p>
+    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under HomeShelf.</p>
     <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept="application/pdf,image/*" multiple hidden></label>
     ${
       f.length
@@ -13217,7 +13211,7 @@ function viewStream() {
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
-    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
+    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p><div class="intbox">${lensChips()}</div></section>
    <section class="sec strmlist">${STREAMS.map((s) => {
      const b = strmAll(s.k)[0];
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
@@ -13225,7 +13219,7 @@ function viewStream() {
      "",
    )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button></section>`;
   const lv = strmLevel();
-  return `<section class="sec pagetop"><button class="link" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
+  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
    ${strmLevelBar(lv)}
    <div class="grid2">${strmAll(now.k)
@@ -13333,7 +13327,7 @@ function trivStart(k, lv) {
 // the packs that have questions at the level chosen
 function trivList() {
   const lv = strmLevel();
-  return `<section class="sec pagetop"><button class="link" data-act="strmall">${icon("back")}All streams</button><h1>${TRIVIA.name}</h1><p class="sm muted">${TRIVIA.about}</p></section>
+  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${TRIVIA.name}</h1><p class="sm muted">${TRIVIA.about}</p></section>
    <section class="sec">${strmLevelBar(lv)}
    <div class="grid2">${(DATA.trivia || [])
      .filter((P) => P.levels[lv])
@@ -14539,7 +14533,7 @@ const ADDJOB = {
   remind: "It shows on Today at that time.",
   rest: "A routine on the calendar. Lessons are planned around it.",
   other: "It goes on the calendar on that day, and lessons fit around it.",
-  have: "It goes on Things at home, in the Library, and shows up next to the lessons it fits. Separate several with commas.",
+  have: "It goes on HomeShelf, in the Library, and shows up next to the lessons it fits. Separate several with commas.",
 };
 // the kind chosen in Add by hand, with who and how often it repeats (the kind's own default until changed)
 function qaPick() {
@@ -14636,8 +14630,8 @@ function quickSave(root) {
     ];
     toast(
       L.length === 1
-        ? `${L[0].name} added to Things at home, in the Library`
-        : `${L.length} things added to Things at home, in the Library`,
+        ? `${L[0].name} added to HomeShelf, in the Library`
+        : `${L.length} things added to HomeShelf, in the Library`,
     );
   } else if (kd === "did" || kd === "went") {
     ui.qdraft = null;
@@ -17481,6 +17475,9 @@ function searchInterest(q) {
   save();
   toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
 }
+// the box to type a new interest in
+const intAddRow = () =>
+  `<span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span>`;
 // the interests as chips to remove, with a box to add one: on Unschooling's Today and in Plan settings
 const intBox = () =>
   `<div class="intbox"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
@@ -17488,9 +17485,7 @@ const intBox = () =>
       (x) =>
         `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
     )
-    .join(
-      "",
-    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span>${lensChips()}</div>`;
+    .join("")}</span>${intAddRow()}${lensChips()}</div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -17841,20 +17836,27 @@ function intRow(x) {
     ].filter(Boolean);
   return `<div class="introw"><div class="sech"><b>${esc(x.t)}</b><button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div><p class="xs muted">${U.length ? count.join(" · ") : "No topic found yet. Research papers and projects on it are picked first."}</p>${going.map((u) => intUnit(u, true)).join("")}${fin.map((u) => intUnit(u)).join("")}${left.length ? `<button class="btn soft sm self-start" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : ""}</div>`;
 }
+// Profile: the child (name, age, what they love) and the parent, in one place. It opens from the top of App settings and
+// from the face at the top of Progress
+function profileView() {
+  const I = intSt(),
+    kid = esc(S.child || "Your child");
+  setSheetTitle("Profile");
+  return `<section class="sec"><div class="sech"><h3>${kid}</h3>${kidBlob("", "happy", 'width="44" height="44"')}</div>
+   <button class="menurow" data-act="profedit"><span><b>Name, age and class</b><br><span class="xs muted">${kid}${S.age ? ", " + S.age : ""} · ${esc(trackName())}</span></span>${icon("next")}</button></section>
+   <section class="sec"><div class="sech"><h3>What ${kid} loves</h3><span class="xs muted">${I.length}</span></div><p class="sm muted">These choose the lessons, things to make and trivia on Today.</p>
+   <div class="intbox">${intAddRow()}</div>${I.length ? `<div class="card intlist">${I.map(intRow).join("")}</div>` : ""}<div class="intbox">${lensChips()}</div></section>
+   <section class="sec"><div class="sech"><h3>You</h3>${youBlob("", "happy", 'width="44" height="44"')}</div>
+   <button class="menurow" data-act="parent"><span><b>${pname() ? esc(pname()) : "About you"}</b><br><span class="xs muted">Your name, wake-up time and when you prepare</span></span>${icon("next")}</button></section>`;
+}
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
-  const I = intSt(),
-    K = lifeSkills(),
+  const K = lifeSkills(),
     M = lifeSt()
       .slice()
       .sort((a, b) => (a.date < b.date ? 1 : -1)),
     mx = Math.max(1, ...K.map((x) => x.mins));
   return `<section class="sec"><button class="btn" data-act="lifeadd">＋ Something they did or said</button></section>
-   <section class="sec"><div class="sech"><h3>Interests</h3><span class="xs muted">${I.length}</span></div>${
-     I.length
-       ? `<div class="card" style="gap:0">${I.map(intRow).join("")}</div>`
-       : `<p class="sm muted">Tell the Planner what your child loves (“She is interested in stitching and space”), and DeepKids links it to topics.</p>`
-   }</section>
    <section class="sec"><div class="sech"><h3>Skills</h3><span class="xs muted">from classes and practice</span></div>${
      K.length
        ? `<div class="col" style="gap:10px">${K.map((x) => `<div class="hbar"><span class="sm"><b>${esc(x.name)}</b> · ${esc(SKILLCAT[x.cat] || "Skill")} · ${x.n} session${x.n === 1 ? "" : "s"}, ${hmin(x.mins)} since ${esc(fmt(x.from))}</span><div class="hb"><i style="width:${(x.mins / mx) * 100}%"></i></div></div>`).join("")}</div>`
@@ -17938,6 +17940,15 @@ Object.assign(ACT, {
     addInterest(v);
     sfx("ok");
     commit();
+  },
+  profile() {
+    sfx("flip");
+    openSheet({ mode: "profile" });
+  },
+  profedit() {
+    ui.sopen = "you";
+    sfx("flip");
+    openSheet({ mode: "settings" });
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);
@@ -18218,11 +18229,23 @@ function onTrackView() {
     ? `<section class="sec"><div class="sech"><h3>How we compare with school</h3></div><div class="card ontrack"><p class="sm">This compares what ${esc(S.child || "your child")} has finished with what a child at school in the same class would have covered by today. Whenever you started, it is always measured against the whole school year. A topic here is one unit of the class, and each takes several lessons.</p><div class="yearstrip"><div class="ys-top"><b>${Math.round(Y.gone * 100)}%</b><span class="sm">of the school year has gone</span></div><div class="ysbar"><i style="width:${Math.round(Y.gone * 100)}%"></i>${[...Array(12)].map((_, k) => `<span>${MN[((S.yearStartMonth ?? 3) + k) % 12][0]}</span>`).join("")}</div><p class="xs muted">${fmt(Y.start)} to ${fmt(Y.end)} · Each subject below is measured against the class your child is working at.</p><label class="xs muted">School year starts in <select class="inp" style="width:auto" data-yearstart="1">${MN.map((n, i) => `<option value="${i}" ${(S.yearStartMonth ?? 3) === i ? "selected" : ""}>${n}</option>`).join("")}</select></label></div>${rows}</div></section>`
     : "";
 }
+// Progress → Overview: what was started and is not finished yet, each with a Finish button
+function startedSec() {
+  const U = S.subjects.flatMap((s) => plannedUnits(s).filter((u) => statusOf(u.k) === "learning"));
+  return U.length
+    ? `<section class="sec"><div class="sech"><h3>Started, to finish</h3><span class="xs muted">${U.length}</span></div><div class="card intlist">${U.map((u) => intUnit(u, true)).join("")}</div></section>`
+    : "";
+}
 function viewJourneyTabs() {
   const k = seg("journey"),
     kid = esc(S.child || "Your child");
   let h =
-    pageHead(`${kid}'s progress`, kidBlob("", "happy", 'width="50" height="50"')) + segBar("journey") + `</section>`;
+    pageHead(
+      `${kid}'s progress`,
+      `<button class="plain" data-act="profile" aria-label="Profile">${kidBlob("", "happy", 'width="50" height="50"')}</button>`,
+    ) +
+    segBar("journey") +
+    `</section>`;
   if (k === "overview") {
     const o = viewJourney0().replace(
       /<button class="menurow" data-act="(rem|told|track|uploads|school|folder|todo|hist)"[\s\S]*?<\/button>/g,
@@ -18235,7 +18258,7 @@ function viewJourneyTabs() {
       )
       .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
     // Unschooling: the subjects, then skills and life; the school comparison has its own section
-    h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${S.unschool ? lifeTab() : ""}${rest}`;
+    h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${startedSec()}${S.unschool ? lifeTab() : ""}${rest}`;
   } else if (k === "time") h += `<section class="sec">${trackView()}</section>` + doneHistory();
   else if (k === "life")
     h +=
@@ -22204,7 +22227,7 @@ const GUIDEPAGE = {
     [
       ".segmain",
       "The Library has five tabs",
-      "Syllabus, Books, Watch and play, Yours (what you have at home, and your notes) and Liked.",
+      "Knowledge Base (lessons, games, research papers), Books, Curated, Yours (HomeShelf and your notes) and Liked.",
     ],
     [".tabmenu", "See them all", "Tap the arrow for a list of all five tabs and what each holds."],
     [".pagetop > .seg:not(.segmain)", "The small switch", "A tab with more than one page has a switch like this one."],
@@ -22525,7 +22548,7 @@ function settingsView() {
     return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
   };
   const R = S.rem || {},
-    out = `${billingCard()}${accountCard()}
+    out = `<button class="menurow" data-act="profile">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Profile</b><br><span class="xs muted">${esc(S.child || "Your child")}, what they love, and you</span></span>${icon("next")}</button>${billingCard()}${accountCard()}
   ${grp(
     "you",
     "You and your child",
@@ -22641,6 +22664,7 @@ function renderSheetBody(top) {
     uwprep: uwPrepView,
     uwint: uwIntView,
     lens: lensView,
+    profile: profileView,
     showcase: showcaseView,
     parent: parentView,
     swap: swapView,
