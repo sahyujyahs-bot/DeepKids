@@ -158,7 +158,7 @@
    "definition": "Each enzyme works best at a certain level of acid. Amylase from saliva stops working in the strong acid of the stomach. Pepsin, a stomach enzyme who cuts proteins, works only in strong acid.",
    "description": "Acid is the second thing that changes an enzyme's shape. Your stomach makes a far stronger acid than lemon juice or tamarind. When you swallow, amylase goes down with the food and keeps cutting starch inside the swallowed lump for some minutes. Then the stomach acid soaks in, amylase loses their shape and the starch cutting stops. But the stomach has an enzyme of their own, called pepsin, who cuts proteins. Pepsin is the other way round and works only in strong acid. In 1822 Alexis St. Martin, a young French-Canadian boatman, was shot by accident. The wound healed with an opening into his stomach. For years an army doctor, William Beaumont, put food through the opening on a thread and pulled it out to see what had changed.",
    "examples": [
-    "Alexis St. Martin was poor and could not read. He was paid little, the tests were unpleasant, and he left more than once. Without him, Beaumont would have had nothing to report.",
+    "Alexis St. Martin was poor. He was paid little, the tests were unpleasant, and he left more than once. Without him, Beaumont would have had nothing to report.",
     "After the stomach, the food meets a juice that cancels the acid. Then a fresh supply of amylase from the pancreas finishes cutting the starch.",
     "Pepsin was named in 1836 by Theodor Schwann, and was the first enzyme found in animals."
    ],
@@ -241,7 +241,7 @@
    "definition": "Enzymes are made by living cells, but they go on working outside cells. This was shown in 1897, when juice from crushed yeast with no living cells in it still turned sugar into alcohol.",
    "description": "The amylase in your katori worked far from your mouth. That fact was once at the centre of a great argument. In the 1850s the French scientist Louis Pasteur showed that sugar turns into alcohol only when living yeast cells are present. He concluded that this change is an act of life and needs a whole living cell. The German chemist Justus von Liebig disagreed. He held that it was ordinary chemistry, done by some substance. Neither could prove his case. In 1897 the German chemist Eduard Buchner ground yeast with sand until no cell was left whole, and squeezed out the juice. The juice began to bubble. The sugar was turning into alcohol with no living cell present. The workers had been enzymes all along.",
    "examples": [
-    "A Russian doctor, Maria Manasseina, reported a similar result in 1871. Her methods were doubted at the time, and historians still discuss how much credit she is owed.",
+    "A Russian doctor, Maria Manasseina, reported a similar result in the early 1870s. Her methods were doubted at the time, and historians still discuss how much credit she is owed.",
     "Washing powder with enzymes cleans clothes in a bucket, with no living cell present.",
     "Pasteur was right that the yeast must be alive to make the enzymes. Liebig was right that the enzymes then do chemistry."
    ],
@@ -377,7 +377,7 @@
    "concept": "Ayurveda speaks of agni, a fire in the body that transforms food",
    "status": "idea",
    "definition": "Agni, in the old Indian medical tradition of Ayurveda, is the power in the body that changes food into the body's own material. It is a concept of that tradition and is not the same thing as an enzyme.",
-   "description": "People asked how food becomes body long before enzymes were known. The Charaka Samhita is one of the chief old texts of Ayurveda. Its chapter on digestive disorders, Chikitsasthana chapter 15, teaches that a fire called agni cooks the food we eat and turns it into the body. The text names thirteen kinds of agni, one in the gut and the others in each kind of body tissue. When agni is weak, the text says, food stays half-changed and illness follows. There are real likenesses to this lesson. Agni transforms food without being the food. But agni is a power that a doctor judges from a patient's hunger and health. An enzyme is a molecule that can be purified, weighed and put in a bottle. The two belong to different ways of knowing.",
+   "description": "People asked how food becomes body long before enzymes were known. The Charaka Samhita is one of the chief old texts of Ayurveda. Its chapter on digestive disorders, Chikitsasthana chapter 15, teaches that a fire called agni cooks the food we eat and turns it into the body. The text names thirteen kinds of agni: one in the gut, five that work on the five elements in food, and seven in the tissues of the body. When agni is weak, the text says, food stays half-changed and illness follows. There are real likenesses to this lesson. Agni transforms food without being the food. But agni is a power that a doctor judges from a patient's hunger and health. An enzyme is a molecule that can be purified, weighed and put in a bottle. The two belong to different ways of knowing.",
    "examples": [
     "Ayurveda advises eating the main meal at midday, when agni is said to be strongest.",
     "European doctors before the 1700s also spoke of digestion as a kind of cooking by the body's heat."
@@ -411,7 +411,7 @@
   },
   {
    "text": "An enzyme's working shape is decided by the order of the units in their chain.",
-   "evidence": "In the 1950s Christian Anfinsen unfolded an enzyme with chemicals until the enzyme stopped working. When he gently removed the chemicals, the chain folded back unaided and worked again. A few small enzymes can do this, though most cooked proteins cannot."
+   "evidence": "Around 1960 Christian Anfinsen unfolded an enzyme with chemicals until the enzyme stopped working. When he gently removed the chemicals, the chain folded back unaided and worked again. A few small enzymes can do this, though most cooked proteins cannot."
   }
  ],
  "challenging": [
@@ -530,7 +530,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a very long time, doctors in India, Greece and Europe explained digestion as a kind of cooking. The body's heat softened the food, they said, and the stomach ground it. It fitted what people felt, because the body is hot and the stomach does churn. In 1752 the French scientist René de Réaumur had a pet kite swallow small metal tubes of meat with holes in them. The meat came back partly dissolved, though nothing could have ground it. Digestion was a chemical action. In 1831 the German chemist Erhard Leuchs mixed saliva with cooked starch and found that sugar appeared. In 1833, in France, Anselme Payen and Jean-François Persoz took a white powder from sprouted barley that turned starch paste into sugar within minutes. It still worked when dried and stored, and stopped when boiled. They called it diastase. It was the first enzyme to be separated. In 1897 Eduard Buchner showed that juice from crushed yeast ferments sugar with no living cell present. In 1926 James Sumner crystallised an enzyme and showed that the crystals were protein.",
+  "story": "For a very long time, doctors in India, Greece and Europe explained digestion as a kind of cooking. The body's heat softened the food, they said, and the stomach ground it. It fitted what people felt, because the body is hot and the stomach does churn. In 1752 the French scientist René de Réaumur had a tame bird of prey swallow small tubes of meat with holes in them. The meat came back partly dissolved, though nothing could have ground it. Digestion was a chemical action. In 1831 the German chemist Erhard Leuchs mixed saliva with cooked starch and found that sugar appeared. In 1833, in France, Anselme Payen and Jean-François Persoz took a white powder from sprouted barley that turned starch paste into sugar within minutes. It still worked when dried and stored, and stopped when boiled. They called it diastase. It was the first enzyme to be separated. In 1897 Eduard Buchner showed that juice from crushed yeast ferments sugar with no living cell present. In 1926 James Sumner crystallised an enzyme and showed that the crystals were protein.",
   "who": "René de Réaumur, Erhard Leuchs, Anselme Payen, Jean-François Persoz, Eduard Buchner, James Sumner",
   "when": "1752 to 1926",
   "wrong_idea": "Digestion is cooking and grinding: the body's heat softens food and the stomach mashes it. It fitted the feeling of a hot, churning stomach, and was shown wrong when food sealed in tubes dissolved without being ground."
@@ -632,40 +632,15 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards go from the taste in the mouth, to amylase, to what an enzyme is, how fast, why each does one job, the improved picture of fit, reuse and top speed, then heat and acid, the gut team, all cells, seeds and fruits, microbes in the kitchen, the Pasteur and Liebig argument, what enzymes are made of, why people differ, medicines, engineering, the open question of speed, and agni. The full journey of digestion is left to the digestion lessons and the three families of food molecules to the molecules lesson. Safety: the child handles only cooled porridge and their own saliva. A grown-up cooks the porridge and lets it cool fully. No flame, mains electricity, hot water or iodine is used by the child. Nothing from the katoris is eaten afterwards. Each child uses only their own saliva and their own katori. The chewing test uses plain cooked rice or plain roti and not shop bread, which is sweetened. The sweetness is faint and some children will not notice it, so the lesson must not promise it. Fact check 8 Dec 2026: 37 items listed; 6 checked by web search and fine (Wolfenden's 78 million years, Menten's 1911 medical doctorate and the 1913 paper, Biocon's 1978 shed and papain, Yoshida 2016, Takamine's 1894 patent, Sumner's lost arm, nine years and 1926 crystals). One softened: the claim that Sumner's teachers told him he could not be a chemist was removed. 31 items were not checked in this pass and stay in verify. Review fix: the unit now says that dal holds starch, as the molecules lesson does, and the Katori Test is two days, with a third day optional.",
+  "note": "Deep fields only. The cards go from the taste in the mouth, to amylase, to what an enzyme is, how fast, why each does one job, the improved picture of fit, reuse and top speed, then heat and acid, the gut team, all cells, seeds and fruits, microbes in the kitchen, the Pasteur and Liebig argument, what enzymes are made of, why people differ, medicines, engineering, the open question of speed, and agni. The full journey of digestion is left to the digestion lessons and the three families of food molecules to the molecules lesson. Safety: the child handles only cooled porridge and their own saliva. A grown-up cooks the porridge and lets it cool fully. No flame, mains electricity, hot water or iodine is used by the child. Nothing from the katoris is eaten afterwards. Each child uses only their own saliva and their own katori. The chewing test uses plain cooked rice or plain roti and not shop bread, which is sweetened. The sweetness is faint and some children will not notice it, so the lesson must not promise it. Fact check 8 Dec 2026: 37 items listed; 6 checked by web search and fine (Wolfenden's 78 million years, Menten's 1911 medical doctorate and the 1913 paper, Biocon's 1978 shed and papain, Yoshida 2016, Takamine's 1894 patent, Sumner's lost arm, nine years and 1926 crystals). One softened: the claim that Sumner's teachers told him he could not be a chemist was removed. 31 items were not checked in this pass and stay in verify. Review fix: the unit now says that dal holds starch, as the molecules lesson does, and the Katori Test is two days, with a third day optional. Second fact check 10 Dec 2026: 20 confirmed, 3 corrected, 2 softened, 6 left. Corrected: the thirteen kinds of agni are one in the gut, five for the elements and seven for the tissues; Réaumur's bird is a buzzard in French sources and a kite in English ones, so the unit now says 'a tame bird of prey'; Anfinsen's refolding work is dated around 1960. Softened: Manasseina is 'in the early 1870s', and the line that St. Martin could not read was removed.",
   "main_investigation": "The Katori Test. A grown-up cooks 2 tablespoons of rice flour or ragi flour in 1 cup of water, stirring, until it is a thick paste that holds a line drawn by a spoon, and then lets it cool completely to room temperature. Put 2 tablespoons into each of two katoris, A and B. The child guesses what saliva will do to the porridge and says why. The child thinks of a sour food to make the mouth water, collects about half a teaspoon of their own saliva in a spoon and stirs it well into A. Stir half a teaspoon of plain water into B, with the same number of stirs. Every 5 minutes for 20 minutes, lift a spoonful from each and count how many seconds it takes to slide off the tilted spoon. Do the whole test on two days, because one try can be a fluke. A third day is optional. Expected: A becomes runny within 10 to 20 minutes and B stays thick. Then add 1 more tablespoon of thick porridge to A and stir: it also thins within about 20 minutes, which shows that the amylase was not used up. Backup if A stays thick: the porridge was still hot, or too little saliva went in, so cool it longer, use a full teaspoon of saliva and wait 30 minutes with the katori standing in a bowl of lukewarm tap water. Optional step for a grown-up only: one drop of weak iodine on a smear from each katori on a steel plate, never tasted and thrown away afterwards. This may show B darker than A, but it is not reliable, because uncut starch often remains in A.",
   "verify": [
-   "The Katori Test itself: thinning time with half a teaspoon of saliva in 2 tablespoons of cooled rice-flour or ragi porridge at Indian room temperatures, and the second thinning. Play-test in a cool room as well.",
-   "Saliva about 1 litre a day and about 99 parts water.",
-   "Maltose about one-third as sweet as kitchen sugar.",
-   "Erhard Leuchs 1831, and Payen and Persoz 1833.",
-   "Wilhelm Kühne coining 'enzyme' in 1877.",
-   "Carbonic anhydrase handling up to about 10 lakh molecules a second, and catalase lakhs to crores a second.",
-   "Fischer 1894 and Koshland 1958.",
-   "Salivary amylase losing shape at about 60 degrees Celsius, and working best near 37.",
-   "Brock and Freeze: found 1966, about 70 degrees Celsius, and the PCR link.",
-   "Alexis St. Martin: shot in 1822, his background and literacy, and the terms under which he worked.",
-   "Schwann naming pepsin in 1836.",
-   "DNA copying at about a thousand units a second in bacteria.",
-   "Fleming finding lysozyme in 1921 (published 1922).",
-   "Subbarow's birthplace and his part in finding ATP and phosphocreatine.",
-   "Tara Gopaldas, Vadodara, 1980s, amylase-rich food.",
-   "Honey bees adding an enzyme who splits nectar sugar.",
-   "Starter cakes for rice beer in Assam and Nagaland being made mainly by women, and containing moulds with amylase.",
-   "Pasteur 1857, Liebig 1839, Buchner 1897 (adding sugar as a preservative), and Maria Manasseina's 1871 claim.",
-   "Cech and Altman in the early 1980s, and the 2009 Nobel Prize. Ramakrishnan born in Chidambaram and studied in Vadodara.",
-   "Amylase copies from about 2 to about 15 in people and 2 in chimpanzees (Perry 2007). Falchi 2014 and Usher 2015.",
-   "Dog amylase copies (Axelsson 2013), and cats making almost no salivary amylase.",
-   "John Vane 1971 and aspirin, and how penicillin works.",
-   "Warshel (Nobel 2013), Klinman 1989, Baker's designed enzymes of 2008.",
-   "Charaka Samhita, Chikitsasthana 15: thirteen kinds of agni and the quoted sense.",
-   "Réaumur 1752 (a kite) and Spallanzani in the 1780s.",
-   "Bhagavad Gita 3.27 and Tao Te Ching 11 wording.",
-   "Babies' amylase levels through the first year.",
-   "Anfinsen's refolding experiment in the 1950s.",
-   "Edward Howell's food enzyme claim and its date.",
-   "Ancient DNA studies since 2020 on the age of the extra amylase copies.",
-   "Jacques Loeb 1912."
+   "The Katori Test itself: thinning time with half a teaspoon of saliva in 2 tablespoons of cooled rice-flour or ragi porridge at Indian room temperatures, and the second thinning. Play-test in a cool room as well. (A play-test for a person, not a web fact.)",
+   "Salivary amylase losing shape at about 60 degrees Celsius (two searches found no source for the figure; working best near 37 is confirmed).",
+   "Starter cakes for rice beer in Assam and Nagaland being made mainly by women (the moulds with amylase are confirmed; no source found for who makes the cakes).",
+   "Cats making almost no salivary amylase (two searches found no source). Dog amylase copies (Axelsson 2013) are confirmed.",
+   "Babies' amylase levels through the first year (one search found no clear source; a standard finding in child-health texts).",
+   "Edward Howell's food enzyme claim dated to the 1940s (two lookups found no source for the date)."
   ],
   "flashcard_words": [
    "saliva",

@@ -1,0 +1,20 @@
+{
+ "unit": "sci.evolution.story-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "Charles Darwin wrote a note to himself: 'Never use the word higher and lower.'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 36 confirmed, 1 corrected, 0 softened, 0 left. Corrected: Darwin's note reads 'Never use the word higher & lower' (Di Gregorio, Charles Darwin's Marginalia, 1990)."
+  }
+ ]
+}

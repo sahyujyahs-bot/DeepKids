@@ -363,7 +363,7 @@
    "examples": [
     "A bacterium who divides every 20 minutes has had far more generations than humans have, in the same span of time.",
     "A moss is not a tree that failed to grow tall. Mosses have lived well in damp places for about 40 crore years.",
-    "Charles Darwin wrote a note to himself: 'Never use the words higher and lower.'"
+    "Charles Darwin wrote a note to himself: 'Never use the word higher and lower.'"
    ],
    "perspectives": [
     {
@@ -714,47 +714,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards run in time order along one rope (1 millimetre for 10 lakh years, 4.5 metres in all), and each card says what the step before made possible, so the rope should be built as an activity before the cards are read. How life might have begun at hot vents, and the RNA idea in detail, are left to the Class 3 and Class 5 lessons, and mass extinctions to the fossils lessons. Natural selection is used but not re-taught. Years are given in crore throughout: a flashcard must explain crore and lakh crore. The deep truth depends on the Copy Chain Test, so the later writer should play-test it with two people and with four. Fact check 8 Dec 2026: 40 items listed; 7 checked by web search: 6 fine (Margulis paper rejected by 15 journals, Imachi's 12 years, Vandana Prasad's 2005 grass study, Dickinsonia fat 558 million years, Tiktaalik found 2004 after about five years of fieldwork with an Inuktitut name, Indohyus ear bone), 1 softened (the neuroscientist's name was removed from a view). The Gagliano result now says some scientists question it. 37 items were not checked in this pass and stay in verify.",
+  "note": "Deep fields only. The cards run in time order along one rope (1 millimetre for 10 lakh years, 4.5 metres in all), and each card says what the step before made possible, so the rope should be built as an activity before the cards are read. How life might have begun at hot vents, and the RNA idea in detail, are left to the Class 3 and Class 5 lessons, and mass extinctions to the fossils lessons. Natural selection is used but not re-taught. Years are given in crore throughout: a flashcard must explain crore and lakh crore. The deep truth depends on the Copy Chain Test, so the later writer should play-test it with two people and with four. Fact check 8 Dec 2026: 40 items listed; 7 checked by web search: 6 fine (Margulis paper rejected by 15 journals, Imachi's 12 years, Vandana Prasad's 2005 grass study, Dickinsonia fat 558 million years, Tiktaalik found 2004 after about five years of fieldwork with an Inuktitut name, Indohyus ear bone), 1 softened (the neuroscientist's name was removed from a view). The Gagliano result now says some scientists question it. 37 items were not checked in this pass and stay in verify. Second fact check 10 Dec 2026: 36 confirmed, 1 corrected, 0 softened, 0 left. Corrected: Darwin's note reads 'Never use the word higher & lower' (Di Gregorio, Charles Darwin's Marginalia, 1990).",
   "main_investigation": "The Copy Chain Test. The grown-up draws a simple animal with about ten clear parts (for example a fish with fins, an eye, scales, a tail and three stripes) and hides it. Person 1 looks at the drawing for 10 seconds, the drawing is hidden, and they draw it from memory on a new slip. Person 2 sees only Person 1's slip for 10 seconds and draws their own. Go on for 8 slips (two people take turns, four slips each). Before starting, the child guesses what the eighth drawing will look like and why. At the end, lay slip 1 and slip 8 side by side. Circle in red what slip 8 has that slip 1 lacks, and in blue what slip 1 had that slip 8 has lost. Run it three times with three different starting drawings, because one chain can be a fluke. Expected: every chain shows blue circles (lost parts), most chains also show red ones (new parts), and the three chains change in different ways. Backup if a careful copier changes nothing: cut the look time to 5 seconds or use the other hand. The test shows change by copying only. It does not show selection, and the write-up should say so.",
-  "verify": [
-   "Robert Remak's priority over Rudolf Virchow on cells arising only by division (1850s).",
-   "Oldest agreed traces of life roughly 348 crore years (Dresser Formation, Pilbara), and the disputed 370 crore year Greenland structures (Nutman 2016, challenged 2018).",
-   "The NASA working definition of life (Gerald Joyce, 1994).",
-   "Tattvartha Sutra chapter 2 as the place where beings are sorted by number of senses, including earth-, water-, fire- and air-bodied beings.",
-   "Woese, Crick and Orgel proposing RNA first in 1967 to 1968, and Gilbert's 1986 naming.",
-   "David Deamer's membrane bubbles from Murchison meteorite molecules (1985 to 1989).",
-   "Stromatolites in the Vindhyan and Cuddapah rocks and their ages.",
-   "Great Oxidation roughly 240 crore years ago, and the ages of India's banded iron formations (some are older, about 270 to 300 crore years).",
-   "Spirulina farming in Tamil Nadu.",
-   "More than ten times as much usable energy with oxygen (about 15 times by the usual textbook count).",
-   "Oldest fossils of cells with compartments at least 160 crore years old.",
-   "Multicellularity arising at least 25 times (Grosberg and Strathmann 2007), and Ratcliff's 60 days.",
-   "About 30 lakh crore human cells (30 trillion) of more than 200 kinds, and about as many bacterial cells (Sender 2016).",
-   "Chitrakoot fossils, roughly 160 crore years, reported 2017 (Bengtson).",
-   "First clear animals about 57 crore years ago, Dickinsonia fat molecules (Bobrovskiy 2018), Burgess Shale 1909, Chengjiang 1984.",
-   "Land plants about 47 crore years ago, Rhynie chert fungi about 40 crore, first forests about 38 crore.",
-   "Cooksonia named for Isabel Cookson.",
-   "First land animals more than 42 crore years ago, Tiktaalik 37.5 crore years, found 2004, and the older Polish trackways (2010).",
-   "Indohyus about 4.8 crore years old, fossils collected by A. Ranga Rao in Kashmir, Thewissen 2007.",
-   "Seeds about 36 crore years, oldest clear flowers about 13 crore, first dinosaurs about 23 crore years ago.",
-   "Flowering plants about nine in ten of land plant kinds.",
-   "Vandana Prasad's 2005 dinosaur dung study, and Savitri Sahni's leadership of the institute.",
-   "Trilobites from about 52 to 25 crore years ago, more than 20,000 kinds, and trilobites in Spiti.",
-   "Vitamin C gene broken about 6 crore years ago in the monkey and ape line.",
-   "Human embryo tail at about five weeks.",
-   "Darwin's note 'Never use the words higher and lower' (written in his copy of 'Vestiges').",
-   "Lenski experiment: started 1988, more than 70,000 generations, citrate use after about 31,000 generations.",
-   "Gagliano 2014 touch-me-not study (some scientists question the interpretation).",
-   "New York Declaration on Animal Consciousness, 2024, wording.",
-   "Anaximander's date and teaching, known only through later writers.",
-   "Taittiriya Upanishad 2.1 sequence.",
-   "Khorana's birthplace (Raipur, Punjab, now in Pakistan) and the code's few exceptions.",
-   "Clair Patterson 1956, roughly 455 crore years.",
-   "Curd bacteria having many broken instructions (van de Guchte and colleagues 2006, Lactobacillus bulgaricus).",
-   "Banded iron rocks near Sandur and Hosapete.",
-   "Tyler seeing the Gunflint fossils in 1953 and the 1954 report, roughly 190 crore years.",
-   "Frances Arnold's 1993 experiment and the size of the improvement."
-  ],
+  "verify": [],
   "flashcard_words": [
    "cell",
    "ancestor",

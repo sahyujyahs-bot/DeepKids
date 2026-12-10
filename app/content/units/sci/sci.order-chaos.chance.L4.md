@@ -177,7 +177,7 @@ If 'random' is unsettled, so is 'probability'. Try this. A grown-up tosses your 
 - e.g. 'The chance that it rained in Kochi on this date 200 years ago' cannot be about repeated tries. It happened or it did not. Yet people give it a number.
 - e.g. A doctor who says 'a 90 per cent chance this is only a cold' is describing her evidence. One patient cannot be repeated a hundred times.
 - e.g. When new evidence comes in, the belief view gives an exact rule for changing the number. The rule is named after Thomas Bayes, an English minister whose paper was printed in 1763.
-- **John Venn in 1866 and Richard von Mises in 1919:** A probability is the fraction that a long series of tries settles on. A single event that can never be repeated has no probability.
+- **John Venn in the 1860s and Richard von Mises about 1919:** A probability is the fraction that a long series of tries settles on. A single event that can never be repeated has no probability.
 - **Pierre-Simon Laplace, and in the 1930s Bruno de Finetti and Frank Ramsey:** A probability is a measure of how sure someone is. De Finetti went as far as to write that probability does not exist as a thing in the world.
 - **Karl Popper, a philosopher of science, in the 1950s:** A probability is a real tendency of a set-up, such as this cap tossed in this way, to give a result. It belongs to the world, even for one single try.
 ### India's old texts linked dice, counting and 'in some way it is so' · *idea*
