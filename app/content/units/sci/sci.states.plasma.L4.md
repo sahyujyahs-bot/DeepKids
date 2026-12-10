@@ -294,7 +294,7 @@ Sister Clara turned round. 'What did you say?'
 
 'That colour. When the kanji boils over into the fire, the flame goes that colour. When I throw a pinch of salt in the hearth to stop the wood spitting, that colour. I have seen it ten thousand times.' She squinted upward. 'Somebody has thrown salt in the sky.'
 
-Sister Clara laughed out loud. 'Rosamma chechi, you have it exactly. Salt is made of two things joined, and one of them is called sodium. The rocket carried sodium and let it go. Sodium gives that orange and no other. On your hearth, in a street lamp in Madras, a hundred and fifty kilometres over our heads. The same atom gives the same colour wherever it is.'
+Sister Clara laughed out loud. 'Rosamma chechi, you have it exactly. Salt is made of two things joined, and one of them is called sodium. The rocket carried sodium and let it go. Sodium gives that orange and no other. On your hearth, in a street lamp in Madras, far above our heads. The same atom gives the same colour wherever it is.'
 
 'Why would grown people throw salt in the sky?' asked Anto.
 

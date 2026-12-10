@@ -1,0 +1,47 @@
+{
+ "unit": "sci.what-is-real.perception-and-reality.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.definition",
+   "value": "Quantum physics is the science of atoms and smaller particles. It says a particle may have no definite position or path until it is measured. In physics, 'observer' means any measuring device."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Hang the sheet flat over a door, or on a rope between two chairs. Make the room dim by closing curtains or switching off the light. Put the torch on a stack of books about 1.5 metres behind the sheet, shining at it. The holder stands behind the sheet, between the torch and the sheet. Seat the guesser on a low stool in front of the sheet, about 2 metres away. They must not be able to see anything behind the sheet. Write the ten names on a list, and give the guesser a copy. Use a ball, a steel tumbler, a dinner plate, a jar lid and a coin. Add a rolled paper cone, a bangle, a book, a box and a phone. Put the ten objects behind the holder, under a cloth."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.do",
+   "value": "Ask the child to tell a person who has not touched the object what it is. They may use only what each part felt like. Then ask what this has in common with shadows from one side."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Cut a square window about 8 centimetres wide in one short end of the box. Tape tracing paper over the window on the inside, so that it makes a screen. At the other short end, cut a square window about 3 centimetres wide. Tape a piece of black paper over it. Prick one tiny hole in the middle of the black paper with a pin. Tape the lid on, so that the inside is dark. Colour the inside of the box with a black pencil or line it with black paper if there is time."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.a",
+   "value": "The real mango tree, because the other three are models, and the mango tree is what the models are about."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.views.1.says",
+   "value": "There is no separate world of Forms. The form is in each tree. We learn about the form by looking at many trees."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Hold a torch above the object, over a white card. Hide the object behind a standing book, so the guesser sees only the card, which shows the top view."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "Very different mixes of light can look the same colour to people. Animals with different eyes divide the same light differently. Many scientists therefore place colour in the meeting of light and perceiver."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

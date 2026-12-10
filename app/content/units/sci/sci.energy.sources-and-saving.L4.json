@@ -318,7 +318,7 @@
    "concept": "Most of a home's energy goes into heating and cooling, so that is where saving counts most",
    "status": "defined",
    "definition": "Appliances that make things hot or cold take far more energy than those that give light or sound. The largest savings come from heating and cooling less, or losing less heat.",
-   "description": "Lights are easy to count, but they are now a small part of the bill. Look back at the watt numbers. The big ones were the iron, the water heater and the air conditioner. Anything that heats or cools takes a lot of energy. So the best savings are there. In the kitchen, a lid on the pot keeps heat in, and a pressure cooker cooks dal and rice with much less gas, often about half. Soaking dal and rice beforehand shortens the cooking. For an air conditioner, the Bureau of Energy Efficiency says that each degree higher on the setting saves about 6 parts out of every 100 of its electricity. A fan with the air conditioner at 26 degrees can feel as comfortable as 22 degrees without one.",
+   "description": "Lights are easy to count, but they are now a small part of the bill. Look back at the watt numbers. The big ones were the iron, the water heater and the air conditioner. Anything that heats or cools takes a lot of energy. So the best savings are there. In the kitchen, a lid on the pot keeps heat in, and a pressure cooker cooks dal and rice with less gas than an open pot. Studies differ on how much. Soaking dal and rice beforehand shortens the cooking. For an air conditioner, the Bureau of Energy Efficiency says that each degree higher on the setting saves about 6 parts out of every 100 of its electricity. A fan with the air conditioner at 26 degrees can feel as comfortable as 22 degrees without one.",
    "examples": [
     "Heating a bucket of bath water with an electric rod takes about one unit. Bathing with half a bucket saves half a unit.",
     "A white-painted roof or a roof garden keeps the room below cooler, so the fan or air conditioner has less heat to move.",
@@ -345,7 +345,7 @@
     },
     {
      "who": "Many energy economists today, such as Kenneth Gillingham",
-     "explanation": "Rebound is real but usually partial. For homes and cars in richer countries, studies find that roughly a tenth to a third of the saving is taken back. The rest is a true saving, so efficiency is still well worth having."
+     "explanation": "Rebound is real but usually partial. For homes and cars in richer countries, studies find that a part of the saving is taken back, not all of it. The rest is a true saving, so efficiency is still well worth having."
     },
     {
      "who": "Economists who study energy poverty in India and Africa",
@@ -359,7 +359,7 @@
    "concept": "Too little energy harms people as surely as too much burning does",
    "status": "defined",
    "definition": "Energy poverty means not having enough clean, reliable energy for cooking, light, cooling, pumping water and learning.",
-   "description": "Saving energy is good advice for a home that has plenty. Many homes do not. Energy use is very unequal. A person in the United States uses, on average, many times the electricity of a person in India. Inside India the gap is as wide. One home runs three air conditioners. Another has a single bulb and a fan, and cooks on firewood gathered by hand. A clinic without steady electricity cannot keep vaccines cold. A child without a light cannot study after dark. So the question for a country is larger than 'how do we use less?' It is also who has too little and who has more than they need. And which sources can close the gap without heating the Earth further?",
+   "description": "Saving energy is good advice for a home that has plenty. Many homes do not. Energy use is very unequal. A person in the United States uses, on average, about ten times the electricity of a person in India. Inside India the gap is as wide. One home runs three air conditioners. Another has a single bulb and a fan, and cooks on firewood gathered by hand. A clinic without steady electricity cannot keep vaccines cold. A child without a light cannot study after dark. So the question for a country is larger than 'how do we use less?' It is also who has too little and who has more than they need. And which sources can close the gap without heating the Earth further?",
    "examples": [
     "A vaccine fridge in a village health centre takes about one unit a day, and many lives depend on it never switching off.",
     "A solar lantern that costs a few hundred rupees can replace a kerosene lamp, with no smoke and no fuel to buy."
@@ -604,37 +604,16 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. This lesson avoids repeating the Class 5 lesson on the costs of each source and the Class 3 lesson on renewable and non-renewable stores. Its own line is tracing each source back to its origin, counting in watts and units, the turbine, timing and storage, and the rebound debate. The deep truth is close in subject to the Class 3 energy lesson's truth about sunlight digging a crater. It differs by being about the age of the sunlight and the word 'source', but a reviewer should compare the two. Main investigation: done at a sink or in a bathroom with a mug and a bucket. No flame, no mains, no hot water. Risk to check when the experiment is written: the wheel must turn freely on its axle and the thread must wind without slipping. A wheel of four or six plastic spoons or bottle-cap cups pushed into a cork or a cut section of plastic bottle, on a pencil or skewer resting in two notches, works. Pour the same mug of water from about 10 centimetres and from about 50 centimetres above the wheel and count the paper clips lifted, three tries each. Backup if the thread slips: count turns of the wheel while one mug empties. Water is caught in the bucket and used for plants or mopping.",
+  "note": "Deep fields only. This lesson avoids repeating the Class 5 lesson on the costs of each source and the Class 3 lesson on renewable and non-renewable stores. Its own line is tracing each source back to its origin, counting in watts and units, the turbine, timing and storage, and the rebound debate. The deep truth is close in subject to the Class 3 energy lesson's truth about sunlight digging a crater. It differs by being about the age of the sunlight and the word 'source', but a reviewer should compare the two. Main investigation: done at a sink or in a bathroom with a mug and a bucket. No flame, no mains, no hot water. Risk to check when the experiment is written: the wheel must turn freely on its axle and the thread must wind without slipping. A wheel of four or six plastic spoons or bottle-cap cups pushed into a cork or a cut section of plastic bottle, on a pencil or skewer resting in two notches, works. Pour the same mug of water from about 10 centimetres and from about 50 centimetres above the wheel and count the paper clips lifted, three tries each. Backup if the thread slips: count turns of the wheel while one mug empties. Water is caught in the bucket and used for plants or mopping. Fact check 10 Dec 2026: 27 items listed; 8 checked by search. Fine: coal about 74.7 percent, hydro 7.7 percent and wind about 4.8 percent of India's 2023-24 electricity (CEA); per person 1,395 to 1,400 units against a world average of about 3,358 (CEA, 2021 data); the United States at about 12,500 to 13,000 against India's 1,255 to 1,331, which supports 'about ten times'; UJALA with more than 36 crore bulbs; the Bureau of Energy Efficiency star label from 2006; Silent Valley a national park from 1984; Sugathakumari's part; great Indian bustards and power lines (Wildlife Institute of India). Corrected 1: Chandogya Upanishad 3.1 teaching now has the rays as bees, the air as the honeycomb. Softened 2: the pressure cooker 'about half' and the rebound figure. The other dates (Betz, Lanchester, Noether, Keeling, Bhaskara II, Sivasamudram) were not searched.",
   "main_investigation": "The Water Wheel Lift: build a small water wheel that winds up a thread, pour the same mug of water onto it from a low height and from a high height, and find out which lifts more paper clips.",
   "verify": [
-   "India's electricity per person of about 1,400 units in 2023 to 2024 and the world average being more than double (Central Electricity Authority, International Energy Agency)",
-   "A person in the United States using about ten times the electricity of a person in India",
-   "Coal's share of about three-quarters of India's electricity generated in 2023 to 2024, hydro a little under a tenth, wind about one part in 20 (CEA yearly report)",
+   "Several lakh deaths a year in India linked to household smoke (Global Burden of Disease, Lancet Planetary Health papers)",
    "Heat per kilogram: dry wood and Indian coal about 4 to 5 units, LPG about 13, petrol about 9 per litre",
    "About 600 to 700 grams of Indian coal and close to a kilogram of carbon dioxide for each unit of electricity (CEA carbon dioxide baseline database)",
-   "Several lakh deaths a year in India linked to household smoke (Global Burden of Disease, Lancet Planetary Health papers)",
-   "Sivasamudram opening in 1902, the line of about 150 kilometres to Kolar, and 'one of the first large stations in Asia'",
-   "Silent Valley declared a national park in 1984 and Sugathakumari's part in the movement",
-   "Fewer than 200 great Indian bustards left, and their deaths on power lines (Wildlife Institute of India)",
-   "Cochin International Airport running fully on solar since 2015",
-   "A solar panel repaying the energy of its making in about one to three years",
-   "A fuel pellet giving about as much heat as a tonne of coal (depends on reactor type)",
-   "Kudankulam protests dated from 2011",
-   "Tides of about 10 metres in the Gulf of Khambhat, and La Rance opening in 1966",
-   "Kadamparai and Purulia as working pumped storage stations, and the return of about three-quarters of the energy",
-   "UJALA scheme from 2015 with more than 36 crore LED bulbs",
-   "BLDC fans at about 30 watts, the Bureau of Energy Efficiency star label beginning in 2006, and its figure of about 6 parts out of every 100 saved for each degree on an air conditioner",
-   "A pressure cooker using about half the gas: studies vary, soften if no source is found",
-   "Rebound of about a tenth to a third for homes and cars (Gillingham and others, 2016)",
-   "Bhaskara II's mercury wheel dated about 1150 CE (Siddhanta Shiromani)",
-   "Betz 1919 and Lanchester 1915 for the wind limit of about 59 parts out of every 100",
-   "Carbon dioxide at about 280 parts in a million before 1750 and above 420 now, and Keeling's record from 1958",
-   "Geoneutrino results suggesting about half of the Earth's heat flow comes from radioactive atoms (KamLAND, Borexino)",
-   "The Prashna Upanishad linking prana with the Sun, Rig Veda 1.115.1 and Chandogya Upanishad 3.1: check each wording against a translation",
-   "The wording and order of the Haudenosaunee Thanksgiving Address",
-   "Sunita Narain and Anil Agarwal's 'survival' and 'luxury' emissions (1991 report)",
-   "Story estimate: about two units for one turn of a large modern turbine in a good wind, and whether turbines of that size stand at Muppandal",
-   "Finland's deep store for used nuclear fuel, and Emmy Noether's 1918 theorem"
+   "Kudankulam protests dated from 2011, Cochin airport solar since 2015, and a panel repaying its energy in one to three years",
+   "Rebound size for homes and cars (Gillingham and others, 2016): the text now says only 'a part of the saving'",
+   "The Prashna Upanishad linking prana with the Sun, and the wording of Rig Veda 1.115.1, Chandogya Upanishad 3.1 and the Haudenosaunee Thanksgiving Address against a translation",
+   "Story estimate: about two units for one turn of a large modern turbine in a good wind, and whether turbines of that size stand at Muppandal"
   ],
   "flashcard_words": [
    "energy",

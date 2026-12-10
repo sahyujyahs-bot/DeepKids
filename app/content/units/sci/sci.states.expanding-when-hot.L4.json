@@ -43,7 +43,7 @@
    "description": "Now that we can see the growth, we can ask how much. Engineers have measured it. Take a steel rod 1 metre long and heat it by 1 degree Celsius. It grows by about 12 millionths of a metre, which is about 0.012 millimetres. That is thinner than a hair. But a railway track is long, and India is hot. Take 1 kilometre of track, and a change of 40 degrees between a cold night and a hot afternoon. The sum is 1,000 metres times 12 millionths times 40. The answer is about 0.48 metres. So the track tries to grow by nearly half a metre.",
    "examples": [
     "A 30 centimetre steel ruler heated by 10 degrees grows by about 0.004 millimetres, far too little to spoil your drawing.",
-    "The Eiffel Tower in Paris is made of iron and is about 330 metres tall. On a hot summer day it stands up to about 15 centimetres taller than in deep winter.",
+    "The Eiffel Tower in Paris is made of iron and is about 330 metres tall. On a hot summer day it stands taller than in deep winter, by a few centimetres.",
     "A steel bridge 100 metres long, between a 10 degree night and a 45 degree afternoon, grows by about 4 centimetres."
    ],
    "perspectives": [],
@@ -325,7 +325,7 @@
    "description": "Every length in this lesson was measured with something. That something also grows when heated. A steel tape laid along a steel rail on a hot day has grown by the same share as the rail. So it gives the same reading as on a cold day. The people who mapped India met this problem. In 1802 William Lambton began the Great Trigonometrical Survey near Madras, now Chennai, by measuring a base line about 12 kilometres long with a steel chain. His team kept the chain shaded and noted its temperature, then corrected each reading by calculation. For the same reason, the world's standard metre bar of 1889 counted as one metre only at 0 degrees Celsius. Since 1983 the metre has been defined by how far light travels in a fixed time.",
    "examples": [
     "A tailor's cloth tape and a carpenter's steel tape can disagree slightly on a hot day. For a shirt or a shelf the difference is too small to matter.",
-    "Radhanath Sikdar was the survey's chief computer, the person who did its calculations. He is credited with working out in 1852 that Peak XV was the highest mountain then measured. Peak XV is now called Mount Everest or Sagarmatha.",
+    "Radhanath Sikdar was the survey's chief computer, the person who did its calculations. He is credited with working out in 1852 that Peak XV was the highest mountain then measured. Peak XV is now called Mount Everest or Sagarmatha. Historians differ on how much of the credit is his.",
     "Engineering drawings state lengths at 20 degrees Celsius, by international agreement."
    ],
    "perspectives": [
@@ -578,26 +578,14 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards do not repeat the Class 3 lesson's bottle and balloon test or its lid and bridge examples as main content. The main investigation compares a liquid and a gas under the same heating. A grown-up prepares the bath-hot water from a tap or by mixing, at about 40 degrees, comfortable to the hand. No flame and no boiling. Risk to check when the experiment is written: the air bottle's water may shoot up the straw and spill, so use small bottles of about 200 to 250 millilitres, stand both in a tray, and seal the straw with atta dough or modelling clay with no leak. The water bottle rises slowly, a few centimetres over several minutes, and must be brim-full with no air bubble. Backup if the seal leaks: warm the air bottle with two hands only. The result holds in any season because the bath is hotter than the room and a bowl of cold tap water gives the return trip.",
+  "note": "Deep fields only. The cards do not repeat the Class 3 lesson's bottle and balloon test or its lid and bridge examples as main content. The main investigation compares a liquid and a gas under the same heating. A grown-up prepares the bath-hot water from a tap or by mixing, at about 40 degrees, comfortable to the hand. No flame and no boiling. Risk to check when the experiment is written: the air bottle's water may shoot up the straw and spill, so use small bottles of about 200 to 250 millilitres, stand both in a tray, and seal the straw with atta dough or modelling clay with no leak. The water bottle rises slowly, a few centimetres over several minutes, and must be brim-full with no air bubble. Backup if the seal leaks: warm the air bottle with two hands only. The result holds in any season because the bath is hotter than the room and a bowl of cold tap water gives the return trip. Fact check 10 Dec 2026: 17 items listed; 8 checked by search (Lambton's base line, Vaisheshika and Nyaya wording, Concorde, Eppes and Griggs, Sikdar, cold-atom work at TIFR, Eiffel Tower). 5 fine (Lambton's 12 km base line with a 100-foot steel chain, temperature readings and 10 April 1802; pilupaka versus pitharapaka; Concorde growing about 15 to 25 centimetres; Griggs 1936 and Eppes' boulder work; TIFR's laser-cooling laboratory), 1 softened (Eiffel Tower, 15 centimetres changed to a few centimetres), 1 softened (Sikdar, note that historians differ), 1 reworded (TIFR named only as 'laboratories in India'). 8 items taken as well known and left as written (sea level, IPCC, Charles and Gay-Lussac, Kelvin, Guillaume, Sleight, Harrison, Amontons). 4 still unverified.",
   "main_investigation": "The Straw Thermometer Race: a bottle full of coloured water against a bottle half full of air, each with a sealed straw, stood in the same bowl of bath-hot water. Which level climbs more, and do both go back down in cold water?",
   "verify": [
-   "Eiffel Tower growing up to about 15 centimetres in summer (check the tower's official site)",
-   "The push in a fully held steel rail heated by 40 degrees being about 1,000 kilograms on each square centimetre (check: 200 gigapascals times 12 millionths times 40)",
-   "John Harrison's gridiron pendulum dated about 1726 and George Graham's mercury pendulum about 1721 (check a history of clocks)",
-   "Charles Édouard Guillaume finding invar in 1896 and the 1920 Nobel Prize (check nobelprize.org)",
-   "Guillaume Amontons being nearly deaf from boyhood and his work on air pressure and temperature of about 1702",
-   "Zirconium tungstate shrinking from near absolute zero to about 770 degrees Celsius (Science, 1996)",
-   "Sea level rise of about 20 centimetres from 1901 to 2018 and about half of the rise since 1971 from expansion (IPCC AR6 WG1 summary)",
-   "Lambton's base line near Madras in 1802: its length of about 12 kilometres, the steel chain, the shading and the temperature corrections (check The Great Arc)",
-   "Radhanath Sikdar's 1852 calculation of Peak XV: historians differ on how much of the credit is his",
-   "Vaisheshika and Nyaya views on heat acting on particles or on the whole pot (pilupaka and pitharapaka): check a history of Indian philosophy before keeping the wording",
-   "Marie-Anne Paulze Lavoisier's role in the heat experiments specifically, as opposed to the chemistry work in general",
+   "Exact size of the Eiffel Tower's seasonal growth: the tower's operator says a few millimetres, popular sources say 12 to 15 centimetres, so the text says 'a few centimetres'",
    "Philo of Byzantium's heated-air flask dated to about the 3rd century BCE",
-   "Concorde growing by about 15 to 25 centimetres in flight",
-   "Wetted wooden wedges used by Indian stone cutters to split rock: check a source on traditional quarrying",
-   "Cold atom work at the Tata Institute of Fundamental Research, Mumbai",
-   "Martha Eppes's boulder measurements and David Griggs's 1936 experiment",
-   "The standard 13 metre rail and the 6 millimetre joint gap on Indian Railways (story detail)"
+   "Wetted wooden wedges used to split rock in some places: a source on traditional quarrying is still needed",
+   "The standard 13 metre rail and the 6 millimetre joint gap on Indian Railways (story detail)",
+   "Marie-Anne Paulze Lavoisier's role in the heat experiments specifically, as opposed to the chemistry work in general"
   ],
   "flashcard_words": [
    "expand",
