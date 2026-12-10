@@ -1,0 +1,27 @@
+{
+ "unit": "sci.what-is-real.perception-and-reality.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Other beings pick up other parts. A honeybee senses ultraviolet light, which people cannot see, and does not sense red. Many flowers that look plain yellow to us carry ultraviolet marks that point to the nectar. A pit viper, such as the Malabar pit viper of the Western Ghats, has a small pit on each side of the face that senses infrared. With these the snake can find a warm-bodied mouse in full darkness. A bat calls and listens to the echoes to find a moth. A mango tree senses the direction of light, the pull of gravity and the length of the night. In the early 1900s the biologist Jakob von Uexküll gave a name to the world as one kind of being meets it: their umwelt. The lesson 'Perception' takes the umwelt further, from the side of the brain."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.0.who",
+   "value": "Jakob von Uexküll, in the early 1900s and again in 1934"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Descartes's ox-eye account in the Dioptrics (the year 1637 is confirmed; one lookup did not show the ox-eye passage) and Uexküll's 'umwelt' dated 1909 (two searches did not confirm the year; the unit now says 'in the early 1900s')."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 5 confirmed, 0 corrected, 1 softened, 1 left. Kühn's 1924 bee work is no longer in the unit."
+  }
+ ]
+}
