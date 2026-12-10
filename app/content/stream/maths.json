@@ -1,0 +1,959 @@
+[
+ {
+  "id": "tangram",
+  "name": "Tangram",
+  "level": 1,
+  "idea": "The same pieces can make a thousand different shapes. However you arrange them, the amount of paper stays the same.",
+  "need": "squared paper or card, a pencil, a ruler, scissors",
+  "about": "Seven pieces cut from one square. The puzzle came from China more than two hundred years ago, and people are still finding new pictures in it.",
+  "cover": {
+   "k": "draw",
+   "w": 100,
+   "h": 100,
+   "items": [
+    [
+     "paper",
+     "M10 10L90 10L50 50Z"
+    ],
+    [
+     "soft",
+     "M10 10L10 90L50 50Z"
+    ],
+    [
+     "fill",
+     "M90 90L90 50L50 90Z"
+    ],
+    [
+     "soft",
+     "M90 10L90 50L70 30Z"
+    ],
+    [
+     "dark",
+     "M50 50L70 30L90 50L70 70Z"
+    ],
+    [
+     "paper",
+     "M50 50L70 70L30 70Z"
+    ],
+    [
+     "fill",
+     "M10 90L30 70L70 70L50 90Z"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "On squared paper, draw a big square that is 8 small squares wide and 8 tall."
+   },
+   {
+    "t": "Copy these lines onto your square, counting small squares as you go. You get five triangles, one square and one slanted shape.",
+    "pic": {
+     "k": "draw",
+     "w": 100,
+     "h": 100,
+     "items": [
+      [
+       "paper",
+       "M10 10L90 10L50 50Z"
+      ],
+      [
+       "soft",
+       "M10 10L10 90L50 50Z"
+      ],
+      [
+       "fill",
+       "M90 90L90 50L50 90Z"
+      ],
+      [
+       "soft",
+       "M90 10L90 50L70 30Z"
+      ],
+      [
+       "dark",
+       "M50 50L70 30L90 50L70 70Z"
+      ],
+      [
+       "paper",
+       "M50 50L70 70L30 70Z"
+      ],
+      [
+       "fill",
+       "M10 90L30 70L70 70L50 90Z"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut along every line. Count your pieces: there must be seven."
+   },
+   {
+    "t": "Mix the pieces up. Can you put them back into the big square without looking at the picture?"
+   },
+   {
+    "t": "Make a picture using all seven pieces, flat, touching, none on top of another: a cat, a boat, a house, a person running. Draw around it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "my picture: ___",
+      "pieces used: 7"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Does your cat cover more paper than your boat? How do you know? Use the two small triangles to make the square, then the middle triangle, then the slanted shape. What does that tell you about their sizes? Trace only the outline of a picture and give it to someone else to solve."
+ },
+ {
+  "id": "tiling",
+  "name": "Cover the page",
+  "level": 1,
+  "idea": "Some shapes fit together with no gaps and no overlaps, and some never can.",
+  "need": "card, scissors, a pencil, paper, colours, a coin",
+  "about": "Look at a tiled floor, a brick wall, a honeycomb. Each is one shape, repeated, with no space between. Find out which shapes can do this.",
+  "cover": {
+   "k": "draw",
+   "w": 160,
+   "h": 80,
+   "items": [
+    [
+     "paper",
+     "M10 10h20v20h-20zM50 10h20v20h-20zM30 30h20v20h-20zM10 50h20v20h-20zM50 50h20v20h-20z"
+    ],
+    [
+     "soft",
+     "M30 10h20v20h-20zM10 30h20v20h-20zM50 30h20v20h-20zM30 50h20v20h-20z"
+    ],
+    [
+     "paper",
+     "M100 30a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M118 58a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+    ]
+   ],
+   "text": [
+    [
+     40,
+     80,
+     "no gaps"
+    ],
+    [
+     125,
+     12,
+     "gaps"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut one small square from card. Trace around it on paper, then slide it along and trace again, edge to edge. Cover a patch of the page."
+   },
+   {
+    "t": "Did the squares leave any gaps? Now try with a coin: trace circles as close together as you can.",
+    "pic": {
+     "k": "draw",
+     "w": 160,
+     "h": 80,
+     "items": [
+      [
+       "paper",
+       "M10 10h20v20h-20zM50 10h20v20h-20zM30 30h20v20h-20zM10 50h20v20h-20zM50 50h20v20h-20z"
+      ],
+      [
+       "soft",
+       "M30 10h20v20h-20zM10 30h20v20h-20zM50 30h20v20h-20zM30 50h20v20h-20z"
+      ],
+      [
+       "paper",
+       "M100 30a16 16 0 1 0 32 0a16 16 0 1 0 -32 0M118 58a16 16 0 1 0 32 0a16 16 0 1 0 -32 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       80,
+       "no gaps"
+      ],
+      [
+       125,
+       12,
+       "gaps"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut a triangle with three equal sides, and try to cover the page with that. You may turn the triangle upside down."
+   },
+   {
+    "t": "Try other shapes: a long rectangle, a diamond, a six-sided shape, a five-sided shape with equal sides.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "square: no gaps",
+      "circle: ___",
+      "triangle: ___",
+      "six sides: ___",
+      "five equal sides: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose the tiling you like best and colour it so that no two touching tiles have the same colour. How few colours can you manage with?"
+   }
+  ],
+  "after": "Go on a tile hunt: floors, walls, jaali screens, a honeycomb, a pineapple, a tortoise's shell. Which shapes do you find? Why do you think bees build six-sided cells and not round ones?"
+ },
+ {
+  "id": "folding",
+  "name": "Fold it in half, again",
+  "level": 2,
+  "idea": "Doubling grows much faster than anyone expects. A few doublings turn a small number into a huge one.",
+  "need": "a sheet of newspaper, a sheet of thin paper, a pencil",
+  "about": "How many times can you fold a sheet of paper in half? Most people guess twenty or thirty. Try, count the layers, and meet the power of doubling.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "folds: 1 2 3 4 5",
+    "layers: 2 4 8 16 32"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Guess first: how many times can you fold one sheet of newspaper in half? Write your guess."
+   },
+   {
+    "t": "Fold the sheet in half. Count the layers: 2. Fold in half again: 4. Keep folding, and after each fold work out the number of layers.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 fold: 2 layers",
+      "2 folds: 4",
+      "3 folds: 8",
+      "4 folds: ___",
+      "5 folds: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Stop when you cannot fold any more. How many folds did you manage? How many layers are you pressing on?"
+   },
+   {
+    "t": "Unfold the sheet and look at the creases. Count the small boxes the creases make. Is it the same number as the layers?"
+   },
+   {
+    "t": "Carry on the pattern on paper, without folding: 64, 128, 256. How many layers after 10 folds? After 20?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "7 folds: 128",
+      "10 folds: ___",
+      "20 folds: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "If you could fold a sheet 42 times, the pile would reach the Moon. Check a part of that claim: ten folds make about a thousand layers, twenty make about a million. An old Indian story tells of a king asked for one grain of rice on the first square of a chessboard, two on the second, four on the third. Why could the king not pay?"
+ },
+ {
+  "id": "magicsquare",
+  "name": "The magic square",
+  "level": 2,
+  "idea": "Numbers can be arranged so that every row, every column and both slanting lines add up to the same total.",
+  "need": "nine small cards or bottle caps numbered 1 to 9, paper, a pencil",
+  "about": "A square of numbers where every line gives the same sum. One is carved on a wall of the Parshvanatha temple at Khajuraho, about a thousand years old, and the mathematician Narayana Pandita wrote a whole chapter on how to build them in 1356.",
+  "cover": {
+   "k": "letters",
+   "rows": [
+    "492",
+    "357",
+    "816"
+   ]
+  },
+  "steps": [
+   {
+    "t": "Number nine cards from 1 to 9. Lay them in three rows of three, in any order. Add each row. Are the three totals the same?"
+   },
+   {
+    "t": "The aim: every row, every column and both slanting lines must add up to 15. Move the cards about and try for a few minutes."
+   },
+   {
+    "t": "Here is a clue. Which number must sit in the middle? Try 5. Then put each pair that adds to 10 on opposite sides of the 5: 1 and 9, 2 and 8, 3 and 7, 4 and 6.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "...",
+      ".5.",
+      "..."
+     ]
+    }
+   },
+   {
+    "t": "Another clue: the corners are all even numbers. Keep trying. This is one answer.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "492",
+      "357",
+      "816"
+     ]
+    }
+   },
+   {
+    "t": "Check all eight lines of your square.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "3 rows: 15, 15, 15",
+      "3 columns: ___",
+      "2 slanting lines: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Turn your square a quarter turn, or flip it in a mirror. Is it still magic? How many different-looking squares can you get this way?"
+   }
+  ],
+  "after": "Why must the middle number be 5? Why is the total 15? Hint: add all the numbers from 1 to 9 and share the answer among three rows. Add 10 to every number in your square: is it still magic? Now the Khajuraho challenge: numbers 1 to 16 in a square of four by four, where every line adds to 34."
+ },
+ {
+  "id": "pistring",
+  "name": "Three and a bit",
+  "level": 3,
+  "idea": "For every circle, big or small, the distance around is the same number of times the distance across: a little more than three.",
+  "need": "string, scissors, a ruler, round things of many sizes: a bangle, a plate, a bottle cap, a bucket, a steel dabba lid",
+  "about": "One number hides in every circle in the universe. Aryabhata, working in India around the year 499, gave it as 3.1416 and said that even this was only close. Find the number yourself with a piece of string.",
+  "cover": {
+   "k": "draw",
+   "w": 170,
+   "h": 90,
+   "items": [
+    [
+     "soft",
+     "M18 45a32 32 0 1 0 64 0a32 32 0 1 0 -64 0"
+    ],
+    [
+     "cut",
+     "M18 45H82"
+    ],
+    [
+     "red",
+     "M100 30H160"
+    ],
+    [
+     "red",
+     "M100 45H160"
+    ],
+    [
+     "red",
+     "M100 60H160"
+    ],
+    [
+     "red",
+     "M100 75H109"
+    ]
+   ],
+   "text": [
+    [
+     50,
+     39,
+     "across"
+    ],
+    [
+     130,
+     20,
+     "around"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Wrap a string once around the rim of a plate. Cut the string exactly where it meets its own end. This string is the distance around."
+   },
+   {
+    "t": "Lay the string across the middle of the plate, the widest way. Mark how many times the plate's width fits along the string.",
+    "pic": {
+     "k": "draw",
+     "w": 170,
+     "h": 90,
+     "items": [
+      [
+       "soft",
+       "M18 45a32 32 0 1 0 64 0a32 32 0 1 0 -64 0"
+      ],
+      [
+       "cut",
+       "M18 45H82"
+      ],
+      [
+       "red",
+       "M100 30H160"
+      ],
+      [
+       "red",
+       "M100 45H160"
+      ],
+      [
+       "red",
+       "M100 60H160"
+      ],
+      [
+       "red",
+       "M100 75H109"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       39,
+       "across"
+      ],
+      [
+       130,
+       20,
+       "around"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Three times, with a small piece left over. Try a bangle, a bottle cap, a bucket. Does the same thing happen?"
+   },
+   {
+    "t": "Now measure with a ruler. For each round thing, write the distance around and the distance across, and divide.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "plate: around ___ / across ___ = ___",
+      "bangle: ___ / ___ = ___",
+      "bucket: ___ / ___ = ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Your answers will be near 3.1 or 3.2. This number is called pi. Why are your answers not all exactly the same?"
+   }
+  ],
+  "after": "No fraction and no decimal ever gives pi exactly: the digits go on for ever with no repeating pattern. Madhava of Sangamagrama, in Kerala around 1400, found a way to work out as many digits as anyone wants, by adding and subtracting an endless list of fractions. If a cycle wheel is 70 cm across, how far does the cycle go in one turn of the wheel?"
+ },
+ {
+  "id": "flexagon",
+  "name": "The hexaflexagon",
+  "level": 3,
+  "idea": "A flat paper shape can have a hidden third face that appears only when you fold it through itself.",
+  "need": "a strip of paper about 3 cm wide and 30 cm long, a ruler, a pencil, glue, three colours",
+  "about": "In 1939 a student named Arthur Stone was playing with strips of paper and folded a six-sided shape that had two faces, and then, when he pinched it, a third. Make one and find the face that hides.",
+  "cover": {
+   "k": "draw",
+   "w": 140,
+   "h": 50,
+   "items": [
+    [
+     "paper",
+     "M10 40L20 22.7H120L110 40Z"
+    ],
+    [
+     "cut",
+     "M10 40L20 22.7L30 40L40 22.7L50 40L60 22.7L70 40L80 22.7L90 40L100 22.7L110 40L120 22.7"
+    ]
+   ],
+   "text": [
+    [
+     65,
+     12,
+     "ten triangles in a strip"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Along a strip of paper, draw ten triangles in a row, each with three equal sides, pointing up and down in turn. Make every side 3 cm. Cut off any spare paper.",
+    "pic": {
+     "k": "draw",
+     "w": 140,
+     "h": 50,
+     "items": [
+      [
+       "paper",
+       "M10 40L20 22.7H120L110 40Z"
+      ],
+      [
+       "cut",
+       "M10 40L20 22.7L30 40L40 22.7L50 40L60 22.7L70 40L80 22.7L90 40L100 22.7L110 40L120 22.7"
+      ]
+     ],
+     "text": [
+      [
+       65,
+       12,
+       "ten triangles in a strip"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Fold along every line, both ways, and press each crease hard. This makes the shape flex easily later."
+   },
+   {
+    "t": "Count three triangles from the left end. Fold the strip backward along the line after the third triangle.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "triangles 1, 2, 3",
+      "fold backward here",
+      "triangles 4, 5, 6",
+      "fold backward here",
+      "triangles 7, 8, 9, and 10 to glue"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Count three more triangles along. Fold the strip backward again along the line after them. Tuck the end under the start so that you see a six-sided shape with one triangle sticking out."
+   },
+   {
+    "t": "Fold the spare triangle back onto the one below and glue them together. Colour all six triangles on top in one colour. Turn over and colour that face in a second colour."
+   },
+   {
+    "t": "Now flex. Pinch two triangles together so that they stand up like a hill, push the opposite side in, and open the shape from the middle like a flower. A blank face appears. Colour it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "face 1: ___",
+      "face 2: ___",
+      "face 3, the hidden one: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Keep flexing. In what order do the three colours come round? Does the order ever change? Draw a small picture on one face and flex: what happens to the picture? A longer strip, of nineteen triangles, folds into a flexagon with six faces. Why might a mathematician care about a paper toy?"
+ },
+ {
+  "id": "ropesquare",
+  "name": "The rope and the three squares",
+  "level": 4,
+  "idea": "In a triangle with a square corner, the squares on the two short sides together are exactly as big as the square on the long side.",
+  "need": "a long string or rope, a marker, squared paper, a pencil, a ruler, scissors, three friends or three pegs",
+  "about": "How do you mark a perfectly square corner on the ground with nothing but a rope? Builders of fire altars in India knew, and Baudhayana wrote the rule down around 800 BCE, long before Pythagoras, whose name the rule now carries. Rope-stretchers in Egypt and builders in China and Mesopotamia knew such triangles too.",
+  "cover": {
+   "k": "draw",
+   "w": 130,
+   "h": 125,
+   "items": [
+    [
+     "soft",
+     "M30 75h40v40h-40Z"
+    ],
+    [
+     "paper",
+     "M0 45h30v30h-30Z"
+    ],
+    [
+     "fill",
+     "M30 45L70 75L100 35L60 5Z"
+    ],
+    [
+     "cut",
+     "M30 45V75H70Z"
+    ]
+   ],
+   "text": [
+    [
+     50,
+     99,
+     "16"
+    ],
+    [
+     15,
+     64,
+     "9"
+    ],
+    [
+     65,
+     44,
+     "25"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Tie or mark 13 knots along a rope, the same distance apart, so that there are 12 equal gaps. Join the first knot to the last to make a loop."
+   },
+   {
+    "t": "Three people hold the loop at knots so that the sides are 3 gaps, 4 gaps and 5 gaps long, and pull it tight. Look at the corner between the 3 and the 4. Test it against the corner of a book.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "sides: 3, 4 and 5 gaps",
+      "the corner between 3 and 4: square"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now find out why. On squared paper, draw a triangle with a square corner, 3 squares along one short side and 4 along the other."
+   },
+   {
+    "t": "Draw a square on each of the three sides. Count the small squares inside the two smaller ones: 9 and 16.",
+    "pic": {
+     "k": "draw",
+     "w": 130,
+     "h": 125,
+     "items": [
+      [
+       "soft",
+       "M30 75h40v40h-40Z"
+      ],
+      [
+       "paper",
+       "M0 45h30v30h-30Z"
+      ],
+      [
+       "fill",
+       "M30 45L70 75L100 35L60 5Z"
+      ],
+      [
+       "cut",
+       "M30 45V75H70Z"
+      ]
+     ],
+     "text": [
+      [
+       50,
+       99,
+       "16"
+      ],
+      [
+       15,
+       64,
+       "9"
+      ],
+      [
+       65,
+       44,
+       "25"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Cut out the 9-square and the 16-square. Cut them into pieces and fit them onto the big slanted square. Do they cover it exactly? 9 + 16 = 25."
+   },
+   {
+    "t": "Test another triangle: short sides 6 and 8. How long is the long side? Measure, then check with squares.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "6 x 6 = 36",
+      "8 x 8 = 64",
+      "36 + 64 = ___",
+      "long side: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Does the rule hold for a triangle with no square corner? Draw one and test. Try short sides 5 and 12. A mason today still checks a corner by measuring 3 feet, 4 feet and 5 feet. Why is one rule known by one person's name when many peoples found it? Who decides whose name goes on an idea?"
+ },
+ {
+  "id": "rhythm",
+  "name": "Counting rhythms",
+  "level": 4,
+  "idea": "Each number in a famous pattern is the sum of the two before. The pattern was found by people counting the rhythms of poetry.",
+  "need": "your hands, paper, a pencil, small and long sticks or beads of two sizes",
+  "about": "A short beat lasts one count: clap. A long beat lasts two counts: clap and hold. In how many ways can you fill a line of music or poetry? Scholars of Sanskrit and Prakrit verse, Pingala, then Virahanka, then Hemachandra around 1150, worked this out, well before Fibonacci, whose name the numbers carry in most books.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "4 counts:",
+    "S S S S",
+    "L S S  /  S L S  /  S S L",
+    "L L"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Learn the two beats. Short (S): one clap, one count. Long (L): one clap and a wave, two counts. Clap S S L. How many counts was that?"
+   },
+   {
+    "t": "Fill 1 count: only S. That is 1 way. Fill 2 counts: S S, or L. That is 2 ways. Clap each one."
+   },
+   {
+    "t": "Fill 3 counts. Find every way, lay each out with short and long sticks, and clap it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "S S S",
+      "S L",
+      "L S",
+      "3 ways"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Fill 4 counts. Be careful to find them all, and to count none twice.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "S S S S",
+      "L S S  /  S L S  /  S S L",
+      "L L",
+      "5 ways"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Before you try 5 counts, look at your answers so far: 1, 2, 3, 5. Guess the next number. Then find every way and check."
+   },
+   {
+    "t": "Here is why it works. Every rhythm of 5 counts ends in S or in L. Take away a last S and a rhythm of 4 is left. Take away a last L and a rhythm of 3 is left. So the ways for 5 are the ways for 4 plus the ways for 3.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 count: 1",
+      "2: 2",
+      "3: 3",
+      "4: 5",
+      "5: 8",
+      "6: ___",
+      "7: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "How many rhythms fill 8 counts? Count the spirals on a pine cone, a pineapple or the seed head of a sunflower, going one way and then the other. Which numbers do you get? Not every flower follows the pattern: count the petals on ten different flowers and see how many do."
+ },
+ {
+  "id": "solids",
+  "name": "Build the solids",
+  "level": 5,
+  "idea": "For any solid with flat faces and no holes, corners minus edges plus faces is always 2.",
+  "need": "a handful of chana or peas soaked overnight (or balls of clay), about fifty toothpicks or short sticks, paper, a pencil",
+  "about": "Soaked chana make perfect corner joints, and they dry rock hard by the next day. Build solid shapes, count their parts, and find a rule so simple and so deep that it took until 1750 for anyone to write it down.",
+  "cover": {
+   "k": "draw",
+   "w": 190,
+   "h": 90,
+   "items": [
+    [
+     "cut",
+     "M40 12L12 72H68ZM40 12L46 50L12 72M46 50L68 72"
+    ],
+    [
+     "cut",
+     "M110 30H150V70H110ZM124 16H164V56H124ZM110 30L124 16M150 30L164 16M150 70L164 56M110 70L124 56"
+    ]
+   ],
+   "text": [
+    [
+     40,
+     88,
+     "4 faces"
+    ],
+    [
+     136,
+     88,
+     "6 faces"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Build a solid from four triangles: three sticks in a triangle on the table, then three more rising to one chana on top. Count its corners, edges and faces.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M40 12L12 72H68ZM40 12L46 50L12 72M46 50L68 72"
+      ],
+      [
+       "cut",
+       "M110 30H150V70H110ZM124 16H164V56H124ZM110 30L124 16M150 30L164 16M150 70L164 56M110 70L124 56"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       88,
+       "4 faces"
+      ],
+      [
+       136,
+       88,
+       "6 faces"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Build a cube. Press on it gently: it wobbles. Press on the triangle solid: it holds firm. Why? Add slanting sticks to the cube until it stops wobbling."
+   },
+   {
+    "t": "Build a solid from eight triangles: a square of sticks, with one chana above and one below, each joined to all four corners."
+   },
+   {
+    "t": "Count carefully and fill in the table. For each solid, work out corners minus edges plus faces.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "4 triangles: 4 - 6 + 4 = ___",
+      "cube: 8 - 12 + 6 = ___",
+      "8 triangles: 6 - 12 + 8 = ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now build any solid you like: a house with a roof, a pyramid on a square base, a tower. Predict the answer before you count."
+   },
+   {
+    "t": "Try to break the rule. Build a shape with a hole right through, like a picture frame made of solid bars. What do you get?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "my own solid: ___ - ___ + ___ = ___",
+      "solid with a hole: ___ - ___ + ___ = ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Only five solids can be made where every face is the same shape with equal sides and every corner looks the same. You built three. The other two have 12 five-sided faces and 20 triangle faces. Can you build the 20-triangle one? Why are towers, cranes and bridges made of triangles, when rooms are made of squares?"
+ },
+ {
+  "id": "onestroke",
+  "name": "One stroke",
+  "level": 5,
+  "idea": "Whether a figure can be drawn without lifting the pencil depends only on how many corners have an odd number of lines.",
+  "need": "paper, a pencil, chalk for the ground",
+  "about": "Draw the whole figure without lifting your pencil and without going over any line twice. Some figures allow it and some never will, however long you try. Kolam artists have known which is which by hand for centuries, and in 1736 Leonhard Euler found the rule, starting a new branch of maths.",
+  "cover": {
+   "k": "draw",
+   "w": 190,
+   "h": 95,
+   "items": [
+    [
+     "cut",
+     "M20 85V45H60V85ZM20 45L40 20L60 45M20 85L60 45M20 45L60 85"
+    ],
+    [
+     "cut",
+     "M120 30C140 10 160 10 170 30M120 30C140 50 160 50 170 30M120 30V70M170 30L120 70M120 70H170"
+    ],
+    [
+     "dark",
+     "M117 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "dark",
+     "M167 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ],
+    [
+     "dark",
+     "M117 70a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ]
+   ],
+   "text": [
+    [
+     40,
+     95,
+     "can be done"
+    ],
+    [
+     146,
+     88,
+     "try it"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Try the house: a square with both slanting lines inside and a roof on top. Draw it in one stroke. If you fail, start from a different corner.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 95,
+     "items": [
+      [
+       "cut",
+       "M20 85V45H60V85ZM20 45L40 20L60 45M20 85L60 45M20 45L60 85"
+      ],
+      [
+       "cut",
+       "M120 30C140 10 160 10 170 30M120 30C140 50 160 50 170 30M120 30V70M170 30L120 70M120 70H170"
+      ],
+      [
+       "dark",
+       "M117 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M167 30a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ],
+      [
+       "dark",
+       "M117 70a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       95,
+       "can be done"
+      ],
+      [
+       146,
+       88,
+       "try it"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Which starting corners worked? Count the lines that meet at each corner of the house, and write the numbers on the drawing.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "bottom corners: 3 lines each",
+      "top corners: 4 lines each",
+      "tip of the roof: 2 lines"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Try a plain square with both slanting lines, and no roof. Count the lines at each corner. Can you draw it in one stroke?"
+   },
+   {
+    "t": "Draw five figures of your own. For each, count the corners that have an odd number of lines, then test whether one stroke works.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "odd corners: 0, works? ___",
+      "odd corners: 2, works? ___",
+      "odd corners: 4, works? ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Here is the rule. No odd corners: it works, starting anywhere. Exactly two odd corners: it works, but only if you start at one and end at the other. More than two: it cannot be done."
+   },
+   {
+    "t": "Think about why. Each time your pencil passes through a corner, it uses two lines: one in, one out. What must be true of a corner where you start or stop?"
+   }
+  ],
+  "after": "Euler's puzzle was about a town with seven bridges joining four pieces of land: could a person cross each bridge once? Three pieces of land had 3 bridges and one had 5. What is the answer? Draw a kolam made of one closed line and count the lines at each crossing. Plan a walk around your neighbourhood that uses every lane once."
+ }
+]

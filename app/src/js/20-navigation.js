@@ -56,18 +56,25 @@ const SEGS = {
     ["time", "Hours spent learning", "How many hours of learning, by day, week or month, and everything done"],
     ["life", "Skills and life", "Classes, sports, music, art, and everything learned outside lessons"],
     ["work", "Photos and files", "Photos, videos and files of what your child made, and what's still to do"],
+    [
+      "compare",
+      "School comparison",
+      "What a school would have covered by now, and what was learned beyond its syllabus",
+    ],
     ["school", "School", "Report, entrance test and a folder to send to a school"],
     ["history", "History", "Every lesson part, project and experiment finished, newest first"],
   ],
 };
+// Unschooling keeps Skills and life inside the overview, and has the school comparison as a section of its own
+const segList = (k) => (k === "journey" ? SEGS[k].filter(([v]) => v !== (S.unschool ? "life" : "compare")) : SEGS[k]);
 const seg = (k) => {
   ui.seg = ui.seg || {};
-  const L = SEGS[k];
+  const L = segList(k);
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
 function segBar(k) {
   const cur = seg(k),
-    L = SEGS[k];
+    L = segList(k);
   return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Each day" : n}</button>`).join("")}</div>`;
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;

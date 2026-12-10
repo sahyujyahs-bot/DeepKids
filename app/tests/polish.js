@@ -222,7 +222,12 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
       unique: new Set(rows).size === rows.length,
       mins,
       briefs: body.querySelectorAll(".prepbrief section").length,
-      asks: [...body.querySelectorAll(".prepbrief")].every((e) => /Start by asking:/.test(e.textContent)),
+      // every brief says what today holds; the opening question is there when the lesson has one written (a unit's hook,
+      // a chapter's parent guide), which most board chapters do not have yet
+      asks: [...body.querySelectorAll(".prepbrief")].every(
+        (e) =>
+          /Today:/.test(e.textContent) && (!unitBy(e.dataset.k)?.c?.x?.guide || /Start by asking:/.test(e.textContent)),
+      ),
       noOld: !/Parent guide|Gather:/.test(body.textContent),
     };
   });
@@ -270,14 +275,17 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
         first().date > today,
     };
     reset();
-    const u2 = plannedUnits(s).filter((u) => u.board === "unit" && u.k !== k1 && rank[statusOf(u.k)] < 2)[1];
+    // by now the family is on a board, so the plan holds chapters: pick any other one that is not done
+    const u2 = plannedUnits(s).filter((u) => u.k !== k1 && rank[statusOf(u.k)] < 2)[1];
     S.next[s] = [u2.k];
     _sess = null;
     r.pickedFirst = first().u.k === u2.k;
-    fxSt().done[u2.k.replace("unit|", "")] = { "unit:man": today };
+    const was = S.progress[u2.k];
+    S.progress[u2.k] = { ...was, status: "completed" };
     _sess = null;
     r.backAfter = first().u.k === k1;
-    delete fxSt().done[u2.k.replace("unit|", "")];
+    if (was) S.progress[u2.k] = was;
+    else delete S.progress[u2.k];
     reset();
     return r;
   });

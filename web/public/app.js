@@ -7124,7 +7124,7 @@ function rfCard() {
   const L = masteryLists(),
     it = dayPlan(today).find((i) => i.id === "refresh");
   return `<section class="sec"><div class="sech"><h3>Quizzes and refreshers</h3></div><div class="card"><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div>
-  <div class="row"><button class="btn accent sm" data-act="quizgo">🎯 Quick quiz</button>${it ? `<button class="btn soft sm" data-act="refresh" data-date="${today}">Today's refresher</button>` : ""}<button class="link" data-act="rfset">Lists and settings</button></div></div></section>`;
+  <div class="row"><button class="btn accent sm" data-act="quizgo">🎯 Quick quiz</button>${it ? `<button class="btn soft sm" data-act="refresh" data-date="${today}">Today's refresher</button>` : ""}</div></div></section>`;
 }
 /* More for today: more jokes, and real games from the chapters */
 function moreJG() {
@@ -12991,6 +12991,11 @@ const STREAMS = [
     about:
       "Circuits you build with your hands: lights, switches, magnets, motors and sunlight. Small batteries only, never a wall socket.",
   },
+  {
+    k: "maths",
+    name: "Maths you can hold",
+    about: "Shapes, numbers and patterns you cut, fold, knot and build. Paper, string and a few sticks are enough.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
@@ -17370,6 +17375,34 @@ function lifeQueue(id) {
   commit();
   renderSheet();
 }
+// one topic of an interest: its name opens it, and a started one has a Finish button
+function intUnit(u, going) {
+  const open = u.k.startsWith("unit|")
+    ? `data-act="fxopen" data-u="${esc(u.k.slice(5))}"`
+    : `data-act="chapter" data-k="${esc(u.k)}"`;
+  return `<div class="intu ${subjClass(u.subj)} ${going ? "going" : "done"}"><button class="plain" ${open}><i>${going ? "" : "✓"}</i><span>${esc(chT(u))}</span></button>${going ? `<button class="btn sm" ${open}>Finish</button>` : ""}</div>`;
+}
+// an interest in Progress: what was started (to finish) and what is done; topics not started yet are only counted
+function intRow(x) {
+  const U = [
+      ...new Map(
+        x.links
+          .map((l) => lifeTarget(l.k).u)
+          .filter(Boolean)
+          .map((u) => [u.k, u]),
+      ).values(),
+    ],
+    going = U.filter((u) => statusOf(u.k) === "learning"),
+    fin = U.filter((u) => rank[statusOf(u.k)] >= 2),
+    rest = U.length - going.length - fin.length,
+    left = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
+    count = [
+      fin.length && `${fin.length} done`,
+      going.length && `${going.length} started`,
+      rest && `${rest} not started yet`,
+    ].filter(Boolean);
+  return `<div class="introw"><div class="sech"><b>${esc(x.t)}</b><button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div><p class="xs muted">${U.length ? count.join(" · ") : "No topic found yet. Research papers and projects on it are picked first."}</p>${going.map((u) => intUnit(u, true)).join("")}${fin.map((u) => intUnit(u)).join("")}${left.length ? `<button class="btn soft sm self-start" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : ""}</div>`;
+}
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
   const I = intSt(),
@@ -17381,11 +17414,7 @@ function lifeTab() {
   return `<section class="sec"><button class="btn" data-act="lifeadd">＋ Something they did or said</button></section>
    <section class="sec"><div class="sech"><h3>Interests</h3><span class="xs muted">${I.length}</span></div>${
      I.length
-       ? `<div class="card" style="gap:0">${I.map((x) => {
-           const T = x.links.map((l) => lifeTarget(l.k)).filter((t) => t.name),
-             left = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u);
-           return `<div class="introw"><div><b>${esc(x.t)}</b>${T.length ? `<p class="xs muted">Topics: ${T.map((t) => esc(t.name)).join(" · ")}</p>` : `<p class="xs muted">No topic found yet. Research papers and projects on it are picked first.</p>`}</div><div class="row">${left.length ? `<button class="btn soft sm" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : x.queued.length ? `<span class="xs muted">✓ In the queue</span>` : ""}<button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div></div>`;
-         }).join("")}</div>`
+       ? `<div class="card" style="gap:0">${I.map(intRow).join("")}</div>`
        : `<p class="sm muted">Tell the Planner what your child loves (“She is interested in stitching and space”), and DeepKids links it to topics.</p>`
    }</section>
    <section class="sec"><div class="sech"><h3>Skills</h3><span class="xs muted">from classes and practice</span></div>${
@@ -17747,13 +17776,9 @@ function onTrackView() {
        ${extras.length ? `<details><summary class="sm">Extra topics done: ${extras.length}</summary>${extras.map((u) => `<button class="plain ylrow" data-act="chapter" data-k="${u.k}">✓ ${esc(chT(u))}</button>`).join("")}</details>` : ""}</div>`;
     })
     .join("");
-  const out = rows
+  return rows
     ? `<section class="sec"><div class="sech"><h3>How we compare with school</h3></div><div class="card ontrack"><p class="sm">This compares what ${esc(S.child || "your child")} has finished with what a child at school in the same class would have covered by today. Whenever you started, it is always measured against the whole school year. A topic here is one unit of the class, and each takes several lessons.</p><div class="yearstrip"><div class="ys-top"><b>${Math.round(Y.gone * 100)}%</b><span class="sm">of the school year has gone</span></div><div class="ysbar"><i style="width:${Math.round(Y.gone * 100)}%"></i>${[...Array(12)].map((_, k) => `<span>${MN[((S.yearStartMonth ?? 3) + k) % 12][0]}</span>`).join("")}</div><p class="xs muted">${fmt(Y.start)} to ${fmt(Y.end)} · Each subject below is measured against the class your child is working at.</p><label class="xs muted">School year starts in <select class="inp" style="width:auto" data-yearstart="1">${MN.map((n, i) => `<option value="${i}" ${(S.yearStartMonth ?? 3) === i ? "selected" : ""}>${n}</option>`).join("")}</select></label></div>${rows}</div></section>`
     : "";
-  // Unschooling has no school year to keep up with: the comparison is there for a curious moment, folded away
-  return S.unschool && out
-    ? `<details class="sec fxfold"><summary><b>How we compare with school</b></summary>${out}</details>`
-    : out;
 }
 function viewJourneyTabs() {
   const k = seg("journey"),
@@ -17771,8 +17796,14 @@ function viewJourneyTabs() {
         '<section class="sec"><div class="sech"><h3>By subject</h3></div>',
       )
       .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
-    h += `<div class="progrid">${subjects}${onTrackView()}</div>${rest}`;
-  } else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
+    // Unschooling: the subjects, then skills and life; the school comparison has its own section
+    h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${S.unschool ? lifeTab() : ""}${rest}`;
+  } else if (k === "compare")
+    h +=
+      (onTrackView() ||
+        `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
+      jPart("beyond");
+  else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
   else if (k === "life") h += lifeTab();
   else if (k === "work")
     h += `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
@@ -19482,7 +19513,17 @@ function viewJourney0() {
           ],
         ]
       : []),
-    ["beyond", JOURNEY_TABS.beyond, "Free exploring", blob("var(--gum)", 7, "happy", "", 'width="40" height="40"')],
+    // Unschooling shows this under School comparison instead
+    ...(S.unschool
+      ? []
+      : [
+          [
+            "beyond",
+            JOURNEY_TABS.beyond,
+            "Free exploring",
+            blob("var(--gum)", 7, "happy", "", 'width="40" height="40"'),
+          ],
+        ]),
   ];
   h += `<section class="sec">${rows.map(([k, t, s, b]) => `<button class="menurow" data-act="jrsheet" data-p="${k}">${b}<span><b>${t}</b><br><span class="xs muted">${s}</span></span>${icon("next")}</button>`).join("")}</section>`;
   h += rfCard();
@@ -21744,18 +21785,25 @@ const SEGS = {
     ["time", "Hours spent learning", "How many hours of learning, by day, week or month, and everything done"],
     ["life", "Skills and life", "Classes, sports, music, art, and everything learned outside lessons"],
     ["work", "Photos and files", "Photos, videos and files of what your child made, and what's still to do"],
+    [
+      "compare",
+      "School comparison",
+      "What a school would have covered by now, and what was learned beyond its syllabus",
+    ],
     ["school", "School", "Report, entrance test and a folder to send to a school"],
     ["history", "History", "Every lesson part, project and experiment finished, newest first"],
   ],
 };
+// Unschooling keeps Skills and life inside the overview, and has the school comparison as a section of its own
+const segList = (k) => (k === "journey" ? SEGS[k].filter(([v]) => v !== (S.unschool ? "life" : "compare")) : SEGS[k]);
 const seg = (k) => {
   ui.seg = ui.seg || {};
-  const L = SEGS[k];
+  const L = segList(k);
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
 function segBar(k) {
   const cur = seg(k),
-    L = SEGS[k];
+    L = segList(k);
   return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Each day" : n}</button>`).join("")}</div>`;
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
