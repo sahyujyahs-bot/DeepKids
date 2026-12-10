@@ -492,7 +492,8 @@ document.getElementById("snd").onclick = () => {
 };
 document.getElementById("me").onclick = () => {
   sfx("tap");
-  openSheet({ mode: "settings" });
+  ui.prof = "";
+  openSheet({ mode: "profile" });
 };
 document.getElementById("main").addEventListener("click", onAct);
 document.addEventListener("click", tabMenuClose);

@@ -923,7 +923,8 @@ Object.assign(ACT, {
     };
     sfx("win");
     S.updatedAt = Date.now();
-    sheet.close();
+    if (ui.sheet?.mode === "profile") ui.prof = "";
+    else sheet.close();
     render();
     saveNow().then((ok) =>
       toast(

@@ -369,40 +369,53 @@ function intUnit(u, going) {
     : `data-act="chapter" data-k="${esc(u.k)}"`;
   return `<div class="intu ${subjClass(u.subj)} ${going ? "going" : "done"}"><button class="plain" ${open}><i>${going ? "" : "✓"}</i><span>${esc(chT(u))}</span></button>${going ? `<button class="btn sm" ${open}>Finish</button>` : ""}</div>`;
 }
-// an interest in Progress: what was started (to finish) and what is done; topics not started yet are only counted
-function intRow(x) {
-  const U = [
-      ...new Map(
-        x.links
-          .map((l) => lifeTarget(l.k).u)
-          .filter(Boolean)
-          .map((u) => [u.k, u]),
-      ).values(),
-    ],
-    going = U.filter((u) => statusOf(u.k) === "learning"),
-    fin = U.filter((u) => rank[statusOf(u.k)] >= 2),
-    rest = U.length - going.length - fin.length,
-    left = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
-    count = [
-      fin.length && `${fin.length} done`,
-      going.length && `${going.length} started`,
-      rest && `${rest} not started yet`,
-    ].filter(Boolean);
-  return `<div class="introw"><div class="sech"><b>${esc(x.t)}</b><button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div><p class="xs muted">${U.length ? count.join(" · ") : "No topic found yet. Research papers and projects on it are picked first."}</p>${going.map((u) => intUnit(u, true)).join("")}${fin.map((u) => intUnit(u)).join("")}${left.length ? `<button class="btn soft sm self-start" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : ""}</div>`;
+/* Profile: everything about the family in one place. The hub lists its parts (ui.prof says which is open); it opens
+   from the four-square button at the top and from the face at the top of Progress */
+const PROF = {
+  child: ["Child", () => `${S.child || "Your child"}${S.age ? ", " + S.age : ""} · interests and classes`],
+  parent: ["Parent", () => `${pname() || "You"} · wake-up and prep times, languages at home`],
+  plan: ["Plan settings", () => `${trackName()} · subjects, timetable and pace`],
+  app: ["App settings", () => "Walkthrough, sounds, calendar link, your data"],
+  sub: ["Subscription", () => "Your plan and AI credits"],
+};
+// the interests: the ones added (tap × to remove), then ours to add with a tap, and a box for any other
+function profInterests() {
+  const has = new Set(intSt().map((x) => x.t));
+  return `<div class="intbox"><span class="eyebrow">Added</span><span class="row chips">${
+    intSt()
+      .map(
+        (x) =>
+          `<span class="chip uwchip on">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
+      )
+      .join("") || `<span class="sm muted">None yet. Tap any below.</span>`
+  }</span><span class="eyebrow">Add</span><span class="row chips">${Object.keys(ixMap)
+    .filter((t) => !has.has(t))
+    .map((t) => `<button class="chip" data-act="intsuggest" data-t="${esc(t)}">${esc(t)}</button>`)
+    .join("")}</span>${intAddRow()}</div>`;
 }
-// Profile: the child (name, age, what they love) and the parent, in one place. It opens from the top of App settings and
-// from the face at the top of Progress
+function profChild() {
+  const C = evSorted().filter((e) => e.kind === "class" || e.kind === "online");
+  return `<div class="card"><div class="fgrid"><div class="field"><label for="sName">Name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sAge">Age</label><input class="inp" id="sAge" type="number" min="3" max="18" value="${esc(S.age || "")}"></div></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
+   ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests())}
+   ${planFold("Classes", `${C.length} added: tuitions, activity classes, online school`, `${C.length ? C.map(evRow).join("") : `<p class="note">None yet. Add a tuition, a swimming or music class, or an online school, with its days and times.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add a class</button>`)}`;
+}
+function profPlan() {
+  return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests())}`;
+}
 function profileView() {
-  const I = intSt(),
-    kid = esc(S.child || "Your child");
-  setSheetTitle("Profile");
-  return `<section class="sec"><div class="sech"><h3>${kid}</h3></div>
-   <div class="card"><div class="field"><label for="sName">Child's name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
-   <button class="menurow" data-act="gotab" data-tab="week" data-seg="family">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Class, level and subjects</b><br><span class="xs muted">${esc(trackName())}${S.age ? " · age " + S.age : ""} · in Plan → Settings</span></span>${icon("next")}</button></section>
-   <section class="sec"><div class="sech"><h3>What ${kid} loves</h3><span class="xs muted">${I.length}</span></div><p class="sm muted">These choose the lessons, things to make and trivia on Today.</p>
-   <div class="intbox">${intAddRow()}</div>${I.length ? `<div class="card intlist">${I.map(intRow).join("")}</div>` : ""}<div class="intbox">${lensChips()}</div></section>
-   <section class="sec"><div class="sech"><h3>You</h3></div>
-   <button class="menurow" data-act="parent">${youBlob("", "happy", 'width="40" height="40"')}<span><b>${pname() ? esc(pname()) : "About you"}</b><br><span class="xs muted">${S.parent?.saved || S.parent?.name ? `Wakes ${clock(toMins((S.alarm || {}).time || "06:30"))} · prep ${clock(toMins(dayDefaults().prepAt))} and ${clock(toMins(dayDefaults().eveAt))}` : "Your name, wake-up time and when you prepare"}</span></span>${icon("next")}</button></section>`;
+  const k = PROF[ui.prof] ? ui.prof : "";
+  if (!k) {
+    setSheetTitle("Profile");
+    return `${Object.entries(PROF)
+      .map(
+        ([p, [name, sub]]) =>
+          `<button class="menurow" data-act="profile" data-p="${p}">${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`,
+      )
+      .join("")}${delGrp()}`;
+  }
+  const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
+  setSheetTitle(PROF[k][0]);
+  return `<button class="link self-start" data-act="profile">${icon("back")}Profile</button>${body}`;
 }
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
@@ -495,7 +508,8 @@ Object.assign(ACT, {
     sfx("ok");
     commit();
   },
-  profile() {
+  profile(b) {
+    ui.prof = b.dataset.p || "";
     sfx("flip");
     openSheet({ mode: "profile" });
   },

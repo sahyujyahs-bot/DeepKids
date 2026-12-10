@@ -40,11 +40,6 @@ const SEGS = {
       "Everything to buy or gather for the lessons ahead: tomorrow, this week, this month or this year.",
     ],
     ["refresh", "Refresher", "Past topics your child goes back over, so they stick."],
-    [
-      "family",
-      "Settings",
-      "Lesson times, subjects, your child's level, how fast each subject goes, and the refresher.",
-    ],
   ],
   tasks: [
     ["going", "Started", "Started and not finished yet: lessons, worksheets, quizzes, projects and more"],
@@ -68,7 +63,6 @@ const PLANTABS = [
   ["Calendar", ["cal"], "Your month and each day, and where you add things"],
   ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
   ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
-  ["Settings", ["family"], "Subjects, days, timings and your plan's settings"],
 ];
 const seg = (k) => {
   ui.seg = ui.seg || {};
@@ -174,32 +168,30 @@ function sgroupOpen(e) {
   d.dataset.done = 1;
   setSheetTitle("App settings"); // building a group can name the sheet after itself
 }
-function settingsView() {
-  const grp = (id, t, sub, body, open) => {
-    const now = open || ui.sopen === id || typeof body !== "function";
-    if (!now) SGLAZY[id] = body;
-    return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
-  };
-  const R = S.rem || {},
-    out = `<button class="menurow" data-act="profile">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Profile</b><br><span class="xs muted">${esc(S.child || "Your child")}, what they love, and you</span></span>${icon("next")}</button>
-  <h3 class="sethead">Membership and account</h3>
-  ${billingCard()}${accountCard()}
-  ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
-  <h3 class="sethead">Your days</h3>
-  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
-  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
-  ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
-  <h3 class="sethead">The app</h3>
-  ${grp(
-    "look",
-    "Tips, sounds and motion",
-    `Tips ${S.guide?.on === false ? "off" : "on"} · sounds ${soundOn ? "on" : "off"} · animations ${S.still ? "off" : "on"}`,
-    `<label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
-  )}
-  <h3 class="sethead">Your data</h3>
-  ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
-  ${grp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
-  ${grp(
+// one folding box of settings; a long one is drawn only when it is opened
+const setGrp = (id, t, sub, body, open) => {
+  const now = open || ui.sopen === id || typeof body !== "function";
+  if (!now) SGLAZY[id] = body;
+  return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
+};
+// Profile → App settings: the switches, then the calendar link, reminders, what was asked, and the family's data
+function appSetBody() {
+  const R = S.rem || {};
+  return `<div class="card"><label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p></div>
+  ${setGrp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
+  ${setGrp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
+  ${setGrp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
+  ${setGrp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
+<p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your claude.ai account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
+}
+// Profile → Subscription: the membership, AI credits and the log-in
+function subBody() {
+  return `${billingCard()}${accountCard()}
+  ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}`;
+}
+// the last thing on the Profile: wipe this family and start again
+function delGrp() {
+  return `${setGrp(
     "delete",
     "Delete this profile",
     "Start again from the welcome screens",
@@ -207,10 +199,7 @@ function settingsView() {
       ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes and notes from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
       : `<p class="sm">Wipe this log-in's family and sign out, then try the welcome screens, sign-in and set-up from the start.</p><button class="btn line sm" data-act="delprofile">Delete this profile…</button>`,
     ui.delAsk,
-  )}
-  <p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your claude.ai account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
-  setSheetTitle("App settings");
-  return out;
+  )}`;
 }
 const sheet = document.getElementById("sheet");
 function openSheet(o) {
@@ -282,7 +271,6 @@ function renderSheetBody(top) {
     refresh: refreshView,
     prep: prepView,
     games: gamesView,
-    settings: settingsView,
     billing: billingView,
     night: nightView,
     uwprep: uwPrepView,
@@ -294,7 +282,7 @@ function renderSheetBody(top) {
     swap: swapView,
     jsub: jsubView,
   };
-  const h = (V[m] || settingsView)();
+  const h = (V[m] || profileView)();
   updBack();
   const kept = top ? null : keepInputs(b);
   b.replaceChildren(htmlToEl(h));
@@ -337,6 +325,8 @@ function drawAll() {
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();
+  // the Profile holds live settings, so it is drawn again with the page
+  if (ui.sheet?.mode === "profile") renderSheet();
   scrollBack(main, place);
   segIntoView();
   applyAll();
@@ -500,9 +490,10 @@ Object.assign(ACT, {
     }, 50);
   },
   saveset(b, e, a, k) {
-    S.child = document.getElementById("sName").value.trim();
-    const v = document.getElementById("sStart").value;
-    if (v) S.start = v;
+    const g = (id) => document.getElementById(id)?.value;
+    if (g("sName") != null) S.child = g("sName").trim();
+    if (+g("sAge")) S.age = +g("sAge");
+    if (g("sStart")) S.start = g("sStart");
     sfx("ok");
     S.updatedAt = Date.now();
     render();
