@@ -1,0 +1,646 @@
+{
+ "id": "sci.forces.direction-and-size.L4",
+ "title": "Forces have size and direction: how to draw a force as an arrow, and how arrows add up",
+ "level": 4,
+ "summary": {
+  "text": "Two children pull a box with ropes, each exactly as hard as the other. Sometimes the box races forward, sometimes it creeps, and sometimes it does not move at all. How can the same two pulls give three results? In this lesson you find that a force has a size and a direction, and you learn to draw a force as an arrow. Then you find the rule for adding arrows, which is not the rule for adding numbers.",
+  "art": "A box seen from above with two ropes, drawn three times: ropes side by side, ropes spread wide, and ropes pointing opposite ways, with the box's movement shown as long, short and none."
+ },
+ "intro": {
+  "hook": "Put a coin on the table. Give it one small flick with a finger. Before you flick, can you say where the coin will end up? What two things would you need to know?",
+  "text": "To say where the coin will go, you need to know how hard the flick is and which way it points. A hard flick to the left and a hard flick to the right are equally strong, and they send the coin to opposite sides of the table. So a force is not fully described by saying how strong it is. Today you will learn to put both facts into one drawing, an arrow, and to work out what happens when several arrows act at once.",
+  "art": "A coin on a table with a finger about to flick it, and four faint arrows of different lengths and directions showing where the coin might go."
+ },
+ "outcomes": [
+  "I can say that every force has a size, measured in newtons, and a direction.",
+  "I can tell apart amounts that are only a number from amounts that also need a direction.",
+  "I can draw a force as an arrow, with the length showing the size to a scale I choose.",
+  "I can add forces that point the same way and subtract forces that point opposite ways to find the net force.",
+  "I can use the tip-to-tail rule to add two forces that point at an angle.",
+  "I can explain why two equal pulls can add up to double, to nothing, or to anything in between.",
+  "I can say why a force arrow is a model, and name one thing about force that scientists have not settled."
+ ],
+ "explanations": [
+  {
+   "concept": "Every force has a size, which says how hard the push or pull is",
+   "status": "defined",
+   "definition": "The size of a force says how strong it is. It is measured in newtons. A mass of 100 grams weighs about 1 newton on Earth.",
+   "description": "A force is a push or a pull. The first thing to know about a force is how hard it is. That is called its size, or its strength. We measure the size in newtons, named after Isaac Newton. Hold a tomato of about 100 grams on your palm. The Earth pulls the tomato down with about 1 newton, and you feel that on your hand. A one-litre bottle of water weighs about 10 newtons. A school bag of 3 kilograms weighs about 30 newtons. So when you lift your bag, you pull up with a little more than 30 newtons. A bigger number of newtons always means a harder push or pull.",
+   "examples": [
+    "Pressing a doorbell takes about 1 newton.",
+    "A child of 30 kilograms is pulled down by the Earth with about 300 newtons.",
+    "A hard kick on a football can push with more than 1,000 newtons for a very short moment."
+   ],
+   "perspectives": [],
+   "one_view": "The newton is the agreed unit of force all over the world, set by international agreement.",
+   "art": "A tomato on a palm marked '1 newton', a litre bottle marked '10 newtons' and a school bag marked '30 newtons', each with a downward arrow of a matching length.",
+   "context": "This card gives the first fact about any force: its size, and the unit it is measured in."
+  },
+  {
+   "concept": "Every force has a direction, and the same size of force can do opposite things",
+   "status": "defined",
+   "definition": "The direction of a force is the way the push or pull points. Two forces of the same size in different directions have different effects.",
+   "description": "Size is not enough. Stand at a half-open door and push it with 5 newtons. Which way does it move? You cannot say until you know which way the push points. Push one way, and the door opens. Push the other way with the same 5 newtons, and it shuts. Push straight down on the top edge, and the door does not swing at all. The size was the same each time. Only the direction changed. So the second fact about every force is its direction: up, down, left, right, north, east, or any slant in between. A force with no direction does not exist. Even the Earth's pull has one, towards the centre of the Earth.",
+   "examples": [
+    "A carrom striker hit with the same strength goes to a different pocket when you aim differently.",
+    "The Earth's pull on a mango points down. The branch's pull on the same mango points up.",
+    "In kabaddi, a pull on a raider's ankle towards the catchers' side stops the raider. The same pull the other way would help them get home."
+   ],
+   "perspectives": [
+    {
+     "who": "Kanada, in the Vaisheshika Sutra, an old Indian text on nature",
+     "explanation": "Kanada sorted motion into five kinds, and four of them are named by direction or shape: throwing upward, throwing downward, drawing in and spreading out. The fifth is going in general. So early Indian thinkers already treated the direction of a movement as part of what the movement is."
+    },
+    {
+     "who": "Physicists today",
+     "explanation": "Direction is not a kind of force. Every force of every kind has some direction, and the same rules of adding apply to all of them."
+    }
+   ],
+   "art": "A half-open door seen from above with three arrows of equal length: one pushing it open, one pushing it shut and one along the door that moves nothing.",
+   "context": "This card gives the second fact about any force: its direction."
+  },
+  {
+   "concept": "Some amounts are only a number, and some need a direction too",
+   "status": "defined",
+   "definition": "A scalar is an amount described fully by a number and a unit, such as mass or temperature. A vector is an amount that needs a number, a unit and a direction, such as force.",
+   "description": "Force needs a size and a direction. Is that unusual? Compare some other amounts. The temperature today is 31 degrees. A bag of rice has a mass of 5 kilograms. A film lasts 2 hours. Each is complete with a number and a unit. Nobody asks '5 kilograms in which direction?' Scientists call such amounts scalars. Now take a treasure hunt clue: 'Walk ten steps.' That is not enough. Ten steps which way? A move from one place to another needs a direction. So does a wind, and so does a force. Scientists call these amounts vectors. Force is a vector. Mass is a scalar. This difference decides how the amounts add up, as the later cards show.",
+   "examples": [
+    "A weather report gives the wind as 20 kilometres per hour from the south-west. Speed alone would not tell a sailor enough.",
+    "A recipe that says 2 cups of rice needs no direction.",
+    "The instruction 'the bus stop is 300 metres away' is less useful than '300 metres east'."
+   ],
+   "perspectives": [],
+   "one_view": "Scalar and vector are agreed names in mathematics and physics. The words were first used in this sense by William Rowan Hamilton in the 1840s.",
+   "art": "Two columns: on the left a thermometer, a bag of rice and a clock labelled 'number only'; on the right a wind sock, a treasure map with a dotted path and a hand pushing a box labelled 'number and direction'.",
+   "context": "This card sets force among other amounts, and names the two families: number-only amounts and amounts with direction."
+  },
+  {
+   "concept": "A force is drawn as an arrow: it points the way the force points, and its length shows the size",
+   "status": "defined",
+   "definition": "A force arrow is a straight arrow whose direction shows the direction of the force and whose length shows its size.",
+   "description": "A vector has two facts in it. A single number cannot hold both. An arrow can. Draw a dot for the thing that is being pushed. From the dot, draw a straight line the way the force points, and put an arrowhead at the end. The arrowhead shows the direction. Now make the length show the size. A longer arrow means a bigger force. An arrow twice as long means a force twice as big. Write a short label beside the arrow that says what the force is and who gives it, such as 'pull of the Earth, 30 newtons'. One arrow now tells a reader the direction, the size and the source at a glance.",
+   "examples": [
+    "A school bag hanging from a hook gets two arrows from one dot: one down for the Earth's pull and one up for the hook's pull, both the same length.",
+    "A football being kicked gets a long arrow in the direction of the kick.",
+    "A feather drifting down gets a short arrow down for the Earth's pull and an arrow nearly as long pointing up for the push of the air."
+   ],
+   "perspectives": [],
+   "one_view": "Drawing forces as arrows is an agreed way of writing, like writing numbers with digits. Other ways of thinking about forces come in the later cards.",
+   "art": "A dot labelled 'bag' with a downward arrow labelled 'pull of the Earth, 30 newtons' and an equal upward arrow labelled 'pull of the hook, 30 newtons'.",
+   "context": "This card shows how to draw a force as an arrow that holds both its direction and its size."
+  },
+  {
+   "concept": "A scale turns newtons into centimetres, and you choose the scale",
+   "status": "defined",
+   "definition": "A scale says how many newtons each centimetre of arrow stands for. Every arrow in one drawing must use the same scale.",
+   "description": "How long should the arrow be, exactly? You decide, by choosing a scale. A scale is a rule such as '1 centimetre stands for 10 newtons'. With that scale, the 30-newton pull on your school bag is an arrow 3 centimetres long. A 5-newton push is half a centimetre. Now think of an Asian elephant with a mass of about 4,000 kilograms. The Earth pulls the elephant with about 40,000 newtons. At 1 centimetre for 10 newtons, the arrow would be 40 metres long. So for the elephant you choose a new scale, perhaps 1 centimetre for 10,000 newtons. The arrow is then 4 centimetres. Any scale is allowed. Write it on the drawing, and keep to it for every arrow there.",
+   "examples": [
+    "A map does the same thing with distance: 1 centimetre on the page may stand for 1 kilometre on the ground.",
+    "With a scale of 1 centimetre for 100 newtons, a child's weight of 300 newtons is a 3-centimetre arrow.",
+    "If one arrow in a drawing is 2 centimetres and another is 6 centimetres, the second force is three times the first, whatever the scale is."
+   ],
+   "perspectives": [],
+   "one_view": "Choosing and stating a scale is a drawing rule that everyone who draws forces follows.",
+   "art": "Two drawings: a school bag with a 3-centimetre arrow and the note '1 centimetre = 10 newtons', and an elephant with a 4-centimetre arrow and the note '1 centimetre = 10,000 newtons'.",
+   "context": "This card shows how the length of an arrow is tied to the size of the force by a scale."
+  },
+  {
+   "concept": "Where a force acts matters too",
+   "status": "defined",
+   "definition": "The point of application is the place on a thing where a force acts. The same force at a different point can have a different effect.",
+   "description": "An arrow starts somewhere. Does the starting place matter? Go back to the door. Push it with one finger at the handle, far from the hinges. It swings easily. Now push with the same strength, in the same direction, a hand's width from the hinges. The door hardly moves. Size and direction were the same. Only the place changed. So a full description of a force has three parts: how hard, which way and where. Stand a tall cereal box on a table. Push it gently near the bottom, and it slides. Push near the top, and it tips over. In a careful drawing, the tail of the arrow sits on the spot where the force acts.",
+   "examples": [
+    "A spanner with a long handle turns a tight nut that a short spanner cannot, with the same push from the hand.",
+    "The handle of a door is always placed far from the hinges.",
+    "Push a floating toy boat at the middle, and it moves straight. Push it at one end, and it turns."
+   ],
+   "perspectives": [],
+   "one_view": "That the place of a force changes its turning effect is measured and agreed. Archimedes gave the rule for levers about 250 BCE.",
+   "art": "A door seen from above with two equal arrows, one at the handle and one near the hinges, and a tall box with one arrow near the bottom (slides) and one near the top (tips).",
+   "context": "This card adds the third part of describing a force: the place where it acts."
+  },
+  {
+   "concept": "Forces in the same direction add up",
+   "status": "defined",
+   "definition": "When two forces on a thing point the same way, they act like one force whose size is the two sizes added.",
+   "description": "Now put two forces on one thing. Start with the easiest case. A scooter has stopped on the road, and two friends push it from behind. Lakshmi pushes forward with 200 newtons. Imran pushes forward with 150 newtons. Both pushes point the same way. The scooter feels them as one push of 200 + 150 = 350 newtons, forward. In a drawing, put the second arrow's tail at the first arrow's tip, so the two lie end to end. Together they make one long arrow. Its length is the sum. The single force that does the same job as several forces together is called the resultant. Here the resultant is 350 newtons forward.",
+   "examples": [
+    "Two children pulling a rope the same way with 100 newtons each pull like one child with 200 newtons.",
+    "A bullock cart drawn by two bullocks is pulled about twice as hard as with one.",
+    "On a cycle going downhill with the wind behind, the pull of the Earth along the slope and the push of the wind add."
+   ],
+   "perspectives": [],
+   "one_view": "That forces along the same line add like numbers is confirmed by every spring-scale measurement.",
+   "art": "A scooter with two people pushing from behind, a 4-centimetre arrow and a 3-centimetre arrow laid end to end, and one 7-centimetre arrow below labelled '350 newtons'.",
+   "context": "This card begins adding forces with the simplest case: two forces that point the same way."
+  },
+  {
+   "concept": "Forces in opposite directions subtract, and what is left is the net force",
+   "status": "defined",
+   "definition": "When two forces on a thing point in opposite directions, the smaller is taken away from the bigger. The leftover is the net force, and it points the way the bigger one pointed.",
+   "description": "Turn one of the pushes round. Lakshmi pushes the scooter forward with 200 newtons. The rubbing of the road and wheels pushes backward with 50 newtons. These two point opposite ways, so they work against each other. Take the smaller from the bigger: 200 − 50 = 150 newtons. The leftover points forward, the way the bigger force pointed. This leftover is called the net force. The scooter behaves exactly as if one single force of 150 newtons forward were acting. In a drawing, lay the second arrow from the tip of the first, pointing back. The arrow from the very start to the very end is the net force. A thing's motion changes according to the net force, and not according to any one force alone.",
+   "examples": [
+    "A bucket weighing 80 newtons is pulled up with 100 newtons. The net force is 20 newtons upward, so the bucket speeds up gently.",
+    "In a tug of war, one side pulls left with 900 newtons and the other pulls right with 850. The net force on the rope is 50 newtons to the left.",
+    "A leaf pulled down by the Earth with 1 unit of force and pushed up by the air with nearly 1 unit has only a tiny net force downward."
+   ],
+   "perspectives": [],
+   "one_view": "The net force rule is at the base of Newton's laws of motion, and it has passed every test for everyday things.",
+   "art": "A scooter with a long arrow forward (200) and a short arrow backward (50), and below it a single arrow forward marked 'net force, 150 newtons'.",
+   "context": "This card adds two forces that point opposite ways and names what is left over: the net force."
+  },
+  {
+   "concept": "Directions along one line can be written as plus and minus",
+   "status": "defined",
+   "definition": "Along a single line, choose one direction as positive. Forces that way are written with a plus sign and forces the other way with a minus sign. Then adding the signed numbers gives the net force.",
+   "description": "Adding for the same direction and subtracting for the opposite direction are really one rule. Pick one direction along the line and call it plus. Call the other minus. Say forward is plus. Lakshmi's push is +200. The rubbing is −50. Add them: +200 + (−50) = +150. The answer is plus, so the net force is forward. If the answer comes out minus, the net force is backward. Numbers below zero were first given clear rules in India. In 628 CE the mathematician Brahmagupta wrote rules for adding what he called fortunes and debts. A fortune and an equal debt make zero. Forces along a line follow his rules exactly.",
+   "examples": [
+    "Up is plus: a lift cable pulls with +5,000 newtons and the Earth pulls with −4,800. The net force is +200 newtons, upward.",
+    "Right is plus: three forces of +30, −50 and +5 newtons give a net force of −15 newtons, so 15 newtons to the left.",
+    "Which direction you call plus is your choice. The net force comes out the same, with the sign flipped."
+   ],
+   "perspectives": [
+    {
+     "who": "Brahmagupta, in the Brahmasphutasiddhanta, chapter 18, 628 CE",
+     "explanation": "Brahmagupta set out how to add, subtract and multiply positive numbers, negative numbers and zero. He wrote about money, not forces. The same arithmetic was later found to fit anything that has two opposite senses along a line."
+    },
+    {
+     "who": "Many mathematicians in Europe, as late as the 1700s",
+     "explanation": "Many European scholars distrusted negative numbers for centuries and called them absurd or false. They accepted them fully only when such numbers proved useful for directions, debts and positions on a line."
+    }
+   ],
+   "art": "A number line with zero in the middle, 'forward +' to the right and 'backward −' to the left, with an arrow of +200 and an arrow of −50 and the answer +150 marked.",
+   "context": "This card joins the last two cards into one rule, using plus and minus for the two directions along a line."
+  },
+  {
+   "concept": "Equal and opposite forces give a net force of zero, which is not the same as no force",
+   "status": "defined",
+   "definition": "When the forces on a thing add up to zero, the net force is zero and the thing's motion does not change. The separate forces are still acting.",
+   "description": "What if the plus and the minus are the same size? Hold a rubber between your two palms and press with 20 newtons from each side. The net force is +20 + (−20) = 0. The rubber does not move left or right. Is that the same as no force at all? Look at the rubber. It is squashed. Let go, and it springs back. Both forces were really there. They cancelled only in one way: they could not start the rubber moving. They did not cancel in what they did to the rubber's shape. So zero net force means 'no change in motion'. It never means 'nothing is pushing'. A thing with a net force of zero is said to have balanced forces.",
+   "examples": [
+    "A lamp hanging still from a ceiling has the Earth's pull down and the wire's pull up, equal in size. The wire is stretched tight all the time.",
+    "Press your palms together hard in front of your chest. Nothing moves, and your arms get tired.",
+    "A parked lorry on a flyover has a net force of zero on it, while the flyover carries a very large load."
+   ],
+   "perspectives": [],
+   "one_view": "The difference between zero net force and no force is agreed by physicists, and engineers depend on it to work out the strain inside things that stand still.",
+   "art": "A rubber squashed between two palms with two equal arrows pointing inward, and a small note 'net force 0, rubber still squashed'.",
+   "context": "This card looks at the special case where opposite forces are equal, and warns that zero net force is not zero force."
+  },
+  {
+   "concept": "Forces at an angle do not add like plain numbers",
+   "status": "defined",
+   "definition": "When two forces point in different directions that are not opposite, their resultant is smaller than the sum of their sizes and bigger than the difference.",
+   "description": "So far, both forces lay along one line. Now let them point across each other. A toy boat floats in a tub. One thread pulls the boat north with 4 newtons. Another pulls it east with 3 newtons. Is the resultant 7 newtons? No. And it points neither north nor east. The boat moves off between the two, nearer to north, as if one force of 5 newtons pulled it. You can find this with a ruler. Draw an arrow 4 centimetres long pointing up the page. From its tip, draw an arrow 3 centimetres long pointing right. Now measure from the very start to the very end. It is 5 centimetres. Part of each pull went into a direction the other pull did not share.",
+   "examples": [
+    "Two people carry a heavy bucket by its two handles with arms slanting outward. Each pulls partly sideways, and only the upward parts of their pulls hold the bucket.",
+    "A swimmer who aims straight across a river is also carried downstream by the current, and lands at a slant.",
+    "A kite is pulled up and back by the wind and down and forward by the string. It hangs where these and its weight add to zero."
+   ],
+   "perspectives": [],
+   "one_view": "The way forces at an angle combine has been measured with spring scales since the 1600s and is not disputed.",
+   "art": "A toy boat seen from above with a 4-centimetre arrow north and a 3-centimetre arrow east drawn tip to tail, and a 5-centimetre slanting arrow from start to end.",
+   "context": "This card moves from forces along one line to forces at an angle, where simple adding fails."
+  },
+  {
+   "concept": "The tip-to-tail rule adds any forces, in any directions",
+   "status": "defined",
+   "definition": "To add forces, draw their arrows one after another, each starting where the last one ended. The arrow from the first tail to the last tip is the resultant.",
+   "description": "The ruler method from the boat is a general rule. It is called the tip-to-tail rule. Draw the first force arrow to scale. Start the second arrow at the tip of the first, keeping its own direction and length. If there is a third, start it at the tip of the second. When all are drawn, join the very first tail to the very last tip. That closing arrow is the resultant. Its length gives the size, and it points the way of the net force. The order does not matter. Draw the arrows in any order, and you end at the same spot. The same-direction and opposite-direction cases are just this rule with all arrows on one line.",
+   "examples": [
+    "Walk 4 steps north and then 3 steps east. You end 5 steps from the start, and you would end in the same place walking east first.",
+    "If the arrows drawn tip to tail bring you back to the starting dot, the net force is zero.",
+    "Three equal pulls on a ring, spread evenly like the three blades of a ceiling fan, form a closed triangle when drawn tip to tail. So the ring stays still."
+   ],
+   "perspectives": [
+    {
+     "who": "Simon Stevin, a Flemish engineer, in 1586",
+     "explanation": "Stevin imagined a loop of beads draped over a triangular block and argued that the loop cannot start sliding round by itself. From this he worked out how forces along slanting directions balance. He was so pleased that he put the drawing on the front page of his book."
+    },
+    {
+     "who": "Isaac Newton and Pierre Varignon, both in 1687",
+     "explanation": "Newton in England and Varignon in France each published the rule in its general form in the same year. They drew the two arrows from one point and completed a slanted four-sided shape, called a parallelogram. Its diagonal is the resultant. This gives the same answer as tip to tail."
+    }
+   ],
+   "art": "Three arrows drawn tip to tail in different directions with a dotted closing arrow from the first tail to the last tip labelled 'resultant', and the same three arrows in another order ending at the same point.",
+   "context": "This card gives the one rule that adds forces in every case: draw the arrows tip to tail."
+  },
+  {
+   "concept": "Turning two forces changes their total from the full sum down to nothing",
+   "status": "defined",
+   "definition": "Two forces of fixed sizes give the largest resultant when they point the same way and the smallest when they point opposite ways. Every angle in between gives a value in between.",
+   "description": "The tip-to-tail rule explains the puzzle of the two children and the box. Take two pulls of 10 newtons each. Point them the same way, and the arrows lie end to end: 20 newtons. Open them to a right angle, like the corner of a book. The closing arrow is about 14 newtons. Open them wider, until the angle between them is the same as between two blades of a three-blade ceiling fan. Now the closing arrow is 10 newtons. Two pulls together give no more than one. Point them opposite ways, and the second arrow returns to the start: zero. Neither puller ever changed how hard they pulled. Only the angle changed, and the total went from 20 to 0.",
+   "examples": [
+    "People who haul a heavy boat up a beach with two ropes walk close together, so that nearly all of each pull counts.",
+    "Two pulls of 3 and 4 newtons can give any resultant from 1 newton to 7 newtons, depending on the angle between them.",
+    "A bag carried by two people with arms spread wide feels heavier to each than the same bag carried with arms hanging straight down."
+   ],
+   "perspectives": [],
+   "one_view": "These values follow from the tip-to-tail rule and can be checked with three rubber bands on a ring.",
+   "art": "Four small drawings of two equal arrows at four angles (same way, right angle, wide apart, opposite) each with its resultant drawn and labelled 20, 14, 10 and 0 newtons.",
+   "context": "This card answers the puzzle from the start: the same two pulls give different totals when their directions change."
+  },
+  {
+   "concept": "One slanting force can be split into two parts that do different jobs",
+   "status": "defined",
+   "definition": "A component is the part of a force that acts along a chosen direction. Any force can be replaced by two components at right angles that together equal it.",
+   "description": "If two arrows can be joined into one, then one arrow can be split into two. Pull a wheeled suitcase by its slanting handle. Your pull points up and forward at once. Think of it as two pulls working together. One part points straight forward and rolls the case along. The other part points straight up and lifts some of the case's weight off the wheels. These parts are called components. Draw your slanting arrow. From its tail draw a flat arrow, and from the end of that a straight-up arrow, to reach the same tip. Those are the two components. Raise the handle more, and the lifting part grows while the forward part shrinks.",
+   "examples": [
+    "On a playground slide, the Earth's pull on you splits into a part along the slide, which moves you, and a part into the slide, which presses you on to it.",
+    "A person pushing a lawn roller with a handle slanting down presses the roller into the ground with part of the push. Pulling it is easier, because part of the pull then lifts.",
+    "The wind on a slanted sail pushes partly sideways and partly forward. The keel under the boat resists the sideways part, and the forward part moves the boat."
+   ],
+   "perspectives": [],
+   "one_view": "Splitting a force into components is the tip-to-tail rule used backwards, and it gives results that match measurement.",
+   "art": "A child pulling a wheeled suitcase with one slanting arrow along the handle, and dotted arrows showing a forward part and an upward part that together reach the same tip.",
+   "context": "This card runs the adding rule backwards, splitting one slanting force into two useful parts."
+  },
+  {
+   "concept": "Builders and sailors aim forces as carefully as they size them",
+   "status": "defined",
+   "definition": "In engineering, the direction of each force is designed along with its size, so that the wanted components are large and the unwanted ones cancel.",
+   "description": "Engineers use every card so far together. Look at the Bandra-Worli Sea Link in Mumbai, which opened in 2009. Its road hangs from slanting steel cables fixed to tall towers. Each cable pulls the road up and also towards the tower. The cables on the two sides of a tower pull the road towards it from opposite sides, so those sideways parts cancel. The upward parts add, and they hold the road. In a harbour, two tugboats pull a large ship with ropes spread at an angle. By pulling harder on one rope, they steer the ship without any rudder. A bow works the same way. The two halves of the string pull at an angle, and their resultant sends the arrow straight forward.",
+   "examples": [
+    "A tent stands because ropes pull the pole outward in several directions that cancel, while all of them pull it down firmly into the ground.",
+    "A crane's cable carries the load straight up. A second, slanting rope held by a worker stops the load from swinging.",
+    "The spokes of a cycle wheel pull the rim inward from all round, so their pulls cancel and the rim stays round."
+   ],
+   "perspectives": [],
+   "one_view": "This card lists uses of the adding rule, and the engineering behind them is standard practice.",
+   "art": "A cable-stayed bridge tower with slanting cables on both sides, each cable's pull shown split into an upward part and a sideways part, with the sideways parts cancelling across the tower.",
+   "context": "This card shows how bridges, tugboats and bows are built around the directions of forces."
+  },
+  {
+   "concept": "Living beings sense the direction and size of forces, and add their pulls",
+   "status": "defined",
+   "definition": "Bodies have sensors that respond to how hard and which way they are pushed or pulled, and muscles and groups of animals combine forces that point in different directions.",
+   "description": "Arrows on paper are new. Reading the direction of a force is very old. A seed lying sideways in the dark still sends the root down and the shoot up. Cells at the root tip hold tiny heavy grains of starch. The grains settle on the lower side of each cell, and the root senses which way the Earth pulls. Your skin tells you how hard something presses and which way it drags. Inside your body, most muscles pull at a slant to the bone, and several pull together. The bone moves along their resultant. Groups add forces too. When many ants carry a large crumb, each ant pulls in their own direction, and the crumb moves along the sum of all their pulls.",
+   "examples": [
+    "A potted plant laid on its side for a few days bends the stem upward again.",
+    "With your eyes shut, you can tell if someone tugs your sleeve gently or hard, and which way.",
+    "A spider at the centre of a web senses which thread is being pulled, and how strongly, and so finds the place where an insect has landed."
+   ],
+   "perspectives": [
+    {
+     "who": "Ofer Feinerman's team at the Weizmann Institute in Israel, in 2015",
+     "explanation": "This team filmed longhorn crazy ants carrying food much bigger than one ant. They found that most carriers simply pull along with the group. An ant who newly joins knows the way to the nest and steers for a short while, and then another fresh ant takes over."
+    },
+    {
+     "who": "Plant biologists",
+     "explanation": "Roots sense the direction of the Earth's pull and decide which way to grow. Most biologists describe the settling grains and the plant hormones that follow. How the plant turns that signal into a decision to bend is still being worked out, and some scientists call it an automatic response."
+    }
+   ],
+   "art": "A sideways seed with the root curving down and the shoot curving up, a zoom into a root-tip cell with grains settled at the bottom, and a group of ants pulling a crumb with small arrows that add to one larger arrow.",
+   "context": "This card shows that sensing and adding forces by direction is done by roots, skin, muscles and ants."
+  },
+  {
+   "concept": "A force arrow is a model: real pushes are spread out",
+   "status": "defined",
+   "definition": "A force arrow stands for the total effect of many small pushes or pulls spread over an area or through a body. It is a simplified picture that gives the right answer for how the whole thing moves.",
+   "description": "It is time to ask how true the drawing is. Lay your palm on a table and press. There is no single spot where 'the force' acts. Every bit of skin that touches the table presses a little. We draw one arrow at the middle, because one arrow of the total size moves the table in the same way as all the small pushes together. The Earth's pull is the same. The Earth pulls on every grain of a book, and we draw one arrow from the book's balance point, called the centre of gravity. So an arrow is a model. A model is a simple picture that leaves things out on purpose. It answers 'how will the whole thing move?' very well, and it does not show how the press is shared out.",
+   "examples": [
+    "A person lying on a mattress and a person standing on it press down with the same total force. The standing person makes a deeper dent, because the force is on a smaller area. One arrow cannot show that difference.",
+    "A bridge engineer first draws single arrows for each lorry, and later studies how each load spreads through the steel.",
+    "Balance a ruler on one finger. The finger is under the centre of gravity, the one point where a single upward arrow holds the whole ruler."
+   ],
+   "perspectives": [
+    {
+     "who": "Physics teachers and engineers",
+     "explanation": "One arrow for each force is the right tool for working out how a thing moves as a whole. It has been used to design nearly every machine."
+    },
+    {
+     "who": "Engineers who study how things break",
+     "explanation": "Things fail where the push is concentrated. To find those places you must give up the single arrow and look at pressure, which is force shared over area, at every point."
+    }
+   ],
+   "art": "A palm pressing on a table drawn twice: once with many tiny arrows all over the palm, and once with a single large arrow at the middle, with an equals sign between them.",
+   "context": "This card asks how true a force arrow is, and shows that it is a model that leaves out how a force is spread."
+  },
+  {
+   "concept": "The arrow way of writing forces was fought over before it won",
+   "status": "debated",
+   "definition": "Vectors as a branch of mathematics were worked out in the 1800s by several people with rival systems. Scientists argued for years about which system physics should use.",
+   "description": "Stevin and Newton added forces with drawings. Nobody had a full arithmetic for arrows until the 1800s. In 1843 the Irish mathematician William Rowan Hamilton invented four-part numbers called quaternions, which could turn and stretch arrows. In 1844 the German schoolteacher Hermann Grassmann published a different and more general system. Almost nobody read it in his lifetime. In the 1880s Josiah Willard Gibbs in the United States and Oliver Heaviside in England took the useful parts and made the simpler vector methods taught today. Hamilton's followers were angry. In the 1890s the two sides argued in letters to the science journal Nature. The simpler system won in physics. Quaternions were not wrong, and they are now used to turn things in computer games and to steer spacecraft.",
+   "examples": [
+    "Heaviside had left school at 16 and taught himself. He rewrote the laws of electricity and magnetism in the short vector form used today.",
+    "A phone working out which way it is tilted, and a spacecraft turning to point its antenna at Earth, often use quaternions.",
+    "Grassmann's ignored book is now seen as the start of a large part of modern mathematics."
+   ],
+   "perspectives": [
+    {
+     "who": "Peter Guthrie Tait, a Scottish physicist and champion of quaternions",
+     "explanation": "Quaternions are one complete and beautiful system. Cutting them into separate pieces, as Gibbs did, spoils the mathematics and hides how turning really works."
+    },
+    {
+     "who": "Josiah Willard Gibbs and Oliver Heaviside",
+     "explanation": "Physics needs only the parts that describe arrows in three directions. The rest of the quaternion system makes simple problems harder, so it should be left out."
+    },
+    {
+     "who": "Mathematicians and engineers today",
+     "explanation": "Both were right about something. Vectors are easier for forces. Quaternions are better for turning things. There is no single correct way to write down direction."
+    }
+   ],
+   "art": "Three portraits in a row labelled Hamilton 1843, Grassmann 1844 and Gibbs and Heaviside 1880s, with letters flying between two of them.",
+   "context": "This card tells how the mathematics of arrows was invented, and the argument scientists had about it."
+  },
+  {
+   "concept": "Arrows are one way to describe forces, and science has not settled what a force is",
+   "status": "idea",
+   "definition": "A force is treated as a push or pull with size and direction. This is a working description. Physics can also be done without force arrows, and what a force finally is has no agreed answer.",
+   "description": "Force arrows work so well that they can seem to be what the world is made of. They are a way of describing. In 1788 Joseph-Louis Lagrange, born in Turin, wrote a whole book on motion that used energy and had no arrows. He was proud that the book contained no drawings at all. It gives the same answers. In 1915 Albert Einstein described gravity with no force. In his picture a falling stone follows the curved shape of space and time. So how we use the word is clear: a force is a push or pull with a size and a direction, and it adds by the tip-to-tail rule. What science cannot yet say is what a force is underneath. What do you think an arrow on your page is a picture of?",
+   "examples": [
+    "A swinging pendulum can be worked out with force arrows, or with no arrows by following how its energy changes. Both give the same swing.",
+    "The physics of the smallest particles describes them meeting and exchanging other particles, and does not draw pushes.",
+    "Nobody has seen a force arrow. We see a rubber band stretch or a cart speed up, and we draw the arrow to explain it."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton's method, 1687",
+     "explanation": "Find every force on a thing, add them as arrows, and the net force tells you how the motion changes. This is direct and easy to picture."
+    },
+    {
+     "who": "Joseph-Louis Lagrange, in 'Analytical Mechanics', 1788",
+     "explanation": "Follow the energy of the whole system with plain numbers, and the motion comes out without drawing a single force. This is often easier for complicated machines."
+    },
+    {
+     "who": "Albert Einstein, 1915",
+     "explanation": "Gravity is not a force with an arrow. Mass bends space and time, and things move along the straightest paths they can in that bent shape."
+    }
+   ],
+   "art": "A falling stone drawn three ways side by side: with a downward force arrow, with two bars labelled energy changing height, and on a curved grid with no arrow.",
+   "context": "This card says where the science runs out: arrows are a description that works, and what a force is remains open."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A cycle wheel's thin spokes hold the rider up by pulling, not by pushing.",
+   "evidence": "Each spoke is tightened so that it pulls the rim towards the hub. Engineers who measure spokes on a loaded wheel find that the spokes under the hub pull less than before, and never push. The wheel stays round because pulls from all directions add to nearly zero on the rim."
+  },
+  {
+   "text": "A sailing boat can travel partly against the wind.",
+   "evidence": "The wind's force on a slanted sail has a forward component, and the keel under the boat resists the sideways component. Sailors on the Indian Ocean have sailed zigzag courses into the wind for many centuries, and the forces have been measured on model boats in wind tunnels."
+  },
+  {
+   "text": "Stone arches stand because every stone is pushed by its neighbours along slanting directions that add to zero with its weight.",
+   "evidence": "Arched bridges and domes built without steel, such as the Gol Gumbaz in Vijayapura, Karnataka, finished in 1656, have stood for centuries. Engineers check an arch by drawing the forces on each stone tip to tail and seeing that the arrows close."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Quaternions, not vectors, are the right mathematics for physics.",
+   "who": "William Rowan Hamilton from 1843, and Peter Guthrie Tait in the 1890s",
+   "for": "Quaternions handle turning in three directions neatly and form one complete system of numbers.",
+   "against": "Gibbs and Heaviside showed that the simpler vector methods do everything that the physics of forces needs. Physics moved to vectors by about 1910.",
+   "status": "minority",
+   "context": "The losing side of an old argument turned out to be useful a century later for computer graphics and spacecraft."
+  },
+  {
+   "claim": "Force arrows are the basic language of nature.",
+   "who": "The tradition of Isaac Newton, against Joseph-Louis Lagrange in 1788 and Albert Einstein in 1915",
+   "for": "Force arrows predict the motion of nearly every everyday thing, and we feel forces directly in our bodies.",
+   "against": "Energy methods give the same answers with no arrows. Einstein's gravity and the physics of particles do not use forces as their basic idea.",
+   "status": "debated",
+   "context": "Physicists agree on the predictions. They do not agree on which description, if any, is the deepest."
+  },
+  {
+   "claim": "Two forces at an angle simply add, so two pullers always pull twice as hard as one.",
+   "who": "A common first guess, and an error found in some early writings on machines before Simon Stevin in 1586",
+   "for": "It is true when the pulls point the same way, which is the case people meet most often.",
+   "against": "Spring scales show that two equal pulls spread wide give no more than one pull, and opposite pulls give zero. The tip-to-tail rule predicts every case.",
+   "status": "rejected",
+   "context": "This is the belief that this lesson's main test sets out to check."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Two equal pulls can add up to double, to nothing, or to anything in between. So when you say how strong a team is, what else must you say?",
+   "kind": "deep",
+   "hint": "Think about the Turning Pull test, where nobody pulled harder and the total still changed."
+  },
+  {
+   "q": "A rubber squashed between your palms has a net force of zero on it. Is anything happening to the rubber?",
+   "kind": "deep",
+   "hint": "Ask what the net force can tell you about, and what it cannot."
+  },
+  {
+   "q": "Mass needs only a number, and force needs a direction as well. Why might nature have some amounts of each kind?",
+   "kind": "deep",
+   "hint": "Try to imagine a mass that points left, or a push that points nowhere."
+  },
+  {
+   "q": "An arrow on paper is not a force. So what exactly is the arrow a picture of?",
+   "kind": "deep",
+   "hint": "Think about what you actually saw in the test: bands getting longer and shorter."
+  },
+  {
+   "q": "Forty people pull on ropes in forty slightly different directions. Is there any sense in which their effort is 'wasted'?",
+   "kind": "big",
+   "hint": "Think about what the sideways parts of their pulls do, and whether anyone wanted that."
+  },
+  {
+   "q": "Everything in your room is still. Does that mean nothing is pushing or pulling in your room?",
+   "kind": "big",
+   "hint": "Pick one still thing and list every force on it."
+  },
+  {
+   "q": "Newton's arrows, Lagrange's energy and Einstein's curved space all predict where a falling stone will land. If three different pictures all work, is any one of them the true one?",
+   "kind": "big",
+   "hint": "Think about three maps of the same town drawn for a walker, a bus driver and a bird."
+  },
+  {
+   "q": "A root senses which way is down with settling grains, and you sense it with your inner ear and your feet. Do a root and a child sense the same 'down'?",
+   "kind": "big",
+   "hint": "Ask what is the same in the two cases, and what nobody can check."
+  }
+ ],
+ "story": {
+  "title": "Forty Pulls on Poovar Beach",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on the beach at Poovar, south of Thiruvananthapuram in Kerala. The people are imagined. What is real: shore nets hauled from the beach by two long ropes, with the two lines of people walking closer together as the net comes in. The numbers of people and the log test are imagined. What the fish in a net sense is not known to anyone.",
+  "text": [
+   "The sky over Poovar was still grey when the two ropes came tight. Far out on the water, a line of floats marked the net, curved like a big letter U. One rope ran from each end of the U to the beach. Twenty people held each rope. The two lines stood so far apart that Nila, who was nine, could not make out the faces in the other one.",
+   "Mariamma stood between the lines with her feet in the wash. She had called the haul on this beach for twenty years. 'Ho!' she shouted, and forty people leaned back. 'Ho!' The ropes dripped. The floats did not seem to come any closer.",
+   "Jomon, who was Nila's cousin and ten years old, had been counting. 'Twenty and twenty,' he said. 'Forty people. Forty pulls. Why is it so slow?'",
+   "'Forty people,' said Mariamma, without turning round. 'Not yet forty pulls. Nila, you draw things. Come here and draw me this beach.'",
+   "Nila took a stick and drew in the wet sand. She drew a dot for the net. From the dot she drew one long line slanting to the left, for the first rope, and one long line slanting to the right, for the second. The two lines opened like the arms of someone asking for a hug.",
+   "'Now,' said Mariamma. 'Each line is a pull. Which way does the net come?'",
+   "'Towards us,' said Jomon. 'Straight up the beach.'",
+   "'But nobody is pulling straight up the beach,' said Nila slowly. 'This line pulls up the beach and to the left. That line pulls up the beach and to the right.'",
+   "'So the left part of one fights the right part of the other,' said Mariamma. 'Those parts move the net nowhere. Only the parts that point up the beach bring the net in. With the ropes this wide, that is less than half of what these people are giving.'",
+   "Jomon looked at the forty straining backs. 'Then they are wasting more than half! Tell them to stand together.'",
+   "'Am I?' said Mariamma. 'Think about what the sideways parts are doing.'",
+   "Nila looked at her drawing. The left rope pulled one end of the net to the left. The right rope pulled the other end to the right. 'They are holding the net open,' she said. 'Like holding a bag open by its two handles.'",
+   "'If we stood together now,' said Mariamma, 'the mouth of the net would close out there, with nothing inside. So first we pull wide. The sea is pulling too. Every wave that goes out drags the net back with it. Ho!'",
+   "Slowly the floats came nearer. And as they came, Nila saw something she had never noticed in all her mornings on this beach. The two lines of people were walking towards each other. Nobody had told them to. Step by step, the ropes swung closer together, like a pair of scissors shutting.",
+   "'Draw it again,' said Mariamma.",
+   "Nila drew the dot and two lines, close together this time, nearly side by side. She did what her teacher had shown her. She slid one line along until its tail sat on the tip of the other, and then she joined the start to the end. The joining line was nearly as long as both together.",
+   "'Now it is forty pulls,' said Jomon.",
+   "'Nearly,' said Mariamma. 'It is never quite forty. Nobody on a rope points exactly the same way as the person beside them.'",
+   "The net slid up into the shallows, heavy and shining. Hundreds of sardines were in it, flashing silver. Nila crouched to look. Each fish was pushing against the mesh, one this way, one that way, and the net only shivered.",
+   "Then, all at once, the fish turned together. The whole side of the net bulged out towards the open sea, and four grown people had to grab the edge and hang on.",
+   "'They pointed the same way,' whispered Nila. 'They were pushing just as hard before. Then they all pointed the same way.'",
+   "Jomon was quiet for once. He looked at the fish, and at the forty people now standing shoulder to shoulder, and at the two drawings in the sand that the next wave was already taking.",
+   "'So how strong are forty people?' he asked.",
+   "'Tell me which way each one is facing,' said Mariamma, 'and I will tell you.'"
+  ],
+  "epiphany": "The number of pullers and how hard each one pulls do not tell you the total. The total appears only when you know which way each pull points. The parts that cancel were still pulls, and on this beach they held the net open.",
+  "ask": [
+   "Jomon said forty people make forty pulls. What did Mariamma mean by 'not yet forty pulls'?",
+   "Were the sideways parts of the pulls wasted? Who would say yes, and who would say no?",
+   "The fish pushed just as hard before and after they turned. What changed?",
+   "Mariamma said it is never quite forty. Can many pulls ever add up perfectly?"
+  ],
+  "art": [
+   "A wide beach at dawn seen from above, with a U-shaped net out in the water and two long ropes running to two far-apart lines of people.",
+   "A girl's stick drawings in wet sand: a dot with two widely spread lines, and beside it a dot with two lines nearly side by side.",
+   "A net in the shallows bulging on one side as a shoal of small silver fish turn together."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, people who wrote about machines treated strength as a plain amount. Two workers were twice one worker, and ten bullocks were ten times one. This fitted what they mostly saw, because people who pull together usually face the same way. Builders and sailors knew from practice that slanting ropes behave differently, and they had no rule for it. In 1586 the Flemish engineer Simon Stevin found the rule for forces on a slope, using an imagined loop of beads on a triangular block. In 1687 Isaac Newton and Pierre Varignon each published the general rule for adding two forces at any angle. The arithmetic of arrows came much later. William Rowan Hamilton invented quaternions in 1843. Hermann Grassmann, a schoolteacher, published a wider system in 1844 that was ignored for decades. In the 1880s Josiah Willard Gibbs and the self-taught Oliver Heaviside shaped the vector methods used today. Long before any of them, in 628 CE, Brahmagupta had given the rules for positive and negative numbers that forces along one line obey.",
+  "who": "Brahmagupta, Simon Stevin, Isaac Newton, Pierre Varignon, William Rowan Hamilton, Hermann Grassmann, Josiah Willard Gibbs, Oliver Heaviside",
+  "when": "628 CE to the 1880s",
+  "wrong_idea": "Strength is a plain amount, so pulls always add like numbers. It was believable because people pulling together usually face the same way. Slanting ropes measured with weights and spring scales showed that the total depends on direction."
+ },
+ "roots": {
+  "context": "You have learnt to draw a force as an arrow and to add arrows tip to tail. Now we ask what the adding of arrows tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Turning Pull test, your two bands pulled just as hard every time. Pointing the same way, they stretched the answer band the most. Spread wide, they stretched it only as much as one band would. Pulling opposite ways, they did not stretch it at all. So for a force, 'how much' has no meaning until you also say 'which way'.",
+   "habit": "We think of an amount as a plain number that only grows when more is added: two and two make four. We carry that habit over to effort and strength. The test shows an amount where two and two can make four, or two, or zero.",
+   "evidence": "With both pulling bands stretched to the same marked length each time, the answer band was longest when they pointed together, equal to one band's stretch when spread like fan blades, and slack when they pointed opposite ways."
+  },
+  "three": {
+   "who_am_i": "Right now the muscles at the front and back of your neck are pulling against each other to hold your head still. Your stillness is made of many forces that add up to zero. So even when you do nothing, you are a balance that is being kept, moment by moment.",
+   "what_is_life": "A root grows down and a shoot grows up from the same seed, each reading the direction of the Earth's pull. A living being does not only push hard or gently. They aim. Being alive includes sensing which way, and choosing a direction.",
+   "what_is_this_world": "A bridge, a tent and a still room look as if nothing is happening in them. Each is full of large forces that cancel. So the calm we see is not an absence of forces. It is a sum that comes to zero."
+  },
+  "thread": "Adding arrows shows that zero can be full. A net force of zero may hide forces large enough to hold up a bridge. It also shows that parts cannot be understood alone. One pull tells you nothing about the result until you know the others and their directions. Old Indian mathematics gave the world the idea that a fortune and an equal debt make zero. Before anything there is infinite potential that adds up to zero, a perfect balance, and that is consciousness. The balanced forces in a still room are a small picture of that shape, and they are not a proof of it. Most physicists do not take this step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Brahmagupta, Brahmasphutasiddhanta, chapter 18, 628 CE",
+    "teaching": "The sum of a fortune and an equal debt is zero. Brahmagupta treats zero as a number in its own right, with rules for adding and subtracting it.",
+    "link": "He was writing arithmetic, not philosophy and not physics. The lesson's science uses his rule exactly: a force of plus 20 newtons and a force of minus 20 newtons make a net force of zero, and both forces are still there."
+   },
+   {
+    "source": "Tao Te Ching, chapter 11",
+    "teaching": "Thirty spokes share one hub. It is the empty space at the centre that makes the wheel useful.",
+    "link": "Lao Tzu is pointing at the worth of what looks like nothing. A real cycle wheel gives a plain example. The spokes pull the rim inward from every direction, their pulls add to zero, and that balance is what keeps the wheel round."
+   },
+   {
+    "source": "Rig Veda 10.191, verse 2",
+    "teaching": "Come together, speak together, and let your minds be of one accord.",
+    "link": "The verse is about people meeting to decide things, not about ropes. The lesson shows a measurable case of what it describes: pulls that point the same way add fully, and pulls that point apart partly cancel."
+   }
+  ],
+  "science": [
+   {
+    "text": "Forces add by direction, so large forces can sum to a net force of exactly zero while each one still acts.",
+    "status": "settled"
+   },
+   {
+    "text": "Some physicists have proposed that the total energy of the whole universe may be exactly zero, with positive and negative parts cancelling. Edward Tryon suggested this in 1973.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most working physicists",
+   "view": "A zero net force is only arithmetic. It says that the motion will not change, and nothing more. The forces in a bridge are particles pressing on particles. Seeing a 'fullness' in the zero, or a likeness to consciousness, is a human reading that the mathematics does not contain."
+  },
+  "practice": {
+   "title": "Finding the balance that holds you still",
+   "mins": 3,
+   "say": "Sit up straight and close your eyes. Let your head balance on your neck. Now tip your head forward very slowly, about two finger-widths, and feel the muscles at the back of your neck pull harder. Come back to the middle. Tip a little to the left, and feel the right side pull. Come back to the middle and find the place where every pull is as small as it can be. Stay there for three slow breaths. Your head is still, and it is being held.",
+   "kid": "Sit up straight and close your eyes. Tip your head forward a little and feel the back of your neck pull. Come back. Tip a little to the left and feel the right side pull. Find the middle where the pulls are smallest. Stay there for three slow breaths."
+  },
+  "ask": [
+   "If two equal pulls can make zero, is zero the same as nothing?",
+   "You can know how hard each person pulls and still not know what will happen. What does that say about understanding a group by looking at its members one at a time?",
+   "When you sit still, who or what is keeping the balance?"
+  ],
+  "art": "A child sitting upright with eyes closed, with small paired arrows around the neck and back that cancel each other, and a zero drawn softly above the head."
+ },
+ "open_questions": [
+  {
+   "q": "What is a force underneath the arrow we draw for it?",
+   "why_open": "Arrows, energy methods and curved space all predict the same everyday motion. Physicists do not agree on which description is the most basic, or if any is."
+  },
+  {
+   "q": "Why does the world have exactly three directions of space for arrows to point in?",
+   "why_open": "Every measurement finds three. Some theories propose extra directions too small to notice. No experiment has found one, and no accepted theory explains the number three."
+  },
+  {
+   "q": "How does a root turn the settling of tiny grains into a decision to bend?",
+   "why_open": "The grains and the hormone that moves afterwards are known. The steps between sensing the direction and growing more on one side are still being worked out."
+  },
+  {
+   "q": "How do hundreds of ants, each pulling their own way, steer a load without a leader?",
+   "why_open": "The 2015 study found a mix of following and brief leading. How well this holds for other kinds of ants, and how ants sense the group's pull, is still being studied."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, plain writing, living beings are never 'it'."
+  ],
+  "science": [
+   "Brahmagupta, Brahmasphutasiddhanta, chapter 18, 628 CE: rules for positive numbers, negative numbers and zero.",
+   "Simon Stevin, 'De Beghinselen der Weeghconst' (The Principles of the Art of Weighing), 1586.",
+   "Isaac Newton, 'Principia', 1687, corollaries to the laws of motion. Pierre Varignon, 'Projet d'une nouvelle mécanique', 1687.",
+   "Michael Crowe, 'A History of Vector Analysis', 1967, for Hamilton, Grassmann, Gibbs, Heaviside and the debate in Nature.",
+   "Joseph-Louis Lagrange, 'Mécanique analytique', 1788.",
+   "Gelblum and others, 'Ant groups optimally amplify the effect of transiently informed individuals', Nature Communications, 2015.",
+   "Edward Tryon, 'Is the Universe a Vacuum Fluctuation?', Nature, 1973.",
+   "NCERT Science textbooks, chapters on force and motion."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The cards run in one line: size, direction, number-only amounts against amounts with direction, the arrow, the scale, the place a force acts, then adding (same way, opposite ways, plus and minus, the zero case), then angles (the 3-4-5 case, the tip-to-tail rule, turning two pulls, splitting one pull), then uses, living beings, how true the arrow is, how arrows were invented, and what is not settled. No step needs flame, heat or mains electricity.",
+  "main_investigation": "The Turning Pull test. Loop three identical rubber bands through one paper clip or key ring. Hook the 'answer band' over a door handle or a table leg. Two people each pull one of the other bands, always stretched to the same marked length (for example 12 centimetres against a ruler). Measure the answer band with the two pulls pointing the same way, at a right angle (use the corner of a book), spread like three fan blades, and opposite. Guess first, and do each three times. Backup if the bands are stiff: use thinner bands, or chain two together. The fan-blade case gives equal stretch in all three bands with any rubber, because of the even spread.",
+  "verify": [
+   "Vaisheshika Sutra: the five kinds of motion (upward throwing, downward throwing, contraction, expansion, going), commonly cited as 1.1.7 (check a translation before adding a verse number).",
+   "Hamilton introducing the words 'scalar' and 'vector' in the 1840s.",
+   "Asian elephant mass of about 4,000 kilograms as a typical adult figure.",
+   "Brahmagupta's rules for fortunes, debts and zero in chapter 18 of the Brahmasphutasiddhanta, 628 CE.",
+   "European distrust of negative numbers into the 1700s (check a history of mathematics).",
+   "Stevin's 1586 book and the loop of beads on its title page.",
+   "Newton and Varignon both publishing the parallelogram rule in 1687.",
+   "Bandra-Worli Sea Link opened in 2009 and is cable-stayed.",
+   "Feinerman's 2015 study of longhorn crazy ants (Gelblum and others, Nature Communications).",
+   "Starch grains (statoliths) in root-tip cells as the gravity sensor.",
+   "Hamilton 1843, Grassmann 1844, Gibbs and Heaviside in the 1880s, and the debate in Nature in the 1890s with Tait (check Crowe's history). Heaviside leaving school at 16.",
+   "Lagrange born in Turin, and his remark that his 1788 book has no figures.",
+   "Gol Gumbaz, Vijayapura, completed in 1656.",
+   "Spokes of a cycle wheel never pushing under load (check a book on the bicycle wheel, such as Jobst Brandt's).",
+   "Rig Veda 10.191.2 and Tao Te Ching 11 as paraphrased (check translations).",
+   "Tryon's 1973 zero-energy universe proposal.",
+   "Shore net hauling at Poovar with two ropes (the practice is real in south Kerala; the story's numbers are imagined).",
+   "A football kick of more than 1,000 newtons, and a doorbell press of about 1 newton, as rough figures."
+  ],
+  "flashcard_words": [
+   "force",
+   "size of a force",
+   "newton",
+   "direction",
+   "scalar",
+   "vector",
+   "force arrow",
+   "scale",
+   "point of application",
+   "resultant",
+   "net force",
+   "positive and negative",
+   "balanced forces",
+   "right angle",
+   "tip-to-tail rule",
+   "parallelogram",
+   "angle",
+   "component",
+   "cable",
+   "centre of gravity",
+   "model",
+   "pressure",
+   "quaternion",
+   "energy"
+  ]
+ }
+}

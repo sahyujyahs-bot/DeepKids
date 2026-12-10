@@ -1,0 +1,753 @@
+{
+ "id": "sci.evolution.story-of-life.L4",
+ "title": "The story of life, from RNA to us: what was invented and what was lost",
+ "level": 4,
+ "summary": {
+  "text": "A snake has no legs, a hen has no teeth and you cannot make your own vitamin C. Each of your ancestors could do the thing you have lost. So is the story of life a story of gaining or of losing? In this lesson you copy a drawing down a chain and watch new things appear while old things vanish. Then you follow life's great inventions in order, the cell, sunlight-catching, many-celled bodies, life on land and flowers, and you count what each one cost.",
+  "art": "A long rope laid across a floor with small picture cards pegged along it: a bubble-like cell, a green mat, a jellyfish shape, a fern, a flower and a tiny human at the very end."
+ },
+ "intro": {
+  "hook": "Feel the bottom of your backbone, just above where you sit. There is a small bony tip there. What is it for?",
+  "text": "That tip is your tailbone. Long ago, your ancestors had tails, as monkeys do. Your body still builds the first few bones of one and then stops. So your body holds a record of something your family line once had and gave up. Life's story is full of such records. Some mark a new invention, and some mark a loss. Today you will follow both.",
+  "art": "A side view of a child's lower spine with the small tailbone marked, beside a monkey's spine running on into a long tail."
+ },
+ "outcomes": [
+  "I can say that every living being today comes from an unbroken line of parents going back to the first cells.",
+  "I can place life's big inventions in order on a time rope: the cell, catching sunlight, cells inside cells, many-celled bodies, life on land, seeds and flowers.",
+  "I can say what each invention made possible and one thing it cost.",
+  "I can give three examples of parts or abilities that a living line has lost, and say why a loss is not a failure.",
+  "I can explain why bacteria are not 'left behind', and why the story of life is a branching bush and not a ladder.",
+  "I can say what scientists still do not know about how life began and about what counts as alive.",
+  "I can give both sides of the argument about whether life's story would come out the same if it ran again."
+ ],
+ "explanations": [
+  {
+   "concept": "Every living being today is the end of an unbroken line of parents",
+   "status": "defined",
+   "definition": "A cell is the smallest living unit of a body. Every cell comes from an earlier cell that divided. So every living being has an unbroken line of ancestors.",
+   "description": "Start with a sparrow on your window. She hatched from an egg laid by her mother. Her mother hatched from an egg too. Go back a thousand mothers, and then a crore of mothers. The line never has a gap, because a living being is only ever made by a living being. In the 1850s the scientist Robert Remak watched cells under a microscope and saw that new cells appear only when an old cell splits in two. Rudolf Virchow made the idea famous, and for a long time Remak got little credit. The same is true of the neem tree, the curd bacteria and you. Each of you is the newest end of a line that has been copied, parent to child, without one break.",
+   "examples": [
+    "The curd in your kitchen is set with a spoon of yesterday's curd. The bacteria in today's bowl are the children of the bacteria in yesterday's bowl.",
+    "A banyan grows from a seed, and the seed was made by a banyan.",
+    "You began as one cell. That cell was made by two cells, one from each of your birth parents."
+   ],
+   "one_view": "That cells come only from cells has been observed in every living being studied since the 1850s. How the very first cells arose is a separate question, and it comes in later cards.",
+   "art": "A sparrow at the right end of a long line of smaller and smaller sparrow outlines that fades into the distance without a break.",
+   "context": "This card gives the starting idea: life's story is one unbroken chain of copies from parent to child."
+  },
+  {
+   "concept": "The line is at least 350 crore years long, and a rope can show it",
+   "status": "defined",
+   "definition": "The Earth is about 450 crore years old. The oldest agreed traces of life are about 350 crore years old. One crore is ten million.",
+   "description": "How far back does that line go? Rocks keep the record. The Earth formed about 450 crore years ago. The oldest traces of life that most scientists accept are about 350 crore years old. Numbers this big are hard to picture, so we use a rope. Cut a rope 4 and a half metres long. Let each millimetre stand for 10 lakh years. One end is the birth of the Earth, and the other end is today. Life's first agreed traces sit 1 metre from the start. All of written history, about 5,000 years, is thinner than a hair at the very end. The rest of this lesson hangs events on this rope, each one measured back from the 'today' end.",
+   "examples": [
+    "On the rope, the last dinosaurs other than birds died out 66 millimetres from the end, about the width of your palm.",
+    "Our own kind of human, about 3 lakh years old, takes up the last third of a millimetre.",
+    "Some scientists read signs of life in rocks about 370 crore years old from Greenland. Others think those marks were made without life."
+   ],
+   "one_view": "The ages come from measuring how much of certain atoms in rock have slowly changed into other atoms, and many laboratories agree on them. Which of the very oldest marks were made by life is argued.",
+   "art": "A 4.5-metre rope along a corridor with a ruler beside it, a peg labelled 'Earth forms' at one end, a peg labelled 'first traces of life' one metre along and a child standing at 'today'.",
+   "context": "This card gives the length of life's story and a rope model that the later cards use to place each event."
+  },
+  {
+   "concept": "What counts as alive? Science has no final definition",
+   "status": "idea",
+   "definition": "Scientists use working definitions of life. One used by NASA is: a chemical system that keeps itself going and can change over generations by natural selection. No definition is agreed by all.",
+   "description": "Before we look for the first living being, we should ask what we are looking for. You may have learnt a list: living things grow, feed, respond and make young. The list is useful, but it leaks. A flame grows and feeds. A mule cannot make young, yet a mule is alive. A virus carries instructions and makes copies of themselves only inside a cell. So scientists use working definitions. A working definition is one that helps you do a job, such as searching for life on Mars. No one has a definition that sorts every case. This matters for our story. The first living beings did not appear in one step. There was a long stretch when chemistry was slowly becoming life. Where would you draw the line?",
+   "examples": [
+    "A dry moong seed can sit in a tin for a year, doing almost nothing, and then sprout.",
+    "Tiny animals called tardigrades can dry out fully for years and move again when wet.",
+    "A crystal of salt grows and copies its own pattern, yet few people call salt alive."
+   ],
+   "perspectives": [
+    {
+     "who": "Gerald Joyce and a NASA panel, in 1994",
+     "explanation": "Life is a self-sustaining chemical system capable of Darwinian evolution. This is a working rule for space missions."
+    },
+    {
+     "who": "Humberto Maturana and Francisco Varela, biologists of Chile, in 1972",
+     "explanation": "A living being is a system that keeps making and repairing their own parts. They called this autopoiesis, which means self-making."
+    },
+    {
+     "who": "The Jain text Tattvartha Sutra, chapter 2, by Umasvati",
+     "explanation": "Living beings are sorted by how many senses they have, from one sense to five. Beings with one sense include plants and also beings whose bodies are earth, water, fire and air. On this view life reaches much further than biology's list."
+    }
+   ],
+   "art": "A sorting table with a flame, a seed, a salt crystal, a virus and a mule, and a child holding two labels, 'alive' and 'not alive', unsure where to put them.",
+   "context": "This card says plainly that 'life' has no final scientific definition, which matters when we ask how life began."
+  },
+  {
+   "concept": "Before cells there may have been RNA, a molecule who can both carry instructions and do work",
+   "status": "idea",
+   "definition": "RNA is a long chain molecule found in every cell. The RNA world idea says that early life used RNA both to store instructions and to speed up chemical changes, before DNA and proteins took over those jobs.",
+   "description": "So what stood at the blurry start of the line? In your cells today, DNA holds the instructions and proteins do the work. Each needs the other, so which came first? In the 1960s Carl Woese, Francis Crick and Leslie Orgel suggested a third molecule, RNA, who can do both jobs. In the early 1980s Thomas Cech and Sidney Altman found RNA molecules who really do speed up chemical changes. There is also a clue inside you. The ribosome is the tiny machine who builds proteins in every cell. Ada Yonath, Venkatraman Ramakrishnan, who was born in Chidambaram in Tamil Nadu, and Thomas Steitz worked out the ribosome's shape. The working centre of the ribosome is made of RNA. It looks like a leftover from a time when RNA ran everything. Nobody has yet made an RNA who fully copies themselves.",
+   "examples": [
+    "RNA is made of four kinds of units in a row, like a long word written with four letters.",
+    "Some viruses, such as the ones who cause colds, keep all their instructions in RNA and have no DNA."
+   ],
+   "perspectives": [
+    {
+     "who": "Walter Gilbert, who named the 'RNA world' in 1986",
+     "explanation": "RNA came first and did both jobs. DNA came later as a safer store, and proteins as better workers."
+    },
+    {
+     "who": "Günter Wächtershäuser, in 1988, and others who put chemistry first",
+     "explanation": "Before any copying molecule, cycles of chemical reactions ran on hot mineral surfaces near deep-sea vents. Copying came later."
+    },
+    {
+     "who": "Fred Hoyle and Chandra Wickramasinghe, an astronomer born in Sri Lanka, from the 1970s",
+     "explanation": "Life's first cells, or their building blocks, arrived on Earth from space. Most scientists accept that some building blocks fell in meteorites, and doubt that living cells did."
+    }
+   ],
+   "art": "A single wavy strand of RNA folded into a knot shape, with one end holding a row of four-coloured letters and the other end snipping a smaller strand.",
+   "context": "This card gives the leading idea about what came before cells, and says what is still missing from it."
+  },
+  {
+   "concept": "The first great invention was the cell: a thin skin that keeps a working team together",
+   "status": "defined",
+   "definition": "Every cell is wrapped in a membrane, a skin two molecules thick made of fatty molecules. The membrane keeps the cell's molecules together and lets food in and waste out.",
+   "description": "A copying molecule loose in water has a problem. Anything useful they make drifts away, and other molecules share it without doing the work. The answer was a bag. Fatty molecules do something helpful in water: they gather by themselves into thin sheets that close into hollow bubbles. In the 1980s David Deamer took fatty molecules from a meteorite and watched them form such bubbles. A bubble with copying molecules inside keeps their own products. A bubble that works well grows and splits, and the two halves carry the good team onward. All cells alive today share the same code for reading instructions and the same kind of ribosome. So scientists reason that all of us descend from one early population of cells. How the first true cell formed is not known.",
+   "examples": [
+    "A soap bubble is also a thin skin of fatty molecules, closed into a ball.",
+    "Drops of oil in a bowl of rasam pull themselves into round shapes for a similar reason.",
+    "The cell membrane is about 10,000 times thinner than a sheet of paper."
+   ],
+   "one_view": "That all cells have membranes and share one code is observed in every living being studied. The steps from loose molecules to the first cell are still hypotheses.",
+   "art": "A cut-away bubble with a double-layered skin, a few RNA strands inside, and beside it the same bubble pinching into two.",
+   "context": "This card explains why a simple bag was the first big step: it keeps a team of molecules and their work together."
+  },
+  {
+   "concept": "For about 200 crore years every living being was a single cell, and those cells invented most of life's chemistry",
+   "status": "defined",
+   "definition": "Bacteria and archaea are living beings made of one small cell with no inner compartments. They were the only life on Earth for about half of life's history.",
+   "description": "With the cell in place, what happened next? On the rope, nothing you could see without a microscope, for almost 2 metres. But this was not empty time. Single cells, the bacteria and the archaea, spread through seas, mud and hot springs. They worked out how to feed on sulphur, on iron and on sunlight. They learnt to sense food and swim towards it. They swapped pieces of instructions with their neighbours. Almost every chemical trick that your own cells use was first worked out by them. In some shallow seas, sticky mats of bacteria trapped sand, grew over it and trapped more. Layer by layer, the mats built stony mounds called stromatolites. These mounds are the oldest fossils we can see with our eyes.",
+   "examples": [
+    "Stromatolites more than 100 crore years old are found in the Vindhyan hills of central India and in the Cuddapah rocks of Andhra Pradesh.",
+    "Living stromatolites still grow in Shark Bay in Western Australia.",
+    "Archaea were recognised as a separate great branch of life only in 1977, by Carl Woese and George Fox."
+   ],
+   "one_view": "The long age of single cells is read from fossils and from chemical traces in rock, and scientists agree on it. The exact dates of each chemical invention are estimates.",
+   "art": "A shallow sea with rounded layered stone mounds, and a zoom circle showing threads of bacteria trapping sand grains in layers.",
+   "context": "This card covers the longest part of the story, when single cells worked out the chemistry all later life depends on."
+  },
+  {
+   "concept": "Catching sunlight filled the air with oxygen, and the iron in your kitchen records it",
+   "status": "defined",
+   "definition": "Cyanobacteria are bacteria who make food from sunlight, water and a gas from the air, and give off oxygen. About 240 crore years ago, oxygen began to build up in the air for the first time.",
+   "description": "One of those chemical inventions changed the whole planet. Some bacteria, the cyanobacteria, began to use sunlight to split water and build food. The leftover was a gas, oxygen. For a very long time the oxygen did not stay in the air. The early seas were full of dissolved iron. Oxygen joined with the iron and made rust, and the rust sank. It settled in thin red layers on the sea floor, with grey layers between. These striped rocks are called banded iron formations. Much of India's iron ore, in Karnataka, Odisha, Jharkhand and Chhattisgarh, comes from them. So the steel of a tawa or a spoon may hold iron that sank to the sea floor because of oxygen from living cells. On the rope, the oxygen build-up sits 2.4 metres from the end.",
+   "examples": [
+    "The green film on a wet wall or in a still pond often holds cyanobacteria.",
+    "Spirulina, sold as a green food powder and farmed in Tamil Nadu, is a cyanobacterium.",
+    "Many banded iron rocks are older than 240 crore years. Scientists think oxygen was being made in patches of sea long before the air filled with it, and that some other bacteria could rust iron too."
+   ],
+   "one_view": "The rise of oxygen is recorded in rocks on every continent and is agreed. When cyanobacteria first appeared, and how much of the iron they rusted, are still being worked out.",
+   "art": "A cut block of red and grey striped rock beside a steel tawa, with an arrow from tiny green cells in a sea to bubbles of oxygen to the red stripes.",
+   "context": "This card tells how sunlight-catching bacteria changed the air, and links that to iron ore and steel in India."
+  },
+  {
+   "concept": "Oxygen was life's first great loss as well as a gain",
+   "status": "defined",
+   "definition": "For many early cells, oxygen was a poison. When oxygen spread, those cells died or survived only in places with no air. Cells who could use oxygen got far more energy from the same food.",
+   "description": "We breathe oxygen, so we think of that change as good news. Now look at it from the side of the cells who lived before. Oxygen breaks delicate molecules apart. A cut apple turns brown and iron rusts for the same reason. Cells who had lived for crores of years without oxygen had no defence. Nobody knows how many kinds were lost, because single cells leave few fossils. Their descendants still live, hidden from the air: in the mud of paddy fields, deep in rock, and in your gut. For the cells who found a way to use oxygen, the gain was large. Food broken down with oxygen gives a cell more than ten times as much usable energy as the same food broken down without it. So one event was an ending for some and an opening for others.",
+   "examples": [
+    "Many of the bacteria who live in your large intestine are killed by air within minutes.",
+    "Bacteria in the mud of a flooded paddy field make methane gas, in a place oxygen cannot reach.",
+    "High in the air, oxygen formed a layer called ozone, which blocks much of the Sun's harmful ultraviolet light. Without that layer, life on open land would have been far harder."
+   ],
+   "perspectives": [
+    {
+     "who": "Lynn Margulis and Dorion Sagan, in 'Microcosmos', 1986",
+     "explanation": "The spread of oxygen was the greatest pollution crisis the Earth has known, a catastrophe for most life of the time."
+    },
+    {
+     "who": "Many geologists who study these rocks today",
+     "explanation": "Oxygen rose slowly and unevenly over crores of years. There is no clear record of a sudden mass death, so the word catastrophe may be too strong."
+    }
+   ],
+   "art": "A split picture: on the left, pale cells shrinking away from bubbles of oxygen and sinking into dark mud. On the right, a bright cell taking in oxygen with energy sparks around.",
+   "context": "This card shows that one invention can be a gain for some living beings and a loss for others."
+  },
+  {
+   "concept": "Cells moved in with each other: Lynn Margulis and the cells inside your cells",
+   "status": "defined",
+   "definition": "The cells of animals, plants and fungi hold small parts called mitochondria, which release energy from food using oxygen. Mitochondria descend from free-living bacteria who came to live inside a larger cell.",
+   "description": "The oxygen-users led to the next invention, and it was a merger. Your cells are large and have compartments inside. Among them are hundreds of tiny rods called mitochondria, where food is broken down with oxygen. In 1967 a young American biologist, Lynn Margulis, argued that mitochondria were once free bacteria. A larger cell took them in and did not digest them. The guest got shelter and food, and the host got the energy that oxygen gives. About fifteen journals rejected her paper before one printed it. Later the evidence came in. Mitochondria have their own small loop of DNA, like bacteria. They divide on their own, and their DNA matches one group of living bacteria. The green parts of plant cells, the chloroplasts, descend from cyanobacteria in the same way.",
+   "examples": [
+    "You received your mitochondria from your birth mother's egg cell, and she from hers.",
+    "On the rope, the oldest fossils of large cells with compartments sit at least 1.6 metres from the end.",
+    "A Russian botanist, Konstantin Mereschkowski, had suggested in 1905 that chloroplasts were once bacteria. Few took him seriously."
+   ],
+   "perspectives": [
+    {
+     "who": "Lynn Margulis, in 1967 and after",
+     "explanation": "Large cells arose by partnership. Living together and merging, which is called symbiosis, is one of the main sources of new things in the story of life."
+    },
+    {
+     "who": "Most biologists before the 1970s",
+     "explanation": "The compartments of large cells formed step by step from the cell's own membrane folding inward. This is still accepted for some compartments, but not for mitochondria or chloroplasts."
+    },
+    {
+     "who": "Hiroyuki Imachi and Masaru Nobu of Japan, in 2020",
+     "explanation": "After twelve years of patient work they grew a rare archaeon from deep-sea mud. The cell has long arms and lives pressed against partner microbes. The host of the first merger may have looked like this."
+    }
+   ],
+   "art": "A large cell with a sausage-shaped bacterium slipping inside, then the same cell later with several mitochondria, each showing a tiny loop of DNA.",
+   "context": "This card tells how two kinds of cells merged into one, and how a scientist who was first rejected turned out to be right."
+  },
+  {
+   "concept": "Many cells became one body, many separate times, and each cell gave something up",
+   "status": "defined",
+   "definition": "A many-celled living being is one in which cells stay together after dividing and take on different jobs. Scientists call such a being multicellular.",
+   "description": "After cells merged, the next step was for cells to stay together. When one cell divides and the two halves do not part, a clump forms. A clump is harder for a small hunter to swallow. In time, cells in a clump can share out the work. Some cells feed, some hold on and some make the young. This did not happen once. It happened at least 25 separate times: in animals, in plants, in fungi and in seaweeds. Your own body has about 30 lakh crore cells of more than 200 kinds. But there was a cost. A skin cell or a muscle cell will never have descendants beyond your body. Only egg cells and sperm cells carry the line on. Each of your other cells works for the whole.",
+   "examples": [
+    "In 2012 William Ratcliff's team grew yeast, who are single-celled fungi, and kept only the cells that sank fastest. Within about 60 days the yeast were living as snowflake-shaped clumps.",
+    "Fossils that may be red seaweeds, about 160 crore years old, were found in rocks at Chitrakoot in central India and reported in 2017.",
+    "Bacteria also live in crowded, layered communities, such as the film on your teeth in the morning. So single-celled does not mean living alone."
+   ],
+   "perspectives": [
+    {
+     "who": "August Weismann, a German biologist, in the 1880s",
+     "explanation": "A body has two kinds of cells. The germ line makes the next generation and can go on for ever. The rest of the body serves that line and dies."
+    },
+    {
+     "who": "Lynn Margulis and others who study microbes",
+     "explanation": "A many-celled body is one kind of community among many. Microbe mats and films also share work, signal each other and act together, without being one body."
+    }
+   ],
+   "art": "A single round cell, then a clump of eight alike cells, then a small body with three differently coloured kinds of cells labelled 'feed', 'hold' and 'make young'.",
+   "context": "This card explains how many-celled bodies arose and names what each cell in a body gives up."
+  },
+  {
+   "concept": "Animals appear in the last 60 centimetres of the rope, and scientists argue about how sudden that was",
+   "status": "debated",
+   "definition": "The first clear animal fossils are about 57 crore years old. Around 54 to 52 crore years ago, fossils of almost every main group of animals appear. This is called the Cambrian explosion.",
+   "description": "Go to the rope. Nearly 4 metres have passed and no animal has appeared. The first clear animals sit about 57 centimetres from the end. They were soft, flat beings on the sea floor. Then, between about 54 and 52 centimetres from the end, the rocks suddenly hold animals with shells, legs, jaws and eyes. Was this really sudden? Scientists do not agree. Some say animals had been changing quietly for a long time, and what was new was hard parts, which turn into fossils easily. Others say something truly changed. More oxygen may have allowed bigger, active bodies. The first eyes and the first hunters may have set off a race between the hunters and the hunted. Probably several causes worked together.",
+   "examples": [
+    "In 1909 Charles Walcott, collecting with his wife Helena and their children, found the Burgess Shale in Canada, where even soft animals were preserved.",
+    "In 1984 Hou Xianguang found an even older site at Chengjiang in Yunnan, China.",
+    "In 2018 Ilya Bobrovskiy found traces of animal fat in a fossil called Dickinsonia, about 56 crore years old, which showed that this flat being was an animal."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin, in 1859",
+     "explanation": "The sudden appearance of animals troubled him. He guessed that older fossils existed and had not yet been found. He was partly right."
+    },
+    {
+     "who": "Andrew Parker, in 2003",
+     "explanation": "The first eyes changed everything. Once hunters could see, every animal needed armour, speed or a hiding place."
+    },
+    {
+     "who": "Scientists who date the animal family tree from DNA",
+     "explanation": "DNA suggests that the main animal groups split apart long before the Cambrian. The explosion is of fossils more than of animals."
+    }
+   ],
+   "art": "The last 60 centimetres of the rope drawn large, with flat quilted shapes at 57, then a burst of small armoured and many-legged sea animals at 54 to 52.",
+   "context": "This card places the first animals on the rope and gives the argument about why so many appear at once."
+  },
+  {
+   "concept": "Life moved onto land: plants went first, with fungi as partners",
+   "status": "defined",
+   "definition": "About 47 crore years ago, small plants began to live on land. They needed a waxy skin to hold water, a way to stand up in air, and a way to send their young across dry ground.",
+   "description": "All of that animal life was in the sea. The land was bare rock, with crusts of microbes in damp places. Land is a hard place for a body made mostly of water. Air dries a body out. Air does not hold a body up as water does. Then, about 47 centimetres from the end of the rope, small flat green plants began to live on wet ground. They did not go alone. Fossils from Scotland, about 40 crore years old, show threads of fungi living inside the earliest land plants. The fungi drew minerals from rock, and the plants made sugars from sunlight. Step by step, plants gained a waxy skin, tiny pores, stiff tubes to carry water, and wood. By about 38 crore years ago there were forests.",
+   "examples": [
+    "One of the earliest upright land plants is named Cooksonia, in honour of Isabel Cookson, an Australian scientist who studied fossil plants.",
+    "Most land plants today still have fungi living with their roots.",
+    "Mosses on a wet wall live much as the earliest land plants did. They have no tubes or true roots and need a film of water for their young to form."
+   ],
+   "one_view": "The order of these steps is read from fossils and from plant DNA, and scientists agree on the outline. The exact dates are estimates and may move earlier as new fossils are found.",
+   "art": "A bare rocky shore with small flat green plants at the water's edge, then short forked stems, then a tree, with pale fungal threads joining all their bases underground.",
+   "context": "This card tells how life first managed to live in dry air, and that plants did it together with fungi."
+  },
+  {
+   "concept": "Animals followed the plants onto land, and your arm still has the bones of a fin",
+   "status": "defined",
+   "definition": "The first land animals were small many-legged relatives of insects and millipedes. Animals with backbones came ashore later, from fishes whose fins had strong bones inside.",
+   "description": "Once plants grew on land, there was food and shade there, and animals followed. Small many-legged animals came first, more than 42 crore years ago. Animals with backbones took longer. In 2004, on an island in Arctic Canada, Neil Shubin, Ted Daeschler and Farish Jenkins found the fossil they had been seeking for five years. They named the animal Tiktaalik, a word from the Inuktitut language of the people of that land. Tiktaalik lived about 37.5 crore years ago. They had scales and gills like a fish. They also had a flat head, a neck and lungs. Inside each front fin were a shoulder, an elbow and a wrist. Feel your own arm. One bone above the elbow, two bones below it, then many small bones in the wrist. Tiktaalik's fin had the same plan.",
+   "examples": [
+    "A frog's leg, a bat's wing, a whale's flipper and your arm all follow that one-bone, two-bones, many-bones plan.",
+    "Mudskippers, small fishes of Indian mangrove shores such as the Sundarbans and Pichavaram, walk on their fins at low tide today.",
+    "Frogs still lay their eggs in water or in wet places, because their eggs have no shell to stop them drying."
+   ],
+   "one_view": "Tiktaalik and several related fossils show the fin-to-limb steps clearly, and scientists agree on the outline. Fossil footprints in Poland that seem older than Tiktaalik show that the timing is still being worked out.",
+   "art": "A flat-headed fish-like animal propped up on bony front fins at a muddy water's edge, with a zoom showing the fin bones beside the bones of a child's arm.",
+   "context": "This card tells how backboned animals reached land, with evidence the child can feel in their own arm."
+  },
+  {
+   "concept": "Land life carried the water along inside, and some land animals went back to the sea",
+   "status": "defined",
+   "definition": "Animals who breed on land wrap their young in a private pool of water, inside a shelled egg or inside the mother. Some land animals later returned to water and lost parts they no longer used.",
+   "description": "Moving to land did not mean leaving water behind. It meant carrying water along. A hen's egg holds a small sealed pond in which the chick grows. A human baby floats in a bag of fluid inside the mother. So land life gained freedom from ponds. Did every line stay on land? No. The story has no single direction. About 4.8 crore years ago, a small deer-like animal named Indohyus waded in the streams of what is now Kashmir. The geologist A. Ranga Rao collected their fossils. In 2007 Hans Thewissen showed that Indohyus had a thick ear bone found only in whales. Indohyus was a close cousin of the first whales. Over the next crore of years, whales' front legs became flippers and their back legs shrank away. A whale today still has small hip bones hidden inside the body.",
+   "examples": [
+    "Whales and dolphins breathe air with lungs and feed their young on milk, as their land ancestors did.",
+    "Sea turtles live at sea but must come ashore to lay eggs, because the egg needs air.",
+    "Penguins, seals and sea snakes are other lines that returned to water."
+   ],
+   "one_view": "The whale fossils from India and Pakistan form one of the clearest series known, and scientists agree on the outline.",
+   "art": "A small deer-like animal wading in a stream, then three steps to a whale, with the back legs shrinking at each step and tiny hip bones marked inside the last one.",
+   "context": "This card shows that the move to land was not a one-way step, using whale ancestors found in Kashmir."
+  },
+  {
+   "concept": "Seeds came late and flowers later still: the first dinosaurs never saw a flower",
+   "status": "defined",
+   "definition": "A seed is a young plant packed with food inside a coat. A flower is the part of a plant where seeds are made, often shaped and coloured so that animals carry pollen from one flower to another.",
+   "description": "Plants on land kept inventing. The first land plants made spores, which are single cells who need wet ground to grow. About 36 crore years ago came the seed. A seed is a young plant with a packed lunch and a raincoat, and can wait through a dry year. Flowers came much later. The oldest clear flower fossils are about 13 crore years old, only 13 centimetres from the end of the rope. Dinosaurs had by then been walking for about 10 crore years in forests with no flowers and no fruit. Flowers brought a new partnership. Insects, birds and bats carry pollen, and are paid in nectar. Today about nine in every ten kinds of land plants are flowering plants. Rice, wheat, ragi, mango and every dal are among them.",
+   "examples": [
+    "In 2005 Vandana Prasad of the Birbal Sahni Institute in Lucknow found tiny grass remains in fossil dinosaur dung from central India. It showed that grasses were growing, and being eaten, about 6.6 crore years ago.",
+    "Birbal Sahni studied India's fossil plants and founded that institute in 1946. After his death in 1949, Savitri Sahni led the institute for many years.",
+    "One of the earliest known flowering plants, Archaefructus, was found in Liaoning in China by Sun Ge's team."
+   ],
+   "perspectives": [
+    {
+     "who": "Charles Darwin, in a letter to Joseph Hooker in 1879",
+     "explanation": "He called the fast rise of flowering plants 'an abominable mystery', because they seemed to appear and spread too quickly for slow change."
+    },
+    {
+     "who": "Botanists today who compare plant DNA",
+     "explanation": "DNA suggests that the flowering line is older than its first fossils, perhaps by several crore years. Early flowering plants may have been few and small, in places where fossils rarely form."
+    }
+   ],
+   "art": "The last 40 centimetres of the rope with a seed at 36, a long-necked dinosaur at 23 among ferns and cone trees, and the first small flower at 13.",
+   "context": "This card places seeds and flowers on the rope and shows how late in the story flowers arrived."
+  },
+  {
+   "concept": "Most of the kinds of living beings that ever lived are gone",
+   "status": "defined",
+   "definition": "A kind of living being is extinct when the last one has died. Scientists estimate that more than 99 in every 100 kinds that ever lived are extinct.",
+   "description": "We have followed the inventions. Now count the losses. Take the trilobites, sea animals with armour and many legs. They appeared about 52 crore years ago and lived for about 27 crore years. More than 20,000 kinds are known from fossils. Not one is alive. Whole ways of building a body have ended like this. Scientists estimate that of every 100 kinds of living beings that have ever lived, more than 99 are extinct. The kinds alive today are the thin living tips of a very large bush, most of whose branches are dead. Each loss also left space. Mammals had lived as small animals beside the dinosaurs for more than 10 crore years. They became large and varied only after most dinosaurs died out.",
+   "examples": [
+    "Trilobite fossils are found in the rocks of Spiti in Himachal Pradesh, which was sea floor at that time.",
+    "The flat, quilted beings from before the Cambrian have no known living descendants.",
+    "Birds are the one branch of dinosaurs still alive."
+   ],
+   "one_view": "The figure of more than 99 in 100 is an estimate from the fossil record, and most scientists accept it as roughly right. The great extinctions, and what caused them, are taught in the lessons on fossils and extinction.",
+   "art": "A large bush drawn with grey leafless branches for extinct groups and a few green tips at the outer edge for the kinds alive today.",
+   "context": "This card counts what was lost: nearly every kind of living being that ever existed."
+  },
+  {
+   "concept": "Living lines also lose parts and abilities, and a loss is not a failure",
+   "status": "defined",
+   "definition": "A part or ability that no longer helps a living being to survive tends to shrink or stop working over many generations, because building it costs food and energy.",
+   "description": "Loss also happens inside lines that live on. You are an example. Most mammals, such as goats and dogs, make their own vitamin C. Your body has the instruction for the last step, but that instruction broke about 6 crore years ago in an ancestor of monkeys and apes. Those ancestors ate fruit, which is full of vitamin C, so the break did no harm. Now you must get vitamin C from food such as amla, guava and lemon. Snakes descend from lizards with four legs. Birds descend from dinosaurs with teeth. In wells and underground streams in Kerala lives a small catfish called Horaglanis, who has no eyes. Their ancestors could see. In the dark, an eye costs food to build and gives nothing back.",
+   "examples": [
+    "A python has two small claws near the tail. They are what is left of the back legs.",
+    "A human embryo has a small tail at about five weeks, which then shrinks to the tailbone.",
+    "Tapeworms, who live in the guts of other animals, have lost their own gut and take in food through their skin."
+   ],
+   "perspectives": [
+    {
+     "who": "Jean-Baptiste Lamarck, in 1809",
+     "explanation": "A part that an animal does not use grows weaker in that animal's own life, and the weakness passes to the young. This fitted what people saw, but tests have not supported it for body parts."
+    },
+    {
+     "who": "Biologists since Charles Darwin",
+     "explanation": "Among the young, some are born with a slightly smaller unused part. They save food and leave a few more young of their own. Over many generations the part shrinks."
+    }
+   ],
+   "art": "Four small pictures: a python's tiny spur, a hen's toothless beak, an eyeless pale catfish in a well, and a child holding an amla.",
+   "context": "This card shows that losing a part can help a living being, and that the child's own body has such losses."
+  },
+  {
+   "concept": "The story is a bush and not a ladder: bacteria were never left behind",
+   "status": "defined",
+   "definition": "Every living being alive today has an ancestry of the same length. No living kind is an earlier stage of another living kind.",
+   "description": "Because this lesson ends with flowers and with us, the story can look like a ladder that climbs to people. Check that against what you now know. The bacteria did not stop when animals appeared. They have gone on copying and changing for the same 350 crore years as your own line. They live in more places than any animal can, from boiling springs to deep rock. Your body carries about as many bacterial cells as human cells, and you could not digest your food well without them. Whales gave up legs, and tapeworms gave up their gut. There is no single direction. Each line has changed to fit the life they lead. Books still use the words 'higher' and 'lower' for living beings. The evidence does not support those words.",
+   "examples": [
+    "A bacterium who divides every 20 minutes has had far more generations than humans have, in the same span of time.",
+    "A moss is not a tree that failed to grow tall. Mosses have lived well in damp places for about 40 crore years.",
+    "Charles Darwin wrote a note to himself: 'Never use the words higher and lower.'"
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle in Greece, about 350 BCE, and many European thinkers after him",
+     "explanation": "Nature is a ladder, from stones up through plants and animals to humans at the top. This picture shaped science for about two thousand years."
+    },
+    {
+     "who": "Biologists today",
+     "explanation": "Life is a branching bush. Every living tip is as old as every other, and each fits the life they lead."
+    },
+    {
+     "who": "Some researchers who measure complexity, such as Daniel McShea",
+     "explanation": "The most complex living beings have become more complex over time, even though most life stayed small. They ask if that is a real trend or only spreading out from a simple start. It is not settled."
+    }
+   ],
+   "art": "On the left a ladder with a human on the top rung, crossed out. On the right a round bush with a bacterium, a moss, a whale, a mushroom and a child all at the same outer edge.",
+   "context": "This card corrects the picture of life as a ladder leading up to humans."
+  },
+  {
+   "concept": "If life's story ran again from the start, would it come out the same?",
+   "status": "debated",
+   "definition": "Some scientists hold that chance events shaped life so much that a second run would give very different living beings. Others hold that the same solutions would appear again.",
+   "description": "If there is no ladder, was any of this bound to happen? In 1989 Stephen Jay Gould asked readers to picture life's story as a tape. Rewind it and play it again. He argued that small accidents would send it another way, and nothing like us would appear. In 2003 Simon Conway Morris answered that some designs are found again and again. Eyes with a lens arose separately in the octopus and in animals with backbones. Wings arose separately in insects, birds and bats. So he expects similar results every time. One experiment tests this on a small scale. In 1988 Richard Lenski started twelve flasks of the same bacteria. They have now passed more than 70,000 generations. All twelve lines changed in similar ways. But after about 31,000 generations, one line alone gained the ability to feed on a second food in the flask.",
+   "examples": [
+    "The sugar glider of Australia and the flying squirrels of India look alike and are not close relatives.",
+    "Zachary Blount, in Lenski's laboratory, went back to frozen samples and replayed that one line many times to see how the new ability arose.",
+    "Many-celled bodies arose at least 25 times, but cells with mitochondria seem to have arisen once."
+   ],
+   "perspectives": [
+    {
+     "who": "Stephen Jay Gould, in 'Wonderful Life', 1989",
+     "explanation": "History matters. Which kinds survived the great extinctions was partly luck, and a different roll would give a different living world."
+    },
+    {
+     "who": "Simon Conway Morris, in 'Life's Solution', 2003",
+     "explanation": "The number of ways to see, fly or swim is small. Life finds them again and again, so the broad outcome is nearly certain."
+    },
+    {
+     "who": "Richard Lenski and Zachary Blount, from their long experiment",
+     "explanation": "Both are partly right. Common changes repeat. Rare ones depend on earlier chance changes that prepared the way."
+    }
+   ],
+   "art": "A cassette tape being rewound, with two different bushes of life growing out of it, one with familiar animals and one with strange unknown shapes.",
+   "context": "This card gives a real debate among scientists about how much of life's story was chance."
+  },
+  {
+   "concept": "Sensing, deciding and remembering began with single cells",
+   "status": "debated",
+   "definition": "A bacterium senses chemicals around them, compares now with a few seconds ago and changes direction. Scientists agree on this behaviour. They disagree about whether to call it thinking or experience.",
+   "description": "Through the whole story we have followed bodies. What about minds? In the 1960s and 1970s, Julius Adler, Howard Berg and others studied how a bacterium finds food. The bacterium swims, senses how much sugar is around, and compares this with a few seconds earlier. If things are getting better, they keep going. If not, they tumble and try a new direction. That is sensing, remembering and deciding, done by one cell with no nerves. Thinking is a basic process of life, and brains are one later kind of equipment for it. So minds were not added near the end of the story. They were there from the first cells. Many scientists describe the same facts differently and call them automatic chemical responses. What a bacterium experiences, if anything, nobody can yet measure.",
+   "examples": [
+    "A touch-me-not plant who is dropped gently many times stops folding their leaves, and still remembers weeks later. Monica Gagliano reported this in 2014.",
+    "A slime mould, who is one giant cell, can find the shortest path through a maze to food.",
+    "In 2024, a group of scientists signed the New York Declaration on Animal Consciousness. It says there is a realistic chance of conscious experience in all animals with backbones and in many without, such as insects and octopuses."
+   ],
+   "perspectives": [
+    {
+     "who": "Lynn Margulis, in her essay 'The Conscious Cell', 2001",
+     "explanation": "Awareness in some form began with the first cells, and our own minds are built from the sensing abilities of microbes."
+    },
+    {
+     "who": "Many neuroscientists, such as Christof Koch in his earlier work",
+     "explanation": "Experience needs a nervous system of some richness. A bacterium responds, as a thermostat does, but nobody is home."
+    },
+    {
+     "who": "The Tattvartha Sutra of the Jain tradition, chapter 2",
+     "explanation": "Every living being, down to those with only the sense of touch, has awareness. What differs is the number of senses through which it shows."
+    }
+   ],
+   "art": "A zig-zag path of a single bacterium swimming towards a cloud of sugar, with small marks where they tumbled and turned.",
+   "context": "This card asks where minds enter the story of life, and gives the views of scientists and of an old Indian tradition."
+  },
+  {
+   "concept": "Old accounts of beginnings: water first, an ordered unfolding, and an honest 'who knows?'",
+   "status": "idea",
+   "definition": "Long before fossils were studied, thinkers in India, Greece and elsewhere gave accounts of how the world and living beings came to be. They are ways of understanding, and were not built from measured evidence.",
+   "description": "People asked where life came from long before anyone dated a rock. Their answers were not tested with fossils, but some are close in shape to what science later found. The Taittiriya Upanishad, section 2.1, gives an order of unfolding. From the Self came space, then air, then fire, then water, then earth. From earth came plants, from plants came food, and from food came the person. Each thing arises out of the one before, and the person comes last and is made of all the rest. In Greece, about 550 BCE, Anaximander of Miletus taught that the first animals arose in water and that humans came from fish-like beings. The Nasadiya hymn, Rig Veda 10.129, asks how the world began and ends by saying that perhaps nobody knows.",
+   "examples": [
+    "The Jain tradition holds that the universe and life have no beginning at all, so there was never a first living being.",
+    "Many peoples tell of life coming out of water or mud, as in the stories of several Adivasi communities of central India."
+   ],
+   "perspectives": [
+    {
+     "who": "Taittiriya Upanishad 2.1",
+     "explanation": "Living beings unfold in an order from what came before, and a person is made from food, which is made from plants, earth and water."
+    },
+    {
+     "who": "Rig Veda 10.129, the Nasadiya hymn",
+     "explanation": "Even the gods came after the beginning. So who can say how it happened? The hymn leaves the question open."
+    },
+    {
+     "who": "Scientists who study the origin of life today",
+     "explanation": "They also say the first steps are unknown. The difference is in method: they propose steps that can be tested in a laboratory or checked against rocks."
+    }
+   ],
+   "art": "A row of five simple signs, space, air, fire, water and earth, leading to a plant, a bowl of food and a person, with a large open question mark above the first sign.",
+   "context": "This card gives what old texts said about beginnings, with their exact places, beside what science adds."
+  },
+  {
+   "concept": "Engineers now use life's method of copy, change and choose to invent new things",
+   "status": "defined",
+   "definition": "Directed evolution is a laboratory method. Scientists make many slightly changed copies of a useful molecule, test them all, keep the best and repeat.",
+   "description": "The story of life is also a toolbox. Life invents by making copies with small changes and keeping the ones that work. In 1993 the American engineer Frances Arnold used that method on purpose. She wanted a protein that would work in a harsh liquid where the natural one failed. She did not try to design it. She made thousands of slightly changed copies, tested each, kept the best and repeated. After a few rounds she had a protein that worked hundreds of times better. She received the Nobel Prize in 2018. Proteins made this way are now in washing powders, in medicines and in fuels made from plants. Engineers borrow life's older inventions too. They farm cyanobacteria for food and copy the folded shapes of leaves for solar panels.",
+   "examples": [
+    "Many washing powders hold proteins, improved in this way, that break up food stains in cold water.",
+    "Plant breeders have long done a slower version: farmers in India chose and saved seeds over thousands of years to make hundreds of thousands of kinds of rice.",
+    "Doctors read the small changes in a virus's instructions to track how a disease is spreading."
+   ],
+   "one_view": "Directed evolution is a working method used in laboratories and factories around the world, and its results are measured.",
+   "art": "A circle of three steps drawn as arrows, 'copy with small changes', 'test', 'keep the best', with a washing powder box and a medicine bottle beside it.",
+   "context": "This card shows a use of the lesson's idea: engineers invent new molecules the way life does."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "All living beings on Earth read their instructions with the same code.",
+   "evidence": "The same three-letter code words stand for the same building blocks of proteins in a bacterium, a banana and a human, with only a few small exceptions. Marshall Nirenberg, Har Gobind Khorana, who was born in Raipur in Punjab, and Robert Holley worked the code out in the 1960s."
+  },
+  {
+   "text": "The Earth and the other rocky bodies of the Solar System formed about 450 crore years ago.",
+   "evidence": "In 1956 Clair Patterson measured lead atoms in meteorites and got an age of about 455 crore years. Rocks brought back from the Moon and many later measurements agree."
+  },
+  {
+   "text": "Large changes in living beings can be watched happening in a laboratory within a few months.",
+   "evidence": "William Ratcliff's yeast went from single cells to clumps in about 60 days, and Richard Lenski's bacteria have been recorded changing since 1988, with samples frozen at every stage so that others can check."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Viruses are a fourth great branch of life, and may descend from cells older than any cell alive today.",
+   "who": "Patrick Forterre and Didier Raoult, among others, since about 2006",
+   "for": "Giant viruses found in 2003 have more instructions than some bacteria, and some virus proteins have no relatives in any cell, which hints at a very old origin.",
+   "against": "A virus cannot copy themselves outside a cell, and most biologists think viruses are escaped pieces of cells' instructions and not a separate branch.",
+   "status": "debated",
+   "context": "This is argued among scientists today. It shows that even the trunk of the tree of life is not fully drawn."
+  },
+  {
+   "claim": "The oldest fossils of living cells are about 346 crore years old, from the Apex rocks of Western Australia.",
+   "who": "J. William Schopf, in 1993",
+   "for": "The rock holds tiny thread shapes that look like chains of bacteria, and later tests found forms of carbon in them that living cells make.",
+   "against": "In 2002 Martin Brasier argued that the threads are mineral shapes formed in hot water with no life involved. The argument has not fully ended.",
+   "status": "debated",
+   "context": "The first traces of life are faint and hard to read. This debate shows how carefully scientists test a claim about the deep past."
+  },
+  {
+   "claim": "Living beings pass on to their young the changes their bodies gain through use during life.",
+   "who": "Jean-Baptiste Lamarck in 1809, and many biologists until about 1900",
+   "for": "It fitted everyday sight: a blacksmith's arm grows strong, and so might his child's. In recent years scientists have found that a few effects of a parent's life, such as hunger, can mark the instructions of the young for a generation or two.",
+   "against": "Tests have not shown gained body parts or lost limbs passing on. The small marks that do pass usually fade within a few generations.",
+   "status": "rejected",
+   "context": "This was the main explanation of change before Darwin and Wallace. It is here because a small part of it has returned in a new form."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Your line of ancestors has not broken once in more than 350 crore years. In what sense are you nine years old, and in what sense are you as old as life?",
+   "kind": "deep",
+   "hint": "Think about what in you is new, and what was handed on without a gap."
+  },
+  {
+   "q": "If chemistry turned into life slowly, was there ever a first living being?",
+   "kind": "deep",
+   "hint": "Think of a child becoming a grown-up. Is there one day on which it happens?"
+  },
+  {
+   "q": "The mitochondria in your cells were once free-living bacteria. Are you one being, or a very old partnership?",
+   "kind": "deep",
+   "hint": "Ask what would be left of 'you' if each partner were taken away."
+  },
+  {
+   "q": "The cells who made oxygen changed the air and ended the world of the cells before them. People are changing the air now. What is the same, and what is different?",
+   "kind": "big",
+   "hint": "Think about speed, and about which of the two can see what they are doing."
+  },
+  {
+   "q": "A cell in your skin gives up having descendants so that the whole of you can live. Do people ever do something like that for a family, a team or a country? Is the comparison fair?",
+   "kind": "big",
+   "hint": "Ask who decides in each case, and who gains."
+  },
+  {
+   "q": "If you had to give up one thing your body can do, as whales gave up legs, what would you choose, and what would you want in exchange?",
+   "kind": "big",
+   "hint": "Think about what your daily life really uses, and what a new ability would cost."
+  },
+  {
+   "q": "This lesson is called 'from RNA to us'. Who would be at the end of the title if a mango tree or a bacterium wrote the lesson?",
+   "kind": "deep",
+   "hint": "Look at where each of them sits on the bush of life."
+  },
+  {
+   "q": "If a bacterium senses, remembers and decides, when in the story of life did the first experience happen?",
+   "kind": "deep",
+   "hint": "Notice which part of the question can be measured, and which part cannot yet."
+  },
+  {
+   "q": "Almost every kind of living being that ever lived is extinct. Does that make the living ones lucky, skilled, or neither?",
+   "kind": "big",
+   "hint": "Think about the trilobites, who did well for 27 crore years."
+  }
+ ],
+ "story": {
+  "title": "Yesterday's Curd",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Mysuru, Karnataka. The people and the tiffin stall are imagined. What is real: curd is set with a spoon of older curd, and the bacteria in it are descendants of the bacteria in that spoon. Banded iron rocks are found around Sandur and Hosapete in Ballari district. Scientists who read the DNA of curd bacteria have found many broken, unused instructions. The Jain tradition holds that life has no beginning. What a bacterium experiences is not known.",
+  "text": [
+   "Ammini ran the tiffin stall at the corner of the lane, and every evening at seven she set the curd. Sufiyan, who was nine, came to watch because he was allowed to stir.",
+   "She warmed the milk, poured it into the big steel vessel and dropped in one spoon of yesterday's curd. 'Stir it slowly,' she said. 'Twelve times.'",
+   "Sufiyan stirred. 'Where did yesterday's curd come from?'",
+   "'From the curd of the day before.'",
+   "'And that one?'",
+   "'From the day before that. I got my first spoon from my teacher Saroja, when I opened this stall thirty years ago. She had hers from her aunt in Nanjangud.'",
+   "Sufiyan stopped stirring at nine. 'Then which curd was the first curd?'",
+   "Ammini laughed. 'Ask Deepa. She studies old things.'",
+   "Deepa rented the room above the stall. She was a geology student, and her shelf was full of stones. She came down with one in her hand, a heavy flat piece with red and grey stripes, and sat on the step.",
+   "'The curd is made by bacteria,' she said. 'Each one is a single cell. When one has fed enough on the milk, they split into two. So every bacterium in that vessel had a parent in yesterday's spoon. Go back a day, the same. Go back thirty years, the same.'",
+   "'And before Saroja's aunt?'",
+   "'Somebody's milk went sour in a pot, thousands of years ago, because bacteria had fallen in from the air or from a leaf. Those bacteria had parents too. Before there were pots. Before there were cows. Before there was anyone to milk a cow.'",
+   "Sufiyan looked into the vessel. It looked like milk. 'How far?'",
+   "Deepa held out the striped stone. 'I picked this up near Sandur, in Ballari. The red stripes are rust. More than two hundred crore years ago, cells in the sea began to give off oxygen, and the oxygen rusted the iron in the water. The rust sank and made these stripes. The cells who did that were cousins of the ones in your curd. The line goes back past this stone.'",
+   "Sufiyan held the stone. It was cold and much heavier than it looked.",
+   "Padma aunty from the next house had come for her evening packet of idlis and stayed to listen. 'In my family we say life has no first day,' she said. 'The Jain teachers taught that living beings have always been. There is no first curd to find.'",
+   "'I cannot show you a first one either,' said Deepa. 'The rocks take us back about three hundred and fifty crore years. Before that the marks are too faint, and we argue about them. Maybe there was a first cell. Maybe there was a slow becoming with no first. I do not know.'",
+   "Ammini covered the vessel with a plate. 'So my curd is older than my stall, older than Mysuru and older than the hills.'",
+   "'The curd is from today,' said Deepa. 'The line is that old. And here is something else. People have read the instructions inside curd bacteria. Many of those instructions are broken. They were for making things that the cell's ancestors had to build for themselves, long ago, when they lived on plants. Milk already has those things. So over the years of living in milk, the unused instructions wore out.'",
+   "'They forgot how,' said Sufiyan.",
+   "'They stopped needing to. They gave something up and got an easy life in a warm pot.'",
+   "Sufiyan thought about this. He had come from his mother, and she from her mother. That line had no gap either. Somewhere, a very long way back, his line and the curd's line had to be the same line. He looked at the vessel and then at his own hands.",
+   "'So I am not older than the curd,' he said. 'And the curd is not older than me.'",
+   "Nobody answered. Ammini handed him the spoon to wash. In the morning the milk would be curd. She would save one spoon of it, as she had every morning for thirty years."
+  ],
+  "epiphany": "The bacteria in a bowl of curd and the child stirring it are two ends of lines that have been copied without a break for the same length of time. Neither came before the other.",
+  "ask": [
+   "Padma aunty says there was no first living being. Deepa says she does not know. What kind of evidence could ever settle it?",
+   "The curd bacteria lost the ability to make things that milk gives them. Is that a loss, a gain or both?",
+   "If Ammini forgot to save a spoon one morning, what exactly would end?"
+  ],
+  "art": [
+   "A woman at a tiffin stall pouring milk into a big steel vessel while a boy holds a long spoon.",
+   "A young woman on a step holding out a flat red and grey striped stone to the boy.",
+   "A neighbour with a packet of idlis listening, with the covered vessel between the three of them.",
+   "The boy looking from the vessel to his own open hands under the stall's lamp."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "Until the 1950s, most books said that life began with the animals of the Cambrian rocks. The older rocks seemed empty. Some geologists even called them Azoic, which means 'without life'. It was a fair reading of what they saw, because nobody had found a fossil there. Charles Darwin admitted in 1859 that he could not explain it. Then, in 1953, the American geologist Stanley Tyler was looking at thin slices of a black rock from the shore of Lake Superior in Canada. Under the microscope he saw tiny threads and balls. He showed them to Elso Barghoorn, who studied fossil plants. In 1954 they reported that these were fossil bacteria, about 190 crore years old. The fossils had been missed because they were too small to see without a microscope. After that, people searched older and older rocks. In 1967 Lynn Margulis showed how cells had merged. In 1977 Carl Woese used the letters of RNA to draw the first family tree of all cells. Each step pushed the story further back, into a time that had been thought empty.",
+  "who": "Charles Darwin, Stanley Tyler, Elso Barghoorn, Lynn Margulis, Carl Woese",
+  "when": "1859 to 1977",
+  "wrong_idea": "Life began with the first animal fossils, and the long ages before them had no life. This fitted the evidence of the time, because the earlier living beings were single cells too small to see in a rock by eye."
+ },
+ "roots": {
+  "context": "We have followed life's inventions and losses along a rope of 450 crore years. Now we ask what that long story tells us about who we are.",
+  "deep_truth": {
+   "truth": "In the Copy Chain Test, the last drawing had things the first never had, and had lost things the first did have. Nobody planned either change. Each person copied only the drawing just before theirs. Life's story was made in this way, copy after copy, with gains and losses arriving together. So the first cells were not heading towards whales, flowers or us.",
+   "habit": "We tell the story of life as progress, a climb from simple beings up to humans. That label puts people at the top and makes every other living being a step on our way. The test shows change with no top and no aim that any copier could see.",
+   "evidence": "When the first and last drawings were laid side by side, the child could circle parts that were new and parts that had gone. No one in the chain had chosen them."
+  },
+  "three": {
+   "who_am_i": "You are the newest end of a line that has not broken in more than 350 crore years. Inside your cells live the descendants of bacteria who moved in long ago. Your arm carries the plan of a fin, and your tailbone the trace of a tail. To know yourself, you have to read the whole story.",
+   "what_is_life": "Life is one long act of copying that has never once stopped. A bacterium, a banyan and a child are that same act, still going, in different bodies. What life keeps and what life drops both shape who is here now.",
+   "what_is_this_world": "The air you breathe was made by living cells, and so was the iron ore under Karnataka. The world is not a stage on which life happens to stand. Rock, air, water and living beings have been making each other all along."
+  },
+  "thread": "This lesson found that every living being is a cousin, that our cells are old partnerships and that the air itself was made by life. Each time we tried to draw a line, between living and not living, between one being and another, or between life and the planet, the evidence blurred it. That is what the science shows. One step further: consciousness is the ground from which the molecules, the cells and the rope of time all arise, and each living being is that ground taking a shape for a while. Many scientists do not take that step, and one of their views is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 10.129, the Nasadiya hymn",
+    "teaching": "In the beginning there was neither being nor non-being. Who really knows how it came about? The gods came afterwards. Perhaps the one who looks down from the highest place knows, or perhaps even that one does not.",
+    "link": "The lesson reached a point, before the first cell, where science also says 'we do not know'. The hymn treats not knowing as an honest place to stand, and science does the same."
+   },
+   {
+    "source": "Taittiriya Upanishad 2.1",
+    "teaching": "From the Self came space, from space air, from air fire, from fire water, from water earth, from earth plants, from plants food, and from food the person.",
+    "link": "The Upanishad describes each thing arising from the one before, with the person made of all that came earlier. The lesson's science shows a person made of cells, mergers and molecules that are all older than people. The two accounts differ in their steps and agree that we are made of what came before us."
+   },
+   {
+    "source": "Charles Darwin, the last sentence of 'On the Origin of Species', 1859",
+    "teaching": "There is grandeur in this view of life. From so simple a beginning, endless forms most beautiful and most wonderful have been, and are being, evolved.",
+    "link": "Darwin saw one beginning and many forms. He wrote 'are being': the story is not finished, and we are in the middle of it and not at the end."
+   }
+  ],
+  "science": [
+   {
+    "text": "All known living beings descend from one early population of cells.",
+    "status": "settled"
+   },
+   {
+    "text": "Awareness may be present in all living cells, and not only in animals with brains.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Jacques Monod, a French biologist, in 'Chance and Necessity', 1970",
+   "view": "Life arose by chance and was shaped by blind selection. The universe did not intend life or humans, and it has no meaning other than the meaning people choose to make. Many biologists share this view."
+  },
+  "practice": {
+   "title": "The unbroken line",
+   "mins": 3,
+   "say": "Sit comfortably and close your eyes. Put one hand on your chest. Feel one breath go in and out. Now think: someone gave me life, and someone gave them life. Count back ten steps slowly, one for each breath. Then let the line run on by itself, further than you can count, past people, past small furry animals, past fishes, down to a single cell in an old sea. Take one more breath. That line has reached you without one break. Open your eyes.",
+   "kid": "Close your eyes and put a hand on your chest. With each slow breath, step back one parent in your mind. After ten breaths, let the line run on by itself to the very first cells. Breathe once more, and then open your eyes."
+  },
+  "ask": [
+   "If the copying has never stopped, where does one life end and the next begin?",
+   "In the Copy Chain, nobody planned the last drawing. Does a thing need a plan to be wonderful?",
+   "Which is the truer name for you: one being, or many old partners working as one?"
+  ],
+  "art": "A child sitting cross-legged with a faint line of figures behind them growing smaller: people, a small mammal, a fish, a single cell, all joined by one unbroken thread."
+ },
+ "open_questions": [
+  {
+   "q": "How did chemistry first become life?",
+   "why_open": "Scientists can make many of life's building blocks in the laboratory, and RNA who speed up reactions. Nobody has yet made a set of molecules that copies itself and evolves unaided, and no rocks survive from the time it happened."
+  },
+  {
+   "q": "Why did cells with mitochondria arise only once, when many-celled bodies arose so many times?",
+   "why_open": "It may have needed a very unlikely merger, or later tries may have been out-competed. With only one example to study, it is hard to test either idea."
+  },
+  {
+   "q": "What set off the burst of animal kinds about 54 crore years ago?",
+   "why_open": "Rising oxygen, the first eyes, the first hunters and changes in sea chemistry have each been proposed. The dating is not yet fine enough to say which came first."
+  },
+  {
+   "q": "Is there life elsewhere that began separately from ours?",
+   "why_open": "Every living being found so far uses the same code, so we have only one example of life. One find on Mars or on an icy moon would tell us whether life is common or rare."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy and writing rules: thinking is a basic process of life, no ladder with humans at the top, living beings and the molecules that do life's work are never 'it', many views, India first."
+  ],
+  "science": [
+   "Lynn Sagan (Margulis), 'On the origin of mitosing cells', Journal of Theoretical Biology (1967).",
+   "Lynn Margulis and Dorion Sagan, Microcosmos (1986).",
+   "Stanley Tyler and Elso Barghoorn, 'Occurrence of structurally preserved plants in pre-Cambrian rocks of the Canadian Shield', Science (1954).",
+   "Carl Woese and George Fox, 'Phylogenetic structure of the prokaryotic domain', PNAS (1977).",
+   "Neil Shubin, Your Inner Fish (2008), on Tiktaalik.",
+   "J. G. M. Thewissen and colleagues, 'Whales originated from aquatic artiodactyls in the Eocene epoch of India', Nature (2007).",
+   "Vandana Prasad and colleagues, 'Dinosaur coprolites and the early evolution of grasses and grazers', Science (2005).",
+   "William Ratcliff and colleagues, 'Experimental evolution of multicellularity', PNAS (2012).",
+   "Zachary Blount, Christina Borland and Richard Lenski, 'Historical contingency and the evolution of a key innovation in an experimental population of Escherichia coli', PNAS (2008).",
+   "Stephen Jay Gould, Wonderful Life (1989), and Simon Conway Morris, Life's Solution (2003).",
+   "Stefan Bengtson and colleagues, 'Three-dimensional preservation of cellular and subcellular structures suggests 1.6 billion-year-old crown-group red algae', PLOS Biology (2017).",
+   "Hiroyuki Imachi, Masaru Nobu and colleagues, 'Isolation of an archaeon at the prokaryote-eukaryote interface', Nature (2020).",
+   "Ron Sender, Shai Fuchs and Ron Milo, 'Revised estimates for the number of human and bacteria cells in the body', PLOS Biology (2016).",
+   "Frances Arnold, Nobel Lecture (2018)."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The cards run in time order along one rope (1 millimetre for 10 lakh years, 4.5 metres in all), and each card says what the step before made possible, so the rope should be built as an activity before the cards are read. How life might have begun at hot vents, and the RNA idea in detail, are left to the Class 3 and Class 5 lessons, and mass extinctions to the fossils lessons. Natural selection is used but not re-taught. Years are given in crore throughout: a flashcard must explain crore and lakh crore. The deep truth depends on the Copy Chain Test, so the later writer should play-test it with two people and with four.",
+  "main_investigation": "The Copy Chain Test. The grown-up draws a simple animal with about ten clear parts (for example a fish with fins, an eye, scales, a tail and three stripes) and hides it. Person 1 looks at the drawing for 10 seconds, the drawing is hidden, and they draw it from memory on a new slip. Person 2 sees only Person 1's slip for 10 seconds and draws their own. Go on for 8 slips (two people take turns, four slips each). Before starting, the child guesses what the eighth drawing will look like and why. At the end, lay slip 1 and slip 8 side by side. Circle in red what slip 8 has that slip 1 lacks, and in blue what slip 1 had that slip 8 has lost. Run it three times with three different starting drawings, because one chain can be a fluke. Expected: every chain shows both red and blue circles, and the three chains change in different ways. Backup if a careful copier changes nothing: cut the look time to 5 seconds or use the other hand. The test shows change by copying only. It does not show selection, and the write-up should say so.",
+  "verify": [
+   "Robert Remak's priority over Rudolf Virchow on cells arising only by division (1850s).",
+   "Oldest agreed traces of life about 348 crore years (Dresser Formation, Pilbara), and the disputed 370 crore year Greenland structures (Nutman 2016, challenged 2018).",
+   "The NASA working definition of life (Gerald Joyce, 1994).",
+   "Tattvartha Sutra chapter 2 as the place where beings are sorted by number of senses, including earth-, water-, fire- and air-bodied beings.",
+   "Woese, Crick and Orgel proposing RNA first in 1967 to 1968, and Gilbert's 1986 naming.",
+   "David Deamer's membrane bubbles from Murchison meteorite molecules (1985 to 1989).",
+   "Stromatolites in the Vindhyan and Cuddapah rocks and their ages.",
+   "Great Oxidation about 240 crore years ago, and the ages of India's banded iron formations (some are older, about 270 to 300 crore years).",
+   "Spirulina farming in Tamil Nadu.",
+   "More than ten times as much usable energy with oxygen (about 15 times by the usual textbook count).",
+   "Margulis's paper rejected by about fifteen journals.",
+   "Oldest fossils of cells with compartments at least 160 crore years old.",
+   "Multicellularity arising at least 25 times (Grosberg and Strathmann 2007), and Ratcliff's 60 days.",
+   "About 30 lakh crore human cells (30 trillion) of more than 200 kinds, and about as many bacterial cells (Sender 2016).",
+   "Chitrakoot fossils, about 160 crore years, reported 2017 (Bengtson).",
+   "First clear animals about 57 crore years ago, Dickinsonia fat molecules (Bobrovskiy 2018), Burgess Shale 1909, Chengjiang 1984.",
+   "Land plants about 47 crore years ago, Rhynie chert fungi about 40 crore, first forests about 38 crore.",
+   "Cooksonia named for Isabel Cookson.",
+   "First land animals more than 42 crore years ago, Tiktaalik 37.5 crore years, found 2004, and the older Polish trackways (2010).",
+   "Indohyus about 4.8 crore years old, fossils collected by A. Ranga Rao in Kashmir, Thewissen 2007.",
+   "Seeds about 36 crore years, oldest clear flowers about 13 crore, first dinosaurs about 23 crore years ago.",
+   "Flowering plants about nine in ten of land plant kinds.",
+   "Vandana Prasad's 2005 dinosaur dung study, and Savitri Sahni's leadership of the institute.",
+   "Trilobites from about 52 to 25 crore years ago, more than 20,000 kinds, and trilobites in Spiti.",
+   "Vitamin C gene broken about 6 crore years ago in the monkey and ape line.",
+   "Horaglanis, the eyeless catfish of Kerala wells.",
+   "Human embryo tail at about five weeks.",
+   "Darwin's note 'Never use the words higher and lower' (written in his copy of 'Vestiges').",
+   "Lenski experiment: started 1988, more than 70,000 generations, citrate use after about 31,000 generations.",
+   "Gagliano 2014 touch-me-not study (some scientists question the interpretation).",
+   "New York Declaration on Animal Consciousness, 2024, wording.",
+   "Anaximander's date and teaching, known only through later writers.",
+   "Taittiriya Upanishad 2.1 sequence.",
+   "Khorana's birthplace (Raipur, Punjab, now in Pakistan) and the code's few exceptions.",
+   "Clair Patterson 1956, about 455 crore years.",
+   "Curd bacteria having many broken instructions (van de Guchte and colleagues 2006, Lactobacillus bulgaricus).",
+   "Banded iron rocks near Sandur and Hosapete.",
+   "Tyler seeing the Gunflint fossils in 1953 and the 1954 report, about 190 crore years.",
+   "Frances Arnold's 1993 experiment and the size of the improvement.",
+   "Koch's earlier and later positions (he now favours a theory that gives experience to simpler systems), so the 'who' line may need rewording."
+  ],
+  "flashcard_words": [
+   "cell", "ancestor", "descendant", "crore", "lakh crore", "fossil", "life", "virus", "RNA", "DNA", "protein", "ribosome", "molecule", "membrane", "bacteria", "archaea", "stromatolite", "cyanobacteria", "oxygen", "banded iron formation", "ozone", "energy", "mitochondria", "chloroplast", "symbiosis", "multicellular", "germ line", "Cambrian explosion", "fungi", "spore", "seed", "pollen", "flower", "extinct", "trilobite", "vitamin C", "embryo", "evolution", "natural selection", "directed evolution", "consciousness"
+  ]
+ }
+}

@@ -1,0 +1,665 @@
+{
+ "id": "sci.light.light-in-space.L4",
+ "title": "Light in the solar system: how one Sun lights every planet and moon, and why space between them looks black",
+ "level": 4,
+ "summary": {
+  "text": "At night the space between the Sun and the Moon is full of sunlight, yet it looks black. Why can you see the Moon and not the light on its way there? In this lesson you shine a torch across a dark room and find out what it takes for light to be seen. Then you follow sunlight outwards: how it thins with distance, how each planet and moon sends some of it back, how it heats and pushes, and how it lights worlds second-hand. You also learn why nobody should ever look at the Sun.",
+  "art": "A dark room with a torch beam crossing it unseen, a white ball glowing where it sits in the beam, and behind it a faint sketch of the Sun, the Earth and the Moon in a line."
+ },
+ "intro": {
+  "hook": "Tonight, or on the next clear night, find the Moon. Now look at the black sky just beside it. Sunlight is pouring through that black patch right now, on its way to the Moon. So why is it black?",
+  "text": "The Sun is the lamp of the solar system, the family of planets, moons and smaller bodies that go round the Sun. Every planet and every moon you have ever seen was lit by it. Today you will use a torch as a small Sun and a ball as a small Moon, in the darkest room you have. One rule comes before everything else. Never look at the Sun, not for a moment, not through sunglasses, a camera or binoculars. The Sun can burn the inside of an eye without any pain. Never shine a torch into anyone's eyes either.",
+  "art": "A child at a window at night looking at the Moon, with a dotted beam drawn from off the page, through the dark sky, to the Moon."
+ },
+ "outcomes": [
+  "I can explain why the Moon and the planets shine though they make almost no visible light of their own.",
+  "I can show with a torch and a ball that light is seen only when something sends it to the eye.",
+  "I can say how sunlight thins with distance: twice as far, a quarter as bright.",
+  "I can compare how much sunlight different planets receive, and how long the light takes to arrive.",
+  "I can explain why the Moon looks bright though its surface is dark grey.",
+  "I can describe earthshine as sunlight that has bounced twice.",
+  "I can give two ways sunlight is used by spacecraft, and say why far spacecraft cannot rely on it.",
+  "I can say why nobody should ever look at the Sun."
+ ],
+ "explanations": [
+  {
+   "concept": "The Sun is the one great maker of visible light in the solar system",
+   "status": "defined",
+   "definition": "A star is a huge ball of hot gas that makes its own light. The Sun is the only star in the solar system.",
+   "description": "Start with where the light comes from. The Sun is a star, a huge ball of gas so hot that it glows. Deep inside it, tiny particles are squeezed together so hard that they join, and each joining gives out energy. That energy works its way to the surface and leaves as light. The planets, their moons, the comets and the rocky bodies called asteroids have no such furnace. They are far too small. So in the whole solar system there is one great lamp. Nearly all the light your eyes have ever caught from the Moon or a planet began there.",
+   "examples": [
+    "The Sun is so wide that about 109 Earths would fit side by side across it.",
+    "The Sun is so bright that looking at it burns the layer at the back of the eye that senses light. The burn cannot be felt, and it may never heal. Never look at the Sun.",
+    "Every other star you see at night is a sun too, so far away that it looks like a point."
+   ],
+   "perspectives": [],
+   "one_view": "That the Sun is a star and the source of the solar system's light is measured and agreed. Small exceptions, where planets make a little light of their own, come in a later card.",
+   "art": "The Sun on the left with rays going out to eight small planets in a row, each lit on the side facing the Sun.",
+   "context": "This card names the source of light in the solar system, which every later card follows outwards."
+  },
+  {
+   "concept": "Planets and moons shine by sending sunlight back, which is called reflecting",
+   "status": "defined",
+   "definition": "To reflect light is to send back light that arrives. A planet or moon is seen because sunlight falls on it and some of that light is reflected to our eyes.",
+   "description": "If the planets make no light, how do we see them? Sunlight falls on them, and their surfaces or clouds send part of it back. Sending light back is called reflecting. Some of that reflected light happens to head towards the Earth, and a little of it enters your eye. So when you look at the Moon, you are seeing sunlight that has made a turn. This is easy to say and was hard to work out. The Moon and the planets look like lamps. Nothing about a point of light in the sky tells you if the light was made there or borrowed.",
+   "examples": [
+    "A white wall across the street is bright at noon and vanishes at night. The wall reflects, and makes no light.",
+    "A cat's eyes shining in a torch beam are reflecting the torch. Switch the torch off, and the shine is gone.",
+    "The 'evening star' is the planet Venus, shining by reflected sunlight. It is not a star at all."
+   ],
+   "perspectives": [
+    {
+     "who": "Aryabhata, in the Aryabhatiya, Gola section, verse 5, written in 499 CE",
+     "explanation": "He wrote that half of the globe of the Earth, of each planet and of each star is dark with its own shadow, and the half facing the Sun is bright. For the Earth, the Moon and the planets this is right. For the stars it is not, since we now know they make their own light."
+    },
+    {
+     "who": "Anaxagoras, a Greek thinker, about 450 BCE",
+     "explanation": "He taught that the Moon is a body like the Earth and shines with light from the Sun. He was put on trial in Athens for his teachings about the sky."
+    },
+    {
+     "who": "Ibn al-Haytham, in Cairo, in a work on the light of the Moon written about 1000 CE",
+     "explanation": "He argued that the Moon cannot be a smooth mirror, or we would see only a small bright image of the Sun on it. Each point of its rough surface must send sunlight out in every direction."
+    }
+   ],
+   "art": "The Sun, the Moon and a child on the Earth, with one ray going from the Sun to the Moon and a second, thinner ray turning from the Moon to the child's eye.",
+   "context": "This card explains how planets and moons can be seen when they make no visible light themselves."
+  },
+  {
+   "concept": "Sunlight leaves in every direction, and each planet catches only a tiny share",
+   "status": "defined",
+   "definition": "The Sun sends light out equally in all directions. A planet receives only the light that falls on the small disc it presents to the Sun.",
+   "description": "How much of the Sun's light does a planet get? The Sun shines in every direction at once: up, down and all round. A planet is a small target a long way off. The Earth is about 15 crore kilometres from the Sun and about 12,700 kilometres wide. From the Sun, the Earth looks like a grain of sand seen from across a cricket field. So the Earth catches less than one part in 200 crore of the Sun's light. All the planets together catch only a little more. Nearly all sunlight misses everything and travels on into space.",
+   "examples": [
+    "That tiny share is still enough to light every day on Earth, grow every plant and drive all the wind and rain.",
+    "Hold a mustard seed at arm's length in front of a tube light. The seed catches only the light that falls on the seed. The rest goes past."
+   ],
+   "perspectives": [],
+   "one_view": "This is geometry applied to measured distances and sizes, and there is no other account of it.",
+   "art": "The Sun with rays going out all round like a dandelion head, and one tiny dot, the Earth, catching a single ray.",
+   "context": "This card shows how small a share of the Sun's light any planet receives."
+  },
+  {
+   "concept": "Light thins as it spreads: twice as far from the Sun, a quarter as bright",
+   "status": "defined",
+   "definition": "The brightness of light from a small source falls with the square of the distance. At twice the distance the same light covers four times the area, so each part receives a quarter.",
+   "description": "The light that goes outwards is not lost. It spreads. Shine a torch on a wall from one step away, and look at the bright patch. Step back to two steps. The patch is twice as wide and twice as tall, so it covers four times the area. The same light is now shared over four times as much wall, so each bit of wall gets a quarter. At three steps the light covers nine times the area, and each bit gets a ninth. Sunlight obeys the same rule. A planet twice as far from the Sun gets a quarter of the light on each square metre.",
+   "examples": [
+    "At 10 times the Earth's distance, sunlight is 100 times weaker.",
+    "A streetlamp two lanes away looks much dimmer than one beside you, though both are the same kind of lamp.",
+    "The rule works best for a lamp that is small compared with the distance. A long tube light close up does not follow it well."
+   ],
+   "perspectives": [
+    {
+     "who": "Johannes Kepler, a German astronomer, in a book on light of 1604",
+     "explanation": "He reasoned that light from a point spreads over the surface of an ever larger ball, and that this surface grows with the square of the distance. So the light on each part must fall in the same way."
+    }
+   ],
+   "art": "A torch throwing light through one square at one step, four squares at two steps and nine squares at three steps, each set of squares dimmer than the last.",
+   "context": "This card gives the rule for how light weakens with distance, which the next card applies to the planets."
+  },
+  {
+   "concept": "Each planet lives in a different sunlight, from nearly seven times ours to a nine-hundredth",
+   "status": "defined",
+   "definition": "The strength of sunlight at a planet depends on its distance from the Sun. Compared with the Earth, Mercury receives about 6.7 times as much on each square metre and Neptune about one nine-hundredth.",
+   "description": "Now use the rule on real planets. Mercury is the nearest planet to the Sun, at about four-tenths of the Earth's distance. Sunlight there is about 6.7 times as strong as ours. Mars, half as far again as the Earth, gets less than half our sunlight. Jupiter is about 5 times as far as the Earth, so the rule gives one twenty-fifth. The careful figure is about one twenty-seventh. Saturn gets about one ninetieth. Neptune, about 30 times as far, gets about one nine-hundredth. Yet noon on Neptune is not dark. It is still several hundred times brighter than a night of full Moon on Earth.",
+   "examples": [
+    "Venus gets nearly twice the Earth's sunlight, and Uranus about one part in 370.",
+    "From Neptune the Sun would look like a dazzling point, far too small to show a disc and still far too bright to look at.",
+    "On the dwarf planet Pluto, noon is about as bright as the Earth's sky shortly after sunset."
+   ],
+   "perspectives": [],
+   "one_view": "These figures come from measured distances and the spreading rule, and spacecraft at each planet have confirmed them.",
+   "art": "The eight planets in a row from the Sun, each with a small sun-shaped symbol above it sized to show how strong sunlight is there.",
+   "context": "This card gives real numbers for how strong sunlight is at each planet."
+  },
+  {
+   "concept": "Sunlight takes minutes to hours to cross the solar system",
+   "status": "defined",
+   "definition": "Light travels at about 3 lakh kilometres each second. Sunlight reaches the Earth in about 8 minutes and Neptune in about 4 hours.",
+   "description": "Sunlight also needs time to arrive. Light travels at about 3 lakh kilometres each second, and the solar system is large. Sunlight reaches the Earth about 8 minutes after leaving the Sun. It reaches Jupiter after about 43 minutes, and Neptune after about 4 hours. Reflected light then needs more time to come back to us. So when you look at Jupiter, you are catching sunlight that left the Sun well over an hour ago. Radio signals travel at the same speed as light. This is why nobody can steer a rover on Mars with a joystick.",
+   "examples": [
+    "A radio signal from the Earth to Mars takes between about 3 and 22 minutes, depending on where the two planets are in their paths round the Sun.",
+    "A command to India's Chandrayaan-3 lander on the Moon arrived in about 1.3 seconds.",
+    "The spacecraft Voyager 1, launched in 1977, is now so far away that its radio signals take nearly a whole day to reach the Earth."
+   ],
+   "perspectives": [],
+   "one_view": "The speed of light and these distances are measured to great accuracy.",
+   "art": "A line from the Sun to Neptune with a small clock at each planet showing how long sunlight took to arrive.",
+   "context": "This card adds time to the picture: sunlight reaches each planet after a delay."
+  },
+  {
+   "concept": "Half of every planet and moon is lit and half is dark, all the time",
+   "status": "defined",
+   "definition": "Light travels in straight lines, so the Sun can light only the half of a ball that faces it. The lit half is the day side and the other half is the night side.",
+   "description": "When sunlight arrives at a ball, it can reach only the side facing the Sun, because light travels in straight lines and cannot bend round to the back. So every planet and every moon is always half lit and half dark. The lit half is the day side. The dark half is the night side. As the ball spins, places on its surface are carried from one side to the other, and that is sunrise and sunset. This is true of the Earth, of Mars, of the Moon and of every moon of Jupiter. Wherever there is a ball and one Sun, there is a day side and a night side.",
+   "examples": [
+    "Hold a ball in a torch beam in a dark room. Exactly half is lit, whichever way you turn the ball.",
+    "On Mercury a place stays in daylight for about three Earth months before night comes.",
+    "On the Moon a day lasts about two Earth weeks, and so does a night."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from light travelling in straight lines and can be checked with a ball and a torch.",
+   "art": "Four balls of different sizes at different distances from a Sun at the left, each one bright on its left half and dark on its right half.",
+   "context": "This card shows that every world lit by the Sun has a day side and a night side."
+  },
+  {
+   "concept": "From the Earth we often see only part of a planet's lit half, so Venus shows phases",
+   "status": "defined",
+   "definition": "A phase is the shape of the lit part of a planet or moon as seen from somewhere else. It depends on the angle between the Sun, the body and the watcher.",
+   "description": "A world is always half lit. But a watcher sees the whole lit half only when the Sun is behind her. From the side she sees half of the lit half, and from nearly behind she sees a thin curve. These shapes are called phases, and the Moon is the familiar case. Venus goes round the Sun inside the Earth's path. So we sometimes see Venus from the side and sometimes almost from behind. Through a small telescope Venus shows a half shape and a thin crescent, as the Moon does. Jupiter and Saturn go round far outside the Earth's path. We always look at them with the Sun more or less behind us, so they always look nearly full.",
+   "examples": [
+    "Venus as a thin crescent looks much larger in a telescope than Venus when nearly full, because the crescent comes when Venus is on our side of the Sun and close to us.",
+    "Mercury shows phases too. Mars never shows less than about seven-eighths of its disc lit."
+   ],
+   "perspectives": [
+    {
+     "who": "Galileo Galilei, in Italy, in 1610",
+     "explanation": "With one of the first telescopes he watched Venus go through a full set of phases. This could happen only if Venus goes round the Sun, and not round the Earth as most scholars then taught. It also showed plainly that Venus shines by sunlight."
+    },
+    {
+     "who": "Scholars who kept to the older Earth-centred picture",
+     "explanation": "Some refused to trust the new telescope, which did give blurred and coloured images. Others accepted the phases and changed to a mixed picture, in which Venus went round the Sun while the Sun went round the Earth. It took further evidence to rule that out."
+    }
+   ],
+   "art": "The Sun in the middle, the Earth at the bottom, and Venus drawn at four places round its path, with a small inset beside each showing the shape seen from the Earth.",
+   "context": "This card explains why some planets show Moon-like phases and others do not."
+  },
+  {
+   "concept": "Each world sends back a different share of the light, and the Moon sends back only about an eighth",
+   "status": "defined",
+   "definition": "Albedo is the share of arriving light that a surface reflects. A surface with high albedo looks bright and one with low albedo looks dark.",
+   "description": "Not all the sunlight that lands is sent back. Some is soaked up and heats the surface. The share that is reflected is called albedo. Fresh snow reflects most of the light that falls on it. Coal reflects very little. The Moon's surface is dark grey rock and dust. It reflects only about 12 per cent of the sunlight that lands on it, about the same as a worn tar road. So why does the Moon look brilliant white? Because we see it against a black sky, with eyes that have opened wide for the dark. A tar road lit by the noon Sun would look just as bright up there.",
+   "examples": [
+    "Venus is wrapped in pale cloud and reflects about three-quarters of its sunlight.",
+    "The Earth reflects about three-tenths, mostly from clouds, ice and deserts.",
+    "Enceladus, a small moon of Saturn covered in fresh ice, reflects about four-fifths or more, and is one of the whitest bodies known.",
+    "The full Moon is about 4 lakh times fainter than the Sun."
+   ],
+   "perspectives": [],
+   "one_view": "Albedo is measured from Earth and by spacecraft. The numbers differ a little depending on how the measuring is done, and the order of the worlds does not.",
+   "art": "A row of five discs lit from the same lamp: snow, Venus, the Earth, the Moon and a lump of coal, each with a bar showing the share of light sent back.",
+   "context": "This card introduces albedo and corrects the idea that the Moon is white."
+  },
+  {
+   "concept": "How bright a planet looks from Earth depends on four things together",
+   "status": "defined",
+   "definition": "The brightness of a planet seen from Earth depends on how much sunlight reaches it, how much it reflects, how big it is, and how far it is from us.",
+   "description": "Now you can work out why some planets outshine others. Four things matter. First, how strong the sunlight is where the planet is. Second, the planet's albedo. Third, its size, because a bigger disc sends back more light. Fourth, how far the reflected light must travel to reach us, since it thins again on the way. Venus wins on three of the four. It is near the Sun, wrapped in pale cloud, and comes closer to the Earth than any other planet. So Venus is the brightest planet in our sky. Jupiter is far from the Sun and from us, but it is so large that it comes second.",
+   "examples": [
+    "Mars changes greatly in brightness, because its distance from the Earth changes from about 5.5 crore kilometres to about 40 crore.",
+    "Uranus is four times as wide as the Earth and well clouded, yet so far away that most people never see it without a telescope.",
+    "At its brightest, Venus can be found in a clear blue sky in daytime if you know exactly where to look. Never search for it anywhere near the Sun."
+   ],
+   "perspectives": [],
+   "one_view": "The four factors are agreed and are used to predict each planet's brightness years ahead.",
+   "art": "Venus and Jupiter side by side, each with four small icons beneath: a sun for light arriving, a cloud for albedo, a ruler for size and an arrow for distance to Earth, with ticks showing which planet does better on each.",
+   "context": "This card combines the earlier ideas to explain why Venus is the brightest planet."
+  },
+  {
+   "concept": "Reflected sunlight makes two journeys, so a far world fades very fast",
+   "status": "defined",
+   "definition": "Light reflected from a far body thins on the way out from the Sun and again on the way back. For a body far beyond the planets, doubling its distance makes it about sixteen times fainter.",
+   "description": "Look harder at the fourth factor. Sunlight thins on the way out to a world. Then the reflected light thins again on the way back to us. For a world far beyond the planets, both journeys are nearly the same length. Move such a world twice as far away. The sunlight reaching it falls to a quarter. The light returning from it falls to a quarter again. A quarter of a quarter is a sixteenth. So a far world twice as distant looks sixteen times fainter. This is why the edge of the solar system is so hard to explore by telescope. Large bodies may be out there, unseen.",
+   "examples": [
+    "A world 10 times as far away as another of the same size and albedo looks 10,000 times fainter.",
+    "Pluto was not found until 1930, by Clyde Tombaugh, an American farm boy who had taught himself to build telescopes.",
+    "Since 2016 some astronomers have argued that an unseen planet several times heavier than the Earth circles far beyond Neptune. Nobody has yet seen it."
+   ],
+   "perspectives": [],
+   "one_view": "The two-journey rule is plain geometry. Whether any large unseen planet exists is a separate question, given under the debates in this lesson.",
+   "art": "The Sun, the Earth and a far small world, with an outgoing ray that fans out and a returning ray that fans out again, and a label 'thinned twice'.",
+   "context": "This card shows why bodies far from the Sun are so faint, since their light is thinned on two journeys."
+  },
+  {
+   "concept": "Space is full of sunlight and still looks black, because light passing by cannot be seen",
+   "status": "defined",
+   "definition": "Light is seen only when it enters an eye. A beam crossing empty space sends nothing sideways, so from the side it cannot be seen.",
+   "description": "Here is the puzzle from the start of the lesson. Sunlight streams through all the space between the planets, all the time. Yet that space looks black. The reason is that you see light only when it comes into your eye. A beam going past you, from the Sun towards the Moon, sends nothing your way. It becomes visible only when it strikes something that turns part of it towards you: the Moon, a planet, a speck of dust. On Earth the daytime sky is bright because the air itself turns sunlight in all directions. The Moon has almost no air. Astronauts standing there at noon saw the Sun blazing in a black sky.",
+   "examples": [
+    "A torch beam in a clean dark room cannot be seen from the side. In a dusty or smoky room it shows as a pale bar, because each speck turns a little light towards you.",
+    "'Space' here means the room between the worlds. Scientists have no agreed final answer to what space itself is. They can measure distances in it very well.",
+    "Space near the Earth is not perfectly empty. It holds a very thin scatter of dust, and after sunset in a very dark place that dust shows as a faint cone of light."
+   ],
+   "perspectives": [],
+   "one_view": "That light must enter the eye to be seen is agreed, and the black daytime sky of the Moon was photographed by the astronauts who went there.",
+   "art": "Two panels: an astronaut on the Moon under a black sky with a bright Sun, and a child on the Earth under a blue sky with the same Sun, with small arrows showing air turning sunlight in the second panel only.",
+   "context": "This card answers the opening puzzle: why the space sunlight travels through looks black."
+  },
+  {
+   "concept": "Light can bounce twice: the Earth lights the dark part of the Moon",
+   "status": "defined",
+   "definition": "Earthshine is sunlight that is reflected from the Earth to the Moon and then back to the Earth. It makes the dark part of a crescent Moon faintly visible.",
+   "description": "If the Moon sends sunlight to us, then the Earth must send sunlight to the Moon. It does. Look at a thin crescent Moon soon after sunset. Beside the bright crescent, the rest of the Moon's disc often shows as a dim grey. No sunlight falls directly on that part. It is lit by sunlight that bounced off the Earth, travelled to the Moon, and bounced back to your eye. This is called earthshine. The Earth is a good lamp for the Moon. Seen from the Moon, the Earth is about four times as wide as the Moon looks to us, and it reflects a larger share of its light.",
+   "examples": [
+    "Earthshine is strongest when the Moon is a thin crescent, because at that time the Earth, seen from the Moon, is almost full.",
+    "The night side of Saturn is lit faintly by sunlight reflected off its rings. The Cassini spacecraft photographed this.",
+    "On a full-Moon night, the light on your terrace has bounced once. The glow it gives to a white wall, which then lights a dark corner, has bounced three times."
+   ],
+   "perspectives": [
+    {
+     "who": "Leonardo da Vinci, in a notebook written about 1510",
+     "explanation": "He explained the dim glow on the dark part of the Moon as light from the Earth, which he thought came mainly from the oceans. We now know clouds reflect most of it."
+    },
+    {
+     "who": "Scientists who measure earthshine today",
+     "explanation": "The brightness of earthshine shows how much sunlight the whole Earth is reflecting. Measured over years, it is one way to check whether the Earth's cloud cover is changing."
+    }
+   ],
+   "art": "The Sun, the Earth and a crescent Moon, with one ray going Sun to Earth, then Earth to the dark part of the Moon, then back to an eye on the Earth's night side.",
+   "context": "This card shows sunlight bouncing twice, from the Earth to the Moon and back."
+  },
+  {
+   "concept": "Every lit world throws a long shadow away from the Sun",
+   "status": "defined",
+   "definition": "A body lit by the Sun blocks sunlight and leaves a long, narrowing region of darkness behind it. Anything that passes into that region is cut off from the Sun.",
+   "description": "Where a ball is lit on one side, there is a shadow on the other. Each planet and moon trails a long cone of darkness, pointing straight away from the Sun. Most of the time these shadows fall on nothing. But when one world moves into another's shadow, the light on that world goes out. This happens to the Moon in the Earth's shadow. It happens to the moons of Jupiter in Jupiter's shadow many times each month. A world in shadow is not hidden behind anything. It is in plain view with its lamp switched off.",
+   "examples": [
+    "The Earth's cone of deepest shadow reaches about 14 lakh kilometres into space, more than three times as far as the Moon.",
+    "Through a small telescope, the shadows of Jupiter's moons can be seen as black dots crossing Jupiter's clouds.",
+    "Near the Moon's south pole there are craters whose floors the Sun never reaches. They are among the coldest places measured in the solar system, and they hold ice."
+   ],
+   "perspectives": [
+    {
+     "who": "Aryabhata, in the Aryabhatiya, Gola section, verse 37, written in 499 CE",
+     "explanation": "He wrote that the Moon covers the Sun, and the great shadow of the Earth covers the Moon. He gave rules to calculate the size of the Earth's shadow at the Moon's distance."
+    },
+    {
+     "who": "Stories told across India and many other lands",
+     "explanation": "In the story of Rahu and Ketu, a being swallows the Sun or the Moon. Astronomers in India kept the names Rahu and Ketu for the two points in the sky where eclipses can happen, while calculating the eclipses by shadows."
+    }
+   ],
+   "art": "The Sun at the left, then the Earth and Jupiter each trailing a long dark cone to the right, with the Moon inside the Earth's cone and a small moon inside Jupiter's.",
+   "context": "This card shows that shadows in space are long cones, and that a world in one loses its light."
+  },
+  {
+   "concept": "Sunlight carries energy and heats each world, but the nearest planet is not the hottest",
+   "status": "defined",
+   "definition": "Light that is absorbed by a surface heats it. How hot a world becomes depends on the sunlight arriving, its albedo, and how well its air holds heat in.",
+   "description": "Sunlight that is not reflected is absorbed, and absorbed light heats the surface. So you might expect the planets to get steadily colder with distance. Mostly they do. But Mercury, the nearest, is not the hottest. Its day side reaches about 430 degrees Celsius. With almost no air to hold heat, its night side falls to about minus 180. Venus is nearly twice as far from the Sun and reflects most of its light. Yet Venus is about 465 degrees Celsius everywhere, day and night. Its thick air is mostly the gas carbon dioxide, which lets sunlight in and stops heat getting out.",
+   "examples": [
+    "Stand in sunshine and then step into shade. The air has hardly changed. What changed is the light landing on your skin.",
+    "The Earth would be frozen without the small amount of carbon dioxide and water vapour in its air. With too much, it heats up, which is happening now.",
+    "Scientists use 'energy' for a number that stays the same when things change, and it works very well. Science has no final answer to what energy itself is."
+   ],
+   "perspectives": [],
+   "one_view": "The temperatures were measured by spacecraft and the role of carbon dioxide in holding heat is agreed.",
+   "art": "Mercury with a glowing day side and a frozen night side, and Venus beside it glowing evenly all round under a thick layer of cloud, with a thermometer by each.",
+   "context": "This card shows sunlight heating the planets, and why distance alone does not decide temperature."
+  },
+  {
+   "concept": "Spacecraft run on sunlight, until they go too far or night falls",
+   "status": "defined",
+   "definition": "A solar panel turns sunlight into electricity. The power it gives falls as sunlight weakens with distance, and stops in darkness.",
+   "description": "People put this energy to work. A solar panel turns sunlight into electricity, and most spacecraft carry them. But a panel obeys the spreading rule. India's Chandrayaan-3 lander and rover, which landed near the Moon's south pole on 23 August 2023, ran on solar panels. They worked for most of one Moon day, about two Earth weeks. When the long, bitterly cold Moon night came, they went silent, and they did not wake again. Far from the Sun the problem is distance. The Juno spacecraft at Jupiter needs three panels, each about 9 metres long, to gather about as much power as a kitchen mixer uses.",
+   "examples": [
+    "The two Voyager spacecraft, now far beyond all the planets, carry no solar panels. They make electricity from the heat of a slowly decaying metal called plutonium.",
+    "India's Aditya-L1 spacecraft, launched in 2023, sits about 15 lakh kilometres from the Earth in a place with unbroken sunlight, and watches the Sun all the time.",
+    "A solar panel on a roof in Chennai and one on a spacecraft work in the same way. In space there are no clouds and no air in between."
+   ],
+   "perspectives": [],
+   "one_view": "These are records of real missions, published by the space agencies that flew them.",
+   "art": "Three spacecraft at increasing distance from the Sun: a small lander on the Moon with one panel, Juno with three very long panels, and Voyager with no panels and a small power unit on an arm.",
+   "context": "This card shows how spacecraft use sunlight for power and where that stops working."
+  },
+  {
+   "concept": "Sunlight pushes, very gently, and a big enough sail can ride on it",
+   "status": "defined",
+   "definition": "Light pressure is the very small push that light gives to anything it strikes. A solar sail is a large, thin mirror that a spacecraft uses to be pushed by sunlight.",
+   "description": "Sunlight does one more thing when it lands: it pushes. The push is tiny. Near the Earth, sunlight falling on a mirror the size of a badminton court pushes with a force about equal to the weight of a few grains of rice. On the ground nobody notices. But in space there is no air to slow things down, and the push never stops. A spacecraft with a very large, very light mirror, called a solar sail, slowly gathers speed with no fuel at all. The push also weakens with distance from the Sun, by the same spreading rule as the light.",
+   "examples": [
+    "In 2010 the Japanese spacecraft IKAROS opened a square sail 14 metres across, thinner than a hair, and was the first to sail on sunlight between the planets.",
+    "A comet has two tails. The dust tail is pushed back by sunlight. The gas tail is swept by the stream of charged particles from the Sun. Both point away from the Sun, even when the comet is travelling away from it.",
+    "Engineers who steer spacecraft must allow for the push of sunlight, or the craft drifts off its path by thousands of kilometres."
+   ],
+   "perspectives": [
+    {
+     "who": "Johannes Kepler, in a book on comets of 1619",
+     "explanation": "He saw that comet tails always point away from the Sun and guessed that the Sun's rays push them. He had no way to measure the push."
+    },
+    {
+     "who": "Pyotr Lebedev in Russia, and Ernest Nichols and Gordon Hull in the United States, in about 1900",
+     "explanation": "They separately measured the push of light on tiny mirrors hung in glass bulbs with most of the air pumped out. The size of the push matched what the theory of light had predicted."
+    }
+   ],
+   "art": "A square silver sail far larger than the small spacecraft at its centre, with sunlight arrows striking it and a comet behind with two tails pointing away from the Sun.",
+   "context": "This card adds that sunlight gives a small push, which solar sails and comet tails show."
+  },
+  {
+   "concept": "Reflected sunlight carries news of what a world is made of",
+   "status": "defined",
+   "definition": "A spectrum is light spread out into its separate colours. Each material absorbs certain colours, so the colours missing from reflected sunlight show what the surface is made of.",
+   "description": "Sunlight comes back changed, and the change can be read. Sunlight is a mix of colours, including many our eyes cannot see. Each material absorbs some colours more than others. So the light a world reflects has certain colours weakened or missing. Scientists spread the reflected light out into its colours, a spread called a spectrum, and look for the gaps. In 2008 India's Chandrayaan-1 spacecraft carried instruments round the Moon to do this. In sunlight reflected from the Moon's soil, the pattern of gaps showed water, bound into the dust across wide areas. Before that, most scientists had thought the Moon's surface was completely dry.",
+   "examples": [
+    "A red hibiscus looks red because the petals absorb most other colours of sunlight and reflect the red.",
+    "Mars looks orange-red to the eye because its dust is rich in rusted iron.",
+    "The light of Uranus and Neptune looks blue-green, because a gas called methane in their air absorbs red light."
+   ],
+   "perspectives": [],
+   "one_view": "Reading materials from their spectra has been checked against samples in laboratories for more than 150 years, and against Moon rock brought back to Earth.",
+   "art": "A ray of white sunlight striking grey Moon soil and bouncing up to a spacecraft, where it is spread into a band of colours with two dark gaps marked 'water'.",
+   "context": "This card explains how scientists learn what a far world is made of from the sunlight it reflects."
+  },
+  {
+   "concept": "Planets make a little light of their own, mostly of kinds our eyes cannot see",
+   "status": "defined",
+   "definition": "Anything that has heat gives off infrared light, which our eyes cannot see. Planets also make small amounts of visible light in lightning, auroras, volcanoes and city lamps.",
+   "description": "So is it strictly true that planets make no light? Not quite. Anything that holds heat gives off a kind of light called infrared, which is beyond the red that our eyes can see. Every planet glows in infrared, by night as well as by day. Jupiter gives off nearly twice as much energy this way as it receives from the Sun, because it is still slowly losing the heat of its making. Planets also make a little visible light. Lightning flashes on Jupiter and on Earth. Volcanoes glow on Io, a moon of Jupiter. And the night side of the Earth is dotted with the lamps of cities.",
+   "examples": [
+    "Seen from space, India at night is traced out in light, with the Ganga plain and the coasts brightest.",
+    "The night side of Venus has been photographed glowing faintly, from the heat of its surface shining up through gaps in the cloud.",
+    "A snake of the pit viper family senses the infrared glow of a mouse in the dark, using small pits on the face."
+   ],
+   "perspectives": [
+    {
+     "who": "A person looking at the sky with their eyes alone",
+     "explanation": "Planets shine only by sunlight. Their own visible light is far too weak to notice from the Earth, so for everything the eye sees, the simple statement holds."
+    },
+    {
+     "who": "Astronomers who use infrared telescopes",
+     "explanation": "At infrared colours a planet is a lamp in its own right, and its glow shows its temperature. The line between 'things that shine' and 'things that are lit' depends on which kind of light you ask about."
+    }
+   ],
+   "art": "The Earth's night side with city lights and a lightning flash, and Jupiter beside it drawn as a dull red glowing ball in an 'infrared view' frame.",
+   "context": "This card qualifies the main idea: planets do make some light, mostly infrared."
+  },
+  {
+   "concept": "Many living beings steer and keep time by the Sun's second-hand light",
+   "status": "defined",
+   "definition": "Moonlight is reflected sunlight. Many animals and other living beings use its brightness, its direction or its monthly rhythm.",
+   "description": "People are far from the only ones who use this borrowed light. Moonlight is sunlight that has bounced once, and it changes in a steady monthly rhythm. Many living beings respond to it. Some dung beetles roll their ball of dung in a straight line at night, steering by a pattern in moonlight that human eyes cannot detect. On moonless nights they steer by the pale band of the Milky Way. On many coral reefs, corals of dozens of kinds release their eggs together on a few nights after a full Moon. The corals sense the changing moonlight, along with the sea's temperature.",
+   "examples": [
+    "A beetle who cannot see the sky, in experiments where a small cap covered the eyes, rolls the ball in circles.",
+    "Many small sea animals rise towards the surface on dark nights and stay deeper on bright moonlit ones.",
+    "Bright lamps near beaches and forests drown out moonlight and starlight. Many insects and newly hatched sea turtles then lose their way."
+   ],
+   "perspectives": [
+    {
+     "who": "Marie Dacke, a Swedish biologist, with colleagues in South Africa, in studies of 2003 and 2013",
+     "explanation": "She showed first that dung beetles steer by the pattern in moonlight, and then, working in a planetarium, that they can steer by the Milky Way."
+    },
+    {
+     "who": "Scientists who study coral reefs, since the mass spawning on Australia's Great Barrier Reef was described in the 1980s",
+     "explanation": "They agree that moonlight helps set the night. They are still working out how the corals sense it and how much temperature and day length also matter."
+    }
+   ],
+   "art": "A dung beetle on top of a ball under a night sky with the Moon and the Milky Way, and in a side panel a coral reef releasing a cloud of tiny eggs under a full Moon.",
+   "context": "This card shows other living beings who use reflected sunlight to steer and to keep time."
+  },
+  {
+   "concept": "Sunlight has no edge: far enough away, the Sun is one more star",
+   "status": "defined",
+   "definition": "Sunlight keeps travelling and thinning for ever. From a great enough distance the Sun looks like an ordinary star.",
+   "description": "Where does the Sun's light stop? It does not. The spreading rule never reaches zero. Each time the distance doubles, the light falls to a quarter, and a quarter of something is still something. Out where Voyager 1 is now, the Sun is still by far the brightest star in the sky, and it is only a point. Go thousands of times further, and the Sun becomes one faint star among the rest. So the solar system has no lit edge. And the starlight that falls on your terrace tonight is the same thing seen from the other end: the far, thin sunlight of other suns.",
+   "examples": [
+    "From the nearest other star system, about 4 light-years away, the Sun would look like one more bright star in the pattern we call Cassiopeia.",
+    "Sunlight that left on the day you were born has by now travelled many times further than the nearest stars."
+   ],
+   "perspectives": [],
+   "one_view": "This follows from the spreading rule and from measured distances to the stars.",
+   "art": "A series of views of the Sun from further and further away: a disc, a dazzling point, a bright star, and at last one small star among many.",
+   "context": "This card follows sunlight beyond the planets and shows that it never ends, only thins."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Sun's brightness is very steady, changing by only about one part in a thousand over its 11-year cycle.",
+   "evidence": "Instruments on satellites have measured the sunlight arriving above the Earth's air continuously since 1978. The readings rise and fall slightly with the number of dark spots on the Sun, and by no more than about a tenth of one per cent."
+  },
+  {
+   "text": "A flash of laser light sent to the Moon comes back about two and a half seconds later, and timing it shows the Moon is moving away.",
+   "evidence": "Astronauts and uncrewed landers left special mirrors on the Moon from 1969 onwards. Observatories fire short laser flashes at them and time the return. The measurements show the Moon's distance growing by about 3.8 centimetres a year."
+  },
+  {
+   "text": "Some places on the Moon and on Mercury have not been touched by direct sunlight for a very long time, and ice has gathered there.",
+   "evidence": "Spacecraft that map these bodies found crater floors near the poles that stay in shadow all year. Radar and other instruments show signs of water ice inside them, even on Mercury, the planet nearest the Sun."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The young Sun was too dim to keep the early Earth from freezing, yet the Earth had liquid water.",
+   "who": "Carl Sagan and George Mullen, in 1972, and many scientists since",
+   "for": "The way stars work shows that the Sun gave about a quarter to a third less light 400 crore years ago. Rocks of that age show signs of liquid water. With today's air, the Earth under that weaker Sun should have been frozen solid.",
+   "against": "Nobody disputes the puzzle. They dispute the answer. Some say the early air held far more heat-trapping gas. Others point to a darker Earth with less land and fewer clouds, or to a young Sun that was heavier and brighter than the standard account allows. The evidence in old rocks does not yet pick one.",
+   "status": "debated",
+   "context": "This is called the faint young Sun problem. It shows that how much sunlight a world receives, and what the world does with it, decides whether that world can have oceans."
+  },
+  {
+   "claim": "A large unseen planet circles the Sun far beyond Neptune.",
+   "who": "Konstantin Batygin and Mike Brown, in 2016",
+   "for": "Several small icy bodies far beyond Neptune have paths that are bunched together in an odd way. The pull of a distant planet several times heavier than the Earth would explain the bunching. Such a planet would reflect so little sunlight that it could easily have been missed.",
+   "against": "Other astronomers argue that the bunching comes from where telescopes happened to look, and vanishes when more bodies are counted. Searches so far have not found the planet.",
+   "status": "debated",
+   "context": "This debate depends directly on this lesson's science: a far world is lit so weakly, and its light returns so thinned, that a whole planet could be hiding in the dark."
+  },
+  {
+   "claim": "The Earth has been reflecting less sunlight in recent years.",
+   "who": "Philip Goode and colleagues, from earthshine measurements published in 2021",
+   "for": "Twenty years of measuring the glow on the dark part of the Moon suggest the Earth's albedo fell by about half of one per cent. Satellite measurements point the same way. Fewer bright low clouds over parts of the Pacific Ocean may be the cause.",
+   "against": "Twenty years is short, and albedo wobbles naturally from year to year. Scientists do not agree on how much of the change is a lasting trend, or on what is driving the clouds.",
+   "status": "debated",
+   "context": "This uses earthshine, the twice-bounced sunlight of this lesson, to ask a question about the Earth's own climate."
+  },
+  {
+   "claim": "The Moon gives out light of its own.",
+   "who": "Some scholars of the ancient world, including the Babylonian priest Berossus, who is reported to have taught that half the Moon is fiery",
+   "for": "The Moon looks like a lamp. In a total eclipse it does not vanish but glows a dull red, which seemed to show a light of its own.",
+   "against": "The Moon's phases match exactly what a dark ball lit by the Sun would show. The red glow in an eclipse is sunlight bent through the Earth's air onto the Moon. Rock brought back from the Moon is dark grey and does not glow.",
+   "status": "rejected",
+   "context": "This old idea is here because it was reasonable, and because the phases, which a child can copy with a ball and a torch, are the evidence against it."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The space between the Sun and the Moon is full of light and looks black. So what does 'dark' really mean: that no light is there, or that no light is coming to you?",
+   "kind": "deep",
+   "hint": "Think of the torch beam crossing the room, and ask what changed when you put the ball in."
+  },
+  {
+   "q": "The Moon looks brilliant white and is really as dark as a tar road. Is there any such thing as how bright a thing 'really' is, apart from what is around it and who is looking?",
+   "kind": "deep",
+   "hint": "Imagine the same grey card held against black cloth and then against white paper."
+  },
+  {
+   "q": "Light from the Sun bounces off the Earth, then off the Moon, then into your eye. At which point, if any, did it stop being sunlight and become earthlight or moonlight?",
+   "kind": "deep",
+   "hint": "Ask what the light itself would have to carry for you to tell the difference."
+  },
+  {
+   "q": "A planet glows in infrared all the time, and your eyes cannot see it. Is a thing that glows in a colour you cannot see 'shining' or not?",
+   "kind": "deep",
+   "hint": "A pit viper and an infrared camera would each give a different answer from yours. Whose answer should count?"
+  },
+  {
+   "q": "Nearly all of the Sun's light misses every planet and goes on into space for ever. Is that light wasted?",
+   "kind": "big",
+   "hint": "Think about what 'wasted' assumes about what light is for, and who decides that."
+  },
+  {
+   "q": "Every lit thing lights something else: the Sun lights the Earth, the Earth lights the Moon, the Moon lights your terrace. Can you find anything that only takes in light and gives none back?",
+   "kind": "big",
+   "hint": "Look at the darkest thing in the room and ask how you are able to see it at all."
+  },
+  {
+   "q": "Bright lamps help people see at night and make dung beetles and turtle hatchlings lose their way. Who does the night belong to?",
+   "kind": "big",
+   "hint": "List who gains and who loses when a beach or a hill is lit all night, and ask if there is a way to light it that is fair to more of them."
+  },
+  {
+   "q": "When you look at Jupiter you see light that left the Sun more than an hour ago. Can anyone ever see anything as it is right now?",
+   "kind": "big",
+   "hint": "Work out how old the light is from the Moon, from a streetlamp and from this page."
+  }
+ ],
+ "story": {
+  "title": "Who Lit the Dark Part of the Moon?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on a terrace in Madurai, Tamil Nadu. The people are imagined. What is real: the dim glow on the dark part of a crescent Moon is sunlight reflected from the Earth, as Leonardo da Vinci explained about 1510. It is strongest when the Moon is a thin crescent. When people in India see a crescent Moon after sunset, the part of the Earth facing the Moon and lit by the Sun lies to the west, over Africa and the Atlantic Ocean.",
+  "text": [
+   "The power had gone, so the whole street had come up to its terraces. In the west the sky was still orange at the bottom. Above the orange hung a Moon as thin as a nail paring.",
+   "Kabir, who was eight, lay on a mat with his chin on his fists. 'I can see the whole Moon,' he said. 'The thin part is bright. But the rest is there too. It is grey. Like a ghost of a Moon.'",
+   "His sister Meenakshi, who was eleven, looked up from her torch. She had been using it to read. 'That is the Moon's own light,' she said. 'The Sun lights the thin part. The rest glows a little by itself. Everything glows a little.'",
+   "'Does it?' said a voice from the next terrace. Revathi teacher lived there. She taught science at the corporation school and kept a small telescope under a bedsheet. She stepped over the low wall between the two terraces, as she always did. 'That is a proper idea, Meenakshi. People believed it for a very long time. How would you test it?'",
+   "Meenakshi thought. 'If the Moon glows by itself, it should glow the same every night. Bright part or no bright part.'",
+   "'Good. I have watched it for thirty years. The grey glow is strongest on nights like this one, with the thinnest crescent. At half Moon, you can hardly find it. So the glow changes. What could make it change?'",
+   "Nobody answered. A gecko on the water tank chirped three times.",
+   "'Give me the torch,' said Revathi teacher. 'Kabir, you are the Moon. Stand there. Meenakshi, you are the Earth. Stand here, and hold this.' She gave Meenakshi a steel plate from the dinner things. Then she walked to the far end of the terrace, shielded the torch with her hand so that no light went near anyone's eyes, and shone it past Kabir's shoulder onto the plate.",
+   "Kabir's left ear and cheek were lit. The rest of his face was dark.",
+   "'I am the Sun,' Revathi teacher called. 'Kabir is a thin crescent, seen from where Meenakshi stands. Meenakshi, tilt the plate.'",
+   "Meenakshi tilted it. A pale patch of light slid across the terrace floor and up onto the dark side of Kabir's face. His nose appeared, and one eye, dimly.",
+   "'Oh,' said Meenakshi. 'I am lighting him. The Earth is lighting the Moon.'",
+   "'With whose light?'",
+   "'Yours. The Sun's. It hit me first, and then it went to him.' She turned the plate away, and Kabir's face went dark again. She turned it back. 'And then it comes off his face into my eyes. That is three trips.'",
+   "'Sun to Earth, Earth to Moon, Moon to Earth,' said Revathi teacher, coming back. 'A man called Leonardo worked that out five hundred years ago, in a notebook. He wrote it backwards, in mirror writing, which seems right for the subject.'",
+   "Kabir was looking at the real Moon again. 'But it is night here. The Earth is dark. How can a dark Earth light the Moon?'",
+   "'It is night in Madurai. Is it night everywhere?'",
+   "Meenakshi worked it out slowly. 'The Sun has just gone down in the west. So west of us it is still day. Africa. The sea beyond Africa.' She stared at the grey disc. 'So that glow is sunlight that bounced off clouds over Africa this afternoon. And then off the Moon. And then came here.'",
+   "'About a second and a third ago, for the last stretch,' said Revathi teacher.",
+   "'Then if someone were standing on the Moon right now, on the grey part...'",
+   "'It would be night for them. And overhead they would see the Earth, nearly full, blue and white, four times as wide as our Moon. Bright enough to read by.'",
+   "Kabir sat up. 'And when the Sun is on Madurai? Tomorrow at noon? Are we part of the lamp then?'",
+   "'This terrace. The temple towers. The Vaigai, if there is water in it. Your white shirt on the line. All of it sends a little sunlight back up. Some of it reaches the Moon.'",
+   "The power came back. Tube lights flickered on all down the street, and people began going downstairs. Meenakshi stayed where she was. She held her hand out flat under the sky, palm up, and looked at it. There was a very little light on it. Some had come from the thin bright edge. Some, she supposed, had come the long way round.",
+   "'Does it ever stop bouncing?' she asked.",
+   "Revathi teacher was pulling the bedsheet back over her telescope. 'Ask me a question I can answer,' she said, and she sounded pleased."
+  ],
+  "epiphany": "The dark part of the crescent Moon is lit by sunlight that bounced off the day side of the Earth. So the Earth is a lamp for the Moon, and every lit thing, a terrace or a shirt or a hand, is also sending light on to something else.",
+  "ask": [
+   "Meenakshi tested her idea by asking what would happen on different nights. What is an idea of your own that you could test by asking 'what should I see if this were true'?",
+   "At noon tomorrow the place where you live will be sending sunlight to the Moon. Does knowing that change how the Moon seems to you?",
+   "Meenakshi asked if the light ever stops bouncing. What do you think happens to it in the end?"
+  ],
+  "art": [
+   "A Madurai street at dusk during a power cut, families on their terraces, and a thin crescent Moon with the rest of its disc dimly visible above an orange horizon.",
+   "A teacher at the far end of a terrace shining a shielded torch past a boy onto a steel plate held by a girl, with a pale patch of reflected light on the boy's dark cheek.",
+   "A view from the grey part of the Moon: a nearly full blue and white Earth hanging in a black sky above a dim grey plain."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "To the eye, the Moon and the planets are lamps. For thousands of years many people took them to be exactly that, and it was a fair reading of what they saw. The first doubts came from the Moon's changing shape. About 450 BCE the Greek thinker Anaxagoras taught that the Moon is a body like the Earth, lit by the Sun. In 499 CE Aryabhata, in Bihar, wrote that the Earth, the Moon and the planets are each half bright and half dark, and he explained eclipses by shadows. About 1000 CE, in Cairo, Ibn al-Haytham argued that the Moon's rough surface must scatter sunlight in all directions. But the planets stayed in doubt, because to the eye they are only points. In 1610 Galileo turned a telescope on Venus and saw phases like the Moon's. A body that shows phases is a dark ball lit from one side. In the 1860s astronomers spread the light of planets into colours and found the same pattern of dark lines as in sunlight. After that there was no doubt that the planets shine by light borrowed from the Sun.",
+  "who": "Anaxagoras, Aryabhata, Ibn al-Haytham, Galileo Galilei",
+  "when": "About 450 BCE to the 1860s",
+  "wrong_idea": "People held that the Moon and the planets shine with their own light, as lamps do. It was believable because they look exactly like lamps, and nothing in a point of light shows where the light was made. The Moon's phases, and then the phases of Venus in a telescope, showed dark balls lit from one side."
+ },
+ "roots": {
+  "context": "You have followed sunlight from the Sun to the planets and back to your eye. Now we ask what borrowed light tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Ball in the Beam Test, the torch beam crossed the dark room and you could not see it from the side. Light showed only where a ball stood in the beam. The space between the Sun and the Moon is the same, full of sunlight and black to look at. So the dark of the night sky is sunlight that nothing has turned towards you.",
+   "habit": "We say 'it is dark' as if darkness meant that no light is there. That treats what reaches our eyes as the whole of what exists. The test shows a room full of light that looks dark, because seeing needs a meeting between light, a thing and an eye.",
+   "evidence": "In the test the beam was invisible from the side in clean air, a white ball in the beam shone, and the ball went dark the moment it was lifted out of the beam while the torch stayed on."
+  },
+  "three": {
+   "who_am_i": "At noon, sunlight lands on your skin and some of it bounces off, and a little of that reaches the Moon. You are lit, and you are also a lamp for something else. You are one of the places where the Sun's light turns and goes on.",
+   "what_is_life": "A dung beetle steers by moonlight, a coral keeps time by it, and a neem leaf feeds on the sunlight itself. Living beings are joined to a star 15 crore kilometres away by a stream that never stops. Life on Earth is one of the things sunlight does when it lands.",
+   "what_is_this_world": "One Sun lights every world in the solar system, and each world passes some of that light on. The light has no edge and never fully ends. The solar system is less a set of separate balls than one light being handed from surface to surface."
+  },
+  "thread": "The Moon makes no visible light, and yet it lights your terrace. The light is not the Moon's and not the terrace's. It passes through, and each surface it meets becomes visible for a moment by passing it on. That is plain optics, and it points somewhere. What we call a thing's own brightness is its part in a sharing that began elsewhere. The sages asked whether awareness is like that too. Consciousness is the ground from which the Sun, the light and the eye all arise, and seeing is that ground meeting itself. Many scientists accept the optics and stop before this last step. Their view is given below.",
+  "teachings": [
+   {
+    "source": "Katha Upanishad 2.2.15",
+    "teaching": "There the Sun does not shine, nor the Moon and the stars, nor lightning, and much less this fire. When That shines, everything shines after it. By its light all this is lit.",
+    "link": "The verse speaks of the ground of all things, and says that even the Sun shines with a borrowed light. Science does not say this of the Sun, which makes its own light. But the lesson shows the shape of the thought clearly: the Moon and the planets look like lamps and are lit by another."
+   },
+   {
+    "source": "Brihadaranyaka Upanishad 4.3.1 to 4.3.6",
+    "teaching": "King Janaka asks the sage Yajnavalkya what light a person lives by. The Sun, says the sage. And when the Sun has set? The Moon. And when the Moon has set? Fire. And when the fire is out? Speech. And when all is silent? The self is then the person's light.",
+    "link": "The sage walks back along a chain of lights, each standing in when the one before is gone, and asks what is left at the end. This lesson walked a similar chain outwards, from a lit terrace to the Moon to the Earth to the Sun. The sage's last step, to an inner light, is a teaching and not a finding of science."
+   },
+   {
+    "source": "The Avatamsaka Sutra, the image of Indra's net",
+    "teaching": "A net stretches without end, and at each knot hangs a polished jewel. Each jewel reflects all the others, and in each reflection are the reflections of all the rest.",
+    "link": "Earthshine is a small, real case of this. The Earth is lit by the Sun, the Moon by the Earth, and your eye by the Moon. Each world carries a little of the light of the others. The image was made to teach how all things depend on one another."
+   }
+  ],
+  "science": [
+   {
+    "text": "Almost all the energy that living things on Earth use arrived as sunlight, caught first by plants, algae and some bacteria.",
+    "status": "settled"
+   },
+   {
+    "text": "Light behaves as a spreading wave and also arrives in single packets. Physicists agree on the measurements and disagree on what this says light is.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most scientists who study the brain, and the Charvaka thinkers of ancient India",
+   "view": "Light is a physical thing, and seeing is what eyes and brains do when light lands on them. The Sun makes light by known processes and needs nothing behind it. Awareness, on this view, is produced by brains and ends with them. The likeness between borrowed light and borrowed awareness is a poetic comparison, and no experiment supports it."
+  },
+  "practice": {
+   "title": "Borrowed light",
+   "mins": 3,
+   "say": "At night, or in a dim room, hold your hand out flat, palm up. Say: 'Look at the light on your hand. Where did it come from just before it reached you? A lamp, a wall, the sky? And where was it before that? Follow it back as far as you can, without speaking.' After a minute ask: 'Now look at the wall beside you. Some of the light on it came from your hand. Can you find where your light is going?'",
+   "kid": "In a dim room, hold your hand out flat. Look at the light on it. Where was that light just before it reached you? And before that? Follow it back as far as you can. Then look at something near your hand. A little of the light on it came off your hand. Where is your light going?"
+  },
+  "ask": [
+   "The Moon looks like a lamp and is lit by another. Is there anything about you that looks like your own and was given to you by someone or something else?",
+   "The torch beam was there all along, and you saw it only when a ball stood in the way. What else might be all around you that shows itself only when something stands in its path?",
+   "If every lit thing lights something else, where would you say the chain begins? Does it have to begin anywhere?"
+  ],
+  "art": "A child's open hand under a night sky, faintly lit, with thin dotted lines running from the hand back to the Moon, from the Moon back to the Earth, and from the Earth back to the Sun."
+ },
+ "open_questions": [
+  {
+   "q": "How did the early Earth stay unfrozen under a dimmer young Sun?",
+   "why_open": "The Sun was about a quarter to a third fainter 400 crore years ago, yet old rocks show liquid water. Several explanations have been offered, involving the early air, clouds and the amount of land. The evidence from such old rocks is too thin to choose between them."
+  },
+  {
+   "q": "Is there a large planet in the dark beyond Neptune?",
+   "why_open": "The paths of some far icy bodies hint at one. A world that far out would reflect so little sunlight that it could have escaped every search. New telescopes that scan the whole sky again and again may find it, or show that it is not there."
+  },
+  {
+   "q": "How do corals and other sea animals sense the Moon's light and count the nights?",
+   "why_open": "Corals have light-sensing proteins and respond to very faint blue light. How this is joined to the timing of spawning, and how it combines with temperature and day length, is still being worked out."
+  },
+  {
+   "q": "What is light?",
+   "why_open": "Light spreads like a wave and arrives in single packets. The theory that describes this predicts every measurement made so far. Physicists still disagree about what the theory says is really there between the lamp and the eye."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: many views, India first, living beings are never 'it', not human-centred, say where science runs out."
+  ],
+  "science": [
+   "Aryabhata, Aryabhatiya, Gola section, verses 5 and 37, 499 CE, in the translation by Kripa Shankar Shukla and K. V. Sarma, Indian National Science Academy, 1976.",
+   "Galileo Galilei, letters of 1610 and 1613 on the phases of Venus.",
+   "Carle Pieters and others, 'Character and spatial distribution of OH/H2O on the surface of the Moon seen by M3 on Chandrayaan-1', Science, 2009.",
+   "Indian Space Research Organisation, mission pages for Chandrayaan-1, Chandrayaan-3 and Aditya-L1.",
+   "Marie Dacke and others, 'Insect orientation to polarized moonlight', Nature, 2003, and 'Dung beetles use the Milky Way for orientation', Current Biology, 2013.",
+   "Carl Sagan and George Mullen, 'Earth and Mars: evolution of atmospheres and surface temperatures', Science, 1972.",
+   "Konstantin Batygin and Michael Brown, 'Evidence for a distant giant planet in the solar system', Astronomical Journal, 2016.",
+   "Philip Goode and others, 'Earth's albedo 1998 to 2017 as measured from earthshine', Geophysical Research Letters, 2021.",
+   "NASA planetary fact sheets for distances, albedos and temperatures."
+  ]
+ },
+ "playtest": {
+  "note": "Checked as if done in a city flat at night, or in a windowless bathroom by day. The test needs a room dark enough that a hand is hard to see. In clean air a torch beam is nearly invisible from the side. In a dusty or humid room it shows faintly, and the lesson treats that as a finding about dust, not a failure. The spreading rule was checked by arithmetic: a patch at two steps is twice as wide and twice as tall as at one step. A phone torch works. No laser pointer is used. The lesson says twice that nobody should ever look at the Sun, and no step asks the child to look towards the Sun or to search the daytime sky. The torch is never pointed at eyes. The lesson uses 'heat' throughout. No pointer is made to any other lesson.",
+  "main_investigation": "The Ball in the Beam Test: in a dark room a torch is laid on a pile of books so its beam crosses the room and lands on a far wall or out through an open door. The child stands to the side and first predicts and checks whether the beam itself can be seen. Then the child holds, in turn, a white ball, a ball wrapped in a black sock, a ball wrapped in foil and a grey stone at the same spot in the beam, and ranks how bright each looks, three times each. Then the white ball is held at one, two and three steps from the torch, and the width of the torch's patch on a sheet of paper is measured at each distance. Backup if the room cannot be made dark: do the test inside a large cardboard carton with a viewing slit cut in the side. Backup if the torch has a very wide beam: tape a card tube round its front.",
+  "verify": [
+   "The Earth catches less than one part in 200 crore of the Sun's light (about 4.5 parts in ten billion; check by arithmetic from the Earth's radius and distance).",
+   "Sunlight strength at each planet compared with Earth: Mercury about 6.7 times, Venus about 1.9, Mars about 0.43, Jupiter about 1/27, Saturn about 1/90, Uranus about 1/370, Neptune about 1/900 (check the NASA planetary fact sheets).",
+   "Albedos: Moon about 12 per cent, Earth about 30 per cent, Venus about three-quarters, Enceladus about four-fifths or more (check the NASA fact sheets, noting which kind of albedo is quoted).",
+   "Aryabhatiya Gola verses 5 and 37 as paraphrased (check the Shukla and Sarma translation).",
+   "Ibn al-Haytham's treatise on the light of the Moon and its argument (check a history of Arabic optics such as A. I. Sabra's work).",
+   "Leonardo da Vinci's explanation of earthshine, about 1510, in the Codex Leicester.",
+   "Chandrayaan-3 landed on 23 August 2023, worked for about two Earth weeks and did not wake after the lunar night (check the ISRO mission page).",
+   "Juno's three solar panels are each about 9 metres long and give about 500 watts at Jupiter (check the NASA Juno fact sheet).",
+   "Voyager 1's signals take nearly a whole day to reach Earth in late 2026 (check NASA's live Voyager status page).",
+   "Sunlight on a mirror the size of a badminton court pushes with about the weight of a few grains of rice (about 9 millionths of a newton per square metre on a perfect mirror near the Earth, times about 82 square metres; check the arithmetic and the weight of a rice grain).",
+   "IKAROS opened a 14-metre sail in 2010 (check the Japan Aerospace Exploration Agency page).",
+   "Jupiter gives off nearly twice the energy it receives from the Sun (check a planetary science textbook; figures of about 1.7 are quoted).",
+   "Mercury day side about 430 degrees Celsius and night side about minus 180, Venus about 465 (NASA fact sheets).",
+   "The Earth's deepest shadow reaches about 14 lakh kilometres.",
+   "Mars never shows less than about seven-eighths of its disc lit.",
+   "From the nearest star system the Sun would appear in Cassiopeia.",
+   "The capped-eyes dung beetle experiments and the 2013 planetarium study (check Dacke and others, 2013).",
+   "Berossus is reported to have taught that the Moon is half fiery (check Vitruvius, 'On Architecture', book 9).",
+   "Clyde Tombaugh found Pluto in 1930 and had built his own telescopes on the family farm.",
+   "The Sun's brightness varies by about a tenth of one per cent over the 11-year cycle, measured from satellites since 1978.",
+   "Pluto's noon is about as bright as the Earth's sky shortly after sunset (check NASA's 'Pluto Time' page)."
+  ],
+  "flashcard_words": [
+   "solar system", "star", "planet", "moon", "asteroid", "comet", "reflect", "light source", "ray", "brightness", "distance", "square (of a number)", "day side", "night side", "phase", "crescent", "telescope", "albedo", "absorb", "earthshine", "shadow", "eclipse", "crater", "energy", "heat", "carbon dioxide", "solar panel", "electricity", "lander", "rover", "spacecraft", "light pressure", "solar sail", "spectrum", "infrared", "aurora", "Milky Way", "coral", "dwarf planet", "light-year"
+  ]
+ }
+}

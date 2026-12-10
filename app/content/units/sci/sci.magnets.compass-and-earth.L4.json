@@ -1,0 +1,687 @@
+{
+ "id": "sci.magnets.compass-and-earth.L4",
+ "title": "The Earth is a magnet: how a floating needle finds north, what fools it, and who else can read the Earth's field",
+ "level": 4,
+ "summary": {
+  "text": "Float a magnetised needle on water, and it swings round to point north and south. But the needle does not sail towards the north side of the bowl. So what is turning it, and from where? In this lesson you make a compass from a needle and test what it really responds to. Then you follow the answer down to the liquid iron deep inside the Earth, back through rocks that have recorded the Earth's magnetism for millions of years, and out to bacteria, birds and turtles who read it too.",
+  "art": "A steel bowl of water with a needle floating on a small leaf, pointing along a dotted north-south line, and a faint drawing of the Earth with curved field lines behind it."
+ },
+ "intro": {
+  "hook": "Stand in the middle of a room with your eyes shut. Turn round three times. Now point north, without opening your eyes. How sure are you?",
+  "text": "Most people cannot do it. Yet a sewing needle can, after you stroke it with a magnet and let it float. It will find the same line every time, in any room, by day or by night. Today you will make that needle compass and try to catch it out. You will spin it, move it and bring things near it. A needle is sharp, so a grown-up handles it with you.",
+  "art": "A child with eyes shut pointing one way, and beside her a bowl with a floating needle pointing a different way."
+ },
+ "outcomes": [
+  "I can make a working compass from a needle, a magnet and a bowl of water.",
+  "I can explain why a compass needle must be light and free to turn.",
+  "I can show that the Earth turns the needle but does not drag it across the bowl.",
+  "I can name three things in a home that fool a compass, and say why.",
+  "I can say why the Earth acts like a magnet, and why there is no bar magnet inside it.",
+  "I can tell magnetic north from true north, and say what 'dip' means.",
+  "I can explain how rocks show that the Earth's magnetism has flipped many times.",
+  "I can describe how bacteria, birds and turtles use the Earth's magnetism, and what scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "A magnet that is free to turn always settles along the same line, north and south",
+   "status": "defined",
+   "definition": "A magnet that can turn freely comes to rest with one end pointing roughly north and the other roughly south. The end that points north is called the north-seeking pole.",
+   "description": "Hang a bar magnet from a thread so it can swing level. It turns, swings back and forth, and comes to rest. Mark which way it points. Now push it round and let go. It swings and settles along the same line again. Carry it to another room, and it does the same. That line runs north and south. One end always points north, and that end is called the magnet's north-seeking pole, or north pole for short. The magnet does this in every country on Earth, in daylight or darkness, indoors or out. So something that is present everywhere must be turning it.",
+   "examples": [
+    "A fridge magnet shaped like a flat sheet will not do this well. A bar, a rod or a needle works, because it has one pole at each end.",
+    "If you have no bar magnet, the floating needle in the next cards shows the same thing.",
+    "A magnet lying on a table does not turn, because the rubbing between magnet and table, called friction, is far too strong."
+   ],
+   "perspectives": [],
+   "one_view": "This is an observation anyone can repeat, and it comes out the same everywhere except very close to the Earth's magnetic poles.",
+   "art": "A bar magnet hanging level from a thread tied to a ruler between two piles of books, with a dotted line on the table marked N and S.",
+   "context": "This card gives the basic observation the whole lesson explains: a free magnet always finds the same line."
+  },
+  {
+   "concept": "A compass is a small, light magnet with almost no friction holding it",
+   "status": "defined",
+   "definition": "A compass is an instrument with a light magnet, called the needle, balanced so that it can turn freely. The needle comes to rest along the north-south line.",
+   "description": "A compass is that same free magnet, made small enough to carry. Its needle is a thin, light magnet. It sits on a sharp point, or floats in liquid, so that almost nothing holds it back. One end is painted or shaped so you know which end seeks north. The card under the needle has the directions printed on it. To use it, you hold it flat and still, wait for the needle to settle, and turn the case until the letter N sits under the needle's north end. The needle did not move to find north. You turned the card to match the needle.",
+   "examples": [
+    "Many hiking compasses are filled with oil, which stops the needle swinging for a long time before it settles.",
+    "A compass held on a slope sticks, because the needle rubs against the case.",
+    "The needle is thin and light so that a weak turning effect is enough to move it."
+   ],
+   "perspectives": [],
+   "one_view": "This describes how the instrument is made. The ideas about why the needle turns come in later cards.",
+   "art": "A cut-away pocket compass showing the needle balanced on a pin, with the north end coloured red and a direction card beneath.",
+   "context": "This card says what a compass is and why its needle must be light and free."
+  },
+  {
+   "concept": "You can make a compass by stroking a needle with a magnet and floating it",
+   "status": "defined",
+   "definition": "Stroking a steel needle with one pole of a magnet, always in the same direction, turns the needle into a weak magnet. Floating it removes nearly all friction.",
+   "description": "Now make one. Hold a steel sewing needle by its eye. Stroke it with one end of a magnet, from eye to point, about 40 times. Lift the magnet away at the end of each stroke and bring it back through the air, so every stroke runs the same way. The steel is now a weak magnet. Next, float a small piece of leaf or a plastic bottle cap in a bowl of water, well away from the edge. Lay the needle on it. The float lets the needle turn with almost no friction. Watch it swing round slowly and stop. Spin it gently and let go. It returns to the same line.",
+   "examples": [
+    "A weak fridge magnet works, but may need 60 strokes or more.",
+    "Use a steel, glass or plastic bowl. Keep the magnet you stroked with at least two big steps away while you test.",
+    "A straightened steel paper clip or a safety pin works in place of a needle. A copper or aluminium wire will not, because those metals cannot be made into magnets this way.",
+    "If the needle drifts to the edge of the bowl and sticks there, add a drop of dish soap to the water, or use a wider bowl."
+   ],
+   "perspectives": [],
+   "one_view": "This is a method, and it works the same way for anyone who follows the steps.",
+   "art": "Three step pictures: a magnet stroking a needle in one direction with a curved return arrow in the air, the needle laid on a small leaf, and the leaf floating in the centre of a bowl.",
+   "context": "This card gives the method for making a needle compass at home."
+  },
+  {
+   "concept": "People in China floated magnetised needles about a thousand years ago",
+   "status": "defined",
+   "definition": "A lodestone is a piece of the iron-rich rock magnetite that is a magnet as it comes out of the ground. The first compasses were made with lodestones.",
+   "description": "What you just did was written down in China about a thousand years ago. Some rocks are magnets as they come out of the ground. They are called lodestones. Chinese makers found that a lodestone free to turn settled along one line, and at first they used this for choosing how to place buildings and graves. Later they rubbed iron needles on lodestones and floated them or hung them from silk threads. By about 1100 CE, sailors in China were using such needles at sea when clouds hid the Sun and stars. The idea reached the Arab world and Europe within about a hundred years.",
+   "examples": [
+    "The Sanskrit name for a magnet, ayaskanta, means roughly 'loved by iron'. The Tamil word is kaantham.",
+    "A Chinese compass was called a 'south-pointing needle'. North and south are one line, so either end can be the one you name.",
+    "Before compasses, and for long after, sailors on the Indian Ocean crossed with the steady monsoon winds and steered by the Sun and the stars."
+   ],
+   "perspectives": [
+    {
+     "who": "Shen Kuo, a Chinese scholar, in his 'Dream Pool Essays' of about 1088 CE",
+     "explanation": "He described rubbing a needle on a lodestone and hanging it by a single silk thread. He also noted that the needle pointed a little to the east of true south, and not exactly south."
+    },
+    {
+     "who": "Zhu Yu, a Chinese writer, in about 1119 CE",
+     "explanation": "He recorded that ship pilots looked at the stars by night and the Sun by day, and at the south-pointing needle when the sky was dark with cloud."
+    },
+    {
+     "who": "Historians of science today",
+     "explanation": "They agree that China has the oldest clear written records. They do not agree on how the compass reached other lands, or whether sailors elsewhere worked it out separately. Too few records survive to settle it."
+    }
+   ],
+   "art": "A scholar's desk in old China with a needle hanging from a silk thread over a marked board, and a lodestone beside it.",
+   "context": "This card tells who first made needle compasses and how we know."
+  },
+  {
+   "concept": "The Earth's magnetism is very weak, about a hundred times weaker than a fridge magnet's",
+   "status": "defined",
+   "definition": "The space around a magnet where it can turn or pull other magnets is called its magnetic field. The Earth's magnetic field at the ground is about a hundred times weaker than the field right beside a fridge magnet.",
+   "description": "Why did the needle need a float? The space around a magnet where it acts on other magnets is called its magnetic field. The Earth has a magnetic field, and that is what turns your needle. But at the ground this field is weak. Close to a small fridge magnet, the magnet's field is about a hundred times stronger than the Earth's. So the Earth can turn only something light that is almost free of friction. That is why the Earth's field does not slide spoons across the kitchen. It is also why a compass is easy to fool, as you will see two cards on.",
+   "examples": [
+    "A needle lying on a table is in the same field as a floating needle, but friction with the table beats the weak turning effect.",
+    "Your floating needle may take 10 to 30 seconds to settle. A needle beside a fridge magnet snaps round in less than a second.",
+    "The Earth's field is weak at any one spot, but it fills the space around the whole planet and reaches far out beyond the air."
+   ],
+   "perspectives": [],
+   "one_view": "The strength of the Earth's field is measured every day at observatories, including one at Alibag in Maharashtra, and the numbers are agreed.",
+   "art": "Two needles on floats: one next to a fridge magnet with a thick arrow, one alone in a bowl with a thin arrow, each arrow labelled with how strong the field is.",
+   "context": "This card says how weak the Earth's field is, which explains why the needle must float."
+  },
+  {
+   "concept": "The Earth turns the needle but does not drag it north",
+   "status": "defined",
+   "definition": "In an even magnetic field, the two poles of a magnet are pushed in opposite directions with equal strength. The magnet turns to line up with the field and is not moved along.",
+   "description": "Watch your floating needle again. It turns to face north. Does it then sail to the north side of the bowl? It does not. Here is why. The Earth's field pushes the needle's north pole northwards. It pushes the needle's south pole southwards, just as hard. Two equal pushes in opposite directions, on the two ends of one needle, can only turn it. Once the needle lines up, the two pushes pull against each other along its length, and nothing more happens. A fridge magnet held near the bowl is different. Its field is much stronger at the near end of the needle than at the far end, so the needle turns and then also slides towards it.",
+   "examples": [
+    "If your float creeps to the edge of the bowl, watch which edge. It goes to the nearest edge, north or not, pulled by the curved skin of the water.",
+    "A weathervane is turned by the wind to face along it, and is not blown away, because it is pinned at the middle. The needle is not pinned, and still stays put.",
+    "Hold a magnet a hand-width from the bowl. Now the needle turns and drifts towards it, because that field is uneven."
+   ],
+   "perspectives": [
+    {
+     "who": "Many people, and many old books",
+     "explanation": "The compass needle is 'attracted to the north'. This is a short way of speaking, and it suggests that something far away is pulling the needle towards itself."
+    },
+    {
+     "who": "Physicists, following Michael Faraday's work in the 1830s and 1840s",
+     "explanation": "The needle responds to the field at the place where the needle is. The field there has a direction, and the needle lines up with it. Nothing reaches across from the Arctic to the bowl."
+    }
+   ],
+   "art": "A floating needle seen from above with two equal arrows, one on the north end pointing north and one on the south end pointing south, and a curved arrow showing the turn.",
+   "context": "This card separates turning from pulling, and shows that the Earth only turns the needle."
+  },
+  {
+   "concept": "A compass shows all the magnetism at its own spot, so iron, magnets and currents nearby fool it",
+   "status": "defined",
+   "definition": "A compass needle lines up with the total magnetic field where it sits. That total is the Earth's field added to the field of every magnet, piece of iron and electric current nearby.",
+   "description": "If the needle answers to the field where it sits, then anything that changes the field there will change the needle. Try it. Bring a steel spoon slowly towards one end of the floating needle. The needle swings to meet the spoon. Iron and steel near a magnet become weak magnets themselves. Bring a phone near, and the needle may move, because a phone's speaker holds a small magnet. An electric current makes a magnetic field too. So a compass never shows 'north'. It shows the direction of all the magnetism at that spot, added together. Far from iron and wires, that is the Earth's field alone.",
+   "examples": [
+    "Many city flats have steel rods inside the concrete of the walls and floor. Test your needle in three places, and it may point slightly differently beside a pillar.",
+    "A steel almirah, a fridge, a gas cylinder and a scooter all turn a compass that is close to them.",
+    "A ship is made of steel, so a ship's compass has small magnets fixed beside it to cancel the ship's own effect.",
+    "A phone's compass has no needle. It uses a tiny chip that measures the field. The phone asks you to wave it in a figure of eight so that it can subtract its own magnetism."
+   ],
+   "perspectives": [
+    {
+     "who": "Hans Christian Ørsted, a Danish scientist, in 1820",
+     "explanation": "He saw a compass needle swing when a current was switched on in a wire near it. This was the first clear sign that electricity and magnetism are linked."
+    },
+    {
+     "who": "Navigators, pilots and trekkers",
+     "explanation": "A compass is trusted only after checking what is near it. Sailors call the error caused by the ship 'deviation' and keep a card of corrections beside the compass."
+    }
+   ],
+   "art": "A floating needle in a bowl with a spoon, a phone and a pair of scissors placed around it, each with a small arrow showing how it tugs the needle off line.",
+   "context": "This card shows what fools a compass, and why: the needle reads everything magnetic at its own spot."
+  },
+  {
+   "concept": "The magnetic pole in the Arctic is, by a magnet's own rules, a south pole",
+   "status": "defined",
+   "definition": "A magnet's north pole is defined as the end that seeks north. Since unlike poles attract, the end of the Earth's field in the Arctic behaves as a magnetic south pole.",
+   "description": "Here is a puzzle. Two north poles repel each other, and a north pole is attracted to a south pole. The north pole of your needle turns towards the Arctic. So what kind of pole is up there? By the rule, it must be a south pole. The muddle comes from the names. People named the needle's end first, as 'the end that seeks north'. Only later did they learn that the Earth is a magnet. By then the name had stuck. Maps still call the place in the Arctic the North Magnetic Pole, meaning the magnetic pole that is in the north.",
+   "examples": [
+    "Hold the north pole of a bar magnet near the north end of your floating needle. The needle's end swings away, as two like poles do.",
+    "If the first compass makers had painted the other end of the needle, every magnet's poles would be named the other way round today, and nothing in nature would differ."
+   ],
+   "perspectives": [],
+   "one_view": "This is a matter of naming. Scientists agree on the physics and keep the old names because changing them would cause more confusion.",
+   "art": "A globe with a bar magnet drawn inside, the magnet's S end near the Arctic and N end near the Antarctic, and a compass needle outside with its N end pointing up towards the S.",
+   "context": "This card clears up why the north pole of a needle points to a place called the North Magnetic Pole."
+  },
+  {
+   "concept": "The Earth's field has the shape of the field of a huge bar magnet, tilted about 10 degrees",
+   "status": "defined",
+   "definition": "The Earth's magnetic field is shaped much like the field of a bar magnet at the Earth's centre, tilted about 10 degrees from the line the Earth spins round.",
+   "description": "What is the whole shape of the field your needle sits in? Sprinkle iron filings round a bar magnet, and they form curved lines from one pole to the other. Compasses carried all over the Earth trace the same pattern. The lines leave the ground near the Antarctic, curve high over the equator, and enter the ground near the Arctic. It is as if a bar magnet sat at the Earth's centre. This imagined magnet is tilted about 10 degrees away from the axis, the line the Earth spins round. So the magnetic poles and the poles on a globe are in different places.",
+   "examples": [
+    "The North Magnetic Pole is in the Arctic Ocean, hundreds of kilometres from the North Pole on a globe.",
+    "Near the equator the field lines run level with the ground. Near the magnetic poles they plunge almost straight down.",
+    "The field does not stop at the top of the air. It reaches tens of thousands of kilometres into space."
+   ],
+   "perspectives": [
+    {
+     "who": "William Gilbert, an English doctor, in his book 'De Magnete' of 1600",
+     "explanation": "He carved a lodestone into a ball, which he called a 'little Earth', and moved a tiny needle over it. The needle behaved just as compasses do on the real Earth. He concluded that the Earth itself is a great magnet."
+    },
+    {
+     "who": "Scientists who map the field today, using satellites",
+     "explanation": "The bar-magnet picture is a good first sketch and covers most of the field. The real field has lumps and dents that no single bar magnet would make, and they shift from year to year."
+    }
+   ],
+   "art": "The Earth with curved field lines looping from near the south geographic pole to near the north, a faint tilted bar magnet inside, and the spin axis drawn as a separate straight line.",
+   "context": "This card gives the overall shape of the Earth's magnetic field."
+  },
+  {
+   "concept": "There is no bar magnet inside the Earth: the field comes from moving liquid iron",
+   "status": "defined",
+   "definition": "The Earth's magnetic field is made by electric currents in the liquid iron of the outer core. This process is called the geodynamo.",
+   "description": "So is there a giant magnet down there? There cannot be. Iron stops being a magnet when it is heated above about 770 degrees Celsius. The Earth's centre is at several thousand degrees. Instead, the deep part of the Earth called the outer core is liquid iron, mixed with some nickel. Heat from below keeps this liquid churning, and the Earth's spin twists the flow into spirals. Moving liquid metal carries electric currents. Electric currents make magnetic fields. That field in turn helps to drive the currents. This self-keeping process is called the geodynamo. The broad idea is accepted. The details are still being worked out.",
+   "examples": [
+    "The outer core begins about 2,900 kilometres below your feet, deeper than the distance from Kanyakumari to Delhi.",
+    "The liquid iron moves slowly, at something like the pace of a snail, but there is a vast amount of it.",
+    "The Moon has no churning liquid iron core of this kind today, and has no field like the Earth's. A compass would be of no use there."
+   ],
+   "perspectives": [
+    {
+     "who": "Walter Elsasser, born in Germany, and Edward Bullard, from England, in the 1940s and 1950s",
+     "explanation": "They worked out how a churning, spinning ball of liquid metal could keep a magnetic field going by itself. Their theory is the basis of today's computer models."
+    },
+    {
+     "who": "Scientists who run those computer models now",
+     "explanation": "The models make fields that look like the Earth's and even flip over. But they cannot yet use the true thickness and speed of the real liquid iron, so nobody can predict what the field will do next century."
+    }
+   ],
+   "art": "The Earth cut open to show the solid inner core, the liquid outer core with spiral arrows of flowing iron, and field lines rising from it.",
+   "context": "This card explains what makes the Earth's field, and why a solid magnet inside is impossible."
+  },
+  {
+   "concept": "Magnetic north is not true north, and the gap between them changes from place to place",
+   "status": "defined",
+   "definition": "True north is the direction to the North Pole on a globe, the point the Earth spins round. Magnetic north is the direction a compass needle points. The angle between them is called declination.",
+   "description": "Because the field is tilted and lumpy, your needle does not point exactly at the top of the globe. The direction to the North Pole on a globe is called true north. The direction the needle shows is magnetic north. The angle between the two is called declination. In most of India it is small, under about 3 degrees, so for walking it hardly matters. In parts of Canada or New Zealand it is more than 15 degrees. And it changes with time, because the liquid iron keeps moving. The North Magnetic Pole has been drifting from Canada towards Siberia, by some tens of kilometres each year.",
+   "examples": [
+    "A trekker who ignores a declination of 15 degrees ends up about 260 metres off to one side after walking one kilometre.",
+    "Good trekking maps print the declination for their area and the year it was measured.",
+    "Airport runways are numbered by their compass direction. As the field drifts, some airports have had to repaint the numbers."
+   ],
+   "perspectives": [
+    {
+     "who": "Edmond Halley, an English astronomer, in 1701",
+     "explanation": "After two years at sea measuring the compass against the stars, he drew the first printed map with lines joining places of equal declination."
+    },
+    {
+     "who": "The teams who make the World Magnetic Model, which phones and ships use",
+     "explanation": "They publish a fresh model of the field every five years, because an older one drifts out of date. Now and then the field has changed faster than expected, and an update has had to come early."
+    }
+   ],
+   "art": "A map of India with a child's position marked and two arrows from it, one to the geographic North Pole and one a few degrees aside to the magnetic pole, with the small angle between them shaded.",
+   "context": "This card separates magnetic north from true north and names the angle between them."
+  },
+  {
+   "concept": "The field also points into the ground, and the angle of that dip depends on where you are",
+   "status": "defined",
+   "definition": "Dip, or inclination, is the angle between the Earth's magnetic field and level ground. It is zero at the magnetic equator and 90 degrees at the magnetic poles.",
+   "description": "A compass needle is kept level, so it shows only half of the story. The Earth's field lines also tilt into the ground. A needle hung so it can swing up and down, as well as round, shows this. Near the magnetic poles such a needle points almost straight down. At the magnetic equator it lies level. This angle is called dip. The magnetic equator crosses the southern tip of India. In northern India the dip is roughly 45 degrees. So the field in your room in Delhi points north and also steeply downwards. In Thiruvananthapuram it runs almost level.",
+   "examples": [
+    "India's first rocket station was built in 1963 at Thumba, near Thiruvananthapuram, because Thumba lies very close to the magnetic equator. Scientists wanted to study the electric currents that flow high in the air there.",
+    "Compass makers put a tiny weight on one end of the needle to keep it level. A compass made for Europe can stick or tilt in Australia.",
+    "At the North Magnetic Pole a level compass needle has nothing to line up with, and wanders."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Norman, an English compass maker, in 1581",
+     "explanation": "He noticed that a perfectly balanced needle tipped downwards at its north end after he magnetised it. He built a needle on a level axle to measure the angle. He was a craftsman, and wrote that those who work with their hands can find out what scholars miss."
+    }
+   ],
+   "art": "A side view of the Earth with field lines, and three small dip needles on the surface: level at the southern tip of India, slanting in northern India and pointing straight down near the Arctic.",
+   "context": "This card adds the up-and-down direction of the field, which a flat compass hides."
+  },
+  {
+   "concept": "Rocks keep a record of the field from the day they cooled",
+   "status": "defined",
+   "definition": "When molten rock cools, tiny magnetic grains inside it line up with the Earth's field and are locked in place. The rock then keeps a record of the field's direction at that time and place.",
+   "description": "The field keeps changing, and it leaves a diary. Lava holds tiny grains of iron-rich minerals. While the lava is molten, the grains are too hot to be magnets. As it cools below a certain temperature, each grain becomes a magnet lined up with the Earth's field at that moment. Then the rock sets hard, and the grains cannot turn again. Millions of years later a scientist can cut out a piece and measure which way its magnetism points, and how steeply it dips. The dip tells how far from the magnetic equator the rock was when it cooled.",
+   "examples": [
+    "The Deccan plateau is built of lava that poured out about 6.6 crore years ago. The dip locked in those rocks shows they cooled well south of the equator. This is part of the evidence that India has drifted north.",
+    "Fired clay keeps a record too. A brick or a pot records the field on the day it cooled in the kiln.",
+    "Mud settling on a sea bed records the field more faintly, as its magnetic grains line up while they sink."
+   ],
+   "perspectives": [],
+   "one_view": "The method has been checked against lava flows of known date and place, and scientists across the world use it in the same way.",
+   "art": "Two panels: glowing lava with tiny grains pointing every way, then the same lava cold and grey with every grain's arrow lined up with a field line.",
+   "context": "This card explains how rocks record the Earth's magnetic field, which the next card depends on."
+  },
+  {
+   "concept": "The Earth's field has flipped many times, so that a compass would have pointed south",
+   "status": "defined",
+   "definition": "A magnetic reversal is a change in which the Earth's north and south magnetic poles swap places. The last full reversal was about 7.8 lakh years ago.",
+   "description": "When scientists read this diary of rocks, they found something nobody expected. In many old lava flows the magnetism points the opposite way to today's field. The rocks did not turn over. The field did. Many times in the Earth's past, the north and south magnetic poles have swapped places. During those times, the north end of a compass needle would have pointed to the Antarctic. The last full swap was about 7.8 lakh years ago. The swaps come at uneven gaps, sometimes a few lakh years apart and sometimes tens of lakhs. Each one takes a few thousand years to complete.",
+   "examples": [
+    "The sea floor on either side of the long undersea ridges has stripes of rock magnetised one way and then the other, matching on both sides. They formed as new sea floor cooled and spread during one flip after another.",
+    "Our species has lived through no full reversal that we know of, though earlier kinds of human did."
+   ],
+   "perspectives": [
+    {
+     "who": "Bernard Brunhes, a French scientist, in 1906",
+     "explanation": "He found old lava in central France magnetised opposite to the present field, and suggested that the field had once been reversed. Few people took notice."
+    },
+    {
+     "who": "Motonori Matuyama, a Japanese scientist, in 1929",
+     "explanation": "He measured lavas of many ages in Japan, Korea and China and showed that the reversed rocks were all older than a certain age. So the flip was a real event in time. His work too was little noticed for thirty years."
+    },
+    {
+     "who": "Many geologists before the 1960s",
+     "explanation": "They doubted reversals and thought some rocks might magnetise themselves backwards as they cool. A few rocks do. The matching stripes on the sea floor, reported in 1963, convinced nearly everyone that the field itself flips."
+    }
+   ],
+   "art": "A cliff made of stacked lava flows, each with an arrow, the arrows pointing north in the top layers and south in lower ones, and beside it a strip of sea floor with matching stripes either side of a ridge.",
+   "context": "This card tells what the rock record shows: the Earth's magnetic poles have swapped many times."
+  },
+  {
+   "concept": "Is the next flip on its way? Scientists disagree",
+   "status": "debated",
+   "definition": "The Earth's field has weakened by about 9 per cent over the last 200 years. Scientists disagree about whether this is the start of a reversal or an ordinary wobble.",
+   "description": "Careful measurements of the field's strength began in the 1830s. Since then the field as a whole has weakened by about 9 per cent. Over the South Atlantic Ocean there is a large patch where the field is weaker still, and the patch is growing. Some scientists read this as the possible beginning of a flip. Others have studied older records in rocks and mud. They find that the field has weakened like this before and recovered without flipping. A flip would take thousands of years and would not harm compasses overnight. But nobody can yet say what the field will do.",
+   "examples": [
+    "Satellites passing through the weak patch over the South Atlantic get more faults in their electronics, so some switch off delicate instruments while crossing it.",
+    "The European satellites called Swarm, launched in 2013, map the field from space every day to watch the change."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists who think a reversal may be starting",
+     "explanation": "The field is weakening faster than it would if the geodynamo simply ran down. The weak patch sits above a region deep in the Earth where the field already points the 'wrong' way. An average of several flips per ten lakh years suggests one is overdue."
+    },
+    {
+     "who": "Scientists who think this is a normal wobble",
+     "explanation": "Records from the last 50,000 years show similar weak patches that came and went. The field today is still stronger than its long-term average. Flips do not come on a timetable, so 'overdue' means little."
+    }
+   ],
+   "art": "A world map shaded by field strength with a pale patch over the South Atlantic, and a line graph beside it sloping gently down from the 1830s to today, ending in a question mark.",
+   "context": "This card gives both sides of a live debate about whether the Earth's field is heading for a reversal."
+  },
+  {
+   "concept": "Some bacteria carry a chain of tiny magnets and are turned by the Earth's field as a needle is",
+   "status": "defined",
+   "definition": "Magnetotactic bacteria are bacteria who build a chain of tiny magnetic crystals inside their one cell. The chain lines the cell up with the Earth's field.",
+   "description": "People are not the first makers of compass needles. In the mud of ponds and sea beds live bacteria who build a row of tiny magnetic crystals inside their one cell. The row works as a compass needle. The Earth's field turns the whole bacterium to line up with it, and the bacterium swims along that line. Remember the dip. In the north the field slants down into the ground, so these bacteria swim north and downwards. That takes them to the deeper mud, where there is the small amount of oxygen that suits them. Bacteria of this kind in the southern half of the world swim the opposite way along the field, which is also downwards.",
+   "examples": [
+    "Each crystal is far smaller than a bacterium, and a chain may hold about 10 to 20 of them.",
+    "Even after such a bacterium dies, the body still turns to line up with a magnet, because the chain of crystals is still there.",
+    "A drop of pond mud under a microscope, with a magnet beside it, shows them gathering at one edge of the drop."
+   ],
+   "perspectives": [
+    {
+     "who": "Salvatore Bellini, an Italian doctor, in 1963, and Richard Blakemore, an American student, in 1975",
+     "explanation": "Bellini saw bacteria that always swam north and wrote reports that were not published for many years. Blakemore found them again without knowing of Bellini, and showed the chain of crystals."
+    },
+    {
+     "who": "Biologists who study these bacteria",
+     "explanation": "The turning is done by the field, as with any needle. The bacterium does the swimming, and also senses oxygen and chooses when to go forwards or back. So the magnet sets the line, and the living cell decides how to use it."
+    }
+   ],
+   "art": "A single rod-shaped bacterium with a whip-like tail and a neat chain of dark crystals inside, lined up along a slanting field line that leads down into mud.",
+   "context": "This card shows the smallest living compass: bacteria who carry a chain of magnetic crystals."
+  },
+  {
+   "concept": "Birds and sea turtles sense the Earth's field, and how they do it is still argued over",
+   "status": "debated",
+   "definition": "Many animals who travel long distances respond to the Earth's magnetic field. Scientists have two main ideas for how the sensing works, and neither is proven.",
+   "description": "Larger animals use the field too. European robins kept in a cage at migration time hop towards the side that faces their travel direction. Turn the magnetic field round the cage with coils of wire, and the robins turn with it. Young loggerhead sea turtles in a tank change their swimming direction when the field around the tank is changed to match a different part of the ocean. So these animals sense the field. But no one has found the sensor for certain. There are two leading ideas, and the two may both be true in different animals.",
+   "examples": [
+    "Robins use the dip of the field, and not which end is north. They can tell 'towards the pole' from 'towards the equator', and that is enough for their journey.",
+    "Olive ridley turtles return in tens of thousands to the same beaches in Odisha to lay eggs. Whether they find their way by the Earth's field is not yet known.",
+    "In 2008 a team looking at satellite photos reported that grazing cattle tend to stand along the north-south line. Another team looked and did not find it. The question is still open."
+   ],
+   "perspectives": [
+    {
+     "who": "Wolfgang and Roswitha Wiltschko, in Frankfurt, from the 1960s",
+     "explanation": "Their cage experiments first showed that robins have a magnetic compass, and that it reads the dip of the field. The compass works only in light of certain colours, which hints that the sensor is in the eye."
+    },
+    {
+     "who": "Klaus Schulten in 1978, and many chemists and biologists since",
+     "explanation": "In the bird's eye there is a protein in which light knocks an electron loose. For a very short time the chemical reaction that follows depends on the direction of the magnetic field. The bird may then see the field as a faint pattern laid over what they are looking at. A protein of the right kind has been found in robins' eyes. Nobody has yet shown that the bird uses it this way."
+    },
+    {
+     "who": "Joseph Kirschvink and other scientists who favour magnetic crystals",
+     "explanation": "Tiny crystals of magnetite, like those in the bacteria, may sit in nerve endings and tug on them as the animal turns. Such crystals have been reported in several animals. It has been hard to show that they are joined to nerves."
+    },
+    {
+     "who": "Connie Wang, Joseph Kirschvink and others, in 2019",
+     "explanation": "They turned the magnetic field around people sitting in a dark, shielded room. In some people one kind of brain wave dropped each time. The people did not notice anything. Other teams still need to repeat this before it can be relied on."
+    }
+   ],
+   "art": "A robin perched in a round cage ringed by wire coils, a small turtle in a round tank with the same coils, and between them two question-mark bubbles: an eye and a tiny crystal.",
+   "context": "This card gives the evidence that birds and turtles sense the Earth's field, and the two competing ideas for how."
+  },
+  {
+   "concept": "Does the Earth's field protect the air and life? Partly, and how much is debated",
+   "status": "debated",
+   "definition": "The Earth's magnetic field turns aside most of the fast charged particles that stream from the Sun. Scientists disagree about how much this has mattered for keeping the Earth's air.",
+   "description": "The field also reaches far above your compass. The Sun sends out a steady stream of fast, electrically charged particles. A magnetic field pushes moving charged particles sideways. So the Earth's field turns most of this stream aside, a long way above the air. Some particles are guided down near the magnetic poles, where they make the air glow as the coloured lights called auroras. It is often said that without the field, the Sun's stream would have stripped away the Earth's air, as happened on Mars. That may be true. But the evidence is less simple than it sounds.",
+   "examples": [
+    "Astronauts on the Moon, outside the Earth's field, had to be ready to shelter if the Sun sent out a burst of particles.",
+    "Auroras are seen mostly in a ring around each magnetic pole. In 2024 a very strong burst from the Sun made a red glow that a camera at Hanle in Ladakh recorded."
+   ],
+   "perspectives": [
+    {
+     "who": "Scientists working with the MAVEN spacecraft at Mars, since 2014",
+     "explanation": "Mars lost its global magnetic field about 400 crore years ago. MAVEN measured the Sun's stream carrying away Mars's thin air today. The loss was probably far faster when the Sun was young. This supports the idea that a field protects air."
+    },
+    {
+     "who": "Herbert Gunell and colleagues, in a study of 2018",
+     "explanation": "Venus has no field made deep inside, yet has air about 90 times denser than the Earth's at the ground. And the Earth loses air too, through the openings in its field near the poles. Their sums suggest a field may not reduce the loss much. Gravity and distance from the Sun may matter more."
+    }
+   ],
+   "art": "The Earth with its field drawn as a long teardrop shape, streams of particles from the Sun bending round it, and green rings of aurora round both magnetic poles.",
+   "context": "This card looks at the common claim that the Earth's field is a shield for life, and gives the evidence on both sides."
+  },
+  {
+   "concept": "What is a magnetic field? Science can map it and use it, and cannot say what it is made of",
+   "status": "idea",
+   "definition": "A magnetic field is described by a direction and a strength at every point in space. Physics treats the field as one of the basic things in nature, and has no account of what it is made of.",
+   "description": "All through this lesson the needle has answered to something in empty space, with no thing there to see. Scientists call it a field. They can measure its direction and strength at any point, and predict what a needle will do to many decimal places. But what is a field? It is not made of air, because it works in empty space. Physics today does not explain a field as being made of anything simpler. It takes fields as basic, and builds everything else, including particles, out of them. So the working answer is solid, and the final answer is missing. What do you think is there, in the space round your needle?",
+   "examples": [
+    "Your needle works the same inside a sealed jar with the air pumped out.",
+    "Light, radio waves and the heat you feel from the Sun are all travelling ripples in electric and magnetic fields."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Faraday, an English scientist with little schooling, from the 1830s to the 1850s",
+     "explanation": "He pictured 'lines of force' filling the space around a magnet, and treated them as real things. Many trained mathematicians of his day thought this childish, and preferred to say that one magnet simply acts on another at a distance."
+    },
+    {
+     "who": "The Vaisheshika Sutra of Kanada, an Indian text on nature more than two thousand years old, in its fifth book",
+     "explanation": "It lists the movement of a needle towards a magnet among the motions whose cause is 'adrishta', meaning unseen. The writer did not pretend to know the cause. He gave it a name that marks it as not yet known."
+    },
+    {
+     "who": "Physicists today",
+     "explanation": "In the best theory, the field is the basic thing, and what we call a particle of light is a small ripple in it. This theory predicts measurements with great accuracy. It does not say why there are fields at all."
+    }
+   ],
+   "art": "A floating needle in a bowl with faint curved lines passing through the whole room, the walls and the child, and a question mark where the lines pass through empty air.",
+   "context": "This card says plainly where the science of magnetism runs out: nobody can say what a field finally is."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Earth's field at any place wobbles a little every day, and strongly during a storm on the Sun.",
+   "evidence": "Magnetic observatories record the field continuously. India's long record began at Colaba in Mumbai in the 1840s and moved to Alibag in 1904. The daily wobble follows the Sun across the sky, and large jumps follow bursts of particles from the Sun by a day or two."
+  },
+  {
+   "text": "An electric current flows high in the air above the magnetic equator each day, and passes over southern India.",
+   "evidence": "Instruments on the ground near the magnetic equator show a much larger daily wobble of the field than instruments elsewhere. Rockets launched from Thumba from 1963 onwards carried instruments through the current and measured it directly."
+  },
+  {
+   "text": "Other planets have magnetic fields, and they differ greatly.",
+   "evidence": "Spacecraft carrying instruments that measure magnetism have flown past every planet. Jupiter's field is the strongest. Mercury has a weak one. Venus and Mars have no field made deep inside today. Uranus and Neptune have fields tilted far over and off-centre."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The Earth's magnetic field is beginning to reverse.",
+   "who": "Some scientists who study the Earth's deep interior, in papers since about 2002",
+   "for": "The field has weakened by about 9 per cent in 200 years, and a weak patch over the South Atlantic is growing. Under that patch the field at the top of the core already points the opposite way.",
+   "against": "Studies of mud and rock records show similar weakenings in the last 50,000 years that ended without a flip. Today's field is not unusually weak compared with its long history.",
+   "status": "debated",
+   "context": "Both sides use real measurements. They disagree about what the measurements predict, because the geodynamo cannot yet be forecast."
+  },
+  {
+   "claim": "Grazing cattle and deer line their bodies up with the Earth's magnetic field.",
+   "who": "Sabine Begall, Hynek Burda and colleagues, in 2008",
+   "for": "They looked at satellite photos of more than 8,000 cattle in many countries and reported that the animals tended to stand along the magnetic north-south line. They later reported that the effect vanished under high-voltage power lines, which disturb the field.",
+   "against": "A second team examined similar photos in 2011 and found no such alignment. They pointed out that in a photo it is hard to tell a cow's head from her tail, and that wind and Sun also turn grazing animals.",
+   "status": "debated",
+   "context": "This is a real disagreement about evidence. It shows how hard it is to prove that an animal senses something that we do not notice."
+  },
+  {
+   "claim": "People can sense the Earth's magnetic field.",
+   "who": "Robin Baker in the 1980s, and Connie Wang and Joseph Kirschvink's team in 2019",
+   "for": "Baker reported that blindfolded students driven away from home could point back better than chance. The 2019 team found a change in brain waves when the field around a seated person was turned.",
+   "against": "Other teams could not repeat Baker's results. The 2019 result has not yet been repeated widely, and a brain response that the person does not notice is not the same as a sense the person can use.",
+   "status": "minority",
+   "context": "Most scientists remain unconvinced. The question is open, and newer instruments may settle it."
+  },
+  {
+   "claim": "A compass needle is attracted by the Pole Star, or by mountains of lodestone in the far north.",
+   "who": "Many European scholars before 1600, including Petrus Peregrinus in 1269 CE, who pointed to the poles of the sky",
+   "for": "The needle points towards the part of the sky that the stars turn round. Lodestone attracts iron, so a great mass of lodestone in the north seemed a simple cause.",
+   "against": "The needle dips into the ground, and more steeply the further north you go, which a star or a far mountain cannot explain. William Gilbert's ball of lodestone copied every behaviour of the compass. No lodestone mountain was found.",
+   "status": "rejected",
+   "context": "This old idea is here because it was reasonable, and because the evidence that overturned it, the dip, is something a child can understand."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Your needle turned north but did not sail north. So is the needle pointing at a faraway place, or is it showing you something about the spot where it floats?",
+   "kind": "deep",
+   "hint": "Think about what happened when you brought a spoon near, and whether the Arctic had changed at that moment."
+  },
+  {
+   "q": "If the first compass makers had painted the other end of the needle, the North Magnetic Pole would be called a north pole in every sense. How much of what we call a fact about magnets is really a fact about names?",
+   "kind": "deep",
+   "hint": "Separate what would stay the same in the bowl from what would change only in the books."
+  },
+  {
+   "q": "A rock keeps the direction of the field from the day it cooled, for crores of years. Is that a memory? What would it need to have before you would call it one?",
+   "kind": "deep",
+   "hint": "Compare it with a photo, with a scar on your knee, and with your own memory of this morning."
+  },
+  {
+   "q": "A dead magnetic bacterium still lines up with the field. A living one lines up and swims. Where exactly does 'being turned' end and 'finding the way' begin?",
+   "kind": "deep",
+   "hint": "List what the living bacterium does that the dead one does not, and ask which of those you would call choosing."
+  },
+  {
+   "q": "A robin may see the Earth's field as a pattern over the view. You see nothing there at all. Is the field part of the robin's world and not part of yours, or is it one world that each of you meets differently?",
+   "kind": "big",
+   "hint": "Think of other things that are in the room right now that you cannot sense without an instrument."
+  },
+  {
+   "q": "Sailors trusted the compass for centuries before anyone knew why it worked. When is it wise to trust something you cannot explain, and when is it not?",
+   "kind": "big",
+   "hint": "Ask what the sailors could check for themselves, even without knowing the cause."
+  },
+  {
+   "q": "The compass let ships cross open oceans. Those voyages carried trade and knowledge, and also conquest and slavery. Is a tool that finds the way responsible for where people choose to go?",
+   "kind": "big",
+   "hint": "Think of a tool you use. Could the same tool help and harm? Who decides which?"
+  },
+  {
+   "q": "The churning iron that turns your needle is 2,900 kilometres under your feet, and nobody will ever go there. How sure can anyone be about a place that can never be visited?",
+   "kind": "big",
+   "hint": "Make a list of the different kinds of evidence in this lesson that all point to the same answer."
+  }
+ ],
+ "story": {
+  "title": "What the Needle Did at the Edge of the Sea",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set on a beach in Chennai, Tamil Nadu. The people are imagined. What is real: volunteers in Chennai walk the beaches at night in the nesting season to protect olive ridley turtle eggs and release the hatchlings. Hatchlings on a beach head for the brightest low horizon, which on a dark beach is the sea. Tank experiments by Kenneth Lohmann and colleagues showed that young loggerhead turtles respond to the Earth's magnetic field once at sea. It is not yet known how far olive ridleys use the field. Nobody knows what it is like to be a turtle.",
+  "text": [
+   "The turtle walk began at eleven at night, long after the chaat stalls on the beach had shut. Thenmozhi, who was ten, carried her needle compass in a steel tiffin box with a little water in it. The needle lay on a round of banana leaf. Her cousin Imran, who was eight, carried the torch with red paper taped over it.",
+   "'North is that way,' Thenmozhi said, for the fourth time, tilting the box towards him. 'Towards the lighthouse.'",
+   "'We know,' said Imran.",
+   "Selvi akka walked ahead of them. She had fished from this beach for thirty years, and now she led the volunteers who looked after the turtle hatchery, a fenced square of sand above the tide line. Tonight one nest was ready. She knelt, lifted the basket off it, and the sand was moving.",
+   "The hatchlings came up in a heap, each one smaller than Imran's palm. They paddled at the air with their flippers. The volunteers carried them in a tub to the wet sand and tipped it gently.",
+   "Thenmozhi set her tiffin box down to watch. 'The sea is east,' she said. 'So they should go at a right angle to my needle.'",
+   "Most of them did. But one hatchling turned and went the other way, up the beach, steadily, towards the road. Imran ran and stood in front. The hatchling walked round his foot and kept going.",
+   "'Switch off that phone,' Selvi akka called to a man at the back. A screen went dark. Behind him, far off, the white lamp of a tea stall still burned. 'That lamp. They go to the brightest low edge of the sky. On a dark beach that is always the water. Now it is the tea stall.' She picked the hatchling up, carried them down to the foam and set them facing the waves.",
+   "'So they do not use north at all,' Thenmozhi said. She was a little disappointed.",
+   "'Not on the sand. Out there, people who study turtles say it is different.' Selvi akka pointed at the black water. 'There is no bright edge when you are in the middle of it. Scientists put young turtles in a tank and changed the magnetism round the tank with wires. The turtles turned. So they feel something of what your needle feels. How it seems to them, nobody can say.'",
+   "Imran was looking into the tiffin box. 'Your needle has gone wrong,' he said.",
+   "It had. The needle was pointing at the sea. Thenmozhi lifted the box, and the needle swung slowly back towards the lighthouse. She put it down, and it swung to the sea again.",
+   "Selvi akka laughed. She scraped at the sand with her foot. Under it was the rusty iron ring that the boats were tied to. 'Your needle is telling the truth,' she said. 'It is telling the truth about this spot. Here, there is the whole Earth, and there is also my ring. The needle adds them up. It cannot do anything else.'",
+   "'Then how do you know which way is north, when you are out in the boat? The engine is iron.'",
+   "'I keep the compass on a pole, away from the engine. And I do not trust only the compass. I look at which way the swell is running, and at the stars when I can see them, and at the colour of the water. My mother taught me the swell. If the four do not agree, I find out why before I go further.'",
+   "Thenmozhi moved her box three steps along the beach, away from the ring. The needle swung back to the lighthouse and stayed.",
+   "Down at the water the last hatchling reached the foam. A wave lifted them, turned them half round, and set them down. They pointed themselves at the sea again and went in.",
+   "'They had the lamp to go by, and it was the wrong lamp,' Imran said. 'You had the needle, and it was the right needle in the wrong place.'",
+   "'Everybody is reading the place they are in,' said Selvi akka. 'The turtle, the needle, me. The trick is knowing what else is in that place with you.'",
+   "Thenmozhi looked at the needle on its leaf. Under it was the ring, and under the ring was the beach, and somewhere very far under the beach, iron was moving that nobody would ever see. All of that was in her tiffin box, in the way the needle lay.",
+   "She closed the lid carefully so the water would not spill, and they walked back along the dark sand without the torch."
+  ],
+  "epiphany": "A compass does not point at a faraway north. It reports the magnetism of the exact spot where it sits, with the Earth and everything nearby added together. Each traveller, needle or turtle or person, reads the place they are in.",
+  "ask": [
+   "The needle pointed at the iron ring, and Selvi akka said it was telling the truth. Can something be true and still lead you the wrong way?",
+   "Selvi akka uses the compass, the swell, the stars and the water's colour together. Why might four ways of knowing be better than one very good one?",
+   "A turtle hatchling, a needle and a fisherwoman each found a direction that night. What was each of them responding to? Was any of them wrong?"
+  ],
+  "art": [
+   "A night beach in Chennai with a lighthouse far off, a girl holding an open tiffin box with a needle floating on a round of leaf, and a boy with a red-covered torch.",
+   "Tiny turtle hatchlings crossing wet sand towards the surf, with one heading the other way towards a distant bright lamp.",
+   "A woman scraping sand aside with her foot to show a rusty iron ring, and beside it the tiffin box with its needle swung towards the ring."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about five hundred years after compasses came into use, people asked what the needle was pointing at. In Europe the usual answers were the Pole Star, or a mountain of lodestone in the far north. Both were sensible guesses, because the needle does point towards the part of the sky the stars turn round. Then compass makers noticed two awkward things. The needle did not point exactly north, and the error changed from place to place. And in 1581 Robert Norman found that a balanced needle also tips downwards. In 1600 William Gilbert, a doctor in London, carved a lodestone into a ball and moved a small needle over it. The needle pointed and dipped just as compasses do across the Earth. He concluded that the Earth is itself the magnet. In the 1830s the German mathematician Carl Friedrich Gauss measured the field's strength and showed by calculation that nearly all of it comes from inside the Earth. In 1936 the Danish scientist Inge Lehmann found from earthquake waves that the Earth's liquid core has a solid centre. In the 1940s Walter Elsasser and Edward Bullard explained how churning liquid iron could make the field.",
+  "who": "Robert Norman, William Gilbert, Carl Friedrich Gauss, Inge Lehmann, Walter Elsasser, Edward Bullard",
+  "when": "1581 to the 1950s",
+  "wrong_idea": "People held that the needle was attracted by the Pole Star or by a lodestone mountain in the far north. It was believable because the needle points towards the still point of the turning sky, and because lodestones were known to attract iron. The dip of the needle into the ground showed that the cause was below, and not above or far away."
+ },
+ "roots": {
+  "context": "You have made a needle find north and learned what turns it. Now we ask what a compass tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Floating Needle Test, the needle turned to face north but did not sail to the north side of the bowl. When you brought a spoon near, the needle left north and faced the spoon. So the needle was never reaching out to a faraway pole. It was showing the magnetism of the spot where it floated. What looks like pointing at a distant place is the needle answering to what is right here.",
+   "habit": "We say 'the compass points to the North Pole', as if a string ran from the needle to a place thousands of kilometres away. That picture puts the cause far off and makes the space in between empty. The test shows the cause is the field in the bowl itself, and that the space is not empty.",
+   "evidence": "Two results from the test: the float turned without travelling north, and the needle's direction changed when a spoon or a magnet came near, though nothing in the Arctic had changed."
+  },
+  "three": {
+   "who_am_i": "Something fills the room you are sitting in that you cannot see, hear or feel, and a needle shows it is there. Your senses give you part of what is around you. Knowing that, you can hold what you sense as a part and not the whole.",
+   "what_is_life": "A bacterium, a robin and a turtle each read the same field in their own way, and each finds a way to live by it. Living beings are joined to the planet by more threads than the ones people notice. Life is not sitting on the Earth. Life is in conversation with the Earth, down to the iron at the centre.",
+   "what_is_this_world": "The field that turns your needle is made by iron moving 2,900 kilometres below you, and it reaches far out into space. It is one thing, present everywhere at once, and it leaves its record in every cooling rock. The world has parts that are not objects at all, and that touch everything."
+  },
+  "thread": "The needle taught one plain thing: what it does depends on the whole field at its own spot, and that field is the sum of the Earth and every magnet and piece of iron nearby. No needle answers to itself alone. The same field passes through you as you read this. It is a fact of physics that the world is filled with fields that have no edges and belong to no single thing. Consciousness is the ground from which fields, needles and those who watch them all arise. Many scientists accept the physics and do not take this last step. Their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.13",
+    "teaching": "A father asks his son Shvetaketu to put salt in water and return the next day. The salt cannot be seen or picked out. But the water tastes of salt at the top, in the middle and at the bottom. The father says that the finest essence of everything is present in the same way, unseen and everywhere.",
+    "link": "The teaching is about the ground of all things, and not about magnets. The lesson offers a small picture of its shape. The field in your room cannot be seen or picked out, yet the needle finds it at every spot you test, just as the tongue finds the salt in every sip."
+   },
+   {
+    "source": "Aristotle, 'On the Soul', book 1, chapter 2, reporting the view of Thales of Miletus, about 600 BCE",
+    "teaching": "Thales is said to have held that the lodestone has a soul, because it moves iron. To him, whatever can cause movement by itself was alive in some way.",
+    "link": "Thales saw a stone move iron without touching it and refused to call the stone dead matter. Science now explains the movement by fields, and does not need a soul in the stone. But the question he asked is still open: where should the line between living and non-living things be drawn, and is there one?"
+   },
+   {
+    "source": "The Avatamsaka Sutra, the image of Indra's net",
+    "teaching": "A great net stretches in every direction, with a jewel at each knot. Each jewel reflects every other jewel, so that the whole net can be seen in any one.",
+    "link": "Your floating needle lined up with a field made by all the moving iron in the Earth's core, and by the spoon beside the bowl. One small needle showed the sum of everything magnetic around it. The image was made to teach how all things depend on each other. The needle is one modest case."
+   }
+  ],
+  "science": [
+   {
+    "text": "The Earth's magnetic field is a single connected thing that fills the planet and the space around it, and it is made by motion in the liquid outer core.",
+    "status": "settled"
+   },
+   {
+    "text": "Physics describes fields as basic and has no account of what a field is made of, or why there are fields.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most scientists who study the brain, and the Dvaita school of Madhvacharya",
+   "view": "A physicalist says the field is a physical quantity and nothing more. The needle, the bacterium and the robin are matter responding to it, and awareness is something brains do. There is no ground beneath physics to speak of. From a very different side, Dvaita teaches that the world, each soul and God are truly and always separate. On that view, a field joining all things does not make them one."
+  },
+  "practice": {
+   "title": "Sit in the field",
+   "mins": 3,
+   "say": "Set the needle compass on the floor and let it settle. Sit beside it facing the same way the needle points. Say: 'Close your eyes. The thing that turned the needle is passing through you too, from your back to your front and slanting down into the floor. You cannot feel it. Sit for ten slow breaths knowing it is there.' Afterwards ask: 'What else might be here that we have no needle for?'",
+   "kid": "Let your needle compass settle. Sit beside it and face the way it points. Close your eyes. The same thing that turned the needle is going through you right now, and into the floor. You cannot feel it. Take ten slow breaths, knowing it is there. Then ask yourself: what else might be here that I have no needle for?"
+  },
+  "ask": [
+   "The needle showed you something in the room that none of your senses could find. How would you know if there were other things like that?",
+   "The needle cannot ignore the spoon. Is there anything near you that changes which way you face, without your noticing?",
+   "If the field passes through the bacterium, the robin, the rock and you alike, in what sense are the four of you in the same place?"
+  ],
+  "art": "A child sitting cross-legged beside a bowl with a floating needle, with faint field lines passing through the bowl, the child and the floor and curving away into the Earth below."
+ },
+ "open_questions": [
+  {
+   "q": "When will the Earth's magnetic field next reverse?",
+   "why_open": "Past reversals came at very uneven gaps, and the churning of the core cannot yet be forecast. Computer models show flips but cannot be run with the real properties of liquid iron. Nobody can give a date, or say whether the present weakening is the start of one."
+  },
+  {
+   "q": "How do birds, turtles and other animals sense the magnetic field?",
+   "why_open": "Experiments show that they do. Two kinds of sensor have been proposed, a light-driven chemical reaction in the eye and tiny magnetic crystals joined to nerves. Neither has been traced all the way from the sensor to the brain."
+  },
+  {
+   "q": "What happens to living things during a reversal, when the field is weak for thousands of years?",
+   "why_open": "Some scientists have looked for extinctions or climate changes at the times of past flips. Most find no clear link, and a few report one. Dating both events closely enough to compare them is very hard."
+  },
+  {
+   "q": "What started the Earth's field, and how old is it?",
+   "why_open": "Magnetised grains in very old rocks suggest a field at least 350 crore years ago, and perhaps earlier, though the oldest evidence is disputed. How the young Earth's core kept churning before its solid centre formed is not understood."
+  },
+  {
+   "q": "What is a field?",
+   "why_open": "Physics describes fields with great accuracy and treats them as basic. It does not say what they are made of or why they exist. This may be a question for a deeper theory, or one that physics cannot answer."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: many views, India first, living beings are never 'it', not human-centred, say where science runs out."
+  ],
+  "science": [
+   "William Gilbert, 'De Magnete', 1600.",
+   "Shen Kuo, 'Dream Pool Essays', about 1088 CE, as discussed in Joseph Needham, 'Science and Civilisation in China', volume 4, part 1.",
+   "Richard Blakemore, 'Magnetotactic bacteria', Science, 1975.",
+   "Wolfgang Wiltschko and Roswitha Wiltschko, 'Magnetic compass of European robins', Science, 1972.",
+   "Kenneth Lohmann, 'Magnetic orientation by hatchling loggerhead sea turtles', Journal of Experimental Biology, 1991.",
+   "Connie Wang and others, 'Transduction of the geomagnetic field as evidenced from alpha-band activity in the human brain', eNeuro, 2019.",
+   "Sabine Begall and others, 'Magnetic alignment in grazing and resting cattle and deer', Proceedings of the National Academy of Sciences, 2008.",
+   "Herbert Gunell and others, 'Why an intrinsic magnetic field does not protect a planet against atmospheric escape', Astronomy and Astrophysics, 2018.",
+   "European Space Agency, Swarm mission pages on the weakening field and the South Atlantic Anomaly.",
+   "Indian Institute of Geomagnetism, pages on the Colaba and Alibag observatories."
+  ]
+ },
+ "playtest": {
+  "note": "Checked as if done in a city flat. A steel sewing needle stroked 40 to 60 times with an ordinary fridge magnet floats on a small piece of leaf or a bottle cap and settles within about half a minute. The result does not depend on season or weather. Flats with steel in the walls can turn the needle by several degrees, and the lesson uses this as a finding. A steel bowl of the common kitchen kind is usually not magnetic enough to matter, but a plastic or glass bowl is the backup if the needle behaves oddly. The float creeping to the bowl's edge is caused by the water's surface and is explained in the cards. A needle is sharp, so the step of handling it is for a grown-up with the child. The lesson uses 'heat' throughout and has no flame, no mains electricity and no hot water. No pointer is made to any other lesson.",
+  "main_investigation": "The Floating Needle Test: the child magnetises a needle, floats it, and predicts and tests four things, each three times: does the needle return to the same line after being spun, does it point the same way in three different places in the home, does it sail towards the north side of the bowl or only turn, and how close must a steel spoon, a phone and a fridge magnet come before the needle leaves its line. Backup if no magnet is at home: the magnetic strip in a fridge door seal, or the clasp magnet of a bag. Backup if the needle will not settle: stroke it 40 more times and move the bowl away from walls and metal furniture.",
+  "verify": [
+   "The Earth's field at the ground is about a hundred times weaker than the field at the surface of a fridge magnet (check typical values: about 25 to 65 microtesla for the Earth, about 5 millitesla for a fridge magnet).",
+   "Shen Kuo's description of the needle and its slight eastward error, about 1088 CE, and Zhu Yu's record of about 1119 CE (check Joseph Needham, 'Science and Civilisation in China', volume 4).",
+   "The Sanskrit word ayaskanta and its rough meaning 'loved by iron' (check the Monier-Williams Sanskrit dictionary).",
+   "Declination across India is under about 3 degrees (check the current World Magnetic Model declination map).",
+   "Dip in northern India is roughly 45 degrees, and the magnetic equator crosses the southern tip of India near Thumba (check the World Magnetic Model inclination map and ISRO's history of Thumba).",
+   "Deccan lava is about 6.6 crore years old and its locked-in dip shows it cooled well south of the equator (check a review of Deccan Traps palaeomagnetism).",
+   "The last full reversal was about 7.8 lakh years ago, and Brunhes (1906) and Matuyama (1929) as stated.",
+   "The field has weakened by about 9 per cent over the last 200 years (check the European Space Agency Swarm pages).",
+   "A chain in a magnetic bacterium holds about 10 to 20 crystals (check a review of magnetotactic bacteria).",
+   "Salvatore Bellini's 1963 reports and their late publication (check the 2009 translations in the Chinese Journal of Oceanology and Limnology).",
+   "The protein found in robins' eyes and the 2021 study of it (check Xu and others, Nature, 2021).",
+   "Hert and others, 2011, as the team that did not find cattle alignment.",
+   "Mars lost its global field about 400 crore years ago, and Venus's air is about 90 times denser than the Earth's at the ground.",
+   "The red aurora recorded from Hanle, Ladakh, in May 2024 (check the Indian Institute of Astrophysics announcement).",
+   "The Vaisheshika Sutra passage on the needle and the magnet being moved by 'adrishta' is in book 5 (commonly numbered 5.1.15; check a printed edition).",
+   "Aristotle's report of Thales and the lodestone is in 'On the Soul', book 1, chapter 2 (405a).",
+   "Colaba observatory's magnetic record began in the 1840s and moved to Alibag in 1904 (check the Indian Institute of Geomagnetism).",
+   "Iron stops being a magnet above about 770 degrees Celsius, and the outer core begins about 2,900 kilometres down."
+  ],
+  "flashcard_words": [
+   "magnet", "pole", "north-seeking pole", "compass", "needle", "friction", "magnetise", "lodestone", "magnetite", "magnetic field", "field lines", "attract", "repel", "deviation", "axis", "true north", "magnetic north", "North Magnetic Pole", "declination", "dip (inclination)", "magnetic equator", "outer core", "inner core", "geodynamo", "electric current", "lava", "mineral", "reversal", "sea floor spreading", "South Atlantic Anomaly", "satellite", "bacterium", "crystal", "migration", "protein", "electron", "charged particle", "aurora", "atmosphere", "observatory"
+  ]
+ }
+}

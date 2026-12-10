@@ -1,0 +1,685 @@
+{
+ "id": "sci.energy.sources-and-saving.L4",
+ "title": "Energy sources and saving energy: where the Sun, wind, water and fuels get their energy, and how to count what we use",
+ "level": 4,
+ "summary": {
+  "text": "A fan, a bus and a gas stove all need energy, and we say it comes from coal, wind, water or the Sun. But where did the coal, the wind and the river get it? In this lesson you build a small water wheel and test whether water that falls farther can lift more. You trace each source back to where its energy started, learn to count energy in watts and units, and find out why a power station needs a spinning wheel. Then you ask what saving energy really saves.",
+  "art": "A small water wheel made from a plastic bottle and spoons turning under a stream of water and lifting a string of paper clips, with a Sun, a wind turbine, a dam and a lump of coal drawn small in the corners."
+ },
+ "intro": {
+  "hook": "Switch on a fan and watch it spin. Something is pushing those blades round. Follow that push backwards along the wire, out of the house and across the country. Where does the trail end?",
+  "text": "People say a power station 'makes' energy. It does not. Nobody has ever made energy, and nobody has ever used it up. Every source of energy is a place where people collect energy that was already on its way somewhere. Today you will collect some from falling water with a wheel you build. Then you will follow the main sources back to their beginnings, and most of the trails end in the same place.",
+  "art": "A ceiling fan with a dotted line running from it along a wire, out of a window, over pylons, to a small power station and onward to a question mark."
+ },
+ "outcomes": [
+  "I can say why nothing changes without energy passing from one thing to another, and that science has no final definition of energy.",
+  "I can explain that a source of energy is a place where we collect energy that already exists, and that energy is never made or used up.",
+  "I can read a watt rating and work out how long an appliance takes to use one unit of electricity.",
+  "I can trace wood, coal, wind and river water back to sunlight, and name three sources that do not come from the Sun.",
+  "I can explain how a turbine and a generator turn movement into electricity, and why electricity is a carrier and not a source.",
+  "I can name one real cost of each main source, and say who bears it.",
+  "I can give three ways to save energy at home and say, with a number, why each one works.",
+  "I can give both sides of the question 'does using energy more efficiently always reduce how much is used?'"
+ ],
+ "explanations": [
+  {
+   "concept": "Nothing changes without energy passing from one thing to another, and nobody can say what energy finally is",
+   "status": "idea",
+   "definition": "Energy is a quantity that scientists can calculate for anything that moves, is hot, is lifted, glows or holds fuel. Whenever anything changes, energy passes from one thing to another or from one form to another.",
+   "description": "Look round the room for something that is changing. A fan turns. Water heats on the stove. A phone lights up. You breathe. In every case, energy is passing from one thing to another. Take the energy away, and the change stops. That is why every living being and every machine needs a supply. Here is a plain fact that most books leave out. Scientists can measure energy very exactly, and they can track where each bit goes. But there is no final definition of what energy is. The physicist Richard Feynman wrote that in physics today we have no knowledge of what energy is. We know how the number behaves. What do you think it could be?",
+   "examples": [
+    "A switched-off fan, a cold stove and a phone with a flat battery have one thing in common: no energy is reaching them.",
+    "Your own body passes on energy every second you are alive, even when you are asleep. The lesson on energy by the numbers measures how much."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Feynman, in his Lectures on Physics, volume 1, chapter 4",
+     "explanation": "Energy is a number that we can work out by set rules. When we add it all up before and after any change, the total is the same. He called this a strange fact, and said we do not know what energy is, only that the sum always comes out equal."
+    },
+    {
+     "who": "The Indian idea of prana, as in the Prashna Upanishad",
+     "explanation": "Prana is the breath or life-force that keeps a body alive and moving, and the text links it to the Sun. It is an idea about life and how to live, and not a quantity to be measured in a laboratory. It shares with physics the sense that one thing lies behind every kind of activity."
+    },
+    {
+     "who": "Engineers and electricity boards",
+     "explanation": "For them energy is whatever the meter counts. They do not need to know what it finally is. They need to know how much, where from, at what cost, and how much is lost on the way."
+    }
+   ],
+   "art": "A room with five small scenes of change marked by arrows: a turning fan, a pot on a stove, a lit phone, a breathing child and a plant in a sunny window.",
+   "context": "This card says why everything needs energy and states honestly that science has no final definition of the word."
+  },
+  {
+   "concept": "Energy is never made and never used up, so a 'source' is a place where we collect it",
+   "status": "defined",
+   "definition": "The total amount of energy stays the same through every change. An energy source is something from which people can collect energy in a useful form.",
+   "description": "If energy only passes along, then two everyday phrases need a second look. We say a power station 'makes' energy. We say a fan 'uses up' energy. Neither is quite right. The power station collects energy from coal, water or wind and passes it on. The fan passes it on again, to the moving air. The air slows down and ends up slightly hotter. All of the energy is still there, spread through the room as a little heat. That spread-out heat is very hard to collect again. So what we really run out of is energy in a form we can use. A source is a place where energy is gathered closely enough to be useful.",
+   "examples": [
+    "A full LPG cylinder and the faint heat in a kitchen an hour after cooking can hold the same amount of energy. Only the cylinder is a source.",
+    "A river high in the hills is a source. The same water lying flat in the sea is not, though not a drop has been lost."
+   ],
+   "perspectives": [],
+   "one_view": "That energy is conserved is among the most tested results in science. The lesson on energy on the move covers it fully, so this card only draws out what it means for the word 'source'.",
+   "art": "A full gas cylinder with a tight bright glow inside it, and beside it a kitchen with the same amount of glow spread thin as a faint haze.",
+   "context": "This card corrects the phrases 'making energy' and 'using up energy' and says what a source really is."
+  },
+  {
+   "concept": "Counting energy: the watt tells how fast, and the unit tells how much",
+   "status": "defined",
+   "definition": "A watt measures how fast something takes in energy. One unit of electricity, also called a kilowatt-hour, is the energy taken by a 1,000 watt appliance in one hour.",
+   "description": "To compare sources and to save energy, we need to count it. Every electrical appliance has a number in watts printed on it. The watt tells how fast the appliance takes in energy. An LED bulb takes about 9 watts, a ceiling fan about 75, an electric iron about 1,000 and a water heater about 2,000. The electricity bill counts something else: units. One unit is the energy that 1,000 watts take in one hour. So a 1,000 watt iron takes one unit in an hour. A 75 watt fan needs about 13 hours to take one unit. A 9 watt bulb needs about 111 hours. Divide 1,000 by the watts to get the hours for one unit.",
+   "examples": [
+    "A fridge switches itself on and off through the day and takes about one unit in 24 hours.",
+    "An air conditioner for one room takes about one and a half units every hour that it runs.",
+    "Counting homes, farms, factories and trains together, each person in India used about 1,400 units of electricity in the year 2023 to 2024. The world average is more than double that."
+   ],
+   "perspectives": [],
+   "one_view": "These are agreed units of measurement. The watt is named after James Watt, the Scottish engineer who improved the steam engine in the 1760s.",
+   "art": "Four appliances in a row with their watt numbers on tags (9, 75, 1,000, 2,000) and under each a clock face showing how long it takes to use one unit.",
+   "context": "This card teaches the two numbers needed to count electrical energy: watts and units."
+  },
+  {
+   "concept": "The first sources: muscles, wood fires, wind and falling water",
+   "status": "defined",
+   "definition": "Before engines and electricity, people collected energy from food through their own muscles and those of other animals, from burning wood, and from moving air and water.",
+   "description": "Units and watts are new. The need for energy is as old as life. For most of history, people had four sources. The first was food, turned into movement by muscles, their own and those of bullocks, horses and camels. The second was fire from wood and dried dung, for cooking and for heat. The third was wind, which pushed sailing boats across the Arabian Sea and the Bay of Bengal with the monsoon, and which farmers still use to blow the husk off threshed grain. The fourth was falling water. In the hills of Uttarakhand and Himachal Pradesh, small water mills called gharats have ground grain for centuries. A stream turns a wooden wheel, and the wheel turns a grinding stone.",
+   "examples": [
+    "A person working steadily all day gives about 75 to 100 watts, roughly the same as one ceiling fan takes.",
+    "A pair of bullocks at a plough or an oil press give several hundred watts between them.",
+    "On a still day a farmer cannot winnow the grain and has to wait for the wind."
+   ],
+   "perspectives": [
+    {
+     "who": "Historians of technology, such as Vaclav Smil",
+     "explanation": "They describe human history as a series of new energy sources: fire, farm animals, water and wind, coal, oil, electricity. Each one allowed more people to live and to do more. On this view, the sources people have shape the lives they lead."
+    },
+    {
+     "who": "Many Adivasi and farming communities in India",
+     "explanation": "The bullock, the forest and the stream are not 'sources' set apart for people. They are beings and places with whom a village lives and to whom it owes care. Taking wood or work from them comes with a duty to give back."
+    }
+   ],
+   "art": "Four small scenes: bullocks turning an oil press, a wood fire under a clay pot, a sailing boat with a full sail, and a small stone hut with a stream turning a wooden wheel beneath it.",
+   "context": "This card shows the four oldest sources of energy, all still in use in India."
+  },
+  {
+   "concept": "A fuel is a substance that holds stored energy and gives it out as heat when it burns",
+   "status": "defined",
+   "definition": "A fuel is a material that releases its stored energy, mostly as heat, when it burns or reacts.",
+   "description": "Of the four old sources, fire grew the most. Wood is a fuel: a substance with energy stored in it, which comes out as heat on burning. People found other fuels that hold more energy in each kilogram. We can count them in the same units as electricity. A kilogram of dry wood gives about 4 to 5 units of heat. A kilogram of Indian coal gives about the same. A kilogram of cooking gas, or LPG, gives about 13 units. A litre of petrol gives about 9. So a full home cylinder, which holds about 14 kilograms of gas, stores about 180 units of heat. Fuels can be carried and kept, which is why they became so important.",
+   "examples": [
+    "Dried dung cakes, firewood, charcoal, kerosene, coal, LPG, CNG, petrol and diesel are all fuels in use in India today.",
+    "The fuel for your own body is food. A chapati and a spoon of ghee are fuels too, burned slowly inside your cells without a flame."
+   ],
+   "perspectives": [],
+   "one_view": "The heat given by each fuel is measured by burning a weighed sample in a sealed vessel. The numbers vary a little with the quality of the fuel.",
+   "art": "A row of fuels each with a bar above it showing units of heat per kilogram: wood, coal, LPG and petrol, with the LPG and petrol bars about three times taller.",
+   "context": "This card defines a fuel and compares how much energy common fuels store, using the same unit as the electricity bill."
+  },
+  {
+   "concept": "The energy in wood, coal, oil and gas is sunlight that plants and other living beings caught long ago",
+   "status": "defined",
+   "definition": "Plants store the energy of sunlight in their bodies. Wood is recent plant matter. Coal, oil and natural gas formed from living beings buried millions of years ago, and are called fossil fuels.",
+   "description": "A fuel gives out stored energy. Who stored it? Plants did. A plant catches sunlight in their leaves and uses it to build their body from air and water. Some of the Sun's energy stays locked in the wood. Burn the wood, and that energy comes out as heat and light. Coal has the same origin, much further back. About 300 million years ago, great swamp forests grew, died and were buried under mud before they could rot. Heat and pressure slowly turned them into coal. Oil and natural gas formed in a similar way from countless tiny beings who lived in ancient seas. These are called fossil fuels, because fossils are the remains of ancient life.",
+   "examples": [
+    "Miners in the coalfields of Jharkhand, Odisha and Telangana often find the prints of ancient leaves pressed into the coal.",
+    "The firewood under a village pot may hold sunlight from the last 10 or 20 years. The coal in a power station holds sunlight from before the first dinosaurs.",
+    "The lesson on energy and living things explains how a leaf catches sunlight."
+   ],
+   "perspectives": [],
+   "one_view": "The plant origin of coal is shown by the fossils inside it and by its chemistry, and is agreed. A small number of scientists once argued that oil formed deep in the Earth without life, but the evidence is against this for nearly all known oil.",
+   "art": "A time strip in three panels: a swamp forest of giant ferns under the Sun, the same forest buried under layers of mud and rock, and a black coal seam with a leaf print in one lump.",
+   "context": "This card traces the energy in fuels back to sunlight caught by plants and other living beings."
+  },
+  {
+   "concept": "Burning a fuel gives heat, and also smoke and a gas that heats the whole Earth",
+   "status": "defined",
+   "definition": "Burning fuels releases carbon dioxide, which traps heat in the air, and smoke, which harms the lungs of those who breathe it.",
+   "description": "Stored sunlight sounds harmless. But a fuel's energy cannot be taken without burning it, and burning has two costs. The first is smoke. In many homes food is cooked on wood or dung in a chulha, and the cook breathes the smoke for hours every day. Those cooks are mostly women, with small children beside them. Health researchers link this smoke to several lakh deaths in India each year. The second cost is a gas with no smell or colour, called carbon dioxide. It lets sunlight in and holds back heat that would leave the Earth. Fossil fuels took millions of years to form, and people have burned a large share of them in about 200 years. So this gas has built up, and the air and seas are heating.",
+   "examples": [
+    "A gas stove gives far less smoke than a wood chulha for the same meal, which is why moving a kitchen to LPG or biogas protects the lungs of the cook.",
+    "Biogas is made when bacteria break down cow dung and kitchen waste in a closed tank. They give off a gas that burns with a clean blue flame.",
+    "Making one unit of electricity from Indian coal burns about 600 to 700 grams of coal and releases close to a kilogram of carbon dioxide."
+   ],
+   "perspectives": [
+    {
+     "who": "People in countries that burned coal and oil early, and grew rich on it",
+     "explanation": "Many of them now say every country must cut its burning quickly, because the air is shared and the heating harms everyone."
+    },
+    {
+     "who": "India's negotiators at world climate meetings, and many economists in poorer countries",
+     "explanation": "They point out that most of the extra carbon dioxide in the air came from the rich countries, and that each person in India still uses far less energy than a person in Europe or North America. They argue that those who caused more should cut more and help pay."
+    }
+   ],
+   "art": "A woman cooking at a clay chulha with smoke filling a small kitchen and a child nearby, and beside it the same kitchen with a gas stove and clear air.",
+   "context": "This card gives the two main costs of burning fuels, smoke and carbon dioxide, and who bears them."
+  },
+  {
+   "concept": "Electricity is made by spinning: the turbine and the generator",
+   "status": "defined",
+   "definition": "A generator turns movement into electricity by spinning magnets past coils of wire. A turbine is a wheel with blades that is spun by moving steam, water or air, and it turns the generator. Electricity carries energy from place to place but is not itself a source.",
+   "description": "Fuels give heat. Homes also want electricity. How is one turned into the other? In 1831 Michael Faraday in London found that moving a magnet near a coil of wire pushes an electric current through the wire. Every large generator uses this. Magnets spin inside coils of wire, and current flows for as long as they spin. So the real question for a power station is what will keep the shaft spinning. The answer is a turbine, a wheel with blades. Something must flow past the blades and push them round: steam, falling water or wind. Electricity is therefore not a source. It is a carrier, which takes energy from the spinning shaft to your fan in an instant.",
+   "examples": [
+    "A bicycle dynamo is a tiny generator. The tyre spins a small magnet inside a coil, and the lamp lights only while the wheel turns.",
+    "Hydrogen gas is another carrier. It has to be made first, using energy from some source, before it can be burned or used in a vehicle.",
+    "A battery is a store, not a source. It gives back energy that was put into it."
+   ],
+   "perspectives": [],
+   "one_view": "How a generator works follows from Faraday's law, which is fully tested. The one common way of making electricity without anything spinning is the solar cell, which comes in a later card.",
+   "art": "A cut-away of a turbine wheel on a shaft joined to a generator, with a magnet spinning inside coils and wires leading off to a pylon, and three arrows marked steam, water and wind pointing at the blades.",
+   "context": "This card explains how movement becomes electricity and why electricity is a carrier of energy, not a source of it."
+  },
+  {
+   "concept": "A coal power station boils water to spin a turbine, and passes on only about a third of the coal's heat",
+   "status": "defined",
+   "definition": "A thermal power station burns fuel to boil water into steam. The steam spins a turbine. About one third of the fuel's heat becomes electricity, and the rest leaves as heat that is not used.",
+   "description": "The commonest way to spin a turbine in India is with steam from burning coal. Powdered coal burns in a furnace as tall as a building. The heat boils water in thousands of pipes. The steam rushes through the turbine and spins it. Then the steam is cooled back to water, and this is where the loss comes. For every three units of heat from the coal, only about one becomes electricity. The other two leave as heat through the cooling towers and the chimney. This is not careless design. Any machine that turns heat into movement must pass some heat on to something cooler. In the year 2023 to 2024, about three-quarters of India's electricity came from coal.",
+   "examples": [
+    "The wide, curved towers at a power station are cooling towers. The white cloud above them is water vapour, not smoke.",
+    "Neyveli in Tamil Nadu has power stations built right beside the mines that supply them with a soft brown coal called lignite.",
+    "A little more is lost as heat in the wires between the power station and your home."
+   ],
+   "perspectives": [],
+   "one_view": "The efficiency of power stations is measured and published. The best new coal stations reach a little over 40 parts in 100, and no design can reach 100.",
+   "art": "A flow picture: coal into a furnace, pipes of water turning to steam, a turbine and generator, then three equal blocks of energy leaving, one along the wires and two as heat from a cooling tower.",
+   "context": "This card shows how a coal power station works and that two-thirds of the coal's heat never becomes electricity."
+  },
+  {
+   "concept": "Falling water spins a turbine without burning anything, because the Sun lifted the water first",
+   "status": "defined",
+   "definition": "A hydroelectric station lets water stored at a height fall through pipes onto a turbine. The energy comes from the Sun, which lifts water from the sea as vapour.",
+   "description": "A turbine does not care what pushes it. Falling water will do, and nothing has to burn. A dam holds a river back in a lake high in the hills. Water runs down pipes to a turbine far below. The higher the lake and the more the water, the more energy the turbine can collect. But who carried the water up the hill? The Sun did. Sunlight evaporates water from the sea, wind carries the vapour inland, and rain drops it on the hills. In 1902 the kingdom of Mysore opened a station at Sivasamudram on the Kaveri, one of the first large ones in Asia. Its electricity ran about 150 kilometres by wire to the gold mines of Kolar. Hydroelectricity gives a little under a tenth of India's electricity.",
+   "examples": [
+    "The Idukki dam in Kerala is a curved wall between two granite hills. Its water drops several hundred metres through tunnels to turbines built inside the rock.",
+    "In the Water Wheel Lift, water poured from higher up turns your wheel harder, for the same reason that engineers want a high dam.",
+    "In a year of poor monsoon, the lakes are low and hydroelectric stations make less."
+   ],
+   "perspectives": [
+    {
+     "who": "Dam builders and electricity planners, from the Mysore engineers of 1902 onward",
+     "explanation": "Hydroelectricity burns nothing, can be switched on in minutes when demand rises, and the lake also stores water for fields and cities. For a growing country it is among the cleanest large sources."
+    },
+    {
+     "who": "The Narmada Bachao Andolan, led by Medha Patkar, and the people moved by large dams",
+     "explanation": "A large lake drowns forests, farms and whole villages. The people who lose their land, very often Adivasi families, are rarely the ones who get the electricity, and many were never properly resettled."
+    },
+    {
+     "who": "The Silent Valley movement in Kerala, in the 1970s and 1980s",
+     "explanation": "Scientists, teachers, writers including the poet Sugathakumari, and local people argued that a planned dam would drown a rare rainforest and the lion-tailed macaques and many others who live there. The project was dropped, and the forest became a national park in 1984."
+    }
+   ],
+   "art": "A hillside cut-away with the Sun lifting vapour from the sea, rain falling on hills, a dam and lake, a pipe running steeply down to a turbine house, and a village at the edge of the lake.",
+   "context": "This card explains hydroelectricity, traces it back to the Sun, and gives the views of those who build dams and those who are moved by them."
+  },
+  {
+   "concept": "Wind is air set moving by the Sun, and doubling the wind's speed gives eight times the power",
+   "status": "defined",
+   "definition": "Wind is moving air. It blows because the Sun heats some parts of the Earth more than others. A wind turbine collects some of the energy of that movement.",
+   "description": "Moving air can push a turbine as well. Wind begins with the Sun too. Sunlight heats land faster than sea, and the equator more than the poles. Hot air rises, and cooler air flows in to take its place. That flow is wind. A wind turbine's long blades turn a generator at the top of a tower. Here the numbers hold a surprise. Wind at twice the speed does not give twice the power. It gives about eight times. Faster air carries more energy in each kilogram, and more kilograms arrive each second. So a windy place is worth far more than a breezy one. Near Muppandal in Tamil Nadu, wind funnels through a gap in the Western Ghats, and thousands of turbines stand there.",
+   "examples": [
+    "A turbine that gives 100 kilowatts in a wind of 5 metres each second gives about 800 kilowatts at 10 metres each second.",
+    "Wind gives about one part in 20 of India's electricity, more in the monsoon months when the winds are strong.",
+    "Birds and bats can be killed by turning blades and by power lines. In Rajasthan and Gujarat the great Indian bustard, a large ground bird with fewer than 200 left, often dies by flying into the lines."
+   ],
+   "perspectives": [
+    {
+     "who": "Renewable energy planners",
+     "explanation": "Wind burns nothing and the land under the towers can still be farmed. India has long windy coasts and passes, and wind is strongest in the monsoon when solar panels give less."
+    },
+    {
+     "who": "Wildlife scientists, such as those at the Wildlife Institute of India who study the great Indian bustard",
+     "explanation": "Clean energy can still kill. Bustards have poor forward sight when they fly and cannot dodge wires. The scientists ask for power lines in the birds' last homes to be put underground, and for wind and solar farms to be sited with care."
+    }
+   ],
+   "art": "A map-like view of the southern tip of India with a gap in a mountain range and arrows of wind funnelling through it past rows of turbines, with a small graph showing power rising steeply with wind speed.",
+   "context": "This card traces wind back to the Sun, gives the rule that links wind speed to power, and names a cost to birds."
+  },
+  {
+   "concept": "A solar cell collects sunlight directly, with nothing spinning",
+   "status": "defined",
+   "definition": "A solar cell is a thin slice of material, usually silicon, that turns light straight into electric current.",
+   "description": "Coal, rivers and wind all hold the Sun's energy at second hand. Sunlight can also be collected directly. At noon on a clear day, about 1,000 watts of sunlight fall on each square metre of ground that faces the Sun. A solar cell turns light into electric current with no turbine and no moving part. A good panel today passes on about a fifth of the light that strikes it. So a panel of one square metre gives about 200 watts at noon. That is enough for two fans and a few lights. The lesson on using the Sun's heat and light explains how a cell works. Very large solar parks stand at Bhadla in Rajasthan and at Pavagada in Karnataka. Solar panels give no electricity at night and less under cloud.",
+   "examples": [
+    "Cochin International Airport in Kerala has run on its own solar panels since 2015.",
+    "A solar pump in a field lifts water whenever the Sun shines, which is also when crops are thirstiest.",
+    "Making a panel takes mined sand, metals and a good deal of energy. A panel gives that energy back in about one to three years and then works for 25 years or more."
+   ],
+   "perspectives": [],
+   "one_view": "The amount of sunlight reaching the ground and the output of panels are measured facts. How panels should be recycled at the end of their life is a practical problem still being worked out.",
+   "art": "A square metre of ground marked '1,000 watts in' under a noon Sun, and a solar panel of the same size marked '200 watts out' wired to two fans and three bulbs.",
+   "context": "This card gives the numbers for sunlight and solar panels and notes the one common way to make electricity without a turbine."
+  },
+  {
+   "concept": "Wind, rivers, wood and coal are sunlight of different ages",
+   "status": "defined",
+   "definition": "Most of our energy sources hold energy that arrived from the Sun. They differ in how long ago that sunlight arrived and how it has been stored since.",
+   "description": "Put the last six cards side by side. Each source led back to the Sun. A solar panel takes sunlight that left the Sun about eight minutes ago. Wind is air that sunlight set moving in the last few days. The water behind a dam was lifted by sunlight in the last few weeks or months. Firewood holds sunlight from the last few years or decades. Coal holds sunlight from about 300 million years ago. So these are not five separate gifts. They are one supply, caught at different moments and stored in different ways. The older the store, the longer it took to fill. That is why coal burned today is not replaced in any time that matters to us.",
+   "examples": [
+    "A meal of rice and sambar holds sunlight from the last few months, caught by paddy, dal and vegetable plants.",
+    "The petrol in a scooter and the sunlight on its seat came from the same star, many millions of years apart."
+   ],
+   "perspectives": [],
+   "one_view": "Each link in these chains is measured: sunlight drives winds, the water cycle and plant growth, and fossils show the plant origin of coal. The lesson on renewable and non-renewable energy looks at how fast each store refills.",
+   "art": "A timeline from left to right with the Sun at the far left: a solar panel at '8 minutes', a turbine at 'days', a dam at 'weeks', a tree at 'years', and a coal seam at '300 million years'.",
+   "context": "This card joins the earlier cards together and shows that most sources are sunlight collected at different times."
+  },
+  {
+   "concept": "Three sources that do not come from the Sun: the atom, the Earth's own heat and the tides",
+   "status": "defined",
+   "definition": "Nuclear energy comes from splitting heavy atoms such as uranium. Geothermal energy is heat from inside the Earth. Tidal energy comes from the pull of the Moon and Sun on the seas.",
+   "description": "Does every source lead back to the Sun? No. There are three that do not. The first is nuclear energy. Uranium is a heavy metal whose atoms can be split, and splitting them gives out a great deal of heat. The heat boils water and spins a turbine. Uranium atoms were made in exploding and colliding stars before the Sun existed. India has nuclear power stations at Kudankulam and Kalpakkam in Tamil Nadu, among other places. The second is the Earth's own inner heat, called geothermal energy. It shows at hot springs, such as those at Manikaran in Himachal Pradesh and Puga in Ladakh. The third is the tide. The Moon's pull raises and lowers the sea twice a day, and that moving water can turn turbines.",
+   "examples": [
+    "A uranium fuel pellet the size of a fingertip gives roughly as much heat as a tonne of coal.",
+    "At Manikaran, rice for the community kitchen is cooked in pots lowered into the hot spring.",
+    "A tidal power station has worked at La Rance in France since 1966. The Gulf of Khambhat in Gujarat has tides of about 10 metres, but India has no tidal station yet."
+   ],
+   "perspectives": [
+    {
+     "who": "Supporters of nuclear power, including many climate scientists",
+     "explanation": "A nuclear station releases almost no carbon dioxide while running, works day and night in any weather, and needs very little fuel and land. They count it among the safest sources for each unit of electricity made."
+    },
+    {
+     "who": "Opponents, including the fishing communities who protested at Kudankulam from 2011",
+     "explanation": "The used fuel stays dangerous for many thousands of years and no country has yet stored it for that long. Accidents are rare but can empty a whole district, as at Chernobyl in 1986 and Fukushima in 2011. People who live beside a station carry the risk for everyone else."
+    }
+   ],
+   "art": "Three panels: a domed nuclear station on a coast with a tiny fuel pellet shown beside a heap of coal, a steaming hot spring in snowy mountains, and a tidal barrier with the Moon above the sea.",
+   "context": "This card completes the list of sources with the three that do not trace back to the Sun, and gives both views on nuclear power."
+  },
+  {
+   "concept": "Electricity must be made at the instant it is used, so sources that come and go need a store",
+   "status": "defined",
+   "definition": "The electricity grid has almost no storage of its own. At every moment the power stations must supply exactly what is being used. Energy storage holds energy from a time of plenty for a time of need.",
+   "description": "With so many sources, why is choosing between them hard? One reason is timing. The wires that join power stations to homes are called the grid, and the grid cannot hold electricity. What you use this second is being made this second. People use the most in the evening, when lights, fans, televisions and cooking all run together. Solar panels give the most at noon and nothing after sunset. Wind blows when it blows. So a country that relies on Sun and wind needs stores. One kind is a pumped store. At noon, spare solar electricity pumps water from a low lake up to a high one. In the evening the water runs back down through turbines. Kadamparai in Tamil Nadu and Purulia in West Bengal have such stations. Large batteries are another kind.",
+   "examples": [
+    "Your phone does the same thing on a small scale: it stores energy while plugged in and spends it later.",
+    "A coal station can be turned up and down, but slowly. A hydroelectric station can go from rest to full power in a few minutes, which makes it useful at the evening peak.",
+    "Pumping water up and letting it down again gives back about three-quarters of the energy put in. The rest is lost as heat."
+   ],
+   "perspectives": [],
+   "one_view": "That supply and demand on a grid must balance at every instant is basic electrical engineering. Which kind of storage will prove cheapest and least harmful is still being worked out.",
+   "art": "A graph of a day with a hump of solar output at noon and a hump of use in the evening, and below it two lakes at different heights with water pumped up at noon and running down at night.",
+   "context": "This card explains why Sun and wind need storage, and how a pumped store works."
+  },
+  {
+   "concept": "A unit saved at home saves about three units of coal heat",
+   "status": "defined",
+   "definition": "Because a coal power station passes on only about a third of its heat as electricity, and a little more is lost in the wires, each unit not used at home avoids burning about three units' worth of coal.",
+   "description": "Storing energy is costly. Not needing it in the first place is cheaper. Recall that a coal station turns only about one unit of heat in three into electricity, and the wires lose a little more. Run that backwards. If your home uses one unit less, the station can burn about three units less of coal heat. So saving at the far end of the wire is multiplied. Lighting shows how much can be saved. An old glass bulb with a glowing wire took 60 watts. Most of that became heat, and only a little became light. An LED bulb gives the same light for about 9 watts. From 2015 a government scheme called UJALA sold more than 36 crore LED bulbs across India at low prices.",
+   "examples": [
+    "A newer kind of ceiling fan, with a motor called BLDC, moves the same air for about 30 watts instead of 75.",
+    "A television or set-top box left on standby still takes a few watts all day and all night. Switching off at the wall stops it.",
+    "The star label on a fridge or air conditioner, begun by India's Bureau of Energy Efficiency in 2006, shows how little it uses for the job it does. More stars mean fewer units."
+   ],
+   "perspectives": [],
+   "one_view": "The losses in power stations and wires are measured, and so are the watts of each appliance. The sum follows from them.",
+   "art": "A balance scale with one glowing LED bulb on one side and three lumps of coal on the other, and below it an old 60 watt bulb beside a 9 watt LED giving the same pool of light.",
+   "context": "This card shows why saving electricity at home is multiplied back at the power station, and how much lighting has already saved."
+  },
+  {
+   "concept": "Most of a home's energy goes into heating and cooling, so that is where saving counts most",
+   "status": "defined",
+   "definition": "Appliances that make things hot or cold take far more energy than those that give light or sound. The largest savings come from heating and cooling less, or losing less heat.",
+   "description": "Lights are easy to count, but they are now a small part of the bill. Look back at the watt numbers. The big ones were the iron, the water heater and the air conditioner. Anything that heats or cools takes a lot of energy. So the best savings are there. In the kitchen, a lid on the pot keeps heat in, and a pressure cooker cooks dal and rice with much less gas, often about half. Soaking dal and rice beforehand shortens the cooking. For an air conditioner, the Bureau of Energy Efficiency says that each degree higher on the setting saves about 6 parts in 100 of its electricity. A fan with the air conditioner at 26 degrees can feel as comfortable as 22 degrees without one.",
+   "examples": [
+    "Heating a bucket of bath water with an electric rod takes about one unit. Bathing with half a bucket saves half a unit.",
+    "A white-painted roof or a roof garden keeps the room below cooler, so the fan or air conditioner has less heat to move.",
+    "Drying clothes on a line uses sunlight and wind directly and costs nothing."
+   ],
+   "perspectives": [],
+   "one_view": "These savings have been measured in homes and laboratories. The exact amount varies with the house, the weather and the appliance.",
+   "art": "A house cut-away with the appliances drawn at sizes that match their watts: a tiny LED, a small fan, a large iron, a larger water heater and air conditioner, with a pressure cooker on the stove.",
+   "context": "This card points to where most household energy goes and gives savings in cooking and cooling."
+  },
+  {
+   "concept": "Does using energy more efficiently always mean using less of it? Scientists and economists disagree",
+   "status": "debated",
+   "definition": "When a machine does the same job with less energy, the job becomes cheaper, and people may then do more of it. This is called the rebound effect.",
+   "description": "It seems obvious that efficient machines reduce the energy a country uses. In 1865 the English economist William Stanley Jevons noticed the opposite. James Watt's steam engines needed far less coal than the engines before them. Yet Britain's coal burning rose steeply. Cheaper steam power was put to thousands of new uses. This is called the rebound effect. A family that changes to LED bulbs may leave them on longer. A car that goes farther on a litre may be driven more. So some of the saving is taken back. How much is argued over. And in a home that had too little light or cooling to begin with, using more is not waste. It may mean a child can read at night.",
+   "examples": [
+    "Lighting has become hundreds of times cheaper since the oil lamp, and the world now uses far more light, including street lights that burn all night.",
+    "A village that gets its first electric pump uses more energy than before, and may also grow a second crop."
+   ],
+   "perspectives": [
+    {
+     "who": "William Stanley Jevons, in The Coal Question, 1865",
+     "explanation": "It is a confusion of ideas to suppose that using fuel more economically leads to using less of it. Every improvement in the engine has speeded up the use of coal, because it made steam power pay in more places."
+    },
+    {
+     "who": "Many energy economists today, such as Kenneth Gillingham",
+     "explanation": "Rebound is real but usually partial. For homes and cars in richer countries, studies find that roughly a tenth to a third of the saving is taken back. The rest is a true saving, so efficiency is still well worth having."
+    },
+    {
+     "who": "Economists who study energy poverty in India and Africa",
+     "explanation": "Where people have very little energy, rebound is large and it is the whole point. Cheaper light and cooking improve health, schooling and earnings. Counting that as a failure of efficiency makes no sense."
+    }
+   ],
+   "art": "Two pictures of the same street: one with a single dim oil lamp in a window, and one with many bright LED lights in every window and along the road.",
+   "context": "This card questions the simple idea that efficiency always reduces energy use, and gives three views on how much is taken back."
+  },
+  {
+   "concept": "Too little energy harms people as surely as too much burning does",
+   "status": "defined",
+   "definition": "Energy poverty means not having enough clean, reliable energy for cooking, light, cooling, pumping water and learning.",
+   "description": "Saving energy is good advice for a home that has plenty. Many homes do not. Energy use is very unequal. A person in the United States uses, on average, about ten times the electricity of a person in India. Inside India the gap is as wide. One home runs three air conditioners. Another has a single bulb and a fan, and cooks on firewood gathered by hand. A clinic without steady electricity cannot keep vaccines cold. A child without a light cannot study after dark. So the question for a country is larger than 'how do we use less?' It is also who has too little, who has more than they need, and which sources can close the gap without heating the Earth further.",
+   "examples": [
+    "A vaccine fridge in a village health centre takes about one unit a day, and many lives depend on it never switching off.",
+    "A solar lantern that costs a few hundred rupees can replace a kerosene lamp, with no smoke and no fuel to buy."
+   ],
+   "perspectives": [
+    {
+     "who": "Sunita Narain and the Centre for Science and Environment in Delhi",
+     "explanation": "They separate 'survival emissions' from 'luxury emissions'. The carbon dioxide from a poor family's cooking fire and from a rich family's second car should not be counted as the same thing. Fair climate rules must leave room for the poor to use more."
+    },
+    {
+     "who": "Scientists who work on the world's carbon budget",
+     "explanation": "The air responds to the total, whoever releases it. To stop the heating, the world's total must fall to nearly nothing within a few decades. So the extra energy that poorer people need has to come almost wholly from sources that do not burn fossil fuels."
+    }
+   ],
+   "art": "Two homes side by side at night: a large house with every window lit and three air-conditioner boxes, and a small house with one bulb, where a girl reads beside it.",
+   "context": "This card balances the advice to save energy with the fact that many families have too little."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A wind turbine cannot collect all the energy of the wind that reaches it. The most it can take is a little under six parts in ten.",
+   "evidence": "If the blades took all the wind's energy, the air behind them would stop and block the air in front. In 1919 the German physicist Albert Betz worked out the largest share that can be taken, about 59 parts in 100. The English engineer Frederick Lanchester had reached the same figure in 1915. Modern turbines collect about 45 to 50."
+  },
+  {
+   "text": "The amount of carbon dioxide in the air has risen by about half since people began burning coal on a large scale.",
+   "evidence": "Air trapped in bubbles in old Antarctic ice shows about 280 parts of carbon dioxide in a million parts of air before 1750. Direct measurements begun by Charles David Keeling in Hawaii in 1958 have run without a break, and now read above 420."
+  },
+  {
+   "text": "The Earth's inner heat comes partly from the slow breaking down of radioactive atoms in the rock.",
+   "evidence": "Detectors deep underground in Japan and Italy have caught tiny particles called geoneutrinos, which are given off when uranium and thorium atoms inside the Earth break down. The counts show that this supplies a large share, perhaps about half, of the heat flowing out of the Earth."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A machine can be built that runs for ever and gives out energy without taking any in.",
+   "who": "Inventors in many countries over at least a thousand years. The Indian mathematician Bhaskara II described a self-turning wheel in about 1150 CE",
+   "for": "Rivers flow and winds blow without anyone feeding them, so endless motion seemed to exist in nature. Clever arrangements of weights or liquids looked as if one side must always be heavier.",
+   "against": "Every such machine ever built has stopped. Careful sums show that the heavier side is always balanced by more weights on the lighter side. Since the 1840s the conservation of energy has explained why: energy cannot be made from nothing. The Paris Academy of Sciences stopped examining such machines in 1775.",
+   "status": "rejected",
+   "context": "This idea is rejected by all scientists. It is here because it was a reasonable thing to try before energy was understood, and because such machines are still offered for sale."
+  },
+  {
+   "claim": "Burning wood and crop waste for energy adds no extra carbon dioxide to the air, because new plants take the same amount back.",
+   "who": "Many governments and the biomass power industry. Disputed by forest scientists such as William Moomaw",
+   "for": "A tree releases on burning only the carbon the tree took from the air while growing. If a new tree grows in the same place, the sum over time is zero. Crop waste would rot and release its carbon anyway.",
+   "against": "A tree burns in minutes and takes decades to regrow, and the heating happens in between. Wood gives less heat for each kilogram of carbon dioxide than coal does. If forests are cut faster than they regrow, the sum is never repaid.",
+   "status": "debated",
+   "context": "Scientists agree on the chemistry and disagree about whether burning wood should be counted as clean. The answer depends on which wood, how fast, and over how many years you count."
+  },
+  {
+   "claim": "A large country can run its whole electricity grid on Sun, wind and water alone.",
+   "who": "Mark Jacobson of Stanford University and others say yes. A group of 21 researchers led by Christopher Clack answered in 2017 that the plans were too hopeful",
+   "for": "Sun and wind are now the cheapest new sources in most places. Wind often blows when the Sun does not. With long power lines, pumped stores and batteries, computer studies find the lights can be kept on every hour of the year.",
+   "against": "There can be a week of still, cloudy weather across a whole region. Storing a week of a country's electricity would need far more stores than exist. The critics say some steady sources, such as nuclear or gas with its carbon captured, would make the task much cheaper and safer.",
+   "status": "debated",
+   "context": "Both sides want an end to coal burning. They disagree about whether Sun, wind and water can do the whole job alone."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "If energy is never made and never used up, what exactly are we paying for when we pay the electricity bill?",
+   "kind": "deep",
+   "hint": "Compare the energy in a full gas cylinder with the same amount spread as faint heat through a room. Ask what the cylinder has that the room does not."
+  },
+  {
+   "q": "Coal is sunlight that plants caught 300 million years ago. When we burn a lump of coal, whose work are we using?",
+   "kind": "deep",
+   "hint": "List everyone and everything that had a part: the Sun, the plants, the mud, the miner. Then ask if 'ours' is the right word for it."
+  },
+  {
+   "q": "Scientists can measure energy to many decimal places and cannot say what it is. Can you truly measure something you cannot define?",
+   "kind": "deep",
+   "hint": "Think of other things you can count or compare without being able to say what they are, such as time."
+  },
+  {
+   "q": "Wind turbines slow the wind a little as they take its energy. If one village takes energy from the wind, is there less for the village downwind?",
+   "kind": "deep",
+   "hint": "Think about your water wheel. What was the water like after it had passed the wheel?"
+  },
+  {
+   "q": "A dam gives clean electricity to a city and drowns the land of people who get none of it. How should the people of the city and the people of the valley decide together?",
+   "kind": "big",
+   "hint": "Ask who is in the room when such a decision is made, and who is not. Trees, rivers and macaques have no vote."
+  },
+  {
+   "q": "Is it fair to ask a family with one bulb and one fan to save energy?",
+   "kind": "big",
+   "hint": "Think about the difference between using less of what you have plenty of, and going without what you need."
+  },
+  {
+   "q": "People have burned in about 200 years a large part of what took millions of years to store. Do we owe anything to those who will live 200 years from now?",
+   "kind": "big",
+   "hint": "Think about what you would want from people who lived before you, if they had been able to choose."
+  },
+  {
+   "q": "A leaf collects sunlight without smoke, noise or waste, and has done so for hundreds of millions of years. What could engineers learn from a leaf, and what can a leaf not do that a power station can?",
+   "kind": "big",
+   "hint": "Compare how fast each collects energy, where each can work, and what each leaves behind."
+  }
+ ],
+ "story": {
+  "title": "Who Owns the Wind at Muppandal?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set near Muppandal in Kanyakumari district, Tamil Nadu, where thousands of wind turbines stand in a gap in the Western Ghats. Ponni, Chellamma, Devan and Mariam are imagined. What is real: the strong winds of the pass, winnowing grain in the wind, the lignite mines and power stations at Neyveli, and the fact that the air behind a wind turbine moves more slowly. The figure of about two units for one turn of a large turbine in a good wind is an estimate.",
+  "text": [
+   "The wind at Muppandal never asked anyone's permission. It came through the gap in the hills every afternoon from May to September, flattened the banana plants and slammed every door in the village.",
+   "Ponni, who was nine, had grown up leaning into it. Her cousin Devan, who was eight and visiting from Neyveli, had not. He walked with one hand on his cap.",
+   "'How do you live here?' he shouted.",
+   "'How do you live in Neyveli?' Ponni shouted back. 'Paatti says your whole town is a hole in the ground.'",
+   "It was true, in a way. Devan's mother drove a machine as big as a house in the lignite mine. She dug brown coal out of a pit so wide you could not see across it. The coal went straight into the power station next door.",
+   "Behind the house, Ponni's grandmother Chellamma was winnowing. She stood on a stool with a flat basket of threshed paddy held high, and let the grain fall in a thin stream. The heavy grain dropped straight onto the mat. The wind caught the light husk and carried it off across the yard.",
+   "'This is the only good the wind ever did us,' said Chellamma, 'until those came.' She tipped her chin at the three white towers in the next field. Their blades went round slowly, with a low whoosh at each pass. 'Now a company pays us rent for the corner of land they stand on. For sixty years the wind broke my bananas. Now it pays for your school.'",
+   "A woman in a helmet was climbing down from a jeep by the nearest tower. This was Mariam, the technician, who came every month.",
+   "Devan ran up to her. 'How much does one turn make?'",
+   "Mariam looked up at the blades and thought. 'This one, in a wind like today's? About two units for each turn. That is close to what your paatti's house uses in a whole day.'",
+   "'One turn!' said Devan. 'My amma's power station burns a whole train of coal every day.'",
+   "'Your amma's coal is also the Sun,' said Mariam. 'Old forests caught sunlight, and they were buried before your town or any town existed. She digs up sunshine that has waited three hundred million years. This wind is sunshine too. The Sun heated the land this morning, the hot air rose, and the sea air rushed in through the gap to fill the space. The wind you are leaning on is a few hours old.'",
+   "Ponni worked it out slowly. 'So Devan's amma and you do the same work. She collects very old sunshine and you collect new sunshine.'",
+   "'And your paatti collects it as well,' said Mariam. 'She has been taking work from the wind with that basket since before I was born. I only take more.'",
+   "Chellamma snorted, but she looked pleased.",
+   "Devan was frowning at the towers. There were hundreds, row behind row, all the way to the hills. 'If the front ones take the wind,' he said, 'what do the back ones get?'",
+   "'Less,' said Mariam. 'The air behind a turbine is slower. We have to space them far apart, and even then the back rows make less. Nobody likes to talk about it. The company with the front rows does very well.'",
+   "'Then whose wind is it?' asked Ponni. 'The front company's? Ours, because it crosses our field? The next village's, because it would have reached them faster?'",
+   "'The sea made it,' said Devan. 'It is the sea's.'",
+   "'The Sun made it,' said Ponni.",
+   "'Nobody made it and nobody paid for it,' said Chellamma. She shook the last grain from the basket and stepped down. 'It was going somewhere before any of us were born. We stand in its way and take a little as it passes. The husk, the rent, the lights in Madurai. And where it goes after us, changed a little, is somebody else's afternoon.'",
+   "Mariam picked up her tool bag. 'There are engineers who could not have said it better,' she said, and went up the tower.",
+   "Devan held his cap and watched the husk blow away across the field, towards the back rows."
+  ],
+  "epiphany": "Chellamma's basket, Mariam's turbine and the coal mine at Neyveli all collect sunlight that was already on its way somewhere. Nobody in the story made any energy. Each one stood in a flow and took some, and what they took changed what was left for others downstream.",
+  "ask": [
+   "Chellamma says the wind 'was going somewhere before any of us were born'. Where was it going, and what would its energy have done if nobody had collected it?",
+   "Devan says the wind belongs to the sea, and Ponni says it belongs to the Sun. What would you say?",
+   "The back rows get slower wind because of the front rows. Can you think of other things where one person's taking changes what reaches the next?"
+  ],
+  "art": [
+   "A windy village yard with bent banana plants, a grandmother on a stool pouring paddy from a flat basket so the husk blows sideways, and three white wind turbines in the field behind.",
+   "A technician in a helmet beside a jeep at the foot of a turbine tower, talking to a girl and a boy who is holding his cap on.",
+   "A wide view of hundreds of turbines in rows stretching to a gap in blue hills, with husk blowing across the foreground."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For many centuries people hoped to build a wheel that would turn itself for ever and do work for nothing. In about 1150 CE the Indian mathematician Bhaskara II described such a wheel, with curved spokes half filled with mercury. The hope was sensible. Rivers and winds seemed to run without end, with nobody feeding them. No such wheel ever kept turning, and in 1775 the Paris Academy of Sciences stopped examining them. The reason came in the 1840s. Julius Robert Mayer, a German ship's doctor, argued in 1842 that heat and movement are two forms of one thing that is never lost. James Joule in England measured how much heat a falling weight produces. In 1847 Hermann von Helmholtz set out the law in full: energy can change form but cannot be made or destroyed. That raised a new question. If nothing makes energy, where do rivers, winds and coal get theirs? Step by step, the trails were followed back to the Sun.",
+  "who": "Bhaskara II, Julius Robert Mayer, James Joule, Hermann von Helmholtz",
+  "when": "About 1150 CE to 1847",
+  "wrong_idea": "A cleverly built machine could make energy from nothing and run for ever. It was believable because rivers, winds and the Sun seemed to do exactly that."
+ },
+ "roots": {
+  "context": "You have collected energy from falling water and followed the main sources back to where their energy began. Now we ask what a source is, and what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Water Wheel Lift, the wheel turned only while water fell, and you had lifted that water a minute before. Rain behind a dam was lifted by the Sun some weeks before. The plants in coal caught their sunlight about 300 million years before. So river water, wind and coal are mostly sunlight of different ages. The name of each source tells us how long that sunlight has waited.",
+   "habit": "We list 'coal, wind, water and the Sun' as four separate sources, as if each were its own giver of energy. The list hides that three of them are the fourth one, stored for different lengths of time. It also makes a source sound like a beginning, when each is a point where we step into a flow.",
+   "evidence": "The wheel lifted paper clips only with water that had first been raised, and lifted more when the water fell from higher. The energy the wheel collected was the energy put in by the lifting, less what was lost in splashing."
+  },
+  "three": {
+   "who_am_i": "The energy that moves your hand this minute came from your last meal, and the meal held sunlight from the last few months. You are a place where sunlight passes through and does things for a while: thinks, runs, grows. You did not make that energy, and it does not stop with you.",
+   "what_is_life": "Every living being is a collector. A leaf collects sunlight, a deer collects the leaf's store, a tiger collects the deer's, and bacteria and fungi collect what is left. Life is not a set of separate beings each with their own supply. Life is one stream of sunlight handed from being to being.",
+   "what_is_this_world": "A coal seam, a monsoon wind and a river are the same sunlight at different ages. Even the three sources that do not come from the Sun come from older stars, from the Earth's formation and from the Moon. Nothing on Earth runs on energy that began here. The world is joined to the sky by everything that moves in it."
+  },
+  "thread": "We set out to list the sources of energy and found that the list kept shrinking. Coal turned into old forests, forests into sunlight, wind and rain into sunlight too. What looked like four givers was mostly one. And the Sun does not make energy either. It passes on energy that was in its atoms from the beginning. So there is no first source anywhere that we can point to, only a passing on. Consciousness is the ground from which that passing on arises, and it is not itself passed from anything. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 1.115.1",
+    "teaching": "The Sun has risen, the eye of the powers of light. The Sun is the self of all that moves and all that stands still.",
+    "link": "The poet says the Sun is the inner self of every moving and unmoving thing. This lesson's science found a narrower fact that points the same way: nearly every movement on Earth, from wind to a running child, is driven by energy that came from the Sun."
+   },
+   {
+    "source": "Chandogya Upanishad 3.1",
+    "teaching": "The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, and the rays are the cells.",
+    "link": "Honey is food that has been gathered and stored. The text pictures the Sun as the store from which all beings feed. Coal and wood are, quite literally, stored sunlight that we feed our fires with."
+   },
+   {
+    "source": "The Haudenosaunee Thanksgiving Address, spoken at gatherings of the Haudenosaunee peoples of North America",
+    "teaching": "The speaker greets and thanks, in turn, the waters, the plants, the winds, the thunder, the Sun as elder brother and the Moon as grandmother, and after each says that the people's minds are now one.",
+    "link": "The address names as relatives the very things this lesson called sources: water, wind, plants, Sun and Moon. It treats taking from them as a relationship with duties. The science does not tell us how to feel about a source, but it does show that we depend on every one that the address names."
+   }
+  ],
+  "science": [
+   {
+    "text": "The total energy in any closed system stays the same. Sources differ only in where the energy is gathered and in what form.",
+    "status": "settled"
+   },
+   {
+    "text": "What energy is, beyond a number that is conserved, has no agreed answer.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Many economists and engineers, and the materialist Charvaka thinkers of ancient India",
+   "view": "Coal, wind and water are resources, and the only real questions are how much there is, what it costs and what harm it does. That most of them trace back to the Sun is an interesting fact of physics. It does not make a river a relative or the Sun a self, and it tells us nothing about consciousness. Good decisions about energy come from measurement and fair rules, not from reverence."
+  },
+  "practice": {
+   "title": "One bite, traced back",
+   "mins": 3,
+   "say": "Take one bite of your next meal and chew it slowly with your eyes closed. Ask: what plant is this from? Picture that plant standing in a field in the sunlight. Picture the light landing on the leaves, day after day, for months. Swallow. Now put a hand on your chest and feel it rise and fall. That sunlight is what is moving your hand. Stay with that for three slow breaths.",
+   "kid": "Take one bite of food and chew slowly with your eyes closed. Think of the plant it came from, standing in the Sun for months. Swallow. Put a hand on your chest and feel your breath. That sunlight is moving your hand now."
+  },
+  "ask": [
+   "If the energy in your body is passing through you, on the way from the Sun to somewhere else, in what sense is it yours?",
+   "Is there any such thing as a first source, or is every source a store filled by something before?",
+   "Would you treat a river differently if you thought of it as a relative and not as a resource? Would the river be any different?"
+  ],
+  "art": "A child with eyes closed, one hand on her chest, with a faint golden line running from the Sun to a paddy field to a plate of rice to her hand."
+ },
+ "open_questions": [
+  {
+   "q": "What is energy?",
+   "why_open": "Physics gives exact rules for calculating and tracking energy, and a deep reason why it is conserved, found by the mathematician Emmy Noether in 1918. None of this says what energy is, only how its number behaves."
+  },
+  {
+   "q": "Can enough energy be stored cheaply to carry a whole country through a week without Sun or wind?",
+   "why_open": "Pumped lakes need the right hills, and batteries today hold hours of supply, not days. Many new kinds of store are being tested, and nobody yet knows which will work at the size needed."
+  },
+  {
+   "q": "Can used nuclear fuel be kept safe for the tens of thousands of years that it stays dangerous?",
+   "why_open": "Finland has built the first deep rock store, and most countries have none. No human structure or record has ever had to last that long, so the plans cannot be fully tested in advance."
+  },
+  {
+   "q": "How much of the energy saved by better machines is taken back by people using them more?",
+   "why_open": "Measurements differ widely between rich and poor households, between countries and between kinds of use, and it is hard to know what people would have done without the better machine."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer rules (RULES_COMBINED.md) and the founder's rules restated on 9 December 2026",
+   "Batch packet 15B, sci.energy.sources-and-saving.L4: why we need energy, and sources of energy (sun, wind, water, fuels)"
+  ],
+  "science": [
+   "Feynman, Leighton and Sands, The Feynman Lectures on Physics, volume 1, chapter 4",
+   "Central Electricity Authority of India, yearly generation reports and per-person consumption figures",
+   "Bureau of Energy Efficiency, India: star labelling programme and guidance on air conditioner settings",
+   "Energy Efficiency Services Limited, UJALA scheme dashboard",
+   "Jevons, The Coal Question, 1865",
+   "Gillingham, Rapson and Wagner, 'The rebound effect and energy efficiency policy', Review of Environmental Economics and Policy, 2016",
+   "Clack and others, 'Evaluation of a proposal for reliable low-cost grid power with 100% wind, water, and solar', Proceedings of the National Academy of Sciences, 2017",
+   "IPCC Sixth Assessment Report, 2021 to 2022",
+   "Global Burden of Disease studies on household air pollution in India",
+   "Wildlife Institute of India reports on the great Indian bustard and power lines",
+   "Smil, Energy and Civilization: A History, 2017",
+   "Agarwal and Narain, Global Warming in an Unequal World, Centre for Science and Environment, 1991"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. This lesson avoids repeating the Class 5 lesson on the costs of each source and the Class 3 lesson on renewable and non-renewable stores. Its own line is tracing each source back to its origin, counting in watts and units, the turbine, timing and storage, and the rebound debate. The deep truth is close in subject to the Class 3 energy lesson's truth about sunlight digging a crater. It differs by being about the age of the sunlight and the word 'source', but a reviewer should compare the two. Main investigation: done at a sink or in a bathroom with a mug and a bucket. No flame, no mains, no hot water. Risk to check when the experiment is written: the wheel must turn freely on its axle and the thread must wind without slipping. A wheel of four or six plastic spoons or bottle-cap cups pushed into a cork or a cut section of plastic bottle, on a pencil or skewer resting in two notches, works. Pour the same mug of water from about 10 centimetres and from about 50 centimetres above the wheel and count the paper clips lifted, three tries each. Backup if the thread slips: count turns of the wheel while one mug empties. Water is caught in the bucket and used for plants or mopping.",
+  "main_investigation": "The Water Wheel Lift: build a small water wheel that winds up a thread, pour the same mug of water onto it from a low height and from a high height, and find out which lifts more paper clips.",
+  "verify": [
+   "India's electricity per person of about 1,400 units in 2023 to 2024 and the world average being more than double (Central Electricity Authority, International Energy Agency)",
+   "A person in the United States using about ten times the electricity of a person in India",
+   "Coal's share of about three-quarters of India's electricity generated in 2023 to 2024, hydro a little under a tenth, wind about one part in 20 (CEA yearly report)",
+   "Heat per kilogram: dry wood and Indian coal about 4 to 5 units, LPG about 13, petrol about 9 per litre",
+   "About 600 to 700 grams of Indian coal and close to a kilogram of carbon dioxide for each unit of electricity (CEA carbon dioxide baseline database)",
+   "Several lakh deaths a year in India linked to household smoke (Global Burden of Disease, Lancet Planetary Health papers)",
+   "Sivasamudram opening in 1902, the line of about 150 kilometres to Kolar, and 'one of the first large stations in Asia'",
+   "Silent Valley declared a national park in 1984 and Sugathakumari's part in the movement",
+   "Fewer than 200 great Indian bustards left, and their deaths on power lines (Wildlife Institute of India)",
+   "Cochin International Airport running fully on solar since 2015",
+   "A solar panel repaying the energy of its making in about one to three years",
+   "A fuel pellet giving about as much heat as a tonne of coal (depends on reactor type)",
+   "Kudankulam protests dated from 2011",
+   "Tides of about 10 metres in the Gulf of Khambhat, and La Rance opening in 1966",
+   "Kadamparai and Purulia as working pumped storage stations, and the return of about three-quarters of the energy",
+   "UJALA scheme from 2015 with more than 36 crore LED bulbs",
+   "BLDC fans at about 30 watts, the Bureau of Energy Efficiency star label beginning in 2006, and its figure of about 6 parts in 100 saved for each degree on an air conditioner",
+   "A pressure cooker using about half the gas: studies vary, soften if no source is found",
+   "Rebound of about a tenth to a third for homes and cars (Gillingham and others, 2016)",
+   "Bhaskara II's mercury wheel dated about 1150 CE (Siddhanta Shiromani)",
+   "Betz 1919 and Lanchester 1915 for the wind limit of about 59 parts in 100",
+   "Carbon dioxide at about 280 parts in a million before 1750 and above 420 now, and Keeling's record from 1958",
+   "Geoneutrino results suggesting about half of the Earth's heat flow comes from radioactive atoms (KamLAND, Borexino)",
+   "The Prashna Upanishad linking prana with the Sun, Rig Veda 1.115.1 and Chandogya Upanishad 3.1: check each wording against a translation",
+   "The wording and order of the Haudenosaunee Thanksgiving Address",
+   "Sunita Narain and Anil Agarwal's 'survival' and 'luxury' emissions (1991 report)",
+   "Story estimate: about two units for one turn of a large modern turbine in a good wind, and whether turbines of that size stand at Muppandal",
+   "Finland's deep store for used nuclear fuel, and Emmy Noether's 1918 theorem"
+  ],
+  "flashcard_words": [
+   "energy",
+   "source",
+   "watt",
+   "unit (kilowatt-hour)",
+   "appliance",
+   "fuel",
+   "LPG",
+   "biogas",
+   "fossil fuel",
+   "coal",
+   "lignite",
+   "carbon dioxide",
+   "chulha",
+   "generator",
+   "turbine",
+   "magnet",
+   "coil",
+   "electric current",
+   "carrier",
+   "thermal power station",
+   "steam",
+   "cooling tower",
+   "hydroelectricity",
+   "dam",
+   "evaporate",
+   "wind turbine",
+   "solar cell",
+   "solar panel",
+   "nuclear energy",
+   "uranium",
+   "geothermal energy",
+   "tide",
+   "grid",
+   "storage",
+   "pumped storage",
+   "battery",
+   "efficiency",
+   "LED",
+   "standby",
+   "star label",
+   "rebound effect",
+   "energy poverty",
+   "winnow"
+  ]
+ }
+}

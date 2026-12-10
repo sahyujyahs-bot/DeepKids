@@ -1,0 +1,665 @@
+{
+ "id": "sci.order-chaos.chance.L4",
+ "title": "Chance and probability: how to measure a chance by trying, how to check a prediction, and whether anything is truly random",
+ "level": 4,
+ "summary": {
+  "text": "Toss a plastic bottle cap. Will the cap land open side up? Nobody can work that out by looking at the cap, so in this lesson you find the chance by tossing 100 times and counting. You use your number to predict the next 50 tosses, and then you check the prediction. Then you follow chance outwards, from dice and birthdays to a swimming bacterium and a breaking atom, and ask a question that scientists still argue about: is anything truly random, or does chance only measure what we do not know?",
+  "art": "A child tossing a plastic bottle cap over a folded towel, with a tally sheet of marks in blocks of ten beside her."
+ },
+ "intro": {
+  "hook": "Hold a bottle cap and a coin. For the coin, most people say 'heads is one chance in two' without tossing at all. Now say the chance that the cap lands open side up. Why is that so much harder?",
+  "text": "A coin has two sides that are nearly alike, so we count the sides and say one in two. A cap has two sides that are not alike. One is open and one is closed, and the cap is heavier on one side. Counting sides does not work here. The only way to find the cap's chance is to toss and count. Today you will measure a chance, use it to predict, and check how good the prediction was.",
+  "art": "A coin and a bottle cap side by side on a table, with a question mark over the cap."
+ },
+ "outcomes": [
+  "I can say what a probability is: a number from 0 to 1 that tells how often something happens in many tries.",
+  "I can find a probability by counting equally likely outcomes, such as the 6 faces of a die or the 36 ways two dice can land.",
+  "I can find a probability from an experiment by dividing the times something happened by the number of tries.",
+  "I can use a probability to predict a range for the next set of tries, and check the prediction.",
+  "I can explain why a coin has no memory, and why streaks and rare events are normal.",
+  "I can tell apart chance that comes from what we do not know and chance that may be built into nature, and give views on each.",
+  "I can say why 'random' has no final definition in science."
+ ],
+ "explanations": [
+  {
+   "concept": "A probability is a number from 0 to 1 that says how often something happens",
+   "status": "defined",
+   "definition": "A probability is a number from 0 to 1. It tells what part of many tries gives a certain result. 0 means never, and 1 means every time.",
+   "description": "Some results cannot be known before they happen. You cannot say how one toss of a coin will land. You can still say how often heads comes in many tosses: about half the time. That 'how often' is called the probability, or the chance. We write it as a fraction. One half means 1 time in every 2. A probability of 0 means the result never comes. A probability of 1 means the result comes every time. Every other chance sits between those two. So where does the number come from? There are two ways to get one, and the next two cards take them in turn.",
+   "examples": [
+    "The chance that a die shows 7 is 0, because no face has 7 dots.",
+    "The chance that the Sun rises tomorrow over Madurai is as near to 1 as anything we know.",
+    "People also say chances as 'out of 100'. One half is the same as 50 out of 100, or 50 per cent."
+   ],
+   "perspectives": [],
+   "one_view": "This is the working meaning of the word that every user of probability shares. What a probability really describes is argued over, and that argument has its own card later.",
+   "art": "A number line from 0 to 1 with 'never' at 0, 'every time' at 1 and a coin at one half.",
+   "context": "This card says what a probability is, before we find out how to get one."
+  },
+  {
+   "concept": "The first way to get a probability: count outcomes that are equally likely",
+   "status": "defined",
+   "definition": "If every outcome is equally likely, the probability of a result is the number of outcomes that give it, divided by the number of all outcomes.",
+   "description": "An outcome is one of the ways a try can end. A die has 6 faces, so a roll has 6 outcomes. If the die is a true cube, no face is favoured, and we call the outcomes equally likely. Then the chance of a 4 is 1 out of 6. The chance of an even number is 3 out of 6, because 2, 4 and 6 all count. You can work this out without rolling once. But this way leans on one promise: that every outcome is equally likely. A worn die, or a die with one heavy corner, breaks that promise. And many things have no equal outcomes to count at all.",
+   "examples": [
+    "A pack of 52 playing cards has 4 aces. The chance of drawing an ace from a well-mixed pack is 4 out of 52, which is 1 out of 13.",
+    "Cube-shaped dice about 4,500 years old have been found at Indus Valley cities such as Mohenjo-daro.",
+    "A long four-sided stick die, such as the ones used for the old Indian game of chaupar, has only 4 outcomes."
+   ],
+   "perspectives": [],
+   "one_view": "Counting equal outcomes is arithmetic that all mathematicians agree on. The open part is how we know the outcomes are equally likely, which the next card takes up.",
+   "art": "A die with its six faces unfolded in a row, the face with 4 dots circled, and '1 out of 6' written under it.",
+   "context": "This card shows how to work out a chance by counting, and what that counting takes for granted."
+  },
+  {
+   "concept": "The second way: when you cannot count, toss many times and divide",
+   "status": "defined",
+   "definition": "The probability from an experiment is the number of times a result happened, divided by the number of tries.",
+   "description": "A bottle cap has two ways to land: open side up, or closed side up. They are not equally likely, because the cap is not the same on both sides. So counting '1 out of 2' would be a guess with nothing behind it. The honest way is to try. Toss the cap 100 times onto a folded towel and count. Suppose one family's cap lands open side up 62 times. Their probability from the experiment is 62 divided by 100, or 0.62. A different cap, or a different way of tossing, can give a different number. The number belongs to this cap, tossed this way. But would 10 tosses have been enough?",
+   "examples": [
+    "A drawing pin can land point up or on its side. Nobody can count that chance, so people measure it.",
+    "A cricket coach counts that a bowler hit the stumps 18 times in 60 practice balls. Her measured chance is 18 out of 60, or 3 out of 10.",
+    "Doctors find out how often a medicine helps in the same way: by counting how many people it helped out of all who took it."
+   ],
+   "perspectives": [],
+   "one_view": "Dividing the count by the number of tries is how every laboratory, survey and weather office measures a chance.",
+   "art": "A tally sheet with two columns, 'open side up' and 'closed side up', filled in blocks of ten, and the sum 62 ÷ 100 = 0.62.",
+   "context": "This card gives the way to find a chance when the outcomes are not equal: do the experiment and count."
+  },
+  {
+   "concept": "A few tries give a number that jumps about, and many tries give a number that settles",
+   "status": "defined",
+   "definition": "As the number of tries grows, the probability from the experiment moves less and less and stays near one value.",
+   "description": "The lesson 'Coins and dice' showed that many tosses are easier to guess than one. Here we watch that happen as numbers. During the Second World War, the mathematician John Kerrich was held in a camp in Denmark. To pass the time, he tossed a coin 10,000 times and wrote down every result. After 10 tosses he had 4 heads, which is 0.4. After 100 tosses he had 44 heads, or 0.44. After 1,000 he had 502, or 0.502. After all 10,000 he had 5,067, or 0.5067. The number swung widely at first and then crept towards one half. It never became exactly one half. So a measured chance always comes with a little wobble, and more tries make the wobble smaller.",
+   "examples": [
+    "In your cap test, write the fraction after 10, 20, 50 and 100 tosses. The first number is usually the furthest from the last.",
+    "Four times as many tries make the wobble about half as big. So going from 100 tosses to 400 halves it.",
+    "The French naturalist Georges-Louis Buffon tossed a coin 4,040 times in the 1700s and counted 2,048 heads."
+   ],
+   "perspectives": [],
+   "one_view": "That the fraction settles as tries grow was proved by Jacob Bernoulli in a book printed in 1713, and every long record of tosses since has agreed with it.",
+   "art": "A line graph that zigzags widely on the left and flattens near the 0.5 line on the right, with the points 10, 100, 1,000 and 10,000 marked.",
+   "context": "This card shows why one short experiment is not enough, using a real record of 10,000 coin tosses."
+  },
+  {
+   "concept": "A probability lets you predict a range, and then you check the prediction",
+   "status": "defined",
+   "definition": "A prediction from a probability is the number of tries multiplied by the probability, given with a range on each side. Checking means doing the tries and seeing if the result falls in the range.",
+   "description": "A settled number is useful, because you can predict with it. Say your cap gave 0.62 in 100 tosses. For the next 50 tosses, multiply: 50 times 0.62 is 31. Will you get exactly 31? Probably not, because of the wobble. An honest prediction is a range: 'about 31, and very likely between 24 and 38'. Then toss 50 more times and look. If you get 33, the prediction held. If you get 12, something is wrong. Perhaps the first count had mistakes, or you changed the way you toss. This is how science uses chance: measure, predict, check, and measure again when the check fails. Next we use it on a sharper puzzle.",
+   "examples": [
+    "A die's chance of showing 6 is 1 out of 6. In 60 rolls, predict about 10 sixes, and expect anything from about 5 to 15.",
+    "If a 'fair' die gives 30 sixes in 60 rolls, the check has failed, and the die deserves a closer look.",
+    "A weather office checks its own forecasts in this way, by comparing many days of forecasts with what happened."
+   ],
+   "perspectives": [],
+   "one_view": "Predicting a range and checking it is the shared practice of everyone who works with chance.",
+   "art": "A child's notebook page: 'I predict 24 to 38', then a tally of 50 tosses, then 'I got 33' with a tick.",
+   "context": "This card turns a measured chance into a prediction and shows how to test it."
+  },
+  {
+   "concept": "With two dice the sums are not equally likely, so you must count the right things",
+   "status": "defined",
+   "definition": "Two dice can land in 36 equally likely ways. The chance of a sum is the number of ways that give that sum, divided by 36.",
+   "description": "Roll two dice and add them. The sums run from 2 to 12, which is 11 sums. Is each sum 1 chance in 11? Predict, then check with 72 rolls, and you will see that 7 comes far more often than 2. The reason is in the counting. A sum of 2 can happen in only one way: 1 and 1. A sum of 7 can happen in six ways: 1 and 6, 2 and 5, 3 and 4, 4 and 3, 5 and 2, 6 and 1. Each die has 6 faces, so there are 6 times 6, or 36, ways in all. The 36 ways are equally likely. The 11 sums are not. So the chance of a 7 is 6 out of 36, and the chance of a 2 is 1 out of 36.",
+   "examples": [
+    "In 72 rolls, expect about 12 sevens and about 2 twos.",
+    "Use dice of two colours, and you can see that 'red 3, blue 4' and 'red 4, blue 3' are different ways.",
+    "About 1620, players asked Galileo why three dice give a sum of 10 more often than 9. He counted the ways: 27 for a sum of 10 and 25 for a sum of 9, out of 216."
+   ],
+   "perspectives": [],
+   "one_view": "The count of 36 ways is arithmetic, and rolling dice many times agrees with it.",
+   "art": "A 6 by 6 grid of two-dice results, with the six squares that add up to 7 shaded along a diagonal.",
+   "context": "This card shows that the counting way goes wrong if you count things that are not equally likely."
+  },
+  {
+   "concept": "A coin has no memory, so a run of heads does not make tails 'due'",
+   "status": "defined",
+   "definition": "Two events are independent when the result of one does not change the chance of the other. Each toss of a coin is independent of the tosses before.",
+   "description": "The counting worked because each die lands without regard to the other. The same is true of one coin tossed again and again. Suppose a coin has landed heads 5 times in a row. Many people feel that tails must come next, to even things out. But the coin is a piece of metal. Nothing in the coin keeps a record of the last toss. The chance of heads on the sixth toss is still 1 out of 2. The evening-out over many tosses does not happen by paying back. The early run simply gets swamped by the thousands of tosses that follow. Believing that a result is 'due' is called the gambler's mistake.",
+   "examples": [
+    "At a casino in Monte Carlo in 1913, a roulette wheel is reported to have landed on black 26 times in a row. Players lost large sums betting that red was due.",
+    "A family with three daughters has the same chance of a girl or a boy next time as any other family: close to one half each.",
+    "Drawing cards without putting them back is different. If 3 aces have gone, the chance of an ace next really has dropped. The pack does keep a record."
+   ],
+   "perspectives": [],
+   "one_view": "That separate tosses do not affect each other has been checked in very long records of tosses and wheel spins.",
+   "art": "Five coins in a row all showing heads, and a sixth coin in the air with '1 out of 2' beside it.",
+   "context": "This card deals with the feeling that chance must 'even out' soon, and shows why the feeling misleads."
+  },
+  {
+   "concept": "Streaks and clumps are what real chance looks like",
+   "status": "defined",
+   "definition": "A sequence made by chance has runs and clusters in it. A sequence that changes too regularly is a sign that it was not made by chance.",
+   "description": "If a coin has no memory, then nothing stops heads from coming again and again. So long runs are normal. In 100 tosses, a run of five or more of the same side is very likely. People do not expect this. Ask someone to write down 100 pretend tosses from their head. They will switch between heads and tails too often, and they will hardly ever write five in a row. A teacher who knows this can often tell the real record from the made-up one at a glance. The same holds in space. Raindrops on a dry step land in clumps and gaps, never in neat rows. Clumps by themselves prove no hidden cause.",
+   "examples": [
+    "Stars scattered in the night sky form clumps, and people in every culture have joined them into pictures.",
+    "A music player set to play songs in a shuffled order sometimes plays two songs by one singer back to back. That is what a real shuffle does.",
+    "A batter who scores well in three matches in a row may be in good form, or it may be an ordinary run. Three matches are too few to tell."
+   ],
+   "perspectives": [],
+   "one_view": "Counting the runs in real and made-up sequences gives the same result every time it is tried.",
+   "art": "Two strips of H and T letters, one with long runs labelled 'real tosses' and one switching neatly labelled 'made up'.",
+   "context": "This card shows that streaks are a normal part of chance, and that people are poor at imitating it."
+  },
+  {
+   "concept": "A rare thing becomes likely when there are very many chances for it to happen",
+   "status": "defined",
+   "definition": "An event with a small probability in one try has a large probability of happening at least once in a large number of tries.",
+   "description": "Runs seem strange because we forget how many chances there were for one to start. The same forgetting makes coincidences feel magical. Take birthdays. With 23 people in a room, what is the chance that two of them share a birthday? Most people guess it is tiny. The real chance is about one half. The reason is that we should count pairs of people, and 23 people make 253 different pairs. Each pair has a small chance of matching, but there are 253 pairs to try. So before calling something a wonder, ask how many tries there were. With 140 crore people in India, a thing that happens to one person in a crore each day happens to about 140 people every day.",
+   "examples": [
+    "Someone wins a big lottery nearly every time, though each ticket's chance is tiny, because lakhs of tickets are sold.",
+    "You think of a friend and the phone rings. Count also the many times you thought of a friend and no phone rang.",
+    "In a school of 400 children, it is certain that at least two share a birthday, because a year has only 366 possible birthdays."
+   ],
+   "perspectives": [],
+   "one_view": "The birthday sum is arithmetic and has been checked against real class lists many times.",
+   "art": "A classroom of 23 children with thin lines joining every pair, and two children holding the same birthday date.",
+   "context": "This card explains why coincidences and rare events happen more often than they feel they should."
+  },
+  {
+   "concept": "Living beings use chance: a bacterium finds food by tumbling at random",
+   "status": "defined",
+   "definition": "A random search is a way of finding something by trying directions by chance and keeping the ones that work.",
+   "description": "Chance is not only a trouble for those who predict. Living beings put chance to work. A bacterium called E. coli swims in a straight run for about a second. Then they tumble, and come out facing a new direction that nobody could have predicted. The bacterium senses the water as they swim. When the food is getting stronger, they tumble less often and keep going. When the food is getting weaker, they tumble sooner. Each turn is chance. The sum of many turns is a path towards food. Howard Berg and his co-workers followed single bacteria with a special microscope in the early 1970s and saw this. So a being can steer well without ever choosing a direction exactly.",
+   "examples": [
+    "A dandelion or a milkweed plant sends out many seeds on the wind. Where one seed lands is chance. That some seed finds good ground is close to certain.",
+    "When two parents have a child, each parent passes on half of their genes, and which half is settled by a shuffle. That is one reason sisters and brothers differ.",
+    "Your body makes crores of different defender cells by shuffling pieces of genes at random, so that some are ready for a germ nobody has met before."
+   ],
+   "perspectives": [
+    {
+     "who": "Our reading, shared by biologists such as Lynn Margulis",
+     "explanation": "The bacterium senses, compares now with a moment ago, and decides when to turn. This is thinking in its most basic form, done with sensors and signals inside one cell."
+    },
+    {
+     "who": "Many microbiologists and physicists, following Howard Berg's measurements",
+     "explanation": "The run and the tumble are produced by a chain of molecules that can be described fully as chemistry. They would call this an automatic response, and would not use the word 'decide'."
+    }
+   ],
+   "art": "A zigzag path of a rod-shaped bacterium made of straight runs and sharp turns, drifting towards a cloud of food on the right.",
+   "context": "This card shows chance as a tool that living beings use, with a bacterium as the example."
+  },
+  {
+   "concept": "A tossed coin follows the laws of motion, so its chance comes from what we cannot measure",
+   "status": "defined",
+   "definition": "A coin toss is unpredictable in practice because tiny differences in the flick, which no hand can control, decide how the coin lands.",
+   "description": "Now look hard at where the chance in a coin toss comes from. A coin in the air is a spinning disc. The disc obeys the same laws of motion as a cricket ball. Nothing in the flight is left open. The mathematician Persi Diaconis and his co-workers had a machine built that flicks a coin in exactly the same way each time. The coin landed the same way up every time. So the coin was never undecided. Our thumbs are. A hand cannot repeat a flick closely enough, and a tiny change in speed adds or removes half a turn. For a coin, then, 'chance' is a measure of what the tosser does not know. Is all chance like that?",
+   "examples": [
+    "The same team worked out in 2007 that a coin tossed by hand lands the same way up as it started about 51 times in 100.",
+    "A die bouncing on a table changes direction at every bounce, and a tiny change at the first bounce changes all the later ones.",
+    "Shuffling cards works for the same reason: nobody can follow where each card goes."
+   ],
+   "perspectives": [],
+   "one_view": "That a coin's flight follows the laws of motion, and that a machine can make the result repeat, has been shown by experiment.",
+   "art": "A coin-flicking machine with a spring arm, and five coins on the table below all showing heads.",
+   "context": "This card finds the source of a coin's chance: not in the coin, but in what the tosser cannot control or know."
+  },
+  {
+   "concept": "If we knew everything, would chance disappear? Thinkers have answered yes and no",
+   "status": "idea",
+   "definition": "Determinism is the view that everything that happens is fully fixed by what came before. On this view, chance is only a name for our not knowing.",
+   "description": "The coin suggests a bold idea. Perhaps every chance is like the coin's: fixed in advance, and hidden only from us. In 1814 the French mathematician Pierre-Simon Laplace put it this way. Imagine a mind that knows the place and the motion of every particle in the universe at one moment. For such a mind, he wrote, nothing would be uncertain, and the future would be as plain as the past. Nobody has such a mind, and nobody can test the idea directly. It is a way of thinking about the world, and people have thought in this way, and against it, for a very long time. Science found a hard case for it about a hundred years ago, as the next card tells.",
+   "examples": [
+    "Astronomers predict eclipses hundreds of years ahead to the minute. Here the world behaves as Laplace said.",
+    "Nobody can predict where one leaf will land, though each puff of air on the leaf obeys known laws."
+   ],
+   "perspectives": [
+    {
+     "who": "Makkhali Gosala and the Ajivikas, in India about the 5th century BCE",
+     "explanation": "Everything is fixed by niyati, which means fate or the fixed order. Nothing happens by chance and nothing is changed by effort. We know their teaching mainly from Buddhist and Jain texts that argued against it."
+    },
+    {
+     "who": "The Buddha and Mahavira, who lived at about the same time",
+     "explanation": "Both taught against Gosala. They held that what happens depends on many causes, and that a being's own actions are among those causes."
+    },
+    {
+     "who": "Epicurus, in Greece about 300 BCE, as reported by the Roman poet Lucretius",
+     "explanation": "Atoms falling through empty space now and then swerve a tiny bit for no cause at all. Without this swerve, he held, nothing new could begin and no being could act freely."
+    },
+    {
+     "who": "Pierre-Simon Laplace, in France in 1814",
+     "explanation": "The present state of the universe is the effect of its past and the cause of its future. Probability is needed only because people know a part and not the whole."
+    }
+   ],
+   "art": "A huge figure made of stars looking down at a universe drawn as a clockwork of tiny balls, each with an arrow.",
+   "context": "This card asks if chance is only a lack of knowledge, and gives old answers from India, Greece and France."
+  },
+  {
+   "concept": "Nobody can say when one radioactive atom will break up, though a crowd of them keeps exact time",
+   "status": "defined",
+   "definition": "Radioactive atoms are atoms that break up by themselves and give out a tiny burst of energy. The half-life is the time in which half of a large number of them break up.",
+   "description": "Everything is made of atoms, which are particles far too small to see. A few kinds of atom are radioactive. This means the atom breaks up without being pushed and gives out a tiny burst of energy. A banana holds a metal called potassium, and a very small share of potassium atoms are radioactive. In one banana, about 15 of them break up every second. Which 15? Here is the hard case. Physicists have looked for a hundred years and found nothing that marks an atom as the next to go. An atom formed long ago and an atom formed today have the same chance. Yet the crowd keeps time. Half of any large number of these potassium atoms break up in about 125 crore years.",
+   "examples": [
+    "Heating, cooling, squeezing or shaking a lump of radioactive material does not change the timing in any way that matters.",
+    "A detector called a Geiger counter clicks once for each atom that breaks up. The clicks come in clumps and gaps, like raindrops.",
+    "The radioactivity in a banana is far too weak to harm anyone. Your own body holds more radioactive potassium than a banana does."
+   ],
+   "perspectives": [],
+   "one_view": "That no measurement predicts the moment a single atom breaks up, and that large numbers follow a steady half-life, is agreed. What it means is debated, and the next card gives the views.",
+   "art": "A banana with a magnified circle showing many dots, a few of them flashing, and a detector beside it with uneven clicks drawn as ticks on a line.",
+   "context": "This card gives a kind of chance that, so far, nobody has traced to anything hidden."
+  },
+  {
+   "concept": "Is the atom's chance real chance? Physicists have argued about this since the 1920s",
+   "status": "debated",
+   "definition": "Quantum physics is the science of atoms and smaller particles. It gives exact probabilities for what a measurement will find, and physicists disagree about why it gives only probabilities.",
+   "description": "Quantum physics is the science of atoms and smaller particles. It predicts the half-life of an atom very well. For one atom it gives only a probability. Is that because nature holds no more, or because we have missed something? In 1926 Albert Einstein wrote to his friend Max Born that he could not believe God plays dice. Niels Bohr thought the dice were real. In 1964 the physicist John Bell found a way to test one kind of hidden cause. The tests have been done many times since. They rule out any hidden cause that acts only at the place where the particle is. They do not settle the whole question. In these tests, 'observer' means a measuring device, and not a mind.",
+   "examples": [
+    "Alain Aspect, John Clauser and Anton Zeilinger shared the Nobel Prize in Physics in 2022 for doing Bell's test.",
+    "Some companies sell random numbers made from quantum events, for use in secret codes."
+   ],
+   "perspectives": [
+    {
+     "who": "Niels Bohr, Werner Heisenberg and Max Born, from the 1920s",
+     "explanation": "The probabilities are all there is. Before the measurement, nothing in nature fixes which result will come. Chance is a basic part of the world."
+    },
+    {
+     "who": "Louis de Broglie in 1927 and David Bohm in 1952",
+     "explanation": "Each particle has an exact place and is steered by a wave. The result is fixed in advance, and we cannot know the starting place well enough. For this to fit the tests, the wave must link far-apart particles at once."
+    },
+    {
+     "who": "Hugh Everett in 1957, and physicists who follow his 'many worlds' idea",
+     "explanation": "Every possible result happens, each in a separate branch of the world. Nothing is random. It only looks random to a watcher who finds herself in one branch."
+    },
+    {
+     "who": "Gerard 't Hooft and Sabine Hossenfelder, in recent years",
+     "explanation": "Everything, even the choice of what to measure, was fixed from the start. Then Bell's test would not rule out hidden causes. Most physicists find this hard to accept, and it has not been tested."
+    }
+   ],
+   "art": "Two scientists facing each other across a table with a single die between them, one pointing at the die and one pointing at a closed box behind it.",
+   "context": "This card gives the main views on quantum chance, which is the best candidate for true randomness."
+  },
+  {
+   "concept": "Science has no final definition of 'random'",
+   "status": "idea",
+   "definition": "A working meaning: a sequence is random if it has no pattern that lets you describe it in a shorter way, or predict the next item better than chance.",
+   "description": "All this arguing shows that the word 'random' is not settled. Here is how scientists use the word. A list of numbers is called random if no rule lets you guess the next one better than chance. In the 1960s Andrey Kolmogorov and Gregory Chaitin gave a sharper meaning: a random list is one that cannot be described by anything shorter than the list. But this cannot be fully checked. You can prove a list has a pattern by showing the pattern. You cannot prove that no pattern will ever be found. The digits of the number pi show the problem. They pass every test for randomness, yet a short rule produces all of them. What do you think 'random' should mean?",
+   "examples": [
+    "In 2022 the computer scientist Emma Haruka Iwao and her team worked out 100 lakh crore digits of pi. No pattern has been found in them, and nobody has proved that none exists.",
+    "The 'random' numbers in a phone game come from a fixed rule that only looks patternless. They are called pseudo-random, which means 'seeming random'.",
+    "For a lottery draw, numbered balls tumbling in a drum are trusted more than a computer rule, because nobody can follow the balls."
+   ],
+   "perspectives": [
+    {
+     "who": "Andrey Kolmogorov and Gregory Chaitin, mathematicians, in the 1960s",
+     "explanation": "Randomness is a property of the list. A list is random when the shortest way to describe it is to write it all out."
+    },
+    {
+     "who": "Statisticians who test dice, wheels and computer rules",
+     "explanation": "Randomness is a property of the way a list is made. A fair, unpredictable process is random, even if it happens to produce 1, 2, 3, 4, 5, 6."
+    }
+   ],
+   "art": "A long ribbon of digits of pi curling off a page, with a child holding a magnifying glass over it and finding no pattern.",
+   "context": "This card says plainly that 'random' is a working word without a final definition, and invites the child to question it."
+  },
+  {
+   "concept": "A probability can mean 'how often' or 'how sure', and statisticians still disagree",
+   "status": "debated",
+   "definition": "The frequency view says a probability is how often a result comes in many repeated tries. The belief view says a probability measures how sure a person is, given what she knows.",
+   "description": "If 'random' is unsettled, so is 'probability'. Try this. A grown-up tosses your cap and covers it with a hand. The cap has landed. It is one way up or the other. What is the chance that the open side is up? You will still say your measured number, perhaps 0.62. But the cap is no longer undecided. Only you are. So is your 0.62 about the cap, or about you? One group says a probability is about the world: how often things happen in long runs. Another group says a probability is about a knower: how strongly the evidence supports a belief. Both groups do the same sums. They disagree about what the sums mean.",
+   "examples": [
+    "'The chance that it rained in Kochi on this date 200 years ago' cannot be about repeated tries. It happened or it did not. Yet people give it a number.",
+    "A doctor who says 'a 90 per cent chance this is only a cold' is describing her evidence, and one patient cannot be repeated a hundred times.",
+    "When new evidence comes in, the belief view gives an exact rule for changing the number. The rule is named after Thomas Bayes, an English minister whose paper was printed in 1763."
+   ],
+   "perspectives": [
+    {
+     "who": "John Venn in 1866 and Richard von Mises in 1919",
+     "explanation": "A probability is the fraction that a long series of tries settles on. A single event that can never be repeated has no probability."
+    },
+    {
+     "who": "Pierre-Simon Laplace, and in the 1930s Bruno de Finetti and Frank Ramsey",
+     "explanation": "A probability is a measure of how sure someone is. De Finetti went as far as to write that probability does not exist as a thing in the world."
+    },
+    {
+     "who": "Karl Popper, a philosopher of science, in the 1950s",
+     "explanation": "A probability is a real tendency of a set-up, such as this cap tossed in this way, to give a result. It belongs to the world, even for one single try."
+    }
+   ],
+   "art": "A hand covering a bottle cap on a table, with a thought bubble over a child showing '0.62?' and a small label on the hand saying 'already landed'.",
+   "context": "This card uses a covered cap to show the two meanings of probability and the debate between them."
+  },
+  {
+   "concept": "India's old texts linked dice, counting and 'in some way it is so'",
+   "status": "idea",
+   "definition": "Sampling means looking at a small part chosen fairly, and using it to estimate the whole.",
+   "description": "People thought carefully about chance long before the sums were written down. The Mahabharata tells the story of King Nala in its Vana Parva, the Book of the Forest. Nala is driving the chariot of King Rituparna. They pass a vibhitaka tree, whose hard nuts were used as dice. Rituparna looks at one branch and states the number of leaves and fruits on the tree. Nala stops the chariot, counts through the night, and finds the number right. Rituparna says his skill with numbers is one with his skill at dice, and he teaches Nala both. Estimating a whole tree from one branch is sampling. Historians of probability, such as Ian Hacking, have pointed out that this story joins dice and sampling many centuries before Europe did.",
+   "examples": [
+    "Rig Veda 10.34, the hymn of the gambler, describes dice made of vibhitaka nuts and a player who cannot stop.",
+    "Estimating the number of grains in a sack by counting one cupful and multiplying is the same idea as Rituparna's branch."
+   ],
+   "perspectives": [
+    {
+     "who": "Jain thinkers, in the teaching called syadvada",
+     "explanation": "Any statement about a thing is true 'syat', which means 'in some way' or 'from one side'. A thing can be said to be so, not so, and not sayable, depending on the side you take. Statements are made with their limits attached."
+    },
+    {
+     "who": "P. C. Mahalanobis, founder of the Indian Statistical Institute, in an essay of 1954",
+     "explanation": "He wrote that syadvada comes close to the outlook of modern statistics, where a claim is made with a measure of its uncertainty. Other scholars answer that syadvada is about points of view, and not about numbers of chance."
+    }
+   ],
+   "art": "A chariot stopped beside a large tree at night, one figure counting leaves on a branch by moonlight while another waits in the chariot.",
+   "context": "This card brings in how old Indian texts treated dice, estimating and uncertain statements."
+  },
+  {
+   "concept": "People use chance on purpose: surveys, fair tests of medicines and sums done with random numbers",
+   "status": "defined",
+   "definition": "A random sample is a part of a group picked by chance, so that every member has an equal chance of being picked.",
+   "description": "Rituparna's branch has become one of the most used tools in the world. To learn about 140 crore people, nobody can ask each one. A survey asks a few thousand people picked by chance. Picking by chance matters, because it keeps the asker from choosing people who are easy to reach or who agree with her. P. C. Mahalanobis set up the Indian Statistical Institute in Kolkata in 1931, and India's National Sample Survey began in 1950. Chance is used in testing medicines too. Who gets the new medicine and who gets the old is decided by a random draw, so that the two groups differ only by chance. Engineers even solve hard sums by trying thousands of random cases and counting.",
+   "examples": [
+    "A random sample of about a thousand people can estimate what a whole country thinks to within a few parts in a hundred.",
+    "In 1946 the mathematician Stanislaw Ulam, while ill in bed and playing a card game, thought of estimating hard answers by playing out many random cases on a computer. This is called the Monte Carlo method.",
+    "Scatter 100 grains of rice over a square of paper with a circle drawn inside. The share of grains inside the circle estimates the circle's share of the square.",
+    "The statistician C. R. Rao, born in Karnataka in 1920, worked out how exact an estimate from a sample can possibly be."
+   ],
+   "perspectives": [],
+   "one_view": "That random sampling and random draws give fair estimates is proved in mathematics and used daily. What cannot be sampled fairly, such as people who will not answer, is a practical limit and not a different view.",
+   "art": "A large crowd drawn as tiny dots, with a scattering of dots coloured in at random and an arrow to a small bar chart.",
+   "context": "This card shows where chance is put to work: in surveys, in medicine and in engineering sums."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "People asked to invent a random sequence produce one that can be told apart from a real one.",
+   "evidence": "In many classroom and laboratory studies, people who write down pretend coin tosses switch sides too often and avoid long runs. Counting the runs separates the invented records from the real ones."
+  },
+  {
+   "text": "No hidden cause that acts only at the particle's own place can explain the results of quantum measurements.",
+   "evidence": "John Bell showed in 1964 that such hidden causes would keep certain measured numbers below a limit. Experiments since the 1970s have crossed that limit. In 2015 three teams, one of them led by Ronald Hanson in Delft, closed the main gaps that earlier tests had left."
+  },
+  {
+   "text": "A fairly chosen sample of about a thousand can describe a group of any size, however large.",
+   "evidence": "The mathematics shows that the wobble of a sample depends on the size of the sample, and hardly at all on the size of the whole group. Sample surveys are checked against full counts, such as a census, and agree within the predicted range when the sample is truly random."
+  },
+  {
+   "text": "A hand-tossed coin is very slightly more likely to land the same way up as it started.",
+   "evidence": "Persi Diaconis, Susan Holmes and Richard Montgomery worked this out from the physics of a spinning, wobbling coin in 2007 and gave a figure of about 51 in 100. A later group of researchers collected several lakh hand tosses and reported a figure close to it."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "There is no 'hot hand': a player who has just scored several times is no more likely to score next time.",
+   "who": "Thomas Gilovich, Robert Vallone and Amos Tversky in 1985, answered by Joshua Miller and Adam Sanjurjo in 2018",
+   "for": "The 1985 study looked at basketball shooting records and found that a hit was no more likely after a run of hits. It became a famous example of people seeing patterns in chance.",
+   "against": "Miller and Sanjurjo showed a subtle counting error in the way the 1985 study picked the shots that follow a streak. With the error corrected, the same records show a small real hot hand.",
+   "status": "debated",
+   "context": "This debate shows how hard it is to tell a real pattern from a chance streak, even for experts."
+  },
+  {
+   "claim": "Probability does not exist in the world. It exists only as a degree of belief.",
+   "who": "Bruno de Finetti, an Italian mathematician, from the 1930s",
+   "for": "Every probability that anyone has ever stated depends on what that person knew. The covered cap has the same number before and after it lands, though the world has changed.",
+   "against": "A radioactive atom seems to have a half-life whether or not anybody knows about the atom. Many physicists hold that such chances are facts about nature.",
+   "status": "debated",
+   "context": "This is the deepest disagreement about what a chance number describes."
+  },
+  {
+   "claim": "Nothing is random. Even the experimenters' choices were fixed at the beginning of the universe.",
+   "who": "Gerard 't Hooft, and Sabine Hossenfelder with Tim Palmer in 2020",
+   "for": "It would keep the old picture of a world where every effect has a cause, and it would explain the results of Bell's test without any chance.",
+   "against": "It asks us to accept that the particles and the measuring choices were matched in advance in exactly the way needed. Most physicists think this cannot be tested and would undermine every experiment.",
+   "status": "minority",
+   "context": "A small group of physicists hold this view. It is here to show that even Bell's test has a way out."
+  },
+  {
+   "claim": "Every possible outcome of a quantum event really happens, each in a separate branch of the world.",
+   "who": "Hugh Everett in 1957, and today David Deutsch and Sean Carroll",
+   "for": "It takes the equations of quantum physics as they stand and adds nothing. There is no need for a special rule about measurement.",
+   "against": "Nobody has found a way to detect the other branches. Critics also ask what '1 chance in 3' can mean if every outcome happens.",
+   "status": "debated",
+   "context": "A well-known reading of quantum physics in which chance is only how things look from inside one branch."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A cap has landed under a hand. You still say 'about 6 chances in 10 that the open side is up'. Is that number describing the cap, or describing you?",
+   "kind": "deep",
+   "hint": "Ask what would change the number: lifting the hand, or tossing again."
+  },
+  {
+   "q": "If a machine can toss a coin so that the result is the same every time, was the coin toss ever random?",
+   "kind": "deep",
+   "hint": "Think about who was doing the tossing, and what they could and could not control."
+  },
+  {
+   "q": "You can prove that a list of numbers has a pattern by showing the pattern. How could anyone prove that a list has no pattern at all?",
+   "kind": "deep",
+   "hint": "Think about how many kinds of pattern there might be, and how long you would have to look."
+  },
+  {
+   "q": "A forecast says '70 per cent chance of rain tomorrow', and tomorrow stays dry. Was the forecast wrong?",
+   "kind": "deep",
+   "hint": "Ask what you would need to collect before you could judge the forecaster fairly."
+  },
+  {
+   "q": "If everything that happens was fixed from the start, would it still make sense to praise or blame anyone?",
+   "kind": "big",
+   "hint": "Think about a time you chose something. Then ask what 'chose' would mean in each case."
+  },
+  {
+   "q": "Which half of each parent's genes a child receives is settled by a shuffle. How much of who you are began with chance, and does that change how you see yourself?",
+   "kind": "big",
+   "hint": "List things about you that were set before you were born, and things that came later."
+  },
+  {
+   "q": "A game of ludo uses dice so that everyone has an equal chance. Is a result decided by chance fairer than a result decided by skill?",
+   "kind": "big",
+   "hint": "Think about who would win every time if there were no dice, and how each player would feel."
+  },
+  {
+   "q": "A bacterium reaches food by turning at random and keeping what works. Could some of your own good ideas come to you in the same way?",
+   "kind": "big",
+   "hint": "Remember a time you solved something by trying many things. Ask where each try came from."
+  },
+  {
+   "q": "Is a world with real chance in it more free than a world where everything is fixed, or only more jumbled?",
+   "kind": "deep",
+   "hint": "Ask whether an action caused by a roll of dice would feel like your own choice."
+  }
+ ],
+ "story": {
+  "title": "Seventy Out of a Hundred",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Thoothukudi, Tamil Nadu. The people and the numbers on Selvi's calendar are imagined. What is real: weather offices run a forecast many times with slightly different starting measurements and report the share of runs that give rain, and they test their forecasts by comparing many days of forecasts with what happened. Along this coast most of the year's rain comes from October to December.",
+  "text": [
+   "It was October in Thoothukudi, and the evening sky over the harbour was the colour of a steel plate. Selvi, who was nine, read from the phone. 'Tomorrow. Rain, seventy per cent.'",
+   "Her friend Anthony, who was eight, was untangling a fishing line. 'So will it rain or not?'",
+   "'It says seventy.'",
+   "'That is not an answer,' said Anthony.",
+   "Arputham akka laughed from her stool. She owned the blue boat called Stella Maris, and she was the one who decided each morning if the boat went out. She was mending a net, and her fingers did not stop. 'For forty years I have read this sky,' she said. 'Tomorrow it will rain, or it will not. I have never once seen seventy fall on my head.'",
+   "Selvi took the question upstairs. Revathi akka, who rented the top room, worked at the weather office. 'Where does the seventy come from?' Selvi asked.",
+   "'From what we cannot measure,' said Revathi. 'We know the air over the sea only roughly. So we do not run the forecast once. We run it fifty times on the computer, and each time we start with slightly different air, all within what we are unsure of. This evening, rain fell on Thoothukudi in thirty-five of the fifty runs. Thirty-five out of fifty is seventy out of a hundred.'",
+   "Anthony had followed Selvi up. 'Then the seventy is inside your computer. It is not in the sky.'",
+   "Revathi thought about it. 'It is about the sky, and about how well we know the sky. Both together.'",
+   "The next day was dry from morning to night. Anthony was delighted. 'Wrong! The office was wrong!'",
+   "'Was it?' said Selvi. 'It did not say rain. It said seventy.'",
+   "'Then it can never be wrong. That is cheating.'",
+   "Selvi had no answer, and that bothered her all evening. Then she thought of the bottle caps she had tossed at school. One toss had told her nothing about the cap. A hundred tosses had.",
+   "She took last year's calendar from the nail and turned it over. Every evening she wrote the number from the phone. Every next evening she wrote R for rain or D for dry. She did this through October and November, and Anthony helped when he remembered.",
+   "On the first of December they sat on the step and sorted the days. Twenty days had been called 'seventy'. Selvi counted the Rs among them. 'Thirteen.'",
+   "'Thirteen out of twenty,' said Anthony slowly. 'That is sixty-five out of a hundred.'",
+   "'And the days called twenty?' There were fifteen of those. Rain had come on four. 'About twenty-seven out of a hundred.'",
+   "They carried the calendar to Arputham akka. She looked at it for a long time. 'So the number is honest across many days,' she said, 'and silent about each one.'",
+   "'Is that any use to you?' asked Selvi.",
+   "'More than I thought. The sea asks me one question every morning, and I must answer it that morning. Your number cannot answer it. But it tells me how far from the harbour I should be when I find out.' She tapped the row of seventies. 'On these days I stayed where I could be home in an hour. On the twenties I went out to the deep water. I did that from my own reading of the sky. Now I see the office and I were doing the same thing.'",
+   "Anthony was frowning at the calendar. 'Yesterday evening it said seventy. Now today is over, and it rained. So today's number is a hundred. Where did the seventy go?'",
+   "Nobody spoke.",
+   "'Was it ever in the sky?' he said. 'Or only in us?'",
+   "'People in my office argue about that at lunch,' said Revathi, who had come down for tea. 'Some say the air itself could have gone either way. Some say the air was always going to do one thing, and seventy was the size of our not knowing.'",
+   "'And you?' asked Selvi.",
+   "'I say I can test the forecast without knowing which of them is right. You two have just done it.'",
+   "Arputham akka pulled the net tight. Out past the breakwater, the first drops were making rings on the water, here and there, in no pattern that anyone could have drawn beforehand."
+  ],
+  "epiphany": "One dry day could not show that 'seventy' was wrong, and one wet day could not show that it was right. The number could only be tested across many days. So a chance number says something true about a whole run of days, and it does not say what any one day will do.",
+  "ask": [
+   "Anthony asks where the seventy went once the day was over. What would you tell him?",
+   "Arputham akka uses the number to decide how far to go, not whether to go. What is the difference?",
+   "Revathi says she can test the forecast without knowing if the sky 'could have gone either way'. Do you agree that this is enough?"
+  ],
+  "art": [
+   "A harbour at dusk under a grey sky, a girl reading a phone and a woman mending a net beside a blue boat.",
+   "The back of an old calendar covered in a child's rows of numbers with R and D written beside each.",
+   "Raindrops making scattered rings on harbour water beyond a stone breakwater."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For most of history, people in many lands held that the fall of dice was luck, fate or the will of a god. This fitted what they saw, because no player could say what the next throw would be. Lots were even cast to learn what the gods wanted. So reasoning about chance seemed pointless. Yet players had long noticed that some throws came more often. India's story of Nala joined dice with counting many centuries ago. In Italy about 1564, the doctor and gambler Gerolamo Cardano wrote the first known book that counted the ways dice can fall. It was printed only in 1663. In 1654 a French gambler, the Chevalier de Méré, asked Blaise Pascal how to share the stakes fairly in a game that had to stop early. Pascal and Pierre de Fermat solved it in a set of letters, by counting every way the game could have ended. In 1713 a book by Jacob Bernoulli, printed after his death, proved that the fraction from an experiment settles as the tries grow. The statistician Florence Nightingale David told this history in 1962 and showed how long people had thrown dice before anyone did the sums.",
+  "who": "Gerolamo Cardano, Blaise Pascal, Pierre de Fermat, Jacob Bernoulli, Florence Nightingale David",
+  "when": "About 1564 to 1713",
+  "wrong_idea": "The fall of dice is luck or fate, so nothing about it can be worked out."
+ },
+ "roots": {
+  "context": "You have measured a chance by tossing a cap, and used it to predict. Now we ask what a chance really is, and what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the cap test you measured a chance of about 6 in 10. Then a grown-up tossed the cap and covered it with a hand. The cap had landed and was already one way up. You still said about 6 in 10, and you were right to. So your number was describing the cap and what you knew about the cap, both together.",
+   "habit": "We say 'the chance of rain' or 'the cap's chance' as if the chance sat inside the thing, the way its weight does. That makes the world look like something we stand outside and read numbers from. The covered cap shows that a chance number also holds the knower.",
+   "evidence": "The number stayed the same while the cap went from being in the air to lying still under a hand. It changed to 'certain' only when the hand was lifted and you looked. The cap had not moved between those two moments. Only your knowledge had."
+  },
+  "three": {
+   "who_am_i": "Which genes you received was settled by a shuffle, and much of what happened to you since could have gone another way. You are also the one who meets chance and decides what to do next. So you are both a result of many chances and someone who answers them.",
+   "what_is_life": "A bacterium turning at random, a plant scattering seeds and a body shuffling genes all use chance to find what works. Life does not wait to know before acting. Living means trying, sensing and keeping what works.",
+   "what_is_this_world": "A coin's chance comes from what we cannot measure. An atom's chance may be built into nature, and nobody yet knows. In both cases the single event stays open while the large pattern holds steady. The world is lawful in the large and open in the small."
+  },
+  "thread": "A chance number never belonged to the cap alone. It appeared when a cap, a way of tossing and someone's knowledge came together. Take away the knower, and it is hard to say what '6 in 10' would be about. That is a plain fact about probability, and it points somewhere. The one who knows is part of what is known. Consciousness is the ground that the cap, the toss and the knower all arise from, so the world and its knower were never two separate things. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Rig Veda 10.34, the hymn of the gambler",
+    "teaching": "A gambler tells how the dice ruined him. The dice have no hands, he says, yet they overpower the one who has hands. The hymn ends by advising him to leave the dice and tend his field.",
+    "link": "The poet saw what the lesson measured: nobody commands a single throw. The lesson adds what the gambler missed, that many throws follow a pattern that can be known."
+   },
+   {
+    "source": "Bhagavad Gita 2.47",
+    "teaching": "You have a right to your action, and never to its fruits. Do not make the fruits your reason for acting, and do not cling to doing nothing.",
+    "link": "The Gita is speaking about how to live and act. In the cap test the same shape appears in a small way: the toss is yours, and the landing is not."
+   },
+   {
+    "source": "Jain syadvada, the teaching of 'in some way', set out by Samantabhadra in the Aptamimamsa",
+    "teaching": "Every statement is true from some side and under some conditions. A wise speaker says 'in some way it is so', and keeps the limits of the statement in view.",
+    "link": "A probability is a statement that carries its limits with it. Saying '6 in 10, from 100 tosses' is a small, numbered form of 'in some way it is so'. The Jain teaching is about points of view, and it does not use numbers."
+   }
+  ],
+  "science": [
+   {
+    "text": "Large numbers of chance events follow steady patterns, such as a settled fraction or a half-life.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the chance in quantum events is built into nature or comes from something hidden is not known.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Makkhali Gosala and the Ajivikas, and in modern times Pierre-Simon Laplace",
+   "view": "Everything is fixed by what came before. Chance is only a word for what people do not know, and the knower is one more fixed part of the machine. On this view there is nothing deep in the covered cap. A person simply lacks one fact."
+  },
+  "practice": {
+   "title": "Three breaths of not knowing",
+   "mins": 3,
+   "say": "Toss the cap and cover it with your hand before your child sees it. Say: 'The cap has landed. Do not guess yet. Take three slow breaths and notice what not knowing feels like in your body.' After the third breath say: 'Now look.' Lift your hand. Ask: 'What changed just then, the cap or you?'",
+   "kid": "Toss a cap and cover it without looking. Take three slow breaths. Notice what not knowing feels like. Then look, and ask yourself what changed."
+  },
+  "ask": [
+   "Before you lifted the hand, the cap was already one way up. Where was the chance at that moment?",
+   "If there were nobody to wonder how the cap would land, would the cap still have a chance?",
+   "You cannot command one toss, and you can know a hundred. Where else in your day is that true?"
+  ],
+  "art": "A child's hand covering a bottle cap on a table, eyes closed, taking a breath, with a faint '6 in 10' floating between the hand and the child's head."
+ },
+ "open_questions": [
+  {
+   "q": "Is the chance in quantum events real, or is there a hidden cause we have not found?",
+   "why_open": "Bell's test rules out one large family of hidden causes. Other kinds, such as Bohm's guiding wave or a universe fixed from the start, fit the same results. No experiment yet tells these apart from true chance."
+  },
+  {
+   "q": "What does a probability describe: the world, or what someone knows about the world?",
+   "why_open": "The frequency view and the belief view give the same sums in most cases. They differ on single events and on how to weigh evidence, and statisticians have argued over this for more than a hundred years."
+  },
+  {
+   "q": "Are the digits of pi random in the full mathematical sense?",
+   "why_open": "Every test run on trillions of digits finds each digit appearing equally often, with no pattern. A proof that this goes on for ever has not been found."
+  },
+  {
+   "q": "Can a sequence ever be proved to be truly random?",
+   "why_open": "Mathematicians have shown that, in general, no method can check that a list has no shorter description. So randomness can be tested but perhaps never proved."
+  },
+  {
+   "q": "If the world is fully fixed, or partly random, is there room for a being to choose freely?",
+   "why_open": "Philosophers and scientists disagree about what free choice would even need. Some say it fits with a fixed world, some say it needs chance, and some say neither helps."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "John Kerrich, An Experimental Introduction to the Theory of Probability, 1946",
+   "Persi Diaconis, Susan Holmes and Richard Montgomery, 'Dynamical Bias in the Coin Toss', SIAM Review, 2007",
+   "Howard Berg and Douglas Brown, 'Chemotaxis in Escherichia coli analysed by three-dimensional tracking', Nature, 1972",
+   "Pierre-Simon Laplace, A Philosophical Essay on Probabilities, 1814",
+   "John Bell, 'On the Einstein Podolsky Rosen paradox', Physics, 1964",
+   "Ian Hacking, The Emergence of Probability, 1975",
+   "Florence Nightingale David, Games, Gods and Gambling, 1962",
+   "P. C. Mahalanobis, 'The foundations of statistics', Dialectica, 1954",
+   "Joshua Miller and Adam Sanjurjo, 'Surprised by the Hot Hand Fallacy?', Econometrica, 2018",
+   "Mahabharata, Vana Parva, the story of Nala",
+   "Rig Veda 10.34",
+   "Bhagavad Gita 2.47"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation needs one plastic bottle cap, a folded towel so the cap does not roll, paper and a pencil. Toss from about 30 cm with a flick so the cap turns over several times. Record in blocks of 10 up to 100, write the fraction after 10, 20, 50 and 100, predict a range for the next 50 and check. The result differs from cap to cap, so no card or question should depend on one value such as 0.62, which is given only as one family's example. If a cap lands the same way almost every time, use a wider or shallower cap. Finish with the covered-cap step, which the deep truth uses. A second investigation for the two-dice card needs two dice, or one die rolled twice, for 72 rolls. Under-5 safety: caps and dice are small parts.",
+  "main_investigation": "The Bottle Cap test: toss a cap 100 times to measure the chance of 'open side up', predict the next 50 tosses, check, and then ask what the chance is for a cap that has landed under a hand.",
+  "verify": [
+   "John Kerrich's counts: 4 heads in the first 10 tosses, 44 in 100, 502 in 1,000 and 5,067 in 10,000 (check against his 1946 book).",
+   "Buffon's 4,040 tosses with 2,048 heads (check a history of probability, such as F. N. David).",
+   "The roulette run of 26 blacks at Monte Carlo on 18 August 1913 (widely repeated; check an original report).",
+   "Galileo's three-dice note: about 1620, 27 ways for a sum of 10 and 25 for 9 (check his 'Sopra le scoperte dei dadi').",
+   "About 15 potassium-40 atoms break up each second in one banana, and the half-life of about 125 crore years (check a physics data table).",
+   "Diaconis, Holmes and Montgomery's figure of about 51 in 100, and the later large collection of hand tosses (Bartoš and others, about 2023) that reported a similar figure.",
+   "Emma Haruka Iwao's 100 lakh crore (100 trillion) digits of pi in 2022 (check Google's announcement).",
+   "The Nala story: that Rituparna estimates the leaves and fruits of a vibhitaka tree from a branch and that Nala checks by counting (check a translation of the Vana Parva; the detail of counting 'through the night' should be confirmed or softened).",
+   "That Samantabhadra's Aptamimamsa sets out syadvada (check a Jain studies source).",
+   "P. C. Mahalanobis's 1954 essay linking syadvada and statistics (check Dialectica 1954).",
+   "Indus Valley cube dice at Mohenjo-daro, about 4,500 years old (check a museum source).",
+   "Bayes's paper printed in 1763; Venn 1866; von Mises 1919; Everett 1957; Bohm 1952 (check dates).",
+   "Stanislaw Ulam's 1946 card-game origin of the Monte Carlo method (check his own account).",
+   "The three 2015 Bell tests, one led by Ronald Hanson in Delft."
+  ],
+  "flashcard_words": [
+   "chance",
+   "probability",
+   "outcome",
+   "equally likely",
+   "fair",
+   "experiment",
+   "tally",
+   "fraction",
+   "per cent",
+   "predict",
+   "range",
+   "independent",
+   "gambler's mistake",
+   "streak",
+   "coincidence",
+   "random",
+   "pseudo-random",
+   "sample",
+   "random sample",
+   "survey",
+   "estimate",
+   "bacterium",
+   "gene",
+   "atom",
+   "radioactive",
+   "half-life",
+   "energy",
+   "quantum physics",
+   "determinism",
+   "fate",
+   "pi",
+   "frequency",
+   "belief",
+   "evidence",
+   "forecast"
+  ]
+ }
+}

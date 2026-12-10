@@ -1,0 +1,647 @@
+{
+ "id": "sci.forces.normal-force.L4",
+ "title": "The ground pushes back: the normal force, and why you cannot push anything without being pushed",
+ "level": 4,
+ "summary": {
+  "text": "Sit on a towel on a smooth floor and push the wall with both hands. The wall does not move. You do, backwards. So who pushed you? In this lesson you find that the floor, a table and a wall all push on whatever presses on them, and that every push comes with an equal push back. You use this to explain standing, walking, jumping, swimming and rockets.",
+  "art": "A child sitting on a folded towel on a tiled floor, sliding backwards away from a wall after pushing it, with an arrow from the wall to the child's hands."
+ },
+ "intro": {
+  "hook": "Stand up and stay still. The Earth is pulling you down right now, as hard as it pulls you when you fall. So why are you not falling through the floor?",
+  "text": "Something must be pushing you up, exactly as hard as the Earth pulls you down. The only thing touching you is the floor. A floor does not look as if it is doing anything. Today you will find out that the floor pushes, how a hard floor can push at all, and how it gets the size of the push right every time. Then you will meet a rule that has no known exception in everyday life: whenever you push a thing, that thing pushes you back just as hard.",
+  "art": "A child standing still on a floor with a downward arrow from the Earth's pull and an equal upward arrow from the floor under the feet."
+ },
+ "outcomes": [
+  "I can say what the normal force is and which way it pushes.",
+  "I can explain how a hard table or floor is able to push up.",
+  "I can show that the normal force changes its size to match how hard a thing presses, up to the point where the surface gives way.",
+  "I can state the rule that every push comes with an equal push back in the opposite direction, on the other thing.",
+  "I can explain why the two pushes of a pair never cancel each other.",
+  "I can use the rule to explain how walking, jumping, swimming and a rocket work.",
+  "I can say one thing about forces that scientists still cannot define."
+ ],
+ "explanations": [
+  {
+   "concept": "A book lying still on a table is being pushed up by the table",
+   "status": "defined",
+   "definition": "A thing resting on a surface is pulled down by the Earth and pushed up by the surface. When it stays still, the two forces are equal in size.",
+   "description": "A force is a push or a pull. The Earth pulls every thing towards its centre, and that pull is called the thing's weight. Hold a book in the air and let go. The book falls, because the Earth's pull is the only force on it. Now lay the book on a table. The Earth pulls just as hard as before. Yet the book stays still. A thing stays still only when the forces on it cancel. So there must be a second force on the book, pointing up, as big as the weight. The only thing touching the book is the table. The table is pushing the book up.",
+   "examples": [
+    "A steel tumbler on a shelf, a bus parked on a road and a crow standing on a wire are each held up by the surface under them.",
+    "Rest a heavy book on your flat palm. You can feel your hand pushing up to keep the book still. A table does the same job without getting tired.",
+    "Slide the table away, and the book falls at once, because the upward push is gone."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, a Greek thinker, about 350 BCE",
+     "explanation": "Aristotle taught that heavy things have a natural place, the centre of the world, and move towards it. A stone on the ground has got as near as it can. He saw the ground as only blocking the way, and did not describe it as pushing."
+    },
+    {
+     "who": "Kanada, in the Vaisheshika Sutra, an old Indian text on nature",
+     "explanation": "Kanada wrote that a thing falls because of its heaviness when there is no contact holding it. So he named contact with a support as what prevents falling. This is close to the modern picture, though the text does not measure the size of the support's push."
+    },
+    {
+     "who": "Isaac Newton, in 1687, and physicists since",
+     "explanation": "A thing that stays still has forces that add to zero. If the Earth pulls down, something must push up equally hard. The table is doing something every moment, even though nothing moves."
+    }
+   ],
+   "art": "A book on a table with a downward arrow labelled 'Earth's pull' and an equal upward arrow labelled 'push of the table'.",
+   "context": "This card shows that a still thing on a surface is being pushed up by that surface."
+  },
+  {
+   "concept": "The push of a surface is called the normal force",
+   "status": "defined",
+   "definition": "The normal force is the push that a surface puts on a thing pressing against it. It points straight out of the surface, at right angles to it.",
+   "description": "The push of the table needs a name. Scientists call it the normal force. Here 'normal' does not mean ordinary. It is an old word from geometry that means 'at right angles'. It comes from 'norma', the Latin word for a carpenter's square, the L-shaped tool for marking a right angle. A right angle is the corner of a page. So the normal force is the push that comes straight out of a surface, like a pole standing upright on it. For a flat floor, straight out means straight up. The normal force is also called the contact force or the support force, because it acts only where two things touch.",
+   "examples": [
+    "The floor pushes straight up on your feet.",
+    "A chair seat pushes up on you, and the chair back pushes forward on your back when you lean on it.",
+    "A steel plate holds up the idli resting on it with a normal force from the plate."
+   ],
+   "perspectives": [],
+   "one_view": "This card gives the name scientists use and where the word comes from, and there is no dispute about either.",
+   "art": "A carpenter's square standing on a floor to show a right angle, beside a child's foot on the floor with an arrow coming straight up out of the floor.",
+   "context": "This card names the push of a surface and explains the odd word 'normal'."
+  },
+  {
+   "concept": "A hard table pushes because it bends a little, like a very stiff spring",
+   "status": "defined",
+   "definition": "A surface that is pressed gets squashed or bent by a small amount. It pushes back as it tries to return to its shape, the way a spring does.",
+   "description": "How can a table, which has no muscles, push? Start with something soft. Sit on a mattress. It sinks under you, and you can feel it pushing up as it tries to spring back. Now sit on a wooden plank laid across two bricks. The plank bends less, and it still holds you. A table bends less again, too little to see. A stone floor bends least of all. Each is made of tiny particles called atoms, joined to their neighbours. The joins act like very stiff springs. Press the atoms closer, and they push back. So a mattress, a plank, a table and a floor all push in the same way. They differ only in how far they give.",
+   "examples": [
+    "Press a finger into a sponge, into a rubber, and on a steel spoon. Each pushes back, and each gives less than the one before.",
+    "A long bookshelf loaded with books sags in the middle. The sag is the bend that lets the shelf push up.",
+    "Physics teachers show a table bending by resting a small mirror on it and bouncing a beam of light off the mirror on to a far wall. When someone leans on the table, the spot on the wall moves."
+   ],
+   "perspectives": [],
+   "one_view": "The tiny bending of hard surfaces under a load has been measured directly, and scientists agree that this is how they push back.",
+   "art": "Four drawings in a row of the same child sitting on a mattress, a plank, a table and a stone floor, with the dip under the child getting smaller each time and the same upward arrow in each.",
+   "context": "This card explains how a hard surface is able to push: it bends a tiny bit and springs back."
+  },
+  {
+   "concept": "The normal force grows and shrinks to match how hard the surface is pressed",
+   "status": "defined",
+   "definition": "The normal force is not a fixed amount. It is exactly as big as needed to stop the thing from sinking into the surface.",
+   "description": "If the table is a spring, the next fact follows. A spring pressed harder pushes back harder. Force is measured in newtons, and a mass of 1 kilogram weighs about 10 newtons on Earth. Put one book of 1 kilogram on a table. The table bends a tiny bit and pushes up with 10 newtons. Add four more books. The pile now weighs 50 newtons, so the table bends a tiny bit more and pushes up with 50 newtons. Take all the books away, and the push drops to zero. So the table has no push of its own to give. The push is an answer to the press, and it is always the right size.",
+   "examples": [
+    "A floor pushes up about 300 newtons on a child of 30 kilograms and about 700 newtons on a grown-up of 70 kilograms, on the same tile.",
+    "When you press down on a table with your hand, the table pushes back harder. Lift your hand, and that push is gone.",
+    "A weighing machine has a spring inside. It shows how far the spring is squashed, which tells how hard the machine is pushing up on you."
+   ],
+   "perspectives": [],
+   "one_view": "That a support pushes back with exactly the force pressing on it can be measured with any weighing machine, and scientists agree on it.",
+   "art": "A table with one book and a short upward arrow marked 10 newtons, and the same table with five books and a longer upward arrow marked 50 newtons.",
+   "context": "This card shows that the normal force is an answer that changes size with the press."
+  },
+  {
+   "concept": "A surface can push only so hard, and then it breaks or gives way",
+   "status": "defined",
+   "definition": "Every surface has a limit. If the press on one spot is more than the material can answer, the surface dents, cracks or lets the thing sink in.",
+   "description": "Can the table match any press at all? No. A spring pressed too far is ruined, and so is a surface. Stand on a thin sheet of thermocol, and your heel goes through. The thermocol could not push hard enough at that small spot. What matters is how much press falls on each bit of the surface. Spread the same weight over a wider area, and each bit has less to answer. That is why a plank laid on soft mud lets you cross. Your weight is the same, but the plank spreads it. Engineers work out this limit for every floor, bridge and chair, and then build well inside it.",
+   "examples": [
+    "A camel's wide feet spread the camel's weight over the sand of the Thar, so they sink in only a little.",
+    "A sharp nail goes into wood and a blunt one does not, because the sharp point puts the whole push on a tiny spot.",
+    "A lift carries a notice with the greatest load it may carry, such as 8 persons or 544 kilograms."
+   ],
+   "perspectives": [],
+   "one_view": "The strength limits of materials are measured in laboratories, and engineers everywhere use the same idea.",
+   "art": "A child's foot breaking through a thin thermocol sheet, beside the same child standing safely on a plank laid across soft mud.",
+   "context": "This card gives the limit of the normal force: a surface can match the press only until it gives way."
+  },
+  {
+   "concept": "The normal force points straight out of the surface, which is not always up",
+   "status": "defined",
+   "definition": "The normal force is at right angles to the surface. On a floor it points up, on a wall it points sideways, and on a slope it tilts.",
+   "description": "So far the surface was a flat floor. Turn the surface, and the push turns with it. Lean your shoulder on a wall. The wall pushes you sideways, straight out from the wall. Press a book up against the ceiling, and the ceiling pushes the book down. Now put a book on a tilted tray. The tray pushes straight out of its own surface, so the push leans. A leaning push can hold up only part of the book's weight. The rest pulls the book along the slope. Tilt the tray more, and the normal force gets smaller. Hold the tray upright, and it gives no upward push at all. Only the rubbing between the book and the tray, called friction, can stop the book sliding.",
+   "examples": [
+    "On a playground slide, the slide pushes you at a slant, and so you move down along it.",
+    "When you push off the wall of a swimming pool, the wall pushes you straight out across the pool.",
+    "A cyclist on the steeply sloped track of a velodrome is pushed inwards and upwards by the track at once."
+   ],
+   "perspectives": [],
+   "one_view": "The direction of the normal force follows from its definition and is confirmed by measurement on slopes.",
+   "art": "Three drawings: a book on a flat floor with an arrow straight up, a book on a tilted tray with an arrow leaning at right angles to the tray, and a hand on a wall with an arrow pointing sideways out of the wall.",
+   "context": "This card shows that 'normal' means at right angles to the surface, so the push can point up, sideways or at a slant."
+  },
+  {
+   "concept": "The floor's push can be bigger or smaller than your weight",
+   "status": "defined",
+   "definition": "The normal force equals a thing's weight only when the thing is not speeding up or slowing down in the up and down direction.",
+   "description": "On a still floor, the push equals your weight. Is that always so? Stand in a lift. A child of 30 kilograms weighs about 300 newtons. As the lift starts upward, the floor must do more than hold the child. It must also speed the child up. For that moment the floor pushes with perhaps 330 newtons, and the child feels heavier. As the lift slows near the top, the floor pushes with less than 300, and the child feels lighter. The Earth's pull never changed. What you feel as your weight is really the floor's push on your feet. Jumping uses this. You press the floor hard, the floor pushes up with more than your weight, and you rise.",
+   "examples": [
+    "At the top of a jump from a bed, your stomach feels as if it floats, because for that moment nothing is pushing up on you.",
+    "On a see-saw, the seat pushes hard on you at the bottom of the swing and hardly at all at the top.",
+    "Astronauts in a space station float because the station and the astronauts are falling together, so the floor has no need to push on them."
+   ],
+   "perspectives": [],
+   "one_view": "The change in the floor's push in a moving lift can be read on a weighing machine, and scientists agree on the explanation.",
+   "art": "A child standing on a weighing machine in a lift, shown three times: still (300), starting upward (330) and slowing at the top (270), each number in newtons.",
+   "context": "This card shows that the floor's push is not always the same as the weight, using a lift and a jump."
+  },
+  {
+   "concept": "While the floor pushes on you, you are pushing on the floor",
+   "status": "defined",
+   "definition": "Whenever two things press together, each one pushes on the other. There are always two forces, one on each thing.",
+   "description": "Every card so far looked at one push, from the surface on the thing. There is a second push that we left out. Press your palm on a ball of chapati dough. You feel the dough push on your palm. Now look at the dough. It has a dent. Your palm pushed the dough, and the dough pushed your palm, at the same moment. Neither push came first. Stand on wet sand at Marina Beach in Chennai, and you see the same. The sand holds you up, and your feet leave prints. A hard floor is pushed down by your feet too. It dents too little to see. So a push is never a single thing. Forces come in twos.",
+   "examples": [
+    "Press your two palms together in front of your chest. Each palm feels the other, and you cannot make only one of them feel a push.",
+    "Sit on a cushion. The cushion holds you up, and you squash the cushion.",
+    "Press a thumb on a table, and the tip turns pale. The table is pushing your thumb while your thumb pushes the table."
+   ],
+   "perspectives": [],
+   "one_view": "That forces appear in twos, one on each of the touching things, has been confirmed in every test made of it.",
+   "art": "A hand pressing into a ball of dough, with one arrow from the hand into the dough and an equal arrow from the dough into the hand.",
+   "context": "This card turns from the surface's push on you to your push on the surface, and shows they always come together."
+  },
+  {
+   "concept": "Newton's third law: every push comes with an equal push back",
+   "status": "defined",
+   "definition": "Newton's third law of motion: when one thing puts a force on a second thing, the second puts a force on the first that is equal in size and opposite in direction.",
+   "description": "Forces come in twos. How do the two compare? In 1687 Isaac Newton set it down as a law in his book called the 'Principia'. If thing A pushes thing B, then B pushes A back. The two forces are equal in size. They point in opposite directions. They last for exactly the same time. And they act on different things: one on B, one on A. You tested this on the towel. You pushed the wall away from you with your hands. The wall pushed you away from it, just as hard. The wall is fixed to a building, so it stayed. You were on a slippery towel, so you slid.",
+   "examples": [
+    "Hook two rubber bands together and pull one with each hand. Both stretch by the same amount, however you pull.",
+    "A bat that hits a ball with 500 newtons is hit by the ball with 500 newtons, which is why the bat stings your hands.",
+    "A magnet pulls a steel pin, and the pin pulls the magnet equally hard. Float each on a small lid in a bowl of water, and both drift towards each other."
+   ],
+   "perspectives": [
+    {
+     "who": "John Wallis, Christopher Wren and Christiaan Huygens, in 1668 and 1669",
+     "explanation": "These three studied what happens when two balls collide, and sent their results to the Royal Society in London. Newton named all three in his book as having found the rules of collision before him. The third law grew out of their work."
+    },
+    {
+     "who": "Émilie du Châtelet, a French mathematician",
+     "explanation": "Newton's book was in Latin and very hard to read. Du Châtelet translated it into French and added her own explanations and corrections. Her translation was printed in 1759, ten years after she died, and it is still the standard one in French."
+    }
+   ],
+   "art": "A child on a towel pushing a wall, with an arrow on the wall labelled 'child pushes wall' and an equal, opposite arrow on the child labelled 'wall pushes child'.",
+   "context": "This card states the rule for the two forces of a pair: equal in size, opposite in direction, on different things."
+  },
+  {
+   "concept": "The two pushes are equal even when the two things are very unequal",
+   "status": "defined",
+   "definition": "The forces of a pair are always the same size. What differs is what each force does, because a small mass speeds up much more than a large one under the same force.",
+   "description": "Equal pushes sound wrong when one thing is huge. When you kick a football, surely your foot pushes harder than the ball does? It does not. If your foot pushes the ball with 100 newtons, the ball pushes your foot with 100 newtons. The results look different because the two things are different. Mass is the amount of material in a thing. The ball has little mass, so 100 newtons sends it flying. Your leg and body have much more mass, so the same 100 newtons only slows your foot a little. Equal forces do not mean equal effects. The law is about the pushes, and says nothing about who moves more.",
+   "examples": [
+    "A falling mango is pulled by the Earth with about 3 newtons. The mango pulls the Earth up with about 3 newtons too. The Earth has so much mass that its move towards the mango is far too small to measure.",
+    "When a lorry and a cycle bump, each pushes the other equally hard. The cycle is thrown back because it has far less mass.",
+    "Two children on a smooth floor, one of 20 kilograms and one of 40, sit on towels and push each other's hands. Both slide, and the lighter child slides away faster."
+   ],
+   "perspectives": [],
+   "one_view": "Careful measurements of collisions between unequal things always give equal and opposite forces, and scientists agree on it.",
+   "art": "A foot kicking a football with two equal arrows marked 100 newtons, one on the ball and one on the foot, the ball shown flying far and the foot only slightly slowed.",
+   "context": "This card clears up the commonest doubt about the third law: equal pushes can have very unequal results."
+  },
+  {
+   "concept": "The two pushes never cancel, because they act on different things",
+   "status": "defined",
+   "definition": "Forces can cancel only when they act on the same thing. The two forces of a third-law pair act on two different things, so each does its own work.",
+   "description": "Here is an old puzzle. Meena pulls a cart with a rope. The cart pulls Meena back just as hard. If the two pulls are equal and opposite, why does anything move? The answer is to look at one thing at a time. Look only at the cart. What forces act on the cart? Meena's pull forward, and some rubbing at the wheels pulling back. Her pull is bigger, so the cart speeds up. The cart's pull on Meena is not a force on the cart. It acts on Meena. So it cannot cancel anything on the cart. To find out what a thing will do, add up only the forces on that thing.",
+   "examples": [
+    "When you pushed the wall from the towel, the wall's push was a force on you, and your push was a force on the wall. Nothing cancelled the wall's push on you, so you slid.",
+    "A hammer pushes a nail in, and the nail pushes the hammer back. The nail moves because of the forces on the nail. The hammer stops because of the force on the hammer.",
+    "Two children pull the two ends of a dupatta. Who moves depends on the grip of each child's feet on the floor, because the pulls from the dupatta are equal."
+   ],
+   "perspectives": [],
+   "one_view": "This is a matter of careful bookkeeping that follows from the law itself, and physicists do not disagree about it.",
+   "art": "A girl pulling a cart by a rope, drawn twice: once with only the forces on the cart shown, and once with only the forces on the girl shown.",
+   "context": "This card solves the puzzle of why equal and opposite pushes do not stop everything from moving."
+  },
+  {
+   "concept": "A resting book has two pairs, and the table's push and the Earth's pull are not a pair",
+   "status": "defined",
+   "definition": "A third-law pair is always the same kind of force between the same two things. The weight of a book and the normal force on it are two different kinds of force that both act on the book.",
+   "description": "Now return to the book on the table. The Earth pulls the book down with 10 newtons. The table pushes the book up with 10 newtons. These two are equal and opposite. Are they a third-law pair? No. Both act on the same thing, the book. They are equal only because the book is still. In a lift that starts upward, they stop being equal. The real pairs are these. The table pushes the book up, and the book pushes the table down. That is one pair, between book and table. The Earth pulls the book down, and the book pulls the Earth up. That is the second pair, between book and Earth. To find a pair, swap the two names in the sentence.",
+   "examples": [
+    "The floor pushes you up, and its partner is you pushing the floor down. The Earth pulls you down, and its partner is you pulling the Earth up.",
+    "A fish hangs from a line. The line pulls the fish up, and the fish pulls the line down. The Earth pulls the fish, and the fish pulls the Earth.",
+    "Even while a ball is falling with nothing under it, the ball and the Earth still pull each other equally."
+   ],
+   "perspectives": [],
+   "one_view": "Physicists agree on how to pick out the pairs. The mix-up of balanced forces with third-law pairs is a common slip in schoolbooks, and it is not a scientific dispute.",
+   "art": "A book on a table on a small drawing of the Earth, with four arrows in two colours: one colour for the pair between book and table, another for the pair between book and Earth.",
+   "context": "This card separates two things that look alike: balanced forces on one thing, and the two forces of a pair."
+  },
+  {
+   "concept": "You walk because the ground pushes you forward",
+   "status": "defined",
+   "definition": "To walk, a foot pushes backward on the ground. The ground pushes forward on the foot with an equal force, and that forward force moves the walker.",
+   "description": "The law has a consequence that is hard to believe at first. You cannot push yourself. Sit on the towel and push your own knees as hard as you like. You go nowhere. Only a force from outside can start you moving. So how do you walk? Watch your back foot. It presses backward on the floor. The floor grips your foot and pushes it forward. That forward push from the floor is the force that moves you. On a wet, soapy floor the foot slides back and the floor cannot grip. You stay where you are, legs working. Every step you have ever taken was the Earth pushing you along, in answer to your push.",
+   "examples": [
+    "A sprinter crouches against starting blocks so that she can push backward hard, and the blocks push her forward.",
+    "A bus tyre pushes backward on the road, and the road pushes the bus forward. On mud the tyre spins and the bus stays.",
+    "Step from a small boat to the bank, and the boat shoots backward, because your foot pushed the boat back as the boat pushed you forward."
+   ],
+   "perspectives": [],
+   "one_view": "Measurements with plates set into the floor show the backward push of the foot and the forward push of the ground directly.",
+   "art": "A walking child seen from the side, with an arrow at the back foot pointing backward into the floor and an equal arrow from the floor pointing forward on the foot.",
+   "context": "This card uses the third law to explain walking, and shows that nobody can push themselves."
+  },
+  {
+   "concept": "Swimmers, birds and rockets push something backward to go forward",
+   "status": "defined",
+   "definition": "A thing with no ground to push on moves by pushing water, air or its own burnt gas one way. That material pushes the thing the other way.",
+   "description": "A walker has the ground. What about someone with no ground under them? They push whatever is there. A swimmer sweeps water backward with her hands, and the water pushes her forward. A crow beats air down and back, and the air pushes the crow up and forward. A squid squirts a jet of water one way and shoots off the other way. A rocket has nothing around it in space. So a rocket carries its own material to push. It burns fuel and throws the hot gas out of the back at great speed. The gas pushes the rocket forward. ISRO's LVM3 rocket, which lifted Chandrayaan-3 in July 2023, weighed about 640 tonnes at lift-off, and most of that was fuel to throw backward.",
+   "examples": [
+    "Blow up a balloon and let go without tying it. The balloon pushes air out of the neck, and the air pushes the balloon across the room.",
+    "A person in a boat pushes water backward with the oar blades, and the water pushes the oars, and so the boat, forward.",
+    "A fire hose pushes back so hard on the people holding it that it often takes two firefighters to keep it steady."
+   ],
+   "perspectives": [
+    {
+     "who": "An editorial in The New York Times, January 1920",
+     "explanation": "The newspaper wrote that a rocket could not work in empty space, because it would have nothing to push against. It said that Robert Goddard, the American rocket builder, seemed not to know the physics taught in high schools."
+    },
+    {
+     "who": "Robert Goddard, and the same newspaper in July 1969",
+     "explanation": "Goddard answered that a rocket pushes against its own gas, and he tested a rocket engine inside an airless chamber to show it. As Apollo 11 flew to the Moon in 1969, the newspaper printed a correction and said that it regretted the error."
+    }
+   ],
+   "art": "A swimmer, a crow, a squid and a rocket in a row, each with one arrow showing what they push backward and an equal arrow showing the push forward on them.",
+   "context": "This card carries the third law from the ground to water, air and empty space."
+  },
+  {
+   "concept": "Roots, worms and mushrooms push on the ground and are pushed back",
+   "status": "defined",
+   "definition": "Living beings without legs also move and grow by pushing on what surrounds them. The same pair of equal forces acts on them.",
+   "description": "The law is not only for runners and rockets. A root tip grows by pushing soil aside, and the soil pushes back on the tip. Roots sense that push. A root who meets a stone turns and grows round, and a root in loose soil grows straight and fast. Over years, the roots of a peepal tree can lift paving stones and widen cracks in a wall. An earthworm grips the burrow wall with tiny bristles on some rings of their body. Then they push against that grip to stretch the front end forward. A mushroom can push up through a thin layer of road tar. In each case the being pushes, and what they push on pushes back equally hard.",
+   "examples": [
+    "A sprouting bean lifts a crust of dry soil as the shoot pushes up and the soil pushes down on the shoot.",
+    "A frog who leaps from a floating leaf sends the leaf skidding backward across the pond.",
+    "A snail moves on a ribbon of slime by sending waves of push backward along the foot against the ground."
+   ],
+   "perspectives": [
+    {
+     "who": "Plant biologists who study roots",
+     "explanation": "A root tip changes how it grows when the soil pushes back harder. Most biologists describe this as a response controlled by plant hormones. Plants sense the push and decide where to grow. Some scientists prefer to call this an automatic response."
+    }
+   ],
+   "art": "A cut-through of soil showing a root tip bending round a stone, an earthworm gripping a burrow with bristles, and a mushroom cracking a thin layer of tar.",
+   "context": "This card shows the same law at work in plants, worms and fungi."
+  },
+  {
+   "concept": "Engineers measure the ground's push and plan for the push back",
+   "status": "defined",
+   "definition": "Machines and buildings are designed around the push back: where it will go, how big it will be, and what will hold against it.",
+   "description": "Once you know every push has a partner, you start to plan for the partner. Sports scientists set a flat plate with sensors into the floor, called a force plate. It records how hard the ground pushes on an athlete's foot. In running, the ground pushes up on each landing foot with about two to three times the runner's weight. Shoe makers and doctors use these numbers. An astronaut who turns a bolt in space has a problem. The bolt pushes back, and with no floor to grip, the astronaut turns the other way. So space stations have footholds and handrails. A water sprinkler on a lawn spins because each jet pushes its arm backward.",
+   "examples": [
+    "A launch pad at Sriharikota has deep channels to carry away the hot gas, because the gas pushes down on the pad as hard as it pushes the rocket up.",
+    "The pillars of a flyover pass the push of every lorry down to the ground, and the ground pushes up on the pillars with the same force.",
+    "Good running shoes have soft soles that stretch the landing over a slightly longer time, which lowers the biggest push on the foot."
+   ],
+   "perspectives": [],
+   "one_view": "This card lists uses of the law, and the measurements behind them are routine.",
+   "art": "A runner's foot landing on a plate set in the floor, with a tall upward arrow and a small screen showing a force curve.",
+   "context": "This card shows how people use and measure the ground's push in sport, space and building."
+  },
+  {
+   "concept": "Your hand does not sink into the table because the outer parts of atoms repel each other",
+   "status": "defined",
+   "definition": "The normal force comes from the electric push between the electrons of two surfaces, together with a rule of nature that stops electrons from crowding into the same state.",
+   "description": "Card 3 said that atoms act like stiff springs. What makes them springy? Every atom has very light particles called electrons on its outside. Electrons carry electric charge, and they repel each other. That means they push each other away without touching. When your hand comes down on a table, the electrons at the surface of your skin come very close to the electrons at the surface of the wood. They push apart. There is also a deeper rule, called the exclusion principle, found by Wolfgang Pauli in 1925. It forbids electrons from being squeezed into the same state. Together these stop your hand. So the push of the floor on your feet is, deep down, an electric push.",
+   "examples": [
+    "Bring the same ends of two magnets together and feel them push apart before they meet. The push between surfaces is a different force, and it gives the same feeling at a far smaller distance.",
+    "An atom is mostly empty space, yet a table feels solid, because the push between electrons grows very strong when surfaces get close.",
+    "A water strider stands on a pond because the surface of the water pushes up on the insect's legs before the legs break through."
+   ],
+   "perspectives": [
+    {
+     "who": "Physicists who explain touch by the electric force",
+     "explanation": "At the distance where your hand stops, the electrons of the hand and of the table repel strongly. In this sense your hand never reaches the atoms of the table. It hovers a tiny distance above them."
+    },
+    {
+     "who": "Freeman Dyson and Andrew Lenard, in 1967",
+     "explanation": "These two showed by calculation that the electric push alone would not keep matter from collapsing. The exclusion principle is needed too. So solid things are solid mainly because of a rule about electrons that has no everyday picture."
+    }
+   ],
+   "art": "A zoom into the place where a fingertip meets a table, showing two layers of fuzzy electron clouds with a tiny gap and small arrows pushing them apart.",
+   "context": "This card follows the normal force down to atoms and electrons, to show what the push is made of."
+  },
+  {
+   "concept": "For forces across a distance, the push back is carried by something in between",
+   "status": "defined",
+   "definition": "Newton's third law, taken moment by moment, holds for things that touch. For things far apart, the deeper rule is that the total momentum of the things and of the field between them never changes.",
+   "description": "For touching things, the push and the push back come at the same instant. What about things far apart, such as the Sun and the Earth? Newton assumed that the pull is felt at once across any distance. Albert Einstein showed in 1915 that it cannot be so. A change in a pull travels outward at the speed of light. In 2017, detectors caught ripples in space from two dead stars colliding. The ripples and the light arrived within about 2 seconds of each other, after travelling for about 130 million years. So for a short time the two pulls of a pair may not match. Physicists keep the law in a deeper form. Momentum is mass multiplied by speed, with a direction. The total momentum of everything, including whatever carries the pull, stays the same.",
+   "examples": [
+    "Light carries momentum, so light pushes on whatever it hits. In 2010 the Japanese spacecraft IKAROS sailed through space pushed only by sunlight on a thin sheet.",
+    "The Sun's light takes a little over 8 minutes to reach us, and a change in the Sun's pull would take the same time.",
+    "When a torch is switched on, the torch is pushed back very slightly by the light leaving it."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, 1687",
+     "explanation": "Every action has an equal and opposite reaction at the same moment. This is exact for collisions and contact, and it is still how engineers work."
+    },
+    {
+     "who": "Physicists since James Clerk Maxwell and Albert Einstein",
+     "explanation": "Forces across a distance are carried by fields, which fill the space between things and take time to change. The field itself holds momentum for a while. The total is always kept, and that is the form of the law that has no known exception."
+    }
+   ],
+   "art": "The Sun and the Earth far apart with a ripple travelling between them, and a small spacecraft with a wide, thin sail being pushed by rays of sunlight.",
+   "context": "This card shows where the simple form of the third law stops, and the deeper rule that replaces it."
+  },
+  {
+   "concept": "What is a force? Science uses the word and has no final definition",
+   "status": "idea",
+   "definition": "In everyday physics a force is a push or a pull that changes how a thing moves. What a force is beyond that has no agreed answer.",
+   "description": "This whole lesson used the word force. It is fair to ask what a force is. We said a push or a pull. That is how we use the word, and it works: it lets engineers build bridges and send rockets to the Moon. It is not a full definition. 'Push' and 'pull' are only other words for force. The physicist Richard Feynman pointed out in his lectures that the usual definitions of force go round in a circle. Modern physics describes the world with fields and tiny exchanges, and in some of its theories the word force does not appear at all. So nobody has seen a force. We see what things do, and we use force as our way of keeping count. What do you think a push is?",
+   "examples": [
+    "You cannot see the floor's push on your feet. You know it is there only because you are not falling.",
+    "In Einstein's description of gravity, a falling apple is not pulled by a force at all. The apple follows the shape of space and time near the Earth.",
+    "Two people can agree on every measurement of a tug of war and still describe 'what is really going on' in different ways."
+   ],
+   "perspectives": [
+    {
+     "who": "Ernst Mach, an Austrian physicist, in 'The Science of Mechanics', 1883",
+     "explanation": "Mach argued that force and mass are not things we find in nature. They are names for patterns in how bodies change each other's motion. The third law, for him, was the way to define mass."
+    },
+    {
+     "who": "Heinrich Hertz, a German physicist, in 'The Principles of Mechanics', 1894",
+     "explanation": "Hertz was troubled that nobody could say clearly what a force is. He rebuilt the science of motion without using force as a basic idea at all. His version works and is rarely used, because forces are so handy."
+    },
+    {
+     "who": "Most engineers and teachers",
+     "explanation": "A force is whatever a spring scale measures. That is enough to do everything we need, and the question of what it 'really' is can wait."
+    }
+   ],
+   "art": "A child pressing a hand on a table with a question mark where the arrow would be, and three small thought pictures: a spring scale, a field of ripples and a curved sheet.",
+   "context": "This card says where the science runs out: the word 'force' is used every day and has no final definition."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "When a gun fires, or a cricket bowling machine throws a ball, the machine is pushed backward. This is called recoil.",
+   "evidence": "Recoil can be measured by mounting the machine on wheels. The momentum of the ball forward equals the momentum of the machine backward. Gunners have known and measured this for several hundred years."
+  },
+  {
+   "text": "The Earth and the Moon pull each other equally, and both go round a shared balance point.",
+   "evidence": "Astronomers measure a monthly wobble of the Earth. The balance point lies inside the Earth, about 4,700 kilometres from its centre, because the Earth has about 81 times the Moon's mass."
+  },
+  {
+   "text": "Light pushes on what it hits.",
+   "evidence": "Pyotr Lebedev in Russia, and Ernest Nichols and Gordon Hull in the United States, measured the push of light on thin metal vanes around 1900. Solar sails such as IKAROS in 2010 have since been pushed across space by sunlight."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "The third law, with equal and opposite forces at every instant, is an exact law of nature.",
+   "who": "Isaac Newton, and most textbooks",
+   "for": "It has passed every test for things that touch, and it gives the right answer for almost all engineering.",
+   "against": "For electric and magnetic forces between moving charges, the two forces can be unequal for a moment, because the field between them carries momentum. The exact law is that total momentum is kept.",
+   "status": "debated",
+   "context": "Physicists agree on the measurements. They differ on whether to call the third law exact with fields counted in, or an everyday rule inside a deeper one."
+  },
+  {
+   "claim": "Force is a real thing in nature.",
+   "who": "Isaac Newton's followers, against Ernst Mach in 1883 and Heinrich Hertz in 1894",
+   "for": "Forces can be measured, added and predicted, and we feel them in our muscles.",
+   "against": "We only ever observe changes in motion. Physics can be written without the idea of force, using energy or the shape of space and time, and it gives the same answers.",
+   "status": "debated",
+   "context": "This is a question about what the most basic ideas in physics are. It is still argued by physicists and philosophers."
+  },
+  {
+   "claim": "A machine could move through space by pushing on nothing and throwing nothing out.",
+   "who": "Roger Shawyer, a British engineer, who proposed the 'EmDrive' around 2001",
+   "for": "A few laboratory tests, including one at a NASA laboratory in 2016, reported a very small push from a closed metal cone filled with microwaves.",
+   "against": "Such a machine would break the rule that momentum is kept. In 2021 Martin Tajmar's team in Dresden repeated the test with more care and found that the push came from heat in the mounting. Almost all physicists reject the claim.",
+   "status": "rejected",
+   "context": "This claim shows how the push-back rule is used as a test. A result that breaks it is checked again and again until the mistake is found."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "When you jump, you push the Earth down and the Earth pushes you up. So who did the jumping?",
+   "kind": "deep",
+   "hint": "Imagine the same legs jumping from a hard floor, from loose sand and from a small raft."
+  },
+  {
+   "q": "The table pushes up on one book with 10 newtons and on five books with 50. How does a table 'know' how hard to push?",
+   "kind": "deep",
+   "hint": "Think about what a mattress does when a heavier person sits on it, and whether any knowing is needed."
+  },
+  {
+   "q": "If your hand never quite reaches the atoms of the table, have you ever really touched anything?",
+   "kind": "deep",
+   "hint": "Decide what you want the word 'touch' to mean, and then check that meaning against what the electrons do."
+  },
+  {
+   "q": "You cannot push anything without being pushed back. Is there anything at all that you can do to the world that does nothing to you?",
+   "kind": "big",
+   "hint": "Try looking, listening, speaking and thinking as well as pushing."
+  },
+  {
+   "q": "If two things always push each other equally, why do we say that one of them 'did' the pushing?",
+   "kind": "big",
+   "hint": "Look at a sentence such as 'the bat hit the ball' and try saying it the other way round."
+  },
+  {
+   "q": "An apple pulls the whole Earth as hard as the Earth pulls the apple. Does that make the apple as important as the Earth?",
+   "kind": "big",
+   "hint": "Separate the size of the pull from the size of what the pull does."
+  },
+  {
+   "q": "Nobody has ever seen a force. We only see things change how they move. So is a force something in the world, or something in our way of describing the world?",
+   "kind": "deep",
+   "hint": "Think about whether 'three' is in the world or in our counting."
+  },
+  {
+   "q": "An astronaut floating in the middle of a room, touching nothing, wants to reach the wall. What could she do, and what does that tell you about moving?",
+   "kind": "deep",
+   "hint": "List what she has with her that she could push."
+  }
+ ],
+ "story": {
+  "title": "Who Lifted Unni?",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in a kalari, a training ground for the martial art kalaripayattu, near Vadakara in Kerala. The people, the pond and the teacher's saying are imagined. What is real: rafts of banana stems, the way a jump from something that gives way is lower, and that a branch dips when a bird takes off. What a crow senses on take-off is not known to anyone.",
+  "text": [
+   "The kalari floor was packed red earth, swept smooth before sunrise. Unni, who was nine, stood in the middle of it and jumped. He jumped again. He could touch the lowest knot on the rope that hung from the roof beam, and never the second.",
+   "'My legs are not strong enough,' he told Devaki gurukkal. She had taught in this kalari for thirty years. 'Give me exercises for stronger legs.'",
+   "'Maybe,' she said. 'First come outside. Farida, bring the measuring stick.'",
+   "Farida was twelve and had been training since she was six. She walked ahead of them to the back of the yard. A heap of loose river sand lay there for the builders, and beyond it was the pond.",
+   "'Jump from the sand,' said the gurukkal. 'As high as you can.'",
+   "Unni climbed on to the heap, bent his knees and pushed. His feet went down into the sand to the ankles. He hardly left the heap. Farida held the stick beside him. 'One hand lower than on the floor,' she said.",
+   "'The sand cheated,' said Unni.",
+   "'Now the raft,' said the gurukkal.",
+   "Three banana stems tied with coir floated at the edge of the pond, where the younger children played. Unni stepped on. The raft dipped and wobbled. He bent his knees and pushed with everything he had. The raft plunged down and shot out from under him. Unni went up about a finger and then down into the pond, up to his chest.",
+   "He stood there dripping. Farida was trying not to laugh.",
+   "'Same legs, three times,' said the gurukkal. 'Tell me what changed.'",
+   "'What I jumped from,' said Unni.",
+   "'So what lifts you?'",
+   "'My legs,' said Unni. Then he was less sure. 'My legs push me up.'",
+   "'Your legs push down,' said Farida. 'Look which way they straighten. They push whatever is under your feet. On the raft your legs pushed the raft, and the raft went. Did anything push you?'",
+   "Unni thought about how the raft had felt, like stepping on a stair that was not there. 'Nothing was there to push on.'",
+   "'Something was there. It gave way,' said the gurukkal. 'You can push on a thing only as hard as the thing can push on you. The two are always the same size. The raft could not push you hard, because it slid away. So your legs could not push the raft hard, strong or not. The sand held for a moment and then gave. The floor does not give.'",
+   "'So the floor lifts me,' said Unni slowly. That sounded wrong too. The floor had never lifted him while he stood still thinking about rope knots.",
+   "'My teacher used to say the floor is the first teacher in a kalari,' said the gurukkal. 'I took it as a saying about respect. Then one day I watched a crow, and I thought it might simply be true.'",
+   "She pointed. A crow had landed on a thin branch of the jackfruit tree. The branch bent under them and swayed. After a moment the crow crouched and took off. The branch went down as the crow went up. Then it sprang back, shaking its leaves.",
+   "'The crow pushed the branch down,' said Unni. 'And the branch pushed the crow up.'",
+   "'A thick branch would have been a better start,' said Farida. 'It would have pushed back harder.'",
+   "'But the floor did not go down when I jumped,' said Unni.",
+   "'It did,' said Farida. 'The floor is fixed to the whole Earth. You pushed the whole Earth down, and the Earth is so massive that it moved less than anyone could ever measure. You have much less mass, so you went up to the first knot.'",
+   "Unni climbed out of the pond and walked back into the kalari. He stood on the red earth and felt it under his wet feet, hard and still. He bent his knees. This time he did not think about going up. He thought about pushing the whole floor down, fast, with both feet at once.",
+   "His fingers closed on the second knot.",
+   "He hung there for a moment, swinging. 'Was that me,' he asked, 'or the floor?'",
+   "Nobody answered him."
+  ],
+  "epiphany": "A jump is not something legs do alone. Legs push the ground down, and the jumper rises only as hard as the ground can push back.",
+  "ask": [
+   "Unni's legs were the same on the floor, the sand and the raft. Why were the three jumps so different?",
+   "Farida said that Unni pushed the whole Earth down. Do you agree? How could anyone check?",
+   "Unni asked if the jump was his or the floor's. What would you tell him?",
+   "The teacher's saying was that the floor is the first teacher. Is that only a saying, or does it say something true about pushes?"
+  ],
+  "art": [
+   "A boy jumping on a packed earth floor, reaching for a knotted rope hanging from a roof beam.",
+   "The same boy in mid-push on a small banana-stem raft that is plunging down and shooting away across a pond.",
+   "A crow taking off from a thin branch, the branch bent down as the bird rises."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about two thousand years, most scholars followed Aristotle. He taught that a force belongs to the one who pushes. The horse pulls the cart, and the cart does nothing to the horse. A stone rests on the ground because it has reached its place, and the ground only blocks the way. This fitted what people saw: the pusher moves and tires, and the ground looks idle. The change began with collisions. In 1668 and 1669, John Wallis, Christopher Wren and Christiaan Huygens each sent the Royal Society in London rules for what happens when two balls hit. In every case, what one ball gained in motion the other lost. In 1687 Isaac Newton made this a law for all forces and named those three men. He tested it by swinging two hanging balls of different materials against each other, and by floating a magnet and a piece of iron on water. Émilie du Châtelet's French translation, printed in 1759, carried the idea across Europe with her own explanations added.",
+  "who": "Aristotle, John Wallis, Christopher Wren, Christiaan Huygens, Isaac Newton, Émilie du Châtelet",
+  "when": "About 350 BCE to 1759",
+  "wrong_idea": "A push goes one way, from the one who pushes to the one who is pushed, and a floor or a wall does nothing. It was believable because the pusher is the one who gets tired and the ground never seems to move. Collisions and floating magnets showed that both sides are always pushed equally."
+ },
+ "roots": {
+  "context": "You have learnt that the ground pushes up on you and that every push comes with a push back. Now we ask what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "On the towel, you pushed your own knees and went nowhere. You pushed the wall, and the wall sent you sliding. So you cannot move yourself. Every step you have taken was a push from the ground, given in answer to your push on it. Moving 'by yourself' has always been something you and the Earth do together.",
+   "habit": "We say 'I walked', 'I jumped' and 'I stood up' as if a body moved itself and the ground were only a place to do it. The words make each mover look complete alone. The test shows that a body with nothing to push on cannot even start.",
+   "evidence": "In the Sliding Seat test, pushing your own knees moved you no tiles at all. Pushing the wall moved you one or more tiles, and pushing a light carton sent you and the carton opposite ways."
+  },
+  "three": {
+   "who_am_i": "You have never taken a step alone. Each time you move, something pushes you: the floor, the water, the air. When you look for the one who is doing the walking, you find your legs and the Earth working as one pair. So the edge between you and the ground is less sharp than it feels.",
+   "what_is_life": "A root, a worm and a crow all get about in the same way. They push on the world, and the world pushes back. A living being cannot act on their surroundings without being acted on. To be alive is to be in this exchange all the time.",
+   "what_is_this_world": "No force has ever been found alone. Each one is half of a pair between two things. So the world is not made of separate things that sometimes meet. Whatever one thing does to another, the second does back in the same moment."
+  },
+  "thread": "The third law says that a push is not something one thing does to another. A push is one event between two things, felt from both sides. This lesson's science stops there. It points further. If nothing can act without being acted on, then no thing in the world is only a doer and no thing is only done to. Consciousness is the ground from which both sides of every push arise, so the pusher and the pushed are that one ground meeting itself. Most physicists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Atharva Veda 12.1, the hymn to the Earth, verse 12",
+    "teaching": "The poet says: the Earth is my mother, and I am her child. The hymn praises the Earth as the one who bears and holds up all who live on her.",
+    "link": "The hymn speaks of gratitude and belonging, not of newtons. The lesson's science adds a plain fact that fits beside it. At every moment the ground pushes up on you with exactly the force needed to hold you."
+   },
+   {
+    "source": "Tao Te Ching, chapter 2",
+    "teaching": "Being and non-being give birth to each other. Difficult and easy complete each other. Long and short shape each other. Before and after follow each other.",
+    "link": "Lao Tzu says that opposites arise together and that neither can exist alone. A push and its push back are a small, exact case. They begin and end at the same moment, and nobody has found one without the other."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'Peace Is Every Step', 1991",
+    "teaching": "He asks the reader to walk slowly and with full attention, as if kissing the Earth with the feet at every step.",
+    "link": "He is teaching attention, not physics. The lesson gives a reason to try it. Each step really is an exchange with the Earth, a push given and a push returned."
+   }
+  ],
+  "science": [
+   {
+    "text": "Forces always come as pairs between two things. The total momentum of any closed set of things never changes.",
+    "status": "settled"
+   },
+   {
+    "text": "What a force is, beyond a way of keeping count of changes in motion, has no agreed definition.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most working physicists",
+   "view": "The third law is a statement about momentum being kept, and it follows from the fact that the laws of physics are the same at every place. It says nothing about meaning. A child and the Earth are two separate collections of atoms that exchange momentum, and calling them 'one' adds nothing that can be measured."
+  },
+  "practice": {
+   "title": "Feeling the floor answer",
+   "mins": 3,
+   "say": "Stand with bare feet on the floor and close your eyes. Feel where the floor meets your feet. That pressure is the floor pushing up on you. Now slowly lean your weight on to your left foot. Feel the push grow there and fade under the right foot. Lean slowly to the right. Come back to the middle. Now press down a little harder, as if you were about to jump, and feel the floor answer. Stand still for three breaths and just notice that you are being held.",
+   "kid": "Stand with bare feet and close your eyes. Feel the floor pushing up on your feet. Lean slowly to the left, then to the right, and feel the push move. Press down a little harder, and feel the floor answer. Stand still for three breaths and notice that you are being held."
+  },
+  "ask": [
+   "If you cannot move without something to push on, in what sense do you move 'by yourself'?",
+   "The floor pushes exactly as hard as you press. Is the floor answering you, or are the two pushes one thing seen from two sides?",
+   "Can you think of anything you do that changes something else and leaves you unchanged?"
+  ],
+  "art": "A child standing barefoot with eyes closed on a floor, with a soft pair of arrows at the feet, one down into the floor and one up into the feet."
+ },
+ "open_questions": [
+  {
+   "q": "What is a force, beyond a push or a pull?",
+   "why_open": "Physics has working definitions that go round in a circle, and some of its deepest theories do not use the word at all. No agreed final definition exists."
+  },
+  {
+   "q": "Why do electrons obey the exclusion principle, which makes solid things solid?",
+   "why_open": "The principle is built into the mathematics of quantum physics and has passed every test. There is no simple picture of why nature works this way."
+  },
+  {
+   "q": "Is momentum kept exactly, in every case, everywhere in the universe?",
+   "why_open": "It has held in every test so far. For the universe as a whole, where space itself is stretching, physicists still discuss how to state the rule properly."
+  },
+  {
+   "q": "How do plant roots measure the push of the soil and choose a path?",
+   "why_open": "Biologists have found some of the sensors and hormones involved. How a root tip puts the signals together to decide where to grow is known only in part."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, plain writing, living beings are never 'it'."
+  ],
+  "science": [
+   "Isaac Newton, 'Principia', 1687: the laws of motion and the scholium that follows them.",
+   "Émilie du Châtelet, French translation of the 'Principia' with commentary, printed 1759.",
+   "Ernst Mach, 'The Science of Mechanics', 1883.",
+   "Heinrich Hertz, 'The Principles of Mechanics', 1894.",
+   "Richard Feynman, 'The Feynman Lectures on Physics', volume 1, chapter on the characteristics of force.",
+   "Freeman Dyson and Andrew Lenard, 'Stability of Matter', Journal of Mathematical Physics, 1967.",
+   "LIGO and Virgo collaborations, reports on the neutron star merger GW170817, 2017.",
+   "The New York Times, editorial of 13 January 1920 and correction of 17 July 1969.",
+   "NCERT Science textbooks, chapters on force and the laws of motion."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The cards run in one line: the still book is pushed up, the name of that push, how a hard surface can push, how the push sizes itself, its limit, its direction, when it differs from weight, then the second half (you push the floor too), the law, the two usual doubts (unequal things, cancelling), the two pairs of a resting book, walking, swimming and rockets, other living beings, engineering, atoms, forces across a distance, and what a force is. No step needs flame, heat or mains electricity. The laser and mirror demonstration is described only and is not for a child to do.",
+  "main_investigation": "The Sliding Seat test. On a smooth tiled floor, the child sits on a folded towel with feet lifted and pushes (a) their own knees, (b) a wall, gently and then hard, (c) the wall with a bag of books on the lap, and (d) a light empty carton. Guess first each time, do each three times, and count the tiles slid. Backup for a rough floor: sit on a flattened carton or a smooth plastic sheet. Keep the space behind the child clear, and have a grown-up nearby.",
+  "verify": [
+   "Latin 'norma' as a carpenter's square and the origin of 'normal' for 'at right angles' (check a dictionary of word origins).",
+   "Vaisheshika Sutra: falling from heaviness in the absence of contact (commonly cited as 5.1.7; check a translation before adding a verse number).",
+   "Wallis, Wren and Huygens on collisions, 1668 to 1669, and Newton naming them (check the scholium to the laws of motion).",
+   "Du Châtelet's translation printed in 1759 and still the standard French version.",
+   "The New York Times editorial of January 1920 about Goddard and the correction of July 1969 (check the exact wording).",
+   "LVM3 lift-off mass of about 640 tonnes, and Chandrayaan-3 launched in July 2023 (check the ISRO page).",
+   "Ground push in running of about two to three times body weight (check a sports science source).",
+   "Dyson and Lenard, 1967, on the exclusion principle and the stability of matter. Pauli's principle dated 1925.",
+   "GW170817: ripples and light arriving within about 2 seconds after about 130 million years.",
+   "IKAROS solar sail, Japan, 2010.",
+   "Feynman Lectures, volume 1, chapter 12, on the circular definition of force (check chapter number).",
+   "Mach 1883 and Hertz 1894 as described.",
+   "Earth and Moon balance point about 4,700 kilometres from Earth's centre, and the mass ratio of about 81.",
+   "Lebedev, and Nichols and Hull, measuring the push of light around 1900.",
+   "EmDrive: Shawyer about 2001, the 2016 NASA laboratory paper, and Tajmar's 2021 result in Dresden.",
+   "Atharva Veda 12.1.12, 'the Earth is my mother, I am her child' (check a translation).",
+   "Thich Nhat Hanh's line about kissing the Earth with the feet (check it is in 'Peace Is Every Step').",
+   "Earthworm bristles gripping the burrow, mushrooms pushing through tar, and roots turning at obstacles.",
+   "Lift numbers: 300, 330 and 270 newtons are an illustration for a 30-kilogram child, not a measurement."
+  ],
+  "flashcard_words": [
+   "force",
+   "weight",
+   "normal force",
+   "right angle",
+   "contact force",
+   "atom",
+   "newton",
+   "mass",
+   "surface",
+   "friction",
+   "slope",
+   "Newton's third law",
+   "pair of forces",
+   "opposite",
+   "recoil",
+   "rocket",
+   "force plate",
+   "electron",
+   "repel",
+   "exclusion principle",
+   "field",
+   "momentum",
+   "kalari"
+  ]
+ }
+}

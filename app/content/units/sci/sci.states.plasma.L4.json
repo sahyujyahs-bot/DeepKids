@@ -1,0 +1,677 @@
+{
+ "id": "sci.states.plasma.L4",
+ "title": "Plasma, the fourth state: what lightning, a tube light and the Sun have in common",
+ "level": 4,
+ "summary": {
+  "text": "Heat ice and it becomes water. Heat water and it becomes steam. What do you get if you keep on heating the steam? In this lesson you learn that atoms can be pulled apart into charged pieces, and that a gas made of such pieces is a fourth state called plasma. You split the light of different lamps with an old CD to see the mark that a glowing plasma leaves, and you follow plasma from a tube light to lightning, the Sun and most of the visible universe.",
+  "art": "A row of four pictures joined by arrows: an ice cube, a tumbler of water, steam from a vessel, and a glowing tube light beside a lightning flash and the Sun."
+ },
+ "intro": {
+  "hook": "A lightning flash, the Sun and the glow inside a tube light do not look alike. One is over in a blink, one has shone for billions of years, and one hangs on the wall. Why would a scientist put all three in the same group?",
+  "text": "You know three states of matter: solid, liquid and gas. There is a fourth, and you have seen it every day of your life without being told its name. It is called plasma. To understand it, you first need to look inside an atom. Then you will see why plasma glows, why it carries electricity, and why most of the matter that telescopes can see is in this state.",
+  "art": "A child at a window during a storm, with a tube light glowing on the wall behind her and a lightning flash outside."
+ },
+ "outcomes": [
+  "I can say what an atom is made of, and what it means for an atom to lose an electron.",
+  "I can say what plasma is: a gas in which many atoms have been split into free electrons and ions.",
+  "I can name two ways to make a plasma, by great heat and by electricity, and give an example of each.",
+  "I can name three things a plasma does that an ordinary gas does not: it glows, it carries electric current, and magnets steer it.",
+  "I can split a lamp's light with a CD and tell a glowing gas from a glowing solid by the pattern of colours.",
+  "I can explain how the light of a star tells us what the star is made of, and name Meghnad Saha and Cecilia Payne.",
+  "I can say what to do to stay safe when there is lightning.",
+  "I can explain why 'four states of matter' is a useful count and not a final one."
+ ],
+ "explanations": [
+  {
+   "concept": "Each change of state comes from particles gaining energy, so what comes after gas?",
+   "status": "defined",
+   "definition": "A state of matter is a way that the particles of a substance are arranged and move. Adding energy can change one state into another.",
+   "description": "Start with ice. Its particles are locked in place and only jiggle. Heat the ice, and the particles jiggle hard enough to slide past each other. That is liquid water. Heat the water, and the particles break free of each other and fly about. That is a gas, called steam or water vapour. Each step came from giving the particles more energy. So a fair question is this. If you keep giving energy to a gas, does anything new happen? For a long time people assumed the answer was no. A gas would only get hotter. The answer is yes, and to see why, we must look inside the particles themselves.",
+   "examples": [
+    "A block of ice from the freezer, the water it melts into and the steam above a cooker are the same substance in three states.",
+    "Steam at 100 degrees and steam at 1,000 degrees are both gas. Nothing new has happened yet between them."
+   ],
+   "perspectives": [],
+   "one_view": "That heating changes solids into liquids and liquids into gases is measured and agreed. The other lessons on solids, liquids and gases cover those changes fully.",
+   "art": "Three jars showing particles locked in rows, particles sliding in a heap, and particles flying apart, with a fourth jar holding only a question mark.",
+   "context": "This card recalls that each change of state comes from added energy, and asks what lies beyond gas."
+  },
+  {
+   "concept": "Inside an atom: a nucleus with positive charge and electrons with negative charge",
+   "status": "defined",
+   "definition": "An atom is the smallest piece of an element. It has a tiny heavy centre called the nucleus, which carries positive electric charge, and one or more very light electrons, which carry negative charge.",
+   "description": "The particles of a gas are atoms, or small groups of atoms called molecules. An atom is not a solid ball. It has parts. At the centre is the nucleus, which is tiny and holds nearly all the atom's mass. Around the nucleus are electrons, which are thousands of times lighter. The nucleus and the electrons carry electric charge. Charge comes in two kinds, named positive and negative. Opposite kinds attract each other, and that attraction holds the electrons to the nucleus. In a whole atom the positive charge and the negative charge are equal, so from outside the atom has no charge at all. We call such an atom neutral.",
+   "examples": [
+    "A hydrogen atom, the simplest, has one electron. A neon atom has 10, and a sodium atom has 11.",
+    "Rub a plastic comb on dry hair and it picks up tiny bits of paper. Rubbing moved some electrons from the hair to the comb, so the comb is no longer neutral."
+   ],
+   "perspectives": [
+    {
+     "who": "J. J. Thomson, in Cambridge in 1897",
+     "explanation": "He studied the glow in a glass tube with most of the air pumped out and electricity passed through it. He showed that the glow carried particles far lighter than any atom, the same whatever gas or metal he used. These were electrons, and they proved that atoms have parts."
+    },
+    {
+     "who": "Kanada's Vaisheshika school in India, and Democritus in Greece, both more than 2,000 years ago",
+     "explanation": "Both taught that matter is made of tiny particles that cannot be cut. The word 'atom' comes from the Greek for 'uncuttable'. They were right that matter comes in tiny units. The atoms of modern science turned out to have parts and can be taken apart."
+    }
+   ],
+   "art": "A simple drawing of an atom with a small centre marked plus and a few small dots marked minus around it, with a note that the drawing is not to scale.",
+   "context": "This card looks inside the atom and introduces the nucleus, the electron and the two kinds of electric charge."
+  },
+  {
+   "concept": "An atom can lose an electron, and there are two ways to make that happen",
+   "status": "defined",
+   "definition": "An ion is an atom that has lost or gained electrons, so that it carries electric charge. Making ions from neutral atoms is called ionising.",
+   "description": "Since an electron is only held by attraction, a hard enough knock can pull it away. What is left is an atom with more positive charge than negative. Such a charged atom is called an ion. The electron that left is now a free electron. There are two ways to give the knock. The first is heat. In a very hot gas the atoms fly so fast that their crashes tear electrons off. For most gases this begins at several thousand degrees Celsius. The second way is electricity. A strong electric push speeds up the few free electrons that any gas already holds. They crash into atoms and knock out more electrons, which knock out more.",
+   "examples": [
+    "At about 10,000 degrees Celsius most of the atoms in a hydrogen gas have lost their electron.",
+    "In dry weather, pulling off a nylon sweater in the dark can give tiny sparks. A strong electric push across a thin layer of air has ionised it for an instant."
+   ],
+   "perspectives": [],
+   "one_view": "How much energy it takes to remove an electron has been measured for every element. There is one accepted account of it.",
+   "art": "Two panels: fast atoms colliding and an electron flying off, labelled 'by heat'; and an electron pushed along by an arrow, striking an atom and freeing a second electron, labelled 'by electricity'.",
+   "context": "This card explains ions and free electrons and gives the two ways, heat and electricity, to ionise a gas."
+  },
+  {
+   "concept": "Plasma is a gas in which many atoms have been split into ions and free electrons",
+   "status": "defined",
+   "definition": "Plasma is a state of matter made of free electrons and ions, often mixed with neutral atoms, in which the charged particles are numerous enough to change how the whole behaves.",
+   "description": "Now we can answer the opening question. Keep giving energy to a gas, and its atoms come apart into ions and free electrons. A gas in which a good share of the atoms have been split like this is called plasma. It is counted as the fourth state of matter. The plasma as a whole is still neutral, because the positive ions and the negative electrons balance. But the charges are now loose, and loose charges behave very differently from whole atoms. In 1879 the English scientist William Crookes studied a glowing gas in a glass tube and called it 'radiant matter', a fourth state. In 1928 the American chemist Irving Langmuir gave it the name plasma.",
+   "examples": [
+    "The glowing gas inside a lit tube light is plasma. When the light is switched off, the ions and electrons join up again and it is an ordinary gas.",
+    "The bright path of a lightning flash is plasma for a fraction of a second."
+   ],
+   "perspectives": [],
+   "one_view": "Physicists agree on what plasma is. Whether it deserves to be counted as a separate state in the same way as solid, liquid and gas is discussed in a later card.",
+   "art": "A jar of gas drawn as whole atoms, and beside it the same jar with atoms split into plus-marked ions and minus-marked electrons, glowing faintly.",
+   "context": "This card defines plasma and tells who first described and named it."
+  },
+  {
+   "concept": "Loose charges give plasma three powers that a gas does not have",
+   "status": "defined",
+   "definition": "A plasma carries electric current, is steered by magnets and electric pushes, and usually gives out light. An ordinary gas does none of these.",
+   "description": "Why give plasma its own name? Because the loose charges change what the matter can do. First, plasma carries electric current. A current is a flow of charge, and air has almost no free charges, so air is an insulator. Plasma is full of them. Second, magnets steer plasma. A moving charge is pushed sideways by a magnet, so the particles of a plasma spiral along the direction of a magnetic field. A magnet has almost no effect on ordinary air. Third, plasma usually glows. So a plasma can be held, bent and shaped without touching it, by magnets alone. No ordinary gas allows that.",
+   "examples": [
+    "Air between two wires does not carry current. Once a spark turns that air into plasma, current flows through it easily.",
+    "In photographs of the Sun's edge, glowing plasma forms great arches. The arches trace the Sun's magnetic field, the way iron filings trace a bar magnet's field."
+   ],
+   "perspectives": [],
+   "one_view": "These three behaviours are measured in every plasma laboratory and follow from the known laws of electricity and magnetism.",
+   "art": "Three small panels: a current arrow passing through a glowing gas, charged dots spiralling along a curved magnetic field line, and a glowing tube.",
+   "context": "This card gives the three behaviours that set plasma apart from an ordinary gas."
+  },
+  {
+   "concept": "Why plasma glows, and why each gas glows in its own colours",
+   "status": "defined",
+   "definition": "An atom that has been given extra energy gives it out again as light of particular colours. The set of colours is different for each element and is called its spectrum.",
+   "description": "The third power, the glow, carries information. In a plasma, electrons keep being knocked about and caught again. Each time an electron settles back into an atom, the atom gives out a small flash of light. The colour of that flash depends on the kind of atom. Neon gives mostly red and orange. Sodium gives a strong yellow-orange. Mercury gives violet, blue and green. So the light of a glowing gas, spread out into its colours, shows a few separate bright bands. A hot solid, such as the wire in an old bulb, gives a smooth rainbow with no gaps. The pattern of bands is called a spectrum, and it works like a fingerprint for the element.",
+   "examples": [
+    "Spill a little salty water on a gas flame, and the flame flashes yellow-orange. Salt holds sodium, and that is sodium's colour. Only a grown-up should be near the flame.",
+    "In the CD Rainbow Test, a tube light's reflection in a CD breaks into separate coloured images, while a torch bulb gives one smooth smear of rainbow.",
+    "On 18 August 1868, during a total eclipse of the Sun watched from Guntur in Andhra Pradesh, the French astronomer Pierre Janssen recorded a yellow band in the Sun's light that matched no known element. The element was later named helium, after the Greek word for the Sun."
+   ],
+   "perspectives": [],
+   "one_view": "That each element gives its own set of colours was shown by Gustav Kirchhoff and Robert Bunsen in about 1860 and has been confirmed for every element since.",
+   "art": "Two strips side by side: a smooth rainbow labelled 'hot solid' and a dark strip with a few separate bright lines labelled 'glowing gas', with a small CD catching light from a tube.",
+   "context": "This card explains the glow of a plasma and shows that the colours identify the element, which is what the CD test looks for."
+  },
+  {
+   "concept": "Lightning is air turned to plasma by a giant electric push",
+   "status": "defined",
+   "definition": "A lightning flash is a huge spark. A very large electric push between a cloud and the ground, or between clouds, ionises a path of air, and current flows through that path of plasma.",
+   "description": "The largest plasma most of us see up close is lightning. Inside a storm cloud, ice grains and water drops rub and collide, and charge builds up. Air is an insulator, so the charge cannot flow away. The push grows until it tears electrons from the air's atoms along a thin, crooked path. That path is now plasma, and plasma carries current. A huge current rushes through it. The path heats to about 30,000 degrees Celsius, roughly five times hotter than the surface of the Sun, and glows white. Lightning kills more than 2,000 people in India every year. When you hear thunder, go inside a building. Stay away from open fields, water, tall trees and metal poles. If someone is struck, call 112 at once.",
+   "examples": [
+    "Around the whole Earth there are about 45 lightning flashes every second.",
+    "The crack of a spark from a battery-run mosquito bat is a very small flash of the same kind. Do not touch the mesh.",
+    "Farmers, fishers and people who work outdoors are struck most often, because they are far from shelter when a storm arrives."
+   ],
+   "perspectives": [
+    {
+     "who": "The Rig Veda and later Indian tradition",
+     "explanation": "Lightning is the vajra, the weapon of Indra, who brings the rains. The hymns join lightning to the monsoon storm. That link is real: in India most lightning comes with the storms before and during the rains."
+    },
+    {
+     "who": "Atmospheric scientists today, including those at the Indian Institute of Tropical Meteorology in Pune",
+     "explanation": "They can map flashes as they happen and warn people through phones. They still cannot fully explain how a flash begins. The electric push measured inside clouds seems too weak to ionise air unaided, and what gives the first kick is argued over."
+    }
+   ],
+   "art": "A storm cloud with plus and minus marks, a jagged white channel to the ground with a zoom showing split atoms, and a family walking into a building.",
+   "context": "This card explains lightning as a path of plasma and gives the safety rules for a thunderstorm."
+  },
+  {
+   "concept": "A plasma does not have to be hot to touch: the tube light",
+   "status": "defined",
+   "definition": "In a low-pressure lamp, electricity makes a plasma whose electrons are very energetic while the gas as a whole stays only a little above room temperature.",
+   "description": "Lightning suggests that plasma must be fiercely hot. A tube light shows that this is not so. The glass tube holds a little mercury vapour and argon gas, at a pressure far lower than the air's. Electricity pushes the free electrons along the tube. They are very light and pick up speed quickly. They move as fast as particles in a gas at more than 10,000 degrees. But the gas is so thin that the electrons rarely pass their energy on to the heavy atoms. So the atoms stay cool, and the glass is only slightly hot to the hand. Heat is one road to plasma. Electricity is another, and it can make a plasma that is cool overall.",
+   "examples": [
+    "The mercury plasma in a tube light gives out mostly ultraviolet light, which we cannot see. A white powder coating inside the glass takes in the ultraviolet and gives out white light.",
+    "Red shop signs with bent glass tubing hold neon. The French engineer Georges Claude showed the first neon lamps in Paris in 1910.",
+    "The orange street lamps on many older roads hold sodium vapour, which is why their light has that one colour."
+   ],
+   "perspectives": [],
+   "one_view": "The temperatures of the electrons and of the gas inside such lamps have both been measured, and they differ greatly. This is standard lamp physics.",
+   "art": "A cut-away tube light with small fast electrons streaking along, large slow atoms drifting, a white coating on the glass, and a hand resting safely on the tube's surface.",
+   "context": "This card corrects the idea that plasma is always extremely hot, using the tube light as the example."
+  },
+  {
+   "concept": "Is a flame a plasma? Scientists do not all give the same answer",
+   "status": "debated",
+   "definition": "A flame is hot glowing gas in which a very small share of the atoms are ionised. Whether that share is enough to call the flame a plasma depends on where the line is drawn.",
+   "description": "Lightning is a hot plasma and a tube light is a cool one. So what about the flame of a lamp or a gas stove? A flame is a gas hot enough to glow, at roughly 1,000 to 2,000 degrees. That is not hot enough to split most of its atoms. But the burning does make a few ions and free electrons. A candle flame placed between two charged metal plates is pulled sideways, which a neutral gas would not be. So a flame has some loose charges, but very few: far fewer than one atom in a million in a candle flame. The lessons on fire explain what a flame is. Here the question is only what to call it.",
+   "examples": [
+    "A very hot welding flame, or the exhaust of a rocket, has far more ions than a candle flame and is more readily called a plasma.",
+    "Some flame-based gas alarms work by measuring the tiny electric current that a flame can carry."
+   ],
+   "perspectives": [
+    {
+     "who": "Many plasma physicists",
+     "explanation": "A plasma is a gas where the charges are numerous enough to act together and change how the whole behaves. In a candle flame they are too few. The flame behaves like a hot gas, so it is not a plasma."
+    },
+    {
+     "who": "Other physicists and many chemistry teachers",
+     "explanation": "A flame carries current and is bent by an electric push. Those are marks of a plasma. It is fair to call a flame a weak plasma, or a partly ionised gas, and say how weak."
+    }
+   ],
+   "art": "A candle flame between two metal plates marked plus and minus, the flame leaning towards one plate, with a tiny count of ions shown among many neutral atoms.",
+   "context": "This card shows that the edge between gas and plasma is not sharp, using a flame as the case scientists describe in different ways."
+  },
+  {
+   "concept": "The Sun is a ball of plasma",
+   "status": "defined",
+   "definition": "The Sun is a star: a huge ball of plasma, mostly hydrogen and helium, held together by its own gravity and heated from its centre.",
+   "description": "From the smallest plasmas we go to the nearest great one. The Sun has no solid ground and no liquid sea. It is plasma all the way through. Its visible surface is at about 5,500 degrees Celsius, and its centre is at about 15 million degrees. At the centre the nuclei of hydrogen atoms crash together hard enough to join into helium. This joining is called fusion, and it releases the energy that reaches us as sunlight. Because the Sun is plasma, magnets shape it. Its dark patches, called sunspots, are places where strong magnetic fields hold back the flow of heat. The Kodaikanal Solar Observatory in Tamil Nadu has photographed the Sun on most clear days since the early 1900s.",
+   "examples": [
+    "In 1909, at Kodaikanal, the astronomer John Evershed found that gas flows outward across sunspots. The flow still carries his name.",
+    "The Sun is so large that more than a million Earths would fit inside it.",
+    "Never look at the Sun directly, with or without a telescope or a CD. It can damage the eyes for life."
+   ],
+   "perspectives": [
+    {
+     "who": "William Herschel, the astronomer who discovered Uranus, writing in 1795",
+     "explanation": "He suggested that the Sun was a cool, dark, solid world under a layer of bright clouds, and might even have beings living on it. Sunspots, he thought, were holes in the clouds. With no way yet to read the Sun's light, this was a reasonable guess."
+    },
+    {
+     "who": "Astronomers since the 1920s",
+     "explanation": "The Sun's light shows it to be far too hot for any solid or liquid. Its mass and size give a density that fits a ball of hot ionised gas. Waves that cross the Sun's inside, studied since the 1960s, confirm this picture."
+    }
+   ],
+   "art": "A cut-away of the Sun showing a bright core labelled 15 million degrees, a surface labelled 5,500 degrees with dark sunspots, and looping arches at the edge.",
+   "context": "This card moves from plasmas on Earth to the Sun, and explains fusion and sunspots in one line each."
+  },
+  {
+   "concept": "Reading a star by its light: Meghnad Saha and Cecilia Payne",
+   "status": "defined",
+   "definition": "The spectrum of a star, read with Saha's ionisation equation, tells how hot the star is and which elements it holds.",
+   "description": "How can anyone say what the Sun is made of without going there? By its light. Recall that each element gives its own colours. Astronomers had spread out the light of thousands of stars and found many patterns. They could not explain why stars differed. In 1920 Meghnad Saha, a young physicist in Calcutta, worked out an equation. It tells how many atoms of an element are ionised at a given temperature and pressure. With it, a star's pattern could be read as a thermometer. In 1925 Cecilia Payne used Saha's equation in her research at Harvard. She found that stars are made almost wholly of hydrogen and helium. Her seniors thought this impossible, and she was pressed to call her result doubtful. Within a few years it was confirmed.",
+   "examples": [
+    "A blue-white star such as Sirius is hotter than the yellow Sun, and a red star such as Betelgeuse is cooler. Saha's equation explains the different patterns in their light.",
+    "The astronomer Annie Jump Cannon and her colleagues at Harvard sorted the light of several hundred thousand stars by eye. Payne built on that catalogue."
+   ],
+   "perspectives": [
+    {
+     "who": "Henry Norris Russell and most astronomers before 1925",
+     "explanation": "They held that the Sun and stars were made of much the same mix of elements as the Earth's crust, only hotter. The Sun's light does show iron, calcium and sodium strongly, so this seemed sound."
+    },
+    {
+     "who": "Cecilia Payne, in her thesis of 1925",
+     "explanation": "Saha's equation shows that at a star's temperature most hydrogen is ionised and leaves only a weak mark, even when there is a great deal of it. Allowing for that, hydrogen and helium far outweigh everything else. Russell reached the same result by another route in 1929 and accepted it."
+    }
+   ],
+   "art": "A strip of starlight spread into colours with dark and bright lines, a young man at a desk in Calcutta writing an equation, and a young woman at Harvard holding a glass photographic plate.",
+   "context": "This card tells how the light of a plasma let two young scientists work out what stars are made of."
+  },
+  {
+   "concept": "The Sun's outer plasma is far hotter than its surface, and nobody is sure why",
+   "status": "idea",
+   "definition": "The corona is the thin outer plasma of the Sun. It is at more than a million degrees, while the surface below it is at about 5,500 degrees. The cause of this is not settled.",
+   "description": "Reading the Sun's light gave a result that still has no agreed explanation. Above the Sun's bright surface is a thin outer layer of plasma called the corona. It can be seen as a pale crown during a total eclipse. Its light shows atoms that have lost many electrons, which happens only above a million degrees. So the corona is hundreds of times hotter than the surface beneath it. That is like finding the air a metre above a stove hotter than the burner. Heat should not flow from the cooler surface to the hotter corona. Something else must carry energy up. India's Aditya-L1 spacecraft, launched in 2023, watches the corona from a point 1.5 million kilometres from Earth to help find out.",
+   "examples": [
+    "In 1941 the Swedish astronomer Bengt Edlén showed that a green glow in the corona, once thought to be a new element, came from iron atoms that had lost 13 electrons."
+   ],
+   "perspectives": [
+    {
+     "who": "Solar physicists who favour waves, following Hannes Alfvén in the 1940s",
+     "explanation": "The Sun's magnetic field lines shake like plucked strings. These waves carry energy up from the churning surface and release it in the corona."
+    },
+    {
+     "who": "Solar physicists who favour 'nanoflares', following Eugene Parker in 1988",
+     "explanation": "Magnetic field lines in the corona get twisted and tangled, then snap into simpler shapes. Each snap is a tiny explosion. Millions of them every second would keep the corona hot."
+    }
+   ],
+   "art": "The eclipsed Sun as a black disc with a pale streaming crown, a thermometer at the surface reading 5,500 and one in the crown reading over 1,000,000, and a small spacecraft watching.",
+   "context": "This card presents an unsolved puzzle about the Sun's plasma and the two main ideas scientists are testing."
+  },
+  {
+   "concept": "The Sun's plasma blows past the Earth, and our planet's magnetism turns most of it aside",
+   "status": "defined",
+   "definition": "The solar wind is a thin stream of plasma that flows outward from the Sun all the time. The Earth's magnetic field steers most of it around the planet. Some reaches the upper air near the poles and makes it glow as an aurora.",
+   "description": "The corona is so hot that it does not stay put. It streams away from the Sun in every direction, at about 400 kilometres each second. This stream is called the solar wind. When it reaches the Earth, the second power of plasma matters: magnets steer it. The Earth is a giant magnet, and its magnetic field turns most of the solar wind aside. Near the north and south poles, the field lines dip down into the air. Charged particles follow them in and strike atoms of oxygen and nitrogen about 100 kilometres up. Those atoms glow green and red. The glow is called an aurora. After a strong outburst on the Sun, the aurora spreads much farther from the poles.",
+   "examples": [
+    "On the night of 10 May 2024, after very strong outbursts on the Sun, a red aurora was photographed from Hanle in Ladakh.",
+    "In September 1859 a great solar storm made telegraph wires spark in several countries. A storm that size today could damage power grids and satellites.",
+    "Mars has almost no magnetic field of its own. Many scientists think the solar wind stripped away much of the air Mars once had."
+   ],
+   "perspectives": [
+    {
+     "who": "Kristian Birkeland, a Norwegian physicist, between about 1896 and 1913",
+     "explanation": "He led expeditions to the Arctic and built a small magnetised globe in a vacuum chamber, which glowed in rings when he fired electrons at it. He concluded that particles from the Sun, guided by the Earth's magnetism, cause the aurora."
+    },
+    {
+     "who": "Sydney Chapman, a leading British scientist, from the 1920s to the 1960s",
+     "explanation": "He held that the electric currents behind the aurora flowed only within the Earth's upper air and did not connect to space. His sums fitted the ground measurements well, and most scientists followed him. Satellites in the 1960s found Birkeland's currents."
+    }
+   ],
+   "art": "The Sun at left sending a stream of dots towards the Earth, curved magnetic field lines turning the stream aside, and glowing green rings over the two poles.",
+   "context": "This card follows the Sun's plasma to the Earth and explains the aurora and the shielding effect of the Earth's magnetic field."
+  },
+  {
+   "concept": "There is a layer of plasma above our heads all the time: the ionosphere",
+   "status": "defined",
+   "definition": "The ionosphere is the part of the Earth's upper air, from about 60 to 1,000 kilometres up, in which sunlight has ionised some of the atoms.",
+   "description": "The aurora is a rare sight in India. But a thin plasma lies above every country, every day. High up, the Sun's ultraviolet light and X-rays knock electrons off atoms of the air. The result is a layer of very thin plasma called the ionosphere. Because plasma holds free charges, it bends radio waves back towards the ground. That is how a radio station can be heard far beyond the horizon, most of all at night. Signals from navigation satellites must pass through this layer, and it slows and bends them, so receivers have to correct for it. In 1963 India's first rocket was launched from Thumba in Kerala. The place was chosen because the Earth's magnetic equator passes close by, and a strong electric current flows in the ionosphere above it.",
+   "examples": [
+    "In 1924 Edward Appleton in England bounced radio waves off the ionosphere and measured its height.",
+    "Sisir Kumar Mitra began the study of the ionosphere in India at the University of Calcutta in the 1930s and wrote a major book on the upper air.",
+    "A returning spacecraft heats the air in front of it into plasma. For a few minutes the plasma blocks its radio signals, and the crew cannot talk to the ground."
+   ],
+   "perspectives": [],
+   "one_view": "The ionosphere is measured every day by radio, rockets and satellites. How it changes during solar storms is still an active area of study.",
+   "art": "A curved slice of the Earth with a glowing thin layer high above, a radio wave bouncing from a tower up to the layer and down to a distant village, and a small rocket rising from a palm-lined coast.",
+   "context": "This card shows that a plasma layer surrounds the Earth and explains its use for radio and why India's first rocket site was chosen."
+  },
+  {
+   "concept": "Most of the matter we can see in the universe is plasma",
+   "status": "defined",
+   "definition": "Stars, and the thin glowing gas between stars and between galaxies, are plasma. Together they hold most of the ordinary matter that telescopes can detect.",
+   "description": "Add up what we have met. The Sun is plasma. Every star is a sun, so every star is plasma. The space between the stars is not empty. It holds very thin gas, and much of that gas is ionised by starlight. Between the galaxies there is thinner gas still, at millions of degrees. When astronomers add up all the ordinary matter they can detect, most of it is in these plasmas. Solids, liquids and un-ionised gases are found mainly on planets, moons and dust grains, and in cold dark clouds. On the Earth, plasma looks like an unusual fourth state. Counted across the universe, it is the usual state, and our three are the unusual ones.",
+   "examples": [
+    "Look at the night sky. Apart from the Moon and planets, every point of light you see with bare eyes is a ball of plasma.",
+    "The Orion Nebula, a faint smudge below Orion's belt, is a cloud of gas made to glow as plasma by young stars inside it."
+   ],
+   "perspectives": [
+    {
+     "who": "Astronomers who measure how galaxies move",
+     "explanation": "Galaxies behave as if they hold about five times more matter than all their stars and gas together. This unseen 'dark matter' has never been detected directly, and nobody knows what state it is in or what it is made of. So 'most matter is plasma' is true only of the matter we can see."
+    }
+   ],
+   "art": "A night sky full of stars and a glowing nebula above a small blue Earth, with a label pointing to the sky saying 'plasma' and a label pointing to Earth saying 'solid, liquid, gas'.",
+   "context": "This card adds up the plasmas met so far and finds that plasma is the common state of visible matter."
+  },
+  {
+   "concept": "The whole universe was once plasma, and hotter still, even the nucleus comes apart",
+   "status": "defined",
+   "definition": "For about its first 380,000 years the universe was a hot plasma. In its first millionth of a second it was hotter still, a 'quark-gluon plasma' in which even the parts of the nucleus were loose.",
+   "description": "Follow the heating one more step. We split molecules into atoms, and atoms into ions and electrons. With far more energy, the nucleus itself comes apart into protons and neutrons. At more than a trillion degrees, protons and neutrons come apart into smaller pieces called quarks. That soup is named quark-gluon plasma. Physicists make tiny drops of it by smashing heavy nuclei together, at CERN in Europe and at a laboratory in the United States. The evidence is that the young universe passed through these stages in reverse as it cooled. For about its first 380,000 years it was a glowing plasma that light could not cross. Then electrons and nuclei joined into atoms, and light travelled freely for the first time.",
+   "examples": [
+    "That first free light still arrives from every direction of the sky as faint microwaves. It was detected in 1964.",
+    "Indian teams, including one at the Variable Energy Cyclotron Centre in Kolkata, built detectors for the experiment at CERN that studies quark-gluon plasma."
+   ],
+   "perspectives": [],
+   "one_view": "The hot early universe is supported by several separate lines of measurement and is accepted by nearly all cosmologists. What came before the hot stage is not known.",
+   "art": "A ladder of five rungs from bottom to top: molecule, atoms, ions and electrons, protons and neutrons, quarks, with a thermometer rising beside it.",
+   "context": "This card follows the heating beyond ordinary plasma and connects it to the early history of the universe."
+  },
+  {
+   "concept": "Is plasma really a fourth state, and are there only four?",
+   "status": "debated",
+   "definition": "The number of states of matter depends on what is counted as a state. Four is a common and useful count, not a final one.",
+   "description": "We have followed matter from ice to quarks. So how many states are there? Ice melts at exactly 0 degrees, and water boils at one fixed temperature for a given pressure. Those changes are sharp. The change from gas to plasma is not sharp. A gas becomes more and more ionised as it is heated, with no single temperature where it turns over. Some scientists therefore say plasma is a gas in a special condition. And there are other candidates for a state. In 1924 Satyendra Nath Bose in Dhaka found a new way to count particles of light. Albert Einstein extended it and predicted that atoms cooled almost to absolute zero would merge into a single shared state. It was first made in 1995 and is called a Bose-Einstein condensate.",
+   "examples": [
+    "The screen of many phones and watches uses liquid crystals, whose particles flow like a liquid but line up like a solid.",
+    "Window glass is rigid like a solid, but its particles are jumbled like a liquid's. Scientists still discuss how to class it."
+   ],
+   "perspectives": [
+    {
+     "who": "School science books in most countries",
+     "explanation": "There are four states: solid, liquid, gas and plasma. This covers nearly everything a person meets, and each of the four behaves in a clearly different way."
+    },
+    {
+     "who": "Physicists who study phases of matter",
+     "explanation": "A state, or phase, is any arrangement with its own distinct behaviour. By that test there are dozens: several kinds of ice, magnets, superconductors, liquid crystals, superfluids, condensates. The number is not fixed and grows with research."
+    },
+    {
+     "who": "The Taittiriya Upanishad 2.1, and Empedocles in Greece in the 5th century BCE",
+     "explanation": "The Upanishad lists space, air, fire, water and earth, each arising from the one before. Empedocles named earth, water, air and fire. Some people match earth, water, air and fire to solid, liquid, gas and plasma. The likeness is striking. The old lists were about the basic kinds of things, not about states that one substance passes through."
+    }
+   ],
+   "art": "A row of boxes labelled solid, liquid, gas, plasma, followed by smaller boxes labelled liquid crystal, glass, condensate and a box with three dots drawn as an open door.",
+   "context": "This card questions the count of four and shows that the edge of plasma, and the number of states, depend on how we draw lines."
+  },
+  {
+   "concept": "Holding a plasma with magnets, to make the Sun's energy on Earth",
+   "status": "defined",
+   "definition": "A tokamak is a ring-shaped machine that holds a very hot plasma away from its walls with strong magnetic fields, so that nuclei in the plasma can fuse.",
+   "description": "Engineers want to use fusion, the Sun's source of energy, to make electricity. The Sun squeezes its plasma with its huge gravity. On Earth we cannot, so the plasma must be far hotter: about 150 million degrees. No material can hold anything that hot. Here the second power of plasma is the answer. Magnets steer plasma, so a magnetic field can hold it in mid-air inside a ring-shaped chamber, away from the walls. Such a machine is called a tokamak, a name from Russia, where it was invented in the 1950s. The Institute for Plasma Research in Gandhinagar, Gujarat, runs India's tokamaks. India is also a partner in ITER, a very large tokamak being built in the south of France.",
+   "examples": [
+    "In December 2022 a laboratory in California used 192 laser beams, without magnets, to squeeze a tiny fuel pellet. For the first time the fusion gave out more energy than the laser light that struck the pellet, about one and a half times as much.",
+    "A plasma that touches the wall of a tokamak cools in an instant and the fusion stops. The danger is to the machine, not to the neighbourhood."
+   ],
+   "perspectives": [],
+   "one_view": "That magnets can hold a plasma and that fusion happens inside it are both demonstrated. Whether this will become a practical source of electricity is debated, and that debate is given under the challenging views.",
+   "art": "A cut-away ring-shaped chamber with a glowing pink loop of plasma floating in the middle, wrapped by coils, with a small human figure for scale.",
+   "context": "This card shows how the magnetic steering of plasma is used in the attempt to build fusion power."
+  },
+  {
+   "concept": "Plasma at work: cutting steel, making computer chips and pushing spacecraft",
+   "status": "defined",
+   "definition": "Because plasma is very energetic and can be steered by electric and magnetic fields, it is used to cut, weld, coat, clean and propel.",
+   "description": "Fusion power is still being worked on. Other uses of plasma are all around you now. The blinding blue-white light at a roadside welding shop is an electric arc, a plasma at several thousand degrees that melts steel so two pieces can join. Never look at it, because its ultraviolet light burns the eyes. A plasma cutter blows a thin jet of plasma that slices thick steel plate. The chips in a phone are carved with plasma: ions steered by electric fields remove material in lines far finer than a hair. Cool plasmas clean and sterilise medical tools without heat. And many satellites move with ion engines, which push ions of xenon gas out at great speed.",
+   "examples": [
+    "An ion engine pushes about as hard as the weight of a sheet of paper on your hand, but it can push for years and uses very little fuel.",
+    "The fine wiring inside a phone's processor could not be made without plasma etching.",
+    "Older flat televisions called plasma screens lit each dot of the picture with a tiny cell of glowing plasma."
+   ],
+   "perspectives": [],
+   "one_view": "These are working technologies. The choices between them and their rivals are matters of cost and engineering.",
+   "art": "Four small scenes: a welder in a dark mask with a bright arc, a plasma jet cutting a steel plate, a chip under a glowing chamber, and a satellite with a pale blue exhaust.",
+   "context": "This card lists the main uses of plasma in workshops, factories, hospitals and space."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The Sun's activity rises and falls in a cycle of about 11 years.",
+   "evidence": "Counts of sunspots have been kept since the early 1600s. The German observer Heinrich Schwabe noticed the cycle in 1843 after counting spots for 17 years. Daily photographs from Kodaikanal and other observatories show the same rise and fall, and the Sun's magnetic field flips at each peak."
+  },
+  {
+   "text": "A neutral gas and a plasma of the same substance can be turned into each other again and again.",
+   "evidence": "A tube light does this at every switch-on and switch-off. In the laboratory, the share of ionised atoms in a gas can be raised and lowered smoothly by changing the temperature or the electric push, and it follows Saha's equation."
+  },
+  {
+   "text": "Lightning makes plant food.",
+   "evidence": "The heat of a flash joins nitrogen and oxygen from the air into compounds that rain washes into the soil. Measurements of rainwater and satellite maps of these gases show that lightning adds several million tonnes of usable nitrogen to the Earth's soils and seas each year. Bacteria in soil and roots add far more."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Fusion in a magnetically held plasma will supply electricity to homes within the next few decades.",
+   "who": "The builders of ITER and several private fusion companies. Doubters include the physicist Daniel Jassby, who worked on fusion at Princeton for 25 years",
+   "for": "Each generation of machine has held hotter plasma for longer. In 2022 a laser experiment got more energy out of the fuel than the light put in. New magnets made from superconductors allow smaller, stronger machines.",
+   "against": "No machine has yet made more electricity than the whole plant uses. The walls are damaged by fast particles from the plasma. The fuel tritium is scarce and must be made inside the plant. Every past forecast of 'thirty years away' has been missed.",
+   "status": "debated",
+   "context": "Fusion scientists agree on the physics and disagree on how soon, and at what cost, it can become a power station."
+  },
+  {
+   "claim": "Electric and magnetic forces in plasma, more than gravity, shape galaxies and the universe as a whole.",
+   "who": "Hannes Alfvén, who won the Nobel Prize in 1970 for his plasma physics, and a small group of followers",
+   "for": "Space is filled with plasma and magnetic fields. Plasma in laboratories forms threads and spirals that look like structures seen in space. Alfvén had been right before when others doubted him.",
+   "against": "Detailed predictions from this idea do not match what is measured, such as the even glow of the oldest light and the amounts of light elements. The standard account, built on gravity and a hot early universe, matches them closely.",
+   "status": "rejected",
+   "context": "Nearly all cosmologists reject this view. It is here to show that a scientist can be right about one large thing and wrong about another, and that only measurements decide."
+  },
+  {
+   "claim": "Ball lightning, a glowing ball that drifts for several seconds during a storm, is a real kind of plasma.",
+   "who": "Reported by thousands of witnesses over centuries. Studied by, among others, a team at Northwest Normal University in China that recorded one by chance in 2012",
+   "for": "Reports from different countries and centuries agree on size, colour and duration. The 2012 recording caught the light of a glowing ball after a lightning strike and found the colours of silicon, iron and calcium from the soil.",
+   "against": "No laboratory has made a ball that lasts as long and behaves as described. A plasma with no supply of energy should fade in a fraction of a second. Some reports may be after-images in the eye following a bright flash.",
+   "status": "debated",
+   "context": "Most scientists accept that people see something real. There is no agreed explanation of what it is."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A gas turns into a plasma little by little, with no exact point where it changes. So is there a real line between the two, or did we draw one?",
+   "kind": "deep",
+   "hint": "Compare it with the line between a child and an adult, and with the exact melting point of ice."
+  },
+  {
+   "q": "An atom that has lost an electron is called an ion. Is it still the same atom?",
+   "kind": "deep",
+   "hint": "Ask what makes a neon atom neon: its nucleus, its electrons, or both together."
+  },
+  {
+   "q": "Nobody has ever touched a star. Is knowing what a star is made of from its light as sure as knowing what a rock is made of by holding it?",
+   "kind": "deep",
+   "hint": "Think about how you know anything about the rock. Light, touch and smell are all messages that reach you."
+  },
+  {
+   "q": "On Earth plasma is rare, and in the visible universe it is the usual state. Which place should decide what counts as 'normal' matter?",
+   "kind": "deep",
+   "hint": "Ask who is doing the counting, and from where."
+  },
+  {
+   "q": "Cecilia Payne was right, and she was pressed to call her own result doubtful. How should a young scientist and a senior one treat each other when they disagree?",
+   "kind": "big",
+   "hint": "Think about what Russell knew, what Payne knew, and what finally settled it."
+  },
+  {
+   "q": "Fusion research has cost many thousands of crores of rupees and may or may not give power stations. How should people decide whether to pay for research with no promised result?",
+   "kind": "big",
+   "hint": "List what else the money could do today, and what has come in the past from research nobody could promise."
+  },
+  {
+   "q": "People once heard thunder as the weapon of Indra. Now we describe a path of ionised air. Has the second account replaced the first, or do they answer different questions?",
+   "kind": "big",
+   "hint": "Ask what each account is for: predicting, staying safe, feeling awe, belonging to the rains."
+  },
+  {
+   "q": "A lightning warning on a phone reaches a person with a smartphone and a signal. Farm workers in open fields are struck most. Who should make sure the warning reaches them, and how?",
+   "kind": "big",
+   "hint": "Think of ways that need no phone: a siren, a flag, a rule about work during storms, a shelter."
+  }
+ ],
+ "story": {
+  "title": "Salt in the Sky",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in the fishing village of Thumba, near Thiruvananthapuram in Kerala, on 21 November 1963. Rosamma, Lissy, Anto and Sister Clara are imagined. What is real: India's first rocket was launched from Thumba that evening, the village had given up its land and its church for the rocket station, and the rocket released sodium vapour high above the Earth, which glowed orange in the evening sky and was seen from far away. Salt in a fire does colour the flame yellow-orange, because salt contains sodium.",
+  "text": [
+   "The sea at Thumba was flat and pink that evening, and nobody had gone out in the boats. Everyone stood on the sand, facing inland for once, towards the coconut trees where the church used to be the church.",
+   "Lissy, who was nine, stood beside Rosamma. Rosamma had sold fish on this beach for forty years. She was the oldest person Lissy knew, and she was not pleased.",
+   "'They took a church to make a firework,' said Rosamma.",
+   "'It is not a firework, ammachi,' said Lissy. 'Sister Clara told us at school. It is a rocket. It goes up past the air to find out what is there.'",
+   "'Nothing is there,' said Rosamma. 'Air, and then God, and stars. I have looked at that sky every night of my life. It is empty.'",
+   "Anto, who was six, pulled at Lissy's sleeve. 'How far is past the air?'",
+   "Lissy did not know. She looked for Sister Clara and found her a little way along the sand, holding her veil against the breeze.",
+   "'About as far as from here to Kollam and back, straight up,' said Sister Clara. 'The air gets thinner and thinner. Up there the Sun's light is so strong that it knocks the atoms of the air to pieces. Each atom has a heavy middle and some very light specks around it. The light strips the specks off. What is left is a thin gas of loose charged pieces. It is the same kind of matter as a lightning flash, but spread so thin and so quiet that nobody ever sees it.'",
+   "'Then how do they know it is there?' said Rosamma, who had come up behind them.",
+   "'Radio,' said Sister Clara. 'Radio waves bounce off it. That is how you hear the Ceylon station at night. And tonight they will put something in it that we can see.'",
+   "The rocket went up a little before half past six. It was a thin white line and a tearing sound, and then a spark, and then nothing. The beach was silent. Anto began to say that it was over.",
+   "Then, very high in the darkening sky, a small cloud appeared where no cloud should be. It glowed orange. It did not look like a sunset cloud. It was one clear colour, like a lamp, and it slowly pulled itself into a crooked streak.",
+   "Nobody on the beach spoke. Rosamma spoke first.",
+   "'That is salt,' she said.",
+   "Sister Clara turned round. 'What did you say?'",
+   "'That colour. When the kanji boils over into the fire, the flame goes that colour. When I throw a pinch of salt in the hearth to stop the wood spitting, that colour. I have seen it ten thousand times.' She squinted upward. 'Somebody has thrown salt in the sky.'",
+   "Sister Clara laughed out loud. 'Rosamma chechi, you have it exactly. Salt is made of two things joined, and one of them is called sodium. The rocket carried sodium and let it go. Sodium gives that orange and no other. On your hearth, in a street lamp in Madras, a hundred and fifty kilometres over our heads. The same atom gives the same colour wherever it is.'",
+   "'Why would grown people throw salt in the sky?' asked Anto.",
+   "'Look at the streak,' said Lissy slowly. 'It is bending. One end is going one way and the other end is going the other way.'",
+   "'There are winds up there,' said Sister Clara. 'And electric currents in that thin charged gas. Nobody can see them. But you can see which way the orange goes.'",
+   "Rosamma watched the streak twist and fade. The first stars were out beyond it.",
+   "'So it is not empty,' she said at last. 'There is weather up there. All these years.' She did not sound angry any more. She sounded like someone who has been told that her own house has another room.",
+   "'What colour do the stars give?' asked Lissy. 'If you looked properly?'",
+   "'Each one gives its own set,' said Sister Clara. 'People read them like you read the orange.'",
+   "Lissy looked up for a long time. Then she said, 'Then somebody should tell me what they are all made of.'",
+   "'Somebody has started,' said Sister Clara. 'There is plenty left.'"
+  ],
+  "epiphany": "Rosamma recognised sodium in the sky by the same colour she knew from her hearth. A colour belongs to the atom that gives it, wherever that atom is. That is how people on the ground can know what the thin plasma above the air, and the stars beyond it, are made of.",
+  "ask": [
+   "Rosamma knew the colour from her kitchen fire, and Sister Clara knew its name from a book. Which of them understood the orange cloud better?",
+   "Rosamma had looked at the sky every night and believed it was empty. What else might be there that nobody has yet found a way to see?",
+   "If the same atom gives the same colour on a hearth and far above the Earth, what does that tell you about the hearth and the sky?"
+  ],
+  "art": [
+   "A beach at dusk with fishing boats pulled up on the sand and a crowd facing inland towards coconut trees, an old woman and a girl in front.",
+   "A thin white rocket trail rising above the palms into a darkening sky.",
+   "A small glowing orange streak high among the first stars, bent into a crooked line, with the crowd on the beach looking up."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For centuries people counted three states of matter. Lightning was a kind of fire, and the Sun was a burning or glowing ball. The idea fitted what could be seen: everything on Earth is solid, liquid or gas. In the 1850s the German glassblower Heinrich Geissler made sealed glass tubes with most of the air pumped out. Electricity passed through them made the thin gas glow. In 1879 William Crookes studied such tubes and argued that the glowing gas was a fourth state, which he called radiant matter. In 1897 J. J. Thomson found the electron in the same kind of tube, which showed that atoms can be split into charged parts. In 1920 Meghnad Saha in Calcutta worked out how heat ionises a gas, and in 1925 Cecilia Payne used his equation to show that stars are ionised hydrogen and helium. In 1928 Irving Langmuir named the state plasma. So the glow in a laboratory tube and the light of the stars were found to be the same kind of matter.",
+  "who": "Heinrich Geissler, William Crookes, J. J. Thomson, Meghnad Saha, Cecilia Payne, Irving Langmuir",
+  "when": "The 1850s to 1928",
+  "wrong_idea": "Matter has only three states, and the Sun and stars are made of the same mix of elements as the Earth, only hotter. It was believable because nothing on the ground is in a fourth state for long, and the Sun's light does show the marks of iron, calcium and sodium."
+ },
+ "roots": {
+  "context": "You have split the light of lamps and learned that a glowing gas of loose charges is a fourth state of matter. Now we ask what the word 'ordinary' means, and what plasma tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the CD Rainbow Test, the tube light's glow broke into separate bands of colour. Each glowing gas gives its own bands. Starlight carries such bands too, and they show that stars are glowing plasma. Stars hold most of the matter we can see. So the solids, liquids and gases around you are the rare forms of matter, and the tube light on the wall holds the common one.",
+   "habit": "We call solid, liquid and gas the three ordinary states, and plasma the strange fourth one. The label 'ordinary' quietly means 'ordinary where I happen to live'. It treats our own small, cool planet as the measure of all matter.",
+   "evidence": "The separate colour bands seen in the CD from a tube light or a compact fluorescent lamp, set beside the smooth rainbow from a torch bulb. The same method, used on starlight by Saha and Payne, gave the make-up of the stars."
+  },
+  "three": {
+   "who_am_i": "Almost every atom in your body, apart from the hydrogen, was put together inside a star, in plasma. Your atoms have been plasma for far longer than they have been part of a solid and liquid body. You are a cool, quiet arrangement of matter that has mostly been a glowing one.",
+   "what_is_life": "Life as we know it needs atoms that keep their electrons, because only whole atoms can join into the long molecules that living beings are built from. That happens in the few cool places of the universe. Yet every living being on Earth runs on light from a plasma. Life is cool matter living on the energy of hot matter.",
+   "what_is_this_world": "The same atom gives the same colours on a kitchen flame, in a tube light and in a star too far away to reach. That is how we learned that the far universe is made of the same elements as our own hands. The world is one material in many states, and our part of it is not a separate kind."
+  },
+  "thread": "This lesson began with a count: three states, then a fourth. Each step outward made the count look more local. The edge between gas and plasma turned out to be gradual. The state we listed last turned out to be the commonest. And the light of a lamp and of a star turned out to be read in the same way. What looked like separate kinds of matter are one matter given more or less energy. Consciousness is the ground from which that one matter arises, in every state. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.4",
+    "teaching": "In fire, in the Sun, in the Moon and in lightning, the sage Uddalaka points out three colours and says they belong to three basic forms. 'Fire', 'Sun' and 'lightning' are names given by speech. What is real in each is the forms they share.",
+    "link": "Uddalaka's three forms are not the elements of modern chemistry. But the method is the one this lesson used: look at the colours in fire, Sun and lightning, and find that different-looking things are made of the same few ingredients."
+   },
+   {
+    "source": "Taittiriya Upanishad 2.1",
+    "teaching": "From the Self arose space, from space air, from air fire, from fire water, from water earth. Each arises from the one before, and all from one source.",
+    "link": "The lesson found that solid, liquid, gas and plasma are one matter at different energies, and that the cool states came later as the universe cooled. The Upanishad speaks of a deeper source than physics describes. The shared shape is that the many forms unfold from one."
+   },
+   {
+    "source": "Heraclitus of Ephesus, fragment 30 in the Diels-Kranz numbering, about 500 BCE",
+    "teaching": "This world, the same for all, was always and is and will be an ever-living fire, kindling in measures and going out in measures.",
+    "link": "Heraclitus did not know about ions. But most visible matter is in the glowing state, and the early universe was wholly so. His picture of a world that is basically fire, with the cool things as fire gone out, is closer to the astronomers' count than he could have known."
+   }
+  ],
+  "science": [
+   {
+    "text": "The atoms heavier than hydrogen and helium, including the carbon, oxygen and iron in our bodies, were made by fusion inside stars and in their explosions. Margaret Burbidge, Geoffrey Burbidge, William Fowler and Fred Hoyle set this out in 1957.",
+    "status": "settled"
+   },
+   {
+    "text": "Most of the ordinary matter that telescopes detect is plasma. What the unseen 'dark matter' is, nobody yet knows.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Most physicists, and thinkers in the physicalist tradition",
+   "view": "Plasma is matter with its electrons knocked loose, and that is the whole account. That stars and bodies share the same elements is a fact of chemistry. It does not show that a person and a star are one in any further sense, and it says nothing about consciousness, which on this view is something that brains do."
+  },
+  "practice": {
+   "title": "Eight-minute-old light",
+   "mins": 3,
+   "say": "Sit where sunlight falls on your arm or your feet. Do not look at the Sun. Close your eyes. Feel the heat on your skin. This light left the surface of a ball of plasma a little over eight minutes ago. It crossed 15 crore kilometres of space and ended its journey on you. Breathe slowly five times and stay with the feeling. Now think of one atom in your arm. That atom was once inside a star like that one. Open your eyes.",
+   "kid": "Sit with sunlight on your arm. Do not look at the Sun. Close your eyes and feel the heat. This light left the Sun about eight minutes ago. Take five slow breaths. The atoms in your arm were once inside a star too."
+  },
+  "ask": [
+   "If your atoms were made in a star, at what point did they become 'you'?",
+   "Which is the truer picture of matter: the cool solid ground you stand on, or the glowing plasma that most of it is?",
+   "A colour let Rosamma, and Cecilia Payne, know what a faraway thing was made of. What else do you know only through light?"
+  ],
+  "art": "A child sitting with closed eyes in a patch of sunlight on the floor, with a faint dotted line running from her arm out through the window towards a small Sun."
+ },
+ "open_questions": [
+  {
+   "q": "Why is the Sun's corona hundreds of times hotter than its surface?",
+   "why_open": "Waves on magnetic field lines and countless tiny magnetic explosions have both been observed. Nobody has yet shown that either one, or both together, carries enough energy. Spacecraft such as Aditya-L1 and Parker Solar Probe are gathering measurements."
+  },
+  {
+   "q": "What starts a lightning flash?",
+   "why_open": "The electric push measured inside storm clouds is several times weaker than what is needed to ionise air in a laboratory. Ice crystals that sharpen the push, and fast particles from space that leave a trail of free electrons, have both been proposed. Measuring inside a storm cloud is very difficult."
+  },
+  {
+   "q": "What is ball lightning?",
+   "why_open": "There are thousands of reports and one good chance recording, but no agreed explanation and no laboratory copy that behaves the same way."
+  },
+  {
+   "q": "What is dark matter, and is it in any state we would recognise?",
+   "why_open": "Its gravity shows in how galaxies move, but it gives out no light and has never been caught in a detector. Whether it is made of particles at all is not known."
+  },
+  {
+   "q": "Can a fusion plasma be held steadily enough to run a power station?",
+   "why_open": "Hot plasma held by magnets develops ripples and sudden escapes that are hard to predict. Each larger machine has brought new kinds of these, and the largest machine, ITER, has not yet run."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer rules (RULES_COMBINED.md) and the founder's rules restated on 9 December 2026",
+   "Batch packet 15B, sci.states.plasma.L4: lightning, the Sun and neon signs are plasma, gas so hot its atoms break apart"
+  ],
+  "science": [
+   "Saha, 'Ionization in the solar chromosphere', Philosophical Magazine, 1920",
+   "Payne, Stellar Atmospheres, Harvard Observatory Monographs, 1925",
+   "Langmuir, 'Oscillations in ionized gases', Proceedings of the National Academy of Sciences, 1928",
+   "Crookes, 'On Radiant Matter', lecture to the British Association, 1879",
+   "Burbidge, Burbidge, Fowler and Hoyle, 'Synthesis of the elements in stars', Reviews of Modern Physics, 1957",
+   "Indian Institute of Astrophysics, pages on the Kodaikanal Solar Observatory and on the aurora photographed from Hanle in May 2024",
+   "ISRO pages on the Thumba Equatorial Rocket Launching Station and on Aditya-L1",
+   "Institute for Plasma Research, Gandhinagar, and the ITER Organization, public pages",
+   "National Crime Records Bureau, Accidental Deaths and Suicides in India, yearly tables of deaths from lightning",
+   "Cen, Yuan and Xue, 'Observation of the optical and spectral characteristics of ball lightning', Physical Review Letters, 2014"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation needs no flame, no mains wiring and no touching of lamps: the child only looks at the reflection of lit lamps in the shiny side of a CD or DVD from across the room. It works in any season. Risk to check when the experiment is written: many homes now have only LED bulbs and LED tubes, which give a smooth rainbow like a torch. The test needs at least one glowing-gas lamp. A compact fluorescent lamp or an old-style tube light gives clear separate coloured images. Backups: a tube light in a stairwell or shop seen from a distance, an orange sodium street lamp seen from a window at dusk, or a neon indicator on a switchboard. If none can be found, the family compares an LED with a torch and uses the printed picture of a fluorescent spectrum. The child must never point the CD at the Sun. Daylight can be compared by catching light from a white wall or the sky away from the Sun. The story's kitchen-fire detail and the flame examples are for a grown-up only and are not steps.",
+  "main_investigation": "The CD Rainbow Test: look at the reflection of three or four different lamps in a CD and sort them by pattern. Which lamps give one smooth rainbow, and which give separate bands of colour?",
+  "verify": [
+   "William Crookes's 1879 lecture and his use of 'radiant matter' and 'fourth state' (check the lecture text)",
+   "Pierre Janssen observing the 1868 eclipse from Guntur and the unknown yellow line (check the Indian Institute of Astrophysics history pages)",
+   "Lightning channel temperature of about 30,000 degrees Celsius and about 45 flashes a second worldwide (check NASA or NOAA lightning pages)",
+   "Lightning deaths in India above 2,000 a year (NCRB yearly report)",
+   "Electron energies in a fluorescent tube being like a gas above 10,000 degrees (check a lamp physics text)",
+   "A candle flame having fewer than one ionised atom in a million (check a combustion text, or soften)",
+   "Kodaikanal Solar Observatory's daily photographs since the early 1900s and Evershed's 1909 finding",
+   "Henry Norris Russell's 1929 paper accepting Payne's result",
+   "Annie Jump Cannon's classification of several hundred thousand stars",
+   "Bengt Edlén's 1941 identification of the coronal green line as iron that had lost 13 electrons",
+   "Eugene Parker's nanoflare paper dated 1988",
+   "Solar wind speed of about 400 kilometres per second",
+   "The red aurora photographed from Hanle, Ladakh, on the night of 10 May 2024 (IIA press note)",
+   "Sydney Chapman's position on auroral currents and the satellite evidence of the 1960s for Birkeland currents",
+   "Thumba chosen for the magnetic equator, the launch date 21 November 1963, the sodium vapour release and its height, the launch time a little before half past six (ISRO history pages)",
+   "Sisir Kumar Mitra's ionosphere work at Calcutta in the 1930s and his book The Upper Atmosphere",
+   "Universe opaque for about 380,000 years, quark-gluon plasma above a trillion degrees",
+   "VECC Kolkata's detector for the ALICE experiment at CERN",
+   "S. N. Bose working in Dhaka in 1924, and the first Bose-Einstein condensate in 1995",
+   "ITER's target of about 150 million degrees, India's membership, and the tokamaks at IPR Gandhinagar",
+   "National Ignition Facility result of December 2022, about 1.5 times the laser energy",
+   "Daniel Jassby's 25 years at the Princeton Plasma Physics Laboratory",
+   "Lightning fixing several million tonnes of nitrogen a year",
+   "Heinrich Schwabe announcing the sunspot cycle in 1843 after 17 years of counts",
+   "The 2012 ball lightning recording by Cen, Yuan and Xue of Northwest Normal University",
+   "Chandogya Upanishad 6.4 naming fire, Sun, Moon and lightning with three colours, Taittiriya Upanishad 2.1, and Heraclitus fragment DK B30: check each wording against a translation",
+   "The Rig Veda joining Indra's vajra to lightning: check before keeping, since some scholars read the vajra as a club or thunderbolt in a wider sense",
+   "The Mars atmosphere claim: many scientists, following NASA's MAVEN results"
+  ],
+  "flashcard_words": [
+   "state of matter",
+   "atom",
+   "molecule",
+   "nucleus",
+   "electron",
+   "electric charge",
+   "positive and negative",
+   "neutral",
+   "ion",
+   "ionise",
+   "free electron",
+   "plasma",
+   "electric current",
+   "insulator",
+   "magnetic field",
+   "spectrum",
+   "element",
+   "neon",
+   "sodium",
+   "mercury vapour",
+   "ultraviolet light",
+   "lightning",
+   "spark",
+   "star",
+   "fusion",
+   "sunspot",
+   "corona",
+   "solar wind",
+   "aurora",
+   "ionosphere",
+   "radio wave",
+   "hydrogen",
+   "helium",
+   "dark matter",
+   "quark",
+   "Bose-Einstein condensate",
+   "liquid crystal",
+   "tokamak",
+   "electric arc",
+   "ion engine",
+   "energy"
+  ]
+ }
+}
