@@ -1,0 +1,702 @@
+{
+ "id": "sci.energy.engines-and-fridges.L4",
+ "title": "Engines and fridges: how heat is turned into movement, and how movement pushes heat out of a cold box",
+ "level": 4,
+ "summary": {
+  "text": "Put your hand near the back or the side of a fridge and you will feel heat. Why is a machine that keeps things cold hot on the outside? In this lesson you stretch and release a rubber band against your lip and find that a pull can move heat from one place to another. You learn how an engine takes heat and gives movement, why every engine must throw some heat away, and how a fridge runs the same steps backwards to carry heat out of a cold box.",
+  "art": "A fridge seen from the side with wavy heat lines rising from its back, a child holding a stretched rubber band to her upper lip, and a small autorickshaw engine drawn in the corner."
+ },
+ "intro": {
+  "hook": "An autorickshaw burns petrol and moves. A fridge takes electricity and gets cold inside. One seems to be about heat and the other about cold. What if they are the same machine, run in opposite directions?",
+  "text": "Heat moves by itself from hot things to cold things, and never the other way. Two of the most useful machines people have built both work with that flow. An engine stands in the flow of heat and takes some of it as movement. A fridge uses movement to push heat the wrong way, from a cold place to a hotter one. Today you will feel both halves of this with a rubber band. Then you will follow engines from a pressure cooker's whistle to a cyclone, and fridges from a clay pot to the hole in the ozone layer.",
+  "art": "Two arrows side by side: a wide arrow of heat running from a red block to a blue block with a small wheel turning in the stream, and a second arrow pushed uphill from blue to red by a turning wheel."
+ },
+ "outcomes": [
+  "I can say that heat flows by itself from hot to cold, and that an engine takes movement from that flow.",
+  "I can explain how a heated gas pushes, and why an engine must work in a repeating cycle.",
+  "I can describe the four strokes of a petrol engine and say how a diesel engine lights its fuel without a spark.",
+  "I can explain why no engine can turn all of its heat into movement, and why a bigger gap in temperature lets it turn more.",
+  "I can say that a fridge does not make cold: it carries heat from inside to outside, using movement.",
+  "I can name the four parts of a fridge's loop and say what the liquid inside does in each.",
+  "I can explain why an open fridge door heats a kitchen, and why an air conditioner heats the street.",
+  "I can describe two ways of cooling without electricity, and one harm that fridge gases did to the sky."
+ ],
+ "explanations": [
+  {
+   "concept": "Heat flows by itself from hot to cold, and both machines in this lesson work with that flow",
+   "status": "defined",
+   "definition": "Heat passes by itself from a hotter thing to a colder thing until both are at the same temperature. It never passes by itself from colder to hotter.",
+   "description": "Leave a tumbler of hot tea on the table and it cools to the temperature of the room. Leave a tumbler of ice water and it heats up to the same temperature. Heat always runs from the hotter thing to the colder one, like water running downhill. The lessons on heat and temperature show this in full. Here we ask two new questions about that downhill flow. First, water running downhill can turn a wheel. Can heat running from hot to cold be made to do the same? A machine that does this is called an engine. Second, water can be pumped uphill if we work at it. Can heat be pumped from cold to hot? A machine that does this is a fridge.",
+   "examples": [
+    "A steel spoon in hot rasam gets hot. The rasam never gets hotter by taking heat from a cooler spoon.",
+    "A water mill takes movement from water running downhill. The water still reaches the bottom. The mill only takes a share on the way."
+   ],
+   "perspectives": [],
+   "one_view": "The one-way flow of heat is among the most tested facts in science. Why it runs only one way is a deeper question that comes in the last card.",
+   "art": "A hillside stream turning a small water wheel as it runs down, and beside it a hot block and a cold block joined by a band of heat with a small wheel turning in the band.",
+   "context": "This card recalls that heat flows only from hot to cold, and sets up the two machines as a wheel in that flow and a pump against it."
+  },
+  {
+   "concept": "A heated gas pushes on whatever holds it in",
+   "status": "defined",
+   "definition": "The particles of a gas fly about and strike the walls of their container. Heating the gas makes them fly faster and strike harder, so the gas presses outward more strongly. This outward push on each bit of wall is called pressure.",
+   "description": "To take movement from heat, we need something that moves when it is heated. A gas does this well. A gas is made of particles that fly about in every direction and bounce off the walls of whatever holds them. Heat the gas, and the particles fly faster and hit the walls harder. Engineers call this push on the walls pressure. If one wall is free to move, the gas pushes it outward. You can see this in any kitchen where a grown-up is using a pressure cooker. Steam inside the cooker presses on a small weight that sits on the lid. When the steam presses hard enough, it lifts the weight, and some steam rushes out with a whistle. Heat has lifted a weight.",
+   "examples": [
+    "A cycle tube left in the hot Sun feels harder than in the morning, because the heated air inside presses more strongly on the rubber.",
+    "The lid of a vessel of boiling water rattles as steam lifts it again and again.",
+    "The lesson on expanding with heat measures how much room a heated gas needs."
+   ],
+   "perspectives": [],
+   "one_view": "The link between a gas's temperature and its pressure has been measured since the 1700s and is explained by the motion of particles. There is one accepted account.",
+   "art": "A cut-away pressure cooker with fast-moving dots of steam striking the lid and lifting the small weight on top, with a puff of steam escaping.",
+   "context": "This card explains why a hot gas pushes, using the weight on a pressure cooker as heat lifting something."
+  },
+  {
+   "concept": "An engine is a machine that turns heat into movement again and again",
+   "status": "defined",
+   "definition": "A heat engine is a machine that takes in heat, turns part of it into movement, and returns to where it started so that it can repeat. One full round is called a cycle.",
+   "description": "A cooker's weight lifts once and drops back. To be useful, the push must repeat. So an engine works in a round of steps called a cycle. Heat a gas so that it pushes a sliding plug, called a piston, along a tube. Then get the piston back to the start, cheaply, and heat again. The first engine to do real work was built by the English ironmonger Thomas Newcomen in 1712. Steam filled a cylinder under a piston. A spray of cold water turned the steam back into water, and the air outside pushed the piston down. Then steam was let in again. The engine nodded up and down about twelve times a minute and pumped water out of mines.",
+   "examples": [
+    "In about the 1st century CE, Hero of Alexandria described a hollow ball with two bent spouts that spun when the water inside was boiled. It was shown as a wonder and did no work.",
+    "A pressure cooker with a weight is half an engine. It has the push but no way to use it or repeat it usefully."
+   ],
+   "perspectives": [],
+   "one_view": "What counts as a heat engine is a matter of definition that engineers agree on. The history of who built what is well recorded from 1712 onward.",
+   "art": "A simple cylinder with a piston shown in four small pictures going round in a circle: heat in, piston pushed out, cooled, piston back, with a curved arrow joining them.",
+   "context": "This card defines a heat engine and the idea of a cycle, with Newcomen's engine of 1712 as the first working example."
+  },
+  {
+   "concept": "The steam engine: the fire is outside, and steam does the pushing",
+   "status": "defined",
+   "definition": "In a steam engine a fire outside the cylinder boils water. The steam, which takes up about 1,600 times the room of the water, pushes the piston.",
+   "description": "Newcomen's engine wasted most of its heat. It had to heat the whole cold cylinder again for every stroke. In 1765 the Scottish instrument maker James Watt had an idea. Cool the used steam in a separate chamber, and keep the main cylinder hot all the time. His engines did the same work with about a quarter of the coal. The power in steam comes from a large change in size. When water boils into steam, it takes about 1,600 times as much room. Held in, it pushes hard. Steam engines drove pumps, mills, ships and trains. India's first passenger train ran on 16 April 1853 from Bombay to Thane, 34 kilometres, pulled by steam locomotives.",
+   "examples": [
+    "On the Nilgiri Mountain Railway in Tamil Nadu, steam locomotives still push trains up the steep line from Mettupalayam towards Coonoor.",
+    "A coal power station is a steam engine too. The steam spins a wheel with blades, called a turbine, in place of pushing a piston."
+   ],
+   "perspectives": [
+    {
+     "who": "Mill owners and engineers of the 1800s",
+     "explanation": "Steam freed work from muscle, wind and river. A factory could stand anywhere coal could be brought, and run day and night. To them it was the greatest gift to human comfort ever made."
+    },
+    {
+     "who": "Dadabhai Naoroji and other Indian critics of colonial rule, from the 1860s",
+     "explanation": "Steam ships and railways in India were built first to carry cotton, grain and soldiers for the benefit of Britain, and Indian taxpayers were made to guarantee the profits. The same engine that enriched one country helped drain another."
+    },
+    {
+     "who": "Hand-loom weavers of Bengal and South India",
+     "explanation": "Cloth from Britain's steam mills was sold so cheaply that many thousands of skilled weavers lost their living. For them the engine meant hunger."
+    }
+   ],
+   "art": "A side view of a steam locomotive on a hill railway, with a cut-away showing the firebox, the boiler full of water and steam, and a piston joined to the wheels.",
+   "context": "This card explains the steam engine, Watt's improvement, and what steam power meant to different people in India."
+  },
+  {
+   "concept": "The petrol engine burns its fuel inside the cylinder, in four strokes",
+   "status": "defined",
+   "definition": "In an internal combustion engine the fuel burns inside the cylinder. In a four-stroke engine the piston makes four moves for each burn: take in, squeeze, push, and clear out.",
+   "description": "A steam engine needs a fire, a boiler and a lot of water, so it is heavy. A lighter way is to burn the fuel inside the cylinder itself. The hot gas from the burning does the pushing directly. The German engineer Nikolaus Otto built the first successful engine of this kind in 1876. Its piston makes four moves, called strokes. One: the piston slides down and draws in air mixed with a mist of petrol. Two: the piston slides up and squeezes the mixture. Three: a spark lights it. The mixture burns in an instant, and the hot gas drives the piston down. Only this stroke gives a push. Four: the piston slides up and clears the burnt gas out through the exhaust pipe.",
+   "examples": [
+    "Most scooters, motorcycles and petrol cars in India run on four-stroke engines. An engine may repeat the four strokes more than 20 times each second.",
+    "A car has several cylinders that fire one after another, so that some piston is always giving a push.",
+    "The steady 'phut-phut' of an older autorickshaw is the sound of single burns following one another."
+   ],
+   "perspectives": [],
+   "one_view": "How a four-stroke engine works is plain engineering and is not disputed.",
+   "art": "Four pictures of one cylinder in a row, labelled take in, squeeze, push and clear out, with the piston's position and a spark shown in the third.",
+   "context": "This card explains the engine found in most scooters and cars: fuel burned inside the cylinder in a cycle of four strokes."
+  },
+  {
+   "concept": "Squeezing a gas heats it, and that is how a diesel engine lights its fuel",
+   "status": "defined",
+   "definition": "When a gas is squeezed quickly into a smaller space, the work of squeezing goes into the gas and its temperature rises. When a gas expands quickly and pushes something, its temperature falls.",
+   "description": "Look again at the second stroke, the squeeze. Squeezing a gas does more than pack it tighter. The push you give goes into the gas, and the gas gets hotter. Pump up a cycle tyre and feel the bottom of the pump: it is hot. A diesel engine uses this. It draws in air alone and squeezes it into about one eighteenth of its space. The air reaches more than 500 degrees Celsius. Then diesel is sprayed in, and it lights at once with no spark. The reverse is also true, and you will need it later in this lesson. A gas that expands quickly and pushes its way out gets colder.",
+   "examples": [
+    "Buses, lorries, tractors and most railway locomotives in India that are not electric run on diesel engines.",
+    "Let the air out of a cycle tyre through the valve and it feels cool on your finger. The air is expanding quickly.",
+    "People in Southeast Asia, in places such as Borneo, Myanmar and the Philippines, have long lit fires with a 'fire piston'. A plunger is struck hard into a tube of horn or bamboo, and the squeezed air gets hot enough to light a bit of tinder."
+   ],
+   "perspectives": [],
+   "one_view": "The heating of a squeezed gas is measured and fully explained by the motion of its particles. Rudolf Diesel built his engine in Germany in the 1890s. Whether a fire piston shown in a lecture helped give him the idea is told in some histories and is hard to confirm.",
+   "art": "A cycle pump with its lower end glowing faintly and a hand feeling it, beside a cut-away diesel cylinder with air squeezed small at the top and a spray of fuel catching light.",
+   "context": "This card adds the fact that squeezing heats a gas and expanding cools it, which explains the diesel engine and prepares for the fridge."
+  },
+  {
+   "concept": "No engine can turn all of its heat into movement: every engine has to throw some heat away",
+   "status": "defined",
+   "definition": "A heat engine takes heat from a hot place, turns part of it into movement and passes the rest on to a cooler place. The share turned into movement is called the engine's efficiency.",
+   "description": "Now for the fact that surprised the engineers. Of the heat from the petrol burned in a car, only about a quarter to a third moves the car. The rest leaves through the hot exhaust pipe and the radiator. Early engineers took this for poor design. It is not. Recall that an engine takes movement from heat flowing from hot to cold. A water mill needs the water to go on flowing away below the wheel. In the same way an engine needs its heat to go on flowing out to somewhere cooler. If no heat left, the gas could not be brought back to the start of its cycle. So every heat engine has a hot side and a cold side, and gives heat to the cold side.",
+   "examples": [
+    "A petrol car turns about 25 to 30 parts in 100 of its fuel's heat into movement. A diesel lorry turns about 35 to 40. The largest ship engines reach about 50.",
+    "The exhaust pipe of a motorcycle is hot enough to burn skin for many minutes after the engine stops. Never touch one.",
+    "A car's radiator and fan exist only to get rid of heat."
+   ],
+   "perspectives": [],
+   "one_view": "That every heat engine must pass heat on to a cooler place is one form of the second law of thermodynamics, tested for two centuries. No exception has been found.",
+   "art": "A block diagram of an engine between a red hot block and a blue cool block: a wide arrow of heat comes in, a thinner arrow goes out sideways labelled 'movement', and the rest flows on to the cool block.",
+   "context": "This card states that an engine must give some of its heat to a cooler place, and gives the measured shares for real engines."
+  },
+  {
+   "concept": "The bigger the gap between hot and cold, the more of the heat an engine can use: Carnot's limit",
+   "status": "defined",
+   "definition": "The largest share of heat that any engine can turn into movement depends only on the temperatures of its hot side and its cold side. The wider the gap, the larger the share.",
+   "description": "How much heat must be thrown away? In 1824 a French army engineer of 28, Sadi Carnot, answered this. He showed that the best possible share depends on two numbers only: the temperature of the hot side and of the cold side. The fuel, the gas and the cleverness of the builder make no difference to this limit. To use the rule, count temperature from the coldest possible point, which is about minus 273 degrees Celsius. Take steam at 327 degrees. That is 600 steps above the coldest point. Take cooling water at 27 degrees, which is 300 steps above. The cold side is half as high as the hot side, so at least half the heat must be passed on. At most half can become movement.",
+   "examples": [
+    "A real power station with those temperatures gets about 35 to 40 parts in 100, not 50, because of rubbing and leaks.",
+    "Engineers raise the hot side as far as their metals can stand, because a hotter engine can use a larger share.",
+    "An engine whose hot side and cold side are at the same temperature can do nothing at all, however much heat is present."
+   ],
+   "perspectives": [
+    {
+     "who": "Sadi Carnot, in 'Reflections on the Motive Power of Fire', 1824",
+     "explanation": "He pictured heat as a fluid falling from a high temperature to a low one, like water falling through a mill, with none of it used up. The picture of heat as a fluid was wrong. His limit was right, and it survived when the picture was replaced."
+    },
+    {
+     "who": "Rudolf Clausius in Germany and William Thomson in Scotland, in about 1850",
+     "explanation": "Heat is not a fluid that passes through unchanged. Part of the heat really does become movement and the rest passes on. They kept Carnot's limit and gave the correct reason for it, which became the second law of thermodynamics."
+    }
+   ],
+   "art": "A thermometer scale starting at the coldest possible point, with a mark at 300 steps for the cold side and 600 steps for the hot side, and a bar split in half labelled 'at most this much to movement'.",
+   "context": "This card gives Carnot's rule for the largest share of heat any engine can use, with a worked example."
+  },
+  {
+   "concept": "Engines without pistons: turbines, jets and rockets",
+   "status": "defined",
+   "definition": "A turbine is a wheel with blades spun by a stream of hot gas or steam. A jet engine and a rocket throw hot gas backward at high speed, and are pushed forward in return.",
+   "description": "A piston goes to and fro, and that limits its speed. Hot gas can also be made to move in one steady direction. Aim it at a wheel with blades, and the wheel spins. That is a turbine, and it sits in every large power station. Or let the gas rush out of the back of the engine. Gas thrown backward pushes the engine forward. That is a jet engine or a rocket. A rocket carries its own oxygen, so it can burn its fuel in space where there is no air. All of these are heat engines. Each takes in heat from burning fuel, turns part of it into movement and passes the rest on.",
+   "examples": [
+    "In the 1780s and 1790s the armies of Hyder Ali and Tipu Sultan of Mysore used rockets with iron cases, which flew much farther than the paper rockets used elsewhere. British engineers copied them.",
+    "The rocket that carried Chandrayaan-3 towards the Moon in 2023 had an upper engine that burned liquid hydrogen with liquid oxygen. Its exhaust was steam.",
+    "A passenger jet's engines are gas turbines. Part of the hot gas spins a turbine that drives a large fan at the front."
+   ],
+   "perspectives": [],
+   "one_view": "These machines follow the same laws as piston engines. Their efficiencies are measured and are bounded by Carnot's limit.",
+   "art": "Three machines in a row with their hot gas shown as arrows: a turbine wheel spun by a jet of steam, a jet engine with gas leaving the back, and a rocket rising over a coastline.",
+   "context": "This card extends the idea of a heat engine to turbines, jets and rockets, with the Mysore rockets as an early Indian example."
+  },
+  {
+   "concept": "The sea breeze, the monsoon and the cyclone are heat engines that nobody built",
+   "status": "defined",
+   "definition": "Wherever heat flows from a hot place to a cold place through air or water that is free to move, part of the heat becomes movement. Winds and storms are movement of this kind.",
+   "description": "An engine needs a hot side, a cold side and something that moves between them. Nature supplies all three. On a sunny coast the land heats faster than the sea. Air over the land is heated, rises, and passes its heat upward to the cold sky. Cooler air flows in from the sea to replace it. That is the sea breeze, which reaches Chennai most afternoons. The monsoon is the same engine on the scale of a continent. A cyclone is the fiercest. Its hot side is sea water at about 27 degrees or more, and its cold side is the cloud top, at about 70 degrees below zero. The gap is wide, and the winds are violent.",
+   "examples": [
+    "A cyclone loses strength soon after crossing onto land, because the hot sea water that supplied it has been cut off.",
+    "The American scientist Kerry Emanuel worked out in 1986 how a cyclone's top wind speed follows from the two temperatures, using Carnot's rule."
+   ],
+   "perspectives": [
+    {
+     "who": "Fishing communities of the east coast, from Tamil Nadu to Odisha",
+     "explanation": "They read the sea's colour, the swell and the behaviour of birds and fish to judge a coming storm, and they have names for each seasonal wind. This knowledge was built by watching over generations and is about when and where, not about cause."
+    },
+    {
+     "who": "Meteorologists at the India Meteorological Department",
+     "explanation": "They measure the sea's temperature from satellites and floats and run the storm as a heat engine in a computer. Their forecasts of a cyclone's path now come days ahead, and this has cut deaths greatly since the Odisha cyclone of 1999."
+    }
+   ],
+   "art": "A cross-section of a coast at noon with hot land, cooler sea, air rising over the land and a loop of arrows making a sea breeze, and a small inset of a cyclone with hot sea below and cold cloud top above.",
+   "context": "This card shows that winds and storms are natural heat engines, running between a hot surface and a cold sky."
+  },
+  {
+   "concept": "Your muscles are not heat engines",
+   "status": "defined",
+   "definition": "A muscle turns the stored energy of food directly into movement, by the action of very small moving molecules. It does not work by passing heat from a hot part to a cold part.",
+   "description": "People often call the body an engine that burns food. Carnot's rule lets us test that. Your body is at about 37 degrees. Suppose the room is at 27. Counted from the coldest possible point, those are 310 and 300. The gap is tiny. A heat engine between those temperatures could turn only about 3 parts in 100 of its heat into movement. But measurements on cyclists and rowers show that muscles turn about 20 to 25 parts in 100 of their food energy into movement. So a muscle cannot be a heat engine. Inside each muscle fibre, millions of tiny molecules pull on thin threads, each using a small packet of stored energy directly. The heat you feel when you run is what is left over.",
+   "examples": [
+    "After a hard run you are hot and you sweat. That heat is the 75 to 80 parts in 100 of the food energy that did not become movement.",
+    "A bacterium who swims turns a whip-like tail with a rotary motor built into their cell wall. The motor is driven by a flow of charged particles, not by heat."
+   ],
+   "perspectives": [
+    {
+     "who": "Antoine Lavoisier and Pierre-Simon Laplace, in the 1780s",
+     "explanation": "They measured the heat given off by a guinea pig and the gas the guinea pig breathed out, and found that breathing is a slow kind of burning. This was a great step. It led many to picture the body as a furnace driving an engine."
+    },
+    {
+     "who": "Biochemists since the 1950s, such as Andrew Huxley and Hugh Huxley",
+     "explanation": "They found that muscle works by tiny molecules that grab, pull and let go along sliding threads. The body does release its food's energy step by step in a way related to burning, but it turns that energy into movement without ever using a gap in temperature."
+    }
+   ],
+   "art": "A cyclist with a bar beside her split into about one quarter 'movement' and three quarters 'heat', and a zoom into a muscle fibre showing rows of tiny heads pulling on a thread.",
+   "context": "This card uses Carnot's rule to show that living muscle does not work as a heat engine."
+  },
+  {
+   "concept": "Run the cycle backwards: movement can carry heat from a cold place to a hotter one",
+   "status": "defined",
+   "definition": "A heat pump is a machine that uses movement to carry heat from a colder place to a hotter place, against the direction heat flows by itself.",
+   "description": "An engine lets heat flow from hot to cold and takes movement out. Now turn every step round. Put movement in. Can heat then be carried from cold to hot? Yes, and your rubber band shows how. Stretch a wide rubber band quickly and touch it to your upper lip. It is hotter. Your pull went into the band as heat. Keep it stretched for half a minute, and that heat leaks away into the air. Now let the band shrink quickly and touch your lip again. It is colder than the room, and it takes heat from your lip. Follow the heat. It left your lip, and earlier it went into the air. Your pulling carried it. A machine that does this is called a heat pump.",
+   "examples": [
+    "In about 1805 John Gough, a naturalist in the north of England who had been blind since early childhood, reported this heating and cooling of stretched rubber. He too used his lips to feel it.",
+    "A stretched rubber band that is heated shrinks and can lift a weight. That is the engine direction of the same loop.",
+    "Engineers are now building trial coolers that squeeze and release special metal wires, with no gas at all."
+   ],
+   "perspectives": [],
+   "one_view": "The heating of stretched rubber and its cooling on release are measured effects with an agreed explanation, based on the long chain molecules of rubber.",
+   "art": "Three pictures of a rubber band and a lip: stretched and marked 'hotter', held stretched with heat lines drifting off into the air, and relaxed and marked 'colder' with a small arrow of heat entering from the lip.",
+   "context": "This card introduces the heat pump by running an engine's cycle backwards, using the rubber band test."
+  },
+  {
+   "concept": "A fridge does not make cold: it carries heat out of the box and into the kitchen",
+   "status": "defined",
+   "definition": "A refrigerator is a heat pump. It takes heat from the food and air inside an insulated box and releases that heat into the room outside.",
+   "description": "A fridge is a heat pump with a box around its cold side. This changes how we should speak of it. We say a fridge 'makes things cold'. But cold is not a thing that can be made or put in. A tumbler of water gets cold only when heat leaves it. So the fridge's whole task is to collect heat from inside the box and take it away. The heat has to go somewhere, and it goes into your kitchen. That is why the back or the sides of a fridge are hot to the hand. The thick walls and the rubber strip round the door are there to slow heat from creeping back in.",
+   "examples": [
+    "Put a bottle of room-temperature water in the fridge. Over the next hour, the heat that leaves the water comes out of the back of the fridge.",
+    "A fridge hums for a while and then goes quiet. It runs only when enough heat has crept in to raise the temperature inside.",
+    "Hot food put straight into a fridge makes it run for a long time, because there is so much heat to carry out."
+   ],
+   "perspectives": [],
+   "one_view": "That a fridge moves heat and does not create cold follows from the conservation of energy and is measured in every test of a fridge.",
+   "art": "A fridge with its door closed, drawn as a box with small arrows of heat leaving the food inside, passing through a pipe and coming out as wavy lines from the back into the kitchen.",
+   "context": "This card says what a fridge really does: it carries heat from the inside of the box to the room."
+  },
+  {
+   "concept": "How a fridge carries heat: a liquid that boils inside the box and is squeezed outside it",
+   "status": "defined",
+   "definition": "A fridge pumps a special fluid, called a refrigerant, round a closed loop. The fluid evaporates in pipes inside the box, taking in heat, and is then squeezed and turned back to liquid in pipes outside, giving that heat out.",
+   "description": "The rubber band moved a little heat. A fridge moves far more, using two facts you already have. First, a liquid that evaporates takes heat from whatever it touches. A drop of hand sanitiser drying on your skin feels cold for this reason. Second, squeezing a gas heats it. The fridge holds a fluid that boils far below 0 degrees, such as isobutane. The loop has four parts. Inside the box, the liquid evaporates in a cold pipe and takes heat from the food. A pump called the compressor squeezes that vapour, which makes it hot. In the pipes at the back, the hot vapour gives its heat to the kitchen and turns back to liquid. A very narrow tube then lets the liquid through into low pressure, and it is cold and ready to evaporate again.",
+   "examples": [
+    "The hum of a fridge is its compressor. The compressor is the only part that takes electricity to move heat.",
+    "The first machine of this kind was patented in 1834 by Jacob Perkins, an American working in London. In the 1850s James Harrison in Australia built working ice-making plants.",
+    "In an older fridge the black grid of thin pipes on the back is where the heat leaves. Newer fridges hide these pipes inside the side walls."
+   ],
+   "perspectives": [],
+   "one_view": "This loop, called the vapour-compression cycle, is standard engineering and is used in nearly every home fridge and air conditioner.",
+   "art": "A loop of pipe with four labelled stations: a cold coil inside the fridge where liquid turns to vapour, a compressor, a hot coil at the back where vapour turns to liquid, and a narrow tube, with arrows showing heat entering inside and leaving outside.",
+   "context": "This card explains the four parts of a fridge's loop, using evaporation and the heating of a squeezed gas."
+  },
+  {
+   "concept": "An open fridge cannot cool a kitchen, and an air conditioner must heat the street",
+   "status": "defined",
+   "definition": "A heat pump releases on its hot side all the heat it took from its cold side, plus the energy used to run it. So it always gives out more heat than it takes in.",
+   "description": "Here is a test of whether the last two cards made sense. On a hot day, would leaving the fridge door open cool the kitchen? Think about where the heat goes before you read on. The fridge takes heat from the air in front of the open door and gives it out at the back, into the same room. That alone would change nothing. But the compressor's electricity also ends up as heat in the room. So the kitchen gets hotter. To cool a room, the hot side must be outside the room. That is all an air conditioner is: a fridge with its cold pipes indoors and its hot pipes outdoors. The box on the outside wall blows out the room's heat, and the electricity's heat with it.",
+   "examples": [
+    "Stand near the outdoor box of a running air conditioner and you feel a hot wind. That is the heat from inside the room, plus the heat from the electricity.",
+    "In streets lined with air conditioners, the night air has been measured to be about one degree hotter because of them, in some city studies.",
+    "A person selling vegetables or flowers on the pavement below a row of outdoor boxes works in the heat taken out of the rooms above."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors and public health workers in a heating India",
+     "explanation": "Heat waves kill, and the old, the sick and small children are most at risk. A cooled room can save a life. Cooling should be counted as a need, like clean water, and brought within reach of everyone."
+    },
+    {
+     "who": "City planners and writers such as Stan Cox, author of 'Losing Our Cool', 2010",
+     "explanation": "Each air conditioner cools its owner by heating the neighbours, and if its electricity comes from coal it heats the whole planet a little. The more a city relies on machines, the hotter its streets become. Shade, trees, thick walls, cross-breezes and reflective roofs cool without passing heat to someone else."
+    }
+   ],
+   "art": "A kitchen with an open fridge and a thermometer rising, and beside it a building wall with an indoor unit blowing cool air into a room and an outdoor unit blowing hot air over a pavement stall.",
+   "context": "This card tests the idea of a heat pump on two cases: an open fridge door, and an air conditioner's effect on the street."
+  },
+  {
+   "concept": "A fridge moves about three units of heat for each unit of electricity it takes",
+   "status": "defined",
+   "definition": "A heat pump carries more energy as heat than it takes in as electricity. The number of units of heat moved for each unit of electricity is called its coefficient of performance.",
+   "description": "The numbers for a heat pump are surprising in a different way from the numbers for an engine. An engine gives less movement than the heat it takes in. A fridge moves more heat than the electricity it takes. A typical home fridge or air conditioner carries about three units of heat out of the cold side for each unit of electricity. Then four units arrive on the hot side: the three that were carried and the one that did the carrying. No law is broken, because the fridge is not making heat from electricity. It is moving heat that was already there, and moving is cheaper than making. The wider the gap in temperature it must pump across, the fewer units it can move.",
+   "examples": [
+    "An electric rod in a bucket turns one unit of electricity into one unit of heat. A heat-pump water heater takes one unit of electricity and puts about three units of heat into the water, by carrying heat in from the air.",
+    "A fridge in a hot kitchen works harder than the same fridge in a cool one, because it must pump the heat up a taller step.",
+    "Keeping a fridge a hand's width from the wall lets the heat at the back get away, and the fridge then takes less electricity."
+   ],
+   "perspectives": [],
+   "one_view": "These numbers are measured for every model sold and are the basis of the star labels on appliances. They follow from Carnot's rule run in reverse.",
+   "art": "A fridge drawn as a pump on a staircase: one small arrow of electricity goes in, three arrows of heat are lifted from the lower step, and four arrows come out on the upper step.",
+   "context": "This card gives the surprising number for a heat pump: about three units of heat moved for one unit of electricity."
+  },
+  {
+   "concept": "Cooling without a machine: the clay pot, ice made at night, and ice brought by ship",
+   "status": "defined",
+   "definition": "Evaporation of water and loss of heat to a clear night sky both carry heat away without any engine or electricity.",
+   "description": "People kept things cool long before compressors. The simplest fridge in India is the clay pot, the matka or surahi. Water seeps through the fine pores of the clay and evaporates from the outside. Evaporation takes heat, so the water left inside grows cooler. In northern India, at least by the 1700s, ice was made in winter with no freezing weather. Workers set out hundreds of shallow clay pans of water on beds of straw under a clear night sky. Heat left the water upward into the cold sky, and by dawn there was a skin of ice to collect. From 1833, ships also brought ice cut from frozen ponds in North America. The Ice House in Chennai, built in 1842, stored it. That building is now Vivekanandar Illam.",
+   "examples": [
+    "A matka cools best on a hot dry day, when water evaporates fast. In the damp air of the monsoon it cools much less.",
+    "Mansukhbhai Prajapati, a potter from Gujarat, designed a clay fridge called Mitticool in about 2005. Water dripping through its walls keeps vegetables and milk cool with no electricity.",
+    "In the 1990s Mohammed Bah Abba, a teacher in northern Nigeria, spread the use of one clay pot set inside another with wet sand between them, which keeps vegetables fresh for many days."
+   ],
+   "perspectives": [
+    {
+     "who": "Potters and householders across India, Africa and West Asia",
+     "explanation": "Clay-pot cooling costs almost nothing, needs no wires, makes no noise and cannot break down. For a family or a market stall without steady electricity it is the cooling that actually exists."
+    },
+    {
+     "who": "Refrigeration engineers",
+     "explanation": "Evaporation can cool only to a limit set by the dampness of the air, usually 5 to 15 degrees below the day's heat. That keeps water pleasant and vegetables fresh for longer. It cannot hold milk, meat or vaccines at the 4 degrees needed for safety, and in humid weather it barely works."
+    }
+   ],
+   "art": "Three scenes: a clay matka on a stand with drops beading on its outside, rows of shallow clay pans on straw under a starry sky with workers lifting thin ice at dawn, and a round white building on a beach road.",
+   "context": "This card shows three ways people cooled things before fridges, and what clay-pot cooling can and cannot do."
+  },
+  {
+   "concept": "The gas inside fridges damaged the ozone layer, and the world agreed to change it",
+   "status": "defined",
+   "definition": "Early refrigerant gases called CFCs break down ozone, a gas high in the air that blocks most of the Sun's harmful ultraviolet light. They were banned by an agreement among nearly all countries.",
+   "description": "A fridge's loop is sealed, but fridges leak and are thrown away. So it matters what the fluid is. The first fridges used gases that were poisonous or could catch fire. In about 1930 the American chemist Thomas Midgley introduced new gases, called CFCs, which seemed perfectly safe. In 1974 Mario Molina, from Mexico, and Sherwood Rowland worked out that CFCs drift up very high and break apart there. The pieces destroy ozone, a gas that shields living beings from the Sun's ultraviolet light. Makers of CFCs disputed this. In 1985 Joe Farman, Brian Gardiner and Jonathan Shanklin reported a great thinning of ozone over Antarctica. Susan Solomon led expeditions there in 1986 and 1987 that showed CFCs were the cause. In 1987 countries signed the Montreal Protocol to stop making them.",
+   "examples": [
+    "The ozone layer is slowly mending and is expected to recover around the middle of this century.",
+    "The gases that replaced CFCs, called HFCs, do not harm ozone but trap heat very strongly. In 2016, at Kigali in Rwanda, countries agreed to cut these too.",
+    "Many new fridges in India use isobutane, which harms neither ozone nor the climate much. It can burn, so the amount inside is kept small."
+   ],
+   "perspectives": [],
+   "one_view": "The chemistry of CFCs and ozone was disputed by industry in the 1970s and early 1980s and is now accepted by all scientists. Molina and Rowland shared a Nobel Prize for it in 1995.",
+   "art": "The Earth seen from above the South Pole with a thin pale patch in a blue shield layer, an old fridge on a scrap heap with a wisp rising from it, and a table of delegates signing a paper.",
+   "context": "This card tells how the gas chosen for fridges thinned the ozone layer, who found out, and what was done."
+  },
+  {
+   "concept": "An electric motor is not a heat engine, but its electricity often comes from one",
+   "status": "debated",
+   "definition": "An electric motor turns electrical energy into movement using magnets, with no hot side and cold side. It can turn about 90 parts in 100 of its energy into movement.",
+   "description": "Engines have costs of their own. Their exhaust holds carbon dioxide, which heats the Earth, and fumes that harm lungs. An electric motor avoids both at the place where it runs. It works by magnets pushing on wires that carry current. There is no burning and no hot and cold side, so Carnot's limit does not apply. A good motor turns about 90 parts in 100 of its electricity into movement. That is why trains, and now many scooters, cars and buses, are electric. But trace the electricity back. In India about three-quarters of it comes from coal power stations. Those are heat engines, and they pass on about two-thirds of their heat unused. So is an electric scooter cleaner than a petrol one? Researchers give different answers.",
+   "examples": [
+    "Most trains on India's main lines are now pulled by electric locomotives.",
+    "An electric vehicle can also run its motor backwards when slowing down, as a generator, and put some energy back into the battery."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers at the International Council on Clean Transportation, in a 2021 study that included India",
+     "explanation": "Counting everything, from making the battery to the coal burned for charging, an electric car in India causes less carbon dioxide over its life than a petrol car, by roughly a fifth to a third. The gain grows as more electricity comes from Sun and wind."
+    },
+    {
+     "who": "Critics, including some engineers at Indian research institutes",
+     "explanation": "While the grid runs mainly on coal, an electric vehicle moves the smoke from the street to the power station and the mine, where other people breathe it. Making batteries needs mined metals. They argue that buses, trains, cycling and smaller vehicles cut more than replacing each car with an electric one."
+    }
+   ],
+   "art": "An electric scooter plugged into a wall socket, with a dotted line running from the socket back along pylons to a coal power station with cooling towers.",
+   "context": "This card compares the electric motor with the heat engine and gives two views on how clean electric vehicles are in India today."
+  },
+  {
+   "concept": "Why does heat flow only one way? The best answer is about chances, and part of it is still open",
+   "status": "idea",
+   "definition": "Physicists explain the one-way flow of heat by counting arrangements: there are vastly more ways for energy to be spread out than gathered together. Why the universe began with its energy so gathered is not known.",
+   "description": "Everything in this lesson rested on one fact: heat flows from hot to cold by itself and never back. Why? Nothing in the motion of single particles forbids the reverse. In 1867 the Scottish physicist James Clerk Maxwell imagined a tiny being at a trapdoor between two boxes of gas. The being lets fast particles through one way and slow ones the other way. One box would get hot and the other cold, with no work done. Physicists argued about this 'demon' for a century. The usual answer today is that the being must take in and wipe out information, and that this has a cost in heat. The lesson on the laws of energy explains heat's one-way flow by counting chances. A deeper question remains open.",
+   "examples": [
+    "A drop of ink spreads through a tumbler of water and never gathers itself back into a drop, though no law of motion stops it.",
+    "A film of a ball bouncing looks sensible run backwards. A film of tea cooling does not. Heat is what tells the past from the future."
+   ],
+   "perspectives": [
+    {
+     "who": "Ludwig Boltzmann, in Vienna in the 1870s",
+     "explanation": "There are overwhelmingly more ways for energy to be spread evenly among particles than for it to be bunched up. So spread-out states are what we almost always find later. The flow of heat is a matter of chances so strong that the reverse is never seen."
+    },
+    {
+     "who": "Rolf Landauer in 1961 and Charles Bennett in 1982, both at IBM",
+     "explanation": "Maxwell's being has to keep a record of each particle. Its memory fills, and wiping a memory always releases heat. That heat is at least as much as the being saved. So information is physical, and the second law survives."
+    },
+    {
+     "who": "Physicists who study the origin of the universe, such as Roger Penrose and Sean Carroll",
+     "explanation": "Boltzmann's counting explains why heat spreads now. It does not explain why energy was so tightly gathered at the beginning, which is what allows any spreading at all. Nobody has an accepted answer to that."
+    }
+   ],
+   "art": "Two boxes of gas joined by a small trapdoor, with a tiny figure at the door holding a notebook that is filling with marks, and fast and slow dots on either side.",
+   "context": "This card asks why heat flows only one way, tells the story of Maxwell's demon, and says which part is still unanswered."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "An electric current passed through a join between two different materials can carry heat from one side to the other, with no moving parts and no gas.",
+   "evidence": "The French watchmaker and physicist Jean Charles Peltier found this in 1834. Small coolers built on it are used in portable cool boxes, in scientific cameras and on some spacecraft. They move far less heat for each unit of electricity than a compressor does, which is why home fridges do not use them."
+  },
+  {
+   "text": "Many bacteria swim by turning a tail with a true rotary motor.",
+   "evidence": "In 1973 Howard Berg and Robert Anderson argued from the way bacteria move that the tail must rotate like a propeller. In 1974 Michael Silverman and Melvin Simon stuck bacteria to glass by their tails and watched the bodies spin round. The motor turns more than a hundred times a second and can reverse."
+  },
+  {
+   "text": "Your own body cools itself by the method of the clay pot.",
+   "evidence": "Sweat evaporating from the skin carries away heat. Measurements show that each gram of sweat that evaporates removes enough heat to cool about 600 grams of water by one degree. In humid weather sweat drips off without evaporating, and the body cools poorly, as a matka does."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A ship could cross the ocean by taking heat out of the sea water around it, with no fuel and no colder place to pass heat to.",
+   "who": "Inventors since the 1800s. Physicists call such a machine a perpetual motion machine of the second kind",
+   "for": "The sea holds an enormous amount of heat. Taking a little and turning it into movement would not break the conservation of energy, since no energy is made from nothing.",
+   "against": "An engine can take movement only from heat that is flowing to somewhere colder. With the whole sea at one temperature there is no flow to tap. No machine of this kind has ever worked, and the second law of thermodynamics says none can.",
+   "status": "rejected",
+   "context": "This idea is rejected by all physicists. It is worth meeting because it obeys the law most people know, that energy is conserved, and still cannot work."
+  },
+  {
+   "claim": "The body is a heat engine that burns food as fuel.",
+   "who": "A common picture in school books and everyday speech, going back to Lavoisier's work in the 1780s",
+   "for": "The body takes in fuel and oxygen and gives out carbon dioxide, water, heat and movement, exactly the inputs and outputs of an engine. The energy sums balance.",
+   "against": "The body has no hot and cold sides wide enough apart. Carnot's limit for its temperatures is about 3 parts in 100, and muscles manage about 25. Muscles turn chemical energy into movement directly.",
+   "status": "rejected",
+   "context": "As a way of counting energy in and out, the picture is useful. As an account of how a muscle works, biologists reject it."
+  },
+  {
+   "claim": "As India gets hotter, the right answer is an air conditioner in every home.",
+   "who": "Many economists and health researchers say cooling is a need. Others, including architects such as those who follow Laurie Baker's work in Kerala, say buildings should be designed to need little or none",
+   "for": "Heat waves are growing longer and deadlier. People cannot sleep, study or work in rooms at 40 degrees. Rich families already have cooling, and it is unfair to deny it to the rest.",
+   "against": "Hundreds of millions of air conditioners would need many new power stations, would heat city streets further, and would leak gases that trap heat. Thick walls, shade, courtyards, high ceilings and cross-breezes kept Indian buildings liveable for centuries at almost no running cost.",
+   "status": "debated",
+   "context": "Both sides agree that people must be protected from dangerous heat. They disagree about how much of the answer should be machines and how much should be buildings, trees and city design."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A fridge makes its inside colder and the kitchen hotter. An air conditioner cools a room and heats the street. Is there any way to cool one place without heating another?",
+   "kind": "deep",
+   "hint": "Follow the heat in the clay pot and in the pans of water under the night sky. Ask where it ended up each time."
+  },
+  {
+   "q": "We say a blanket 'gives heat' and a fridge 'gives cold'. If cold is only heat that has left, why does every language have a separate word for it?",
+   "kind": "deep",
+   "hint": "Think about what your skin senses. Does it sense how hot a thing is, or which way heat is moving?"
+  },
+  {
+   "q": "Carnot's reason for his limit was wrong, and the limit was right. Can a wrong explanation give true knowledge?",
+   "kind": "deep",
+   "hint": "Think about what he got right even with the wrong picture: what the limit depends on, and what it does not."
+  },
+  {
+   "q": "An engine works only while heat flows from hot to cold. When everything in the universe is at one temperature, could anything ever happen?",
+   "kind": "deep",
+   "hint": "Ask what every change you can think of has in common, from a falling leaf to a thought."
+  },
+  {
+   "q": "A film of a bouncing ball looks right when run backwards, and a film of tea cooling does not. Is the one-way flow of heat the reason that the past differs from the future?",
+   "kind": "deep",
+   "hint": "Try to think of something that tells you which way time is running and that involves no spreading of heat at all."
+  },
+  {
+   "q": "The person in the cooled room is comfortable, and the person selling flowers on the pavement below is in the hot air blown out. Who should have a say in how a city is cooled?",
+   "kind": "big",
+   "hint": "List everyone, human and not, who lives in the heat that is pushed outdoors."
+  },
+  {
+   "q": "Thomas Midgley's fridge gas was chosen because it seemed perfectly safe, and it thinned the ozone layer. How should people decide whether a new invention is safe enough to use everywhere?",
+   "kind": "big",
+   "hint": "Think about what could have been tested in 1930 and what could not. Then ask who should watch for surprises afterwards."
+  },
+  {
+   "q": "The steam engine made some people rich and cost many weavers their living. Is an invention good or bad in itself, or does that depend on who controls it?",
+   "kind": "big",
+   "hint": "Pick one machine you know. Ask who gains from it, who loses, and who made that choice."
+  }
+ ],
+ "story": {
+  "title": "The Hot Wind Outside the Ice House",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set today on the beach road in Chennai, outside Vivekanandar Illam. Thenmozhi, Ilango, Kamala and Shanthi are imagined. What is real: the building was put up in 1842 as the Ice House, to store ice cut from frozen ponds in North America and brought by ship packed in sawdust. An air conditioner's outdoor unit does blow out the heat taken from the room. Flowers do keep fresher in wet cloth and a clay pot, because evaporating water takes heat. The air conditioner on the guard's room is imagined.",
+  "text": [
+   "The round white building on the beach road in Chennai is called Vivekanandar Illam now. A hundred and eighty years ago it was the Ice House, and it held ice.",
+   "Thenmozhi, who was nine, had come with her cousin Ilango, who was seven. They were waiting for the ticket window to open. It was half past three in May, and the road shimmered.",
+   "Beside the gate sat a woman with a basket of jasmine and a clay pot. Her name was Kamala, and she had sold flowers on that spot for twenty years. A small room for the guards stood just behind her, and on its wall was the grey box of an air conditioner. The box roared and blew hot air straight across the pavement.",
+   "'Aunty, why do you sit in that hot wind?' asked Ilango.",
+   "'Because this is where people stop,' said Kamala. 'The wind came later. I was here first.' She lifted a wet cloth from the basket. Under it the jasmine lay in coils, white and tight. She sprinkled water from the clay pot over the cloth and covered them again.",
+   "'Does the water feed them?' asked Thenmozhi.",
+   "'The water leaves,' said Kamala. 'It goes off the cloth into the air, and when it goes it takes the heat with it. Feel.' The underside of the cloth was cool, far cooler than the air. 'My mother did this, and hers. On a day like today, dry and hot, it works well. In November, when the air is already full of water, it hardly works and the flowers brown by noon.'",
+   "A woman in a museum badge had come out to open the window. This was Shanthi, the guide. She heard the last part and smiled.",
+   "'You know what they kept in this building?' she said. 'Ice. From America. Men cut it out of frozen ponds in winter, packed it in sawdust in a ship, and sailed it round Africa for four months. A good part melted on the way. What was left was sold here to cool drinks and fevered patients.'",
+   "'How did they make the ice?' asked Ilango.",
+   "'Nobody made it. A winter made it. The pond water gave its heat away to the freezing air, night after night, until it was solid.'",
+   "Thenmozhi frowned. 'So the cold in this building came from a winter on the other side of the world.'",
+   "'It was not cold that came,' said Kamala, to everyone's surprise. 'You cannot carry cold. They carried a thing with very little heat in it. Then Madras heat went into it until it was water. They brought an empty pot for heat to fall into. That is what ice is.'",
+   "Shanthi looked at her with interest. 'That is exactly right. And that box behind you does the same job with a pump. It takes heat out of the guards' room and throws it out here.'",
+   "'On me,' said Kamala. 'I know. The guard is a kind man. He sits in there at twenty-four degrees and I sit out here in his heat, and the heat of his electricity too. I can feel there is more coming out than a small room could hold.'",
+   "'There is,' said Shanthi. 'The heat from the room, plus the heat from running the machine. It always puts out more than it takes in.'",
+   "Ilango looked from the roaring box to the wet cloth. 'Aunty's cloth takes heat away too. Where does hers go?'",
+   "Kamala laughed. 'Into the sky, child, with the water. Nobody sits in it.'",
+   "'Somebody might,' said Thenmozhi slowly. 'If everyone in Chennai put out wet cloths, the air would get damp, and then your cloth would stop working. Like in November.'",
+   "Kamala thought about that. 'Then nobody gets cool for nothing,' she said. 'The pond people had their winter. The guard has me. I have the dry air. Everybody's cool is sitting on somebody's something.'",
+   "The ticket window slid open. Ilango did not move.",
+   "'When the ice melted,' he said, 'and the heat went into it. Where did that heat go after?'",
+   "'It is still here,' said Shanthi. 'Spread very thin. You are standing in it.'",
+   "Thenmozhi bought a coil of jasmine before they went in. It was cool in her hand for a little while."
+  ],
+  "epiphany": "The ice in the Ice House, the guard's air conditioner and Kamala's wet cloth all cool in the same way: each gives heat somewhere else to go. Nobody in the story makes cold. Every cool place has a hot side, and someone or something is on it.",
+  "ask": [
+   "Kamala says 'You cannot carry cold.' What did the ships really carry?",
+   "Kamala's wet cloth, the guard's machine and the American winter each put heat somewhere. Which of the three do you think is the fairest way to keep cool, and why?",
+   "Ilango asks where the heat went after the ice melted. Is there anywhere that heat can go and not be anywhere?"
+  ],
+  "art": [
+   "A round white building on a sunny beach road, with a flower seller seated by the gate beside a basket and a clay pot, and a grey air-conditioner box on a small room behind her blowing wavy hot air.",
+   "A close view of coils of white jasmine under a lifted wet cloth, with a girl's hand touching the cool underside.",
+   "A faded old-style picture of workers sawing blocks of ice from a frozen pond under bare winter trees, with a sailing ship in the distance."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "The first working steam engines, from Thomas Newcomen's of 1712, burned huge amounts of coal for little work. Engineers assumed that better design would keep improving them without limit, until all the heat became movement. That was a fair belief, since every new engine did better than the last. In 1824 Sadi Carnot, a French engineer, reasoned that an engine works only because heat passes from a hot place to a colder one, and that the two temperatures set a limit no design can beat. He pictured heat as a fluid, which was mistaken, and his small book was hardly read. He died of cholera in 1832, aged 36. In the 1840s James Joule showed that heat and movement turn into each other at a fixed rate. Around 1850 Rudolf Clausius and William Thomson joined the two ideas: part of the heat becomes movement, the rest must pass on, and heat never flows from cold to hot unaided. In 1834 Jacob Perkins had already built a machine that used movement to push heat the other way.",
+  "who": "Thomas Newcomen, Sadi Carnot, James Joule, Rudolf Clausius, William Thomson (Lord Kelvin), Jacob Perkins",
+  "when": "1712 to about 1850",
+  "wrong_idea": "With clever enough design an engine could turn all of its heat into movement. It was believable because each new engine wasted less than the one before, and nobody had found where the improvement would stop."
+ },
+ "roots": {
+  "context": "You have felt a rubber band heat and cool, and learned how an engine and a fridge work. Now we ask what these two machines have in common, and what that tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Rubber Band test, the band got hotter when you stretched it and colder when you let it shrink. Your pull made no cold. It moved heat out of the band and then let heat come back in. A fridge does the same with a gas, and an engine runs that loop the other way. So an engine and a fridge are one machine run in two directions.",
+   "habit": "We sort machines into ones that give heat or movement and ones that give cold, as if hot and cold were two opposite things that machines produce. That split makes a stove and a fridge look like opposites. The lesson shows one flow of heat, with a machine either riding it or pushing against it.",
+   "evidence": "The same rubber band, with nothing added, was hotter than the lip after a quick stretch and colder than the lip after a quick release. The only thing that changed was the direction of the pull."
+  },
+  "three": {
+   "who_am_i": "You give off heat every second, about as much as a bright old-style bulb. If that heat could not leave, you would be in danger within hours. You stay yourself only by passing heat on to the air, the floor and the sky. You are less like a sealed box and more like a place that heat is always moving through.",
+   "what_is_life": "Every living being takes in gathered energy, as sunlight or as food, and passes it out as spread heat. A neem tree, a crow and a bacterium all stay organised in this way. Life does not stop the downhill flow of heat. Life is a pattern that the flow keeps up, as a whirlpool is kept up by a stream.",
+   "what_is_this_world": "The Earth sits between a very hot Sun and a very cold night sky. Heat arrives from one and leaves to the other, all day and all night. Every wind, river, wave and living body is a share of movement taken from that flow. The whole lively surface of the planet is one great engine with the Sun as its hot side and space as its cold side."
+  },
+  "thread": "This lesson began with two machines that seem opposite and found one flow under both. An engine can run only if there is a colder place to take its heat. A fridge can cool only if there is a hotter place to receive it. Neither works alone. Each needs an outside, and each changes that outside. The same is true of a body, a storm and a planet. Nothing that moves is sealed off from the rest. Consciousness is the ground in which this whole flow arises, the hot side, the cold side and what turns between them. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita 3.14 to 3.16",
+    "teaching": "Beings arise from food, food from rain, and rain from offering, which comes from action. This is a wheel set turning. One who takes from the wheel and does not help to turn it lives in vain.",
+    "link": "The Gita is speaking of how to live, and not of machines. But it describes the world as a cycle in which each part receives and must pass on. An engine works only as a cycle, and only by passing on part of what it takes. A machine that kept everything it received would stop."
+   },
+   {
+    "source": "Tao Te Ching, chapter 42",
+    "teaching": "The ten thousand things carry yin on their backs and hold yang in their arms. By the blending of these two breaths they reach harmony.",
+    "link": "Yin and yang are often pictured as cool and hot, shade and Sun. Carnot found that movement comes only from the meeting of a hot side and a cold side, and that either alone gives nothing. The old text and the engineer both say that work comes from a difference held together."
+   },
+   {
+    "source": "Heraclitus of Ephesus, fragment 90 in the Diels-Kranz numbering, about 500 BCE",
+    "teaching": "All things are an exchange for fire, and fire for all things, as goods are for gold and gold for goods.",
+    "link": "Heraclitus pictured fire as the coin for which everything can be traded. In the 1840s Joule measured a real rate of exchange between heat and movement. The trade is true, with one condition Heraclitus did not know: when heat is traded for movement, some heat must always be passed on unspent."
+   }
+  ],
+  "science": [
+   {
+    "text": "Heat flows by itself only from hot to cold, and any machine that moves it the other way must be driven and must release more heat than it removes. This is the second law of thermodynamics.",
+    "status": "settled"
+   },
+   {
+    "text": "Living beings keep themselves organised by taking in concentrated energy and giving out spread-out heat. The physicist Erwin Schrödinger set this out in his book 'What is Life?' in 1944. How far it goes towards explaining what life is remains discussed.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Most physicists, following Ludwig Boltzmann",
+   "view": "The one-way flow of heat is a matter of chances among huge numbers of particles, and engines and fridges are clever ways of using it. That every moving thing needs an outside is a fact about energy. It does not show that things are one in any deeper sense, and it has nothing to say about consciousness. The universe is running down towards an even temperature, and no meaning should be read into that."
+  },
+  "practice": {
+   "title": "Heat leaving, heat arriving",
+   "mins": 3,
+   "say": "Hold one palm a finger's width from your mouth and breathe out slowly. Feel the heat of your breath. That is heat leaving you. Now wet the back of the other hand with a little water and blow across it gently. Feel it cool. That is heat leaving too, carried off by the water. Sit still for five slow breaths and notice that heat is leaving you all the time, from every part of your skin. Then notice that you are not getting colder. As much is arriving from inside as is leaving. Stay with both for a moment.",
+   "kid": "Breathe out slowly onto your palm and feel the heat. Wet the back of your other hand and blow on it. Feel it cool. Sit for five slow breaths. Heat is leaving you all the time, and more keeps coming from inside. Notice both."
+  },
+  "ask": [
+   "If you can stay alive only by passing heat to the world around you, where do 'you' stop and the world begin?",
+   "An engine needs a colder place and a fridge needs a hotter place. Can you think of anything at all that works with no outside?",
+   "Hot and cold feel like opposites. After this lesson, would you say they are two things, or one thing in different amounts?"
+  ],
+  "art": "A child sitting cross-legged with one palm held before her mouth, faint wavy lines of heat leaving her skin on all sides, and a small Sun on one side of the picture and a starry night sky on the other."
+ },
+ "open_questions": [
+  {
+   "q": "Why did the universe begin with its energy so tightly gathered that heat has been able to spread ever since?",
+   "why_open": "The counting of chances explains why gathered energy spreads. It gives no reason for the gathered state at the start. Physicists have proposed several ideas, and none has been tested."
+  },
+  {
+   "q": "Is the one-way flow of heat the reason time seems to run in one direction?",
+   "why_open": "Most of the basic laws of motion work equally well forwards and backwards. Many physicists think the spreading of heat is what gives time its direction. Others think time's direction is more basic. There is no agreed test."
+  },
+  {
+   "q": "Can a cooling machine be built that uses no gas at all and works as well as a compressor fridge?",
+   "why_open": "Coolers that use magnets, electric fields, or the stretching and squeezing of solids have been built in laboratories. So far they are costly or move too little heat, and the materials wear out. Research continues."
+  },
+  {
+   "q": "How should a hot country cool a billion people without heating its cities and the planet further?",
+   "why_open": "Better machines, cleaner electricity, different buildings and more trees all help, and they pull in different directions on cost and speed. Nobody has shown which mix works at the size of India."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids writer rules (RULES_COMBINED.md) and the founder's rules restated on 9 December 2026",
+   "Batch packet 15B, sci.energy.engines-and-fridges.L4: engines turn heat into movement, fridges push heat out"
+  ],
+  "science": [
+   "Carnot, Reflections on the Motive Power of Fire, 1824",
+   "Feynman, Leighton and Sands, The Feynman Lectures on Physics, volume 1, chapter 44 (the laws of thermodynamics, including a rubber band engine)",
+   "Molina and Rowland, 'Stratospheric sink for chlorofluoromethanes', Nature, 1974",
+   "Farman, Gardiner and Shanklin, 'Large losses of total ozone in Antarctica', Nature, 1985",
+   "Emanuel, 'An air-sea interaction theory for tropical cyclones', Journal of the Atmospheric Sciences, 1986",
+   "Landauer, 'Irreversibility and heat generation in the computing process', IBM Journal, 1961, and Bennett, 'The thermodynamics of computation', 1982",
+   "Berg and Anderson, 'Bacteria swim by rotating their flagellar filaments', Nature, 1973",
+   "International Council on Clean Transportation, 'A global comparison of the life-cycle greenhouse gas emissions of combustion engine and electric passenger cars', 2021",
+   "Histories of the ice trade and of the Ice House, Chennai (Vivekanandar Illam)",
+   "Schrödinger, What is Life?, 1944",
+   "Cox, Losing Our Cool, 2010"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation needs only wide rubber bands and the child's own upper lip or forehead, so it works in any home and any season with no flame, no mains and no hot water. To check when the experiment is written: the effect is clear only with a quick, firm stretch to several times the band's length, a band at least half a centimetre wide, and the lip, which senses small changes better than fingers. Hold the band stretched for about 30 seconds before the release so it returns to room temperature. Three tries each way. Safety: a band can snap, so hold it firmly with both hands, keep it below eye level, close the eyes when it is near the face, and use a fresh band without cracks. A child who is allergic to latex uses a strip cut from a nitrile glove or skips the lip and uses the inner wrist with a grown-up's band. Backup if the child feels nothing: a grown-up repeats it on their own lip, or use two bands together. The pressure cooker, exhaust pipe, cycle pump and fridge-back observations in the cards are things to notice with a grown-up, and none is a step for a child alone.",
+  "main_investigation": "The Rubber Band Heat Pump: stretch a wide rubber band quickly and touch it to your upper lip, hold it stretched, then let it shrink quickly and touch it again. Is it hotter, colder or the same each time, and where did the heat go?",
+  "verify": [
+   "Newcomen's engine making about twelve strokes a minute, and Watt's engines using about a quarter of the coal",
+   "Water taking about 1,600 times the room when it boils into steam at ordinary pressure",
+   "First passenger train in India on 16 April 1853, Bombay to Thane, 34 kilometres",
+   "Steam locomotives still working the Mettupalayam to Coonoor section of the Nilgiri Mountain Railway",
+   "Dadabhai Naoroji's criticism of railway guarantees: check wording against 'Poverty and Un-British Rule in India'",
+   "Nikolaus Otto's four-stroke engine dated 1876",
+   "Diesel engines squeezing air to about one eighteenth and reaching above 500 degrees Celsius",
+   "Fire pistons in Borneo, Myanmar and the Philippines, and the story that one shown by Carl von Linde influenced Rudolf Diesel",
+   "Engine efficiencies: petrol about 25 to 30, diesel about 35 to 40, large ship engines about 50 parts in 100",
+   "Sadi Carnot aged 28 in 1824 and dying of cholera in 1832 aged 36",
+   "Mysore rockets with iron cases under Hyder Ali and Tipu Sultan and their copying by British engineers",
+   "The upper engine of the rocket that launched Chandrayaan-3 burning liquid hydrogen and liquid oxygen",
+   "Cyclones needing sea water of about 27 degrees, cloud tops at about minus 70, and Kerry Emanuel's 1986 paper",
+   "The fall in cyclone deaths since the Odisha cyclone of 1999",
+   "Muscle efficiency of about 20 to 25 parts in 100 in cycling and rowing",
+   "Lavoisier and Laplace's guinea pig experiment in the 1780s, and the Huxleys' sliding filament work in the 1950s",
+   "John Gough being blind from early childhood, reporting the rubber effect in about 1805 and using his lips",
+   "Isobutane as the fluid in many new Indian fridges",
+   "Jacob Perkins's 1834 patent and James Harrison's ice plants in Australia in the 1850s",
+   "Night air about one degree hotter from air conditioners in some city studies (for example Salamanca and others, 2014, on Phoenix)",
+   "A typical fridge or air conditioner moving about three units of heat per unit of electricity",
+   "Ice made at night in shallow pans in northern India in the 1700s (Robert Barker's account of Allahabad, 1775)",
+   "First ice ship reaching Calcutta in 1833, the Ice House in Madras built in 1842, ice packed in sawdust, and the voyage taking about four months",
+   "Mansukhbhai Prajapati and Mitticool dated about 2005, and Mohammed Bah Abba's pot-in-pot work in Nigeria in the 1990s",
+   "Evaporative cooling reaching 5 to 15 degrees below the day's heat",
+   "Thomas Midgley and CFCs in about 1930, Molina and Rowland 1974, Farman, Gardiner and Shanklin 1985, Susan Solomon's expeditions of 1986 and 1987, the Montreal Protocol 1987, the Kigali Amendment 2016, the 1995 Nobel Prize, and ozone recovery around the middle of this century",
+   "Electric motors at about 90 parts in 100, and the ICCT 2021 finding of roughly a fifth to a third lower life-cycle emissions for electric cars in India",
+   "Maxwell's demon dated 1867, Landauer 1961, Bennett 1982",
+   "Peltier 1834, Berg and Anderson 1973, Silverman and Simon 1974",
+   "Each gram of evaporated sweat cooling about 600 grams of water by one degree",
+   "A resting person giving off heat like a bright old-style bulb, about 100 watts",
+   "Laurie Baker's low-energy buildings in Kerala as an example for the cooling debate",
+   "Bhagavad Gita 3.14 to 3.16, Tao Te Ching 42 and Heraclitus fragment DK B90: check each wording against a translation"
+  ],
+  "flashcard_words": [
+   "heat",
+   "temperature",
+   "engine",
+   "gas",
+   "particle",
+   "pressure",
+   "piston",
+   "cylinder",
+   "cycle",
+   "steam",
+   "steam engine",
+   "locomotive",
+   "internal combustion engine",
+   "stroke",
+   "spark",
+   "exhaust",
+   "compress (squeeze)",
+   "expand",
+   "diesel engine",
+   "efficiency",
+   "radiator",
+   "Carnot's limit",
+   "turbine",
+   "jet engine",
+   "rocket",
+   "sea breeze",
+   "cyclone",
+   "muscle",
+   "heat pump",
+   "refrigerator",
+   "insulated",
+   "refrigerant",
+   "evaporate",
+   "compressor",
+   "condense",
+   "air conditioner",
+   "coefficient of performance",
+   "matka",
+   "ozone",
+   "ultraviolet light",
+   "CFC",
+   "electric motor",
+   "carbon dioxide",
+   "second law of thermodynamics",
+   "energy"
+  ]
+ }
+}

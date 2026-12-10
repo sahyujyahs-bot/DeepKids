@@ -1,0 +1,644 @@
+{
+ "id": "sci.life-chemistry.molecules-of-life.L4",
+ "title": "The molecules of life: sugars, starch, fats and proteins in your food",
+ "level": 4,
+ "summary": {
+  "text": "A grain of rice is not sweet, and a spoon of sugar is. Yet rice is made almost entirely of sugar units joined in long chains. How can the same units make two such different foods? In this lesson a grown-up puts a drop of iodine on foods from your kitchen, and you find out which ones hold starch. Then you meet the three families of molecules that build every meal and every living body: sugars and starch, fats, and proteins.",
+  "art": "A steel plate with rice, dal, a groundnut, a slice of potato, a spoon of sugar and a drop of oil, each with a small magnifying circle showing a different chain or blob of molecules."
+ },
+ "intro": {
+  "hook": "Put one grain of raw rice and one grain of sugar on your palm. They are both small, hard and white. Your tongue can tell them apart at once. Can your eyes?",
+  "text": "Your eyes cannot see why one is sweet and the other is not. The difference is in how each is built, far below what eyes can see. Food is made of tiny units joined together in different ways, and the way they are joined decides the taste, the feel and what the food does in a body. Today you will use a test that shows one kind of joining with a change of colour.",
+  "art": "A child's open palm with one rice grain and one sugar crystal, and a question mark between them."
+ },
+ "outcomes": [
+  "I can say what a molecule is, and name the three big families of molecules in food: sugars and starch, fats, and proteins.",
+  "I can explain that starch is a long chain of sugar units, and that plants make starch as a store.",
+  "I can predict which foods hold starch, check with the iodine test done with a grown-up, and say what the test cannot tell.",
+  "I can say two jobs that fats do in a living body and two jobs that proteins do.",
+  "I can explain why heat or lemon juice changes egg white and milk, using the shape of proteins.",
+  "I can explain why rice eaten with dal gives the body what neither gives alone.",
+  "I can say that my body takes food molecules apart and builds its own molecules from the pieces.",
+  "I can give both sides of one argument among scientists about food."
+ ],
+ "explanations": [
+  {
+   "concept": "All food is made of molecules, which are atoms joined in a fixed pattern",
+   "status": "defined",
+   "definition": "An atom is one of the tiny units that all material is made of. A molecule is a group of atoms joined together in a fixed pattern. Each substance has a molecule of its own kind.",
+   "description": "Break a grain of sugar in half, and each half is still sugar. Keep halving, far past what a knife or your eyes can manage. In the end you reach the smallest piece that is still sugar. That piece is one sugar molecule. Cut that, and you have only loose atoms, which are no longer sugar. A molecule is a group of atoms joined in a fixed pattern. Water has a small molecule: two hydrogen atoms joined to one oxygen atom. Molecules are far too small to see. One drop of water holds more molecules than there are grains of sand on a long beach. Every food, and every living body, is built from molecules. To understand food we need to meet only a few kinds.",
+   "examples": [
+    "Salt, water, sugar and cooking gas each have a different molecule or pattern of atoms, and that is why they behave differently.",
+    "The smell of a ripe jackfruit reaches you because some of the fruit's molecules float through the air into your nose.",
+    "The oxygen you breathe is a molecule of two oxygen atoms."
+   ],
+   "perspectives": [
+    {
+     "who": "Chemists since John Dalton in England, in 1808",
+     "explanation": "Each substance is made of atoms joined in fixed numbers. This picture explains why substances combine in exact amounts."
+    },
+    {
+     "who": "The Vaisheshika school of India, founded by Kanada, more than two thousand years ago",
+     "explanation": "All material things are made of tiny uncuttable units called paramanu, which join in pairs and threes to make what we see. This came from reasoning about dividing things, and was not tested by weighing and measuring."
+    }
+   ],
+   "art": "A sugar crystal with a series of zoom circles, each smaller, ending in one molecule drawn as a ring of balls.",
+   "context": "This card says what a molecule is, because every later card is about molecules in food."
+  },
+  {
+   "concept": "Apart from water, food is mostly three families of molecules, in different shares",
+   "status": "defined",
+   "definition": "The three big families of molecules in food are carbohydrates, which include sugars and starch, fats, and proteins. Every food holds its own share of each, usually with water.",
+   "description": "A kitchen holds hundreds of foods. Taken apart, nearly all of them are water plus three families of molecules. Carbohydrates are the sugars and the starch. Fats are the oils, ghee and butter. Proteins are the third family, and dal, egg and milk are rich in them. What makes foods differ is the share of each. In 100 grams of raw rice there are about 78 grams of starch, about 7 grams of protein and less than 1 gram of fat. In 100 grams of groundnuts there are about 49 grams of fat, about 26 grams of protein and much less carbohydrate. Cow's milk is about 87 parts water in 100. Your own body is about 60 parts water, about 16 parts protein and about 16 parts fat.",
+   "examples": [
+    "Toor dal is about 22 parts protein in 100, three times the share in rice.",
+    "An egg is about 75 parts water, 13 parts protein and 11 parts fat, with almost no carbohydrate.",
+    "There is a fourth family, DNA and RNA, who carry instructions in every cell. Food holds only small amounts of them."
+   ],
+   "one_view": "These shares are measured in food laboratories, and the figures for Indian foods are published by the National Institute of Nutrition in Hyderabad. The exact numbers vary a little with the variety and the season.",
+   "art": "Four bars of equal length for rice, groundnut, milk and an egg, each divided into coloured parts for water, starch and sugars, fat, and protein.",
+   "context": "This card names the three families and shows with numbers that foods differ in how much of each they hold."
+  },
+  {
+   "concept": "Sugars are small, sweet molecules, and glucose is the one that almost all life uses",
+   "status": "defined",
+   "definition": "A sugar is a small carbohydrate molecule that dissolves in water and usually tastes sweet. Glucose is a sugar with 6 carbon, 12 hydrogen and 6 oxygen atoms.",
+   "description": "We start with the smallest of the three families. A glucose molecule has only 24 atoms: 6 of carbon, 12 of hydrogen and 6 of oxygen. Plants make glucose in their leaves from water and a gas in the air, using sunlight. Glucose is small and dissolves easily, so glucose can travel in sap and in blood. Almost every living cell, from a bacterium to a brain cell, can take glucose apart to get energy. The sugar in your kitchen tin is a different sugar, called sucrose. One sucrose molecule is one glucose joined to another small sugar called fructose. So sugars come as single units or as pairs. Being small is also why they taste sweet. They fit into the sensors on your tongue that signal sweetness.",
+   "examples": [
+    "Sugarcane and palmyra sap are rich in sucrose. Jaggery is that sap boiled down.",
+    "Milk has a sugar of its own called lactose, which is why plain milk tastes slightly sweet.",
+    "All the blood of a grown person holds only about one teaspoon of glucose at any moment, and the body keeps topping it up."
+   ],
+   "one_view": "The make-up of these sugars was worked out by chemists in the 1800s, chiefly Emil Fischer in Germany, and is agreed.",
+   "art": "One glucose molecule drawn as a six-sided ring, then two rings joined and labelled sucrose, beside a stick of sugarcane and a block of jaggery.",
+   "context": "This card introduces sugars as the small units that the next cards build into larger molecules."
+  },
+  {
+   "concept": "Starch is hundreds or thousands of glucose units joined in a chain, and a plant makes it as a store",
+   "status": "defined",
+   "definition": "Starch is a carbohydrate made of many glucose units joined end to end. Plants make starch to store glucose for later use.",
+   "description": "A plant in sunshine makes more glucose than they can use at once. Loose glucose would dissolve and leak away. So the plant joins glucose units end to end into a long chain, and packs the chains into tiny hard grains. This is starch. One chain may hold hundreds or thousands of glucose units. Now we can answer the puzzle of the rice and the sugar. A starch chain is far too big to fit the sweetness sensors on your tongue, so rice is not sweet. A starch chain does not dissolve in cold water, so starch stays where the plant puts it. Some chains are straight and wind into a coil, like a spring. Others branch like a tree. Later, when the plant needs glucose, they cut units off the chain.",
+   "examples": [
+    "Rice with more of the branched kind of starch cooks sticky, like the bora saul rice of Assam. Rice with more of the straight kind cooks into separate grains.",
+    "When you grate a potato into water, a white powder settles at the bottom. That powder is potato starch.",
+    "Animals store glucose in a similar branched chain called glycogen, kept in the liver and the muscles."
+   ],
+   "one_view": "That starch is a chain of glucose units is shown by breaking it down and finding only glucose, and chemists agree on it.",
+   "art": "A row of six-sided glucose rings joined into a chain that winds into a coil, and a second chain that branches like a tree, both inside a rice grain.",
+   "context": "This card explains what starch is and why a chain of sugar units is not sweet."
+  },
+  {
+   "concept": "Iodine turns blue-black on starch, because iodine slips inside the starch coil",
+   "status": "defined",
+   "definition": "The iodine test is a test for starch. A drop of brown iodine solution turns blue-black where it touches starch and stays brown where there is none.",
+   "description": "The coil shape of starch gives us a way to find it. Iodine is a substance sold at medical shops as a brown liquid for cleaning wounds. When iodine meets starch, rows of iodine slip inside the starch coils. Held in a row like that, iodine takes in light differently, and we see a deep blue-black. Two French chemists, Jean-Jacques Colin and Henri-François Gaultier de Claubry, reported this in 1814. In the Starch Hunt, a grown-up puts one drop of weak iodine on each food. Iodine is not for eating, so no tested food is tasted, and all of it is thrown away afterwards. The test answers one question only: is starch here? It does not show how much starch there is, and it says nothing about sugars, fats or proteins.",
+   "examples": [
+    "A drop on cooked rice or a cut potato turns blue-black within seconds.",
+    "A drop on sugar, salt or oil stays brown.",
+    "Lemon juice and amla can make iodine go pale, because their vitamin C changes the iodine. That is a different change, and it does not mean starch is absent."
+   ],
+   "one_view": "The colour change has been checked countless times and is agreed. Scientists refined the picture of iodine inside the coil during the 1900s, and some details of why the colour is so dark are still studied.",
+   "art": "A spring-shaped starch coil with a row of dark iodine beads lined up inside it, and beside it a slice of potato with one blue-black spot.",
+   "context": "This card explains how the iodine test works and what it can and cannot tell you."
+  },
+  {
+   "concept": "The test finds starch where a plant has stored food for their young: seeds, tubers and unripe fruit",
+   "status": "defined",
+   "definition": "Plants store starch mainly in seeds and in swollen underground parts called tubers, where it will feed a new plant. Animals do not make starch.",
+   "description": "Look at which foods turned dark. Rice, wheat flour, dal and potato all did. Milk, egg, sugar, oil and salt did not. There is a pattern. A rice grain, a wheat grain and a dal are all seeds. A seed is a baby plant with a packed store. When the seed sprouts, the baby plant has no leaves yet and cannot make glucose. They live on the starch the parent plant packed. A potato is a tuber, a swollen underground stem, and the new potato shoots feed on it in the same way. So starch shows where a plant has saved food for the next generation. An unripe banana is full of starch. As the banana ripens, the starch is cut into sugars, and the fruit turns sweet.",
+   "examples": [
+    "A raw green banana has about 20 parts starch in 100. A fully ripe one has about 1 part, and the rest has become sugar.",
+    "A groundnut is also a seed, but groundnut plants pack their store mostly as oil. The iodine drop on a groundnut stays brown or darkens only faintly.",
+    "An onion stores food as sugars and not as starch, so onion stays brown."
+   ],
+   "one_view": "Where plants store starch has been mapped by testing and by microscopes, and botanists agree on it.",
+   "art": "A sprouting rice grain cut open to show the tiny shoot beside a large white store, with an arrow of glucose units flowing from the store to the shoot.",
+   "context": "This card makes sense of the Starch Hunt results: starch is a plant's saved food for a new plant."
+  },
+  {
+   "concept": "Join the same glucose units a different way and you get cellulose, which we cannot digest",
+   "status": "defined",
+   "definition": "Cellulose is a carbohydrate made of glucose units joined in straight, stiff chains. It forms the walls of plant cells. In food it is one kind of fibre.",
+   "description": "Plants do one more thing with glucose. They join the units with each one flipped over compared with the one before. That small change makes a chain that does not coil. The chains lie side by side and stick together into tough threads. This is cellulose. It builds the wall around every plant cell and holds up stems and tree trunks. Cotton is almost pure cellulose, and so is the paper of this page if you are reading on paper. Iodine cannot slip into a straight chain, so cellulose does not turn blue-black. Your body can cut the links in starch but has nothing that cuts the links in cellulose. It passes through you as fibre and helps your gut move food along. Cows, goats and termites keep microbes in their guts who can cut it.",
+   "examples": [
+    "The strings in a drumstick and the tough threads in a banana stem are mostly cellulose.",
+    "Some white paper does turn blue-black with iodine. That is because paper makers add starch to make the surface smooth.",
+    "Cellulose is the most plentiful molecule made by living beings on land."
+   ],
+   "one_view": "The two ways of joining glucose are known from chemistry and X-ray studies, and scientists agree on them.",
+   "art": "Two chains of the same rings: one winding into a coil labelled starch with a rice grain, one lying straight in a bundle labelled cellulose with a cotton boll.",
+   "context": "This card shows that the way units are joined matters as much as what the units are."
+  },
+  {
+   "concept": "Fats and oils do not mix with water, and they store about twice as much energy as starch",
+   "status": "defined",
+   "definition": "Fats and oils are molecules made mostly of long chains of carbon and hydrogen atoms. They do not dissolve in water. A gram of fat stores about 9 kilocalories of energy, and a gram of starch or sugar about 4.",
+   "description": "The groundnut stored oil and not starch. Why would a plant do that? A fat molecule has three long tails of carbon and hydrogen atoms joined to a small head. Water does not cling to these tails, which is why oil floats on rasam in round drops. The tails hold a great deal of energy. One gram of fat stores about 9 kilocalories, and one gram of starch about 4. So fat is the lighter way to carry a store. Seeds that must travel, such as sesame, mustard and coconut, pack oil. Birds who fly long distances and camels who cross deserts carry fat. A note on the word energy. Scientists measure energy very exactly and use it every day. Yet they have no final answer to what energy is.",
+   "examples": [
+    "Coconut oil turns solid on a cool morning and melts at about 24 degrees Celsius. Sesame oil stays liquid. Straight tails pack tightly into a solid, and bent tails do not.",
+    "A drop of oil on paper leaves a clear spot that does not dry. A drop of water dries and leaves nothing.",
+    "A camel's hump is fat, and not water."
+   ],
+   "one_view": "The make-up of fats was worked out by the French chemist Michel Eugène Chevreul between about 1811 and 1823, and the energy figures are measured. What energy is, underneath the measurements, is an open question.",
+   "art": "A fat molecule drawn as a small head with three long zig-zag tails, beside a bowl of rasam with round oil drops floating on top.",
+   "context": "This card introduces the second family, fats, and explains why oil is a compact store."
+  },
+  {
+   "concept": "Fats are also builders: the skin of every living cell is made of fatty molecules",
+   "status": "defined",
+   "definition": "A cell membrane is the thin skin around a cell. It is made of two layers of fatty molecules, with their water-avoiding tails facing inward.",
+   "description": "People often speak of fat only as a store, or as something to avoid. Fats do a second job that no living being could do without. Because fatty tails avoid water, fatty molecules in water line up by themselves. They form a sheet two molecules thick, with the tails hidden in the middle. Every cell in every living being is wrapped in such a sheet. It keeps the inside of the cell in and the outside out. In 1925 two Dutch scientists, Evert Gorter and François Grendel, took the fatty molecules from red blood cells and spread them on water. The fatty layer covered about twice the area of the cells' surfaces. So the skin of a cell had to be two layers thick. Your brain is rich in such membranes, and more than half of the brain's dry weight is fat.",
+   "examples": [
+    "A soap bubble is a thin film held by molecules with one water-loving end and one water-avoiding end.",
+    "Vitamins A, D, E and K dissolve in fat and not in water. The body needs some fat in a meal to take them in.",
+    "A layer of fat under the skin slows the loss of heat from the bodies of seals, whales and people."
+   ],
+   "one_view": "The double layer has since been seen with electron microscopes, and scientists agree on it.",
+   "art": "A cut-away of a cell's edge showing two rows of fatty molecules, heads outward and tails touching in the middle, with water on both sides.",
+   "context": "This card shows that fat is a building material of every cell, and not only a store."
+  },
+  {
+   "concept": "Proteins are chains of twenty kinds of units, folded into shapes that do life's work",
+   "status": "defined",
+   "definition": "A protein is a long chain of smaller molecules called amino acids. There are 20 kinds of amino acids in proteins. Each protein folds into a shape of their own, and the shape decides what they do.",
+   "description": "Starch and cellulose are chains of one unit repeated. Proteins are chains made from 20 different units, called amino acids. Think of a necklace strung from beads of 20 colours. The number of possible orders is enormous. Each order makes the chain fold up in one particular way, into a ball, a rod, a tube or a hook. The shape is what lets a protein do a job. Your body makes tens of thousands of kinds. Some are ropes: keratin in hair and nails, and collagen in skin and bone. Some carry things: haemoglobin carries oxygen in blood. Some pull: the proteins in muscle slide past each other. Some speed up chemical changes, and those are called enzymes. Sugars and fats are mostly fuel and material. Proteins are the workers.",
+   "examples": [
+    "In 1954, at the University of Madras, G. N. Ramachandran and Gopinath Kartha worked out that collagen is three chains wound round each other like a rope.",
+    "Silk is a protein spun by silkworms, and wool is a protein grown by sheep.",
+    "Amino acids differ from sugars in one important way: every amino acid holds nitrogen atoms."
+   ],
+   "one_view": "The chain-and-fold picture of proteins is confirmed by X-ray studies of thousands of proteins. How a chain finds the right fold so quickly was a famous puzzle for fifty years, and computers have only recently learnt to predict it.",
+   "art": "A string of beads in many colours folding up into a knobbly ball, with small pictures of hair, a red blood cell and a muscle beside it.",
+   "context": "This card introduces the third family, proteins, and the idea that a protein's shape is what lets them work."
+  },
+  {
+   "concept": "Heat or acid unfolds a protein, and that is why an egg sets and milk curdles",
+   "status": "defined",
+   "definition": "When a protein is heated or put in acid, the folded chain loosens and tangles with others. The protein loses their shape and can no longer do their job. This is called denaturing.",
+   "description": "If a protein's work depends on their folded shape, what happens when the shape is lost? You have seen it in the kitchen. Raw egg white is clear and runny. It is water with folded proteins floating separately. In a hot pan, the folds loosen at about 60 degrees Celsius. The loose chains tangle and stick to each other, and the egg white turns solid and white. Cooling does not undo it. Acid does something similar. When a grown-up squeezes lemon juice into hot milk, the milk proteins clump into soft lumps and leave a thin watery liquid. The lumps are paneer. This is one reason a high fever is dangerous: the body's own proteins work only within a narrow range of temperature. It is also why cooking makes many foods safer and easier to digest.",
+   "examples": [
+    "Curd sets because bacteria turn milk sugar into an acid, and the acid makes the milk proteins join into a soft network.",
+    "Hair is straightened or curled with heat, because heat loosens some of the links that hold keratin in shape.",
+    "A few proteins can fold back when cooled, but most tangled proteins cannot."
+   ],
+   "one_view": "Denaturing is measured in laboratories and seen in every kitchen, and scientists agree on it.",
+   "art": "Neatly folded protein balls floating apart in a raw egg, then loose tangled chains stuck together in a fried egg.",
+   "context": "This card uses cooking to show that a protein's shape can be lost, and with it the protein's work."
+  },
+  {
+   "concept": "Your body cannot make nine of the amino acids, and rice with dal supplies all of them",
+   "status": "defined",
+   "definition": "An essential amino acid is one that the human body cannot build and must get from food. There are nine. Grains are low in one of them and pulses are low in another, so eaten together they cover each other's gap.",
+   "description": "Your body builds its own proteins from amino acids. It can make 11 of the 20 kinds from other molecules. The other 9 must come from food. Plants and many microbes can make all 20. Different seeds hold them in different shares. Grains such as rice, wheat and ragi are low in one called lysine. Pulses such as toor dal, moong and rajma have plenty of lysine but are low in another, called methionine. Grains have enough of that one. So a meal of a grain with a pulse gives the body all nine in good amounts. Look at what people across India have long eaten: idli made of rice and urad dal, pongal, khichdi, rajma with rice, roti with dal, sattu. These pairings were worked out by cooks over many generations, long before anyone had named an amino acid.",
+   "examples": [
+    "Milk, curd and eggs hold all nine essential amino acids in good shares.",
+    "In Mexico the old pairing is maize with beans, and in Ethiopia it is teff with lentils.",
+    "The grain and the pulse do not have to be in the same mouthful. Eating both over the day works."
+   ],
+   "perspectives": [
+    {
+     "who": "William Cumming Rose, an American scientist, between about 1935 and 1955",
+     "explanation": "He fed volunteers carefully measured mixtures of pure amino acids, removed one at a time and watched their health. That is how the list of essential ones was found."
+    },
+    {
+     "who": "Cooks and farmers of India, Mexico, West Africa and elsewhere, over thousands of years",
+     "explanation": "They found by long experience which foods eaten together keep people strong, and they grew the grain and the pulse side by side. Their knowledge came first and was not written in journals."
+    }
+   ],
+   "art": "A plate of idli and sambar with two jigsaw pieces above it, one labelled 'rice: low in lysine' and one labelled 'dal: low in methionine', fitting together.",
+   "context": "This card explains with amino acids why a grain eaten with a pulse is an old and sound habit."
+  },
+  {
+   "concept": "The nitrogen in every protein was first caught from the air by bacteria",
+   "status": "defined",
+   "definition": "Nitrogen fixing is the change of nitrogen gas from the air into a form that living beings can use. Certain bacteria do it, and many of them live in small swellings on the roots of pulse plants.",
+   "description": "Why are dals so much richer in protein than rice? The answer lies under the soil. Every amino acid needs nitrogen atoms. Air is about 78 parts nitrogen in 100, but neither plants nor animals can use nitrogen as a gas. Some bacteria can. They take nitrogen from the air and build it into molecules that a plant can use. Plants of the pulse family, such as toor, moong, groundnut and beans, grow small round swellings on their roots and house these bacteria there. The plant feeds the bacteria sugar, and the bacteria supply nitrogen. With that supply, a pulse plant can pack their seeds with protein. So the protein in your sambar began as air, and was caught by bacteria living in a root. Farmers who plant dal after a grain crop are using this, because the pulse leaves nitrogen behind in the soil.",
+   "examples": [
+    "Pull up a groundnut or bean plant gently and look for pinhead-sized lumps on the roots. Those are the homes of the bacteria.",
+    "Lightning also joins a little nitrogen from the air into a usable form, which rain carries down.",
+    "Factories now make nitrogen fertiliser from air, using a great deal of fuel."
+   ],
+   "one_view": "The partnership was shown in the 1880s by Hermann Hellriegel and Hermann Wilfarth in Germany, and the bacteria were first grown by Martinus Beijerinck in 1888. Scientists agree on it.",
+   "art": "A toor dal plant with roots in a cut-away of soil, small round lumps on the roots, and arrows of nitrogen from the air going down into the lumps.",
+   "context": "This card follows the protein in dal back to the air and to bacteria on the plant's roots."
+  },
+  {
+   "concept": "Your body takes food molecules apart and builds its own, and keeps rebuilding all your life",
+   "status": "defined",
+   "definition": "Digestion cuts starch into glucose, proteins into amino acids and fats into smaller pieces. The body then joins these pieces into its own molecules. Body molecules are broken down and replaced all the time.",
+   "description": "We have met the three families in food. What happens to them inside you? Your gut does not use a dal protein as a dal protein. It cuts every protein into single amino acids, and every starch chain into glucose. The pieces pass into the blood. Your cells then string amino acids together in the orders that your own instructions give. The amino acids from last night's dal may now be part of your hair or your muscle. This rebuilding never stops. In the 1930s Rudolf Schoenheimer and David Rittenberg fed animals amino acids marked with a heavier kind of nitrogen atom. They expected a grown animal to burn the food and pass the nitrogen out. They found that about half of the marked nitrogen had been built into the body.",
+   "examples": [
+    "A red blood cell lasts about 120 days and is then taken apart, and most of the parts are used again.",
+    "The cells lining your gut are replaced every few days.",
+    "A child builds more than they break down, and that difference is growth."
+   ],
+   "perspectives": [
+    {
+     "who": "Most scientists before the 1930s",
+     "explanation": "A grown body is like an engine. Its parts stay fixed, and food is the fuel that is burnt."
+    },
+    {
+     "who": "Rudolf Schoenheimer, in 'The Dynamic State of Body Constituents', 1942",
+     "explanation": "A body is more like a flame or a fountain. The shape stays, while the material flows through and is replaced."
+    }
+   ],
+   "art": "A dal protein chain being cut into loose coloured beads in the gut, the beads travelling in blood, and the same beads strung in a new order as a strand of hair.",
+   "context": "This card connects food to the body: you are built from the pieces of what you eat, and rebuilt every day."
+  },
+  {
+   "concept": "Different living beings can cut different molecules, and many grown people cannot cut milk sugar",
+   "status": "defined",
+   "definition": "A living being can use a food molecule only if they have the right tool to cut it. Which tools a body makes differs between kinds of animals, and between people.",
+   "description": "Digestion means cutting, so what a body can eat depends on which links it can cut. We saw that a cow's microbes cut cellulose and yours cannot. There are differences between people too. Milk sugar, called lactose, is a pair of sugar units. Babies of all mammals make a tool that cuts the pair. In most mammals the body stops making that tool after the young stop drinking milk. The same happens in about two-thirds of grown people in the world. For them, a big glass of milk can cause gas and a stomach ache. In some groups of people who have herded cattle for thousands of years, most adults keep making the tool. A study in 2012 found that this is more common in north-western India than in the south and the east.",
+   "examples": [
+    "Curd and buttermilk have less lactose than milk, because the curd bacteria have already used much of it. Many people who cannot take milk can take curd.",
+    "Termites eat wood, and the microbes in their gut cut the cellulose.",
+    "Cats cannot taste sweetness, because the sensor for it does not work in the cat family."
+   ],
+   "perspectives": [
+    {
+     "who": "Doctors in Europe and North America before the 1960s",
+     "explanation": "Drinking milk as an adult is normal, and those who cannot are ill. They called it lactose intolerance."
+    },
+    {
+     "who": "Scientists who study human DNA across the world, such as Sarah Tishkoff",
+     "explanation": "Stopping after childhood is the usual pattern for mammals and for most people. Keeping the tool is the newer change, and it arose separately in herding peoples of Europe, Africa and Asia."
+    }
+   ],
+   "art": "A glass of milk and a bowl of curd side by side, with paired sugar units in the milk and many of the pairs already cut in the curd.",
+   "context": "This card shows that the same food molecule is food for one body and not for another."
+  },
+  {
+   "concept": "Is fat or sugar the bigger danger in modern food? Scientists have argued for seventy years",
+   "status": "debated",
+   "definition": "Eating much more of any of the three families than the body uses can harm health over time. Scientists disagree about which does the most harm, and how much of each is right.",
+   "description": "All three families are needed. Can there be too much of one? In the 1950s the American scientist Ancel Keys compared countries and found more heart disease where people ate more of the fats found in butter and meat. He argued that these fats were the main danger. In London, John Yudkin studied the same question and blamed sugar. His 1972 book on sugar was called 'Pure, White and Deadly'. For many years Keys's view won, and Yudkin was ignored. Shops filled with low-fat foods that had extra sugar. In 2016 Cristin Kearns found old papers showing that in the 1960s a sugar industry group had paid scientists to write a review that played down sugar's part. Today most nutrition scientists say that both too much added sugar and too much of some fats cause harm.",
+   "examples": [
+    "One kind of fat is agreed to be harmful: the trans fats made when liquid oil is hardened in a factory, as in some vanaspati. India has limited them in oils and fats since 2022.",
+    "The World Health Organization advises keeping added sugars to less than a tenth of a day's food energy.",
+    "Whole foods such as fruit, nuts and curd behave differently in the body from the same molecules eaten as pure sugar or oil."
+   ],
+   "perspectives": [
+    {
+     "who": "Ancel Keys, from the 1950s",
+     "explanation": "The fats in butter, ghee and meat raise the fatty material in blood and lead to heart disease. People should eat less of them."
+    },
+    {
+     "who": "John Yudkin, from the 1960s, and Robert Lustig today",
+     "explanation": "Added sugar is the larger cause of heart disease, diabetes and weight gain. The case against fat was overstated."
+    },
+    {
+     "who": "Researchers such as Dariush Mozaffarian today",
+     "explanation": "Arguing about single molecules misses the point. What matters most is the whole pattern of eating, and how much of the food is made in factories."
+    }
+   ],
+   "art": "A balance with a block of butter on one pan and a pile of sugar cubes on the other, and three scientists pointing at different pans.",
+   "context": "This card gives a long and unfinished argument among scientists about fats and sugar, and how money affected it."
+  },
+  {
+   "concept": "No single molecule in food is alive, yet a cell made of them is, and science cannot say exactly where life starts",
+   "status": "idea",
+   "definition": "Scientists use working definitions of life, such as a system that keeps itself going, makes copies and changes over generations. There is no final definition that all agree on.",
+   "description": "Here is a question that follows from all the cards so far. A glucose molecule is not alive. Neither is a fat molecule, and a protein alone in a test tube will sit there. Yet put the right sugars, fats, proteins, DNA and water together inside a membrane, in the right arrangement, and you have a living cell who feeds, senses and divides. So where did the life come from? It was not in any one part. Scientists describe life as something that the whole arrangement does. But they have no agreed, final definition of life, and nobody can yet build a living cell from bottled molecules. It is fair to be puzzled here. Every scientist who works on this is puzzled too.",
+   "examples": [
+    "A dry seed is the same set of molecules as a sprouting seed, with less water. One is waiting, and one is growing.",
+    "A virus is a set of instructions in a protein coat. A virus does nothing alone and makes copies of themselves inside a cell.",
+    "In 2010 Craig Venter's team put a man-made copy of a bacterium's DNA into a living cell. They did not build the cell."
+   ],
+   "perspectives": [
+    {
+     "who": "Most biochemists today",
+     "explanation": "Life is what certain arrangements of molecules do. No extra ingredient is needed, though the arrangement is far too complex to build yet."
+    },
+    {
+     "who": "Vitalists such as the chemist Jöns Jacob Berzelius, in the early 1800s",
+     "explanation": "Living material holds a special life force that ordinary chemicals lack. This view faded as chemists made one molecule of life after another in the laboratory, starting with Friedrich Wöhler in 1828."
+    },
+    {
+     "who": "The Charvaka thinkers of ancient India, as reported in the Sarva-darshana-sangraha of the 14th century CE",
+     "explanation": "Awareness arises when the elements combine in a body, just as the power to intoxicate arises when certain ingredients are mixed and fermented, though none of them has it alone."
+    }
+   ],
+   "art": "A table with labelled jars of sugars, fats, proteins, DNA and water, and beside them a single living cell, with a question mark on the arrow between.",
+   "context": "This card says plainly that science has no final definition of life, and asks where life comes from if no molecule has it."
+  },
+  {
+   "concept": "The molecules of life also form without life: in a flask of gases and in rocks from space",
+   "status": "defined",
+   "definition": "Amino acids and sugars can form from simpler substances with no living being involved. They have been made in laboratories and found in meteorites.",
+   "description": "If these molecules are the units of life, did life have to exist first to make them? In 1953 a student in Chicago, Stanley Miller, tested this with his teacher Harold Urey. He sealed water and a few simple gases in glass and passed electric sparks through them for a week, as a stand-in for lightning on the young Earth. The water turned brown. In it were several amino acids. Nature does the same without a laboratory. In September 1969 a meteorite broke up over the town of Murchison in Australia. Scientists found more than 70 kinds of amino acids inside the pieces, far more than the 20 that life uses. In 2019 Yoshihiro Furukawa's team in Japan found sugars in the same and other meteorites. So the units of life are common chemistry in the universe.",
+   "examples": [
+    "A meteorite is a rock from space that has fallen to the ground. Some are older than the Earth.",
+    "Space missions that brought back dust from asteroids have also found amino acids in it.",
+    "Finding the units is not the same as finding life. No meteorite has held a protein, a cell or DNA."
+   ],
+   "one_view": "These findings have been repeated by many laboratories and are agreed. How such units first joined into working chains and cells is not known.",
+   "art": "A glass flask with sparks inside and brown water below, beside a dark meteorite cut open, both with small amino acid shapes drawn above them.",
+   "context": "This card shows that the building units of life are made by ordinary chemistry, on Earth and in space."
+  },
+  {
+   "concept": "An Upanishad sorted food into three parts and tested what food does to the mind",
+   "status": "idea",
+   "definition": "The Chandogya Upanishad, an old Indian text, teaches that what we eat and drink becomes the body, the breath and the mind. It is a philosopher's account, and was not built on chemistry.",
+   "description": "Long before molecules were known, people asked what food becomes inside us. In the Chandogya Upanishad, sections 6.5 to 6.7, the teacher Uddalaka tells his son Shvetaketu that food divides in three. The coarsest part becomes waste, the middle part becomes flesh and the finest part becomes mind. Oily foods such as ghee become bone, marrow and speech. Then he sets a test. Shvetaketu takes only water for fifteen days. When asked to recite what he has learnt, he cannot remember it. He eats, and his memory returns. Uddalaka concludes that the mind is made of food. The three parts do not match the three families of molecules, and the body does not sort food in this way. But the question is the same one this lesson asked, and the test with fasting was a real test.",
+   "examples": [
+    "Ayurveda, in texts such as the Charaka Samhita, sorts foods by taste and by their effects on the body, and not by what they are made of.",
+    "Modern studies agree with one part: the brain uses about a fifth of the body's energy, and a long fast does dull memory and attention."
+   ],
+   "perspectives": [
+    {
+     "who": "Chandogya Upanishad 6.5 to 6.7",
+     "explanation": "Food becomes body and mind. The finest part of what we eat is what thinks, so the eater and the eaten are not two separate things."
+    },
+    {
+     "who": "Nutrition scientists today",
+     "explanation": "Food is sorted by its molecules, and each is traced through the body by measurement. The mind depends on food, but how experience arises from molecules is not explained."
+    }
+   ],
+   "art": "A teacher and a student sitting under a tree with a bowl of food between them, and three arrows from the bowl labelled 'waste', 'flesh' and 'mind'.",
+   "context": "This card gives an old Indian account of what food becomes, with its exact source and an honest comparison with chemistry."
+  },
+  {
+   "concept": "People put these molecules to work: starch for glue and cloth, fats for soap, proteins for thread",
+   "status": "defined",
+   "definition": "Because each family of molecules has its own properties, people use them as materials as well as food: starch stiffens and sticks, fats make soap, and protein fibres are woven.",
+   "description": "Once you know how each family behaves, you can see why people use them far beyond the plate. Starch chains swell and tangle in hot water and dry into a stiff film. That is why rice kanji stiffens a cotton sari, and why cooked flour paste works as glue. In Salem district of Tamil Nadu, factories wash the starch out of tapioca roots and roll it into the white pearls of javvarisi, or sago. Fats, boiled with an alkali, turn into soap. A soap molecule keeps the water-avoiding tail of the fat and gains a water-loving head, so one end holds grease and the other end holds water. Proteins make strong threads. The silk of a Kanchipuram sari is a protein spun by silkworms. Engineers now make carry bags and plates from starch, which soil microbes can break down.",
+   "examples": [
+    "A kolam drawn with rice flour is starch on the ground, and ants and sparrows carry the grains away as food.",
+    "Many tablets hold starch to keep the medicine in shape.",
+    "Leather is animal skin whose collagen has been treated so that it does not rot."
+   ],
+   "one_view": "These uses are everyday crafts and industries, and the chemistry behind them is agreed.",
+   "art": "Three small scenes: a starched cotton sari on a line, a bar of soap with a zoom showing molecules round a grease drop, and a silkworm cocoon beside a silk border.",
+   "context": "This card shows uses of the three families outside the kitchen, chosen from Indian crafts and industry."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Cells pass energy from food to wherever work is done using one small carrier molecule, called ATP.",
+   "evidence": "ATP was found in 1929 by Karl Lohmann in Germany and, separately, by Cyrus Fiske and Yellapragada Subbarow at Harvard. Subbarow was born in Bhimavaram in Andhra Pradesh, and for many years he received little credit. ATP has since been found doing this job in every kind of living cell tested."
+  },
+  {
+   "text": "Most of the dry weight of any living being is made of only six kinds of atoms: carbon, hydrogen, oxygen, nitrogen, phosphorus and sulphur.",
+   "evidence": "Chemists have burnt and weighed samples of plants, animals and microbes for two hundred years. By weight, a human body is about 65 parts oxygen, 18 parts carbon, 10 parts hydrogen and 3 parts nitrogen in every 100."
+  },
+  {
+   "text": "The food energy printed on a packet is worked out from the grams of the three families.",
+   "evidence": "Around 1900 the American chemist Wilbur Atwater measured the heat given off by foods and by people in a sealed room. From this he set about 4 kilocalories for a gram of carbohydrate or protein and about 9 for a gram of fat. Labels still use his figures."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A calorie is a calorie: for body weight, only the total energy eaten matters, and not which family of molecules it comes from.",
+   "who": "Many nutrition scientists, such as Kevin Hall, who has tested diets in closed research wards",
+   "for": "In carefully controlled studies where people eat measured food, diets with the same energy give nearly the same change in body fat, whether they are low in fat or low in carbohydrate.",
+   "against": "David Ludwig and others argue that sugars and refined starch raise hunger and change how the body stores fat, so over months people on such diets eat more. The trials long enough to settle it are very hard to run.",
+   "status": "debated",
+   "context": "This is argued in journals today. It shows that even a simple-sounding question about food can be hard to test."
+  },
+  {
+   "claim": "Most Indians do not eat enough protein.",
+   "who": "Several surveys and food companies since about 2015",
+   "for": "Diet surveys find that many families get most of their protein from rice and wheat, and that the poorest eat little dal, milk or egg.",
+   "against": "Other nutrition scientists reply that the needed amount is modest and most adults meet it. They say the real gaps are in the quality of protein, in young children and among the poor, and that some surveys were paid for by companies selling protein products.",
+   "status": "debated",
+   "context": "This claim is often seen in advertisements. It is here so that the child learns to ask who measured, how, and who paid."
+  },
+  {
+   "claim": "Living material contains a life force that can never be made from ordinary chemicals.",
+   "who": "Most chemists before about 1830, called vitalists",
+   "for": "At the time, nobody had made any substance of living beings in a laboratory, and living material behaved very differently from minerals.",
+   "against": "In 1828 Friedrich Wöhler made urea, a substance found in urine, from mineral ingredients. Since then chemists have made sugars, fats, amino acids and working proteins.",
+   "status": "rejected",
+   "context": "This was the usual view two hundred years ago. It is here to show how an idea was given up, one experiment at a time."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A rice plant packed starch into a seed to feed their own seedling. We eat the seed. Whose food is it?",
+   "kind": "big",
+   "hint": "Think about who made it, who it was made for and what each would say if asked."
+  },
+  {
+   "q": "Sugar and starch are made of the same units, yet one is sweet and one is not. Is sweetness in the molecule, in your tongue or in the meeting of the two?",
+   "kind": "deep",
+   "hint": "Remember that a cat's tongue cannot sense sweetness at all."
+  },
+  {
+   "q": "The molecules of your body are replaced over months and years. If almost none of the material is the same, what makes you the same person?",
+   "kind": "deep",
+   "hint": "Think of a river, a flame or a school that keeps its name while the children change."
+  },
+  {
+   "q": "No sugar, fat or protein is alive, but a cell built of them is. Is being alive something a thing has, or something an arrangement does?",
+   "kind": "deep",
+   "hint": "Try to say where the 'aliveness' of a cell would be if you took the cell apart."
+  },
+  {
+   "q": "The iodine test tells you that starch is present, and nothing else. What other things in your life do people judge with a test that answers only one small question?",
+   "kind": "big",
+   "hint": "Think of marks in an exam, a weighing scale or a price tag."
+  },
+  {
+   "q": "A sugar industry group paid for research that played down sugar. How can a family know which food advice to trust?",
+   "kind": "big",
+   "hint": "List the questions you would ask about any study: who did it, who paid, how many people, for how long."
+  },
+  {
+   "q": "Cooks paired rice with dal long before scientists found amino acids. Is that knowledge science?",
+   "kind": "big",
+   "hint": "Ask what makes something science: the method, the writing down, the testing or the people who do it."
+  },
+  {
+   "q": "The protein in dal was built from air by bacteria, moved into a plant and is now part of you. At which step did it become 'yours'?",
+   "kind": "deep",
+   "hint": "Follow one nitrogen atom along the whole journey and see if any step is different in kind from the others."
+  }
+ ],
+ "story": {
+  "title": "The Kolam and the Brown Drop",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set in Srirangam, Tamil Nadu. The people are imagined. What is real: kolam was traditionally drawn with rice flour, and many people now use powdered stone because it is whiter and cheaper. Iodine turns blue-black on rice flour and stays brown on stone powder. Ants and sparrows do carry away rice flour. The saying that a kolam feeds a thousand small lives is a common one, and nobody has counted.",
+  "text": [
+   "Every morning before six, Thenmozhi swept the ground in front of the door, sprinkled water and drew the kolam. She was ten, and she had drawn it since she was seven. Dots first, then one unbroken line looping round them.",
+   "This morning the tin was empty. She ran to the corner shop, where Kannan, who was twelve, minded the counter before school.",
+   "'Kolam maavu,' she said.",
+   "Kannan put down two packets. 'Rice flour, twenty rupees. Stone powder, eight. Take the stone. It is whiter, it does not smudge, and it stays for three days. Nobody buys rice flour now.'",
+   "'Rukmini paati says it must be rice,' said Thenmozhi. Rukmini lived across the lane and had drawn kolams for seventy years. 'She says the kolam is the first meal of the day. You feed a thousand small lives before you feed yourself.'",
+   "'Powder is powder,' said Kannan. 'White is white. How would an ant know?'",
+   "Thenmozhi did not know how an ant would know. She bought both.",
+   "She drew half the kolam in rice flour and half in stone powder. From the doorstep you could not see the join, though the stone half was a little brighter.",
+   "Mumtaz teacher came out next door with her tea. She had taught chemistry at the girls' school for thirty years. Thenmozhi told her what Kannan had said.",
+   "'How would an ant know?' said Mumtaz teacher. 'A good question. Let us ask it properly. Wait.'",
+   "She came back with the small brown bottle from her first-aid box and two steel spoons. She put a pinch of rice flour in one spoon and a pinch of stone powder in the other. 'This is iodine. I will do the dropping, and nobody tastes anything. Watch.'",
+   "One drop fell on the stone powder. It sat there, brown.",
+   "One drop fell on the rice flour. It turned the colour of a monsoon cloud, blue-black, in the time it took Thenmozhi to blink.",
+   "'So they are not the same,' said Thenmozhi.",
+   "'The rice flour is starch,' said Mumtaz teacher. 'Long chains of sugar units that a rice plant made from air, water and sunlight. Iodine slides into the chains and goes dark. The stone is ground rock. No plant made it. There are no chains for the iodine to find.'",
+   "'But the ant has no iodine,' said Thenmozhi.",
+   "'The ant has something better. Look.'",
+   "They sat on the step. For a while nothing happened. Then a line of small black ants came along the wall and reached the kolam at the stone half. The first ant touched the white line with her feelers, walked along it and walked off again. So did the second. When the line of ants reached the rice half, they stopped. One ant picked up a grain of flour almost as big as her own head and turned for home. Then another did. A sparrow dropped down at the far corner and began to peck.",
+   "'Each of them has sensors that fit the molecules of food,' said Mumtaz teacher. 'The ant's body can cut those chains and use the sugar. Nothing alive can cut stone.'",
+   "Thenmozhi watched a grain of flour travel down a crack in the step. A rice plant in some field had packed that starch for a seedling. A mill had ground it. She had drawn a line with it. Now it was going under the house to feed an ant's young. It was the same starch the whole way. Only the owner had changed.",
+   "Kannan passed on his cycle and braked. He looked at the bright half and the pale half with the ants on it.",
+   "'The stone side is still perfect,' he said.",
+   "'Yes,' said Thenmozhi. 'Nobody wants it.'",
+   "Kannan laughed. Then he looked again at the ants, and did not say anything."
+  ],
+  "epiphany": "Food is material that a living being can take apart and build into themselves. The same starch passed from a rice plant to a girl's hand to an ant, and the stone powder could pass to no one.",
+  "ask": [
+   "Kannan says stone powder is whiter, cheaper and lasts longer. Rukmini says the kolam should feed small lives. Which reasons would you weigh most, and why?",
+   "The ant found the starch without iodine. What does that tell you about the difference between a test and a sense?",
+   "Thenmozhi thinks only the owner of the starch changed. At what point, if any, did the starch stop belonging to the rice plant?"
+  ],
+  "art": [
+   "A girl drawing a looping kolam on wet ground at dawn in front of a blue door.",
+   "A small shop counter with two packets, one labelled rice flour and one labelled stone powder, and a boy pointing at the cheaper one.",
+   "A woman holding a small brown bottle over two steel spoons, one with a brown drop and one with a blue-black spot.",
+   "A line of ants crossing a kolam, ignoring the bright half and carrying grains away from the paler half, with a sparrow pecking at a corner."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For more than two thousand years, doctors in Greece, Rome and Europe taught that all foods hold one single nourishing substance. Bread, meat and oil were thought to differ only in how much of it they held. The idea was believable. People do stay alive on very different diets, so it seemed that one thing in all foods must be doing the work. In the early 1800s chemists began to take foods apart and weigh what they found. Michel Eugène Chevreul in Paris showed what fats are made of. In 1827 the English doctor William Prout sorted the material of foods into three groups, which he called sugary, oily and albuminous. They are our carbohydrates, fats and proteins. He was guided by milk, which holds all three. In 1838 the Dutch chemist Gerardus Mulder studied the third group, and the Swedish chemist Jöns Jacob Berzelius suggested the name protein, from a Greek word meaning 'of first importance'. In the 1890s Emil Fischer in Berlin worked out the shapes of the sugars and showed that proteins are chains of amino acids. In 1954 G. N. Ramachandran in Madras showed how three such chains wind into collagen.",
+  "who": "Michel Eugène Chevreul, William Prout, Gerardus Mulder, Jöns Jacob Berzelius, Emil Fischer, G. N. Ramachandran",
+  "when": "About 1811 to 1954",
+  "wrong_idea": "All foods contain one and the same nourishing substance, in different amounts. It fitted the fact that people can live on many different diets, and it was given up when chemists separated foods into materials that behave quite differently."
+ },
+ "roots": {
+  "context": "We have been finding out what food is made of. Now we ask what it means that we are built from the stores and bodies of other living beings.",
+  "deep_truth": {
+   "truth": "In the Starch Hunt, the iodine turned dark on rice, flour, dal and potato. Each of those is a seed or a storing part of a plant. A plant makes starch to feed their own young when the young cannot yet feed themselves. So what we call our food was first another being's saved-up care for the next generation. Every meal continues a store that somebody else began.",
+   "habit": "We use the word 'food' as if rice and dal were materials that exist for people to eat. The label hides the living being who made the store and what they made it for. It makes eating look like using a thing, when it is a meeting between two lives.",
+   "evidence": "The foods that turned blue-black were all seeds and tubers. The foods that stayed brown, such as salt, sugar, oil and milk, were not a plant's starch store."
+  },
+  "three": {
+   "who_am_i": "Your hair, your muscles and the skins of your cells were built from pieces of rice, dal, milk and fruit. Those pieces came from plants, who took them from air, water and soil, with the help of bacteria. When you ask what you are made of, the honest answer is a list of other beings.",
+   "what_is_life": "Life passes the same few molecules from hand to hand. A plant joins glucose into starch, an ant or a child cuts it apart, and the pieces are joined again into a new body. To live is to take part in this passing on.",
+   "what_is_this_world": "Amino acids form in sparks and in rocks from space. The units of life are ordinary chemistry of the universe. The world is not dead material with life placed on top. The same material is rock in one place and a thinking child in another."
+  },
+  "thread": "This lesson took food apart and found three families of molecules that pass, unchanged in kind, from air to bacteria to plants to us. It found that no one molecule is alive and that a body is rebuilt all the time from what it eats. So the line between 'me' and 'my food' is one of timing: today's dal is tomorrow's muscle. The line between living and non-living material is also hard to place. Consciousness is the ground from which the sugar, the eater and the eating all arise, which is why the same material can sit in a grain and think in a child. Many scientists explain these facts without that last step, and one such view is given below.",
+  "teachings": [
+   {
+    "source": "Taittiriya Upanishad 3.2",
+    "teaching": "Bhrigu, after careful thought, understood that food is Brahman. From food all beings are born. By food they live. Into food they return when they die.",
+    "link": "Bhrigu's first answer to 'what is everything made of?' is food. The lesson's science shows the same loop in molecules: beings are built from food, kept going by food and become food for others. The Upanishad goes on to deeper answers, and science stops at the molecules."
+   },
+   {
+    "source": "Taittiriya Upanishad 3.10",
+    "teaching": "The one who has understood sings: I am food, I am food, I am food. I am the eater of food, I am the eater of food.",
+    "link": "The singer refuses to separate the eater from the eaten. The marked-atom experiments of the 1930s showed that what was food last week is body this week. On this one point the song and the measurement agree."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'The Heart of Understanding', 1988",
+    "teaching": "If you look deeply into a sheet of paper you can see the cloud, the rain, the tree and the logger in it. The paper is made of non-paper things. He called this interbeing.",
+    "link": "A grain of rice holds sunlight, air, water and the work of soil bacteria, joined as starch and protein. The lesson's chemistry is a detailed list of the 'non-rice things' in rice."
+   }
+  ],
+  "science": [
+   {
+    "text": "The atoms in food and in bodies are never used up. They are rearranged and passed on.",
+    "status": "settled"
+   },
+   {
+    "text": "How an arrangement of molecules, none of them alive, comes to be alive and aware is not explained.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "The Charvaka school of ancient India",
+   "view": "Only material things exist. Awareness arises when the elements combine in a living body, as the power to intoxicate arises in a fermented drink, and it ends when the body breaks up. On this view there is no ground beyond the molecules, and nothing further needs explaining."
+  },
+  "practice": {
+   "title": "One grain",
+   "mins": 3,
+   "say": "Take one grain of cooked rice on your palm. Look at it for three slow breaths. Think of the plant who made it, the Sun on the leaves, the water in the field, the bacteria in the soil. Now put the grain on your tongue and chew slowly, twenty times. Swallow. Sit for one more breath and think: within a day, some of this grain will be part of me.",
+   "kid": "Hold one grain of cooked rice. Breathe slowly three times and think of everyone and everything that made it. Chew it twenty times and swallow. Take one more breath and think: soon this will be part of me."
+  },
+  "ask": [
+   "At what moment does a grain of rice stop being rice and start being you?",
+   "If you are built from plants, and plants are built from air, water and soil, where do 'you' begin?",
+   "The rice plant saved starch for their seedling. What do you owe to a being whose store you eat?"
+  ],
+  "art": "A child looking closely at one grain of rice on their palm, with faint outlines behind the grain of a paddy plant, the Sun, rain and roots in soil."
+ },
+ "open_questions": [
+  {
+   "q": "How did the first chains of amino acids and of sugars form and start working together, before there were cells to make them?",
+   "why_open": "The loose units form easily, in flasks and in space. Joining them into long working chains in water is much harder, and no experiment has yet shown the whole path."
+  },
+  {
+   "q": "Why does life use only 20 amino acids, when meteorites hold more than 70?",
+   "why_open": "The choice may have been chance that became fixed, or these 20 may give the best range of shapes for the least cost. Scientists are testing cells with extra amino acids to find out."
+  },
+  {
+   "q": "What is the healthiest share of carbohydrate, fat and protein for a person?",
+   "why_open": "Studies long enough and strict enough to answer are very hard to run on people, results differ between groups, and people's bodies and gut microbes differ. The answer may not be the same for everyone."
+  },
+  {
+   "q": "Can a living cell be built from non-living molecules in a laboratory?",
+   "why_open": "Scientists have made membranes, DNA and working proteins separately, and have put man-made DNA into a living cell. Nobody has yet assembled the parts into something that feeds, copies itself and evolves."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids philosophy and writing rules: living beings and the molecules that do life's work are never 'it', food comes from other beings and not from 'resources', say where science runs out, India first, many views."
+  ],
+  "science": [
+   "T. Longvah and colleagues, Indian Food Composition Tables (National Institute of Nutrition, Hyderabad, 2017).",
+   "J.-J. Colin and H.-F. Gaultier de Claubry, on the action of iodine on starch, Annales de Chimie (1814).",
+   "E. Gorter and F. Grendel, 'On bimolecular layers of lipoids on the chromocytes of the blood', Journal of Experimental Medicine (1925).",
+   "G. N. Ramachandran and Gopinath Kartha, 'Structure of collagen', Nature (1954).",
+   "Rudolf Schoenheimer, The Dynamic State of Body Constituents (Harvard University Press, 1942).",
+   "William C. Rose, 'The amino acid requirements of adult man', Nutrition Abstracts and Reviews (1957).",
+   "Irene Gallego Romero and colleagues, 'Herders of Indian and European cattle share their predominant allele for lactase persistence', Molecular Biology and Evolution (2012).",
+   "Cristin Kearns, Laura Schmidt and Stanton Glantz, 'Sugar industry and coronary heart disease research', JAMA Internal Medicine (2016).",
+   "Stanley Miller, 'A production of amino acids under possible primitive Earth conditions', Science (1953).",
+   "Yoshihiro Furukawa and colleagues, 'Extraterrestrial ribose and other sugars in primitive meteorites', PNAS (2019).",
+   "Kenneth Carpenter, Protein and Energy: A Study of Changing Ideas in Nutrition (Cambridge University Press, 1994), for Prout, Mulder and the early history."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The cards go from the molecule, to the three families with numbers, then through carbohydrates (sugar, starch, the iodine test, where starch is found, cellulose), fats (store, then builder), proteins (chain and shape, unfolding, essential amino acids, nitrogen), and then the body, other beings, the debate, the limits of science and the uses. DNA and RNA are named once and left to the Class 5 lesson and the genetics lessons. Food labels and the burning groundnut are left to the nutrients lesson, and the grease-spot test to the Class 5 lesson. Safety for the investigation: iodine is handled only by a grown-up, nothing tested is tasted, and all tested food is thrown away. Iodine stains cloth and skin, so use old newspaper and a steel plate. No flame, no mains electricity and no hot water are needed by the child. Any potato or banana is cut by the grown-up.",
+  "main_investigation": "The Starch Hunt. The grown-up makes weak iodine: 5 drops of povidone-iodine solution or tincture of iodine from the first-aid box in 1 tablespoon of water, the colour of weak tea. On a steel plate set out small bits of about twelve things: a cooked rice grain, a pinch of atta, a soaked and crushed dal, a thin slice of raw potato, a slice of unripe banana and of ripe banana, sugar, salt, a drop of milk, a drop of oil, a crushed groundnut, a slice of onion and a scrap of white paper. The child first sorts them by guess into 'starch' and 'no starch' and says why. The grown-up puts one drop on each. The child records brown or blue-black after one minute. Each thing is tested twice, on two fresh bits, because one drop can miss. Expected: blue-black on rice, atta, dal, potato, unripe banana and often on paper. Brown on sugar, salt, oil, milk and onion. Faint or none on ripe banana and groundnut. Backup if nothing darkens: the iodine is too weak, so use 10 drops in the same water and test cooked rice first as a known starch. If there is no iodine at home, any medical shop sells a small bottle. Do not test lemon, amla or other sour fruit, because they bleach iodine and confuse the result.",
+  "verify": [
+   "Food shares per 100 grams: raw milled rice (about 78 g carbohydrate, 7 g protein, under 1 g fat), groundnut (about 49 g fat, 26 g protein), toor dal (about 22 g protein), cow's milk (about 87 g water), egg (about 75 g water, 13 g protein, 11 g fat). Check the Indian Food Composition Tables 2017.",
+   "Human body about 60 parts water, 16 protein, 16 fat (varies widely with age and sex).",
+   "A drop of water holding more molecules than the grains of sand on a long beach (a drop has about a thousand billion billion molecules).",
+   "About one teaspoon (about 4 to 5 grams) of glucose in an adult's blood.",
+   "Bora saul of Assam as a sticky, low-amylose rice.",
+   "Colin and Gaultier de Claubry, 1814.",
+   "Unripe banana about 20 parts starch in 100, ripe about 1.",
+   "Groundnut's low starch and the faint iodine result, onion having no starch, and starch in ordinary white paper.",
+   "Vitamin C bleaching iodine.",
+   "Coconut oil melting at about 24 degrees Celsius.",
+   "9 and 4 kilocalories per gram (Atwater, about 1900).",
+   "Gorter and Grendel 1925, and the brain being more than half fat by dry weight.",
+   "Ramachandran and Kartha 1954 at the University of Madras.",
+   "Egg white proteins beginning to set at about 60 degrees Celsius.",
+   "Nine essential amino acids, grains low in lysine and pulses low in methionine, William Rose's dates.",
+   "Air about 78 parts nitrogen, Hellriegel and Wilfarth in the 1880s, Beijerinck 1888.",
+   "Schoenheimer and Rittenberg: about half of the marked nitrogen kept in the body.",
+   "Red blood cell about 120 days, gut lining a few days.",
+   "About two-thirds of adults worldwide make little lactase, and the 2012 Indian pattern (Gallego Romero).",
+   "Cats lacking a working sweet sensor.",
+   "Keys, Yudkin (1972) and the 2016 Kearns paper, and the fair wording of today's consensus.",
+   "India's trans fat limit of 2 percent from 2022 (FSSAI), and the WHO advice on sugars.",
+   "Vaisheshika paramanu joining in pairs and threes, and Kanada's date.",
+   "Charvaka fermentation comparison in the Sarva-darshana-sangraha.",
+   "Chandogya Upanishad 6.5 to 6.7: the three parts and the fifteen-day fast.",
+   "Taittiriya Upanishad 3.2 and 3.10 wording.",
+   "Miller 1953 (one week of sparks), Murchison 1969 (more than 70 amino acids), Furukawa 2019.",
+   "Venter 2010.",
+   "Salem as the centre of sago making.",
+   "Subbarow, Fiske and Lohmann, 1929, and Subbarow's birthplace.",
+   "Body by weight: about 65 oxygen, 18 carbon, 10 hydrogen, 3 nitrogen.",
+   "Prout 1827, Mulder and Berzelius 1838, and the single-nourishing-substance idea in older medicine.",
+   "Kevin Hall and David Ludwig as fair names for the two sides of the calorie debate.",
+   "The Indian protein debate: who has said what, and which surveys were company-funded."
+  ],
+  "flashcard_words": [
+   "atom", "molecule", "carbohydrate", "sugar", "glucose", "sucrose", "lactose", "starch", "chain", "iodine", "iodine test", "seed", "tuber", "cellulose", "fibre", "glycogen", "fat", "oil", "energy", "kilocalorie", "membrane", "cell", "protein", "amino acid", "essential amino acid", "keratin", "collagen", "haemoglobin", "enzyme", "denature", "pulse", "nitrogen", "nitrogen fixing", "bacteria", "digestion", "microbe", "trans fat", "life", "virus", "meteorite", "DNA", "RNA", "alkali", "soap", "sago"
+  ]
+ }
+}

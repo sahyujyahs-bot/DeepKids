@@ -1,0 +1,633 @@
+{
+ "id": "sci.forces.air-water-resistance.L4",
+ "title": "Air resistance, water resistance and upthrust: why a parachute falls slowly and a steel ship floats",
+ "level": 4,
+ "summary": {
+  "text": "A ball of kitchen foil sinks in a bucket. Open the same foil into a little boat, and it floats. So what changed? In this lesson you find the two ways that air and water push on things: they push back against anything that moves through them, and they push up on anything that sits in them. You use these two pushes to explain parachutes, streamlined shapes, boats and balloons.",
+  "art": "A bucket of water seen from the side, with a crumpled foil ball lying at the bottom and a small foil boat floating at the top, and a child looking in."
+ },
+ "intro": {
+  "hook": "Hold a big sheet of newspaper flat against your chest and walk fast across the room. Let go of it as you walk. The paper stays on you. What is holding it there?",
+  "text": "Nothing you can see is holding the paper. The air in the room is. As you walk, you run into the air, and the air pushes back on the paper. Air and water do this to everything that moves through them. They also do a second thing that is harder to notice: they push upwards on everything that sits in them. Today you will feel both pushes with your own hands, and find out how big each one is.",
+  "art": "A child walking quickly across a room with a sheet of newspaper pressed flat on the chest by the air, hands held away to the sides."
+ },
+ "outcomes": [
+  "I can say what air resistance and water resistance are, and which way they push.",
+  "I can name three things that change how big the resistance is: the area that faces the flow, the speed and the shape.",
+  "I can explain how a parachute slows a fall and why a streamlined shape slips through air or water.",
+  "I can say what upthrust is and show that water pushes up even on a thing that sinks.",
+  "I can use the weight of the water pushed aside to tell if a thing will float or sink.",
+  "I can explain how a steel ship floats, and why the same thing floats higher in salty water.",
+  "I can name one question about flowing air and water that scientists have not yet answered."
+ ],
+ "explanations": [
+  {
+   "concept": "Air is something, so moving through air means pushing air aside",
+   "status": "defined",
+   "definition": "Air is a gas made of very small particles. Anything that moves through air has to push those particles out of the way.",
+   "description": "You cannot see air, so a room looks empty. It is full. Air is made of particles far too small to see, and they fill every part of the room. Wave a hand slowly, and you feel almost nothing. Now wave a large flat tray or a stiff folder. You feel something pressing on it. That is air being shoved aside. One cubic metre of air, which is a box as wide, long and tall as a big stride, weighs about 1.2 kilograms. So a room 3 metres wide, 4 metres long and 3 metres high holds about 43 kilograms of air. That is heavier than many nine-year-old children.",
+   "examples": [
+    "A plastic bag swung through the room fills out and drags on your hand, because the bag has caught air.",
+    "Push an upside-down steel tumbler straight down into a bucket of water. The inside stays dry, because the air in the tumbler takes up the space.",
+    "A hand fan from Kerala, woven from palm leaf, works by pushing air towards your face."
+   ],
+   "perspectives": [],
+   "one_view": "That air is a material with weight has been measured many times since the 1600s, and no scientist disputes it today.",
+   "art": "A child waving a steel tray through a room drawn full of tiny dots, with the dots bunched up in front of the tray.",
+   "context": "This card shows that air is a real material with weight, which is why moving through air takes a push."
+  },
+  {
+   "concept": "Air resistance is the push of air against a moving thing",
+   "status": "defined",
+   "definition": "Air resistance is the force that air puts on anything moving through it. It always points opposite to the way the thing is moving.",
+   "description": "A force is a push or a pull. When you waved the tray, you pushed the air, and the air pushed back on the tray. That push from the air is called air resistance. Scientists also call it drag. Air resistance has a direction. It always points against the motion. If a ball flies to the right, air resistance pushes the ball to the left. If a leaf falls down, air resistance pushes the leaf up. A thing that is not moving through the air feels no air resistance at all. So air resistance can only slow a thing down. It never starts a still thing moving in still air.",
+   "examples": [
+    "Stop pedalling a cycle on a flat road, and you slow down. Part of the slowing comes from air resistance on you and the cycle.",
+    "A shuttlecock hit hard in badminton slows very quickly, because the feathers catch a lot of air.",
+    "A sheet of paper dropped flat drifts down, because the air pushes up on the paper as the paper goes down."
+   ],
+   "perspectives": [
+    {
+     "who": "Aristotle, a Greek thinker, in his 'Physics', book 4, about 350 BCE",
+     "explanation": "Aristotle saw that a thing moves more slowly through thick water than through thin air. He reasoned that with nothing at all in the way, a thing would move endlessly fast. He thought that was impossible, so he held that a truly empty space cannot exist."
+    },
+    {
+     "who": "John Philoponus of Alexandria, in the 500s CE",
+     "explanation": "Philoponus disagreed. He wrote that air or water only takes away some speed. A thing in empty space would still take time to travel. Scientists today agree with him: the Moon has moved round the Earth through nearly empty space for billions of years."
+    }
+   ],
+   "art": "A cricket ball flying to the right with a long arrow showing its motion and a shorter arrow labelled 'air resistance' pointing to the left.",
+   "context": "This card names the push of air on a moving thing and shows that it always points against the motion."
+  },
+  {
+   "concept": "A bigger area facing the air meets more air resistance",
+   "status": "defined",
+   "definition": "The more area a thing turns towards the air it is moving through, the more air it must push aside each second, and the bigger the air resistance.",
+   "description": "So the air pushes back. What makes that push bigger or smaller? Take two sheets of the same paper. Crumple one into a tight ball. Hold both at the same height and let go together. The ball lands first. Both sheets have the same weight, so the Earth pulls both equally hard. The difference is the area that faces the air. The flat sheet is about 21 centimetres by 30 centimetres, so it faces the air with about 630 square centimetres. The ball faces the air with about 20. The flat sheet must push aside far more air every moment, so the air pushes back on it far harder.",
+   "examples": [
+    "A cyclist who sits upright meets more air than one who bends low over the handlebar.",
+    "An open umbrella is hard to carry on a windy day in Mumbai, and easy once you close it.",
+    "A flying squirrel in the Western Ghats spreads a flap of skin between their legs and glides a long way from tree to tree."
+   ],
+   "perspectives": [],
+   "one_view": "This is a measured result that anyone can repeat with two sheets of paper, and scientists agree on it.",
+   "art": "Two identical sheets of paper falling side by side, one flat with many small upward arrows under it and one crumpled with only a few.",
+   "context": "This card gives the first thing that changes air resistance: the area that faces the air."
+  },
+  {
+   "concept": "Going faster makes air resistance grow very quickly",
+   "status": "defined",
+   "definition": "Air resistance grows with speed. For things like cyclists, cars and falling people, going twice as fast brings about four times the air resistance.",
+   "description": "Area is one thing that matters. Speed is the second. Walk with the newspaper on your chest, and it only just stays up. Run, and it is pressed on firmly. The faster you move, the more air you hit each second, and the harder you hit each bit of air. Both effects grow together. So for a cyclist or a car, doubling the speed makes air resistance about four times as big. A cyclist at 10 kilometres per hour hardly notices the air. At 20 kilometres per hour the air pushes back about four times as hard. At 40 it pushes about sixteen times as hard. That is why the last bit of speed costs so much effort.",
+   "examples": [
+    "A racing cyclist uses most of her effort to push air aside, and very little to turn the wheels.",
+    "A car uses much more fuel for each kilometre at 120 kilometres per hour than at 80, largely because of air resistance.",
+    "A leaf falling gently and a leaf in a storm are the same leaf. The storm wind moves past the leaf much faster, so it pushes much harder."
+   ],
+   "perspectives": [
+    {
+     "who": "Isaac Newton, in book 2 of his 'Principia', 1687",
+     "explanation": "Newton worked out that the resistance of air to a fast thing should grow as the speed multiplied by itself. Double the speed gives four times the resistance. Tests on cars, balls and aeroplanes agree with this for everyday speeds."
+    },
+    {
+     "who": "George Stokes, an Irish physicist, in 1851",
+     "explanation": "Stokes showed that for very small or very slow things, such as a dust grain or a drop of mist, the rule is different. Resistance then grows only in step with speed. Double the speed gives double the resistance. So the 'four times' rule is true for a cyclist and wrong for a speck of dust."
+    }
+   ],
+   "art": "Three drawings of the same cyclist at 10, 20 and 40 kilometres per hour, with the air resistance arrow 1, 4 and 16 units long.",
+   "context": "This card gives the second thing that changes air resistance: speed, and how fast the resistance grows with it."
+  },
+  {
+   "concept": "A parachute uses a big area to make a fall slow",
+   "status": "defined",
+   "definition": "A parachute is a wide, light sheet that catches a lot of air. Its large air resistance balances the Earth's pull at a slow, safe speed.",
+   "description": "Now put area and speed together. A person who jumps from an aeroplane speeds up until the air resistance is as big as the Earth's pull on them. With arms and legs spread, that happens at about 200 kilometres per hour. Then the parachute opens. The cloth is as wide as a room, so it faces the air with a huge area. The air resistance jumps up and slows the person. At about 20 kilometres per hour the air resistance again matches the Earth's pull, and the person floats down at that steady speed. The pull of the Earth never changed. The parachute changed only the speed at which the air could match that pull.",
+   "examples": [
+    "ISRO's crew capsule for the Gaganyaan programme is tested with large parachutes that slow it before it splashes into the sea.",
+    "Seeds of the milkweed plant, called erukku in Tamil, each carry a tuft of fine silk. The tuft catches air, so the seed falls slowly and the wind can carry them far.",
+    "A parachute made from a handkerchief, four threads and a small clip falls much more slowly than the clip alone."
+   ],
+   "perspectives": [
+    {
+     "who": "Plants whose seeds travel by wind, such as milkweed, silk cotton and dandelion",
+     "explanation": "These plants made parachutes long before people did. A dandelion seed's tuft is mostly gaps, with only about a hundred fine hairs. In 2018 Naomi Nakayama's team in Edinburgh found that air flowing through the gaps forms a steady ring of spinning air above the tuft, which holds the seed up."
+    },
+    {
+     "who": "Parachute makers",
+     "explanation": "A solid cloth dome swings wildly from side to side, because trapped air spills out first on one side and then on the other. So most round parachutes have a hole at the top. The hole lets a little air through and keeps the fall steady."
+    }
+   ],
+   "art": "A skydiver shown twice: spread out with a small upward arrow at 200 kilometres per hour, and under an open parachute at 20 kilometres per hour, with a milkweed seed drifting beside.",
+   "context": "This card uses area and speed together to explain how a parachute, and a seed with a tuft, falls slowly."
+  },
+  {
+   "concept": "A streamlined shape lets the air slide round and close up behind",
+   "status": "defined",
+   "definition": "A streamlined shape is rounded at the front and narrows gently to the back. Air flows smoothly round it, so the air resistance is small.",
+   "description": "A parachute wants as much air resistance as it can get. A racing cycle helmet wants as little. The third thing that matters is shape. Air that meets a flat board cannot get round the sharp edges smoothly. It breaks into whirls behind the board, and those whirls pull the board back. A shape that is rounded in front and thin at the back lets the air part gently and join up again. Such a shape is called streamlined. A long teardrop meets about ten times less air resistance than a ball of the same width. The surprising part is the back. A long, thin tail matters as much as a rounded nose.",
+   "examples": [
+    "The helmet of a racing cyclist is rounded in front and drawn out to a point behind.",
+    "The front of a Vande Bharat train is sloped and rounded, and the front of an old goods wagon is flat.",
+    "In the 1990s the Japanese engineer Eiji Nakatsu, who watched birds as a hobby, reshaped the nose of a fast train after a kingfisher's beak. The train then made much less noise when entering tunnels."
+   ],
+   "perspectives": [
+    {
+     "who": "Golf ball makers, since about 1900",
+     "explanation": "Smooth is not always best. Golfers found that old, scratched balls flew farther than new, smooth ones. Small dents, called dimples, stir the thin layer of air that touches the ball. That stirred air clings to the ball longer, the trail of whirls behind gets narrower, and the ball flies much farther."
+    },
+    {
+     "who": "Engineers who design parachutes, shuttlecocks and aeroplane air brakes",
+     "explanation": "A streamlined shape is the right shape only if you want to go fast. To slow down or fall safely, you want whirls and a big area. The best shape depends on the job."
+    }
+   ],
+   "art": "Three shapes of the same width in a stream of air lines: a flat board with big whirls behind, a ball with smaller whirls, and a teardrop with smooth lines that join behind.",
+   "context": "This card gives the third thing that changes air resistance: shape, and what 'streamlined' means."
+  },
+  {
+   "concept": "Water resistance works the same way and is far stronger",
+   "status": "defined",
+   "definition": "Water resistance is the force that water puts on anything moving through it, against the motion. Water is about 800 times as dense as air, so its resistance is much greater.",
+   "description": "Everything so far was about air. Water follows the same three rules. Walk across a room, and then walk across the shallow end of a pool with water up to your waist. The water walk is slow and tiring. Water pushes back in the same way as air, against your motion, more for a bigger area, much more for a higher speed. The difference is how much material you must push aside. A one-litre bottle of air holds about 1.2 grams of air. The same bottle full of water holds 1,000 grams of water. That is about 800 times as much. Scientists say water is about 800 times as dense as air. Dense means how much material is packed into each bit of space.",
+   "examples": [
+    "Swish an open hand through a bucket of water, then swish it edge-first like a knife. The edge-first hand moves much more easily.",
+    "A swimmer who pushes off the wall with arms stretched and hands together glides much farther than one with arms spread.",
+    "A wide, flat oar blade is made to meet as much water resistance as possible, so the rower has something firm to push against."
+   ],
+   "perspectives": [],
+   "one_view": "The densities of air and water are measured values, and the way water resists motion is agreed among scientists.",
+   "art": "A child walking in waist-deep water with small arrows of water resistance on the legs, beside a litre bottle of air marked 1.2 grams and a litre bottle of water marked 1,000 grams.",
+   "context": "This card carries the three rules from air into water and shows why water pushes back so much harder."
+  },
+  {
+   "concept": "Bodies and boats that move fast through water have streamlined shapes",
+   "status": "defined",
+   "definition": "Fast swimmers and fast boats are long, smooth and narrow towards both ends, because that shape meets the least water resistance.",
+   "description": "Water pushes back so hard that shape matters even more than in air. Look at a mackerel, a dolphin and a penguin. A mackerel is a fish, a dolphin is a mammal, and a penguin is a bird. They are only distant relatives, yet their bodies have nearly the same outline: rounded in front, widest about a third of the way back, narrow at the tail. Over millions of years, those who slipped through water more easily caught more food and escaped more often. Boat builders reached the same outline by trying. The racing snake boats of Kerala, called chundan vallam, are more than 30 metres long and only about as wide as a doorway. About a hundred people row one boat.",
+   "examples": [
+    "The English word 'catamaran' comes from the Tamil word kattumaram, which means logs tied together. Tamil fishers have long used these narrow rafts to cut through surf.",
+    "A cargo ship has a rounded bulb under the water at the front, which lowers the waves the ship makes and saves fuel.",
+    "A sea turtle's shell is flatter and smoother than the high, domed shell of a land tortoise."
+   ],
+   "perspectives": [
+    {
+     "who": "James Gray, a British zoologist, in 1936",
+     "explanation": "Gray worked out how much water resistance a fast dolphin should meet. His sums said that a dolphin's muscles were far too weak for such speed. He suggested that dolphin skin must have some special way of keeping the water flow smooth. This puzzle was named Gray's paradox."
+    },
+    {
+     "who": "Later researchers, including Frank Fish in the United States",
+     "explanation": "Measurements of swimming dolphins showed that their muscles and tail are much more powerful than Gray assumed. Most scientists now think the dolphin needs no special trick of the skin. The streamlined shape and a strong tail are enough."
+    }
+   ],
+   "art": "A mackerel, a dolphin and a penguin drawn one above another at the same length to show the same outline, with a long, narrow Kerala snake boat seen from above beside them.",
+   "context": "This card shows streamlining in living swimmers and in boats, and one argument scientists had about dolphins."
+  },
+  {
+   "concept": "Water pushes up on everything in it, and this push is called upthrust",
+   "status": "defined",
+   "definition": "Upthrust is the upward force that a liquid or a gas puts on anything placed in it. It is also called the buoyant force.",
+   "description": "A boat must slip through water. A boat must also stay up. What holds a boat up? Try this. Hang a small plastic bottle filled with sand from a rubber band. The band stretches. Now lower the bottle into a bucket of water, still hanging. The band gets shorter. The bottle seems lighter. The Earth still pulls the bottle just as hard as before, because the bottle still holds the same sand. So something new must be pushing the bottle up. The water is. This upward push from water is called upthrust. Notice that the bottle would sink if you let go. Water pushes up on things that sink too. The push is only too small to hold them.",
+   "examples": [
+    "A grown-up can lift a friend in a swimming pool with almost no effort, because the water carries most of the friend's weight.",
+    "A steel bucket being pulled up from a well feels light while it is under the water and heavy the moment it comes out.",
+    "Push an empty, closed plastic bottle under water and let go. It shoots up, because the upthrust on it is much bigger than its weight."
+   ],
+   "perspectives": [],
+   "one_view": "Upthrust can be measured directly with a spring or a rubber band, and scientists agree that it acts on every thing in a liquid or gas.",
+   "art": "A sand-filled bottle hanging from a long, stretched rubber band in air, and the same bottle in a bucket of water on a shorter band, with an upward arrow labelled 'upthrust'.",
+   "context": "This card turns from the push against motion to the second push: the upward push of water on everything in it."
+  },
+  {
+   "concept": "Water pushes up because it presses harder the deeper you go",
+   "status": "defined",
+   "definition": "Water presses on every surface it touches, and presses harder at greater depth. The bottom of a thing is deeper than its top, so the upward press is bigger than the downward press.",
+   "description": "Why should water push up, and not down or sideways? Water presses on every side of a thing. The water lower down carries all the water above, so it presses harder. You can see this. Make three small holes in the side of a plastic bottle, one above another, and fill the bottle over a sink. The lowest jet shoots out farthest, because the water presses hardest there. Now think of a block held under water. Water presses down on its top and up on its bottom. The bottom is deeper, so the upward press is stronger. The presses on the sides are equal and cancel. What is left over is a push straight up. That leftover is the upthrust.",
+   "examples": [
+    "Divers feel the water press on their ears more and more as they go deeper.",
+    "At the bottom of a 10-metre well, the water presses about twice as hard as the air does at the top.",
+    "A dam wall, such as the Mettur Dam in Tamil Nadu, is built much thicker at the bottom than at the top, because the deep water presses harder."
+   ],
+   "perspectives": [],
+   "one_view": "That water presses harder with depth is measured every day by divers and dam engineers, and it fully explains upthrust.",
+   "art": "A block under water with short arrows pressing down on its top, long arrows pressing up on its bottom and equal arrows on both sides, beside a bottle with three jets where the lowest reaches farthest.",
+   "context": "This card explains where upthrust comes from: deeper water presses harder."
+  },
+  {
+   "concept": "The upthrust is as big as the weight of the water pushed aside",
+   "status": "defined",
+   "definition": "Archimedes' principle: the upthrust on a thing equals the weight of the liquid or gas that the thing pushes out of the way.",
+   "description": "We know why water pushes up. Now, how hard? Lower a stone into a tumbler filled to the brim, and water spills over. The stone has pushed that water out of the way. Scientists say the stone has displaced the water. About 250 BCE, Archimedes of Syracuse wrote the rule: the upthrust is exactly as big as the weight of the displaced water. Here is a number. Force is measured in newtons, and a 100-gram tomato weighs about 1 newton. Push a closed one-litre bottle fully under water. It displaces one litre of water, which weighs about 10 newtons. So the water pushes the bottle up with about 10 newtons, whatever is inside the bottle. Only the space the bottle takes up matters.",
+   "examples": [
+    "A one-litre bottle filled with sand and a one-litre bottle filled with air get the same upthrust when both are fully under water. The sand bottle sinks only because it weighs much more than 10 newtons.",
+    "Push a steel bowl slowly down into water. The deeper it goes, the more water it displaces, and the harder you must push.",
+    "A small stone and a big stone both sink, but the big one gets more upthrust, because it displaces more water."
+   ],
+   "perspectives": [
+    {
+     "who": "Vitruvius, a Roman writer, in 'On Architecture', book 9, about 200 years after Archimedes",
+     "explanation": "Vitruvius tells that Archimedes found his idea in a bath, when he saw the water rise as he got in. He then tested a king's crown by the amount of water the crown made overflow, to see if the gold had been mixed with silver."
+    },
+    {
+     "who": "Galileo Galilei, in a short work called 'The Little Balance', 1586",
+     "explanation": "Galileo doubted the overflow story. The difference in spilled water would be too small to measure with the tools of the time. He suggested that Archimedes weighed the crown under water on a balance, using upthrust itself. Nobody knows which method was used, or if the crown story happened at all."
+    }
+   ],
+   "art": "A closed one-litre bottle held under water in a bucket, with one litre of water shown lifted aside in a dotted outline and an upward arrow marked '10 newtons'.",
+   "context": "This card gives the size of upthrust: the weight of the water that the thing pushes aside."
+  },
+  {
+   "concept": "A thing floats when it can displace water as heavy as itself",
+   "status": "defined",
+   "definition": "A thing floats if the upthrust can grow as big as its weight before it is fully under water. A thing sinks if even the full upthrust is smaller than its weight.",
+   "description": "Now we can settle floating and sinking. Two forces act on a thing in water. The Earth pulls it down with its weight. The water pushes it up with the upthrust. Lower a wooden block into water. As more of the block goes under, it displaces more water, and the upthrust grows. When the upthrust equals the block's weight, the block stops going down. It floats there, partly under. A stone is different. Even fully under water, a stone displaces water that weighs less than the stone. The upthrust can never catch up, so the stone sinks. So the question is never only 'is it heavy?' The question is 'is it heavier than the same space full of water?'",
+   "examples": [
+    "A big log weighing 200 kilograms floats, and a small steel nail weighing 2 grams sinks.",
+    "An ice cube floats with about nine-tenths under water, because ice is a little less dense than water.",
+    "A coconut can float across the sea for weeks, because the thick, airy husk makes the whole fruit less dense than water. The seed inside can then sprout on a new shore."
+   ],
+   "perspectives": [
+    {
+     "who": "The everyday rule that many people use",
+     "explanation": "Many people say that heavy things sink and light things float. This fits a stone and a leaf. It fails for a log and a nail. A better short rule is that a thing denser than water sinks, and a thing less dense than water floats."
+    },
+    {
+     "who": "Kanada, in the Vaisheshika Sutra, an old Indian text on nature",
+     "explanation": "Kanada named heaviness, called gurutva, as the cause of falling, and fluidity, called dravatva, as the cause of flowing. This was an early attempt in India to explain falling and flowing by causes inside nature. The text does not give Archimedes' rule for the size of the upward push."
+    }
+   ],
+   "art": "A wooden block floating half under water with equal up and down arrows, and a stone on the bottom with a long down arrow and a shorter up arrow.",
+   "context": "This card compares upthrust with weight to explain which things float and which sink."
+  },
+  {
+   "concept": "Shape lets a steel ship float, because the ship is steel and air together",
+   "status": "defined",
+   "definition": "A ship's hull is a hollow shell. It displaces a very large amount of water for its weight, so the upthrust can equal the weight of the whole ship.",
+   "description": "Steel is about 8 times as dense as water, so a steel nail sinks. How does a steel ship float? Go back to the foil. A tight foil ball displaces only a tiny amount of water, so the upthrust is tiny and the ball sinks. Open the same foil into a boat with sides. Now the boat can sit low and displace a lot of water without letting any in. The upthrust grows until it equals the weight of the foil. The foil did not change. The space it takes up in the water changed. A ship is a huge steel boat shape, mostly filled with air. A ship that weighs 50,000 tonnes floats by displacing 50,000 tonnes of water.",
+   "examples": [
+    "A steel plate sinks in a bucket, and a steel bowl of the same weight floats.",
+    "Load coins one by one into a floating steel bowl. The bowl sits lower with each coin, displacing more water, until water comes over the rim.",
+    "Ships carry a painted mark on the side to show how low they may safely sit. In the 1870s Samuel Plimsoll pressed the British Parliament to make this mark the law, after many overloaded ships sank."
+   ],
+   "perspectives": [],
+   "one_view": "Ship designers everywhere use Archimedes' principle for this, and no other explanation is in use.",
+   "art": "A foil ball sunk at the bottom of a bucket and the same foil as a boat floating low, beside a cut-through ship showing a thin steel shell around a large air space.",
+   "context": "This card answers the foil puzzle from the start: the same material sinks as a ball and floats as a boat."
+  },
+  {
+   "concept": "A denser liquid pushes up harder, so things float higher in salty water",
+   "status": "defined",
+   "definition": "Upthrust depends on the weight of the liquid displaced. A denser liquid, such as salty water, gives more upthrust for the same space.",
+   "description": "The upthrust is the weight of the displaced liquid. So the liquid matters as well as the thing. Stir a lot of salt into water, and each litre now weighs more. Sea water weighs about 1,025 grams a litre, and tap water about 1,000. A ship that sails from a river into the sea therefore rises a little. The ship needs to displace less sea water to match its own weight. You can see a bigger effect in a tumbler. A grape sinks in plain water. Stir in salt, a spoon at a time, until the grape floats up. The grape has not changed. The water has become dense enough to push the grape up with more than the grape's weight.",
+   "examples": [
+    "The Dead Sea, between Jordan and Israel, is nearly ten times as salty as the ocean. A person floats there so high that they can lie back and read.",
+    "Honey is denser than water, so a spoon of honey sinks through water. Cooking oil is less dense than water, so it floats on top.",
+    "A boat loaded in the salty harbour at Kochi sits slightly lower when it moves into the fresh water of the backwaters."
+   ],
+   "perspectives": [],
+   "one_view": "The densities of fresh and salt water are measured values, and the effect follows directly from Archimedes' principle.",
+   "art": "Two tumblers side by side: a grape resting on the bottom in plain water, and a grape floating in water with a pile of salt beside it.",
+   "context": "This card shows that the liquid matters too: a denser liquid gives more upthrust."
+  },
+  {
+   "concept": "Air pushes up too, so we live at the bottom of an ocean of air",
+   "status": "defined",
+   "definition": "Air gives upthrust in the same way as water. The upthrust equals the weight of the air displaced, which is small because air is not dense.",
+   "description": "Water pushes up. Does air? Yes, by the same rule. A thing in air displaces air, and the air pushes up with the weight of that displaced air. For most things the push is tiny. A child with a mass of 30 kilograms takes up about 30 litres of space. Thirty litres of air weigh about as much as 35 grams. So the air holds up about 35 grams of you all the time, and the floor holds up the rest. For a big, light thing, the push is enough to lift it. A balloon filled with helium gas weighs less than the air it displaces, so it rises. A hot-air balloon rises because hot air is less dense than the cooler air outside.",
+   "examples": [
+    "In 1783, in France, the Montgolfier brothers sent up a hot-air balloon carrying a sheep, a duck and a rooster, who all landed safely.",
+    "Weather offices across India release gas-filled balloons that carry instruments more than 20 kilometres up.",
+    "A helium balloon let go inside a room rises until it reaches the ceiling, and comes down days later when enough helium has leaked out."
+   ],
+   "perspectives": [],
+   "one_view": "Upthrust in air is measured and is used every day to fly balloons, and scientists agree on it.",
+   "art": "A child standing on a floor with a very small upward arrow marked '35 grams of air', beside a large hot-air balloon with a long upward arrow.",
+   "context": "This card carries upthrust from water into air, and gives the size of the air's push on a child."
+  },
+  {
+   "concept": "Living beings in water adjust their own upthrust and weight",
+   "status": "defined",
+   "definition": "Many water-living beings change how dense their bodies are, with gas, oil or air spaces, so that they float, sink or hang at one depth.",
+   "description": "A ship floats at the top, and a stone lies at the bottom. Can anything hang in between? Many living beings do, by matching their weight to the upthrust very exactly. Most bony fishes carry a small bag of gas inside, called a swim bladder. A fish who adds gas to the bladder gets a little bigger, displaces more water and rises. With less gas, the fish sinks. Sharks have no swim bladder. A shark's large liver is full of oil, which is less dense than water and helps to hold the shark up. A lotus plant holds air in channels that run through the leaf stalks, which keeps the leaves at the surface.",
+   "examples": [
+    "A cormorant's feathers soak up water. That makes the bird denser, so they can chase fish under water more easily. Afterwards they stand with wings spread to dry.",
+    "A duck's feathers hold a layer of air and shed water, so a duck floats high.",
+    "A person with a full breath floats more easily than after breathing out, because the air in the lungs makes the chest bigger without adding much weight."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers who build submarines",
+     "explanation": "A submarine copies the fish's method with tanks. To dive, the crew lets sea water into the tanks, so the submarine weighs more. To rise, they blow the water out with stored air. The submarine's size stays the same, and its weight changes."
+    },
+    {
+     "who": "Biologists who study fish",
+     "explanation": "A fish changes size, and a submarine changes weight. Both end with weight equal to upthrust. How a fish senses their own depth so finely is still being studied."
+    }
+   ],
+   "art": "A cut-through fish showing a swim bladder, a shark showing a large liver, a lotus stalk showing air channels, and a small submarine with water tanks.",
+   "context": "This card shows how fish, sharks, birds, plants and submarines set their own floating and sinking."
+  },
+  {
+   "concept": "Engineers choose how much resistance and how much upthrust they want",
+   "status": "defined",
+   "definition": "A design can aim for low resistance, high resistance, more upthrust or less upthrust. Each choice costs something else.",
+   "description": "You now have two pushes and the things that change each. Engineers treat them as dials to set. A racing boat is narrow, so water resistance is low. A narrow boat also tips over easily and carries little. A cargo barge is wide and steady and carries a lot, and it is slow. Neither is the better boat. Each fits a job. The same goes for falling. A parachute for a person is large and slow. A small first parachute, called a drogue, is used on a space capsule, because a big one would tear at high speed. Good design here means saying what you need first, and then choosing the area, the shape and the space the thing takes up.",
+   "examples": [
+    "A round coracle, called a parisal, is used on the Kaveri at Hogenakkal. It is slow, but it turns easily among rocks and carries a heavy load for its size.",
+    "A life jacket adds a lot of space and very little weight, so a person wearing one displaces more water and floats with the head well up.",
+    "A lorry with a curved panel above the driver's cabin uses less diesel on the highway, because the panel guides air smoothly over the load."
+   ],
+   "perspectives": [],
+   "one_view": "This card describes design choices, which depend on the job, and there is no scientific dispute about the forces involved.",
+   "art": "A narrow racing boat, a wide barge and a round coracle on one stretch of water, each with a short label: fast, carries much, turns easily.",
+   "context": "This card shows how people use the two pushes on purpose, and that every design gives something up."
+  },
+  {
+   "concept": "Nobody can yet fully predict the whirls in flowing air and water",
+   "status": "idea",
+   "definition": "Turbulence is the tangled, whirling flow of air or water. Scientists have equations for flow, and nobody has shown that those equations can always be solved.",
+   "description": "It may seem that this subject is finished. It is not. Watch the smoke from an incense stick. It rises in a smooth line, and then it suddenly breaks into curls. Nobody can say exactly where each curl will go. That tangled flow is called turbulence, and it sits behind every blunt thing that moves through air or water. Scientists have had equations for flowing air and water since the 1800s, from Claude-Louis Navier and George Stokes. For smooth flow the equations work very well. For turbulence, nobody has proved that the equations always have an answer. Since the year 2000, a prize of one million dollars has waited for anyone who can. So engineers still test shapes in wind tunnels and water tanks.",
+   "examples": [
+    "Turn a tap on slightly, and the water falls as a clear, smooth rod. Open it more, and the stream turns rough and white.",
+    "The bumps you feel in an aeroplane are turbulence in the air outside.",
+    "In 1883 Osborne Reynolds let a thread of dye flow through water in a glass pipe. At low speed the thread stayed straight. Above a certain speed it suddenly mixed into the whole pipe."
+   ],
+   "perspectives": [
+    {
+     "who": "Engineers",
+     "explanation": "We do not need a perfect answer. Wind tunnels, water tanks and large computer models give resistance closely enough to build ships and aeroplanes that work."
+    },
+    {
+     "who": "Mathematicians working on the Navier and Stokes equations",
+     "explanation": "Close enough is not the same as understood. Until someone proves what the equations do in every case, we cannot be sure that they describe real flow completely."
+    }
+   ],
+   "art": "A stick of incense with smoke that rises in a straight line and then breaks into curls, with a question mark beside the curls.",
+   "context": "This card says where the science runs out: the whirling flow behind moving things is not fully understood."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "On the Moon, where there is almost no air, a feather and a hammer fall together.",
+   "evidence": "In 1971 the astronaut David Scott of Apollo 15 dropped a hammer and a falcon's feather on the Moon at the same moment. Both reached the ground together. On Earth the feather lags only because of air resistance."
+  },
+  {
+   "text": "A smooth flow of water turns into turbulence above a certain speed, and the change can be predicted from the speed, the size and how thick the liquid is.",
+   "evidence": "Osborne Reynolds showed this in 1883 with dye in glass pipes of different widths. Engineers still use the number he found, now called the Reynolds number, to compare a small model in a tank with a full-size ship."
+  },
+  {
+   "text": "Ice floats on water because water becomes less dense when it freezes.",
+   "evidence": "The volume of water grows by about one part in eleven on freezing, which can be measured with a marked bottle left in a freezer. Most other liquids do the opposite and shrink when they freeze. Lakes therefore freeze from the top, and fish live on in the water below."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A dolphin's skin has a special way of keeping the water flow smooth, and that is how dolphins swim so fast.",
+   "who": "James Gray in 1936, and later Max Kramer, who built rubber coatings copied from dolphin skin in the 1950s",
+   "for": "Gray's sums said that dolphin muscles were too weak for the speeds seen. Dolphin skin is soft and sheds its outer layer very often, which might calm the flow.",
+   "against": "Later measurements showed that dolphin muscles and tails give far more push than Gray assumed. Tests of soft coatings gave mixed results. Most researchers now think the shape and the tail explain the speed.",
+   "status": "minority",
+   "context": "A puzzle about dolphins lasted for many decades. It shows how one wrong assumption in a sum can send scientists looking for a hidden trick."
+  },
+  {
+   "claim": "Archimedes tested the king's crown by measuring the water it made overflow.",
+   "who": "Vitruvius, a Roman writer, about 200 years after Archimedes",
+   "for": "It is the oldest written account we have, and the method is correct in principle.",
+   "against": "Galileo pointed out in 1586 that the difference in overflow would be too small to measure then. Archimedes' own surviving books do not mention a crown. Weighing the crown under water would have worked much better.",
+   "status": "debated",
+   "context": "The most famous story about upthrust may not have happened the way it is told. Historians still disagree."
+  },
+  {
+   "claim": "The smoothest surface always meets the least resistance.",
+   "who": "A common belief among early ball makers and boat builders",
+   "for": "A rough hull covered in barnacles is clearly slower than a clean one, and polishing a surface often helps.",
+   "against": "A dimpled golf ball flies much farther than a smooth one. Tiny grooves copied from shark skin can lower resistance on some surfaces. The right roughness in the right place can keep the flow attached.",
+   "status": "rejected",
+   "context": "This belief sounds obvious and is wrong in some important cases, which is why shapes are still tested and not only reasoned out."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The foil ball and the foil boat are the same foil with the same weight. So is 'things that float' a kind of thing, or a kind of arrangement?",
+   "kind": "deep",
+   "hint": "Ask what you would have to know about a thing, and about the liquid, before you could answer 'will it float?'"
+  },
+  {
+   "q": "Water pushes up on a sunken stone all the time, yet the stone stays down. Is a push that does not win still doing anything?",
+   "kind": "deep",
+   "hint": "Think about how heavy the stone felt in your hand under water and above it."
+  },
+  {
+   "q": "You have lived in air every moment of your life. How could you find out what your body would feel like with no air pushing on it at all?",
+   "kind": "deep",
+   "hint": "Think of what you could compare with, and what you have never been without."
+  },
+  {
+   "q": "A mackerel, a dolphin and a penguin have nearly the same outline, though they are only distant relatives. Did the water shape them, or did they shape themselves to the water?",
+   "kind": "big",
+   "hint": "Think about who survived, over a very long time, and about what each animal does with their own body while swimming."
+  },
+  {
+   "q": "Air resistance slows a cyclist and also saves a parachutist. Is any force good or bad by itself?",
+   "kind": "big",
+   "hint": "Take one force from this lesson and list who it helps and who it hinders."
+  },
+  {
+   "q": "If air resistance vanished for one day, what would stop working, and what would become dangerous?",
+   "kind": "big",
+   "hint": "Think about rain, birds, seeds with tufts, and how a moving bus sheds its speed."
+  },
+  {
+   "q": "Engineers build ships that work, though nobody can fully predict turbulence. How much do we need to understand a thing before we can use it?",
+   "kind": "big",
+   "hint": "Think of something you use well every day without knowing how it works inside."
+  },
+  {
+   "q": "A fish hangs still in the middle of a pond, neither rising nor sinking. How exact must the match between weight and upthrust be, and how might the fish keep it?",
+   "kind": "deep",
+   "hint": "Think what would happen after a meal, or after swimming one metre deeper where the water squeezes the gas bag smaller."
+  }
+ ],
+ "story": {
+  "title": "The Boat the Water Could Not Touch",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "A made-up story set beside a canal near Alappuzha in Kerala. The people, the boatyard and the elder's saying are imagined. What is real: the snake boats and their races on Punnamada Lake, the way a pushed-down pot is pushed back by water, and the feathers of cormorants and ducks. What a kingfisher or a cormorant senses while diving is not known to anyone.",
+  "text": [
+   "The practice boats had gone by twice that morning, a hundred oars rising and falling together. Appu, who was nine, watched them from the wall of Ammini's boatyard. His village had lost last August's race by half a boat length. He had been thinking about it ever since.",
+   "'I know why we lost,' he told Ammini. She was planing a plank of anjili wood, and curls of it lay round her feet. 'The water holds the boat back. Water is the enemy. You should build a boat that the water cannot touch.'",
+   "Ammini did not laugh. She put down the plane and picked up a steel cooking pot from beside the tea things. 'Take this to the canal step,' she said. 'Hold it mouth up, and push it straight down into the water. Do not let any water in.'",
+   "Appu knelt on the step and pushed. The first finger-width was easy. Then the pot pushed back. The deeper he pressed, the harder it shoved against his palms. By the time the rim was level with the water, his arms were shaking.",
+   "'Who is pushing your hands?' Ammini asked.",
+   "'The water,' said Appu. Then water slopped over the rim. The pot filled, grew heavy and slid down out of his fingers. Ammini fished it out with a hook on a pole.",
+   "'While the pot kept water out, it took up a big space in the canal,' she said. 'The water pushed up on all that space. A boat is a pot with a pointed nose. Our race boat, with a hundred rowers, weighs as much as about ten tonnes of water. So the boat sinks in until it has pushed aside ten tonnes of water. Then the water holds it. That is the water you want to send away.'",
+   "Appu frowned. 'Fine. The water holds us up. But it still drags.'",
+   "'It does,' said Ammini. 'Every stroke, the boat must part the water in front and let it close behind. So I build long and narrow, to part it gently. I can make the drag small. I cannot make it nothing. A boat that pushed no water aside would be held up by no water.'",
+   "Devu was sitting on an upturned canoe, binding the handle of an oar. She was thirteen, and she rowed in the girls' boat. 'You have both forgotten the oar,' she said. She held up the blade, flat and as wide as a plate. 'I want the water to push back on this as hard as it can. If the water gave way, my stroke would catch nothing. The boat goes forward only because the water will not get out of the way of my oar.'",
+   "Appu looked from the narrow boat on the slip to the wide blade in her hand. The same water was wanted out of the way at the hull, and wanted firmly in the way at the oar.",
+   "Kunjamma, who was the oldest fisher on the canal, had come for her tea. 'My mother used to say the lake carries those who lie easy on her,' she said. 'I do not know about pushes. I know that a boat who fights the water tires the rowers.'",
+   "A small kingfisher dropped from the wire over the canal. The beak went in first, long and thin, and the bird followed with hardly a splash. Further out a cormorant swam with only their neck showing, and a duck beside them rode high like a cork.",
+   "'Three birds, one canal,' said Ammini. 'The duck's feathers hold air, so the duck is held high. The cormorant's feathers let water in, so the cormorant sits low and dives easily. The kingfisher's beak parts the water. Nobody on this canal has got away from the water. Each one has settled with it in a different way.'",
+   "Appu stepped down into the little canoe tied at the step. It sank a finger-width under him and stopped. He stepped out, and it rose. He stepped in again. Exactly the same finger-width.",
+   "'It takes just my weight,' he said slowly. 'Not more and not less.' He put a hand over the side and swept it through the water, first flat and then edge-on. Hard, then easy. It was the same canal, pressing back on whatever pressed on it. It pressed up on the canoe, back on his hand and back on Devu's oar.",
+   "'So what shall I build you?' asked Ammini.",
+   "Appu thought for a long time. 'A boat the water can touch,' he said, 'in the right places.'"
+  ],
+  "epiphany": "The water that slows the hull, the water that holds the boat up and the water the oar pushes against are one and the same water, pressing back on whatever presses on it.",
+  "ask": [
+   "Appu wanted a boat the water could not touch. What would happen to such a boat?",
+   "Devu wanted the water to push hard on her oar, and Ammini wanted it to push gently on the hull. Can both be right at once?",
+   "The duck, the cormorant and the kingfisher each meet the same water differently. Which of them, if any, has the best answer?",
+   "If the water presses back on everything that presses on it, where does the boat end and the water's part in the journey begin?"
+  ],
+  "art": [
+   "A boy kneeling on a canal step pushing a steel pot down into the water with both hands, arms straining.",
+   "A girl holding up a wide, flat oar blade beside a long, narrow boat on a slipway.",
+   "A kingfisher entering the water beak first, with a low-swimming cormorant and a high-floating duck behind."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time most people held that heavy things sink and light things float. It fitted what they saw: a stone goes down, and a leaf stays up. About 250 BCE, in the Greek city of Syracuse in Sicily, Archimedes wrote 'On Floating Bodies'. He showed that what matters is the weight of the liquid a thing pushes aside. A heavy log floats because the water it displaces weighs as much as the log. People were slower to understand air. Aristotle, about 350 BCE, held that air helps to keep a thrown thing moving. In 1638 Galileo Galilei argued that air only hinders, and that without air a feather would fall as fast as a stone. In 1687 Isaac Newton worked out how resistance grows with speed. People then began to use the air. In 1797 André-Jacques Garnerin jumped from a balloon over Paris under a cloth parachute. In 1799 Jeanne Labrosse made a parachute jump too, the first woman known to do so. In 1971 David Scott dropped a hammer and a feather on the airless Moon. They landed together.",
+  "who": "Archimedes, Aristotle, Galileo Galilei, Isaac Newton, André-Jacques Garnerin, Jeanne Labrosse, David Scott",
+  "when": "About 350 BCE to 1971",
+  "wrong_idea": "Heavy things sink and light things float, and a light thing falls slowly because it is light. Both ideas fitted everyday sights. They were shown wrong by logs and ships that float, and by a feather falling as fast as a hammer where there is no air."
+ },
+ "roots": {
+  "context": "You have felt air and water push back on a moving hand and push up on a hanging bottle. Now we ask what these pushes tell us about ourselves and the world we live in.",
+  "deep_truth": {
+   "truth": "The sand bottle on the rubber band would sink if you let go. Yet in the water the band grew shorter, so the water was pushing the bottle up. The water pushes up on a sinking stone and on a floating boat by the same rule. So floating things and sinking things are not two kinds of things. Every thing in water is being held up, some enough to stay at the top and some not.",
+   "habit": "We sort things into 'floaters' and 'sinkers', as if water helped the first kind and ignored the second. The label hides that the same upward push is always there. Only its size, set against the weight, differs.",
+   "evidence": "In the hanging bottle test, a bottle that sinks when let go still stretched the rubber band less in water than in air. In salty water the band was shorter again."
+  },
+  "three": {
+   "who_am_i": "You have never been without the push of air. It holds up about 35 grams of you and presses on every bit of your skin. Your body is about as dense as water, so in a pool you nearly float. You are held by what surrounds you, all the time, mostly without noticing.",
+   "what_is_life": "The outline of a fish, the tuft on a seed and the gas bag inside a fish are all answers to the push of water and air. A living body carries the mark of what they move through. To understand a being, you have to know what surrounds them.",
+   "what_is_this_world": "Nothing moves through air or water alone. To go forward, a thing must move the air or water aside, and that air or water pushes back. So every journey is shared between the traveller and what they travel through."
+  },
+  "thread": "A boat does not float by itself, and the water does not hold the boat up by itself. Floating happens between the two. The same is true of a parachute and the air, a fish and the sea, and you and the room you sit in. We usually describe a thing as if it stood alone, and then add its surroundings afterwards. This lesson's science says the surroundings are part of the description from the start. Consciousness is the ground from which both the thing and its surroundings arise, so the two were never fully separate. Many scientists do not take this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Tao Te Ching, chapter 78",
+    "teaching": "Nothing in the world is softer or more yielding than water. Yet for wearing down the hard and strong, nothing does better.",
+    "link": "Lao Tzu is speaking about how to live, not about forces. The lesson's science gives a plain picture of the same shape. Water gives way to a slow hand, resists a fast one, and holds up a ship of steel."
+   },
+   {
+    "source": "Chandogya Upanishad 6.13",
+    "teaching": "A teacher asks his son to put salt in water and to find it the next morning. The salt cannot be seen or picked out, yet every sip tastes of it. In the same way, the teacher says, the finest essence is present all through the world, unseen.",
+    "link": "The teacher points to the ground of everything, which is a larger claim than this lesson makes. The lesson gives a small parallel: air fills a room unseen, and its push is on everything in the room all the time."
+   },
+   {
+    "source": "Thich Nhat Hanh, 'The Heart of Understanding', 1988",
+    "teaching": "Look deeply at a sheet of paper, and you see the cloud, the rain and the tree in it. Without them the paper could not be. He called this interbeing: a thing 'inter-is' with everything that makes it possible.",
+    "link": "A floating boat cannot be described without the water it displaces. Floating is a small, exact case of a thing that exists only together with something else."
+   }
+  ],
+  "science": [
+   {
+    "text": "The upthrust on a thing equals the weight of the liquid or gas it displaces. The surroundings push on every thing inside them, floating or not.",
+    "status": "settled"
+   },
+   {
+    "text": "The bodies of fishes, dolphins and penguins have been shaped over a very long time by the resistance of the water they swim in.",
+    "status": "settled"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, the view of most working physicists",
+   "view": "Upthrust and resistance are fully explained by particles of air and water pressing on surfaces. Nothing more is needed. A boat and the water are two separate collections of particles that push on each other, and talk of them being one adds nothing that can be tested."
+  },
+  "practice": {
+   "title": "Feeling the air hold you",
+   "mins": 3,
+   "say": "Sit still and close your eyes. Breathe in slowly, and notice your chest get bigger. Now hold one hand out, palm down, and keep it still. The air is pressing on it from every side. Move the hand slowly down. Then move it fast. Notice the difference. Now rest the hand on your knee and breathe out. For three more breaths, just notice that you are sitting inside something, the way a fish is inside water.",
+   "kid": "Sit still and close your eyes. Breathe in slowly. Hold one hand out flat and still. Move it down slowly, then fast, and feel the air. Rest your hand. For three breaths, notice that you are sitting inside the air, the way a fish is inside water."
+  },
+  "ask": [
+   "If the water pushes up on the stone and on the boat alike, what is the real difference between them?",
+   "You have always been inside air. What else might be around you all the time that you have never noticed, because it has never been missing?",
+   "When a boat floats, is the boat doing the floating, is the water doing it, or is it something they do together?"
+  ],
+  "art": "A child sitting cross-legged in a room drawn full of faint dots of air, with a fish in a bowl beside the child, both surrounded in the same way."
+ },
+ "open_questions": [
+  {
+   "q": "Can the equations for flowing air and water always be solved?",
+   "why_open": "The equations of Navier and Stokes work well in practice. Nobody has proved that they give a sensible answer for every flow, and a prize of one million dollars has been offered since 2000 for a proof."
+  },
+  {
+   "q": "Exactly when and where does a smooth flow break into turbulence?",
+   "why_open": "Reynolds found the rough rule in 1883. The precise moment of change depends on tiny disturbances, and researchers are still working out how the first whirls are born."
+  },
+  {
+   "q": "How does a fish sense and hold their depth so exactly?",
+   "why_open": "Biologists know how the swim bladder is filled and emptied. How the fish measures depth and decides how much gas is enough is understood only in part."
+  },
+  {
+   "q": "What is the best possible shape for moving through water at a given speed and size?",
+   "why_open": "Engineers find good shapes by testing and by computer. Because turbulence cannot be fully predicted, nobody can prove that a given shape is the best one."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "DeepKids principles: no age-gating, truthful, many views, plain writing, living beings are never 'it'."
+  ],
+  "science": [
+   "Archimedes, 'On Floating Bodies', about 250 BCE.",
+   "Vitruvius, 'On Architecture', book 9, for the crown story.",
+   "Galileo Galilei, 'La Bilancetta' (The Little Balance), 1586, and 'Two New Sciences', 1638.",
+   "Isaac Newton, 'Principia', book 2, 1687, on the resistance of fluids.",
+   "Osborne Reynolds, 1883 paper on smooth and turbulent flow in pipes.",
+   "Cummins and others, 'A separated vortex ring underlies the flight of the dandelion', Nature, 2018.",
+   "Clay Mathematics Institute, Millennium Prize Problems, 2000: the Navier and Stokes equations.",
+   "NASA, Apollo 15 mission record of the hammer and feather drop, 1971.",
+   "NCERT Science textbooks, chapters on force, pressure and floating."
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The cards run in one line: air is a material, its push against motion, what changes that push (area, speed, shape), the parachute, the same in water, then the second push (upthrust), where it comes from, its size, floating, ships, salt water, air, living beings, design, and what is not known. No step needs flame, hot water or mains electricity. The hot-air balloon is described only, never made.",
+  "main_investigation": "The Hanging Bottle test. Hang a small plastic bottle (about 250 millilitres) filled with sand from a chain of two rubber bands. Measure the length of the bands in air, with the bottle fully under plain water, and then under very salty water. Guess first, try each three times. Then drop a foil ball and a foil boat of the same foil in the bucket. Backup if the band hardly changes: use thinner bands or a larger bottle. The result holds in any season.",
+  "verify": [
+   "Dandelion seed: about 100 hairs and the 2018 Edinburgh study led by Naomi Nakayama (check the Nature paper, Cummins and others, 2018).",
+   "Eiji Nakatsu and the kingfisher-shaped nose of the 500 Series Shinkansen in the 1990s (check a JR West or interview source).",
+   "A teardrop shape meets about ten times less resistance than a ball of the same width (check a table of drag coefficients).",
+   "Skydiver speeds: about 200 kilometres per hour spread out, about 20 under an open parachute (check a parachuting association source).",
+   "Kerala snake boats: more than 30 metres long with about 100 rowers, and the story's figure of about 10 tonnes for boat and crew (check Kerala Tourism or Nehru Trophy Boat Race pages).",
+   "Gray's paradox, 1936, and later work by Frank Fish showing dolphin muscle power is enough (check Fish's review papers).",
+   "Max Kramer's dolphin-skin coatings in the 1950s.",
+   "Jeanne Labrosse's parachute jump in 1799 as the first by a woman.",
+   "Vaisheshika Sutra: gurutva as the cause of falling and dravatva as the cause of flowing (book 5; check a translation before adding verse numbers).",
+   "George Stokes's 1851 result for slow, small things.",
+   "Samuel Plimsoll and the load line law of the 1870s (the Merchant Shipping Act, 1876).",
+   "The Dead Sea being nearly ten times as salty as the ocean.",
+   "A grape sinks in plain water and floats in strongly salted water (test once at home, and name a backup such as a small tomato).",
+   "Montgolfier flight of 1783 with a sheep, a duck and a rooster.",
+   "Cormorant feathers soaking up water, and shark liver oil as an aid to floating.",
+   "Gaganyaan crew capsule parachute tests by ISRO."
+  ],
+  "flashcard_words": [
+   "force",
+   "particle",
+   "air resistance",
+   "drag",
+   "area",
+   "streamlined",
+   "parachute",
+   "water resistance",
+   "dense",
+   "density",
+   "upthrust",
+   "buoyant force",
+   "displace",
+   "newton",
+   "weight",
+   "Archimedes' principle",
+   "float",
+   "sink",
+   "hull",
+   "swim bladder",
+   "helium",
+   "submarine",
+   "turbulence",
+   "drogue",
+   "coracle"
+  ]
+ }
+}
