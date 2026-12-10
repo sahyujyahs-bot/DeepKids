@@ -23,10 +23,13 @@
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-GYJLZ0FVJE"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-GYJLZ0FVJE",{allow_google_signals:false,allow_ad_personalization_signals:false})</script>
 <title>Homeschooling in India: Classes 1 to 5, NCERT, Cambridge, NIOS · DeepKids Gurukul</title>
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700&display=swap">
+<meta name="claude:viewport-fit-sides" content="cover" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700&display=swap"
+/>
 <style>
 /* DeepKids: the one stylesheet for the app. Design tokens are in :root (see app/content/DESIGN.md). */
 :root {
@@ -234,6 +237,23 @@ p {
   flex: none;
   color: var(--ink);
 }
+/* the profile button in the header, and the picture on the Child page: their photo, or a friendly drawing */
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.avrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.avrow .avatar {
+  width: 72px;
+  height: 72px;
+  flex: none;
+}
 .dotc {
   width: 10px;
   height: 10px;
@@ -286,11 +306,6 @@ p {
   align-items: center;
   gap: 10px;
   padding-block: 10px;
-}
-.hello .bl {
-  width: 46px;
-  height: 46px;
-  flex: none;
 }
 .hello b {
   font: 600 var(--fs-5) var(--display);
@@ -3693,26 +3708,40 @@ button.card:active,
 /* the home shelf: a card for each thing, with its picture */
 .shelfgrid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .thing {
   display: grid;
-  gap: 6px;
+  gap: 10px;
   align-content: start;
-  padding: 10px;
-  border: 0;
+  padding: 14px;
   border-radius: var(--r-card);
   background: var(--surface);
   box-shadow: var(--lift);
-  text-align: left;
+  min-width: 0;
 }
-.thing[aria-pressed="true"] {
-  outline: 3px solid var(--ink);
+.thinghead {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: start;
 }
-.thing b {
-  font: 600 var(--fs-4) var(--display);
-  overflow-wrap: anywhere;
+.thingpic {
+  position: relative;
+}
+.thingbtn {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--lift);
+  color: var(--ink);
 }
 .cover {
   aspect-ratio: 1;
@@ -3730,19 +3759,14 @@ button.card:active,
 .cemo {
   font-size: var(--fs-8);
 }
-.thingd {
-  display: grid;
-  grid-template-columns: 110px minmax(0, 1fr);
-  gap: 12px;
-}
 .thingm {
   display: grid;
-  gap: 6px;
+  gap: 4px;
   align-content: start;
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 .thingl {
-  grid-column: 1 / -1;
   display: grid;
   gap: 6px;
 }
@@ -3753,9 +3777,24 @@ button.card:active,
   padding: 8px 0;
   border-top: 1px solid var(--line);
 }
+.lrow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.lrow .plain {
+  display: grid;
+  gap: 2px;
+}
+.lrow b {
+  font: 600 var(--fs-3) / 1.3 var(--body);
+}
 @media (min-width: 700px) {
   .shelfgrid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 /* uploads, three to a row like a photo feed */
@@ -5987,6 +6026,45 @@ header.top #backTop {
 #guideBtn {
   margin-left: auto;
 }
+/* the reminders bell: a count on it, and it rings when a plan is due */
+#remBtn {
+  position: relative;
+}
+.remnum {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9px;
+  background: var(--tang);
+  color: #fff;
+  font: 700 var(--fs-1) / 18px var(--body);
+  text-align: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #remBtn.ring .ico {
+    animation: bellring 1.2s ease;
+    transform-origin: 50% 20%;
+  }
+}
+@keyframes bellring {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  15%,
+  45%,
+  75% {
+    transform: rotate(16deg);
+  }
+  30%,
+  60%,
+  90% {
+    transform: rotate(-16deg);
+  }
+}
 #guideBtn .gq {
   display: grid;
   place-items: center;
@@ -6817,6 +6895,9 @@ header.top #backTop {
 /* Library: a big picture on the left, a short title and line, the board chapter as a small tag, and a round + to add */
 .pagetop {
   margin-top: 8px;
+}
+.pagehead {
+  margin-bottom: 12px;
 }
 .pagetop h1 {
   font-size: var(--fs-7);
@@ -9204,20 +9285,41 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 
 
 
-<header class="top"><div class="wrap">
-  <div class="hello" id="hello"></div>
-  <button class="iconbtn" id="snd" aria-label="Turn sound off"></button>
-  <button class="iconbtn" id="guideBtn" aria-label="Show tips for this screen" hidden><span class="gq">?</span></button>
-  <button class="iconbtn" id="me" aria-label="App settings"></button>
-</div></header>
+<header class="top">
+  <div class="wrap">
+    <div class="hello" id="hello"></div>
+    <button class="iconbtn" id="snd" aria-label="Turn sound off"></button>
+    <button class="iconbtn" id="guideBtn" aria-label="Show tips for this screen" hidden>
+      <span class="gq">?</span>
+    </button>
+    <button class="iconbtn" id="remBtn" aria-label="Reminders"></button>
+    <button class="iconbtn" id="me" aria-label="Profile"></button>
+  </div>
+</header>
 <main id="main"></main>
 <nav class="nav" id="nav" aria-label="Sections"></nav>
-<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
-<dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
+<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+  <div class="shead">
+    <div class="wrap">
+      <button class="iconbtn" id="sheetClose" aria-label="Close"></button>
+      <h3 id="sheetTitle"></h3>
+      <span id="sheetExtra"></span>
+    </div>
+  </div>
+  <div class="sbody"><div class="wrap" id="sheetBody"></div></div>
+</dialog>
+<dialog class="mini" id="pick">
+  <div class="col">
+    <h2 class="fs6">What did you explore?</h2>
+    <p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p>
+    <div id="pickList" class="col"></div>
+    <div class="row" style="justify-content: flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div>
+  </div>
+</dialog>
 
-<script>window.DK_BUILD="abc47fe7fbc3077723";window.DK_APPV="abc47fe7fb";window.DK_DATAV="c30712a823";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=abc47fe7fbc3077723"></script>
+<script>window.DK_BUILD="86243f2dabc3077723";window.DK_APPV="86243f2dab";window.DK_DATAV="c30712a823";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=86243f2dabc3077723"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=abc47fe7fbc3077723"></script>
+<script src="/platform.js?v=86243f2dabc3077723"></script>
 </body>
 </html>

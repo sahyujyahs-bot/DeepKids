@@ -1,8 +1,11 @@
 <title>DeepKids Gurukul</title>
-<meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700&display=swap">
+<meta name="claude:viewport-fit-sides" content="cover" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link
+  rel="stylesheet"
+  href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;500;600;700&display=swap"
+/>
 <style>
 /* DeepKids: the one stylesheet for the app. Design tokens are in :root (see app/content/DESIGN.md). */
 :root {
@@ -210,6 +213,23 @@ p {
   flex: none;
   color: var(--ink);
 }
+/* the profile button in the header, and the picture on the Child page: their photo, or a friendly drawing */
+.avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.avrow {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.avrow .avatar {
+  width: 72px;
+  height: 72px;
+  flex: none;
+}
 .dotc {
   width: 10px;
   height: 10px;
@@ -262,11 +282,6 @@ p {
   align-items: center;
   gap: 10px;
   padding-block: 10px;
-}
-.hello .bl {
-  width: 46px;
-  height: 46px;
-  flex: none;
 }
 .hello b {
   font: 600 var(--fs-5) var(--display);
@@ -3669,26 +3684,40 @@ button.card:active,
 /* the home shelf: a card for each thing, with its picture */
 .shelfgrid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 .thing {
   display: grid;
-  gap: 6px;
+  gap: 10px;
   align-content: start;
-  padding: 10px;
-  border: 0;
+  padding: 14px;
   border-radius: var(--r-card);
   background: var(--surface);
   box-shadow: var(--lift);
-  text-align: left;
+  min-width: 0;
 }
-.thing[aria-pressed="true"] {
-  outline: 3px solid var(--ink);
+.thinghead {
+  display: grid;
+  grid-template-columns: 88px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: start;
 }
-.thing b {
-  font: 600 var(--fs-4) var(--display);
-  overflow-wrap: anywhere;
+.thingpic {
+  position: relative;
+}
+.thingbtn {
+  position: absolute;
+  right: 4px;
+  bottom: 4px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--lift);
+  color: var(--ink);
 }
 .cover {
   aspect-ratio: 1;
@@ -3706,19 +3735,14 @@ button.card:active,
 .cemo {
   font-size: var(--fs-8);
 }
-.thingd {
-  display: grid;
-  grid-template-columns: 110px minmax(0, 1fr);
-  gap: 12px;
-}
 .thingm {
   display: grid;
-  gap: 6px;
+  gap: 4px;
   align-content: start;
   min-width: 0;
+  overflow-wrap: anywhere;
 }
 .thingl {
-  grid-column: 1 / -1;
   display: grid;
   gap: 6px;
 }
@@ -3729,9 +3753,24 @@ button.card:active,
   padding: 8px 0;
   border-top: 1px solid var(--line);
 }
+.lrow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.lrow .plain {
+  display: grid;
+  gap: 2px;
+}
+.lrow b {
+  font: 600 var(--fs-3) / 1.3 var(--body);
+}
 @media (min-width: 700px) {
   .shelfgrid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 /* uploads, three to a row like a photo feed */
@@ -5963,6 +6002,45 @@ header.top #backTop {
 #guideBtn {
   margin-left: auto;
 }
+/* the reminders bell: a count on it, and it rings when a plan is due */
+#remBtn {
+  position: relative;
+}
+.remnum {
+  position: absolute;
+  top: 2px;
+  right: 0;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  border-radius: 9px;
+  background: var(--tang);
+  color: #fff;
+  font: 700 var(--fs-1) / 18px var(--body);
+  text-align: center;
+}
+@media (prefers-reduced-motion: no-preference) {
+  #remBtn.ring .ico {
+    animation: bellring 1.2s ease;
+    transform-origin: 50% 20%;
+  }
+}
+@keyframes bellring {
+  0%,
+  100% {
+    transform: rotate(0);
+  }
+  15%,
+  45%,
+  75% {
+    transform: rotate(16deg);
+  }
+  30%,
+  60%,
+  90% {
+    transform: rotate(-16deg);
+  }
+}
 #guideBtn .gq {
   display: grid;
   place-items: center;
@@ -6793,6 +6871,9 @@ header.top #backTop {
 /* Library: a big picture on the left, a short title and line, the board chapter as a small tag, and a round + to add */
 .pagetop {
   margin-top: 8px;
+}
+.pagehead {
+  margin-bottom: 12px;
 }
 .pagetop h1 {
   font-size: var(--fs-7);
@@ -9161,16 +9242,37 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 }
 </style>
 
-<header class="top"><div class="wrap">
-  <div class="hello" id="hello"></div>
-  <button class="iconbtn" id="snd" aria-label="Turn sound off"></button>
-  <button class="iconbtn" id="guideBtn" aria-label="Show tips for this screen" hidden><span class="gq">?</span></button>
-  <button class="iconbtn" id="me" aria-label="App settings"></button>
-</div></header>
+<header class="top">
+  <div class="wrap">
+    <div class="hello" id="hello"></div>
+    <button class="iconbtn" id="snd" aria-label="Turn sound off"></button>
+    <button class="iconbtn" id="guideBtn" aria-label="Show tips for this screen" hidden>
+      <span class="gq">?</span>
+    </button>
+    <button class="iconbtn" id="remBtn" aria-label="Reminders"></button>
+    <button class="iconbtn" id="me" aria-label="Profile"></button>
+  </div>
+</header>
 <main id="main"></main>
 <nav class="nav" id="nav" aria-label="Sections"></nav>
-<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
-<dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
+<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+  <div class="shead">
+    <div class="wrap">
+      <button class="iconbtn" id="sheetClose" aria-label="Close"></button>
+      <h3 id="sheetTitle"></h3>
+      <span id="sheetExtra"></span>
+    </div>
+  </div>
+  <div class="sbody"><div class="wrap" id="sheetBody"></div></div>
+</dialog>
+<dialog class="mini" id="pick">
+  <div class="col">
+    <h2 class="fs6">What did you explore?</h2>
+    <p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p>
+    <div id="pickList" class="col"></div>
+    <div class="row" style="justify-content: flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div>
+  </div>
+</dialog>
 <script>
 /* Content and fixed tables: DATA (filled in by the build), subjects, boards, defaults */
 const DATA = /*DATA*/ null;
@@ -9439,6 +9541,8 @@ function tone(f, t0, d, type = "sine", g = 0.12) {
   o.stop(t + d + 0.02);
 }
 const SFX = {
+  ring: () =>
+    [0, 0.22, 0.44].forEach((t) => (tone(1175, t, 0.18, "sine", 0.12), tone(1568, t + 0.02, 0.14, "sine", 0.08))),
   tap: () => tone(660, 0, 0.07, "triangle", 0.08),
   tick: () => {
     tone(784, 0, 0.08);
@@ -9585,6 +9689,7 @@ const ICONS = {
     '<path d="M4 7h3c3.5 0 5 10 9 10h4M4 17h3c1.5 0 2.6-1.4 3.5-3M20 7h-4c-1.5 0-2.6 1.4-3.5 3M17.5 4.5L20 7l-2.5 2.5M17.5 14.5L20 17l-2.5 2.5"/>',
   check: '<path d="M5 12.5l4.5 4.5L19 7.5" stroke-width="2.4"/>',
   close: '<path d="M6 6l12 12M18 6L6 18"/>',
+  bell: '<path d="M6 17V11a6 6 0 0 1 12 0v6l1.5 2h-15zM10 21h4"/>',
   heart:
     '<path d="M12 20.3S3.6 15 3.6 8.9C3.6 6.2 5.7 4.2 8.2 4.2c1.6 0 3 .8 3.8 2.1.8-1.3 2.2-2.1 3.8-2.1 2.5 0 4.6 2 4.6 4.7 0 6.1-8.4 11.4-8.4 11.4z"/>',
   filter: '<path d="M4 6h16M7 12h10M10 18h4"/>',
@@ -19179,14 +19284,14 @@ function lensCard(u) {
 // every lens as a chip, the family's own first
 const lensChips = () =>
   `<span class="eyebrow">Learn through something they love</span><span class="row chips">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))].map((L) => `<button class="chip" data-act="lens" data-k="${L.k}">${esc(L.name)}</button>`).join("")}</span>`;
-// Streams → Learn through what you love: every lens as a card, the family's own first
+// Streams → Learn through what you love, and Library → Knowledge Base → Lens: every lens as a card, the family's own first
 const LENSCARD = {
   name: "Learn through what you love",
   about: "Cricket, cooking, music and more: things to notice in what you already love, and the lesson behind each.",
   pic: { k: "cards", c: ["🏏", "🍳", "🎵"] },
 };
-function lensList() {
-  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>
+function lensList(inStreams) {
+  return `${inStreams ? `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${LENSCARD.about} ★ marks your child's interests.</p></section>`}
    <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
      .map(
        (L) =>
@@ -19442,21 +19547,25 @@ const LIBT = [
   ["games", "Games"],
   ["science", "Curated resources"],
   ["research", "Research papers"],
-  ["have", "HomeShelf"],
+  ["have", "Books, games & items"],
   ["mine", "Notes"],
+  ["lens", "Lens"],
   ["liked", "Liked"],
 ];
-// The Library shows five tabs; the small switch under a tab moves between its sections.
+// The Library shows four tabs; the small switch under a tab moves between its sections.
 const LIBTABS = [
   [
     "Knowledge Base",
-    ["topics", "games", "research"],
-    "Every unit and chapter, our own games, and real research papers made easy",
+    ["topics", "games", "research", "lens", "liked"],
+    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted",
   ],
-  ["Books", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
+  [
+    "HomeShelf",
+    ["have", "mine"],
+    "What you have at home, matched to your lessons, and your own notes and study material",
+  ],
   ["Curated", ["watch", "science"], "Videos and free activities we have picked from around the world"],
-  ["Yours", ["have", "mine"], "HomeShelf (what you have at home), and your own notes and study material"],
-  ["Liked", ["liked"], "Every unit, chapter and paper you have hearted"],
+  ["Book Recommendations", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
 ];
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
@@ -19468,10 +19577,16 @@ function resChapters(r) {
 const chipK = (u) => `<button class="chip xs" data-act="chapter" data-k="${esc(u.k)}">${esc(unitLabel(u))}</button>`;
 // what the family owns that goes with a lesson: tagged to it when sorted, or (added by hand, untagged)
 // sharing a real word with the lesson's title, like "bar magnets" and "Magnets: …"
+// a name as letters only, so "EscapeGravity", "Escape Gravity" and "escape-gravity" are one name
+const shelfNorm = (t) =>
+  String(t)
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
 const shelfWords = (t) =>
   new Set(
     (
       String(t)
+        .replace(/([a-z])([A-Z])/g, "$1 $2")
         .toLowerCase()
         .match(/[a-z]{4,}/g) || []
     ).map((w) => w.replace(/(es|s)$/, "")),
@@ -19492,6 +19607,8 @@ const SHELF_SKIP = new Set([
 const shelfFor = (u) =>
   (S.inv || []).filter(
     (i) =>
+      // a game of ours that is owned: the units that hold it, by its name
+      (DATA.units?.[u.k.slice(5)]?.games || []).some((g) => shelfNorm(g.t.split(":")[0]) === shelfNorm(i.name)) ||
       (i.chapters || []).includes(u.k) ||
       (i.concepts || []).some((c) => (RCON[c]?.chapters || []).includes(u.k)) ||
       (!i.chapters?.length &&
@@ -19615,12 +19732,12 @@ Message:
 }
 /* the home shelf: each thing a family has is a card with its picture, and tapping it shows the lessons in the plan that use it */
 const SHELFEMOJI = { book: "📚", game: "🎲", electronics: "🔌", equipment: "🧰", tool: "🔧", other: "✨" };
-// item id -> the planned lessons it goes with
+// item id -> the lessons it goes with, whether or not they are in the plan yet
 function shelfUse() {
   const M = {};
-  S.subjects
-    .flatMap((s) => plannedUnits(s))
-    .forEach((u) => shelfFor(u).forEach((i) => (M[i.id] = [...(M[i.id] || []), u])));
+  [...new Map(everyUnit().map((u) => [u.k, u])).values()].forEach((u) =>
+    shelfFor(u).forEach((i) => (M[i.id] = [...(M[i.id] || []), u])),
+  );
   return M;
 }
 function thingCover(i) {
@@ -19631,42 +19748,44 @@ function thingCover(i) {
   return `<span class="cover" style="--c:${col}">${i.img ? `<img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="cemo">${SHELFEMOJI[i.cat] || "✨"}</span>`}</span>`;
 }
 function shelfThing(i, use) {
-  const n = (use[i.id] || []).length;
-  return `<button class="thing" data-act="invsel" data-i="${esc(i.id)}" aria-pressed="${ui.invSel === i.id}">${thingCover(i)}<b>${esc(i.name)}</b><span class="xs muted">${esc(CATS[i.cat] || "Other")}${n ? ` · in ${n} lesson${n > 1 ? "s" : ""}` : ""}</span></button>`;
-}
-function invItem(i, use) {
-  const L = use[i.id] || [];
-  return `<div class="thingd">${thingCover(i)}<div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc([CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · "))}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}<div class="row"><label class="btn soft sm pointer">${icon("plus")}${i.img ? "Change picture" : "Add a picture"}<input type="file" accept="image/*" data-invpic="${esc(i.id)}" hidden></label><button class="btn line sm" data-act="invdel" data-i="${esc(i.id)}">Remove</button></div></div>
-    <div class="thingl"><span class="eyebrow">Lessons in your plan that use it</span>${
+  const L = (use[i.id] || []).slice().sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
+    pic = i.img ? "Change picture" : "Add a picture",
+    meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
+  return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" data-invpic="${esc(i.id)}" hidden></label></div>
+    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}</div>
+    <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
+    <details class="thingl"><summary class="link pointer">Lessons that use it · ${L.length}</summary>${
       L.length
-        ? L.slice(0, 6)
+        ? L.slice(0, 8)
             .map(
               (u) =>
-                `<button class="plain irow" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>`,
+                `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
             )
             .join("")
-        : `<p class="xs muted">None yet. When a lesson in your plan uses something like this, it shows here.</p>`
-    }</div></div>`;
+        : `<p class="xs muted">None yet. When a lesson uses something like this, it shows here.</p>`
+    }</details></div>`;
 }
 // a picture for something the family added, found without AI: a book's cover from Open Library, anything else from its Wikipedia page
 async function invFindPicture(id) {
   const find = () => (S.inv || []).find((x) => x.id === id),
     i = find();
-  if (!i || i.img || i.noimg) return;
-  const words = (t) =>
+  if (!i || i.looked) return;
+  const spaced = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
+    words = (t) =>
       String(t)
         .toLowerCase()
         .replace(/[^a-z0-9 ]/g, " ")
         .split(/\s+/)
         .filter((w) => w.length > 2),
-    mine = words(i.name),
+    mine = words(spaced),
     fits = (title) => {
       const t = new Set(words(title));
       return mine.filter((w) => t.has(w)).length >= Math.max(1, Math.ceil(mine.length / 2));
     };
-  let url = "";
+  let url = "",
+    about = "";
   try {
-    if (i.cat === "book") {
+    if (i.cat === "book" && !i.img) {
       const r = await (
         await fetch(
           `https://openlibrary.org/search.json?title=${encodeURIComponent(i.name)}${i.by ? `&author=${encodeURIComponent(i.by)}` : ""}&limit=3&fields=title,cover_i`,
@@ -19675,35 +19794,44 @@ async function invFindPicture(id) {
       const d = (r.docs || []).find((x) => x.cover_i && fits(x.title));
       if (d) url = `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg`;
     }
-    if (!url) {
+    {
       const r = await (
         await fetch(
-          `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(i.name + (i.cat === "game" ? " game" : ""))}&gsrlimit=3&prop=pageimages&piprop=thumbnail&pithumbsize=300`,
+          `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(spaced + (i.cat === "game" ? " game" : ""))}&gsrlimit=3&prop=pageimages|extracts&piprop=thumbnail&pithumbsize=300&exintro=1&explaintext=1&exsentences=2&exlimit=3`,
         )
       ).json();
       const p = Object.values(r.query?.pages || {})
         .sort((a, b) => a.index - b.index)
-        .find((x) => x.thumbnail && fits(x.title));
-      if (p) url = p.thumbnail.source;
+        .find((x) => x.extract && fits(x.title));
+      if (p) {
+        about = p.extract;
+        if (!i.img && p.thumbnail) url = p.thumbnail.source;
+      }
     }
   } catch (e) {}
   const j = find();
   if (!j) return;
+  j.looked = 1;
   if (url) j.img = url;
-  else j.noimg = 1;
+  if (about && !j.note) j.note = `${about} (from Wikipedia)`;
   commit();
 }
-// the family's own photo of a thing, shrunk to a small square-ish picture kept with it
-async function invPicture(id, file) {
+// a photo shrunk to fit inside max pixels, as a small JPEG kept with the family
+async function shrinkPhoto(file, max) {
   const b = await createImageBitmap(file),
-    k = Math.min(1, 320 / Math.max(b.width, b.height)),
+    k = Math.min(1, max / Math.max(b.width, b.height)),
     c = document.createElement("canvas");
   c.width = Math.round(b.width * k);
   c.height = Math.round(b.height * k);
   c.getContext("2d").drawImage(b, 0, 0, c.width, c.height);
-  const i = (S.inv || []).find((x) => x.id === id);
+  return c.toDataURL("image/jpeg", 0.7);
+}
+// the family's own photo of a thing, kept with it
+async function invPicture(id, file) {
+  const img = await shrinkPhoto(file, 320),
+    i = (S.inv || []).find((x) => x.id === id);
   if (!i) return;
-  i.img = c.toDataURL("image/jpeg", 0.7);
+  i.img = img;
   commit();
 }
 const RTYPE = {
@@ -20346,6 +20474,7 @@ function viewLibrary() {
   let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
+  if (t === "lens") h += lensList();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();
@@ -20357,8 +20486,7 @@ function viewLibrary() {
     PREP_KW.forEach((k) => {
       if (doneTasks.some((x) => x.toLowerCase().includes(k.toLowerCase())) && !seen.has(k.toLowerCase())) kw.add(k);
     });
-    const sel = inv.find((i) => i.id === ui.invSel),
-      use = shelfUse(),
+    const use = shelfUse(),
       cat = CATS[ui.invCat] ? ui.invCat : "book";
     h += `<section class="sec"><div class="card"><h3 class="fs5">What you have at home</h3><p class="sm muted">Books, games and things you own. We match them to the lessons in your plan, so you can see which lesson uses what.</p>
      <input class="inp" id="invName" maxlength="60" placeholder="Name, for example Ludo or The Blue Umbrella"><div class="row chips">${Object.entries(
@@ -20368,7 +20496,6 @@ function viewLibrary() {
          ([k, n]) => `<button class="chip" aria-pressed="${cat === k}" data-act="invcat" data-c="${k}">${n}</button>`,
        )
        .join("")}</div><button class="btn self-start" data-act="invnew">Add</button></div>
-     ${sel ? `<div class="card">${invItem(sel, use)}</div>` : ""}
      ${inv.length ? `<div class="shelfgrid">${inv.map((i) => shelfThing(i, use)).join("")}</div>` : `<p class="note">Nothing added yet. Add the first thing above.</p>`}
      ${kw.size ? `<div class="card r-you tint"><span class="eyebrow">From your lesson prep</span><p class="sm">You gathered these for lessons. Add them to your home shelf?</p><div class="row">${[...kw].map((k) => `<button class="chip" data-act="invadd" data-n="${esc(k)}" data-c="equipment">${icon("plus")}${esc(k)}</button>`).join("")}</div></div>` : ""}
      <details class="card"><summary class="link pointer">Add a whole list at once</summary>${invCard()}</details></section>`;
@@ -20587,11 +20714,6 @@ Object.assign(ACT, {
   },
   invcat(b, e, a, k) {
     ui.invCat = b.dataset.c;
-    sfx("tap");
-    render();
-  },
-  invsel(b, e, a, k) {
-    ui.invSel = ui.invSel === b.dataset.i ? null : b.dataset.i;
     sfx("tap");
     render();
   },
@@ -22273,7 +22395,7 @@ function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
   if (ui.strm === "trivia") return trivView();
-  if (ui.strm === "lens") return lensList();
+  if (ui.strm === "lens") return lensList(true);
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
@@ -24371,6 +24493,7 @@ Object.assign(ACT, {
       dl.close();
     }
     tab = b.dataset.tab;
+    if (b.dataset.shopr) ui.shopr = b.dataset.shopr;
     if (b.dataset.seg) ui.seg = { ...(ui.seg || {}), [tab]: b.dataset.seg };
     sfx("flip");
     render();
@@ -24562,8 +24685,8 @@ function stateCtl(ty, u, id) {
   return `<div class="wkctl ${cls}"><span class="xs"><b>${lab}${s === "done" ? " ✓" : ""}</b>${qTag(ty, u, id, s)}</span><div class="row" style="gap:8px;flex-wrap:wrap">${qCtl(ty, u, id, s)}${s === "none" && ui.qpick !== ty + ":" + u.k + "|" + id ? b("skip", "Not doing this") : s === "skip" ? b("none", "Undo") : s === "done" && ty === "ws" ? b("undo", "Undo finished") : ""}</div></div>`;
 }
 // a settings block that stays closed until it is opened: a card with a line on what is inside, and an arrow
-const planFold = (title, note, html) =>
-  `<details class="card planfold"><summary><span><b>${title}</b><span class="xs muted">${note}</span></span>${icon("next")}</summary>${html}</details>`;
+const planFold = (title, note, html, open) =>
+  `<details class="card planfold"${open ? " open" : ""}><summary><span><b>${title}</b><span class="xs muted">${note}</span></span>${icon("next")}</summary>${html}</details>`;
 // which track the family chose, and the way to change it
 // the family's track in a few words: Unschooling, DeepKids, Waldorf, or the board chosen
 const trackName = () => {
@@ -24596,49 +24719,11 @@ function subjCard() {
       "",
     )}</div></section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
 }
-/* Plan → This week, folded at the bottom: your own to-dos, and getting ready for the coming lessons */
-function prepAhead(days) {
-  const end = addDays(today, days),
-    out = [];
-  planSessions().forEach((x) => {
-    if (x.date < today || x.date > end) return;
-    prepFor(x.u, x.n, x.tot).forEach((p) => {
-      if (LEARNK.has(p.kind)) return;
-      const due = addDays(x.date, -p.lead);
-      out.push({ ...p, x, due: due < today ? today : due, late: due < today });
-    });
-  });
-  const seen = new Set();
-  return out
-    .filter((p) => !seen.has(p.id) && seen.add(p.id))
-    .sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : 0));
-}
-function todoTab() {
-  const T = (S.todos || []).filter((t) => !t.done).sort((a, b) => ((a.date || "") < (b.date || "") ? -1 : 1)),
-    D = (S.todos || []).filter((t) => t.done && t.doneOn === today),
-    P = prepAhead(7),
-    open = P.filter((p) => !S.prep[p.id]),
-    got = P.filter((p) => S.prep[p.id]);
-  const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d)),
-    tdRow = (t) =>
-      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done today" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
-  const byDay = {};
-  open.forEach((p) => (byDay[p.due] = byDay[p.due] || []).push(p));
-  let h = `<section class="sec"><div class="sech"><h3>Your to-dos</h3><span class="pill">${T.length}</span></div>${T.length || D.length ? `<div class="col" style="gap:8px">${[...T, ...D].map(tdRow).join("")}</div>` : `<p class="note">Nothing on your list. Things you add without a time land here, like “buy chart paper” or “call the swimming coach”.</p>`}</section>`;
-  h += `<section class="sec"><div class="sech"><h3>Get ready for lessons</h3><span class="pill">${open.length}</span></div><p class="xs muted">Prep and things to gather for the next 7 days of lessons. Ticking here also ticks it on Today.</p>
-    ${
-      open.length
-        ? Object.entries(byDay)
-            .map(
-              ([d, L]) =>
-                `<div class="col" style="gap:8px"><span class="eyebrow">${when(d)}</span>${L.map((p) => `<div class="taskrow"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(p.task)}</b><p class="xs muted">For ${esc(chT(p.x.u))} · ${esc(SUBJ[p.x.u.subj])}, ${esc(fmt(p.x.date))}${p.late ? " · was due earlier" : ""}</p></div></div>`).join("")}</div>`,
-            )
-            .join("")
-        : `<p class="note">All set for the coming week.</p>`
-    }
-    ${got.length ? `<details><summary class="xs muted">Done (${got.length})</summary><div class="col" style="gap:6px;margin-top:6px">${got.map((p) => `<div class="taskrow done"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Undo: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b></div></div>`).join("")}</div></details>` : ""}</section>`;
-  return h;
-}
+// one to-do: tick it, send it to tomorrow, or remove it
+const tdRow = (t) => {
+  const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d));
+  return `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done " + fmt(t.doneOn || t.date) : !t.date ? "No day set" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
+};
 const WORK_TYPES = {
   les: ["Lessons", "📘"],
   proj: ["Projects", "🧩"],
@@ -25286,16 +25371,36 @@ const evRow = (e) =>
           "",
         )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Done</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
     : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
-function toldView() {
-  setSheetTitle("Your classes, routines and notes");
-  const E = evSorted(),
-    N = S.notes || [],
+// Planner → Plans added: what is still to come (classes, outings, appointments, reminders, to-dos)
+function plansAdded() {
+  const E = evSorted().filter((e) => e.rep === "weekly" || !e.date || e.date >= today),
+    T = (S.todos || []).filter((t) => !t.done).sort((a, b) => ((a.date || "") < (b.date || "") ? -1 : 1));
+  return `${E.length ? E.map(evRow).join("") : `<p class="note">Nothing coming up. Add a class, an outing, an appointment or a reminder above.</p>`}
+   <span class="eyebrow">To-dos</span>${T.length ? `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>` : `<p class="note">No open to-dos. Things you add without a time land here, like “buy chart paper”.</p>`}`;
+}
+// Planner → Past plans: outings and classes that have been, and to-dos that are done; an outing can become a place they went
+function plansPast() {
+  const E = evSorted().filter((e) => e.rep !== "weekly" && e.date && e.date < today),
+    T = (S.todos || []).filter((t) => t.done);
+  return E.length || T.length
+    ? `${E.map((e) => `${evRow(e)}${e.kind === "outing" ? `<button class="link sm" data-act="lifeadd" data-k="went" data-title="${esc(e.title)}">+ Add the place they went</button>` : ""}`).join("")}${T.length ? `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>` : ""}`
+    : `<p class="note">Nothing yet. Plans that have passed come here.</p>`;
+}
+// Planner → Notes you added through chat: what DeepKids keeps in mind, and what you said
+function plansNotes() {
+  const N = S.notes || [],
     L = (S.said || []).slice().reverse();
-  let h = `<p class="sm muted">Everything you've added: by typing, chatting, photos or by hand. Change or remove anything here, and the plan follows.</p>`;
-  h += `<section class="sec"><div class="sech"><h3 class="fs5">Routines, classes and rest</h3><span class="pill">${E.length}</span></div>${E.length ? E.map(evRow).join("") : `<p class="note">Nothing yet.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add or change plans</button></section>`;
-  h += `<section class="sec"><div class="sech"><h3 class="fs5">Notes we keep in mind</h3><span class="pill">${N.length}</span></div>${N.length ? N.map((n) => `<div class="pk"><p class="sm">${esc(n.text)}</p><p class="xs muted">${esc(fmt(n.date))}</p><div class="row"><button class="link sm err" data-act="notedel" data-id="${n.id}">Remove</button></div></div>`).join("") : `<p class="note">No notes.</p>`}</section>`;
-  h += `<section class="sec"><div class="sech"><h3 class="fs5">What you said</h3><span class="pill">${L.length}</span></div>${L.length ? L.map((x) => `<details class="card"><summary><b class="sm">${esc(fmt(x.date))} · ${esc(new Date(x.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }))}</b><br><span class="sm">${esc(x.text.split("\n")[0].slice(0, 120))}</span></summary><div class="chat mt8"><div class="bub me">${esc(x.text).replace(/\n/g, "<br>")}</div>${(x.chat || []).map((c) => `<div class="bub cl">${esc(c.q)}</div><div class="bub me">${esc(c.a)}</div>`).join("")}</div>${x.added?.length ? `<p class="xs muted">Added to the plan:</p><ul class="sm">${x.added.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}</details>`).join("") : `<p class="xs muted">Messages you send in the Planner are kept here from now on.</p>`}</section>`;
-  return h;
+  return `${N.length ? N.map((n) => `<div class="pk"><p class="sm">${esc(n.text)}</p><p class="xs muted">${esc(fmt(n.date))}</p><div class="row"><button class="link sm err" data-act="notedel" data-id="${n.id}">Remove</button></div></div>`).join("") : `<p class="note">No notes.</p>`}
+   ${L.length ? `<span class="eyebrow">What you said</span>${L.map((x) => `<details class="card"><summary><b class="sm">${esc(fmt(x.date))} · ${esc(new Date(x.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }))}</b><br><span class="sm">${esc(x.text.split("\n")[0].slice(0, 120))}</span></summary><div class="chat mt8"><div class="bub me">${esc(x.text).replace(/\n/g, "<br>")}</div>${(x.chat || []).map((c) => `<div class="bub cl">${esc(c.q)}</div><div class="bub me">${esc(c.a)}</div>`).join("")}</div>${x.added?.length ? `<p class="xs muted">Added to the plan:</p><ul class="sm">${x.added.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}</details>`).join("")}` : ""}`;
+}
+// the Planner's lists, each in its own fold (the sheet "told" shows the same)
+const plansFolds = () =>
+  planFold("Plans added", "Classes, outings, appointments, reminders and to-dos still to come", plansAdded(), true) +
+  planFold("Past plans", "What has been", plansPast()) +
+  planFold("Notes you added through chat", "What DeepKids keeps in mind, and what you said", plansNotes());
+function toldView() {
+  setSheetTitle("Your plans");
+  return plansFolds();
 }
 const quizList = (k, n, Q) =>
   `<ol class="sm qzl">${Q.map((q, qi) => `<li><b>${esc(q.q)}</b><details><summary class="xs muted">Answer</summary><p class="sm">${esc(q.a)}</p></details>${quizBtns(k, n, qi, q)}</li>`).join("")}</ol>${((u) => (u ? stateCtl("qz", u, "q" + n) : ""))(unitByK(k))}`;
@@ -25781,7 +25886,7 @@ function planPart(k) {
         .join(
           "",
         )}</div>${ui.addmode === "say" ? dumpCard() : ui.askOpen ? `<p class="xs muted">Answering a question below.</p>` : quickAdd(ui.pday || today)}</div></section>` +
-      `<div class="plancol">${Q.length ? plPart("asks") : ""}${ui.sheet?.mode === "told" ? "" : `<section class="sec">${toldView()}</section>`}</div></div>`
+      `<div class="plancol">${Q.length ? plPart("asks") : ""}</div></div>`
     );
   }
   // how the plan is made: times, subjects, levels, pace and the refresher (Plan settings)
@@ -25793,7 +25898,6 @@ function planPart(k) {
       .join(
         "",
       )}</div>${v === "month" ? `<div class="monthwide"><div>${monthView()}</div><div class="monthday">${dayView()}</div></div>` : { year: yearOrbit, week: weekView, day: dayView }[v]()}</section>`;
-  if (k === "todo") return todoTab();
   if (k === "queue")
     return (
       queuesView() +
@@ -25809,6 +25913,7 @@ function planPart(k) {
 const SHOPR = {
   tomorrow: ["Tomorrow", 1],
   week: ["This week", 7],
+  next: ["Next week", 14],
   month: ["This month", 31],
   year: ["This year", 366],
 };
@@ -25825,7 +25930,7 @@ const shopKey = (name) =>
 const shopRanges = () => Object.entries(SHOPR).filter(([k]) => !S.unschool || k === "tomorrow" || k === "week");
 function shopItems(r) {
   const [, days] = SHOPR[r],
-    from = r === "tomorrow" ? addDays(today, 1) : today,
+    from = r === "tomorrow" ? addDays(today, 1) : r === "next" ? addDays(today, 8) : today,
     to = addDays(today, days),
     G = new Map();
   (S.unschool ? planSessions() : S.subjects.flatMap((s) => schedule(s, days + 1))).forEach((x) => {
@@ -25850,13 +25955,31 @@ function shopView() {
       `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
     buy = L.filter((g) => g.buy),
     home = L.filter((g) => !g.buy),
-    left = L.filter((g) => !g.got);
+    left = L.filter((g) => !g.got),
+    kind =
+      ui.shopk === "home" && home.length
+        ? "home"
+        : ui.shopk === "buy" && buy.length
+          ? "buy"
+          : buy.length
+            ? "buy"
+            : "home";
   return `<section class="sec"><p class="sm muted">Everything your lessons need, so you can shop once. Tick what you have; it ticks off in the daily prep too.</p><div class="seg">${shopRanges()
     .map(([k, [n]]) => `<button aria-pressed="${r === k}" data-act="shopr" data-r="${k}">${n}</button>`)
     .join("")}</div></section>
    <section class="sec">${
      L.length
-       ? `${buy.length ? `<h3>To buy · ${buy.filter((g) => !g.got).length} left</h3><div class="card" style="gap:0">${buy.map(row).join("")}</div>` : ""}${home.length ? `<h3>From home · ${home.filter((g) => !g.got).length} left</h3><div class="card" style="gap:0">${home.map(row).join("")}</div>` : ""}
+       ? `<div class="seg">${[
+           ["buy", "To buy", buy],
+           ["home", "To gather", home],
+         ]
+           .map(
+             ([k, n, G]) =>
+               `<button aria-pressed="${kind === k}" data-act="shopk" data-k="${k}">${n} · ${G.filter((g) => !g.got).length} left</button>`,
+           )
+           .join(
+             "",
+           )}</div><div class="card" style="gap:0">${(kind === "buy" ? buy : home).map(row).join("") || `<p class="note">Nothing here for ${SHOPR[r][0].toLowerCase()}.</p>`}</div>
    ${left.length ? `<div class="row"><button class="btn sm" data-act="shopcopy" data-r="${r}">Copy the list</button></div><p class="xs muted">Paste it into WhatsApp, BigBasket or Amazon. Each 🛒 opens that item on Amazon, to add to your cart.</p>` : `<p class="sm">You have everything for ${SHOPR[r][0].toLowerCase()}.</p>`}`
        : `<p class="note">Nothing to buy or gather for ${SHOPR[r][0].toLowerCase()}.</p>`
    }</section>`;
@@ -25866,12 +25989,7 @@ function viewPlanner() {
   const k = seg("week"),
     head = pageHead("Plan") + segBar("week") + `</section>`;
   // Planner: tell DeepKids the week, its questions, your classes and to-dos
-  if (k === "days")
-    return (
-      head +
-      planPart("add") +
-      `<details class="sec fxfold"><summary><b>To-dos, and getting ready for lessons</b></summary>${planPart("todo")}</details>`
-    );
+  if (k === "days") return head + planPart("add") + plansFolds();
   if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
     ui.pv = ui.pv || "week";
@@ -26260,6 +26378,11 @@ Object.assign(ACT, {
       (t || document.querySelector(".plangrid .card"))?.scrollIntoView({ block: t ? "center" : "start" });
       t?.focus();
     }, 200);
+  },
+  shopk(b, e, a, k) {
+    ui.shopk = b.dataset.k;
+    sfx("tap");
+    render();
   },
   shopr(b, e, a, k) {
     ui.shopr = b.dataset.r;
@@ -26884,27 +27007,29 @@ const PROF = {
 };
 // the interests: the ones added (tap × to remove), then ours to add with a tap, and a box for any other
 function profInterests() {
-  const has = new Set(intSt().map((x) => x.t));
-  return `<div class="intbox"><span class="eyebrow">Added</span><span class="row chips">${
-    intSt()
-      .map(
-        (x) =>
-          `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
-      )
-      .join("") || `<span class="sm muted">None yet. Tap any below.</span>`
-  }</span><span class="eyebrow">Add</span><span class="row chips">${Object.keys(DATA.interests || {})
-    .filter((t) => !has.has(t))
-    .map((t) => `<button class="chip" data-act="intsuggest" data-t="${esc(t)}">${esc(t)}</button>`)
-    .join("")}</span>${intAddRow()}</div>`;
+  return `<div class="intbox">${intSets(
+    intSt().map((x) => x.t),
+    ui.pset ?? 0,
+    (n) => `data-act="inttoggle" data-t="${esc(n)}"`,
+    (i) => `data-act="intset" data-i="${i}"`,
+  )}${intAddRow()}</div>`;
+}
+// the profile button and the Child page: their photo, or a friendly drawing of a smiling face
+const AVATAR = `<svg class="avatar" viewBox="0 0 48 48" role="img" aria-label="Profile"><circle cx="24" cy="24" r="24" fill="#ffd9a8"/><path d="M8 48c1-9 8-13 16-13s15 4 16 13z" fill="#e8564a"/><circle cx="24" cy="21" r="10" fill="#8a5a3c"/><circle cx="24" cy="23" r="8.5" fill="#f2b98d"/><path d="M14.5 21c0-7 5-10 10-10s9 3 9 9c-4-1-9-4-12-6-2 3-4 6-7 7z" fill="#3b2a24"/><circle cx="20.5" cy="23.5" r="1.3" fill="#3b2a24"/><circle cx="27.5" cy="23.5" r="1.3" fill="#3b2a24"/><path d="M20.5 27c2 2 5 2 7 0" stroke="#3b2a24" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="18" cy="26.5" r="1.6" fill="#f08a7a" opacity=".6"/><circle cx="30" cy="26.5" r="1.6" fill="#f08a7a" opacity=".6"/></svg>`;
+const meAvatar = () => (S.photo ? `<img class="avatar" src="${esc(S.photo)}" alt="Profile">` : AVATAR);
+async function setPhoto(file) {
+  S.photo = await shrinkPhoto(file, 160);
+  sfx("ok");
+  commit();
 }
 function profChild() {
   const C = evSorted().filter((e) => e.kind === "class" || e.kind === "online");
-  return `<div class="card"><div class="fgrid"><div class="field"><label for="sName">Name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sAge">Age</label><input class="inp" id="sAge" type="number" min="3" max="18" value="${esc(S.age || "")}"></div></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
-   ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests())}
+  return `<div class="card"><div class="avrow">${meAvatar()}<div class="col"><label class="btn soft sm pointer">${icon("plus")}${S.photo ? "Change photo" : "Add a photo"}<input type="file" accept="image/*" data-selfpic hidden></label>${S.photo ? `<button class="link sm self-start" data-act="photodel">Use the drawing</button>` : ""}</div></div><div class="fgrid"><div class="field"><label for="sName">Name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sAge">Age</label><input class="inp" id="sAge" type="number" min="3" max="18" value="${esc(S.age || "")}"></div></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
+   ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests(), true)}
    ${planFold("Classes", `${C.length} added: tuitions, activity classes, online school`, `${C.length ? C.map(evRow).join("") : `<p class="note">None yet. Add a tuition, a swimming or music class, or an online school, with its days and times.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add a class</button>`)}`;
 }
 function profPlan() {
-  return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests())}`;
+  return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests(), true)}`;
 }
 function profileView() {
   const k = PROF[ui.prof] ? ui.prof : "";
@@ -26980,8 +27105,25 @@ function lifeTranscript() {
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  intset(b) {
+    ui.pset = ui.pset === +b.dataset.i ? -1 : +b.dataset.i;
+    sfx("tap");
+    render();
+  },
+  inttoggle(b) {
+    const x = intSt().find((y) => y.t === b.dataset.t);
+    if (x) S.interests = intSt().filter((y) => y !== x);
+    else addInterest(b.dataset.t);
+    sfx(x ? "flip" : "win");
+    commit();
+  },
+  photodel() {
+    delete S.photo;
+    sfx("flip");
+    commit();
+  },
   lifeadd(b, e, a, k) {
-    ui.lf = { kind: "did" };
+    ui.lf = { kind: b.dataset.k || "did", title: b.dataset.title || "" };
     openSheet({ mode: "lifeadd" });
   },
   lifekind(b, e, a, k) {
@@ -29220,6 +29362,83 @@ Object.assign(ACT, {
   },
 });
 
+/* Reminders: the bell at the top, and the list it opens. It gathers what is due now (a plan or appointment whose time
+   has come), the to-dos still open, plans coming up in the week, and shopping not yet marked for tomorrow, this week and
+   next week. The bell rings while the app is open when something is due, and wiggles now and then while to-dos wait. */
+const remSeen = () => S.remSeen || (S.remSeen = {});
+const remKey = (e) => e.id + "|" + today;
+// one-off plans that are not classes or meals: outings, appointments, reminders
+const remEvents = () =>
+  evSorted().filter(
+    (e) =>
+      (e.kind === "outing" || e.kind === "other") &&
+      e.rep !== "weekly" &&
+      e.date &&
+      e.date >= today &&
+      e.date <= addDays(today, 7),
+  );
+const remDue = (e) => e.date === today && !!e.start && toMins(e.start) <= nowMin() && !remSeen()[remKey(e)];
+// to-dos not done that are for today or earlier, or have no day at all
+const remTodos = () => (S.todos || []).filter((t) => !t.done && (!t.date || t.date <= today));
+const REMSHOP = ["tomorrow", "week", "next"];
+const remShop = () => REMSHOP.map((r) => [r, shopItems(r).filter((g) => !g.got).length]).filter(([, n]) => n > 0);
+const remCount = () => remEvents().filter(remDue).length + remTodos().length + remShop().length;
+// the bell: how many things wait, and a ring when one is due
+function remBell() {
+  const n = remCount();
+  return `${icon("bell")}${n ? `<span class="remnum">${n}</span>` : ""}`;
+}
+function remDraw() {
+  const b = document.getElementById("remBtn");
+  if (b) b.innerHTML = remBell();
+}
+// every half minute: ring for a plan that has just come due, and wiggle every few minutes while to-dos wait
+let remWiggle = 0;
+function remTick() {
+  const b = document.getElementById("remBtn");
+  if (!b || b.hidden || !S?.setup) return;
+  remDraw();
+  const fresh = remEvents()
+    .filter(remDue)
+    .filter((e) => !ui.remRang?.[remKey(e)]);
+  if (fresh.length) {
+    ui.remRang = { ...(ui.remRang || {}), ...Object.fromEntries(fresh.map((e) => [remKey(e), 1])) };
+    sfx("ring");
+    toast(`Reminder: ${fresh[0].title}`);
+  }
+  if (fresh.length || (remTodos().length && ++remWiggle % 8 === 0)) {
+    b.classList.remove("ring");
+    void b.offsetWidth;
+    b.classList.add("ring");
+  }
+}
+// the sheet: what is due, then the to-dos, the week's plans and the shopping to mark
+function remView() {
+  setSheetTitle("Reminders");
+  const E = remEvents(),
+    due = E.filter(remDue),
+    soon = E.filter((e) => !remDue(e) && !remSeen()[remKey(e)]),
+    T = remTodos(),
+    P = remShop(),
+    block = (title, html) =>
+      `<section class="sec"><div class="sech"><h3 class="fs5">${title}</h3></div>${html}</section>`;
+  if (!due.length && !T.length && !P.length && !soon.length)
+    return `<p class="note">Nothing to remind you of. Plans, to-dos and shopping you add show up here.</p>`;
+  return `${due.length ? block("Now", due.map((e) => `${evRow(e)}<button class="btn sm self-start" data-act="remok" data-id="${e.id}">Got it</button>`).join("")) : ""}
+   ${T.length ? block("To-dos", `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>`) : ""}
+   ${P.length ? block("Shopping to mark", P.map(([r, n]) => `<button class="menurow" data-act="gotab" data-tab="week" data-seg="shop" data-shopr="${r}"><span class="fs6">🛒</span><span><b>${esc(SHOPR[r][0])}: ${n} to buy or gather</b><br><span class="xs muted">Tick what you have got</span></span>${icon("next")}</button>`).join("")) : ""}
+   ${soon.length ? block("Coming up this week", soon.map(evRow).join("")) : ""}`;
+}
+// the bell opens the list
+const openReminders = () => openSheet({ mode: "reminders" });
+Object.assign(ACT, {
+  remok(b) {
+    remSeen()[remKey({ id: b.dataset.id })] = 1;
+    sfx("ok");
+    commit();
+  },
+});
+
 /* Showcase: the parent picks photos of the child's work and gets a private link to send to family. The page opens for
    anyone who has the link and for nobody else, and "Stop sharing" ends it. The links made are kept in S.shows; the
    website's sign-in layer (web/src/platform.js, "showcase") stores what each link shows. */
@@ -29537,33 +29756,41 @@ const OB_AGES = { 1: 6, 2: 7, 3: 8, 4: 9, 5: 10 };
 const obLvlWord = (d) => (d.board === "combined" ? "Level" : "Class");
 // a class or level button; Unschooling also shows the age each level suits, since a level means little by itself
 const obLvlPill = (d, l, age) => `<b>${obLvlWord(d)} ${l}</b>${age ? `<small>age ${OB_AGES[l]}</small>` : ""}`;
+// the interest sets as folding lists of chips, the same in set-up and in Profile; chipAt and headAt give each button its data attributes
+const intSets = (mine, open, chipAt, headAt) => {
+  const chip = (n) =>
+    `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" ${chipAt(n)}>${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
+  return `${OB_SETS.map((set, i) => {
+    const n = obSetNames(set).filter((x) => mine.includes(x)).length;
+    return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" ${headAt(i)}><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
+      open === i
+        ? set[1]
+            .map(
+              ([g, ns]) =>
+                `${g ? `<p class="xs muted obgrp">${g}</p>` : ""}<div class="row chips">${ns.map(chip).join("")}</div>`,
+            )
+            .join("")
+        : ""
+    }</div>`;
+  }).join("")}${(() => {
+    const own = mine.filter((x) => !OB_SETS.some((set) => obSetNames(set).includes(x)));
+    return own.length
+      ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
+      : "";
+  })()}`;
+};
 const obInterests = (d) => {
   const mine = d.interests || [],
-    open = ob.set ?? 0,
-    chip = (n) =>
-      `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" data-obint="${esc(n)}">${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
+    open = ob.set ?? 0;
   const level = `<section class="obcard"><h2 class="obct">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
    <div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l, true)}</button>`).join("")}</div></section>`;
   return `${level}<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
-   ${OB_SETS.map((set, i) => {
-     const n = obSetNames(set).filter((x) => mine.includes(x)).length;
-     return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" data-obcat="${i}"><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
-       open === i
-         ? set[1]
-             .map(
-               ([g, ns]) =>
-                 `${g ? `<p class="xs muted obgrp">${g}</p>` : ""}<div class="row chips">${ns.map(chip).join("")}</div>`,
-             )
-             .join("")
-         : ""
-     }</div>`;
-   }).join("")}
-   ${(() => {
-     const own = mine.filter((x) => !OB_SETS.some((set) => obSetNames(set).includes(x)));
-     return own.length
-       ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
-       : "";
-   })()}
+   ${intSets(
+     mine,
+     open,
+     (n) => `data-obint="${esc(n)}"`,
+     (i) => `data-obcat="${i}"`,
+   )}
    <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div></section>`;
 };
 function viewOnboarding() {
@@ -31156,7 +31383,7 @@ const GUIDE = {
     [
       "#guideBtn",
       "Need help again?",
-      "Tap ? any time to see the tips for the screen you're on. Turn the walkthrough off in App settings (the ⚙️ at the top).",
+      "Tap ? any time to see the tips for the screen you're on. Turn the walkthrough off in Profile → App settings (your picture at the top). The bell next to it holds your reminders.",
     ],
   ],
   "week:cal": [
@@ -31298,10 +31525,10 @@ const GUIDEPAGE = {
   library: [
     [
       ".segmain",
-      "The Library has five tabs",
-      "Knowledge Base (lessons, games, research papers), Books, Curated, Yours (HomeShelf and your notes) and Liked.",
+      "The Library has four tabs",
+      "Knowledge Base (lessons, games, research papers, lenses and what you have hearted), HomeShelf (what you have at home, and your notes), Curated and Book Recommendations.",
     ],
-    [".tabmenu", "See them all", "Tap the arrow for a list of all five tabs and what each holds."],
+    [".tabmenu", "See them all", "Tap the arrow for a list of all four tabs and what each holds."],
     [".pagetop > .seg:not(.segmain)", "The small switch", "A tab with more than one page has a switch like this one."],
   ],
 };
@@ -31555,10 +31782,15 @@ function navBack() {
       else delete ui.ctab[s.sheet.k];
     }
     ui.sheet = s.sheet;
-    if (!sheet.open) sheet.showModal();
-    renderSheet(true);
+    if (isPage()) {
+      if (sheet.open) sheet.close();
+    } else {
+      if (!sheet.open) sheet.showModal();
+      renderSheet(true);
+    }
     render();
   } else {
+    ui.sheet = null;
     if (sheet.open) sheet.close();
     else render();
   }
@@ -31626,15 +31858,31 @@ function delGrp() {
   )}`;
 }
 const sheet = document.getElementById("sheet");
+// these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
+const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset"]);
+const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
+// a page: the screen of its sheet, under a heading with the sheet's title
+function pageView() {
+  const v = sheetViews()[ui.sheet.mode](),
+    t = document.getElementById("sheetTitle").textContent;
+  return `<section class="sec pagetop pagehead"><div class="sech"><h1>${esc(t)}</h1></div></section>${v}`;
+}
 function openSheet(o) {
   navPush();
   ui.sheet = o;
-  if (!sheet.open) sheet.showModal();
-  renderSheet(true);
+  if (PAGE_MODES.has(o.mode)) {
+    if (sheet.open) sheet.close();
+    render();
+    scrollTo(0, 0);
+  } else {
+    if (!sheet.open) sheet.showModal();
+    renderSheet(true);
+  }
   updBack();
 }
 // The open sheet: keeps the reader's scroll place, then the edit layer and edit button
 function renderSheet(top) {
+  if (isPage()) return render();
   const body = document.getElementById("sheetBody"),
     place = top ? null : scrollSnap(body);
   renderSheetBody(top);
@@ -31642,6 +31890,53 @@ function renderSheet(top) {
   applyAll();
   editBtn();
 }
+// every sheet by its mode: the screen it shows
+const sheetViews = () => ({
+  more: moreView,
+  pl: plView,
+  jr: jrView,
+  learn: learnView,
+  player: playerView,
+  chapter: chapterView,
+  ws: wsView,
+  todo: todoView,
+  folder: folderView,
+  plus: plusView,
+  qzs: qzsView,
+  quizz: quizzView,
+  rfset: rfsetView,
+  wfguide: wfGuideView,
+  wsv: wsViewSheet,
+  iopts: ioptsView,
+  evpre: evpreView,
+  evdone: evdoneView,
+  exam: examView,
+  told: toldView,
+  reminders: remView,
+  uploads: uploadsView,
+  paper: paperView,
+  qgame: qgameView,
+  puzzle: puzzleView,
+  moment: momentView,
+  interest: interestView,
+  lifeadd: lifeAddView,
+  qadd: qaddView,
+  track: trackView,
+  school: schoolView,
+  refresh: refreshView,
+  prep: prepView,
+  games: gamesView,
+  billing: billingView,
+  night: nightView,
+  uwprep: uwPrepView,
+  uwint: uwIntView,
+  lens: lensView,
+  profile: profileView,
+  showcase: showcaseView,
+  parent: parentView,
+  swap: swapView,
+  jsub: jsubView,
+});
 function renderSheetBody(top) {
   if (!ui.sheet) return;
   {
@@ -31660,51 +31955,7 @@ function renderSheetBody(top) {
       : m === "chapter" || m === "ws"
         ? " " + subjClass(unitBy(ui.sheet.k)?.subj || "") + (m === "chapter" ? " pagewide" : "")
         : "");
-  const V = {
-    more: moreView,
-    pl: plView,
-    jr: jrView,
-    learn: learnView,
-    player: playerView,
-    chapter: chapterView,
-    ws: wsView,
-    todo: todoView,
-    folder: folderView,
-    plus: plusView,
-    qzs: qzsView,
-    quizz: quizzView,
-    rfset: rfsetView,
-    wfguide: wfGuideView,
-    wsv: wsViewSheet,
-    iopts: ioptsView,
-    evpre: evpreView,
-    evdone: evdoneView,
-    exam: examView,
-    told: toldView,
-    uploads: uploadsView,
-    paper: paperView,
-    qgame: qgameView,
-    puzzle: puzzleView,
-    moment: momentView,
-    interest: interestView,
-    lifeadd: lifeAddView,
-    qadd: qaddView,
-    track: trackView,
-    school: schoolView,
-    refresh: refreshView,
-    prep: prepView,
-    games: gamesView,
-    billing: billingView,
-    night: nightView,
-    uwprep: uwPrepView,
-    uwint: uwIntView,
-    lens: lensView,
-    profile: profileView,
-    showcase: showcaseView,
-    parent: parentView,
-    swap: swapView,
-    jsub: jsubView,
-  };
+  const V = sheetViews();
   const h = (V[m] || profileView)();
   updBack();
   const kept = top ? null : keepInputs(b);
@@ -31777,10 +32028,10 @@ function renderMain() {
   if (!ACC) {
     nav.hidden = true;
     document.getElementById("me").hidden = true;
+    document.getElementById("remBtn").hidden = true;
     document.getElementById("guideBtn").hidden = true;
     document.getElementById("snd").hidden = true;
-    document.getElementById("hello").innerHTML =
-      `${youBlob("bl bob")}<div><b>Welcome</b><span>DeepKids home planner</span></div>`;
+    document.getElementById("hello").innerHTML = `<div><b>Welcome</b><span>DeepKids home planner</span></div>`;
     m.replaceChildren(
       htmlToEl(`<div class="wrap">${googleFamily() ? `<p class="note">Opening your family…</p>` : loginView()}</div>`),
     );
@@ -31795,12 +32046,14 @@ function renderMain() {
   if (!S.setup && !ob) return startOnboarding();
   nav.hidden = !!ob;
   document.getElementById("me").hidden = !!ob;
+  document.getElementById("remBtn").hidden = !!ob;
+  remDraw();
   document.getElementById("guideBtn").hidden = !!ob;
   document.getElementById("snd").innerHTML = icon(soundOn ? "sound" : "mute");
   document.getElementById("snd").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
-  document.getElementById("me").innerHTML = icon("grid");
+  document.getElementById("me").innerHTML = meAvatar();
   document.getElementById("hello").innerHTML =
-    `${youBlob("bl bob")}<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
+    `<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
   nav.innerHTML = NAV.map(
     ([k, n]) =>
       `<button data-tab="${k}" ${tab === k ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,
@@ -31815,7 +32068,7 @@ function renderMain() {
   ui.lastView = vk;
   m.replaceChildren(
     htmlToEl(
-      `<div class="wrap">${banner}${ob ? viewOnboarding() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`,
+      `<div class="wrap">${banner}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`,
     ),
   );
   if (kept) restoreInputs(m, kept);
@@ -32107,6 +32360,7 @@ document.addEventListener("change", (e) => {
 });
 document.addEventListener("change", (e) => {
   if (e.target.dataset?.invpic && e.target.files[0]) invPicture(e.target.dataset.invpic, e.target.files[0]);
+  if (e.target.dataset?.selfpic && e.target.files[0]) setPhoto(e.target.files[0]);
   if (e.target.id === "wsPhoto") {
     aiCheckPhoto(e.target.dataset.k, [...e.target.files].slice(0, 4));
   }
@@ -32442,6 +32696,7 @@ document.addEventListener("change", async (e) => {
     return;
   }
 });
+setInterval(remTick, 30000);
 setInterval(() => {
   const nm = nowMin();
   if (nm === lastMin) return;
@@ -32522,7 +32777,7 @@ sheet.addEventListener("close", () => {
   if (sheet.open) return;
   ui.phelp = null;
   sheet.className = "sheet";
-  ui.sheet = null;
+  if (!isPage()) ui.sheet = null; // a page opened from a sheet stays; the sheet only closed under it
   render();
   updBack();
 });
@@ -32546,6 +32801,7 @@ document.getElementById("snd").onclick = () => {
   sfx("tick");
   render();
 };
+document.getElementById("remBtn").onclick = openReminders;
 document.getElementById("me").onclick = () => {
   sfx("tap");
   ui.prof = "";
