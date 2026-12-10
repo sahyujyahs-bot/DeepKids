@@ -848,11 +848,10 @@ function ideasHtml() {
     .join("");
 }
 function toldView() {
-  setSheetTitle("Your classes, routines and to-dos");
+  setSheetTitle("Your classes, routines and notes");
   const E = (S.events || [])
       .slice()
       .sort((a, b) => (a.rep === "weekly" ? 0 : 1) - (b.rep === "weekly" ? 0 : 1) || toMins(a.start) - toMins(b.start)),
-    T = (S.todos || []).filter((t) => !t.done),
     N = S.notes || [],
     L = (S.said || []).slice().reverse(),
     ed = ui.ted;

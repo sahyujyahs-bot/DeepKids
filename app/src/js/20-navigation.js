@@ -79,12 +79,7 @@ function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
   if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  return groupTabs(
-    PLANTABS,
-    SEGS.week,
-    cur,
-    attrs,
-  );
+  return groupTabs(PLANTABS, SEGS.week, cur, attrs);
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({

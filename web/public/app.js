@@ -10129,6 +10129,21 @@ function lensCard(u) {
 // every lens as a chip, the family's own first
 const lensChips = () =>
   `<span class="eyebrow">Learn through something they love</span><span class="row chips">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))].map((L) => `<button class="chip" data-act="lens" data-k="${L.k}">${esc(L.name)}</button>`).join("")}</span>`;
+// Streams → Learn through what you love: every lens as a card, the family's own first
+const LENSCARD = {
+  name: "Learn through what you love",
+  about: "Cricket, cooking, music and more: things to notice in what you already love, and the lesson behind each.",
+  pic: { k: "cards", c: ["🏏", "🍳", "🎵"] },
+};
+function lensList() {
+  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>
+   <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
+     .map(
+       (L) =>
+         `<button class="menurow" data-act="lens" data-k="${L.k}"><span class="fs6">${lensMine().includes(L) ? "★" : "☆"}</span><span><b>${esc(L.name)}</b><br><span class="xs muted">${esc(L.about.split(". ")[0].replace(/\.$/, ""))} · ${L.moments.length} things to notice</span></span>${icon("next")}</button>`,
+     )
+     .join("")}</section>`;
+}
 // the family's moments that are neither tried nor turned down
 const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
 // on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
@@ -13208,16 +13223,17 @@ function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
   if (ui.strm === "trivia") return trivView();
+  if (ui.strm === "lens") return lensList();
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
-    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p><div class="intbox">${lensChips()}</div></section>
+    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
    <section class="sec strmlist">${STREAMS.map((s) => {
      const b = strmAll(s.k)[0];
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
    }).join(
      "",
-   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button></section>`;
+   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button><button class="strmcard strmrow" data-act="strmpick" data-k="lens">${codePic(LENSCARD.pic, LENSCARD.name)}<b>${LENSCARD.name}</b><span class="sm muted">${LENSCARD.about}</span></button></section>`;
   const lv = strmLevel();
   return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
@@ -14748,7 +14764,7 @@ const WEEK1 = [
   [
     "photo",
     "Save your child's work",
-    "Take a photo of a drawing, a model or a worksheet. It goes into Life and work in Progress.",
+    "Take a photo of a drawing, a model or a worksheet. It goes into Skills and photos in Progress.",
     'data-act="uploads"',
   ],
   [
@@ -16199,11 +16215,10 @@ function ideasHtml() {
     .join("");
 }
 function toldView() {
-  setSheetTitle("Your classes, routines and to-dos");
+  setSheetTitle("Your classes, routines and notes");
   const E = (S.events || [])
       .slice()
       .sort((a, b) => (a.rep === "weekly" ? 0 : 1) - (b.rep === "weekly" ? 0 : 1) || toMins(a.start) - toMins(b.start)),
-    T = (S.todos || []).filter((t) => !t.done),
     N = S.notes || [],
     L = (S.said || []).slice().reverse(),
     ed = ui.ted;
@@ -16224,7 +16239,6 @@ function toldView() {
       : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
   let h = `<p class="sm muted">Everything you've added: by typing, chatting, photos or by hand. Change or remove anything here, and the plan follows.</p>`;
   h += `<section class="sec"><div class="sech"><h3 class="fs5">Routines, classes and rest</h3><span class="pill">${E.length}</span></div>${E.length ? E.map(evRow).join("") : `<p class="note">Nothing yet.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add or change plans</button></section>`;
-  h += `<section class="sec"><div class="sech"><h3 class="fs5">To-dos</h3><span class="pill">${T.length}</span></div>${T.length ? T.map((t) => `<div class="pk"><b>${esc(t.title)}</b><p class="xs muted">${esc(fmt(t.date))}${t.note ? " · " + esc(t.note) : ""}</p><div class="row"><button class="link sm err" data-act="tddel" data-id="${t.id}">Remove</button></div></div>`).join("") : `<p class="note">No open to-dos.</p>`}</section>`;
   h += `<section class="sec"><div class="sech"><h3 class="fs5">Notes we keep in mind</h3><span class="pill">${N.length}</span></div>${N.length ? N.map((n) => `<div class="pk"><p class="sm">${esc(n.text)}</p><p class="xs muted">${esc(fmt(n.date))}</p><div class="row"><button class="link sm err" data-act="notedel" data-id="${n.id}">Remove</button></div></div>`).join("") : `<p class="note">No notes.</p>`}</section>`;
   h += `<section class="sec"><div class="sech"><h3 class="fs5">What you said</h3><span class="pill">${L.length}</span></div>${L.length ? L.map((x) => `<details class="card"><summary><b class="sm">${esc(fmt(x.date))} · ${esc(new Date(x.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }))}</b><br><span class="sm">${esc(x.text.split("\n")[0].slice(0, 120))}</span></summary><div class="chat mt8"><div class="bub me">${esc(x.text).replace(/\n/g, "<br>")}</div>${(x.chat || []).map((c) => `<div class="bub cl">${esc(c.q)}</div><div class="bub me">${esc(c.a)}</div>`).join("")}</div>${x.added?.length ? `<p class="xs muted">Added to the plan:</p><ul class="sm">${x.added.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}</details>`).join("") : `<p class="xs muted">Messages you send in the Planner are kept here from now on.</p>`}</section>`;
   return h;
@@ -16802,7 +16816,7 @@ function viewPlanner() {
     return (
       head +
       planPart("add") +
-      `<details class="sec fxfold"><summary><b>To-dos and other plans</b></summary>${planPart("todo")}</details>`
+      `<details class="sec fxfold"><summary><b>To-dos, and getting ready for lessons</b></summary>${planPart("todo")}</details>`
     );
   if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
@@ -17174,12 +17188,6 @@ Object.assign(ACT, {
     toast("Removed");
     commit();
   },
-  tddel(b, e, a, k) {
-    S.todos = (S.todos || []).filter((x) => x.id !== b.dataset.id);
-    sfx("flip");
-    toast("Removed from your list");
-    commit();
-  },
   notedel(b, e, a, k) {
     S.notes = (S.notes || []).filter((x) => x.id !== b.dataset.id);
     sfx("flip");
@@ -17194,11 +17202,10 @@ Object.assign(ACT, {
     ui.seg = { ...(ui.seg || {}), week: "days" };
     render();
     setTimeout(() => {
+      // the typing box is there only in "Type or speak"; otherwise go to the Quick add card
       const t = document.getElementById("dumpText");
-      if (t) {
-        t.scrollIntoView({ block: "center" });
-        t.focus();
-      }
+      (t || document.querySelector(".plangrid .card"))?.scrollIntoView({ block: t ? "center" : "start" });
+      t?.focus();
     }, 200);
   },
   shopr(b, e, a, k) {
@@ -17842,12 +17849,13 @@ function profileView() {
   const I = intSt(),
     kid = esc(S.child || "Your child");
   setSheetTitle("Profile");
-  return `<section class="sec"><div class="sech"><h3>${kid}</h3>${kidBlob("", "happy", 'width="44" height="44"')}</div>
-   <button class="menurow" data-act="profedit"><span><b>Name, age and class</b><br><span class="xs muted">${kid}${S.age ? ", " + S.age : ""} · ${esc(trackName())}</span></span>${icon("next")}</button></section>
+  return `<section class="sec"><div class="sech"><h3>${kid}</h3></div>
+   <div class="card"><div class="field"><label for="sName">Child's name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
+   <button class="menurow" data-act="gotab" data-tab="week" data-seg="family">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Class, level and subjects</b><br><span class="xs muted">${esc(trackName())}${S.age ? " · age " + S.age : ""} · in Plan → Settings</span></span>${icon("next")}</button></section>
    <section class="sec"><div class="sech"><h3>What ${kid} loves</h3><span class="xs muted">${I.length}</span></div><p class="sm muted">These choose the lessons, things to make and trivia on Today.</p>
    <div class="intbox">${intAddRow()}</div>${I.length ? `<div class="card intlist">${I.map(intRow).join("")}</div>` : ""}<div class="intbox">${lensChips()}</div></section>
-   <section class="sec"><div class="sech"><h3>You</h3>${youBlob("", "happy", 'width="44" height="44"')}</div>
-   <button class="menurow" data-act="parent"><span><b>${pname() ? esc(pname()) : "About you"}</b><br><span class="xs muted">Your name, wake-up time and when you prepare</span></span>${icon("next")}</button></section>`;
+   <section class="sec"><div class="sech"><h3>You</h3></div>
+   <button class="menurow" data-act="parent">${youBlob("", "happy", 'width="40" height="40"')}<span><b>${pname() ? esc(pname()) : "About you"}</b><br><span class="xs muted">${S.parent?.saved || S.parent?.name ? `Wakes ${clock(toMins((S.alarm || {}).time || "06:30"))} · prep ${clock(toMins(dayDefaults().prepAt))} and ${clock(toMins(dayDefaults().eveAt))}` : "Your name, wake-up time and when you prepare"}</span></span>${icon("next")}</button></section>`;
 }
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
@@ -17856,13 +17864,12 @@ function lifeTab() {
       .slice()
       .sort((a, b) => (a.date < b.date ? 1 : -1)),
     mx = Math.max(1, ...K.map((x) => x.mins));
-  return `<section class="sec"><button class="btn" data-act="lifeadd">＋ Something they did or said</button></section>
-   <section class="sec"><div class="sech"><h3>Skills</h3><span class="xs muted">from classes and practice</span></div>${
-     K.length
-       ? `<div class="col" style="gap:10px">${K.map((x) => `<div class="hbar"><span class="sm"><b>${esc(x.name)}</b> · ${esc(SKILLCAT[x.cat] || "Skill")} · ${x.n} session${x.n === 1 ? "" : "s"}, ${hmin(x.mins)} since ${esc(fmt(x.from))}</span><div class="hb"><i style="width:${(x.mins / mx) * 100}%"></i></div></div>`).join("")}</div>`
-       : `<p class="sm muted">Swimming, badminton, music, art, yoga: mark a class done on Today, or add one here, and its hours build up as a skill.</p>`
-   }</section>
-   <section class="sec"><div class="sech"><h3>Learning from life</h3><span class="xs muted">${M.length}</span></div>${
+  return `<section class="sec"><div class="sech"><h3>Skills</h3><span class="xs muted">from classes and practice</span></div>${
+    K.length
+      ? `<div class="col" style="gap:10px">${K.map((x) => `<div class="hbar"><span class="sm"><b>${esc(x.name)}</b> · ${esc(SKILLCAT[x.cat] || "Skill")} · ${x.n} session${x.n === 1 ? "" : "s"}, ${hmin(x.mins)} since ${esc(fmt(x.from))}</span><div class="hb"><i style="width:${(x.mins / mx) * 100}%"></i></div></div>`).join("")}</div>`
+      : `<p class="sm muted">Swimming, badminton, music, art, yoga: mark a class done on Today, or add one here, and its hours build up as a skill.</p>`
+  }</section>
+   <section class="sec"><div class="sech"><h3>Learning from life</h3><button class="link sm" data-act="lifeadd">＋ Add one</button></div>${
      M.length
        ? `<div class="card" style="gap:0">${M.map((m) => `<button class="menurow" data-act="lifeopen" data-id="${m.id}"><span class="fs6">${LIFEK[m.kind][0]}</span><span><b>${esc(m.title)}</b><br><span class="xs muted">${esc(fmt(m.date))}${m.mins ? " · " + hmin(m.mins) : ""}${m.links.length ? ` · ${m.links.length} topic${m.links.length === 1 ? "" : "s"}` : ""}</span></span>${icon("next")}</button>`).join("")}</div>`
        : `<p class="note">Nothing yet. Cooking, gardening, a trip, a big question: add it and see what it teaches.</p>`
@@ -17944,11 +17951,6 @@ Object.assign(ACT, {
   profile() {
     sfx("flip");
     openSheet({ mode: "profile" });
-  },
-  profedit() {
-    ui.sopen = "you";
-    sfx("flip");
-    openSheet({ mode: "settings" });
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);
@@ -22093,11 +22095,15 @@ const GUIDE = {
   ],
   "week:cal": [
     ['[data-act="pv"]', "See any stretch of time", "Switch between a week, a month or the whole year."],
-    [".weeklist", "Each day", "What is planned for each day. Tap a day to open it."],
+    [".weeklist", "Calendar", "What is planned for each day. Tap a day to open it."],
   ],
   "week:days": [
     [".plangrid", "Add to your plan", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
-    [".fxfold", "To-dos and other plans", "Things to get ready for coming lessons, and your own to-dos."],
+    [
+      ".fxfold",
+      "To-dos, and getting ready for lessons",
+      "Things to get ready for coming lessons, and your own to-dos.",
+    ],
   ],
   "week:next": [
     [".qtypes", "What comes next", "Lessons, projects, experiments and activities, each in the order they will come."],
@@ -22220,7 +22226,7 @@ const GUIDEPAGE = {
     [
       ".segmain",
       "Progress has four tabs",
-      "Overview is each subject. Time is the hours and everything finished. Life and work is skills, photos and files. School is the report for a school.",
+      "Overview is each subject. Time is the hours and everything finished. Skills and photos is skills, photos and files. School is the report for a school.",
     ],
   ],
   library: [
@@ -22420,7 +22426,11 @@ const SEGS = {
   journey: [
     ["overview", "Overview", "How each subject is going, chapter by chapter"],
     ["time", "Time", "Hours of learning by day, week or month, and everything finished, newest first"],
-    ["life", "Life and work", "Classes, skills and learning from life, and photos and files of what your child made"],
+    [
+      "life",
+      "Skills and photos",
+      "Classes, skills and learning from life, and photos and files of what your child made",
+    ],
     ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
   ],
 };
@@ -22441,12 +22451,7 @@ function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
   if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  return groupTabs(
-    PLANTABS.map((g) => (S.unschool && g[1][0] === "cal" ? ["Each day", g[1], g[2]] : g)),
-    SEGS.week,
-    cur,
-    attrs,
-  );
+  return groupTabs(PLANTABS, SEGS.week, cur, attrs);
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -22548,31 +22553,23 @@ function settingsView() {
     return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
   };
   const R = S.rem || {},
-    out = `<button class="menurow" data-act="profile">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Profile</b><br><span class="xs muted">${esc(S.child || "Your child")}, what they love, and you</span></span>${icon("next")}</button>${billingCard()}${accountCard()}
-  ${grp(
-    "you",
-    "You and your child",
-    `${pname() ? esc(pname()) : "Your profile"} · ${esc(S.child || "child")}, ${S.age || ""}`,
-    `<section class="card r-you tint"><div class="row" style="flex-wrap:nowrap;gap:12px">${youBlob("", "happy", 'width="48" height="48"')}<div><b class="h5">${pname() ? esc(pname()) : "Your profile"}</b><p class="xs muted">${S.parent?.saved || S.parent?.name ? `Wakes ${clock(toMins((S.alarm || {}).time || "06:30"))} · prep ${clock(toMins(dayDefaults().prepAt))} and ${clock(toMins(dayDefaults().eveAt))}` : "Not set up yet"}</p></div></div><button class="btn soft sm self-start" data-act="parent">Edit my profile</button></section>
-    <div class="field"><label for="sName">Child's name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button>`,
-  )}
-  ${grp(
-    "guide",
-    "Walkthrough",
-    S.guide?.on === false ? "Off" : "On: each screen shows its tips the first time",
-    `<label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p>`,
-  )}
-  ${grp(
-    "motion",
-    "Animations",
-    S.still ? "Off" : "On",
-    `<label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
-  )}
-  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
+    out = `<button class="menurow" data-act="profile">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Profile</b><br><span class="xs muted">${esc(S.child || "Your child")}, what they love, and you</span></span>${icon("next")}</button>
+  <h3 class="sethead">Membership and account</h3>
+  ${billingCard()}${accountCard()}
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
-  ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
-  ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
+  <h3 class="sethead">Your days</h3>
+  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
   ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
+  ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
+  <h3 class="sethead">The app</h3>
+  ${grp(
+    "look",
+    "Tips, sounds and motion",
+    `Tips ${S.guide?.on === false ? "off" : "on"} · sounds ${soundOn ? "on" : "off"} · animations ${S.still ? "off" : "on"}`,
+    `<label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
+  )}
+  <h3 class="sethead">Your data</h3>
+  ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${grp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
   ${grp(
     "delete",
@@ -22583,7 +22580,6 @@ function settingsView() {
       : `<p class="sm">Wipe this log-in's family and sign out, then try the welcome screens, sign-in and set-up from the start.</p><button class="btn line sm" data-act="delprofile">Delete this profile…</button>`,
     ui.delAsk,
   )}
-  ${grp("sound", "Sound and reading aloud", `${soundOn ? "Sounds on" : "Sounds off"} · ${S.autoRead ? "reads each step aloud" : "read aloud on tap"}`, `<label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label>`)}
   <p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your DeepKids account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
   setSheetTitle("App settings");
   return out;

@@ -25402,11 +25402,10 @@ function ideasHtml() {
     .join("");
 }
 function toldView() {
-  setSheetTitle("Your classes, routines and to-dos");
+  setSheetTitle("Your classes, routines and notes");
   const E = (S.events || [])
       .slice()
       .sort((a, b) => (a.rep === "weekly" ? 0 : 1) - (b.rep === "weekly" ? 0 : 1) || toMins(a.start) - toMins(b.start)),
-    T = (S.todos || []).filter((t) => !t.done),
     N = S.notes || [],
     L = (S.said || []).slice().reverse(),
     ed = ui.ted;
@@ -25427,7 +25426,6 @@ function toldView() {
       : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
   let h = `<p class="sm muted">Everything you've added: by typing, chatting, photos or by hand. Change or remove anything here, and the plan follows.</p>`;
   h += `<section class="sec"><div class="sech"><h3 class="fs5">Routines, classes and rest</h3><span class="pill">${E.length}</span></div>${E.length ? E.map(evRow).join("") : `<p class="note">Nothing yet.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add or change plans</button></section>`;
-  h += `<section class="sec"><div class="sech"><h3 class="fs5">To-dos</h3><span class="pill">${T.length}</span></div>${T.length ? T.map((t) => `<div class="pk"><b>${esc(t.title)}</b><p class="xs muted">${esc(fmt(t.date))}${t.note ? " · " + esc(t.note) : ""}</p><div class="row"><button class="link sm err" data-act="tddel" data-id="${t.id}">Remove</button></div></div>`).join("") : `<p class="note">No open to-dos.</p>`}</section>`;
   h += `<section class="sec"><div class="sech"><h3 class="fs5">Notes we keep in mind</h3><span class="pill">${N.length}</span></div>${N.length ? N.map((n) => `<div class="pk"><p class="sm">${esc(n.text)}</p><p class="xs muted">${esc(fmt(n.date))}</p><div class="row"><button class="link sm err" data-act="notedel" data-id="${n.id}">Remove</button></div></div>`).join("") : `<p class="note">No notes.</p>`}</section>`;
   h += `<section class="sec"><div class="sech"><h3 class="fs5">What you said</h3><span class="pill">${L.length}</span></div>${L.length ? L.map((x) => `<details class="card"><summary><b class="sm">${esc(fmt(x.date))} · ${esc(new Date(x.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }))}</b><br><span class="sm">${esc(x.text.split("\n")[0].slice(0, 120))}</span></summary><div class="chat mt8"><div class="bub me">${esc(x.text).replace(/\n/g, "<br>")}</div>${(x.chat || []).map((c) => `<div class="bub cl">${esc(c.q)}</div><div class="bub me">${esc(c.a)}</div>`).join("")}</div>${x.added?.length ? `<p class="xs muted">Added to the plan:</p><ul class="sm">${x.added.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}</details>`).join("") : `<p class="xs muted">Messages you send in the Planner are kept here from now on.</p>`}</section>`;
   return h;
@@ -26005,7 +26003,7 @@ function viewPlanner() {
     return (
       head +
       planPart("add") +
-      `<details class="sec fxfold"><summary><b>To-dos and other plans</b></summary>${planPart("todo")}</details>`
+      `<details class="sec fxfold"><summary><b>To-dos, and getting ready for lessons</b></summary>${planPart("todo")}</details>`
     );
   if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
@@ -26375,12 +26373,6 @@ Object.assign(ACT, {
     ui.ted = "";
     sfx("flip");
     toast("Removed");
-    commit();
-  },
-  tddel(b, e, a, k) {
-    S.todos = (S.todos || []).filter((x) => x.id !== b.dataset.id);
-    sfx("flip");
-    toast("Removed from your list");
     commit();
   },
   notedel(b, e, a, k) {
@@ -31290,11 +31282,15 @@ const GUIDE = {
   ],
   "week:cal": [
     ['[data-act="pv"]', "See any stretch of time", "Switch between a week, a month or the whole year."],
-    [".weeklist", "Each day", "What is planned for each day. Tap a day to open it."],
+    [".weeklist", "Calendar", "What is planned for each day. Tap a day to open it."],
   ],
   "week:days": [
     [".plangrid", "Add to your plan", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
-    [".fxfold", "To-dos and other plans", "Things to get ready for coming lessons, and your own to-dos."],
+    [
+      ".fxfold",
+      "To-dos, and getting ready for lessons",
+      "Things to get ready for coming lessons, and your own to-dos.",
+    ],
   ],
   "week:next": [
     [".qtypes", "What comes next", "Lessons, projects, experiments and activities, each in the order they will come."],
@@ -31642,12 +31638,7 @@ function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
   if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  return groupTabs(
-    PLANTABS.map((g) => (S.unschool && g[1][0] === "cal" ? ["Each day", g[1], g[2]] : g)),
-    SEGS.week,
-    cur,
-    attrs,
-  );
+  return groupTabs(PLANTABS, SEGS.week, cur, attrs);
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({

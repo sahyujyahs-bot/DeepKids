@@ -49,7 +49,11 @@ const GUIDE = {
   ],
   "week:days": [
     [".plangrid", "Add to your plan", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
-    [".fxfold", "To-dos, and getting ready for lessons", "Things to get ready for coming lessons, and your own to-dos."],
+    [
+      ".fxfold",
+      "To-dos, and getting ready for lessons",
+      "Things to get ready for coming lessons, and your own to-dos.",
+    ],
   ],
   "week:next": [
     [".qtypes", "What comes next", "Lessons, projects, experiments and activities, each in the order they will come."],
