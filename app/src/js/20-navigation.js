@@ -60,10 +60,10 @@ const SEGS = {
 };
 // Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
 const PLANTABS = [
-  ["Calendar", ["cal", "days"]],
-  ["Lessons", ["next", "finish", "refresh"]],
-  ["Shopping", ["shop"]],
-  ["Settings", ["family"]],
+  ["Calendar", ["cal", "days"], "Your month and each day, and where you add things"],
+  ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
+  ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
+  ["Settings", ["family"], "Subjects, days, timings and your plan's settings"],
 ];
 const seg = (k) => {
   ui.seg = ui.seg || {};
@@ -74,21 +74,7 @@ function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
   if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  const sec = (v) => SEGS.week.find((x) => x[0] === v),
-    mine = PLANTABS.find((t) => t[1].includes(cur))[1],
-    inner = mine
-      .map(sec)
-      .map(
-        ([v, n]) =>
-          `<button aria-pressed="${cur === v}" ${attrs(v)}>${S.unschool && v === "cal" ? "Each day" : n}</button>`,
-      );
-  return (
-    pageTabs(
-      PLANTABS.map(([n, vs]) => [vs[0], n, sec(vs[0])[2]]),
-      mine[0],
-      attrs,
-    ) + (mine.length > 1 ? `<div class="seg">${inner.join("")}</div>` : "")
-  );
+  return groupTabs(PLANTABS, SEGS.week, cur, attrs, (v, n) => (S.unschool && v === "cal" ? "Each day" : n));
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({

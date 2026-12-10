@@ -201,21 +201,33 @@ function curatedFor(u) {
 const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
 const LIBT = [
-  ["topics", "Syllabus", "Every chapter of every board, by subject and class"],
-  ["liked", "Liked", "Every unit, chapter and paper you have hearted"],
-  ["shelf", "Books to read", "Book recommendations by age. Mark what you want to read and what you have read"],
-  ["read", "Read", "Free books and stories online, to read together"],
-  ["watch", "Watch", "Videos and shows worth watching"],
-  ["research", "Research Papers", "Real scientific papers, made easy to read as flashcards"],
-  ["games", "Games", "Quick games to play now, puzzles to play here, and every card and board game"],
-  ["science", "Curated Resources", "Free activities, simulations and videos, tagged to chapters"],
-  ["have", "Things at home", "Books, games and kits you own. Each goes into the plan on the day of the lesson it fits"],
+  ["topics", "Syllabus"],
+  ["shelf", "To read"],
+  ["read", "Read online"],
+  ["suggest", "Worth buying"],
+  ["watch", "Watch"],
+  ["games", "Games"],
+  ["science", "Resources"],
+  ["research", "Research papers"],
+  ["have", "Things at home"],
+  ["mine", "Notes"],
+  ["liked", "Liked"],
+];
+// The Library shows five tabs; the small switch under a tab moves between its sections.
+const LIBTABS = [
+  ["Syllabus", ["topics"], "Every chapter of every board, by subject and class"],
   [
-    "mine",
-    "Notes and study material",
-    "Your own notes and study material, put with the matching lessons, with quizzes and refreshers",
+    "Books",
+    ["shelf", "read", "suggest"],
+    "Book recommendations by age, free books to read online, and what is worth buying",
   ],
-  ["suggest", "Worth buying", "Books, games and kits picked for your child's age and syllabus"],
+  [
+    "Watch and play",
+    ["watch", "games", "science", "research"],
+    "Videos, games, free activities, and real research papers made easy",
+  ],
+  ["Yours", ["have", "mine"], "Things you have at home, and your own notes and study material"],
+  ["Liked", ["liked"], "Every unit, chapter and paper you have hearted"],
 ];
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
@@ -1102,7 +1114,7 @@ function viewNewUnits() {
 function viewLibrary() {
   const t = ui.lt || "topics",
     inv = S.inv || [];
-  let h = `<section class="sec pagetop"><h1>Library</h1>${pageTabs(LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
+  let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
   if (t === "shelf") h += shelfTab();
