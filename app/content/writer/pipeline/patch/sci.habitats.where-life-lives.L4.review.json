@@ -1,0 +1,120 @@
+{
+ "unit": "sci.habitats.where-life-lives.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.2",
+   "value": "A human baby grows inside the mother for about nine months, joined to her by an organ called the placenta. People, cows, cats and bats are all placental mammals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "Each kind of animal was made for the land they live in and has not changed. This view could not explain why similar lands far apart hold such different animals."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "Narcondam Island in the Andamans is only about 7 square kilometres. About a thousand Narcondam hornbills live there and nowhere else. One bad storm or one new disease could end them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.definition",
+   "value": "The island rule says that on islands, large kinds of animals tend to become smaller over time and small kinds tend to become larger. Not all scientists accept that it is a rule. For example, some island elephants were only about one metre tall, while some island mice are twice as heavy as their mainland cousins."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "For crores of years, a crossing was rare. Then one kind of animal, the human animal, began to build boats. People now carry seeds, insects, fishes and mammals across oceans in days, on purpose and by accident. Look at a plate of South Indian food. Chillies, tomatoes, potatoes, cashews, papaya and guava all come from the Americas. Portuguese ships brought most of them to India about 500 years ago. Before that, cooks in India used pepper and ginger for heat. These are introduced species. Most introduced species stay in fields and gardens, or die out. A few escape and spread on their own. A small share of those spread so fast that they push out the native plants and animals. Only that last group is called invasive."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "In their home, a species is kept in check by the insects, diseases and hunters that feed on them. Carried to a new land without these enemies, a species can multiply far faster."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.context",
+   "value": "This card explains why a plant that is ordinary in her home can cover whole forests in a new land."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.definition",
+   "value": "Island beings have lived without ground hunters and grazing mammals, so they have few defences against newcomers."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "It may seem that the answer is simple: remove every newcomer. People who study and live with these plants do not agree. In 2011 the ecologist Mark Davis and 18 others wrote in the journal Nature that species should not be judged by their origins. Many newcomers do little harm, and some feed native birds and bees. A reply from a group of 141 scientists, led by Daniel Simberloff, said this was dangerous. A newcomer can stay quiet for decades and then spread, and by then removal is impossible. Tamil Nadu has a living example. Seemai karuvelam is a thorny tree from the Americas, planted long ago for firewood. The tree spreads over dry land and tanks. Yet many poor families earn their living by making charcoal from the wood."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "In the hills of southern Karnataka, Soliga craftspeople, trained in a project with the research group ATREE, have made furniture from lantana stems, which earns money and clears forest at the same time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.definition",
+   "value": "Quarantine means holding and checking plants, animals and soil at a border. Nothing enters until the check is passed. Biological control means bringing in a natural enemy of an invasive species from its home."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Everyone agrees that some invasions must be stopped. There are three ways. The first is to stop the journey. Plants and seeds entering India are checked at ports and airports. Ships carry sea water in tanks to stay steady, and that water is full of tiny sea animals. Since 2017 a world agreement asks ships to clean this water before letting it out. The second way is to remove the invader by hand or machine. The third is to bring in an enemy from the invader's home. A floating fern from South America called salvinia was choking the backwaters of Kerala. In 1983 scientists released a tiny weevil who eats only salvinia. In some places the weed was mostly gone within a year or two."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.description",
+   "value": "People noticed that each land has their own beings long before anyone mapped a continent. The Tolkappiyam is the oldest surviving Tamil book on grammar and poetry. Scholars disagree on its date, which may be anywhere from 2,300 to 1,500 years ago. Its third part, the Porulatikaram, names five tinai. Kurinji is the mountains, mullai the forest, marutam the farmland, neytal the seashore and palai the dry land. For each, the book lists the native things: a flower, a tree, a bird, an animal, a food and a drum. A poet who placed a peacock or a kurinji flower in a poem told the listener which land the poem stood in. This is a careful record of which beings go with which place. It does not ask how they came to be there. That second question is the one modern science added."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Bird scientists and the International Union for Conservation of Nature keep lists of birds that have died out. About nine in ten of them lived on islands. Introduced rats, cats and mongooses are the cause most often named."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "House crows in East Africa are close in their DNA to the crows of India and Sri Lanka, and records show crows brought by ship to Zanzibar in the 1890s."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "Each animal lives where the climate suits them. All animals spread out from one starting place. This fitted what people saw near home. It failed when similar climates on different continents held completely different animals."
+  },
+  {
+   "op": "set",
+   "path": "terms.3.example",
+   "value": "People (who are animals too), cows, bats and kangaroos are all mammals."
+  },
+  {
+   "op": "set",
+   "path": "terms.6.example",
+   "value": "People, cows, cats and bats are placental mammals."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.12.f",
+   "value": "A fern spore, a speck so light that the wind carries them far"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "Wash your hands after touching soil. Look at spiders and insects but do not pick them up, and keep away from bees and wasps. Do not taste anything. Keep the pots out of reach of children under five."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.safety",
+   "value": "A grown-up stays near the basin of water, and a child under five is never left alone near it. Wipe up spills at once so that nobody slips. Keep the small seeds and bottle caps away from children under five."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Nothing on the plate is tasted unless the grown-up knows nobody is allergic to it. Cashew nuts and other nuts can cause serious allergies, so look at them and do not eat them in this activity."
+  },
+  {
+   "op": "append_text",
+   "path": "projects.0.flow.0.parent",
+   "text": " If you miss a day, look the next day and write 'missed' for that day. Nothing is lost, because arrivals stay in the pot."
+  }
+ ]
+}

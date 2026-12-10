@@ -1,0 +1,12 @@
+{
+ "unit": "sci.order-chaos.chance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Rice grains are small, and a child under 5 can swallow or breathe them in. Keep the rice away from younger children. Put the rice into a jar marked 'for play', or scatter it outside for birds."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

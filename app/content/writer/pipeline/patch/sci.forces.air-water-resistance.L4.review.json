@@ -1,0 +1,287 @@
+{
+ "unit": "sci.forces.air-water-resistance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "So the air pushes back. What makes that push bigger or smaller? Take two sheets of the same paper. Crumple one into a tight ball. Hold both at the same height and let go together. The ball lands first. Both sheets have the same weight, so the Earth pulls both equally hard. The difference is the area that faces the air. The flat sheet is about 21 centimetres by 30 centimetres, so it faces the air with close to 630 square centimetres. The ball faces the air with about 20. The flat sheet must push aside far more air every moment, so the air pushes back on it far harder."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.definition",
+   "value": "Water resistance is the force that water puts on anything moving through it, against the motion. Water is roughly 800 times as dense as air, so its resistance is much greater."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Everything so far was about air. Water follows the same three rules. Walk across a room, and then walk across the shallow end of a pool with water up to your waist. The water walk is slow and tiring. Water pushes back in the same way as air, against your motion, more for a bigger area, much more for a higher speed. The difference is how much material you must push aside. A one-litre bottle of air holds about 1.2 grams of air. The same bottle full of water holds 1,000 grams of water. That is roughly 800 times as much. Scientists say water is roughly 800 times as dense as air. Dense means how much material is packed into each bit of space."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "The bottle must weigh clearly more than 250 grams, which is the weight of the water it will push aside. A full bottle of sand weighs roughly 350 to 400 grams. If it feels light, use gravel or add a few steel nuts. If the bands stretch to more than three times their resting length, tie a third band into the chain. If they hardly stretch, use thinner bands or a larger bottle."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "Water is roughly 800 times as dense as air, which is why the push is so much bigger."
+  },
+  {
+   "op": "set",
+   "path": "maths.4.explain",
+   "value": "The bottom is 20 × 8 = 160 square metres. In fresh water the barge pushes aside 400 cubic metres, so the depth is 400 ÷ 160 = 2.5 metres. In sea water it pushes aside 400 ÷ 1.025 = roughly 390 cubic metres, so the depth is roughly 390 ÷ 160 = 2.44 metres."
+  },
+  {
+   "op": "set",
+   "path": "warmup.2.a",
+   "value": "Water, because it is roughly 800 times as dense, so you must push much more material aside."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "Divers feel the water press harder on their ears the deeper they go."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.for",
+   "value": "Gray's sums said that dolphin muscles were too weak for the speeds seen. Dolphin skin is soft and the outer layer is shed very often, which might calm the flow."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.7.q",
+   "value": "A fish hangs still in the middle of a pond, neither rising nor sinking. How exact must the match between weight and upthrust be, and how might the fish keep that match?"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.teaching",
+   "value": "Look deeply at a sheet of paper, and you see the cloud, the rain and the tree inside the paper. Without them the paper could not be. He called this interbeing: a thing 'inter-is' with everything that makes it possible."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.who",
+   "value": "Vitruvius's account, retold in many books since"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "Wide and cup-shaped",
+    "Flat and upright",
+    "Rounded and sloping back"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "It hangs under the surface",
+    "It sinks to the bottom",
+    "It floats with part above the water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts",
+   "value": [
+    "The sea is deeper",
+    "Salt makes her body lighter",
+    "Sea water is denser, so it pushes up harder"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.p",
+   "value": "A hollow steel cube weighs 600 grams. Fully under, it would push aside 1,000 grams. How much is under when it floats?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.0.why",
+   "value": "It floats when it pushes aside 600 grams, which is 6 tenths of 1,000. So 6 tenths of the cube is under water. Its volume is 1,000 cubic centimetres, so it is 10 centimetres tall, and 6 centimetres of it sit under water."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.2.p",
+   "value": "A 5 metres per second wind pushes a sail with 20 newtons. At 10 metres per second, it pushes about ____ newtons."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.10.p",
+   "value": "Draw a graph: speed across, air resistance up. Speeds 10, 20 and 40 give 1, 4 and 16. Describe the line."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "A 2 by 1 metre raft sinks 5 centimetres under a load. Water weighs 1,000 kilograms per cubic metre. Find the load."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A ball of kitchen foil sinks in a bucket. Open the same foil into a little boat, and it floats. So what changed? In this lesson you find the two ways that air and water push on things. They push back against anything that moves through them. They also push up on anything that sits in them. You use these two pushes to explain parachutes, streamlined shapes, boats and balloons."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "The more area a thing turns towards the air it moves through, the more air it must push aside each second. So the air resistance is bigger."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.0.explanation",
+   "value": "These plants made parachutes long before people did. A dandelion seed's tuft is mostly gaps, with only about a hundred fine hairs. In 2018 Naomi Nakayama's team in Edinburgh looked at the air flowing past the tuft. Air flowing through the gaps forms a steady ring of spinning air above the tuft, which holds the seed up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "Water pushes back so hard that shape matters even more than in air. Look at a mackerel, a dolphin and a penguin. A mackerel is a fish, a dolphin is a mammal, and a penguin is a bird. They are only distant relatives, yet their bodies have nearly the same outline. It is rounded in front, widest about a third of the way back, and narrow at the tail. Over millions of years, those who slipped through water more easily caught more food and escaped more often. Boat builders reached the same outline by trying. The racing snake boats of Kerala, called chundan vallam, are more than 30 metres long and only about as wide as a doorway. About a hundred people row one boat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "A dam wall, such as the Mettur Dam in Tamil Nadu, is built much thicker at the bottom. The deep water presses harder there."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "A person with a full breath floats more easily than after breathing out. The air in the lungs makes the chest bigger without adding much weight."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "A life jacket adds a lot of space and very little weight. A person wearing one displaces more water and floats with the head well up."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.text",
+   "value": "A smooth flow of water turns into turbulence above a certain speed. The change can be predicted from the speed, the size and how thick the liquid is."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A fish's outline, the tuft on a seed and a fish's gas bag are all answers to the push of water and air. A living body carries the mark of what they move through. To understand a being, you have to know what surrounds them."
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Upthrust and resistance are fully explained by particles of air and water pressing on surfaces. Nothing more is needed. A boat and the water are two separate collections of particles that push on each other. Talk of them being one adds nothing that can be tested."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.0.why_open",
+   "value": "Nobody has proved that they give a sensible answer for every flow. A prize of one million dollars has been offered since the year 2000 for a proof."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.4.item",
+   "value": "kitchen foil, a lemon, a steel spoon, a steel katori, an empty closed bottle, a candle stub, a wooden spoon and other kitchen things"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.0",
+   "value": "A wide, flat bottom with straight, high sides, like a cargo barge, carries a lot. It displaces a large amount of water for each centimetre it sinks."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.8",
+   "value": "Every player draws the same number of cards, so the game is fair. That is 12 cards for two players, 8 for three players and 6 for four players."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.8.why",
+   "value": "A strong answer names air resistance as a push from the air that points against the motion. It also names at least one other thing, such as friction."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.why",
+   "value": "The strong answer compares the weight of the thing with the weight of the same space of water. It does not only talk about heavy or light."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.4.item",
+   "value": "two tall vessels of the same size, each at least 4 centimetres taller than the bottle and at least 10 centimetres wide, such as steel or plastic jugs"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.5.item",
+   "value": "salt, about half of a 1-kilogram packet"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.10.item",
+   "value": "a sheet of kitchen foil about 12 centimetres square, and a spare sheet"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "Measure how tall the bottle is. Pour plain water into a tall vessel until the water is about 2 centimetres deeper than that. Slide it under the bottle and lift it on a stool or books until the bottle is fully under the water. The cap must be below the surface, and the bottle must touch nothing. The bands must stay above the water. Wait 5 seconds and read the band length. Lower the vessel and lift it again, three times, and write the three lengths in the second column."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Fill the second vessel with tap water to the same depth. Stir in salt, a heaped tablespoon at a time, for about 3 minutes. Stop when some salt stays on the bottom however long you stir. This needs about 12 to 16 heaped tablespoons. Lift this vessel under the bottle, fully under, and read the band length three times. Write the lengths in the third column. Dry the bottle with a cloth between the vessels."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.do",
+   "value": "Tear two sheets of kitchen foil, each 12 centimetres square. Squeeze one into a tight ball and press the air out. Fold the other into a small boat with straight sides about 1.5 centimetres high and a flat bottom, with no holes. Guess first. Drop the ball into the bucket, then lay the boat on the water gently. Then add coins to the boat one at a time, counting, until it sinks or water pours over the side."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.problem",
+   "value": "Build a boat from one sheet of kitchen foil about 12 centimetres square that carries the most coins before water comes in. There is more than one good answer."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.0",
+   "value": "a sheet of kitchen foil, about 12 centimetres square, and some spare sheets"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials.1.item",
+   "value": "20 to 30 one-rupee coins"
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "Expect 10 to 20 coins for a wide, flat boat with high sides. Coins are small parts. Count them back into a box when you finish."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.do",
+   "value": "Pour the water down the drain. Draw the tumbler with the grape at the bottom and with the grape at the top. Write which liquid pushes up harder and how you know."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.1.do",
+   "value": "Fill the jar with water. Hold the ball just under the surface and let go. Start the stopwatch at the let-go and stop it when the clay reaches the bottom. Do the same for the disc, held flat, and for the teardrop, held with the point down. Do three drops for each shape, and write the times. If the falls are too quick to time, let go of two shapes together and see which lands first."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Wipe each item dry afterwards. Pour the bucket water onto a plant. Each day stands on its own, so if you miss a day, do it the next day and carry on."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "A steel katori floats if it is wide and its sides are high enough. If it sinks, try a wider, lighter bowl."
+  },
+  {
+   "op": "set",
+   "path": "buy.6.plan",
+   "value": "Instead, use small steel nuts or washers, counted in the same way."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "A bottle of sand weighs 4 newtons. Fully under plain water it pushes aside 250 millilitres, which weighs about 2.5 newtons. How much pull must the rubber band supply under plain water? Then find it under very salty water that is 1.2 times as dense."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.answer",
+   "value": "1.5 newtons in plain water and 1 newton in very salty water."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "Plain water: 4 − 2.5 = 1.5 newtons. Salty water: the pushed aside water weighs 2.5 × 1.2 = 3 newtons, so 4 − 3 = 1 newton. The band pulls less in the denser water."
+  }
+ ]
+}

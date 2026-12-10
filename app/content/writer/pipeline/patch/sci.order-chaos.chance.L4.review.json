@@ -1,0 +1,356 @@
+{
+ "unit": "sci.order-chaos.chance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Toss a plastic bottle cap and ask whether it lands open side up. Nobody can work that out by looking at the cap, so you find the chance by tossing 100 times and counting. You use your number to predict the next 50 tosses, and then you check the prediction. Then you follow chance outwards, from dice and birthdays to a swimming bacterium and a breaking atom. Last, you meet a question that scientists still argue about: is anything truly random, or does chance only measure what we do not know?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "Cube-shaped dice more than 4,000 years old have been found at Indus Valley cities such as Mohenjo-daro."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A bottle cap has two ways to land: open side up, or closed side up. They are not equally likely, because the cap is not the same on both sides. So counting '1 out of 2' would be a guess with nothing behind it. The honest way is to try. Toss the cap 100 times onto a folded towel and count. Suppose one family's cap lands open side up 62 times. Their probability from the experiment is 62 divided by the 100 tosses, or 0.62. A different cap, or a different way of tossing, can give a different number. The number belongs to this cap, tossed this way. But would 10 tosses have been enough?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.description",
+   "value": "The lesson 'Coins and dice' showed that many tosses are easier to guess than one. Here we watch that happen as numbers. During the Second World War, the mathematician John Kerrich was held in a camp in Denmark. To pass the time, he tossed a coin 10,000 times and wrote down every result. After 10 tosses he had 4 heads, which is 0.4. After 100 tosses he had 44 heads, or 0.44. After all 10,000 he had 5,067 heads, or 0.5067. The number swung widely at first and then crept towards one half. It never became exactly one half. So a measured chance always comes with a little wobble, and a bigger number of tries makes the wobble smaller."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "Four times as many tries make the wobble about half as big. So going from the first 100 tosses to 400 halves it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.one_view",
+   "value": "Jacob Bernoulli proved in a book printed in 1713 that the fraction settles as tries grow. Every long record of tosses since has agreed with him."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "A settled number is useful, because you can predict with it. Say your cap gave 0.62 over 100 tosses. For the next 50 tosses, multiply: 50 times 0.62 is 31. Will you get exactly 31? Probably not, because of the wobble. An honest prediction is a range: 'about 31, and very likely between 24 and 38'. Then toss 50 more times and look. If you get 33, the prediction held. If you get 12, something is wrong. Perhaps the first count had mistakes, or you changed the way you toss. This is how science uses chance: measure, predict, check, and measure again when the check fails. Next we use it on a sharper puzzle."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "Roll two dice and add them. The sums run from 2 to 12, which is 11 sums. Is each sum 1 chance in 11? Predict, then check with 72 rolls, and you will see that 7 comes far more often than 2. The reason is in the counting. A sum of 2 can happen in only one way: 1 and 1. A sum of 7 can happen in six ways: 1 and 6, 2 and 5, 3 and 4. Then the same pairs the other way round: 4 and 3, 5 and 2, 6 and 1. Each die has 6 faces, so there are 6 times 6, or 36, ways in all. The 36 ways are equally likely. The 11 sums are not. So the chance of a 7 is 6 out of 36, and the chance of a 2 is 1 out of 36."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "If a coin has no memory, then nothing stops heads from coming again and again. So long runs are normal. Over 100 tosses, a run of five or more of the same side is very likely. People do not expect this. Ask someone to write down 100 pretend tosses from their head. They will switch between heads and tails too often, and they will hardly ever write five in a row. A teacher who knows this can often tell the real record from the made-up one at a glance. The same holds in space. Raindrops on a dry step land in clumps and gaps, never in neat rows. Clumps by themselves prove no hidden cause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.2",
+   "value": "Your body makes crores of different defender cells by shuffling pieces of genes at random. So some are ready for a germ nobody has met before."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "The bacterium senses, compares now with a moment ago, and changes how often it turns. These biologists see this as thinking in its most basic form, done with sensors and signals inside one cell."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "The same team worked out in 2007 that a coin tossed by hand lands the same way up as it started roughly 51 times out of 100."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Everything is made of atoms, which are particles far too small to see. A few kinds of atom are radioactive. This means the atom breaks up without being pushed and gives out a tiny burst of energy. A banana holds a metal called potassium, and a very small share of potassium atoms are radioactive. In one banana, about 15 of them break up every second. Which 15? Here is the hard case. Physicists have looked for a hundred years and found nothing that marks an atom as the next to go. An atom formed long ago and an atom formed today have the same chance. Yet the crowd keeps time. Half of any large number of these potassium atoms break up in roughly 125 crore years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Quantum physics predicts the half-life of an atom very well. For one atom it gives only a probability. Is that because nature holds no more, or because we have missed something? In 1926 Albert Einstein wrote to his friend Max Born that he could not believe God plays dice. Niels Bohr thought the dice were real. In 1964 the physicist John Bell found a way to test one kind of hidden cause. The tests have been done many times since. They rule out any hidden cause that acts only at the place where the particle is. They do not settle the whole question. In these tests, 'observer' means a measuring device, and not a mind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.definition",
+   "value": "A working meaning: a sequence is random if it has no pattern. That is, nothing lets you describe it in a shorter way, or predict the next item better than chance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "All this arguing shows that the word 'random' is not settled. Here is how scientists use the word. A list of numbers is called random if no rule lets you guess the next one better than chance. In the 1960s Andrey Kolmogorov and Gregory Chaitin gave a sharper meaning. A random list is one that cannot be described by anything shorter than the list. But this cannot be fully checked. You can prove a list has a pattern by showing the pattern. You cannot prove that no pattern will ever be found. The digits of the number pi show the problem. They pass all the usual tests for randomness, yet a short rule produces all of them. What do you think 'random' should mean?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.1",
+   "value": "A doctor who says 'a 90 per cent chance this is only a cold' is describing her evidence. One patient cannot be repeated a hundred times."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "People thought carefully about chance long before the sums were written down. The Mahabharata tells the story of King Nala in its Vana Parva, the Book of the Forest. Nala is driving the chariot of King Rituparna. They pass a vibhitaka tree, whose hard nuts were used as dice. Rituparna looks at the tree and states the number of its leaves and fruits, working from two of its branches. Nala stops the chariot, cuts down a branch, counts, and finds the number right. Rituparna says his skill with numbers is one with his skill at dice, and he teaches Nala both. Counting a part to learn about the whole is sampling. Some historians of probability point to this story as joining dice and sampling many centuries before Europe did."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Rituparna's branch has become one of the most used tools in the world. To learn roughly 140 crore people, nobody can ask each one. A survey asks a few thousand people picked by chance. Picking by chance matters, because it keeps the asker from choosing people who are easy to reach or who agree with her. P. C. Mahalanobis set up the Indian Statistical Institute in Kolkata in 1931, and India's National Sample Survey began in 1950. Chance is used in testing medicines too. Who gets the new medicine and who gets the old is decided by a random draw, so that the two groups differ only by chance. Engineers even solve hard sums by trying thousands of random cases and counting."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "In 1946 the mathematician Stanislaw Ulam was ill in bed, playing a card game. He thought of estimating hard answers by playing out many random cases on a computer. This is called the Monte Carlo method."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.text",
+   "value": "A fairly chosen sample of about a thousand people can describe a large group, such as a whole country, to within a few parts in a hundred."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "The mathematics shows that a sample's wobble depends on how big the sample is. It hardly depends on how big the whole group is. Sample surveys are checked against full counts, such as a census, and agree within the predicted range when the sample is truly random."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Persi Diaconis, Susan Holmes and Richard Montgomery worked this out from the physics of a spinning coin in 2007. They gave a figure of roughly 51 out of 100. A later team collected 350,757 hand tosses and reported 50.8 out of 100."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.for",
+   "value": "It would keep the old picture of a world where every effect has a cause. It would also explain the results of Bell's test without any chance."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the cap test you measured a chance, for one family's cap about 6 in 10. Then a grown-up tossed the cap and covered it with a hand. The cap had landed and was already one way up. You still gave your number, and you were right to. So your number was describing the cap and what you knew about the cap, both together."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.link",
+   "value": "A probability is a statement that carries its limits with it. Saying '6 in 10, after 100 tosses' is a small, numbered form of 'in some way it is so'. The Jain teaching is about points of view, and it does not use numbers."
+  },
+  {
+   "op": "set",
+   "path": "terms.19.example",
+   "value": "If a lump has 1,000 atoms and the half-life is one day, roughly 500 are left after one day."
+  },
+  {
+   "op": "set",
+   "path": "terms.27.example",
+   "value": "A cap that lands open side up 62 times out of 100 has a frequency of 62 out of 100."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.2.q",
+   "value": "Showing a pattern in a list proves the list has one. How could anyone prove that a list has no pattern at all?"
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "The tests run on trillions of digits find each digit appearing about equally often, with no pattern. A proof that this goes on for ever has not been found."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.context",
+   "value": "In this activity you write a pretend list of coin tosses from your head. Then you toss a coin for real, and see how the two lists differ."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.context",
+   "value": "In this activity you scatter rice grains on a square with a circle drawn in it. Then you count, and estimate how much of the square the circle covers."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "A bottle cap is a small part that a child under 5 can swallow. Keep it away from younger children and put it away when you finish."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.safety",
+   "value": "Dice are small parts that a child under 5 can swallow. Keep them away from younger children and put them away when you finish."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.safety",
+   "value": "Coins and bottle caps are small parts that a child under 5 can swallow. Keep them away from younger children and put them away when you finish."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.safety",
+   "value": "Rice grains are small, and a child under 5 can swallow or breathe them in. Keep them away from younger children. Put the rice into a jar marked 'for play', or scatter it outside for birds."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Toss 50 more times in rows 6 to 10. After row 10, add up every open mark and write the fraction 'open divided by the number of tosses, 100'. Look at all four fractions: after 10, 20, 50 and 100."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.7.parent",
+   "value": "Why about 7? For 50 tosses, a result within about 7 of the middle happens roughly 9 times in 10, even after allowing for the wobble in your first 100 tosses. The range is not a promise. About one family in ten lands just outside it even when everything is fair."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.8.do",
+   "value": "Toss 50 more times and count the open marks on a fresh row of marks. Compare the total with the range. If the total is outside the range, check three things. Did the way of tossing change? Were any marks missed? Or is it one of the one in ten? Then toss another 50."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.9.do",
+   "value": "Ask your child to close their eyes. Toss the cap onto the towel and cover it with your hand, so it lies still under the palm. Ask the child to open their eyes and see the hand over the cap. Then ask the questions. Do not lift your hand yet. After the child answers, lift the hand and look together."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.4.parent",
+   "value": "Sum 7 appears in 6 squares and sums 2 and 12 in 1 square each. Out of 72 rolls, expect about twice the number of ways: 12 sevens and 2 twos. A count of 6 to 18 sevens is normal."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "In 40 real tosses, a run of 4 or more of the same side comes up in about 96 lists out of 100. The number of switches is usually between 14 and 25. People who invent a list usually avoid long runs and switch 26 or more times. One list is not proof, but it is a good hint."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Count out about 100 grains once, to see how big a pile that is. Hold them in your cupped hand high above the middle and let them fall onto the paper. Do not aim. Pick out any grain that lies off the paper and take it away. Count the grains inside the square and the grains inside the circle. A grain on the circle's line counts as inside."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.parent",
+   "value": "Aim for roughly 100 grains on the paper. The number inside the square matters, not whether it is exactly 100. If grains bounce away, take a tray with higher sides, or drop them from lower down."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.parent",
+   "value": "With only 14 days, the groups are small and the numbers will wobble. A high-chance group with more rain days than the low-chance group is a good sign. The number of days is far too small to check whether '70' really means 70 out of 100. Ask what you would do to check that, and the child will say 'many more days'."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.2.do",
+   "value": "Turn over the clue cards and read the number of ways for each sum. Ask each player why their strip won or lost."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Three paper cups turned upside down, with a small bead under one. A grown-up who is not one of the three hides the bead and slides the cups about while the three look away. Each person takes one cup, and whoever finds the bead goes first."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.p",
+   "value": "A die shows a 6 on 1 roll in 6. About how many sixes should come over 120 rolls?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.p",
+   "value": "You predicted 'between 18 and 32' sixes over 150 rolls and got 8. What is the best next step?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.5.why",
+   "value": "A coin has no memory, so streaks happen by chance, and over 200 tosses a run of 6 is not unusual. Calling the coin broken or saying tails is due both treat one run as a signal."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.p",
+   "value": "A cap lands open 58 times out of 100 tosses. A friend says 0.5, because a cap has two sides."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "A cap lands open 1 time in 3 over 300 tosses. Which is a good prediction for the next 60?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.10.pairs.1.0",
+   "value": "Two friends in a group of 30 share a birthday"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.p",
+   "value": "Over 100 real coin tosses, a run of five of the same side is very unlikely."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.2.why",
+   "value": "False. Over 100 tosses, a run of five or more is very likely. Real chance makes streaks."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.3.p",
+   "value": "A cap's chance is 0.4. You predict 30 to 50 open sides over 100 tosses and get 33. What do you say?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "A die has not shown a 6 in its last 12 rolls. A friend says 'a 6 must be due'. What does the die remember?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.a",
+   "value": "Nothing. Each roll is independent. The chance of a 6 on the next roll is still 1 out of 6."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.why",
+   "value": "A strong answer says the die keeps no record, and that a long wait for a 6 is normal in chance."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.p",
+   "value": "Doubling the tosses, from a hundred to two hundred, halves the wobble."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.p",
+   "value": "A cap lands open side up 45 times in 100 tosses. A friend predicts exactly 22 open sides in the next 50 tosses. Why is a range better?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.6.why",
+   "value": "Half of 45 is 22.5, so the middle is about 22 or 23, but hitting it exactly is not likely. A range such as 15 to 30 is honest about the wobble."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.problem",
+   "value": "A cap lands open side up 21 times in the first 30 tosses and 62 times out of 100. Write each fraction as a decimal. Then predict the next 50 tosses with a range of 7 either side."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "A child tossed a bottle cap 10 times and it landed open side up 9 times. What did she say?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "'Ask me again after 90 more tosses.'"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why was the forecaster calm when a 70 per cent day stayed dry?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "Because she had already said that 3 days in 10 would."
+  },
+  {
+   "op": "set",
+   "path": "story.text.26",
+   "value": "Arputham akka pulled the net tight. Out past the breakwater, the rain was still making rings on the water, here and there, in no pattern that anyone could have drawn beforehand."
+  },
+  {
+   "op": "insert",
+   "list": "activities.2.materials",
+   "after": "end",
+   "item": {
+    "item": "a plate 20 centimetres wide, or a round lid, to trace the circle",
+    "qty": 1
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
