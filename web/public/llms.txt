@@ -8,7 +8,7 @@
 - [Common questions](https://app.deepkids.in/faq): boards, ages, subjects, AI, privacy, and trying it without signing in.
 - [Lessons](https://app.deepkids.in/learn/): a public preview page for every lesson.
 - [Homeschool science curriculum for India](https://app.deepkids.in/homeschool-science-curriculum-india/): Class 1 to 5 science by topic, matched to NCERT, Cambridge Primary and NIOS chapters, with a page for each class.
-- [Unschooling in India](https://app.deepkids.in/unschooling-in-india/): what unschooling is, how it differs from homeschooling, the law and NIOS, how to start, and lessons by interest.
+- [Unschooling in India](https://app.deepkids.in/unschooling-in-india/): what unschooling is, how it differs from homeschooling, the law and NIOS, how to start, and lessons by interest. Beside it: [unschooling vs homeschooling](https://app.deepkids.in/unschooling-vs-homeschooling/), [deschooling](https://app.deepkids.in/deschooling/), [unschooling ideas and activities](https://app.deepkids.in/unschooling-ideas/), [unschooling curriculum](https://app.deepkids.in/unschooling-curriculum/).
 - [How and why](https://app.deepkids.in/learn/howandwhy/): 50 questions children ask, answered plainly, with the different views side by side.
 - [The app](https://app.deepkids.in/): open DeepKids Gurukul.
 - [Privacy](https://app.deepkids.in/privacy): what the app keeps and why.
