@@ -496,7 +496,7 @@ function rfCard() {
   const L = masteryLists(),
     it = dayPlan(today).find((i) => i.id === "refresh");
   return `<section class="sec"><div class="sech"><h3>Quizzes and refreshers</h3></div><div class="card"><div class="row">${["not", "grasped", "mastered"].map((g) => `<span class="pill mg-${g}">${MGN[g]} · ${L[g].length}</span>`).join("")}</div>
-  <div class="row"><button class="btn accent sm" data-act="quizgo">🎯 Quick quiz</button>${it ? `<button class="btn soft sm" data-act="refresh" data-date="${today}">Today's refresher</button>` : ""}<button class="link" data-act="rfset">Lists and settings</button></div></div></section>`;
+  <div class="row"><button class="btn accent sm" data-act="quizgo">🎯 Quick quiz</button>${it ? `<button class="btn soft sm" data-act="refresh" data-date="${today}">Today's refresher</button>` : ""}</div></div></section>`;
 }
 /* More for today: more jokes, and real games from the chapters */
 function moreJG() {

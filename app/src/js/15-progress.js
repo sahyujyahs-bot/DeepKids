@@ -254,13 +254,9 @@ function onTrackView() {
        ${extras.length ? `<details><summary class="sm">Extra topics done: ${extras.length}</summary>${extras.map((u) => `<button class="plain ylrow" data-act="chapter" data-k="${u.k}">✓ ${esc(chT(u))}</button>`).join("")}</details>` : ""}</div>`;
     })
     .join("");
-  const out = rows
+  return rows
     ? `<section class="sec"><div class="sech"><h3>How we compare with school</h3></div><div class="card ontrack"><p class="sm">This compares what ${esc(S.child || "your child")} has finished with what a child at school in the same class would have covered by today. Whenever you started, it is always measured against the whole school year. A topic here is one unit of the class, and each takes several lessons.</p><div class="yearstrip"><div class="ys-top"><b>${Math.round(Y.gone * 100)}%</b><span class="sm">of the school year has gone</span></div><div class="ysbar"><i style="width:${Math.round(Y.gone * 100)}%"></i>${[...Array(12)].map((_, k) => `<span>${MN[((S.yearStartMonth ?? 3) + k) % 12][0]}</span>`).join("")}</div><p class="xs muted">${fmt(Y.start)} to ${fmt(Y.end)} · Each subject below is measured against the class your child is working at.</p><label class="xs muted">School year starts in <select class="inp" style="width:auto" data-yearstart="1">${MN.map((n, i) => `<option value="${i}" ${(S.yearStartMonth ?? 3) === i ? "selected" : ""}>${n}</option>`).join("")}</select></label></div>${rows}</div></section>`
     : "";
-  // Unschooling has no school year to keep up with: the comparison is there for a curious moment, folded away
-  return S.unschool && out
-    ? `<details class="sec fxfold"><summary><b>How we compare with school</b></summary>${out}</details>`
-    : out;
 }
 function viewJourneyTabs() {
   const k = seg("journey"),
@@ -278,8 +274,14 @@ function viewJourneyTabs() {
         '<section class="sec"><div class="sech"><h3>By subject</h3></div>',
       )
       .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
-    h += `<div class="progrid">${subjects}${onTrackView()}</div>${rest}`;
-  } else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
+    // Unschooling: the subjects, then skills and life; the school comparison has its own section
+    h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${S.unschool ? lifeTab() : ""}${rest}`;
+  } else if (k === "compare")
+    h +=
+      (onTrackView() ||
+        `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
+      jPart("beyond");
+  else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
   else if (k === "life") h += lifeTab();
   else if (k === "work")
     h += `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
@@ -1989,7 +1991,17 @@ function viewJourney0() {
           ],
         ]
       : []),
-    ["beyond", JOURNEY_TABS.beyond, "Free exploring", blob("var(--gum)", 7, "happy", "", 'width="40" height="40"')],
+    // Unschooling shows this under School comparison instead
+    ...(S.unschool
+      ? []
+      : [
+          [
+            "beyond",
+            JOURNEY_TABS.beyond,
+            "Free exploring",
+            blob("var(--gum)", 7, "happy", "", 'width="40" height="40"'),
+          ],
+        ]),
   ];
   h += `<section class="sec">${rows.map(([k, t, s, b]) => `<button class="menurow" data-act="jrsheet" data-p="${k}">${b}<span><b>${t}</b><br><span class="xs muted">${s}</span></span>${icon("next")}</button>`).join("")}</section>`;
   h += rfCard();
