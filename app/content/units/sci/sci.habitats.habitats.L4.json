@@ -479,7 +479,7 @@
    "At her house she put the lumps in the basin and poured in water from the storage drum, water that had stood for a week. She set the basin in the shade of the neem tree. For two days nothing happened, except that the mud sank and the water cleared.",
    "On the fourth day Thenmozhi looked in and stepped back. The water was alive with specks. Some jerked along like tiny commas. A few were longer, pale and see-through, and they swam on their backs, rippling a row of legs.",
    "'Who put them in?' she said.",
-   "'Nobody,' said Mary. 'They were in the mud. The long ones are fairy shrimps. Their mothers laid eggs last December, before the water went. The eggs dried out with the mud. A dry egg like that can wait for years. When water comes, the egg hatches. In three weeks these will be grown and laying eggs of their own.'",
+   "'Nobody,' said Mary. 'They were in the mud. The long ones are fairy shrimps. Their mothers laid eggs last December, before the water went. The eggs dried out with the mud. A dry egg like that can wait for years. When water comes, the egg hatches. In about three weeks these will be grown and laying eggs of their own.'",
    "Anbu was quiet. Then he said, 'So we were playing cricket on top of them.'",
    "'On top of lakhs of them,' said Mary. 'And on seeds of water lily and grass. And on frogs, perhaps, deep down where the mud is still damp.'",
    "That evening Muthulakshmi paatti came past with her two goats. She had grown cucumbers on the tank bed every summer for forty years. Anbu told her what was in the basin.",
@@ -610,30 +610,11 @@
   ]
  },
  "playtest": {
-  "note": "Deep part only. The main investigation uses ice, so it works in any season. In hot weather the first cube may melt in 20 to 40 minutes, and in a cold season the last may take over two hours, so the child checks every 10 minutes and the write-up can wait. For a fair test each cube sits on the same kind of small plate, and each plate sits on a folded cloth or newspaper, so the surface below is the same everywhere. A stone floor would otherwise melt a cube fast by itself. The four spots should include one bright spot and one closed, shaded spot. If there is no direct sun that day, the differences are smaller but still appear between open air and a closed cupboard or an upturned bowl. No flame, no mains electricity and no hot water are used. A grown-up takes the ice from the freezer. Fact check 8 Dec 2026: 26 items listed, 9 checked this pass. 5 were fine (Mawsynram and Jaisalmer rainfall, Pallikaranai marsh, the 2023 open-ecosystems map and bustard count, Chilika 2000 and the Adyar eco-park, India coral bleaching in 1998 and 2016, Amur falcons in Nagaland), 1 corrected (Parmesan and Yohe: the 6 km figure comes from 99 species, from more than 1,700 studied), 3 softened (Soliga fires and lantana, Nilgiri plantation dates, Pallikaranai area now), 0 removed. The rest were not re-checked and stay in the verify list.",
+  "note": "Deep part only. The main investigation uses ice, so it works in any season. In hot weather the first cube may melt in 20 to 40 minutes, and in a cold season the last may take over two hours, so the child checks every 10 minutes and the write-up can wait. For a fair test each cube sits on the same kind of small plate, and each plate sits on a folded cloth or newspaper, so the surface below is the same everywhere. A stone floor would otherwise melt a cube fast by itself. The four spots should include one bright spot and one closed, shaded spot. If there is no direct sun that day, the differences are smaller but still appear between open air and a closed cupboard or an upturned bowl. No flame, no mains electricity and no hot water are used. A grown-up takes the ice from the freezer. Fact check 8 Dec 2026: 26 items listed, 9 checked this pass. 5 were fine (Mawsynram and Jaisalmer rainfall, Pallikaranai marsh, the 2023 open-ecosystems map and bustard count, Chilika 2000 and the Adyar eco-park, India coral bleaching in 1998 and 2016, Amur falcons in Nagaland), 1 corrected (Parmesan and Yohe: the 6 km figure comes from 99 species, from more than 1,700 studied), 3 softened (Soliga fires and lantana, Nilgiri plantation dates, Pallikaranai area now), 0 removed. The rest were not re-checked and stay in the verify list. Second fact check 10 Dec 2026: 18 confirmed, 0 corrected, 1 softened, 2 left.",
   "main_investigation": "The Four Corners Test. The child chooses four spots in the home (for example a bright windowsill, a shaded floor corner, under an upturned steel bowl, and inside a cupboard). At each spot the child guesses and then measures three conditions: heat, by the time an ice cube takes to melt, light, by how sharp the shadow of a pencil held 10 centimetres above white paper is, and dryness, by how long one teaspoon of water spread on a steel plate takes to dry. The child ranks the four spots and says who might live in each. About 40 minutes of work, with checks spread over two hours.",
   "verify": [
-   "Leh about 100 mm of rain and snow a year. Thar summer temperatures above 45 degrees Celsius. Dras winter temperatures.",
-   "Sea light depths: about 200 m for food-making, about 1,000 m for no sunlight. Oceans about 71 per cent of the surface.",
-   "Tolkappiyam: the five tinai, each named after a plant, and palai described as dried-out mountain or forest land. Kurinji flowering about once in twelve years. Neithal as a water lily.",
-   "Humboldt on Chimborazo in 1802. Whittaker's temperature and rainfall chart.",
-   "Weather thermometers placed about 1 to 2 metres above ground. Bare ground up to about 20 degrees hotter than air in sun. Typical ant length.",
-   "Jones, Lawton and Shachak 1994. Elephants digging for water in dry riverbeds. Termite mound chambers staying damp.",
-   "Teak leaf fall in Mudumalai.",
-   "Krakatau 1883: a single spider found nine months later, and forest within about fifty years.",
-   "Cowles 1899. Clements 1916 and Edith Clements's part. Gleason 1926 and the later acceptance of his view. Connell and Slatyer 1977.",
-   "Kaziranga's yearly floods and their part in keeping the grassland.",
-   "Mudappa and Raman's restoration near Valparai since about 2000.",
-   "Robert Elliot, 'Faking Nature', 1982.",
-   "Uexküll's dates and the tick's senses. Anekantavada as described.",
-   "Temperature fall of about 6 degrees per 1,000 metres. Ooty's height and the road distance from Coimbatore.",
-   "MacArthur and Wilson 1967. Yellowstone 1872. Forest Rights Act 2006.",
-   "Isha Upanishad verse 1, Tirukkural 16, Tao Te Ching 8 (paraphrases).",
-   "Human body: roughly equal numbers of bacterial and human cells, and gut bacteria outnumbering the people on Earth.",
-   "Story: fairy shrimp eggs surviving years in dry mud, hatching within days, adults in about three weeks, swimming on their backs. Tanks kept full losing such animals to fish.",
-   "Moong seeds sprouting in a warm cupboard within one or two days of soaking.",
-   "Soil under a cover staying damp longer than bare soil in the sun.",
-   "Rainfall figures used in the maths are labelled as examples and not as facts."
+   "Edith Clements's part in Frederic Clements's 1916 work on succession: the 1916 book and date are confirmed, her share was not reached (searched 'Edith Clements collaborator illustrator Plant Succession 1916' twice; the web search limit ran out). The card says only 'working with Edith Clements'.",
+   "MacArthur and Wilson 1967 and Yellowstone 1872: standard dates, not confirmed from a source this pass (web search limit reached). The Forest Rights Act 2006 is confirmed."
   ],
   "flashcard_words": [
    "habitat",

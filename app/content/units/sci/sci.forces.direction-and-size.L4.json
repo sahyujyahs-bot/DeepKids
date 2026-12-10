@@ -523,12 +523,12 @@
     "link": "He was writing arithmetic, not philosophy and not physics. The lesson's science uses his rule exactly. A force of plus 20 newtons and a force of minus 20 newtons make a net force of zero, and both forces are still there."
    },
    {
-    "source": "Tao Te Ching, chapter 11",
+    "source": "Tao Te Ching, the chapter on the wheel, the pot and the room",
     "teaching": "Thirty spokes share one hub. It is the empty space at the centre that makes the wheel useful.",
     "link": "Lao Tzu is pointing at the worth of what looks like nothing. A real cycle wheel gives a plain example. The spokes pull the rim inward from every direction, their pulls add to zero, and that balance is what keeps the wheel round."
    },
    {
-    "source": "Rig Veda 10.191, verse 2",
+    "source": "Rig Veda, the last hymn of the tenth book",
     "teaching": "Come together, speak together, and let your minds be of one accord.",
     "link": "The verse is about people meeting to decide things, not about ropes. The lesson shows a measurable case of what it describes: pulls that point the same way add fully, and pulls that point apart partly cancel."
    }
@@ -594,19 +594,15 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards run in one line: size, direction, number-only amounts against amounts with direction, the arrow, the scale, the place a force acts, then adding (same way, opposite ways, plus and minus, the zero case), then angles (the 3-4-5 case, the tip-to-tail rule, turning two pulls, splitting one pull), then uses, living beings, how true the arrow is, how arrows were invented, and what is not settled. No step needs flame, heat or mains electricity. Fact check 8 Dec 2026: 18 items checked. 6 fine (Hamilton's words scalar and vector, Stevin 1586, Newton and Varignon 1687, Feinerman's 2015 ant study, Lagrange's book with no figures, Tryon 1973), 2 corrected or softened (Bandra-Worli Sea Link 'first opened to traffic in 2009'; Gol Gumbaz 'built between the 1620s and 1656', since work stopped at the builder's death), 0 removed, 10 still unverified.",
+  "note": "Deep fields only. The cards run in one line: size, direction, number-only amounts against amounts with direction, the arrow, the scale, the place a force acts, then adding (same way, opposite ways, plus and minus, the zero case), then angles (the 3-4-5 case, the tip-to-tail rule, turning two pulls, splitting one pull), then uses, living beings, how true the arrow is, how arrows were invented, and what is not settled. No step needs flame, heat or mains electricity. Fact check 8 Dec 2026: 18 items checked. 6 fine (Hamilton's words scalar and vector, Stevin 1586, Newton and Varignon 1687, Feinerman's 2015 ant study, Lagrange's book with no figures, Tryon 1973), 2 corrected or softened (Bandra-Worli Sea Link 'first opened to traffic in 2009'; Gol Gumbaz 'built between the 1620s and 1656', since work stopped at the builder's death), 0 removed, 10 still unverified. Second fact check 10 Dec 2026: 4 confirmed (the five kinds of motion in the Vaisheshika Sutra, Brahmagupta's rules for fortunes, debts and zero in chapter 18, starch grains as the gravity sensor, and Jobst Brandt on spokes that stay in tension), 0 corrected, 1 softened (verse and chapter numbers removed from the two root texts), 6 left.",
   "main_investigation": "The Turning Pull test. Loop three identical rubber bands through one paper clip or key ring. Hook the 'answer band' over a door handle or a table leg. Two people each pull one of the other bands, always stretched to the same marked length (for example 12 centimetres against a ruler). Measure the answer band with the two pulls pointing the same way, at a right angle (use the corner of a book), spread like three fan blades, and opposite. Guess first, and do each three times. Backup if the bands are stiff: use thinner bands, or chain two together. The fan-blade case gives equal stretch in all three bands with any rubber, because of the even spread.",
   "verify": [
-   "Vaisheshika Sutra: the five kinds of motion (upward throwing, downward throwing, contraction, expansion, going), commonly cited as 1.1.7 (check a translation before adding a verse number).",
-   "Asian elephant mass of about 4,000 kilograms as a typical adult figure.",
-   "Brahmagupta's rules for fortunes, debts and zero in chapter 18 of the Brahmasphutasiddhanta, 628 CE.",
-   "Starch grains (statoliths) in root-tip cells as the gravity sensor.",
-   "Grassmann 1844, Gibbs and Heaviside in the 1880s, and the debate in Nature in the 1890s with Tait (check Crowe's history).",
-   "Spokes of a cycle wheel never pushing under load (check a book on the bicycle wheel, such as Jobst Brandt's).",
-   "Rig Veda 10.191.2 and Tao Te Ching 11 as paraphrased (check translations).",
-   "European distrust of negative numbers into the 1700s (check a history of mathematics).",
-   "Shore net hauling at Poovar with two ropes (the practice is real in south Kerala; the story's numbers are imagined).",
-   "A football kick of more than 1,000 newtons, and a doorbell press of about 1 newton, as rough figures."
+   "Rig Veda (the last hymn of book 10, second verse) and Tao Te Ching (chapter 11) as paraphrased: needs a reader of the text. The search did not reach them, so the verse and chapter numbers were taken out of the unit.",
+   "Asian elephant mass of about 4,000 kilograms as a typical adult figure: not re-searched in the second pass because the shared web search quota ran out.",
+   "Grassmann 1844, Gibbs and Heaviside in the 1880s, and the debate in Nature in the 1890s with Tait: not re-searched in the second pass because the shared web search quota ran out.",
+   "European distrust of negative numbers into the 1700s: not re-searched in the second pass because the shared web search quota ran out (one source notes Descartes calling negative roots 'false' in 1637).",
+   "Shore net hauling at Poovar with two ropes (the story's numbers are imagined): not re-searched in the second pass because the shared web search quota ran out.",
+   "A football kick of more than 1,000 newtons, and a doorbell press of about 1 newton, as rough figures: not re-searched in the second pass because the shared web search quota ran out."
   ],
   "flashcard_words": [
    "force",

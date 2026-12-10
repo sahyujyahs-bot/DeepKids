@@ -1,0 +1,38 @@
+{
+ "unit": "sci.order-chaos.chance.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Law of Large Numbers - Explained and Visualized",
+    "channel": "Jeremy Blitz-Jones",
+    "mins": 4,
+    "youtube": "MntX3zWNWec",
+    "why": "To watch the share of heads settle near one value as the number of tosses grows."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Check your intuition: The birthday problem",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "KtT_cgMzHx8",
+    "why": "To see why 23 people are enough for a good chance that two of them share a birthday."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "NEW RESULTS! Cosmic Quantum Bell Test",
+    "channel": "Physics Girl",
+    "mins": 11,
+    "youtube": "i6WxIblKVZI",
+    "why": "To see how scientists test whether the chance in quantum physics is built into nature."
+   }
+  }
+ ]
+}

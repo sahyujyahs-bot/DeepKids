@@ -1,0 +1,38 @@
+{
+ "unit": "sci.what-is-real.perception-and-reality.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Plato's Allegory of the Cave - Alex Gendler",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "1RWOpQXTltA",
+    "why": "To see the cave, the fire and the shadows told in animation, and the prisoner who leaves the cave."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How Bees See Flowers: The UV Bullseye on a Black-Eyed Susan",
+    "channel": "Nature Is Weird",
+    "mins": 9,
+    "youtube": "w3nFXs6EyTc",
+    "why": "To see the ultraviolet marks on a flower that bees can see and people cannot."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Tholpavakoothu | Kerala Shadow Puppetry | Padma Shri K. K. Ramachandra Pulavar",
+    "channel": "Unkept Miles",
+    "mins": 5,
+    "youtube": "dQDIk1VMKSY",
+    "why": "To see Kerala's leather shadow puppets lit from behind a cloth, the way the audience sees them."
+   }
+  }
+ ]
+}

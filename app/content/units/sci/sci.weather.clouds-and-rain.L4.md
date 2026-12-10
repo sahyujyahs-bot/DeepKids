@@ -73,7 +73,7 @@ The white of a cloud is liquid water, or ice. It is never water vapour, because 
 **Definition:** The dew point is the temperature at which a parcel of air is full of water vapour. Cooled below its dew point, the air gives up some vapour as liquid drops.
 
 Clear air is never fully dry. A box of air one metre long, wide and high can hold about 30 grams of water vapour at 30 degrees Celsius. At 10 degrees the same box can hold only about 9 grams. So if you cool full, hot air, some of its vapour has to come out as liquid. This change from gas to liquid is called condensation. The temperature at which it begins is called the dew point of that air. Damp air has a high dew point. Dry air has a low one.
-- e.g. In Kochi in July the dew point is often about 25 degrees Celsius, so a glass of cool water fogs at once.
+- e.g. In Kochi in July the dew point is often about 24 degrees Celsius, so a glass of cool water fogs at once.
 - e.g. In Leh in winter the air is so dry that the dew point is far below zero. Ice water in a steel tumbler may stay dry on the outside.
 - e.g. 30 grams of water is about six teaspoons. That much can hide in one cubic metre of hot, damp air.
 - **School textbooks and weather reports:** They say that hot air 'holds' more water, as if air were a sponge with room in it. The picture is easy to use and gives the right numbers.
@@ -179,7 +179,7 @@ Both ways of making rain need a deep cloud, and a deep cloud looks dark from bel
 Every cloud so far was made by rising air. Fog needs no rising. On a clear, still night the ground loses its heat to the sky. The air lying on the ground is cooled to its dew point, and drops form in it. That is the winter fog of Delhi, Lucknow and Patna. In the hills, fog is often a cloud that the wind has pushed against the slope. Fog drops are too small to fall as rain, but they stick to whatever they touch. Trees in the hill forests of the Nilgiris and Kodaikanal catch fog on their leaves. The drops join and drip to the soil, on days with no rain at all.
 - e.g. Dew is the same change without the cloud. Vapour turns to drops on cold grass and on parked scooters.
 - e.g. In the dry hills of Morocco and Chile, people hang large nets across the foggy wind. The drops run down into pipes and give villages drinking water.
-- e.g. Some beetles of the Namib Desert in Africa climb a sand dune on foggy mornings and stand with their backs to the wind. Fog gathers on their bodies and runs down to their mouths.
+- e.g. Some beetles of the Namib Desert in Africa climb a sand dune on foggy mornings. They stand head down, with their backs tilted up into the foggy wind. Fog gathers on their backs and runs down to their mouths.
 ### Can people make a cloud rain? Cloud seeding · *debated*
 **Definition:** Cloud seeding means adding specks, such as salt or silver iodide, to a cloud so that more drops or ice crystals form and grow.
 

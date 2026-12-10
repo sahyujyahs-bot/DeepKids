@@ -88,7 +88,7 @@ Here is the heart of it. Sound in air covers about 340 metres each second. A fas
 **Definition:** Pitch is how high or low a sound is. Frequency is the number of vibrations each second, measured in hertz. A warning sound is designed with a loudness, pitch and pattern that people notice quickly.
 
 Not every loud sound makes a good warning. Designers think about three things. The first is loudness, enough to be heard over traffic. The second is pitch, which is how high or low a sound is. Pitch depends on frequency, the number of vibrations each second, counted in hertz. Human ears are sharpest between about 2,000 and 5,000 hertz. The third is change. A steady hum is soon ignored, so a siren wails up and down. But millions of people are deaf or hard of hearing. So good warning systems add flashing lights, and pads that shake a pillow or a wrist.
-- e.g. A common ambulance siren sweeps up and down between roughly 500 and 1,800 hertz, again and again.
+- e.g. A common ambulance siren sweeps up and down over a wide band, usually somewhere between about 500 and 2,000 hertz, again and again.
 - e.g. Low sounds pass through car doors and walls better than high ones, so some sirens add a deep rumble.
 - e.g. A phone can be set to flash and shake for emergency alerts, as well as ring.
 - e.g. A warning that is too loud, too often, harms hearing and teaches people to stop listening.

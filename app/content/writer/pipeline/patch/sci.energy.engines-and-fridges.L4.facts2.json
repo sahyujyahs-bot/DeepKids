@@ -1,0 +1,30 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "In streets lined with air conditioners, the night air is up to about one degree hotter because of them, by the estimates of some city studies."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "A real result: most people feel the band slightly warmer on the lip than the band at rest. Quick stretching raises its temperature a little, by a degree or so, and the extra heat fades within a few seconds. Stretch fast and touch at once. Thick, wide bands show it best. If you feel nothing, use the backup below."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "A real result: most people feel the band slightly cooler on the lip than the band at rest. Shrinking quickly lowers its temperature a little, by a degree or so, and heat from your lip flows into it. This is a smaller feeling than the stretch, so try it a few times. Release without letting go: relax both hands together so that the band shrinks between them."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 7 confirmed, 1 corrected, 1 softened, 0 left."
+  }
+ ]
+}

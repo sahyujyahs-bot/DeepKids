@@ -154,6 +154,26 @@
   "sci.electricity.circuits.L5",
   "sci.senses.perception.L5",
   "sci.community.community-and-helpers.L4",
-  "sci.air.air-around-us.L5"
+  "sci.air.air-around-us.L5",
+  "sci.forces.air-water-resistance.L4",
+  "sci.forces.normal-force.L4",
+  "sci.forces.direction-and-size.L4",
+  "sci.motion.describing-motion.L4",
+  "sci.states.expanding-when-hot.L4",
+  "sci.states.plasma.L4",
+  "sci.energy.sources-and-saving.L4",
+  "sci.energy.engines-and-fridges.L4",
+  "sci.electricity.switches.L4",
+  "sci.magnets.compass-and-earth.L4",
+  "sci.light.light-in-space.L4",
+  "sci.sound.doppler-and-shock.L4",
+  "sci.habitats.where-life-lives.L4",
+  "sci.evolution.story-of-life.L4",
+  "sci.life-chemistry.molecules-of-life.L4",
+  "sci.life-chemistry.enzymes.L4",
+  "sci.order-chaos.chance.L4",
+  "sci.order-chaos.order-and-chaos.L4",
+  "sci.what-is-real.perception-and-reality.L4",
+  "sci.what-is-real.other-minds.L4"
  ]
 }

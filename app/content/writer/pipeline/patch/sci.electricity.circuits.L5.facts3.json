@@ -1,0 +1,22 @@
+{
+ "unit": "sci.electricity.circuits.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.1.explanation",
+   "value": "They favour the rope loop, because it shows at once that nothing is used up and that energy is passed on by the whole loop. They advise choosing one model and using it steadily, and knowing where it is strong and where it is weak."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Electron drift speed in a torch wire (well under 1 mm per second): the textbook sum gives about 0.02 to 0.1 mm per second for a torch current in thin copper wire, which agrees, but two searches brought no source to cite. The quiz uses only 'under a millimetre each second'."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 6 confirmed (Lodge, Heraclitus, the Samyutta Nikaya formula, Franklin and Volta, Fletcher, the 2021 video), 1 corrected (the Institute of Physics advises one model used steadily, not several), 0 softened, 1 left."
+  }
+ ]
+}

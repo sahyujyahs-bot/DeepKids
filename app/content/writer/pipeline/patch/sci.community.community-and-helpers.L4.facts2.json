@@ -1,0 +1,34 @@
+{
+ "unit": "sci.community.community-and-helpers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.0",
+   "value": "In 1984 the American biologist Gerald Wilkinson reported that vampire bats share food with relatives. They share just as much with roost mates who are likely to share back, even when those bats are not relatives."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "India has more than one and a half lakh post offices, most of them in villages. Many also keep savings accounts."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "By the usual account, the first cash machine opened at a bank in London in 1967, and India's first ATM was set up in Mumbai in 1987."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "India's first ATM in Mumbai in 1987 and the first cash machine in London in 1967: two searches brought no source, so the text now says 'by the usual account'.",
+    "Bezwada Wilson's birthplace (Kolar Gold Fields): two searches brought no source.",
+    "Standard reference dates and facts, not re-searched in the second pass because the shared web search quota ran out: honeybee job changes; Kropotkin 1902; Hamilton 1964; Dunbar 1992; Sumerian debt tablets; Aristotle's Politics book 1; Graeber 2011; Mitchell-Innes 1913; Knapp 1905; that the Arthashastra's coin officers are in book 2; cowries in Odisha into the early 1800s; punch-marked coins; Lydian coins; paper money in China; RBI 1935; Germany 1923 and Zimbabwe 2008; cardless cash, free-use limits and UPI abroad; typical interest rates; Schmandt-Besserat 1992; Henrich 2001; Aldrich; Hobbes 1651; Warneken and Tomasello 2006; Rogoff 2016; Waring 1988; Kuznets; Thich Nhat Hanh 1988."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 7 items confirmed in full and 6 in part from official and primary sources (Purananuru 192, Kural 211, Adam Smith, Kumarappa, post offices, anganwadis, panchayats, the 1993 and 2013 laws, the Kerala robot, Humphrey, the Arthashastra coin officers, Yap, Sher Shah, the language panel, the RBI rule on children of ten, Sweden 2021, the Time Use Survey, the Tarangire elephants, Lindenfors), 2 corrected (Wilkinson found sharing with relatives and with likely returners about equally; post offices are more than one and a half lakh), 1 softened (the ATM dates), 3 lines left."
+  }
+ ]
+}

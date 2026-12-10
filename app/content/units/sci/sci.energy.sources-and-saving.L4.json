@@ -137,7 +137,7 @@
    "examples": [
     "A gas stove gives far less smoke than a wood chulha for the same meal. So moving a kitchen to LPG or biogas protects the lungs of the cook.",
     "Biogas is made when bacteria break down cow dung and kitchen waste in a closed tank. They give off a gas that burns with a clean blue flame.",
-    "Making one unit of electricity from Indian coal burns roughly 600 to 700 grams of coal and releases close to a kilogram of carbon dioxide."
+    "Making one unit of electricity from Indian coal burns roughly 600 to 800 grams of coal and releases close to a kilogram of carbon dioxide."
    ],
    "perspectives": [
     {
@@ -240,7 +240,7 @@
    "examples": [
     "Cochin International Airport in Kerala has run on its own solar panels since 2015.",
     "A solar pump in a field lifts water whenever the Sun shines, which is also when crops are thirstiest.",
-    "Making a panel takes mined sand, metals and a good deal of energy. A panel gives that energy back in about one to three years and then works for 25 years or more."
+    "Making a panel takes mined sand, metals and a good deal of energy. A panel gives that energy back in about a year or two, sooner in sunny places, and then works for 25 years or more."
    ],
    "perspectives": [],
    "one_view": "The amount of sunlight reaching the ground and the output of panels are measured facts. How panels should be recycled at the end of their life is a practical problem still being worked out.",
@@ -277,7 +277,7 @@
      "explanation": "A nuclear station releases almost no carbon dioxide while running, works day and night in any weather, and needs very little fuel and land. They count it among the safest sources for the electricity it makes."
     },
     {
-     "who": "Opponents, including the fishing communities who protested at Kudankulam from 2011",
+     "who": "Opponents, including the fishing communities who have opposed the Kudankulam station since it was planned and protested in large numbers from 2011",
      "explanation": "The used fuel stays dangerous for many thousands of years and no country has yet stored it for that long. Accidents are rare but can empty a whole district, as at Chernobyl in 1986 and Fukushima in 2011. People who live beside a station carry the risk for everyone else."
     }
    ],
@@ -464,7 +464,7 @@
   "title": "Who Owns the Wind at Muppandal?",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set near Muppandal in Kanyakumari district, Tamil Nadu, where thousands of wind turbines stand in a gap in the Western Ghats. Ponni, Chellamma, Devan and Mariam are imagined. What is real: the strong winds of the pass, winnowing grain in the wind, the lignite mines and power stations at Neyveli, and the fact that the air behind a wind turbine moves more slowly. The figure of about two units for one turn of a large turbine in a good wind is an estimate.",
+  "note": "A made-up story set near Muppandal in Kanyakumari district, Tamil Nadu, where thousands of wind turbines stand in a gap in the Western Ghats. Ponni, Chellamma, Devan and Mariam are imagined. What is real: the strong winds of the pass, winnowing grain in the wind, the lignite mines and power stations at Neyveli, and the fact that the air behind a wind turbine moves more slowly. The figure of about two units for one turn of a large turbine in a good wind is an estimate. Two units a turn is for a large modern turbine of two megawatts or more. Most turbines at Muppandal are older and smaller, and give much less for each turn.",
   "text": [
    "The wind at Muppandal never asked anyone's permission. It came through the gap in the hills every afternoon from May to September, flattened the banana plants and slammed every door in the village.",
    "Ponni, who was nine, had grown up leaning into it. Her cousin Devan, who was eight and visiting from Neyveli, had not. He walked with one hand on his cap.",
@@ -475,7 +475,7 @@
    "'This is the only good the wind ever did us,' said Chellamma, 'until those came.' She tipped her chin at the three white towers in the next field. Their blades went round slowly, with a low whoosh at each pass. 'Now a company pays us rent for the corner of land they stand on. For sixty years the wind broke my bananas. Now it pays for your school.'",
    "A woman in a helmet was climbing down from a jeep by the nearest tower. This was Mariam, the technician, who came every month.",
    "Devan ran up to her. 'How much does one turn make?'",
-   "Mariam looked up at the blades and thought. 'This one, in a wind like today's? About two units for each turn. That is close to what your paatti's house uses in a whole day.'",
+   "Mariam looked up at the blades and thought. 'This is one of the big new ones. In a wind like today's? About two units for each turn. That is close to what your paatti's house uses in a whole day.'",
    "'One turn!' said Devan. 'My amma's power station burns a whole train of coal every day.'",
    "'Your amma's coal is also the Sun,' said Mariam. 'Old forests caught sunlight, and they were buried before your town or any town existed. She digs up sunshine that has waited three hundred million years. This wind is sunshine too. The Sun heated the land this morning, the hot air rose, and the sea air rushed in through the gap to fill the space. The wind you are leaning on is a few hours old.'",
    "Ponni worked it out slowly. 'So Devan's amma and you do the same work. She collects very old sunshine and you collect new sunshine.'",
@@ -524,13 +524,13 @@
   "teachings": [
    {
     "source": "Rig Veda 1.115.1",
-    "teaching": "The Sun has risen, the eye of the powers of light. The Sun is the self of all that moves and all that stands still.",
+    "teaching": "The bright face of the gods has risen, the eye of Mitra, Varuna and Agni. The Sun is the self of all that moves and all that stands still.",
     "link": "The poet says the Sun is the inner self of every moving and unmoving thing. This lesson's science found a narrower fact that points the same way. Nearly every movement on Earth, from wind to a running child, is driven by energy that came from the Sun."
    },
    {
     "source": "Chandogya Upanishad 3.1",
-    "teaching": "The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, the air between is the honeycomb, and the rays are the bees.",
-    "link": "Honey is food that has been gathered and stored. The text pictures the Sun as the store from which all beings feed, and the rays as the ones who carry it. Coal and wood are, quite literally, stored sunlight that we feed our fires with."
+    "teaching": "The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, the air between is the honeycomb, and the Sun's rays are the cells of the comb. The bees are the verses of the Rig Veda.",
+    "link": "Honey is food that has been gathered and stored. The text pictures the Sun as the store from which the gods feed, and the rays as the cells that hold it. Coal and wood are, quite literally, stored sunlight that we feed our fires with."
    },
    {
     "source": "The Haudenosaunee Thanksgiving Address, spoken at gatherings of the Haudenosaunee peoples of North America",
@@ -604,16 +604,10 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. This lesson avoids repeating the Class 5 lesson on the costs of each source and the Class 3 lesson on renewable and non-renewable stores. Its own line is tracing each source back to its origin, counting in watts and units, the turbine, timing and storage, and the rebound debate. The deep truth is close in subject to the Class 3 energy lesson's truth about sunlight digging a crater. It differs by being about the age of the sunlight and the word 'source', but a reviewer should compare the two. Main investigation: done at a sink or in a bathroom with a mug and a bucket. No flame, no mains, no hot water. Risk to check when the experiment is written: the wheel must turn freely on its axle and the thread must wind without slipping. A wheel of four or six plastic spoons or bottle-cap cups pushed into a cork or a cut section of plastic bottle, on a pencil or skewer resting in two notches, works. Pour the same mug of water from about 10 centimetres and from about 50 centimetres above the wheel and count the paper clips lifted, three tries each. Backup if the thread slips: count turns of the wheel while one mug empties. Water is caught in the bucket and used for plants or mopping. Fact check 10 Dec 2026: 27 items listed; 8 checked by search. Fine: coal about 74.7 percent, hydro 7.7 percent and wind about 4.8 percent of India's 2023-24 electricity (CEA); per person 1,395 to 1,400 units against a world average of about 3,358 (CEA, 2021 data); the United States at about 12,500 to 13,000 against India's 1,255 to 1,331, which supports 'about ten times'; UJALA with more than 36 crore bulbs; the Bureau of Energy Efficiency star label from 2006; Silent Valley a national park from 1984; Sugathakumari's part; great Indian bustards and power lines (Wildlife Institute of India). Corrected 1: Chandogya Upanishad 3.1 teaching now has the rays as bees, the air as the honeycomb. Softened 2: the pressure cooker 'about half' and the rebound figure. The other dates (Betz, Lanchester, Noether, Keeling, Bhaskara II, Sivasamudram) were not searched.",
+  "note": "Deep fields only. This lesson avoids repeating the Class 5 lesson on the costs of each source and the Class 3 lesson on renewable and non-renewable stores. Its own line is tracing each source back to its origin, counting in watts and units, the turbine, timing and storage, and the rebound debate. The deep truth is close in subject to the Class 3 energy lesson's truth about sunlight digging a crater. It differs by being about the age of the sunlight and the word 'source', but a reviewer should compare the two. Main investigation: done at a sink or in a bathroom with a mug and a bucket. No flame, no mains, no hot water. Risk to check when the experiment is written: the wheel must turn freely on its axle and the thread must wind without slipping. A wheel of four or six plastic spoons or bottle-cap cups pushed into a cork or a cut section of plastic bottle, on a pencil or skewer resting in two notches, works. Pour the same mug of water from about 10 centimetres and from about 50 centimetres above the wheel and count the paper clips lifted, three tries each. Backup if the thread slips: count turns of the wheel while one mug empties. Water is caught in the bucket and used for plants or mopping. Fact check 10 Dec 2026: 27 items listed; 8 checked by search. Fine: coal about 74.7 percent, hydro 7.7 percent and wind about 4.8 percent of India's 2023-24 electricity (CEA); per person 1,395 to 1,400 units against a world average of about 3,358 (CEA, 2021 data); the United States at about 12,500 to 13,000 against India's 1,255 to 1,331, which supports 'about ten times'; UJALA with more than 36 crore bulbs; the Bureau of Energy Efficiency star label from 2006; Silent Valley a national park from 1984; Sugathakumari's part; great Indian bustards and power lines (Wildlife Institute of India). Corrected 1: Chandogya Upanishad 3.1 teaching now has the rays as bees, the air as the honeycomb. Softened 2: the pressure cooker 'about half' and the rebound figure. The other dates (Betz, Lanchester, Noether, Keeling, Bhaskara II, Sivasamudram) were not searched. Second fact check 10 Dec 2026: 5 confirmed, 3 corrected, 2 softened, 1 left.",
   "main_investigation": "The Water Wheel Lift: build a small water wheel that winds up a thread, pour the same mug of water onto it from a low height and from a high height, and find out which lifts more paper clips.",
   "verify": [
-   "Several lakh deaths a year in India linked to household smoke (Global Burden of Disease, Lancet Planetary Health papers)",
-   "Heat per kilogram: dry wood and Indian coal about 4 to 5 units, LPG about 13, petrol about 9 per litre",
-   "About 600 to 700 grams of Indian coal and close to a kilogram of carbon dioxide for each unit of electricity (CEA carbon dioxide baseline database)",
-   "Kudankulam protests dated from 2011, Cochin airport solar since 2015, and a panel repaying its energy in one to three years",
-   "Rebound size for homes and cars (Gillingham and others, 2016): the text now says only 'a part of the saving'",
-   "The Prashna Upanishad linking prana with the Sun, and the wording of Rig Veda 1.115.1, Chandogya Upanishad 3.1 and the Haudenosaunee Thanksgiving Address against a translation",
-   "Story estimate: about two units for one turn of a large modern turbine in a good wind, and whether turbines of that size stand at Muppandal"
+   "Story: whether turbines of two megawatts or more stand at Muppandal itself. Searched 'Muppandal wind farm turbine sizes' and repowering reports (GIZ, Mongabay): most machines there are older ones of 220 to 500 kilowatts, and no list of larger ones was found. The story note now says the two units a turn is for a large modern turbine."
   ],
   "flashcard_words": [
    "energy",

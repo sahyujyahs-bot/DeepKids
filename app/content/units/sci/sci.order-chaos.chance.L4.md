@@ -681,9 +681,9 @@ Arputham akka pulled the net tight. Out past the breakwater, the rain was still 
    **Answer:** Very many tickets give very many chances. *Why:* A tiny chance times a very large number of tickets makes a win likely somewhere. It does not mean any one ticket is lucky.
 
 ## Videos
-- **A video that shows a coin or die rolled thousands of times so the fraction settles** (To be found, 5 min) id `to find`: To see the settling of a measured chance as the number of tries grows. *Check:* Search for a short demonstration of the law of large numbers. Preview it and check it shows a running fraction settling, before adding the id.
-- **A video on the birthday problem with 23 people** (To be found, 6 min) id `to find`: To see why a shared birthday among 23 people is about as likely as not. *Check:* Search for a clear video that counts the 253 pairs. Preview it before adding the id.
-- **A video on the double-slit or Bell test for quantum chance, for a general audience** (To be found, 10 min) id `to find`: To see how scientists test whether the chance in quantum physics is built into nature. *Check:* Search for a general-audience video on the 2022 Nobel Prize in Physics. Preview it for accuracy and length before adding the id.
+- **Law of Large Numbers - Explained and Visualized** (Jeremy Blitz-Jones, 4 min) id `MntX3zWNWec`: To watch the share of heads settle near one value as the number of tosses grows. *Check:* 
+- **Check your intuition: The birthday problem** (TED-Ed, 5 min) id `KtT_cgMzHx8`: To see why 23 people are enough for a good chance that two of them share a birthday. *Check:* 
+- **NEW RESULTS! Cosmic Quantum Bell Test** (Physics Girl, 11 min) id `i6WxIblKVZI`: To see how scientists test whether the chance in quantum physics is built into nature. *Check:* 
 
 ## Quiz
 1. (mcq) Which describes a probability of 0.25?  

@@ -283,7 +283,7 @@ On the fourth day Thenmozhi looked in and stepped back. The water was alive with
 
 'Who put them in?' she said.
 
-'Nobody,' said Mary. 'They were in the mud. The long ones are fairy shrimps. Their mothers laid eggs last December, before the water went. The eggs dried out with the mud. A dry egg like that can wait for years. When water comes, the egg hatches. In three weeks these will be grown and laying eggs of their own.'
+'Nobody,' said Mary. 'They were in the mud. The long ones are fairy shrimps. Their mothers laid eggs last December, before the water went. The eggs dried out with the mud. A dry egg like that can wait for years. When water comes, the egg hatches. In about three weeks these will be grown and laying eggs of their own.'
 
 Anbu was quiet. Then he said, 'So we were playing cricket on top of them.'
 

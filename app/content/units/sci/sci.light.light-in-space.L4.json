@@ -57,8 +57,8 @@
      "explanation": "He taught that the Moon is a body like the Earth and shines with light from the Sun. He was put on trial in Athens for his teachings about the sky."
     },
     {
-     "who": "Ibn al-Haytham, in Cairo, in a work on the light of the Moon written about 1000 CE",
-     "explanation": "He argued that the Moon cannot be a smooth mirror, or we would see only a small bright image of the Sun on it. Each point of its rough surface must send sunlight out in every direction."
+     "who": "Ibn al-Haytham, in Cairo, in a work on the light of the Moon written in the early 1000s CE",
+     "explanation": "He argued that the Moon cannot be a smooth mirror, or we would see only a small bright image of the Sun on it. Each point of its lit surface must send sunlight out in every direction."
     }
    ],
    "art": "The Sun, the Moon and a child on the Earth, with one ray going from the Sun to the Moon and a second, thinner ray turning from the Moon to the child's eye.",
@@ -343,7 +343,7 @@
    "concept": "Planets make a little light of their own, mostly of kinds our eyes cannot see",
    "status": "defined",
    "definition": "Anything that has heat gives off infrared light, which our eyes cannot see. Planets also make small amounts of visible light in lightning, auroras, volcanoes and city lamps.",
-   "description": "So is it strictly true that planets make no light? Not quite. Anything that holds heat gives off a kind of light called infrared, which is beyond the red that our eyes can see. Every planet glows in infrared, by night as well as by day. Jupiter gives off nearly twice as much energy this way as it receives from the Sun. It is still slowly losing the heat of its making. Planets also make a little visible light. Lightning flashes on Jupiter and on Earth. Volcanoes glow on Io, a moon of Jupiter. And the night side of the Earth is dotted with the lamps of cities.",
+   "description": "So is it strictly true that planets make no light? Not quite. Anything that holds heat gives off a kind of light called infrared, which is beyond the red that our eyes can see. Every planet glows in infrared, by night as well as by day. Jupiter gives off more energy this way than it receives from the Sun, between one and a half and two times as much. It is still slowly losing the heat of its making. Planets also make a little visible light. Lightning flashes on Jupiter and on Earth. Volcanoes glow on Io, a moon of Jupiter. And the night side of the Earth is dotted with the lamps of cities.",
    "examples": [
     "Seen from space, India at night is traced out in light, with the Ganga plain and the coasts brightest.",
     "The night side of Venus has been photographed glowing faintly, from the heat of its surface shining up through gaps in the cloud.",
@@ -441,7 +441,7 @@
   },
   {
    "claim": "The Moon gives out light of its own.",
-   "who": "Some scholars of the ancient world, including the Babylonian priest Berossus, who is reported to have taught that half the Moon is fiery",
+   "who": "Some scholars of the ancient world, including the Babylonian priest Berossus, who is reported to have taught that the Moon is a ball with one shining half",
    "for": "The Moon looks like a lamp. In a total eclipse it does not vanish but glows a dull red, which seemed to show a light of its own.",
    "against": "The Moon's phases match exactly what a dark ball lit by the Sun would show. The red glow in an eclipse is sunlight bent through the Earth's air onto the Moon. Rock brought back from the Moon is dark grey and does not glow.",
    "status": "rejected",
@@ -536,7 +536,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "To the eye, the Moon and the planets are lamps. For thousands of years many people took them to be exactly that, and it was a fair reading of what they saw. The first doubts came from the Moon's changing shape. About 450 BCE the Greek thinker Anaxagoras taught that the Moon is a body like the Earth, lit by the Sun. In 499 CE Aryabhata, in Bihar, wrote that the Earth, the Moon and the planets are each half bright and half dark. He explained eclipses by shadows. About 1000 CE, in Cairo, Ibn al-Haytham argued that the Moon's rough surface must scatter sunlight in all directions. But the planets stayed in doubt, because to the eye they are only points. In 1610 Galileo turned a telescope on Venus and saw phases like the Moon's. A body that shows phases is a dark ball lit from one side. In the 1860s astronomers spread the light of planets into colours and found the same pattern of dark lines as in sunlight. After that there was no doubt that the planets shine by light borrowed from the Sun.",
+  "story": "To the eye, the Moon and the planets are lamps. For thousands of years many people took them to be exactly that, and it was a fair reading of what they saw. The first doubts came from the Moon's changing shape. About 450 BCE the Greek thinker Anaxagoras taught that the Moon is a body like the Earth, lit by the Sun. In 499 CE Aryabhata, in Bihar, wrote that the Earth, the Moon and the planets are each half bright and half dark. He explained eclipses by shadows. In the early 1000s CE, in Cairo, Ibn al-Haytham argued that every point of the Moon's lit surface sends sunlight out in all directions. But the planets stayed in doubt, because to the eye they are only points. In 1610 Galileo turned a telescope on Venus and saw phases like the Moon's. A body that shows phases is a dark ball lit from one side. In the 1860s astronomers spread the light of planets into colours and found the same pattern of dark lines as in sunlight. After that there was no doubt that the planets shine by light borrowed from the Sun.",
   "who": "Anaxagoras, Aryabhata, Ibn al-Haytham, Galileo Galilei",
   "when": "About 450 BCE to the 1860s",
   "wrong_idea": "People held that the Moon and the planets shine with their own light, as lamps do. It was believable because they look exactly like lamps, and nothing in a point of light shows where the light was made. The Moon's phases, and then the phases of Venus in a telescope, showed dark balls lit from one side."
@@ -633,26 +633,9 @@
   ]
  },
  "playtest": {
-  "note": "Checked as if done in a city flat at night, or in a windowless bathroom by day. The test needs a room dark enough that a hand is hard to see. In clean air a torch beam is nearly invisible from the side. In a dusty or humid room it shows faintly, and the lesson treats that as a finding about dust, not a failure. The spreading rule was checked by arithmetic: a patch at two steps is twice as wide and twice as tall as at one step. A phone torch works. No laser pointer is used. The lesson says twice that nobody should ever look at the Sun, and no step asks the child to look towards the Sun or to search the daytime sky. The torch is never pointed at eyes. The lesson uses 'heat' throughout. No pointer is made to any other lesson. Fact check 8 Dec 2026: 21 items listed; 5 checked against sources and found fine (Aryabhatiya Gola verses 5 and 37 in Clark's and Shukla's translations, Chandrayaan-3, Juno panels about 9 metres and 400 to 500 watts, Voyager 1 reached one light-day on 18 November 2026); 1 corrected (Mars shows at least about five-sixths lit, not seven-eighths); the Voyager line was updated to 'a full day'. The rest are left for a person to confirm.",
+  "note": "Checked as if done in a city flat at night, or in a windowless bathroom by day. The test needs a room dark enough that a hand is hard to see. In clean air a torch beam is nearly invisible from the side. In a dusty or humid room it shows faintly, and the lesson treats that as a finding about dust, not a failure. The spreading rule was checked by arithmetic: a patch at two steps is twice as wide and twice as tall as at one step. A phone torch works. No laser pointer is used. The lesson says twice that nobody should ever look at the Sun, and no step asks the child to look towards the Sun or to search the daytime sky. The torch is never pointed at eyes. The lesson uses 'heat' throughout. No pointer is made to any other lesson. Fact check 8 Dec 2026: 21 items listed; 5 checked against sources and found fine (Aryabhatiya Gola verses 5 and 37 in Clark's and Shukla's translations, Chandrayaan-3, Juno panels about 9 metres and 400 to 500 watts, Voyager 1 reached one light-day on 18 November 2026); 1 corrected (Mars shows at least about five-sixths lit, not seven-eighths); the Voyager line was updated to 'a full day'. The rest are left for a person to confirm. Second fact check 10 Dec 2026: 13 confirmed, 1 corrected, 2 softened, 0 left.",
   "main_investigation": "The Ball in the Beam Test: in a dark room a torch is laid on a pile of books so its beam crosses the room and lands on a far wall or out through an open door. The child stands to the side and first predicts and checks whether the beam itself can be seen. Then the child holds, in turn, a white ball, a ball wrapped in a black sock, a ball wrapped in foil and a grey stone at the same spot in the beam, and ranks how bright each looks, three times each. Then the white ball is held at one, two and three steps from the torch, and the width of the torch's patch on a sheet of paper is measured at each distance. Backup if the room cannot be made dark: do the test inside a large cardboard carton with a viewing slit cut in the side. Backup if the torch has a very wide beam: tape a card tube round its front.",
-  "verify": [
-   "Sunlight strength at each planet compared with Earth: Mercury about 6.7 times, Venus about 1.9, Mars about 0.43, Jupiter about 1/27, Saturn about 1/90, Uranus about 1/370, Neptune about 1/900 (check the NASA planetary fact sheets).",
-   "Albedos: Moon about 12 per cent, Earth about 30 per cent, Venus about three-quarters, Enceladus about four-fifths or more (check the NASA fact sheets, noting which kind of albedo is quoted).",
-   "Ibn al-Haytham's treatise on the light of the Moon and its argument (check a history of Arabic optics such as A. I. Sabra's work).",
-   "Leonardo da Vinci's explanation of earthshine, about 1510, in the Codex Leicester.",
-   "Sunlight on a mirror the size of a badminton court pushes with about the weight of a few grains of rice (about 9 millionths of a newton per square metre on a perfect mirror near the Earth, times about 82 square metres, check the arithmetic and the weight of a rice grain).",
-   "IKAROS opened a 14-metre sail in 2010 (check the Japan Aerospace Exploration Agency page).",
-   "Jupiter gives off nearly twice the energy it receives from the Sun (check a planetary science textbook, figures of about 1.7 are quoted).",
-   "Mercury day side about 430 degrees Celsius and night side about minus 180, Venus about 465 (NASA fact sheets).",
-   "The Earth's deepest shadow reaches about 14 lakh kilometres.",
-   "Mars never shows less than about seven-eighths of its disc lit.",
-   "From the nearest star system the Sun would appear in Cassiopeia.",
-   "The capped-eyes dung beetle experiments and the 2013 planetarium study (check Dacke and others, 2013).",
-   "Berossus is reported to have taught that the Moon is half fiery (check Vitruvius, 'On Architecture', book 9).",
-   "Clyde Tombaugh found Pluto in 1930 and had built his own telescopes on the family farm.",
-   "The Sun's brightness varies by about a tenth of one per cent over the 11-year cycle, measured from satellites since 1978.",
-   "Pluto's noon is about as bright as the Earth's sky shortly after sunset (check NASA's 'Pluto Time' page)."
-  ],
+  "verify": [],
   "flashcard_words": [
    "solar system",
    "star",

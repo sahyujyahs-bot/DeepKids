@@ -1,0 +1,15 @@
+{
+ "unit": "sci.classification.keys-and-kingdoms.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 6 confirmed, 0 corrected, 0 softened, 0 left."
+  }
+ ]
+}

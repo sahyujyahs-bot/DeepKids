@@ -50,7 +50,7 @@
    "definition": "The dew point is the temperature at which a parcel of air is full of water vapour. Cooled below its dew point, the air gives up some vapour as liquid drops.",
    "description": "Clear air is never fully dry. A box of air one metre long, wide and high can hold about 30 grams of water vapour at 30 degrees Celsius. At 10 degrees the same box can hold only about 9 grams. So if you cool full, hot air, some of its vapour has to come out as liquid. This change from gas to liquid is called condensation. The temperature at which it begins is called the dew point of that air. Damp air has a high dew point. Dry air has a low one.",
    "examples": [
-    "In Kochi in July the dew point is often about 25 degrees Celsius, so a glass of cool water fogs at once.",
+    "In Kochi in July the dew point is often about 24 degrees Celsius, so a glass of cool water fogs at once.",
     "In Leh in winter the air is so dry that the dew point is far below zero. Ice water in a steel tumbler may stay dry on the outside.",
     "30 grams of water is about six teaspoons. That much can hide in one cubic metre of hot, damp air."
    ],
@@ -294,7 +294,7 @@
    "examples": [
     "Dew is the same change without the cloud. Vapour turns to drops on cold grass and on parked scooters.",
     "In the dry hills of Morocco and Chile, people hang large nets across the foggy wind. The drops run down into pipes and give villages drinking water.",
-    "Some beetles of the Namib Desert in Africa climb a sand dune on foggy mornings and stand with their backs to the wind. Fog gathers on their bodies and runs down to their mouths."
+    "Some beetles of the Namib Desert in Africa climb a sand dune on foggy mornings. They stand head down, with their backs tilted up into the foggy wind. Fog gathers on their backs and runs down to their mouths."
    ],
    "one_view": "Fog is measured and forecast daily for trains and aeroplanes, and how it forms is agreed.",
    "art": "A hill forest in fog with drops falling from leaves onto wet soil, and beside it a fog net on a dry hillside with water running into a pot.",
@@ -631,20 +631,10 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is designed to need no flame, no hot water and no thermometer. It compares steel tumblers of tap water, half tap and half fridge water, and ice water, and times when fog first appears on each. The result depends on the day's dampness, which is the point. In very dry air (a North Indian winter, or an air-conditioned room) even ice water may not fog. The backup is to do the test in a bathroom a few minutes after someone has bathed, or in the kitchen after cooking. The deep truth refers to wiping the fog and watching it return, so the investigation must include that step. Thunder safety is mentioned once. No family shape is assumed in any card.\n\nFact check 8 Dec 2026: 26 specific claims checked by web search (Howard, Aitken, Simpson and Riehl, Schaefer, CAIPEEX IV, US National Research Council 2003, Bear and Thomas, Sands 1982, asperitas and the Cloud Atlas, Chandogya 5.10.5 to 5.10.6, Thirukkural 12, Agumbe and Mawsynram rainfall, and others). 20 were fine, 1 corrected (Cloud Atlas wording, in review), 5 softened (NRC 'fifty years', Varahamihira's six and a half months, Bergeron's trees, the CLOUD result, Lamarck wording), 0 removed. 11 items are left unverified, listed above.",
+  "note": "Deep fields only. The main investigation is designed to need no flame, no hot water and no thermometer. It compares steel tumblers of tap water, half tap and half fridge water, and ice water, and times when fog first appears on each. The result depends on the day's dampness, which is the point. In very dry air (a North Indian winter, or an air-conditioned room) even ice water may not fog. The backup is to do the test in a bathroom a few minutes after someone has bathed, or in the kitchen after cooking. The deep truth refers to wiping the fog and watching it return, so the investigation must include that step. Thunder safety is mentioned once. No family shape is assumed in any card.\n\nFact check 8 Dec 2026: 26 specific claims checked by web search (Howard, Aitken, Simpson and Riehl, Schaefer, CAIPEEX IV, US National Research Council 2003, Bear and Thomas, Sands 1982, asperitas and the Cloud Atlas, Chandogya 5.10.5 to 5.10.6, Thirukkural 12, Agumbe and Mawsynram rainfall, and others). 20 were fine, 1 corrected (Cloud Atlas wording, in review), 5 softened (NRC 'fifty years', Varahamihira's six and a half months, Bergeron's trees, the CLOUD result, Lamarck wording), 0 removed. 11 items are left unverified, listed above.\n\nSecond fact check 10 Dec 2026: 10 confirmed, 0 corrected, 1 softened, 1 left (Kochi's July dew point; the Namib beetle sentence was also made clearer: they stand head down with their backs tilted into the wind).",
   "main_investigation": "The Dew Line Test uses three steel tumblers of water at different coldness. It finds how cold the room's air must get before drops form, with a wipe-and-return step.",
   "verify": [
-   "Tamil cloud words mugil, kondal, ezhili, kaar and their senses.",
-   "Kalidasa, Meghaduta: the unit says only 'near the start of the poem' for the cloud as a meeting of smoke, light, water and wind; the verse number was not confirmed.",
-   "Bergeron's frosted-trees fog story is told in many histories but the original source was not found.",
-   "Varahamihira's Brihat Samhita sayings on clouds and rain months ahead (the exact days were removed from the unit).",
-   "Lamarck's French cloud names in 1802.",
-   "Namib beetle fog-basking; fog nets in Morocco and Chile; fog drip under Nilgiris and Palani shola trees.",
-   "Titan methane rain and Cassini darkening; Mars Orbiter Mission cloud pictures.",
-   "Lindzen's iris idea 2001 and the CERN CLOUD cosmic-ray result as worded in the challenging view.",
-   "Anna Mani's instrument work from the 1950s.",
-   "Height bands as rounded for this unit: low below about 2 km, middle about 2 to 7 km, high above about 7 km.",
-   "Cumulonimbus tops of 12 to 16 km over India; Ooty and Coimbatore heights; Kochi July dew point of about 25 degrees."
+   "Kochi's July dew point, now 'about 24 degrees Celsius': one weather-history table gave an average of 75 degrees Fahrenheit but did not clearly mark the month, and no weather-office figure was found. Searched 'Kochi July average dew point' and 'Kochi dew point July muggy'."
   ],
   "flashcard_words": [
    "cloud",

@@ -297,7 +297,7 @@
     },
     {
      "who": "Teachers at the Institute of Physics in Britain, in their guidance for schools",
-     "explanation": "They favour the rope loop, because it shows at once that nothing is used up and that energy is passed on by the whole loop. They advise using more than one model and asking pupils where each breaks down."
+     "explanation": "They favour the rope loop, because it shows at once that nothing is used up and that energy is passed on by the whole loop. They advise choosing one model and using it steadily, and knowing where it is strong and where it is weak."
     }
    ],
    "art": "Two panels: a pump pushing water round a pipe loop with one narrow section, and two children holding a loop of rope, one pulling and one gripping.",
@@ -605,17 +605,10 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The hands-on parts are to be written from these cards. The main investigation uses only cells, never mains electricity, and no flame or heat. Use two AA cells (3 volts in all) and two small torch lamps of the same rating, so the lamps glow visibly in series. If the family has only LEDs, the order test still works with two LEDs of the same colour and a 3 volt coin cell, but each LED must face the right way and two LEDs in series may need more than 3 volts, so torch lamps are the safer choice. Two lamps that look the same can differ in brightness. The steps must have the child swap the lamps' places, so a difference that moves with the lamp is seen to belong to the lamp and not to the position. Foil strips must be pressed firmly on the cell ends. Never join the two ends of a cell with foil alone, because the foil and cell get hot. Pointers to the parallel layout are kept to one line because another lesson covers it.\n\nFact check 8 Dec 2026: 28 items checked. 15 fine (Beck, Korzybski, Box 1976, Kirchhoff, Ohm and Copley Medal, de Santana 860 volts, Chatterjee, Volta's 'artificial electric organ', Holonyak, Poynting, Vaisheshika 5.1.15 and others from standard references), 5 corrected or softened (Feynman's remark is from a 1983 BBC interview, not the Lectures; Clarke filed the patent in 1921; the Baghdad jar's voltage range, age and the archaeologists' view; Millikan date; snail speed), 0 removed, 8 still unverified.",
+  "note": "Deep fields only. The hands-on parts are to be written from these cards. The main investigation uses only cells, never mains electricity, and no flame or heat. Use two AA cells (3 volts in all) and two small torch lamps of the same rating, so the lamps glow visibly in series. If the family has only LEDs, the order test still works with two LEDs of the same colour and a 3 volt coin cell, but each LED must face the right way and two LEDs in series may need more than 3 volts, so torch lamps are the safer choice. Two lamps that look the same can differ in brightness. The steps must have the child swap the lamps' places, so a difference that moves with the lamp is seen to belong to the lamp and not to the position. Foil strips must be pressed firmly on the cell ends. Never join the two ends of a cell with foil alone, because the foil and cell get hot. Pointers to the parallel layout are kept to one line because another lesson covers it.\n\nFact check 8 Dec 2026: 28 items checked. 15 fine (Beck, Korzybski, Box 1976, Kirchhoff, Ohm and Copley Medal, de Santana 860 volts, Chatterjee, Volta's 'artificial electric organ', Holonyak, Poynting, Vaisheshika 5.1.15 and others from standard references), 5 corrected or softened (Feynman's remark is from a 1983 BBC interview, not the Lectures; Clarke filed the patent in 1921; the Baghdad jar's voltage range, age and the archaeologists' view; Millikan date; snail speed), 0 removed, 8 still unverified. Second fact check 10 Dec 2026: 6 confirmed (Lodge, Heraclitus, the Samyutta Nikaya formula, Franklin and Volta, Fletcher, the 2021 video), 1 corrected (the Institute of Physics advises one model used steadily, not several), 0 softened, 1 left.",
   "main_investigation": "The Order Test: draw the diagram of a series loop with two cells, a paper-clip switch and two small lamps of the same kind. Predict from the diagram which lamp will be brighter and where the switch must go. Then build it, move the switch to three positions, swap the lamps, and record what changes.",
   "verify": [
-   "The Institute of Physics (UK) recommends the rope loop model, and advises using more than one model.",
-   "Oliver Lodge's 'Modern Views of Electricity' (1889): that he used cords, beads and fluid as models of circuits.",
-   "Heraclitus fragment B103 (Diels-Kranz): the exact wording of the translation.",
-   "Samyutta Nikaya book 12 (Nidana-samyutta): the exact wording of the 'when this is, that is' formula.",
-   "Franklin's use of 'battery' and plus and minus (1740s) and Volta's study of electric fish.",
-   "Fletcher's missing credit in Millikan's oil drop work: how far the credit went to Millikan alone.",
-   "Electron drift speed in a torch wire (well under 1 mm per second) and the garden snail speed (a millimetre or more each second): check with a source.",
-   "That a science video of recent years set off a public argument about where energy flows in a circuit."
+   "Electron drift speed in a torch wire (well under 1 mm per second): the textbook sum gives about 0.02 to 0.1 mm per second for a torch current in thin copper wire, which agrees, but two searches brought no source to cite. The quiz uses only 'under a millimetre each second'."
   ],
   "flashcard_words": [
    "circuit",

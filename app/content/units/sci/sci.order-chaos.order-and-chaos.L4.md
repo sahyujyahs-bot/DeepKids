@@ -659,9 +659,9 @@ The light went. The flock dropped into the reeds all at once, like one curtain c
    **Answer:** False. *Why:* False. Physicists still disagree. Some say it is a limit of our sums, and others say there are new laws at each level.
 
 ## Videos
-- **A video that explains the butterfly effect and Lorenz's weather model for a general audience** (To be found, 8 min) id `to find`: To see how a rounding of a few decimal places changed a computer's weather. *Check:* Search for a clear explainer on Edward Lorenz and the butterfly effect. Preview it for accuracy, and check that it does not say a butterfly causes a storm, before adding the id.
-- **A video of a starling murmuration with an explanation of the neighbour rule** (To be found, 5 min) id `to find`: To see a flock turn with no leader and hear how each bird follows the birds near them. *Check:* Search for a murmuration film that explains the local-rule idea. Preview it before adding the id.
-- **A video of a double pendulum swung twice from nearly the same start** (To be found, 4 min) id `to find`: To see two nearly equal starts drift far apart. *Check:* Search for a short double-pendulum demonstration with two pendulums side by side. Preview it before adding the id.
+- **A simple guide to chaos theory** (BBC World Service, 5 min) id `r_ahZOgPTsk`: To see how a tiny difference at the start can grow into a very different result, which is why long forecasts fail. *Check:* 
+- **The Mysterious Black Clouds of Birds: Murmurations Explained** (SciShow, 4 min) id `12OpmG_wQh4`: To see a flock of starlings turn as one with no leader, each bird following the birds near them. *Check:* 
+- **Double Pendulum** (stevenbtroy, 2 min) id `U39RMUzCjiU`: To see a double pendulum swing in a way that is hard to predict, so small differences at the start grow. *Check:* 
 
 ## Quiz
 1. (mcq) A marble let go inside a bowl ends at the bottom. On a dome, it leaves in many directions. What explains this?  

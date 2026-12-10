@@ -1,0 +1,35 @@
+{
+ "unit": "sci.habitats.city-nature.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "More than half of all people living in towns and cities since about 2007.",
+    "Chennai floods of November and December 2015. Flooded neighbourhoods of Bengaluru and Chennai standing on old tank beds and channels.",
+    "Trees near street lamps opening buds earlier. Geckos hunting at lamps. Number of stars seen from a city and from a dark place.",
+    "Malabar trogon as a forest bird who avoids built-up areas, in the card and the sort items (Blair 1996 and the three group names are confirmed; one search for the trogon gave nothing).",
+    "Peppered moth history and timing. Winchell 2016. Santangelo and Johnson 2022, 160 cities and the direction of change. (Acorn ants in Cleveland are confirmed.)",
+    "London sparrow studies. Absence of good evidence for the phone tower idea.",
+    "Kempe Gowda and the founding of Bengaluru in the 1500s. Harini Nagendra's account of the tanks.",
+    "Shaded road surfaces 10 degrees or more cooler. White roofs in Ahmedabad and Hyderabad.",
+    "Yu Kongjian and China's sponge city programme. Sponge districts flooding in extreme rain. (Tamil Nadu's 2003 rainwater rule is confirmed.)",
+    "East Kolkata Wetlands: about a hundred years of sewage use, and Dhrubajyoti Ghosh's work from the 1980s. (12,500 hectares and the Ramsar listing in 2002 are confirmed.)",
+    "Origins of gulmohar and rain tree. Douglas Tallamy's findings. Akira Miyawaki's method and its Indian critics.",
+    "Canopy bridges for lion-tailed macaques in Valparai. (Singapore's planted bridge of 2013 is confirmed.)",
+    "eBird and SeasonWatch details. (The Great Backyard Bird Count's 15 minutes each February is confirmed.)",
+    "William Cronon 1995. Michael Soulé's position. Michael McKinney on biotic homogenisation.",
+    "Purananuru 192, Sutta Nipata 1.8, Tirukkural 322 and Aristotle's Politics 1.8 (paraphrases).",
+    "Herbert Sukopp's work in West Berlin in the 1970s. Kettlewell's moth work in the 1950s.",
+    "Strips of cloth at the lower edge of a tilted plate reduce run-off more than strips at the upper edge, by a clear amount.",
+    "Ice on black card melting before ice on white card in direct sun.",
+    "Dogs crossing roads with people, and Louis Lefebvre's work on feeding innovations (the milk bottles, the Sendai crows and the 2012 cigarette-end study are confirmed)."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Deep part only. The main investigation uses a steel plate, a towel, a cup, a sieve and a bowl, so it works in any home and any season. The result of the second part is certain as long as the towel strip is not already soaked: a strip at the lower edge meets all the water from above, and a strip at the upper edge meets only what falls on the strip. Use a dry strip for each pour, the same tilt (prop the plate on the same book) and the same cup of water poured through a sieve, swept over the whole plate, for about 15 seconds. The strips are narrow (5 centimetres), so that the strip at the top meets only a fifth of the rain. Do it in a tray or on a bathroom floor. The run-off is measured by pouring it back into the cup and marking the level. Three pours for each set-up. No flame, heat or electricity is used. Fact check 8 Dec 2026: 27 items listed, 5 checked this pass. 4 were fine (State of India's Birds 2020 on sparrows, Mumbai pigeon-feeding rules in 2025, the run-off share from a standard impervious-cover table, Delhi black kite density and meat feeding), 1 softened (Singapore bridge lanes removed), 0 corrected, 0 removed. The rest were not re-checked and stay in the verify list. Second fact check 10 Dec 2026: 5 confirmed, 1 corrected (the first milk bottles opened by tits in 1921 had waxed card tops, so 'foil' was removed), 0 softened, 19 left, 6 of them confirmed in part. The items still listed were not searched, because the web search limit was reached, and their text was left as it is."
+  }
+ ]
+}
