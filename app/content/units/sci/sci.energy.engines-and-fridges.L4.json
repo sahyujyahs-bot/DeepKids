@@ -270,7 +270,7 @@
    "description": "Here is a test of whether the last two cards made sense. On a hot day, would leaving the fridge door open cool the kitchen? Think about where the heat goes before you read on. The fridge takes heat from the air in front of the open door and gives it out at the back, into the same room. That alone would change nothing. But the compressor's electricity also ends up as heat in the room. So the kitchen gets hotter. To cool a room, the hot side must be outside the room. That is all an air conditioner is: a fridge with its cold pipes indoors and its hot pipes outdoors. The box on the outside wall blows out the room's heat, and the electricity's heat with it.",
    "examples": [
     "Stand near the outdoor box of a running air conditioner and you feel a hot wind. That is the heat from inside the room, plus the heat from the electricity.",
-    "In streets lined with air conditioners, the night air has been measured to be about one degree hotter because of them, in some city studies.",
+    "In streets lined with air conditioners, the night air is up to about one degree hotter because of them, by the estimates of some city studies.",
     "A person selling vegetables or flowers on the pavement below a row of outdoor boxes works in the heat taken out of the rooms above."
    ],
    "perspectives": [
@@ -614,19 +614,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation needs only wide rubber bands and the child's own upper lip or forehead, so it works in any home and any season with no flame, no mains and no hot water. To check when the experiment is written: the effect is clear only with a quick, firm stretch to several times the band's length, a band at least half a centimetre wide, and the lip, which senses small changes better than fingers. Hold the band stretched for about 30 seconds before the release so it returns to room temperature. Three tries each way. Safety: a band can snap, so hold it firmly with both hands, keep it below eye level, close the eyes when it is near the face, and use a fresh band without cracks. A child who is allergic to latex uses a strip cut from a nitrile glove or skips the lip and uses the inner wrist with a grown-up's band. Backup if the child feels nothing: a grown-up repeats it on their own lip, or use two bands together. The pressure cooker, exhaust pipe, cycle pump and fridge-back observations in the cards are things to notice with a grown-up, and none is a step for a child alone. Fact check 10 Dec 2026: 31 items listed; 4 checked by search. Fine: first ice ship (the Tuscany) reached Calcutta in 1833 after about four months, packed in sawdust; Mitticool designed in 2005 by Mansukhbhai Prajapati; Mohammed Bah Abba's pot-in-pot developed in the late 1990s. Softened 1: the Madras Ice House was built in 1841 to 1842, so the text says 'about 1842'. Reviewer change: the rubber band test now compares with the band at rest, not with the lip, because a band at room temperature always feels cooler than the lip. The other well-known dates (Newcomen, Watt, Otto, Carnot, CFC history) were not searched.",
+  "note": "Deep fields only. The main investigation needs only wide rubber bands and the child's own upper lip or forehead, so it works in any home and any season with no flame, no mains and no hot water. To check when the experiment is written: the effect is clear only with a quick, firm stretch to several times the band's length, a band at least half a centimetre wide, and the lip, which senses small changes better than fingers. Hold the band stretched for about 30 seconds before the release so it returns to room temperature. Three tries each way. Safety: a band can snap, so hold it firmly with both hands, keep it below eye level, close the eyes when it is near the face, and use a fresh band without cracks. A child who is allergic to latex uses a strip cut from a nitrile glove or skips the lip and uses the inner wrist with a grown-up's band. Backup if the child feels nothing: a grown-up repeats it on their own lip, or use two bands together. The pressure cooker, exhaust pipe, cycle pump and fridge-back observations in the cards are things to notice with a grown-up, and none is a step for a child alone. Fact check 10 Dec 2026: 31 items listed; 4 checked by search. Fine: first ice ship (the Tuscany) reached Calcutta in 1833 after about four months, packed in sawdust; Mitticool designed in 2005 by Mansukhbhai Prajapati; Mohammed Bah Abba's pot-in-pot developed in the late 1990s. Softened 1: the Madras Ice House was built in 1841 to 1842, so the text says 'about 1842'. Reviewer change: the rubber band test now compares with the band at rest, not with the lip, because a band at room temperature always feels cooler than the lip. The other well-known dates (Newcomen, Watt, Otto, Carnot, CFC history) were not searched. Second fact check 10 Dec 2026: 7 confirmed, 1 corrected, 1 softened, 0 left.",
   "main_investigation": "The Rubber Band Heat Pump: stretch a wide rubber band quickly and touch it to your upper lip, hold it stretched, then let it shrink quickly and touch it again. Is it hotter, colder or the same each time, and where did the heat go?",
-  "verify": [
-   "Dadabhai Naoroji's criticism of railway guarantees: check wording against 'Poverty and Un-British Rule in India'",
-   "Fire pistons in Borneo, Myanmar and the Philippines, and the story that one shown by Carl von Linde influenced Rudolf Diesel",
-   "Engine efficiencies: petrol about 25 to 30, diesel about 35 to 40, large ship engines about 50 parts out of every 100",
-   "The fall in cyclone deaths since the Odisha cyclone of 1999",
-   "Night air about one degree hotter from air conditioners in some city studies",
-   "Evaporative cooling reaching 5 to 15 degrees below the day's heat",
-   "Laurie Baker's low-energy buildings in Kerala as an example for the cooling debate",
-   "Bhagavad Gita 3.14 to 3.16, Tao Te Ching 42 and Heraclitus fragment DK B90: check each wording against a translation",
-   "How strongly the rubber band's stretch heat is felt on the lip varies with the band: the text says 'slightly' and offers backups"
-  ],
+  "verify": [],
   "flashcard_words": [
    "heat",
    "temperature",
@@ -1909,7 +1899,7 @@
        ]
       }
      ],
-     "parent": "A real result: most people feel the band slightly warmer on the lip than the band at rest. Quick stretching raises its temperature by about one to three degrees, and the extra heat fades within a few seconds. Stretch fast and touch at once. Thick, wide bands show it best. If you feel nothing, use the backup below."
+     "parent": "A real result: most people feel the band slightly warmer on the lip than the band at rest. Quick stretching raises its temperature a little, by a degree or so, and the extra heat fades within a few seconds. Stretch fast and touch at once. Thick, wide bands show it best. If you feel nothing, use the backup below."
     },
     {
      "id": "s4",
@@ -1927,7 +1917,7 @@
        ]
       }
      ],
-     "parent": "A real result: most people feel the band slightly cooler on the lip than the band at rest. Shrinking quickly lowers its temperature by about one to three degrees, and heat from your lip flows into it. This is a smaller feeling than the stretch, so try it a few times. Release without letting go: relax both hands together so that the band shrinks between them."
+     "parent": "A real result: most people feel the band slightly cooler on the lip than the band at rest. Shrinking quickly lowers its temperature a little, by a degree or so, and heat from your lip flows into it. This is a smaller feeling than the stretch, so try it a few times. Release without letting go: relax both hands together so that the band shrinks between them."
     },
     {
      "id": "s5",

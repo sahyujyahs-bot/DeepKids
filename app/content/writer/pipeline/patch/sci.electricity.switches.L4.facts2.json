@@ -1,0 +1,40 @@
+{
+ "unit": "sci.electricity.switches.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.who",
+   "value": "Pingala, in the Chandahshastra, a Sanskrit work on the rhythms of poetry written about two thousand years ago"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "A relay has a strip that must swing, so it is slow and it wears out. A transistor does the same job with nothing moving. It is made of silicon, the main element in sand. Silicon is a semiconductor: a material that conducts poorly by itself, and well when it is given a small electrical push in the right place. A transistor has three connections. A small voltage on the middle one decides if current can pass between the other two. Because nothing swings, a transistor can switch billions of times each second. And it can be made so small that the chip in a phone holds many billions of them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.art",
+   "value": "A hand pressing a paper-clip switch on the left, a relay in the middle and a tiny transistor on the right, with an arrow showing each one doing the same job, and a chip below marked 'many billions'."
+  },
+  {
+   "op": "set",
+   "path": "terms.31.example",
+   "value": "A phone chip holds many billions of them."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "The chip in a phone holds many billions of transistors, each a tiny switch. Together they store numbers, words, songs and photographs as long rows of off and on."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": []
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 5 confirmed, 1 corrected, 1 softened, 0 left."
+  }
+ ]
+}

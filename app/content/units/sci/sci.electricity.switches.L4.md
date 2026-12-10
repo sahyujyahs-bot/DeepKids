@@ -46,7 +46,7 @@
 - **Fuzzy logic**: A kind of logic where a statement can be partly true, such as 0.7 true. *e.g.* A washing machine can judge clothes as a little dirty or very dirty and not just yes or no.
 - **Electromagnet**: A coil of wire round iron that becomes a magnet while a current flows. *e.g.* A relay uses one to pull its switch closed.
 - **Relay**: A switch worked by an electromagnet instead of a finger. *e.g.* The click from a fridge starting is often a relay closing.
-- **Transistor**: A tiny switch with no moving parts, worked by a small voltage. *e.g.* A phone chip holds several billion of them.
+- **Transistor**: A tiny switch with no moving parts, worked by a small voltage. *e.g.* A phone chip holds many billions of them.
 - **Semiconductor**: A material that conducts poorly alone and well when given a small electrical push. *e.g.* Silicon is a semiconductor.
 - **Silicon**: The main element in sand, used to make chips. *e.g.* The chip in a phone is cut from a slice of silicon.
 - **Chip**: A small flat piece of silicon holding very many tiny switches. *e.g.* A phone has a chip that does its sums.
@@ -168,7 +168,7 @@ For switches to work out long questions by themselves, one switch must be able t
 ### A transistor is a switch with no moving parts, and a phone holds billions of them · *defined*
 **Definition:** A transistor is a switch made from a semiconductor. A small voltage on one part of it lets current through the rest, or stops it.
 
-A relay has a strip that must swing, so it is slow and it wears out. A transistor does the same job with nothing moving. It is made of silicon, the main element in sand. Silicon is a semiconductor: a material that conducts poorly by itself, and well when it is given a small electrical push in the right place. A transistor has three connections. A small voltage on the middle one decides if current can pass between the other two. Because nothing swings, a transistor can switch billions of times each second. And it can be made so small that the chip in a phone holds several billion of them.
+A relay has a strip that must swing, so it is slow and it wears out. A transistor does the same job with nothing moving. It is made of silicon, the main element in sand. Silicon is a semiconductor: a material that conducts poorly by itself, and well when it is given a small electrical push in the right place. A transistor has three connections. A small voltage on the middle one decides if current can pass between the other two. Because nothing swings, a transistor can switch billions of times each second. And it can be made so small that the chip in a phone holds many billions of them.
 - e.g. The parts of a modern transistor are a few millionths of a millimetre across. Thousands would fit across the width of one hair.
 - e.g. The first working transistor, made in 1947, was a few centimetres across.
 - e.g. A transistor that is 'off' still lets a tiny current leak through. That leak is one reason a phone left unused slowly loses charge.
@@ -182,7 +182,7 @@ Why would anyone want billions of switches? Because a row of things that each ha
 - e.g. Ten switches give 1,024 patterns. Twenty give more than ten lakh.
 - e.g. With your fingers up or down as two states, you can count to 31 on one hand and to 1,023 on two.
 - e.g. The Tamil letter அ, the Hindi letter अ and the English letter A are each stored as a different pattern of on and off.
-- **Pingala, in the Chandahshastra, a Sanskrit work on the rhythms of poetry written more than two thousand years ago:** Every syllable in Sanskrit verse is either short (laghu) or long (guru). Pingala gave rules for listing every possible pattern of short and long in a line of a given length, and for counting them. This is counting with two signs. Scholars are not sure exactly when he lived.
+- **Pingala, in the Chandahshastra, a Sanskrit work on the rhythms of poetry written about two thousand years ago:** Every syllable in Sanskrit verse is either short (laghu) or long (guru). Pingala gave rules for listing every possible pattern of short and long in a line of a given length, and for counting them. This is counting with two signs. Scholars are not sure exactly when he lived.
 - **The I Ching, a Chinese book of wisdom that is more than two thousand years old:** Its 64 figures are each a stack of six lines, and each line is whole or broken. Six two-state lines give exactly 64 patterns. The book uses them to think about change, and not for arithmetic.
 - **Gottfried Leibniz, a German mathematician, in a paper of 1703:** Leibniz set out arithmetic using only 0 and 1. In the same paper he pointed to the I Ching's figures as an older example of the same pattern.
 ### A switch does not close once: its contacts bounce for a few thousandths of a second · *defined*
@@ -695,7 +695,7 @@ She wrote CHANGE on a new square of paper. Then she sat a little longer, watchin
 - Overhead tanks in flats have a float switch. It starts the pump when the water is low and stops it when the tank is full, so no one has to climb up and look.
 - A lift follows a rule built from switches. The door, the floor button and the weight sensor each work one.
 - A car horn button carries a small current. That current works a relay. The relay switches the large current the horn needs, so thin wires can be used inside the cabin.
-- The chip in a phone holds several billion transistors, each a tiny switch. Together they store numbers, words, songs and photographs as long rows of off and on.
+- The chip in a phone holds many billions of transistors, each a tiny switch. Together they store numbers, words, songs and photographs as long rows of off and on.
 - Many door alarms use a reed switch in the frame and a magnet in the door. Opening the door moves the magnet away, and the alarm switches on or off by that change.
 
 ## Spotted around us

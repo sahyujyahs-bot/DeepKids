@@ -246,7 +246,7 @@
    "concept": "A transistor is a switch with no moving parts, and a phone holds billions of them",
    "status": "defined",
    "definition": "A transistor is a switch made from a semiconductor. A small voltage on one part of it lets current through the rest, or stops it.",
-   "description": "A relay has a strip that must swing, so it is slow and it wears out. A transistor does the same job with nothing moving. It is made of silicon, the main element in sand. Silicon is a semiconductor: a material that conducts poorly by itself, and well when it is given a small electrical push in the right place. A transistor has three connections. A small voltage on the middle one decides if current can pass between the other two. Because nothing swings, a transistor can switch billions of times each second. And it can be made so small that the chip in a phone holds several billion of them.",
+   "description": "A relay has a strip that must swing, so it is slow and it wears out. A transistor does the same job with nothing moving. It is made of silicon, the main element in sand. Silicon is a semiconductor: a material that conducts poorly by itself, and well when it is given a small electrical push in the right place. A transistor has three connections. A small voltage on the middle one decides if current can pass between the other two. Because nothing swings, a transistor can switch billions of times each second. And it can be made so small that the chip in a phone holds many billions of them.",
    "examples": [
     "The parts of a modern transistor are a few millionths of a millimetre across. Thousands would fit across the width of one hair.",
     "The first working transistor, made in 1947, was a few centimetres across.",
@@ -266,7 +266,7 @@
      "explanation": "A transistor is never perfectly on or perfectly off. Designers choose a voltage above which they call it on and another below which they call it off. So 'on' and 'off' are names people give to 'enough' and 'not enough'."
     }
    ],
-   "art": "A hand pressing a paper-clip switch on the left, a relay in the middle and a tiny transistor on the right, with an arrow showing each one doing the same job, and a chip below marked 'several billion'.",
+   "art": "A hand pressing a paper-clip switch on the left, a relay in the middle and a tiny transistor on the right, with an arrow showing each one doing the same job, and a chip below marked 'many billions'.",
    "context": "This card introduces the transistor as a switch with no moving parts and says how many a phone holds."
   },
   {
@@ -281,7 +281,7 @@
    ],
    "perspectives": [
     {
-     "who": "Pingala, in the Chandahshastra, a Sanskrit work on the rhythms of poetry written more than two thousand years ago",
+     "who": "Pingala, in the Chandahshastra, a Sanskrit work on the rhythms of poetry written about two thousand years ago",
      "explanation": "Every syllable in Sanskrit verse is either short (laghu) or long (guru). Pingala gave rules for listing every possible pattern of short and long in a line of a given length, and for counting them. This is counting with two signs. Scholars are not sure exactly when he lived."
     },
     {
@@ -638,17 +638,9 @@
   ]
  },
  "playtest": {
-  "note": "Checked as if done in a city flat with two AA cells in series (3 volts) and a torch bulb or an LED. An LED lights only one way round, so if it stays dark, turn it round before looking for another fault. The four cases of the two-way pair were worked through on paper and match real staircase wiring. Use AA or AAA cells and never coin cells where a child under five is in the home, because a swallowed coin cell is an emergency: call 112. Never join the two ends of a cell with foil alone, because the foil gets hot. Drawing pins are sharp, so a grown-up pushes them in. Nothing in this lesson uses mains electricity, and the text tells the child never to open a wall switch. The lesson uses the word 'heat' throughout. No pointer is made to any other lesson. Fact check 8 Dec 2026: 11 items listed; 4 checked against sources (Nakashima 1935, Harvard Mark II moth 1947, Atalla and Kahng 1959, Leibniz 1703 paper naming the Fuxi figures) and found fine; 7 left for a person to confirm. Nothing corrected or removed.",
+  "note": "Checked as if done in a city flat with two AA cells in series (3 volts) and a torch bulb or an LED. An LED lights only one way round, so if it stays dark, turn it round before looking for another fault. The four cases of the two-way pair were worked through on paper and match real staircase wiring. Use AA or AAA cells and never coin cells where a child under five is in the home, because a swallowed coin cell is an emergency: call 112. Never join the two ends of a cell with foil alone, because the foil gets hot. Drawing pins are sharp, so a grown-up pushes them in. Nothing in this lesson uses mains electricity, and the text tells the child never to open a wall switch. The lesson uses the word 'heat' throughout. No pointer is made to any other lesson. Fact check 8 Dec 2026: 11 items listed; 4 checked against sources (Nakashima 1935, Harvard Mark II moth 1947, Atalla and Kahng 1959, Leibniz 1703 paper naming the Fuxi figures) and found fine; 7 left for a person to confirm. Nothing corrected or removed. Second fact check 10 Dec 2026: 5 confirmed, 1 corrected, 1 softened, 0 left.",
   "main_investigation": "The Staircase Switch Test: the child first builds a plain paper-clip switch and checks it, then tries to make two switches share one bulb in a row and side by side, then builds a two-way pair (three pins and a paper clip on each of two cards, joined by two foil strips), predicts each of the four clip positions before trying it, and fills a table of lit or dark. Backup if drawing pins are not to hand: foil pads taped to card with a foil-wrapped clothes peg or a folded foil strip as the mover. Backup if the bulb flickers: shine the pins and clip with an eraser and press the foil joints under tape.",
-  "verify": [
-   "Dry air needs about 3,000 volts per millimetre to spark across (check a physics data table for the breakdown strength of air, about 3 million volts per metre).",
-   "Pingala's Chandahshastra as the source for listing patterns of short and long syllables, and that its date is uncertain (check a history of Indian mathematics such as Kim Plofker, 'Mathematics in India').",
-   "The seven-fold statement of Jain syadvada as paraphrased (check a standard introduction to Jain philosophy).",
-   "A Venus flytrap closes on two touches within about 20 seconds (check the review papers by Rainer Hedrich on flytrap signalling).",
-   "E. coli is called a gut bacterium and makes the milk-sugar tools only when milk sugar is present (check any account of the lac operon).",
-   "Konrad Zuse's book 'Rechnender Raum' ('Calculating Space') was published in 1969.",
-   "A phone chip holds 'several billion' transistors (check a recent phone chip maker's published count)."
-  ],
+  "verify": [],
   "flashcard_words": [
    "switch",
    "circuit",
@@ -888,7 +880,7 @@
   {
    "term": "Transistor",
    "meaning": "A tiny switch with no moving parts, worked by a small voltage.",
-   "example": "A phone chip holds several billion of them.",
+   "example": "A phone chip holds many billions of them.",
    "art": "A tiny three-legged part drawn very large, with a small voltage entering the middle."
   },
   {
@@ -2801,7 +2793,7 @@
   "Overhead tanks in flats have a float switch. It starts the pump when the water is low and stops it when the tank is full, so no one has to climb up and look.",
   "A lift follows a rule built from switches. The door, the floor button and the weight sensor each work one.",
   "A car horn button carries a small current. That current works a relay. The relay switches the large current the horn needs, so thin wires can be used inside the cabin.",
-  "The chip in a phone holds several billion transistors, each a tiny switch. Together they store numbers, words, songs and photographs as long rows of off and on.",
+  "The chip in a phone holds many billions of transistors, each a tiny switch. Together they store numbers, words, songs and photographs as long rows of off and on.",
   "Many door alarms use a reed switch in the frame and a magnet in the door. Opening the door moves the magnet away, and the alarm switches on or off by that change."
  ],
  "jokes": [

@@ -329,7 +329,7 @@
    "definition": "Magnetotactic bacteria are bacteria who build a chain of tiny magnetic crystals inside their one cell. The chain lines the cell up with the Earth's field.",
    "description": "People are not the first makers of compass needles. In the mud of ponds and sea beds live bacteria who build a row of tiny magnetic crystals inside their one cell. The row works as a compass needle. The Earth's field turns the whole bacterium to line up with it, and the bacterium swims along that line. Remember the dip. In the north the field slants down into the ground, so these bacteria swim north and downwards. That takes them to the deeper mud, where there is the small amount of oxygen that suits them. Bacteria of this kind in the southern half of the world swim the opposite way along the field, which is also downwards.",
    "examples": [
-    "Each crystal is far smaller than a bacterium, and a chain may hold about 10 to 20 of them.",
+    "Each crystal is far smaller than a bacterium, and a chain often holds about 15 to 20 of them.",
     "Even after such a bacterium dies, the body still turns to line up with a magnet, because the chain of crystals is still there.",
     "A drop of pond mud under a microscope, with a magnet beside it, shows them gathering at one edge of the drop. Is such a bacterium alive, and a needle not? Science has no final definition of life, only working ideas."
    ],
@@ -659,25 +659,9 @@
   ]
  },
  "playtest": {
-  "note": "Checked as if done in a city flat. A steel sewing needle stroked 40 to 60 times with an ordinary fridge magnet floats on a small piece of leaf or a bottle cap and settles within about half a minute. The result does not depend on season or weather. Flats with steel in the walls can turn the needle by several degrees, and the lesson uses this as a finding. A steel bowl of the common kitchen kind is usually not magnetic enough to matter, but a plastic or glass bowl is the backup if the needle behaves oddly. The float creeping to the bowl's edge is caused by the water's surface and is explained in the cards. A needle is sharp, so the step of handling it is for a grown-up with the child. The lesson uses 'heat' throughout and has no flame, no mains electricity and no hot water. No pointer is made to any other lesson. Fact check 8 Dec 2026: 18 items listed; 4 checked against sources (Xu 2021 robin cryptochrome, Hanle red aurora of 10 May 2024, cattle study of 2008 and 2009, Thumba and the moving dip equator) and found fine or softened; the dip equator wording was softened (it passes close to the southern tip and has drifted south). The Vaisheshika line was softened to 'as usually read'. The rest are left for a person to confirm.",
+  "note": "Checked as if done in a city flat. A steel sewing needle stroked 40 to 60 times with an ordinary fridge magnet floats on a small piece of leaf or a bottle cap and settles within about half a minute. The result does not depend on season or weather. Flats with steel in the walls can turn the needle by several degrees, and the lesson uses this as a finding. A steel bowl of the common kitchen kind is usually not magnetic enough to matter, but a plastic or glass bowl is the backup if the needle behaves oddly. The float creeping to the bowl's edge is caused by the water's surface and is explained in the cards. A needle is sharp, so the step of handling it is for a grown-up with the child. The lesson uses 'heat' throughout and has no flame, no mains electricity and no hot water. No pointer is made to any other lesson. Fact check 8 Dec 2026: 18 items listed; 4 checked against sources (Xu 2021 robin cryptochrome, Hanle red aurora of 10 May 2024, cattle study of 2008 and 2009, Thumba and the moving dip equator) and found fine or softened; the dip equator wording was softened (it passes close to the southern tip and has drifted south). The Vaisheshika line was softened to 'as usually read'. The rest are left for a person to confirm. Second fact check 10 Dec 2026: 14 confirmed, 1 corrected, 0 softened, 0 left.",
   "main_investigation": "The Floating Needle Test: the child magnetises a needle, floats it, and predicts and tests four things, each three times: does the needle return to the same line after being spun, does it point the same way in three different places in the home, does it sail towards the north side of the bowl or only turn, and how close must a steel spoon, a phone and a fridge magnet come before the needle leaves its line. Backup if no magnet is at home: the magnetic strip in a fridge door seal, or the clasp magnet of a bag. Backup if the needle will not settle: stroke it 40 more times and move the bowl away from walls and metal furniture.",
-  "verify": [
-   "The Earth's field at the ground is about a hundred times weaker than the field at the surface of a fridge magnet (check typical values: about 25 to 65 microtesla for the Earth, about 5 millitesla for a fridge magnet).",
-   "Shen Kuo's description of the needle and its slight eastward error, about 1088 CE, and Zhu Yu's record of about 1119 CE (check Joseph Needham, 'Science and Civilisation in China', volume 4).",
-   "The Sanskrit word ayaskanta and its rough meaning 'loved by iron' (check the Monier-Williams Sanskrit dictionary).",
-   "Declination across India is under about 3 degrees (check the current World Magnetic Model declination map).",
-   "Dip in northern India is roughly 45 degrees, and the magnetic equator crosses the southern tip of India near Thumba (check the World Magnetic Model inclination map and ISRO's history of Thumba).",
-   "Deccan lava is about 6.6 crore years old and its locked-in dip shows it cooled well south of the equator (check a review of Deccan Traps palaeomagnetism).",
-   "The last full reversal was about 7.8 lakh years ago, and Brunhes (1906) and Matuyama (1929) as stated.",
-   "The field has weakened by about 9 per cent over the last 200 years (check the European Space Agency Swarm pages).",
-   "A chain in a magnetic bacterium holds about 10 to 20 crystals (check a review of magnetotactic bacteria).",
-   "Salvatore Bellini's 1963 reports and their late publication (check the 2009 translations in the Chinese Journal of Oceanology and Limnology).",
-   "Hert and others, 2011, as the team that did not find cattle alignment.",
-   "The Vaisheshika Sutra passage on the needle and the magnet being moved by 'adrishta' is in book 5 (commonly numbered 5.1.15, check a printed edition).",
-   "Aristotle's report of Thales and the lodestone is in 'On the Soul', book 1, chapter 2 (405a).",
-   "Colaba observatory's magnetic record began in the 1840s and moved to Alibag in 1904 (check the Indian Institute of Geomagnetism).",
-   "Iron stops being a magnet above about 770 degrees Celsius, and the outer core begins about 2,900 kilometres down."
-  ],
+  "verify": [],
   "flashcard_words": [
    "magnet",
    "pole",
