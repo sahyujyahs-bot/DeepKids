@@ -388,7 +388,7 @@ function profInterests() {
           `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
       )
       .join("") || `<span class="sm muted">None yet. Tap any below.</span>`
-  }</span><span class="eyebrow">Add</span><span class="row chips">${Object.keys(ixMap)
+  }</span><span class="eyebrow">Add</span><span class="row chips">${Object.keys(DATA.interests || {})
     .filter((t) => !has.has(t))
     .map((t) => `<button class="chip" data-act="intsuggest" data-t="${esc(t)}">${esc(t)}</button>`)
     .join("")}</span>${intAddRow()}</div>`;
