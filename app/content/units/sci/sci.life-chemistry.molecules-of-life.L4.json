@@ -2900,7 +2900,7 @@
    "why_maths": "Counting the ways something can be arranged shows why a real protein, with hundreds of places, has more possible orders than there are atoms in the world. This is why proteins can do so many jobs."
   },
   {
-   "problem": "In your Starch Hunt, 13 foods were tested and 6 turned blue-black. What fraction turned blue-black? If you tested each food twice, how many drops were used in all?",
+   "problem": "Suppose 13 foods are tested in a Starch Hunt and 6 turn blue-black. What fraction turned blue-black? If each food is tested twice, how many drops are used in all?",
    "answer": "6 out of 13. 26 drops.",
    "explain": "6 out of 13 is the fraction 6/13, a little less than half. 13 foods × 2 tests = 26 drops.",
    "math_unit": "math.fractions.fractions-of-a-whole.L4",

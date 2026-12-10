@@ -1,0 +1,50 @@
+{
+ "unit": "sci.magnets.compass-and-earth.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "People are not the first makers of compass needles. In the mud of ponds and sea beds live bacteria who build a row of tiny magnetic crystals inside their one cell. The row works as a compass needle. The Earth's field turns the whole bacterium to line up with it, and the bacterium swims along that line. Remember the dip. In the north the field slants down into the ground, so these bacteria swim north and downwards. That takes them to the deeper mud, where there is the small amount of oxygen that suits them. Bacteria of this kind in the southern half of the world swim the opposite way along the field, which is also downwards."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "They studied satellite photos of more than 8,000 cattle in many countries. The cattle tended to stand along the magnetic north-south line. The team later reported that this effect vanished under high-voltage power lines. Those lines disturb the field."
+  },
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "Near the magnetic equator, ground instruments record a much bigger daily wobble of the field than elsewhere. From 1963, rockets launched from Thumba carried instruments up through the current and measured it directly."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "India's first rocket station began at Thumba, near Thiruvananthapuram, in 1963. Thumba lies very close to the magnetic equator. Scientists wanted to study the electric currents that flow high in the air there."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.p",
+   "value": "Draw the Earth, its spin axis and a few curved field lines. Mark where a hung needle lies level and where it points steeply down."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.10.p",
+   "value": "A magnet is near one end of a needle, where the field is stronger. What will the needle do?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.p",
+   "value": "Design a test of whether turtle hatchlings use the Earth's magnetic field. What do you change? What stays the same?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5.p",
+   "value": "Which is the odd one out, and why? A steel rod in a wall, a running motor, a wooden ruler, a clasp magnet."
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.15.examples.2",
+   "text": " Is such a bacterium alive, and a needle not? Science has no final definition of life, only working ideas."
+  }
+ ]
+}

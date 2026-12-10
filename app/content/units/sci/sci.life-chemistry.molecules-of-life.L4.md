@@ -743,7 +743,7 @@ Kannan laughed. Then he looked again at the ants, and did not say anything.
 ## Connected maths
 - One teaspoon of ghee holds about 5 grams of fat, and one teaspoon of sugar holds about 5 grams of sugar. Fat holds about 9 kilocalories a gram and sugar about 4. How many kilocalories are in each, and how many times more energy is in the ghee? **Ghee about 45, sugar about 20, so about 2 times as much (2.25).**. 5 × 9 = 45 kilocalories for the ghee. 5 × 4 = 20 for the sugar. 45 ÷ 20 = 2.25, so a little more than twice as much. (queues `math.fractions.ratio-and-proportion.L4`)
 - A protein is a chain of amino acids, and 20 kinds can sit in each place. How many different chains are there of 2 amino acids, 3, 4 and 5? **400, 8,000, 160,000 and 3,200,000.**. 20 × 20 = 400. 400 × 20 = 8,000. 8,000 × 20 = 160,000. 160,000 × 20 = 3,200,000, which is 32 lakh. Each new place multiplies the number by 20. (queues `math.logic.counting-ways.L4`)
-- In your Starch Hunt, 13 foods were tested and 6 turned blue-black. What fraction turned blue-black? If you tested each food twice, how many drops were used in all? **6 out of 13. 26 drops.**. 6 out of 13 is the fraction 6/13, a little less than half. 13 foods × 2 tests = 26 drops. (queues `math.fractions.fractions-of-a-whole.L4`)
+- Suppose 13 foods are tested in a Starch Hunt and 6 turn blue-black. What fraction turned blue-black? If each food is tested twice, how many drops are used in all? **6 out of 13. 26 drops.**. 6 out of 13 is the fraction 6/13, a little less than half. 13 foods × 2 tests = 26 drops. (queues `math.fractions.fractions-of-a-whole.L4`)
 
 ## Song
 Chains and Helpers (sci.life-chemistry.L4): Topic-level song
