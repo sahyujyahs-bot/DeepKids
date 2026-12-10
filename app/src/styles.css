@@ -6788,6 +6788,9 @@ header.top #backTop {
 .pagetop {
   margin-top: 8px;
 }
+.pagehead {
+  margin-bottom: 12px;
+}
 .pagetop h1 {
   font-size: var(--fs-7);
 }

@@ -234,10 +234,16 @@ function resChapters(r) {
 const chipK = (u) => `<button class="chip xs" data-act="chapter" data-k="${esc(u.k)}">${esc(unitLabel(u))}</button>`;
 // what the family owns that goes with a lesson: tagged to it when sorted, or (added by hand, untagged)
 // sharing a real word with the lesson's title, like "bar magnets" and "Magnets: …"
+// a name as letters only, so "EscapeGravity", "Escape Gravity" and "escape-gravity" are one name
+const shelfNorm = (t) =>
+  String(t)
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, "");
 const shelfWords = (t) =>
   new Set(
     (
       String(t)
+        .replace(/([a-z])([A-Z])/g, "$1 $2")
         .toLowerCase()
         .match(/[a-z]{4,}/g) || []
     ).map((w) => w.replace(/(es|s)$/, "")),
@@ -258,6 +264,8 @@ const SHELF_SKIP = new Set([
 const shelfFor = (u) =>
   (S.inv || []).filter(
     (i) =>
+      // a game of ours that is owned: the units that hold it, by its name
+      (DATA.units?.[u.k.slice(5)]?.games || []).some((g) => shelfNorm(g.t.split(":")[0]) === shelfNorm(i.name)) ||
       (i.chapters || []).includes(u.k) ||
       (i.concepts || []).some((c) => (RCON[c]?.chapters || []).includes(u.k)) ||
       (!i.chapters?.length &&
