@@ -388,7 +388,7 @@ const ADDJOB = {
   remind: "It shows on Today at that time.",
   rest: "A routine on the calendar. Lessons are planned around it.",
   other: "It goes on the calendar on that day, and lessons fit around it.",
-  have: "It goes on your Home shelf, and shows up next to the lessons it fits. Separate several with commas.",
+  have: "It goes on Things at home, in the Library, and shows up next to the lessons it fits. Separate several with commas.",
 };
 // the kind chosen in Add by hand, with who and how often it repeats (the kind's own default until changed)
 function qaPick() {
@@ -483,7 +483,11 @@ function quickSave(root) {
         from: "told",
       })),
     ];
-    toast(L.length === 1 ? `${L[0].name} added to your Home shelf` : `${L.length} things added to your Home shelf`);
+    toast(
+      L.length === 1
+        ? `${L[0].name} added to Things at home, in the Library`
+        : `${L.length} things added to Things at home, in the Library`,
+    );
   } else if (kd === "did" || kd === "went") {
     ui.qdraft = null;
     lifeRecord({ kind: kd, title: t, date: d > today ? today : d, mins: +g("#qa-m") || 0 });
@@ -599,7 +603,7 @@ const WEEK1 = [
   [
     "photo",
     "Save your child's work",
-    "Take a photo of a drawing, a model or a worksheet. It goes into Photos and files in Progress.",
+    "Take a photo of a drawing, a model or a worksheet. It goes into Life and work in Progress.",
     'data-act="uploads"',
   ],
   [

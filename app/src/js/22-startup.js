@@ -494,6 +494,7 @@ document.getElementById("me").onclick = () => {
   openSheet({ mode: "settings" });
 };
 document.getElementById("main").addEventListener("click", onAct);
+document.addEventListener("click", tabMenuClose);
 document.getElementById("sheetBody").addEventListener("click", onAct);
 document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {

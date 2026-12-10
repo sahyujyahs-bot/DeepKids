@@ -26,8 +26,8 @@ function scrollBack(root, snap) {
 }
 const SEGS = {
   week: [
-    ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
     ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
+    ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
     [
       "next",
       "Up next",
@@ -42,7 +42,7 @@ const SEGS = {
     ["refresh", "Refresher", "Past topics your child goes back over, so they stick."],
     [
       "family",
-      "Plan settings",
+      "Settings",
       "Lesson times, subjects, your child's level, how fast each subject goes, and the refresher.",
     ],
   ],
@@ -53,29 +53,28 @@ const SEGS = {
   ],
   journey: [
     ["overview", "Overview", "How each subject is going, chapter by chapter"],
-    ["time", "Hours spent learning", "How many hours of learning, by day, week or month, and everything done"],
-    ["life", "Skills and life", "Classes, sports, music, art, and everything learned outside lessons"],
-    ["work", "Photos and files", "Photos, videos and files of what your child made, and what's still to do"],
-    [
-      "compare",
-      "School comparison",
-      "What a school would have covered by now, and what was learned beyond its syllabus",
-    ],
-    ["school", "School", "Report, entrance test and a folder to send to a school"],
-    ["history", "History", "Every lesson part, project and experiment finished, newest first"],
+    ["time", "Time", "Hours of learning by day, week or month, and everything finished, newest first"],
+    ["life", "Life and work", "Classes, skills and learning from life, and photos and files of what your child made"],
+    ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
   ],
 };
-// Unschooling keeps Skills and life inside the overview, and has the school comparison as a section of its own
-const segList = (k) => (k === "journey" ? SEGS[k].filter(([v]) => v !== (S.unschool ? "life" : "compare")) : SEGS[k]);
+// Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
+const PLANTABS = [
+  ["Calendar", ["cal", "days"], "Your month and each day, and where you add things"],
+  ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
+  ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
+  ["Settings", ["family"], "Subjects, days, timings and your plan's settings"],
+];
 const seg = (k) => {
   ui.seg = ui.seg || {};
-  const L = segList(k);
+  const L = SEGS[k];
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
 function segBar(k) {
   const cur = seg(k),
-    L = segList(k);
-  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Each day" : n}</button>`).join("")}</div>`;
+    attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
+  if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
+  return groupTabs(PLANTABS, SEGS.week, cur, attrs, (v, n) => (S.unschool && v === "cal" ? "Each day" : n));
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -197,7 +196,7 @@ function settingsView() {
     S.still ? "Off" : "On",
     `<label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
   )}
-  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Plan settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
+  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
@@ -318,7 +317,7 @@ const NAV = [
   ["week", "Plan"],
   ["journey", "Progress"],
   ["library", "Library"],
-  ["stream", "Stream"],
+  ["stream", "Streams"],
 ];
 // The whole screen: the daily profile check, the main view (keeping its scroll place), then the
 // edit layer, the AI button and the way-finding bar
@@ -425,7 +424,7 @@ function fxCrumbs() {
       week: "Plan",
       journey: "Progress",
       library: "Library",
-      stream: "Stream",
+      stream: "Streams",
       newunits: "New units",
     },
     parts = [T[tab] || "Today"];

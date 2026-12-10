@@ -1,4 +1,4 @@
-/* Library > Bookshelf: books for the child's age, marking Want to read and Read it, the filters, and that marks are kept. */
+/* Library > Books to read: books for the child's age, marking Want to read and Mark as read (and unmarking), the filters, and that marks are kept. */
 const URL = process.argv[2] || "http://127.0.0.1:8777/app.html";
 const { chromium } = require("playwright");
 (async () => {
@@ -41,6 +41,12 @@ const { chromium } = require("playwright");
   await p.locator('.bkcard [data-s="read"]').nth(1).click();
   const marks = await p.evaluate("JSON.stringify(Object.values(S.shelf))");
   if (marks !== '["want","read"]') bad.push("marks are " + marks);
+  // a book marked as read says so, and has a clear way back
+  const readCard = p.locator(".bkcard").nth(1);
+  if (!/We have read it/.test(await readCard.innerText())) bad.push("a read book should say We have read it");
+  await readCard.locator("button.link", { hasText: "Unmark" }).click();
+  if ((await p.evaluate("JSON.stringify(Object.values(S.shelf))")) !== '["want"]') bad.push("Unmark should clear Read");
+  if (!/Mark as read/.test(await p.locator(".bkcard").nth(1).innerText())) bad.push("after Unmark the button says Mark as read");
   await p.click('[data-act="shelffilter"][data-k="st"][data-v="want"]');
   if ((await count()) !== 1) bad.push("Want to read should list 1 book");
   const href = await p.locator(".bkcard a.link").first().getAttribute("href");

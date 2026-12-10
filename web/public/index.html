@@ -962,6 +962,16 @@ dialog.sheet::backdrop {
   font-size: var(--fs-4);
   line-height: 1.3;
 }
+/* a phone: the Shop button goes under the item's name, so the name has the full width */
+@media (max-width: 480px) {
+  .shoprow {
+    grid-template-columns: auto 1fr;
+  }
+  .shoprow > a {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
 .shoprow.done b {
   text-decoration: line-through;
   color: var(--muted);
@@ -2550,6 +2560,15 @@ dialog.mini::backdrop {
   flex-wrap: wrap;
   min-width: 0;
 }
+/* a subject chip also says what the subject holds: that long line wraps inside the chip on a narrow phone */
+.chip.subjchip {
+  display: inline-block;
+  white-space: normal;
+  height: auto;
+  min-height: var(--tap);
+  padding-block: 6px;
+  text-align: left;
+}
 .chip.xs {
   white-space: normal;
   max-width: 100%;
@@ -3355,6 +3374,7 @@ a.btn {
     0 0 0 4px var(--sun);
 }
 .wk1arr {
+  position: relative;
   width: 28px;
   height: 28px;
   padding: 0;
@@ -3801,6 +3821,10 @@ button.card:active,
   display: grid;
   gap: 10px;
   margin-top: 12px;
+}
+/* a closed group is just its heading: no gap kept for the folded part */
+.card.sgrp:not([open]) {
+  gap: 0;
 }
 .sgbody > .sec,
 .sgbody > .card {
@@ -5852,13 +5876,11 @@ header.top .hello {
 header.top .iconbtn .ico {
   stroke: var(--ink) !important;
 }
-header.top #me {
-  margin-left: auto;
-}
+/* the logo on the left, the tips and menu buttons together on the right */
 header.top .wrap {
-  justify-content: space-between;
   display: flex;
   align-items: center;
+  gap: 4px;
 }
 /* section tabs (the Library's Syllabus, Research Papers, Games; the Plan tabs): a soft violet track, the chosen tab filled */
 /* the track switch: DeepKids track in DeepKids red, Board track in blue */
@@ -6569,8 +6591,16 @@ header.top #backTop {
   height: 38px;
 }
 .tt.compact .ck {
+  position: relative;
   width: 32px;
   height: 32px;
+}
+/* small round buttons keep their look and take a finger-sized tap */
+.tt.compact .ck::before,
+.wk1arr::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
 }
 .tt.compact .ck .ico {
   width: 18px;
@@ -6622,6 +6652,30 @@ header.top #backTop {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+/* a phone: the time stacks over am/pm in a slim column and the picture shrinks, so a title has room to read */
+@media (max-width: 480px) {
+  .tt.compact .tr {
+    grid-template-columns: 44px 1fr;
+    gap: 8px;
+  }
+  .tt.compact .tr .t small {
+    display: block;
+    margin-left: 0;
+  }
+  .tt.compact .tcard .ic.pic {
+    width: 44px;
+    height: 44px;
+  }
+  .tt.compact .tcard b {
+    font-size: var(--fs-4) !important;
+  }
+  .tt.compact .tcard .m b {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+  }
 }
 .tcard .ic.pic.draw img {
   object-fit: contain;
@@ -6914,6 +6968,7 @@ header.top #backTop {
   overscroll-behavior: contain;
   padding-bottom: 200px;
   background: var(--bg);
+  --clock: 32px; /* the height of the status strip that stays at the top */
 }
 /* room under an open part, so its last card can come up to where cards are read */
 .fxpage:has(.fxpart.open) {
@@ -6923,6 +6978,7 @@ header.top #backTop {
   position: sticky;
   top: 0;
   z-index: 3;
+  min-height: var(--clock);
   padding: 6px 12px;
   text-align: center;
   font-size: var(--fs-2);
@@ -7179,7 +7235,7 @@ header.top #backTop {
   border-radius: 0;
   box-shadow: none;
   background: none;
-  scroll-margin-top: 0;
+  scroll-margin-top: var(--clock);
 }
 .fxpart.open .fxph {
   border-radius: 0;
@@ -7196,7 +7252,7 @@ header.top #backTop {
 }
 .fxpbar {
   position: sticky;
-  top: 0;
+  top: var(--clock); /* under the status strip, not behind it */
   z-index: 2;
   overflow: hidden;
   background: var(--surface);
@@ -7514,8 +7570,9 @@ header.top #backTop {
     right: 24px;
     bottom: calc(env(safe-area-inset-bottom, 0) + 24px);
   }
+  /* IAm is as big as the empty margin beside the page allows, so he does not sit on what you are reading */
   .fxfab .iam {
-    width: 170px;
+    width: clamp(96px, calc((100vw - var(--rail) - 960px) / 2 - 16px), 170px);
   }
 }
 /* the red line for today never blocks the dots under it */
@@ -7531,6 +7588,83 @@ header.top #backTop {
 .segmain button {
   flex: 0 0 auto;
 }
+/* four tabs or fewer share the width: all in view on a phone, nothing to scroll */
+.segmain.fit {
+  padding-right: 4px;
+  mask-image: none;
+}
+.segmain.fit button {
+  flex: 1 1 auto;
+  min-width: 0;
+  padding: 0 6px;
+}
+@media (max-width: 400px) {
+  .segmain.fit button {
+    font-size: var(--fs-3) !important;
+  }
+}
+/* the small switch under a page's tabs, between the sections one tab holds */
+.pagetop > .seg:not(.segmain) {
+  margin-top: 2px;
+}
+/* beside the strip, below desktop width: a round button that drops a list of every tab with one line on what it holds */
+.pagetabs {
+  position: relative;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 6px;
+}
+.pagetabs .segmain {
+  flex: 1;
+  min-width: 0;
+  margin-top: 0;
+}
+.tabmenu summary {
+  list-style: none;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.tabmenu summary::-webkit-details-marker {
+  display: none;
+}
+.tabmenu summary .ico {
+  transform: rotate(90deg);
+  transition: transform 0.15s;
+}
+.tabmenu[open] summary .ico {
+  transform: rotate(-90deg);
+}
+.tabmenulist {
+  position: absolute;
+  z-index: 30;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  max-height: min(560px, calc(100dvh - 290px)); /* ends above the bottom bar */
+  overflow-y: auto;
+  padding: 6px;
+  border-radius: var(--r-card);
+  background: var(--surface);
+  box-shadow:
+    0 0 0 1px var(--rule),
+    var(--shadow);
+}
+.tabmenulist button {
+  display: grid;
+  gap: 2px;
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: var(--r-btn);
+}
+.tabmenulist button + button {
+  border-top: 1px dashed var(--rule);
+}
+.tabmenulist button[aria-pressed="true"] {
+  background: var(--track);
+}
 @media (min-width: 900px) {
   .segmain button {
     flex: 1 0 auto;
@@ -7543,6 +7677,9 @@ header.top #backTop {
     flex-wrap: wrap;
     padding-right: 4px;
     mask-image: none;
+  }
+  .tabmenu {
+    display: none;
   }
 }
 @media (max-width: 899px) {
@@ -7640,7 +7777,7 @@ header.top #backTop {
     max-width: 1080px;
   }
   .fxfab .iam {
-    width: 220px;
+    width: clamp(110px, calc((100vw - var(--rail) - 1080px) / 2 - 16px), 220px);
   }
 }
 
@@ -8444,6 +8581,20 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   gap: 4px;
   padding: 12px 14px 14px;
 }
+/* a phone's two columns are narrow: smaller titles; a big screen's are wide: the pictures stay a band */
+@media (max-width: 480px) {
+  .uw b {
+    font-size: var(--fs-4);
+  }
+  .uwb {
+    padding: 10px 12px 12px;
+  }
+}
+@media (min-width: 900px) {
+  .uw-unit img {
+    max-height: 280px;
+  }
+}
 .uw-more {
   background: var(--sunk);
   box-shadow: none;
@@ -8488,6 +8639,10 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   box-shadow: 0 10px 26px -10px rgba(43, 35, 64, 0.45);
   font: inherit;
   color: var(--ink);
+}
+.uwbar b,
+.uwbarbtn {
+  white-space: nowrap;
 }
 .uwbarbtn {
   margin-left: auto;
@@ -9000,7 +9155,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <div id="dkLoading">DeepKids Gurukul is opening…</div>
 <noscript>
 <h1>DeepKids Gurukul: the homeschooling app for Indian families</h1>
-<p>DeepKids Gurukul plans each day, guides you through every lesson, and keeps track of what your child has learned. For Indian families with children aged 6 to 10, following NCERT, Cambridge or NIOS, or the DeepKids track. Every feature works without AI.</p>
+<p>DeepKids Gurukul plans each day, guides you through every lesson, and keeps track of what your child has learned. For Indian families with children aged 6 to 10, following NCERT, Cambridge or NIOS, the DeepKids track, or unschooling by your child's interests. Every feature works without AI.</p>
 <h2>Learning that goes deep</h2>
 <p>Board track: your NCERT, Cambridge or NIOS book, made deeper. DeepKids track: our own curriculum, with every big idea told truthfully and every side of the debate.</p>
 <h2>A plan that adapts to your family</h2>
@@ -9009,7 +9164,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <p>Lessons, cooking, sport, art, games and kits all count. A transcript and home test scores, ready for school.</p>
 <h2>Everything ready, every day</h2>
 <p>Lessons, worksheets, experiments, videos and printables, with every day laid out and ready to start.</p>
-<p><a href="/homeschooling-in-india/">Homeschooling in India</a> · <a href="/homeschooling-class-3-india/">Homeschooling Class 3</a> · <a href="/learn/">Lessons</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
+<p><a href="/homeschooling-in-india/">Homeschooling in India</a> · <a href="/homeschooling-class-3-india/">Homeschooling Class 3</a> · <a href="/unschooling-in-india/">Unschooling in India</a> · <a href="/learn/">Lessons</a> · <a href="/learn/howandwhy/">How and why</a> · <a href="/about">About</a> · <a href="/faq">Common questions</a> · <a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="https://www.deepkids.in/">DeepKids shop</a></p>
 </noscript>
 
 
@@ -9025,9 +9180,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 <dialog class="sheet" id="sheet" aria-labelledby="sheetTitle"><div class="shead"><div class="wrap"><button class="iconbtn" id="sheetClose" aria-label="Close"></button><h3 id="sheetTitle"></h3><span id="sheetExtra"></span></div></div><div class="sbody"><div class="wrap" id="sheetBody"></div></div></dialog>
 <dialog class="mini" id="pick"><div class="col"><h2 class="fs6">What did you explore?</h2><p class="sm muted">It counts toward the syllabus, and the plan moves around it.</p><div id="pickList" class="col"></div><div class="row" style="justify-content:flex-end"><button class="btn line sm" id="pickClose">Cancel</button></div></div></dialog>
 
-<script>window.DK_BUILD="51cce5a7ce3269055e";window.DK_APPV="51cce5a7ce";window.DK_DATAV="326950e03f";window.DK_ITEMPARTS=4</script>
-<script src="/config.js?v=51cce5a7ce3269055e"></script>
+<script>window.DK_BUILD="b94e9bab7a3269055e";window.DK_APPV="b94e9bab7a";window.DK_DATAV="326950e03f";window.DK_ITEMPARTS=4</script>
+<script src="/config.js?v=b94e9bab7a3269055e"></script>
 <script src="/vendor/supabase-2.118.0.js"></script>
-<script src="/platform.js?v=51cce5a7ce3269055e"></script>
+<script src="/platform.js?v=b94e9bab7a3269055e"></script>
 </body>
 </html>

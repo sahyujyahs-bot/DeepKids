@@ -36,8 +36,8 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   }); // walkthrough off: guide.js tests it
   const tabs = await p.$$eval("#nav button", (L) => L.map((x) => x.textContent.trim()));
   check(
-    "Stream is the fifth tab, after Library (" + tabs.join(", ") + ")",
-    tabs[4] === "Stream" && tabs[3] === "Library",
+    "Streams is the fifth tab, after Library (" + tabs.join(", ") + ")",
+    tabs[4] === "Streams" && tabs[3] === "Library",
   );
   const fits = await p.$$eval("#nav button span", (L) => L.every((x) => x.scrollWidth <= x.parentNode.clientWidth));
   check("all five tab names fit on a phone", fits);

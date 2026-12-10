@@ -483,6 +483,37 @@ function streak() {
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18px;--fs-6:22px;--fs-7:28px;--fs-8:34px}";
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
+// A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
+// `attrs(v)` gives the data-act attributes that open tab v.
+function pageTabs(L, cur, attrs) {
+  const tabs = (cls, inner) =>
+    L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
+  if (L.length < 5) return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`; // a few tabs all fit on a phone
+  const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
+  return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
+}
+// Page tabs in groups: G lists [name, [section keys], what it holds]; L is every section as [key, name].
+// A group with more than one section shows a small switch between them under the tabs.
+function groupTabs(G, L, cur, attrs, name = (v, n) => n) {
+  const sec = (v) => L.find((x) => x[0] === v),
+    mine = G.find((g) => g[1].includes(cur))[1];
+  return (
+    pageTabs(
+      G.map(([n, vs, d]) => [vs[0], n, d]),
+      mine[0],
+      attrs,
+    ) +
+    (mine.length > 1
+      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${name(v, sec(v)[1])}</button>`).join("")}</div>`
+      : "")
+  );
+}
+// a tap anywhere else closes the open drop-down of page tabs
+function tabMenuClose(e) {
+  document.querySelectorAll(".tabmenu[open]").forEach((m) => {
+    if (!m.contains(e.target)) m.open = false;
+  });
+}
 function segIntoView() {
   document.querySelectorAll(".seg").forEach((s) => {
     const on = s.querySelector('[aria-pressed="true"]');
@@ -9184,7 +9215,7 @@ function fxNote(q, ok, key) {
       : `${icon("again")} Still on your refresher list. Read the explanation and try again later.`
     : ok
       ? ""
-      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Refresher</b>.`;
+      : `${icon("again")} Added to your refresher list. Practise it later from <b>Plan → Lessons → Refresher</b>.`;
   if (n.innerHTML) q.appendChild(n);
 }
 // under the title: a way back to the unit the family came from, or the earlier class's unit this one builds on
@@ -9845,7 +9876,7 @@ function fxPractiseAll() {
       : `<section class="card"><b>Nothing to practise yet</b><p class="sm muted">When your child gets a question wrong anywhere, or finishes a unit or chapter, it comes here to practise and review.</p></section>`;
 }
 
-/* Library > Bookshelf: the DeepKids list of good books (DATA.books, the same list as the website's bookshelf).
+/* Library > Books to read: the DeepKids list of good books (DATA.books, the same list as the website's bookshelf).
    S.shelf holds the books a family has marked: id -> "want" or "read". */
 const shelfSt = () => (S.shelf = S.shelf || {});
 const BOOK_KINDS = [
@@ -9859,9 +9890,9 @@ const BOOK_KINDS = [
 ];
 function shelfCard(b) {
   const st = shelfSt()[b.id],
-    mark = (s, label) =>
-      `<button class="btn ${st === s ? "" : "soft"} sm" data-act="shelfmark" data-id="${esc(b.id)}" data-s="${s}" aria-pressed="${st === s}">${label}</button>`;
-  return `<div class="card bkcard"><b>${esc(b.title)}</b><span class="xs muted">${esc(b.author)}</span><span class="xs bkmeta">Ages ${b.ages[0]} to ${b.ages[1]} · ${esc(b.kind)}${b.india ? " · From India" : ""}</span><p class="sm">${esc(b.why)}</p><div class="row bkacts">${mark("want", "Want to read")}${mark("read", "Read it")}<a class="link" href="${esc(AZ(b.title + " " + b.author.split(/,| and /)[0]))}" target="_blank" rel="noopener">Find it</a></div></div>`;
+    mark = (s, label, on = "") =>
+      `<button class="btn ${st === s ? on : "soft"} sm" data-act="shelfmark" data-id="${esc(b.id)}" data-s="${s}" aria-pressed="${st === s}">${st === s ? icon("check") : ""}${label}</button>`;
+  return `<div class="card bkcard"><b>${esc(b.title)}</b><span class="xs muted">${esc(b.author)}</span><span class="xs bkmeta">Ages ${b.ages[0]} to ${b.ages[1]} · ${esc(b.kind)}${b.india ? " · From India" : ""}</span><p class="sm">${esc(b.why)}</p><div class="row bkacts">${st === "read" ? "" : mark("want", "Want to read")}${mark("read", st === "read" ? "We have read it" : "Mark as read", "green")}${st === "read" ? `<button class="link" data-act="shelfmark" data-id="${esc(b.id)}" data-s="read">Unmark</button>` : ""}<a class="link" href="${esc(AZ(b.title + " " + b.author.split(/,| and /)[0]))}" target="_blank" rel="noopener">Find it</a></div></div>`;
 }
 function shelfTab() {
   const f = ui.shelf || (ui.shelf = { age: "mine", st: "all", kind: "" }),
@@ -9875,7 +9906,7 @@ function shelfTab() {
     chip = (k, v, label) =>
       `<button class="chip" aria-pressed="${f[k] === v}" data-act="shelffilter" data-k="${k}" data-v="${esc(v)}">${esc(label)}</button>`,
     n = (s) => Object.values(mark).filter((x) => x === s).length;
-  return `<section class="sec"><div class="row chips">${chip("age", "mine", `For ${S.child || "your child"} (age ${S.age})`)}${chip("age", "all", "All ages")}</div><div class="row chips">${chip("st", "all", "All")}${chip("st", "want", `Want to read (${n("want")})`)}${chip("st", "read", `Read (${n("read")})`)}</div><div class="row chips">${BOOK_KINDS.map((k) => chip("kind", k, k)).join("")}</div></section><section class="sec">${
+  return `<section class="sec"><div class="sech"><h3>Book recommendations</h3></div><p class="sm muted">Good books we suggest for ${esc(S.child || "your child")}. Mark the ones you want to read, and the ones you have finished.</p><div class="row chips">${chip("age", "mine", `For ${S.child || "your child"} (age ${S.age})`)}${chip("age", "all", "All ages")}</div><div class="row chips">${chip("st", "all", "All")}${chip("st", "want", `Want to read (${n("want")})`)}${chip("st", "read", `Have read (${n("read")})`)}</div><div class="row chips">${BOOK_KINDS.map((k) => chip("kind", k, k)).join("")}</div></section><section class="sec">${
     books.length
       ? `<div class="bkgrid">${books.map(shelfCard).join("")}</div>`
       : `<div class="card"><p class="sm">No books here yet. Try All ages, or a different kind.</p></div>`
@@ -9890,6 +9921,7 @@ Object.assign(ACT, {
     else m[id] = s;
     sfx(m[id] ? "ok" : "tap");
     commit();
+    toast(m[id] === "read" ? "Marked as read" : m[id] ? "Added to Want to read" : "Unmarked");
   },
   shelffilter(b) {
     const f = ui.shelf;
@@ -10275,25 +10307,33 @@ function curatedFor(u) {
 const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
 const LIBT = [
-  ["topics", "Syllabus", "Every chapter of every board, by subject and class"],
-  ["liked", "Liked", "Every unit, chapter and paper you have hearted"],
-  ["shelf", "Bookshelf", "Good books by age, with a place to keep what you want to read and what you have read"],
-  ["research", "Research Papers", "Real scientific papers, made easy to read as flashcards"],
-  ["games", "Games", "Quick games to play now, puzzles to play here, and every card and board game"],
-  ["science", "Curated Resources", "Free activities, simulations and videos, tagged to chapters"],
+  ["topics", "Syllabus"],
+  ["shelf", "To read"],
+  ["read", "Read online"],
+  ["suggest", "Worth buying"],
+  ["watch", "Watch"],
+  ["games", "Games"],
+  ["science", "Resources"],
+  ["research", "Research papers"],
+  ["have", "Things at home"],
+  ["mine", "Notes"],
+  ["liked", "Liked"],
+];
+// The Library shows five tabs; the small switch under a tab moves between its sections.
+const LIBTABS = [
+  ["Syllabus", ["topics"], "Every chapter of every board, by subject and class"],
   [
-    "have",
-    "Home shelf",
-    "Books, games and kits you have at home. Each goes into the plan on the day of the lesson it fits",
+    "Books",
+    ["shelf", "read", "suggest"],
+    "Book recommendations by age, free books to read online, and what is worth buying",
   ],
   [
-    "mine",
-    "Notes and study material",
-    "Your own notes and study material, put with the matching lessons, with quizzes and refreshers",
+    "Watch and play",
+    ["watch", "games", "science", "research"],
+    "Videos, games, free activities, and real research papers made easy",
   ],
-  ["suggest", "Worth buying", "Books, games and kits picked for your child's age and syllabus"],
-  ["read", "Read", "Books and stories to read together"],
-  ["watch", "Watch", "Videos and shows worth watching"],
+  ["Yours", ["have", "mine"], "Things you have at home, and your own notes and study material"],
+  ["Liked", ["liked"], "Every unit, chapter and paper you have hearted"],
 ];
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
@@ -11180,7 +11220,7 @@ function viewNewUnits() {
 function viewLibrary() {
   const t = ui.lt || "topics",
     inv = S.inv || [];
-  let h = `<section class="sec pagetop"><h1>Library</h1><div class="seg segmain">${LIBT.map(([k, n, d]) => `<button aria-pressed="${t === k}" data-act="lt" data-t="${k}" title="${esc(d)}">${n}</button>`).join("")}</div></section>`;
+  let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
   if (t === "shelf") h += shelfTab();
@@ -11780,7 +11820,7 @@ function myBooksTab() {
     f = ui.mbFiles || [],
     subj = ui.mbSubj || S.subjects[0] || "sci";
   const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
-    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go on the Home shelf.</p>
+    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under Things at home.</p>
     <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept="application/pdf,image/*" multiple hidden></label>
     ${
       f.length
@@ -13082,7 +13122,7 @@ function viewStream() {
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
-    return `<section class="sec pagetop"><h1>Stream</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
+    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
    <section class="sec strmlist">${STREAMS.map((s) => {
      const b = strmAll(s.k)[0];
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
@@ -13721,7 +13761,7 @@ const uwIntView = () => {
   return intBox();
 };
 const uwIntBar = () =>
-  `<button class="uwbar" data-act="uwint"><b>${esc(S.child || "Their")} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
+  `<button class="uwbar" data-act="uwint"><b>${S.child ? esc(S.child) + "'s" : "Their"} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
 // the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a paper, the plan's extras, something new
 function uwWidgets(picks, day = dayNo) {
   const now = day === dayNo;
@@ -14186,7 +14226,7 @@ const ADDJOB = {
   remind: "It shows on Today at that time.",
   rest: "A routine on the calendar. Lessons are planned around it.",
   other: "It goes on the calendar on that day, and lessons fit around it.",
-  have: "It goes on your Home shelf, and shows up next to the lessons it fits. Separate several with commas.",
+  have: "It goes on Things at home, in the Library, and shows up next to the lessons it fits. Separate several with commas.",
 };
 // the kind chosen in Add by hand, with who and how often it repeats (the kind's own default until changed)
 function qaPick() {
@@ -14281,7 +14321,11 @@ function quickSave(root) {
         from: "told",
       })),
     ];
-    toast(L.length === 1 ? `${L[0].name} added to your Home shelf` : `${L.length} things added to your Home shelf`);
+    toast(
+      L.length === 1
+        ? `${L[0].name} added to Things at home, in the Library`
+        : `${L.length} things added to Things at home, in the Library`,
+    );
   } else if (kd === "did" || kd === "went") {
     ui.qdraft = null;
     lifeRecord({ kind: kd, title: t, date: d > today ? today : d, mins: +g("#qa-m") || 0 });
@@ -14397,7 +14441,7 @@ const WEEK1 = [
   [
     "photo",
     "Save your child's work",
-    "Take a photo of a drawing, a model or a worksheet. It goes into Photos and files in Progress.",
+    "Take a photo of a drawing, a model or a worksheet. It goes into Life and work in Progress.",
     'data-act="uploads"',
   ],
   [
@@ -14995,7 +15039,7 @@ Object.assign(ACT, {
   },
 });
 
-/* Plan: Calendar, Up next, To finish, Shopping, Refresher, Plan settings, and the work lists behind them */
+/* Plan: Calendar (with the Planner), Lessons (Up next, To finish, Refresher), Shopping, Settings, and the work lists behind them */
 /* Day times: a usual routine, changes for a weekday, and changes for one date */
 const DTF = [
   ["prepAt", "Morning prep", "time"],
@@ -15169,7 +15213,7 @@ function subjCard() {
   )
     .map(
       (k) =>
-        `<button class="chip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
+        `<button class="chip subjchip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
     )
     .join(
       "",
@@ -15724,7 +15768,8 @@ function queuesView() {
     );
   }
   if (S.unschool) return h + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
-  h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
+  if (S.subjects.length > 1)
+    h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
   const L = qItems("les", s),
     first = {},
     mv = (x, d, on, lab, ch) =>
@@ -16438,7 +16483,7 @@ function shopView() {
        : `<p class="note">Nothing to buy or gather for ${SHOPR[r][0].toLowerCase()}.</p>`
    }</section>`;
 }
-// Plan: Calendar, Up next, To finish, Shopping, Refresher, and Plan settings
+// Plan: one section at a time; segBar groups them under four tabs
 function viewPlanner() {
   const k = seg("week"),
     head = pageHead("Plan") + segBar("week") + `</section>`;
@@ -16630,7 +16675,7 @@ function addParsed() {
   ].slice(-300);
   ui.dump = {};
   sfx("win");
-  toast(`Added ${n} to your plan · see Plan → Calendar → To-dos and other plans`);
+  toast(`Added ${n} to your plan · see Plan → Calendar → Planner`);
   commit();
 }
 const clock24 = (m) => String(Math.floor(m / 60) % 24).padStart(2, "0") + ":" + String(m % 60).padStart(2, "0");
@@ -16683,7 +16728,7 @@ Object.assign(ACT, {
     S.extra = { ...(S.extra || {}), [s]: [...new Set([...((S.extra || {})[s] || []), k])] };
     sfx("ok");
     commit();
-    toast(`Added to the ${SUBJ[s]} queue as no. ${qPos(unitBy(k)) || "–"}. Find it in Plan → Lesson plan.`, 5000);
+    toast(`Added to the ${SUBJ[s]} queue as no. ${qPos(unitBy(k)) || "–"}. Find it in Plan → Lessons.`, 5000);
     if (sheet.open) renderSheet();
   },
   lt2(b, e, a, k) {
@@ -17791,7 +17836,7 @@ function doneHistory() {
          (L.length > n
            ? `<button class="btn soft sm self-start" data-act="hmore">Show ${Math.min(25, L.length - n)} more</button>`
            : "")
-       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Ongoing.</p>`
+       : `<p class="note">Nothing finished here yet. Things you finish show up here, newest first. What's in progress is under Plan → Lessons → To finish.</p>`
    }</section>`;
 }
 /* The school year as schools count it: it starts on the 1st of a month (April unless the parent says otherwise) */
@@ -17875,17 +17920,18 @@ function viewJourneyTabs() {
       .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
     // Unschooling: the subjects, then skills and life; the school comparison has its own section
     h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${S.unschool ? lifeTab() : ""}${rest}`;
-  } else if (k === "compare")
+  } else if (k === "time") h += `<section class="sec">${trackView()}</section>` + doneHistory();
+  else if (k === "life")
     h +=
-      (onTrackView() ||
-        `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
-      jPart("beyond");
-  else if (k === "time") h += `<section class="sec">${trackView()}</section>`;
-  else if (k === "life") h += lifeTab();
-  else if (k === "work")
-    h += `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
-  else if (k === "history") h += doneHistory();
-  else h += `<section class="sec">${schoolView()}</section>`;
+      (S.unschool ? "" : lifeTab()) +
+      `<section class="sec">${uploadsView()}</section><section class="sec"><button class="menurow" data-act="tofinish">${blob("var(--tang)", 11, "calm", "", 'width="40" height="40"')}<span><b>Still to do</b><br><span class="xs muted">What your child started and hasn't finished, and what's not tried yet</span></span>${icon("next")}</button><button class="menurow" data-act="folder">${blob("var(--leaf)", 14, "wow", "", 'width="40" height="40"')}<span><b>Worksheets and quizzes, with answers</b><br><span class="xs muted">Everything finished in the app, to save or print</span></span>${icon("next")}</button></section>`;
+  else
+    h +=
+      (S.unschool
+        ? (onTrackView() ||
+            `<section class="sec"><p class="note">Nothing to compare yet. It fills in when a subject has a class to measure against.</p></section>`) +
+          jPart("beyond")
+        : "") + `<section class="sec">${schoolView()}</section>`;
   return h;
 }
 const TBOARDS = [
@@ -21605,11 +21651,21 @@ const GUIDE = {
       "drag",
     ],
     [".fxtoday", "This week", "Minutes learned this week, and the units your child is working on."],
+    [
+      ".uwbar",
+      "Start from what they love",
+      "Today is built from your child's interests. Tap here to see them and add more.",
+    ],
+    [
+      ".uw-unit",
+      "Today's picks",
+      "A unit for each of two interests. Below are a paper to read, a project and something new.",
+    ],
     [".morebtn", "For spare moments", "Jokes, games, experiments and reading, whenever you have a few minutes."],
     [
       "#nav",
-      "Four places",
-      "Today is the day. Plan is the week and what comes next. Progress shows how it's going. Library has every lesson and book.",
+      "Five places",
+      "Today is the day. Plan is the calendar and what comes next. Progress shows how it's going. Library has every lesson and book. Streams has things to make by hand.",
     ],
     [
       "#guideBtn",
@@ -21617,35 +21673,37 @@ const GUIDE = {
       "Tap ? any time to see the tips for the screen you're on. Turn the walkthrough off in App settings (the ⚙️ at the top).",
     ],
   ],
+  "week:cal": [
+    ['[data-act="pv"]', "See any stretch of time", "Switch between a week, a month or the whole year."],
+    [".weeklist", "Each day", "What is planned for each day. Tap a day to open it."],
+  ],
   "week:days": [
-    [
-      ".segmain",
-      "Plan has seven tabs",
-      "Planner, Calendar, Up next, To finish, Shopping, Refresher and Plan settings. Each is explained when you open it.",
-    ],
-    [".card.dump", "Plan your days", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
+    [".plangrid", "Add to your plan", "Type your classes, trips, holidays or worries. DeepKids plans around them."],
     [".fxfold", "To-dos and other plans", "Things to get ready for coming lessons, and your own to-dos."],
   ],
-  "week:cal": [
-    ['[data-act="pv"]', "See any stretch of time", "Switch between a day, a week, a month or the whole year."],
-  ],
   "week:next": [
-    [
-      ".fxfold",
-      "Are we on track?",
-      "Whether this year's topics fit before the year ends, and this week's shopping for experiments and projects.",
-    ],
-    [
-      ".qtypes",
-      "What comes next",
-      "The order of lessons, projects and experiments in each subject. Drag to change it.",
-    ],
+    [".qtypes", "What comes next", "Lessons, projects, experiments and activities, each in the order they will come."],
+    [".qlist", "Change the order", "Drag a lesson up or down to do it sooner or later."],
   ],
   "week:finish": [
     [
-      "#finTry",
-      "Two lists",
-      "Keep going: started but not finished, including a quiz left half-way. Still to try: parts of finished lessons not started yet.",
+      ".qtypes",
+      "Started, not finished",
+      "Anything your child began and left half-way, a quiz too, waits here until it is done.",
+    ],
+  ],
+  "week:refresh": [
+    [
+      ".pagetop + .sec",
+      "The refresher",
+      "A few questions each day from units finished earlier, so they stay remembered. The same quiz shows on Today.",
+    ],
+  ],
+  "week:shop": [
+    [
+      ".pagetop + .sec",
+      "Shop once",
+      "Everything coming lessons need. Choose tomorrow, this week, this month or the year, then copy the list.",
     ],
   ],
   "week:family": [
@@ -21655,39 +21713,122 @@ const GUIDE = {
       "When lessons start, which subjects you do, your child's level, and how fast each subject goes.",
     ],
   ],
-  journey: [
+  "journey:overview": [
     [
-      ".segmain",
-      "Progress",
-      "How each subject is going, time spent, finished work with photos, and reports for a school.",
-    ],
-    [
-      ".skyt",
+      ".progrid",
       "Each subject",
-      "One star for each unit or chapter this year. A star lights up when it is done. Tap a subject to see them all.",
+      "How far each subject has come this year, and how that compares with school. Tap a subject to see every topic.",
     ],
   ],
-  library: [
+  "journey:time": [
     [
-      '[data-act="lt"]',
-      "The Library",
-      "Browse the syllabus, free resources, your own books (Home shelf), what's worth buying, and what to read and watch.",
+      ".tiles",
+      "Time spent learning",
+      "Minutes and study days, by day, week or month. Everything finished is listed below.",
     ],
+  ],
+  "journey:life": [
+    [
+      ".pagetop + .sec",
+      "Learning from life",
+      "Write down something your child did, made or asked. Cooking, a trip, a big question: it all counts.",
+    ],
+    ["label.drop", "Photos and files", "Keep pictures, videos and files of what your child made."],
+  ],
+  "journey:school": [
+    [
+      ".pagetop + .sec .row",
+      "A record for a school",
+      "A transcript of everything covered at home, to download or print.",
+    ],
+    [".exsec", "Entrance test", "Make a practice paper for the school your child is going to."],
+  ],
+  "library:topics": [
+    [".pagetop + .sec .card", "Search", "Search any topic, or browse every chapter below."],
     [
       ".card.fxnew",
       "Full DeepKids lessons",
       "Each unit is a whole lesson to scroll through: story, activities, games, worksheets and a quiz.",
     ],
   ],
+  "library:shelf": [
+    [
+      ".bkgrid",
+      "Book recommendations",
+      "Tap Want to read to keep a book for later, and Mark as read when you finish. You can unmark any time.",
+    ],
+  ],
+  "library:games": [
+    [
+      ".pzgrid",
+      "Play right here",
+      "Puzzles made from your child's units. Below are quick games that need only paper, and games to print.",
+    ],
+  ],
+  "library:research": [
+    [
+      ".rsgrid",
+      "Real research, made easy",
+      "What scientists found out, as cards a parent and child can read together.",
+    ],
+  ],
+  "library:have": [
+    [
+      ".pagetop + .sec .card",
+      "What you have at home",
+      "Add the books, games and kits you own. Each shows up on the day of the lesson it fits.",
+    ],
+  ],
+  "library:mine": [
+    [
+      ".card.r-you",
+      "Your own notes",
+      "Add a PDF or photos of pages. DeepKids reads them and puts each part with the matching lesson.",
+    ],
+  ],
+  stream: [[".strmlist", "Things to make by hand", "Origami, kolam, secret codes and more. Tap one to open it."]],
+};
+// Tips about a whole page (its tabs): shown with the first of its screens a parent sees, and whenever they tap ?
+const GUIDEPAGE = {
+  week: [
+    [".segmain", "Plan has four tabs", "Calendar, Lessons, Shopping and Settings."],
+    [
+      ".pagetop > .seg:not(.segmain)",
+      "The small switch",
+      "Some tabs hold more than one page. Calendar also has the Planner; Lessons has Up next, To finish and the Refresher.",
+    ],
+  ],
+  journey: [
+    [
+      ".segmain",
+      "Progress has four tabs",
+      "Overview is each subject. Time is the hours and everything finished. Life and work is skills, photos and files. School is the report for a school.",
+    ],
+  ],
+  library: [
+    [
+      ".segmain",
+      "The Library has five tabs",
+      "Syllabus, Books, Watch and play, Yours (what you have at home, and your notes) and Liked.",
+    ],
+    [".tabmenu", "See them all", "Tap the arrow for a list of all five tabs and what each holds."],
+    [".pagetop > .seg:not(.segmain)", "The small switch", "A tab with more than one page has a switch like this one."],
+  ],
 };
 // the screen the parent is on, as a key of GUIDE
 function guideScreen() {
   if (!S.setup || ob || sheet.open || document.getElementById("fxDlg")?.open) return "";
-  if (tab === "week") return "week:" + seg("week");
+  if (tab === "week" || tab === "journey") return tab + ":" + seg(tab);
+  if (tab === "library") return "library:" + (ui.lt || "topics");
+  if (tab === "stream") return ui.strm || ui.strmOpen ? "" : "stream";
   return tab;
 }
-function guideSteps(key) {
-  return (GUIDE[key] || []).filter(([sel]) => document.querySelector(sel));
+const guidePage = (key) => key.split(":")[0];
+// the page's own tips come first when it is new to the parent (or they asked with ?); only parts on screen count
+function guideSteps(key, page = ui.guide ? ui.guide.page : !S.guide?.seen?.[guidePage(key)]) {
+  return [...((page && GUIDEPAGE[guidePage(key)]) || []), ...(GUIDE[key] || [])].filter(
+    ([sel]) => document.querySelector(sel)?.getClientRects().length,
+  );
 }
 // called after every render: shows the tips for a screen the parent hasn't seen yet
 function guideCheck() {
@@ -21697,9 +21838,10 @@ function guideCheck() {
 }
 // manual: the parent tapped ?, so show the tips even if the walkthrough is off or this screen was seen
 function guideStart(key = guideScreen(), manual = true) {
-  if (!key || guideScreen() !== key || !guideSteps(key).length || ui.guide) return;
+  const page = manual || !S.guide?.seen?.[guidePage(key)];
+  if (!key || guideScreen() !== key || !guideSteps(key, page).length || ui.guide) return;
   if (!manual && (S.guide?.on === false || S.guide?.seen?.[key])) return;
-  ui.guide = { key, i: 0 };
+  ui.guide = { key, i: 0, page };
   guideShow();
 }
 let GUIDERO = null;
@@ -21789,13 +21931,13 @@ function guideEnd() {
   document.getElementById("guide")?.remove();
   ui.guide = null;
   if (key) {
-    S.guide = { on: S.guide?.on ?? true, seen: { ...(S.guide?.seen || {}), [key]: 1 } };
+    S.guide = { on: S.guide?.on ?? true, seen: { ...(S.guide?.seen || {}), [key]: 1, [guidePage(key)]: 1 } };
     save();
   }
 }
 function onGuideBtn() {
   sfx("tap");
-  if (!guideScreen() || !guideSteps(guideScreen()).length) return toast("No tips for this screen yet.");
+  if (!guideScreen() || !guideSteps(guideScreen(), true).length) return toast("No tips for this screen yet.");
   guideStart();
 }
 function guideToggle(on) {
@@ -21832,8 +21974,8 @@ function scrollBack(root, snap) {
 }
 const SEGS = {
   week: [
-    ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
     ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
+    ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
     [
       "next",
       "Up next",
@@ -21848,7 +21990,7 @@ const SEGS = {
     ["refresh", "Refresher", "Past topics your child goes back over, so they stick."],
     [
       "family",
-      "Plan settings",
+      "Settings",
       "Lesson times, subjects, your child's level, how fast each subject goes, and the refresher.",
     ],
   ],
@@ -21859,29 +22001,28 @@ const SEGS = {
   ],
   journey: [
     ["overview", "Overview", "How each subject is going, chapter by chapter"],
-    ["time", "Hours spent learning", "How many hours of learning, by day, week or month, and everything done"],
-    ["life", "Skills and life", "Classes, sports, music, art, and everything learned outside lessons"],
-    ["work", "Photos and files", "Photos, videos and files of what your child made, and what's still to do"],
-    [
-      "compare",
-      "School comparison",
-      "What a school would have covered by now, and what was learned beyond its syllabus",
-    ],
-    ["school", "School", "Report, entrance test and a folder to send to a school"],
-    ["history", "History", "Every lesson part, project and experiment finished, newest first"],
+    ["time", "Time", "Hours of learning by day, week or month, and everything finished, newest first"],
+    ["life", "Life and work", "Classes, skills and learning from life, and photos and files of what your child made"],
+    ["school", "School", "How it compares with school, the report, the entrance test and a folder to send"],
   ],
 };
-// Unschooling keeps Skills and life inside the overview, and has the school comparison as a section of its own
-const segList = (k) => (k === "journey" ? SEGS[k].filter(([v]) => v !== (S.unschool ? "life" : "compare")) : SEGS[k]);
+// Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
+const PLANTABS = [
+  ["Calendar", ["cal", "days"], "Your month and each day, and where you add things"],
+  ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
+  ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
+  ["Settings", ["family"], "Subjects, days, timings and your plan's settings"],
+];
 const seg = (k) => {
   ui.seg = ui.seg || {};
-  const L = segList(k);
+  const L = SEGS[k];
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
 function segBar(k) {
   const cur = seg(k),
-    L = segList(k);
-  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Each day" : n}</button>`).join("")}</div>`;
+    attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
+  if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
+  return groupTabs(PLANTABS, SEGS.week, cur, attrs, (v, n) => (S.unschool && v === "cal" ? "Each day" : n));
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -22003,7 +22144,7 @@ function settingsView() {
     S.still ? "Off" : "On",
     `<label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
   )}
-  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Plan settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
+  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
   ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
   ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
   ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
@@ -22124,7 +22265,7 @@ const NAV = [
   ["week", "Plan"],
   ["journey", "Progress"],
   ["library", "Library"],
-  ["stream", "Stream"],
+  ["stream", "Streams"],
 ];
 // The whole screen: the daily profile check, the main view (keeping its scroll place), then the
 // edit layer, the AI button and the way-finding bar
@@ -22231,7 +22372,7 @@ function fxCrumbs() {
       week: "Plan",
       journey: "Progress",
       library: "Library",
-      stream: "Stream",
+      stream: "Streams",
       newunits: "New units",
     },
     parts = [T[tab] || "Today"];
@@ -22971,6 +23112,7 @@ document.getElementById("me").onclick = () => {
   openSheet({ mode: "settings" });
 };
 document.getElementById("main").addEventListener("click", onAct);
+document.addEventListener("click", tabMenuClose);
 document.getElementById("sheetBody").addEventListener("click", onAct);
 document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {
