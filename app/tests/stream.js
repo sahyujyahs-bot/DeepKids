@@ -43,9 +43,12 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   check("all five tab names fit on a phone", fits);
   await p.click('#nav [data-tab="stream"]');
   await p.waitForTimeout(200);
-  const picks = await p.$$eval('[data-act="strmpick"]', (L) =>
-    L.map((x) => [x.dataset.k, x.querySelector("b").textContent]),
-  );
+  // Trivia is the last card: a quiz, not things to make, so it has its own checks further down
+  const cards = await p.$$eval('[data-act="strmpick"]', (L) =>
+      L.map((x) => [x.dataset.k, x.querySelector("b").textContent]),
+    ),
+    picks = cards.filter((x) => x[0] !== "trivia");
+  check("Trivia is the last stream card", cards.at(-1)[0] === "trivia");
   check(
     "the Stream screen offers every stream there is content for (" + picks.map((x) => x[1]).join(", ") + ")",
     picks.length >= 6 && picks.map((x) => x[0]).join() === (await p.evaluate(() => Object.keys(DATA.stream).join())),
@@ -126,7 +129,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
     }
     await p.click('[data-act="strmall"]');
     await p.waitForTimeout(100);
-    check(`${k}: All streams returns to the ten cards`, (await p.$$('[data-act="strmpick"]')).length === picks.length);
+    check(`${k}: All streams returns to the ten cards`, (await p.$$('[data-act="strmpick"]')).length === cards.length);
     if (k === "origami") {
       const perLevel = [0, 2, 4, 6, 8].map((i) => steps[i] + steps[i + 1]);
       check(
@@ -253,6 +256,66 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
     /You know this from badminton/i.test(await p.$eval("#fxDlg", (d) => (d.open ? d.textContent : ""))),
   );
   if (SHOTS) await p.screenshot({ path: SHOTS + "/lens-unit.png" });
+  // trivia: a card in Streams, packs by level, a round of ten with why and the unit after each answer, then the score
+  await p.evaluate(() => {
+    fxClose();
+    sheet.open && sheet.close();
+    tab = "stream";
+    ui.strm = ui.strmOpen = null;
+    ui.strmLvl = 3;
+    render();
+  });
+  await p.click('[data-act="strmpick"][data-k="trivia"]');
+  await p.waitForTimeout(200);
+  const packs = await p.$$eval('[data-act="trivgo"]', (L) => L.map((x) => x.querySelector("b").textContent));
+  check(
+    "Trivia lists its packs at level 3 (" + packs.length + ")",
+    packs.length >= 12 && packs.includes("Quantum trivia"),
+  );
+  if (SHOTS) await p.screenshot({ path: SHOTS + "/trivia-list.png" });
+  check(
+    "every trivia question names a unit we have and marks one right answer",
+    await p.evaluate(() =>
+      DATA.trivia.every((P) =>
+        Object.values(P.levels).every(
+          (Q) => Q.length >= 10 && Q.every((q) => DATA.units[q[0]] && q[2][q[3]] != null && q[4]),
+        ),
+      ),
+    ),
+  );
+  await p.click('[data-act="trivgo"][data-k="animals"]');
+  await p.waitForTimeout(200);
+  let right = 0;
+  for (let i = 0; i < 10; i++) {
+    const nOpts = (await p.$$('[data-act="trivans"]')).length;
+    // answer the first three right and the rest with the first choice
+    const c = i < 3 ? await p.evaluate(() => ui.triv.qs[ui.triv.i].opts.findIndex((o) => o[1])) : 0;
+    right += await p.evaluate((c) => (ui.triv.qs[ui.triv.i].opts[c][1] ? 1 : 0), c);
+    await p.click(`[data-act="trivans"][data-c="${c}"]`);
+    await p.waitForTimeout(120);
+    if (i === 0) {
+      check(
+        "a question has choices, and answering shows why and its unit",
+        nOpts >= 2 && !!(await p.$("#main .qwhy")) && !!(await p.$('#main [data-act="fxopen"]')),
+      );
+      if (SHOTS) await p.screenshot({ path: SHOTS + "/trivia-question.png" });
+    }
+    await p.click('[data-act="trivnext"]');
+    await p.waitForTimeout(120);
+  }
+  const score = await p.$eval("#main .card h2", (x) => x.textContent);
+  check("after ten questions the score is shown (" + score + ")", score === right + " of 10 right");
+  if (SHOTS) await p.screenshot({ path: SHOTS + "/trivia-score.png" });
+  await p.click('[data-act="strmback"]');
+  await p.waitForTimeout(200);
+  check("Back returns to the trivia packs", (await p.$$('[data-act="trivgo"]')).length >= 12);
+  check(
+    "a child who likes trivia gets a round on the board",
+    await p.evaluate(() => {
+      addInterest("Trivia");
+      return /Trivia · Level/.test(uwTrivia());
+    }),
+  );
   check("no errors on the page" + (errs.length ? ": " + errs.join(" | ") : ""), !errs.length);
   console.log(bad ? "stream: " + bad + " FAILED" : "stream: all ok");
   await b.close();

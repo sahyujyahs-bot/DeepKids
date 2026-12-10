@@ -141,6 +141,20 @@ def card_pic(img):
         src = img[k].get('src') if isinstance(img[k], dict) else img[k]
         if src and os.path.exists(os.path.join(APP, 'content', src)): return src
     return ''
+# Trivia (the Streams tab): the units' own quiz questions that make sense with nothing else on the page. A question is
+# left out when it has a picture or a passage with it, or points at the unit's own experiment, story or game.
+import re as _re
+TRIVIA_NOT = _re.compile(r"\b(in the story|in this unit|the activity|the experiment|your (test|chart|table|drawing|model|list|notes|notebook|map|graph|tally)|you (tested|made|did|drew|built|measured|counted|played)|the game|worksheet|the song|the video|the picture|the diagram|shown|above|below)\b", _re.I)
+TRIVIA_NAMED = _re.compile(r"\b[A-Z][a-z]+ (Test|Game|Hunt|Race|Challenge|Walk|Lab|Trial)\b")
+TRIVIA_Q = {}
+def trivia_questions(u):
+    out = []
+    for q in u.get('quiz', []):
+        text = q.get('p', '') + ' ' + (q.get('why') or '')
+        if q.get('t') not in ('mcq', 'truefalse') or any(k in q for k in ('how', 'chart', 'context', 'show', 'art')) or TRIVIA_NOT.search(text) or TRIVIA_NAMED.search(text): continue
+        if q['t'] == 'mcq': out.append([u['id'], q['p'], q['opts'], q['a'], q.get('why', '')])
+        else: out.append([u['id'], q['p'].replace('True or false: ', ''), ['True', 'False'], 0 if q['a'] else 1, q.get('why', '')])
+    return out
 import shutil; shutil.rmtree(os.path.join(APP, 'units'), ignore_errors=True)
 KHAN = {}
 for _f in sorted(glob.glob(os.path.join(APP, 'content', 'khan', '*.json'))): KHAN.update(json.load(open(_f))['units'])
@@ -186,6 +200,7 @@ for f in sorted(glob.glob(os.path.join(APP, 'content', 'units', '*', '*.json')))
     # the full unit is its own file (app/units/<id>.json, loaded when opened); data.json keeps a small index entry
     os.makedirs(os.path.join(APP, 'units'), exist_ok=True)
     json.dump(u, open(os.path.join(APP, 'units', u['id'] + '.json'), 'w'), ensure_ascii=False, separators=(",", ":"))
+    TRIVIA_Q[u['id']] = trivia_questions(u)
     sub0 = SUB.get(u['id'], {})
     data['units'][u['id']] = {"id": u['id'], "title": u['title'], "topic": t['name'], "subtopic": sub0.get('name', ''), "parts": unit_parts(u), "req": bool(sub0.get("chapters")), "jokes": [[j.get("j", ""), j.get("a", ""), j.get("src", "unit")] for j in u.get("jokes", [])], "order": SUBI.get(u["id"], 9999), "games": unit_games(u), "summary": {"text": u['summary']['text']}, **({"warm": u["warm"]} if u.get("warm") else {}), "song": u.get('song', {}),
                               "pic": card_pic(u.get('img') or {}), "v": hashlib.md5(json.dumps(u, sort_keys=True).encode()).hexdigest()[:10]}
@@ -309,6 +324,16 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
     print('life:', len(data['life']['acts']), 'activities,', len(tags), 'tags')
 # Stream (app/content/stream): things to make by hand, apart from the lessons. Origami: each build is its folds
 data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books')}
+# Trivia packs (app/content/trivia.json): each pack's topics, and for each level up to 40 questions, taken in turn from
+# the pack's units so that no one unit fills a round
+def trivia_pack(P):
+    levels = {}
+    for lv in range(1, 6):
+        own = [TRIVIA_Q[i] for i in sorted(TRIVIA_Q) if int(i[-1]) == lv and (i.split('.')[0] == P['subj'] if P.get('subj') else i.split('.')[0] == 'sci' and i.split('.')[1] in P['topics'])]
+        qs = [q for n in range(max([len(x) for x in own] or [0])) for x in own if n < len(x) for q in [x[n]]][:40]
+        if len(qs) >= 10: levels[str(lv)] = qs
+    return {"k": P['k'], "name": P['name'], "about": P['about'], "topics": P.get('topics', []), "levels": levels}
+data['trivia'] = [trivia_pack(P) for P in json.load(open(os.path.join(APP, 'content', 'trivia.json')))]
 # Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
 # Interest lenses (app/content/lenses.json): things a child notices in badminton, cooking, music…, each with the unit that explains it

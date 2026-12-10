@@ -934,9 +934,13 @@ function strmPage(B, o) {
    ${strmIdea(B)}
    <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
 }
+// the five levels to choose from, in a stream and in Trivia
+const strmLevelBar = (lv) =>
+  `<div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>`;
 function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
+  if (ui.strm === "trivia") return trivView();
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
@@ -944,11 +948,13 @@ function viewStream() {
    <section class="sec strmlist">${STREAMS.map((s) => {
      const b = strmAll(s.k)[0];
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
-   }).join("")}</section>`;
+   }).join(
+     "",
+   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button></section>`;
   const lv = strmLevel();
   return `<section class="sec pagetop"><button class="link" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
-   <div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>
+   ${strmLevelBar(lv)}
    <div class="grid2">${strmAll(now.k)
      .filter((b) => b.level === lv)
      .map(

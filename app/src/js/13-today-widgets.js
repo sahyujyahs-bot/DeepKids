@@ -290,7 +290,7 @@ const uwIntView = () => {
 };
 const uwIntBar = () =>
   `<button class="uwbar" data-act="uwint"><b>${S.child ? esc(S.child) + "'s" : "Their"} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
-// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a lens moment, a paper, the plan's extras, something new
+// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a lens moment, a trivia round, a paper, the plan's extras, something new
 function uwWidgets(picks, day = dayNo) {
   const now = day === dayNo;
   return [
@@ -301,6 +301,7 @@ function uwWidgets(picks, day = dayNo) {
     ...picks.map((p, i) => uwUnit(p, i)),
     uwMake(day),
     uwLens(day),
+    uwTrivia(day),
     now && uwPaper(),
     now && wbCard(),
     ...(now ? uwPlan() : []),

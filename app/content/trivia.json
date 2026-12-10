@@ -1,0 +1,15 @@
+[
+  { "k": "animals", "name": "Animal trivia", "about": "Birds, insects, fish, mammals and how they live.", "topics": ["animals", "animal-behaviour", "classification"] },
+  { "k": "plants", "name": "Plant trivia", "about": "Leaves, roots, flowers, seeds and how plants feed themselves.", "topics": ["plants", "seeds-and-life-cycles"] },
+  { "k": "space", "name": "Space trivia", "about": "The Sun, Moon, planets, stars, and the story of the universe.", "topics": ["sky", "story-of-universe", "day-night-seasons", "space-time"] },
+  { "k": "quantum", "name": "Quantum trivia", "about": "Atoms, what is inside them, and the strange rules of the very small.", "topics": ["the-very-small"] },
+  { "k": "physics", "name": "Physics trivia", "about": "Forces, motion, gravity, energy, magnets and electricity.", "topics": ["forces", "motion", "gravity", "energy", "magnets", "electricity"] },
+  { "k": "lightsound", "name": "Light and sound trivia", "about": "Shadows, mirrors, colours, echoes and music.", "topics": ["light", "sound"] },
+  { "k": "body", "name": "Body trivia", "about": "Bones, blood, breath, senses, the brain and staying well.", "topics": ["body", "health", "senses", "mind", "food"] },
+  { "k": "chemistry", "name": "Chemistry trivia", "about": "Solids, liquids and gases, materials, and how things change.", "topics": ["chemistry", "states", "changes", "materials", "chemistry-detectives", "life-chemistry"] },
+  { "k": "earth", "name": "Earth trivia", "about": "Rocks, rivers, air, rain, weather and climate.", "topics": ["planet-earth", "weather", "water", "air"] },
+  { "k": "nature", "name": "Nature trivia", "about": "Habitats, food chains, and how living beings depend on each other.", "topics": ["ecology", "habitats", "environment", "waste"] },
+  { "k": "life", "name": "Life trivia", "about": "Cells, microbes, genes, fossils and the long story of life.", "topics": ["what-is-life", "microorganisms", "evolution", "genetics", "frontiers"] },
+  { "k": "ideas", "name": "Big ideas trivia", "about": "Chance, order, zero, infinity, how we know, and what is real.", "topics": ["how-we-know", "order-chaos", "nothing-and-forever", "what-is-real", "patterns-symmetry"] },
+  { "k": "maths", "name": "Maths trivia", "about": "Numbers, shapes, patterns, measuring and chance.", "subj": "math" }
+]

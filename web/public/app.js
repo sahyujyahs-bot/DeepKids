@@ -13184,9 +13184,13 @@ function strmPage(B, o) {
    ${strmIdea(B)}
    <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
 }
+// the five levels to choose from, in a stream and in Trivia
+const strmLevelBar = (lv) =>
+  `<div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>`;
 function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
+  if (ui.strm === "trivia") return trivView();
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
@@ -13194,11 +13198,13 @@ function viewStream() {
    <section class="sec strmlist">${STREAMS.map((s) => {
      const b = strmAll(s.k)[0];
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;
-   }).join("")}</section>`;
+   }).join(
+     "",
+   )}<button class="strmcard strmrow" data-act="strmpick" data-k="trivia">${codePic(TRIVIA.pic, TRIVIA.name)}<b>${TRIVIA.name}</b><span class="sm muted">${TRIVIA.about}</span></button></section>`;
   const lv = strmLevel();
   return `<section class="sec pagetop"><button class="link" data-act="strmall">${icon("back")}All streams</button><h1>${now.name}</h1><p class="sm muted">${now.about}</p></section>
    <section class="sec">
-   <div class="strmlv"><b>Level</b><div class="seg">${[1, 2, 3, 4, 5].map((l) => `<button aria-pressed="${l === lv}" aria-label="Level ${l}" data-act="strmlvl" data-l="${l}">${l}</button>`).join("")}</div></div>
+   ${strmLevelBar(lv)}
    <div class="grid2">${strmAll(now.k)
      .filter((b) => b.level === lv)
      .map(
@@ -13235,6 +13241,118 @@ Object.assign(ACT, {
   },
   strmprint(b) {
     printDoc(codePrintDoc(strmItems().find((x) => x.id === b.dataset.id)));
+  },
+});
+
+/* Trivia, in the Streams tab: rounds of ten questions taken from the units' own quizzes, by pack (animals, space…) and
+   by level. The build chooses the questions (DATA.trivia). Here a round is dealt, answered one at a time, and scored. */
+const TRIVIA = {
+  name: "Trivia",
+  about: "Ten quick questions on animals, plants, space, atoms and more. Each answer says why, and leads to its unit.",
+  pic: { k: "cards", c: ["?", "A", "B", "C"] },
+};
+const TRIVROUND = 10;
+const trivPack = (k) => (DATA.trivia || []).find((P) => P.k === k);
+// a list in a mixed order that the same seed always repeats
+function trivMix(L, R) {
+  const A = [...L];
+  for (let i = A.length - 1; i > 0; i--) {
+    const j = Math.floor(R() * (i + 1));
+    [A[i], A[j]] = [A[j], A[i]];
+  }
+  return A;
+}
+// deal a round: ten of the pack's questions at this level, the choices mixed (True and False keep their order)
+function trivStart(k, lv) {
+  const R = rng((ui.trivN = (ui.trivN || 0) + 1) * 31 + lv),
+    marked = (opts, a) => opts.map((t, i) => [t, i === a]);
+  ui.triv = {
+    k,
+    lv,
+    i: 0,
+    pick: null,
+    score: 0,
+    qs: trivMix(trivPack(k).levels[lv], R)
+      .slice(0, TRIVROUND)
+      .map(([u, p, opts, a, why]) => ({
+        u,
+        p,
+        why,
+        opts: opts[0] === "True" ? marked(opts, a) : trivMix(marked(opts, a), R),
+      })),
+  };
+}
+// the packs that have questions at the level chosen
+function trivList() {
+  const lv = strmLevel();
+  return `<section class="sec pagetop"><button class="link" data-act="strmall">${icon("back")}All streams</button><h1>${TRIVIA.name}</h1><p class="sm muted">${TRIVIA.about}</p></section>
+   <section class="sec">${strmLevelBar(lv)}
+   <div class="grid2">${(DATA.trivia || [])
+     .filter((P) => P.levels[lv])
+     .map(
+       (P) =>
+         `<button class="strmcard" data-act="trivgo" data-k="${P.k}" data-l="${lv}"><b>${esc(P.name)}</b><span class="sm muted">${esc(P.about)}</span><span class="xs muted">${TRIVROUND} questions a round</span></button>`,
+     )
+     .join("")}</div></section>`;
+}
+// one question of the round; once answered, why, the unit it is from, and the way on. After the last one, the score
+function trivRound() {
+  const T = ui.triv,
+    P = trivPack(T.k),
+    n = T.qs.length,
+    q = T.qs[T.i],
+    top = `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All trivia</button><h1>${esc(P.name)}</h1>`;
+  if (!q)
+    return `${top}<p class="sm muted">Level ${T.lv}</p></section><section class="sec"><div class="card r-you tint"><h2>${T.score} of ${n} right</h2><p>${T.score === n ? "Every one. Try the next level up." : "Each round brings different questions."}</p></div>
+   <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button></div></section>`;
+  const done = T.pick != null;
+  return `${top}<p class="sm muted">Level ${T.lv} · Question ${T.i + 1} of ${n} · ${T.score} right so far</p></section>
+   <section class="sec"><div class="card"><b class="h5">${esc(q.p)}</b><div class="col">${q.opts.map(([t, ok], i) => `<button class="btn sm qopt ${!done ? "soft" : ok ? "green" : i === T.pick ? "bad" : "line"}" data-act="trivans" data-c="${i}" ${done ? "disabled" : ""}>${esc(t)}</button>`).join("")}</div>
+   ${
+     done
+       ? `<p class="sm qwhy"><b>${q.opts[T.pick][1] ? "✓ Right." : "✗ Not this time."}</b> ${esc(q.why)}</p><button class="menurow" data-act="fxopen" data-u="${esc(q.u)}"><span><b>${esc(DATA.units[q.u].title)}</b><br><span class="xs muted">The unit this is from · Class ${q.u.slice(-1)}</span></span></button><button class="btn" data-act="trivnext">${T.i + 1 < n ? "Next question" : "See the score"}</button>`
+       : ""
+   }</div></section>`;
+}
+const trivView = () => (ui.triv && ui.strmOpen === ui.triv.k ? trivRound() : trivList());
+// on the Unschooling board: a round on something they like (any pack, for a child who likes trivia), with one question to taste
+function uwTrivia(day = dayNo) {
+  const maps = intSt().map((x) => ixMap(x.t)),
+    all = intSt().some((x) => x.t === "Trivia"),
+    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
+    pool = (DATA.trivia || []).filter(
+      (P) => P.levels[lv] && (all || P.topics.some((t) => maps.some((m) => m.t.includes(t)))),
+    ),
+    P = pool[uwSeed(day) % Math.max(1, pool.length)];
+  return P
+    ? `<button class="uw k-games" data-act="trivgo" data-k="${P.k}" data-l="${lv}"><span class="eyebrow">Trivia · Level ${lv}</span><b>${esc(P.name)}</b><span class="sm muted">${esc(P.levels[lv][uwSeed(day) % P.levels[lv].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span></button>`
+    : "";
+}
+Object.assign(ACT, {
+  trivgo(b) {
+    if (ui.strmOpen !== b.dataset.k || tab !== "stream") navPush();
+    tab = "stream";
+    ui.strm = "trivia";
+    ui.strmOpen = b.dataset.k;
+    trivStart(b.dataset.k, +b.dataset.l);
+    sfx("tap");
+    render();
+    scrollTo(0, 0);
+  },
+  trivans(b) {
+    const T = ui.triv,
+      ok = T.qs[T.i].opts[(T.pick = +b.dataset.c)][1];
+    T.score += ok ? 1 : 0;
+    sfx(ok ? "ok" : "no");
+    render();
+  },
+  trivnext() {
+    const T = ui.triv;
+    T.i++;
+    T.pick = null;
+    sfx(T.i < T.qs.length ? "flip" : "win");
+    render();
+    scrollTo(0, 0);
   },
 });
 
@@ -13830,7 +13948,7 @@ const uwIntView = () => {
 };
 const uwIntBar = () =>
   `<button class="uwbar" data-act="uwint"><b>${S.child ? esc(S.child) + "'s" : "Their"} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
-// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a lens moment, a paper, the plan's extras, something new
+// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a lens moment, a trivia round, a paper, the plan's extras, something new
 function uwWidgets(picks, day = dayNo) {
   const now = day === dayNo;
   return [
@@ -13841,6 +13959,7 @@ function uwWidgets(picks, day = dayNo) {
     ...picks.map((p, i) => uwUnit(p, i)),
     uwMake(day),
     uwLens(day),
+    uwTrivia(day),
     now && uwPaper(),
     now && wbCard(),
     ...(now ? uwPlan() : []),
