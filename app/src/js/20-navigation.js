@@ -117,10 +117,15 @@ function navBack() {
       else delete ui.ctab[s.sheet.k];
     }
     ui.sheet = s.sheet;
-    if (!sheet.open) sheet.showModal();
-    renderSheet(true);
+    if (isPage()) {
+      if (sheet.open) sheet.close();
+    } else {
+      if (!sheet.open) sheet.showModal();
+      renderSheet(true);
+    }
     render();
   } else {
+    ui.sheet = null;
     if (sheet.open) sheet.close();
     else render();
   }
@@ -188,15 +193,31 @@ function delGrp() {
   )}`;
 }
 const sheet = document.getElementById("sheet");
+// these sheets are whole pages: they take the place of the tab's screen, and Back returns to it
+const PAGE_MODES = new Set(["jr", "quizz", "qzs", "refresh", "rfset"]);
+const isPage = () => PAGE_MODES.has(ui.sheet?.mode);
+// a page: the screen of its sheet, under a heading with the sheet's title
+function pageView() {
+  const v = sheetViews()[ui.sheet.mode](),
+    t = document.getElementById("sheetTitle").textContent;
+  return `${pageHead(esc(t))}</section>${v}`;
+}
 function openSheet(o) {
   navPush();
   ui.sheet = o;
-  if (!sheet.open) sheet.showModal();
-  renderSheet(true);
+  if (PAGE_MODES.has(o.mode)) {
+    if (sheet.open) sheet.close();
+    render();
+    scrollTo(0, 0);
+  } else {
+    if (!sheet.open) sheet.showModal();
+    renderSheet(true);
+  }
   updBack();
 }
 // The open sheet: keeps the reader's scroll place, then the edit layer and edit button
 function renderSheet(top) {
+  if (isPage()) return render();
   const body = document.getElementById("sheetBody"),
     place = top ? null : scrollSnap(body);
   renderSheetBody(top);
@@ -204,6 +225,52 @@ function renderSheet(top) {
   applyAll();
   editBtn();
 }
+// every sheet by its mode: the screen it shows
+const sheetViews = () => ({
+  more: moreView,
+  pl: plView,
+  jr: jrView,
+  learn: learnView,
+  player: playerView,
+  chapter: chapterView,
+  ws: wsView,
+  todo: todoView,
+  folder: folderView,
+  plus: plusView,
+  qzs: qzsView,
+  quizz: quizzView,
+  rfset: rfsetView,
+  wfguide: wfGuideView,
+  wsv: wsViewSheet,
+  iopts: ioptsView,
+  evpre: evpreView,
+  evdone: evdoneView,
+  exam: examView,
+  told: toldView,
+  uploads: uploadsView,
+  paper: paperView,
+  qgame: qgameView,
+  puzzle: puzzleView,
+  moment: momentView,
+  interest: interestView,
+  lifeadd: lifeAddView,
+  qadd: qaddView,
+  track: trackView,
+  school: schoolView,
+  refresh: refreshView,
+  prep: prepView,
+  games: gamesView,
+  billing: billingView,
+  night: nightView,
+  uwprep: uwPrepView,
+  uwint: uwIntView,
+  lens: lensView,
+  profile: profileView,
+  showcase: showcaseView,
+  parent: parentView,
+  swap: swapView,
+  jsub: jsubView,
+});
 function renderSheetBody(top) {
   if (!ui.sheet) return;
   {
@@ -222,51 +289,7 @@ function renderSheetBody(top) {
       : m === "chapter" || m === "ws"
         ? " " + subjClass(unitBy(ui.sheet.k)?.subj || "") + (m === "chapter" ? " pagewide" : "")
         : "");
-  const V = {
-    more: moreView,
-    pl: plView,
-    jr: jrView,
-    learn: learnView,
-    player: playerView,
-    chapter: chapterView,
-    ws: wsView,
-    todo: todoView,
-    folder: folderView,
-    plus: plusView,
-    qzs: qzsView,
-    quizz: quizzView,
-    rfset: rfsetView,
-    wfguide: wfGuideView,
-    wsv: wsViewSheet,
-    iopts: ioptsView,
-    evpre: evpreView,
-    evdone: evdoneView,
-    exam: examView,
-    told: toldView,
-    uploads: uploadsView,
-    paper: paperView,
-    qgame: qgameView,
-    puzzle: puzzleView,
-    moment: momentView,
-    interest: interestView,
-    lifeadd: lifeAddView,
-    qadd: qaddView,
-    track: trackView,
-    school: schoolView,
-    refresh: refreshView,
-    prep: prepView,
-    games: gamesView,
-    billing: billingView,
-    night: nightView,
-    uwprep: uwPrepView,
-    uwint: uwIntView,
-    lens: lensView,
-    profile: profileView,
-    showcase: showcaseView,
-    parent: parentView,
-    swap: swapView,
-    jsub: jsubView,
-  };
+  const V = sheetViews();
   const h = (V[m] || profileView)();
   updBack();
   const kept = top ? null : keepInputs(b);
@@ -377,7 +400,7 @@ function renderMain() {
   ui.lastView = vk;
   m.replaceChildren(
     htmlToEl(
-      `<div class="wrap">${banner}${ob ? viewOnboarding() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`,
+      `<div class="wrap">${banner}${ob ? viewOnboarding() : isPage() ? pageView() : { today: viewToday, week: viewPlanner, tasks: viewTasks, library: viewLibrary, stream: viewStream, journey: viewJourneyTabs, newunits: viewNewUnits }[tab]()}</div>`,
     ),
   );
   if (kept) restoreInputs(m, kept);

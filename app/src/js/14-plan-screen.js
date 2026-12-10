@@ -178,23 +178,6 @@ function subjCard() {
       "",
     )}</div></section>${S.board === "waldorf" ? `<button class="menurow" data-act="wfguide">${blob("var(--sun)", 31, "happy", "", 'width="40" height="40"')}<span><b>Waldorf at home</b><br><span class="xs muted">Rhythm, festivals, materials and books for each class</span></span>${icon("next")}</button>` : ""}`;
 }
-/* Plan → This week, folded at the bottom: your own to-dos, and getting ready for the coming lessons */
-function prepAhead(days) {
-  const end = addDays(today, days),
-    out = [];
-  planSessions().forEach((x) => {
-    if (x.date < today || x.date > end) return;
-    prepFor(x.u, x.n, x.tot).forEach((p) => {
-      if (LEARNK.has(p.kind)) return;
-      const due = addDays(x.date, -p.lead);
-      out.push({ ...p, x, due: due < today ? today : due, late: due < today });
-    });
-  });
-  const seen = new Set();
-  return out
-    .filter((p) => !seen.has(p.id) && seen.add(p.id))
-    .sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : 0));
-}
 // one to-do: tick it, send it to tomorrow, or remove it
 const tdRow = (t) => {
   const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d));

@@ -439,7 +439,7 @@ sheet.addEventListener("close", () => {
   if (sheet.open) return;
   ui.phelp = null;
   sheet.className = "sheet";
-  ui.sheet = null;
+  if (!isPage()) ui.sheet = null; // a page opened from a sheet stays; the sheet only closed under it
   render();
   updBack();
 });
