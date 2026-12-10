@@ -80,7 +80,7 @@ function segBar(k) {
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
   if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
   return groupTabs(
-    PLANTABS.map((g) => (S.unschool && g[1][0] === "cal" ? ["Each day", g[1], g[2]] : g)),
+    PLANTABS,
     SEGS.week,
     cur,
     attrs,

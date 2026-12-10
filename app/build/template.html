@@ -26397,11 +26397,10 @@ Object.assign(ACT, {
     ui.seg = { ...(ui.seg || {}), week: "days" };
     render();
     setTimeout(() => {
+      // the typing box is there only in "Type or speak"; otherwise go to the Quick add card
       const t = document.getElementById("dumpText");
-      if (t) {
-        t.scrollIntoView({ block: "center" });
-        t.focus();
-      }
+      (t || document.querySelector(".plangrid .card"))?.scrollIntoView({ block: t ? "center" : "start" });
+      t?.focus();
     }, 200);
   },
   shopr(b, e, a, k) {
