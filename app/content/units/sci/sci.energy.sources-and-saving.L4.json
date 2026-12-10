@@ -511,9 +511,9 @@
  "roots": {
   "context": "You have collected energy from falling water and followed the main sources back to where their energy began. Now we ask what a source is, and what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "In the Water Wheel Lift, the wheel turned only while water fell, and you had lifted that water a minute before. Rain behind a dam was lifted by the Sun some weeks before. The plants in coal caught their sunlight about 300 million years before. So river water, wind and coal are mostly sunlight of different ages. The name of each source tells us how long that sunlight has waited.",
-   "habit": "We list 'coal, wind, water and the Sun' as four separate sources, as if each were its own giver of energy. The list hides that three of them are the fourth one, stored for different lengths of time. It also makes a source sound like a beginning, when each is a point where we step into a flow.",
-   "evidence": "The wheel lifted paper clips only with water that had first been raised, and lifted more when the water fell from higher. The energy the wheel collected was the energy put in by the lifting, less what was lost in splashing."
+   "truth": "In the Water Wheel Lift, the same mug of water lifted many more paper clips when it fell from higher up. The water was not different. The water had been carried to a higher place before it was poured. That height was what the wheel could collect. Water lying low in the bucket could lift nothing. So what makes something a source is where its energy sits, and not what it is made of.",
+   "habit": "We name sources as if they were kinds of stuff: coal, wind, water, the Sun. We say a river is a source. The wheel shows that the same water is a source at the top of a dam and not at the bottom. A source is a place in a flow, and not a kind of thing.",
+   "evidence": "The wheel was tried at 10 centimetres and at 50 centimetres with the same mug, the same water and three tries each. The clips lifted rose with the height of the pour, and the energy came from whoever lifted the water first."
   },
   "three": {
    "who_am_i": "The energy that moves your hand this minute came from your last meal, and the meal held sunlight from the last few months. You are a place where sunlight passes through and does things for a while: thinks, runs, grows. You did not make that energy, and it does not stop with you.",
@@ -680,6 +680,2486 @@
    "rebound effect",
    "energy poverty",
    "winnow"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Energy",
+   "meaning": "A word scientists use for what makes things change. Heat, movement and light are forms of it. Scientists can calculate energy exactly, but nobody can yet say finally what energy is.",
+   "example": "A fan turns because energy is passing into it from the wire.",
+   "art": "A fan with an arrow of energy running into it along a wire."
+  },
+  {
+   "term": "Source",
+   "meaning": "A place where energy is gathered closely enough for people to use it.",
+   "example": "A full gas cylinder is a source of energy, and a slightly warm kitchen is not.",
+   "art": "A gas cylinder with a bright glow and a kitchen with a faint haze."
+  },
+  {
+   "term": "Watt",
+   "meaning": "A measure of how fast an appliance takes in energy. A bigger number means a faster flow of energy.",
+   "example": "A ceiling fan takes about 75 watts, and an LED bulb about 9.",
+   "art": "Two appliances with tags showing their watts."
+  },
+  {
+   "term": "Unit of electricity",
+   "meaning": "The energy taken by a 1,000 watt appliance in one hour. It is also called a kilowatt-hour, and the electricity bill counts it.",
+   "example": "A 1,000 watt iron takes one unit of electricity in one hour.",
+   "art": "A bill with a line for units used."
+  },
+  {
+   "term": "Appliance",
+   "meaning": "A machine used in a home, such as a fan, a fridge, an iron or a light.",
+   "example": "A mixer, a fan and a television are appliances.",
+   "art": "Three appliances in a row on a kitchen shelf."
+  },
+  {
+   "term": "Fuel",
+   "meaning": "A material that holds stored energy and gives it out, mostly as heat, when it burns.",
+   "example": "Firewood, coal, LPG and petrol are fuels, and so is the food you eat.",
+   "art": "A row of fuels: wood, coal, a gas cylinder and a petrol can."
+  },
+  {
+   "term": "LPG",
+   "meaning": "Liquefied petroleum gas, the cooking gas sold in red cylinders, which is squeezed into a liquid so that a lot fits in a small tank.",
+   "example": "A home cylinder of LPG lasts a family about a month or more of cooking.",
+   "art": "A red cooking gas cylinder beside a stove."
+  },
+  {
+   "term": "Biogas",
+   "meaning": "A gas that bacteria make when they break down cow dung and kitchen waste in a closed tank. It burns with a clean blue flame.",
+   "example": "A village biogas tank can fuel a family's cooking stove.",
+   "art": "A closed tank joined by a pipe to a stove."
+  },
+  {
+   "term": "Fossil fuel",
+   "meaning": "A fuel that formed from living beings buried millions of years ago. Coal, oil and natural gas are fossil fuels.",
+   "example": "The coal in a power station is a fossil fuel made from ancient forests.",
+   "art": "A coal seam with a leaf print in one lump."
+  },
+  {
+   "term": "Coal",
+   "meaning": "A black rock that burns. It formed from plants of ancient swamp forests that were buried and squeezed for millions of years.",
+   "example": "Most of India's electricity today comes from burning coal.",
+   "art": "A black coal lump with a faint leaf print."
+  },
+  {
+   "term": "Lignite",
+   "meaning": "A soft brown coal. It holds less energy in each kilogram than harder coal.",
+   "example": "Neyveli in Tamil Nadu digs lignite and burns it in nearby power stations.",
+   "art": "A lump of soft brown coal."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas with no colour or smell that forms when fuels burn. It traps heat in the air.",
+   "example": "A person breathes out carbon dioxide too, and a burning fuel gives out much more.",
+   "art": "A cloud of dots above a stove with a small thermometer."
+  },
+  {
+   "term": "Chulha",
+   "meaning": "A traditional cooking stove that burns wood, dung cakes or crop waste.",
+   "example": "Food is cooked on a chulha in many homes, and the smoke can harm the lungs of the cook.",
+   "art": "A clay chulha with a pot and smoke rising."
+  },
+  {
+   "term": "Generator",
+   "meaning": "A machine that turns movement into electricity by spinning magnets past coils of wire.",
+   "example": "A bicycle dynamo is a tiny generator.",
+   "art": "A magnet spinning inside coils of wire."
+  },
+  {
+   "term": "Turbine",
+   "meaning": "A wheel with blades that is spun by moving steam, water or wind. It turns a generator.",
+   "example": "Falling water at a dam spins a turbine.",
+   "art": "A wheel with curved blades and a stream pushing it."
+  },
+  {
+   "term": "Magnet",
+   "meaning": "A piece of iron or other material that pulls on iron and other magnets without touching.",
+   "example": "A fridge magnet sticks to a steel door.",
+   "art": "A magnet holding a paper clip in the air."
+  },
+  {
+   "term": "Coil",
+   "meaning": "A wire wound round and round in a spiral.",
+   "example": "A generator has coils of wire inside.",
+   "art": "A copper wire wound into a spring shape."
+  },
+  {
+   "term": "Electric current",
+   "meaning": "A flow of electric charge along a wire. It carries energy from one place to another.",
+   "example": "A current runs along the wire to a fan, and the fan turns.",
+   "art": "Arrows of charge flowing along a wire."
+  },
+  {
+   "term": "Carrier",
+   "meaning": "Something that moves energy from one place to another without being the source of it.",
+   "example": "Electricity is a carrier. It takes energy from a power station to your fan.",
+   "art": "A wire between a power station and a house."
+  },
+  {
+   "term": "Thermal power station",
+   "meaning": "A power station that burns fuel to make steam, which spins a turbine.",
+   "example": "A coal power station is a thermal power station.",
+   "art": "A furnace, a boiler and a turbine in a line."
+  },
+  {
+   "term": "Steam",
+   "meaning": "Water that has been heated until it turns into a gas, which can push on things.",
+   "example": "Steam from a pressure cooker can lift the weight on its lid.",
+   "art": "A pressure cooker lid with a puff of steam."
+  },
+  {
+   "term": "Cooling tower",
+   "meaning": "A wide curved tower at a power station that gets rid of heat that cannot be used. The white cloud above it is water vapour.",
+   "example": "A white cloud rises from the cooling towers at a power station.",
+   "art": "Two curved towers with white clouds above."
+  },
+  {
+   "term": "Hydroelectricity",
+   "meaning": "Electricity made from the energy of falling water.",
+   "example": "A dam in the hills gives hydroelectricity to towns far away.",
+   "art": "A dam with water running down a pipe to a turbine."
+  },
+  {
+   "term": "Dam",
+   "meaning": "A strong wall built across a river that holds water back in a lake.",
+   "example": "The Idukki dam in Kerala holds a lake high between two hills.",
+   "art": "A curved wall between two hills with a lake behind it."
+  },
+  {
+   "term": "Evaporate",
+   "meaning": "To turn from liquid water into a gas, called water vapour, and rise into the air.",
+   "example": "Wet clothes dry on a line because the water evaporates.",
+   "art": "Drops of water rising from a puddle as tiny dots."
+  },
+  {
+   "term": "Wind turbine",
+   "meaning": "A tall tower with long blades that turn in the wind and spin a generator.",
+   "example": "Rows of wind turbines stand near Muppandal in Tamil Nadu.",
+   "art": "A white tower with three long blades."
+  },
+  {
+   "term": "Solar cell",
+   "meaning": "A thin slice of material, usually silicon, that turns light straight into electric current.",
+   "example": "A calculator may have a small solar cell on its front.",
+   "art": "A thin dark square lit by sunlight, wired to a bulb."
+  },
+  {
+   "term": "Solar panel",
+   "meaning": "A flat board made of many solar cells joined together.",
+   "example": "A solar panel on a roof can run a few fans and lights at noon.",
+   "art": "A rooftop with a flat blue panel and the Sun above."
+  },
+  {
+   "term": "Nuclear energy",
+   "meaning": "Energy that comes from splitting very heavy atoms, such as uranium, which gives out a great deal of heat.",
+   "example": "Kudankulam in Tamil Nadu has nuclear power stations.",
+   "art": "A domed power station beside the sea."
+  },
+  {
+   "term": "Uranium",
+   "meaning": "A heavy metal whose atoms can be split to give out heat. It was made in exploding stars long before the Sun.",
+   "example": "A small uranium pellet gives out a lot of heat.",
+   "art": "A small grey pellet in a hand."
+  },
+  {
+   "term": "Geothermal energy",
+   "meaning": "Heat from deep inside the Earth. It shows at hot springs.",
+   "example": "Hot springs at Manikaran in Himachal Pradesh come from this heat.",
+   "art": "Steam rising from a hot spring among snowy mountains."
+  },
+  {
+   "term": "Tide",
+   "meaning": "The slow rise and fall of the sea twice a day, caused by the pull of the Moon and the Sun.",
+   "example": "At low tide, fishing boats rest on the sand.",
+   "art": "A beach at low tide and the same beach at high tide."
+  },
+  {
+   "term": "Grid",
+   "meaning": "The network of wires that joins power stations to homes. It has almost no storage, so supply must match use at every moment.",
+   "example": "A power cut happens when the grid cannot supply enough.",
+   "art": "Pylons and wires between a power station and a town."
+  },
+  {
+   "term": "Storage",
+   "meaning": "A way of holding energy now to use it later.",
+   "example": "A phone battery is a store of energy.",
+   "art": "A battery being filled and later emptied."
+  },
+  {
+   "term": "Pumped storage",
+   "meaning": "A store in which spare electricity pumps water up to a high lake, and the water later runs back down through a turbine.",
+   "example": "Kadamparai in Tamil Nadu has a pumped store.",
+   "art": "Two lakes at different heights with a pipe and turbine between them."
+  },
+  {
+   "term": "Battery",
+   "meaning": "A store that gives back electrical energy that was put into it. It is not a source.",
+   "example": "A phone battery gives back the energy from the charger.",
+   "art": "A phone with a battery shape inside."
+  },
+  {
+   "term": "Efficiency",
+   "meaning": "How much of the energy put into a machine does the job we want, and how much goes to waste as heat.",
+   "example": "An LED bulb is more efficient than an old bulb, because more of its energy becomes light.",
+   "art": "A bulb with arrows: a few to light, many to heat."
+  },
+  {
+   "term": "LED",
+   "meaning": "A small light made of a chip that glows when current passes through it. It gives the same light as an old bulb for far fewer watts.",
+   "example": "A 9 watt LED bulb gives about the light of an old 60 watt bulb.",
+   "art": "A bulb with a chip inside."
+  },
+  {
+   "term": "Standby",
+   "meaning": "The state of an appliance that is switched off with the remote or the button but is still plugged in and taking a few watts.",
+   "example": "A television left on standby takes a little energy all day.",
+   "art": "A television with a small red light on."
+  },
+  {
+   "term": "Star label",
+   "meaning": "A label with stars on a fridge or air conditioner. More stars mean that the appliance uses fewer units for its job.",
+   "example": "A 5 star air conditioner uses fewer units than a 3 star one of the same size.",
+   "art": "A label with five stars on an air conditioner."
+  },
+  {
+   "term": "Rebound effect",
+   "meaning": "When a machine becomes cheaper to run, people may use it more, and some of the saving is taken back.",
+   "example": "A family that changes to efficient bulbs may leave them on longer.",
+   "art": "A scale tipping back after a saving."
+  },
+  {
+   "term": "Energy poverty",
+   "meaning": "Not having enough clean, reliable energy for cooking, light, cooling, pumping water and learning.",
+   "example": "A family that cooks on wood and has one bulb has less energy than it needs.",
+   "art": "A small house with one bulb and a girl reading beside it."
+  },
+  {
+   "term": "Winnow",
+   "meaning": "To separate heavy grain from light husk by letting a stream of air blow across them.",
+   "example": "A farmer pours paddy from a basket in the wind to winnow it.",
+   "art": "Grain falling straight while the husk blows sideways."
+  },
+  {
+   "term": "Joule",
+   "meaning": "A small amount of energy. Lifting a 1 kilogram packet by 10 centimetres takes about 1 joule.",
+   "example": "Lifting a packet of rice from the floor to a table takes about 7 joules.",
+   "art": "A hand lifting a rice packet a short way."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A piece of matter far too small to see. Everything is made of particles.",
+   "example": "A drop of water is made of countless particles.",
+   "art": "A drop with tiny dots inside."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter something holds. A kilogram measures mass.",
+   "example": "A rice packet of 1 kilogram has a mass of 1 kilogram.",
+   "art": "A packet on a scale."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each patch of a surface. Steam pushes on a pressure cooker lid because of pressure.",
+   "example": "A pumped football feels hard because the air inside presses on the leather.",
+   "art": "Dots pushing on the inside wall of a ball."
+  },
+  {
+   "term": "Kilowatt",
+   "meaning": "A thousand watts.",
+   "example": "A 1 kilowatt iron takes 1,000 watts.",
+   "art": "A tag showing 1,000 watts."
+  },
+  {
+   "term": "Reservoir",
+   "meaning": "The lake of water held behind a dam.",
+   "example": "The reservoir behind a dam supplies water to fields and cities as well as to the turbines.",
+   "art": "A wide lake behind a dam wall."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which statement about the word 'energy' is honest?",
+   "opts": [
+    "Science has a final definition of energy",
+    "Science tracks energy exactly but cannot say what it is",
+    "Energy is a kind of fuel"
+   ],
+   "a": 1,
+   "why": "Scientists can calculate energy and follow where each part goes, and nobody can yet say finally what it is. If you chose a final definition, check that physicists such as Feynman say plainly that we do not know.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A kettle heats water and a bulb lights a room. What is true of both changes?",
+   "opts": [
+    "Energy passes from one thing to another",
+    "Both make new energy",
+    "Both use energy up for good"
+   ],
+   "a": 0,
+   "why": "In every change, energy passes from one thing to another or changes form. It is never made from nothing or used up. If you chose making or using up, look at where the energy goes afterwards.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A power station is said to 'make' energy. What does it really do?",
+   "opts": [
+    "It creates energy from nothing",
+    "It removes the energy from the fuel",
+    "It collects energy that was already on its way"
+   ],
+   "a": 2,
+   "why": "A power station gathers energy from coal, water or wind and passes it on. Nothing is made and nothing is destroyed.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A lake lies in a valley. A tank on a hilltop holds the same water. Which gives a turbine more energy?",
+   "opts": [
+    "The lake, since it is bigger",
+    "The tank, since its water can fall a long way",
+    "Neither, since height does not matter"
+   ],
+   "a": 1,
+   "why": "Water that can fall from a height gives energy to a turbine. The same water lying low gives none. Height is what makes it a source.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A 50 watt fan runs for 4 hours. Which sum gives the units used?",
+   "opts": [
+    "50 × 4 ÷ 1,000",
+    "50 ÷ 4",
+    "1,000 ÷ 50 × 4"
+   ],
+   "a": 0,
+   "why": "A unit is 1,000 watts for one hour. So 50 watts for 4 hours is 200 watt-hours, and 200 ÷ 1,000 is 0.2 units. The third sum finds the hours for one unit, and then multiplies it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Appliance A takes 100 watts and B takes 400 watts. Both run for one hour. How do their energy uses compare?",
+   "opts": [
+    "B uses the same as A",
+    "B uses half as much as A",
+    "B uses four times as much as A"
+   ],
+   "a": 2,
+   "why": "Watts tell how fast energy is taken, so four times the watts for the same time is four times the energy.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which source of energy does not come from the Sun?",
+   "opts": [
+    "River water behind a dam",
+    "Uranium in a nuclear station",
+    "Wind in a turbine"
+   ],
+   "a": 1,
+   "why": "Uranium atoms were made in older stars. Wind and river water are driven by sunlight, which heats land and lifts water.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why do we say the energy in coal is sunlight?",
+   "opts": [
+    "Plants caught sunlight long ago, and were buried",
+    "The Sun heats coal now",
+    "Coal is made inside the Sun"
+   ],
+   "a": 0,
+   "why": "Ancient swamp forests caught sunlight, and their remains were buried and slowly turned into coal. The energy was in the plants.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "What does a turbine do in a power station?",
+   "opts": [
+    "It stores the electricity",
+    "It makes energy from nothing",
+    "It is spun by steam, water or wind and turns the generator"
+   ],
+   "a": 2,
+   "why": "A turbine is a wheel that moving steam, water or wind pushes round. The spinning shaft turns a generator, which makes the electricity.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A solar cell and a coal station both give electricity. How do they differ?",
+   "opts": [
+    "Only the solar cell needs a turbine",
+    "The solar cell has nothing spinning",
+    "Only coal gives electricity"
+   ],
+   "a": 1,
+   "why": "A solar cell turns light straight into current with no moving part. A coal station boils water to spin a turbine.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which is a real cost of a large dam, and who bears it?",
+   "opts": [
+    "Villages under the lake lose their land",
+    "Smoke in the kitchens of nearby homes",
+    "Carbon dioxide from burning the water"
+   ],
+   "a": 0,
+   "why": "A large lake can drown farms and villages, often those of Adivasi families who get little of the electricity. A dam burns nothing, so it makes no smoke.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A 60 watt old bulb is replaced by a 9 watt LED giving the same light. How much less energy each hour?",
+   "opts": [
+    "About twice as little",
+    "About 60 times as little",
+    "About 7 times as little"
+   ],
+   "a": 2,
+   "why": "60 ÷ 9 is about 7. The old bulb turned most of its energy into heat. If you chose 2 or 60, try the division.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A coal station passes on one third of its heat as electricity. What does one unit saved at home avoid burning?",
+   "opts": [
+    "About one unit of coal heat",
+    "About three units of coal heat",
+    "About nine units of coal heat"
+   ],
+   "a": 1,
+   "why": "For each unit of electricity, about three units of heat are burned. So saving one unit at home saves about three at the station.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A family fits cheaper-to-run lights and then leaves them on twice as long. What does this show?",
+   "opts": [
+    "Some of the saving is taken back",
+    "Efficient lights use more energy",
+    "Saving energy is impossible"
+   ],
+   "a": 0,
+   "why": "When a machine is cheaper to run, people may use it more. This is the rebound effect. Efficient lights still use less energy than before for each hour.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Sources, watts and units (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can say where a source of energy begins, count watts and units, and name a way to save energy.",
+   "items": [
+    {
+     "t": "fill",
+     "p": "A 100 watt appliance that runs for 10 hours takes ____ units.",
+     "a": [
+      "1"
+     ],
+     "why": "100 watts for 10 hours is 1,000 watt-hours, which is 1 unit.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A fan 'uses up' energy. Where does the energy go?",
+     "opts": [
+      "It disappears",
+      "It passes to the moving air and ends as a little heat",
+      "It returns to the power station"
+     ],
+     "a": 1,
+     "why": "The fan passes energy on to the air, and the air ends up slightly warmer. The energy is spread out and hard to collect, but it is not gone.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Because scientists can measure energy exactly, they know finally what energy is.",
+     "a": false,
+     "why": "False. Measuring and defining are different. Scientists track energy very well and have no final account of what it is.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each source: does its energy come from the Sun?",
+     "cats": [
+      "Comes from the Sun",
+      "Does not come from the Sun"
+     ],
+     "items": [
+      [
+       "wind",
+       "Comes from the Sun"
+      ],
+      [
+       "coal",
+       "Comes from the Sun"
+      ],
+      [
+       "uranium in a nuclear station",
+       "Does not come from the Sun"
+      ],
+      [
+       "the tide",
+       "Does not come from the Sun"
+      ],
+      [
+       "heat in a hot spring",
+       "Does not come from the Sun"
+      ],
+      [
+       "a solar panel",
+       "Comes from the Sun"
+      ]
+     ],
+     "a": "as given",
+     "why": "Wind, coal and solar panels depend on sunlight, new or old. Uranium, the tide and the Earth's inner heat have other beginnings.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each source to where its energy began.",
+     "pairs": [
+      [
+       "firewood",
+       "sunlight caught by a tree"
+      ],
+      [
+       "coal",
+       "sunlight caught by forests long ago"
+      ],
+      [
+       "a river behind a dam",
+       "sunlight that lifted sea water"
+      ],
+      [
+       "wind",
+       "sunlight heating land more than sea"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each trail ends at sunlight, caught or stored at a different time.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of a coal power station in order.",
+     "a": [
+      "Coal burns in a furnace",
+      "Water boils into steam",
+      "Steam spins a turbine",
+      "The turbine turns a generator",
+      "Electricity flows along wires"
+     ],
+     "why": "Heat makes steam, steam spins the turbine, and the turbine turns the generator. The wires carry the electricity to homes.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Say why a power station does not make energy. Use the word collect.",
+     "lines": 3,
+     "a": "A power station collects energy that was already in coal, water or wind and passes it on as electricity. No energy is made from nothing.",
+     "why": "Energy is conserved, so a source is a place where energy is gathered, not made.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Should India build more nuclear power stations?",
+     "views": [
+      {
+       "who": "Supporters of nuclear power, including many climate scientists",
+       "says": "A nuclear station gives almost no carbon dioxide, works in any weather and needs little land."
+      },
+      {
+       "who": "Opponents, including fishing communities near some stations",
+       "says": "Used fuel stays dangerous for thousands of years, and a rare accident can empty a district. The people nearby carry the risk."
+      }
+     ],
+     "ask": "Which cost or risk would matter most to you, and who should decide?",
+     "a": "Answers vary. A strong answer names both a benefit and a cost, and asks who bears each one and who takes part in the decision.",
+     "why": "Both views use real facts. They differ on which risk to weigh most and whom to ask.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A solar panel gives almost no electricity at night.",
+     "a": true,
+     "why": "True. A solar panel needs light, so it gives most at noon and almost none in the dark. This is why stores are needed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which takes the most units in one hour?",
+     "opts": [
+      "A 1,000 watt iron",
+      "A 75 watt fan",
+      "A 9 watt bulb"
+     ],
+     "a": 0,
+     "why": "More watts means energy is taken faster. In one hour the iron takes 1 unit, the fan about 0.075 and the bulb about 0.009.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a chain from a ceiling fan back to the Sun, with at least four steps.",
+     "a": "A chain such as fan, wire, power station, coal or water or wind, then sunlight. Each step is labelled and joined by an arrow.",
+     "why": "A strong chain shows energy passing from step to step and ending at sunlight for most sources.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A 1,000 watt iron is switched on for 30 minutes. How many units does it take?",
+     "a": "0.5",
+     "why": "1,000 watts for half an hour is half of one unit, which is 0.5 units.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which kitchen habit saves cooking gas?",
+     "opts": [
+      "Leaving the flame high after the water boils",
+      "Opening the lid often to look",
+      "Keeping a lid on the pot"
+     ],
+     "a": 2,
+     "why": "A lid keeps the heat in, so less fuel is needed to keep the pot hot. A high flame and an open lid let heat escape.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "A friend says efficient bulbs always cut the energy a family uses. What would you ask?",
+     "lines": 3,
+     "a": "Ask whether the family now leaves the lights on longer. If they do, some of the saving may be taken back. It may be a good thing if the family had too little light before.",
+     "why": "A strong answer names the rebound effect and says it is not always a failure.",
+     "outcome": 7
+    },
+    {
+     "t": "fill",
+     "p": "The watt tells how ____ an appliance takes in energy.",
+     "a": [
+      "fast"
+     ],
+     "why": "A watt measures how fast energy is taken in. The unit on the bill counts how much was taken in over time.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Counting energy and tracing it back (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet uses watts and units in longer sums, and asks about turbines, storage, sunlight of different ages and the debate on saving energy.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A 75 watt fan runs 8 hours each night for 30 nights. How many units does it use?",
+     "a": "18",
+     "why": "75 × 8 × 30 = 18,000 watt-hours, and 18,000 ÷ 1,000 = 18 units.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A 60 watt bulb burns for 100 hours. How many units does it use?",
+     "opts": [
+      "0.6",
+      "0.9",
+      "6"
+     ],
+     "a": 2,
+     "why": "60 × 100 = 6,000 watt-hours, which is 6 units. A 9 watt LED giving the same light would take 0.9 units.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "An air conditioner that cools a room destroys the energy that it takes in.",
+     "a": false,
+     "why": "False. It moves heat from inside to outside, and the energy it takes in ends as heat in the outside air. Nothing is destroyed.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A coal station passes on about one third of its heat. From 6 units of coal heat, about ____ units become electricity.",
+     "a": [
+      "2"
+     ],
+     "why": "One third of 6 is 2. The other 4 units leave as heat that is not used.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a power station to its job.",
+     "pairs": [
+      [
+       "turbine",
+       "is spun by steam, water or wind"
+      ],
+      [
+       "generator",
+       "turns spinning into electricity with magnets and coils"
+      ],
+      [
+       "cooling tower",
+       "gives away heat that cannot be used"
+      ],
+      [
+       "grid wires",
+       "carry electricity to homes"
+      ]
+     ],
+     "a": "as given",
+     "why": "The turbine collects the movement, the generator makes electricity, the tower removes waste heat and the wires carry the electricity.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "The wind speed doubles. About how many times more power can a turbine collect?",
+     "opts": [
+      "8 times",
+      "2 times",
+      "4 times"
+     ],
+     "a": 0,
+     "why": "Faster air carries more energy in each kilogram, while more kilograms arrive each second. Together the power grows about eight times.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, from the newest sunlight to the oldest.",
+     "a": [
+      "a solar panel at noon",
+      "wind",
+      "water behind a dam",
+      "firewood",
+      "coal"
+     ],
+     "why": "Sunlight on a panel is minutes old. Wind is days old, dam water weeks or months, firewood years, and coal about 300 million years.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Explain in two sentences why a battery is a store and not a source.",
+     "lines": 3,
+     "a": "A battery gives back energy that was put into it. It does not collect energy from anywhere new, so it only holds energy from a source for a time.",
+     "why": "A source is where energy is gathered. A store holds it for later.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Efficient bulbs are cheap to run. Does that mean less energy is used in total?",
+     "views": [
+      {
+       "who": "William Stanley Jevons, in 1865 (reported view)",
+       "says": "Cheaper power gets used in more places, so total use can rise."
+      },
+      {
+       "who": "Economists who study energy poverty",
+       "says": "Where people have too little light or cooking fuel, using more is the point. It improves health and learning."
+      }
+     ],
+     "ask": "In which homes would you be glad to see use go up, and why?",
+     "a": "Answers vary. A strong answer separates waste in homes that already have plenty from need in homes that have too little.",
+     "why": "Both views are fair. Rebound can undo a saving, and it can also be a sign of a family getting what it needs.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a pumped store: two lakes at different heights, a pipe and a turbine. Show noon and evening.",
+     "a": "A low lake and a high lake joined by a pipe with a turbine and pump. At noon, an arrow shows water pumped up. In the evening, an arrow shows water running down through the turbine.",
+     "why": "A pumped store holds spare energy as lifted water, and gives it back when it is needed.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each cost by who mostly carries it.",
+     "cats": [
+      "Falls on those nearby",
+      "Falls on everyone on Earth"
+     ],
+     "items": [
+      [
+       "smoke in a kitchen",
+       "Falls on those nearby"
+      ],
+      [
+       "a drowned village below a dam",
+       "Falls on those nearby"
+      ],
+      [
+       "bustards hitting power lines",
+       "Falls on those nearby"
+      ],
+      [
+       "carbon dioxide heating the air",
+       "Falls on everyone on Earth"
+      ],
+      [
+       "a rising sea from warming",
+       "Falls on everyone on Earth"
+      ]
+     ],
+     "a": "as given",
+     "why": "Smoke, drowned land and bird deaths are felt near the source. Carbon dioxide and sea rise are shared by everyone, though some places suffer more.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A fan takes 40 watts. About how many hours does it take to use one unit?",
+     "opts": [
+      "13 hours",
+      "25 hours",
+      "40 hours"
+     ],
+     "a": 1,
+     "why": "Divide 1,000 by the watts: 1,000 ÷ 40 = 25 hours.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A village gets its first electric pump and uses more energy than before. Is that a failure of efficiency?",
+     "lines": 4,
+     "a": "Not necessarily. The village had too little before, so using more can give water, a second crop and better health. Rebound is a problem when energy was already plentiful and the saving is wasted.",
+     "why": "Judging energy use needs both the amount and what people gain from it.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "One unit of electricity is the energy that a 100 watt bulb takes in 10 hours.",
+     "a": true,
+     "why": "True. 100 watts for 10 hours is 1,000 watt-hours, which is 1 unit.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "A turbine does not make energy. It collects energy from steam, water or ____.",
+     "a": [
+      "wind"
+     ],
+     "why": "A turbine is pushed round by anything that flows past its blades: steam, falling water or moving air.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty ideas and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to compare appliances with sums, judge claims about carriers and storage, and think about energy that is shared unfairly.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Appliance A takes 800 watts for 15 minutes. Appliance B takes 100 watts for 3 hours. Which uses more?",
+     "opts": [
+      "A",
+      "B",
+      "They use the same"
+     ],
+     "a": 1,
+     "why": "A takes 800 × 0.25 = 200 watt-hours. B takes 100 × 3 = 300 watt-hours. The high-watt appliance ran only briefly.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A turbine gives 50 kilowatts at 4 metres each second. About how many kilowatts at 8 metres each second?",
+     "a": "400",
+     "why": "Doubling the wind speed gives about 8 times the power. 50 × 8 = 400 kilowatts.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A battery is a source of energy.",
+     "a": false,
+     "why": "False. A battery stores energy that came from a source, such as a charger. It cannot give back more than was put in.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Hydrogen can be made from water with electricity. Why is it a carrier and not a source?",
+     "opts": [
+      "It cannot burn",
+      "It is dug from mines",
+      "The energy to make it came from another source"
+     ],
+     "a": 2,
+     "why": "Energy was spent making the hydrogen, so it only carries what a source gave. A source is where energy first gathers.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Can a large country run on Sun, wind and water alone?",
+     "views": [
+      {
+       "who": "Researchers who say yes, such as Mark Jacobson",
+       "says": "These are now the cheapest new sources. With long wires, pumped stores and batteries, they can keep the lights on every hour."
+      },
+      {
+       "who": "Researchers who doubt it, led by Christopher Clack",
+       "says": "A week of still, cloudy weather would need far more storage than exists. Some steady sources would make it cheaper and safer."
+      }
+     ],
+     "ask": "What would you want to find out before choosing?",
+     "a": "Answers vary. A strong answer asks how long still, cloudy spells last, how much storage is possible and what each plan costs.",
+     "why": "Both sides want an end to burning coal. They disagree about whether the three sources can do the whole job alone.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these appliances in order from fewest watts to most watts.",
+     "a": [
+      "LED bulb",
+      "ceiling fan",
+      "electric iron",
+      "water heater"
+     ],
+     "why": "An LED bulb takes about 9 watts, a fan about 75, an iron about 1,000 and a water heater about 2,000.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each energy source to where its energy comes from.",
+     "pairs": [
+      [
+       "a hillside dam",
+       "sunlight that lifted the water"
+      ],
+      [
+       "a coal furnace",
+       "sunlight caught by ancient forests"
+      ],
+      [
+       "a nuclear reactor",
+       "atoms made in older stars"
+      ],
+      [
+       "a tidal barrier",
+       "the Moon's pull on the sea"
+      ]
+     ],
+     "a": "as given",
+     "why": "Three of these four come from the Sun, but nuclear energy and the tide do not.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why is 'using up energy' a loose phrase? What do we really run out of?",
+     "lines": 3,
+     "a": "Energy is never used up. It spreads out as a little heat that is too faint to collect. What we run out of is energy in a gathered form that we can use, such as fuel or lifted water.",
+     "why": "A source is a place where energy is gathered closely enough to use, and gathered energy gets spread out.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a bar chart of 9, 75, 1,000 and 2,000 watts. Say why one bar is hard to read.",
+     "a": "Four bars with the heights in proportion. The 9 watt bar is almost too small to see next to the 2,000 watt bar, so a broken scale or a note is needed.",
+     "why": "Very different numbers are hard to put on one scale. Charts can hide small bars.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "An old 60 watt bulb gives mostly heat. What does this say about it?",
+     "opts": [
+      "Most of its energy is not turned into light",
+      "It is very efficient",
+      "It gives no heat at all"
+     ],
+     "a": 0,
+     "why": "Efficiency means how much of the energy goes into the job we want. An old bulb sends most of its energy out as heat.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "In a home with too little light, using more energy after a cheaper bulb arrives can be a good thing.",
+     "a": true,
+     "why": "True. The family may now read at night. A rebound is not always waste.",
+     "outcome": 7
+    },
+    {
+     "t": "fill",
+     "p": "A television left on standby still takes a few ____ all day and night.",
+     "a": [
+      "watts"
+     ],
+     "why": "Standby takes a small number of watts, and these add up over a whole day and night.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Name one real cost of a source of energy and say who carries it.",
+     "lines": 3,
+     "a": "Answers vary. Smoke from a wood chulha harms the cook and children. A large dam drowns villages. A wind farm can kill birds. Carbon dioxide heats everyone.",
+     "why": "Every source has a cost, and it is not always carried by those who gain most.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Which statement about the Sun as a source is best?",
+     "opts": [
+      "The Sun makes energy from nothing",
+      "The Sun's energy is stored in nothing",
+      "Most of our sources hold sunlight from different times"
+     ],
+     "a": 2,
+     "why": "Wind, rivers, wood and coal all hold sunlight that arrived at different times. No energy is made from nothing.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Feynman said we do not know what energy is. Does that stop engineers using it? Why or why not?",
+     "lines": 4,
+     "a": "It does not stop them. Engineers need to know how much energy there is, where it goes and what it costs. They do not need to know what it finally is. The question of meaning is still open.",
+     "why": "A number that behaves the same way every time is enough for building things, even if its nature is still a question.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "warm": {
+  "words": [
+   "WATTS",
+   "WATER",
+   "POWER",
+   "SOLAR",
+   "FUELS"
+  ],
+  "quiz": [
+   [
+    "An electricity bill counts units, and the watt tells how fast energy is taken in.",
+    true,
+    "A unit counts how much energy was used. A watt tells how fast."
+   ],
+   [
+    "A solar cell has to spin to make electricity.",
+    false,
+    "A solar cell turns light straight into current, with nothing spinning."
+   ],
+   [
+    "Plants catch sunlight in their leaves.",
+    true,
+    "Plants use the light to build their bodies from air and water."
+   ],
+   [
+    "A dam can store water for fields as well as for turbines.",
+    true,
+    "The lake behind a dam holds water for towns and farms and also feeds the turbines."
+   ],
+   [
+    "Dried dung cakes and firewood are fuels.",
+    true,
+    "Both hold stored energy that comes out as heat when they burn."
+   ],
+   [
+    "Energy can be created in a power station.",
+    false,
+    "A power station collects energy and passes it on. It creates none."
+   ],
+   [
+    "Solar panels work best at night.",
+    false,
+    "Solar panels need light, so they give most at noon."
+   ],
+   [
+    "Tides come from the pull of the Moon and the Sun.",
+    true,
+    "The Moon's pull raises and lowers the sea twice a day."
+   ],
+   [
+    "A pot with a lid on keeps heat in.",
+    true,
+    "Less heat escapes, so less fuel is needed."
+   ],
+   [
+    "Electricity comes out of the wall already stored and waiting.",
+    false,
+    "The grid has almost no store, so electricity is made as it is used."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Coal",
+     "Petrol",
+     "LPG",
+     "Solar cell"
+    ],
+    "Solar cell",
+    "The first three are fuels that burn. A solar cell collects light without burning anything."
+   ],
+   [
+    [
+     "Turbine",
+     "Generator",
+     "Grid",
+     "Chulha"
+    ],
+    "Chulha",
+    "The first three are parts of the electricity system. A chulha is a cooking stove."
+   ],
+   [
+    [
+     "Wind",
+     "River water",
+     "Firewood",
+     "Uranium"
+    ],
+    "Uranium",
+    "The first three trace back to the Sun. Uranium atoms were made in older stars."
+   ],
+   [
+    [
+     "Watt",
+     "Unit",
+     "Kilowatt",
+     "Kilogram"
+    ],
+    "Kilogram",
+    "The others measure electrical power or energy. A kilogram measures mass."
+   ],
+   [
+    [
+     "LED bulb",
+     "Pressure cooker",
+     "Lid on a pot",
+     "Light left on standby"
+    ],
+    "Light left on standby",
+    "The first three save energy. A device on standby wastes a little all the time."
+   ]
+  ]
+ },
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Water Wheel Lift: does water from higher up lift more paper clips?",
+   "mins": 50,
+   "days": 1,
+   "question": "A small water wheel winds up a thread and lifts paper clips. If the same mug of water is poured from 10 centimetres and from 50 centimetres above the wheel, which pour lifts more paper clips?",
+   "predict": "Before you build, guess which pour will lift more clips, and by about how many times. Say why you think so.",
+   "fair_test": "The same wheel, the same mug filled to the same mark, and the same steady pour of about 5 seconds are used every time. The stream always lands on the same spot over the spoons. Only the height of the pour changes, 10 centimetres and 50 centimetres. The score is the most paper clips lifted at least 10 centimetres. Each height is tried three times at its top score, because one try can be a fluke.",
+   "results_table": [
+    "Height of the pour",
+    "Most clips lifted 10 centimetres, try 1",
+    "Most clips lifted 10 centimetres, try 2",
+    "Most clips lifted 10 centimetres, try 3"
+   ],
+   "materials": [
+    {
+     "item": "6 plastic spoons that are all the same",
+     "qty": 6,
+     "buy": "b-spoons"
+    },
+    {
+     "item": "a lump of modelling clay, a small potato or a cork for the hub",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a pencil or bamboo skewer with blunt ends, for the axle",
+     "qty": 1
+    },
+    {
+     "item": "2 steel tumblers or 2 stacks of books, to hold the axle ends",
+     "qty": 2
+    },
+    {
+     "item": "about 60 centimetres of sewing thread",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "about 100 paper clips of the same size",
+     "qty": 100,
+     "buy": "b-paperclips"
+    },
+    {
+     "item": "masking tape",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a mug, and a bucket or a basin to catch the water",
+     "qty": 1
+    },
+    {
+     "item": "a jug of water to refill the mug, and an old cloth for spills",
+     "qty": 1
+    },
+    {
+     "item": "a ruler and a piece of string 50 centimetres long",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "safety": "Do this in the bathroom or at the sink, with the bucket under the wheel. Keep it away from sockets and switches. Wipe any water off the floor at once so that nobody slips. The axle ends must be blunt. The water is not for drinking, and afterwards it goes on plants or is used to mop.",
+   "record": "Fill in the table for each height. Draw your wheel with the thread and the clips. Then write three sentences: what I think, what I saw and why.",
+   "context": "In this experiment you build a water wheel and use it to lift paper clips with a mug of water. You find out whether water that falls from higher lifts more. You see that a wheel only collects energy that was put into the water first.",
+   "setup": [
+    {
+     "art": "Six plastic spoons pushed into a ball of clay like the spokes of a wheel, with a pencil through the middle.",
+     "caption": "1. Push six spoons into a clay ball, all facing the same way, and push a pencil through the middle."
+    },
+    {
+     "art": "The pencil resting on two upside-down steel tumblers over a bucket, with a thread wound round a taped ring on the pencil and a paper clip hook hanging down.",
+     "caption": "2. Rest the pencil on two tumblers over a bucket, with a taped ring for the thread to wind on."
+    },
+    {
+     "art": "A mug tipped over the wheel from 10 centimetres, with a few clips rising.",
+     "caption": "3. Pour from 10 centimetres and count the clips that are lifted."
+    },
+    {
+     "art": "A mug tipped over the wheel from 50 centimetres, held by a child standing on a low stool, with many clips rising.",
+     "caption": "4. Pour from 50 centimetres and count again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Ask for the prediction and the reason, and write both at the top of the results page. Ask your child to draw the wheel and show where the clips will be.",
+     "say": "Which pour will lift more clips, the low one or the high one? About how many times more? Why do you think so?",
+     "kid": "Guess which pour lifts more clips. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which pour will lift more clips?",
+       "good": [
+        "The high pour, because the water has farther to fall.",
+        "Any guess with a reason, to check against the test."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. The wheel is the teacher."
+    },
+    {
+     "id": "s2",
+     "mins": 10,
+     "do": "Make the wheel. Roll the clay into a ball about the size of a lemon. Push the handle ends of the 6 spoons into the ball, evenly spaced round it. The bowls must all face the same way round, like paddles. Look at the wheel from the side to check the spoons are evenly spaced. Press clay round any loose spoon. Push the pencil through the middle of the ball, using the blunt end.",
+     "say": "Why must the bowls all face the same way? What will a stream of water do to a bowl?",
+     "kid": "Push six spoons into the ball. Make the bowls face the same way. Push the pencil through the middle.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do all the spoon bowls face the same way?",
+       "good": [
+        "So the water fills a bowl and pushes it round in one direction.",
+        "If they faced different ways, the pushes would cancel."
+       ]
+      }
+     ],
+     "parent": "If the wheel looks lopsided, it will wobble. Stand it on its axle and turn it slowly to see if one spoon is lower. Tape over any sharp end of the pencil."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Set up the wheel. Stand two steel tumblers upside down about 25 centimetres apart on the floor, with the bucket between them. Rest the pencil ends on the tumblers so that the wheel hangs over the bucket and the spoons clear everything. Wrap a ring of masking tape 3 centimetres wide round the pencil, close to one tumbler, to make a small drum. Tie one end of the thread round the drum with a knot, and press a strip of tape over the knot. Bend a paper clip into a hook and tie it to the other end of the thread. Flick the wheel to check that it spins freely for at least 3 turns.",
+     "say": "Why do we make a tape drum for the thread? What would happen if the thread slid on a smooth pencil?",
+     "kid": "Set the pencil on the tumblers. Wind a tape ring on the pencil. Tie the thread to it.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we wind a ring of tape under the thread?",
+       "good": [
+        "The rough, thick tape grips the thread, so it does not slip.",
+        "A thicker drum winds more thread with each turn."
+       ]
+      }
+     ],
+     "parent": "Fix if the thread slips: add a second layer of tape and press the knot flat. Wind the thread two or three turns before you start, and tape the end down. Fix if the wheel does not spin freely: re-centre the clay, and check that the clay or spoons do not touch the tumblers. Test with 2 clips and a little pouring, to see the clips rise."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Test the low pour. Measure 10 centimetres above the top of the spoons with the ruler. Let the load hang so that the clips sit on the floor. Fill the mug to a mark. Hold its lip 10 centimetres above the spoons. Tip it to pour a steady stream in about 5 seconds, always onto the same spot. Hang 5 clips on the hook first. If the clips rise at least 10 centimetres, add 5 more clips and pour again. Stop when the clips do not rise 10 centimetres. The top score is the last number that worked. Repeat that number two more times, and write all three results.",
+     "say": "How many clips did it lift this time? What do you think would happen with 5 more clips?",
+     "kid": "Pour from 10 centimetres. Add clips each time. Find the most clips it can lift.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What stops the wheel from lifting more clips?",
+       "good": [
+        "There is only so much energy in one mug of water poured from that height.",
+        "The wheel collected all the energy it could from that pour."
+       ]
+      }
+     ],
+     "parent": "Refill the mug from the bucket or the jug each time. A real result: about 5 to 20 clips from 10 centimetres, depending on the wheel and the clips. If the wheel hardly turns, check that the stream hits the bowls and not the clay. Wipe up spills."
+    },
+    {
+     "id": "s5",
+     "mins": 12,
+     "do": "Test the high pour. Hold the string against the top of the wheel so that you can pour from 50 centimetres. A grown-up may stand on a low, steady stool to reach, or the child may hold a jug. Hang 10 clips on the hook first. If they rise at least 10 centimetres, add 10 more, and keep going. Stop when the clips do not rise 10 centimetres. Write the top score, then repeat it two more times.",
+     "say": "How many clips did it lift from 50 centimetres? How many times more than from 10 centimetres?",
+     "kid": "Pour from 50 centimetres. Add clips each time. Find the most clips it can lift.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does water from higher up lift more clips?",
+       "good": [
+        "It was lifted higher first, so it carries more energy when it falls.",
+        "More energy is collected from a longer fall."
+       ]
+      }
+     ],
+     "parent": "A real result: the high pour lifts about 3 to 6 times as many clips as the low pour. It is often fewer than five times, because more water splashes out of the bowls. Never climb on anything wobbly. If you cannot stand safely, hold a jug on a table and pour from the edge of a cupboard instead."
+    },
+    {
+     "id": "s6",
+     "mins": 6,
+     "do": "Write three sentences: what I think, what I saw and why. Then say what the test cannot tell us. It cannot say how much energy was lost to splashing and rubbing. It cannot say whether five times the height gives exactly five times the clips.",
+     "say": "Where did the energy in the lifted clips come from? Who lifted the water in the mug before?",
+     "kid": "Write: what I think, what I saw and why.",
+     "adult": false,
+     "parent": "The energy came from whoever lifted the mug, and before that from the water's height. The wheel collected some of it. The rest went into splash, sound and heat in the axle.",
+     "think": "The wheel made no energy. Where did the energy in the lifted clips come from?"
+    }
+   ],
+   "backup": "If the thread keeps slipping, count turns instead. Put a dot of tape on one spoon. Count how many turns the wheel makes while one mug empties, from 10 centimetres and from 50 centimetres. The high pour should give clearly more turns. If you have no spoons, use six bottle caps stuck with clay to a cardboard disc. If the clay will not hold, use a small potato or a cork for the hub."
+  },
+  {
+   "id": "e2",
+   "title": "My Watts: how fast can your arm lift a packet of rice?",
+   "mins": 30,
+   "days": 1,
+   "question": "How many watts does your arm give when it lifts a 1 kilogram packet of rice onto a table? What happens if you lift slowly?",
+   "predict": "Guess whether your arm gives out more or fewer watts than an LED bulb takes, which is about 9 watts. Then guess how the watts change if you lift more slowly. Say why you think so.",
+   "fair_test": "The same 1 kilogram packet, the same table and the same 10 lifts are used each time. Only the time changes: one fast set and one slow set. Each set is done three times, with a rest in between, because one try can be a fluke. The work is the same each time, so only the time can change the watts.",
+   "results_table": [
+    "Set",
+    "Time for 10 lifts (seconds)",
+    "Work done (joules)",
+    "Watts (joules ÷ seconds)"
+   ],
+   "materials": [
+    {
+     "item": "a 1 kilogram packet of rice or sugar",
+     "qty": 1
+    },
+    {
+     "item": "a steady table or a low shelf, about 60 to 80 centimetres high",
+     "qty": 1
+    },
+    {
+     "item": "a measuring tape or ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone or clock with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "paper, a pencil and a calculator, if you like",
+     "qty": 1
+    }
+   ],
+   "safety": "Lift with bent knees, and put the packet down gently and never throw it. Stop and rest if your arm is tired. Use only a 1 kilogram packet. The table must be steady and clear of other things.",
+   "record": "Fill in the table. Draw one lift, with the packet on the floor, the table height marked and an arrow. Then write three sentences: what I think, what I saw and why.",
+   "context": "In this experiment you measure the watts of your own arm as it lifts a packet of rice, fast and slow. You find the difference between how much energy a job needs and how fast it is done.",
+   "setup": [
+    {
+     "art": "A child standing beside a table with a tape measure from the floor to the tabletop and a 1 kilogram rice packet on the floor.",
+     "caption": "1. Measure the table height and place the rice packet on the floor."
+    },
+    {
+     "art": "A child lifting the packet from the floor onto the table, with a grown-up holding a stopwatch.",
+     "caption": "2. Lift the packet onto the table 10 times and time it."
+    },
+    {
+     "art": "A page with a table showing joules and watts for a fast set and a slow set.",
+     "caption": "3. Work out the joules and the watts for each set."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason, and write both. Say that a ceiling fan takes about 75 watts and an LED bulb about 9.",
+     "say": "How many watts do you think your arm gives? More than a bulb or fewer? What happens if you lift more slowly?",
+     "kid": "Guess if your arm gives more or fewer watts than a bulb. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will lifting slowly give more watts, fewer or the same?",
+       "good": [
+        "Fewer watts, because the same work takes longer.",
+        "Any guess with a reason, to check against the test."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. The packet and the clock will answer it."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Measure the height of the tabletop from the floor in metres and write it down, for example 0.7 metres. Put the packet on the floor beside the table. Say how you will lift: bend your knees, lift the packet to the tabletop and put it down gently, then lower it to the floor again. One lift is floor to table.",
+     "say": "How high do you lift the packet each time? Does it matter how you lift?",
+     "kid": "Measure the table height. Practise one lift.",
+     "adult": false,
+     "parent": "Choose a table that is steady. A bed or a sturdy shelf also works. The packet's weight is about 10 newtons, because each kilogram weighs about 10 newtons."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Do the fast set. One person lifts the packet from the floor to the table and back 10 times, as fast as is safe. Another person times the 10 lifts with the stopwatch. Write the time. Rest for a minute, and do it two more times. Use the middle time.",
+     "say": "How long did the 10 lifts take? Can you go faster?",
+     "kid": "Lift the packet 10 times, fast. The timer writes the time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we use the middle time of three?",
+       "good": [
+        "One try might be slow or fast by chance.",
+        "The middle time is closer to what usually happens."
+       ]
+      }
+     ],
+     "parent": "Put the packet down gently. If your child is very light, use a lighter packet, such as half a kilogram, and change the sums. Rest between sets."
+    },
+    {
+     "id": "s4",
+     "mins": 7,
+     "do": "Do the slow set. Lift the packet 10 times again, but about twice as slowly. Time it. Rest, and do it two more times, and use the middle time.",
+     "say": "How long did it take this time? Did you do the same work?",
+     "kid": "Lift the packet 10 times, slowly. The timer writes the time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did you do the same work in the slow set?",
+       "good": [
+        "Yes. The packet was lifted the same height the same number of times.",
+        "The work was the same. Only the time was different."
+       ]
+      }
+     ],
+     "parent": "The packet lifted the same number of times to the same height needs the same energy, but it takes longer when slow."
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Work out the joules and the watts. A joule is a small amount of energy. Lifting 1 kilogram by 1 metre takes about 10 joules. So one lift is 10 × the table height in metres. For a table 0.7 metres high, one lift is 7 joules and 10 lifts are 70 joules. Divide the joules by the seconds to get the watts. Write both sets.",
+     "say": "How many joules did you do? How many watts is that? Is it more or fewer than a bulb takes?",
+     "kid": "Work out the joules. Divide by the seconds to find the watts.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How do your watts compare with an LED bulb's 9 watts?",
+       "good": [
+        "Much less than one bulb. A few children lifting would be needed to power one bulb.",
+        "Whatever the numbers show. Most children give about 2 to 6 watts."
+       ]
+      }
+     ],
+     "parent": "A real result: 10 lifts of 1 kilogram onto a 0.7 metre table is 70 joules. In 15 seconds that is about 4.7 watts. In 30 seconds it is about 2.3 watts. It would take about 20 children lifting like this to give the 75 watts of a ceiling fan."
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "do": "Write three sentences: what I think, what I saw and why. Then say what the test cannot tell us. Your body takes in far more energy than the packet gained, and most of the rest becomes heat.",
+     "say": "Why did the slow set give fewer watts? Where does the rest of your body's energy go?",
+     "kid": "Write: what I think, what I saw and why.",
+     "adult": false,
+     "parent": "The watts measure how fast the work is done, so the same work in more time means fewer watts. The test only measures the packet's gain of lifted height, not the energy your body took in, which was several times larger.",
+     "think": "If the work was the same, how can the watts be different?"
+    }
+   ],
+   "backup": "If you have no rice packet, use a 1 litre water bottle, which weighs about 1 kilogram. If you have no steady table, use the seat of a chair about 45 centimetres high, and change the height in the sum. If your child is very young, lift half a kilogram and halve the joules."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The paper chain: trace a fan's energy back",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you build paper chains that trace the energy of a ceiling fan, a meal and a nuclear-powered lamp back to where it began. You see that most chains end at sunlight and one does not.",
+   "materials": [
+    {
+     "item": "12 paper strips, each about 2 centimetres by 15 centimetres",
+     "qty": 12
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    },
+    {
+     "item": "glue or tape",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write each link of three chains on paper strips and join them."
+    }
+   ],
+   "record": "Three paper chains, each with a label at the top, and a sentence about where they end.",
+   "setup": [
+    {
+     "art": "Paper strips with words on them joined in a loop chain: fan, wire, power station, steam, coal, ancient forest, sunlight.",
+     "caption": "1. Write the links of a ceiling fan's chain."
+    },
+    {
+     "art": "A second paper chain from a child to a meal of rice and dal back to paddy plants and the Sun.",
+     "caption": "2. Make a chain for your own energy."
+    },
+    {
+     "art": "A third chain ending at an old star, drawn separately from the first two.",
+     "caption": "3. Make a chain for a nuclear-powered lamp."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Make the first chain. On one strip write 'ceiling fan'. On the next write 'wire'. Then 'power station', 'turbine', 'steam', 'coal' and 'ancient forest'. On the last strip write 'sunlight'. Join the strips in a chain in that order. Say the chain aloud, from the fan back.",
+     "say": "Where did the fan's energy come from before the wire? Before the coal?",
+     "kid": "Write the links. Join them in a chain. Say it out loud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the coal's energy end up coming from?",
+       "good": [
+        "Sunlight caught by ancient forests.",
+        "The Sun, long ago."
+       ]
+      }
+     ],
+     "parent": "The chain is for a fan on a grid that burns coal. Many homes use other sources too. You may swap 'coal' for 'water behind a dam' and 'rain' to get a different chain."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Make the second chain for your own body: 'you', 'your last meal', 'rice and dal', 'plants', 'sunlight'. Then make a third for a lamp in a home near a nuclear station: 'lamp', 'wire', 'nuclear station', 'uranium', 'older star'. Say each aloud.",
+     "say": "Which chain is different? Where does it end?",
+     "kid": "Make two more chains. Find the one that does not end at the Sun.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which chain does not end at the Sun, and why?",
+       "good": [
+        "The nuclear chain. Uranium was made in older stars.",
+        "The nuclear chain, since its beginning is not sunlight."
+       ]
+      }
+     ],
+     "parent": "Uranium atoms were made in exploding and colliding stars before the Sun existed."
+    },
+    {
+     "id": "a1s3",
+     "mins": 4,
+     "do": "Lay the three chains side by side. Look at where they begin and where they end. Ask where each chain would continue if you went on asking 'and before that?'.",
+     "say": "How far back can you go? Is there a first link?",
+     "kid": "Look at the three chains. Ask 'and before that?' for the last link.",
+     "adult": false,
+     "think": "Is there ever a first link, or does every source get its energy from something before?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Watt detective: read the labels on your appliances",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you read the watt labels on appliances in your home and work out how long each takes to use one unit of electricity. You find which appliances take energy fastest.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a calculator, if you like",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Read six labels, work out the hours for one unit, and rank the appliances."
+    }
+   ],
+   "record": "A table of six appliances with their watts and the hours for one unit, and a ranked list.",
+   "setup": [
+    {
+     "art": "A child reading a small sticker on the back of an iron with a pencil and notebook.",
+     "caption": "1. Find the watt label on an appliance."
+    },
+    {
+     "art": "A page with six rows: name, watts and hours for one unit.",
+     "caption": "2. Write watts and work out the hours."
+    },
+    {
+     "art": "A ranked list from fewest watts to most watts.",
+     "caption": "3. Rank them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "With a grown-up, find six appliances such as a fan, an LED bulb, an iron, a mixer, a television and a phone charger. Read the number with W beside it on each label. Write the name and the watts. Do not unplug or lift anything heavy. Some labels list 'power' or 'input'.",
+     "say": "Which one do you think will have the most watts? Which the least?",
+     "kid": "Find the label on six appliances. Write the watts.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which appliance has the most watts?",
+       "good": [
+        "An iron or a heater, because it makes heat.",
+        "The one the labels show."
+       ]
+      }
+     ],
+     "parent": "Appliances that heat or cool take more watts. If a label is on the back or underneath, ask a grown-up to read it. A phone charger's label may be small, and its watts may be low, such as 10 or 20."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "For each appliance divide 1,000 by its watts to get the hours it takes to use one unit. For example, 1,000 ÷ 75 is about 13 hours. Write the answers next to the watts.",
+     "say": "How many hours does each one take to use one unit? Which takes the fewest hours?",
+     "kid": "Divide 1,000 by the watts for each one. Write the hours.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which appliance uses one unit fastest?",
+       "good": [
+        "The one with the most watts, since its energy is taken fastest.",
+        "The iron or heater, usually."
+       ]
+      }
+     ],
+     "parent": "A calculator helps. Rounded answers are fine."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Rank the appliances from fewest watts to most. Look at which ones run all day and which run briefly. Which would you check first for saving energy?",
+     "say": "Which appliance matters most for your bill, the one with the most watts or the one that runs longest?",
+     "kid": "Rank the appliances. Say which one matters most.",
+     "adult": false,
+     "parent": "Both watts and hours matter. A fridge has few watts but runs all day.",
+     "think": "Does an appliance with few watts but running all day use more than one with many watts for a few minutes?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Winnow: let moving air sort the heavy from the light",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you winnow like farmers do, letting a stream of moving air carry light bits away from heavy ones. You see that moving air has energy that can do real work.",
+   "materials": [
+    {
+     "item": "2 tablespoons of whole moong or any grain",
+     "qty": 1,
+     "buy": "b-moong"
+    },
+    {
+     "item": "a handful of torn tissue paper in tiny bits",
+     "qty": 1
+    },
+    {
+     "item": "a flat tray or large plate",
+     "qty": 1
+    },
+    {
+     "item": "a sheet or newspaper to lay on the floor",
+     "qty": 1
+    },
+    {
+     "item": "a paper fan or a folded newspaper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Mix grain and paper bits, pour them in front of moving air and see where each falls."
+    }
+   ],
+   "record": "A drawing of the sheet with the grain pile and the paper bits, and the distance each travelled.",
+   "setup": [
+    {
+     "art": "A tray with a mix of moong grains and tissue bits above a sheet on the floor.",
+     "caption": "1. Mix grain and tissue bits on a tray."
+    },
+    {
+     "art": "A child pouring a thin stream from the tray while another fans across it.",
+     "caption": "2. Pour a thin stream while a helper fans across it."
+    },
+    {
+     "art": "A sheet showing a pile of grain straight below and tissue bits scattered far to the side.",
+     "caption": "3. See where each kind lands."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Lay the sheet on the floor and mark a line down its middle with a pencil. Mix the grains and the paper bits on the tray. A helper stands to one side with the fan. Ask the helper to fan steadily across the line.",
+     "say": "What will the moving air do to the light bits? What will it do to the heavy grains?",
+     "kid": "Mix grain and paper bits. Get the fan ready.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where will the grains fall, and where will the paper bits fall?",
+       "good": [
+        "The grains fall nearly straight down, and the light paper bits blow farther away.",
+        "The light things blow farthest."
+       ]
+      }
+     ],
+     "parent": "Do this in a room with the windows shut and no other fans on, or the air may blow the bits around the house."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Stand on a stool or chair, no more than 30 centimetres up, or hold the tray high. Pour a thin stream from the tray while the helper fans. Measure how far the grains and the bits landed from the line. Try three times.",
+     "say": "Which landed nearest? Which landed farthest? What changed when the fan went faster?",
+     "kid": "Pour a thin stream. Fan across it. See where each lands.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does faster fanning do to the paper bits?",
+       "good": [
+        "It carries them farther, since faster air gives them more push.",
+        "They land farther from the line."
+       ]
+      }
+     ],
+     "parent": "This is how farmers have winnowed for thousands of years: moving air takes some of its energy and passes it to the husk."
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "Draw the sheet with the two piles and say what the moving air did. Say why the same wind can move light bits and cannot move the heavy grains.",
+     "say": "What would you need to move the heavy grains? A faster wind or something else?",
+     "kid": "Draw where each landed. Say why.",
+     "adult": false,
+     "think": "Is the moving air using up its energy when it moves the paper bits?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Our meter week: counting the units your home uses",
+   "days": 8,
+   "mins": 70,
+   "context": "In this project you read your home's electricity meter at the same time each day for a week. You work out how many units your home uses each day. You find what makes the number go up and down.",
+   "materials": [
+    {
+     "item": "a notebook or squared paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a phone camera, to photograph the meter, if you like",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Find the meter with a grown-up and write the first reading at the same time each day, such as 8 in the morning."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Read the meter again and write the units used since yesterday."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Read the meter and write the units. Note anything unusual, such as visitors or a very hot day."
+    },
+    {
+     "day": 4,
+     "mins": 5,
+     "what": "Read the meter and write the units."
+    },
+    {
+     "day": 5,
+     "mins": 5,
+     "what": "Read the meter and write the units."
+    },
+    {
+     "day": 6,
+     "mins": 5,
+     "what": "Read the meter and write the units."
+    },
+    {
+     "day": 7,
+     "mins": 5,
+     "what": "Read the meter and write the units."
+    },
+    {
+     "day": 8,
+     "mins": 30,
+     "what": "Read the last meter reading, draw a bar chart of the week and work out the average units for each day and for each person."
+    }
+   ],
+   "record": "A table with the date, the reading and the units used each day, plus a note of anything unusual. A bar chart of the week. A sentence on the highest day and why.",
+   "setup": [
+    {
+     "art": "A child and a grown-up looking at a digital electricity meter in a building hallway.",
+     "caption": "1. Find the meter with a grown-up and read the number."
+    },
+    {
+     "art": "A notebook page with a table of dates and readings.",
+     "caption": "2. Read it at the same time each day and write the units used."
+    },
+    {
+     "art": "A bar chart of seven bars, one for each day.",
+     "caption": "3. On day 8, draw the chart."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Day 1: with a grown-up, find the electricity meter. Read the number marked kWh, which is the units. Write it with the date and the time. Take the same time each day. Never open the meter box and never touch any wire.",
+     "say": "What do you think the number will be tomorrow? How many units do you think your home uses each day?",
+     "kid": "Find the meter. Read the number. Write the date and time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many units do you think your home uses in a day?",
+       "good": [
+        "Any guess with a reason, to check against the readings.",
+        "More on hot days, when fans and coolers run."
+       ]
+      }
+     ],
+     "parent": "Some meters show several numbers in turn, so ask your grown-up which is the total. If the meter is outside the building or in a shared place, look only with a grown-up. If you cannot read the meter, use the last six months of bills, which list the units and the days."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Days 2 to 7: read the same number at the same time each day. Subtract yesterday's number from today's to get the units used in the last day. Write it in the table. Note anything unusual, such as visitors, a very hot day or a power cut.",
+     "say": "Is today's number higher or lower than yesterday's? What was different?",
+     "kid": "Read the meter. Subtract. Write the units used.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What might make a day's units higher than usual?",
+       "good": [
+        "A hot day, visitors, a guest room fan or more cooking.",
+        "Anything that ran for longer, or a bigger appliance."
+       ]
+      }
+     ],
+     "parent": "A reading is the total so far, so each day's use is the difference from the day before."
+    },
+    {
+     "id": "p1s3",
+     "mins": 35,
+     "do": "Day 8: read the meter for the last time. Draw a bar chart of the seven days on squared paper, with the days across and the units up the side. Work out the average units for each day by adding the seven numbers and dividing by 7. Then divide by the number of people who live in your home, to get units for each person each day. Write one sentence on the highest day.",
+     "say": "Which day used the most? What do you think made it high? How many units does each person use in a day?",
+     "kid": "Draw the bar chart. Find the average. Say which day was highest.",
+     "adult": false,
+     "parent": "Count everyone who lives in the home. The average is a rough guide, since a fridge runs all day for everyone.",
+     "think": "If every person in your home used one unit less each day, how many units would be saved in a week?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Lift more with the same mug of water: improve your wheel",
+   "mins": 40,
+   "context": "This is a design problem. A mug of water from 30 centimetres lifts only a few clips with a plain wheel, so you change your water wheel to lift more. There is more than one good way.",
+   "problem": "Change your water wheel so that one mug of water poured from 30 centimetres lifts at least twice as many clips as it did at first. There is more than one good answer.",
+   "constraints": [
+    "Use the same mug of water, filled to the same mark, poured in about 5 seconds from 30 centimetres.",
+    "Change one thing at a time and write down how many clips it lifts, three times each.",
+    "Use only things from home. No electricity and no hot water.",
+    "The wheel must still spin freely, and the axle ends must be blunt."
+   ],
+   "materials": [
+    "the water wheel from the Water Wheel Lift",
+    {
+     "item": "more plastic spoons, bottle caps or small cups",
+     "buy": "b-spoons"
+    },
+    {
+     "item": "clay, tape and thread",
+     "buy": "b-clay"
+    },
+    {
+     "item": "paper clips",
+     "buy": "b-paperclips"
+    },
+    "a bucket and a mug"
+   ],
+   "setup": [
+    {
+     "art": "A plain wheel with six spoons and a few paper clips rising.",
+     "caption": "1. Test the plain wheel from 30 centimetres and write the clips."
+    },
+    {
+     "art": "A wheel with more, deeper cups on it and more clips lifted.",
+     "caption": "2. Try the usual changes: more spoons and deeper cups."
+    },
+    {
+     "art": "A wheel with a funnel cut from a bottle aiming the stream, and a thicker drum on the axle.",
+     "caption": "3. Try a surprising change, such as a funnel to aim the water."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Test the plain wheel. Pour one mug from 30 centimetres and find the most clips that it lifts 10 centimetres. Do this three times, as in the experiment. Write the number.",
+     "say": "How many clips did the plain wheel lift? How many would you like?",
+     "kid": "Test your plain wheel from 30 centimetres. Write the number.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does the energy go that the wheel does not collect?",
+       "good": [
+        "Some water splashes off, some rubs in the axle and some leaves as sound.",
+        "It spreads out as splash and heat."
+       ]
+      }
+     ],
+     "parent": "This is your starting score. Keep it, so you can see how much each change helps."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 14,
+     "do": "Try the usual changes one at a time, three tries each. Add more spoons so that no water falls between them. Use deeper cups made of small plastic cups or bottle caps. Make the axle thinner so it rubs less, or the tape drum bigger so that it winds more thread. Write the clips each time.",
+     "say": "Which change helped most? Which made no difference?",
+     "kid": "Change one thing. Test it three times. Write the clips.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why would more or deeper cups help?",
+       "good": [
+        "They catch more of the water, so less splashes away.",
+        "More of the water's energy is collected."
+       ]
+      }
+     ],
+     "parent": "Change only one thing at a time, or you will not know what helped. A bigger drum winds more thread for each turn, but it also lifts a lighter load."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try a surprising change. Cut the top off a plastic bottle by asking a grown-up, to make a funnel, and use it to aim the whole stream at the cups. Or lean the wheel so that water falls on the bowls near the edge, where they push hardest. Or hang the clips from a pulley made from a bottle cap. Try each three times and write the clips.",
+     "say": "Which design lifted the most? Which was the easiest to build?",
+     "kid": "Try one new idea. Test it three times.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why does aiming the stream help?",
+       "good": [
+        "All of the water hits the cups, so none is wasted.",
+        "More of the water pushes on the wheel."
+       ]
+      }
+     ],
+     "parent": "A grown-up should cut the bottle. There is no single best design, and ideas that look odd may work well."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Compare all your designs. Say which lifted twice as many clips as the plain wheel. Say which would still work if the water came from a bigger height.",
+     "say": "Which design would you build again? What would you change next?",
+     "kid": "Compare your designs. Pick the best.",
+     "adult": false,
+     "think": "Did your best wheel make any energy, or did it only waste less?"
+    }
+   ],
+   "general": [
+    "Add more spoons, so that less water falls through gaps.",
+    "Use deeper cups, so that more water is caught.",
+    "Make the axle thinner and smoother, so that it rubs less."
+   ],
+   "creative": [
+    "Aim the stream with a funnel made from a cut bottle, so that no water is wasted.",
+    "Make two wheels on one axle, and let the water fall from the first onto the second.",
+    "Pour into the cups from the side, like a real water mill, so that the water pushes the cups round.",
+    "Use a pulley made from a bottle cap to change how far the clips rise for each turn."
+   ],
+   "your_turn": "Design your own wheel. Draw it, build it, test it three times and say how you know that the extra clips came from your design and not from pouring harder."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Sunlight Trails: a card game that follows energy back",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game you collect sets of three cards that trace a source of energy back to its beginning. Most trails end at sunlight, and three do not, so you must ask carefully.",
+   "setup": [
+    {
+     "art": "A pile of 33 cards face down in the middle of a table with the trail names in small print.",
+     "caption": "1. Cut out the 33 cards and shuffle them into one pile."
+    },
+    {
+     "art": "Three players each holding five cards in a fan, with a draw pile between them.",
+     "caption": "2. Deal 5 cards to each player. Put the rest face down as the draw pile."
+    },
+    {
+     "art": "A player laying three cards in a row on the table: beginning, middle and end of one trail.",
+     "caption": "3. Lay down a complete trail to score."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "33 trail cards: 10 trails of 3 cards each, and 3 Sun wild cards",
+     "items": [
+      "Coal trail, step 1 (the beginning): Sunlight caught by plants about 300 million years ago.",
+      "Coal trail, step 2 (the middle): Ancient swamp forests, buried under mud.",
+      "Coal trail, step 3 (the end): Coal burned in a power station.",
+      "River trail, step 1 (the beginning): Sunlight lifting water from the sea.",
+      "River trail, step 2 (the middle): Rain on the hills.",
+      "River trail, step 3 (the end): Water falling through a dam turbine.",
+      "Wind trail, step 1 (the beginning): Sunlight heating land more than sea.",
+      "Wind trail, step 2 (the middle): Cool air rushing in to fill the space.",
+      "Wind trail, step 3 (the end): A wind turbine turning.",
+      "Firewood trail, step 1 (the beginning): Sunlight caught by the tree's leaves.",
+      "Firewood trail, step 2 (the middle): The body of a tree, made of wood.",
+      "Firewood trail, step 3 (the end): A wood fire under a cooking pot.",
+      "Meal trail, step 1 (the beginning): Sunlight caught by paddy and dal plants.",
+      "Meal trail, step 2 (the middle): Rice and dal on a plate.",
+      "Meal trail, step 3 (the end): A child running.",
+      "Biogas trail, step 1 (the beginning): Sunlight caught by the grass that cows ate.",
+      "Biogas trail, step 2 (the middle): Gas from cow dung in a closed tank.",
+      "Biogas trail, step 3 (the end): A blue biogas flame on a stove.",
+      "Nuclear trail, step 1 (the beginning): Older stars that exploded before the Sun.",
+      "Nuclear trail, step 2 (the middle): Uranium atoms in the fuel.",
+      "Nuclear trail, step 3 (the end): A nuclear power station.",
+      "Hot spring trail, step 1 (the beginning): Heat from the Earth's making and its radioactive atoms.",
+      "Hot spring trail, step 2 (the middle): Hot rock deep in the Earth.",
+      "Hot spring trail, step 3 (the end): A hot spring at Manikaran.",
+      "Tide trail, step 1 (the beginning): The Moon's pull on the sea.",
+      "Tide trail, step 2 (the middle): The sea rising and falling.",
+      "Tide trail, step 3 (the end): A tidal turbine.",
+      "Solar panel trail, step 1 (the beginning): The Sun's own glow, from fusion in its centre.",
+      "Solar panel trail, step 2 (the middle): Sunlight crossing space.",
+      "Solar panel trail, step 3 (the end): A solar panel lighting a bulb.",
+      "Sun wild card: stands for sunlight at the beginning of any trail that starts with the Sun.",
+      "Sun wild card: stands for sunlight at the beginning of any trail that starts with the Sun.",
+      "Sun wild card: stands for sunlight at the beginning of any trail that starts with the Sun."
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player, with the trails laid down and the points",
+     "items": [
+      "Player 1: trails laid down, and points.",
+      "Player 2: trails laid down, and points.",
+      "Player 3: trails laid down, and points.",
+      "Player 4: trails laid down, and points."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 33 cards. Deal 5 to each player. Put the rest face down as the draw pile.",
+    "A trail is 3 cards with the same trail name: step 1, step 2 and step 3. A Sun wild card can stand for step 1 of any trail that begins with the Sun.",
+    "On your turn, ask one other player for a card by naming the trail and the step, such as 'Coal trail, step 2'. If they have it, they must give it to you, and you may ask again.",
+    "If they do not have it, say 'Fish', and draw one card from the draw pile. Your turn then ends.",
+    "When you hold all three cards of a trail, lay them down in order, with step 1 first. Say the trail aloud from the end back to the beginning. Score 1 point.",
+    "A trail that does not begin at the Sun scores 2 points. These are the nuclear, hot spring and tide trails.",
+    "If you have no cards in your hand on your turn, draw 2 cards from the draw pile, if any are left.",
+    "The game ends when the draw pile is empty and each player has had one more turn. The player with the most points wins. If there is a tie, the tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 33 cards from the printed sheet and shuffle them. Deal 5 cards to each player. Read the rules aloud. Look at your cards and find any trails that go together.",
+     "say": "Each trail has three steps: a beginning, a middle and an end. Which of your cards belong together?",
+     "kid": "Cut out the cards. Take 5. Look for cards that go together.",
+     "adult": false,
+     "parent": "With 4 players the draw pile has 13 cards, with 3 players 18 and with 2 players 23."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. On your turn, ask for a card by naming its trail and its step. Lay down a trail as soon as you have all three cards. Say it aloud from the end back to the beginning. Help a younger child by asking them to read the cards out loud first.",
+     "say": "Which step do you need? Who might hold it? What comes before that step?",
+     "kid": "Ask for a card by name. Lay down a full trail. Say it aloud.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which trails begin somewhere other than the Sun?",
+       "good": [
+        "The nuclear trail, the hot spring trail and the tide trail.",
+        "Those three score 2 points."
+       ]
+      }
+     ],
+     "parent": "The game teaches that most energy sources trace back to the Sun and three do not. If your child asks why, read the card and talk about it."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points. Read out each trail that was laid down, from the end back to the beginning. Talk about which trails were the hardest to remember.",
+     "say": "Which trail surprised you? Where did it begin?",
+     "kid": "Count your points. Say the trail that surprised you.",
+     "adult": false,
+     "think": "If a trail goes back to the Sun, where does the Sun's energy come from?"
+    }
+   ]
+  }
+ ],
+ "applications": [
+  "The electricity meter in your building counts units. Look at it with a grown-up and read the number marked kWh. The difference between today's reading and yesterday's is the units your home used in a day.",
+  "A star label on a fridge or an air conditioner in a shop tells how many units it uses for its job. More stars mean fewer units. Ask a shopkeeper to show you two models of the same size and compare their labels.",
+  "A lid on a cooking pot keeps heat in, and a pressure cooker saves cooking fuel by holding steam in. Soaking dal and rice before cooking shortens the time on the stove. Next time you cook, notice how long the pot needs with and without a lid.",
+  "Solar lanterns and solar pumps give light and water in villages that have little electricity. A girl who studies by a solar lantern does not breathe kerosene smoke, and the family spends nothing on fuel.",
+  "Farmers in many parts of India winnow grain by pouring it in the wind. The wind carries the light husk away and the heavy grain falls straight down. This is an old and free way of collecting the energy of moving air.",
+  "Wind farms stand where strong, steady winds blow, such as the pass near Muppandal in Tamil Nadu. Planners choose the site carefully, because twice the wind speed gives about eight times the power.",
+  "Large dams hold water in a high lake so that it can fall through turbines when electricity is needed. A dam also stores water for fields and towns. It can drown farms and villages, so the people of the valley should have a say."
+ ],
+ "spotted": [
+  {
+   "text": "At home, look for the small red or green light on a television, a set-top box or a phone charger. Notice that the appliance is switched off but still taking a few watts.",
+   "art": "A television with a small red standby light glowing in a dark room."
+  },
+  {
+   "text": "On the label of a bulb or a tube, find the number with W beside it. Notice that an LED gives the same light as an old bulb with far fewer watts.",
+   "art": "An LED bulb with a label reading 9 W beside an old bulb labelled 60 W."
+  },
+  {
+   "text": "When a cooking pot boils, watch the lid. Notice that the lid rattles when steam pushes on it, and that a pressure cooker's weight lifts and puffs.",
+   "art": "A pressure cooker with its weight lifting and a puff of steam."
+  },
+  {
+   "text": "From a bus or a train, look for rows of tall white wind turbines or large flat solar panels in fields. Notice which way the turbines face and how many are turning.",
+   "art": "A highway with rows of white wind turbines in a field beside it."
+  },
+  {
+   "text": "Look at the white cloud above the tall curved towers of a power station, if you pass one. Notice that the cloud is water vapour and that the heat is being given away.",
+   "art": "Two curved cooling towers with white clouds above, seen from a train window."
+  },
+  {
+   "text": "On a bright day, look at a rooftop solar water heater or a solar panel. Notice which way it faces and that it is clear of shade at noon.",
+   "art": "A rooftop with a solar panel and a water tank in full sun."
+  }
+ ],
+ "ask_kids": [
+  "Think of one thing in your home that changes. What would you have to take away to stop it changing?",
+  "If your family used one unit less each day, how many units would you save in a week?",
+  "Is the energy in the wind older or younger than the energy in coal? How do you know?",
+  "Why do you think a stove that heats a pot needs more watts than a lamp that lights a room?",
+  "If a village has only one bulb, what would you give it first: a second bulb, a fan or a solar lantern? Why?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the child bring a ladder to the talk on electricity bills?",
+   "a": "She heard the bills were going up."
+  },
+  {
+   "j": "What do you call a person who switches off lights for fun?",
+   "a": "A watt-watcher."
+  },
+  {
+   "j": "What do you call a wind turbine at a cricket match?",
+   "a": "A big fan."
+  },
+  {
+   "j": "How does a scientist greet a ceiling fan?",
+   "a": "'Watt's up?'"
+  },
+  {
+   "j": "Why do energy scientists never get lost?",
+   "a": "They always follow the flow."
+  },
+  {
+   "j": "What do you say when someone asks what energy finally is?",
+   "a": "'Watt-ever it is, we still pay for the units.'"
+  },
+  {
+   "j": "How do you make a coal miner laugh?",
+   "a": "Tell a joke with a deep seam of humour."
+  },
+  {
+   "j": "Why was the old bulb sent to the principal's office?",
+   "a": "It gave out more heat than light, which made it a hot topic."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "An LED bulb takes 9 watts, a ceiling fan 75 and an iron 1,000. How many hours does each take to use one unit of electricity? Divide 1,000 by the watts, and give the answers to the nearest hour.",
+   "answer": "About 111 hours, 13 hours and 1 hour.",
+   "explain": "1,000 ÷ 9 is about 111. 1,000 ÷ 75 is about 13. 1,000 ÷ 1,000 = 1. The more watts, the fewer hours for one unit.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "a2",
+   "context": "This problem works out how long three appliances take to use one unit of electricity, by dividing 1,000 by the watts.",
+   "why_maths": "Watts and hours trade off exactly. Doubling the watts halves the hours, which is a ratio you can use to compare any two appliances."
+  },
+  {
+   "problem": "A 75 watt fan runs for 8 hours each night. How many units does it use in 30 nights? If a unit costs Rs 7 in an imagined bill, how much is that?",
+   "answer": "18 units, which is Rs 126.",
+   "explain": "75 × 8 × 30 = 18,000 watt-hours. 18,000 ÷ 1,000 = 18 units. 18 × 7 = 126 rupees.",
+   "math_unit": "math.multiplication.multi-digit.L5",
+   "how": "p1",
+   "context": "This problem turns watts and hours into the units and the rupees on an electricity bill.",
+   "why_maths": "A bill is watts multiplied by hours, divided by 1,000, and then multiplied by a price. Saving a few watts for many hours adds up."
+  },
+  {
+   "problem": "A turbine gives 10 kilowatts in a wind of 3 metres each second. Power grows as the cube of the wind speed. How many kilowatts does it give at 6 and at 9 metres each second?",
+   "answer": "80 kilowatts at 6 metres each second, and 270 at 9.",
+   "explain": "Doubling the speed multiplies the power by 2 × 2 × 2 = 8, so 10 × 8 = 80. Tripling the speed multiplies it by 3 × 3 × 3 = 27, so 10 × 27 = 270.",
+   "math_unit": "math.patterns.number-patterns.L4",
+   "context": "This problem uses the cube pattern for wind power to compare three wind speeds.",
+   "why_maths": "The pattern 1, 8, 27 shows why a windy place is worth far more than a breezy one."
+  },
+  {
+   "problem": "A coal station passes on one third of its heat as electricity, and 1 unit in 20 is lost in the wires. Out of 600 units of heat from coal, how many units reach homes?",
+   "answer": "190 units.",
+   "explain": "One third of 600 is 200 units of electricity. One twentieth of 200 is 10 units lost in the wires. 200 − 10 = 190 units reach homes.",
+   "math_unit": "math.fractions.fractions-of-amounts.L4",
+   "context": "This problem follows the heat from coal to a home, losing a share at each step.",
+   "why_maths": "Fractions of fractions explain why saving one unit at home saves about three units of coal heat."
+  },
+  {
+   "problem": "A family replaces a 60 watt bulb with a 9 watt LED and then leaves the light on three times as long. Does the family use more energy or less than before? How many watt-hours in each case for each old hour?",
+   "answer": "Less. The old bulb used 60 watt-hours for each hour. The LED left on three times as long uses 9 × 3 = 27 watt-hours.",
+   "explain": "Compare 60 with 27. The family still uses less than half as much, so only part of the saving is taken back. If the LED were left on seven times as long, 9 × 7 = 63. That is more than 60, so the whole saving would be gone.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem tests the rebound effect with numbers, using the 60 watt and 9 watt bulbs.",
+   "why_maths": "The rebound effect is a comparison of two products, watts times hours. Only the numbers can show whether a saving survives."
+  },
+  {
+   "problem": "The watts of four appliances are 9, 75, 1,000 and 2,000. Draw a bar chart with a scale of 1 centimetre for each 200 watts. How tall is each bar? Which bar is hard to read?",
+   "answer": "0.045 cm, 0.375 cm, 5 cm and 10 cm. The 9 watt bar is too small to see.",
+   "explain": "9 ÷ 200 = 0.045 centimetres. 75 ÷ 200 = 0.375 centimetres. 1,000 ÷ 200 = 5. 2,000 ÷ 200 = 10. A bar less than half a millimetre is almost invisible.",
+   "math_unit": "math.data.bar-charts.L4",
+   "how": "a2",
+   "context": "This problem draws a bar chart of four appliances' watts and finds that one number is too small for the scale.",
+   "why_maths": "Very different numbers do not fit one scale well. Choosing a scale is part of reading a chart honestly."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.energy.L4",
+  "title": "Where Did It Come From?",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a generator makes electricity from a spinning magnet",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a magnet and a coil make current, and why a power station needs something to keep the shaft spinning.",
+   "check": "No video id has been chosen yet. Find a short, accurate explainer and watch it before showing it."
+  },
+  {
+   "title": "How a coal power station works",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the furnace, the steam, the turbine and the cooling towers, and why a third of the heat becomes electricity.",
+   "check": "No video id has been chosen yet. Choose one that shows the stages and matches this lesson's numbers, and watch it first."
+  },
+  {
+   "title": "Why sunlight is the source of wind, rain and coal",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the Sun's energy reaches different sources at different times.",
+   "check": "No video id has been chosen yet. Choose an accurate video, and check that it does not claim that every source comes from the Sun."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-spoons",
+   "item": "Plastic spoons, the same size (a pack of 25)",
+   "kind": "material",
+   "why": "For the paddles of the water wheel. A pack costs about Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=disposable+plastic+spoons",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use steel spoons from the kitchen if they are all the same, or bottle caps stuck on with clay."
+  },
+  {
+   "id": "b-clay",
+   "item": "Modelling clay",
+   "kind": "material",
+   "why": "For the hub of the wheel. A small pack costs about Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+non+drying",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use a small potato, a cork or stiff atta dough instead."
+  },
+  {
+   "id": "b-paperclips",
+   "item": "Paper clips of the same size (a box of 100)",
+   "kind": "material",
+   "why": "For the load that the wheel lifts. A box costs about Rs 15 to 30.",
+   "url": "https://www.amazon.in/s?k=paper+clips+box",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use small nuts, bolts or coins of the same size, or ask a school or office for a spare box. Keep small things away from children under 5."
+  },
+  {
+   "id": "b-thread",
+   "item": "Strong sewing thread",
+   "kind": "material",
+   "why": "To wind on the wheel's axle. A reel costs about Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=sewing+thread+strong",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "A strip of cloth or a thin string also works."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Paper masking tape",
+   "kind": "material",
+   "why": "To make the drum for the thread. A roll costs about Rs 30 to 50.",
+   "url": "https://www.amazon.in/s?k=masking+tape+paper",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a strip of paper stuck with glue."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler and a tape measure",
+   "kind": "tool",
+   "why": "To set the pour height and measure the table. A school ruler costs about Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=measuring+tape+3+metre",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1"
+   ],
+   "plan": "Use a piece of string with knots at 10 and 50 centimetres."
+  },
+  {
+   "id": "b-moong",
+   "item": "Whole dry moong or any grain",
+   "kind": "material",
+   "why": "For the winnowing activity. About Rs 30 to 40 from a grocery shop.",
+   "url": "https://www.amazon.in/s?k=whole+moong+dal+green",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Any dry grain or lentils work."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "service",
+   "why": "The game needs 33 cards cut out. Printing a few pages costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4+75+gsm",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto small pieces of paper."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "How many hours does a 100 watt bulb take to use one unit?",
+   "a": "10 hours. 1,000 ÷ 100 = 10."
+  },
+  {
+   "q": "Is a power station a place that makes energy or collects it?",
+   "a": "It collects energy that was already in coal, water or wind."
+  },
+  {
+   "q": "Name two sources of energy that do not come from the Sun.",
+   "a": "Uranium in nuclear energy, the Earth's inner heat and the tide."
+  },
+  {
+   "q": "What does a turbine do?",
+   "a": "It is spun by steam, water or wind, and it turns a generator."
+  },
+  {
+   "q": "Which is a store, not a source: a battery or a river?",
+   "a": "A battery. It gives back energy that was put into it."
+  },
+  {
+   "q": "What does 'saving a unit at home' avoid at the power station?",
+   "a": "About three units of coal heat."
+  },
+  {
+   "q": "A wind gets twice as fast. By about how many times does the power grow?",
+   "a": "About 8 times."
+  },
+  {
+   "q": "What do we call it when people use a cheaper machine more, so part of the saving is lost?",
+   "a": "The rebound effect."
+  }
+ ],
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "e2",
+   "a2",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -168,7 +168,7 @@
    "concept": "Each world sends back a different share of the light, and the Moon sends back only about an eighth",
    "status": "defined",
    "definition": "Albedo is the share of arriving light that a surface reflects. A surface with high albedo looks bright and one with low albedo looks dark.",
-   "description": "Not all the sunlight that lands is sent back. Some is soaked up and heats the surface. The share that is reflected is called albedo. Fresh snow reflects most of the light that falls on it. Coal reflects very little. The Moon's surface is dark grey rock and dust. It reflects only about 12 per cent of the sunlight that lands on it, about the same as a worn tar road. So why does the Moon look brilliant white? Because we see it against a black sky, with eyes that have opened wide for the dark. A tar road lit by the noon Sun would look just as bright up there.",
+   "description": "Not all the sunlight that lands is sent back. Some is soaked up and heats the surface. The share that is reflected is called albedo. Fresh snow reflects most of the light that falls on it. Coal reflects very little. The Moon's surface is dark grey rock and dust. It reflects only about 12 per cent of the sunlight that lands on it, about the same as a worn tar road. Why such a dark surface looks brilliant white in a black sky is told in the Moon lessons.",
    "examples": [
     "Venus is wrapped in pale cloud and reflects about three-quarters of its sunlight.",
     "The Earth reflects about three-tenths, mostly from clouds, ice and deserts.",
@@ -229,16 +229,15 @@
    "concept": "Light can bounce twice: the Earth lights the dark part of the Moon",
    "status": "defined",
    "definition": "Earthshine is sunlight that is reflected from the Earth to the Moon and then back to the Earth. It makes the dark part of a crescent Moon faintly visible.",
-   "description": "If the Moon sends sunlight to us, then the Earth must send sunlight to the Moon. It does. Look at a thin crescent Moon soon after sunset. Beside the bright crescent, the rest of the Moon's disc often shows as a dim grey. No sunlight falls directly on that part. It is lit by sunlight that bounced off the Earth, travelled to the Moon, and bounced back to your eye. This is called earthshine. The Earth is a good lamp for the Moon. Seen from the Moon, the Earth is about four times as wide as the Moon looks to us, and it reflects a larger share of its light.",
+   "description": "If the Moon sends sunlight to us, then the Earth must send sunlight to the Moon. It does. The dim grey part beside a thin crescent Moon is lit by sunlight that bounced off the Earth, travelled to the Moon, and bounced back to your eye. This is earthshine, and the Moon lessons show how to look for it. The new point here is that light can bounce more than once. Seen from the Moon, the Earth is about four times as wide as the Moon looks to us, and it reflects a larger share of its light.",
    "examples": [
-    "Earthshine is strongest when the Moon is a thin crescent, because at that time the Earth, seen from the Moon, is almost full.",
     "The night side of Saturn is lit faintly by sunlight reflected off its rings. The Cassini spacecraft photographed this.",
     "On a full-Moon night, the light on your terrace has bounced once. The glow it gives to a white wall, which then lights a dark corner, has bounced three times."
    ],
    "perspectives": [
     {
      "who": "Leonardo da Vinci, in a notebook written about 1510",
-     "explanation": "He explained the dim glow on the dark part of the Moon as light from the Earth, which he thought came mainly from the oceans. We now know clouds reflect most of it."
+     "explanation": "He explained the dim glow on the dark part of the Moon as light from the Earth. The Moon lessons tell more of his idea."
     },
     {
      "who": "Scientists who measure earthshine today",
@@ -265,7 +264,7 @@
     },
     {
      "who": "Stories told across India and many other lands",
-     "explanation": "In the story of Rahu and Ketu, a being swallows the Sun or the Moon. Astronomers in India kept the names Rahu and Ketu for the two points in the sky where eclipses can happen, while calculating the eclipses by shadows."
+     "explanation": "In the story of Rahu and Ketu, a being swallows the Sun or the Moon. The Moon lessons tell how astronomers in India used the two names for the two points where eclipses can happen."
     }
    ],
    "art": "The Sun at the left, then the Earth and Jupiter each trailing a long dark cone to the right, with the Moon inside the Earth's cone and a small moon inside Jupiter's.",
@@ -636,7 +635,7 @@
   "note": "Checked as if done in a city flat at night, or in a windowless bathroom by day. The test needs a room dark enough that a hand is hard to see. In clean air a torch beam is nearly invisible from the side. In a dusty or humid room it shows faintly, and the lesson treats that as a finding about dust, not a failure. The spreading rule was checked by arithmetic: a patch at two steps is twice as wide and twice as tall as at one step. A phone torch works. No laser pointer is used. The lesson says twice that nobody should ever look at the Sun, and no step asks the child to look towards the Sun or to search the daytime sky. The torch is never pointed at eyes. The lesson uses 'heat' throughout. No pointer is made to any other lesson.",
   "main_investigation": "The Ball in the Beam Test: in a dark room a torch is laid on a pile of books so its beam crosses the room and lands on a far wall or out through an open door. The child stands to the side and first predicts and checks whether the beam itself can be seen. Then the child holds, in turn, a white ball, a ball wrapped in a black sock, a ball wrapped in foil and a grey stone at the same spot in the beam, and ranks how bright each looks, three times each. Then the white ball is held at one, two and three steps from the torch, and the width of the torch's patch on a sheet of paper is measured at each distance. Backup if the room cannot be made dark: do the test inside a large cardboard carton with a viewing slit cut in the side. Backup if the torch has a very wide beam: tape a card tube round its front.",
   "verify": [
-   "The Earth catches less than one part in 200 crore of the Sun's light (about 4.5 parts in ten billion; check by arithmetic from the Earth's radius and distance).",
+   "The Earth catches less than one part in 200 crore of the Sun's light (about 4.5 parts in ten billion, check by arithmetic from the Earth's radius and distance).",
    "Sunlight strength at each planet compared with Earth: Mercury about 6.7 times, Venus about 1.9, Mars about 0.43, Jupiter about 1/27, Saturn about 1/90, Uranus about 1/370, Neptune about 1/900 (check the NASA planetary fact sheets).",
    "Albedos: Moon about 12 per cent, Earth about 30 per cent, Venus about three-quarters, Enceladus about four-fifths or more (check the NASA fact sheets, noting which kind of albedo is quoted).",
    "Aryabhatiya Gola verses 5 and 37 as paraphrased (check the Shukla and Sarma translation).",
@@ -645,9 +644,9 @@
    "Chandrayaan-3 landed on 23 August 2023, worked for about two Earth weeks and did not wake after the lunar night (check the ISRO mission page).",
    "Juno's three solar panels are each about 9 metres long and give about 500 watts at Jupiter (check the NASA Juno fact sheet).",
    "Voyager 1's signals take nearly a whole day to reach Earth in late 2026 (check NASA's live Voyager status page).",
-   "Sunlight on a mirror the size of a badminton court pushes with about the weight of a few grains of rice (about 9 millionths of a newton per square metre on a perfect mirror near the Earth, times about 82 square metres; check the arithmetic and the weight of a rice grain).",
+   "Sunlight on a mirror the size of a badminton court pushes with about the weight of a few grains of rice (about 9 millionths of a newton per square metre on a perfect mirror near the Earth, times about 82 square metres, check the arithmetic and the weight of a rice grain).",
    "IKAROS opened a 14-metre sail in 2010 (check the Japan Aerospace Exploration Agency page).",
-   "Jupiter gives off nearly twice the energy it receives from the Sun (check a planetary science textbook; figures of about 1.7 are quoted).",
+   "Jupiter gives off nearly twice the energy it receives from the Sun (check a planetary science textbook, figures of about 1.7 are quoted).",
    "Mercury day side about 430 degrees Celsius and night side about minus 180, Venus about 465 (NASA fact sheets).",
    "The Earth's deepest shadow reaches about 14 lakh kilometres.",
    "Mars never shows less than about seven-eighths of its disc lit.",
@@ -659,7 +658,2284 @@
    "Pluto's noon is about as bright as the Earth's sky shortly after sunset (check NASA's 'Pluto Time' page)."
   ],
   "flashcard_words": [
-   "solar system", "star", "planet", "moon", "asteroid", "comet", "reflect", "light source", "ray", "brightness", "distance", "square (of a number)", "day side", "night side", "phase", "crescent", "telescope", "albedo", "absorb", "earthshine", "shadow", "eclipse", "crater", "energy", "heat", "carbon dioxide", "solar panel", "electricity", "lander", "rover", "spacecraft", "light pressure", "solar sail", "spectrum", "infrared", "aurora", "Milky Way", "coral", "dwarf planet", "light-year"
+   "solar system",
+   "star",
+   "planet",
+   "moon",
+   "asteroid",
+   "comet",
+   "reflect",
+   "light source",
+   "ray",
+   "brightness",
+   "distance",
+   "square (of a number)",
+   "day side",
+   "night side",
+   "phase",
+   "crescent",
+   "telescope",
+   "albedo",
+   "absorb",
+   "earthshine",
+   "shadow",
+   "eclipse",
+   "crater",
+   "energy",
+   "heat",
+   "carbon dioxide",
+   "solar panel",
+   "electricity",
+   "lander",
+   "rover",
+   "spacecraft",
+   "light pressure",
+   "solar sail",
+   "spectrum",
+   "infrared",
+   "aurora",
+   "Milky Way",
+   "coral",
+   "dwarf planet",
+   "light-year"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Solar system",
+   "meaning": "The Sun and everything that goes round it, such as the planets, moons, comets and asteroids.",
+   "example": "The Earth, the Moon and Jupiter are all part of the solar system.",
+   "art": "The Sun in the middle with planets in rings round it."
+  },
+  {
+   "term": "Star",
+   "meaning": "A huge ball of hot gas that makes its own light.",
+   "example": "The Sun is a star, and the points of light at night are other stars.",
+   "art": "The Sun drawn beside a ring of tiny distant stars."
+  },
+  {
+   "term": "Planet",
+   "meaning": "A large round world that goes round a star and makes almost no visible light of its own.",
+   "example": "The Earth and Venus are planets.",
+   "art": "Eight round planets of different sizes in a row."
+  },
+  {
+   "term": "Moon",
+   "meaning": "A world that goes round a planet. The Moon is the one that goes round the Earth.",
+   "example": "Jupiter has many moons, and the Earth has one.",
+   "art": "A grey Moon drawn beside the Earth."
+  },
+  {
+   "term": "Asteroid",
+   "meaning": "A small rocky body that goes round the Sun.",
+   "example": "Many asteroids lie in a belt between Mars and Jupiter.",
+   "art": "A lumpy grey rock in space."
+  },
+  {
+   "term": "Comet",
+   "meaning": "A body of ice and dust that grows glowing tails when it comes near the Sun.",
+   "example": "A comet's tail always points away from the Sun.",
+   "art": "A comet with a long tail streaming away from the Sun."
+  },
+  {
+   "term": "Reflect",
+   "meaning": "To send back light that arrives.",
+   "example": "A mirror reflects light, and so does the Moon.",
+   "art": "A ray of light bouncing off a mirror."
+  },
+  {
+   "term": "Light source",
+   "meaning": "Something that makes its own light.",
+   "example": "The Sun, a candle flame and a torch are light sources.",
+   "art": "A candle, a torch and the Sun drawn in a row."
+  },
+  {
+   "term": "Ray",
+   "meaning": "A thin line that shows the path of light in a drawing.",
+   "example": "A ray from a torch is drawn as a straight line with an arrow.",
+   "art": "A torch with straight lines fanning out from it."
+  },
+  {
+   "term": "Brightness",
+   "meaning": "How much light you see coming from something.",
+   "example": "A lamp one step away has more brightness than the same lamp far away.",
+   "art": "Two lamps of the same size, one near and large and one far and faint."
+  },
+  {
+   "term": "Distance",
+   "meaning": "How far it is from one place to another.",
+   "example": "The distance from the Earth to the Sun is about 15 crore kilometres.",
+   "art": "A ruler laid between two points."
+  },
+  {
+   "term": "Square of a number",
+   "meaning": "The number multiplied by itself.",
+   "example": "The square of 3 is 3 x 3, which is 9.",
+   "art": "A square made of 3 rows of 3 small squares."
+  },
+  {
+   "term": "Day side",
+   "meaning": "The half of a planet or moon that faces the Sun and is lit.",
+   "example": "When you stand on the Earth's day side, the Sun is in the sky.",
+   "art": "A ball lit on one half by a torch."
+  },
+  {
+   "term": "Night side",
+   "meaning": "The half of a planet or moon that faces away from the Sun and is dark.",
+   "example": "People on the night side of the Earth see the stars.",
+   "art": "A ball with the half away from a torch shaded dark."
+  },
+  {
+   "term": "Phase",
+   "meaning": "The shape of the lit part of a world as seen from somewhere else.",
+   "example": "Venus shows phases like the Moon when seen through a telescope.",
+   "art": "A row of discs lit as a crescent, a half and a full circle."
+  },
+  {
+   "term": "Crescent",
+   "meaning": "A thin curved shape, like a new Moon in the evening sky.",
+   "example": "The Moon is a crescent a few days after Amavasya.",
+   "art": "A thin curved bright shape beside a faint grey disc."
+  },
+  {
+   "term": "Telescope",
+   "meaning": "An instrument that gathers light to make far things look larger and brighter.",
+   "example": "Through a telescope Venus shows a crescent shape.",
+   "art": "A small telescope on a stand pointed at the night sky."
+  },
+  {
+   "term": "Albedo",
+   "meaning": "The share of arriving light that a surface reflects.",
+   "example": "Fresh snow has a high albedo and coal has a low albedo.",
+   "art": "Snow and coal under the same lamp, one bright and one dark."
+  },
+  {
+   "term": "Absorb",
+   "meaning": "To take in light or heat instead of sending it back.",
+   "example": "A black shirt absorbs more sunlight than a white one.",
+   "art": "A black cloth and a white cloth in sunlight, with arrows going in and bouncing off."
+  },
+  {
+   "term": "Earthshine",
+   "meaning": "Sunlight that bounces off the Earth to the Moon and then back to the Earth.",
+   "example": "Earthshine lights the dark part of a crescent Moon faintly.",
+   "art": "A crescent Moon with a faint grey glow on its dark part."
+  },
+  {
+   "term": "Shadow",
+   "meaning": "The dark place behind something that blocks light.",
+   "example": "The Earth casts a long shadow into space.",
+   "art": "A ball lit from the left with a dark cone behind it."
+  },
+  {
+   "term": "Eclipse",
+   "meaning": "A time when one world moves into the shadow of another, or blocks the light from the Sun.",
+   "example": "In a lunar eclipse the Moon moves into the Earth's shadow.",
+   "art": "The Sun, the Earth and the Moon in a line with a shadow on the Moon."
+  },
+  {
+   "term": "Crater",
+   "meaning": "A bowl-shaped hollow in the ground, often made by something hitting it.",
+   "example": "The Moon is covered in craters.",
+   "art": "A round hollow with a raised rim on the Moon's surface."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word scientists use for something that stays the same when things change and makes things happen.",
+   "example": "Sunlight carries energy that warms the ground.",
+   "art": "Sunlight falling on a hand-sized patch of ground that warms."
+  },
+  {
+   "term": "Heat",
+   "meaning": "The energy in a hot thing, which flows towards cooler things.",
+   "example": "A stone in the sunshine takes in heat.",
+   "art": "A stone in sunlight with wavy lines rising from it."
+  },
+  {
+   "term": "Carbon dioxide",
+   "meaning": "A gas in the air that holds heat in, made when things burn or living beings breathe out.",
+   "example": "Venus has thick air that is mostly carbon dioxide.",
+   "art": "A cloud of gas particles round a planet, with heat arrows trapped below."
+  },
+  {
+   "term": "Solar panel",
+   "meaning": "A flat plate that turns sunlight into electricity.",
+   "example": "Many spacecraft and rooftops in Chennai have solar panels.",
+   "art": "A flat dark panel tilted towards the sky with a wire."
+  },
+  {
+   "term": "Electricity",
+   "meaning": "A flow of charge that can light a bulb or run a machine.",
+   "example": "A solar panel makes electricity from sunlight.",
+   "art": "A bulb lit by a wire from a solar panel."
+  },
+  {
+   "term": "Lander",
+   "meaning": "A spacecraft that comes down and stays on the surface of a world.",
+   "example": "Chandrayaan-3 had a lander and a rover.",
+   "art": "A four-legged spacecraft standing on the Moon."
+  },
+  {
+   "term": "Rover",
+   "meaning": "A wheeled machine that drives over the surface of a world.",
+   "example": "A rover explores the ground near its lander.",
+   "art": "A small wheeled vehicle with a camera on a rocky plain."
+  },
+  {
+   "term": "Spacecraft",
+   "meaning": "A machine made by people to travel in space.",
+   "example": "Voyager 1 and Juno are spacecraft.",
+   "art": "A spacecraft with two panels and a dish."
+  },
+  {
+   "term": "Light pressure",
+   "meaning": "The very small push that light gives to anything it hits.",
+   "example": "Light pressure bends a comet's dust tail away from the Sun.",
+   "art": "A mirror being gently pushed by arrows of sunlight."
+  },
+  {
+   "term": "Solar sail",
+   "meaning": "A large thin mirror that a spacecraft uses to be pushed by sunlight.",
+   "example": "The spacecraft IKAROS used a solar sail.",
+   "art": "A small craft with a huge thin square sail."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "Light spread out into its separate colours in order.",
+   "example": "A rainbow is a spectrum of sunlight.",
+   "art": "A band of colours from red to violet."
+  },
+  {
+   "term": "Infrared",
+   "meaning": "A kind of light just beyond red that our eyes cannot see and that warm things give off.",
+   "example": "A snake can sense the infrared glow of a warm mouse.",
+   "art": "A warm hand drawn in orange and yellow on a dark picture."
+  },
+  {
+   "term": "Aurora",
+   "meaning": "Coloured lights in the sky made when particles from the Sun hit the air near the poles.",
+   "example": "Auroras are seen in the far north.",
+   "art": "Green and red curtains of light above a snowy landscape."
+  },
+  {
+   "term": "Milky Way",
+   "meaning": "The pale band of stars across a very dark night sky, which is our own galaxy seen from inside.",
+   "example": "Dung beetles can use the Milky Way to steer at night.",
+   "art": "A pale band of stars arching over a dark horizon."
+  },
+  {
+   "term": "Coral",
+   "meaning": "A living being of the sea that builds a hard shelter, and many together make a reef.",
+   "example": "Corals on a reef may release their eggs after a full Moon.",
+   "art": "A branching coral on a reef with small fish near it."
+  },
+  {
+   "term": "Dwarf planet",
+   "meaning": "A round world that goes round the Sun but is smaller than a planet.",
+   "example": "Pluto is a dwarf planet.",
+   "art": "A small round world far from the Sun."
+  },
+  {
+   "term": "Light-year",
+   "meaning": "The distance that light travels in one year.",
+   "example": "The nearest other star system is about 4 light-years away.",
+   "art": "A long beam of light crossing a star map."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff something is made of.",
+   "example": "Jupiter has far more mass than the Earth.",
+   "art": "A small ball and a very large ball on a balance."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building piece of matter that is far too small to see.",
+   "example": "The Sun joins atoms together deep inside to make light.",
+   "art": "A tiny centre with dots moving round it."
+  },
+  {
+   "term": "Time",
+   "meaning": "How long things take, which we measure with clocks. Science has no final definition of what time is, only working ideas.",
+   "example": "Sunlight takes about 8 minutes of time to reach the Earth.",
+   "art": "A clock beside a beam of light crossing a gap."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that makes things fall and keeps planets going round the Sun.",
+   "example": "A dropped spoon falls because of gravity.",
+   "art": "A spoon falling to the floor with an arrow pointing down."
+  },
+  {
+   "term": "Life",
+   "meaning": "A word we use for living beings and what keeps them going. Science has no final definition of it, only working ideas.",
+   "example": "Corals and dung beetles are alive and a stone is not.",
+   "art": "A coral and a beetle beside a stone."
+  },
+  {
+   "term": "Laser",
+   "meaning": "A very narrow, bright beam of light made by a special lamp.",
+   "example": "A laser flash sent to the Moon comes back after about two and a half seconds.",
+   "art": "A thin red beam crossing a dark room."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Ball in the Beam Test: when can you see light?",
+   "mins": 45,
+   "days": 1,
+   "question": "A torch beam crosses a dark room. Can you see the beam itself? Which things in the beam look bright, and how does the light change as it gets farther from the torch?",
+   "predict": "Before each test, guess and say why. Can you see the beam from the side? Which of four things will look brightest in the beam? What will happen to the size of the torch's patch, and to the brightness, as you move farther away?",
+   "fair_test": "The same torch, on the same pile of books, is used for every test. Each thing is held at the same spot and the same height in the beam, and only the thing changes. Each is tried three times in a different order, because one look can be a fluke. When the distance changes, only the distance changes.",
+   "results_table": [
+    "Test",
+    "My guess",
+    "Try 1",
+    "Try 2",
+    "Try 3",
+    "What I found"
+   ],
+   "materials": [
+    {
+     "item": "a torch or a phone torch",
+     "qty": 1
+    },
+    {
+     "item": "a pile of books to lay the torch on",
+     "qty": 1
+    },
+    {
+     "item": "a white ball, such as a table-tennis ball or a ball of white paper about 4 centimetres wide",
+     "qty": 1,
+     "buy": "b-balls"
+    },
+    {
+     "item": "a black sock",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil",
+     "qty": 1
+    },
+    {
+     "item": "a grey stone or a grey lump of clay, about the size of the white ball",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of white paper",
+     "qty": 1
+    },
+    {
+     "item": "a ruler or a tape measure",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Do this in a dark room indoors, never outdoors in daylight. Keep the torch pointing away from every face, and never look straight into it. The Sun is far too bright to look at, so this test does not need it.",
+   "record": "Fill in the table for every test. Draw the torch, the ball and your eye, with a line for the light that enters your eye. Write one sentence about when you can see light, and one about how the patch changed with distance. This test cannot tell us how bright a real planet is. What else would you test?",
+   "context": "This is a model of the Sun and the Moon in a dark room, with a torch for the Sun and a ball for the Moon. You find out what you need to see light and how it thins as it spreads.",
+   "setup": [
+    {
+     "art": "A dark room with a torch on a pile of books and a pale beam ending on a far wall, with a child standing to the side.",
+     "caption": "1. Lay a torch on a pile of books in a dark room so that its beam crosses the room and lands on a far wall."
+    },
+    {
+     "art": "A child standing to the side of a beam and a white ball held in the beam, glowing.",
+     "caption": "2. Stand to the side and look at the beam. Then hold a white ball in the beam and look again."
+    },
+    {
+     "art": "Four things in a row: a white ball, a ball in a black sock, a ball in foil and a grey stone.",
+     "caption": "3. Try a ball in a black sock, a ball in foil and a grey stone at the same spot."
+    },
+    {
+     "art": "A sheet of paper held at three distances from a torch with a patch of light of growing width.",
+     "caption": "4. Hold the paper at 1, 2 and 3 steps from the torch and measure the width of the patch each time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Choose the darkest room you have, such as a windowless bathroom or a room at night with the curtains closed. Lay the torch on a pile of books so that its beam crosses the room and lands on a far wall. Switch off the room light and wait one minute for your eyes to open to the dark. Never shine the torch at anyone's eyes.",
+     "say": "Light is leaving the torch right now. Before we look, guess. Will you see the beam itself from the side?",
+     "kid": "Lay the torch on the books. Switch off the room light. Wait one minute.",
+     "adult": true,
+     "parent": "If the room is not dark enough to hide your hand, use a big cardboard carton laid on its side with a viewing slit cut in the side, and put the torch inside. If the beam is very wide, tape a short card tube round the front of the torch. A phone torch works well."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Stand to the side of the beam, not in it, and not facing the torch. Look at the beam itself, between the torch and the wall. Can you see the light travelling? Now look at the spot where the beam lands on the wall. Do this three times. Write what you see.",
+     "say": "Is the light between the torch and the wall visible? What about the spot on the wall?",
+     "kid": "Stand to the side. Look at the beam in the air. Then look at the spot on the wall.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can you see the light in the air, and can you see the spot on the wall?",
+       "good": [
+        "The beam in the air is very faint or invisible, and the spot on the wall is bright.",
+        "The wall turns some of the light towards our eyes, and the beam in the air does not."
+       ]
+      }
+     ],
+     "parent": "Expected result: in clean air the beam is nearly invisible, and the spot on the wall is bright. In a dusty or humid room the beam shows faintly, and that is a finding about dust, because each speck turns a little light towards you. Never point the torch at anyone's eyes."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Hold the white ball in the beam at a spot half-way across the room, at the same height each time. Keep your hand low and out of the light. Look at it from the side. Then do the same with the ball in the black sock, the ball in foil and the grey stone. Rank the four things from brightest to dimmest. Do this three times, changing the order each time.",
+     "say": "Which of the four will look brightest in the beam? Why do you think so?",
+     "kid": "Hold each thing in the same spot in the beam. Rank them from brightest to dimmest. Do this three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which looked brightest, and which looked dimmest?",
+       "good": [
+        "The white ball looked brightest and the black sock looked dimmest.",
+        "The one that sends back most light looks brightest. The one that soaks up most light looks dimmest."
+       ]
+      }
+     ],
+     "parent": "Expected result: the white ball is brightest, the foil ball is next and shows glints, the grey stone is dimmer, and the black sock is dimmest. The foil ball sends light in many directions at once, so rank how bright the whole ball looks. Keep your own hand out of the beam."
+    },
+    {
+     "id": "s4",
+     "mins": 10,
+     "do": "Measure out three spots from the torch: one step, two steps and three steps. Use the same long step each time, or a ruler at 50, 100 and 150 centimetres. Hold the sheet of white paper flat, facing the torch, at each spot. Measure the width of the bright patch on the paper and write it down. Then hold the white ball at each spot and note how bright it looks. Try each distance twice.",
+     "say": "As you move away, will the patch get wider, narrower or stay the same? And will the light get brighter, dimmer or stay the same?",
+     "kid": "Hold the paper at one, two and three steps. Measure the patch each time. Then try the ball.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the patch do as you moved away?",
+       "good": [
+        "It grew wider and looked dimmer.",
+        "The same light is spread over a bigger area, so each part gets less."
+       ]
+      }
+     ],
+     "parent": "Expected result: the patch is about twice as wide at two steps and three times as wide at three steps, with the same light spread over a larger area, so it looks dimmer. A wide-beamed torch may not give clean ratios, so tape a card tube round the front. The patch at two steps covers four times the area, so each part gets about a quarter of the light."
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Look at your table. Say when you can see light. Work out the area of each patch by multiplying its width by itself. Compare 1, 2 and 3 steps. Then say what each area tells you about how bright a part of the patch is. Draw one picture of the torch, the ball and your eye with a line for the light that goes into your eye.",
+     "say": "What does a thing need to do for you to see it in the dark? What happens to light when it spreads out?",
+     "kid": "Work out each patch's area. Compare the numbers. Draw your picture.",
+     "adult": false,
+     "parent": "If the width is 10 centimetres at one step, then at two steps it is about 20 centimetres, and the area is about 4 times larger. The same light is shared over 4 times the area, so each bit gets about a quarter. At three steps the area is about 9 times larger, and each bit gets about a ninth. This test cannot show how bright a real planet is, because real planets reflect different shares of light.",
+     "think": "If you could not see the light in the air, what would let you know it was there?"
+    },
+    {
+     "id": "s6",
+     "mins": 6,
+     "do": "Switch on the room light. Put the torch, the ball, the sock, the foil and the stone away. Write one more question on your sheet, such as what would change with a bigger ball or a different torch.",
+     "say": "What would you change if you did the test again?",
+     "kid": "Switch on the light. Tidy up. Write one question for next time.",
+     "adult": false,
+     "parent": "Any honest question will do. A bigger ball sends back more light, and a brighter torch lights each thing more strongly.",
+     "think": "Is there any light in the room right now that you cannot see?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Maker or borrower? Sort the things around you by how they shine",
+   "mins": 20,
+   "days": 1,
+   "context": "This is a sorting game for the dark room. You find which things make their own light and which only send light back.",
+   "materials": [
+    {
+     "item": "a torch",
+     "qty": 1
+    },
+    {
+     "item": "a small mirror, a steel spoon, a white sheet of paper and a black cloth",
+     "qty": 1
+    },
+    {
+     "item": "a phone or a lamp that is already on",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Guess, then test in the dark, which things make light and which only borrow it."
+    }
+   ],
+   "record": "Draw two boxes, one called 'makes light' and one called 'sends light back'. Write each thing in a box, and note one thing that surprised you.",
+   "setup": [
+    {
+     "art": "A table with a mirror, a steel spoon, white paper, black cloth, a lamp and a phone.",
+     "caption": "1. Put out the things you will test, and guess which ones will glow in a dark room."
+    },
+    {
+     "art": "A dark room with one phone screen glowing and the other things barely visible.",
+     "caption": "2. In a dark room with only a phone screen lit, see which things you can still see."
+    },
+    {
+     "art": "A torch lighting each of the things in turn, and two boxes marked makes light and sends light back.",
+     "caption": "3. Shine the torch on each thing, from the side, and sort them."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Put the mirror, the spoon, the white paper, the black cloth, the lamp and the phone in a row. Guess which ones will still be visible in a dark room if the torch is off. Write your guesses.",
+     "say": "Which of these make light, and which only send light back? Why do you think so?",
+     "kid": "Put the things in a row. Guess which ones will still be visible in the dark.",
+     "adult": false,
+     "parent": "Ask why before giving any answer. The phone and the lamp make their own light. The rest need another light to be seen."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Switch off the room light and the torch. Leave the phone screen on, a little dim. Look at each thing from the side. Which can you see? Which cannot? Write what you see.",
+     "say": "Which things can you see now, with the torch off?",
+     "kid": "Switch off the light. Look at each thing. Which can you see?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which things can you see with the torch off, and why?",
+       "good": [
+        "The phone and the lamp, because they make light.",
+        "The things that make their own light stay visible."
+       ]
+      }
+     ],
+     "parent": "Expected result: you see the lit phone and the lamp if it is on. The paper, the cloth, the spoon and the mirror may show a little from the phone's glow, but they are much dimmer, because the phone lights them."
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "Switch the torch on and shine it on each thing from the side, not at anyone's eyes. Sort the things into two boxes on paper. Say which box the Moon and Venus go in.",
+     "say": "Where does the Moon go, and why? What about a streetlamp?",
+     "kid": "Shine the torch on each thing. Sort them into two boxes. Where do the Moon and Venus go?",
+     "adult": false,
+     "parent": "The Moon and Venus go in 'sends light back'. A streetlamp makes light. The mirror and the spoon send light back well. A fairly new idea for the child is that a thing that looks bright is not always a thing that makes light.",
+     "think": "Is there anything that does both, makes its own light and sends light back?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A planet string: how strong is the sunlight, and when does it arrive?",
+   "mins": 25,
+   "days": 1,
+   "context": "This is a model of the solar system on a string. You place each planet at the right distance and use the spreading rule to work out how much sunlight it gets.",
+   "materials": [
+    {
+     "item": "a ball of string or a strip of paper about 4 metres long",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "small bits of paper or sticky notes",
+     "qty": 8
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Lay out a string with a torch for the Sun, place the planets at scaled distances, and work out how strong the sunlight is at each."
+    }
+   ],
+   "record": "Make a table with the planet, its distance on the string, how many times as far as the Earth it is, and how strong its sunlight is compared with the Earth's.",
+   "setup": [
+    {
+     "art": "A long string on a floor with a torch at one end pointing along it.",
+     "caption": "1. Lay out the string along the floor. Put a torch at one end for the Sun."
+    },
+    {
+     "art": "A string with small paper flags marked Mercury, Venus, Earth, Mars and Jupiter at different distances.",
+     "caption": "2. Mark the Earth at 10 centimetres. Mark the other planets at their scaled distances."
+    },
+    {
+     "art": "A string with flags that each show a number such as one quarter or one twenty-fifth.",
+     "caption": "3. Work out the sunlight at each flag with the spreading rule and write it on the flag."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Lay the string on the floor. Put the torch at one end as the Sun. On this string, 10 centimetres stands for the distance from the Earth to the Sun. Mark the Earth at 10 centimetres. Mark Mercury at 4, Venus at 7, Mars at 15, Jupiter at 50 and Neptune at 300 centimetres. Write each name on a paper flag.",
+     "say": "Which planets are close together, and which are far apart? Is the Earth near the Sun or far from it?",
+     "kid": "Mark each planet on the string at its distance. Write its name on a flag.",
+     "adult": false,
+     "parent": "These distances are rounded. Mercury is about 0.4, Venus about 0.7, Mars about 1.5, Jupiter about 5 and Neptune about 30 times the Earth's distance. If the room is short, lay the string along a corridor, or fold it."
+    },
+    {
+     "id": "a2s2",
+     "mins": 9,
+     "do": "Work out how many times as far each planet is as the Earth. Use the rule that sunlight is one divided by the square of the distance. For Mars, 1.5 x 1.5 is about 2.25. So the sunlight is about 1 divided by 2.25, a bit less than half. Write your answers on each flag for Mars, Jupiter and Neptune.",
+     "say": "Mars is 1.5 times as far as the Earth. Will its sunlight be a half, less than a half or more than a half? Guess before you work it out.",
+     "kid": "Work out the sunlight for Mars, Jupiter and Neptune. Write each answer on its flag.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the sunlight at Jupiter, compared with the Earth's?",
+       "good": [
+        "About one twenty-fifth, because 5 x 5 is 25.",
+        "About a twenty-fifth as strong."
+       ]
+      }
+     ],
+     "parent": "Jupiter at 5 times: 5 x 5 = 25, so about one twenty-fifth. Neptune at 30 times: 30 x 30 = 900, so about one nine-hundredth. Mercury at 0.4: 0.4 x 0.4 = 0.16, so about 6 times as much. A calculator is fine."
+    },
+    {
+     "id": "a2s3",
+     "mins": 8,
+     "do": "Light takes about 8 minutes to cross the distance from the Sun to the Earth. On your string, each 10 centimetres is 8 minutes. Work out how long sunlight takes to reach Mars, Jupiter and Neptune. Say what would happen to a message sent from Earth to a spacecraft at Neptune and back.",
+     "say": "How long would a call to a spacecraft at Neptune and back take?",
+     "kid": "Work out the time sunlight takes to reach Mars, Jupiter and Neptune.",
+     "adult": false,
+     "parent": "Mars about 12 minutes, Jupiter about 40 minutes, Neptune about 4 hours. A message needs the same time to arrive, and the reply needs the same time to return, so the round trip to Neptune is about 8 hours. The real numbers change as the planets move.",
+     "think": "If the sunlight is weak at Neptune, how could a spacecraft there get its power?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Which lamps does the night need? A look from your window",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity looks at the lamps outside your home at night. You ask which ones help people and which waste light, and who else the night belongs to.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a window or terrace that looks out at night, with a grown-up beside you",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Look at the lamps outside after dark, sort them into helpful and wasteful, and draw a better lamp."
+    }
+   ],
+   "record": "Draw the lamps you can see, with a tick for helpful and a cross for wasteful. Draw one better lamp that sends its light only where it is needed.",
+   "setup": [
+    {
+     "art": "A child and a grown-up at a window looking at street lamps and a lit shop sign.",
+     "caption": "1. Look from a window or terrace at the lamps outside after dark, with a grown-up."
+    },
+    {
+     "art": "A drawing of a lamp with arrows showing light going up, down and sideways.",
+     "caption": "2. Draw each lamp and where its light goes."
+    },
+    {
+     "art": "A lamp with a hood over the top and light pointing only at the ground.",
+     "caption": "3. Draw a better lamp that lights only the road."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 7,
+     "do": "After dark, stand at a window or terrace with a grown-up. Look at the lamps outside. Do not look at any lamp that is very bright. Count how many you can see. Draw three of them and draw arrows to show where their light goes.",
+     "say": "Where does the light from each lamp go? Does any of it go straight up into the sky?",
+     "kid": "Look at the lamps from a window. Draw three, with arrows for their light.",
+     "adult": false,
+     "parent": "Stay inside or beside a grown-up. If a lamp is very bright, look at the ground it lights and not at the lamp. Many lamps send a lot of light upwards and sideways, and some of it is wasted."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Sort the lamps into those that help people see where they walk and those that mostly light the sky or someone's window. Think about who else might be affected, such as insects, birds, and sea turtle hatchlings on a beach. Write your sorting.",
+     "say": "Does every lamp help someone? Who might a lamp bother?",
+     "kid": "Sort the lamps into helpful and wasteful. Think about who else lives outside at night.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which lamps do you think help most, and why?",
+       "good": [
+        "The ones that light the path and not the sky.",
+        "Lamps that light the place where people walk."
+       ]
+      }
+     ],
+     "parent": "There is no single right answer. Bright lamps near beaches and forests can hide moonlight and starlight, and many insects and hatchlings lose their way. Safety for people who walk at night matters too."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Draw a lamp that lights the road and not the sky. Show a hood over the top and the light pointing down. Say what you would need to build it from things at home.",
+     "say": "How could you shield a lamp so the light goes only down? Would the road still be well lit?",
+     "kid": "Draw a better lamp. Show where the light goes.",
+     "adult": false,
+     "parent": "A hood over the top and a lamp that points down are enough. Warmer, dimmer lamps are kinder to insects. A real lamp must still light the road well for people.",
+     "think": "Who does the night belong to?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A shadow stick for four days: how the Sun's light moves",
+   "days": 4,
+   "mins": 55,
+   "context": "In this project you stand a stick on paper by a sunny window and mark its shadow at the same hours on four days. You find how the Sun's light moves, without ever looking at the Sun.",
+   "materials": [
+    {
+     "item": "a pencil or a straight stick about 15 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "a lump of clay or dough to hold it",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper taped to a table or windowsill that gets sun in the morning",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a torch, as a backup for cloudy days",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Set up the stick and mark the shadow's tip every hour for three hours, in the morning."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Mark the shadow's tip at the same three times and compare with day 1."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Mark the shadow's tip at the same three times and compare."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Mark the tips again, then look at all four days and say what the shadows show."
+    }
+   ],
+   "record": "Keep one sheet of paper with the tip of the shadow marked for each hour and each day, in a different colour for each day. Measure each shadow's length. Write whether the shadow gets longer or shorter as the morning goes on, and which way it points.",
+   "setup": [
+    {
+     "art": "A pencil in a lump of clay on a paper sheet on a windowsill with morning light.",
+     "caption": "1. Day 1: stand a stick in clay on a sheet of paper by a sunny window and mark the paper where the stick stands."
+    },
+    {
+     "art": "A sheet with a row of dots in a curved line with times written beside each.",
+     "caption": "2. Mark the tip of the shadow with a dot each hour and write the time next to it."
+    },
+    {
+     "art": "A sheet with dots of four colours in four curved lines.",
+     "caption": "3. Days 2 to 4: repeat at the same times and compare the dots."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Choose a windowsill or table that gets morning sun. Tape a sheet of paper down and mark where the stick stands with a pencil circle. Put the stick in clay on the circle. At the first time, mark the tip of the shadow with a dot and write the time. Do the same an hour later and two hours later. Then measure each shadow's length from the stick's base. Never look at the Sun to check where it is. Look only at the shadow.",
+     "say": "As the morning goes on, will the shadow get longer, shorter or stay the same? Which way will it swing?",
+     "kid": "Stand the stick on its circle. Mark the shadow's tip each hour. Write the times.",
+     "adult": false,
+     "parent": "Never look at the Sun, even to see where it is. The shadow tells you. If the day is cloudy, use a torch held at the same height and angle at each hour, which makes a similar shadow. The shadow moves because the Earth turns.",
+     "wait": "Come back to this tomorrow at the same times"
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "At the same three times as yesterday, mark the tip of the shadow with a dot in a different colour. Compare each dot with yesterday's dot for the same time. Write whether it has moved.",
+     "say": "Is today's shadow in the same place as yesterday's at this time? Why might it be a little different?",
+     "kid": "Mark the shadow's tip at the same times. Use a different colour. Compare with yesterday.",
+     "adult": false,
+     "parent": "The shadows should be nearly in the same places, since the Sun moves only a little between days. If the stick or the paper moved, the dots will be off. Keep the paper taped down.",
+     "wait": "Come back to this tomorrow at the same times"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "At the same times again, mark the tip of the shadow in a third colour. Measure the shadow's length at each time and write it in your table.",
+     "say": "Is the shadow's length at each hour about the same as on the other days?",
+     "kid": "Mark the shadow's tip. Measure its length. Write it down.",
+     "adult": false,
+     "parent": "Over a few days the shadows should be close to each other. A cloudy day will need the torch method.",
+     "wait": "Come back to this tomorrow at the same times"
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Mark the tips a last time in a fourth colour. Look at all four lines of dots. Say which way the shadow moved, whether it got shorter, and what this tells you about the Sun's light. Say why a shadow is long when the Sun is low and short when it is high.",
+     "say": "What do the shadows show about the Sun's light, without you ever looking at the Sun?",
+     "kid": "Mark the tips one last time. Look at all four lines. Say what they show.",
+     "adult": false,
+     "parent": "Light travels in straight lines, so the stick blocks a path and the shadow points away from the Sun. A low Sun makes a long shadow, and a high Sun makes a short one. The Earth's spin carries the stick through the day side.",
+     "think": "If you did this on the Moon, what would the shadow do over two weeks?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A lamp that lights the table and not the sky",
+   "mins": 40,
+   "context": "This is a design problem. A lamp that sends light up and sideways wastes it and bothers living beings outside, so you design a shade that sends light only where it is needed.",
+   "problem": "Make a shade for a torch so that it lights a circle on a table about 30 centimetres across, and sends almost no light upwards or sideways. There is more than one good way to do it.",
+   "constraints": [
+    "Use only things you can find at home. Do this in a dark room.",
+    "Keep the torch pointing down, away from every face.",
+    "Measure the spill by taping a sheet of paper to the wall beside the table. The less it is lit, the better.",
+    "Test at least three designs and write down how much of the paper is lit."
+   ],
+   "materials": [
+    {
+     "item": "a torch",
+     "qty": 1
+    },
+    {
+     "item": "a cardboard tube or a rolled sheet of card",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil",
+     "qty": 1
+    },
+    {
+     "item": "a paper cup",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "white paper",
+     "qty": 1
+    },
+    {
+     "item": "scissors, handled by a grown-up for children under 8",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A torch held above a table with light spreading in all directions.",
+     "caption": "1. Hold the torch 40 centimetres above the table with no shade. Look at how far its light spreads."
+    },
+    {
+     "art": "A card tube with foil inside, fixed round the front of a torch.",
+     "caption": "2. Make a shade from card and foil. Hold it so the light points down."
+    },
+    {
+     "art": "A sheet of paper on the wall beside a table with a small lit patch, and a bright circle on the table.",
+     "caption": "3. Tape paper to the wall beside the table and see how much of it is lit."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Hold the torch about 40 centimetres above the table, pointing down. Switch off the room light. Look at the table and at the paper on the wall. Mark with a pencil how much of the paper is lit and how wide the circle on the table is.",
+     "say": "Where does the light go when the torch has no shade? Does it all land on the table?",
+     "kid": "Hold the torch above the table with no shade. Mark the lit circle and the lit paper.",
+     "adult": false,
+     "parent": "The torch is held pointing down and never at faces. Tape the paper to the wall about 40 centimetres to one side of the table."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual shades. Fit a card tube round the front of the torch. Or cut the bottom off a paper cup and fit the torch inside, with the open end pointing down. Test each shade three times and write down the width of the lit circle and how much of the paper is lit.",
+     "say": "Which shade gives the smallest lit paper and a table circle of about 30 centimetres?",
+     "kid": "Try a tube and a cup. Measure the lit circle and the lit paper.",
+     "adult": false,
+     "parent": "A longer tube gives a narrower circle. A scissors cut is a grown-up's job for children under 8. The lit circle should be about 30 centimetres across."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try something unusual. Line the inside of a cone of card with foil so that more light goes down. Or add a ring of card inside the tube so that stray light is blocked. Or fix the torch inside a tall paper cup lined with white paper. Test one of these three times.",
+     "say": "Does lining the shade with foil make the table circle brighter?",
+     "kid": "Try a foil lining, a card ring or a cup lined with paper. Compare.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which shade lights the table best and the wall least?",
+       "good": [
+        "The one with the brightest circle on the table and the dimmest paper.",
+        "Often a long tube with a foil lining."
+       ]
+      }
+     ],
+     "parent": "A foil lining sends more light down to the table. A ring of card stops light going to the side. There is no single right answer. Watch out for foil edges, which can cut."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 12,
+     "do": "Design your own shade. Draw it and mark where the light goes. Test it and compare it with another person's. Say which one a street would be better lit by, and why.",
+     "say": "How would you change the shade for a lamp on a high pole? Would it still light the road well?",
+     "kid": "Design, build and test your own shade. Compare with another person.",
+     "adult": false,
+     "parent": "A shade that works for a table may need a different shape for a pole. Stay indoors and keep the torch pointing down.",
+     "think": "Who benefits when a lamp lights only the ground?"
+    }
+   ],
+   "general": [
+    "A card tube round the front of the torch, so that the light goes down in a narrow circle.",
+    "A paper cup with its bottom cut off and the torch fitted inside, open end down.",
+    "A cone of card, wider at the bottom, so that light spreads over the table."
+   ],
+   "creative": [
+    "A cone lined with foil, so that more light goes down and less goes up.",
+    "A tube with card rings inside it, so that light going sideways is blocked.",
+    "A shade with the top covered and a small gap at the bottom, so that all the light points at the table."
+   ],
+   "your_turn": "Design your own lamp shade from things at home. What did you change to make less light go upwards? How would you test a shade for a lamp that hangs in a street?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Maker, Borrower or Spreader? A card game about light in space",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which players guess which light is made, which is borrowed, and how light changes as it spreads. It practises what the lesson says about sunlight, planets and the Moon.",
+   "setup": [
+    {
+     "art": "A table with 24 small cards in a stack, fronts up, and a pencil and score sheet beside them.",
+     "caption": "1. Cut out the 24 cards. The question and the choices A, B and C are on the front and the answer is on the back."
+    },
+    {
+     "art": "A pile of cards with one player holding the top card so that the others cannot see its back.",
+     "caption": "2. Shuffle the cards and put them in a pile. Choose the first Reader."
+    },
+    {
+     "art": "Two players holding up fingers at the same moment over a card on a table.",
+     "caption": "3. Everyone else holds up one, two or three fingers for A, B or C at the same moment."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 light cards (front and back)",
+     "items": [
+      {
+       "f": "The visible light from the Moon is: A sunlight sent back. B made there. C light from the stars.",
+       "b": "A. The Moon reflects sunlight, and makes almost no visible light of its own."
+      },
+      {
+       "f": "Venus shines in the evening sky. Its light is: A made by Venus. B a distant star's light. C reflected sunlight.",
+       "b": "C. Venus is a planet, and it shines by reflected sunlight."
+      },
+      {
+       "f": "Lightning flashes on Jupiter. This light is: A reflected sunlight. B made on Jupiter. C starlight.",
+       "b": "B. Lightning makes its own light, so planets do make a little light."
+      },
+      {
+       "f": "A city's lamps seen from space at night make light that is: A reflected sunlight. B made by the lamps. C moonlight.",
+       "b": "B. The lamps make their own light."
+      },
+      {
+       "f": "A mirror in sunlight shines because it: A reflects light. B makes light. C stores light.",
+       "b": "A. A mirror sends back the light that arrives."
+      },
+      {
+       "f": "The dim glow on the dark part of a thin crescent Moon is: A made by the Moon. B starlight. C sunlight that bounced off the Earth.",
+       "b": "C. This is earthshine. The light bounced twice."
+      },
+      {
+       "f": "All planets glow in a kind of light that our eyes cannot see. It is called: A earthshine. B albedo. C infrared.",
+       "b": "C. Anything with heat gives off infrared light."
+      },
+      {
+       "f": "A torch lights a patch on a wall. At twice the distance, each part of the patch is: A a quarter as bright. B half as bright. C as bright as before.",
+       "b": "A. The patch covers four times the area, so each part gets a quarter."
+      },
+      {
+       "f": "At three times the distance, each part of the patch is: A a third as bright. B a ninth as bright. C a sixth as bright.",
+       "b": "B. The area is 3 x 3 = 9 times larger, so each part gets a ninth."
+      },
+      {
+       "f": "Space beside the Moon looks black, though sunlight crosses it. Why? A No light enters your eye. B No light is there. C The light is too weak.",
+       "b": "A. We see light only when it comes into our eyes."
+      },
+      {
+       "f": "A torch beam shows in a smoky room because: A smoke makes light. B smoke is a mirror. C specks turn a little light towards you.",
+       "b": "C. Each speck sends a little light into your eye."
+      },
+      {
+       "f": "Which gets stronger sunlight than the Earth does? A Mars. B Venus. C Neptune.",
+       "b": "B. Venus is nearer to the Sun, so it gets nearly twice the Earth's sunlight."
+      },
+      {
+       "f": "The Sun lights half of every planet and moon. The other half is: A in the night side's darkness. B also lit. C lit by the stars only.",
+       "b": "A. Light travels in straight lines, so the far half gets none."
+      },
+      {
+       "f": "A moon moves into its planet's shadow. The moon is then: A hidden behind something. B in plain view with its light switched off. C gone.",
+       "b": "B. It is still there, only lit by nothing at the moment."
+      },
+      {
+       "f": "The Moon looks bright in the night sky mainly because: A its rock is white. B it makes its own light. C we see it against a black sky.",
+       "b": "C. Its ground is dark grey, and the black sky makes it look bright."
+      },
+      {
+       "f": "A spacecraft near Jupiter needs much bigger solar panels than one near the Earth. Why? A Jupiter is hotter. B Panels get heavier. C Sunlight is weaker there.",
+       "b": "C. Sunlight thins with distance, so each part of a panel gets less."
+      },
+      {
+       "f": "Sunlight pushes on a mirror. The push is: A huge. B tiny. C zero.",
+       "b": "B. The push is tiny, so a solar sail must be very large and very light."
+      },
+      {
+       "f": "Which spacecraft does not depend on sunlight for power? A One that makes heat from a slowly decaying metal. B One with solar panels. C One with a solar sail.",
+       "b": "A. Spacecraft far beyond the planets need a source that does not depend on sunlight."
+      },
+      {
+       "f": "Albedo means: A the speed of light. B the share of arriving light that a surface sends back. C the weight of a planet.",
+       "b": "B. Snow has a high albedo and coal has a low albedo."
+      },
+      {
+       "f": "A world far beyond the planets is moved to twice as far from us and the Sun. It looks: A twice as faint. B four times as faint. C sixteen times as faint.",
+       "b": "C. The light thins on the way out and again on the way back."
+      },
+      {
+       "f": "Why can nobody steer a rover on Mars in real time with a joystick? A Radio takes minutes to cross. B The rover is too slow. C Space blocks radio.",
+       "b": "A. Radio signals travel at the speed of light, and the gap takes minutes."
+      },
+      {
+       "f": "In the dark beam, which looks brighter? A A white ball. B A ball in a black sock. C They look the same.",
+       "b": "A. The white ball sends back much more of the light."
+      },
+      {
+       "f": "A look at the Sun does not hurt. What does that tell us? A It did no harm. B The eye heals at once. C The burn cannot be felt, so it tells us nothing.",
+       "b": "C. The Sun can burn the back of the eye without any pain. Nobody should look at it."
+      },
+      {
+       "f": "The Sun's light: A stops at Neptune. B never stops, and only thins. C stops at the Moon.",
+       "b": "B. The spreading rule never reaches zero, so the Sun is one more star from far enough away."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each Reader, with a column for each player's points",
+     "items": [
+      "Row 1. The first Reader. Points for each guesser.",
+      "Row 2. The second Reader. Points for each guesser.",
+      "Row 3. The third Reader, if there are three or four players. Points for each guesser.",
+      "Row 4. The fourth Reader, if there are four players. Points for each guesser.",
+      "Total points for each player at the end of the pile."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 cards and put them in a pile face down. Players take turns being the Reader. With 2 players, each is the Reader for 12 cards. With 3 players, each is the Reader for 8 cards. With 4 players, each is the Reader for 6 cards.",
+    "The Reader turns the top card up, reads the front aloud, and keeps the back to themselves. Everyone else holds up one, two or three fingers for A, B or C at the same moment.",
+    "Each guesser who is right scores 1 point. A guesser who also says one sentence of why that agrees with the back scores a bonus point.",
+    "The Reader scores 1 point for each guesser who is wrong. The Reader also reads the back aloud, so that everyone hears the reason.",
+    "A card that makes everyone disagree goes into a tricky pile. When the main pile is finished, play the tricky pile once as a bonus round in which all points count double.",
+    "The game ends when the main pile and the tricky pile are finished. The player with the most points wins. If two players tie, they share the win.",
+    "Keep small parts, such as pencils, away from children under 5."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards from the printed sheet. Read the rules together. Check that each card has a question on the front and an answer on the back. Shuffle them into a pile.",
+     "say": "Each card asks about light. Your job is to say which choice is right, and why.",
+     "kid": "Cut out the cards. Shuffle them. Choose who is the first Reader.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play through the pile. The Reader reads the front aloud, the others hold up fingers, and everyone shows them together. The Reader reads the back. Score points as the rules say. Put any card that split the room into the tricky pile.",
+     "say": "Why did you choose that one? Can you say the rule in one sentence?",
+     "kid": "Take turns being the Reader. Guess and give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card made you change your mind?",
+       "good": [
+        "Any honest answer that names what the child first thought and what they think now.",
+        "One about the black space between the Sun and the Moon."
+       ]
+      }
+     ],
+     "parent": "Do not hurry the reasons. A child who says that we see light only when it enters the eye has the main idea. If you disagree about a card, look at the back and talk it through."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Play the tricky pile as the bonus round, with all points counted double. Add up the scores and say who won. Then talk about which kind of card was hardest.",
+     "say": "Which cards were hardest? What would help you next time?",
+     "kid": "Play the tricky pile. Add up the points. Who won?",
+     "adult": false,
+     "parent": "Many families find the cards on the spreading rule and the two bounces hardest. That is a good sign, because they ask the most thinking."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A friend says Venus must be a star because it shines so brightly. What is the best reply?",
+   "opts": [
+    "Venus makes light like the Sun but is smaller",
+    "Venus is a planet that shines by reflected sunlight",
+    "Venus is a star that is close to us"
+   ],
+   "a": 1,
+   "why": "Planets make almost no visible light of their own. Venus looks bright because its pale clouds send back a large share of the sunlight that falls on it.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A white wall is bright at noon and unseen at night in an unlit room. What does this show?",
+   "opts": [
+    "The wall stores sunlight for the night",
+    "The wall is a poor reflector",
+    "The wall sends light back and makes none"
+   ],
+   "a": 2,
+   "why": "A thing that only reflects is seen only while light falls on it. A thing that makes light stays visible in the dark.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "In a clean dark room you cannot see a torch beam from the side, but you see its spot on the wall. Why?",
+   "opts": [
+    "Only the wall sends light into your eye",
+    "The beam is too bright to see",
+    "Light cannot travel through air",
+    "The wall makes new light"
+   ],
+   "a": 0,
+   "why": "We see light only when it enters the eye. A beam passing by sends nothing sideways, and the wall turns some of it your way.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The same beam shows as a pale bar in a smoky room. Why?",
+   "opts": [
+    "Smoke makes its own light",
+    "Smoke slows the light",
+    "Smoke makes the torch brighter",
+    "Specks of smoke turn a little light towards your eye"
+   ],
+   "a": 3,
+   "why": "Each speck sends a little light to your eye, so the path of the beam becomes visible. Space between the planets has almost no specks, so it looks black.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A torch patch is 10 centimetres wide at one step and 20 at two steps. Each part of it is now:",
+   "opts": [
+    "Half as bright",
+    "A quarter as bright",
+    "As bright as before",
+    "Twice as bright"
+   ],
+   "a": 1,
+   "why": "The patch is twice as wide and twice as tall, so it covers four times the area. The same light is shared over four times as much wall.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A lamp lights a page well from one step. How much light reaches each part at three steps?",
+   "opts": [
+    "A third",
+    "A sixth",
+    "A ninth",
+    "Three times as much"
+   ],
+   "a": 2,
+   "why": "At three steps the same light covers 3 x 3 = 9 times the area, so each part gets a ninth.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Planet X is four times as far from the Sun as the Earth. How does its sunlight compare?",
+   "opts": [
+    "One sixteenth as strong",
+    "One quarter as strong",
+    "Four times as strong"
+   ],
+   "a": 0,
+   "why": "Four times as far means the light covers 4 x 4 = 16 times the area, so each part gets a sixteenth.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why can nobody steer a rover on Mars with a joystick from India in real time?",
+   "opts": [
+    "Radio signals cannot cross empty space",
+    "The rover is too heavy",
+    "The Sun blocks radio",
+    "Radio signals take minutes to cross the gap"
+   ],
+   "a": 3,
+   "why": "Radio travels at the speed of light, which is fast, but the planets are far apart. The signal and the reply each take minutes.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A torch looks dim at noon and bright at night. What does this tell us about the Moon?",
+   "opts": [
+    "The Moon is lit by a torch",
+    "The Moon makes its own light",
+    "Brightness depends on the surroundings too",
+    "Dark things are always dim"
+   ],
+   "a": 2,
+   "why": "Our eyes judge brightness against what is near. The Moon's dark grey ground looks brilliant against a black sky.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "What does albedo mean?",
+   "opts": [
+    "The share of arriving light that a surface reflects",
+    "The speed of the light",
+    "The size of a planet"
+   ],
+   "a": 0,
+   "why": "Fresh snow has a high albedo and sends back most light. Coal has a low albedo and sends back little.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says the faint glow on a crescent Moon's dark part is the Moon's own light. Best reply?",
+   "opts": [
+    "It is starlight",
+    "Sunlight that bounced off the Earth and Moon",
+    "It is the Moon's own glow",
+    "It is light from the Sun's far side"
+   ],
+   "a": 1,
+   "why": "Earthshine is sunlight that bounced twice, off the Earth and then off the Moon. The Moon is lit as the Earth is lit by the Moon.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why do spacecraft near Jupiter need much larger solar panels than those near the Earth?",
+   "opts": [
+    "Jupiter is hotter",
+    "Panels shrink in cold",
+    "Jupiter's gravity is stronger",
+    "Sunlight there is far weaker"
+   ],
+   "a": 3,
+   "why": "Sunlight thins with distance, so each part of a panel gets less. A larger panel gathers more of it.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A spacecraft will fly far beyond the planets for years. What suits it better than solar panels?",
+   "opts": [
+    "Heat from a slowly decaying metal",
+    "A bigger sail on one side",
+    "A lamp that shines forwards"
+   ],
+   "a": 0,
+   "why": "Far out the sunlight is too weak for panels. Some spacecraft make electricity from the heat of a slowly decaying metal.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why should nobody look at the Sun, even for a moment?",
+   "opts": [
+    "It only harms people who are ill",
+    "It is only harmful in summer",
+    "It burns the eye without any pain",
+    "It hurts at once, so you can look away"
+   ],
+   "a": 2,
+   "why": "The Sun is so bright that it can damage the part of the eye that senses light, with no pain at all. Looking away at once does not undo it.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Making light, borrowing light and spreading light (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what we need to see light, how a torch patch grows, and which things make or borrow light.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these makes its own visible light?",
+     "opts": [
+      "The Sun",
+      "Jupiter",
+      "A stone in sunlight"
+     ],
+     "a": 0,
+     "why": "The Sun is a star, a ball of gas so hot that it glows. Jupiter and a stone only send sunlight back.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "You see a thing only when light from it enters your ____.",
+     "a": [
+      "eye",
+      "eyes"
+     ],
+     "why": "A beam passing by sends nothing into your eye, so it cannot be seen.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A torch beam crossing a clean dark room can be seen clearly from the side.",
+     "a": false,
+     "why": "False. In clean air nothing turns the light towards your eye. Dust or smoke would show it.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to how its light comes about.",
+     "pairs": [
+      [
+       "the Sun",
+       "makes its own light"
+      ],
+      [
+       "the Moon",
+       "sends sunlight back"
+      ],
+      [
+       "a streetlamp",
+       "makes light from electricity"
+      ],
+      [
+       "a white wall",
+       "sends light back"
+      ]
+     ],
+     "a": "as given",
+     "why": "The Sun and the lamp make light. The Moon and the wall only send back light that arrives.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by whether it makes light or sends light back.",
+     "cats": [
+      "Makes light",
+      "Sends light back"
+     ],
+     "items": [
+      [
+       "a candle flame",
+       "Makes light"
+      ],
+      [
+       "Venus",
+       "Sends light back"
+      ],
+      [
+       "a mirror",
+       "Sends light back"
+      ],
+      [
+       "a torch",
+       "Makes light"
+      ],
+      [
+       "a white wall at noon",
+       "Sends light back"
+      ]
+     ],
+     "a": "as given",
+     "why": "A thing that makes light stays visible in the dark. A thing that sends light back needs a lamp or the Sun.",
+     "outcome": 0
+    },
+    {
+     "t": "order",
+     "p": "A lamp lights a page. Put these distances in order from the brightest page to the dimmest.",
+     "a": [
+      "1 step away",
+      "2 steps away",
+      "3 steps away",
+      "4 steps away"
+     ],
+     "why": "The light gets weaker with distance: a quarter at 2 steps, a ninth at 3 steps, and a sixteenth at 4 steps.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "In the ball test, why did the white ball look brighter than the ball in a black sock?",
+     "lines": 2,
+     "a": "The white ball sends back much more of the light that falls on it. The black sock soaks up most of the light and sends little to the eye.",
+     "why": "A strong answer says that one sends light back and the other takes it in.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a torch and a wall at one step and at two steps. Show why the patch is four times as big.",
+     "a": "A torch, a wall near with a small patch and a wall far with a patch twice as wide and twice as tall, so four times the area.",
+     "why": "The same light spreads over more area, so each part gets less.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A patch of light is made 3 times as wide. How many times bigger is its area?",
+     "opts": [
+      "3 times",
+      "6 times",
+      "9 times",
+      "27 times"
+     ],
+     "a": 2,
+     "why": "3 x 3 = 9. The patch is 3 times as wide and 3 times as tall.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Is the black space between the Sun and the Moon full of light?",
+     "views": [
+      {
+       "who": "A child at a window (an imagined view)",
+       "says": "It looks black, so there is no light there."
+      },
+      {
+       "who": "An astronomer (an imagined view)",
+       "says": "The light is there, but you cannot see it until it hits something and some of it comes to your eye."
+      }
+     ],
+     "ask": "Which fits what you saw with the torch beam? How could you find out which one is right?",
+     "a": "Answers vary. A strong answer says that the torch beam in clean air is also invisible though light is there, and that a speck of dust shows it.",
+     "why": "Both can be argued from looking, but the torch beam gives a way to test which is right.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Sunlight reaches Jupiter at the same moment as it reaches the Earth.",
+     "a": false,
+     "why": "False. Light takes time to travel, so it reaches Jupiter later.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A planet is nearer to the Sun than the Earth is. How does its sunlight compare with the Earth's?",
+     "opts": [
+      "Weaker",
+      "Stronger",
+      "The same",
+      "It has none"
+     ],
+     "a": 1,
+     "why": "Light thins with distance, so a nearer planet gets stronger sunlight.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Sunlight takes about ____ minutes to reach the Earth.",
+     "a": [
+      "8",
+      "eight"
+     ],
+     "why": "The Sun is about 15 crore kilometres away, and light covers about 3 lakh kilometres each second.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A lamp gives a book 36 units of light at one step. How many units at three steps?",
+     "a": "4",
+     "why": "At three steps the area is 9 times larger, so 36 ÷ 9 = 4.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out and why? The Sun, a candle flame, the Moon, a torch.",
+     "a": "The Moon, because it sends back light and makes almost none. The other three make their own light.",
+     "why": "Only things that make light are light sources.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Planets, albedo and bounced light (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can use the spreading rule on planets, compare worlds by how much light they send back, and follow light that bounces.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A planet is 9 times as far from the Sun as Earth. How strong is its sunlight, compared with Earth's?",
+     "opts": [
+      "One eighty-first",
+      "One ninth",
+      "One eighteenth"
+     ],
+     "a": 0,
+     "why": "9 x 9 = 81, so the light covers 81 times the area and each part gets a eighty-first.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Light travels about 3 lakh kilometres each second. In 10 seconds it travels ____ lakh kilometres.",
+     "a": [
+      "30"
+     ],
+     "why": "3 lakh x 10 = 30 lakh kilometres.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A worn tar road in noon sunlight and the Moon's ground send back about the same share of light.",
+     "a": true,
+     "why": "True. Both are dark and send back only about a tenth of the light. The Moon looks bright because the sky around it is black.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Two equal worlds are equally far away. One sends back three-quarters of its light, the other an eighth. Which looks brighter?",
+     "opts": [
+      "The one that sends back an eighth",
+      "The one that sends back three-quarters",
+      "They look the same"
+     ],
+     "a": 1,
+     "why": "A higher albedo sends back more light, so that world looks brighter from far away.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each way of using sunlight to what it does.",
+     "pairs": [
+      [
+       "a solar panel",
+       "turns sunlight into electricity"
+      ],
+      [
+       "a solar sail",
+       "is pushed gently by light, with no fuel"
+      ],
+      [
+       "heat from a decaying metal",
+       "powers a spacecraft far from the Sun"
+      ],
+      [
+       "a comet's dust tail",
+       "is pushed away from the Sun by light"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each one uses sunlight or does without it. The panel and the sail depend on it, and the decaying metal does not.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the least to the most time for sunlight to reach them.",
+     "a": [
+      "Mercury",
+      "Earth",
+      "Jupiter",
+      "Neptune"
+     ],
+     "why": "Light takes longer the farther it goes, so the nearest world comes first.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each light by how many times it bounced.",
+     "cats": [
+      "Bounced once",
+      "Bounced more than once"
+     ],
+     "items": [
+      [
+       "moonlight falling on a terrace",
+       "Bounced once"
+      ],
+      [
+       "the glow on the dark part of a crescent Moon",
+       "Bounced more than once"
+      ],
+      [
+       "Venus seen at dusk",
+       "Bounced once"
+      ],
+      [
+       "moonlight lighting a white wall, which then lights a dark corner",
+       "Bounced more than once"
+      ]
+     ],
+     "a": "as given",
+     "why": "Sunlight that reaches you after one bounce off a world is bounced once. Sunlight that bounced off the Earth and then the Moon, or off a wall, bounced twice or more.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Explain why earthshine is easier to see on a thin crescent Moon than on a half Moon.",
+     "lines": 2,
+     "a": "At a thin crescent the Earth, seen from the Moon, is nearly full, so it sends a lot of light to the Moon's dark part. At a half Moon the Earth is half lit, and the lit part of the Moon is brighter, which drowns out the glow.",
+     "why": "A strong answer says that the Earth looks nearly full from the Moon at that time.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Sun, the Earth and a thin crescent Moon, with a line showing sunlight that bounces twice.",
+     "a": "The Sun, the Earth and the crescent Moon, with a ray from the Sun to the Earth, then to the Moon's dark part, then to an eye on the Earth.",
+     "why": "The light makes two bounces before it reaches the eye.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Should a spacecraft sent to Neptune use solar panels or a decaying metal?",
+     "views": [
+      {
+       "who": "A mission planner who wants a light spacecraft (an imagined view)",
+       "says": "Panels cost less and carry no risk, but far from the Sun they would need to be huge."
+      },
+      {
+       "who": "An engineer who plans a long mission (an imagined view)",
+       "says": "A decaying metal gives steady heat for many years, even far away, but it needs strict care."
+      }
+     ],
+     "ask": "Which would you pick for a trip to Neptune? What would you give up?",
+     "a": "Answers vary. A strong answer notices that sunlight is weak at Neptune and that each choice gains something and loses something.",
+     "why": "Both are real choices. The best one depends on distance, weight, cost and care.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A friend says the Sun is fine to look at if it does not hurt. What is the best reply?",
+     "opts": [
+      "Yes, if it does not hurt",
+      "Yes, if you blink often",
+      "No. The harm cannot be felt, so no pain proves nothing"
+     ],
+     "a": 2,
+     "why": "The Sun can burn the inside of the eye without any pain. A comfortable look is still harmful.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "At twice the distance from a lamp, the light on each part of a wall is half as strong.",
+     "a": false,
+     "why": "False. It is a quarter as strong, because the light covers four times the area.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Light takes 8 minutes to reach Earth. How long to reach a planet 5 times as far?",
+     "a": "40",
+     "why": "5 x 8 = 40 minutes. Jupiter is about 5 times as far, and the careful figure is about 43 minutes.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A patch of light 3 times as wide covers ____ times the area.",
+     "a": [
+      "9",
+      "nine"
+     ],
+     "why": "3 x 3 = 9.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A spacecraft's solar panels make less power each year as it flies farther out. Why?",
+     "opts": [
+      "Sunlight spreads and thins with distance",
+      "The panels wear out in space",
+      "Light gets slower"
+     ],
+     "a": 0,
+     "why": "Each step farther out puts the same sunlight over a larger area, so each panel gathers less.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Fainter and fainter, and what nobody knows (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet checks that you can reason about harder cases of bouncing light and spreading light, and say what is still unknown.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two equal worlds are equally far away. One reflects half its light, the other an eighth. How much brighter is the first?",
+     "opts": [
+      "2 times",
+      "8 times",
+      "4 times"
+     ],
+     "a": 2,
+     "why": "A half is 4 times an eighth, so the first world sends back 4 times as much light.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A far world that is moved twice as far from the Sun and from us looks sixteen times fainter.",
+     "a": true,
+     "why": "True. The sunlight thins to a quarter on the way out, and the reflected light thins to a quarter again on the way back.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "The Earth's daytime sky is bright. The Moon's is black. Explain this, using the idea that we see light only when it enters the eye.",
+     "lines": 2,
+     "a": "The Earth's air turns sunlight in every direction, so some comes to your eye from all over the sky. The Moon has almost no air, so there is nothing to turn the light towards the eye, and the sky looks black.",
+     "why": "A strong answer names the air as the thing that turns light towards the eye.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A world 10 times as far as another of the same size and albedo looks ____ times fainter.",
+     "a": [
+      "10000",
+      "10,000"
+     ],
+     "why": "10 x 10 = 100 for the sunlight, and 100 x 100 = 10,000 for the two journeys together.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each surface to how much light it sends back.",
+     "pairs": [
+      [
+       "fresh snow",
+       "most of it"
+      ],
+      [
+       "the Earth",
+       "about three-tenths"
+      ],
+      [
+       "the Moon's ground",
+       "about an eighth"
+      ],
+      [
+       "coal",
+       "very little"
+      ]
+     ],
+     "a": "as given",
+     "why": "A high albedo sends back much light and a low albedo sends back little.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the brightest to the faintest in the Earth's sky.",
+     "a": [
+      "The Sun",
+      "A full Moon",
+      "Venus"
+     ],
+     "why": "The Sun is by far the brightest. The full Moon is far fainter, and Venus is fainter again.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Describe a test, with a torch, two balls and a dark room, to show that earthshine could light a dark ball.",
+     "lines": 2,
+     "a": "Light a white ball with a torch from one side. Put a second, plain ball near it. See if the lit ball lights the dark side of the second ball, and compare with the same ball when the white ball is taken away.",
+     "why": "A strong answer changes one thing, keeps the rest the same, and says what result would count.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Do planets make light?",
+     "views": [
+      {
+       "who": "A person looking with their eyes (an imagined view)",
+       "says": "Planets shine only by sunlight. Their own visible light is far too weak to see."
+      },
+      {
+       "who": "An astronomer with an infrared telescope (an imagined view)",
+       "says": "Every planet glows in infrared. A planet is a lamp in its own right, though not one we see."
+      }
+     ],
+     "ask": "Which is right? Does it depend on what you mean by light?",
+     "a": "Answers vary. A strong answer says both are true for different kinds of light, and that the line between a thing that shines and a thing that does not depends on the colour you can see.",
+     "why": "The answer depends on which kind of light you mean, and on what you can see.",
+     "outcome": 0
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out and why? Jupiter's infrared glow, lightning on Jupiter, a volcano's glow on Io, sunlight on Jupiter's clouds.",
+     "a": "Sunlight on Jupiter's clouds, because it is reflected. The other three are made on Jupiter or Io.",
+     "why": "A thing that makes its own light is different from a thing that sends light back.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A solar sail ship is pushed by light. Why does it need a very large, very light mirror?",
+     "opts": [
+      "The push of light is tiny, so it needs a large area",
+      "Light is heavy",
+      "A big mirror makes more light",
+      "The mirror makes fuel"
+     ],
+     "a": 0,
+     "why": "The push of sunlight is very small, so only a big, light sail gathers enough to change a spacecraft's speed.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a table of the sunlight strength at 1, 2, 3 and 4 times the Earth's distance.",
+     "a": "A table with 1, 2, 3 and 4 in one row and 1, one quarter, one ninth and one sixteenth in the other.",
+     "why": "Each strength is one divided by the square of the distance.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A spacecraft is 5 times as far from Earth as the Sun is. How many minutes for a radio message and its reply?",
+     "a": "80",
+     "why": "One way takes 5 x 8 = 40 minutes. The reply takes 40 more, which gives 80 minutes in all.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A thin cloud over the Sun makes it safe to look at the Sun.",
+     "a": false,
+     "why": "False. A cloud does not make it safe. Never look at the Sun.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'Looking at the Sun did not hurt, so no harm was done.' What would you say?",
+     "lines": 2,
+     "a": "The burn to the back of the eye cannot be felt, so no pain does not mean no harm. Tell a grown-up and see an eye doctor if anything looks blurred or has a dark spot.",
+     "why": "A strong answer says that the damage is painless and that a grown-up should be told.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write one question about light in space that nobody can answer yet. Say how to begin finding out.",
+     "lines": 2,
+     "a": "An honest open question, such as what light is, or whether a large planet lies beyond Neptune. A first step, such as looking with a bigger telescope.",
+     "why": "A strong answer asks a real open question and suggests a first step.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Does the Moon make its own visible light?",
+   "a": "No. It sends back sunlight."
+  },
+  {
+   "q": "What do we call the share of light that a surface sends back?",
+   "a": "Albedo."
+  },
+  {
+   "q": "A lamp is moved to twice the distance. How bright is the patch?",
+   "a": "A quarter as bright."
+  },
+  {
+   "q": "What is the name for the glow on the dark part of a crescent Moon?",
+   "a": "Earthshine."
+  },
+  {
+   "q": "About how long does sunlight take to reach the Earth?",
+   "a": "About 8 minutes."
+  },
+  {
+   "q": "What do spacecraft use to turn sunlight into electricity?",
+   "a": "Solar panels."
+  }
+ ],
+ "ask_kids": [
+  "Look at a patch of lamplight on a wall tonight. If you walk farther back, what do you think happens to the patch?",
+  "Think of something that makes light and something that only borrows it in your home. How do you know which is which?",
+  "If you could ask the Moon one question about the light it sends, what would it be? How could you find the answer?",
+  "Who else lives outside at night in your neighbourhood, and how might a bright lamp change their night?"
+ ],
+ "warm": {
+  "words": [
+   "LIGHT",
+   "MOONS",
+   "SOLAR",
+   "BEAMS",
+   "SHINE"
+  ],
+  "quiz": [
+   [
+    "The Sun is the only star in our solar system.",
+    true,
+    "Every other star we see is another sun, far away."
+   ],
+   [
+    "A torch beam in clean air can be seen clearly from the side.",
+    false,
+    "Light is seen only when it enters the eye, so a beam passing by is invisible."
+   ],
+   [
+    "A planet shines only because it makes its own light.",
+    false,
+    "Planets mostly shine by reflecting sunlight."
+   ],
+   [
+    "At twice the distance, the light on a patch is half as strong.",
+    false,
+    "It is a quarter as strong, because the light covers four times the area."
+   ],
+   [
+    "A planet that spins always has a side where it is day and a side where it is night.",
+    true,
+    "The Sun lights only the side that faces it, and the spin carries places from one side to the other."
+   ],
+   [
+    "The Moon's ground is dark grey.",
+    true,
+    "It looks bright because the sky around it is black."
+   ],
+   [
+    "Earthshine is sunlight that bounced twice.",
+    true,
+    "It goes from the Earth to the Moon and back to us."
+   ],
+   [
+    "Spacecraft near Jupiter get stronger sunlight than those near the Earth.",
+    false,
+    "Sunlight thins with distance, so it is weaker near Jupiter."
+   ],
+   [
+    "Light from the Sun can burn the eye without any pain.",
+    true,
+    "That is why nobody should look at the Sun. The burn cannot be felt."
+   ],
+   [
+    "The Sun's light stops at the edge of the solar system.",
+    false,
+    "It never stops. It only thins."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "The Sun",
+     "A candle",
+     "A torch",
+     "The Moon"
+    ],
+    "The Moon",
+    "The other three make their own light. The Moon only sends sunlight back."
+   ],
+   [
+    [
+     "Snow",
+     "A mirror",
+     "White paper",
+     "A coal lump"
+    ],
+    "A coal lump",
+    "The other three send back most of the light that arrives. Coal sends back very little."
+   ],
+   [
+    [
+     "Moonlight",
+     "Earthshine",
+     "Venus at dusk",
+     "Lightning"
+    ],
+    "Lightning",
+    "The other three are reflected sunlight. Lightning makes its own light."
+   ],
+   [
+    [
+     "Solar panel",
+     "Solar sail",
+     "Telescope",
+     "Plutonium heat source"
+    ],
+    "Telescope",
+    "The others are ways to power or push a spacecraft. A telescope is for looking."
+   ],
+   [
+    [
+     "Mercury",
+     "Venus",
+     "Earth",
+     "Neptune"
+    ],
+    "Neptune",
+    "The first three get strong sunlight. Neptune gets about a nine-hundredth of the Earth's."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "maths": [
+  {
+   "problem": "Mars is about 1.5 times as far from the Sun as the Earth is. Use the spreading rule to find how the sunlight on each square metre of Mars compares with the Earth's.",
+   "answer": "About 0.44, which is a little less than half.",
+   "explain": "1.5 x 1.5 = 2.25. The light covers 2.25 times the area, so each square metre gets 1 ÷ 2.25, which is about 0.44.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "a2",
+   "context": "This problem uses the same rule as the torch patch, applied to a real planet.",
+   "why_maths": "Sunlight on a planet depends on the square of its distance, so a small change of distance makes a large change in sunlight."
+  },
+  {
+   "problem": "A lamp lights a patch on the wall. At one step the patch is 12 centimetres wide. How wide is it at two steps, and how many times larger is its area? What fraction of the first brightness does each part get?",
+   "answer": "24 centimetres wide, with 4 times the area, and a quarter of the brightness.",
+   "explain": "Twice the distance gives twice the width, 12 x 2 = 24. The area is 2 x 2 = 4 times larger. The same light over 4 times the area gives a quarter each.",
+   "math_unit": "math.number-sense.powers-and-roots.L4",
+   "how": "e1",
+   "context": "This problem uses the numbers from the ball in the beam test.",
+   "why_maths": "The square of a number tells how much the area grows when a length grows, and that is why light thins so fast."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "At home, look at a beam of daylight crossing a dim room from a window, without looking towards the Sun. Look at the bar of light from the side. Notice that you are seeing dust in the air and not the light itself.",
+   "art": "A shaft of window light across a dim room with specks of dust glowing in it."
+  },
+  {
+   "text": "On a clear night, find the Moon with a grown-up. Notice the black sky right beside it. Think that sunlight is crossing that black patch on its way to the Moon.",
+   "art": "A crescent Moon in a black sky with a dotted beam drawn from off the page."
+  },
+  {
+   "text": "In a room, put a white sheet and a black cloth side by side in the same light. Notice which one looks brighter, and think about how much light each sends back.",
+   "art": "A white sheet and a black cloth side by side on a bed under a lamp."
+  },
+  {
+   "text": "Walk down a road at dusk with a grown-up and stand under one streetlamp, then at the next lamp but one. Notice how the light on the ground gets dimmer as you move away.",
+   "art": "A road with streetlamps at evenly spaced places and pools of light on the ground."
+  },
+  {
+   "text": "Look at a solar panel on a rooftop in your city or on a solar street lamp. Notice which way it is tilted, and think about what happens to it on a cloudy day and at night.",
+   "art": "A solar panel on a rooftop tilted towards the sky, with a water tank beside it."
+  },
+  {
+   "text": "At night with a grown-up, switch on a torch pointing at a ceiling. Notice that a faint glow lights the rest of the room. That light has bounced off the ceiling and then off the walls.",
+   "art": "A torch lighting a ceiling spot in a dark room with a faint glow on the walls."
+  }
+ ],
+ "applications": [
+  "Solar water heaters on rooftops across India take in sunlight and heat water, so that a family can bathe in the morning without electricity or gas.",
+  "Solar street lamps and rooftop panels in many Indian towns turn sunlight into electricity during the day. The spreading rule explains why a panel works less well in the monsoon.",
+  "ISRO's spacecraft such as Chandrayaan-3 carry solar panels. Engineers choose the size of the panels by working out how much sunlight reaches the Moon.",
+  "Astronomers learn what a planet's surface is made of by splitting the sunlight it reflects into its colours. A gap in the colours points to a material.",
+  "On the coast of Odisha, turtle hatchlings find the sea by the brighter horizon. Shielded lamps and lights switched off near the beach help them find the way.",
+  "A photographer at night uses the spreading rule to place a lamp, because a lamp twice as far gives a quarter of the light."
+ ],
+ "jokes": [
+  {
+   "j": "What is moonlight made of?",
+   "a": "Sunlight that took a bounce."
+  },
+  {
+   "j": "Why do astronomers pack so little for a trip?",
+   "a": "They like to travel light."
+  },
+  {
+   "j": "Knock knock. Who is there? Albedo. Albedo who?",
+   "a": "Albedo anything to learn why the Moon looks so bright."
+  },
+  {
+   "j": "Why did the girl bring a ladder to the star show?",
+   "a": "She wanted to reach the high-lights."
+  },
+  {
+   "j": "What does a scientist put in a clean room so she can see the torch beam?",
+   "a": "A little dust, and a good reason to stop dusting."
+  },
+  {
+   "j": "Why do teachers like the Sun's light for exams?",
+   "a": "Because it makes everything clear."
+  },
+  {
+   "j": "What light can you never switch off?",
+   "a": "Starlight. You can only close the curtains."
+  },
+  {
+   "j": "Why is it hard to catch moonlight in a jar?",
+   "a": "Because it is only a reflection, and not a thing you can keep."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.light.L4",
+  "title": "Follow the Light",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "Why does the Moon shine?",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see sunlight reflect from the Moon to the Earth, and why the Moon looks bright though its ground is dark.",
+   "check": "Video id not yet found. Search for a short animated explanation of moonlight as reflected sunlight. Preview it first, and skip any part that asks viewers to look at the Sun."
+  },
+  {
+   "title": "The inverse square law of light",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a torch patch grow with distance and the light thin to a quarter, a ninth and a sixteenth.",
+   "check": "Video id not yet found. Search for a short animated explanation of how light spreads with distance. Preview it first."
+  },
+  {
+   "title": "How spacecraft are powered far from the Sun",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see solar panels near the Earth, bigger panels near Jupiter and heat sources on spacecraft far beyond the planets.",
+   "check": "Video id not yet found. Search for a short film on the power of the Juno or Voyager spacecraft. Preview it first and check the claims against the lesson."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-balls",
+   "item": "2 table-tennis balls, one white and one orange or grey",
+   "kind": "supply",
+   "why": "For the ball in the beam test. Balls cost about Rs 10 to 30 each at a sports shop.",
+   "url": "https://www.amazon.in/s?k=table+tennis+balls",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Crumple white paper into a ball about 4 centimetres wide and tape it."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch with fresh cells",
+   "kind": "tool",
+   "why": "To be the Sun in the dark room. A torch costs about Rs 50 to 200.",
+   "url": "https://www.amazon.in/s?k=small+led+torch",
+   "used_in": [
+    "e1",
+    "a1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Use a phone torch, or the torch of a phone laid face up on books."
+  },
+  {
+   "id": "b-foil",
+   "item": "A roll of kitchen foil",
+   "kind": "supply",
+   "why": "For the foil ball and the lamp shades. A small roll costs about Rs 40 to 100.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use the foil from a sweet or biscuit wrapper."
+  },
+  {
+   "id": "b-card",
+   "item": "A few sheets of stiff card or an empty cereal box",
+   "kind": "supply",
+   "why": "To make tubes and shades. A sheet costs about Rs 5 to 10 at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=chart+paper+sheets",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Cut up an old box or a stiff notebook back."
+  },
+  {
+   "id": "b-string",
+   "item": "A ball of string and sticky notes",
+   "kind": "supply",
+   "why": "For the planet string and its flags. String costs about Rs 10 to 20 and sticky notes about Rs 20.",
+   "url": "https://www.amazon.in/s?k=cotton+string+ball",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use a strip of newspaper or a shoelace and flags cut from scrap paper."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and the worksheets",
+   "kind": "print",
+   "why": "To print the 24 game cards and the score sheet on card or paper. A page costs about Rs 2 to 5 at any print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand on small pieces of paper, with the question on one side and the answer on the other."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

@@ -3,7 +3,7 @@
  "title": "Sirens and the Doppler effect: why warning sounds save lives, and why a siren's note falls as it passes",
  "level": 4,
  "summary": {
-  "text": "An ambulance comes down the road, and as it passes you the note of its siren falls. The driver did not touch anything. So what changed? In this lesson you first find out why warning sounds such as sirens and fire alarms save lives. Then you swing a steady sound round on a string and hear its note rise and fall. You learn how motion squeezes and stretches sound waves, how bats, doctors and weather forecasters use this, and what happens when something travels faster than its own sound.",
+  "text": "An ambulance comes down the road, and as it passes you the note of its siren falls. The driver did not touch anything, so what changed? In this lesson you first find out why warning sounds such as sirens and fire alarms save lives. Then you swing a steady sound round on a string and hear its note rise and fall. You learn how motion squeezes and stretches sound waves, how bats, doctors and weather forecasters use this, and what happens when something travels faster than its own sound.",
   "art": "A street with an ambulance passing a child, sound waves drawn close together in front of the ambulance and far apart behind it."
  },
  "intro": {
@@ -271,7 +271,7 @@
    "concept": "Light from stars and galaxies shows the same change, and that is how we learned the universe is expanding",
    "status": "defined",
    "definition": "Light from a source moving away arrives at a lower frequency, shifted towards the red end of the colours. Light from an approaching source is shifted towards the blue end.",
-   "description": "Starlight does it too. Light is a wave, and its frequency sets its colour. Light from a star moving away from us arrives at a slightly lower frequency, which shifts it towards red. Light from a star coming towards us is shifted towards blue. The change is far too small to see by eye. Astronomers find it by spreading the light into its colours and measuring how far certain dark lines have moved. In the 1910s and 1920s they found that the light of nearly every distant galaxy is shifted to the red, and the further the galaxy, the larger the shift. The galaxies are moving apart from one another.",
+   "description": "Starlight does it too. Light is a wave, and its frequency sets its colour. Light from a star moving away arrives at a slightly lower frequency, which shifts it towards red. Light from a star coming towards us is shifted towards blue. Astronomers find the change by spreading the light into its colours and measuring how far certain dark lines have moved. They found that the light of nearly every distant galaxy is shifted to the red, and the further the galaxy, the larger the shift. The deeper Doppler lesson follows this story in detail.",
    "examples": [
     "A star with an unseen planet going round it is tugged to and fro, and its light shifts slightly blue, then red, then blue. Most of the first planets found round other stars were found this way.",
     "The Andromeda galaxy is one of the few whose light is shifted to the blue. Andromeda and our own galaxy are approaching each other."
@@ -593,10 +593,10 @@
    "Luc Arnal and others, 2015, on roughness in screams and alarms.",
    "Langur alarm calls and chital deer responding to them (check field studies of the langur and chital association in central Indian forests).",
    "Fork-tailed drongo false alarm calls (check Tom Flower's papers of 2011 and 2014).",
-   "Babblers posting a lookout (check studies of sentinel behaviour in babblers; best documented in Arabian and pied babblers, so soften if not shown for Indian jungle babblers).",
+   "Babblers posting a lookout (check studies of sentinel behaviour in babblers, best documented in Arabian and pied babblers, so soften if not shown for Indian jungle babblers).",
    "Rufous horseshoe bat in the Western Ghats and Schnitzler's 1968 finding.",
    "Doppler weather radars at Chennai, Kolkata and Visakhapatnam (check the India Meteorological Department radar page).",
-   "A 140 kilometres per hour ball shifts a radar's frequency by about one part in four million (twice the ball's speed divided by the speed of light; check the arithmetic).",
+   "A 140 kilometres per hour ball shifts a radar's frequency by about one part in four million (twice the ball's speed divided by the speed of light, check the arithmetic).",
    "Neuhoff and McBeath, 1996, the Doppler illusion.",
    "The Bengaluru boom of 20 May 2020 and the Indian Air Force statement.",
    "The X-59 first flew in 2025 (check the NASA page for the date).",
@@ -609,7 +609,2239 @@
    "Train horn figures: 1,000 hertz at 100 kilometres per hour heard at about 1,090 and about 925 (check the arithmetic with sound at 340 metres each second)."
   ],
   "flashcard_words": [
-   "warning sound", "siren", "fire alarm", "emergency", "vibration", "sound wave", "pitch", "frequency", "hertz", "loudness", "speed of sound", "alarm call", "predator", "source", "listener", "Doppler effect", "approach", "recede", "echo", "echolocation", "ultrasound", "radio waves", "radar", "cyclone", "blood vessel", "galaxy", "red shift", "blue shift", "spectrum", "supersonic", "shock wave", "sonic boom", "Mach number", "pressure"
+   "warning sound",
+   "siren",
+   "fire alarm",
+   "emergency",
+   "vibration",
+   "sound wave",
+   "pitch",
+   "frequency",
+   "hertz",
+   "loudness",
+   "speed of sound",
+   "alarm call",
+   "predator",
+   "source",
+   "listener",
+   "Doppler effect",
+   "approach",
+   "recede",
+   "echo",
+   "echolocation",
+   "ultrasound",
+   "radio waves",
+   "radar",
+   "cyclone",
+   "blood vessel",
+   "galaxy",
+   "red shift",
+   "blue shift",
+   "spectrum",
+   "supersonic",
+   "shock wave",
+   "sonic boom",
+   "Mach number",
+   "pressure"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Warning sound",
+   "meaning": "A sound made on purpose to tell people nearby that there is a danger and they should act.",
+   "example": "A fire alarm is a warning sound that tells everyone to leave a building.",
+   "art": "A fire alarm bell on a school wall with sound waves spreading from it."
+  },
+  {
+   "term": "Siren",
+   "meaning": "A loud sound that rises and falls, used to tell people to make way or to take shelter.",
+   "example": "An ambulance siren tells drivers to move to the side.",
+   "art": "An ambulance with sound waves spreading round it."
+  },
+  {
+   "term": "Fire alarm",
+   "meaning": "A device that sounds a loud warning when it senses smoke or fire.",
+   "example": "In a school, the fire alarm tells everyone to walk to the stairs.",
+   "art": "A round alarm on a ceiling with waves spreading out."
+  },
+  {
+   "term": "Emergency",
+   "meaning": "A sudden danger that needs action at once.",
+   "example": "A fire is an emergency, and so is someone who stops breathing.",
+   "art": "A person pointing at smoke while others hurry away."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A very quick shaking to and fro.",
+   "example": "A guitar string makes a sound because it vibrates.",
+   "art": "A string shown as a blur with small arrows either side."
+  },
+  {
+   "term": "Sound wave",
+   "meaning": "A pattern of squeezes passed from one bit of air to the next, which carries a sound.",
+   "example": "A siren's sound travels through the air as a sound wave.",
+   "art": "A line of air particles with squeezed and stretched places."
+  },
+  {
+   "term": "Pitch",
+   "meaning": "How high or low a sound is.",
+   "example": "A whistle has a high pitch and a drum has a low pitch.",
+   "art": "A high whistle drawn above a low drum."
+  },
+  {
+   "term": "Frequency",
+   "meaning": "The number of vibrations or waves each second.",
+   "example": "A note of 1,000 hertz has 1,000 vibrations each second.",
+   "art": "A wavy line with a count of waves marked for one second."
+  },
+  {
+   "term": "Hertz",
+   "meaning": "The unit of frequency, which means one vibration each second.",
+   "example": "A note of 500 hertz vibrates 500 times each second.",
+   "art": "A clock face with a note of 500 vibrations marked beside it."
+  },
+  {
+   "term": "Loudness",
+   "meaning": "How strong a sound seems to your ears.",
+   "example": "A fire alarm has more loudness than a whisper.",
+   "art": "A small speaker and a large speaker with different sized sound waves."
+  },
+  {
+   "term": "Speed of sound",
+   "meaning": "How fast sound travels, which in air is about 340 metres each second.",
+   "example": "A shout across a field arrives about a second after you see the person's mouth move, if they are 340 metres away.",
+   "art": "A person shouting with a line of waves reaching a listener far away."
+  },
+  {
+   "term": "Alarm call",
+   "meaning": "A sound an animal makes to tell others about a danger.",
+   "example": "A langur's bark warns others in the forest that a tiger is near.",
+   "art": "A monkey in a tree barking while deer below look up."
+  },
+  {
+   "term": "Predator",
+   "meaning": "An animal who hunts and eats other animals.",
+   "example": "A tiger is a predator of deer.",
+   "art": "A tiger crouching in the grass."
+  },
+  {
+   "term": "Source",
+   "meaning": "The thing that makes a sound or a wave.",
+   "example": "A siren is the source of the sound you hear.",
+   "art": "A siren with waves leaving it in all directions."
+  },
+  {
+   "term": "Listener",
+   "meaning": "The person or animal who hears the sound.",
+   "example": "A child on the pavement is the listener when an ambulance passes.",
+   "art": "A child with a hand cupped to an ear."
+  },
+  {
+   "term": "Doppler effect",
+   "meaning": "The change in the pitch heard when a source and a listener move towards or away from each other.",
+   "example": "A siren sounds higher as it comes towards you and lower as it goes away.",
+   "art": "An ambulance with waves crowded in front and spread behind."
+  },
+  {
+   "term": "Approach",
+   "meaning": "To come nearer.",
+   "example": "An ambulance approaches a crossing with its siren on.",
+   "art": "An arrow pointing towards a person."
+  },
+  {
+   "term": "Recede",
+   "meaning": "To move farther away.",
+   "example": "The sound of a siren changes as it recedes down the road.",
+   "art": "An arrow pointing away from a person."
+  },
+  {
+   "term": "Echo",
+   "meaning": "A sound that bounces back from a surface and is heard again.",
+   "example": "A shout in an empty hall comes back as an echo.",
+   "art": "A person shouting at a wall with an arrow bouncing back."
+  },
+  {
+   "term": "Echolocation",
+   "meaning": "Finding things by sending out sound and listening to the echoes.",
+   "example": "Many bats use echolocation to find insects in the dark.",
+   "art": "A bat sending waves towards a moth and echoes returning."
+  },
+  {
+   "term": "Ultrasound",
+   "meaning": "Sound that is too high in pitch for people to hear.",
+   "example": "A doctor uses ultrasound to look at a baby before birth.",
+   "art": "A small probe on a stomach with waves going in."
+  },
+  {
+   "term": "Radio waves",
+   "meaning": "A kind of light that we cannot see, used to carry signals.",
+   "example": "A police speed gun sends out radio waves.",
+   "art": "A tower with curved lines spreading out."
+  },
+  {
+   "term": "Radar",
+   "meaning": "A machine that sends out radio waves and listens to the echo to find where something is and how fast it moves.",
+   "example": "Radar on the coast watches cyclones and shows how fast the winds are moving.",
+   "art": "A radar dish turning with waves bouncing off a distant cloud."
+  },
+  {
+   "term": "Cyclone",
+   "meaning": "A huge storm of wind and rain that spins round a calm centre.",
+   "example": "Cyclones form over the Bay of Bengal and the Arabian Sea.",
+   "art": "A swirl of clouds seen from above over the sea."
+  },
+  {
+   "term": "Blood vessel",
+   "meaning": "A tube that carries blood round the body.",
+   "example": "Blood flows through blood vessels from the heart to the toes.",
+   "art": "A branching red tube network drawn on a hand."
+  },
+  {
+   "term": "Galaxy",
+   "meaning": "A huge family of stars, gas and dust held together by gravity.",
+   "example": "Our own galaxy is called the Milky Way.",
+   "art": "A spiral of many stars with a bright centre."
+  },
+  {
+   "term": "Red shift",
+   "meaning": "A change in light from a moving source that makes it redder when the source moves away.",
+   "example": "The light of most far galaxies shows a red shift.",
+   "art": "A rainbow with its lines shifted towards the red end."
+  },
+  {
+   "term": "Blue shift",
+   "meaning": "A change in light that makes it bluer when the source moves towards us.",
+   "example": "The Andromeda galaxy shows a blue shift.",
+   "art": "A rainbow with its lines shifted towards the blue end."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "Light spread out into its separate colours in order.",
+   "example": "A rainbow is a spectrum of sunlight.",
+   "art": "A band of colours from red to violet."
+  },
+  {
+   "term": "Supersonic",
+   "meaning": "Faster than the speed of sound.",
+   "example": "A fighter aircraft can fly supersonic.",
+   "art": "An aircraft with a cone of waves behind it."
+  },
+  {
+   "term": "Shock wave",
+   "meaning": "A very thin wall of air where the pressure jumps suddenly, made when waves pile up.",
+   "example": "A supersonic aircraft drags a shock wave behind it.",
+   "art": "A cone of squeezed air behind a jet."
+  },
+  {
+   "term": "Sonic boom",
+   "meaning": "The loud bang heard when the shock wave from a supersonic thing passes by.",
+   "example": "A sonic boom rattled windows across a city.",
+   "art": "A cone of waves sweeping over a town with a loud bang symbol."
+  },
+  {
+   "term": "Mach number",
+   "meaning": "A thing's speed divided by the speed of sound in the air around it.",
+   "example": "At Mach 2 an aircraft moves at twice the speed of sound.",
+   "art": "A jet with a label of Mach 2 beside it."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard air pushes on each square of a surface.",
+   "example": "A sound wave squeezes the air, which raises the pressure for an instant.",
+   "art": "Air particles crowded together in a squeezed place."
+  },
+  {
+   "term": "Wake",
+   "meaning": "The trail of waves left behind a moving thing.",
+   "example": "A boat leaves a V-shaped wake on a lake.",
+   "art": "A boat on a lake with a V of ripples behind it."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff something is made of.",
+   "example": "An ambulance has far more mass than a bicycle.",
+   "art": "A bicycle and an ambulance on a balance."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word scientists use for something that stays the same when things change and makes things happen.",
+   "example": "A sound carries a little energy that shakes your eardrum.",
+   "art": "A sound wave shaking an eardrum."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The path a thing takes as it goes round another.",
+   "example": "A satellite is in orbit round the Earth.",
+   "art": "A satellite going round a globe."
+  },
+  {
+   "term": "Relativity",
+   "meaning": "Einstein's idea about how motion, space and time fit together.",
+   "example": "Relativity explains how light behaves when its source moves.",
+   "art": "A train and a platform with a light beam."
+  },
+  {
+   "term": "Ether",
+   "meaning": "A still invisible stuff that scientists once guessed filled space and carried light.",
+   "example": "The ether was guessed and later found not to exist.",
+   "art": "A pale haze drawn round the Sun and the Earth."
+  },
+  {
+   "term": "Life",
+   "meaning": "A word we use for living beings and what keeps them going. Science has no final definition of it, only working ideas.",
+   "example": "Bats and monkeys are alive and a siren is not.",
+   "art": "A bat and a monkey beside a siren."
+  },
+  {
+   "term": "Time",
+   "meaning": "How long things take, which we measure with clocks. Science has no final definition of what time is.",
+   "example": "A siren's sound reaches you in less than two seconds of time.",
+   "art": "A clock beside an ambulance."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that makes things fall and keeps planets going round the Sun.",
+   "example": "A dropped spoon falls because of gravity.",
+   "art": "A spoon falling to the floor with an arrow pointing down."
+  },
+  {
+   "term": "Light",
+   "meaning": "A kind of wave that our eyes can see, which comes from lamps and the Sun.",
+   "example": "Light from a torch crosses a room.",
+   "art": "A torch beam crossing a dark room."
+  },
+  {
+   "term": "Doppler shift compensation",
+   "meaning": "A bat's way of lowering her call so that the echoes return at the pitch her ears hear best.",
+   "example": "A flying horseshoe bat lowers her call as she speeds up.",
+   "art": "A bat in flight with a call that drops in pitch."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Swinging Sound Test: does a steady note change when its source moves?",
+   "mins": 45,
+   "days": 1,
+   "question": "A phone plays one steady note and is swung round in a circle. Does the note change for a listener standing still, and does it change for the person swinging it?",
+   "predict": "Before each test, guess and say why you think so. Will the listener hear the note change? Will the person swinging hear a change? Will a faster swing make a bigger change? Will a shorter cord make a smaller one?",
+   "fair_test": "The same steady note, at the same moderate volume, is used every time. The listener stands in the same spot, four big steps away. Only one thing changes in each test: the listener, the speed of the swing or the length of the cord. Each is tried three times, because one listen can be a fluke.",
+   "results_table": [
+    "Test",
+    "My guess",
+    "Try 1",
+    "Try 2",
+    "Try 3",
+    "What I heard"
+   ],
+   "materials": [
+    {
+     "item": "a phone that can play a steady tone of about 1,000 to 2,000 hertz, from a free tone app or a tone video",
+     "qty": 1
+    },
+    {
+     "item": "an old sock that the phone fits inside",
+     "qty": 1
+    },
+    {
+     "item": "a small cloth bag or a pillowcase corner that the sock fits inside",
+     "qty": 1
+    },
+    {
+     "item": "a strong cord or shoelace about 1 metre long, and a second one about half a metre long",
+     "qty": 2,
+     "buy": "b-cord"
+    },
+    {
+     "item": "a second phone for recording",
+     "qty": 1
+    },
+    {
+     "item": "masking tape to mark spots on the floor",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Only a grown-up swings, and nothing is thrown. The swinger stands in an open space, away from windows, shelves and furniture, and swings low, about hip height, over an open floor or a bed. Everyone else stands at least four big steps away and never in front of the swing. Swing about two turns each second, never faster. Check that the knots and the bag are strong before every swing. Keep the volume moderate to protect ears. If the phone is precious, use a key-finder buzzer or a small battery buzzer in the sock instead.",
+   "record": "Fill in the table for every test. Write one sentence about what the listener hears and one about what the person swinging hears. This test cannot tell you how fast the phone moved, or how animals hear it. What else would you test?",
+   "context": "In this experiment you swing a steady sound in a circle and listen to how the note changes. You find out who hears the change and how the speed and the cord length alter it.",
+   "setup": [
+    {
+     "art": "A phone in a sock inside a cloth bag, tied to a cord, with sound waves drawn round it.",
+     "caption": "1. Play a steady tone on a phone and put the phone in a sock, then in a bag tied to a strong cord."
+    },
+    {
+     "art": "A grown-up swinging a bag on a cord in a flat circle while a child listens from a taped spot.",
+     "caption": "2. A grown-up swings the bag in a level circle at hip height while the child listens from four big steps away."
+    },
+    {
+     "art": "Two circles of different sizes with the bag on a long cord and a short cord.",
+     "caption": "3. Try a faster swing and a shorter cord and listen again."
+    },
+    {
+     "art": "A second phone recording from the listener's spot and another from the centre of the circle.",
+     "caption": "4. Record the swing from the listener's spot and from the swinger's spot with a second phone, and play both back."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 7,
+     "do": "Start a steady tone on the phone at a moderate volume and check that it does not change. Put the phone in the sock and knot the sock shut. Put the sock inside the cloth bag and tie the bag to the one-metre cord with a strong knot. Tug the knot hard to check it. Choose an open space and mark a spot for the listener four big steps from the middle, with tape. Everyone except the swinger stands on the spot.",
+     "say": "A sound is coming from this bag. Will the sound change if the bag moves in a circle? Guess before you hear it.",
+     "kid": "Ask a grown-up to tie the phone in the bag. Stand on the taped spot, four big steps away.",
+     "adult": true,
+     "parent": "You do the swinging, the knots and the checking. If the tone app is missing, use a steady alarm-clock beep, a key-finder buzzer or a small battery buzzer in the sock. A tone of 1,000 to 2,000 hertz is easiest to hear changing. Keep the volume moderate."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "First listen with the bag held still. Then the grown-up swings the bag in a level circle at hip height, about two turns each second, for 10 seconds. The child listens from the taped spot and says what the note does. Do this three times. Write what you hear each time.",
+     "say": "Does the note stay the same or does it change? Does it change in a pattern?",
+     "kid": "Listen to the still bag. Then listen to the swinging bag, three times. Write what you hear.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What did the note do when the bag swung?",
+       "good": [
+        "It wobbled up and down in pitch, again and again.",
+        "It rose as the bag came towards me and fell as it went away."
+       ]
+      }
+     ],
+     "parent": "Expected result: a steady note when still, and a wobble when swung, with the note higher as the bag comes towards the listener and lower as it goes away, twice each second. The listener should be about level with the circle. If you hear no wobble, swing slightly faster, use a higher tone, and listen with your eyes shut."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Now ask the grown-up who is swinging what they hear. Swing three times and ask each time. Write what the swinger says. Compare with what the listener heard.",
+     "say": "Does the person swinging the bag hear the same wobble as you? Why do you think so?",
+     "kid": "Ask the swinger what they hear each time. Write it down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Who hears the note change, the listener or the swinger?",
+       "good": [
+        "The listener hears it change. The swinger hears it nearly steady.",
+        "Only the listener, because the bag is always the same distance from the swinger."
+       ]
+      }
+     ],
+     "parent": "Expected result: the swinger hears the note nearly steady. The bag stays about the same distance from the swinger's ears, so no waves are crowded or stretched on the way to them. Keep the swing low, so the swinger's head is not near the bag."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Try a slow swing, about one turn each second. Listen to the wobble three times. Then try a fast swing, about two turns each second, three times. Rank which wobble is bigger. Write your answers.",
+     "say": "Will a faster swing make the wobble bigger or smaller? Why do you think so?",
+     "kid": "Listen to a slow swing three times and a fast swing three times. Which wobble is bigger?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which swing gave the bigger change in the note?",
+       "good": [
+        "The faster swing gave the bigger change.",
+        "The faster the bag moves, the bigger the wobble."
+       ]
+      }
+     ],
+     "parent": "Expected result: the fast swing makes a bigger wobble. The faster the source moves, the more the waves are crowded in front and stretched behind. Never swing faster than two turns each second."
+    },
+    {
+     "id": "s5",
+     "mins": 7,
+     "do": "Change the cord to the half-metre one and swing at the same two turns each second. The bag now moves more slowly. Listen three times from the same spot and compare the wobble with the one-metre cord. Write your answers.",
+     "say": "With a shorter cord and the same number of turns, will the wobble be bigger or smaller? Why?",
+     "kid": "Swing with the short cord, two turns each second. Is the wobble bigger or smaller?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the short cord make the wobble bigger or smaller?",
+       "good": [
+        "Smaller, because the bag moved more slowly.",
+        "The bag moved a shorter way each second, so the change was smaller."
+       ]
+      }
+     ],
+     "parent": "Expected result: a smaller wobble. A shorter circle at the same turns each second makes the bag move at half the speed. Swing slowly and with care."
+    },
+    {
+     "id": "s6",
+     "mins": 8,
+     "do": "Swap ears. Give the second phone to the child to record from the listener's spot. The grown-up swings with the one-metre cord for 10 seconds. Then the grown-up holds the second phone against their chest and records one more swing from the middle of the circle. Play the two recordings back one after the other. Write what you hear.",
+     "say": "The same swing made two recordings. Will they sound the same? What do you think each will show?",
+     "kid": "Record the swing from your spot. Then record again from the middle. Play both and listen.",
+     "adult": true,
+     "parent": "Expected result: the recording from the listener's spot has the wobble, and the recording from the middle is nearly steady. The recording phone must not be in the circle of the swing. Keep it against your chest and your other hand away from the cord."
+    },
+    {
+     "id": "s7",
+     "mins": 3,
+     "do": "Look at your table. Say what changes the note, who hears the change, and what makes it bigger. Say what the test cannot show, and what you would test next.",
+     "say": "Did the note change for the bag, for the listener or for both? What decides how big the change is?",
+     "kid": "Say who heard a change and what made it bigger.",
+     "adult": false,
+     "parent": "The note made by the phone never changed. Only the way the waves reached a listener who was moving apart from or towards them did. The wobble is the Doppler effect. This test cannot show the exact change in hertz.",
+     "think": "If the listener ran in a circle round a still phone, would the note change?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Four warning sounds, four actions: a plan for your home",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity names the warning sounds you meet and what each one asks people to do. You make a short plan so that everyone at home knows what to do when each sounds.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "List four warning sounds, say what each means, and draw a plan for what everyone does."
+    }
+   ],
+   "record": "Make a four-row table with the warning sound, who hears it, what it means and what to do. Add the emergency number 112.",
+   "setup": [
+    {
+     "art": "A child's list of four warning sounds with small pictures.",
+     "caption": "1. List four warning sounds you know, such as a fire alarm, an ambulance siren, a train horn and a cyclone siren."
+    },
+    {
+     "art": "A table with four rows, each with a sound, a drawing and an action.",
+     "caption": "2. For each sound, write what it asks people to do."
+    },
+    {
+     "art": "A family walking along a corridor to a staircase with a sign.",
+     "caption": "3. Practise the walk to the nearest stairs, never using the lift."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 7,
+     "do": "Write four warning sounds you know. Think of a fire alarm, an ambulance siren, a train horn at a level crossing or a cyclone siren. Write what each one tells people to do.",
+     "say": "What does each warning sound tell people to do? Who has to know this for it to work?",
+     "kid": "Write four warning sounds. Beside each, write what people should do.",
+     "adult": false,
+     "parent": "Let the child offer sounds first. Your child may offer sounds you do not expect, such as the school bell for a drill. Ask who has to know what each one means."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Draw a small plan of your home or building showing the nearest stairs and the place where everyone gathers outside. Write the number 112 on it. 112 reaches help anywhere in India, and in many states 108 reaches an ambulance.",
+     "say": "Where would you meet outside if the fire alarm rang? Who would you call from outside?",
+     "kid": "Draw the way to the stairs and the meeting place. Write 112.",
+     "adult": false,
+     "parent": "If you live in a building with a lift, remind your child never to use it in a fire. Choose a meeting place that is clear of the road. Do not worry about being exact."
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Walk the route together once, at a normal pace. Count the steps from your door to the stairs and the meeting place. Ask what could block the way and how you would go round it.",
+     "say": "What would you do if your usual way was blocked? What if someone in the family could not hear the alarm?",
+     "kid": "Walk the route. Count your steps. Say what you would do if the way was blocked.",
+     "adult": false,
+     "parent": "Do not rush or run. Mention that a person who cannot hear the alarm will need a light, a shake or a person to tell them.",
+     "think": "Who might not hear a warning, and how could you tell them?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Which sound do you notice first? A test of warning sounds",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity tests which sounds catch attention when you are busy. You find out why real sirens change their note, and why a steady hum is easy to ignore.",
+   "materials": [
+    {
+     "item": "a grown-up's voice or a phone tone app",
+     "qty": 1
+    },
+    {
+     "item": "paper, pencil and a drawing to colour",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "While the child colours, a grown-up makes three sounds, and the child says which was noticed first."
+    }
+   ],
+   "record": "Write for each sound whether you noticed it, and how soon. Write which one you would pick for a warning and why.",
+   "setup": [
+    {
+     "art": "A child colouring a picture at a table with the grown-up standing behind.",
+     "caption": "1. Give the child a drawing to colour, with their back to the grown-up."
+    },
+    {
+     "art": "A grown-up humming from across a room with sound waves drawn towards a child.",
+     "caption": "2. Make three sounds, one at a time, from the other side of the room."
+    },
+    {
+     "art": "A table with three rows for the three sounds and a tick for noticed.",
+     "caption": "3. Ask which sound was noticed first and which was ignored."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Ask the child to colour a picture with a back to you, across the room. Make the first sound: a steady low hum at a moderate volume, for 10 seconds. Ask the child to say 'now' if they notice it. Then wait a minute.",
+     "say": "I will make a sound while you colour. Say 'now' as soon as you notice it.",
+     "kid": "Colour your picture. Say 'now' if you hear a sound.",
+     "adult": false,
+     "parent": "Keep the volume moderate. Do not tell the child what the sounds will be. A steady hum is often not noticed at all."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Make a second sound, a steady high note, for 10 seconds. After a minute, make a third sound that slides up and down, like a siren, for 10 seconds. Note how soon the child said 'now' each time. Repeat all three in a different order.",
+     "say": "Which of the three did you notice first? Which did you not notice?",
+     "kid": "Keep colouring. Say 'now' when you hear a sound. Do this twice.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which sound did you notice first, and why do you think so?",
+       "good": [
+        "The sliding one, because it kept changing.",
+        "The one that went up and down caught my attention."
+       ]
+      }
+     ],
+     "parent": "Expected result: the sliding sound is noticed soonest. A steady hum may be ignored. The order of the sounds is changed in round two so that the first is not always the quietest."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Talk about what makes a good warning. Ask what would make a sound hard to ignore. Ask who would still not hear it, such as someone asleep or someone who is deaf. Draw a warning that would reach them.",
+     "say": "What would you add to the sound so that nobody is left out?",
+     "kid": "Say what makes a good warning. Draw one that reaches a deaf person.",
+     "adult": false,
+     "parent": "Answers may include flashing lights, shaking pads, a person who comes to tell. A warning that leaves some people out is not a complete warning.",
+     "think": "Which would you pick for your own warning, and why?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "A secret alarm code: three calls, three actions",
+   "mins": 20,
+   "days": 1,
+   "context": "This is an acting game about alarm calls. Some animals have different calls for different dangers, and you make your own code to see why the listeners must know what each call means.",
+   "materials": [
+    {
+     "item": "a clear indoor space",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make up three calls, agree an action for each, and play a short game where the family answers with the right action."
+    }
+   ],
+   "record": "Write your three calls and the three actions they stand for. Write one thing that went wrong in the game and why.",
+   "setup": [
+    {
+     "art": "Three speech bubbles with a clap, a hum and a hiss, each next to a small action drawing.",
+     "caption": "1. Agree three different calls and an action for each, such as clap, hum and hiss."
+    },
+    {
+     "art": "A family in a room doing three different actions at once, such as sitting, hopping and looking up.",
+     "caption": "2. One person makes a call. The others do the matching action."
+    },
+    {
+     "art": "A person making a new call with the others looking puzzled.",
+     "caption": "3. Swap roles and try a call that nobody has agreed on."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 7,
+     "do": "Agree three different calls, such as a clap, a hum and a hiss. For each, agree a safe action, such as sit down, look up or freeze like a statue. Write them on paper. Practise each call and its action once.",
+     "say": "Why would an animal need different calls for different dangers?",
+     "kid": "Make up three calls and an action for each. Practise them once.",
+     "adult": false,
+     "parent": "Use slow, safe actions, with no running or jumping near furniture. Vervet monkeys in East Africa have three different calls, and each makes the others react differently."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "One person is the caller and makes one call. The others do the matching action as fast as they can. Play ten rounds, with a different caller after each three. Count how many right actions there were out of ten.",
+     "say": "Why do you need to know the code before the call?",
+     "kid": "Take turns being the caller. Do the right action when you hear a call.",
+     "adult": false,
+     "parent": "Use the same space for each round. Praise correct actions and do not hurry anyone. A child who gets one wrong is also learning."
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Now the caller makes a call that nobody has agreed on. Watch what the others do. Ask what happens when a warning is not understood and how a family could make sure everyone knows the code.",
+     "say": "What happens if a warning call is not understood? How can you make sure everyone knows?",
+     "kid": "Try a call that nobody agreed. What do the others do? Why?",
+     "adult": false,
+     "parent": "Some people stay still, some copy the nearest. A warning works only when people know what it stands for. This is also true of a fire alarm.",
+     "think": "Which warnings in your own life need practice to be understood?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "A siren and horn log: listen for the fall of a passing note",
+   "days": 3,
+   "mins": 60,
+   "context": "In this project you listen for passing horns and sirens on three days from a safe spot. You write what you hear as they come towards you, pass you and go away.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a phone for recording, if you have one",
+     "qty": 1
+    },
+    {
+     "item": "a balcony, a window or a safe spot well back from the road, with a grown-up",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Listen from a safe spot for ten minutes and write down what you hear as each horn or siren passes."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Listen again at another time of day and compare what you hear."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Listen a third time, and then compare the three days and say what you found."
+    }
+   ],
+   "record": "Make a table with the day, the time, what passed, whether the note was higher as it came, and whether it fell as it went by. Write what you found.",
+   "setup": [
+    {
+     "art": "A child and a grown-up on a balcony above a road with traffic.",
+     "caption": "1. Day 1: find a safe spot well back from the road, with a grown-up."
+    },
+    {
+     "art": "A notebook with three columns for coming, passing and going.",
+     "caption": "2. Listen for horns and sirens. Write higher, lower or steady for each part of the pass."
+    },
+    {
+     "art": "Three notebook pages side by side with times written at the top.",
+     "caption": "3. Days 2 and 3: listen at other times, and compare."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "With a grown-up, find a safe spot well back from the road, such as a balcony or a window. Listen for ten minutes to the traffic. When a horn or a siren goes by, write what the note did as it came, as it passed and as it went away. Use words such as higher, lower and steady. If you have a phone, record one pass. Stay well back from the road.",
+     "say": "Is the note the same all the time as a horn goes by? Does it change at a certain moment?",
+     "kid": "Listen from a safe spot. Write what a passing horn or siren does. Stay well back from the road.",
+     "adult": false,
+     "parent": "If you hear nothing for several minutes, wait longer, or use a recording of a passing train or a racing car from a video. A passing fast vehicle gives the clearest fall. A slow bicycle bell gives only a small change. Never stand near the road.",
+     "wait": "Come back to this on day 2"
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Listen again at another time of day, from the same spot. Write down each horn or siren you hear and what its note did. Note if the fall was sudden or slow, and how far from the road you were.",
+     "say": "Is the fall the same on each pass? What do you think makes it sudden or slow?",
+     "kid": "Listen again. Write what each horn or siren did. Was the fall sudden or slow?",
+     "adult": false,
+     "parent": "A vehicle passing close to the listener gives a sudden fall. One passing farther away gives a smooth one. If you hear nothing today, add a recording.",
+     "wait": "Come back to this on day 3"
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Listen a third time. Then put your three days side by side. Count how many passes you heard, and how many had a fall. Say what you found, and what you could not tell. Say why the driver of the vehicle heard no fall.",
+     "say": "What was the same on all three days? What would you need to find out more?",
+     "kid": "Listen once more. Look at all three pages. Say what you found.",
+     "adult": false,
+     "parent": "Many vehicles pass too far from you for a clear change. The driver hears the true note because the horn travels with them. Do not put pressure on the child to hear a fall in every pass.",
+     "think": "What does a falling note tell you that nobody put into the horn?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A warning that reaches everyone, even someone who cannot hear",
+   "mins": 40,
+   "context": "This is a design problem. A sound warning leaves out people who are asleep, deaf or wearing earphones. You design a second way to get their attention, with no electricity from the wall.",
+   "problem": "Design a warning that wakes or alerts a person who cannot hear a sound, using only things you have at home. Test it on a grown-up who is wearing silent ear defenders or headphones with no sound playing. There is more than one good way to do it.",
+   "constraints": [
+    "Use no mains electricity and no flame. A phone, a torch and cells are allowed.",
+    "The warning must be noticed within about 10 seconds by a person who cannot hear.",
+    "It must be started by a person with one simple action, such as a pull or a press.",
+    "Test your design at least three times and write down how long each took."
+   ],
+   "materials": [
+    {
+     "item": "a torch",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a vibrate setting",
+     "qty": 1
+    },
+    {
+     "item": "string",
+     "qty": 1
+    },
+    {
+     "item": "two or three metal tins or steel bowls",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a small cushion or a folded towel",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "ear defenders or headphones with no sound playing",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A grown-up seated with ear defenders on and a child behind them.",
+     "caption": "1. Seat a grown-up with ear defenders on and the other things out of their sight."
+    },
+    {
+     "art": "A tin being struck with a spoon behind a grown-up wearing ear defenders.",
+     "caption": "2. Try a plain bell or tin rattle and see that the grown-up does not hear."
+    },
+    {
+     "art": "A torch flashing near the grown-up and a phone buzzing on a cushion.",
+     "caption": "3. Add a light or a shake and time how fast the grown-up notices."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Seat a grown-up with silent ear defenders on, facing away from you. Strike a tin with a spoon behind them. Time how long it takes for them to notice. Do this three times. Write what happens.",
+     "say": "Will a person who cannot hear the sound notice a bell? What would catch their attention instead?",
+     "kid": "Strike a tin behind a grown-up who has ear defenders on. Time how long they take to notice.",
+     "adult": false,
+     "parent": "Ear defenders without sound cut out most noise, so the grown-up may not notice. Do not use anything that could harm hearing. Keep sounds moderate."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solutions. Wave a torch beam across a wall in front of the grown-up. Or put a phone that vibrates under a cushion on their lap. Or tie a string to their wrist and pull. Test each one three times and write the times.",
+     "say": "Which of these do you think will be noticed first? Why?",
+     "kid": "Try a flashing light, a vibrating phone and a gentle pull on a string. Time each one.",
+     "adult": false,
+     "parent": "Do not flash a light into someone's eyes. Wave it on the wall or ceiling in front. A vibrating phone and a gentle tug are usually noticed fastest. A tug on a wrist should be soft."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try something unusual. Pull a long string that shakes a tin on a table beside the grown-up. Or tape a phone to a pillow so that it buzzes against their back. Or set up two tins so that a falling spoon shakes the table. Test one design three times.",
+     "say": "Could a pull from across the room start a shaking at the other side? How?",
+     "kid": "Try a string that shakes a tin. Or a phone taped to a pillow. Time it.",
+     "adult": false,
+     "parent": "A string pulled from across a room that rattles a tin makes the same shake as a hand on a shoulder. Keep everything low and soft, and do not use anything that could hurt."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 12,
+     "do": "Design your own warning for a person who cannot hear. Draw it and mark who starts it and how it reaches the other person. Test it three times. Compare with another person's design.",
+     "say": "How would a family know the warning has reached everyone, including a baby or a grandparent?",
+     "kid": "Draw your design. Test it three times. Compare it with another person's.",
+     "adult": false,
+     "parent": "Real systems use flashing lights, shaking pads and text messages. Ask what happens if the power cuts or a phone has run out of charge.",
+     "think": "Who else might the warning leave out?"
+    }
+   ],
+   "general": [
+    "A torch beam waved on the wall in front of the person, so that they see it move.",
+    "A phone on vibrate under a cushion on the person's lap.",
+    "A string tied to a wrist, which a person pulls to give a gentle tug."
+   ],
+   "creative": [
+    "A long string that shakes a tin beside the person when pulled from across the room.",
+    "A phone taped to a pillow so that it buzzes against the person's back.",
+    "A chain of tins that falls over one after the other and shakes the table."
+   ],
+   "your_turn": "Design your own warning that reaches a person who cannot hear. What did you add to the sound so that no one is left out? What would you do if the power cut?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Siren Detectives: a card game about warning sounds and moving sound",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which players guess what warning sounds do and what a moving sound changes. It practises warning sounds, the falling note of a siren, and sonic booms.",
+   "setup": [
+    {
+     "art": "A table with 24 small cards in a stack, fronts up, and a pencil and score sheet beside them.",
+     "caption": "1. Cut out the 24 cards. The question and the choices A, B and C are on the front and the answer is on the back."
+    },
+    {
+     "art": "A pile of cards with one player holding the top card so that the others cannot see its back.",
+     "caption": "2. Shuffle the cards and put them in a pile. Choose the first Reader."
+    },
+    {
+     "art": "Two players holding up fingers at the same moment over a card on a table.",
+     "caption": "3. Everyone else holds up one, two or three fingers for A, B or C at the same moment."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 detective cards (front and back)",
+     "items": [
+      {
+       "f": "A fire starts at night. Why is a sound alarm better than a flashing light alone? A Light is slower. B Sound reaches sleeping people. C Flashing is rude.",
+       "b": "B. Our ears stay open when we sleep."
+      },
+      {
+       "f": "Sound travels about 20 times as fast as a city ambulance. What does the siren give people on the road? A Time to move aside. B A quieter road. C A louder engine.",
+       "b": "A. The sound arrives long before the ambulance does."
+      },
+      {
+       "f": "A cyclone siren on a coast tells people to: A Stay off the track. B Leave a building by the stairs. C Go to the shelter.",
+       "b": "C. Each warning sound stands for an action that people agreed on and practised."
+      },
+      {
+       "f": "Which number can you dial in India to call for help? A 55. B 999. C 112.",
+       "b": "C. 112 reaches help anywhere in India."
+      },
+      {
+       "f": "A steady hum is soon ignored. So a siren: A Wails up and down. B Is quieter. C Keeps one note.",
+       "b": "A. A changing sound keeps catching attention."
+      },
+      {
+       "f": "A person who cannot hear needs the alarm to also: A Be louder. B Flash and shake. C Ring for longer.",
+       "b": "B. A light or a shaking pad reaches people who do not hear."
+      },
+      {
+       "f": "A langur barks at a tiger. The chital deer below: A Run. B Ignore it. C Bark back.",
+       "b": "A. The deer use a warning made by another kind of animal."
+      },
+      {
+       "f": "A siren comes towards you. You hear a note that is: A Lower than the true note. B The same as the true note. C Higher than the true note.",
+       "b": "C. The waves in front of the siren are crowded together."
+      },
+      {
+       "f": "The siren has passed you and is going away. You hear a note that is: A Higher. B Lower. C The same.",
+       "b": "B. The waves behind the siren are spread out."
+      },
+      {
+       "f": "The driver of the ambulance hears the siren as: A Higher. B Steady. C Lower.",
+       "b": "B. Nothing crowds or stretches the waves between the siren and the driver."
+      },
+      {
+       "f": "The ambulance goes faster. The change in pitch becomes: A Smaller. B None. C Bigger.",
+       "b": "C. The faster the source, the bigger the change."
+      },
+      {
+       "f": "You walk quickly towards a bell that rings one note. The bell sounds: A Higher. B Lower. C The same.",
+       "b": "A. You meet more waves each second."
+      },
+      {
+       "f": "Two cars drive side by side at the same speed. They hear each other's horns: A Higher. B Lower. C At the true pitch.",
+       "b": "C. The gap between them is not changing."
+      },
+      {
+       "f": "A sound wave's speed in air depends on: A The speed of the source. B The air. C The loudness.",
+       "b": "B. The speed of a sound wave depends on the air and not on the speed of the thing that made it."
+      },
+      {
+       "f": "As an ambulance comes closer, what grows steadily? A The loudness. B The pitch. C The frequency of the siren.",
+       "b": "A. The pitch stays at the raised note, and only the loudness grows."
+      },
+      {
+       "f": "A horseshoe bat uses the flicker of an echo to find: A A fluttering insect. B A still leaf. C A cave wall.",
+       "b": "A. A moth's beating wings make the echo flicker up and down."
+      },
+      {
+       "f": "A doctor uses Doppler ultrasound to: A Take a photograph. B Measure height. C Hear blood moving.",
+       "b": "C. The echo from moving blood changes pitch."
+      },
+      {
+       "f": "Weather radar uses the Doppler change to find: A The time. B The wind speed inside a cyclone. C The size of the sea.",
+       "b": "B. Raindrops moving towards or away from the radar change the echo."
+      },
+      {
+       "f": "A sonic boom is heard when: A A plane lands. B Something moves faster than sound. C The wind blows hard.",
+       "b": "B. The shock waves pile up in a cone."
+      },
+      {
+       "f": "A supersonic jet flies over several towns. Who hears the boom? A Each town as the cone sweeps over it. B Only the pilot. C Only the first town.",
+       "b": "A. The cone is dragged along for as long as the jet is supersonic."
+      },
+      {
+       "f": "A supersonic plane arrives before its own sound. So you hear it: A Before it arrives. B Never. C After it has passed.",
+       "b": "C. The plane outruns its own sound."
+      },
+      {
+       "f": "The 'sound barrier' was: A A name for a rise in air resistance and loss of control. B A wall in the sky. C A kind of echo.",
+       "b": "A. Planes could pass it once they were built for it."
+      },
+      {
+       "f": "The crack of a whip is: A An echo. B A small sonic boom. C A siren.",
+       "b": "B. The tip of the whip moves faster than sound for an instant."
+      },
+      {
+       "f": "A vervet monkey in East Africa has calls for a leopard, an eagle and a snake. What do the other monkeys do? A The same thing for every call. B Nothing. C A different thing for each call.",
+       "b": "C. Each call stands for a different danger and a different action."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each Reader, with a column for each player's points",
+     "items": [
+      "Row 1. The first Reader. Points for each guesser.",
+      "Row 2. The second Reader. Points for each guesser.",
+      "Row 3. The third Reader, if there are three or four players. Points for each guesser.",
+      "Row 4. The fourth Reader, if there are four players. Points for each guesser.",
+      "Total points for each player at the end of the pile."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 cards and put them in a pile face down. Players take turns being the Reader. With 2 players, each is the Reader for 12 cards. With 3 players, each is the Reader for 8 cards. With 4 players, each is the Reader for 6 cards.",
+    "The Reader turns the top card up, reads the front aloud, and keeps the back to themselves. Everyone else holds up one, two or three fingers for A, B or C at the same moment.",
+    "Each guesser who is right scores 1 point. A guesser who also says one sentence of why that agrees with the back scores a bonus point.",
+    "The Reader scores 1 point for each guesser who is wrong. The Reader also reads the back aloud, so that everyone hears the reason.",
+    "A card that makes everyone disagree goes into a tricky pile. When the main pile is finished, play the tricky pile once as a bonus round in which all points count double.",
+    "The game ends when the main pile and the tricky pile are finished. The player with the most points wins. If two players tie, they share the win.",
+    "Keep small parts, such as pencils, away from children under 5."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards from the printed sheet. Read the rules together. Check that each card has a question on the front and an answer on the back. Shuffle them into a pile.",
+     "say": "Each card asks about a warning sound or a moving sound. Your job is to say which choice is right, and why.",
+     "kid": "Cut out the cards. Shuffle them. Choose who is the first Reader.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play through the pile. The Reader reads the front aloud, the others hold up fingers, and everyone shows them together. The Reader reads the back. Score points as the rules say. Put any card that split the room into the tricky pile.",
+     "say": "Why did you choose that one? Can you say the rule in one sentence?",
+     "kid": "Take turns being the Reader. Guess and give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card made you change your mind?",
+       "good": [
+        "Any honest answer that names what the child first thought and what they think now.",
+        "One about whether the pitch climbs as the ambulance comes."
+       ]
+      }
+     ],
+     "parent": "Do not hurry the reasons. A child who says that the waves are crowded in front and spread behind has the main idea. If you disagree about a card, look at the back and talk it through."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Play the tricky pile as the bonus round, with all points counted double. Add up the scores and say who won. Then talk about which kind of card was hardest.",
+     "say": "Which cards were hardest? What would help you next time?",
+     "kid": "Play the tricky pile. Add up the points. Who won?",
+     "adult": false,
+     "parent": "Many families find the cards on the siren's pitch hardest. That is a good sign, because they ask the most thinking."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A fire alarm rings in a school. What should everyone do?",
+   "opts": [
+    "Run to the lift to leave quickly",
+    "Stay still and wait to be told twice",
+    "Walk to the stairs, not the lift, and gather at the chosen place"
+   ],
+   "a": 2,
+   "why": "A fire alarm stands for an action that people agreed on and practised. A lift can stop or fill with smoke, so the stairs are safer.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A train horn blows as a train nears a level crossing. What does the horn ask people to do?",
+   "opts": [
+    "Stay off the track",
+    "Walk over quickly",
+    "Wave to the driver",
+    "Cover their ears"
+   ],
+   "a": 0,
+   "why": "A horn at a crossing is a warning sound with one meaning. It works only if people know what it asks of them.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A siren's sound reaches you in 2 seconds, and the ambulance reaches you in 40. What does the siren give you?",
+   "opts": [
+    "Nothing, because both arrive",
+    "About 2 seconds, the time sound takes",
+    "A louder road",
+    "About 38 seconds to move aside"
+   ],
+   "a": 3,
+   "why": "The sound runs far ahead of the vehicle, and the gap is time to act. That time is why a warning sound saves lives.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a sound alarm better than a sign for a fire at night?",
+   "opts": [
+    "Sound is brighter than light",
+    "Ears stay open when people sleep",
+    "Signs make smoke",
+    "Sound is cheaper to print"
+   ],
+   "a": 1,
+   "why": "A sleeping person cannot look at a sign or a light. A sound spreads in every direction and reaches the person anyway.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A siren that held one steady note would be less effective than one that wails up and down. Why?",
+   "opts": [
+    "A steady note is too loud",
+    "Wails travel faster",
+    "Steady notes cannot be heard in traffic",
+    "A steady hum is soon ignored, and a changing sound keeps catching attention"
+   ],
+   "a": 3,
+   "why": "Our attention drops for an unchanging sound. Designers also use loudness and a pattern that stands out from traffic.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A family has a member who is deaf. Which addition would make a fire alarm work for everyone?",
+   "opts": [
+    "Flashing lights and a pad that shakes a pillow",
+    "A louder bell",
+    "A longer ring",
+    "A quieter bell"
+   ],
+   "a": 0,
+   "why": "A warning that only sounds leaves out everyone who does not hear it. Light and shaking reach people through other senses.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A motorbike with a steady engine note goes away from you down a lane. What do you hear?",
+   "opts": [
+    "A note higher than the rider hears",
+    "The same note as the rider hears",
+    "A note lower than the rider hears"
+   ],
+   "a": 2,
+   "why": "Behind the motorbike the waves are spread out, so fewer reach you each second. The rider, who goes with the engine, hears the true note.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does the note of a passing siren fall for someone standing still?",
+   "opts": [
+    "The siren slows down as it passes",
+    "Waves are crowded ahead of the siren and spread out behind it",
+    "The siren switches to a lower note",
+    "Sound travels slower behind the siren"
+   ],
+   "a": 1,
+   "why": "The siren sends out waves at a steady rate. As it moves, the ones in front are close together and the ones behind are far apart.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "You walk quickly towards a bell that rings one steady note. What happens to the pitch you hear?",
+   "opts": [
+    "It sounds higher, because you meet more waves each second",
+    "It sounds lower, because you are loud",
+    "It does not change, because the bell is still"
+   ],
+   "a": 0,
+   "why": "What matters is whether the gap between source and listener is shrinking. Walking towards a still bell shrinks the gap.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In the swinging test, the grown-up who swings hears the note nearly steady while the listener hears a wobble. Why?",
+   "opts": [
+    "The swinger is too close to hear",
+    "The listener has better ears",
+    "The sound changes as it leaves the phone",
+    "The swinger stays about the same distance from the sound, and the listener has it coming and going"
+   ],
+   "a": 3,
+   "why": "The phone makes one steady note all the time. The change comes from the waves being crowded or spread for the listener only.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A faster swing makes the wobble bigger. Why?",
+   "opts": [
+    "A faster swing makes the phone louder",
+    "The faster the source moves, the more the waves are crowded and stretched",
+    "A faster swing makes the note itself change",
+    "The cord stretches"
+   ],
+   "a": 1,
+   "why": "The change in pitch grows with the speed of the source compared with the speed of sound.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A doctor presses a probe on a person's arm and hears a whooshing. Why does Doppler ultrasound show moving blood?",
+   "opts": [
+    "The probe sends heat",
+    "The probe measures blood colour",
+    "The echo from blood moving towards the probe has a slightly higher pitch",
+    "Blood makes its own sound"
+   ],
+   "a": 2,
+   "why": "Blood cells reflect the ultrasound. Their movement shifts the pitch of the echo, and the machine turns the shift into sound or colour.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A horseshoe bat's echo from a moth flickers up and down in pitch. What does the flicker tell her?",
+   "opts": [
+    "The moth's wings are beating",
+    "The moth is far away",
+    "The moth is asleep",
+    "The moth is made of leaves"
+   ],
+   "a": 0,
+   "why": "Wings moving towards and away from the bat make the echo's pitch rise and fall. A still leaf gives one steady pitch.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A plane flies faster than sound overhead. Why does a person on the ground hear nothing until it has passed?",
+   "opts": [
+    "Planes make no noise at height",
+    "The sound is stopped by clouds",
+    "The pilot's engine is turned off",
+    "The plane outruns its own sound"
+   ],
+   "a": 3,
+   "why": "Faster than sound, the waves cannot get ahead of the plane. The sound arrives after the plane, as a cone sweeps over the listener.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a sonic boom not happen only once?",
+   "opts": [
+    "The plane keeps breaking a wall in the sky",
+    "The cone of shock waves is dragged along for as long as the plane is supersonic",
+    "The boom echoes from the clouds",
+    "The boom is made only at takeoff"
+   ],
+   "a": 1,
+   "why": "The cone follows the plane, and every place under the path hears the bang as the cone sweeps over it.",
+   "outcome": 6
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Warning sounds and the falling note of a siren (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know why warning sounds save lives and why a siren's note rises and falls for a listener.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Sound reaches you before a fast ambulance does. What does this give people on the road?",
+     "opts": [
+      "Time to move aside",
+      "A quieter journey",
+      "A reason to run"
+     ],
+     "a": 0,
+     "why": "The sound runs far ahead of the vehicle. The gap in time is time to act.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A moving siren sounds ____ as it comes towards you.",
+     "a": [
+      "higher"
+     ],
+     "why": "The waves in front of the siren are crowded together, so more reach you each second.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A fire alarm that only flashes would wake most sleeping people.",
+     "a": false,
+     "why": "False. A sleeping person's eyes are closed, but the ears stay open, so sound is the first warning.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each warning sound to what it asks people to do.",
+     "pairs": [
+      [
+       "a fire alarm",
+       "leave the building by the stairs"
+      ],
+      [
+       "an ambulance siren",
+       "make way for the vehicle"
+      ],
+      [
+       "a train horn at a crossing",
+       "stay off the track"
+      ],
+      [
+       "a cyclone siren",
+       "go to the shelter"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each sound stands for an action that people agreed on and practised.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort what each listener hears from a siren that passes.",
+     "cats": [
+      "Higher than the true note",
+      "Lower than the true note",
+      "The true note"
+     ],
+     "items": [
+      [
+       "a person ahead of the approaching ambulance",
+       "Higher than the true note"
+      ],
+      [
+       "a person behind it after it has passed",
+       "Lower than the true note"
+      ],
+      [
+       "the driver of the ambulance",
+       "The true note"
+      ],
+      [
+       "a patient lying in the ambulance",
+       "The true note"
+      ],
+      [
+       "a child on the pavement as it goes away",
+       "Lower than the true note"
+      ]
+     ],
+     "a": "as given",
+     "why": "Only people who are being approached or left behind hear a change. The people travelling with the siren hear the true note.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of what happens when a fire alarm does its job.",
+     "a": [
+      "A small fire starts",
+      "The alarm sounds",
+      "People walk out by the stairs",
+      "Everyone gathers at the chosen place"
+     ],
+     "why": "The alarm sounds early, while the fire is small, so people have time to leave.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A friend says a loud steady hum is the best alarm. What is missing from the friend's idea?",
+     "lines": 2,
+     "a": "A steady hum is soon ignored. A good warning also changes, so it keeps catching attention, and it adds lights or shaking for people who cannot hear.",
+     "why": "A strong answer names the change in the sound and the people who are left out.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a moving ambulance with sound waves. Show the waves crowded in front and spread out behind.",
+     "a": "An ambulance with close rings ahead of it and wide rings behind it.",
+     "why": "The siren makes waves at a steady rate, but the ambulance has moved on before it makes the next one.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A cyclist rides away from a still temple bell. How does the bell sound to her?",
+     "opts": [
+      "Higher than when she stood still",
+      "The same as when she stood still",
+      "Lower than when she stood still"
+     ],
+     "a": 2,
+     "why": "Moving away makes fewer waves reach her each second, so the note is lower.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should an ambulance siren be as loud as possible?",
+     "views": [
+      {
+       "who": "An ambulance driver (an imagined view)",
+       "says": "A louder siren clears the road sooner, and that can save a life."
+      },
+      {
+       "who": "A resident near a hospital (an imagined view)",
+       "says": "Very loud sirens wake people and can harm hearing. Lights and softer tones should be used when the road is quiet."
+      }
+     ],
+     "ask": "Which would you choose for a quiet street at night? Could both be fair?",
+     "a": "Answers vary. A strong answer sees that both sides want people to be safe, and suggests a loud siren on busy roads and a softer one on quiet streets.",
+     "why": "Both views are real trade-offs between speed and harm.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "The person swinging a steady sound hears it wobble more than a listener far away does.",
+     "a": false,
+     "why": "False. The swinger stays at the same distance from the sound and hears it nearly steady.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "If you swing the sound faster, the wobble the listener hears gets ____.",
+     "a": [
+      "bigger",
+      "larger"
+     ],
+     "why": "The faster the source moves, the more the waves are crowded and stretched.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Sound in air travels 340 metres each second. How far does it go in 3 seconds?",
+     "a": "1020",
+     "why": "340 x 3 = 1,020 metres.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A warning sound works only if people:",
+     "opts": [
+      "Hear it twice",
+      "Know what to do when they hear it",
+      "Are already awake"
+     ],
+     "a": 1,
+     "why": "A sound with no agreed meaning is only a noise. Practice makes the action automatic.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out, and why? A fire alarm, a cyclone siren, a song on the radio, a reversing lorry's beep.",
+     "a": "A song on the radio, because it is not made to warn people of a danger. The other three are warnings.",
+     "why": "A warning sound is made on purpose to tell people to act.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Sizes of shifts, many users of the effect and the boom (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can work out how big the change in pitch is, name who uses the effect, and explain a sonic boom.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "An ambulance moves at a twentieth of the speed of sound. A siren note of 1,000 hertz is heard in front at about:",
+     "opts": [
+      "1,050 hertz",
+      "950 hertz",
+      "1,500 hertz",
+      "1,005 hertz"
+     ],
+     "a": 0,
+     "why": "A twentieth of 1,000 is 50, so the note is raised by about 50 hertz.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A train moves at about a twelfth of the speed of sound. Its horn shifts by about a ____ each way.",
+     "a": [
+      "twelfth"
+     ],
+     "why": "The rule is the speed of the source divided by the speed of sound.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Two cars driving side by side at the same speed hear each other's horns shifted.",
+     "a": false,
+     "why": "False. The gap between them does not change, so each hears the true pitch.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "You swing the phone twice as fast. What happens to the wobble the listener hears?",
+     "opts": [
+      "It becomes smaller",
+      "It becomes bigger",
+      "It stays the same"
+     ],
+     "a": 1,
+     "why": "The change in pitch grows with the speed of the source.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each user of the Doppler change to what it measures.",
+     "pairs": [
+      [
+       "a horseshoe bat",
+       "the flutter of a moth's wings"
+      ],
+      [
+       "a police speed gun",
+       "the speed of a car"
+      ],
+      [
+       "a doctor's ultrasound",
+       "the flow of blood"
+      ],
+      [
+       "a weather radar",
+       "the winds inside a cyclone"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each one sends a wave out and reads the change in the echo.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the smallest to the biggest shift in pitch.",
+     "a": [
+      "A person walking past while humming",
+      "A cyclist passing",
+      "An ambulance passing",
+      "A fast train passing"
+     ],
+     "why": "The shift is the speed of the source divided by the speed of sound, so the faster mover makes the bigger shift.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each user of the Doppler change by whether it uses sound or radio waves.",
+     "cats": [
+      "Uses sound",
+      "Uses radio waves"
+     ],
+     "items": [
+      [
+       "a bat's echo from a moth",
+       "Uses sound"
+      ],
+      [
+       "a police speed gun",
+       "Uses radio waves"
+      ],
+      [
+       "a doctor's ultrasound",
+       "Uses sound"
+      ],
+      [
+       "a weather radar",
+       "Uses radio waves"
+      ],
+      [
+       "tracking a spacecraft's speed",
+       "Uses radio waves"
+      ]
+     ],
+     "a": "as given",
+     "why": "Sound and radio waves are different kinds of wave. Both show the Doppler change.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "In the swinging test, the swinger hears a steady note. Explain why.",
+     "lines": 2,
+     "a": "The phone stays about the same distance from the swinger's ears, so the waves are not crowded or stretched on the way to them. The note made never changed.",
+     "why": "A strong answer says that the distance to the swinger stays the same.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a supersonic plane with a cone of shock waves behind it. Mark two people on the ground, one the cone has passed and one it has not yet reached.",
+     "a": "A plane with a V-shaped cone trailing behind, a person beyond the cone's edge who hears nothing and a person under the cone who hears the boom.",
+     "why": "The boom is heard only where the edge of the cone sweeps over a listener.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "When a siren comes towards you, does the pitch climb as it nears?",
+     "views": [
+      {
+       "who": "Most listeners (an imagined view)",
+       "says": "The note seems to climb as the ambulance comes closer."
+      },
+      {
+       "who": "A physicist with an instrument (an imagined view)",
+       "says": "The note stays steady while the ambulance approaches, and only drops as it passes. The loudness grows."
+      }
+     ],
+     "ask": "Which would you trust? How could you test it?",
+     "a": "Answers vary. A strong answer says the instrument shows a steady note, that the growing loudness may fool the ear, and suggests a recording as a test.",
+     "why": "Our ears and an instrument can disagree. A recording lets both be checked.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Two villages lie along the path of a supersonic jet, 100 kilometres apart. How many booms are heard?",
+     "opts": [
+      "Only the first village",
+      "Only the pilot",
+      "Each village hears the boom, a few minutes apart",
+      "None"
+     ],
+     "a": 2,
+     "why": "The cone is dragged along for as long as the jet stays supersonic, so every place under the path hears it as the cone passes.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A sonic boom happens once, at the moment the aircraft breaks the sound barrier.",
+     "a": false,
+     "why": "False. The cone follows the aircraft, and the boom sweeps over every place beneath it.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A horn of 800 hertz is heard 5 per cent higher as it approaches. How many hertz is the note you hear?",
+     "a": "840",
+     "why": "5 per cent of 800 is 40, so 800 + 40 = 840 hertz.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "On a scan screen, blood flowing towards the probe is often coloured red and blood flowing away is coloured ____.",
+     "a": [
+      "blue"
+     ],
+     "why": "The colours show direction. They have nothing to do with the colour of the blood.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "You are on a train that passes a ringing level-crossing bell. At the moment you pass, the bell:",
+     "opts": [
+      "Falls in pitch",
+      "Rises in pitch",
+      "Stays the same",
+      "Stops"
+     ],
+     "a": 0,
+     "why": "Before you pass, you move towards the bell and meet more waves. After you pass, you move away and meet fewer.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Measuring speed, bats and the sound barrier (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet checks that you can reason about harder cases of the Doppler change and the shock wave, and say what is still debated.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A siren moves at a tenth of the speed of sound. By about how much is its note raised in front?",
+     "opts": [
+      "A tenth",
+      "A half",
+      "A hundredth",
+      "Double"
+     ],
+     "a": 0,
+     "why": "The change is about the speed of the source divided by the speed of sound, which is a tenth here.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "From the size of the pitch change you can work out how fast a thing is moving.",
+     "a": true,
+     "why": "True. The change is about the speed divided by the speed of sound, so the rule can be turned round.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "You record the swinging sound at the listener's spot and at the swinger's spot. Say what each shows and why.",
+     "lines": 2,
+     "a": "The listener's recording shows a wobble because the phone comes towards and away from the listener. The swinger's recording is steady because the phone stays about the same distance from the swinger.",
+     "why": "A strong answer says what each recording shows and links it to the distance to the source.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A shock wave is a sudden jump in air ____.",
+     "a": [
+      "pressure"
+     ],
+     "why": "Pressure is how hard air pushes. Waves piled together make a very sharp jump in it.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each Mach number to what it means.",
+     "pairs": [
+      [
+       "Mach 1",
+       "the speed of sound"
+      ],
+      [
+       "Mach 2",
+       "twice the speed of sound"
+      ],
+      [
+       "less than Mach 1",
+       "slower than sound"
+      ],
+      [
+       "more than Mach 1",
+       "supersonic"
+      ]
+     ],
+     "a": "as given",
+     "why": "A Mach number is a speed divided by the speed of sound.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of what happens as an aircraft speeds up.",
+     "a": [
+      "The waves in front crowd together",
+      "The aircraft nears the speed of sound",
+      "The waves pile into one wall",
+      "A cone trails behind the aircraft"
+     ],
+     "why": "The faster the source, the more crowded the waves, until they pile into one wall and then trail behind as a cone.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Should supersonic flight be allowed over land if the boom is made softer?",
+     "views": [
+      {
+       "who": "Engineers working on low-boom designs (an imagined view)",
+       "says": "The old rules ban speed itself. If the thump is soft, the rule should be about loudness."
+      },
+      {
+       "who": "Community groups and environmental scientists (an imagined view)",
+       "says": "A soft thump is still a new sound over homes and wildlife, and supersonic flight burns much more fuel."
+      }
+     ],
+     "ask": "Which would you support? What would you want to know?",
+     "a": "Answers vary. A strong answer weighs the benefit against fuel, the people below and the living beings who cannot be asked.",
+     "why": "Both views are real. The evidence is not settled, and the choice depends on what you value.",
+     "outcome": 6
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out, and why? A person ahead of a siren, a walker nearing a bell, an ambulance driver, a traveller nearing a crossing bell.",
+     "a": "The driver of the ambulance, because the driver hears no change. The others are moving towards or away from the sound and hear a change.",
+     "why": "The change is heard only when the gap between source and listener is changing.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A bat lowers her call as she flies faster. Why?",
+     "opts": [
+      "To make the call quieter",
+      "To hide from the moth",
+      "So that the echoes return at the pitch her ears hear best",
+      "To save breath"
+     ],
+     "a": 2,
+     "why": "Her own speed raises the pitch of every echo, so she lowers the call to bring the echoes back to the pitch where her hearing is sharpest.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw the waves in front of and behind a phone swung in a circle, as seen from above, with a listener at the side.",
+     "a": "A circle with the phone at one point, close rings ahead of its path and wide rings behind, and a listener beside the circle.",
+     "why": "The waves are crowded in front of a moving source and spread out behind it.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A quieter siren is used on a silent street at night. What should keep it working for sleeping people?",
+     "opts": [
+      "A pattern or light that still catches attention",
+      "Making it one steady note",
+      "Turning it off",
+      "Making it longer"
+     ],
+     "a": 0,
+     "why": "A good warning keeps change, and adds a second route such as light. Quiet alone does not make a warning work.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A siren is useful only for people who can see the ambulance.",
+     "a": false,
+     "why": "False. The sound works round corners and in the dark, which is why sirens are made of sound.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A train horn heard at 1,000 hertz is shifted by a twelfth in front. About how many hertz higher is it?",
+     "a": "83",
+     "why": "A twelfth of 1,000 is about 83, so the note is heard at about 1,083.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says the sound barrier was a wall that planes broke through. What would you say?",
+     "lines": 2,
+     "a": "It was a name for the sharp rise in air resistance and loss of control near the speed of sound. There was no wall. Planes shaped for it passed through.",
+     "why": "A strong answer says that the barrier was a problem for aircraft and not a wall in the sky.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Write one question about sound and living beings that nobody can answer yet. Say how to begin finding out.",
+     "lines": 2,
+     "a": "An honest open question, such as how sonic booms affect wild animals over years. A first step, such as recording animals' calls before and after.",
+     "why": "A strong answer asks a real open question and suggests a first step.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What number can you call for help anywhere in India?",
+   "a": "112."
+  },
+  {
+   "q": "What do the letters Hz stand for?",
+   "a": "Hertz, which is one vibration each second."
+  },
+  {
+   "q": "Who hears no change in the note of the ambulance's siren?",
+   "a": "The driver, who travels with it."
+  },
+  {
+   "q": "What is the name for a sound too high for people to hear?",
+   "a": "Ultrasound."
+  },
+  {
+   "q": "What do we call a speed faster than sound?",
+   "a": "Supersonic."
+  },
+  {
+   "q": "What makes a fire alarm work in the dark?",
+   "a": "It is a sound, and sound needs no light."
+  }
+ ],
+ "ask_kids": [
+  "Which warning sounds have you heard this week? What did each one ask you to do?",
+  "If a note does not change for the driver of an ambulance, what do you think changes for the people on the road?",
+  "How would you tell a friend who cannot hear that a fire alarm has gone off?",
+  "What animals near your home give an alarm call, and what do the others do when they hear it?"
+ ],
+ "warm": {
+  "words": [
+   "SOUND",
+   "WAVES",
+   "ALARM",
+   "SIREN",
+   "NOTES"
+  ],
+  "quiz": [
+   [
+    "Warning sounds work only if people know what to do when they hear them.",
+    true,
+    "A warning stands for an action that people agreed on and practised."
+   ],
+   [
+    "A steady hum is the best kind of alarm.",
+    false,
+    "A steady hum is soon ignored. A changing sound keeps catching attention."
+   ],
+   [
+    "The driver of an ambulance hears the siren's note fall as it passes.",
+    false,
+    "The driver travels with the siren and hears the true note."
+   ],
+   [
+    "A listener who walks towards a still bell hears it higher.",
+    true,
+    "The listener meets more waves each second."
+   ],
+   [
+    "Sound waves travel faster if the thing that made them is moving fast.",
+    false,
+    "The speed of sound waves depends on the air and not on the source."
+   ],
+   [
+    "Bats can use the Doppler change in echoes.",
+    true,
+    "Horseshoe bats read the flicker in echoes from a moth's wings."
+   ],
+   [
+    "Doctors can use sound to hear blood move.",
+    true,
+    "Doppler ultrasound turns the shift in echoes from blood into sound or colour."
+   ],
+   [
+    "A sonic boom is heard only once, as an aircraft passes the speed of sound.",
+    false,
+    "The cone of shock waves follows the aircraft, so every place beneath the path hears a boom."
+   ],
+   [
+    "A supersonic plane arrives before its own sound.",
+    true,
+    "It outruns its own waves, so the sound comes after the plane."
+   ],
+   [
+    "Alarm calls are made only by people.",
+    false,
+    "Many animals give alarm calls, and other kinds of animals listen."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Fire alarm",
+     "Cyclone siren",
+     "Ambulance siren",
+     "Radio song"
+    ],
+    "Radio song",
+    "The other three are warning sounds made to tell people to act."
+   ],
+   [
+    [
+     "Bat",
+     "Doctor's probe",
+     "Weather radar",
+     "Rubber ball"
+    ],
+    "Rubber ball",
+    "The first three use the Doppler change in echoes. A ball does not."
+   ],
+   [
+    [
+     "Higher note",
+     "Lower note",
+     "True note",
+     "Loud note"
+    ],
+    "Loud note",
+    "The first three describe pitch. Loudness is how strong the sound is."
+   ],
+   [
+    [
+     "Mach 1",
+     "Mach 2",
+     "Supersonic",
+     "Echo"
+    ],
+    "Echo",
+    "The others are about speed compared with sound. An echo is a bounced sound."
+   ],
+   [
+    [
+     "Langur's bark",
+     "Vervet monkey's call",
+     "Squirrel's chip",
+     "A river's gurgle"
+    ],
+    "A river's gurgle",
+    "The first three are alarm calls made by animals. A river is not an animal."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "maths": [
+  {
+   "problem": "Sound travels about 340 metres each second. An ambulance 680 metres away moves at 17 metres each second. How long does the sound take to reach you, and how long does the ambulance take? How much time does the siren give you?",
+   "answer": "The sound takes 2 seconds, the ambulance takes 40 seconds, and the siren gives you 38 seconds.",
+   "explain": "Sound: 680 ÷ 340 = 2 seconds. Ambulance: 680 ÷ 17 = 40 seconds. The gap is 40 - 2 = 38 seconds.",
+   "math_unit": "math.time.speed.L4",
+   "how": "a1",
+   "context": "This problem uses speed and distance to find how much warning a siren gives.",
+   "why_maths": "Time equals distance divided by speed, and the gap between two times is the time a warning buys."
+  },
+  {
+   "problem": "A train horn sounds a steady 1,000 hertz. The train moves at about a twelfth of the speed of sound. About what notes do you hear as it comes towards you and as it goes away?",
+   "answer": "About 1,083 hertz as it comes and about 917 hertz as it goes away.",
+   "explain": "A twelfth of 1,000 is about 83. So in front the note is 1,000 + 83 = 1,083 hertz. Behind, it is 1,000 - 83 = 917 hertz.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem uses the rule that the shift is the speed of the source divided by the speed of sound.",
+   "why_maths": "The size of the shift grows in proportion to the speed, so knowing a note's shift tells how fast a thing moves."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Listen for a train horn at a level crossing or a station. Notice that the horn sounds the same to the driver but falls as the train passes you.",
+   "art": "A train sounding its horn at a level crossing with a child waiting at the barrier."
+  },
+  {
+   "text": "When an ambulance or a fire engine passes in your street, listen for its siren. Notice what the grown-up driving does when they hear it, and what the other drivers do.",
+   "art": "A street with an ambulance and cars moving to the side."
+  },
+  {
+   "text": "Look for the sound that a pressure cooker, a reversing lorry or a smoke alarm makes. Notice what each one is telling you to do.",
+   "art": "A pressure cooker whistling on a stove with a small lorry reversing in the background."
+  },
+  {
+   "text": "At a school, listen to the fire drill alarm. Notice where the exits are and which way you are asked to go, and whether the sound also flashes.",
+   "art": "A school corridor with a fire alarm bell and an exit sign."
+  },
+  {
+   "text": "On a hot afternoon or a cool morning, listen to a clap echo across an empty hall or a courtyard. Notice how the echo comes back at the same pitch as the clap.",
+   "art": "A child clapping in a courtyard with an arrow showing the echo returning."
+  },
+  {
+   "text": "If you live near a coast, ask a grown-up about the cyclone warning siren and the meeting place. Notice that the siren has a pattern and that people know what it asks them to do.",
+   "art": "A coastal village with a siren on a pole and people walking to a shelter."
+  }
+ ],
+ "applications": [
+  "Cyclone warnings in Odisha and Andhra Pradesh combine sirens, radio and mobile messages, so that many more people reach shelters before a storm arrives.",
+  "The India Meteorological Department uses Doppler weather radar to measure the wind inside a cyclone from a distance, so forecasters can warn people sooner.",
+  "In many hospitals, a Doppler ultrasound helps a doctor check blood flow in the legs or the heart of a baby before birth, with no cuts.",
+  "Police speed guns and the speed shown after each ball in a cricket match use the Doppler change in radio waves to measure speed.",
+  "Astronomers measure the speed of stars and galaxies from the red or blue shift in their light, which showed that most distant galaxies are moving away.",
+  "Fighter aircraft such as India's Tejas can fly faster than sound, and flights over land are planned so that the sonic boom falls away from towns."
+ ],
+ "jokes": [
+  {
+   "j": "Why did the ambulance driver never hear the siren fall?",
+   "a": "She was too busy driving along with it."
+  },
+  {
+   "j": "What kind of note does a motorbike sing as it goes by?",
+   "a": "A fall-setto."
+  },
+  {
+   "j": "Why did the girl bring a ladder to the fire drill?",
+   "a": "She heard the alarm was going up."
+  },
+  {
+   "j": "What did the listener say after a supersonic jet flew overhead?",
+   "a": "'I did not see that coming. And I did not hear it either.'"
+  },
+  {
+   "j": "What do you call a siren that wakes you up for school?",
+   "a": "An alarm clock."
+  },
+  {
+   "j": "What do you call a fire drill in a library?",
+   "a": "A very quiet evacuation."
+  },
+  {
+   "j": "Why do bats make good detectives?",
+   "a": "They always follow the echoes."
+  },
+  {
+   "j": "Why do teachers like the Doppler effect?",
+   "a": "It always shows a change of pitch when you get closer to the answer."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.sound.L4",
+  "title": "Everything Has a Beat",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "The Doppler effect explained",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see waves crowded in front of a moving source and spread out behind it, with a siren as the example.",
+   "check": "Video id not yet found. Search for a short animated explanation of the Doppler effect with sound. Preview it first and check that it says the driver hears no change."
+  },
+  {
+   "title": "How a sonic boom is made",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the cone of shock waves trailing a supersonic aircraft.",
+   "check": "Video id not yet found. Search for a short animation of a shock wave and a sonic boom. Preview it first and check that it says the boom follows the aircraft."
+  },
+  {
+   "title": "How bats use echoes to find insects",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a bat's call and echo, and the flicker caused by a moth's wings.",
+   "check": "Video id not yet found. Search for a short film on echolocation in horseshoe bats. Preview it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-cord",
+   "item": "A strong cord or 2 shoelaces",
+   "kind": "supply",
+   "why": "For the swinging sound test. A metre of cord costs about Rs 10 to 20 at a hardware shop.",
+   "url": "https://www.amazon.in/s?k=nylon+cord+rope+3mm",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a strong shoelace or a length of thick cotton string, and check the knots before every swing."
+  },
+  {
+   "id": "b-bag",
+   "item": "A small cloth bag with a drawstring",
+   "kind": "supply",
+   "why": "To hold the sock and phone for the swing. A bag costs about Rs 20 to 50.",
+   "url": "https://www.amazon.in/s?k=small+cloth+drawstring+bag",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use the corner of a pillowcase tied with a strong knot."
+  },
+  {
+   "id": "b-buzzer",
+   "item": "A key-finder buzzer or a small battery buzzer",
+   "kind": "tool",
+   "why": "A light sound source if you prefer not to swing a phone. A buzzer costs about Rs 100 to 300.",
+   "url": "https://www.amazon.in/s?k=key+finder+buzzer",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use a phone playing a steady tone, or an alarm clock beep, inside a sock."
+  },
+  {
+   "id": "b-defenders",
+   "item": "Ear defenders or headphones that are switched off",
+   "kind": "tool",
+   "why": "For the warning challenge, so that a grown-up cannot hear. Ear defenders cost about Rs 200 to 500.",
+   "url": "https://www.amazon.in/s?k=ear+defenders",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use over-the-ear headphones that are switched off. Never push anything into ears."
+  },
+  {
+   "id": "b-tins",
+   "item": "Two or three small steel tins or bowls",
+   "kind": "supply",
+   "why": "For the string-and-tin warning design. Tins cost about Rs 20 to 60.",
+   "url": "https://www.amazon.in/s?k=small+steel+bowl",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use steel bowls or glasses from the kitchen, placed on a towel."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and the worksheets",
+   "kind": "print",
+   "why": "To print the 24 game cards and the score sheet on card or paper. A page costs about Rs 2 to 5 at any print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand on small pieces of paper, with the question on one side and the answer on the other."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

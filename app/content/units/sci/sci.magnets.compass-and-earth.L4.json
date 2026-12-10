@@ -3,7 +3,7 @@
  "title": "The Earth is a magnet: how a floating needle finds north, what fools it, and who else can read the Earth's field",
  "level": 4,
  "summary": {
-  "text": "Float a magnetised needle on water, and it swings round to point north and south. But the needle does not sail towards the north side of the bowl. So what is turning it, and from where? In this lesson you make a compass from a needle and test what it really responds to. Then you follow the answer down to the liquid iron deep inside the Earth, back through rocks that have recorded the Earth's magnetism for millions of years, and out to bacteria, birds and turtles who read it too.",
+  "text": "Float a magnetised needle on water, and it swings round to point north and south. But the needle does not sail towards the north side of the bowl. So what is turning it, and from where? In this lesson you make a compass from a needle and test what it really responds to. Then you follow the answer down to the liquid iron deep inside the Earth. You go back through rocks that have recorded the Earth's magnetism for millions of years. Last you go out to bacteria, birds and turtles who sense the field too.",
   "art": "A steel bowl of water with a needle floating on a small leaf, pointing along a dotted north-south line, and a faint drawing of the Earth with curved field lines behind it."
  },
  "intro": {
@@ -41,7 +41,7 @@
    "concept": "A compass is a small, light magnet with almost no friction holding it",
    "status": "defined",
    "definition": "A compass is an instrument with a light magnet, called the needle, balanced so that it can turn freely. The needle comes to rest along the north-south line.",
-   "description": "A compass is that same free magnet, made small enough to carry. Its needle is a thin, light magnet. It sits on a sharp point, or floats in liquid, so that almost nothing holds it back. One end is painted or shaped so you know which end seeks north. The card under the needle has the directions printed on it. To use it, you hold it flat and still, wait for the needle to settle, and turn the case until the letter N sits under the needle's north end. The needle did not move to find north. You turned the card to match the needle.",
+   "description": "A compass is that same free magnet, made small enough to carry. Its needle is a thin, light magnet. It sits on a sharp point, or floats in liquid, so that almost nothing holds it back. One end is painted or shaped so you know which end seeks north. The card under the needle has the directions printed on it. To use it, hold it flat and still, and wait for the needle to settle. Then turn the case until the letter N sits under the needle's north end. The needle did not move to find north. You turned the card to match the needle.",
    "examples": [
     "Many hiking compasses are filled with oil, which stops the needle swinging for a long time before it settles.",
     "A compass held on a slope sticks, because the needle rubs against the case.",
@@ -61,7 +61,7 @@
     "A weak fridge magnet works, but may need 60 strokes or more.",
     "Use a steel, glass or plastic bowl. Keep the magnet you stroked with at least two big steps away while you test.",
     "A straightened steel paper clip or a safety pin works in place of a needle. A copper or aluminium wire will not, because those metals cannot be made into magnets this way.",
-    "If the needle drifts to the edge of the bowl and sticks there, add a drop of dish soap to the water, or use a wider bowl."
+    "If the needle drifts to the edge of the bowl and sticks there, use a wider bowl. A drop of dish soap in the water also helps."
    ],
    "perspectives": [],
    "one_view": "This is a method, and it works the same way for anyone who follows the steps.",
@@ -72,7 +72,7 @@
    "concept": "People in China floated magnetised needles about a thousand years ago",
    "status": "defined",
    "definition": "A lodestone is a piece of the iron-rich rock magnetite that is a magnet as it comes out of the ground. The first compasses were made with lodestones.",
-   "description": "What you just did was written down in China about a thousand years ago. Some rocks are magnets as they come out of the ground. They are called lodestones. Chinese makers found that a lodestone free to turn settled along one line, and at first they used this for choosing how to place buildings and graves. Later they rubbed iron needles on lodestones and floated them or hung them from silk threads. By about 1100 CE, sailors in China were using such needles at sea when clouds hid the Sun and stars. The idea reached the Arab world and Europe within about a hundred years.",
+   "description": "What you just did was written down in China about a thousand years ago. Some rocks are magnets as they come out of the ground. They are called lodestones. Chinese makers found that a lodestone free to turn settled along one line. At first they used this to choose how to place buildings and graves. Later they rubbed iron needles on lodestones and floated them or hung them from silk threads. By about 1100 CE, sailors in China were using such needles at sea when clouds hid the Sun and stars. The idea reached the Arab world and Europe within about a hundred years.",
    "examples": [
     "The Sanskrit name for a magnet, ayaskanta, means roughly 'loved by iron'. The Tamil word is kaantham.",
     "A Chinese compass was called a 'south-pointing needle'. North and south are one line, so either end can be the one you name.",
@@ -85,7 +85,7 @@
     },
     {
      "who": "Zhu Yu, a Chinese writer, in about 1119 CE",
-     "explanation": "He recorded that ship pilots looked at the stars by night and the Sun by day, and at the south-pointing needle when the sky was dark with cloud."
+     "explanation": "He recorded that ship pilots looked at the stars by night and the Sun by day. When the sky was dark with cloud, they looked at the south-pointing needle."
     },
     {
      "who": "Historians of science today",
@@ -114,7 +114,7 @@
    "concept": "The Earth turns the needle but does not drag it north",
    "status": "defined",
    "definition": "In an even magnetic field, the two poles of a magnet are pushed in opposite directions with equal strength. The magnet turns to line up with the field and is not moved along.",
-   "description": "Watch your floating needle again. It turns to face north. Does it then sail to the north side of the bowl? It does not. Here is why. The Earth's field pushes the needle's north pole northwards. It pushes the needle's south pole southwards, just as hard. Two equal pushes in opposite directions, on the two ends of one needle, can only turn it. Once the needle lines up, the two pushes pull against each other along its length, and nothing more happens. A fridge magnet held near the bowl is different. Its field is much stronger at the near end of the needle than at the far end, so the needle turns and then also slides towards it.",
+   "description": "Watch your floating needle again. It turns to face north. Does it then sail to the north side of the bowl? It does not. Here is why. The Earth's field pushes the needle's north pole northwards. It pushes the needle's south pole southwards, just as hard. Two equal pushes in opposite directions, on the two ends of one needle, can only turn it. Once the needle lines up, the two pushes pull against each other along its length, and nothing more happens. A fridge magnet held near the bowl is different. Its field is much stronger at the near end of the needle than at the far end. So the needle turns, and then it also slides towards the magnet.",
    "examples": [
     "If your float creeps to the edge of the bowl, watch which edge. It goes to the nearest edge, north or not, pulled by the curved skin of the water.",
     "A weathervane is turned by the wind to face along it, and is not blown away, because it is pinned at the middle. The needle is not pinned, and still stays put.",
@@ -164,7 +164,7 @@
    "description": "Here is a puzzle. Two north poles repel each other, and a north pole is attracted to a south pole. The north pole of your needle turns towards the Arctic. So what kind of pole is up there? By the rule, it must be a south pole. The muddle comes from the names. People named the needle's end first, as 'the end that seeks north'. Only later did they learn that the Earth is a magnet. By then the name had stuck. Maps still call the place in the Arctic the North Magnetic Pole, meaning the magnetic pole that is in the north.",
    "examples": [
     "Hold the north pole of a bar magnet near the north end of your floating needle. The needle's end swings away, as two like poles do.",
-    "If the first compass makers had painted the other end of the needle, every magnet's poles would be named the other way round today, and nothing in nature would differ."
+    "Suppose the first compass makers had painted the other end of the needle. Every magnet's poles would be named the other way round today. Nothing in nature would differ."
    ],
    "perspectives": [],
    "one_view": "This is a matter of naming. Scientists agree on the physics and keep the old names because changing them would cause more confusion.",
@@ -174,7 +174,7 @@
   {
    "concept": "The Earth's field has the shape of the field of a huge bar magnet, tilted about 10 degrees",
    "status": "defined",
-   "definition": "The Earth's magnetic field is shaped much like the field of a bar magnet at the Earth's centre, tilted about 10 degrees from the line the Earth spins round.",
+   "definition": "The Earth's magnetic field is shaped much like the field of a bar magnet at the Earth's centre. That imagined magnet is tilted about 10 degrees from the line the Earth spins round.",
    "description": "What is the whole shape of the field your needle sits in? Sprinkle iron filings round a bar magnet, and they form curved lines from one pole to the other. Compasses carried all over the Earth trace the same pattern. The lines leave the ground near the Antarctic, curve high over the equator, and enter the ground near the Arctic. It is as if a bar magnet sat at the Earth's centre. This imagined magnet is tilted about 10 degrees away from the axis, the line the Earth spins round. So the magnetic poles and the poles on a globe are in different places.",
    "examples": [
     "The North Magnetic Pole is in the Arctic Ocean, hundreds of kilometres from the North Pole on a globe.",
@@ -200,7 +200,7 @@
    "definition": "The Earth's magnetic field is made by electric currents in the liquid iron of the outer core. This process is called the geodynamo.",
    "description": "So is there a giant magnet down there? There cannot be. Iron stops being a magnet when it is heated above about 770 degrees Celsius. The Earth's centre is at several thousand degrees. Instead, the deep part of the Earth called the outer core is liquid iron, mixed with some nickel. Heat from below keeps this liquid churning, and the Earth's spin twists the flow into spirals. Moving liquid metal carries electric currents. Electric currents make magnetic fields. That field in turn helps to drive the currents. This self-keeping process is called the geodynamo. The broad idea is accepted. The details are still being worked out.",
    "examples": [
-    "The outer core begins about 2,900 kilometres below your feet, deeper than the distance from Kanyakumari to Delhi.",
+    "The outer core begins about 2,900 kilometres below your feet, about as far down as the road from Kanyakumari to Delhi is long.",
     "The liquid iron moves slowly, at something like the pace of a snail, but there is a vast amount of it.",
     "The Moon has no churning liquid iron core of this kind today, and has no field like the Earth's. A compass would be of no use there."
    ],
@@ -246,7 +246,7 @@
    "definition": "Dip, or inclination, is the angle between the Earth's magnetic field and level ground. It is zero at the magnetic equator and 90 degrees at the magnetic poles.",
    "description": "A compass needle is kept level, so it shows only half of the story. The Earth's field lines also tilt into the ground. A needle hung so it can swing up and down, as well as round, shows this. Near the magnetic poles such a needle points almost straight down. At the magnetic equator it lies level. This angle is called dip. The magnetic equator crosses the southern tip of India. In northern India the dip is roughly 45 degrees. So the field in your room in Delhi points north and also steeply downwards. In Thiruvananthapuram it runs almost level.",
    "examples": [
-    "India's first rocket station was built in 1963 at Thumba, near Thiruvananthapuram, because Thumba lies very close to the magnetic equator. Scientists wanted to study the electric currents that flow high in the air there.",
+    "India's first rocket station began at Thumba, near Thiruvananthapuram, in 1963. Thumba lies very close to the magnetic equator. Scientists wanted to study the electric currents that flow high in the air there.",
     "Compass makers put a tiny weight on one end of the needle to keep it level. A compass made for Europe can stick or tilt in Australia.",
     "At the North Magnetic Pole a level compass needle has nothing to line up with, and wanders."
    ],
@@ -277,7 +277,7 @@
   {
    "concept": "The Earth's field has flipped many times, so that a compass would have pointed south",
    "status": "defined",
-   "definition": "A magnetic reversal is a change in which the Earth's north and south magnetic poles swap places. The last full reversal was about 7.8 lakh years ago.",
+   "definition": "A magnetic reversal is a change in which the Earth's north and south magnetic poles swap places. Reversals have happened many times.",
    "description": "When scientists read this diary of rocks, they found something nobody expected. In many old lava flows the magnetism points the opposite way to today's field. The rocks did not turn over. The field did. Many times in the Earth's past, the north and south magnetic poles have swapped places. During those times, the north end of a compass needle would have pointed to the Antarctic. The last full swap was about 7.8 lakh years ago. The swaps come at uneven gaps, sometimes a few lakh years apart and sometimes tens of lakhs. Each one takes a few thousand years to complete.",
    "examples": [
     "The sea floor on either side of the long undersea ridges has stripes of rock magnetised one way and then the other, matching on both sides. They formed as new sea floor cooled and spread during one flip after another.",
@@ -330,7 +330,7 @@
    "examples": [
     "Each crystal is far smaller than a bacterium, and a chain may hold about 10 to 20 of them.",
     "Even after such a bacterium dies, the body still turns to line up with a magnet, because the chain of crystals is still there.",
-    "A drop of pond mud under a microscope, with a magnet beside it, shows them gathering at one edge of the drop."
+    "A drop of pond mud under a microscope, with a magnet beside it, shows them gathering at one edge of the drop. Is such a bacterium alive, and a needle not? Science has no final definition of life, only working ideas."
    ],
    "perspectives": [
     {
@@ -339,7 +339,7 @@
     },
     {
      "who": "Biologists who study these bacteria",
-     "explanation": "The turning is done by the field, as with any needle. The bacterium does the swimming, and also senses oxygen and chooses when to go forwards or back. So the magnet sets the line, and the living cell decides how to use it."
+     "explanation": "The turning is done by the field, as with any needle. The bacterium does the swimming, and she also senses oxygen and switches between going forwards and back. So the field sets the line, and the living cell does the rest."
     }
    ],
    "art": "A single rod-shaped bacterium with a whip-like tail and a neat chain of dark crystals inside, lined up along a slanting field line that leads down into mud.",
@@ -349,7 +349,7 @@
    "concept": "Birds and sea turtles sense the Earth's field, and how they do it is still argued over",
    "status": "debated",
    "definition": "Many animals who travel long distances respond to the Earth's magnetic field. Scientists have two main ideas for how the sensing works, and neither is proven.",
-   "description": "Larger animals use the field too. European robins kept in a cage at migration time hop towards the side that faces their travel direction. Turn the magnetic field round the cage with coils of wire, and the robins turn with it. Young loggerhead sea turtles in a tank change their swimming direction when the field around the tank is changed to match a different part of the ocean. So these animals sense the field. But no one has found the sensor for certain. There are two leading ideas, and the two may both be true in different animals.",
+   "description": "Larger animals use the field too. European robins kept in a cage at migration time hop towards the side that faces their travel direction. Turn the magnetic field round the cage with coils of wire, and the robins turn with it. Young loggerhead sea turtles in a tank change their swimming direction. This happens when the field around the tank is changed to match a different part of the ocean. So these animals sense the field. But no one has found the sensor for certain. There are two leading ideas, and the two may both be true in different animals.",
    "examples": [
     "Robins use the dip of the field, and not which end is north. They can tell 'towards the pole' from 'towards the equator', and that is enough for their journey.",
     "Olive ridley turtles return in tens of thousands to the same beaches in Odisha to lay eggs. Whether they find their way by the Earth's field is not yet known.",
@@ -388,7 +388,7 @@
    "perspectives": [
     {
      "who": "Scientists working with the MAVEN spacecraft at Mars, since 2014",
-     "explanation": "Mars lost its global magnetic field about 400 crore years ago. MAVEN measured the Sun's stream carrying away Mars's thin air today. The loss was probably far faster when the Sun was young. This supports the idea that a field protects air."
+     "explanation": "Mars lost its global magnetic field about four billion years ago. MAVEN measured the Sun's stream carrying away Mars's thin air today. The loss was probably far faster when the Sun was young. This supports the idea that a field protects air."
     },
     {
      "who": "Herbert Gunell and colleagues, in a study of 2018",
@@ -404,7 +404,7 @@
    "definition": "A magnetic field is described by a direction and a strength at every point in space. Physics treats the field as one of the basic things in nature, and has no account of what it is made of.",
    "description": "All through this lesson the needle has answered to something in empty space, with no thing there to see. Scientists call it a field. They can measure its direction and strength at any point, and predict what a needle will do to many decimal places. But what is a field? It is not made of air, because it works in empty space. Physics today does not explain a field as being made of anything simpler. It takes fields as basic, and builds everything else, including particles, out of them. So the working answer is solid, and the final answer is missing. What do you think is there, in the space round your needle?",
    "examples": [
-    "Your needle works the same inside a sealed jar with the air pumped out.",
+    "A needle hung from a thread works the same inside a sealed jar with the air pumped out.",
     "Light, radio waves and the heat you feel from the Sun are all travelling ripples in electric and magnetic fields."
    ],
    "perspectives": [
@@ -432,7 +432,7 @@
   },
   {
    "text": "An electric current flows high in the air above the magnetic equator each day, and passes over southern India.",
-   "evidence": "Instruments on the ground near the magnetic equator show a much larger daily wobble of the field than instruments elsewhere. Rockets launched from Thumba from 1963 onwards carried instruments through the current and measured it directly."
+   "evidence": "Near the magnetic equator, ground instruments record a much bigger daily wobble of the field than elsewhere. From 1963, rockets launched from Thumba carried instruments up through the current and measured it directly."
   },
   {
    "text": "Other planets have magnetic fields, and they differ greatly.",
@@ -451,8 +451,8 @@
   {
    "claim": "Grazing cattle and deer line their bodies up with the Earth's magnetic field.",
    "who": "Sabine Begall, Hynek Burda and colleagues, in 2008",
-   "for": "They looked at satellite photos of more than 8,000 cattle in many countries and reported that the animals tended to stand along the magnetic north-south line. They later reported that the effect vanished under high-voltage power lines, which disturb the field.",
-   "against": "A second team examined similar photos in 2011 and found no such alignment. They pointed out that in a photo it is hard to tell a cow's head from her tail, and that wind and Sun also turn grazing animals.",
+   "for": "They studied satellite photos of more than 8,000 cattle in many countries. The cattle tended to stand along the magnetic north-south line. The team later reported that this effect vanished under high-voltage power lines. Those lines disturb the field.",
+   "against": "A second team examined similar photos in 2011 and found no such alignment. They pointed out that in a photo it is hard to tell a cow's head from her tail. They added that wind and Sun also turn grazing animals.",
    "status": "debated",
    "context": "This is a real disagreement about evidence. It shows how hard it is to prove that an animal senses something that we do not notice."
   },
@@ -460,7 +460,7 @@
    "claim": "People can sense the Earth's magnetic field.",
    "who": "Robin Baker in the 1980s, and Connie Wang and Joseph Kirschvink's team in 2019",
    "for": "Baker reported that blindfolded students driven away from home could point back better than chance. The 2019 team found a change in brain waves when the field around a seated person was turned.",
-   "against": "Other teams could not repeat Baker's results. The 2019 result has not yet been repeated widely, and a brain response that the person does not notice is not the same as a sense the person can use.",
+   "against": "Other teams could not repeat Baker's results. The 2019 result has not yet been repeated widely. Also, a brain response that the person does not notice is not the same as a sense the person can use.",
    "status": "minority",
    "context": "Most scientists remain unconvinced. The question is open, and newer instruments may settle it."
   },
@@ -468,14 +468,14 @@
    "claim": "A compass needle is attracted by the Pole Star, or by mountains of lodestone in the far north.",
    "who": "Many European scholars before 1600, including Petrus Peregrinus in 1269 CE, who pointed to the poles of the sky",
    "for": "The needle points towards the part of the sky that the stars turn round. Lodestone attracts iron, so a great mass of lodestone in the north seemed a simple cause.",
-   "against": "The needle dips into the ground, and more steeply the further north you go, which a star or a far mountain cannot explain. William Gilbert's ball of lodestone copied every behaviour of the compass. No lodestone mountain was found.",
+   "against": "The needle dips into the ground, and the dip grows steeper the further north you go, which a star or a far mountain cannot explain. William Gilbert's ball of lodestone copied every behaviour of the compass. No lodestone mountain was found.",
    "status": "rejected",
    "context": "This old idea is here because it was reasonable, and because the evidence that overturned it, the dip, is something a child can understand."
   }
  ],
  "big_questions": [
   {
-   "q": "Your needle turned north but did not sail north. So is the needle pointing at a faraway place, or is it showing you something about the spot where it floats?",
+   "q": "Your needle turned north but did not sail north. So is the needle pointing at a faraway place, or is it showing you the magnetism of the spot where it floats?",
    "kind": "deep",
    "hint": "Think about what happened when you brought a spoon near, and whether the Arctic had changed at that moment."
   },
@@ -521,7 +521,7 @@
   "read_aloud": true,
   "note": "A made-up story set on a beach in Chennai, Tamil Nadu. The people are imagined. What is real: volunteers in Chennai walk the beaches at night in the nesting season to protect olive ridley turtle eggs and release the hatchlings. Hatchlings on a beach head for the brightest low horizon, which on a dark beach is the sea. Tank experiments by Kenneth Lohmann and colleagues showed that young loggerhead turtles respond to the Earth's magnetic field once at sea. It is not yet known how far olive ridleys use the field. Nobody knows what it is like to be a turtle.",
   "text": [
-   "The turtle walk began at eleven at night, long after the chaat stalls on the beach had shut. Thenmozhi, who was ten, carried her needle compass in a steel tiffin box with a little water in it. The needle lay on a round of banana leaf. Her cousin Imran, who was eight, carried the torch with red paper taped over it.",
+   "The turtle walk began at eleven at night, long after the chaat stalls on the beach had shut. Thenmozhi, who was ten, carried her needle compass in a plastic tiffin box with a little water in it. The needle lay on a round of banana leaf. Her cousin Imran, who was eight, carried the torch with red paper taped over it.",
    "'North is that way,' Thenmozhi said, for the fourth time, tilting the box towards him. 'Towards the lighthouse.'",
    "'We know,' said Imran.",
    "Selvi akka walked ahead of them. She had fished from this beach for thirty years, and now she led the volunteers who looked after the turtle hatchery, a fenced square of sand above the tide line. Tonight one nest was ready. She knelt, lifted the basket off it, and the sand was moving.",
@@ -556,7 +556,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For about five hundred years after compasses came into use, people asked what the needle was pointing at. In Europe the usual answers were the Pole Star, or a mountain of lodestone in the far north. Both were sensible guesses, because the needle does point towards the part of the sky the stars turn round. Then compass makers noticed two awkward things. The needle did not point exactly north, and the error changed from place to place. And in 1581 Robert Norman found that a balanced needle also tips downwards. In 1600 William Gilbert, a doctor in London, carved a lodestone into a ball and moved a small needle over it. The needle pointed and dipped just as compasses do across the Earth. He concluded that the Earth is itself the magnet. In the 1830s the German mathematician Carl Friedrich Gauss measured the field's strength and showed by calculation that nearly all of it comes from inside the Earth. In 1936 the Danish scientist Inge Lehmann found from earthquake waves that the Earth's liquid core has a solid centre. In the 1940s Walter Elsasser and Edward Bullard explained how churning liquid iron could make the field.",
+  "story": "For about five hundred years after compasses came into use, people asked what the needle was pointing at. In Europe the usual answers were the Pole Star, or a mountain of lodestone in the far north. Both were sensible guesses, because the needle does point towards the part of the sky the stars turn round. Then compass makers noticed two awkward things. The needle did not point exactly north, and the error changed from place to place. And in 1581 Robert Norman found that a balanced needle also tips downwards. In 1600 William Gilbert, a doctor in London, carved a lodestone into a ball and moved a small needle over it. The needle pointed and dipped just as compasses do across the Earth. He concluded that the Earth is itself the magnet. In the 1830s the German mathematician Carl Friedrich Gauss measured the field's strength. He showed by calculation that nearly all of it comes from inside the Earth. In 1936 the Danish scientist Inge Lehmann found from earthquake waves that the Earth's liquid core has a solid centre. In the 1940s Walter Elsasser and Edward Bullard explained how churning liquid iron could make the field.",
   "who": "Robert Norman, William Gilbert, Carl Friedrich Gauss, Inge Lehmann, Walter Elsasser, Edward Bullard",
   "when": "1581 to the 1950s",
   "wrong_idea": "People held that the needle was attracted by the Pole Star or by a lodestone mountain in the far north. It was believable because the needle points towards the still point of the turning sky, and because lodestones were known to attract iron. The dip of the needle into the ground showed that the cause was below, and not above or far away."
@@ -566,19 +566,19 @@
   "deep_truth": {
    "truth": "In the Floating Needle Test, the needle turned to face north but did not sail to the north side of the bowl. When you brought a spoon near, the needle left north and faced the spoon. So the needle was never reaching out to a faraway pole. It was showing the magnetism of the spot where it floated. What looks like pointing at a distant place is the needle answering to what is right here.",
    "habit": "We say 'the compass points to the North Pole', as if a string ran from the needle to a place thousands of kilometres away. That picture puts the cause far off and makes the space in between empty. The test shows the cause is the field in the bowl itself, and that the space is not empty.",
-   "evidence": "Two results from the test: the float turned without travelling north, and the needle's direction changed when a spoon or a magnet came near, though nothing in the Arctic had changed."
+   "evidence": "Two results from the test. The float turned without travelling north. The needle's direction changed when a spoon or a magnet came near, though nothing in the Arctic had changed."
   },
   "three": {
    "who_am_i": "Something fills the room you are sitting in that you cannot see, hear or feel, and a needle shows it is there. Your senses give you part of what is around you. Knowing that, you can hold what you sense as a part and not the whole.",
-   "what_is_life": "A bacterium, a robin and a turtle each read the same field in their own way, and each finds a way to live by it. Living beings are joined to the planet by more threads than the ones people notice. Life is not sitting on the Earth. Life is in conversation with the Earth, down to the iron at the centre.",
+   "what_is_life": "A bacterium, a robin and a turtle each read the same field in their own way, and each finds a way to live by it. Living beings are joined to the planet by more threads than the ones people notice. Life is not sitting on the Earth. Life is joined to the Earth, down to the iron at the centre.",
    "what_is_this_world": "The field that turns your needle is made by iron moving 2,900 kilometres below you, and it reaches far out into space. It is one thing, present everywhere at once, and it leaves its record in every cooling rock. The world has parts that are not objects at all, and that touch everything."
   },
-  "thread": "The needle taught one plain thing: what it does depends on the whole field at its own spot, and that field is the sum of the Earth and every magnet and piece of iron nearby. No needle answers to itself alone. The same field passes through you as you read this. It is a fact of physics that the world is filled with fields that have no edges and belong to no single thing. Consciousness is the ground from which fields, needles and those who watch them all arise. Many scientists accept the physics and do not take this last step. Their view is given below.",
+  "thread": "The needle taught one plain thing. What it does depends on the whole field at its own spot. That field is the sum of the Earth and every magnet and piece of iron nearby. No needle answers to itself alone. The same field passes through you as you read this. It is a fact of physics that the world is filled with fields that have no edges and belong to no single thing. Consciousness is the ground from which fields, needles and those who watch them all arise. Many scientists accept the physics and do not take this last step. Their view is given below.",
   "teachings": [
    {
     "source": "Chandogya Upanishad 6.13",
     "teaching": "A father asks his son Shvetaketu to put salt in water and return the next day. The salt cannot be seen or picked out. But the water tastes of salt at the top, in the middle and at the bottom. The father says that the finest essence of everything is present in the same way, unseen and everywhere.",
-    "link": "The teaching is about the ground of all things, and not about magnets. The lesson offers a small picture of its shape. The field in your room cannot be seen or picked out, yet the needle finds it at every spot you test, just as the tongue finds the salt in every sip."
+    "link": "The teaching is about the ground of all things, and not about magnets. The lesson offers a small picture of its shape. The field in your room cannot be seen or picked out. Yet the needle finds it at every spot you test, just as the tongue finds the salt in every sip."
    },
    {
     "source": "Aristotle, 'On the Soul', book 1, chapter 2, reporting the view of Thales of Miletus, about 600 BCE",
@@ -586,14 +586,14 @@
     "link": "Thales saw a stone move iron without touching it and refused to call the stone dead matter. Science now explains the movement by fields, and does not need a soul in the stone. But the question he asked is still open: where should the line between living and non-living things be drawn, and is there one?"
    },
    {
-    "source": "The Avatamsaka Sutra, the image of Indra's net",
+    "source": "The Avatamsaka tradition of Buddhism, the image of Indra's net",
     "teaching": "A great net stretches in every direction, with a jewel at each knot. Each jewel reflects every other jewel, so that the whole net can be seen in any one.",
     "link": "Your floating needle lined up with a field made by all the moving iron in the Earth's core, and by the spoon beside the bowl. One small needle showed the sum of everything magnetic around it. The image was made to teach how all things depend on each other. The needle is one modest case."
    }
   ],
   "science": [
    {
-    "text": "The Earth's magnetic field is a single connected thing that fills the planet and the space around it, and it is made by motion in the liquid outer core.",
+    "text": "The Earth's magnetic field is a single connected thing that fills the planet and the space around it. It is made by motion in the liquid outer core.",
     "status": "settled"
    },
    {
@@ -608,8 +608,8 @@
   "practice": {
    "title": "Sit in the field",
    "mins": 3,
-   "say": "Set the needle compass on the floor and let it settle. Sit beside it facing the same way the needle points. Say: 'Close your eyes. The thing that turned the needle is passing through you too, from your back to your front and slanting down into the floor. You cannot feel it. Sit for ten slow breaths knowing it is there.' Afterwards ask: 'What else might be here that we have no needle for?'",
-   "kid": "Let your needle compass settle. Sit beside it and face the way it points. Close your eyes. The same thing that turned the needle is going through you right now, and into the floor. You cannot feel it. Take ten slow breaths, knowing it is there. Then ask yourself: what else might be here that I have no needle for?"
+   "say": "Set the needle compass on the floor and let it settle. Sit beside it facing the same way the needle points. Say: 'Close your eyes. The thing that turned the needle is passing through you too. It goes from your back to your front and slants down into the floor. You cannot feel it. Sit for ten slow breaths knowing it is there.' Afterwards ask: 'What else might be here that we have no needle for?'",
+   "kid": "Let your needle compass settle. Sit beside it and face the way it points. Close your eyes. The same thing that turned the needle is going through you right now. It goes into the floor. You cannot feel it. Take ten slow breaths, knowing it is there. Then ask yourself: what else might be here that I have no needle for?"
   },
   "ask": [
    "The needle showed you something in the room that none of your senses could find. How would you know if there were other things like that?",
@@ -675,13 +675,2326 @@
    "Hert and others, 2011, as the team that did not find cattle alignment.",
    "Mars lost its global field about 400 crore years ago, and Venus's air is about 90 times denser than the Earth's at the ground.",
    "The red aurora recorded from Hanle, Ladakh, in May 2024 (check the Indian Institute of Astrophysics announcement).",
-   "The Vaisheshika Sutra passage on the needle and the magnet being moved by 'adrishta' is in book 5 (commonly numbered 5.1.15; check a printed edition).",
+   "The Vaisheshika Sutra passage on the needle and the magnet being moved by 'adrishta' is in book 5 (commonly numbered 5.1.15, check a printed edition).",
    "Aristotle's report of Thales and the lodestone is in 'On the Soul', book 1, chapter 2 (405a).",
    "Colaba observatory's magnetic record began in the 1840s and moved to Alibag in 1904 (check the Indian Institute of Geomagnetism).",
    "Iron stops being a magnet above about 770 degrees Celsius, and the outer core begins about 2,900 kilometres down."
   ],
   "flashcard_words": [
-   "magnet", "pole", "north-seeking pole", "compass", "needle", "friction", "magnetise", "lodestone", "magnetite", "magnetic field", "field lines", "attract", "repel", "deviation", "axis", "true north", "magnetic north", "North Magnetic Pole", "declination", "dip (inclination)", "magnetic equator", "outer core", "inner core", "geodynamo", "electric current", "lava", "mineral", "reversal", "sea floor spreading", "South Atlantic Anomaly", "satellite", "bacterium", "crystal", "migration", "protein", "electron", "charged particle", "aurora", "atmosphere", "observatory"
+   "magnet",
+   "pole",
+   "north-seeking pole",
+   "compass",
+   "needle",
+   "friction",
+   "magnetise",
+   "lodestone",
+   "magnetite",
+   "magnetic field",
+   "field lines",
+   "attract",
+   "repel",
+   "deviation",
+   "axis",
+   "true north",
+   "magnetic north",
+   "North Magnetic Pole",
+   "declination",
+   "dip (inclination)",
+   "magnetic equator",
+   "outer core",
+   "inner core",
+   "geodynamo",
+   "electric current",
+   "lava",
+   "mineral",
+   "reversal",
+   "sea floor spreading",
+   "South Atlantic Anomaly",
+   "satellite",
+   "bacterium",
+   "crystal",
+   "migration",
+   "protein",
+   "electron",
+   "charged particle",
+   "aurora",
+   "atmosphere",
+   "observatory"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Magnet",
+   "meaning": "A piece of iron or steel, or a rock, that pulls on iron and has two ends called poles.",
+   "example": "A fridge magnet sticks to a steel fridge door.",
+   "art": "A bar magnet with two ends marked and a pin hanging from one end."
+  },
+  {
+   "term": "Pole",
+   "meaning": "One of the two ends of a magnet where its pull is strongest.",
+   "example": "A bar magnet has a pole at each end.",
+   "art": "A bar magnet with its two end regions shaded."
+  },
+  {
+   "term": "North-seeking pole",
+   "meaning": "The end of a magnet that swings round to point north when the magnet is free to turn.",
+   "example": "The marked end of a floating needle that always settles towards the north.",
+   "art": "A floating needle with one end marked and an arrow towards the north."
+  },
+  {
+   "term": "Compass",
+   "meaning": "A small instrument with a light magnet that turns freely and settles along the north-south line.",
+   "example": "A hiker holds a compass flat and waits for the needle to stop.",
+   "art": "A round compass case held flat with its needle at rest."
+  },
+  {
+   "term": "Needle",
+   "meaning": "The thin, light magnet inside a compass, or a steel sewing needle that has been made into a magnet.",
+   "example": "A sewing needle floating on a leaf can be a compass needle.",
+   "art": "A steel sewing needle resting on a floating bottle cap in a bowl."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two surfaces that slows or stops movement.",
+   "example": "A needle lying on a table does not turn because of friction with the table.",
+   "art": "A needle rubbing against a rough table with small arrows pointing backwards."
+  },
+  {
+   "term": "Magnetise",
+   "meaning": "To turn a piece of iron or steel into a magnet.",
+   "example": "Stroking a needle with a magnet many times in one direction magnetises it.",
+   "art": "A magnet stroking along a needle from the eye to the point."
+  },
+  {
+   "term": "Lodestone",
+   "meaning": "A piece of the rock magnetite that is a magnet as it comes out of the ground.",
+   "example": "The first compasses in China were made with lodestones.",
+   "art": "A dark rock with small iron pins sticking to it."
+  },
+  {
+   "term": "Magnetite",
+   "meaning": "A dark rock rich in iron that can be a natural magnet.",
+   "example": "A lodestone is a piece of magnetite.",
+   "art": "A black, heavy rock with a few paper clips clinging to it."
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The space around a magnet where it can turn or pull other magnets.",
+   "example": "A floating needle turns in the Earth's magnetic field.",
+   "art": "A bar magnet with curved lines drawn from one pole to the other."
+  },
+  {
+   "term": "Field lines",
+   "meaning": "Curved lines drawn to show which way a magnetic field points.",
+   "example": "Iron filings round a bar magnet settle along field lines.",
+   "art": "Curved lines looping from the north pole of a bar magnet to its south pole."
+  },
+  {
+   "term": "Attract",
+   "meaning": "To pull towards.",
+   "example": "The north pole of one magnet attracts the south pole of another.",
+   "art": "Two magnets with unlike poles close together, with arrows pointing towards each other."
+  },
+  {
+   "term": "Repel",
+   "meaning": "To push away.",
+   "example": "Two north poles repel each other.",
+   "art": "Two magnets with like poles close together, with arrows pointing away from each other."
+  },
+  {
+   "term": "Deviation",
+   "meaning": "The error that a ship's own steel adds to its compass.",
+   "example": "Sailors keep a card of corrections for the deviation of their ship.",
+   "art": "A ship's compass with a small arrow showing a push from the ship's steel."
+  },
+  {
+   "term": "Axis",
+   "meaning": "The imaginary line through the Earth that the Earth spins round.",
+   "example": "The Earth spins round its axis once each day.",
+   "art": "A globe with a pole stuck through it from top to bottom."
+  },
+  {
+   "term": "True north",
+   "meaning": "The direction towards the North Pole on a globe, which is the top of the axis.",
+   "example": "A map's upward direction points to true north.",
+   "art": "A globe with a line running to the North Pole."
+  },
+  {
+   "term": "Magnetic north",
+   "meaning": "The direction in which a compass needle points.",
+   "example": "A needle points to magnetic north, which is a little different from true north.",
+   "art": "A compass needle pointing slightly to one side of a line to the North Pole."
+  },
+  {
+   "term": "North Magnetic Pole",
+   "meaning": "The place in the Arctic where the Earth's field points straight down.",
+   "example": "The North Magnetic Pole is in the Arctic Ocean, away from the North Pole.",
+   "art": "A map of the Arctic with two marked points close to each other."
+  },
+  {
+   "term": "Declination",
+   "meaning": "The angle between true north and magnetic north at a place.",
+   "example": "Good trekking maps print the declination for their area.",
+   "art": "Two lines from one point, one to true north and one to magnetic north, with an angle marked."
+  },
+  {
+   "term": "Dip",
+   "meaning": "The angle between the Earth's magnetic field and the level ground.",
+   "example": "A needle that can swing up and down tips steeply down near a magnetic pole.",
+   "art": "A needle tipped at an angle to a level line."
+  },
+  {
+   "term": "Magnetic equator",
+   "meaning": "The line round the Earth where the field runs level with the ground.",
+   "example": "The magnetic equator passes across the south of India.",
+   "art": "A globe with a dotted line round its middle."
+  },
+  {
+   "term": "Outer core",
+   "meaning": "The deep layer of liquid iron, mixed with some nickel, that lies inside the Earth.",
+   "example": "Currents in the outer core make the Earth's magnetic field.",
+   "art": "A slice of the Earth with the outer core marked as a thick liquid layer."
+  },
+  {
+   "term": "Inner core",
+   "meaning": "The solid ball of iron at the very centre of the Earth.",
+   "example": "The inner core lies inside the liquid outer core.",
+   "art": "A small solid ball in the middle of the Earth's layers."
+  },
+  {
+   "term": "Geodynamo",
+   "meaning": "The process in which moving liquid iron in the Earth's outer core makes the magnetic field.",
+   "example": "The geodynamo keeps the Earth's field going.",
+   "art": "Spiralling arrows in a liquid layer round a small solid ball."
+  },
+  {
+   "term": "Electric current",
+   "meaning": "A flow of electric charge, such as in a wire or in liquid metal.",
+   "example": "A current in a wire makes a small magnetic field round it.",
+   "art": "A wire joined to a cell with arrows showing the flow."
+  },
+  {
+   "term": "Lava",
+   "meaning": "Melted rock that has come out on the Earth's surface.",
+   "example": "Deccan lava poured out over a large part of India.",
+   "art": "Glowing lava flowing down the side of a mountain."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A solid natural material of one kind that makes up rocks.",
+   "example": "Magnetite is a mineral that is rich in iron.",
+   "art": "A few different coloured crystals sitting on a rock."
+  },
+  {
+   "term": "Reversal",
+   "meaning": "A change in which the Earth's north and south magnetic poles swap places.",
+   "example": "The Earth's field has reversed many times in its past.",
+   "art": "Two globes with the field arrows pointing opposite ways."
+  },
+  {
+   "term": "Sea floor spreading",
+   "meaning": "The way new rock forms along a ridge on the sea bed and the old rock moves away on both sides.",
+   "example": "Stripes of rock magnetised one way and the other lie on both sides of a ridge.",
+   "art": "A ridge on the sea bed with striped bands going away on each side."
+  },
+  {
+   "term": "South Atlantic Anomaly",
+   "meaning": "A large patch over the South Atlantic Ocean where the Earth's field is weaker than usual.",
+   "example": "Satellites passing over it get more faults in their electronics.",
+   "art": "A map of the world with a blob of weak field over the South Atlantic."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "An object that goes round the Earth in space.",
+   "example": "The Swarm satellites measure the Earth's magnetic field from space.",
+   "art": "A small spacecraft with panels orbiting the Earth."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A living being made of one tiny cell. More than one are called bacteria.",
+   "example": "Some bacteria in pond mud carry a chain of tiny magnets inside them.",
+   "art": "A single tiny rod-shaped cell with a chain of dots inside."
+  },
+  {
+   "term": "Crystal",
+   "meaning": "A tiny solid with flat faces and a regular shape.",
+   "example": "The chain in a magnetic bacterium is made of tiny magnetic crystals.",
+   "art": "A small many-sided crystal drawn very large."
+  },
+  {
+   "term": "Migration",
+   "meaning": "A long journey made each year by a bird, a turtle or another animal.",
+   "example": "Robins go on a migration in autumn and spring.",
+   "art": "A line of birds flying along a curved path across a map."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A very small working part of a living cell, made from a chain of simple units.",
+   "example": "A protein in a bird's eye may help the bird sense the magnetic field.",
+   "art": "A folded chain of beads."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A tiny particle with a negative electric charge that is found in every atom.",
+   "example": "Light can knock an electron loose in a protein in a robin's eye.",
+   "art": "A small dot with a minus sign orbiting a larger centre."
+  },
+  {
+   "term": "Charged particle",
+   "meaning": "A very small piece of matter with an electric charge.",
+   "example": "The Sun sends out a stream of fast charged particles.",
+   "art": "Small dots with plus and minus signs streaming from the Sun."
+  },
+  {
+   "term": "Aurora",
+   "meaning": "Coloured lights in the sky made when charged particles from the Sun hit the air near the poles.",
+   "example": "Auroras are seen mostly in a ring round each magnetic pole.",
+   "art": "Green and red curtains of light above a snowy landscape."
+  },
+  {
+   "term": "Atmosphere",
+   "meaning": "The layer of air round a planet.",
+   "example": "The Earth's atmosphere is held in by gravity.",
+   "art": "A thin blue band of air round a globe."
+  },
+  {
+   "term": "Observatory",
+   "meaning": "A place where people measure and record things about the Earth or the sky over many years.",
+   "example": "Observatories in India have recorded the Earth's magnetic field for well over a hundred years.",
+   "art": "A small building with a dome and instruments at a quiet site."
+  },
+  {
+   "term": "Life",
+   "meaning": "A word we use for living beings and what keeps them going. Science has no final definition of it, only working ideas.",
+   "example": "Magnetic bacteria and robins are alive, and a magnetised needle is not.",
+   "art": "A bacterium and a robin side by side, with a needle floating in a bowl beneath them."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that makes things fall and keeps planets in their orbits.",
+   "example": "A dropped spoon falls because of gravity.",
+   "art": "A spoon falling to the floor with an arrow pointing down."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much stuff something is made of.",
+   "example": "A bar of iron has more mass than a needle.",
+   "art": "A needle and an iron bar on two sides of a balance."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Floating Needle Test: what does the Earth do to a compass needle?",
+   "mins": 45,
+   "days": 1,
+   "question": "A magnetised needle floats and swings round to point north. Does the Earth turn the needle, or does it also pull the needle north? And what can fool the needle?",
+   "predict": "Before each test, guess what the needle will do and say why. Will it return to its line after a spin? Will it point the same way in three places? Will it sail to the north side of the bowl? How close must a spoon, a phone and a fridge magnet come to turn it?",
+   "fair_test": "The same needle, bowl, water and float are used every time, and only one thing changes in each test. Each test is done three times, because one try can be a fluke. The bowl is moved away from walls and metal furniture, and the other tests are done only after the first one is finished.",
+   "results_table": [
+    "Test",
+    "My guess",
+    "Try 1",
+    "Try 2",
+    "Try 3",
+    "What I found"
+   ],
+   "materials": [
+    {
+     "item": "a steel sewing needle",
+     "qty": 1,
+     "buy": "b-needles"
+    },
+    {
+     "item": "a magnet to stroke with, such as a fridge magnet or a bag-clasp magnet",
+     "qty": 1,
+     "buy": "b-magnet"
+    },
+    {
+     "item": "a plastic or glass bowl, about 15 centimetres wide, 2/3 full of water",
+     "qty": 1
+    },
+    {
+     "item": "a small piece of leaf, a plastic bottle cap or a slice of cork to float the needle on",
+     "qty": 1
+    },
+    {
+     "item": "a steel spoon",
+     "qty": 1
+    },
+    {
+     "item": "a phone",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "A needle is sharp, so a grown-up handles it with the child. Hold it by the eye and never near anyone's face. Count the needles before and after, and push the needle into a cork when it is not in use. Keep the magnets and the needle away from phones, bank cards, bus and metro cards and watches. Keep fridge magnets and the needle out of reach of children under 5. Small magnets can be swallowed and can hurt the gut.",
+   "record": "Fill in the table for every test. Mark on a sheet of paper the line the needle settles on in each place. Then write one sentence about what the Earth did to the needle, and one about what could fool it. This test cannot show you the shape of the field or what makes it. What else would you test?",
+   "context": "This is a set of four tests on a floating needle. You find out if the Earth turns the needle or pulls it, and which things nearby can fool it.",
+   "setup": [
+    {
+     "art": "A hand holding a sewing needle by its eye and a magnet being stroked from eye to point.",
+     "caption": "1. A grown-up strokes the needle from eye to point about 40 times with one end of a magnet, always in the same direction."
+    },
+    {
+     "art": "A plastic bowl of water with a floating leaf and a needle lying across it, on a wooden table.",
+     "caption": "2. Float a leaf or a bottle cap in a bowl of water, away from the edge. A grown-up lays the needle on it."
+    },
+    {
+     "art": "A top-down view of the bowl with a needle pointing along a dotted line and a curved arrow showing a spin.",
+     "caption": "3. Wait for the needle to settle. Spin it gently three times to see if it returns to the same line."
+    },
+    {
+     "art": "A ruler laid along the table from the bowl, with a spoon being brought towards it.",
+     "caption": "4. Bring a steel spoon, then a phone, then a fridge magnet slowly towards the bowl. Measure how far away each is when the needle first moves."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "A grown-up holds the needle by its eye. Stroke it from the eye to the point with one end of the magnet. Lift the magnet away at the end of each stroke. Bring it back through the air, so every stroke runs the same way. Do about 40 strokes. Put away the magnet at least two big steps from the bowl.",
+     "say": "A needle is made of steel, which can be turned into a magnet. Why do you think we stroke in only one direction?",
+     "kid": "Ask a grown-up to hold the needle. Stroke it from the eye to the point, 40 times, in one direction only.",
+     "adult": true,
+     "parent": "Handle the needle yourself. If your magnet is weak, stroke 60 times. If you have no fridge magnet, use the clasp magnet of a bag, or stroke along the magnetic strip in a fridge door seal. If the needle later will not settle, stroke it 40 more times."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Put a plastic or glass bowl on a wooden table away from walls and metal furniture, and fill it two-thirds with water. Float a leaf, a bottle cap or a cork slice in the middle, well away from the edge. A grown-up lays the needle on the float. Wait until the needle stops turning, which may take 10 to 30 seconds. Mark the end that points the same way each time with a dot of pencil on the float.",
+     "say": "Will the needle stay where it is, or will it turn? Guess first.",
+     "kid": "Set up the bowl away from metal. Ask a grown-up to lay the needle on the float. Watch it settle.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What did the needle do, and where does its marked end point?",
+       "good": [
+        "It turned slowly and stopped along one line, with the marked end pointing towards the same side each time.",
+        "It swung round and settled, like a compass."
+       ]
+      }
+     ],
+     "parent": "If the float creeps to the rim, try a wider bowl or one drop of dish soap. If the needle sticks to the float, tilt the float gently. A steel bowl can be used, but a plastic or glass bowl is safer for the test."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Test 1. Spin the float gently with a finger and let go. Do this three times. Draw a line on a sheet of paper under the bowl each time the needle settles.",
+     "say": "After you spin it, will the needle settle along a new line, or the same line as before? Why do you think so?",
+     "kid": "Spin the float three times. Does the needle settle along the same line each time?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the needle come back to the same line?",
+       "good": [
+        "Yes, it comes back to the same line each time.",
+        "It swings and settles on the same line. Something steady is turning it."
+       ]
+      }
+     ],
+     "parent": "Expected result: it returns to the same line, give or take a few degrees. If it settles somewhere new each time, move the bowl away from walls and metal furniture and stroke the needle 40 more times."
+    },
+    {
+     "id": "s4",
+     "mins": 7,
+     "do": "Test 2. Carry the bowl slowly to two other places in your home, such as another room and a balcony door. Keep it level and well away from steel. In each place, wait for the needle to settle. Look at which wall or window the marked end points towards, and draw a small picture. Then take the bowl back.",
+     "say": "Will the needle point the same way in every room? Or will each room have its own direction?",
+     "kid": "Carry the bowl to two more places. Wait. Draw what the marked end points towards.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which way did the marked end point in each place?",
+       "good": [
+        "The same way each time, such as the same side of the building.",
+        "The same way, apart from beside steel things."
+       ]
+      }
+     ],
+     "parent": "Expected result: the marked end points towards the same direction in each place, giving or taking about 10 degrees. A steel pillar, a fridge or an almirah nearby can turn it more. If the water slops, use a smaller amount of water. Keep the needle in the middle of the float."
+    },
+    {
+     "id": "s5",
+     "mins": 6,
+     "do": "Test 3. Put a bit of tape on the table at the north-pointing side of the bowl. Watch the float for a full minute. Does it sail towards the tape, or does it turn and stay near the middle? Repeat twice.",
+     "say": "The needle points north. Will the float slowly sail to the north side of the bowl? Guess first.",
+     "kid": "Watch the float for one minute. Does it move towards the north side of the bowl?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the float move towards the north side of the bowl?",
+       "good": [
+        "No. It turned and stayed near the middle.",
+        "It only turned. The Earth did not drag it north."
+       ]
+      }
+     ],
+     "parent": "Expected result: the float turns and stays near the middle. The Earth's field pushes the needle's two ends in opposite directions with equal strength, so it turns the needle and does not carry it. If the float creeps to an edge, it goes to the nearest edge, north or not, because the water curves up at the rim. Use a wider bowl."
+    },
+    {
+     "id": "s6",
+     "mins": 9,
+     "do": "Test 4. Put a ruler along the table from the bowl. Slowly bring a steel spoon towards the middle of the bowl from far away. Write the distance when the needle first leaves its line. Do this three times. Next, hold a phone flat against the outside of the bowl wall, with the screen away from the needle. Do not lay the phone on the needle or the float. Write what happens. Before the last step, take the phone, bank cards and bus or metro cards to another room. Last, bring the fridge magnet slowly towards the bowl from far away and write the distance when the needle leaves its line.",
+     "say": "Which will turn the needle from the farthest away: the steel spoon, the phone or the fridge magnet? Guess first. Why do you think so?",
+     "kid": "Bring the spoon slowly towards the bowl and measure. Then try the phone against the bowl wall. Last, try the fridge magnet. Write each distance.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which thing turned the needle from farthest away?",
+       "good": [
+        "The fridge magnet turned it from farthest.",
+        "The magnet, because its field is much stronger than the Earth's."
+       ]
+      }
+     ],
+     "parent": "Expected result: the spoon turns the needle only when it is close. Some phones nudge the needle, because a phone speaker holds a small magnet. The fridge magnet turns it from farthest, and the needle may also slide towards it. Never let the needle or the magnet touch a phone or a card."
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Look at your table. Say what the Earth did to the needle and what else turned it. Draw one needle with an arrow for each of the two pushes on its ends. Say what this test cannot tell you. Then put the needle into a cork and put the magnet away.",
+     "say": "What did the Earth do to the needle, and what did the magnet do differently? What would you test next?",
+     "kid": "Fill in the last column. Draw the needle with two arrows. Put the needle away safely.",
+     "adult": false,
+     "parent": "The Earth turns the needle but does not drag it, because its field is the same strength at both ends. A fridge magnet's field is stronger at the near end, so the needle turns and slides. This test cannot show what the field is made of or why the Earth has one.",
+     "think": "If the Earth does not pull the needle north, what does the Earth do to it?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "A direction map of your home",
+   "mins": 25,
+   "days": 1,
+   "context": "This is a way to use your floating compass to find which way each room faces. You draw a plan with a north arrow and compare it with another way of finding north.",
+   "materials": [
+    {
+     "item": "the floating-needle compass from the Floating Needle Test",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of paper or the back of a calendar",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a phone, if you have one, with its compass",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw a plan of your home, find north in two rooms, and add a north arrow to your drawing."
+    }
+   ],
+   "record": "Keep your plan of the home with a north arrow and the names of the sides, such as 'kitchen window faces east'. Write one place where the needle disagreed with another place and why.",
+   "setup": [
+    {
+     "art": "A child's drawing of a flat from above with four rooms as boxes.",
+     "caption": "1. Draw a plan of your home from above, with the rooms as boxes."
+    },
+    {
+     "art": "A bowl with a floating needle on a table beside a paper plan being turned.",
+     "caption": "2. Float the needle in the middle of one room. Draw an arrow on your plan along the needle's line and write N."
+    },
+    {
+     "art": "A plan with N, E, S and W written round it and a small sun on one side.",
+     "caption": "3. Write N, E, S and W on the plan and say which way each window faces."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 8,
+     "do": "Draw your home from above, with each room as a box. Mark the doors and windows. Keep the drawing large, on a whole sheet of paper.",
+     "say": "Which room do you think faces the morning Sun? Why do you think so?",
+     "kid": "Draw your home as boxes from above. Mark each door and window.",
+     "adult": false,
+     "parent": "Do not worry about being exact. Boxes are enough. Let the child decide where the rooms are."
+    },
+    {
+     "id": "a1s2",
+     "mins": 9,
+     "do": "Hold your plan flat so that it matches the real rooms. Float the needle in the middle of one room, away from steel, and wait for it to settle. Do not turn the plan. Lay a ruler on the plan along the line of the needle. Draw an arrow along it, pointing the way the north-seeking end points, and write N. Then float the needle in a second room and see if the arrows agree. Write E at a right angle to the right of N, S opposite N, and W opposite E.",
+     "say": "The needle finds north by itself. What can you draw on your plan to match it?",
+     "kid": "Float the needle. Keep the plan still. Draw an arrow along the needle and write N. Then write E, S and W.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What did you draw on the plan to match the needle?",
+       "good": [
+        "A north arrow along the needle's line, drawn without turning the plan.",
+        "An arrow marked N, and the needle stayed on its line."
+       ]
+      }
+     ],
+     "parent": "The plan keeps the layout of the rooms, and the arrow shows north on it. A hand compass works the same way, with the case turned to match the needle. If you know where the Sun rises, check that east is on that side. A phone's compass, held flat and waved in a figure of eight first, should agree within about 10 to 15 degrees."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Look at the plan. Write on each window which way it faces. Find the room that gets the morning Sun and the room that gets the afternoon Sun. Check one answer by looking at the Sun's side of the sky, without looking at the Sun itself. Put the needle away safely.",
+     "say": "Which of your windows faces east? How could you check that without using the compass?",
+     "kid": "Write which way each window faces. Find the room for the morning Sun.",
+     "adult": false,
+     "parent": "Never look at the Sun. Look at the light on the floor or on the wall to know which side the Sun is on. Put the needle into a cork.",
+     "think": "What other things in your home could you place using your plan?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Stripes in the rock: a paper model of the sea floor",
+   "mins": 25,
+   "days": 1,
+   "context": "This is a paper model of how rocks on the sea floor record flips in the Earth's field. You draw the stripes on two sides of a ridge and read the story they tell.",
+   "materials": [
+    {
+     "item": "2 long strips of paper, about 5 centimetres wide and 20 centimetres long",
+     "qty": 2
+    },
+    {
+     "item": "a pencil, and a dark crayon or pen",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of card about 50 by 30 centimetres as the sea floor, or just the tabletop",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw matching stripes on two strips, lay them either side of a ridge, and read the story of the flips."
+    }
+   ],
+   "record": "Write the order in which the stripes formed, from the oldest to the newest, and one thing the stripes cannot tell you.",
+   "setup": [
+    {
+     "art": "A sheet of card with a vertical line down its middle labelled ridge.",
+     "caption": "1. Draw a line down the middle of the card for the ridge. Mark the start of each strip at the ridge."
+    },
+    {
+     "art": "Two long paper strips with matching dark and light bands drawn in the same order.",
+     "caption": "2. Colour stripes on both strips, with dark for the field as it is today and light for the field reversed. Draw the same stripes in the same order on both strips."
+    },
+    {
+     "art": "Two striped strips laid away from a central line on a card, with the stripes mirroring each other.",
+     "caption": "3. Lay the strips on both sides of the ridge, with the first stripe at the ridge."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Imagine the sea floor at a ridge. Hot rock rises in the middle, cools and locks in the Earth's field of that time. Then new rock pushes the older rock to the sides. Draw a line down the middle of the card for the ridge. On each strip, draw stripes starting at one end, which sits at the ridge. Colour them dark and light in this order: dark 2 centimetres, light 3, dark 1, light 2, dark 4, light 1, dark 2. Make both strips the same.",
+     "say": "If the field flips and the rock keeps a record, what will the rock on each side of the ridge look like?",
+     "kid": "Draw the same stripes on both strips, in the same order. Dark means the field as it is today. Light means it was flipped.",
+     "adult": false,
+     "parent": "Dark and light are only colours here. The real sea floor has stripes that are many kilometres wide, and each one formed over a long time. Let the child choose the colours if they prefer."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Lay the two strips on the card, one on each side of the ridge. Put the end of each strip at the ridge. Look at the stripes. Say which stripe is the oldest and which is the newest. Say how you know. Then lay a ruler across both strips, away from the ridge. Compare the stripe under the ruler on the left with the one on the right, and say what you see.",
+     "say": "Where is the newest rock? Where is the oldest? How can you tell?",
+     "kid": "Lay the strips either side of the ridge. Find the oldest and the newest stripe.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where is the newest rock?",
+       "good": [
+        "Next to the ridge, because that is where new rock forms.",
+        "In the middle, at the ridge."
+       ]
+      }
+     ],
+     "parent": "The newest rock is at the ridge, because new rock forms there. The oldest rock is farthest from the ridge. The matching stripes on both sides are what scientists found when they towed instruments over the sea floor."
+    },
+    {
+     "id": "a2s3",
+     "mins": 9,
+     "do": "Count how many times the field flipped in your strips. Write it down. Say one thing your stripes tell you, and one thing they do not, such as how long each flip took. Ask what other evidence a scientist would want.",
+     "say": "What do the stripes tell us, and what can they not tell us?",
+     "kid": "Count the flips. Write one thing the stripes tell you and one they do not.",
+     "adult": false,
+     "parent": "The stripes show that the field flipped and that the sea floor spreads. They do not show why the field flips, or when the next flip will come. Scientists date the rocks to find the age of each stripe.",
+     "think": "Could a rock be magnetised backwards without the field flipping? How would you find out?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Steel hunt: which things fool a compass?",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity uses a small fridge magnet as a steel detector. You find which things in your home are steel, and so which would fool a compass.",
+   "materials": [
+    {
+     "item": "a small fridge magnet",
+     "qty": 1,
+     "buy": "b-magnet"
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    },
+    {
+     "item": "the floating-needle compass",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Test ten things with the magnet, then check three with the needle."
+    }
+   ],
+   "record": "Make a table of ten things, with a tick if the magnet stuck, and a note of which ones turned the needle.",
+   "setup": [
+    {
+     "art": "A table of ten household things drawn on paper with a tick column.",
+     "caption": "1. Make a table of ten things to test, such as a spoon, a gate, a tin and a plastic cup."
+    },
+    {
+     "art": "A hand holding a small magnet against a steel spoon.",
+     "caption": "2. Hold the magnet to each thing. Tick it if the magnet sticks."
+    },
+    {
+     "art": "A steel almirah near a bowl with a needle, and the needle turned towards it.",
+     "caption": "3. Bring three ticked things slowly near the floating needle."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 7,
+     "do": "Write a list of ten things in your home. Include a steel spoon, a plastic cup, a copper pot, a door latch, a tin, a wooden spoon and a stone. Guess which ones the magnet will stick to.",
+     "say": "Which of these do you think a magnet will stick to? Why?",
+     "kid": "Write ten things. Guess which ones the magnet will stick to.",
+     "adult": false,
+     "parent": "Keep the magnet away from phones, cards and watches. Keep small magnets out of reach of children under 5. Many steel things stick, and copper, plastic, wood and stone do not. Some coins are steel and some are not."
+    },
+    {
+     "id": "a3s2",
+     "mins": 7,
+     "do": "Hold the magnet to each thing. Tick it if the magnet sticks. Check your guesses against your ticks.",
+     "say": "Which one surprised you?",
+     "kid": "Test each thing with the magnet. Tick it if the magnet sticks.",
+     "adult": false,
+     "parent": "Aluminium foil and copper do not stick. Many steel tins, hinges and spoons do. Stainless steel is a trick, as some kinds stick and some do not."
+    },
+    {
+     "id": "a3s3",
+     "mins": 6,
+     "do": "Take three things that stuck and bring each slowly towards the floating needle, from far away. Measure how close each must come before the needle moves. Put the needle away safely.",
+     "say": "Which of the things would you keep away from a compass on a walk?",
+     "kid": "Bring three steel things slowly near the needle. Which turns it from farthest?",
+     "adult": false,
+     "parent": "Bigger pieces of steel turn the needle from farther away. This is why a compass is not trusted near a gate, a fridge or a scooter.",
+     "think": "Where in your home would you put a compass so that it points true?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Five mornings of the needle: does north stay put?",
+   "days": 5,
+   "mins": 60,
+   "context": "In this project you check a floating needle at the same spot on five mornings. If you miss a morning, write 'missed' and carry on. Four readings still tell a story. You find how steady the line really is and what changes it.",
+   "materials": [
+    {
+     "item": "the floating-needle compass from the Floating Needle Test",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Choose a spot away from steel, tape down a line where the needle settles, and measure the needle's tip against the tape."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "At the same time, float the needle on the same spot and measure again."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Float the needle on the same spot and measure again."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Float the needle on the same spot and measure again."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Float the needle one last time, measure, and look at all five numbers."
+    }
+   ],
+   "record": "Keep a table with the day, the time and the gap in millimetres between the needle's marked end and the tape line, measured at the rim. Write whether the gap changed by more than 5 millimetres and why.",
+   "setup": [
+    {
+     "art": "A strip of tape on a table with a bowl on top and a needle lying along the tape.",
+     "caption": "1. Day 1: choose a spot on a wooden table away from steel. Tape a line along where the needle settles."
+    },
+    {
+     "art": "A bowl of water with a floating needle at the same spot on a table in morning light.",
+     "caption": "2. Each morning, float the needle and wait for it to settle."
+    },
+    {
+     "art": "A ruler laid against the rim of a bowl measuring the gap between the needle and a tape line.",
+     "caption": "3. Measure the gap at the rim with a ruler and write it in the table."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Choose a spot on a wooden table, well away from steel and from fans and phones. A grown-up strokes the needle and floats it as in the Floating Needle Test. When it settles, tape a line on the table along the needle and across the rim of the bowl. Put a pencil mark on the bowl rim at the tape line. Measure the gap between the needle's marked end and the tape at the rim and write it as day 1.",
+     "say": "Do you think the needle will settle along the same line tomorrow? Why?",
+     "kid": "Choose a spot. Ask a grown-up to float the needle. Tape the line. Measure the gap.",
+     "adult": true,
+     "parent": "Handle the needle yourself. Keep the bowl in exactly the same spot, and mark the bowl's position on the table with tape. Use the same time each morning, and note the time. Empty the bowl after each reading and pour fresh water in the next morning. Standing water is where mosquitoes breed.",
+     "wait": "Come back to this tomorrow morning"
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "At the same time as yesterday, float the needle on the same spot. Wait for it to settle. Measure the gap at the rim and write the day and the time.",
+     "say": "Is the gap the same, bigger or smaller than yesterday? What could change it?",
+     "kid": "Float the needle on the same spot. Measure the gap. Write it down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the gap the same as yesterday?",
+       "good": [
+        "About the same, with a small difference of a few millimetres.",
+        "It changed a little, perhaps because something near the bowl was different."
+       ]
+      }
+     ],
+     "parent": "Keep the needle in a cork between mornings, away from cards and phones. A needle that will not settle needs another 40 strokes. A few millimetres of change are normal, because fans, phones and steel nearby add their own pull.",
+     "wait": "Come back to this tomorrow morning"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Float the needle on the same spot again and measure the gap at the rim. Write the day and the time. Note anything that was different near the bowl, such as a fan or a phone.",
+     "say": "Has the line moved, or is it where it was on day 1?",
+     "kid": "Float the needle. Measure the gap. Write down anything new near the bowl.",
+     "adult": false,
+     "parent": "Fans, phones and steel things moved near the bowl are the likely reasons for any change of a few millimetres.",
+     "wait": "Come back to this tomorrow morning"
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Float the needle on the same spot and measure the gap at the rim. Write the day and the time.",
+     "say": "Is the gap getting bigger over the days, or does it go up and down?",
+     "kid": "Float the needle. Measure the gap. Write it down.",
+     "adult": false,
+     "parent": "A steady slow change in one direction would be interesting. A random up and down is more likely, and means the changes come from nearby things and from the measuring.",
+     "wait": "Come back to this tomorrow morning"
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Float the needle one last time and measure. Look at all five numbers. Say whether the line stayed put, and what might explain any differences. Then say what would show up in your bowl and what would not. Put the needle into a cork.",
+     "say": "What did you find? Did the needle's line stay put? What would you test next?",
+     "kid": "Measure the last time. Look at all five numbers. Say what changed.",
+     "adult": false,
+     "parent": "Over a few days the line should stay almost the same. A change of more than a centimetre at the rim usually means something near the bowl has changed. The North Magnetic Pole drifts by tens of kilometres each year, which a bowl cannot show.",
+     "think": "What would you need to measure to see the North Magnetic Pole drift?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A pocket compass that survives a bumpy bus ride",
+   "mins": 40,
+   "context": "This is a design problem. A floating needle in an open bowl would spill on a bus. You design a sealed compass that settles quickly and can be read at a glance.",
+   "problem": "Build a closed compass that does not spill, settles in about half a minute after a bump, and can be read at a glance. There is more than one good way to do it.",
+   "constraints": [
+    "It must be closed, so that no water spills when it is turned over or carried in a bag.",
+    "It must settle and point along the north-south line in less than a minute after a bump.",
+    "It must be made from things you can find at home, and a grown-up handles the needle.",
+    "Test it at least three times, shaking it and then watching it settle."
+   ],
+   "materials": [
+    {
+     "item": "a small clear plastic bottle or jar with a lid",
+     "qty": 1
+    },
+    {
+     "item": "a slice of cork or a small piece of foam",
+     "qty": 1
+    },
+    {
+     "item": "a magnetised steel needle (a grown-up handles it)",
+     "qty": 1
+    },
+    {
+     "item": "cooking oil",
+     "qty": 1
+    },
+    {
+     "item": "water",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "a marker pen",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A small clear bottle with a cork on the water and a needle lying across it.",
+     "caption": "1. Float a magnetised needle on a cork slice inside a small bottle that is about two-thirds full of water."
+    },
+    {
+     "art": "A bottle being tilted and shaken with the cork swirling inside.",
+     "caption": "2. Close the lid, shake the bottle gently, and watch the needle settle."
+    },
+    {
+     "art": "Two bottles side by side, one with water and one with oil, each with a floating needle.",
+     "caption": "3. Try a different filling, such as cooking oil, and compare how long the needle takes to settle."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "A grown-up strokes a needle and lays it on a slice of cork. Put the cork in a small bottle that is about two-thirds full of water. Close the lid firmly. Place the bottle on a table, shake it gently, and time how long the needle takes to settle. Do this three times and write the times.",
+     "say": "Do you think the needle will settle faster or slower after a shake? What makes it stop swinging?",
+     "kid": "Set up the bottle. Shake it gently. Time how long the needle takes to settle.",
+     "adult": true,
+     "parent": "Handle the needle yourself. Keep the bottle away from phones and cards. If the needle sticks to the side, use a wider bottle or more water."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual fixes. Fill the bottle fully, so that the cork cannot slosh. Or use a wider jar, so that the cork has room to turn. Or add a drop of dish soap. Test each way three times and write the times.",
+     "say": "Which fix gives the shortest and steadiest settling times?",
+     "kid": "Try each fix three times. Write the times. Which settles fastest?",
+     "adult": false,
+     "parent": "A full bottle limits sloshing, but if the cork is pressed against the lid it may stick. A wider jar gives more room. The times will vary a little with your bottle."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try something unusual. Fill the bottle with cooking oil in place of water. Or hang the needle from a thread inside a jar, so that it swings in the air. Or float the needle on oil poured over water. Test one of these three times.",
+     "say": "Why might oil make the needle stop swinging sooner?",
+     "kid": "Try oil, a hanging needle or oil over water. Time how long it takes to settle.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which version settled fastest?",
+       "good": [
+        "Whichever has the smallest time in your table.",
+        "Often the oil, because it stops the swinging."
+       ]
+      }
+     ],
+     "parent": "Oil is thicker than water, so it slows the swinging, as in many hiking compasses. The needle may also take longer to start turning. There is no single right answer."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 10,
+     "do": "Design your own. Draw your compass and mark where the needle floats, where the north end is and where you will put the letters. Carry it in a bag for a short walk or a bus ride, then check that it still points the same way. Compare it with another person's design.",
+     "say": "What would you change if the compass had to work upside down or on a boat?",
+     "kid": "Draw your design, carry it for a short trip, and check it.",
+     "adult": false,
+     "parent": "Do not carry the compass near steel, cards or phones. Remember that a compass shows the field at its own spot, so it can be fooled by the bus.",
+     "think": "Does your compass show north, or does it only show the direction of the field where it is?"
+    }
+   ],
+   "general": [
+    "A bottle two-thirds full of water with a cork slice and a needle, closed with a lid.",
+    "A bottle filled to the brim, so that the cork cannot slosh.",
+    "A wide jar that gives the cork room to turn and settle."
+   ],
+   "creative": [
+    "A bottle filled with cooking oil, so that the swinging stops sooner.",
+    "A needle hung from a thread inside a jar, so that it turns in the air with almost no friction.",
+    "A needle on a cork floating on oil poured over water, so that it settles quickly and seldom touches the sides."
+   ],
+   "your_turn": "Make your own sealed compass from things at home. What did you change to make it settle sooner? How would you tell if your compass is pointing along the Earth's field, and not at something nearby?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Needle Detectives: a card game of what the compass will do",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which players guess what a compass needle or a magnet will do in a described scene. It practises how a needle turns, what fools it, and what the Earth's field is like.",
+   "setup": [
+    {
+     "art": "A table with 24 small cards in a stack, fronts up, and a pencil and a score sheet beside them.",
+     "caption": "1. Cut out the 24 clue cards. The scene and the choices A, B and C are on the front and the answer is on the back."
+    },
+    {
+     "art": "A pile of cards with one player holding the top card so that the others cannot see the back.",
+     "caption": "2. Shuffle the cards and put them in a pile. Choose the first Reader."
+    },
+    {
+     "art": "Two players holding up fingers at the same moment over a card on a table.",
+     "caption": "3. Everyone else holds up one, two or three fingers for A, B or C at the same moment."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 clue cards (front and back)",
+     "items": [
+      {
+       "f": "A floating needle has settled. You turn the bowl a quarter turn and wait. The needle then points: A along the bowl's new direction. B at random. C as before.",
+       "b": "C. The needle answers to the Earth's field, so it turns back to the same line."
+      },
+      {
+       "f": "A steel spoon is brought slowly near the north end of a floating needle. The north end: A swings towards the spoon. B swings away. C stays still.",
+       "b": "A. Steel near a magnet becomes a weak magnet, so the needle swings towards the spoon."
+      },
+      {
+       "f": "The north pole of a bar magnet is brought near the needle's north-seeking end. The end: A is attracted. B is pushed away. C does not react.",
+       "b": "B. Like poles repel, so the end swings away."
+      },
+      {
+       "f": "A floating needle points north. Why does the float not sail north? A The Earth's field is too weak. B The field pushes the two ends equally in opposite directions. C The water holds it still.",
+       "b": "B. Equal pushes on the two ends turn the needle and do not carry it."
+      },
+      {
+       "f": "A compass reads differently on top of a steel almirah. Why? A North has moved. B The compass is broken. C The almirah's steel adds its own magnetism.",
+       "b": "C. A compass shows all the magnetism at its spot, added together."
+      },
+      {
+       "f": "What kind of magnetic pole is in the Arctic, by a magnet's own rules? A A south pole. B A north pole. C Neither.",
+       "b": "A. A needle's north-seeking end points to it, and unlike poles attract."
+      },
+      {
+       "f": "A needle hung so it can swing up and down is carried to the magnetic equator. It lies: A straight down. B at 45 degrees. C level.",
+       "b": "C. At the magnetic equator the field runs level with the ground."
+      },
+      {
+       "f": "The same needle is carried near a magnetic pole. It points: A level. B almost straight down. C backwards.",
+       "b": "B. Near the magnetic poles the field plunges almost straight down."
+      },
+      {
+       "f": "A rock cooled from lava long ago. What can scientists read from its magnetism? A The field's direction when it cooled. B The date of the next flip. C The weight of the rock.",
+       "b": "A. Tiny magnetic grains were locked in line with the field."
+      },
+      {
+       "f": "An old lava flow is magnetised opposite to today's field. The best reading: A the field was reversed then. B the rock turned upside down. C a compass is broken.",
+       "b": "A. Matching reversed rocks in many places show the field itself has flipped."
+      },
+      {
+       "f": "A trekker's map says the declination is 12 degrees. What does she know? A The needle is broken. B Magnetic north is 12 degrees from true north. C True north has moved 12 kilometres.",
+       "b": "B. Declination is the angle between true north and magnetic north."
+      },
+      {
+       "f": "Can a needle hung from a thread work in a sealed jar with the air pumped out? A No, it needs air. B Only if the jar is steel. C Yes.",
+       "b": "C. The Earth's field acts in empty space, so no air is needed."
+      },
+      {
+       "f": "What does a phone's compass use in place of a needle? A A tiny floating needle. B A tiny chip that measures the field. C A radio signal only.",
+       "b": "B. The phone asks you to wave it in a figure of eight so it can subtract its own magnetism."
+      },
+      {
+       "f": "Magnetic bacteria swim down along the field. Why does this help them? A It is warmer. B Gravity pulls them. C Deeper mud has the little oxygen they like.",
+       "b": "C. In the north the field slants downwards, which takes them to the deeper mud."
+      },
+      {
+       "f": "Which of these turns to line up with the Earth's field, as a needle does? A A magnetic bacterium, living or dead. B A rusty nail on the floor. C A plastic spoon.",
+       "b": "A. The chain of tiny magnets inside is still there after they die."
+      },
+      {
+       "f": "Why does the Earth's field not slide spoons across a kitchen? A Steel is not magnetic. B Spoons are too small. C It is weak, and friction beats it.",
+       "b": "C. Only light needles with almost no friction can be turned by it."
+      },
+      {
+       "f": "What makes the Earth's magnetic field, as scientists think? A Moving liquid iron in the outer core. B A bar magnet at the centre. C The Moon.",
+       "b": "A. Currents in the churning liquid iron make the field, in the geodynamo."
+      },
+      {
+       "f": "A scientist turns the magnetic field round a cage of robins at migration time. The robins: A ignore it. B turn with it. C fall asleep.",
+       "b": "B. This is evidence that robins sense the field. How they sense it is still argued over."
+      },
+      {
+       "f": "Will the Earth's field certainly flip in the next hundred years? A Nobody knows, and scientists disagree. B Yes. C No, it flipped last year.",
+       "b": "A. The field has weakened, but some scientists think it is a normal wobble."
+      },
+      {
+       "f": "Which end of a floating needle points towards the Arctic? A The south-seeking end. B Both ends. C The north-seeking end.",
+       "b": "C. By name, the north-seeking end is the one that points north."
+      },
+      {
+       "f": "A compass held on a steep slope sticks. Why? A Magnetism stops on slopes. B The needle rubs against the case. C North moves.",
+       "b": "B. The needle leans on the case, and friction beats the Earth's weak push."
+      },
+      {
+       "f": "A ship's compass has small magnets fixed beside it. Why? A To make the needle heavier. B To point at the Pole Star. C To cancel the ship's own steel.",
+       "b": "C. The ship's steel makes an error called deviation, and the magnets cancel it."
+      },
+      {
+       "f": "A compass needle is made thin and light. Why? A So a weak turning effect can move it. B To save steel. C So it looks neat.",
+       "b": "A. The Earth's field is weak, so little must hold the needle back."
+      },
+      {
+       "f": "A magnet is held a hand-width from a floating needle. The needle turns and also slides towards it. Why? A The water moves. B The magnet's field is stronger at the near end. C The Earth stops pushing.",
+       "b": "B. When the pushes on the two ends are not equal, the needle is carried as well as turned."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each Reader, with a column for each player's points",
+     "items": [
+      "Row 1. The first Reader. Points for each guesser.",
+      "Row 2. The second Reader. Points for each guesser.",
+      "Row 3. The third Reader, if there are three or four players. Points for each guesser.",
+      "Row 4. The fourth Reader, if there are four players. Points for each guesser.",
+      "Total points for each player at the end of the pile."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 cards and put them in a pile face down. Players take turns being the Reader. With 2 players, each is the Reader for 12 cards. With 3 players, each is the Reader for 8 cards. With 4 players, each is the Reader for 6 cards.",
+    "The Reader turns the top card up, reads the front aloud, and keeps the back to themselves. Everyone else holds up one, two or three fingers for A, B or C at the same moment.",
+    "Each guesser who is right scores 1 point. A guesser who also says one sentence of why that agrees with the back scores a bonus point.",
+    "The Reader scores 1 point for each guesser who is wrong. The Reader also reads the back aloud, so that everyone hears the reason.",
+    "A card that makes everyone disagree goes into a tricky pile. When the main pile is finished, play the tricky pile once as a bonus round in which all points count double.",
+    "The game ends when the main pile and the tricky pile are finished. The player with the most points wins. If two players tie, they share the win.",
+    "Keep small parts, such as pencils, away from children under 5."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards from the printed sheet. Read the rules together. Check that each card has a scene on the front and an answer on the back. Shuffle them into a pile.",
+     "say": "Each card describes a scene. Your job is to say what the needle or the field will do, and why.",
+     "kid": "Cut out the cards. Shuffle them. Choose who is the first Reader.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play through the pile. The Reader reads the front aloud, the others hold up fingers, and everyone shows them together. The Reader reads the back. Score points as the rules say. Put any card that split the room into the tricky pile.",
+     "say": "Why did you choose that one? Can you say the rule in one sentence?",
+     "kid": "Take turns being the Reader. Guess and give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which card made you change your mind?",
+       "good": [
+        "Any honest answer that names what the child first thought and what they think now.",
+        "One where they thought the Earth pulls the needle north."
+       ]
+      }
+     ],
+     "parent": "Do not hurry the reasons. A child who says that the Earth turns the needle and does not drag it has the main idea. If you disagree about a card, look at the back and talk it through."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Play the tricky pile as the bonus round, with all points counted double. Add up the scores and say who won. Then talk about which kind of card was hardest.",
+     "say": "Which cards were hardest? What would help you next time?",
+     "kid": "Play the tricky pile. Add up the points. Who won?",
+     "adult": false,
+     "parent": "Most families find the cards on the poles and on rocks hardest. That is a good sign, because they ask the most thinking."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A friend strokes a copper wire with a magnet and floats it. It does not turn north. Why?",
+   "opts": [
+    "The wire is too long",
+    "The water is too cold",
+    "Copper cannot be turned into a magnet by stroking"
+   ],
+   "a": 2,
+   "why": "Steel and iron can be turned into magnets by stroking. Copper and aluminium cannot. A steel needle, a safety pin or a straightened steel clip would work.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A needle lies on a table and does not turn. Floating on water, it does. What is the difference?",
+   "opts": [
+    "Rubbing on the table is stronger than the Earth's weak turning effect",
+    "The table is made of wood",
+    "Water is magnetic",
+    "The Earth only works on wet things"
+   ],
+   "a": 0,
+   "why": "The Earth's field is weak, so the needle must be almost free of friction. The float takes away nearly all of it.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A floating needle points north. Does the float sail to the north side of the bowl?",
+   "opts": [
+    "Yes, the field pulls it north",
+    "No. The field pushes the two ends equally the opposite ways, so it only turns",
+    "Yes, but only on cold days"
+   ],
+   "a": 1,
+   "why": "Two equal pushes in opposite directions on one needle can only turn it. It lines up and stays. If it creeps to an edge, that is the water's rim and not the north.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A bar magnet is held a hand-width from a floating needle. The needle turns and also drifts towards the magnet. Why?",
+   "opts": [
+    "The Earth stops pushing",
+    "The needle is attracted by the Pole Star",
+    "The water is heavier near the magnet",
+    "The magnet's field is stronger at the near end of the needle"
+   ],
+   "a": 3,
+   "why": "Near a small magnet the field is uneven, so the pushes on the two ends of the needle are unequal. Then the needle is carried as well as turned.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is most likely to turn a compass needle off its line?",
+   "opts": [
+    "A steel almirah beside it",
+    "A wooden shelf",
+    "A clay pot",
+    "A cotton cloth"
+   ],
+   "a": 0,
+   "why": "Steel near a magnet becomes a weak magnet itself, so the compass shows all the magnetism at its spot added together. Wood, clay and cloth carry none.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A phone asks you to wave it in a figure of eight before its compass will work. Why?",
+   "opts": [
+    "To warm the screen",
+    "To tell the Sun where it is",
+    "So it can measure its own magnetism and subtract it"
+   ],
+   "a": 2,
+   "why": "A phone has magnets and wires in it, which add to the field its chip measures. The wave lets it find that extra part and take it away.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "How do scientists think the Earth's magnetic field is made?",
+   "opts": [
+    "By a bar magnet at the centre",
+    "By electric currents in moving liquid iron deep down",
+    "By a lodestone mountain in the far north",
+    "By the pull of the Moon"
+   ],
+   "a": 1,
+   "why": "Moving liquid metal carries electric currents, and currents make magnetic fields. A permanent magnet cannot sit in the hot centre. The details are still being worked out.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Which is the best account of why a compass needle points north?",
+   "opts": [
+    "A mountain of lodestone pulls it",
+    "The Pole Star pulls it",
+    "The Sun warms one end",
+    "The Earth's magnetic field turns it to line up with the field"
+   ],
+   "a": 3,
+   "why": "The needle responds to the field at the place where it floats, and lines up with it. People once guessed at a faraway pull, but the field is the best account.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A trekker walks 1 kilometre following her needle exactly. A map says declination is 10 degrees. What does this mean?",
+   "opts": [
+    "The map is wrong by 10 kilometres",
+    "The needle is 10 degrees damaged",
+    "Magnetic north is 10 degrees from true north",
+    "True north has moved 10 degrees"
+   ],
+   "a": 2,
+   "why": "Declination is the angle between true north and the way the needle points. She would end up to one side of the place she meant to reach, unless she corrects for it.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A needle that can swing up and down is taken from the magnetic equator towards a magnetic pole. What does it do?",
+   "opts": [
+    "It spins round and round",
+    "It tips from level to pointing steeply downwards",
+    "It stays level all the way",
+    "It points upwards, away from the ground"
+   ],
+   "a": 1,
+   "why": "The Earth's field lines run level at the magnetic equator and plunge towards the ground near the poles. The angle is called dip.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Old lava is magnetised opposite to today's field. What does this tell scientists?",
+   "opts": [
+    "The field pointed the other way when the rock cooled",
+    "The rock turned over later",
+    "The rock is made of a different metal"
+   ],
+   "a": 0,
+   "why": "Magnetic grains lock in line with the field as lava cools. Matching reversed rocks in many places show that the field itself has flipped, and not each rock.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "How could scientists check that a flip was real and not a quirk of one rock?",
+   "opts": [
+    "Test one rock again and again",
+    "Ask a compass maker",
+    "Find reversed rocks of the same age in many places"
+   ],
+   "a": 2,
+   "why": "A real flip leaves the same record in rocks of the same age all over the world. A quirk of one rock would show in that rock only.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "A dead magnetic bacterium still lines up with a magnet. What does this show?",
+   "opts": [
+    "The bacterium is still swimming",
+    "Magnets bring bacteria back to life",
+    "Only living bacteria are magnetic",
+    "A chain of crystals in the body does the turning, as in a needle"
+   ],
+   "a": 3,
+   "why": "The turning is done by the chain of tiny magnets, so it goes on after the bacterium has died. The swimming, and the choosing of where to go, are done by the living bacterium.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about animals and the Earth's field is still open?",
+   "opts": [
+    "Whether robins respond to the field at all",
+    "How birds and turtles sense the field",
+    "Whether magnets can turn a needle"
+   ],
+   "a": 1,
+   "why": "Cage experiments show robins respond to the field. How the sensing works is argued over, with two main ideas and neither proven.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Needles, floats and things that fool a compass (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how to make a compass needle, why it must float, and what can fool it.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which needle will turn most easily in the Earth's weak field?",
+     "opts": [
+      "A thin needle floating on water",
+      "A thick nail lying on a table",
+      "A needle stuck in clay"
+     ],
+     "a": 0,
+     "why": "A thin needle on water has almost no friction. The other two are held back by rubbing or by the clay.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "When you stroke a needle with a magnet, always stroke in the ____ direction.",
+     "a": [
+      "same",
+      "one"
+     ],
+     "why": "Strokes that go back and forth undo each other, so the needle stays weak.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A floating needle that points north will slowly sail to the north side of the bowl.",
+     "a": false,
+     "why": "False. The Earth's field turns the needle but does not carry it. The two pushes on its ends are equal.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to what it does near a floating needle.",
+     "pairs": [
+      [
+       "a steel spoon",
+       "swings the needle towards it"
+      ],
+      [
+       "a wooden spoon",
+       "makes no difference"
+      ],
+      [
+       "a fridge magnet",
+       "turns the needle and may slide it"
+      ],
+      [
+       "a phone with a speaker",
+       "may nudge the needle"
+      ]
+     ],
+     "a": "as given",
+     "why": "Steel, magnets and some phones add their own magnetism. Wood does not.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each thing by whether it could fool a compass.",
+     "cats": [
+      "Could fool a compass",
+      "Would not fool a compass"
+     ],
+     "items": [
+      [
+       "a steel almirah",
+       "Could fool a compass"
+      ],
+      [
+       "a plastic ruler",
+       "Would not fool a compass"
+      ],
+      [
+       "a gas cylinder",
+       "Could fool a compass"
+      ],
+      [
+       "a cotton towel",
+       "Would not fool a compass"
+      ],
+      [
+       "a scooter",
+       "Could fool a compass"
+      ],
+      [
+       "a wooden chair",
+       "Would not fool a compass"
+      ]
+     ],
+     "a": "as given",
+     "why": "Steel and iron things carry or become magnetism. Plastic, cotton and wood do not.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of making a compass in order.",
+     "a": [
+      "Stroke the needle about 40 times in one direction",
+      "Lay the needle on a float in water",
+      "Wait for the needle to stop turning",
+      "Spin it gently to check it comes back to the same line"
+     ],
+     "why": "The needle must become a magnet first, then float freely, then settle, and last we test it.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Your floating needle settled a little off the line it found in the kitchen. Give two reasons.",
+     "lines": 2,
+     "a": "Steel nearby, such as a fridge or pillar, that adds its own magnetism. Friction, because the float touches the bowl wall or the needle has not settled yet.",
+     "why": "A strong answer names one thing near the bowl and one thing about the float.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a floating needle with two arrows showing the Earth's pushes on its two ends.",
+     "a": "A needle with one arrow pointing north at one end and another of equal length pointing south at the other end.",
+     "why": "Two equal pushes in opposite directions turn the needle and do not move it along.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Where is the best place to use a floating-needle compass?",
+     "opts": [
+      "On top of a steel almirah",
+      "On a wooden table, away from steel and phones",
+      "Next to a running motor"
+     ],
+     "a": 1,
+     "why": "Steel and electric motors add their own magnetism. A wooden table far from them lets the Earth's field decide.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Does the Earth pull the needle north?",
+     "views": [
+      {
+       "who": "A person speaking in everyday words (an imagined view)",
+       "says": "The needle is attracted to the north, so the Earth pulls it that way."
+      },
+      {
+       "who": "A physicist following Faraday's work (an imagined view)",
+       "says": "The needle only answers to the field at the spot where it floats. The field turns it. It does not pull it across the bowl."
+      }
+     ],
+     "ask": "Which fits what you saw in your bowl? Does the first view still help in everyday talk?",
+     "a": "Answers vary. A strong answer says the float stayed in the middle, so a turn describes it better than a pull. Everyday speech is a short way of talking.",
+     "why": "Both views are ways of speaking. The bowl shows only a turn, so the second fits what we saw.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A magnet lying flat on a table will turn to point north just as a floating one does.",
+     "a": false,
+     "why": "False. Friction with the table is far stronger than the Earth's weak turning effect.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A compass needle is thin and light so that a ____ turning effect can move it.",
+     "a": [
+      "weak"
+     ],
+     "why": "The Earth's field is weak, so little must hold the needle back.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out and why? A copper wire, a steel needle, a safety pin, a steel paper clip.",
+     "a": "The copper wire, because it cannot be made into a magnet by stroking. The other three are steel.",
+     "why": "Only iron and steel can be made into magnets this way.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "You stroked a needle 40 times and it will not settle. What should you try first?",
+     "opts": [
+      "Bend it into a hook",
+      "Hit it with a hammer",
+      "Stroke it about 40 more times in the same direction"
+     ],
+     "a": 2,
+     "why": "A weak magnet may need more strokes. Heat and knocks make a magnet weaker. Also move the bowl away from walls and steel.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "On a compass you turn the case until N lies under the needle's north end.",
+     "a": true,
+     "why": "True. The needle stays on its line, and you turn the card to match it.",
+     "outcome": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Declination, dip and the story in the rocks (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can tell magnetic north from true north, say what dip is, and read what rocks and living beings tell us.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A trekker walks 1 kilometre by her needle and the declination is 8 degrees. About how far off line is she?",
+     "opts": [
+      "About 14 metres",
+      "About 140 metres",
+      "About 1,400 metres"
+     ],
+     "a": 1,
+     "why": "Fifteen degrees puts you about 260 metres off after 1 kilometre. Eight degrees is a little over half of that, so about 140 metres.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Dip is the angle between the Earth's magnetic field and level ____.",
+     "a": [
+      "ground"
+     ],
+     "why": "The field also tilts into the ground, and dip measures how much.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The Earth has a giant bar magnet at its centre.",
+     "a": false,
+     "why": "False. The field comes from currents in moving liquid iron. It only looks like the field of a bar magnet.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What does the geodynamo need to keep going?",
+     "opts": [
+      "Moving liquid metal and electric currents",
+      "A solid magnet and still air",
+      "A hot Sun and a cold Moon",
+      "Frozen iron and heavy rock"
+     ],
+     "a": 0,
+     "why": "Moving liquid metal carries currents, the currents make a field, and the field helps drive the currents.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each piece of evidence to what it shows.",
+     "pairs": [
+      [
+       "stripes of reversed rock on both sides of a sea ridge",
+       "the field has flipped many times"
+      ],
+      [
+       "a dead bacterium that still lines up with a magnet",
+       "a chain of crystals does the turning"
+      ],
+      [
+       "robins that turn when the field around their cage is turned",
+       "robins respond to the field"
+      ],
+      [
+       "lava with its dip locked in",
+       "how far from the magnetic equator it cooled"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each observation supports one idea. Not all of them show how the sensing works.",
+     "outcome": 6
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of what happens to a rock that records the field.",
+     "a": [
+      "Lava cools and grains lock in line with the field",
+      "The rock sits for millions of years",
+      "A scientist cuts out a sample",
+      "The sample's magnetism is measured"
+     ],
+     "why": "The record is made first and read much later.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement by how well scientists agree on it.",
+     "cats": [
+      "Well supported",
+      "Still debated"
+     ],
+     "items": [
+      [
+       "Rocks keep a record of the field's direction",
+       "Well supported"
+      ],
+      [
+       "The next flip has begun",
+       "Still debated"
+      ],
+      [
+       "Birds sense the Earth's field",
+       "Well supported"
+      ],
+      [
+       "How birds sense the field",
+       "Still debated"
+      ],
+      [
+       "Moving liquid iron makes the field",
+       "Well supported"
+      ]
+     ],
+     "a": "as given",
+     "why": "The first three are backed by many tests. How birds sense the field and whether a flip has started remain open.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "A phone's compass reads about 20 degrees wrong in a steel-framed lift. Say why, and what to do.",
+     "lines": 2,
+     "a": "The steel frame and the motor add their own magnetism, so the chip measures the total, not the Earth's field alone. Step outside, wave the phone in a figure of eight, and check again.",
+     "why": "A strong answer names the steel and the idea of added fields, and a way to check.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw the Earth, its spin axis and a few curved field lines. Mark where a hung needle lies level and where it points steeply down.",
+     "a": "A globe with a tilted axis and curved lines leaving near one pole and entering near the other. The lines are level near the middle and steep at the poles.",
+     "why": "The field lines run level near the magnetic equator and plunge into the ground near the poles.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Two ideas about how birds sense the field.",
+     "views": [
+      {
+       "who": "Scientists who favour a chemical sensor in the eye (an imagined view)",
+       "says": "Light knocks an electron loose in a protein, and the field changes how long the reaction lasts."
+      },
+      {
+       "who": "Scientists who favour magnetite crystals (an imagined view)",
+       "says": "Tiny crystals in nerve endings tug as the animal turns, like the chain in a bacterium."
+      }
+     ],
+     "ask": "Which would you test first? Could both be true?",
+     "a": "Answers vary. A strong answer says both could be true in different animals, and suggests a test such as changing the light or the crystals.",
+     "why": "Neither idea is proven, so both stay open. Each has some evidence for it.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A magnet is near one end of a needle, where the field is stronger. What will the needle do?",
+     "opts": [
+      "Turn and stay in place",
+      "Stay still",
+      "Slide away from the magnet",
+      "Turn and also slide towards the magnet"
+     ],
+     "a": 3,
+     "why": "When the pushes on its two ends are unequal, a needle is carried along as well as turned.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A rock with reversed magnetism proves that the rock turned upside down.",
+     "a": false,
+     "why": "False. Matching reversed rocks all over the world point to a flip of the field itself.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A reversal takes about 5,000 years. How many generations of 25 years is that?",
+     "a": "200",
+     "why": "5,000 ÷ 25 = 200 generations. A flip is slow, so no one would see it happen in a lifetime.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "A bacterium who builds a chain of tiny magnetic ____ inside the cell is called magnetotactic.",
+     "a": [
+      "crystals"
+     ],
+     "why": "The crystals line the whole cell up with the field.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A ship's compass has small magnets fixed beside it. Why?",
+     "opts": [
+      "To make the needle heavier",
+      "To point at the Pole Star",
+      "To cancel the magnetism of the ship's own steel"
+     ],
+     "a": 2,
+     "why": "The ship's steel makes an error called deviation. Magnets set the other way cancel it.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Testing, drifting and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet checks that you can reason about harder cases, design a test and say where scientists still disagree.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A trekker has a map printed many years ago that gives declination 4 degrees. What should she do?",
+     "opts": [
+      "Trust the map, because the field never changes",
+      "Check a newer value, because declination changes with time",
+      "Throw away the compass"
+     ],
+     "a": 1,
+     "why": "The liquid iron keeps moving, so the field drifts. Good maps print the year the declination was measured.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A rock magnetised opposite to today's field must have formed near the South Pole.",
+     "a": false,
+     "why": "False. The field itself flipped, so the rock might have formed anywhere.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A planet spins slowly and has no moving liquid metal inside. Would it be likely to have a field like the Earth's?",
+     "opts": [
+      "Likely, because every planet has one",
+      "Likely, because it has a Moon",
+      "Unlikely, because the geodynamo needs flowing liquid metal"
+     ],
+     "a": 2,
+     "why": "Without flowing metal there are no currents to make the field. Other planets have fields that differ greatly.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Design a test of whether turtle hatchlings use the Earth's magnetic field. What do you change? What stays the same?",
+     "lines": 2,
+     "a": "Put hatchlings in a tank and change the magnetic field round it with coils. Keep the light, water and tank the same. Watch if they change direction when the field changes.",
+     "why": "A strong answer changes one thing, keeps the rest fixed, and says what result would show a response.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each place to how a needle that swings up and down behaves.",
+     "pairs": [
+      [
+       "at the magnetic equator",
+       "it lies level"
+      ],
+      [
+       "near a magnetic pole",
+       "it points almost straight down"
+      ],
+      [
+       "half-way between",
+       "it slants at a middle angle"
+      ]
+     ],
+     "a": "as given",
+     "why": "Dip grows from zero at the magnetic equator to a right angle at the pole.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A steel rod in a wall, a running motor, a wooden ruler, a clasp magnet.",
+     "a": "The wooden ruler, because wood carries no magnetism. The other three can turn a compass.",
+     "why": "Steel, motors with currents and magnets all add to the magnetism at the spot.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "The sea floor has matching stripes on both sides of a ridge. What story do they tell?",
+     "lines": 2,
+     "a": "New rock forms at the ridge and locks in the field of the time. It then moves away to both sides, so matching stripes show the field flipped and the floor spread.",
+     "why": "A strong answer names the ridge, the locked-in field, and the spreading to both sides.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Is the bar-magnet picture of the Earth true?",
+     "views": [
+      {
+       "who": "A teacher with a simple model (an imagined view)",
+       "says": "Picture a tilted bar magnet at the centre. It predicts where compasses point and where dip is steep."
+      },
+      {
+       "who": "A scientist mapping the field by satellite (an imagined view)",
+       "says": "The real field has lumps and dents that no single bar magnet makes. The bar magnet is a first sketch."
+      }
+     ],
+     "ask": "Which is more useful, and when?",
+     "a": "Answers vary. A strong answer says the sketch is useful for a first picture and the real map for detail.",
+     "why": "A model can be useful and still be incomplete. Both views are fair.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Declination is the angle between true north and ____ north.",
+     "a": [
+      "magnetic"
+     ],
+     "why": "True north is towards the North Pole on a globe. Magnetic north is where the needle points.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put the geodynamo ideas in order.",
+     "a": [
+      "Heat from below stirs the liquid iron",
+      "The Earth's spin twists the flow into spirals",
+      "Moving liquid iron carries electric currents",
+      "The currents make a field that helps drive the flow"
+     ],
+     "why": "Each step leads to the next, and the last feeds back to the second and third.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A robin turns when scientists turn the field round the cage. What does this show, and not show?",
+     "opts": [
+      "That robins have a magnet in the beak",
+      "That robins use the Pole Star",
+      "How robins sense the field",
+      "That robins respond to the field, but not how they sense it"
+     ],
+     "a": 3,
+     "why": "The turning shows a response. The sensor itself has not been found for certain.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists agree that the Earth's field is about to flip.",
+     "a": false,
+     "why": "False. The field is weaker than in the past, but some scientists think this is a wobble that will recover.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "The declination error puts you about 260 metres off after each kilometre. How many metres off, about, after 3 kilometres?",
+     "a": "800",
+     "why": "3 x 260 = 780, so about 800 metres.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Name one thing in this lesson that science can measure well and one that it cannot yet explain.",
+     "lines": 2,
+     "a": "Measured well: the direction and strength of the field, or the dip at a place. Not yet explained: what a field is, how birds sense it, or when the next flip will come.",
+     "why": "A strong answer names one measurement and one real open question.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write one question about the Earth's field that nobody can answer yet. Say how you might begin to find out.",
+     "lines": 2,
+     "a": "An honest open question, such as when the next flip will come. A first step, such as recording the field every day.",
+     "why": "A strong answer asks a real open question and suggests a first test.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Which end of a floating needle points north?",
+   "a": "The north-seeking end, the one that settles towards the north."
+  },
+  {
+   "q": "Name one metal that cannot be made into a magnet by stroking.",
+   "a": "Copper or aluminium."
+  },
+  {
+   "q": "What is the thing called that a needle floats on to cut friction?",
+   "a": "A float, such as a leaf, a cap or a slice of cork."
+  },
+  {
+   "q": "What is the angle between true north and magnetic north called?",
+   "a": "Declination."
+  },
+  {
+   "q": "Which part of the Earth is liquid iron and helps make the field?",
+   "a": "The outer core."
+  },
+  {
+   "q": "What do we call coloured lights near the poles?",
+   "a": "Auroras."
+  }
+ ],
+ "ask_kids": [
+  "If a needle only turns and never sails north, what do you think the Earth is doing to it?",
+  "Which three things in your home would you keep away from a compass, and why?",
+  "Rocks keep the Earth's field like a diary. What else do you know that keeps a record of the past?",
+  "If you could ask a robin one question about how they find the way, what would it be?"
+ ],
+ "warm": {
+  "words": [
+   "NORTH",
+   "FIELD",
+   "POLES",
+   "SOUTH",
+   "FLIPS"
+  ],
+  "quiz": [
+   [
+    "A steel needle can be turned into a magnet by stroking it with a magnet.",
+    true,
+    "Iron and steel can be magnetised. Each stroke lines up tiny magnetic regions inside."
+   ],
+   [
+    "A floating needle is moved to the north side of the bowl by the Earth.",
+    false,
+    "The Earth turns the needle and does not carry it."
+   ],
+   [
+    "A compass is used by turning its case until N sits under the needle's north end.",
+    true,
+    "The needle stays on its line. You turn the case to match it."
+   ],
+   [
+    "Wood near a compass turns the needle as steel does.",
+    false,
+    "Wood carries no magnetism, so it does not turn a needle."
+   ],
+   [
+    "A phone's compass uses a tiny floating needle.",
+    false,
+    "A phone uses a chip that measures the field."
+   ],
+   [
+    "Compass needles in India point exactly at true north.",
+    false,
+    "A needle points to magnetic north, which can be a little away from true north."
+   ],
+   [
+    "Rocks can keep a record of the Earth's field from the day they cooled.",
+    true,
+    "Magnetic grains lock in line with the field."
+   ],
+   [
+    "The Earth has a giant bar magnet at its centre.",
+    false,
+    "The field comes from moving liquid iron."
+   ],
+   [
+    "Some bacteria carry a chain of tiny magnets inside them.",
+    true,
+    "The chain lines the bacterium up with the Earth's field."
+   ],
+   [
+    "Scientists know exactly how birds sense the Earth's field.",
+    false,
+    "There are two main ideas, and neither is proven."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Steel spoon",
+     "Iron nail",
+     "Copper wire",
+     "Safety pin"
+    ],
+    "Copper wire",
+    "The others are steel or iron and can be made into magnets. Copper cannot."
+   ],
+   [
+    [
+     "Wooden table",
+     "Plastic bowl",
+     "Glass tumbler",
+     "Steel almirah"
+    ],
+    "Steel almirah",
+    "The others do not carry magnetism. Steel fools a compass."
+   ],
+   [
+    [
+     "Lava",
+     "Sea floor stripes",
+     "Clay brick",
+     "Plastic cup"
+    ],
+    "Plastic cup",
+    "The others can keep a record of the Earth's field. Plastic cannot."
+   ],
+   [
+    [
+     "Robin",
+     "Sea turtle",
+     "Magnetic bacterium",
+     "Lodestone"
+    ],
+    "Lodestone",
+    "The others are living beings who respond to the field. A lodestone is a rock."
+   ],
+   [
+    [
+     "Declination",
+     "Dip",
+     "Aurora",
+     "Magnetic north"
+    ],
+    "Aurora",
+    "The others are ways to describe the direction or angle of the field. An aurora is a light in the sky."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "maths": [
+  {
+   "problem": "A small angle error puts you about 17.5 metres off line for each kilometre walked, for each degree of error. A declination of 12 degrees is ignored on a walk of 5 kilometres. About how far off line do you end up?",
+   "answer": "About 1,050 metres, which is a little over a kilometre.",
+   "explain": "12 degrees x 17.5 metres = 210 metres off line for each kilometre. 210 metres x 5 kilometres = 1,050 metres.",
+   "math_unit": "math.lines-angles.angles.L4",
+   "how": "e1",
+   "context": "This problem uses how an angle error grows over a distance, which is why a trekker corrects for declination.",
+   "why_maths": "A small angle error grows in proportion to the distance walked, so a trekker who does a quick sum can see why the correction matters."
+  },
+  {
+   "problem": "A bowl is 15 centimetres wide. A needle in its middle is 3 degrees off a line taped on the table. About how far is the needle's end from the line at the rim of the bowl, if each degree makes about 1.3 millimetres at that distance?",
+   "answer": "About 4 millimetres.",
+   "explain": "3 degrees x 1.3 millimetres = about 3.9 millimetres, which is about 4 millimetres.",
+   "math_unit": "math.position.directions-and-grids.L4",
+   "how": "p1",
+   "context": "This problem links the angle of a needle to the gap you measure with a ruler at the rim of the bowl.",
+   "why_maths": "The five-mornings project measures a gap and not an angle, so this sum shows how the two are connected."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Beside a steel almirah, a fridge or a scooter, bring a compass app on a phone slowly close. Notice that the needle on the screen changes when you are close to the steel.",
+   "art": "A phone with a compass app held beside a steel almirah in a bedroom."
+  },
+  {
+   "text": "Look at a map printed for trekking, or at the compass icon in a map app. Find the north arrow, and check whether it says anything about declination.",
+   "art": "A hiker's map with a north arrow and a small box giving the declination."
+  },
+  {
+   "text": "On a trip to a temple, a mosque or a church, notice which way the building faces. Ask a grown-up which way is east and which way the main door faces, and then check with your compass or a compass app.",
+   "art": "A temple gateway at sunrise with a small compass drawn below it."
+  },
+  {
+   "text": "Look at the numbers painted on an airport runway if you pass one, or at photographs of runways. Notice that the number matches the compass direction of the runway, divided by ten.",
+   "art": "A runway seen from above with a large number 27 painted near its end."
+  },
+  {
+   "text": "Notice a ship's picture, or a picture of a fisher's boat, with a compass on its deck. Ask what steel parts are close to it.",
+   "art": "A fishing boat with a small compass at the helm."
+  },
+  {
+   "text": "At night in a quiet place, look for the Pole Star with a grown-up and compare its direction with a compass app. Notice that both point roughly the same way, to within a few degrees.",
+   "art": "A night sky with a bright star above a dark horizon and a small compass icon."
+  }
+ ],
+ "applications": [
+  "Hikers in the Himalayas and the Western Ghats carry a compass and a map. They correct for the declination printed on the map.",
+  "Fishers off the Tamil Nadu and Kerala coast use a compass to find the way home when clouds hide the Sun and the stars.",
+  "A phone's map uses a chip that measures the Earth's field, so the arrow turns as you turn. It asks for a figure-of-eight wave to remove its own magnetism.",
+  "Geologists in India cut small cores out of old lava. They measure the magnetism locked inside to find where the rock cooled.",
+  "Observatories of the Indian Institute of Geomagnetism measure the Earth's field every day. Small changes tell us about the Sun's storms and the moving liquid core.",
+  "Satellites such as Swarm map the Earth's field from space. Engineers use the maps to protect the electronics on satellites that cross the weak patch over the South Atlantic."
+ ],
+ "jokes": [
+  {
+   "j": "How did the sailor find the party in the fog?",
+   "a": "She followed the needle and the smell of samosas."
+  },
+  {
+   "j": "A teacher told her class never to trust a compass in the kitchen. 'Why not?' asked a boy.",
+   "a": "'Because it might just be pointing at the fridge.'"
+  },
+  {
+   "j": "Why do geologists make good storytellers?",
+   "a": "Their plots have so many flips."
+  },
+  {
+   "j": "What do you call a trekker who ignores the declination?",
+   "a": "Someone who is about to have a very interesting walk."
+  },
+  {
+   "j": "Why do magnet makers love opposites?",
+   "a": "Because they attract."
+  },
+  {
+   "j": "How do you make a compass in the kitchen?",
+   "a": "Float a needle in a bowl of water, and keep the rasam well away, or north will smell of tamarind."
+  },
+  {
+   "j": "Why did the girl bring a compass to the party?",
+   "a": "So she could find the north end of the cake."
+  },
+  {
+   "j": "Which tiny swimmers carry a compass chain inside them and never need a map?",
+   "a": "Magnetotactic bacteria."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.magnets.L4",
+  "title": "Tiny Magnets, All in Line",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a compass works",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a needle turn in the Earth's field and to see the field drawn as curved lines.",
+   "check": "Video id not yet found. Search for a short animated explanation of how a compass works. Preview it first and check that it says the Earth turns the needle and does not pull it."
+  },
+  {
+   "title": "Why does the Earth have a magnetic field?",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the liquid iron in the outer core and how its currents make a field, drawn as a picture.",
+   "check": "Video id not yet found. Search for a short animated explanation of the geodynamo. Preview it first, since some are made for older students."
+  },
+  {
+   "title": "How animals sense the Earth's magnetic field",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet robins, turtles and bacteria who respond to the field, and the two main ideas for how.",
+   "check": "Video id not yet found. Search for a short film on magnetoreception. Preview it first and check that it says how the sensing works is still debated."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-needles",
+   "item": "A pack of steel sewing needles",
+   "kind": "supply",
+   "why": "For the floating needle. A pack of about 25 costs about Rs 10 to 30 at a tailor's supply or stationery shop.",
+   "url": "https://www.amazon.in/s?k=steel+sewing+needles",
+   "used_in": [
+    "e1",
+    "a1",
+    "a3",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use a safety pin or a straightened steel paper clip. A grown-up handles any needle or pin."
+  },
+  {
+   "id": "b-magnet",
+   "item": "A small fridge magnet or a bar magnet",
+   "kind": "tool",
+   "why": "To stroke the needle and to find steel. Fridge magnets cost about Rs 20 to 50 and a bar magnet about Rs 50 to 150.",
+   "url": "https://www.amazon.in/s?k=bar+magnet+for+kids",
+   "used_in": [
+    "e1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Use the clasp magnet of a bag or the magnetic strip of a fridge door seal. Keep small magnets away from children under 5."
+  },
+  {
+   "id": "b-bowl",
+   "item": "A shallow plastic bowl, about 15 centimetres wide",
+   "kind": "tool",
+   "why": "To float the needle away from steel. A plastic bowl costs about Rs 20 to 60.",
+   "url": "https://www.amazon.in/s?k=small+plastic+bowl",
+   "used_in": [
+    "e1",
+    "a1",
+    "p1"
+   ],
+   "plan": "Use a glass or plastic bowl from the kitchen. A steel bowl can work, but plastic or glass is safer for the test."
+  },
+  {
+   "id": "b-cork",
+   "item": "A cork or a few bottle caps",
+   "kind": "supply",
+   "why": "For floating the needle. Corks and wine bottle caps are about Rs 10 to 30 for a few at a hardware or kitchen shop.",
+   "url": "https://www.amazon.in/s?k=cork+sheet",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Use a small piece of leaf, a plastic bottle cap or a slice of foam."
+  },
+  {
+   "id": "b-bottle",
+   "item": "A small clear plastic bottle or jar with a lid",
+   "kind": "supply",
+   "why": "For the pocket compass challenge. A small bottle costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=small+plastic+jar+with+lid",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Reuse a clean plastic bottle or a jar from the kitchen."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and the worksheets",
+   "kind": "print",
+   "why": "To print the 24 game cards and the score sheet on card or paper. A page costs about Rs 2 to 5 at any print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "a2",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand on small pieces of paper, with the scene on one side and the answer on the other."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

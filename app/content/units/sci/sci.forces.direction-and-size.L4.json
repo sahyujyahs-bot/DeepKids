@@ -477,11 +477,11 @@
    "Nila drew the dot and two lines, close together this time, nearly side by side. She did what her teacher had shown her. She slid one line along until its tail sat on the tip of the other, and then she joined the start to the end. The joining line was nearly as long as both together.",
    "'Now it is forty pulls,' said Jomon.",
    "'Nearly,' said Mariamma. 'It is never quite forty. Nobody on a rope points exactly the same way as the person beside them.'",
-   "The net slid up into the shallows, heavy and shining. Hundreds of sardines were in it, flashing silver. Nila crouched to look. Each fish was pushing against the mesh, one this way, one that way, and the net only shivered.",
-   "Then, all at once, the fish turned together. The whole side of the net bulged out towards the open sea, and four grown people had to grab the edge and hang on.",
-   "'They pointed the same way,' whispered Nila. 'They were pushing just as hard before. Then they all pointed the same way.'",
-   "Jomon was quiet for once. He looked at the fish, and at the forty people now standing shoulder to shoulder, and at the two drawings in the sand that the next wave was already taking.",
-   "'So how strong are forty people?' he asked.",
+   "The net slid up into the shallows, heavy and shining, with hundreds of sardines caught in it. Nila crouched to look. Each sardine was pushing against the mesh, one this way and one that way, and the net only shivered.",
+   "Then, all at once, the sardines turned together, as a shoal does. The whole side of the net bulged out towards the open sea, and four grown people had to grab the edge and hang on.",
+   "'They all pointed the same way,' whispered Nila. 'Each of them was pushing just as hard before. Then they all pointed the same way.'",
+   "Jomon was quiet for once. He looked at the sardines, each a living body in the same net as the forty pulls, and at the forty people now standing shoulder to shoulder, and at the two drawings in the sand that the next wave was already taking.",
+   "'So how strong are forty people? Or a shoal of sardines? Or the sea?' he asked.",
    "'Tell me which way each one is facing,' said Mariamma, 'and I will tell you.'"
   ],
   "epiphany": "The number of pullers and how hard each one pulls do not tell you the total. The total appears only when you know which way each pull points. The parts that cancel were still pulls, and on this beach they held the net open.",
@@ -641,6 +641,2433 @@
    "pressure",
    "quaternion",
    "energy"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Force",
+   "meaning": "A push or a pull.",
+   "example": "You open a door with a push. A magnet pulls a steel pin towards it.",
+   "art": "A child pushing a door and another pulling a wagon, each with an arrow."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit for measuring the size of a force.",
+   "example": "A tomato of 100 grams weighs about 1 newton.",
+   "art": "A small tomato in a hand, with the label 1 newton."
+  },
+  {
+   "term": "Size of a force",
+   "meaning": "How hard a push or a pull is. We measure it in newtons.",
+   "example": "Pressing a doorbell takes a force of about 1 newton. Lifting a school bag takes about 30 newtons.",
+   "art": "A doorbell and a school bag with their numbers in newtons."
+  },
+  {
+   "term": "Direction",
+   "meaning": "The way a push or a pull points, such as up, down, left, right or north.",
+   "example": "A door opens if you push it one way and shuts if you push it the other way, with the same size of push.",
+   "art": "A door seen from above with one arrow pushing it open and another shutting it."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much material is in a thing. We measure it in kilograms.",
+   "example": "A bag of rice has a mass of 5 kilograms wherever you carry it.",
+   "art": "A bag of rice on a shop scale reading 5 kilograms."
+  },
+  {
+   "term": "Scalar",
+   "meaning": "An amount that is completely described by a number and a unit, with no direction.",
+   "example": "The mass of a bag of rice, 5 kilograms, is a scalar. So is the temperature, 31 degrees.",
+   "art": "A thermometer and a bag of rice, with no arrows."
+  },
+  {
+   "term": "Vector",
+   "meaning": "An amount that needs a number, a unit and a direction. Force is a vector.",
+   "example": "A wind of 20 kilometres per hour from the south-west is a vector.",
+   "art": "A weather vane with an arrow and a number."
+  },
+  {
+   "term": "Force arrow",
+   "meaning": "A straight arrow that shows a force. It points the way the force points, and its length shows the size.",
+   "example": "A school bag on a hook has an arrow pointing down for the Earth's pull and one pointing up for the hook.",
+   "art": "A bag hanging from a hook with two arrows of the same length."
+  },
+  {
+   "term": "Scale",
+   "meaning": "A rule that says how many newtons each centimetre of arrow stands for.",
+   "example": "With a scale of 1 centimetre for 10 newtons, a 30-newton force is an arrow of 3 centimetres.",
+   "art": "A ruler beside an arrow, with the words 1 cm = 10 N."
+  },
+  {
+   "term": "Point of application",
+   "meaning": "The place on a thing where a force acts.",
+   "example": "A door is easy to push open at the handle, which is far from the hinge, and hard to push near the hinge.",
+   "art": "A door with the push marked at the handle and near the hinge."
+  },
+  {
+   "term": "Resultant",
+   "meaning": "The single force that does the same job as several forces together.",
+   "example": "Two friends push a scooter with 200 and 150 newtons the same way. The resultant is 350 newtons.",
+   "art": "Two arrows end to end and one longer arrow beside them."
+  },
+  {
+   "term": "Net force",
+   "meaning": "What is left when forces are added up, taking account of their directions. A thing's motion changes according to the net force.",
+   "example": "A push of 200 newtons forward and rubbing of 50 newtons backward give a net force of 150 newtons forward.",
+   "art": "A scooter with a forward arrow and a short backward arrow, and a middle arrow for the net."
+  },
+  {
+   "term": "Positive and negative",
+   "meaning": "Along a line, one direction is called positive and the other negative. A force in the positive direction is written with plus and the other with minus.",
+   "example": "If forward is positive, a push of 200 newtons forward is +200 and rubbing of 50 newtons backward is −50.",
+   "art": "A line with plus on the right and minus on the left, and two arrows."
+  },
+  {
+   "term": "Balanced forces",
+   "meaning": "Forces that add up to a net force of zero, so the thing's motion does not change.",
+   "example": "A lamp hanging still has the Earth's pull down and the wire's pull up, and they are balanced.",
+   "art": "A hanging lamp with two equal arrows, up and down."
+  },
+  {
+   "term": "Right angle",
+   "meaning": "A corner like the corner of a page, where two lines meet in an L shape.",
+   "example": "The corner of a book is a right angle.",
+   "art": "A page corner with a small square drawn in the corner."
+  },
+  {
+   "term": "Angle",
+   "meaning": "The amount of turn between two lines that meet. We measure it in degrees.",
+   "example": "The two blades of a pair of scissors make a bigger angle when you open them wider.",
+   "art": "A pair of scissors opened narrow and wide with the angle marked."
+  },
+  {
+   "term": "Tip-to-tail rule",
+   "meaning": "A way of adding forces. Draw the arrows one after another, each starting where the last one ends. The arrow from the first start to the last end is the resultant.",
+   "example": "A walk of 4 steps north then 3 steps east ends 5 steps from the start.",
+   "art": "Two arrows laid end to end with a third arrow closing them into a triangle."
+  },
+  {
+   "term": "Parallelogram",
+   "meaning": "A four-sided shape with two pairs of equal, parallel sides.",
+   "example": "Two pulls drawn from one point form two sides of a parallelogram, and the resultant is the diagonal.",
+   "art": "A tilted four-sided shape with two arrows from one corner and a diagonal."
+  },
+  {
+   "term": "Component",
+   "meaning": "The part of a force that acts along one chosen direction.",
+   "example": "When you pull a wheeled bag by a slanting handle, one component rolls it forward and the other lifts it.",
+   "art": "A slanting arrow with a flat arrow and an upright arrow forming a right angle."
+  },
+  {
+   "term": "Cable",
+   "meaning": "A strong, thick rope of steel wires.",
+   "example": "The road of the Bandra-Worli Sea Link hangs from steel cables.",
+   "art": "A bridge tower with slanting cables holding a road."
+  },
+  {
+   "term": "Centre of gravity",
+   "meaning": "The one point where the Earth's pull on the whole of a thing can be drawn as a single arrow.",
+   "example": "A ruler balances on a finger placed under its centre of gravity.",
+   "art": "A ruler balanced on one finger with an arrow pointing down from its middle."
+  },
+  {
+   "term": "Model",
+   "meaning": "A simple picture or idea that leaves some things out on purpose, so that it is easy to use.",
+   "example": "A map is a model of a town. A force arrow is a model of a push.",
+   "art": "A map with a few streets next to a real town."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard a force presses on each bit of area.",
+   "example": "A sharp nail has a high pressure on a tiny spot, so it goes into wood.",
+   "art": "A nail point and a flat head pressing on a board."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two things that touch, which slows a sliding thing.",
+   "example": "The rubbing between a scooter's tyres and the road pushes against the motion.",
+   "art": "A tyre on a road with a short backward arrow at the touching patch."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What is needed to make things move, change or warm up. Scientists use it well, but have no final definition.",
+   "example": "A rider uses energy from her food to push a cycle along.",
+   "art": "A cyclist with a small glow around the legs."
+  },
+  {
+   "term": "Quaternion",
+   "meaning": "A four-part number invented by William Rowan Hamilton in 1843, used today to turn things in computer games and to steer spacecraft.",
+   "example": "A phone uses quaternions to work out which way it is tilted.",
+   "art": "A phone tilting with a small turning arrow."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "The pull or push of a magnet on iron, steel and other magnets.",
+   "example": "A fridge magnet sticks because of magnetism.",
+   "art": "A magnet pulling a steel pin across a small gap."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A piece of material far too small to see.",
+   "example": "Air is made of particles that fill a room.",
+   "art": "A cloud of tiny dots drawn inside a room."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Turning Pull test: do two equal pulls always add up to double?",
+   "mins": 45,
+   "days": 1,
+   "question": "Two rubber bands are stretched to the same length and pull on a paper clip. A third band, the answer band, is hooked over a door handle. How long does the answer band stretch when the two pulls point the same way, at a right angle, spread like fan blades, and opposite?",
+   "predict": "Before each arrangement, guess whether the answer band will stretch more than the pulling bands, the same, or less. Say why you think so.",
+   "fair_test": "The three bands are identical. Each pulling band is always stretched to the same length, 12 centimetres, which a thread stop makes easy to check. Only the angle between the two pulls changes. Each arrangement is tried three times, because one try can be a fluke. The answer band is read with a ruler held beside it.",
+   "results_table": [
+    "Angle between the two pulls",
+    "Answer band length, try 1 (cm)",
+    "Try 2 (cm)",
+    "Try 3 (cm)",
+    "Middle value (cm)"
+   ],
+   "materials": [
+    {
+     "item": "three identical thin rubber bands, each about 6 to 8 centimetres long when resting",
+     "qty": 3,
+     "buy": "b-bands"
+    },
+    {
+     "item": "one paper clip or a key ring",
+     "qty": 1
+    },
+    {
+     "item": "a door handle or a table leg to hook the answer band on",
+     "qty": 1
+    },
+    {
+     "item": "thread, about 40 centimetres, to make two stop threads",
+     "qty": 1,
+     "buy": "b-thread"
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a hardback book with a square corner",
+     "qty": 1
+    },
+    {
+     "item": "a paper circle about 20 centimetres wide, cut from a sheet",
+     "qty": 1
+    },
+    {
+     "item": "a helper to hold the ruler and read the length",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table with three tries for each arrangement and circle the middle value. Work out how much longer each answer band is than its resting length. Then write one sentence each for what I think, what I saw and why.",
+   "context": "In this experiment two rubber bands pull on a paper clip with the same strength, and a third band shows what they add up to. You turn the pulls to four angles and find that the same two pulls can give double, in between, one pull's worth or nothing.",
+   "setup": [
+    {
+     "art": "Three rubber bands looped through one paper clip, with one band hooked over a door handle and a thread stop tied along each of the other two.",
+     "caption": "1. Loop three bands through a paper clip. Hook one on a door handle. Tie a 12 centimetre thread along each of the other two."
+    },
+    {
+     "art": "Two hands pulling the two bands in the same direction away from the handle until the threads go straight, with a ruler held beside the answer band.",
+     "caption": "2. Pull the two bands the same way until the threads are straight. Read the answer band."
+    },
+    {
+     "art": "The same bands pulled at a right angle, with the corner of a book lying between them at the paper clip.",
+     "caption": "3. Use the corner of a book to set a right angle. Pull and read the answer band."
+    },
+    {
+     "art": "A paper circle folded in thirds under the clip, with the three bands lying along the folds like fan blades.",
+     "caption": "4. Use the folded circle to set the bands like fan blades. Pull and read the answer band."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 8,
+     "do": "Loop the three bands through the paper clip so that they meet at the clip. Hook the loop of the first band, the answer band, over a door handle or a table leg. Cut two pieces of thread that are 12 centimetres long between their knots. Tie one thread from the clip to the free end of each of the other two bands. Let it lie slack beside its band. When you pull a band until its thread is straight, that band is 12 centimetres long.",
+     "say": "Two bands will pull, and the third band will tell us how big their total pull is. The threads stop us from pulling too hard.",
+     "kid": "Loop three bands through a clip. Hook one band on a handle. Tie a thread stop along each of the others.",
+     "adult": false,
+     "parent": "Use bands that are about 6 to 8 centimetres long when resting, so that 12 centimetres is a clear stretch. If your bands are stiff and barely stretch, use thinner bands or chain two bands together. If your bands are very long, make the stop thread longer, about twice the resting length."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for four guesses and the reasons, and write them down. Will the answer band stretch more than the pulling bands when the pulls point the same way? At a right angle? Spread like fan blades? Opposite each other?",
+     "say": "Each pulling band is stretched the same. Do you think the answer band will be the same, longer or shorter? Why?",
+     "kid": "Guess for each of the four ways. Will the answer band be longer, the same or shorter than the pulling bands?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Two equal pulls are added. Does that always make a double pull?",
+       "good": [
+        "Only when they point the same way.",
+        "It depends on the directions of the two pulls.",
+        "I think it is always double. Write this down and see what the bands say."
+       ]
+      }
+     ],
+     "parent": "Do not correct a guess. Write each guess and its reason exactly as given."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Stand with the clip about arm's length from the handle. One person holds the free end of each pulling band, with both hands close together. Both pull directly away from the handle until each thread is just straight. The helper holds the ruler beside the answer band and reads its length from the handle loop to the clip. Do it three times. Write the lengths.",
+     "say": "The two pulls point the same way. How long is the answer band?",
+     "kid": "Pull both bands the same way, away from the handle. Read the answer band. Try three times.",
+     "adult": false,
+     "parent": "One person can pull both bands, one in each hand, if there is no second puller. Expect the answer band to be clearly longer than the pulling bands, because the two pulls add. Keep faces away from the bands in case one slips."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Lay the corner of the book on the floor with its corner at the clip. Pull the two bands apart so that they run along the two edges of the book, each thread just straight. The answer band now runs out between them. Read the answer band three times and write the lengths.",
+     "say": "The two pulls are at a right angle. Is the answer band shorter or longer than before?",
+     "kid": "Use the book corner. Pull the bands at a right angle. Read the answer band three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the answer band shorter than when the pulls pointed the same way?",
+       "good": [
+        "The two pulls are not working together as much.",
+        "Part of each pull goes sideways, so less is left to pull on the answer band.",
+        "The pulls partly work against each other."
+       ]
+      }
+     ],
+     "parent": "Expect the answer band to be between the length for the same way and the length for the pulling bands. Hold the book flat so that it does not tilt."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Cut a circle of paper about 20 centimetres wide. Fold it in half, then fold the half into three equal parts, and open it out. Lay the circle on the floor under the clip. Lay the three bands along three folds that are equally spread, like three fan blades. Pull each pulling band until its thread is straight. Read the answer band three times.",
+     "say": "The three bands are spread evenly like the blades of a ceiling fan. What do you think the answer band will do?",
+     "kid": "Spread the three bands like fan blades. Pull the two bands. Read the answer band.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the answer band the same length as the two pulling bands?",
+       "good": [
+        "The three bands are all the same, spread evenly, so they all pull equally.",
+        "The two pulls together are balanced by the third, and nothing makes one different from the others.",
+        "The total of two pulls at this angle is just one pull."
+       ]
+      }
+     ],
+     "parent": "This arrangement gives equal stretch in all three bands with any rubber, because of the even spread. If your answer band is not the same length as the pulling bands, the spread is not even. Adjust the angles until it is."
+    },
+    {
+     "id": "s6",
+     "mins": 6,
+     "do": "Now pull the two bands in exactly opposite directions along a line. One person pulls one way and the other pulls the other way, or one person uses both hands. The answer band should hang slack. Read its length and compare it with the resting length. Do it three times.",
+     "say": "The two pulls are exactly opposite. What do you expect the answer band to do?",
+     "kid": "Pull the two bands in opposite directions. What does the answer band do?",
+     "adult": false,
+     "parent": "The answer band should return to its resting length, which means the net force is zero. If a puller pulls a little off the line, the clip drifts and the band stretches a little. Straighten the pull and try again."
+    },
+    {
+     "id": "s7",
+     "mins": 4,
+     "do": "Look at the table. Put the four arrangements in order of the length of the answer band. Write what I think, what I saw and why. Say what the test cannot tell us, such as the size of the pulls in newtons.",
+     "say": "Two equal pulls gave a double, a bit less, one pull and nothing. What changed each time?",
+     "kid": "Write what you think, what you saw and why. Put the four arrangements in order.",
+     "adult": false,
+     "parent": "The test cannot tell us the pull in newtons, because rubber bands do not stretch in a perfectly steady way. It also cannot show that the sum follows the tip-to-tail rule exactly. Ask what else the child would test, such as pulls of different sizes.",
+     "check": {
+      "t": "mcq",
+      "q": "The two pulls were equal in every try. Why did the answer band change length?",
+      "options": [
+       "The angle between the two pulls changed",
+       "The pulls got stronger",
+       "The clip got heavier"
+      ],
+      "a": 0,
+      "why": "Each pulling band was kept at the same length, so the two pulls were always equal. Only the angle changed, and the total changed with it. If you chose another option, look at what stayed the same."
+     },
+     "think": "Neither person pulled harder or softer. So what changed the total?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Hanging Bag test: does a flatter string pull harder?",
+   "mins": 25,
+   "days": 1,
+   "question": "A bag hangs from the middle of a string. Does the pull in each half of the string get bigger as the string is stretched flatter?",
+   "predict": "Guess whether the rubber bands in the string will be longer when the chairs are close together or far apart. Say why you think so.",
+   "fair_test": "The same bag, the same string and the same two identical rubber bands are used each time. Only the distance between the chairs changes. The rubber band length is read three times for each distance, because one try can be a fluke.",
+   "results_table": [
+    "Distance between the chair backs (cm)",
+    "Band length, try 1 (cm)",
+    "Try 2 (cm)",
+    "Try 3 (cm)",
+    "Middle value (cm)"
+   ],
+   "materials": [
+    {
+     "item": "two chairs with heavy bags of books on their seats, so they do not slide",
+     "qty": 2
+    },
+    {
+     "item": "a piece of string about 2 metres long, cut in two halves",
+     "qty": 1
+    },
+    {
+     "item": "two identical rubber bands",
+     "qty": 2,
+     "buy": "b-bands"
+    },
+    {
+     "item": "a light bag holding about 1 kilogram, such as a packet of rice",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler and a measuring tape",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Fill in the table for three distances, such as 60, 90 and 120 centimetres. Circle the middle value for each. Then write one sentence each for what I think, what I saw and why.",
+   "context": "In this experiment a bag hangs from two strings, each with a rubber band in it. You see that the bands stretch more as the strings get flatter, even though the bag does not change.",
+   "setup": [
+    {
+     "art": "Two chairs with heavy bags on their seats, facing each other with a string and two rubber bands between them.",
+     "caption": "1. Set two chairs facing each other with a string and two bands between them."
+    },
+    {
+     "art": "A light bag hanging from a loop in the middle of the string, with the string sagging down.",
+     "caption": "2. Hang the bag from the middle of the string."
+    },
+    {
+     "art": "The same bag with the chairs pulled further apart and the string almost flat, the bands longer.",
+     "caption": "3. Move the chairs apart and read the band length again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "Put a heavy bag of books on the seat of each chair so that it will not slide. Place the two chairs facing each other with their backs towards each other, about 60 centimetres apart. Tie a rubber band to the back of each chair. Tie a piece of string to each band, and join the two strings in the middle with a knot and a loop. Hang the bag from the loop.",
+     "say": "The bag is the same each time. We change only how far apart the chairs are. Which do you think will make the bands stretch more?",
+     "kid": "Set two chairs facing each other. Tie a band and a string to each. Hang the bag in the middle.",
+     "adult": false,
+     "parent": "Test that the chairs do not slide. If the bands barely stretch with a 1 kilogram bag, use a heavier bag or thinner bands. If they stretch so much that they are near snapping, use a lighter bag."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask for the guess. Write what you think and why.",
+     "say": "Will the bands be longer when the chairs are close or when they are far apart? Why do you think so?",
+     "kid": "Guess if the bands will be longer with the chairs close or far apart.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A bag hangs from a string. Does the string pull as hard as the bag's weight, or harder, or less?",
+       "good": [
+        "As hard as the weight if the string is straight up.",
+        "Harder if the string is flat, because the string also pulls sideways.",
+        "I do not know. Test it."
+       ]
+      }
+     ],
+     "parent": "Do not correct a guess."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Read the length of one rubber band with the ruler, from its tie to the string's knot. Do it three times, lifting the bag gently and letting it settle. Then move the chairs to 90 centimetres apart and read again three times. Then move to 120 centimetres apart and read again three times. Write all the numbers.",
+     "say": "What happens to the bands as the chairs move apart? The bag does not change.",
+     "kid": "Read the band three times at each distance. Move the chairs apart each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do the bands stretch more when the string is flatter?",
+       "good": [
+        "A flatter string pulls sideways more, so it must pull harder to hold the same bag.",
+        "Only the upward part of each pull holds the bag, so a flatter string needs a bigger pull.",
+        "The pull is split into a part that goes up and a part that goes sideways."
+       ]
+      }
+     ],
+     "parent": "Expect the band to be longer at each larger distance. At 60 centimetres the string is steeper, and at 120 centimetres it is nearly flat. Do not pull the string flat, because it would need a very large pull. A grown-up stays near the hanging bag."
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Look at the three middle values. Say which distance gave the longest band and why. Write what I think, what I saw and why. Say what the test cannot tell us, such as the pull in newtons.",
+     "say": "The bag weighs the same. Why does the string pull harder when it is flatter?",
+     "kid": "Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "The test cannot show the sizes of the pulls in newtons. It also cannot show that the string could not be perfectly straight. A string cannot be pulled perfectly flat by a weight, because it would need an endless pull.",
+     "check": {
+      "t": "mcq",
+      "q": "The bands are longest when the string is almost flat. What is the best reason?",
+      "options": [
+       "Only part of each pull holds the bag, so each pull must be bigger",
+       "The bag gets heavier when the string is flat",
+       "The bands are weaker when the string is flat"
+      ],
+      "a": 0,
+      "why": "A flat string pulls mostly sideways. Only its upward part holds the bag, so the whole pull must be bigger. If you chose another option, remember that the bag and the bands did not change."
+     },
+     "think": "Could you ever pull a string perfectly flat with a bag hanging in the middle?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Walk the arrows: adding two moves at a right angle",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you walk two moves at a right angle and find where you end up. You see that the total move is not the sum of the two lengths.",
+   "materials": [
+    {
+     "item": "masking tape or chalk",
+     "qty": 1,
+     "buy": "b-masking-tape"
+    },
+    {
+     "item": "a hardback book with a square corner",
+     "qty": 1
+    },
+    {
+     "item": "a clear floor of about 5 metres by 5 metres",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Walk 4 steps one way and 3 steps at a right angle, then walk straight back to the start and count the steps."
+    }
+   ],
+   "record": "Draw the two walks and the straight way back. Write the three step counts.",
+   "setup": [
+    {
+     "art": "A child walking four big steps along a line of tape on the floor.",
+     "caption": "1. Walk 4 steps along a line of tape."
+    },
+    {
+     "art": "The child turning at a right angle marked by the corner of a book and walking 3 more steps.",
+     "caption": "2. Turn at a right angle and walk 3 steps."
+    },
+    {
+     "art": "The child walking straight back to the start across the diagonal, counting 5 steps.",
+     "caption": "3. Walk straight back to the start and count the steps."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Put a strip of tape on the floor and mark the start. Walk 4 steps of the same size along it. Mark where you stop. Lay the corner of the book at that mark to find a right angle. Walk 3 steps along the edge of the book, away from the first line.",
+     "say": "If you walk 4 steps and then 3 steps, how many steps from the start do you think you are?",
+     "kid": "Walk 4 steps. Turn at a right angle with the book. Walk 3 steps.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is your distance from the start 7 steps?",
+       "good": [
+        "No, because the two walks are not in the same line.",
+        "It is less than 7, because the walk goes round a corner."
+       ]
+      }
+     ],
+     "parent": "Use steps of the same size each time. Guess before the child walks back, and write the guess down."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Now walk straight from where you stand back to the start. Count the steps. Do it three times and write the counts. Try again with the 3 step walk first and the 4 step walk second. See if the count is the same.",
+     "say": "How many steps back to the start? Is it 7 or less?",
+     "kid": "Walk straight back to the start. Count the steps. Try it three times.",
+     "adult": false,
+     "parent": "Expect about 5 steps. Your counts will differ by a little, because steps are not exactly the same. Order should not matter.",
+     "think": "Would the walk home be the same if you walked 3 steps first?"
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Try 6 steps and 8 steps with the book corner, and guess how many steps back. Then try two walks that point opposite ways: 4 steps and then 4 steps back. How many steps from the start?",
+     "say": "How can 4 steps and then 4 steps give nothing?",
+     "kid": "Try 6 and 8 steps at a right angle. Then try 4 forward and 4 back.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What happens when the second walk goes straight back?",
+       "good": [
+        "You end at the start, so the total is zero.",
+        "The two moves cancel.",
+        "The arrows return to the start."
+       ]
+      }
+     ],
+     "parent": "For 6 and 8 steps, expect about 10 steps back. This is the same idea as tip-to-tail."
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Where you push matters: a door and a tall box",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you push a door and a cereal box with the same push at different places, and see that the place of a force changes what it does.",
+   "materials": [
+    {
+     "item": "a door that swings freely",
+     "qty": 1
+    },
+    {
+     "item": "a tall cereal box, standing on a table",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Push a door at the handle and near the hinge, and push a box near its bottom and near its top."
+    }
+   ],
+   "record": "Draw the door and the box from above and mark where the push gave the most effect.",
+   "setup": [
+    {
+     "art": "A door seen from above with a finger pushing near the handle.",
+     "caption": "1. Push the door at the handle."
+    },
+    {
+     "art": "The same door pushed by a finger close to the hinge.",
+     "caption": "2. Push the door close to the hinge with the same push."
+    },
+    {
+     "art": "A tall cereal box pushed near the bottom and near the top.",
+     "caption": "3. Push the box near the bottom and then near the top."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 7,
+     "do": "Stand at a door that swings freely. Push it gently with one finger at the handle, and watch how it moves. Then push with the same finger and the same strength at a place a hand's width from the hinge. Try three times each, and say which swings more.",
+     "say": "Is the door easier to move at the handle or near the hinge? Why do you think so?",
+     "kid": "Push the door at the handle. Then push near the hinge. Which is easier?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The push has the same size and direction. Why does the door move differently?",
+       "good": [
+        "The place where you push is different.",
+        "A push far from the hinge turns the door more.",
+        "Where a force acts matters as well as its size and direction."
+       ]
+      }
+     ],
+     "parent": "Keep fingers away from the hinge side of the door. Push gently."
+    },
+    {
+     "id": "a2s2",
+     "mins": 5,
+     "do": "Stand the tall cereal box on a table. Push it gently near the bottom, so that it slides. Then push in the same direction and the same strength near the top. See what the box does.",
+     "say": "What do you think the box will do when you push near the top?",
+     "kid": "Push the box low. Then push it high. What does the box do?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a push at the top make the box tip?",
+       "good": [
+        "The push is far from the table, so it turns the box.",
+        "The place of the push makes the box turn, instead of slide."
+       ]
+      }
+     ],
+     "parent": "Do not push so hard that the box falls off the table. Expect a slide when low and a tip when high."
+    },
+    {
+     "id": "a2s3",
+     "mins": 3,
+     "do": "Say where each push should go to do the job. Write a three-part rule: how hard, which way and where.",
+     "say": "What three facts describe a force fully?",
+     "kid": "Say the three facts that describe a force.",
+     "adult": false,
+     "parent": "The three facts are the size, the direction and the place where the force acts.",
+     "think": "Why do you think a door handle is placed so far from the hinges, and what does this show about a push?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Two threads, one boat: steering with two pulls",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you steer a small floating tub with two threads, and see that the tub goes between the two pulls, not along either.",
+   "materials": [
+    {
+     "item": "a large basin or a bucket of water",
+     "qty": 1
+    },
+    {
+     "item": "a small plastic tub or lid that floats",
+     "qty": 1
+    },
+    {
+     "item": "two pieces of thread about 60 centimetres long",
+     "qty": 2,
+     "buy": "b-thread"
+    },
+    {
+     "item": "a helper",
+     "qty": 1
+    },
+    {
+     "item": "a towel",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Tie two threads to a floating tub and pull them one after another and together."
+    }
+   ],
+   "record": "Draw the basin from above with the two threads and the path the tub took.",
+   "setup": [
+    {
+     "art": "A small tub floating in a basin with two threads tied to opposite sides, held by two people.",
+     "caption": "1. Tie two threads to a floating tub. Each person holds one."
+    },
+    {
+     "art": "The tub moving diagonally between two pulls at a right angle.",
+     "caption": "2. Pull both threads together at a right angle."
+    },
+    {
+     "art": "The tub moving straight when both threads are pulled the same way.",
+     "caption": "3. Pull both threads the same way."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "Fill the basin with water. Float the tub in the middle. Tie one thread to one side of the tub. Tie another to the next side, so that the threads lie at a right angle. Each person holds the free end of one thread at the edge of the basin.",
+     "say": "If you pull one thread, the tub goes towards you. If you both pull, where will the tub go?",
+     "kid": "Tie two threads to a floating tub. Each holds one.",
+     "adult": false,
+     "parent": "Keep the basin on a towel on the floor. Wipe up spills at once."
+    },
+    {
+     "id": "a3s2",
+     "mins": 6,
+     "do": "Pull one thread alone, slowly, and watch the tub. Then the other person pulls alone. Then pull both threads together at the same slow speed. Watch the path of the tub each time. Try three times.",
+     "say": "Where did the tub go when both pulled? Was it along one thread, or between?",
+     "kid": "Pull one thread alone, then both. Where does the tub go?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When both of you pull, the tub does not go towards either of you. Why not?",
+       "good": [
+        "The two pulls add up to one pull between them.",
+        "The tub follows the resultant of the two pulls.",
+        "Each pull has a part that cancels the other."
+       ]
+      }
+     ],
+     "parent": "Expect the tub to go between the two threads. If one person pulls harder, the tub swings towards that person."
+    },
+    {
+     "id": "a3s3",
+     "mins": 3,
+     "do": "Now both pull the threads the same way, on the same side of the basin. See where the tub goes. Then pull in opposite ways, from opposite sides, and see what happens.",
+     "say": "What happens when you pull the same way? What happens when you pull opposite ways?",
+     "kid": "Pull both threads the same way. Then pull them opposite ways.",
+     "adult": false,
+     "parent": "The same way gives a fast, straight path. Opposite ways with equal pulls gives almost no move.",
+     "think": "How could two people steer the tub to a spot on the far side of the basin?"
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Paper arrows: tip to tail with a ruler",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you cut paper arrows to scale and lay them tip to tail at different angles. You measure the closing arrow and see how the angle changes the total.",
+   "materials": [
+    {
+     "item": "a sheet of paper and scissors",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a hardback book with a square corner",
+     "qty": 1
+    },
+    {
+     "item": "a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Cut two arrows of 3 and 4 centimetres and lay them tip to tail at 90 degrees, then at other angles, and measure the closing line."
+    }
+   ],
+   "record": "Draw each arrangement and write the closing length. Write the scale you used.",
+   "setup": [
+    {
+     "art": "Two paper arrows, 4 centimetres and 3 centimetres, laid end to end in a straight line.",
+     "caption": "1. Cut two paper arrows. Lay them in a straight line."
+    },
+    {
+     "art": "The same two arrows laid at a right angle, with a ruler measuring the closing line.",
+     "caption": "2. Lay them at a right angle and measure the closing line."
+    },
+    {
+     "art": "The same two arrows laid with a wider angle and the closing line shorter.",
+     "caption": "3. Open the angle wider and measure the closing line again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 7,
+     "do": "Cut two strips of paper, one 4 centimetres long and one 3 centimetres long. Cut a point at one end of each to make an arrow. Choose the scale 1 centimetre for 1 newton, so these are forces of 4 and 3 newtons. Lay them end to end in a straight line, tip to tail, and measure the whole length.",
+     "say": "If two forces of 4 and 3 newtons point the same way, what is the total?",
+     "kid": "Cut two arrows. Lay them tip to tail in a line. Measure.",
+     "adult": false,
+     "parent": "A grown-up cuts if the child is under 8. The total should be 7 centimetres, which is 7 newtons."
+    },
+    {
+     "id": "a4s2",
+     "mins": 8,
+     "do": "Lay the 4 centimetre arrow on a page. Put the corner of the book at its tip. Lay the 3 centimetre arrow along the edge of the book, with its tail on the tip of the first. Draw a line from the first tail to the last tip. Measure the line.",
+     "say": "Is the line 7 centimetres, or shorter?",
+     "kid": "Lay the arrows at a right angle. Join the start to the end. Measure the line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is the closing line shorter than 7 centimetres?",
+       "good": [
+        "The two arrows are not in a line, so they do not add to the full sum.",
+        "The two forces point in different directions, so they work together less."
+       ]
+      }
+     ],
+     "parent": "The closing line should be about 5 centimetres, which is 5 newtons."
+    },
+    {
+     "id": "a4s3",
+     "mins": 5,
+     "do": "Open the angle between the arrows wider, so that the arrows turn back on themselves a little. Measure the closing line each time. Try three angles. Then lay the arrows tip to tail in a straight line pointing back, and measure.",
+     "say": "What happens to the closing line as the arrows turn back?",
+     "kid": "Open the angle wider. Measure the closing line three times.",
+     "adult": false,
+     "parent": "The shortest closing line is 1 centimetre, with the arrows pointing opposite ways. The longest line is 7, with the arrows pointing the same way.",
+     "think": "What is the smallest closing line you can make with a 4 and a 3 arrow? What is the biggest?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Which way is down? Sprouts that turn: a five-day project",
+   "days": 5,
+   "mins": 60,
+   "context": "In this project you sprout moong seeds, turn them on their side, and watch their roots and shoots turn to sense which way the Earth pulls. You see that living beings read the direction of a force.",
+   "materials": [
+    {
+     "item": "2 tablespoons of whole moong seeds",
+     "qty": 1,
+     "buy": "b-moong"
+    },
+    {
+     "item": "kitchen tissue or a clean cloth",
+     "qty": 1,
+     "buy": "b-tissue"
+    },
+    {
+     "item": "a flat steel plate or a plastic tray, and a rubber band",
+     "qty": 1
+    },
+    {
+     "item": "a wall or a heavy book to lean the plate against",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Soak the moong seeds in water in the evening."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Drain the seeds and set them on damp tissue on a plate, with the plate lying flat. Then stand the plate upright and mark which way is down."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Check the roots. Draw them. Then turn the plate a quarter turn, so that the roots now point sideways."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Check the roots and shoots again. Draw which way each one has turned."
+    },
+    {
+     "day": 5,
+     "mins": 10,
+     "what": "Measure the turns, say what you found, and draw the Earth's pull as an arrow."
+    }
+   ],
+   "record": "Each day draw the plate with the seeds, the roots and shoots, and an arrow for which way is down. Write the direction each root and shoot points.",
+   "setup": [
+    {
+     "art": "A steel bowl of moong seeds covered with water, in the evening.",
+     "caption": "1. Day 1: soak the seeds overnight."
+    },
+    {
+     "art": "Sprouting seeds on damp tissue on a plate, leaning upright against a wall.",
+     "caption": "2. Day 2: set the sprouts on damp tissue and stand the plate upright."
+    },
+    {
+     "art": "The plate turned a quarter turn with roots curving towards the bottom.",
+     "caption": "3. Day 3 to 4: turn the plate and watch the roots curve."
+    },
+    {
+     "art": "A drawing of a plate with the root arrows and the Earth's pull arrow.",
+     "caption": "4. Day 5: draw the arrows and say what you found."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "In the evening, put 2 tablespoons of moong in a steel bowl and cover them with water by about 2 finger-widths. Leave them for 8 to 10 hours.",
+     "say": "Seeds are alive. They wake up when they drink. Where do you think the root will come from?",
+     "kid": "Put the seeds in water. They drink all night.",
+     "adult": false,
+     "parent": "In cool weather, soak for about 12 hours. If the seeds are old and do not swell, use fresh ones.",
+     "wait": "Leave the seeds overnight"
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Drain the seeds. Spread two layers of damp tissue on a plate and place about 10 seeds on it, a finger-width apart. Cover the seeds with a second layer of damp tissue. Put a second plate on top and hold both with a rubber band. Keep the seeds in a warm, dark place until a small root shows. Then stand the plate upright against a wall, with the seeds in the middle. Mark which edge is down.",
+     "say": "The root can point any way when it first comes out. Which way do you think it will grow when the plate stands up?",
+     "kid": "Drain the seeds. Spread them on damp tissue. Stand the plate upright.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A seed lies in the dark and has no eyes. How could it know which way is down?",
+       "good": [
+        "It might feel the pull of the Earth.",
+        "It could sense the weight of tiny heavy grains inside its cells.",
+        "It cannot, so the roots grow in any direction. Write this down and see."
+       ]
+      }
+     ],
+     "parent": "If no root shows after a day, wait another day, because cool weather is slow. If seeds go soft or smell bad, throw them away and start again with fresh seeds. Do not let the tissue dry out, so sprinkle a little water if it does.",
+     "wait": "Leave the seeds in a warm place for a day"
+    },
+    {
+     "id": "p1s3",
+     "mins": 10,
+     "do": "Open the plate and look at the roots. Draw which way each root points. Most should now point down. Then turn the plate a quarter turn, so that the roots now point sideways. Keep it damp, and leave it for a day.",
+     "say": "Which way do the roots point now? What will they do after the turn?",
+     "kid": "Draw the roots. Turn the plate a quarter turn. Leave it for a day.",
+     "adult": false,
+     "parent": "Roots in warm weather turn within about 6 to 24 hours. If the roots are still tiny, wait another day before turning the plate.",
+     "wait": "Leave the plate for a day"
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Look at the roots and the shoots. Draw which way each one has turned. Measure the length of three roots with the ruler. Say which way the roots turned and which way the shoots turned.",
+     "say": "Which way did the roots turn? Which way did the shoots turn? What do they follow?",
+     "kid": "Look at the roots and shoots. Draw which way each has turned.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Both turned, though nobody touched them. What are they sensing?",
+       "good": [
+        "They sense which way the Earth pulls.",
+        "They sense gravity, the pull of the Earth, which gives them a direction.",
+        "They sense the pull, and roots go with it while shoots go against it."
+       ]
+      }
+     ],
+     "parent": "Expect roots to curve towards the downward side and shoots to curve upward. Roots may curve less than one quarter turn. That is a real result."
+    },
+    {
+     "id": "p1s5",
+     "mins": 10,
+     "do": "Draw the plate with an arrow for the pull of the Earth. Draw the arrows for the root directions and the shoot directions. Write one sentence about what this shows about forces. Wash the seeds and cook or eat them.",
+     "say": "The pull of the Earth is a force with a direction. How did the plants use the direction?",
+     "kid": "Draw the Earth's pull as an arrow and the roots' turn. Say what you found.",
+     "adult": false,
+     "parent": "Seeds that have sprouted on tissue can go into a salad or be cooked as usual. Scientists think the sensors are tiny heavy grains of starch in root-tip cells, but how the plant turns that sensing into a bend is still being studied.",
+     "think": "Roots turn with the pull and shoots turn against it. Why might that help a plant?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Steer the tub to the dock: two threads, no touching",
+   "mins": 30,
+   "context": "This is a design problem. You must move a floating tub to a marked spot in a basin using only two threads, pulled by two people, and no other touch.",
+   "problem": "Move a floating tub from the middle of a basin to a dock marked on the rim, using two threads only, so that the tub touches the dock. The two pullers may only pull straight back along their threads. There is more than one good answer.",
+   "constraints": [
+    "Use only two threads, each tied to the tub. No hand, stick or wave may touch the tub.",
+    "The pullers stand at two places on the rim that you choose, and may only pull along their threads.",
+    "Try your plan at least three times and write how close the tub got to the dock.",
+    "Draw your plan as arrows before you try."
+   ],
+   "materials": [
+    "a large basin or bucket of water",
+    "a small plastic tub or lid that floats",
+    "two threads of 60 centimetres",
+    {
+     "item": "masking tape to mark the dock",
+     "buy": "b-masking-tape"
+    },
+    "a towel",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A basin from above with a floating tub in the middle, two pullers at the rim, and a dock marked with tape.",
+     "caption": "1. Mark a dock on the rim and place the tub in the middle."
+    },
+    {
+     "art": "A drawing of two arrows from the tub, tip to tail, with a closing arrow pointing at the dock.",
+     "caption": "2. Draw your plan as two arrows and a closing arrow."
+    },
+    {
+     "art": "Two people pulling threads at an angle while the tub slides towards the dock.",
+     "caption": "3. Try the plan and see how close the tub gets."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Mark the dock with a strip of tape on the rim. Float the tub in the middle. Tie two threads to the tub. Choose where the two pullers stand and how hard each will pull. Draw your plan as arrows, with the closing arrow pointing at the dock.",
+     "say": "Which direction does the tub need to go? How could two pulls make that direction?",
+     "kid": "Mark the dock. Tie two threads. Draw your plan.",
+     "adult": false,
+     "parent": "The pullers pull slowly and steadily, because a fast tug makes ripples that push the tub too."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the plan three times. Each time, note where the tub stops and how far that is from the dock. Change one thing, such as who pulls harder or where the pullers stand, and try again three times.",
+     "say": "Did the tub go where you planned? What would you change?",
+     "kid": "Try your plan three times. Write how far from the dock the tub stopped.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "If the tub goes too far to one side, what should the pullers change?",
+       "good": [
+        "The puller on the other side should pull a little harder.",
+        "They could change their pull sizes or their places.",
+        "The closing arrow must point at the dock, so change the arrows."
+       ]
+      }
+     ],
+     "parent": "Do not rush. Help the children read the result and change only one thing at a time."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 8,
+     "do": "Try a different plan, such as both pulling from the same side, or one pulling and one letting go. Say which plan got the tub closest. Write the result.",
+     "say": "Is there only one way to reach the dock?",
+     "kid": "Try a different plan. Which gets closest?",
+     "adult": false,
+     "parent": "Expect several plans to work, such as two pulls at a right angle, two pulls at a slant, or a quick pull and a gentle one."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 4,
+     "do": "Compare your plans. Say why the best plan worked, using the words size, direction and resultant.",
+     "say": "How did the arrows help you plan?",
+     "kid": "Say why your best plan worked.",
+     "adult": false,
+     "think": "What would you do if there were three pullers?"
+    }
+   ],
+   "general": [
+    "Two pulls at a right angle send the tub along the diagonal. Choose the sizes so that the diagonal points at the dock.",
+    "A puller on each side of the dock pulls towards themselves, and the tub goes between them. Pulling harder on one side moves it towards that side.",
+    "One puller pulls the tub close, then the other pulls it sideways to the dock. Moving in two steps also works."
+   ],
+   "creative": [
+    "A third thread held by a helper acts as a brake, so that the tub can be stopped exactly at the dock.",
+    "The two pullers pull slowly and equally, at an angle chosen so that the closing arrow is exactly the width of the basin.",
+    "Use a rubber band in each thread as a gauge, so that both pullers know how hard they pull, and plan the arrows to a scale."
+   ],
+   "your_turn": "Design your own way to bring the tub to the dock with two threads. How did you plan your arrows? What did you give up to get it? Is there one best plan?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Tug of Arrows: a team card game of 24 cards",
+   "mins": 25,
+   "players": "1 to 4 players, playing together as a team. A parent and a child are enough.",
+   "context": "In this card game the whole team works together to cancel a wind. Each pull card goes on the left or the right of the knot, and the team tries to make the net force zero.",
+   "setup": [
+    {
+     "art": "A table with a knot card in the middle and wind cards in a face-down pile beside it.",
+     "caption": "1. Cut out the 24 cards. Put the wind cards in one pile and shuffle the pull cards."
+    },
+    {
+     "art": "Each player holding three pull cards, with one wind card turned up beside the knot.",
+     "caption": "2. Deal 3 pull cards to each player. Turn up a wind card on its side of the knot."
+    },
+    {
+     "art": "A row of pull cards on each side of the knot and a score sheet beside it.",
+     "caption": "3. Play pull cards left or right of the knot. Say the net force each time."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "20 pull cards",
+     "items": [
+      "Pull of 1 newton (card A)",
+      "Pull of 1 newton (card B)",
+      "Pull of 1 newton (card C)",
+      "Pull of 1 newton (card D)",
+      "Pull of 2 newtons (card A)",
+      "Pull of 2 newtons (card B)",
+      "Pull of 2 newtons (card C)",
+      "Pull of 2 newtons (card D)",
+      "Pull of 3 newtons (card A)",
+      "Pull of 3 newtons (card B)",
+      "Pull of 3 newtons (card C)",
+      "Pull of 3 newtons (card D)",
+      "Pull of 4 newtons (card A)",
+      "Pull of 4 newtons (card B)",
+      "Pull of 4 newtons (card C)",
+      "Pull of 4 newtons (card D)",
+      "Pull of 5 newtons (card A)",
+      "Pull of 5 newtons (card B)",
+      "Pull of 5 newtons (card C)",
+      "Pull of 5 newtons (card D)"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "4 wind cards",
+     "items": [
+      "Wind: 6 newtons to the right",
+      "Wind: 7 newtons to the left",
+      "Wind: 8 newtons to the right",
+      "Wind: 9 newtons to the left"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: four rows for rounds 1 to 4, with columns for the wind card, the cards played, the net force at the end and the points",
+     "items": [
+      "Round 1. Wind, cards played, net force, points.",
+      "Round 2. Wind, cards played, net force, points.",
+      "Round 3. Wind, cards played, net force, points.",
+      "Round 4. Wind, cards played, net force, points.",
+      "Total points for the team out of 12."
+     ]
+    }
+   ],
+   "rules": [
+    "The team plays together. The goal is to cancel the wind, so that the net force on the knot is zero.",
+    "Put a knot card, such as a coin or a button, in the middle of the table. A pull card placed on the left side pulls left, and a card on the right side pulls right.",
+    "Turn up one wind card at the start of a round, and put it on its side of the knot. It stays there for the round.",
+    "Deal 3 pull cards to each player. Put the rest face down as a draw pile.",
+    "Take turns, going round the table. On your turn, play one pull card to the left or the right of the knot. Then say the net force aloud, with its size and direction, and write it down.",
+    "Then draw a card to have 3 again. A single player plays all the turns.",
+    "The round ends when the net force is zero, or when 6 pull cards are on the table, whichever comes first.",
+    "Score the round: 3 points for a net force of zero, 2 points for a net force of 1 newton, 1 point for a net force of 2 newtons, and 0 points for more.",
+    "If the draw pile runs out, shuffle the discarded cards, but not the cards on the table, and carry on.",
+    "After each round, move all the cards on the table to the discard pile. Play 4 rounds, one for each wind card, and add up the points. The best score is 12. Try to beat your own best score next time."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards. Sort them into the 20 pull cards and the 4 wind cards. Put a button in the middle of the table as the knot. Read the rules together, and say what a net force of zero means.",
+     "say": "A net force of zero means the pulls are balanced. We will cancel the wind with pull cards.",
+     "kid": "Cut out the cards. Put a button in the middle as the knot. Read the rules.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the four rounds. In each round, turn up a wind card, deal, and take turns to play a pull card to the left or right. Say the net force after every card. Write the points on the score sheet.",
+     "say": "What is the net force now? Which side needs more pull?",
+     "kid": "Play a pull card left or right. Say the net force. Write the points.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The wind pulls 7 newtons left. You have a pull card of 4 newtons. Which side should it go on, and what is the net force?",
+       "good": [
+        "Put it on the right. The net force is 3 newtons to the left.",
+        "On the right side, it cancels part of the wind, so 7 take away 4 leaves 3 to the left."
+       ]
+      }
+     ],
+     "parent": "Help the child say the net force with the plus and minus signs if they know them, for example right is plus."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points. Talk about the hardest round. Say which pull cards you wished you had held, and why.",
+     "say": "Which card would have made the net force zero?",
+     "kid": "Add up the points. Say what you would do next time.",
+     "adult": false,
+     "think": "Is there a plan that always reaches zero? What would it be?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Size, direction and arrows (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what size and direction mean for a force, how to draw a force arrow to a scale, and how to find a net force along a line.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A force on a ball is described only as 15 newtons. What is missing?",
+     "opts": [
+      "How old the ball is",
+      "Which way it points",
+      "What colour the ball is"
+     ],
+     "a": 1,
+     "why": "A force needs a size and a direction. The size alone does not tell us if the ball goes left, right, up or down.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "The Earth's pull on a mango has a direction.",
+     "a": true,
+     "why": "True. It points down, towards the centre of the Earth. Every force has a direction.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A school bag with a mass of 4 kilograms weighs about ____ newtons.",
+     "a": [
+      "40"
+     ],
+     "why": "A mass of 1 kilogram weighs about 10 newtons on Earth. 4 × 10 = 40.",
+     "outcome": 0
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether it needs a direction.",
+     "cats": [
+      "Number only",
+      "Needs a direction"
+     ],
+     "items": [
+      [
+       "The mass of a bag of rice",
+       "Number only"
+      ],
+      [
+       "A wind blowing from the south-west at 20 kilometres per hour",
+       "Needs a direction"
+      ],
+      [
+       "The temperature in a room",
+       "Number only"
+      ],
+      [
+       "A push on a door",
+       "Needs a direction"
+      ],
+      [
+       "How long a film lasts",
+       "Number only"
+      ],
+      [
+       "A walk of 300 metres to the temple",
+       "Needs a direction"
+      ]
+     ],
+     "a": "as given",
+     "why": "An amount that needs a direction as well as a number is a vector. Mass, temperature and time are complete with a number and a unit.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "On one drawing, 1 centimetre stands for 10 newtons. Match each arrow to its force.",
+     "pairs": [
+      [
+       "An arrow 2 centimetres long",
+       "20 newtons"
+      ],
+      [
+       "An arrow 5 centimetres long",
+       "50 newtons"
+      ],
+      [
+       "An arrow 0.5 centimetre long",
+       "5 newtons"
+      ],
+      [
+       "An arrow 10 centimetres long",
+       "100 newtons"
+      ]
+     ],
+     "a": "as given",
+     "why": "Multiply the length in centimetres by 10 newtons. A longer arrow means a bigger force, and the scale makes it exact.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these forces in order of the length of their arrows on one drawing, from shortest to longest.",
+     "a": [
+      "The push on a doorbell",
+      "The weight of a school bag",
+      "The weight of a child"
+     ],
+     "why": "A doorbell press is about 1 newton, a school bag is about 30 newtons and a child is about 300 newtons. The arrows follow the sizes.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Two friends push a stalled scooter forward, with 120 and 60 newtons. What is the net force?",
+     "opts": [
+      "180 newtons forward",
+      "60 newtons forward",
+      "180 newtons backward"
+     ],
+     "a": 0,
+     "why": "Forces in the same direction add, so the net force is 120 + 60 = 180 newtons, forward. Taking one from the other is only for opposite directions.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A box is pushed right with 50 newtons. The floor rubs back with 20. What is the net force to the right, in newtons?",
+     "a": "30",
+     "why": "The two forces point opposite ways, so take the smaller from the bigger. 50 − 20 = 30 newtons to the right.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why must every arrow in one drawing use the same scale? Give an example of a mix-up.",
+     "lines": 3,
+     "a": "The length of an arrow only means a size if the scale is the same. If one arrow used 1 centimetre for 10 newtons and another used 1 centimetre for 100 newtons, a 3 centimetre arrow could be a smaller force than a 2 centimetre arrow, and the picture would mislead.",
+     "why": "A strong answer says that lengths can be compared only on one scale, and gives a mix-up as an example.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a bag on a hook. Add arrows for the Earth's pull of 30 newtons and the hook's pull. Use 1 centimetre for 10 newtons.",
+     "a": "A bag with a 3 centimetre arrow pointing down labelled the Earth's pull, 30 newtons, and a 3 centimetre arrow pointing up labelled the hook's pull, 30 newtons. The scale is written on the page.",
+     "why": "The bag hangs still, so the two arrows are the same length and point opposite ways.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "How strong is a team of two pullers?",
+     "views": [
+      {
+       "who": "A coach who counts people (an imagined view)",
+       "says": "Two people pulling with 100 newtons each are a team of 200 newtons."
+      },
+      {
+       "who": "A coach who looks at directions (an imagined view)",
+       "says": "It depends which way each person pulls. Two pulls of 100 newtons can make 200, or less, or zero."
+      }
+     ],
+     "ask": "Which coach is right? What would you ask each of them?",
+     "a": "Answers vary. A strong answer says the second is right in general, because the total depends on the directions. The first is right only when both pull the same way.",
+     "why": "Counting people is not enough. The directions decide how the pulls add.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A lamp hanging still has no forces on it.",
+     "a": false,
+     "why": "False. The Earth pulls it down and the wire pulls it up. They are equal, so the net force is zero, but both forces are there.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Which of these has a net force of zero?",
+     "opts": [
+      "A cart speeding up",
+      "A ball falling freely",
+      "A book resting on a table"
+     ],
+     "a": 2,
+     "why": "A resting book has the Earth's pull down and the table's push up, equal in size. The other two are changing their motion, so their net force is not zero.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? Mass, temperature, force, time.",
+     "a": "Force, because it needs a direction as well as a size. The others are complete with a number and a unit.",
+     "why": "Mass, temperature and time are scalars. Force is a vector.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The temperature is 31 degrees. A friend asks 'which way?' Why is that question odd?",
+     "opts": [
+      "Temperature is a kind of force",
+      "Temperature is a number only, with no direction",
+      "Degrees are directions"
+     ],
+     "a": 1,
+     "why": "Temperature is a scalar. It is complete with a number and a unit, and it does not point any way.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Adding forces and angles (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can add forces along a line, add two forces at an angle, and explain how the angle changes the total.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Forces of +40, −25 and +10 newtons act along a line. What is the net force?",
+     "opts": [
+      "5 newtons in the plus direction",
+      "75 newtons in the plus direction",
+      "25 newtons in the plus direction"
+     ],
+     "a": 2,
+     "why": "Add the signed numbers: 40 − 25 + 10 = 25. The answer is plus, so the net force points in the plus direction.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A pull of 3 newtons north and a pull of 4 newtons east give a resultant of ____ newtons.",
+     "a": [
+      "5"
+     ],
+     "why": "Draw the arrows tip to tail at a right angle. The closing arrow measures 5 for a scale of 1 centimetre for 1 newton.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Two pulls of 10 newtons each can give a total of 25 newtons.",
+     "a": false,
+     "why": "False. The biggest total is 20 newtons, when both point the same way. At any other angle the total is smaller.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Two pulls of 10 newtons each are spread like two blades of a three-blade fan. What is the total?",
+     "opts": [
+      "10 newtons",
+      "20 newtons",
+      "14 newtons"
+     ],
+     "a": 0,
+     "why": "At this angle, the closing arrow of the tip-to-tail drawing is the same length as one pull. Three equal pulls spread evenly make a closed triangle, so they balance.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these arrangements of two 10-newton pulls in order of their total, from smallest to biggest.",
+     "a": [
+      "Pulling in opposite directions",
+      "Pulling at a right angle",
+      "Pulling in the same direction"
+     ],
+     "why": "Opposite pulls cancel to zero. At a right angle the total is about 14. In the same direction it is 20.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each situation to the way you find the total.",
+     "pairs": [
+      [
+       "Two pushes the same way",
+       "Add the sizes"
+      ],
+      [
+       "Two pushes opposite ways",
+       "Take the smaller from the bigger"
+      ],
+      [
+       "Two pulls at a right angle",
+       "Draw tip to tail and measure the closing arrow"
+      ],
+      [
+       "Three equal pulls spread evenly",
+       "The arrows close into a triangle, so the net force is zero"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each case is the tip-to-tail rule in a different position. The first two are on one line, and the others are not.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each amount by whether it is a scalar or a vector.",
+     "cats": [
+      "Scalar",
+      "Vector"
+     ],
+     "items": [
+      [
+       "The mass of a bag",
+       "Scalar"
+      ],
+      [
+       "A wind from the south-west at 20 kilometres per hour",
+       "Vector"
+      ],
+      [
+       "The temperature of the air",
+       "Scalar"
+      ],
+      [
+       "A push of 5 newtons to the right",
+       "Vector"
+      ],
+      [
+       "The length of a film",
+       "Scalar"
+      ],
+      [
+       "A move of 10 steps north",
+       "Vector"
+      ]
+     ],
+     "a": "as given",
+     "why": "A vector needs a number, a unit and a direction. A scalar needs only a number and a unit.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Two people carry a bucket, with arms straight down and then spread wide. Which feels harder to each, and why?",
+     "lines": 4,
+     "a": "Spread arms feel harder. When the arms are wide, each pull has a sideways part that does not hold the bucket up. Each person must pull harder to give the same upward part. With straight arms all of the pull goes up.",
+     "why": "A strong answer says that only the upward part of each pull holds the bucket, and a slanting pull is bigger than its upward part.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Say how you would find the resultant of 6 newtons east and 8 newtons north with only a ruler and paper.",
+     "lines": 4,
+     "a": "Choose a scale, such as 1 centimetre for 2 newtons. Draw a 3 centimetre arrow east. From its tip, draw a 4 centimetre arrow north. Join the start to the end and measure. It is 5 centimetres, so the resultant is 10 newtons.",
+     "why": "A strong answer chooses a scale, lays the arrows tip to tail, and measures the closing arrow.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a 4-newton pull north and a 3-newton pull east, tip to tail, at 1 centimetre for 1 newton. Measure the resultant.",
+     "a": "A 4 centimetre arrow going up the page, a 3 centimetre arrow from its tip going right, and a closing arrow from the start to the end that measures 5 centimetres, so 5 newtons.",
+     "why": "The closing arrow is the resultant. It is not 7 newtons, because the two pulls do not point the same way.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Are the sideways parts of a net's ropes wasted?",
+     "views": [
+      {
+       "who": "A fisher who wants the net to come in (an imagined view)",
+       "says": "The sideways parts are wasted. They do not bring the net in."
+      },
+      {
+       "who": "A fisher who wants the net to stay open (an imagined view)",
+       "says": "They are not wasted. They hold the net open, and without them nothing is caught."
+      }
+     ],
+     "ask": "Which view would you choose? What would you check?",
+     "a": "Answers vary. A strong answer says that both are true. The sideways parts do not move the net inward, but they keep the mouth of the net open. What is wasted depends on the job.",
+     "why": "A force can be useless for one job and necessary for another.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A suitcase is pulled by a slanting handle. When the handle is raised higher, the lifting part of the pull",
+     "opts": [
+      "shrinks, and the forward part grows",
+      "grows, and the forward part shrinks",
+      "stays the same"
+     ],
+     "a": 1,
+     "why": "A steeper pull points more upward, so more of it lifts and less of it moves the case forward.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "Up is plus. A crane pulls a load with +900 newtons and the Earth pulls with −850. What is the net force?",
+     "a": "50",
+     "why": "900 − 850 = 50. The result is plus, so the net force is 50 newtons upward and the load speeds up.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Calling right 'minus' instead of 'plus' changes the net force.",
+     "a": false,
+     "why": "False. The numbers change sign, but the force points the same way. Which direction you call plus is your choice.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "One arrow is drawn at the middle of a book's bottom on a table. What does the arrow stand for?",
+     "opts": [
+      "The total of many small pushes spread over the bottom",
+      "One single spot where the table pushes",
+      "The exact size of each small push"
+     ],
+     "a": 0,
+     "why": "A force arrow is a model. The table pushes on every bit of the bottom, and one arrow of the total size moves the book in the same way.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Angles, signs and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet pushes you to use the tip-to-tail rule and signs on harder puzzles, and to think about what a force arrow is a picture of.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Two pulls of 6 and 8 newtons act on a ring. The total can be anywhere from",
+     "opts": [
+      "2 to 14 newtons",
+      "0 to 14 newtons",
+      "6 to 8 newtons"
+     ],
+     "a": 0,
+     "why": "The smallest total is 8 − 6 = 2, when they point opposite ways. The biggest is 8 + 6 = 14, when they point the same way. Every angle in between gives a value in between.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Three equal pulls spread evenly at 120 degrees to each other leave a ring still.",
+     "a": true,
+     "why": "True. Drawn tip to tail they close into a triangle, so the net force is zero.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "Two equal pulls of 10 newtons at a right angle give about ____ newtons. Give a whole number.",
+     "a": [
+      "14"
+     ],
+     "why": "The closing arrow of two equal sides of a right-angled triangle is about 1.4 times a side. 10 × 1.4 = 14.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Up is plus. Three forces are +120, −80 and −60 newtons. What is the net force?",
+     "opts": [
+      "20 newtons, upward",
+      "20 newtons, downward",
+      "260 newtons, upward"
+     ],
+     "a": 1,
+     "why": "120 − 80 − 60 = −20. A minus answer means the net force points the minus way, which is down.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "An elephant weighs about 40,000 newtons. At 1 centimetre for 10 newtons its arrow is 40 metres long. How would you draw it?",
+     "lines": 3,
+     "a": "Choose a new scale, such as 1 centimetre for 10,000 newtons. Then the arrow is 4 centimetres. Write the scale on the drawing and keep to it for every arrow in the drawing.",
+     "why": "A strong answer chooses a new scale, writes it on the drawing and says that all the arrows must then use it.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these cases in order of the net force on a scooter, from smallest to biggest.",
+     "a": [
+      "A push of 200 forward and a push of 200 back",
+      "A push of 200 forward and a push of 50 back",
+      "A push of 200 forward and a push of 50 forward"
+     ],
+     "why": "The first has a net force of 0. The second has 150 forward. The third has 250 forward.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each angle between two equal pulls to their total.",
+     "pairs": [
+      [
+       "0 degrees, the same way",
+       "The sum of the two sizes"
+      ],
+      [
+       "90 degrees, a right angle",
+       "About 1.4 times one pull"
+      ],
+      [
+       "120 degrees",
+       "Equal to one pull"
+      ],
+      [
+       "180 degrees, opposite",
+       "Zero"
+      ]
+     ],
+     "a": "as given",
+     "why": "As the angle opens from 0 to 180 degrees, the total falls from double to nothing, and it passes through each of these values.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A kite hangs still. Weight pulls it down. The string pulls it down and forward. Wind pushes it up and back. What do the forces add up to?",
+     "opts": [
+      "The weight of the kite",
+      "The wind's push",
+      "Zero"
+     ],
+     "a": 2,
+     "why": "The kite is not changing its motion, so the forces are balanced and the net force is zero.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? 5 kilograms, 31 degrees, 2 hours, 5 newtons to the right.",
+     "a": "5 newtons to the right, because it has a direction. The others are complete with a number and a unit.",
+     "why": "Only the force is a vector.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A friend says forty people pulling a rope make forty pulls. Use arrows to say why this may not be so.",
+     "lines": 4,
+     "a": "Each pull is an arrow with its own direction. If the people pull in slightly different directions, the arrows do not point the same way, and the total is less than forty pulls added. Only when they all point the same way is the total the full sum.",
+     "why": "A strong answer says the total depends on the direction of each pull, and that people who pull in different directions do not add to the full sum.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw three arrows tip to tail that bring you back to the start. What does this show about the net force?",
+     "a": "Three arrows forming a closed triangle, each one starting where the last ended and the last ending at the first start. The net force is zero.",
+     "why": "If the arrows close, the total of the forces is zero, so the net force is zero.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Newton's arrows or Lagrange's energy: three ways to predict where a falling stone lands.",
+     "views": [
+      {
+       "who": "A physicist who draws force arrows (an imagined view)",
+       "says": "Arrows are simple and work for most everyday things."
+      },
+      {
+       "who": "A physicist who uses energy and no arrows (an imagined view)",
+       "says": "Energy gives the same answers with no drawings, and it is easier for complicated systems."
+      }
+     ],
+     "ask": "If both work, is either the true one? What would you ask next?",
+     "a": "Answers vary. A strong answer says that both predict the same landing, so the choice depends on the job. Which one is what the world is really like is not settled.",
+     "why": "Different descriptions can both work, which is why the arrow is called a model.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A bag weighs 12 newtons. It hangs from two strings that go straight up, each holding half. How many newtons does each string pull?",
+     "a": "6",
+     "why": "12 ÷ 2 = 6. If the strings slanted, each would pull more than 6 newtons.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Ants carry a crumb, and no ant leads. What does the crumb follow?",
+     "opts": [
+      "The sum of all the ants' pulls",
+      "The strongest ant's pull",
+      "The pull of the ant in front"
+     ],
+     "a": 0,
+     "why": "Each ant pulls in her own direction. The crumb moves along the resultant of all the pulls.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "A force arrow shows exactly where every small push acts.",
+     "a": false,
+     "why": "False. One arrow stands for the total of many small pushes. It does not show how the push is shared out.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A bag of rice has a mass of 5 kilograms. About how big is the Earth's pull on it?",
+   "opts": [
+    "About 5 newtons",
+    "About 500 newtons",
+    "About 50 newtons"
+   ],
+   "a": 2,
+   "why": "A mass of 1 kilogram weighs about 10 newtons, so 5 kilograms weighs about 50 newtons.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A boy pushes a door with 5 newtons, once into the room and once into the corridor. What is the same and what is different?",
+   "opts": [
+    "The size is the same, and the direction is different",
+    "Both are the same",
+    "The size is different and the direction is the same"
+   ],
+   "a": 0,
+   "why": "A push of 5 newtons has the same size either way. The direction decides whether the door opens or shuts.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these needs a direction to be complete?",
+   "opts": [
+    "The mass of a kite",
+    "The wind pushing a kite",
+    "The temperature of the air"
+   ],
+   "a": 1,
+   "why": "A wind or a push is a vector. Mass and temperature are complete with a number and a unit.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A sailor says the wind is 20 kilometres per hour. What does she still need to say?",
+   "opts": [
+    "How hot it is",
+    "How heavy her boat is",
+    "Which way the wind blows"
+   ],
+   "a": 2,
+   "why": "A wind is a vector, so it needs a direction as well as a speed.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A force of 40 newtons is drawn as an arrow 4 centimetres long. What is the scale?",
+   "opts": [
+    "1 centimetre for 10 newtons",
+    "1 centimetre for 4 newtons",
+    "1 centimetre for 40 newtons"
+   ],
+   "a": 0,
+   "why": "The scale is the force divided by the length. 40 ÷ 4 = 10 newtons for each centimetre.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "On one drawing, one arrow is 2 centimetres and another is 6 centimetres. What do you know?",
+   "opts": [
+    "The second force is 4 newtons bigger",
+    "The second force is three times the first",
+    "The second force points a different way"
+   ],
+   "a": 1,
+   "why": "On one scale, a length three times as long means a force three times as big. Length shows the size and not the difference in newtons or the direction.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Two children push a cart the same way with 30 and 40 newtons. The ground rubs back with 20. What is the net force?",
+   "opts": [
+    "90 newtons forward",
+    "10 newtons forward",
+    "50 newtons forward"
+   ],
+   "a": 2,
+   "why": "The two pushes add to 70, and the rubbing takes away 20. 70 − 20 = 50 newtons forward.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Forces along a line are +30 and −45 newtons. What is the net force?",
+   "opts": [
+    "15 newtons in the minus direction",
+    "15 newtons in the plus direction",
+    "75 newtons"
+   ],
+   "a": 0,
+   "why": "30 − 45 = −15. The minus sign means the net force points the minus way.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Forces of 6 newtons north and 8 newtons east act on a toy boat. How big is the resultant?",
+   "opts": [
+    "14 newtons, between north and east",
+    "10 newtons, between north and east",
+    "2 newtons"
+   ],
+   "a": 1,
+   "why": "Draw the arrows tip to tail at a right angle and measure the closing arrow. It is 10 newtons. They do not simply add, because they do not point the same way.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "When you add two arrows by the tip-to-tail rule, where does the second arrow start?",
+   "opts": [
+    "At the tail of the first arrow",
+    "At the middle of the first arrow",
+    "At the tip of the first arrow"
+   ],
+   "a": 2,
+   "why": "The second arrow starts where the first one ends. The resultant joins the first tail to the last tip.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Two pulls of 50 newtons each act on a ring. Which total is impossible?",
+   "opts": [
+    "120 newtons",
+    "100 newtons",
+    "0 newtons"
+   ],
+   "a": 0,
+   "why": "The biggest total is 100 newtons, when both point the same way. The smallest is 0, when they are opposite.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Two people each pull a rope with 100 newtons, but a box between the ropes does not move. Why?",
+   "opts": [
+    "Forces need to be bigger to move a box",
+    "Their pulls point in opposite directions and cancel",
+    "A rope can only pull with 50 newtons"
+   ],
+   "a": 1,
+   "why": "Opposite pulls of equal size give a net force of zero. The box would move if they pulled the same way.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a force arrow called a model?",
+   "opts": [
+    "It is a small copy of the real force",
+    "It shows each small push exactly",
+    "It is a simple picture that leaves out how the push is shared out"
+   ],
+   "a": 2,
+   "why": "A model leaves things out on purpose. One arrow of the total size tells how the whole thing moves, but not how the press is spread.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about force is still unsettled?",
+   "opts": [
+    "What a force is underneath the arrow",
+    "How to add forces along one line",
+    "Whether a force has a direction"
+   ],
+   "a": 0,
+   "why": "The other two have clear answers. What a force finally is has no agreed answer.",
+   "outcome": 6
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A school bag has a mass of 4 kilograms. Find its weight in newtons. How long is its arrow at 1 centimetre for 10 newtons? A grown-up has a mass of 70 kilograms. What scale would let the grown-up's weight arrow be 7 centimetres long?",
+   "answer": "The bag weighs 40 newtons and its arrow is 4 centimetres. The scale needed is 1 centimetre for 100 newtons.",
+   "explain": "4 × 10 = 40 newtons, and 40 ÷ 10 = 4 centimetres. The grown-up weighs 70 × 10 = 700 newtons. 700 ÷ 7 = 100 newtons for each centimetre.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem chooses a scale for arrows, the first step in drawing any force.",
+   "why_maths": "A scale turns a force into a length, and dividing the force by the length gives the scale. The same sum is used on a map."
+  },
+  {
+   "problem": "Two pulls act on a ring, 6 newtons north and 8 newtons east. Use a scale of 1 centimetre for 2 newtons and draw them tip to tail. How long is the closing arrow, and what force does it show?",
+   "answer": "The closing arrow is 5 centimetres, so the resultant is 10 newtons.",
+   "explain": "6 newtons is 3 centimetres and 8 newtons is 4 centimetres. Laid tip to tail at a right angle, the closing line measures 5 centimetres. 5 × 2 = 10 newtons.",
+   "math_unit": "math.lines-angles.angles.L4",
+   "context": "This problem uses the tip-to-tail rule with a right angle and a scale.",
+   "why_maths": "The sides 3, 4 and 5 form a right angle, and the scale carries the answer back to newtons. This is how engineers add forces on a drawing."
+  },
+  {
+   "problem": "Forces along a line are +120, −45, +30 and −90 newtons. Add them one at a time. What is the net force, and which way does it point?",
+   "answer": "The net force is +15 newtons, in the plus direction.",
+   "explain": "120 − 45 = 75. 75 + 30 = 105. 105 − 90 = 15. The answer is plus, so the net force points the plus way.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses signed numbers to add several forces along a line.",
+   "why_maths": "Brahmagupta's rules for fortunes and debts give the sum of positive and negative numbers. The sign of the answer tells the direction."
+  },
+  {
+   "problem": "Two equal pulls of 10 newtons are placed at 0, 90, 120 and 180 degrees to each other. The totals are about 20, 14, 10 and 0 newtons. What happens to the total as the angle opens? Is the fall steady?",
+   "answer": "The total falls from 20 to 0 as the angle opens. The fall is not steady. It is small at first, and then faster.",
+   "explain": "From 0 to 90 degrees the total falls by 6. From 90 to 120 it falls by 4 over 30 degrees. From 120 to 180 it falls by 10 over 60 degrees. The graph is a curve, not a straight line.",
+   "math_unit": "math.lines-angles.angles.L4",
+   "context": "This problem looks at how the total of two equal pulls changes with the angle between them.",
+   "why_maths": "Opening an angle by the same amount does not always change the total by the same amount. Seeing this pattern shows why the sum of arrows is not the sum of numbers."
+  },
+  {
+   "problem": "A suitcase is pulled with 50 newtons by a slanting handle. The flat part of the pull is 40 newtons and the upright part is 30 newtons. Check that 30, 40 and 50 fit together as a right angled triangle. How much of the pull lifts the case?",
+   "answer": "30 newtons lift the case. Squares: 30 × 30 + 40 × 40 = 900 + 1,600 = 2,500, and 50 × 50 = 2,500.",
+   "explain": "The two parts are the sides of a right angled triangle and the full pull is the long side. 900 + 1,600 = 2,500, which is 50 × 50. So the sides fit. The upright part, 30 newtons, lifts the case.",
+   "math_unit": "math.lines-angles.angles.L4",
+   "context": "This problem splits a slanting pull into a flat part and an upright part.",
+   "why_maths": "A slanting force can be replaced by two parts at a right angle, and the sum of the squares of the two parts matches the square of the whole."
+  },
+  {
+   "problem": "Three equal pulls act on a ring at equal angles, and the ring stays still. What is the angle between neighbouring pulls? When the three arrows are drawn tip to tail, they make a triangle. What are its three inside angles?",
+   "answer": "The angle between pulls is 120 degrees. The triangle has three inside angles of 60 degrees.",
+   "explain": "Three equal angles fill a full turn of 360 degrees, so each is 360 ÷ 3 = 120 degrees. Each time you turn to start the next arrow, you turn 120 degrees, so the inside angle is 180 − 120 = 60 degrees.",
+   "math_unit": "math.lines-angles.angles.L4",
+   "context": "This problem uses angles to show why three equal pulls balance.",
+   "why_maths": "A full turn is 360 degrees, and the inside and outside angles at a corner make 180 degrees. Both facts show why the triangle closes."
+  }
+ ],
+ "applications": [
+  "The Bandra-Worli Sea Link in Mumbai hangs its road from slanting steel cables. The cables on the two sides of each tower pull sideways in opposite directions and cancel, and their upward parts hold the road. Look at a picture and find which parts of the pulls cancel.",
+  "Tugboats in a harbour such as Chennai or Kochi pull a large ship with ropes at an angle. By pulling harder on one rope, they turn the ship without any help from the ship's own engine. Look for the angles of the ropes in a photograph.",
+  "A bow works with two halves of a string pulling at an angle. Their resultant sends the arrow straight forward. Look at a bow or a picture of one and see the angle of the two halves.",
+  "A wheeled suitcase has a slanting handle. The pull splits into a part that rolls the case and a part that lifts it a little off the ground. Pull one at different heights and see how it feels.",
+  "A kite stays up when the pull of its string, the push of the wind and the Earth's pull on it add up to zero. Watch a kite on a windy evening and see that it hangs still only when the three arrows balance.",
+  "A swing hangs from two ropes that slant a little. Each rope pulls up and a little inward, and the inward parts cancel. Look at a swing from the front and see how the ropes slant."
+ ],
+ "spotted": [
+  {
+   "text": "At a door, push at the handle and then near the hinge with the same finger. Notice that the place of the push changes how easily the door swings.",
+   "art": "A hand pushing a door at the handle and another near the hinge."
+  },
+  {
+   "text": "Carry a heavy bucket with a friend, once with your arms straight down and once with them stretched wide. Notice which feels harder, and why.",
+   "art": "Two children carrying a bucket with arms straight down and then with arms spread wide."
+  },
+  {
+   "text": "Look at a clothes line with wet clothes hanging in the middle. Notice that the line sags, and that a flatter line looks tighter.",
+   "art": "A clothes line sagging in the middle under wet clothes between two poles."
+  },
+  {
+   "text": "Watch a tug of war or a game of kabaddi, or just two children pulling a rope. Notice which way each person points and when the pulls help and when they cancel.",
+   "art": "A tug of war with arrows showing the pull of each team."
+  },
+  {
+   "text": "Look at a large flyover or a bridge. Notice the pillars and any slanting cables, and think about which forces they must hold.",
+   "art": "A flyover with pillars and a slanting cable bridge in the distance."
+  },
+  {
+   "text": "Watch a group of ants carry a crumb on a wall or a path. Notice how the crumb moves, though each ant seems to go a different way.",
+   "art": "A crumb moving across the ground with several ants pulling it in different directions."
+  }
+ ],
+ "ask_kids": [
+  "When you push a door open, does it matter where you push? How could you test that?",
+  "Two friends pull a rope, one on each side, with the same strength. What is the net force? What would happen if one pulled harder?",
+  "If you carried a heavy bag with a friend, would it be easier with your arms straight down or spread wide? Why?"
+ ],
+ "jokes": [
+  {
+   "j": "What do fish and force arrows both have?",
+   "a": "A scale!"
+  },
+  {
+   "j": "Why were the fishers so good at physics?",
+   "a": "They knew all about net force!"
+  },
+  {
+   "j": "What has a size and a direction, but no shape?",
+   "a": "A force!"
+  },
+  {
+   "j": "How can two pulls of 10 newtons add up to nothing?",
+   "a": "Point them opposite ways. The box will not notice anything!"
+  },
+  {
+   "j": "How do arrows line up for a photo?",
+   "a": "Tip to tail!"
+  },
+  {
+   "j": "Why does a bucket feel lighter to carry with your arms straight down?",
+   "a": "All of your pull goes up, and none is wasted sideways."
+  },
+  {
+   "j": "Why is a force like a good map?",
+   "a": "It tells you how far and which way."
+  },
+  {
+   "j": "Why is a vector never lost?",
+   "a": "It always has a direction!"
+  }
+ ],
+ "song": {
+  "topic_level": "sci.forces.L4",
+  "title": "Grip and Glide",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "PhET Vector Addition",
+   "url": "https://phet.colorado.edu/en/simulations/vector-addition",
+   "kind": "simulation",
+   "why": "A free online simulation. Drag arrows and watch the resultant change as you add them tip to tail."
+  },
+  {
+   "title": "PhET Forces and Motion: Basics",
+   "url": "https://phet.colorado.edu/en/simulations/forces-and-motion-basics",
+   "kind": "simulation",
+   "why": "A free online simulation. Push a crate with different pulls and see the net force as an arrow."
+  },
+  {
+   "title": "Nehru Science Centre, Mumbai",
+   "url": "https://nehrusciencecentre.gov.in/",
+   "kind": "place",
+   "where": "Worli, Mumbai",
+   "why": "A science museum with hands-on displays about forces and motion. Check the website for opening times before going."
+  },
+  {
+   "title": "Khan Academy: vectors and force",
+   "url": "https://www.khanacademy.org/",
+   "kind": "website",
+   "why": "Free lessons and practice about vectors and forces. Search for 'vectors' inside the site."
+  },
+  {
+   "title": "CK-12",
+   "url": "https://www.ck12.org/",
+   "kind": "website",
+   "why": "Free textbook chapters and practice on adding forces, with worked examples. Search for 'net force' inside the site."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Adding forces: net force and balanced forces",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see forces added along a line, with the net force drawn as an arrow.",
+   "check": "Choose a clear explainer that shows plus and minus along a line. A parent should preview it."
+  },
+  {
+   "title": "Adding vectors tip to tail",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the tip-to-tail rule used for two forces at an angle.",
+   "check": "Choose a video that draws the closing arrow carefully. A parent should preview it."
+  },
+  {
+   "title": "How a cable-stayed bridge holds its road",
+   "channel": "to be chosen",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see slanting cables and how their sideways parts cancel while their upward parts hold the road.",
+   "check": "Choose a video that names the forces on the cables. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-bands",
+   "item": "Thin rubber bands, a small packet",
+   "kind": "material",
+   "why": "For the Turning Pull test and the Hanging Bag test. You need at least five of the same kind. About ₹20 to ₹40 for a packet.",
+   "url": "https://www.amazon.in/s?k=thin+rubber+bands+office",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "Instead, use hair bands of the same size, or chain two bands for a stiff pair."
+  },
+  {
+   "id": "b-thread",
+   "item": "Strong cotton thread or string",
+   "kind": "material",
+   "why": "For the stop threads, the hanging string and the steering threads. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=strong+cotton+thread+reel",
+   "used_in": [
+    "e1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Instead, use thin string or a shoelace cut in half."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "For reading band lengths and drawing arrows to scale. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+plastic+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "a2",
+    "a4",
+    "p1"
+   ],
+   "plan": "Instead, mark a strip of paper by holding it against a school ruler."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Masking tape, one roll",
+   "kind": "tool",
+   "why": "For marking lines on the floor and the dock on the basin. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=masking+tape+roll",
+   "used_in": [
+    "a1",
+    "ch1"
+   ],
+   "plan": "Instead, use chalk on the floor or small strips of paper held with flour paste."
+  },
+  {
+   "id": "b-moong",
+   "item": "Whole moong seeds, a small packet",
+   "kind": "material",
+   "why": "For the sprouting project. About ₹20 to ₹40 for a packet.",
+   "url": "https://www.amazon.in/s?k=whole+green+moong+dal+500g",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Instead, use whole chana or fenugreek seeds from the kitchen, which sprout in the same way."
+  },
+  {
+   "id": "b-tissue",
+   "item": "Kitchen tissue or a clean cloth",
+   "kind": "material",
+   "why": "To keep the seeds damp. About ₹20 to ₹50 for a roll.",
+   "url": "https://www.amazon.in/s?k=kitchen+tissue+roll",
+   "used_in": [
+    "p1"
+   ],
+   "plan": "Instead, use a clean, old cotton cloth cut into squares."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game and the worksheets",
+   "kind": "print",
+   "why": "The game needs one printed page of 24 cards and each worksheet needs one page. About ₹2 to ₹5 for each page at a copy shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards by hand on to paper cut into squares, and write the worksheets in a notebook."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What two facts does every force have?",
+   "a": "A size, measured in newtons, and a direction."
+  },
+  {
+   "q": "Which amount needs a direction: a mass of 5 kilograms or a push of 5 newtons?",
+   "a": "The push of 5 newtons. A mass needs only a number and a unit."
+  },
+  {
+   "q": "What does the length of a force arrow show?",
+   "a": "The size of the force, on a scale such as 1 centimetre for 10 newtons."
+  },
+  {
+   "q": "A push of 10 newtons forward and a push of 4 newtons backward act on a box. What is the net force?",
+   "a": "6 newtons forward."
+  },
+  {
+   "q": "What does the arrowhead of a force arrow show?",
+   "a": "The direction of the force."
+  },
+  {
+   "q": "What does the word resultant mean?",
+   "a": "The single force that does the same job as several forces together."
+  }
+ ],
+ "warm": {
+  "words": [
+   "FORCE",
+   "ARROW",
+   "SCALE",
+   "ANGLE",
+   "PULLS"
+  ],
+  "quiz": [
+   [
+    "A force with a size and no direction exists.",
+    false,
+    "Every force has a direction, even the Earth's pull, which points down."
+   ],
+   [
+    "Mass needs a direction as well as a number.",
+    false,
+    "Mass is a scalar and is complete with a number and a unit."
+   ],
+   [
+    "A longer force arrow means a bigger force on the same scale.",
+    true,
+    "The length shows the size."
+   ],
+   [
+    "Two pulls of 10 newtons always add to 20 newtons.",
+    false,
+    "They add to 20 only when they point the same way."
+   ],
+   [
+    "Forces along a line can be added with plus and minus signs.",
+    true,
+    "Choose one direction as plus. The sign of the total shows the direction."
+   ],
+   [
+    "A net force of zero means no forces are acting.",
+    false,
+    "The forces are still there, but they cancel."
+   ],
+   [
+    "Three equal pulls spread evenly leave a ring still.",
+    true,
+    "They make a closed triangle when drawn tip to tail."
+   ],
+   [
+    "A force arrow is a model.",
+    true,
+    "It leaves out how a push is spread, but it gives the right answer for how the whole thing moves."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Mass",
+     "Temperature",
+     "Time",
+     "Force"
+    ],
+    "Force",
+    "Mass, temperature and time are complete with a number. A force also needs a direction."
+   ],
+   [
+    [
+     "Size",
+     "Direction",
+     "Place",
+     "Colour"
+    ],
+    "Colour",
+    "Size, direction and place describe a force. Colour does not."
+   ],
+   [
+    [
+     "Add",
+     "Subtract",
+     "Draw tip to tail",
+     "Paint"
+    ],
+    "Paint",
+    "The first three are ways to find a total. Paint does not."
+   ],
+   [
+    [
+     "Newton",
+     "Metre",
+     "Centimetre",
+     "Kilometre"
+    ],
+    "Newton",
+    "A newton measures a force. The other three measure length."
+   ],
+   [
+    [
+     "Vector",
+     "Scalar",
+     "Arrow",
+     "Scale"
+    ],
+    "Scalar",
+    "Vector, arrow and scale are used for drawing forces. A scalar has no direction."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "a1",
+   "story",
+   "big_questions",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "a3",
+   "a4",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

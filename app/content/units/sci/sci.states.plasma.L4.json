@@ -673,5 +673,2521 @@
    "ion engine",
    "energy"
   ]
+ },
+ "terms": [
+  {
+   "term": "State of matter",
+   "meaning": "A way that the particles of a substance are arranged and move. Solid, liquid and gas are three states. Plasma is a fourth.",
+   "example": "Ice, water and steam are one substance in three states.",
+   "art": "Three jars of particles: locked in rows, sliding, and flying about."
+  },
+  {
+   "term": "Atom",
+   "meaning": "The smallest piece of an element. An atom has a tiny heavy centre and very light electrons around it.",
+   "example": "A gold ring is made of countless gold atoms.",
+   "art": "A small centre with a few tiny dots around it."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A small group of atoms joined together. A water molecule is two hydrogen atoms and one oxygen atom.",
+   "example": "A drop of water holds countless water molecules.",
+   "art": "Three dots joined together to form a water molecule."
+  },
+  {
+   "term": "Nucleus",
+   "meaning": "The tiny heavy centre of an atom. It holds nearly all the atom's mass and has positive charge.",
+   "example": "If an atom were as big as a stadium, the nucleus would be about the size of a small coin.",
+   "art": "A small dark centre inside a large cloud of dots."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very light particle with negative charge. Electrons are found around the nucleus of an atom.",
+   "example": "Rubbing a comb on dry hair moves electrons from the hair to the comb.",
+   "art": "A tiny dot with a minus sign beside a nucleus."
+  },
+  {
+   "term": "Electric charge",
+   "meaning": "A property of some particles that makes them push or pull on each other. It comes in two kinds, positive and negative.",
+   "example": "A rubbed comb has charge, so it can pull tiny bits of paper.",
+   "art": "A comb with plus and minus marks lifting paper bits."
+  },
+  {
+   "term": "Positive and negative",
+   "meaning": "The two kinds of electric charge. Opposite kinds pull towards each other, and the same kinds push apart.",
+   "example": "A nucleus is positive and an electron is negative, so they hold together.",
+   "art": "A plus dot and a minus dot with arrows pulling them together."
+  },
+  {
+   "term": "Neutral",
+   "meaning": "Having no net electric charge, because the positive and negative charges are equal.",
+   "example": "A whole atom is neutral, though it holds charges inside.",
+   "art": "A balance with a plus pan and a minus pan level."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom that has lost or gained electrons, so it has a net electric charge.",
+   "example": "A neon atom that loses one electron becomes a positive ion.",
+   "art": "An atom with a missing dot and a plus sign."
+  },
+  {
+   "term": "Ionise",
+   "meaning": "To turn a neutral atom into an ion, by knocking an electron off it.",
+   "example": "A spark ionises a thin path of air.",
+   "art": "A fast particle knocking an electron out of an atom."
+  },
+  {
+   "term": "Free electron",
+   "meaning": "An electron that has left its atom and moves on its own.",
+   "example": "A metal wire carries current because it has free electrons that can flow.",
+   "art": "A single dot moving alone between atoms."
+  },
+  {
+   "term": "Plasma",
+   "meaning": "A state of matter in which many atoms have been split into ions and free electrons. A plasma glows and carries electric current.",
+   "example": "The glow inside a lit tube light is plasma.",
+   "art": "A jar of glowing dots marked plus and minus."
+  },
+  {
+   "term": "Electric current",
+   "meaning": "A flow of electric charge. A current runs through a wire, or through a plasma.",
+   "example": "When you switch on a lamp, a current flows through it.",
+   "art": "Arrows of charge flowing along a wire."
+  },
+  {
+   "term": "Insulator",
+   "meaning": "A material that does not carry electric current, because it has almost no free charges.",
+   "example": "Plastic and dry air are insulators.",
+   "art": "A plastic-coated wire with a closed hand around it."
+  },
+  {
+   "term": "Magnetic field",
+   "meaning": "The region around a magnet where it pushes or pulls on other magnets and on moving charges.",
+   "example": "Iron filings sprinkled near a magnet show its magnetic field.",
+   "art": "A bar magnet with curved lines looping from end to end."
+  },
+  {
+   "term": "Spectrum",
+   "meaning": "The set of colours in a light, spread out. Each element, when it glows, gives its own set of colours.",
+   "example": "A rainbow is the spectrum of sunlight.",
+   "art": "A strip of colours from violet to red."
+  },
+  {
+   "term": "Element",
+   "meaning": "A basic kind of atom, such as hydrogen, sodium or iron. All the atoms of an element are alike in the centre.",
+   "example": "Salt holds the elements sodium and chlorine.",
+   "art": "A row of different kinds of atoms labelled with names."
+  },
+  {
+   "term": "Neon",
+   "meaning": "A gas that glows red and orange when electricity passes through it. It is used in shop signs.",
+   "example": "A red shop sign made of bent glass tubing holds neon.",
+   "art": "A bent glass tube glowing red."
+  },
+  {
+   "term": "Sodium",
+   "meaning": "A soft, silvery element. When it glows, it gives a strong yellow-orange light.",
+   "example": "Some older street lamps glow orange because they hold sodium.",
+   "art": "An orange street lamp on a pole at dusk."
+  },
+  {
+   "term": "Mercury vapour",
+   "meaning": "Mercury turned into a gas. In a tube light, glowing mercury vapour gives mostly light that we cannot see.",
+   "example": "A tube light holds a little mercury vapour and an inner white coating.",
+   "art": "A tube with a faint mist and a white coating."
+  },
+  {
+   "term": "Ultraviolet light",
+   "meaning": "Light beyond violet that our eyes cannot see. It can burn skin and eyes in strong doses.",
+   "example": "The Sun gives out ultraviolet light, which is why we protect our eyes and skin.",
+   "art": "A violet band with a dotted band beyond it."
+  },
+  {
+   "term": "Lightning",
+   "meaning": "A huge electric spark between a cloud and the ground, or between clouds.",
+   "example": "A flash in the sky during a monsoon storm is lightning.",
+   "art": "A jagged white line from a cloud to the ground."
+  },
+  {
+   "term": "Spark",
+   "meaning": "A small flash and crackle where electricity jumps through air.",
+   "example": "You may see a tiny spark when you pull off a nylon sweater in the dark.",
+   "art": "A bright dot between two close points."
+  },
+  {
+   "term": "Star",
+   "meaning": "A huge ball of glowing plasma that gives out its own light.",
+   "example": "The Sun is the star nearest to us.",
+   "art": "A bright point in a night sky with rays."
+  },
+  {
+   "term": "Fusion",
+   "meaning": "The joining of small nuclei into a bigger one. It gives out a great deal of energy.",
+   "example": "Fusion in the centre of the Sun makes sunlight.",
+   "art": "Two small nuclei joining into one bigger one."
+  },
+  {
+   "term": "Sunspot",
+   "meaning": "A dark patch on the Sun's surface where strong magnetic fields hold back heat.",
+   "example": "Sunspots have been counted and drawn for about four centuries.",
+   "art": "The Sun's disc with a few dark spots."
+  },
+  {
+   "term": "Corona",
+   "meaning": "The thin outer plasma of the Sun. It can be seen as a pale crown during a total eclipse.",
+   "example": "The corona is much hotter than the Sun's surface, and nobody is sure why.",
+   "art": "A black disc with a pale glow around it."
+  },
+  {
+   "term": "Solar wind",
+   "meaning": "A thin stream of plasma that flows outward from the Sun all the time.",
+   "example": "The Earth's magnetic field turns most of the solar wind aside.",
+   "art": "Dots streaming from the Sun towards the Earth."
+  },
+  {
+   "term": "Aurora",
+   "meaning": "A glow in the upper air near the poles, made when particles from the Sun strike atoms of air.",
+   "example": "Green and red curtains of light are seen in the sky near the poles.",
+   "art": "Green curtains of light over a snowy land."
+  },
+  {
+   "term": "Ionosphere",
+   "meaning": "A layer of the upper air, high above us, where sunlight has ionised some of the atoms.",
+   "example": "Radio signals bounce off the ionosphere, so a station can be heard far away.",
+   "art": "A glowing band above the Earth with a radio wave bouncing off it."
+  },
+  {
+   "term": "Radio wave",
+   "meaning": "A kind of light we cannot see, with very long waves, used to carry sound and messages.",
+   "example": "A radio set picks up radio waves from a station.",
+   "art": "A wavy line from a tower to a radio."
+  },
+  {
+   "term": "Hydrogen",
+   "meaning": "The lightest element, and the most common in the universe. Most of the Sun is hydrogen.",
+   "example": "Water has hydrogen in it: its name H2O says two hydrogen atoms and one oxygen atom.",
+   "art": "A single small atom with one electron."
+  },
+  {
+   "term": "Helium",
+   "meaning": "The second lightest element, a gas that does not burn. It is used to fill party balloons.",
+   "example": "A helium balloon floats because helium is lighter than air.",
+   "art": "A balloon rising on a string."
+  },
+  {
+   "term": "Dark matter",
+   "meaning": "A kind of matter nobody has yet seen. Its pull shows in how galaxies move, but it gives out no light.",
+   "example": "Astronomers think there is much more dark matter than the matter we can see, and nobody knows what it is.",
+   "art": "A galaxy with a faint unseen ring around it."
+  },
+  {
+   "term": "Quark",
+   "meaning": "A tiny particle that makes up protons and neutrons inside the nucleus.",
+   "example": "Each proton is made of three quarks.",
+   "art": "A proton drawn with three small dots inside."
+  },
+  {
+   "term": "Bose-Einstein condensate",
+   "meaning": "A state of matter made when atoms are cooled almost to the lowest possible temperature, so that they act together as one.",
+   "example": "The first one was made in a laboratory in 1995.",
+   "art": "A cloud of atoms merging into one blob."
+  },
+  {
+   "term": "Liquid crystal",
+   "meaning": "A material that flows like a liquid but whose particles line up like a solid.",
+   "example": "Many phone and watch screens use liquid crystals.",
+   "art": "Rows of rods lined up in a flowing liquid."
+  },
+  {
+   "term": "Tokamak",
+   "meaning": "A ring-shaped machine that holds a very hot plasma away from its walls with magnets.",
+   "example": "Scientists use tokamaks to try to make fusion power.",
+   "art": "A ring chamber with a glowing loop inside."
+  },
+  {
+   "term": "Electric arc",
+   "meaning": "A bright, hot stream of plasma where a strong current jumps a gap.",
+   "example": "A welder's arc melts steel so that two pieces join.",
+   "art": "A blue-white arc between a rod and a steel plate."
+  },
+  {
+   "term": "Ion engine",
+   "meaning": "A spacecraft engine that pushes out ions at great speed to move the craft.",
+   "example": "Some satellites use ion engines to change their path.",
+   "art": "A satellite with a pale blue trail."
+  },
+  {
+   "term": "Microwave",
+   "meaning": "A kind of light we cannot see, with waves shorter than radio waves. It is used to cook food in an oven and to carry phone signals.",
+   "example": "A microwave oven warms food with microwaves.",
+   "art": "A wavy line entering a box with a plate."
+  },
+  {
+   "term": "Magnetism",
+   "meaning": "A pull or push that some materials, such as iron, make on each other without touching.",
+   "example": "A fridge magnet sticks to a steel door because of magnetism.",
+   "art": "A magnet pulling a steel pin across a gap."
+  },
+  {
+   "term": "Reflection",
+   "meaning": "Light bouncing off a surface and going another way.",
+   "example": "You see your face in a mirror because of reflection.",
+   "art": "A ray of light hitting a mirror and bouncing off."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much matter is packed into a given room. A dense thing is heavy for its size.",
+   "example": "A steel spoon is denser than a plastic spoon of the same size.",
+   "art": "Two blocks of the same size, one heavy and one light."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each patch of a surface.",
+   "example": "A pumped football feels hard because the air inside presses on the leather.",
+   "art": "Air dots pushing on the inside wall of a ball."
+  },
+  {
+   "term": "Vacuum",
+   "meaning": "A space with almost nothing in it, no air and no other matter.",
+   "example": "Deep space between the stars is nearly a vacuum.",
+   "art": "A jar with a few scattered dots."
+  },
+  {
+   "term": "Energy",
+   "meaning": "A word scientists use for what makes things happen. Heat, light and electricity are forms of it. Nobody can yet say finally what energy is.",
+   "example": "A hot tea has energy that warms your hands.",
+   "art": "A cup of tea with arrows of heat into hands."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between things that have mass. It holds the Sun together and keeps the Earth near it.",
+   "example": "A dropped spoon falls to the floor because of gravity.",
+   "art": "A ball falling towards the ground."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Why is a whole atom neutral, though it holds charges?",
+   "opts": [
+    "It has no electrons",
+    "Its positive and negative charges are equal",
+    "Its charges cannot move"
+   ],
+   "a": 1,
+   "why": "A neutral atom has as much positive charge in its nucleus as negative charge in its electrons. If you chose no electrons, check that every atom has them. Count the plus and minus marks.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A neon atom loses one electron. What is it now?",
+   "opts": [
+    "A neutral atom",
+    "An ion with extra negative charge",
+    "An ion with extra positive charge"
+   ],
+   "a": 2,
+   "why": "The atom has lost a negative charge, so more positive than negative is left. An atom that has lost or gained electrons is an ion.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which describes plasma best?",
+   "opts": [
+    "A gas of ions and free electrons",
+    "A very hot liquid",
+    "A solid with no atoms"
+   ],
+   "a": 0,
+   "why": "Plasma is a gas in which many atoms have been split into ions and free electrons. It is not a liquid or a solid, and it is still made of atoms and their parts.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says that heating steam more only makes it hotter, and nothing new happens. What is missing?",
+   "opts": [
+    "Steam turns back into ice",
+    "Enough heat or electricity strips electrons off atoms, making plasma",
+    "Steam turns into a solid"
+   ],
+   "a": 1,
+   "why": "At high enough energy, atoms lose electrons and the gas becomes plasma. If you chose ice or solid, you pictured the change running backwards.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which plasma is made mainly by electricity and not by heat?",
+   "opts": [
+    "A red-hot iron rod",
+    "The centre of the Sun",
+    "The glow in a tube light"
+   ],
+   "a": 2,
+   "why": "A tube light uses an electric push to free electrons in a thin gas. The Sun is made by heat, and a red-hot rod is a solid that has not become plasma.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A tube light is a plasma but is only slightly warm. Why?",
+   "opts": [
+    "Its thin gas rarely passes the electrons' energy on",
+    "It is not really a plasma",
+    "Its glass cools the plasma completely"
+   ],
+   "a": 0,
+   "why": "The electrons are very energetic, but the gas is thin, so the heavy atoms stay cool. Plasma can be cool overall, so plasma does not have to be hot.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Air between two wires carries no current, but a spark does. Why?",
+   "opts": [
+    "The spark adds metal to the air",
+    "The spark turns a thin path of air into plasma",
+    "The spark makes the air cooler"
+   ],
+   "a": 1,
+   "why": "Ordinary air has almost no free charges, so it is an insulator. A spark frees charges along its path, and a current can flow through them.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A magnet can steer a stream of plasma but not a stream of ordinary air. Why?",
+   "opts": [
+    "Plasma is heavier than air",
+    "Air is pulled down by gravity",
+    "Plasma holds moving charges, which a magnet pushes sideways"
+   ],
+   "a": 2,
+   "why": "A magnet pushes moving charges sideways. A plasma is full of them, and air has almost none. Weight has nothing to do with it.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "In a CD, a tube light gives separate bands and an old bulb a smooth rainbow. What does this suggest?",
+   "opts": [
+    "Its glowing gas gives only certain colours",
+    "The CD changes colours at random",
+    "The tube light is a hot solid"
+   ],
+   "a": 0,
+   "why": "A hot solid gives every colour with no gaps. A glowing gas gives a few separate colours, set by its elements. The CD only spreads the colours out.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A scientist sees the same four bright lines in a lamp's light and a faraway star's. What can she say?",
+   "opts": [
+    "The star is as hot as the lamp",
+    "The star has the same atoms in it as the lamp's gas",
+    "The star is as near as the lamp"
+   ],
+   "a": 1,
+   "why": "Each element gives its own set of colours, so matching lines point to the same element. The lines alone do not give the star's distance or its heat.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "How can astronomers tell what a star holds, without going to it?",
+   "opts": [
+    "They count the stars next to it",
+    "They measure its size in the sky",
+    "They read the colours in its light"
+   ],
+   "a": 2,
+   "why": "Light carries a fingerprint of each element it comes from. Size and position in the sky tell nothing about what the star is made of.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A star's light shows only a weak mark of hydrogen. Which conclusion is a mistake?",
+   "opts": [
+    "There is very little hydrogen in the star",
+    "Much of the hydrogen may have lost its electron",
+    "The star's temperature affects the mark"
+   ],
+   "a": 0,
+   "why": "At a star's heat, most hydrogen is ionised and leaves only a weak mark, even when there is a great deal of it. Ignoring this mistake once held back what we knew about stars.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A thunderstorm begins while a family is in an open field. What should they do?",
+   "opts": [
+    "Shelter under the tallest tree",
+    "Go inside a solid building",
+    "Stand by a metal pole"
+   ],
+   "a": 1,
+   "why": "A building keeps you away from the path of the strike. Tall trees and metal poles can carry or draw the flash, and open ground is risky. If someone is struck, call 112 at once.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Why do some scientists say 'four states of matter' is not a final count?",
+   "opts": [
+    "Plasma is not matter",
+    "Solids do not exist",
+    "Gas turns into plasma gradually, and other states have been found"
+   ],
+   "a": 2,
+   "why": "There is no sharp line between a gas and a plasma, and states such as liquid crystals and condensates exist too. Four is a useful count, but the number depends on how we draw lines.",
+   "outcome": 7
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Atoms, ions and plasma (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what an atom is made of, how a gas becomes a plasma and where plasma is found.",
+   "items": [
+    {
+     "t": "sort",
+     "p": "Sort each one into plasma or not plasma.",
+     "cats": [
+      "Plasma",
+      "Not plasma"
+     ],
+     "items": [
+      [
+       "a lightning flash",
+       "Plasma"
+      ],
+      [
+       "an ice cube",
+       "Not plasma"
+      ],
+      [
+       "the glow inside a tube light",
+       "Plasma"
+      ],
+      [
+       "air in a room",
+       "Not plasma"
+      ],
+      [
+       "the Sun",
+       "Plasma"
+      ],
+      [
+       "water in a tumbler",
+       "Not plasma"
+      ]
+     ],
+     "a": "as given",
+     "why": "Lightning, the tube light's glow and the Sun are gases whose atoms have split into ions and free electrons. Ice, water and room air have whole atoms.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "An atom that has lost an electron has become an ____.",
+     "a": [
+      "ion"
+     ],
+     "why": "An atom that has lost or gained electrons carries an electric charge, and we call it an ion.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Opposite electric charges attract each other.",
+     "a": true,
+     "why": "True. A positive nucleus attracts negative electrons, and that holds an atom together.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which gives a gas the knock that makes ions?",
+     "opts": [
+      "Cooling it slowly",
+      "Shaking its container gently",
+      "Passing a strong electric push through it"
+     ],
+     "a": 2,
+     "why": "A strong electric push speeds up free electrons, and they knock more electrons out of atoms. Heat does it too, but only great heat.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each plasma to where you meet it.",
+     "pairs": [
+      [
+       "lightning",
+       "between a storm cloud and the ground"
+      ],
+      [
+       "a neon sign",
+       "inside a bent glass tube"
+      ],
+      [
+       "the Sun",
+       "a star at the centre of our solar system"
+      ],
+      [
+       "an aurora",
+       "the upper air near the poles"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each is a plasma in a different place. The sign's plasma is made by electricity, the Sun's by heat and the aurora's by particles from the Sun striking the air.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put the steps of a lightning flash in order.",
+     "a": [
+      "Charge builds up in a storm cloud",
+      "The electric push grows very large",
+      "Electrons are torn from atoms along a thin path",
+      "The path of plasma carries a huge current",
+      "The path heats and glows white"
+     ],
+     "why": "Charge grows until the push is strong enough to strip electrons from air. That path is plasma and can carry a current, which heats it until it glows.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Name one thing plasma can do that ordinary air cannot, and one use of it.",
+     "lines": 3,
+     "a": "Plasma carries electric current, is steered by magnets, or glows. Uses include tube lights, neon signs, welding, cutting steel, making computer chips and ion engines.",
+     "why": "Loose charges give plasma these powers. A strong answer links the power to the use.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is a candle flame a plasma?",
+     "views": [
+      {
+       "who": "Many plasma physicists",
+       "says": "A flame has too few charges to act together, so it is a hot gas and not a plasma."
+      },
+      {
+       "who": "Some other physicists and chemistry teachers",
+       "says": "A flame carries a tiny current and is bent by an electric push, so it is a weak plasma."
+      }
+     ],
+     "ask": "What would you count to decide, and where would you draw the line?",
+     "a": "A strong answer says a flame has a few loose charges among very many neutral atoms. The line between a gas and a plasma is not sharp, so scientists name it differently.",
+     "why": "Both views use the same measurements. They differ about how many loose charges are enough to call something a plasma.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each lamp to the pattern you expect in a CD.",
+     "pairs": [
+      [
+       "an old filament bulb",
+       "a smooth rainbow with no gaps"
+      ],
+      [
+       "a tube light",
+       "separate bands of colour"
+      ],
+      [
+       "an orange sodium street lamp",
+       "mostly one orange band"
+      ],
+      [
+       "a white LED torch",
+       "a nearly smooth rainbow"
+      ]
+     ],
+     "a": "as given",
+     "why": "A hot solid glows in every colour. A glowing gas gives only the colours its atoms give. A white LED mixes many colours.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If you hear thunder, lightning can strike you even if the sky above you is blue.",
+     "a": true,
+     "why": "True. A strike can come from a storm some distance away, so hearing thunder is the sign to go indoors.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a neon-style atom with a plus centre and electrons. Then draw it after it loses one electron.",
+     "a": "A small centre marked plus and several small dots marked minus around it. The second drawing has one dot missing, labelled 'free electron', and the atom labelled as a positive ion.",
+     "why": "An atom is neutral because its charges balance, and losing one electron leaves it positive.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A neon atom has 10 electrons and loses 2. How many electrons does the ion keep?",
+     "a": "8",
+     "why": "10 − 2 = 8 electrons. The nucleus still has 10 positive charges, so the ion has two extra positive charges.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Which tells you more about what a star is made of?",
+     "opts": [
+      "Its size in the sky",
+      "The colours in its light",
+      "How far away it is"
+     ],
+     "a": 1,
+     "why": "Each element gives its own set of colours, so a star's colours reveal its elements. Size and distance say nothing about what is inside.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A magnet can steer plasma because plasma holds moving ____.",
+     "a": [
+      "charges"
+     ],
+     "why": "A magnet pushes moving charges sideways, and a plasma is full of them.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one question about plasma that nobody can answer yet. Say how you would begin.",
+     "lines": 3,
+     "a": "Answers vary. Good questions include why the Sun's outer layer is so hot, what starts lightning or what ball lightning is. A good start names a measurement to make.",
+     "why": "Open questions are where science grows. A good question can be tested by measuring something.",
+     "outcome": 7
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Plasma, light and stars (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks how plasma is made and used, how light from a star can be read and where the line between gas and plasma falls.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A gas turns into plasma gradually, not at one exact temperature. What does this suggest?",
+     "opts": [
+      "The line is partly where we choose to draw it",
+      "Plasma is not matter",
+      "The gas must have boiled"
+     ],
+     "a": 0,
+     "why": "With no sharp change, scientists must decide how many ions are enough to call a gas a plasma. Ice melts at an exact point, but a gas does not become plasma at one.",
+     "outcome": 7
+    },
+    {
+     "t": "fill",
+     "p": "Heat and ____ are two ways to knock electrons from atoms.",
+     "a": [
+      "electricity"
+     ],
+     "why": "Heat makes atoms crash hard enough to lose electrons. An electric push speeds up electrons, which knock more electrons out.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A plasma as a whole has a large electric charge.",
+     "a": false,
+     "why": "False. The positive ions and the negative electrons balance, so a plasma is neutral overall, though its charges are loose.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Dry air is an insulator because it...",
+     "opts": [
+      "is too cold to carry current",
+      "has too few particles to touch",
+      "has almost no free charges"
+     ],
+     "a": 2,
+     "why": "A current is a flow of charge, and air has almost none that are free. A spark makes some, and then current can pass.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each light by the pattern it gives in a CD.",
+     "cats": [
+      "Smooth rainbow",
+      "Separate bright bands"
+     ],
+     "items": [
+      [
+       "a filament bulb",
+       "Smooth rainbow"
+      ],
+      [
+       "a tube light",
+       "Separate bright bands"
+      ],
+      [
+       "a neon sign",
+       "Separate bright bands"
+      ],
+      [
+       "sunlight from a white wall",
+       "Smooth rainbow"
+      ],
+      [
+       "a sodium street lamp",
+       "Separate bright bands"
+      ]
+     ],
+     "a": "as given",
+     "why": "Glowing hot solids give every colour. Glowing gases give only their own few colours. A white wall gives back every colour in sunlight.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put the steps in order for finding what a star is made of.",
+     "a": [
+      "Spread the star's light into colours",
+      "Find the bright and dark lines",
+      "Match the lines to the colours of known elements",
+      "Allow for how hot the star is",
+      "Say what the star is made of"
+     ],
+     "why": "The lines show elements. Heat changes how strong each line is, so the star's temperature must be allowed for.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write three safety rules for a family during a thunderstorm.",
+     "lines": 4,
+     "a": "Go inside a solid building when you hear thunder. Stay away from open fields, water, tall trees and metal poles. Do not shelter under a lone tree. If someone is struck, call 112.",
+     "why": "Each rule keeps a person away from the path of a strike. Hearing thunder means a strike is possible.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "How many states of matter are there?",
+     "views": [
+      {
+       "who": "A school science book writer (an imagined view)",
+       "says": "Four: solid, liquid, gas and plasma. These cover nearly everything we meet."
+      },
+      {
+       "who": "A physicist who studies phases (an imagined view)",
+       "says": "A state is any arrangement with its own behaviour, so there are dozens, and others are still being found."
+      }
+     ],
+     "ask": "Which count would you teach a child, and what would you add?",
+     "a": "Answers vary. A strong answer says four is a useful start for what we meet every day, and that other arrangements exist, such as liquid crystals and condensates.",
+     "why": "Both are honest. The count depends on how fine a difference you decide to call a new state.",
+     "outcome": 7
+    },
+    {
+     "t": "match",
+     "p": "Match each tool to the plasma it uses.",
+     "pairs": [
+      [
+       "a welder's arc",
+       "melts steel so pieces join"
+      ],
+      [
+       "a plasma cutter",
+       "a thin jet that slices thick steel"
+      ],
+      [
+       "an ion engine",
+       "ions pushed out to move a satellite"
+      ],
+      [
+       "a chip maker",
+       "plasma that carves very fine lines"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each tool uses the energy of a plasma or steers its charges with electric fields.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a jar of gas, then the same jar as a plasma. Show whole atoms, then ions and electrons.",
+     "a": "The first jar has whole atoms drawn as neutral dots. The second has the same dots split into plus-marked ions and free minus-marked electrons, labelled neutral overall and glowing.",
+     "why": "A plasma is made of ions and free electrons, with the positive and negative charges balancing.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "The Sun's glowing arches follow curved paths. Why?",
+     "opts": [
+      "Gravity bends light",
+      "Charged particles follow the Sun's magnetic field lines",
+      "The Sun spins too fast"
+     ],
+     "a": 1,
+     "why": "In a plasma, charges are steered by magnetic fields, so they trace the field's shape. This is like iron filings around a magnet.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A gas has 1,000,000 atoms. One in 1,000 is ionised. How many ions are there?",
+     "a": "1,000",
+     "why": "1,000,000 ÷ 1,000 = 1,000 ions. That is a very small share, so most of the gas is still neutral.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "When a tube light is switched off, its ions and electrons join up again.",
+     "a": true,
+     "why": "True. Without the electric push, electrons are caught again, and the gas returns to ordinary atoms.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Plan a safe test to find which of three lamps holds a glowing gas. Say what you would see.",
+     "lines": 4,
+     "a": "Look at the reflection of each lamp in a CD from across the room, never at the Sun. A lamp with a glowing gas shows separate bands of colour. A lamp with a hot solid, or an LED, shows a smooth rainbow.",
+     "why": "A fair test uses the same CD, the same distance and the same dim room for each lamp.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "A star's light shows hydrogen only weakly, because most of its hydrogen is ____.",
+     "a": [
+      "ionised"
+     ],
+     "why": "Ionised hydrogen has lost its electron, so it leaves only a weak mark in the star's light.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty ideas and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to judge arguments about plasma, flames and stars, and to think about puzzles that nobody has solved.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "One scientist calls a flame a weak plasma. Another says it is a hot gas. What would help decide?",
+     "opts": [
+      "Which flame is brighter",
+      "The colour of the flame",
+      "How many ions there are for each million atoms"
+     ],
+     "a": 2,
+     "why": "Both agree on the facts. The question is how many loose charges count as plasma, so the ion count is what to compare.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "A plasma can only be made at temperatures above a million degrees.",
+     "a": false,
+     "why": "False. A tube light makes plasma that is only slightly warm. Electricity can make plasma at low overall temperature.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A gas has 1 million atoms. One in 10 is ionised. How many free electrons are there?",
+     "a": "100,000",
+     "why": "1,000,000 ÷ 10 = 100,000 ions, and each one gave one free electron, so 100,000 free electrons.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A stream of plasma from the Sun nears Earth. What turns most of it aside?",
+     "opts": [
+      "The Earth's magnetic field",
+      "The Earth's gravity",
+      "The Earth's air"
+     ],
+     "a": 0,
+     "why": "A magnetic field pushes moving charges sideways. The Earth is a giant magnet, so it steers most of the solar wind around it.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Why is the Sun's outer plasma hotter than its surface?",
+     "views": [
+      {
+       "who": "Solar physicists who favour waves",
+       "says": "Shaking magnetic field lines carry energy up from the surface and release it in the corona."
+      },
+      {
+       "who": "Solar physicists who favour nanoflares",
+       "says": "Tangled field lines snap into simpler shapes, and countless tiny explosions keep the corona hot."
+      }
+     ],
+     "ask": "What measurement could help choose between them?",
+     "a": "Answers vary. A strong answer suggests measuring waves with spacecraft, or counting tiny bursts of heat, to see which carries enough energy.",
+     "why": "Nobody has yet shown that either idea, or both, carries enough energy. Both are being tested.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from coolest overall to hottest.",
+     "a": [
+      "gas inside a tube light",
+      "the Sun's surface",
+      "the Sun's centre",
+      "the universe in its first millionth of a second"
+     ],
+     "why": "A tube light's gas is only slightly warm. The Sun's surface is about 5,500 degrees and its centre about 15 million degrees. The early universe was hotter still.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each colour clue to the likely source.",
+     "pairs": [
+      [
+       "a strong yellow-orange band",
+       "sodium"
+      ],
+      [
+       "a red-orange glow in a shop sign",
+       "neon"
+      ],
+      [
+       "violet, blue and green bands",
+       "mercury vapour"
+      ],
+      [
+       "a smooth rainbow with no gaps",
+       "a hot solid"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each glowing gas gives its own colours, and a hot solid gives all of them smoothly.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "A friend says the CD makes the colours. How would you show the colours come from the lamp?",
+     "lines": 3,
+     "a": "A CD only spreads light out. Two lamps give different patterns in the same CD, so the colours must come from each lamp. A torch gives a smooth rainbow, and a tube light gives separate bands.",
+     "why": "A fair test changes only the lamp and keeps the CD the same.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw what a CD shows for a filament bulb and for a tube light. Say why they differ.",
+     "a": "Two colour strips. One is a smooth rainbow. The other is dark with a few separate bright bands. A label says that a glowing gas gives only its own colours.",
+     "why": "A hot solid glows in all colours, and a glowing gas in only a few.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A thunderstorm is 3 hours away. A family is working in a field. What is the best plan?",
+     "opts": [
+      "Wait until they hear thunder",
+      "Finish and move to a building before the storm arrives",
+      "Plan to shelter under a lone tree"
+     ],
+     "a": 1,
+     "why": "Waiting for thunder leaves little time. A building is safe, and a lone tree is not. The best plan acts before the storm arrives.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "The glowing gas in a tube light goes back to ordinary gas when the light is switched off.",
+     "a": true,
+     "why": "True. Plasma can switch on and off again and again, as the electric push comes and goes.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "In a plasma the positive ions and negative electrons balance, so the plasma as a whole is ____.",
+     "a": [
+      "neutral"
+     ],
+     "why": "The charges are loose but equal in total, so the plasma has no net charge.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Why say 'most visible matter is plasma' and not 'most matter is plasma'?",
+     "opts": [
+      "Dark matter is plasma too",
+      "Dark matter is lighter than plasma",
+      "We cannot see dark matter, and we do not know its state"
+     ],
+     "a": 2,
+     "why": "Telescopes show stars and glowing gas, which are plasma. Galaxies also hold unseen dark matter, and nobody knows what it is or what state it is in.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Why do scientists read a star's light, and not weigh it, to learn what it holds?",
+     "lines": 3,
+     "a": "A star cannot be reached or weighed in a laboratory, but its light reaches us. Each element gives its own colours, so the light shows which elements are there.",
+     "why": "Light is a message from the star. Reading its colours is the only way to look inside it from far away.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Many people report ball lightning, but no laboratory has copied it. How should a scientist treat such reports?",
+     "lines": 4,
+     "a": "Take them seriously and gather them, but be careful. Look for patterns that agree, ask how an eye or a camera could be fooled, and try to record one with instruments.",
+     "why": "Reports from many people can be real clues, yet they need checking. A good scientist keeps the question open.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "warm": {
+  "words": [
+   "ATOMS",
+   "LIGHT",
+   "SPARK",
+   "STARS",
+   "GLOWS"
+  ],
+  "quiz": [
+   [
+    "A spaceship could land on the Sun's surface and rest on solid ground.",
+    false,
+    "The Sun is plasma all the way through, with no solid ground."
+   ],
+   [
+    "A neon sign glows because of a gas, not a hot wire.",
+    true,
+    "Electricity makes the thin neon gas glow."
+   ],
+   [
+    "A hotter star always looks redder than a cooler one.",
+    false,
+    "Cooler stars look redder, and hotter stars look bluer."
+   ],
+   [
+    "An electron carries negative charge.",
+    true,
+    "Electrons are negative, and the nucleus is positive."
+   ],
+   [
+    "A magnet pulls on every gas equally.",
+    false,
+    "A magnet affects plasma, which has moving charges, and hardly affects ordinary air."
+   ],
+   [
+    "Lightning is a very large spark.",
+    true,
+    "A huge electric push ionises a path of air, and a current flows through it."
+   ],
+   [
+    "The light of a star is made of just one colour.",
+    false,
+    "Starlight holds many colours, and each element adds its own marks."
+   ],
+   [
+    "Solids, liquids and ordinary gases are found mostly on planets, moons and dust.",
+    true,
+    "Stars are plasma, so cool matter is found mainly where it is cool."
+   ],
+   [
+    "Plasma can be made in a laboratory.",
+    true,
+    "Physicists make plasma with heat, electricity and lasers."
+   ],
+   [
+    "Plasma can never carry an electric current.",
+    false,
+    "Plasma carries current well, because it has many loose charges."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Neon",
+     "Sodium vapour",
+     "Mercury vapour",
+     "Steel spoon"
+    ],
+    "Steel spoon",
+    "The first three are gases that glow in lamps. A steel spoon is a solid."
+   ],
+   [
+    [
+     "Lightning",
+     "Tube light",
+     "The Sun",
+     "Ice cube"
+    ],
+    "Ice cube",
+    "The first three are plasma. An ice cube is a solid of whole atoms."
+   ],
+   [
+    [
+     "Electron",
+     "Nucleus",
+     "Ion",
+     "Torch"
+    ],
+    "Torch",
+    "The other three are parts or kinds of atoms. A torch is a tool."
+   ],
+   [
+    [
+     "Aurora",
+     "Lightning",
+     "Sunspot",
+     "Cooking pot"
+    ],
+    "Cooking pot",
+    "The first three involve plasma. A cooking pot does not."
+   ],
+   [
+    [
+     "Ion engine",
+     "Welding arc",
+     "Plasma cutter",
+     "Ceiling fan"
+    ],
+    "Ceiling fan",
+    "The first three use plasma. A fan only moves air."
+   ]
+  ]
+ },
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The CD Rainbow Test: what do different lamps show in a CD?",
+   "mins": 32,
+   "days": 1,
+   "question": "Look at the reflection of three or four different lamps in a CD. Which lamps give one smooth rainbow, and which give separate bands of colour?",
+   "predict": "Before you look, guess whether a torch and a tube light will look the same in the CD. Say why you think so. Then guess which lamp holds a glowing gas.",
+   "fair_test": "The same CD is used for every lamp, held the same way, at the same distance of 2 to 3 metres, in the same dim room. Only the lamp changes. Each lamp is looked at three times, because one look can be spoiled by a wobbly hand. Always look at the lamp's reflection in the CD, never straight at the lamp.",
+   "results_table": [
+    "Lamp",
+    "Where it is",
+    "Smooth rainbow or separate bands?",
+    "Colours I saw"
+   ],
+   "materials": [
+    {
+     "item": "an old CD or DVD with an unscratched shiny side",
+     "qty": 1,
+     "buy": "b-cd"
+    },
+    {
+     "item": "a torch or a phone torch",
+     "qty": 1,
+     "buy": "b-torch"
+    },
+    {
+     "item": "a lamp that holds a glowing gas: a tube light or a curly CFL bulb that is already fitted in a room",
+     "qty": 1
+    },
+    {
+     "item": "an LED bulb or LED tube already fitted in a room",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and coloured pencils or crayons for drawing the colour strips",
+     "qty": 1,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "paper and a pencil for the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Never look at the Sun, or at the Sun's reflection in a CD. A CD can focus light into the eyes. Look only at lamps in a room, at the CD and not straight at the lamp, and look away if a lamp is too bright. Do not touch a lamp that is on, and do not climb to reach one. A grown-up switches the lamps on and off. Use an unbroken disc, because a cracked disc has sharp edges.",
+   "record": "Fill in the table. Draw a colour strip for each lamp, a smooth rainbow for some and a dark strip with a few bright bands for others. Then write three sentences: what I think, what I saw and why.",
+   "context": "In this experiment you use an old CD to spread the light of different lamps into colours. You find out which lamps give a smooth rainbow and which give separate bands, and what the bands tell us about the glow inside the lamp.",
+   "setup": [
+    {
+     "art": "A child standing 2 to 3 metres from a lit tube light in a dim room, holding a CD at chest height and tilting it.",
+     "caption": "1. Stand 2 to 3 metres from a lamp and tilt the CD until the lamp's reflection appears on it."
+    },
+    {
+     "art": "A close view of a CD showing a smooth rainbow arc beside the bright spot of a torch's reflection.",
+     "caption": "2. A torch gives one smooth rainbow."
+    },
+    {
+     "art": "A close view of a CD showing a few separate bright coloured bands beside the bright spot of a tube light.",
+     "caption": "3. A tube light gives separate bands of colour."
+    },
+    {
+     "art": "A page with a smooth rainbow strip and a dark strip with four bright lines, drawn in coloured pencil.",
+     "caption": "4. Draw a colour strip for each lamp and sort them into two groups."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 4,
+     "do": "Ask for the prediction and the reason, and write both at the top of the results page. Say the safety rule out loud together. We never look at the Sun, or at its reflection in a CD. We look at lamps only in the CD.",
+     "say": "Will a torch and a tube light look the same in the CD? Which lamp do you think holds a glowing gas? Why?",
+     "kid": "Guess if the torch and the tube light will look the same. Say why.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Will the torch and the tube light look the same in the CD?",
+       "good": [
+        "Any guess with a reason is a good start, such as no, because they are different kinds of lamp.",
+        "Yes, because both give white light, which is also worth testing."
+       ]
+      }
+     ],
+     "parent": "Do not correct the guess. Never let a child point the CD at the Sun, even to try."
+    },
+    {
+     "id": "s2",
+     "mins": 8,
+     "do": "Choose a room with the tube light or CFL and dim other light, for example by closing a curtain. A grown-up switches on the lamp. Stand 2 to 3 metres from it. Hold the CD at chest height with the shiny side towards the lamp. Tilt the CD slowly until you see the lamp's bright reflection on it. Tilt a little more and look for a band of colours beside the reflection. Practise with the torch first: put it on a shelf 2 metres away, facing you, switched on, and never shine it into anyone's eyes.",
+     "say": "Look at the CD, not at the lamp. Can you see a rainbow beside the bright spot? Move the CD a little. What changes?",
+     "kid": "Hold the CD up. Tilt it until you see the lamp's reflection. Look for colours beside it.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What do you see in the CD when you tilt it?",
+       "good": [
+        "A band of colours that moves as the CD moves.",
+        "A bright spot of light with a coloured edge."
+       ]
+      }
+     ],
+     "parent": "If you cannot see colours, move the lamp closer, make the room darker, or tilt the CD more slowly. The colours lie on the CD's surface, not in the air. A fingerprint on the disc blurs the colours, so wipe it with a soft cloth. Check that the tube light is a fluorescent one, with a starter or a choke box, or a curly CFL bulb. A modern LED tube holds a flat strip of small bright dots and will give a smooth rainbow."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Look at each lamp in the CD three times: the torch, the LED bulb or tube, and the tube light or CFL. If you can see a window onto a street lamp at dusk, a grown-up can add that too. For each lamp, write whether you saw a smooth rainbow or separate bands, and draw its colour strip with the coloured pencils. If you want daylight, look in the CD at a white wall that sunlight lights, with the Sun well behind you. The colours will be faint and smeared.",
+     "say": "Is it one smooth rainbow, or separate bands with dark gaps? Which colours do you see in the bands?",
+     "kid": "Look at each lamp in the CD. Write 'smooth' or 'bands'. Draw its colours.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which lamps gave a smooth rainbow, and which gave separate bands?",
+       "good": [
+        "The torch and the LED gave a nearly smooth rainbow, and the tube light or CFL gave separate bands.",
+        "Whatever the lamps in this home show, written honestly."
+       ]
+      }
+     ],
+     "parent": "Many homes have only LED lamps, which give a smooth rainbow like a torch. If no lamp at home holds a glowing gas, see the backup below. A real result for a tube light or CFL is two to four separate bright bands, with dark gaps between them. They are often violet or blue, green, and orange or red. Torch and LED bulbs show a wide smooth band from violet to red."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Sort the lamps into two groups: smooth rainbow and separate bands. Say what you think is different inside the lamps in each group. Read the parent note when your child has said their own idea.",
+     "say": "What could be different inside the two kinds of lamp? What do you think a glowing gas gives out?",
+     "kid": "Sort the lamps into two groups. Say what you think is different inside.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What do you think is inside the lamps that gave separate bands?",
+       "good": [
+        "A gas that glows, and gives only some colours.",
+        "Something different from a hot wire, which would give every colour."
+       ]
+      }
+     ],
+     "parent": "A tube light holds a thin gas, mercury vapour, with a little argon. An electric current makes the gas glow as a plasma. A white coating inside the glass turns the plasma's ultraviolet light into the colours you see. A hot wire, as in an old bulb, gives all colours smoothly. A white LED gives a smooth mix. Each glowing gas gives only its own colours, and that is the key to reading starlight."
+    },
+    {
+     "id": "s5",
+     "mins": 2,
+     "do": "Check the safety rules once more. Put the CD away from the Sun. A grown-up switches the lamps back to how they were.",
+     "say": "Why do we never point a CD at the Sun?",
+     "kid": "Put the CD away. Say why we never point it at the Sun.",
+     "adult": true
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "do": "Write three sentences: what I think, what I saw and why. Say what the test cannot tell us. It cannot tell us which gas is in the lamp, or how hot it is. Ask what else you could test.",
+     "say": "What did you think? What did you see? Why do you think the lamps differ? What would you like to test next?",
+     "kid": "Write: what I think, what I saw and why.",
+     "adult": true,
+     "parent": "The test shows that lamps differ and that some give only a few colours. It cannot say which gas it is, or how hot. Scientists use finer tools than a CD to read starlight, and the idea is the same. It cannot tell us whether every glowing gas gives separate bands. Hot, thick gases can give a smooth rainbow too.",
+     "think": "If the light of a faraway star were spread out in a CD, what would you hope to see, and what could it tell you?"
+    }
+   ],
+   "backup": "If no lamp at home holds a glowing gas, use one of these. Look from across the street, with a grown-up, at a tube light in a shop, a stairwell or a school corridor. Or look from a window at dusk at an orange street lamp that holds sodium, which gives one strong orange band. Or look at a neon indicator lamp on a switchboard, if it is not an LED. If you cannot find any, compare the LED with the torch. Then draw the pattern of a fluorescent lamp: a dark strip with four bright bands, violet, blue-green, green and orange, under a smooth rainbow strip. Say that you did not see it yourself."
+  },
+  {
+   "id": "e2",
+   "title": "The Rubbed Comb: loose charges that pull on paper",
+   "mins": 25,
+   "days": 1,
+   "question": "Can rubbing a plastic comb give it an electric charge that is strong enough to pull tiny bits of paper?",
+   "predict": "Guess how many of 10 paper bits a comb will pick up with no rubbing, with 10 rubs and with 30 rubs. Say why you think so.",
+   "fair_test": "The same comb, the same 10 bits of paper and the same distance of 1 centimetre are used every time. Only the number of rubs changes: none, 10 and 30. Each is tried three times, because one try can be a fluke. The comb is wiped dry with a clean cloth before each try.",
+   "results_table": [
+    "Number of rubs",
+    "Bits picked up, try 1",
+    "Bits picked up, try 2",
+    "Bits picked up, try 3"
+   ],
+   "materials": [
+    {
+     "item": "a clean plastic comb, ruler or pen",
+     "qty": 1
+    },
+    {
+     "item": "dry clean hair, or a dry woollen or polyester cloth",
+     "qty": 1
+    },
+    {
+     "item": "10 tiny bits of thin paper, each about 5 millimetres square, on a plate",
+     "qty": 10
+    },
+    {
+     "item": "a clean dry cloth for wiping the comb",
+     "qty": 1
+    },
+    {
+     "item": "a balloon, as a backup",
+     "qty": 1,
+     "buy": "b-balloons"
+    }
+   ],
+   "record": "Fill in the table. Draw the comb with its pulled paper bits. Then write three sentences: what I think, what I saw and why.",
+   "context": "In this experiment you rub a comb to move electrons onto it, and test how many paper bits it pulls. You find out that charge can be made by rubbing and that loose charges can pull on things.",
+   "setup": [
+    {
+     "art": "Ten tiny paper squares scattered on a plate and a plastic comb held above them.",
+     "caption": "1. Hold the unrubbed comb 1 centimetre above the paper bits."
+    },
+    {
+     "art": "A child rubbing a plastic comb on dry hair for ten strokes.",
+     "caption": "2. Rub the comb on dry hair or cloth for 10 strokes."
+    },
+    {
+     "art": "A rubbed comb with several paper bits clinging to its teeth.",
+     "caption": "3. Hold the rubbed comb above the bits and count how many it lifts."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write the numbers at the top of the results page.",
+     "say": "How many bits will a comb lift with no rubbing? After 10 rubs? After 30 rubs? Why?",
+     "kid": "Guess how many bits the comb will pick up. Say why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Will rubbing make a difference?",
+       "good": [
+        "Yes. Rubbing moves electrons and gives the comb a charge.",
+        "Any guess with a reason, to check against the test."
+       ]
+      }
+     ],
+     "parent": "Do not say the answer. The comb is the teacher."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Cut 10 bits of thin paper, each about 5 millimetres square, and put them on a plate. Wipe the comb dry with a clean cloth. Try it with no rubbing: hold the comb 1 centimetre above the bits, count how many it picks up and write it in the table.",
+     "say": "Why do we try the comb with no rubbing first? What do we expect?",
+     "kid": "Make 10 paper bits. Hold the unrubbed comb 1 centimetre above them. Count what it lifts.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we test the comb with no rubbing?",
+       "good": [
+        "It shows what the comb does before it is charged, so we can compare.",
+        "It is a fair starting point."
+       ]
+      }
+     ],
+     "parent": "Thin paper bits work best. Use paper such as a page of a notebook, torn or cut."
+    },
+    {
+     "id": "s3",
+     "mins": 8,
+     "do": "Rub the comb on dry hair or a dry woollen cloth for 10 strokes, about 1 stroke each second. Hold it 1 centimetre above the paper bits and count how many it lifts. Do this three times, wiping the comb dry between tries. Then do 30 strokes, three times, and write all the numbers.",
+     "say": "How many bits does the comb lift now? Does it lift more after 30 rubs?",
+     "kid": "Rub the comb 10 times. Count the bits it lifts. Then rub 30 times. Count again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does more rubbing lift more bits?",
+       "good": [
+        "Usually yes, up to a point, as more charge builds up.",
+        "The numbers will show, whatever they are."
+       ]
+      }
+     ],
+     "parent": "If nothing lifts, the air may be damp, and water on the comb lets the charge leak away. Wipe the comb dry and rub it on a dry wool or polyester cloth. Work in the driest room. Or use the balloon: rub it on dry hair 20 times and hold it near the bits."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "Watch for a crackle. In a dim, quiet room, rub the comb and then bring it close to your knuckle. A very small spark may jump and crackle. Do not rub a balloon near a flame, a stove or a socket.",
+     "say": "A rubbed comb has loose charges. What happens to them when they get a chance to jump?",
+     "kid": "Listen for a tiny crackle. Say what you think is happening.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What do you think the crackle is?",
+       "good": [
+        "A tiny spark, as charge jumps through air.",
+        "A very small version of lightning."
+       ]
+      }
+     ],
+     "parent": "The crackle is a very small spark, as loose charge jumps through a thin path of air. It is the same kind of thing as lightning, on a tiny scale. It is harmless."
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Write three sentences: what I think, what I saw and why. Then say what the test cannot tell us.",
+     "say": "What made the paper jump? Was it the comb, the paper, or something on them?",
+     "kid": "Write: what I think, what I saw and why.",
+     "adult": false,
+     "parent": "The test shows that rubbing gives the comb a charge that pulls on tiny things. It cannot tell us which way the electrons moved, or why they move. Scientists still argue about exactly how rubbing moves charge between two materials. On a very damp day the test may fail, and that tells us that water in the air carries charge away.",
+     "think": "If the air on a damp monsoon day lets charge leak away, why does a thunderstorm still build up so much charge?"
+    }
+   ],
+   "backup": "If the air is damp and the comb picks up nothing, wipe it dry. Rub it on a dry polyester cloth or wool for 30 strokes in the driest room, around midday. A rubbed balloon is a good backup. Rub it 20 times on dry hair and hold it near the paper bits or a wall."
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Build an atom, then knock an electron out",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you build a model atom from clay and beads, and then remove an electron to make an ion. You see for yourself why a neutral atom has equal charges and an ion does not.",
+   "materials": [
+    {
+     "item": "a lump of clay or dough, about the size of a walnut",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "12 small beads or mustard seeds, in one colour",
+     "qty": 12
+    },
+    {
+     "item": "a few toothpicks or straws and thread",
+     "qty": 1
+    },
+    {
+     "item": "small paper flags marked plus and minus",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Build a neon-like atom, check that its charges balance, then remove electrons and count the charge."
+    }
+   ],
+   "record": "Draw the atom before and after, with a count of plus and minus marks, and write the net charge of the ion.",
+   "setup": [
+    {
+     "art": "A clay ball in the middle with ten small paper flags marked plus stuck in it, on a plate.",
+     "caption": "1. Make the nucleus from clay and stick in 10 plus flags."
+    },
+    {
+     "art": "Ten beads set in a ring around the clay ball, each marked minus.",
+     "caption": "2. Place 10 beads, the electrons, around the nucleus."
+    },
+    {
+     "art": "The same atom with two beads lifted away and placed to one side, labelled free electrons.",
+     "caption": "3. Knock two electrons out and count the charge that is left."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Roll a clay ball for the nucleus. Stick in 10 small flags marked plus. Place 10 beads in a ring around the ball. Each bead is one electron with a minus mark. Count the plus marks and the minus marks and write both numbers.",
+     "say": "A real atom is mostly empty space, and the nucleus is far smaller than this. Is the model atom neutral? How do you know?",
+     "kid": "Make the nucleus with 10 plus flags. Put 10 bead electrons around it. Count plus and minus.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is your atom neutral?",
+       "good": [
+        "Yes. 10 plus and 10 minus balance.",
+        "It has no net charge, because the charges are equal."
+       ]
+      }
+     ],
+     "parent": "The model is far from true to scale. If the nucleus were this size, the electrons would be hundreds of metres away. The beads show only the count."
+    },
+    {
+     "id": "a1s2",
+     "mins": 7,
+     "do": "Knock one electron out: lift one bead away and put it to the side. Count plus and minus again. Write the net charge. Now take out a second bead and count again. Say what the atom is called now.",
+     "say": "What is the atom's net charge now? What do we call it? What happened to the bead?",
+     "kid": "Take one bead out. Count plus and minus. Take a second bead out. Count again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What is the net charge after losing two electrons?",
+       "good": [
+        "Two plus. There are 10 plus and 8 minus.",
+        "It is a positive ion, with two extra positive charges."
+       ]
+      }
+     ],
+     "parent": "The beads you took out are free electrons. They are the loose charges that make plasma carry current."
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "Make a plasma. Put several atoms side by side by repeating the model in small, using only plus and minus dots drawn on paper. Draw 6 neutral atoms as a circle with a plus inside and a minus on the edge. Then cross out one minus from three of them and draw those three minus dots as free electrons. Count the ions and the free electrons.",
+     "say": "What does a plasma look like in this drawing? Is the whole drawing still neutral?",
+     "kid": "Draw 6 atoms. Make 3 of them ions. Draw the free electrons.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the plasma as a whole neutral?",
+       "good": [
+        "Yes. The plus ions and the minus free electrons balance.",
+        "The charges are loose, but the total is still zero."
+       ]
+      }
+     ],
+     "think": "What would a magnet do to the free electrons and ions in your drawing?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "The lamp census: which lamps hold a glowing gas?",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you walk through your home and school corridor and list every lamp by type. You find which ones use a glowing gas, a hot wire or an LED, which links the CD test to the lamps you see every day.",
+   "materials": [
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "a torch",
+     "qty": 1,
+     "buy": "b-torch"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "List the lamps in each room, read the labels on spare bulbs or tubes, and sort them into three groups."
+    }
+   ],
+   "record": "A table with three columns, glowing gas, hot wire and LED, with a tally of each kind of lamp found, and a sentence about the commonest.",
+   "setup": [
+    {
+     "art": "A child with a notebook looking up at a curly CFL bulb and a tube light on a ceiling.",
+     "caption": "1. Look at each lamp and list it."
+    },
+    {
+     "art": "A spare bulb box with printed words such as LED, CFL and fluorescent.",
+     "caption": "2. Read the words on spare bulbs, packs and tubes."
+    },
+    {
+     "art": "A page with three columns and tally marks.",
+     "caption": "3. Sort the lamps into three groups with tally marks."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Walk from room to room with a grown-up. For each lamp, write the room and what kind of lamp you think it is. Look at curly bulbs, tube lights, round bulbs, small spotlights and torches. Do not touch a lamp that is on, and do not reach up high to read a label.",
+     "say": "How can you tell the lamps apart by looking? What clues are there?",
+     "kid": "List every lamp. Write the room and the kind of lamp.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can you tell a tube light from an LED tube?",
+       "good": [
+        "A tube light often has a starter or a box and flickers on. An LED tube has a flat strip of tiny bright dots.",
+        "Reading the printed words on the tube helps."
+       ]
+      }
+     ],
+     "parent": "A fluorescent tube light and a curly CFL bulb hold a glowing gas. Old round bulbs hold a hot wire. LED lamps are small chips. Labels say fluorescent, CFL or LED. Do not unscrew bulbs in use."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Look at spare bulbs, tubes and packs for words. Sort your list into three groups: glowing gas, hot wire and LED. Make a tally mark for each lamp. Write which group is largest.",
+     "say": "Which kind is commonest in your home? Which kind did you not expect?",
+     "kid": "Sort your lamps into three groups. Count each group.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which kind of lamp is commonest at home?",
+       "good": [
+        "Most homes now have mostly LED lamps.",
+        "Whatever the tally shows, written honestly."
+       ]
+      }
+     ],
+     "parent": "Many families find mainly LED lamps. If you find no glowing-gas lamp, note where you might find one, such as a shop, a school or a street."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Pick one lamp from each group and draw what you expect its colour strip to look like in the CD, from the CD Rainbow Test. Mark which you have already tested.",
+     "say": "Which lamps have you seen in the CD? Which would you like to test next?",
+     "kid": "Draw the strip you expect for one lamp from each group.",
+     "adult": false,
+     "think": "Is a glowing gas lamp always a plasma? What would you need to know?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Spectrum detective: read the light of mystery stars",
+   "mins": 25,
+   "days": 1,
+   "context": "In this activity you match the colour bands of three mystery stars to the fingerprints of four elements, in the same way that astronomers did. You learn how colours can name what a star holds.",
+   "materials": [
+    {
+     "item": "coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Draw four element fingerprint strips and three mystery star strips, then match them."
+    }
+   ],
+   "record": "A page with the strips, and a sentence for each mystery star saying which element or elements it holds, and how you know.",
+   "setup": [
+    {
+     "art": "Four coloured fingerprint strips labelled hydrogen, helium, sodium and neon, each with a few bright bands.",
+     "caption": "1. Draw the four fingerprint strips from the table."
+    },
+    {
+     "art": "Three mystery strips labelled star A, star B and star C with bands drawn on them.",
+     "caption": "2. Draw the three mystery star strips."
+    },
+    {
+     "art": "A child's finger matching a band on a star strip to a band on an element strip.",
+     "caption": "3. Match the bands to find the elements in each star."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 10,
+     "do": "Draw four dark strips, each 10 centimetres long and 1 centimetre tall. Mark a scale 0 to 10 along each. Colour thin bright bands at these places. Hydrogen: red at 8, blue-green at 4 and violet at 1.5. Helium: yellow at 5.5 and green at 3.5. Sodium: orange-yellow at 6. Neon: orange at 7, orange-red at 8 and red at 8.5. Label each strip with its element.",
+     "say": "These are simplified fingerprints for this game. Real spectra hold many more lines. Why would each element have its own set of bands?",
+     "kid": "Draw the four strips. Colour the bands at the places given. Label each strip.",
+     "adult": false,
+     "parent": "These positions are simplified and not to scale, so that the game is clear. Real spectra have many more lines, but each element's set is its own."
+    },
+    {
+     "id": "a3s2",
+     "mins": 8,
+     "do": "Draw three more strips for mystery stars. Star A: red at 8, blue-green at 4 and violet at 1.5. Star B: orange-yellow at 6 and yellow at 5.5 and green at 3.5. Star C: red at 8, blue-green at 4, violet at 1.5 and orange-yellow at 6. Do not label them. Match each star to the elements it holds, by laying each strip against the element strips.",
+     "say": "Which element strips fit star A? Does star B match any one element, or two? What about star C?",
+     "kid": "Match the star strips to the element strips. Write which elements each star holds.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which elements does star C hold?",
+       "good": [
+        "Hydrogen and sodium, since its bands match both strips.",
+        "Both sets of bands appear, so both elements are there."
+       ]
+      }
+     ],
+     "parent": "Answers: star A is hydrogen. Star B is helium and sodium. Star C is hydrogen and sodium. A star often holds several elements, and each adds its own bands."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Write a sentence for each star. Then think about why the strips are not the whole story. Great heat can hide some of an element by ionising its atoms, as Meghnad Saha showed in 1920. What would you need to know about a star's temperature before you could say how much of an element it holds?",
+     "say": "Which star was easiest to read? What else would a scientist need to know?",
+     "kid": "Write what each star holds. Say what else you would need to know.",
+     "adult": false,
+     "think": "If a star's hydrogen mark is weak, can you be sure there is little hydrogen?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The light census of my lane: four days of lamps",
+   "days": 4,
+   "mins": 90,
+   "context": "In this project you list and test the lamps of your home and your lane over four days. You chart how many give a smooth rainbow and how many give bands. You find where the plasma is in your neighbourhood.",
+   "materials": [
+    {
+     "item": "an old CD",
+     "qty": 1,
+     "buy": "b-cd"
+    },
+    {
+     "item": "a notebook and coloured pencils",
+     "qty": 1,
+     "buy": "b-pencils"
+    },
+    {
+     "item": "squared paper for a bar chart",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "List every lamp at home, sort them into glowing gas, hot wire and LED, and tally them."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "At dusk, with a grown-up, look from a window or doorway at street lamps and a shop sign in the CD, and write what you see."
+    },
+    {
+     "day": 3,
+     "mins": 20,
+     "what": "Look in a shop, a school or a stairwell for a glowing gas lamp, and test it with the CD with a grown-up."
+    },
+    {
+     "day": 4,
+     "mins": 20,
+     "what": "Draw a bar chart of the lamp kinds, write what you found and say what you would like to find out next."
+    }
+   ],
+   "record": "A table of lamps with a tally for each kind and the pattern each gave in the CD, and a bar chart on squared paper. Write one sentence on the kind of lamp that is commonest in your home and one in your lane.",
+   "setup": [
+    {
+     "art": "A child with a notebook listing lamps in a hallway under a ceiling light.",
+     "caption": "1. Day 1: list the lamps at home."
+    },
+    {
+     "art": "A child at a window at dusk looking at a street lamp's reflection in a CD, with a grown-up beside her.",
+     "caption": "2. Day 2: test street lamps at dusk from a window."
+    },
+    {
+     "art": "A page with a bar chart of three bars labelled glowing gas, hot wire and LED.",
+     "caption": "3. Day 4: draw the bar chart."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 25,
+     "do": "Day 1: walk through your home with a grown-up, as in the lamp census. Write each lamp, its room and its kind. Make a tally for glowing gas, hot wire and LED. Draw the table on a page, ready for the chart.",
+     "say": "How many lamps do you think you will find? Which kind will be commonest?",
+     "kid": "List all lamps and sort them. Count each kind.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "How many lamps do you think are glowing-gas lamps?",
+       "good": [
+        "Any guess with a reason, such as none, because new lamps are LED.",
+        "A few, such as tube lights and curly bulbs."
+       ]
+      }
+     ],
+     "parent": "Do not reach up high or unscrew anything. Read labels on spare tubes and bulbs."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Day 2: at dusk, a grown-up stands with you at a window or a doorway. Look at the nearest street lamps and at any lit shop sign in your CD, holding the CD as you did in the test. Write what you see for each: smooth, bands or too faint. Draw the colour strip. Never go into the road, and never point the CD at the Sun.",
+     "say": "Is the street lamp's colour one band or a smooth rainbow? What colour is the lamp itself?",
+     "kid": "Look at the street lamps in the CD. Write what you see. Draw the strips.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What pattern does the street lamp give?",
+       "good": [
+        "An orange lamp may give one strong orange band, which suggests sodium.",
+        "A white LED lamp gives a nearly smooth rainbow."
+       ]
+      }
+     ],
+     "parent": "Many street lamps are LEDs now, and an older orange one is sodium. If the lamps are too faint to see in the CD, say so, and still record the colour of each lamp. The CD works best on lamps that are bright and small."
+    },
+    {
+     "id": "p1s3",
+     "mins": 20,
+     "do": "Day 3: with a grown-up, find a tube light in a shop, a stairwell or a school corridor, or a lit neon sign. Stand 2 to 3 metres away and test it with the CD, as in the test. Write the pattern and draw the colours. If you find no glowing-gas lamp, write that, and where you looked.",
+     "say": "Where did you find a glowing-gas lamp? Did its pattern match the one at home?",
+     "kid": "Test a tube light or a neon sign with the CD. Draw it.",
+     "adult": true,
+     "parent": "Ask the shopkeeper or the school before standing near a lit shop. A stairwell light is fine. If your family has no tube light and no shop is near, use the backup in the CD Rainbow Test."
+    },
+    {
+     "id": "p1s4",
+     "mins": 20,
+     "do": "Day 4: draw a bar chart on squared paper, with the kind of lamp across the bottom and the number of lamps up the side. Use a different colour for home and for your lane. Write one sentence on what you found, and one new question.",
+     "say": "Which bar is tallest? What surprised you? What would you like to find out next?",
+     "kid": "Draw the bar chart. Write one sentence on what you found.",
+     "adult": false,
+     "think": "If every lamp in your lane were LED, where in the sky or on the Earth would you still find a plasma?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Build a viewer for a clearer spectrum",
+   "mins": 40,
+   "context": "This is a design problem. A bare CD shows a spectrum, but it is faint and smeared. You build a viewer from card that shows the colour bands of a lamp more clearly.",
+   "problem": "Build a viewer from cardboard and an old CD. It must show the bands of a tube light so clearly that two people count the same number. There is more than one good answer.",
+   "constraints": [
+    "Use cardboard, paper, tape and an old CD. Do not cut the CD.",
+    "A grown-up does any cutting with a knife or blade. A child may use scissors for thin card.",
+    "The viewer must never be used to look at the Sun.",
+    "Test your viewer on the same lamp three times, and write what you see."
+   ],
+   "materials": [
+    "a cardboard box such as a shoe box, a tissue roll or a stiff card",
+    {
+     "item": "an old CD",
+     "buy": "b-cd"
+    },
+    "tape and scissors",
+    "black paper or a black marker",
+    "coloured pencils, for drawing what you see"
+   ],
+   "setup": [
+    {
+     "art": "A shoe box lying on its side with a thin slit in one end and a CD propped at an angle inside.",
+     "caption": "1. Make a thin slit in one end of a box and prop a CD inside at an angle."
+    },
+    {
+     "art": "A child looking into the open side of the box towards a lit tube light across the room.",
+     "caption": "2. Point the slit at a tube light across the room and look in."
+    },
+    {
+     "art": "A drawn strip of four coloured bands next to a smooth rainbow strip.",
+     "caption": "3. Draw what you see, and compare with the bare CD."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "First look at a tube light or a CFL in the bare CD and draw what you see. Count the bands. Ask a second person to do the same, and see if you agree on the number and the colours.",
+     "say": "How many bands do you see? Does the other person see the same?",
+     "kid": "Look at a tube light in the bare CD. Count the bands. Ask someone else.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why might two people count different numbers of bands?",
+       "good": [
+        "The bands are faint and blur into each other.",
+        "The CD is held at different angles."
+       ]
+      }
+     ],
+     "parent": "The bare CD gives a wide, blurry view, because the light comes from a long tube that fills the view."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 14,
+     "do": "Try the usual fix: make a thin slit. Cut a slit about 1 millimetre wide and 4 centimetres tall in a piece of black card. Stand it in front of the lamp, or put it in the end of a box. Look at the lamp's light through the slit in the CD. Black paper inside the box cuts stray light. Draw what you see.",
+     "say": "Why would a thin slit make the bands sharper?",
+     "kid": "Make a thin slit. Look at the lamp through it in the CD. Draw it.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why does a thin slit make the bands sharper?",
+       "good": [
+        "It lets in a thin line of light, so each colour makes a thin line.",
+        "A wide opening makes wide, overlapping colours."
+       ]
+      }
+     ],
+     "parent": "A grown-up should cut the slit, or a child may use scissors on thin card. Keep the slit narrow and straight."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 12,
+     "do": "Try a surprising fix. Prop the CD at an angle in the box, so that the slit's light falls on it and you look from the side. Or hold the phone camera at the CD and zoom in. Or put the slit on a distant lamp and hold the CD far from your eye. Try each three times and draw what you see.",
+     "say": "Which design shows the bands clearest? Which is easiest to use?",
+     "kid": "Try a different design. Draw what you see.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which design gave the clearest bands?",
+       "good": [
+        "Whichever one made the bands thin and separate, written honestly.",
+        "The slit and box usually help most."
+       ]
+      }
+     ],
+     "parent": "Many designs work. Nobody has one right answer, and what matters is that you can see the bands clearly."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Compare all your designs. For each, write how many bands you counted and how sharp they looked. Ask a second person to count with your best design, and see if you agree now.",
+     "say": "Which design would you trust, and why?",
+     "kid": "Compare the designs. Ask someone to check your count.",
+     "adult": true,
+     "think": "Would a better viewer tell you more about the lamp, or only show what was already there more clearly?"
+    }
+   ],
+   "general": [
+    "Put a thin slit in front of the lamp, so that the light is a narrow line.",
+    "Make a box with black paper inside, so that stray light is kept out.",
+    "Prop the CD at an angle in the box, so that you see the colours clearly from the side."
+   ],
+   "creative": [
+    "Use a camera to zoom in on the CD and photograph the bands, so you can count them afterwards.",
+    "Use two slits close together to compare two lamps in one look.",
+    "Cut a short piece of a tube and look down the tube at the CD, so that only the lamp's light enters.",
+    "Draw a scale on card beside the bands, so you can measure where each band sits."
+   ],
+   "your_turn": "Design your own viewer. Draw it, build it and test it on a lamp three times. Say how you know your viewer shows the lamp's own colours and not something the viewer makes up."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Which State? A card game of solid, liquid, gas, plasma and arguments",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game you place everyday things into the four states of matter, and a fifth zone is for things that scientists argue about. You can challenge another player's placing, and an argument with a good reason can win a point too.",
+   "setup": [
+    {
+     "art": "A board of five zones drawn on paper labelled solid, liquid, gas, plasma and argue it.",
+     "caption": "1. Draw or cut out the board of five zones and lay it in the middle."
+    },
+    {
+     "art": "Three players each holding a small hand of cards, with two challenge tokens each.",
+     "caption": "2. Deal all 24 cards equally and give each player 2 challenge tokens."
+    },
+    {
+     "art": "A card being placed on the plasma zone while another player holds up a challenge token.",
+     "caption": "3. On your turn, place a card on a zone and say why. Others may challenge."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "board",
+     "title": "The board: 5 zones, drawn on one sheet of paper",
+     "items": [
+      "Zone 1: Solid",
+      "Zone 2: Liquid",
+      "Zone 3: Gas",
+      "Zone 4: Plasma",
+      "Zone 5: Argue it (scientists place these in different ways)"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "24 thing cards, with the answer on the back",
+     "items": [
+      {
+       "f": "An ice cube",
+       "b": "Solid. Its particles are locked in place."
+      },
+      {
+       "f": "A steel spoon",
+       "b": "Solid. Its particles jiggle in fixed places."
+      },
+      {
+       "f": "A sugar crystal",
+       "b": "Solid. Its particles sit in neat rows."
+      },
+      {
+       "f": "A brick",
+       "b": "Solid. Its particles are held in place, though a brick has many tiny gaps."
+      },
+      {
+       "f": "A stone from a riverbed",
+       "b": "Solid. Its particles are held in place."
+      },
+      {
+       "f": "Water in a tumbler",
+       "b": "Liquid. Its particles slide past each other."
+      },
+      {
+       "f": "Cooking oil in a bottle",
+       "b": "Liquid. It flows and takes the shape of its bottle."
+      },
+      {
+       "f": "Milk",
+       "b": "Liquid. It flows."
+      },
+      {
+       "f": "Honey",
+       "b": "Liquid. It flows slowly, but it is a liquid."
+      },
+      {
+       "f": "Coconut water",
+       "b": "Liquid. It flows and takes the shape of its container."
+      },
+      {
+       "f": "Air in a football",
+       "b": "Gas. Its particles fly about and fill the ball."
+      },
+      {
+       "f": "The clear air above a pan of hot water",
+       "b": "Gas. The water vapour is a clear gas. The white cloud is tiny drops of water."
+      },
+      {
+       "f": "Helium in a party balloon",
+       "b": "Gas. Its particles fly about and fill the balloon."
+      },
+      {
+       "f": "The air in a bicycle tyre",
+       "b": "Gas. It is squeezed in, but it is still a gas."
+      },
+      {
+       "f": "A lightning flash",
+       "b": "Plasma. Air along a thin path has been split into ions and free electrons."
+      },
+      {
+       "f": "The glow inside a tube light",
+       "b": "Plasma. Electricity splits some atoms of the gas inside."
+      },
+      {
+       "f": "The Sun",
+       "b": "Plasma. It is a huge ball of ions and free electrons."
+      },
+      {
+       "f": "A red neon sign",
+       "b": "Plasma. Electricity makes the neon gas glow."
+      },
+      {
+       "f": "The glow of an aurora",
+       "b": "Plasma. Particles from the Sun strike atoms high in the air."
+      },
+      {
+       "f": "The blue arc at a welder's rod",
+       "b": "Plasma. A strong current makes a hot stream of ions and electrons."
+      },
+      {
+       "f": "A candle flame",
+       "b": "Argue it. It is a hot gas with a very few ions. Some scientists call it a weak plasma, and some call it a gas."
+      },
+      {
+       "f": "Window glass",
+       "b": "Argue it. It holds its shape like a solid, yet its particles sit jumbled like those of a liquid. Scientists still discuss where it belongs."
+      },
+      {
+       "f": "The liquid crystal in a phone screen",
+       "b": "Argue it. It flows like a liquid, but its rods line up like a solid."
+      },
+      {
+       "f": "Flour poured from a bag",
+       "b": "Argue it. It pours like a liquid, but each grain is a solid, so the heap is a heap of solids."
+      }
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "8 challenge tokens",
+     "items": [
+      "Challenge token 1",
+      "Challenge token 2",
+      "Challenge token 3",
+      "Challenge token 4",
+      "Challenge token 5",
+      "Challenge token 6",
+      "Challenge token 7",
+      "Challenge token 8"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: one row for each player with points and challenge tokens left",
+     "items": [
+      "Player 1: points and tokens left.",
+      "Player 2: points and tokens left.",
+      "Player 3: points and tokens left.",
+      "Player 4: points and tokens left."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 thing cards face down and deal them all, equally. With 2 players each has 12, with 3 each has 8 and with 4 each has 6. Keep your cards hidden, with the answer side down.",
+    "Give each player 2 challenge tokens. Put the board in the middle.",
+    "On your turn, play one card from your hand face up on a zone, and say in one sentence why it belongs there.",
+    "Another player may spend one challenge token to challenge. Turn the card over and read the back.",
+    "If you were right, you score 1 point and the challenger loses the token. If you were wrong, the card goes in the tricky pile and the challenger scores 1 point and keeps the token.",
+    "If nobody challenges, turn the card over after the turn. If you were right, you score 1 point. If you were wrong, the card goes in the tricky pile and you score nothing.",
+    "A card that belongs in 'argue it' can go on that zone, or on another zone if you give a good reason. If the group agrees the reason is good, you score 1 point.",
+    "The game ends when everybody has played all their cards. The player with the most points wins. If there is a tie, the tied players share the win."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Copy the five zones on a page, with the names. Cut out the 24 cards and the 8 tokens. Shuffle the cards and deal them equally. Give each player 2 tokens. Read the rules out loud.",
+     "say": "You place things into the four states of matter. A fifth zone holds things scientists argue about. You may challenge another player.",
+     "kid": "Cut out the cards and tokens. Deal the cards. Take 2 tokens.",
+     "adult": true,
+     "parent": "With 2 players, use only 4 tokens. The back of each card is the answer, so keep it hidden until the card is turned."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. On your turn, place a card and say why. Others may challenge. After each card, read the back aloud and talk about the reason, and move on to the next player.",
+     "say": "Why does this thing belong on that zone? Could it go anywhere else?",
+     "kid": "Place a card. Say why. Listen to the challenge.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which cards were hardest to place?",
+       "good": [
+        "The ones in 'argue it', because scientists place them in different ways.",
+        "Flour and glass, since they act like a solid and a liquid."
+       ]
+      }
+     ],
+     "parent": "Plasma cards use words such as ions and free electrons. If your child does not know the word, let them say what they think and give the back as an answer to learn from. A good reason matters more than a perfect word."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the points. Talk about the cards in the tricky pile and say where each belonged, and why. Pick one card from the 'argue it' group and say which of the four states you would say it is.",
+     "say": "Which card surprised you? Which would you argue about?",
+     "kid": "Count your points. Talk about the hardest card.",
+     "adult": false,
+     "think": "Can a thing be in more than one state at once? Look at ice floating in water."
+    }
+   ]
+  }
+ ],
+ "applications": [
+  "Tube lights and curly CFL bulbs light many Indian homes, shops and schools. Inside each is a thin gas that glows as a plasma when electricity passes through it. Next time a tube light flickers on, remember that for a moment a path of plasma is forming along the tube.",
+  "Red and orange shop signs in markets such as Chennai's T. Nagar or Mumbai's Linking Road are made of bent glass tubes of neon. The neon glows as a plasma, and each sign is shaped by a glassblower.",
+  "At a roadside welding shop, the bright blue-white arc is a plasma at several thousand degrees. It melts steel so that two pieces join. Never look at it without a welder's mask, because its ultraviolet light can burn the eyes.",
+  "Tall buildings, temples and towers carry a thick metal rod called a lightning conductor. It gives a strike an easy path to the ground, so that the plasma of the flash does not pass through the walls. If your building has one, look for it on the roof.",
+  "ISRO's Aditya-L1 spacecraft watches the Sun's plasma from about 1.5 million kilometres away. It studies the corona and the solar wind. Strong bursts from the Sun can disturb satellites and power lines.",
+  "Phone chips are carved with plasma. Ions are steered by electric fields to remove material in lines far thinner than a hair. Every smartphone in India depends on a plasma step in its making.",
+  "A radio can be heard far beyond the horizon because a layer of plasma high above the Earth bounces some radio waves back to the ground. It is called the ionosphere. A shortwave radio at night can bring in stations from very far away."
+ ],
+ "spotted": [
+  {
+   "text": "When a tube light flickers on, watch the whole tube light up from the ends. Notice the faint glow before it settles, and that the tube feels only a little warm afterwards.",
+   "art": "A tube light flickering on with a faint glow at each end."
+  },
+  {
+   "text": "Look at a red or orange shop sign at dusk. Notice that its light is mostly one colour, and that the colour belongs to the gas inside the glass.",
+   "art": "A red neon sign in a market street at dusk."
+  },
+  {
+   "text": "In the monsoon, count the seconds between a flash of lightning and its thunder. Notice that the count gets smaller as the storm comes nearer. Stay indoors while you count.",
+   "art": "A child at a window counting on her fingers as lightning flashes over rooftops."
+  },
+  {
+   "text": "Look at the orange glow of an older street lamp at dusk, and compare it with a white LED lamp on the next pole. Notice how the colours differ.",
+   "art": "Two street lamps on a road, one glowing orange and one white."
+  },
+  {
+   "text": "At a roadside welding shop, look from the other side of the road at the flashes of blue-white light. Do not look at the arc itself. Notice that welders wear a dark mask.",
+   "art": "A welder in a dark mask with a bright arc, seen from far across a street."
+  },
+  {
+   "text": "On a clear night, look at the stars and notice that some look slightly bluish and some slightly reddish. Remember that each is a ball of plasma, and the colours are a clue to how hot each one is.",
+   "art": "A night sky with a blue-white star and a red star circled."
+  }
+ ],
+ "ask_kids": [
+  "If a tube light is made of glowing gas, why is the glass only warm and not burning hot?",
+  "Why do you think a magnet can bend a plasma but hardly bends the air in a room?",
+  "A friend says that stars are just like big fires. What would you ask your friend to find out if she is right?",
+  "Think of a star far away that nobody has ever visited. How could you find out what it holds, using only its light?",
+  "If most of the matter we can see is plasma, why do we meet it so rarely at home?"
+ ],
+ "jokes": [
+  {
+   "j": "Is plasma free of charge?",
+   "a": "No. It is full of free charge."
+  },
+  {
+   "j": "Why did the physicist carry a spectroscope to the lamp shop?",
+   "a": "She liked to see each lamp's true colours."
+  },
+  {
+   "j": "Why is lightning always the first to make the news?",
+   "a": "Because it always arrives as a flash."
+  },
+  {
+   "j": "The teacher asked, 'Name the states of matter.' Then she asked, 'And what is the state of your desk?' What did the student say?",
+   "a": "'That is a state of emergency.'"
+  },
+  {
+   "j": "What do you call a rocket that puts salt in the sky?",
+   "a": "A seasoning flight."
+  },
+  {
+   "j": "Which state of matter arrives with the first monsoon storm?",
+   "a": "Plasma. It comes with a flash and leaves with a bang."
+  },
+  {
+   "j": "What did the physicist order at the lamp shop?",
+   "a": "Something with a bit of spark."
+  },
+  {
+   "j": "What kind of light never fails a test?",
+   "a": "A spectrum, because it always shows its true colours."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A neon atom has 10 positive charges in its nucleus and 10 electrons. It loses 3 electrons. How many electrons does it keep, and what is its net charge?",
+   "answer": "7 electrons, and a net charge of plus 3.",
+   "explain": "10 − 3 = 7 electrons. The nucleus still holds 10 positive charges. 10 positive and 7 negative leave 10 − 7 = 3 more positive than negative, so the net charge is plus 3.",
+   "math_unit": "math.subtraction.subtraction-within-1000.L3",
+   "how": "a1",
+   "context": "This problem counts the charges in the model atom that you built, before and after it loses electrons.",
+   "why_maths": "Net charge is found by subtracting the negative charges from the positive. Counting plus and minus against each other is the real working of an ion."
+  },
+  {
+   "problem": "A gas holds 2,000,000 atoms. One in 2,000 is ionised. How many ions are there, and what percent of the atoms is that?",
+   "answer": "1,000 ions, which is 0.05 percent.",
+   "explain": "2,000,000 ÷ 2,000 = 1,000 ions. As a share, 1,000 ÷ 2,000,000 = 0.0005, which is 0.05 percent. That is a tiny share, so most atoms are still neutral.",
+   "math_unit": "math.fractions.decimals-and-percentages.L5",
+   "context": "This problem works out how many atoms are ionised in a gas that is only a little ionised, such as a flame.",
+   "why_maths": "Scientists decide whether a gas is a plasma by the share of ionised atoms, so working out a share is the real question."
+  },
+  {
+   "problem": "The Sun's surface is about 5,500 degrees Celsius and its centre is about 15 million. About how many times hotter is the centre than the surface?",
+   "answer": "About 2,700 times.",
+   "explain": "15,000,000 ÷ 5,500 is about 2,727. So the centre is nearly three thousand times hotter than the surface.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem compares two temperatures inside the Sun with a ratio.",
+   "why_maths": "A ratio tells how many times bigger one number is than another, which is how we feel the size of very large numbers."
+  },
+  {
+   "problem": "Light takes about 500 seconds to come from the Sun to the Earth, and travels about 3 lakh kilometres each second. How far is the Sun? Give the answer in crore kilometres.",
+   "answer": "About 15 crore kilometres.",
+   "explain": "300,000 × 500 = 150,000,000 kilometres. One crore is 10,000,000, so that is 15 crore.",
+   "math_unit": "math.multiplication.multi-digit.L5",
+   "context": "This problem uses the speed of light and the travel time to find the distance to the Sun.",
+   "why_maths": "Distance is speed times time, and astronomers use this to measure things they can never reach."
+  },
+  {
+   "problem": "In a lane, a family finds 12 LED lamps, 4 tube lights, 3 curly CFL bulbs and 1 sodium street lamp. What fraction of the lamps hold a glowing gas? Show it as a percent.",
+   "answer": "8 of 20, which is 2 out of 5, or 40 percent.",
+   "explain": "The glowing-gas lamps are the tube lights, the CFL bulbs and the sodium lamp: 4 + 3 + 1 = 8. In all there are 12 + 4 + 3 + 1 = 20 lamps. 8 ÷ 20 = 0.4, which is 40 percent.",
+   "math_unit": "math.data.bar-charts.L4",
+   "how": "p1",
+   "context": "This problem turns a tally from the lamp census into a fraction and a percent.",
+   "why_maths": "A tally becomes useful when it is turned into a share of the whole, so you can compare two lanes of different sizes."
+  },
+  {
+   "problem": "You see a flash of lightning and hear the thunder 12 seconds later. Sound covers about 1 kilometre in 3 seconds. About how far away was the flash? Is it near enough to stay indoors?",
+   "answer": "About 4 kilometres. Yes, stay indoors, because a strike can come from that far.",
+   "explain": "12 ÷ 3 = 4 kilometres. Light reaches you almost at once, and sound arrives later, so the gap in time shows the distance.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem turns the gap between a flash and its thunder into a distance.",
+   "why_maths": "A difference in arrival times can be turned into a distance if you know the speed. This is how you can judge a storm without any instrument."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.states.L4",
+  "title": "Heavy for Its Size",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "What is plasma, the fourth state of matter?",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see plasma in a lamp, in lightning and in the Sun, and to hear it explained in a different voice.",
+   "check": "No video id has been chosen yet. Find a short, accurate explainer and watch it before showing it."
+  },
+  {
+   "title": "Splitting the light of lamps with a diffraction grating",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a spectrum of a tube light and a bulb side by side, as in the CD test.",
+   "check": "No video id has been chosen yet. Choose one that shows the patterns clearly and does not point at the Sun."
+  },
+  {
+   "title": "Aditya-L1 and the Sun's corona",
+   "channel": "",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To meet India's spacecraft that watches the Sun's plasma and hear about the puzzle of the corona.",
+   "check": "No video id has been chosen yet. Find an ISRO or other science-agency video and check that it matches this lesson."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-cd",
+   "item": "An old CD or DVD with an unscratched shiny side",
+   "kind": "tool",
+   "why": "To spread lamp light into colours. A blank or old disc costs about Rs 10 to 30, and many homes already have one.",
+   "url": "https://www.amazon.in/s?k=blank+cd+r+pack",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "An old music or film disc works as well as a new one. Ask a neighbour or a school library for a spare."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch",
+   "kind": "tool",
+   "why": "As the smooth-rainbow lamp that you can put anywhere. A small torch costs about Rs 50 to 150.",
+   "url": "https://www.amazon.in/s?k=led+torch+small",
+   "used_in": [
+    "e1",
+    "a2"
+   ],
+   "plan": "Use a phone's torch, set on a shelf and facing you."
+  },
+  {
+   "id": "b-pencils",
+   "item": "A set of coloured pencils or crayons",
+   "kind": "material",
+   "why": "To draw the colour strips. A box of 12 costs about Rs 40 to 100.",
+   "url": "https://www.amazon.in/s?k=colour+pencils+12",
+   "used_in": [
+    "e1",
+    "a3",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use any colours you have, or felt pens."
+  },
+  {
+   "id": "b-clay",
+   "item": "Modelling clay",
+   "kind": "material",
+   "why": "For the nucleus of the model atom. A small pack costs about Rs 30 to 60.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+non+drying",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Stiff atta dough works too, with beads or mustard seeds as electrons."
+  },
+  {
+   "id": "b-balloons",
+   "item": "Small party balloons",
+   "kind": "material",
+   "why": "As a backup for the rubbed-comb test. A pack costs about Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=balloons+pack",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use a plastic comb, a plastic pen or a plastic ruler instead."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "To draw the colour strips. A school ruler costs about Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm+school",
+   "used_in": [
+    "a3",
+    "p1"
+   ],
+   "plan": "Fold a paper strip into equal parts."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "service",
+   "why": "The game needs 24 cards and 8 tokens cut out, and a board drawn. Printing a few pages costs about Rs 10 to 30.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4+75+gsm",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Copy the cards by hand onto small pieces of paper, with the answer on the back."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the three parts of an atom that we name in this lesson?",
+   "a": "A nucleus with positive charge, electrons with negative charge, and the empty space around them."
+  },
+  {
+   "q": "A neutral atom loses an electron. What is it now, and what is its charge?",
+   "a": "An ion, with a positive charge."
+  },
+  {
+   "q": "Name two ways to make a plasma.",
+   "a": "Great heat, and a strong electric push."
+  },
+  {
+   "q": "Which has loose charges, ordinary air or a plasma?",
+   "a": "A plasma. Ordinary air has almost none."
+  },
+  {
+   "q": "A torch gives a smooth rainbow in a CD. What does a tube light give?",
+   "a": "Separate bands of colour."
+  },
+  {
+   "q": "Why must you never look at the Sun in a CD?",
+   "a": "The Sun is far too bright and can damage the eyes for life."
+  },
+  {
+   "q": "What should a family do when they hear thunder?",
+   "a": "Go inside a solid building and stay away from open fields, water, tall trees and metal poles."
+  },
+  {
+   "q": "Is a whole atom charged or neutral?",
+   "a": "Neutral. Its positive and negative charges are equal."
+  }
+ ],
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "a1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "e2",
+   "a2",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
  }
 }

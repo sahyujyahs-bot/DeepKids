@@ -57,7 +57,8 @@
    ],
    "one_view": "These shares are measured in food laboratories, and the figures for Indian foods are published by the National Institute of Nutrition in Hyderabad. The exact numbers vary a little with the variety and the season.",
    "art": "Four bars of equal length for rice, groundnut, milk and an egg, each divided into coloured parts for water, starch and sugars, fat, and protein.",
-   "context": "This card names the three families and shows with numbers that foods differ in how much of each they hold."
+   "context": "This card names the three families and shows with numbers that foods differ in how much of each they hold.",
+   "perspectives": []
   },
   {
    "concept": "Sugars are small, sweet molecules, and glucose is the one that almost all life uses",
@@ -71,7 +72,8 @@
    ],
    "one_view": "The make-up of these sugars was worked out by chemists in the 1800s, chiefly Emil Fischer in Germany, and is agreed.",
    "art": "One glucose molecule drawn as a six-sided ring, then two rings joined and labelled sucrose, beside a stick of sugarcane and a block of jaggery.",
-   "context": "This card introduces sugars as the small units that the next cards build into larger molecules."
+   "context": "This card introduces sugars as the small units that the next cards build into larger molecules.",
+   "perspectives": []
   },
   {
    "concept": "Starch is hundreds or thousands of glucose units joined in a chain, and a plant makes it as a store",
@@ -85,7 +87,8 @@
    ],
    "one_view": "That starch is a chain of glucose units is shown by breaking it down and finding only glucose, and chemists agree on it.",
    "art": "A row of six-sided glucose rings joined into a chain that winds into a coil, and a second chain that branches like a tree, both inside a rice grain.",
-   "context": "This card explains what starch is and why a chain of sugar units is not sweet."
+   "context": "This card explains what starch is and why a chain of sugar units is not sweet.",
+   "perspectives": []
   },
   {
    "concept": "Iodine turns blue-black on starch, because iodine slips inside the starch coil",
@@ -99,7 +102,8 @@
    ],
    "one_view": "The colour change has been checked countless times and is agreed. Scientists refined the picture of iodine inside the coil during the 1900s, and some details of why the colour is so dark are still studied.",
    "art": "A spring-shaped starch coil with a row of dark iodine beads lined up inside it, and beside it a slice of potato with one blue-black spot.",
-   "context": "This card explains how the iodine test works and what it can and cannot tell you."
+   "context": "This card explains how the iodine test works and what it can and cannot tell you.",
+   "perspectives": []
   },
   {
    "concept": "The test finds starch where a plant has stored food for their young: seeds, tubers and unripe fruit",
@@ -113,13 +117,14 @@
    ],
    "one_view": "Where plants store starch has been mapped by testing and by microscopes, and botanists agree on it.",
    "art": "A sprouting rice grain cut open to show the tiny shoot beside a large white store, with an arrow of glucose units flowing from the store to the shoot.",
-   "context": "This card makes sense of the Starch Hunt results: starch is a plant's saved food for a new plant."
+   "context": "This card makes sense of the Starch Hunt results: starch is a plant's saved food for a new plant.",
+   "perspectives": []
   },
   {
    "concept": "Join the same glucose units a different way and you get cellulose, which we cannot digest",
    "status": "defined",
    "definition": "Cellulose is a carbohydrate made of glucose units joined in straight, stiff chains. It forms the walls of plant cells. In food it is one kind of fibre.",
-   "description": "Plants do one more thing with glucose. They join the units with each one flipped over compared with the one before. That small change makes a chain that does not coil. The chains lie side by side and stick together into tough threads. This is cellulose. It builds the wall around every plant cell and holds up stems and tree trunks. Cotton is almost pure cellulose, and so is the paper of this page if you are reading on paper. Iodine cannot slip into a straight chain, so cellulose does not turn blue-black. Your body can cut the links in starch but has nothing that cuts the links in cellulose. It passes through you as fibre and helps your gut move food along. Cows, goats and termites keep microbes in their guts who can cut it.",
+   "description": "Plants do one more thing with glucose. They join the units with each one flipped over compared with the one before. That small change makes a chain that does not coil. The chains lie side by side and stick together into tough threads. This is cellulose. It builds the wall around every plant cell and holds up stems and tree trunks. Cotton is almost pure cellulose, and so is the paper of this page if you are reading on paper. Iodine cannot slip into a straight chain, so cellulose does not turn blue-black. Your body can cut the links in starch but has nothing that cuts the links in cellulose. It passes through you as fibre and helps your gut move food along.",
    "examples": [
     "The strings in a drumstick and the tough threads in a banana stem are mostly cellulose.",
     "Some white paper does turn blue-black with iodine. That is because paper makers add starch to make the surface smooth.",
@@ -127,7 +132,8 @@
    ],
    "one_view": "The two ways of joining glucose are known from chemistry and X-ray studies, and scientists agree on them.",
    "art": "Two chains of the same rings: one winding into a coil labelled starch with a rice grain, one lying straight in a bundle labelled cellulose with a cotton boll.",
-   "context": "This card shows that the way units are joined matters as much as what the units are."
+   "context": "This card shows that the way units are joined matters as much as what the units are.",
+   "perspectives": []
   },
   {
    "concept": "Fats and oils do not mix with water, and they store about twice as much energy as starch",
@@ -141,13 +147,14 @@
    ],
    "one_view": "The make-up of fats was worked out by the French chemist Michel Eugène Chevreul between about 1811 and 1823, and the energy figures are measured. What energy is, underneath the measurements, is an open question.",
    "art": "A fat molecule drawn as a small head with three long zig-zag tails, beside a bowl of rasam with round oil drops floating on top.",
-   "context": "This card introduces the second family, fats, and explains why oil is a compact store."
+   "context": "This card introduces the second family, fats, and explains why oil is a compact store.",
+   "perspectives": []
   },
   {
    "concept": "Fats are also builders: the skin of every living cell is made of fatty molecules",
    "status": "defined",
    "definition": "A cell membrane is the thin skin around a cell. It is made of two layers of fatty molecules, with their water-avoiding tails facing inward.",
-   "description": "People often speak of fat only as a store, or as something to avoid. Fats do a second job that no living being could do without. Because fatty tails avoid water, fatty molecules in water line up by themselves. They form a sheet two molecules thick, with the tails hidden in the middle. Every cell in every living being is wrapped in such a sheet. It keeps the inside of the cell in and the outside out. In 1925 two Dutch scientists, Evert Gorter and François Grendel, took the fatty molecules from red blood cells and spread them on water. The fatty layer covered about twice the area of the cells' surfaces. So the skin of a cell had to be two layers thick. Your brain is rich in such membranes, and more than half of the brain's dry weight is fat.",
+   "description": "Fats do a second job that no living being could do without. Because fatty tails avoid water, fatty molecules in water line up by themselves. They form a sheet two molecules thick, with the tails hidden in the middle. Every cell in every living being is wrapped in such a sheet. It keeps the inside of the cell in and the outside out. In 1925 two Dutch scientists, Evert Gorter and François Grendel, took the fatty molecules from red blood cells and spread them on water. The fatty layer covered about twice the area of the cells' surfaces. So the skin of a cell had to be two layers thick. Your brain is rich in such membranes, and more than half of the brain's dry weight is fat.",
    "examples": [
     "A soap bubble is a thin film held by molecules with one water-loving end and one water-avoiding end.",
     "Vitamins A, D, E and K dissolve in fat and not in water. The body needs some fat in a meal to take them in.",
@@ -155,7 +162,8 @@
    ],
    "one_view": "The double layer has since been seen with electron microscopes, and scientists agree on it.",
    "art": "A cut-away of a cell's edge showing two rows of fatty molecules, heads outward and tails touching in the middle, with water on both sides.",
-   "context": "This card shows that fat is a building material of every cell, and not only a store."
+   "context": "This card shows that fat is a building material of every cell, and not only a store.",
+   "perspectives": []
   },
   {
    "concept": "Proteins are chains of twenty kinds of units, folded into shapes that do life's work",
@@ -169,13 +177,14 @@
    ],
    "one_view": "The chain-and-fold picture of proteins is confirmed by X-ray studies of thousands of proteins. How a chain finds the right fold so quickly was a famous puzzle for fifty years, and computers have only recently learnt to predict it.",
    "art": "A string of beads in many colours folding up into a knobbly ball, with small pictures of hair, a red blood cell and a muscle beside it.",
-   "context": "This card introduces the third family, proteins, and the idea that a protein's shape is what lets them work."
+   "context": "This card introduces the third family, proteins, and the idea that a protein's shape is what lets them work.",
+   "perspectives": []
   },
   {
    "concept": "Heat or acid unfolds a protein, and that is why an egg sets and milk curdles",
    "status": "defined",
    "definition": "When a protein is heated or put in acid, the folded chain loosens and tangles with others. The protein loses their shape and can no longer do their job. This is called denaturing.",
-   "description": "If a protein's work depends on their folded shape, what happens when the shape is lost? You have seen it in the kitchen. Raw egg white is clear and runny. It is water with folded proteins floating separately. In a hot pan, the folds loosen at about 60 degrees Celsius. The loose chains tangle and stick to each other, and the egg white turns solid and white. Cooling does not undo it. Acid does something similar. When a grown-up squeezes lemon juice into hot milk, the milk proteins clump into soft lumps and leave a thin watery liquid. The lumps are paneer. This is one reason a high fever is dangerous: the body's own proteins work only within a narrow range of temperature. It is also why cooking makes many foods safer and easier to digest.",
+   "description": "If a protein's work depends on their folded shape, what happens when the shape is lost? You have seen it in the kitchen. Raw egg white is clear and runny. It is water with folded proteins floating separately. In a hot pan, the folds loosen at about 60 degrees Celsius. The loose chains tangle and stick to each other, and the egg white turns solid and white. Cooling does not undo it. Acid does something similar. When a grown-up squeezes lemon juice into hot milk, the milk proteins clump into soft lumps and leave a thin watery liquid. The lumps are paneer. This is one reason a high fever is dangerous: the body's own proteins work only within a narrow range of temperature.",
    "examples": [
     "Curd sets because bacteria turn milk sugar into an acid, and the acid makes the milk proteins join into a soft network.",
     "Hair is straightened or curled with heat, because heat loosens some of the links that hold keratin in shape.",
@@ -183,13 +192,14 @@
    ],
    "one_view": "Denaturing is measured in laboratories and seen in every kitchen, and scientists agree on it.",
    "art": "Neatly folded protein balls floating apart in a raw egg, then loose tangled chains stuck together in a fried egg.",
-   "context": "This card uses cooking to show that a protein's shape can be lost, and with it the protein's work."
+   "context": "This card uses cooking to show that a protein's shape can be lost, and with it the protein's work.",
+   "perspectives": []
   },
   {
    "concept": "Your body cannot make nine of the amino acids, and rice with dal supplies all of them",
    "status": "defined",
    "definition": "An essential amino acid is one that the human body cannot build and must get from food. There are nine. Grains are low in one of them and pulses are low in another, so eaten together they cover each other's gap.",
-   "description": "Your body builds its own proteins from amino acids. It can make 11 of the 20 kinds from other molecules. The other 9 must come from food. Plants and many microbes can make all 20. Different seeds hold them in different shares. Grains such as rice, wheat and ragi are low in one called lysine. Pulses such as toor dal, moong and rajma have plenty of lysine but are low in another, called methionine. Grains have enough of that one. So a meal of a grain with a pulse gives the body all nine in good amounts. Look at what people across India have long eaten: idli made of rice and urad dal, pongal, khichdi, rajma with rice, roti with dal, sattu. These pairings were worked out by cooks over many generations, long before anyone had named an amino acid.",
+   "description": "Your body builds its own proteins from amino acids. It can make 11 of the 20 kinds from other molecules. The other 9 must come from food. Plants and many microbes can make all 20. Different seeds hold them in different shares. Grains such as rice, wheat and ragi are low in one called lysine. Pulses such as toor dal, moong and rajma have plenty of lysine but are low in another, called methionine. Grains have enough of that one. So a meal of a grain with a pulse gives the body all nine in good amounts. Look at what people across India have long eaten: idli, pongal, khichdi, rajma with rice and roti with dal.",
    "examples": [
     "Milk, curd and eggs hold all nine essential amino acids in good shares.",
     "In Mexico the old pairing is maize with beans, and in Ethiopia it is teff with lentils.",
@@ -212,7 +222,7 @@
    "concept": "The nitrogen in every protein was first caught from the air by bacteria",
    "status": "defined",
    "definition": "Nitrogen fixing is the change of nitrogen gas from the air into a form that living beings can use. Certain bacteria do it, and many of them live in small swellings on the roots of pulse plants.",
-   "description": "Why are dals so much richer in protein than rice? The answer lies under the soil. Every amino acid needs nitrogen atoms. Air is about 78 parts nitrogen in 100, but neither plants nor animals can use nitrogen as a gas. Some bacteria can. They take nitrogen from the air and build it into molecules that a plant can use. Plants of the pulse family, such as toor, moong, groundnut and beans, grow small round swellings on their roots and house these bacteria there. The plant feeds the bacteria sugar, and the bacteria supply nitrogen. With that supply, a pulse plant can pack their seeds with protein. So the protein in your sambar began as air, and was caught by bacteria living in a root. Farmers who plant dal after a grain crop are using this, because the pulse leaves nitrogen behind in the soil.",
+   "description": "Why are dals so much richer in protein than rice? The answer lies under the soil. Every amino acid needs nitrogen atoms. Air is about 78 parts nitrogen in 100, but neither plants nor animals can use nitrogen as a gas. Some bacteria can. They take nitrogen from the air and build it into molecules that a plant can use. Pulse plants such as toor, moong and beans grow small round swellings on their roots that house these bacteria. The plant feeds the bacteria sugar, and the bacteria supply nitrogen. So the protein in your sambar began as air, and was caught by bacteria living in a root. Farmers who plant dal after a grain crop are using this, because the pulse leaves nitrogen behind in the soil.",
    "examples": [
     "Pull up a groundnut or bean plant gently and look for pinhead-sized lumps on the roots. Those are the homes of the bacteria.",
     "Lightning also joins a little nitrogen from the air into a usable form, which rain carries down.",
@@ -220,7 +230,8 @@
    ],
    "one_view": "The partnership was shown in the 1880s by Hermann Hellriegel and Hermann Wilfarth in Germany, and the bacteria were first grown by Martinus Beijerinck in 1888. Scientists agree on it.",
    "art": "A toor dal plant with roots in a cut-away of soil, small round lumps on the roots, and arrows of nitrogen from the air going down into the lumps.",
-   "context": "This card follows the protein in dal back to the air and to bacteria on the plant's roots."
+   "context": "This card follows the protein in dal back to the air and to bacteria on the plant's roots.",
+   "perspectives": []
   },
   {
    "concept": "Your body takes food molecules apart and builds its own, and keeps rebuilding all your life",
@@ -249,7 +260,7 @@
    "concept": "Different living beings can cut different molecules, and many grown people cannot cut milk sugar",
    "status": "defined",
    "definition": "A living being can use a food molecule only if they have the right tool to cut it. Which tools a body makes differs between kinds of animals, and between people.",
-   "description": "Digestion means cutting, so what a body can eat depends on which links it can cut. We saw that a cow's microbes cut cellulose and yours cannot. There are differences between people too. Milk sugar, called lactose, is a pair of sugar units. Babies of all mammals make a tool that cuts the pair. In most mammals the body stops making that tool after the young stop drinking milk. The same happens in about two-thirds of grown people in the world. For them, a big glass of milk can cause gas and a stomach ache. In some groups of people who have herded cattle for thousands of years, most adults keep making the tool. A study in 2012 found that this is more common in north-western India than in the south and the east.",
+   "description": "Digestion means cutting, so what a body can eat depends on which links it can cut. There are differences between people too. Milk sugar, called lactose, is a pair of sugar units. Babies of all mammals make a tool that cuts the pair. In most mammals the body stops making that tool after the young stop drinking milk. The same happens in about two-thirds of grown people in the world. For them, a big glass of milk can cause gas and a stomach ache. In some groups of people who have herded cattle for thousands of years, most adults keep making the tool. A study in 2012 found that this is more common in north-western India than in the south and the east.",
    "examples": [
     "Curd and buttermilk have less lactose than milk, because the curd bacteria have already used much of it. Many people who cannot take milk can take curd.",
     "Termites eat wood, and the microbes in their gut cut the cellulose.",
@@ -272,7 +283,7 @@
    "concept": "Is fat or sugar the bigger danger in modern food? Scientists have argued for seventy years",
    "status": "debated",
    "definition": "Eating much more of any of the three families than the body uses can harm health over time. Scientists disagree about which does the most harm, and how much of each is right.",
-   "description": "All three families are needed. Can there be too much of one? In the 1950s the American scientist Ancel Keys compared countries and found more heart disease where people ate more of the fats found in butter and meat. He argued that these fats were the main danger. In London, John Yudkin studied the same question and blamed sugar. His 1972 book on sugar was called 'Pure, White and Deadly'. For many years Keys's view won, and Yudkin was ignored. Shops filled with low-fat foods that had extra sugar. In 2016 Cristin Kearns found old papers showing that in the 1960s a sugar industry group had paid scientists to write a review that played down sugar's part. Today most nutrition scientists say that both too much added sugar and too much of some fats cause harm.",
+   "description": "Can there be too much of one? In the 1950s the American scientist Ancel Keys compared countries and found more heart disease where people ate more of the fats found in butter and meat. He argued that these fats were the main danger. In London, John Yudkin studied the same question and blamed sugar. His 1972 book on sugar was called 'Pure, White and Deadly'. For many years Keys's view won, and Yudkin was ignored. In 2016 Cristin Kearns found old papers showing that in the 1960s a sugar industry group had paid scientists to write a review that played down sugar's part. Today most nutrition scientists say that both too much added sugar and too much of some fats cause harm.",
    "examples": [
     "One kind of fat is agreed to be harmful: the trans fats made when liquid oil is hardened in a factory, as in some vanaspati. India has limited them in oils and fats since 2022.",
     "The World Health Organization advises keeping added sugars to less than a tenth of a day's food energy.",
@@ -326,7 +337,7 @@
    "concept": "The molecules of life also form without life: in a flask of gases and in rocks from space",
    "status": "defined",
    "definition": "Amino acids and sugars can form from simpler substances with no living being involved. They have been made in laboratories and found in meteorites.",
-   "description": "If these molecules are the units of life, did life have to exist first to make them? In 1953 a student in Chicago, Stanley Miller, tested this with his teacher Harold Urey. He sealed water and a few simple gases in glass and passed electric sparks through them for a week, as a stand-in for lightning on the young Earth. The water turned brown. In it were several amino acids. Nature does the same without a laboratory. In September 1969 a meteorite broke up over the town of Murchison in Australia. Scientists found more than 70 kinds of amino acids inside the pieces, far more than the 20 that life uses. In 2019 Yoshihiro Furukawa's team in Japan found sugars in the same and other meteorites. So the units of life are common chemistry in the universe.",
+   "description": "If these molecules are the units of life, did life have to exist first to make them? In 1953 a student in Chicago, Stanley Miller, tested this with his teacher Harold Urey. He sealed water and a few simple gases in glass and passed electric sparks through them for a week, as a stand-in for lightning on the young Earth. In it were several amino acids. In September 1969 a meteorite broke up over the town of Murchison in Australia. Scientists found more than 70 kinds of amino acids inside the pieces, far more than the 20 that life uses. In 2019 Yoshihiro Furukawa's team in Japan found sugars in the same and other meteorites. So the units of life are common chemistry in the universe.",
    "examples": [
     "A meteorite is a rock from space that has fallen to the ground. Some are older than the Earth.",
     "Space missions that brought back dust from asteroids have also found amino acids in it.",
@@ -334,13 +345,14 @@
    ],
    "one_view": "These findings have been repeated by many laboratories and are agreed. How such units first joined into working chains and cells is not known.",
    "art": "A glass flask with sparks inside and brown water below, beside a dark meteorite cut open, both with small amino acid shapes drawn above them.",
-   "context": "This card shows that the building units of life are made by ordinary chemistry, on Earth and in space."
+   "context": "This card shows that the building units of life are made by ordinary chemistry, on Earth and in space.",
+   "perspectives": []
   },
   {
    "concept": "An Upanishad sorted food into three parts and tested what food does to the mind",
    "status": "idea",
    "definition": "The Chandogya Upanishad, an old Indian text, teaches that what we eat and drink becomes the body, the breath and the mind. It is a philosopher's account, and was not built on chemistry.",
-   "description": "Long before molecules were known, people asked what food becomes inside us. In the Chandogya Upanishad, sections 6.5 to 6.7, the teacher Uddalaka tells his son Shvetaketu that food divides in three. The coarsest part becomes waste, the middle part becomes flesh and the finest part becomes mind. Oily foods such as ghee become bone, marrow and speech. Then he sets a test. Shvetaketu takes only water for fifteen days. When asked to recite what he has learnt, he cannot remember it. He eats, and his memory returns. Uddalaka concludes that the mind is made of food. The three parts do not match the three families of molecules, and the body does not sort food in this way. But the question is the same one this lesson asked, and the test with fasting was a real test.",
+   "description": "Long before molecules were known, people asked what food becomes inside us. In the Chandogya Upanishad, sections 6.5 to 6.7, the teacher Uddalaka tells his son Shvetaketu that food divides in three. The coarsest part becomes waste, the middle part becomes flesh and the finest part becomes mind. Then he sets a test. Shvetaketu takes only water for fifteen days. When asked to recite what he has learnt, he cannot remember it. He eats, and his memory returns. Uddalaka concludes that the mind is made of food. The three parts do not match the three families of molecules, and the body does not sort food in this way. But the question is the same one this lesson asked, and the test with fasting was a real test.",
    "examples": [
     "Ayurveda, in texts such as the Charaka Samhita, sorts foods by taste and by their effects on the body, and not by what they are made of.",
     "Modern studies agree with one part: the brain uses about a fifth of the body's energy, and a long fast does dull memory and attention."
@@ -362,7 +374,7 @@
    "concept": "People put these molecules to work: starch for glue and cloth, fats for soap, proteins for thread",
    "status": "defined",
    "definition": "Because each family of molecules has its own properties, people use them as materials as well as food: starch stiffens and sticks, fats make soap, and protein fibres are woven.",
-   "description": "Once you know how each family behaves, you can see why people use them far beyond the plate. Starch chains swell and tangle in hot water and dry into a stiff film. That is why rice kanji stiffens a cotton sari, and why cooked flour paste works as glue. In Salem district of Tamil Nadu, factories wash the starch out of tapioca roots and roll it into the white pearls of javvarisi, or sago. Fats, boiled with an alkali, turn into soap. A soap molecule keeps the water-avoiding tail of the fat and gains a water-loving head, so one end holds grease and the other end holds water. Proteins make strong threads. The silk of a Kanchipuram sari is a protein spun by silkworms. Engineers now make carry bags and plates from starch, which soil microbes can break down.",
+   "description": "People use all three far beyond the plate. Starch chains swell and tangle in hot water and dry into a stiff film. That is why rice kanji stiffens a cotton sari, and why cooked flour paste works as glue. In Salem district of Tamil Nadu, factories wash the starch out of tapioca roots and roll it into the white pearls of javvarisi, or sago. Fats, boiled with an alkali, turn into soap. A soap molecule keeps the water-avoiding tail of the fat and gains a water-loving head, so one end holds grease and the other end holds water. Proteins make strong threads. The silk of a Kanchipuram sari is a protein spun by silkworms. Engineers now make carry bags and plates from starch, which soil microbes can break down.",
    "examples": [
     "A kolam drawn with rice flour is starch on the ground, and ants and sparrows carry the grains away as food.",
     "Many tablets hold starch to keep the medicine in shape.",
@@ -370,7 +382,8 @@
    ],
    "one_view": "These uses are everyday crafts and industries, and the chemistry behind them is agreed.",
    "art": "Three small scenes: a starched cotton sari on a line, a bar of soap with a zoom showing molecules round a grease drop, and a silkworm cocoon beside a silk border.",
-   "context": "This card shows uses of the three families outside the kitchen, chosen from Indian crafts and industry."
+   "context": "This card shows uses of the three families outside the kitchen, chosen from Indian crafts and industry.",
+   "perspectives": []
   }
  ],
  "agreed": [
@@ -480,6 +493,9 @@
    "'The ant has something better. Look.'",
    "They sat on the step. For a while nothing happened. Then a line of small black ants came along the wall and reached the kolam at the stone half. The first ant touched the white line with her feelers, walked along it and walked off again. So did the second. When the line of ants reached the rice half, they stopped. One ant picked up a grain of flour almost as big as her own head and turned for home. Then another did. A sparrow dropped down at the far corner and began to peck.",
    "'Each of them has sensors that fit the molecules of food,' said Mumtaz teacher. 'The ant's body can cut those chains and use the sugar. Nothing alive can cut stone.'",
+   "Rukmini paati had come to the gate with a steel tumbler of water for her plants. She looked at the two halves of the kolam and nodded.",
+   "'My mother never said the word starch,' she said. 'She said the ants must eat before we do. Both can be true.'",
+   "Thenmozhi thought about that. A reason that came from watching ants for seventy years and a reason that came from a small brown bottle had arrived at the same place.",
    "Thenmozhi watched a grain of flour travel down a crack in the step. A rice plant in some field had packed that starch for a seedling. A mill had ground it. She had drawn a line with it. Now it was going under the house to feed an ant's young. It was the same starch the whole way. Only the owner had changed.",
    "Kannan passed on his cycle and braked. He looked at the bright half and the pale half with the ants on it.",
    "'The stone side is still perfect,' he said.",
@@ -638,7 +654,2406 @@
    "The Indian protein debate: who has said what, and which surveys were company-funded."
   ],
   "flashcard_words": [
-   "atom", "molecule", "carbohydrate", "sugar", "glucose", "sucrose", "lactose", "starch", "chain", "iodine", "iodine test", "seed", "tuber", "cellulose", "fibre", "glycogen", "fat", "oil", "energy", "kilocalorie", "membrane", "cell", "protein", "amino acid", "essential amino acid", "keratin", "collagen", "haemoglobin", "enzyme", "denature", "pulse", "nitrogen", "nitrogen fixing", "bacteria", "digestion", "microbe", "trans fat", "life", "virus", "meteorite", "DNA", "RNA", "alkali", "soap", "sago"
+   "atom",
+   "molecule",
+   "carbohydrate",
+   "sugar",
+   "glucose",
+   "sucrose",
+   "lactose",
+   "starch",
+   "chain",
+   "iodine",
+   "iodine test",
+   "seed",
+   "tuber",
+   "cellulose",
+   "fibre",
+   "glycogen",
+   "fat",
+   "oil",
+   "energy",
+   "kilocalorie",
+   "membrane",
+   "cell",
+   "protein",
+   "amino acid",
+   "essential amino acid",
+   "keratin",
+   "collagen",
+   "haemoglobin",
+   "enzyme",
+   "denature",
+   "pulse",
+   "nitrogen",
+   "nitrogen fixing",
+   "bacteria",
+   "digestion",
+   "microbe",
+   "trans fat",
+   "life",
+   "virus",
+   "meteorite",
+   "DNA",
+   "RNA",
+   "alkali",
+   "soap",
+   "sago"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Atom",
+   "meaning": "One of the tiny units that all material is made of. Atoms join to make molecules.",
+   "example": "A water molecule has two hydrogen atoms and one oxygen atom.",
+   "art": "Three small balls joined to form water."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together in a fixed pattern. Each substance has its own kind of molecule.",
+   "example": "A sugar molecule is too small to see even with a microscope that shows a bacterium.",
+   "art": "Three balls joined into a water molecule beside a larger sugar molecule."
+  },
+  {
+   "term": "Carbohydrate",
+   "meaning": "The family of molecules that includes sugars and starch. Plants make them from air, water and sunlight.",
+   "example": "Rice, bread and a spoon of sugar are mostly carbohydrate.",
+   "art": "A plate with rice, a roti and a sugar bowl."
+  },
+  {
+   "term": "Sugar",
+   "meaning": "A small carbohydrate molecule that dissolves in water and tastes sweet.",
+   "example": "The sugar in your tea is sucrose. Fruit has a sugar called fructose.",
+   "art": "A spoon of sugar crystals dissolving in tea."
+  },
+  {
+   "term": "Glucose",
+   "meaning": "The sugar that nearly all living cells use for energy. Plants make it in their leaves from sunlight, water and a gas in the air.",
+   "example": "Glucose travels in a plant's sap and in your blood.",
+   "art": "A leaf making a small sugar ring with sunlight arrows."
+  },
+  {
+   "term": "Sucrose",
+   "meaning": "The sugar of the kitchen tin. One glucose joined to one fructose.",
+   "example": "Sugarcane juice is rich in sucrose.",
+   "art": "Two linked rings labelled glucose and fructose."
+  },
+  {
+   "term": "Lactose",
+   "meaning": "The sugar of milk. It is two sugar units joined together.",
+   "example": "Plain milk tastes slightly sweet because of lactose.",
+   "art": "A glass of milk with two small rings joined together."
+  },
+  {
+   "term": "Starch",
+   "meaning": "A carbohydrate made of hundreds or thousands of glucose units joined in a chain. Plants make starch to store food.",
+   "example": "Rice, wheat, potato and dal are rich in starch.",
+   "art": "A long chain of identical beads coiled like a spring."
+  },
+  {
+   "term": "Chain",
+   "meaning": "In chemistry, many small units joined end to end, one after another.",
+   "example": "Starch is a chain of glucose units. A protein is a chain of amino acids.",
+   "art": "A string of beads of different colours."
+  },
+  {
+   "term": "Iodine",
+   "meaning": "A brown liquid, sold at medical shops, used to clean wounds. It turns blue-black on starch. It is not for eating and it stains.",
+   "example": "A weak iodine drop on cooked rice turns blue-black in seconds.",
+   "art": "A small brown bottle with a dropper."
+  },
+  {
+   "term": "Iodine test",
+   "meaning": "A test for starch. Iodine turns blue-black where there is starch and stays brown where there is none.",
+   "example": "A grown-up puts a weak iodine drop on a slice of potato, which turns dark.",
+   "art": "A potato slice with a blue-black spot."
+  },
+  {
+   "term": "Seed",
+   "meaning": "A young plant packed with a store of food inside a coat.",
+   "example": "A moong seed holds starch to feed the seedling until it has leaves.",
+   "art": "A moong seed cut open to show a baby plant and a store."
+  },
+  {
+   "term": "Tuber",
+   "meaning": "A swollen underground part of a plant that stores food.",
+   "example": "A potato is a tuber, and new shoots feed on it.",
+   "art": "A potato with small shoots growing from its eyes."
+  },
+  {
+   "term": "Cellulose",
+   "meaning": "A carbohydrate made of glucose units in straight, stiff chains. It forms plant cell walls. People cannot digest it.",
+   "example": "Cotton cloth is almost pure cellulose.",
+   "art": "Straight parallel chains bundled like threads in a rope."
+  },
+  {
+   "term": "Fibre",
+   "meaning": "The part of plant food that our bodies cannot digest, mostly cellulose. It helps food move through the gut.",
+   "example": "The tough strings in a drumstick are fibre.",
+   "art": "A drumstick with its strings pulled out."
+  },
+  {
+   "term": "Glycogen",
+   "meaning": "A branched chain of glucose that animals use to store fuel in the liver and the muscles.",
+   "example": "After a meal your liver stores some glucose as glycogen.",
+   "art": "A branching tree of small beads inside a liver."
+  },
+  {
+   "term": "Fat",
+   "meaning": "A molecule made mostly of long chains of carbon and hydrogen that does not dissolve in water. Fats are solid at room temperature.",
+   "example": "Ghee and butter are fats.",
+   "art": "A block of ghee in a small steel bowl."
+  },
+  {
+   "term": "Oil",
+   "meaning": "A fat that is liquid at room temperature.",
+   "example": "Sesame oil and groundnut oil stay liquid.",
+   "art": "A bottle of oil beside a bowl of water with round drops of oil floating."
+  },
+  {
+   "term": "Energy",
+   "meaning": "There is no final definition. We use the word for what lets things move, heat up or change. Food holds energy that cells release. Science cannot yet say what energy is.",
+   "example": "A gram of fat holds more food energy than a gram of starch.",
+   "art": "A cell with arrows of energy leaving a spoon of sugar."
+  },
+  {
+   "term": "Kilocalorie",
+   "meaning": "A unit for the energy in food. One gram of fat holds about 9 kilocalories, and one gram of starch or protein about 4.",
+   "example": "A food packet lists its kilocalories.",
+   "art": "A food label with a number circled."
+  },
+  {
+   "term": "Membrane",
+   "meaning": "A thin skin around a cell, made of two layers of fatty molecules.",
+   "example": "A soap bubble is a thin skin, like a cell membrane.",
+   "art": "A cell with its skin drawn as a double line."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest living unit of a body. A cell is wrapped in a membrane.",
+   "example": "Your muscle is made of cells.",
+   "art": "A round cell with a skin and small parts inside."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A long chain of amino acids that folds into a shape and does a job in the body.",
+   "example": "Hair, muscle and the part of your blood that carries oxygen are made of protein.",
+   "art": "A folded chain of coloured beads shaped like a small tool."
+  },
+  {
+   "term": "Amino acid",
+   "meaning": "One of the 20 kinds of small units that join in chains to make proteins. Each holds nitrogen atoms.",
+   "example": "Dal is rich in amino acids joined into proteins.",
+   "art": "Twenty different coloured beads in a row."
+  },
+  {
+   "term": "Essential amino acid",
+   "meaning": "One of the nine amino acids that the human body cannot make and must get from food.",
+   "example": "Rice with dal gives all nine in good shares.",
+   "art": "Nine beads arriving on a fork from a plate of rice and dal."
+  },
+  {
+   "term": "Keratin",
+   "meaning": "The protein of hair, nails, horns and feathers.",
+   "example": "Your fingernails are made of keratin.",
+   "art": "A hand with fingernails and a strand of hair."
+  },
+  {
+   "term": "Collagen",
+   "meaning": "The protein that makes strong rope-like threads in skin, bone and tendons. It is made of three chains wound round each other.",
+   "example": "Collagen holds your skin together.",
+   "art": "Three chains wound round each other like a rope."
+  },
+  {
+   "term": "Haemoglobin",
+   "meaning": "The protein in red blood cells that carries oxygen around the body.",
+   "example": "Haemoglobin makes your blood red.",
+   "art": "A red blood cell with oxygen bubbles held on its surface."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A protein that speeds up one kind of chemical change in a living body.",
+   "example": "An enzyme in your spit starts to cut starch into sugar.",
+   "art": "A small folded protein fitting onto a starch chain."
+  },
+  {
+   "term": "Denature",
+   "meaning": "To lose the folded shape of a protein through heat or acid, so that the protein can no longer do the job.",
+   "example": "Cooking an egg denatures the proteins in the egg white.",
+   "art": "A folded chain loosening and tangling in a pan."
+  },
+  {
+   "term": "Pulse",
+   "meaning": "A seed from a plant of the bean family, such as dal, rajma and chana. Pulses are rich in protein.",
+   "example": "Toor, moong and urad are pulses.",
+   "art": "Small bowls of toor, moong and rajma."
+  },
+  {
+   "term": "Nitrogen",
+   "meaning": "A gas that makes up most of the air. Every amino acid holds nitrogen atoms.",
+   "example": "About four-fifths of the air you breathe is nitrogen, though your body cannot use it as a gas.",
+   "art": "A pie chart of air with most of it in one colour."
+  },
+  {
+   "term": "Nitrogen fixing",
+   "meaning": "The change of nitrogen gas from the air into a form that plants can use. Certain bacteria do it.",
+   "example": "Bacteria in small lumps on the roots of bean plants fix nitrogen.",
+   "art": "A bean root with small round lumps on it."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Living beings made of one small cell. Some live in soil, some in your gut and some in curd.",
+   "example": "The bacteria in curd turn milk sugar into acid.",
+   "art": "A few small rod-shaped cells in a drop of milk."
+  },
+  {
+   "term": "Digestion",
+   "meaning": "The way your body cuts food into smaller molecules that it can use.",
+   "example": "Digestion cuts starch into glucose and proteins into amino acids.",
+   "art": "A mouth, a tube and arrows showing food being cut into small pieces."
+  },
+  {
+   "term": "Microbe",
+   "meaning": "A living being too small to see without a microscope, such as a bacterium or a yeast.",
+   "example": "A cow keeps microbes in her stomach that cut cellulose.",
+   "art": "A drop of water with tiny round and rod-shaped microbes."
+  },
+  {
+   "term": "Trans fat",
+   "meaning": "A kind of fat made when liquid oil is hardened in a factory. It is agreed to be harmful.",
+   "example": "Some vanaspati has trans fat. India limits it in oils and fats.",
+   "art": "A tin of vanaspati with a warning mark."
+  },
+  {
+   "term": "Life",
+   "meaning": "There is no final definition. We use the word for a system that keeps itself going, copies itself and changes over generations. Science cannot yet say exactly where life starts.",
+   "example": "A cell is alive. The sugar and fat molecules inside it are not.",
+   "art": "A cell with sugar, fat and protein pieces labelled beside it."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny package of instructions in a protein coat that makes copies of themselves only inside a living cell.",
+   "example": "Some viruses cause colds.",
+   "art": "A tiny many-sided shape next to a cell."
+  },
+  {
+   "term": "Meteorite",
+   "meaning": "A rock from space that has fallen to the Earth.",
+   "example": "The Murchison meteorite fell in Australia and held many amino acids.",
+   "art": "A dark rock with a burn mark lying in a field."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule inside cells that stores the instructions for building a living being.",
+   "example": "DNA is a chain of four kinds of units, like a word in four letters.",
+   "art": "A twisted ladder with coloured steps."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A chain molecule in every cell that carries copies of instructions and does other jobs.",
+   "example": "RNA is read by the ribosome to build proteins.",
+   "art": "A single chain of coloured beads."
+  },
+  {
+   "term": "Alkali",
+   "meaning": "A substance, such as the ash lye or washing soda, that feels slippery and reacts with fats to make soap. Strong alkalis burn skin.",
+   "example": "Soap makers boil fat with an alkali.",
+   "art": "A bar of soap beside a jar of ash."
+  },
+  {
+   "term": "Soap",
+   "meaning": "A molecule with a water-loving head and a fat-loving tail that lifts grease off a surface and carries it away in water.",
+   "example": "A bar of soap cleans a greasy plate.",
+   "art": "A soap molecule with a round head and a long tail holding a grease drop."
+  },
+  {
+   "term": "Sago",
+   "meaning": "White pearls of starch made from tapioca roots. The Tamil name is javvarisi.",
+   "example": "Sago is made in factories in Salem, Tamil Nadu.",
+   "art": "A bowl of white sago pearls."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A hard, natural substance in rock or soil, such as salt, iron or quartz. Plants take small amounts from the soil.",
+   "example": "The salt in your kitchen is a mineral.",
+   "art": "A lump of rock salt beside a handful of soil."
+  },
+  {
+   "term": "Electron microscope",
+   "meaning": "A microscope that uses a beam of tiny particles instead of light, so that it can show things far smaller than a normal microscope can.",
+   "example": "An electron microscope can show the double skin of a cell.",
+   "art": "A large machine with a screen showing a cell membrane."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Starch Hunt: which foods hold starch?",
+   "mins": 35,
+   "days": 1,
+   "question": "A drop of weak iodine turns blue-black on starch. Which foods in your kitchen hold starch and which do not?",
+   "predict": "Before any drop falls, sort the foods into 'has starch' and 'no starch' by guessing. Say why you think so.",
+   "fair_test": "Only the food changes. Each bit is about the size of a grain of rice or a thin slice 1 centimetre wide. The grown-up uses the same weak iodine and the same dropper, and puts one drop on each bit. Everyone looks after exactly one minute. Each food is tested twice on two fresh bits, because one drop can miss.",
+   "results_table": [
+    "Food",
+    "My guess: starch or no starch",
+    "After 1 minute: blue-black or brown",
+    "Second bit: same colour?"
+   ],
+   "materials": [
+    {
+     "item": "a small bottle of povidone-iodine solution or tincture of iodine, from a medical shop or first-aid box",
+     "qty": 1,
+     "buy": "b-iodine"
+    },
+    {
+     "item": "a clean plastic dropper or a drinking straw to use as a dropper",
+     "qty": 1,
+     "buy": "b-dropper"
+    },
+    {
+     "item": "a steel plate and old newspaper under it",
+     "qty": 1
+    },
+    {
+     "item": "a tablespoon of water in a small cup",
+     "qty": 1
+    },
+    {
+     "item": "a few grains of cooked rice",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of atta",
+     "qty": 1
+    },
+    {
+     "item": "a spoonful of dal, soaked for 30 minutes and crushed with a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a thin slice of raw potato, cut by the grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a slice of unripe green banana and a slice of ripe yellow banana, cut by the grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a pinch of sugar, a pinch of salt, a drop of milk and a drop of oil",
+     "qty": 1
+    },
+    {
+     "item": "a crushed groundnut and a slice of onion",
+     "qty": 1
+    },
+    {
+     "item": "a scrap of white paper",
+     "qty": 1
+    },
+    {
+     "item": "a pencil, paper and old clothes",
+     "qty": 1
+    }
+   ],
+   "safety": "Only a grown-up handles the iodine. Iodine is for testing, never for eating. Nothing that has iodine on it is tasted or eaten, and all the tested food is thrown away. Iodine stains skin, cloth and floors, so work on newspaper and wear old clothes. If any gets in an eye, rinse with plenty of clean water for several minutes and ask a doctor. Wash skin with soap and water. If anyone has an iodine allergy, another grown-up does the dropping. Keep the bottle out of reach of young children.",
+   "record": "Fill in the table. Colour each result square blue-black or brown. Count how many foods turned blue-black. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment a grown-up puts weak iodine on foods from your kitchen. You find out which hold starch, and what the test can and cannot tell you.",
+   "setup": [
+    {
+     "art": "A grown-up stirring five drops of brown iodine into a tablespoon of water in a small cup, until the water is the colour of weak tea.",
+     "caption": "1. The grown-up makes weak iodine: 5 drops in 1 tablespoon of water, the colour of weak tea."
+    },
+    {
+     "art": "A steel plate on newspaper with thirteen small bits of food laid out in two rows, each beside a pencil-written label.",
+     "caption": "2. Set out small bits of the foods on a steel plate, on newspaper."
+    },
+    {
+     "art": "A child pointing to a food while writing starch or no starch in a table.",
+     "caption": "3. The child guesses, and writes the guess for every food."
+    },
+    {
+     "art": "A grown-up putting a single drop of iodine on a piece of potato that turns blue-black, while another bit of sugar stays brown.",
+     "caption": "4. The grown-up puts one drop on each bit. After one minute, write blue-black or brown."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Lay old newspaper on the table and put the steel plate on it. The grown-up puts 5 drops of iodine into 1 tablespoon of water in a small cup, and stirs it. The colour should be like weak tea. Set out a small bit of each food on the plate, in two rows. The first row is for the first test and the second row is for the second test. Write a label beside each food.",
+     "say": "I am making a very weak iodine. It is only for testing, and we never eat or taste anything that has it on. I will do the dropping. You write down what we see.",
+     "kid": "The grown-up makes the weak iodine. You help lay out the foods.",
+     "adult": true,
+     "parent": "Use only a grown-up's hands for the iodine. If the iodine is thicker than weak tea, add water. If nothing darkens later, add 5 more drops in the same cup. Keep young children away from the bottle. Do not test lemon, amla or other sour foods, because they make iodine pale and confuse the result."
+    },
+    {
+     "id": "s2",
+     "mins": 6,
+     "do": "Ask your child to look at each food and say if they think it holds starch. Write their guess in the table. Ask for a reason for at least three foods.",
+     "say": "Which of these do you think will turn dark? Which will not? What makes you think so?",
+     "kid": "Look at each food. Guess if it has starch. Write your guess and one reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which foods are made from seeds or from plant stores?",
+       "good": [
+        "Rice, atta and dal are seeds.",
+        "The potato is a store under the ground."
+       ]
+      },
+      {
+       "q": "What do you think sugar will do?",
+       "good": [
+        "Maybe nothing, because sugar is not a chain.",
+        "Any guess is fine, and the test will answer."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. A guess with a reason is the goal."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "The grown-up puts one drop of weak iodine on each bit in the first row. Do the drops one at a time, in the same order as the table. After exactly one minute, the child writes blue-black or brown for each food. Do not touch the food.",
+     "say": "I am putting one drop on each food. Wait one minute by the clock. Then tell me the colour.",
+     "kid": "Watch each drop. After one minute, write blue-black or brown.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which foods turned blue-black?",
+       "good": [
+        "Rice, atta, dal and potato.",
+        "Unripe banana, and sometimes white paper."
+       ]
+      },
+      {
+       "q": "Which stayed brown?",
+       "good": [
+        "Sugar, salt, oil, milk and onion."
+       ]
+      }
+     ],
+     "parent": "Expected: blue-black on rice, atta, dal, potato and unripe banana, and often on paper. Brown on sugar, salt, oil, milk and onion. Faint or none on ripe banana and groundnut. If nothing darkens, the iodine is too weak, so add more drops and try cooked rice first as a known starch."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "The grown-up puts one drop on each bit in the second row. Wait one minute. Write the colours in the last column. Check if each food gave the same colour as the first time.",
+     "say": "We test each food twice, because one drop can miss. Did every food give the same colour the second time?",
+     "kid": "Test the second row. Did each food give the same colour as before?",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why test each food a second time?",
+       "good": [
+        "One drop can miss, so a second bit checks the result."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Look at the table. Count the blue-black foods. Ask your child what the blue-black foods have in common, and what the brown ones have in common.",
+     "say": "Look at the foods that turned dark. What do they have in common? Where does a plant keep starch?",
+     "kid": "Which foods turned dark? What do they have in common?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do rice, atta, dal and potato have in common?",
+       "good": [
+        "They are seeds or a store under the ground.",
+        "A plant packs them with food for a young plant."
+       ]
+      }
+     ],
+     "think": "Does a brown result mean the food has no energy? What does the test not tell us?"
+    },
+    {
+     "id": "s6",
+     "mins": 3,
+     "do": "The grown-up wraps all tested food in newspaper and puts it in the dustbin. Do not feed it to animals. Wipe the plate with a wet cloth and wash hands with soap. Ask your child what the iodine test cannot tell us.",
+     "say": "The test tells us only 'starch here' or 'no starch here'. What can it not tell us?",
+     "kid": "Clean up with the grown-up. Say what the test cannot tell us.",
+     "adult": true,
+     "parent": "The test cannot tell how much starch there is. It says nothing about sugar, fat or protein. A brown result can still be rich in other molecules, such as oil in a groundnut. Fallback if you have no iodine: a medical shop sells a small bottle for a few rupees. Until then, do the sorting by guess and the potato starch test."
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Starch you can hold: take it out of a potato",
+   "mins": 45,
+   "days": 3,
+   "question": "Is starch a real powder that we can take out of a potato, and does it act as the lesson says?",
+   "predict": "Guess what you will find in the bowl after the potato water has stood for a while. Say why you think so.",
+   "fair_test": "The same amount of potato is used each time and the water is left to stand for the same time. As a check, a pinch of the dried powder and a pinch of salt each get one drop of weak iodine at the end, so only the powder is different.",
+   "results_table": [
+    "Step",
+    "What I saw",
+    "What I think it means"
+   ],
+   "materials": [
+    {
+     "item": "2 small potatoes",
+     "qty": 1
+    },
+    {
+     "item": "a grater, used by the grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a clean thin cloth or muslin",
+     "qty": 1
+    },
+    {
+     "item": "2 bowls or steel vessels",
+     "qty": 1
+    },
+    {
+     "item": "1 litre of water",
+     "qty": 1
+    },
+    {
+     "item": "a steel plate",
+     "qty": 1
+    },
+    {
+     "item": "a spoon",
+     "qty": 1
+    },
+    {
+     "item": "weak iodine for the grown-up to use on day 3",
+     "qty": 1,
+     "buy": "b-iodine"
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Grate the potato, squeeze it in water and let the white powder settle. Pour off the water and spread the powder to dry."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Look at the drying powder and turn it over with a spoon."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Feel the dry powder, put it in cold water, and test with iodine."
+    }
+   ],
+   "safety": "The grown-up peels, grates and handles the iodine. The powder is for testing only. Do not eat it raw or after the iodine test.",
+   "record": "Draw the bowl at each step. Write what you saw, how the powder feels, and what happened with water and iodine.",
+   "context": "In this experiment you take starch out of a potato and see that it is a real powder. This is how the lesson's idea, that plants store starch, can be seen with your eyes.",
+   "setup": [
+    {
+     "art": "A grown-up grating a peeled potato into a bowl of water while a child watches.",
+     "caption": "1. The grown-up grates a potato into a bowl of water."
+    },
+    {
+     "art": "A child squeezing the grated potato in a thin cloth over a second bowl, with cloudy water dripping.",
+     "caption": "2. Squeeze the gratings in a cloth so that the cloudy water drips into a second bowl."
+    },
+    {
+     "art": "A bowl of cloudy water standing still, with white powder forming at the bottom after twenty minutes.",
+     "caption": "3. Let the bowl stand. A white powder settles at the bottom."
+    },
+    {
+     "art": "A steel plate with white paste drying beside a window, and a child with a spoon.",
+     "caption": "4. Pour off the water and spread the paste on a plate to dry."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 25,
+     "do": "The grown-up peels 2 potatoes and grates them into a bowl with about 1 litre of water. Lay the cloth over the second bowl. Pour the gratings into the cloth, and squeeze it over the bowl. The water that drips out will be cloudy. Throw the dry gratings away. Let the bowl stand for 20 minutes without touching it. Pour off the brown water gently, keeping the white powder at the bottom. Stir in a little fresh water, let it stand 10 minutes, and pour off again. Spread the white paste on a steel plate.",
+     "say": "Potato starch is hiding in the grated potato. The water will carry it out. We will wait, and see what settles at the bottom.",
+     "kid": "The grown-up grates the potato. You squeeze it in the cloth. Wait and watch the bowl.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What do you see settling at the bottom of the bowl?",
+       "good": [
+        "A white powder.",
+        "It is heavier than water, so it sinks."
+       ]
+      }
+     ],
+     "parent": "Pour gently, because the powder is loose. If the powder is thin, let the bowl stand longer. Do not use a mixer or a blender."
+    },
+    {
+     "id": "e2s2",
+     "mins": 5,
+     "do": "On day 2, look at the plate. The paste should be drying and turning from sticky to chalky. Turn it over with a spoon and put it back by the window.",
+     "say": "Has it changed? Is it drier? What does it look like now?",
+     "kid": "Look at the plate. Is the powder drying? Turn it over.",
+     "adult": false,
+     "parent": "In damp weather, drying can take up to 3 days. A sunny window helps. Do not use a heater or hot water. The iodine test works on damp starch too, so you can go on to day 3 even if the powder is not fully dry."
+    },
+    {
+     "id": "e2s3",
+     "mins": 15,
+     "do": "On day 3, rub a pinch of the powder between the fingers. It may squeak. Stir a spoon of it into a glass of cold water and watch it. It will not dissolve, and will settle again. Then the grown-up puts one drop of weak iodine on a pinch of powder and one drop on a pinch of salt. The powder should turn blue-black.",
+     "say": "Feel the powder. Does it dissolve in cold water, like sugar does? Now the iodine test. Which pinch will turn dark?",
+     "kid": "Feel the powder. Stir some into cold water. Then watch the iodine test.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Does the starch dissolve in cold water?",
+       "good": [
+        "No. It hangs in the water and then settles.",
+        "It stays where the plant puts it."
+       ]
+      },
+      {
+       "q": "What turned blue-black?",
+       "good": [
+        "The potato powder, but not the salt."
+       ]
+      }
+     ],
+     "parent": "The test cannot tell how pure the powder is or how much starch the potato held. Throw the powder away after the iodine test.",
+     "think": "The potato made this powder for its own young shoots. What happens to a food that we call ours?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Which family? A food card game about starch, fat and protein",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which you guess which of the three families of food molecules a food has most of, apart from water. Some foods are close calls, and two answers can both be good.",
+   "setup": [
+    {
+     "art": "22 food cards in a pile, with three family signs laid on a table: Starch, Fat and Protein.",
+     "caption": "1. Cut out the 22 food cards and the 3 family signs. Shuffle the cards into a pile."
+    },
+    {
+     "art": "Four players each with a small card or finger ready to point at one of the three family signs.",
+     "caption": "2. Turn over the top food card. Everyone chooses a family at the same time."
+    },
+    {
+     "art": "A card turned over to show its answer, with a player scoring a point on a score sheet.",
+     "caption": "3. Read the back. A right answer scores a point."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "22 food cards, each with the answer on the back",
+     "items": [
+      {
+       "f": "cooked rice",
+       "b": "Starch. Rice is mostly starch, a chain of glucose units."
+      },
+      {
+       "f": "atta (wheat flour)",
+       "b": "Starch. Wheat is a seed packed with starch, with some protein."
+      },
+      {
+       "f": "a boiled potato",
+       "b": "Starch. A potato is an underground store of starch."
+      },
+      {
+       "f": "sago pearls (javvarisi)",
+       "b": "Starch. Sago is pure starch from tapioca roots."
+      },
+      {
+       "f": "a raw green banana",
+       "b": "Starch. A green banana is full of starch, which turns to sugar as the banana ripens."
+      },
+      {
+       "f": "ragi flour",
+       "b": "Starch. Ragi is a seed with starch as its largest share."
+      },
+      {
+       "f": "toor dal",
+       "b": "Starch. Surprise: dal has more starch than protein, though it has much more protein than rice."
+      },
+      {
+       "f": "besan (chickpea flour)",
+       "b": "Starch. Chana is a pulse with more starch than protein."
+      },
+      {
+       "f": "ghee",
+       "b": "Fat. Ghee is almost all fat."
+      },
+      {
+       "f": "coconut oil",
+       "b": "Fat. Oil is a liquid fat."
+      },
+      {
+       "f": "groundnuts",
+       "b": "Fat. The groundnut is a seed that stores oil, with protein second and little starch."
+      },
+      {
+       "f": "sesame seeds",
+       "b": "Fat. Sesame seeds hold more oil than anything else."
+      },
+      {
+       "f": "cashew nuts",
+       "b": "Fat. Cashews hold more fat than starch or protein."
+      },
+      {
+       "f": "fresh coconut",
+       "b": "Fat. Coconut kernel holds more fat than starch or protein."
+      },
+      {
+       "f": "butter",
+       "b": "Fat. Butter is mostly fat with a little water."
+      },
+      {
+       "f": "soya chunks",
+       "b": "Protein. Dried soya chunks hold more protein than anything else."
+      },
+      {
+       "f": "egg white",
+       "b": "Protein. Egg white is water with protein and almost nothing else."
+      },
+      {
+       "f": "whole soya beans",
+       "b": "Protein. Soya beans are a pulse with a very high protein share."
+      },
+      {
+       "f": "tofu",
+       "b": "Protein. Tofu is soya protein set in water."
+      },
+      {
+       "f": "boiled egg (a close call)",
+       "b": "Close call: protein and fat are nearly level. Either answer scores if you give a good reason."
+      },
+      {
+       "f": "cow's milk (a close call)",
+       "b": "Close call: milk is mostly water, with milk sugar, fat and protein in small and similar shares. Any of the three scores with a good reason."
+      },
+      {
+       "f": "whole milk powder (a close call)",
+       "b": "Close call: milk powder holds milk sugar, protein and fat in similar large shares. Any of the three scores with a good reason."
+      }
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "3 family signs",
+     "items": [
+      "STARCH (carbohydrate: sugars and starch)",
+      "FAT (fats and oils)",
+      "PROTEIN"
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each player, with a mark for every point",
+     "items": [
+      "Player 1: marks for points.",
+      "Player 2: marks for points.",
+      "Player 3: marks for points.",
+      "Player 4: marks for points."
+     ]
+    }
+   ],
+   "rules": [
+    "Lay the three family signs in a row on the table. Shuffle the 22 food cards and put them in a pile, food side up.",
+    "Turn over the top card. Say the name of the food aloud.",
+    "Each player decides which family the food has most of, apart from water. At the count of three, everyone points at a sign at the same time.",
+    "Turn the card over and read the back. A player who pointed at the right family scores 1 point.",
+    "On a close call, any family named on the back scores 1 point, but only if the player gives a reason in one sentence.",
+    "Put the card in a finished pile. Play until all 22 cards are used.",
+    "The player with the most points wins. If players tie, they share the win.",
+    "At the end, talk about which card surprised you."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 22 food cards and the 3 family signs. Fold each food card or glue two pieces so that the food is on one side and the answer on the other. Shuffle and make a pile. Lay out the three signs.",
+     "say": "Every food has water plus three families of molecules. Which family has the largest share? Some answers will surprise you.",
+     "kid": "Cut out the cards and signs. Lay out the signs.",
+     "adult": false,
+     "parent": "If there is no printer, write the food names on small slips and read the answers from this list. Starch means the carbohydrate family, which includes sugars. Water is left out of the count."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play through all 22 cards. For each card, everyone points at a sign together. Check the back and score. Ask the player who scores on a close call to give the reason.",
+     "say": "Which family do you think has the biggest share in this food? Point on three. One, two, three.",
+     "kid": "Look at the food. Point at a family. Then check.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might dal be mostly starch if it is rich in protein?",
+       "good": [
+        "It has more starch than protein, even though its protein is higher than rice."
+       ]
+      }
+     ],
+     "parent": "Do not reveal the answer before everyone points. Dals are a good surprise, because they are famous for protein yet mostly starch."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Add up the points and say who won. Then ask which card surprised everyone, and what that tells us about foods.",
+     "say": "Which food surprised you? What did you think it would be?",
+     "kid": "Add up the points. Say which card was the biggest surprise.",
+     "adult": false,
+     "think": "Is a food 'a protein food' because it has the most protein, or because it has more protein than other foods?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Which powder do ants take? A kolam test",
+   "days": 3,
+   "mins": 40,
+   "context": "You draw one line of rice flour and one of stone powder side by side, and watch for three days to see which one small visitors carry away.",
+   "materials": [
+    {
+     "item": "2 tablespoons of rice flour",
+     "qty": 1
+    },
+    {
+     "item": "2 tablespoons of white kolam stone powder or white chalk powder",
+     "qty": 1
+    },
+    {
+     "item": "a steel plate or a clean patch of floor outside the door or on a balcony",
+     "qty": 1
+    },
+    {
+     "item": "2 spoons",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass if you have one",
+     "qty": 1,
+     "buy": "b-lens"
+    },
+    {
+     "item": "a notebook and pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Draw two lines on the plate, one of rice flour and one of stone powder, side by side. Look every hour or two for a short while."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Look at both lines in the morning and the evening, and draw what you see."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Look again, compare the two lines, and clear the plate."
+    }
+   ],
+   "safety": "Do not breathe in stone or chalk dust. Spoon it gently, and wash your hands afterwards. Do not harm any ant or bird who comes. Sweep the powder away at the end.",
+   "record": "Draw both lines each day. Write if the rice flour line looks different from the stone line, and who visited each one.",
+   "setup": [
+    {
+     "art": "A steel plate with two parallel lines, a white one and an off-white one, drawn with a spoon.",
+     "caption": "1. Draw two short lines, one of rice flour and one of stone powder, side by side."
+    },
+    {
+     "art": "A balcony with the plate on a low stool and a child crouching beside it with a notebook.",
+     "caption": "2. Put the plate outside the door or on a balcony floor."
+    },
+    {
+     "art": "Ants in a thin line at the rice flour line and not at the stone powder line.",
+     "caption": "3. Watch for visitors and draw what you see each day."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Draw two lines, each about 20 centimetres long and a finger wide, side by side on the plate and 5 centimetres apart. Use rice flour for one and stone powder for the other. Use the same amount for each. Put the plate outdoors or on a balcony floor where ants walk. Look at it a few times during the day. Write the time you started.",
+     "say": "One line is rice flour and one is stone powder. Which will small visitors carry away? Why do you think so?",
+     "kid": "Draw the two lines. Put the plate outside. Guess what will happen and why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What would an ant want from a powder?",
+       "good": [
+        "Food. Rice flour is starch, which an ant can cut and use."
+       ]
+      }
+     ],
+     "parent": "If ants do not visit in the first day, wait. If you live high in a block with no outdoor space, try a window ledge or a neighbour's ground floor. If no visitors come in three days, write that down. It is also a result, and you may try another place."
+    },
+    {
+     "id": "p1s2",
+     "mins": 10,
+     "do": "In the morning and the evening, look at both lines. Draw how each line looks. Count any ants on each line. Do not touch the ants.",
+     "say": "Has either line changed? Who has been there? Which line has more visitors?",
+     "kid": "Look at both lines. Draw what you see. Count the visitors on each line.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do you see on the rice flour line?",
+       "good": [
+        "Ants carrying grains away, or the line looking thinner.",
+        "A sparrow pecking, if one comes."
+       ]
+      },
+      {
+       "q": "What do you see on the stone powder line?",
+       "good": [
+        "Very little change."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "On the last day, look at both lines. Compare how much of each is left. The grown-up may drop weak iodine on a pinch of each powder from the spoons, to check which is starch. Sweep the powder away with a damp cloth and wash the plate.",
+     "say": "Which line lost more powder? What does that tell us about which powder is food?",
+     "kid": "Compare the lines. Write which powder was carried away.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Which powder is food for living beings?",
+       "good": [
+        "Rice flour, which is starch from a plant.",
+        "Stone powder has no starch and no use as food."
+       ]
+      },
+      {
+       "q": "What could you not tell from this test?",
+       "good": [
+        "Whether the ants chose by sense or by chance, since we cannot ask them.",
+        "Whether other kinds of visitors would act the same."
+       ]
+      }
+     ],
+     "parent": "Rice flour kolam feeds small beings, and stone powder is cheaper and lasts longer. Both are real reasons. Ask your child to weigh them.",
+     "think": "Which would you use for a kolam, and who else should help decide?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Beads on a string: a starch chain and a protein necklace",
+   "mins": 20,
+   "days": 1,
+   "context": "You string beads to model two kinds of chains in food. A starch chain has one unit again and again. A protein has 20 kinds of units, and its order decides how it folds.",
+   "materials": [
+    {
+     "item": "about 40 beads of 2 colours, or small pieces of coloured paper straws, or buttons with holes",
+     "qty": 1,
+     "buy": "b-beads"
+    },
+    {
+     "item": "about 20 more beads of at least 6 colours",
+     "qty": 1,
+     "buy": "b-beads"
+    },
+    {
+     "item": "2 pieces of thread or thin string, each about 50 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "a zip bag or a small steel cup",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "String a starch chain and a protein necklace, fold the necklace, then loosen it to show what heat does."
+    }
+   ],
+   "record": "Draw the starch chain and the folded protein. Write one sentence on what stays the same and what changes.",
+   "setup": [
+    {
+     "art": "A thread with 20 beads of the same colour in a coil beside a thread with beads of many colours.",
+     "caption": "1. String 20 beads of one colour for the starch chain. String 20 beads of mixed colours for the protein."
+    },
+    {
+     "art": "A child folding the coloured necklace into a small ball and holding it with a finger.",
+     "caption": "2. Fold the protein necklace into a shape. Notice that every bead sits in a place."
+    },
+    {
+     "art": "A tangled thread of mixed beads inside a zip bag after being shaken.",
+     "caption": "3. Shake the necklace in a bag. It tangles. This is a model of what heat does."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Thread 20 beads of one colour on the first string. Tie the ends. This is a starch chain: one unit repeated. Thread 20 beads of mixed colours on the second string, in any order you like. This is a protein necklace.",
+     "say": "Starch is one unit joined again and again. A protein is a necklace of 20 different kinds of units, in a particular order. Make both.",
+     "kid": "String a chain of one colour. String a necklace of many colours.",
+     "adult": false,
+     "parent": "Beads are a model. Real glucose units and amino acids are far too small to see. A real protein has hundreds of units."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Coil the starch chain in a spring shape round a finger. Then take the protein necklace and fold it into a small compact shape, so that some beads touch each other. Hold it with your fingers. Ask your child to draw the folded shape.",
+     "say": "Starch can coil like a spring. A protein folds into a shape, and each shape does a job. Fold your necklace. Where do the beads touch?",
+     "kid": "Coil the chain. Fold the necklace. Draw both shapes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Would a different order of beads fold into the same shape?",
+       "good": [
+        "Probably not, because each bead pulls on its neighbours differently.",
+        "The order decides the fold."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a1s3",
+     "mins": 6,
+     "do": "Put the folded necklace in a zip bag or a cup and shake it hard for 10 seconds. It will tangle. Take it out and ask your child to try to fold it back into the first shape.",
+     "say": "Heat shakes molecules. Shake the necklace. Can you get it back to the first shape?",
+     "kid": "Shake the necklace in a bag. Try to fold it back.",
+     "adult": false,
+     "parent": "This is a model for denaturing. A real egg white protein tangles when heated and does not fold back when cooled.",
+     "think": "What does a loose, tangled protein do in an egg that is cooked in a pan?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Rice with dal: plan five meals that cover each other's gaps",
+   "mins": 20,
+   "days": 1,
+   "context": "You plan five Indian meals that put a grain with a pulse, and say why the pair works better than either one alone.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a list of grains and pulses written on a page: rice, wheat, ragi, toor dal, moong, urad dal, rajma, chana",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Plan five meals, each with a grain and a pulse, and draw them on plates."
+    }
+   ],
+   "record": "Draw five plates. On each plate, colour the grain one colour and the pulse another. Write the name of the meal beneath.",
+   "setup": [
+    {
+     "art": "A page with a list of grains on the left and pulses on the right, joined with lines to make meals.",
+     "caption": "1. Write grains in one column and pulses in another."
+    },
+    {
+     "art": "Five round plates drawn on a page, each with two coloured parts for the grain and the pulse.",
+     "caption": "2. Draw five plates, each with a grain and a pulse."
+    },
+    {
+     "art": "A child pointing to a plate and speaking to a grown-up.",
+     "caption": "3. Say why each pair covers each other's gaps."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 6,
+     "do": "Write a list of grains on one side of a page: rice, wheat, ragi. Write pulses on the other: toor dal, moong, urad dal, rajma, chana. Remind your child that a grain is low in one building block of protein called lysine. A pulse is low in another, called methionine.",
+     "say": "Grains are low in one building block and pulses are low in another. When they are eaten together, they cover each other's gaps. Let us plan meals that do this.",
+     "kid": "Make two lists: grains and pulses.",
+     "adult": false,
+     "parent": "The pairs do not need to be in the same mouthful. A grain and a pulse over the same day also work."
+    },
+    {
+     "id": "a2s2",
+     "mins": 10,
+     "do": "Ask your child to plan five meals, each with one grain and one pulse. Examples that cooks have used for generations: idli with urad dal, pongal with moong, rice with rajma, roti with dal, ragi mudde with a pulse sambar. Draw each meal on a plate. Ask them to add their own favourite, if they like.",
+     "say": "Which grain and which pulse go together in your home? Draw five meals. For each one, say which food brings what the other lacks.",
+     "kid": "Plan five meals with a grain and a pulse. Draw each one on a plate.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does eating only rice or only dal leave a gap?",
+       "good": [
+        "Each is low in one of the building blocks that the body needs.",
+        "Together they cover each other's gaps."
+       ]
+      }
+     ],
+     "parent": "Do not assume what your family eats. If your family has a different pair, welcome it. Milk, curd and eggs also give all nine in good shares."
+    },
+    {
+     "id": "a2s3",
+     "mins": 4,
+     "do": "Ask your child to choose the pair they like best and to say why it works.",
+     "say": "Which pair is your favourite? In another part of India, what do you think people pair, and why?",
+     "kid": "Pick your favourite pair. Say why it works.",
+     "adult": false,
+     "parent": "Cooks and farmers found these pairs by long experience, long before anyone had named an amino acid. Modern science later explained why they work.",
+     "think": "Who first found out these pairs, and how could they have known?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Look for the lumps on a bean root (if you can get a pulse plant)",
+   "mins": 20,
+   "days": 1,
+   "context": "You look at the roots of a bean, groundnut or moong plant for the small round lumps where bacteria catch nitrogen from the air. This is outside the main path of the lesson.",
+   "materials": [
+    {
+     "item": "a whole bean, groundnut or moong plant with its roots, pulled gently from a pot, a farm or a garden, or bought from a market stall while in season",
+     "qty": 1
+    },
+    {
+     "item": "a bowl of water",
+     "qty": 1
+    },
+    {
+     "item": "a magnifying glass",
+     "qty": 1,
+     "buy": "b-lens"
+    },
+    {
+     "item": "old newspaper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Wash the roots in water and look for round lumps, and look inside one lump if a grown-up cuts it."
+    }
+   ],
+   "safety": "The grown-up pulls up the plant and cuts any lump with a clean blade. Wash hands after touching soil.",
+   "record": "Draw the root and mark the lumps. Write how many you counted and how big they are.",
+   "setup": [
+    {
+     "art": "A grown-up gently pulling a bean plant from damp soil with a trowel while a child watches.",
+     "caption": "1. A grown-up lifts a bean or groundnut plant carefully, keeping the roots."
+    },
+    {
+     "art": "A child washing roots in a bowl of water with soil falling away.",
+     "caption": "2. Swish the roots in water to wash off the soil."
+    },
+    {
+     "art": "A magnifying glass held over a root with small round lumps along it.",
+     "caption": "3. Look for pinhead-sized round lumps along the roots."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 6,
+     "do": "The grown-up loosens soil with a spoon or trowel and lifts one plant with its roots intact. Lay it on newspaper. Ask your child to guess whether roots are smooth or lumpy.",
+     "say": "Roots are under the soil. Let us look at them. Do you think they are smooth or lumpy?",
+     "kid": "Look at the plant. Guess if the roots are smooth or lumpy.",
+     "adult": true,
+     "parent": "Backup if no pulse plant is near: ask a vegetable seller or a farmer. Pulse plants are sold whole in many markets in season. If you cannot find one, look at a photograph of root nodules and talk about it."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Swish the roots in a bowl of water to wash off the soil. Look for small round lumps the size of a pinhead or a grain of rice. Count them. Use the magnifier.",
+     "say": "Look for small round lumps on the roots. These are homes of bacteria. How many can you count?",
+     "kid": "Wash the roots. Look for round lumps. Count them.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What do the bacteria give the plant?",
+       "good": [
+        "Nitrogen, caught from the air.",
+        "A supply for building amino acids."
+       ]
+      },
+      {
+       "q": "What does the plant give the bacteria?",
+       "good": [
+        "Sugar made in the leaves."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a3s3",
+     "mins": 4,
+     "do": "If your lumps are big enough, the grown-up cuts one lump in half with a clean blade. The inside is often pink. Ask your child what they think the bacteria and the plant are doing for each other.",
+     "say": "A lump cut in half is often pink inside. The plant feeds the bacteria, and the bacteria feed the plant. Is that a fair trade?",
+     "kid": "Look inside a lump with the grown-up. What do you see?",
+     "adult": true,
+     "think": "Does a seed with so much protein belong to the plant, the bacteria or both?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "Mystery powders: tell three white powders apart without tasting",
+   "mins": 35,
+   "context": "This is a design problem. A grown-up puts three unlabelled white powders on plates. You design tests to tell them apart without tasting them.",
+   "problem": "Three white powders are rice flour, sugar and stone kolam powder. Find a way to say which is which without tasting or sniffing them. There is more than one good answer.",
+   "constraints": [
+    "Nobody tastes or smells the powders closely.",
+    "Only the grown-up handles the iodine.",
+    "Use only things you can find at home, such as glasses of water, spoons and a magnifying glass.",
+    "Write down every test and what it showed, even if it did not help.",
+    "Wash hands after touching the powders, and do not breathe the dust."
+   ],
+   "materials": [
+    "3 small plates labelled A, B and C by the grown-up, with the labels hidden in an envelope",
+    {
+     "item": "3 clear plastic glasses with cold water",
+     "buy": "b-dropper"
+    },
+    "3 spoons",
+    "a magnifying glass",
+    "weak iodine and a dropper for the grown-up",
+    "a pencil and paper"
+   ],
+   "setup": [
+    {
+     "art": "Three small plates marked A, B and C, each with a heap of white powder, and an envelope beside them.",
+     "caption": "1. The grown-up puts a different powder on each plate and seals the names in an envelope."
+    },
+    {
+     "art": "A child stirring a spoon of powder into a glass of water and holding the glass up to the light.",
+     "caption": "2. Stir a pinch of each powder into cold water and look."
+    },
+    {
+     "art": "A grown-up putting a drop of weak iodine on a pinch of powder with a child watching.",
+     "caption": "3. The grown-up adds an iodine drop to a pinch of each."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "The grown-up puts a heaped spoon each of rice flour, sugar and stone kolam powder on three plates, marks them A, B and C and seals the key in an envelope. Read the problem aloud. Ask your child to list the tests they could try, without tasting.",
+     "say": "Three powders look alike. What could we do to tell them apart? We may not taste them. What tests can you think of?",
+     "kid": "Read the problem. List the tests you could try.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What could you do with water?",
+       "good": [
+        "Stir some in and see if it dissolves.",
+        "See if the powder stays cloudy or settles."
+       ]
+      }
+     ],
+     "parent": "Use a clean, dry spoon for each. Keep young children from putting powders in their mouths."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 15,
+     "do": "Stir a pinch of each powder into its own glass of cold water. Look at each glass after 1 minute and after 5 minutes. Write what you see. Look at a pinch of each under the magnifier. Rub a little between finger and thumb, and wash your hands. Then the grown-up puts one weak iodine drop on a pinch of each powder.",
+     "say": "Which powder vanished in the water? Which made it cloudy? Which settled quickly? What did the iodine do?",
+     "kid": "Stir each powder into water. Look closely. Watch the iodine drops.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What does the sugar do in water?",
+       "good": [
+        "It dissolves and the water goes clear."
+       ]
+      },
+      {
+       "q": "What does the flour do?",
+       "good": [
+        "It turns the water cloudy and turns blue-black with iodine."
+       ]
+      },
+      {
+       "q": "What does the stone powder do?",
+       "good": [
+        "It settles to the bottom and the iodine stays brown."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 9,
+     "do": "Decide which powder is which, and write your reasons. Open the envelope and check. Ask which test was the most useful, and which gave no help.",
+     "say": "Which test told you the most? Is there a test that you would skip next time?",
+     "kid": "Say which powder is which. Open the envelope to check.",
+     "adult": false,
+     "parent": "Salt and sugar both dissolve and stay brown with iodine, so water and iodine cannot tell them apart. Without tasting, it is hard. That is a real limit of these tests, and a good thing to talk about.",
+     "think": "If a fourth powder, salt, were added, which of your tests could tell it from sugar without tasting?"
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Ask your child to compare their tests with someone else's. Did anyone use a test you did not think of?",
+     "say": "Is there only one right set of tests? Whose test was the quickest?",
+     "kid": "Compare your tests with someone else's.",
+     "adult": false,
+     "think": "Which test gave the clearest result?"
+    }
+   ],
+   "general": [
+    "Stir a pinch of each into cold water. Sugar dissolves and the water stays clear. Flour makes the water cloudy. Stone powder settles to the bottom.",
+    "Add one weak iodine drop to each powder, done by the grown-up. Only the rice flour turns blue-black.",
+    "Look at each with a magnifying glass. Sugar shows tiny shiny crystals."
+   ],
+   "creative": [
+    "Float a pinch on the water. Fine flour may float for a while, and stone powder sinks quickly.",
+    "Rub a pinch between finger and thumb. Flour feels soft and smooth, and stone powder feels gritty.",
+    "Press a damp finger on each powder and see which sticks and which does not.",
+    "Leave each glass overnight and see which one has a layer at the bottom."
+   ],
+   "your_turn": "Add a fourth powder, such as salt or turmeric, and design a new test to tell it apart from the other three without tasting. Which of your tests were the most useful? Was it easy to find a test that worked for all of them?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Families of food molecules and the iodine test (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what a molecule is, what the three families do, and what the iodine test can tell you.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these is a molecule?",
+     "opts": [
+      "Water: two hydrogen atoms joined to one oxygen atom",
+      "A grain of sand",
+      "A drop of oil"
+     ],
+     "a": 0,
+     "why": "A molecule is a group of atoms joined in a fixed pattern. A grain of sand and a drop of oil are made of enormous numbers of molecules.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Starch is a long chain of ____ units.",
+     "a": [
+      "glucose",
+      "sugar"
+     ],
+     "why": "Starch is many glucose units joined end to end, and plants make it as a store.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Plants make starch to store food for later.",
+     "a": true,
+     "why": "True. A seed or a tuber holds starch to feed a young plant before it can make its own food.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A grown-up puts iodine on a slice of potato and on a drop of oil. What happens?",
+     "opts": [
+      "Both turn blue-black",
+      "The potato turns blue-black and the oil stays brown",
+      "Both stay brown"
+     ],
+     "a": 1,
+     "why": "Potato holds starch and oil does not. The iodine test is a test for starch only.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each food by the family it has most of, apart from water.",
+     "cats": [
+      "Starch",
+      "Fat",
+      "Protein"
+     ],
+     "items": [
+      [
+       "cooked rice",
+       "Starch"
+      ],
+      [
+       "ghee",
+       "Fat"
+      ],
+      [
+       "egg white",
+       "Protein"
+      ],
+      [
+       "potato",
+       "Starch"
+      ],
+      [
+       "coconut oil",
+       "Fat"
+      ],
+      [
+       "soya chunks",
+       "Protein"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each food is mostly one family. Rice and potato store starch. Ghee and oil are fat. Egg white and soya hold protein.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each molecule to a job.",
+     "pairs": [
+      [
+       "starch",
+       "a plant's store of fuel"
+      ],
+      [
+       "fat",
+       "the skin of every cell"
+      ],
+      [
+       "protein",
+       "carrying oxygen in blood"
+      ],
+      [
+       "cellulose",
+       "the walls of plant cells"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each family has jobs that fit its shape. Fats make skins, proteins do work, and cellulose holds plants up.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'Rice is made of sugar, so it must taste sweet.' What would you say?",
+     "lines": 3,
+     "a": "Rice is made of glucose units joined in long chains. The chains are too big to fit the sweetness sensors on the tongue, so rice does not taste sweet. Sugar is made of small units that do fit.",
+     "why": "The size and the joining decide the taste. A strong answer says why the chain is not sweet.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for what happens to a dal protein in your body.",
+     "a": [
+      "You eat dal",
+      "Your gut cuts the protein into amino acids",
+      "The amino acids pass into the blood",
+      "Your cells join the amino acids into your own proteins"
+     ],
+     "why": "The protein is never used whole. It is cut up and rebuilt in the order that your own instructions give.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which pair gives the best mix of amino acids?",
+     "opts": [
+      "Rice with rice",
+      "Sugar with salt",
+      "Idli: rice with urad dal"
+     ],
+     "a": 2,
+     "why": "A grain and a pulse cover each other's gaps. Rice alone is low in one amino acid, and sugar and salt hold none.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a starch chain and one sugar molecule, and show why one is sweet and one is not.",
+     "a": "A long chain of many small beads or rings labelled starch, and one single ring labelled sugar. A note that the small one fits the sweetness sensor on the tongue and the long one does not.",
+     "why": "The size of the molecule decides whether it fits the sensor.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is a food good or bad because of one kind of molecule?",
+     "views": [
+      {
+       "who": "A parent (an imagined view)",
+       "says": "Cut the sugar, because sugar is the danger."
+      },
+      {
+       "who": "A doctor (an imagined view)",
+       "says": "Look at the whole pattern of eating, not one molecule."
+      }
+     ],
+     "ask": "What would you want to know before you decided?",
+     "a": "Answers vary. A strong answer asks about amounts, the whole diet and who did the research, and sees that both views have evidence.",
+     "why": "Scientists still argue about which molecules do the most harm and how much matters. The question is open.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "Cooling a cooked egg white turns it liquid again.",
+     "a": false,
+     "why": "False. Heat unfolds the proteins, and they tangle and stay tangled when cooled.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why do drops of oil stay round on rasam?",
+     "opts": [
+      "Oil is hotter than rasam",
+      "Fat molecules do not mix with water",
+      "Oil is lighter than air"
+     ],
+     "a": 1,
+     "why": "Fat molecules have tails that avoid water, so oil gathers into round drops.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Food is mostly water plus three families: carbohydrates, fats and ____.",
+     "a": [
+      "proteins"
+     ],
+     "why": "Every food holds its own share of the three families.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "What can an iodine test not tell you?",
+     "opts": [
+      "Whether starch is present",
+      "Whether a food stays brown",
+      "How much starch is in the food"
+     ],
+     "a": 2,
+     "why": "The test shows only starch present or not. It does not measure the amount, and it says nothing about sugar, fat or protein.",
+     "outcome": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Chains, shapes and food stories (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use what you know about chains, shapes and tests in new cases.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Cotton is also made of glucose units, yet it is not sweet and we cannot digest it. Why?",
+     "opts": [
+      "Cotton has different atoms",
+      "Cotton is not made of molecules",
+      "The units are joined in straight, stiff chains in a different way"
+     ],
+     "a": 2,
+     "why": "The way units are joined matters as much as what the units are. Our bodies cannot cut the links in cellulose.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "Lemon juice makes iodine go pale, so we do not test ____ foods.",
+     "a": [
+      "sour"
+     ],
+     "why": "The vitamin C in lemon and amla changes the iodine. This is a different change and does not mean there is no starch.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A grain and a pulse must be eaten in the same mouthful to cover each other's gaps.",
+     "a": false,
+     "why": "False. Eating both over the day works.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why do seeds that travel far, such as sesame and coconut, store oil?",
+     "opts": [
+      "Fat carries about twice the energy for the same weight",
+      "Oil is sweet",
+      "Oil is hard to eat"
+     ],
+     "a": 0,
+     "why": "A gram of fat holds about 9 kilocalories and a gram of starch about 4. Oil is a lighter way to carry a store.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for how starch is made and used.",
+     "a": [
+      "A plant makes glucose in a leaf",
+      "The plant joins glucose into starch chains",
+      "The starch is stored in a seed",
+      "The seedling cuts the chains back into glucose"
+     ],
+     "why": "Starch is a store. It is made when there is plenty and cut back when the plant needs fuel.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each living being to the tool that suits what they eat.",
+     "pairs": [
+      [
+       "a cow's gut microbes",
+       "cut cellulose"
+      ],
+      [
+       "your gut",
+       "cuts starch and protein"
+      ],
+      [
+       "a baby mammal",
+       "makes a tool to cut milk sugar"
+      ],
+      [
+       "many grown people",
+       "stop making the milk sugar tool"
+      ]
+     ],
+     "a": "as given",
+     "why": "What a body can use depends on the links it can cut. Different bodies make different tools.",
+     "outcome": 6
+    },
+    {
+     "t": "sort",
+     "p": "Predict which foods will turn blue-black with iodine.",
+     "cats": [
+      "Blue-black",
+      "Stays brown"
+     ],
+     "items": [
+      [
+       "raw potato slice",
+       "Blue-black"
+      ],
+      [
+       "salt",
+       "Stays brown"
+      ],
+      [
+       "unripe banana",
+       "Blue-black"
+      ],
+      [
+       "cooking oil",
+       "Stays brown"
+      ],
+      [
+       "wheat flour",
+       "Blue-black"
+      ],
+      [
+       "sugar",
+       "Stays brown"
+      ]
+     ],
+     "a": "as given",
+     "why": "Iodine finds starch, which seeds and tubers store. Salt, oil and sugar hold no starch chains.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Explain in two sentences why lemon juice makes hot milk lumpy.",
+     "lines": 3,
+     "a": "The acid unfolds the milk proteins, and the loose chains clump together. The clumps are paneer, and the thin liquid left is whey.",
+     "why": "Acid and heat both change a protein's shape. The lumps are many tangled proteins.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Your gut cuts a dal protein into amino acids. Why not use the protein whole?",
+     "lines": 3,
+     "a": "The dal protein is built in a dal's order for a dal's job. Your body needs proteins in your own order, so it takes the units apart and builds its own.",
+     "why": "The same 20 units can be built into a different protein with a different job.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a cell skin as a double layer of fat molecules, with the tails hidden inside.",
+     "a": "A line of round heads with long tails pointing inward, a second line below it with tails pointing up to meet the first, and water on both outer sides.",
+     "why": "The tails avoid water, so the two layers hide their tails in the middle.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Is the knowledge of cooks about rice and dal as good as the knowledge of scientists?",
+     "views": [
+      {
+       "who": "Cooks and farmers of India (a view in the lesson)",
+       "says": "Long experience told us which foods keep people strong, long before anyone named an amino acid."
+      },
+      {
+       "who": "William Cumming Rose, an American scientist",
+       "says": "Careful tests with pure amino acids found exactly which ones the body cannot make."
+      }
+     ],
+     "ask": "Which counts as knowledge, and could both be right?",
+     "a": "Answers vary. A strong answer sees that the cooks found what works and the scientists found why, and that each can check the other.",
+     "why": "Both ways of knowing led to the same pairs. They answer different questions.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A banana slice stays brown under iodine. What could be true?",
+     "opts": [
+      "The banana holds no sugar",
+      "The banana is ripe, so its starch has turned into sugar",
+      "Iodine does not work on fruit"
+     ],
+     "a": 1,
+     "why": "As a banana ripens, starch is cut into sugars. A green banana would turn blue-black.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a meal need a little fat for vitamins A, D, E and K?",
+     "opts": [
+      "Fat makes vitamins sweet",
+      "Fat makes vitamins hot",
+      "These vitamins dissolve in fat and not in water"
+     ],
+     "a": 2,
+     "why": "Because they dissolve in fat, the body takes them in best with a little fat.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "An essential amino acid is one the body cannot ____ and must get from food.",
+     "a": [
+      "make"
+     ],
+     "why": "The human body can build 11 of the 20 amino acids and needs the other nine from food.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "The atoms in your body today were never part of any other living being.",
+     "a": false,
+     "why": "False. Atoms are passed from one being to another through food and air, and are rearranged.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Reasoning with tests and claims (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to reason about evidence, ratios, tests and disagreements among scientists.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A white paper turns blue-black with iodine, but kitchen tissue does not. What is the best explanation?",
+     "opts": [
+      "The first paper has added starch, because the test finds starch and not paper",
+      "Paper is made of starch chains",
+      "Iodine reacts to white colour"
+     ],
+     "a": 0,
+     "why": "Some papers carry starch added for smoothness. The test finds starch wherever it is.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "If a company paid for a study, the results must be false.",
+     "a": false,
+     "why": "False. A company paying is a reason to check how the study was done and who else repeated it. It is not proof that the result is wrong.",
+     "outcome": 7
+    },
+    {
+     "t": "fill",
+     "p": "A food has 60 g of starch and 15 g of protein in 100 g. It has ____ times as much starch as protein.",
+     "a": [
+      "4"
+     ],
+     "why": "60 ÷ 15 = 4. A ratio compares two amounts by division.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Warm milk curdles with lemon, and curd sets with bacteria. What do both share?",
+     "opts": [
+      "Both add fat",
+      "Both remove water",
+      "An acid makes the milk proteins clump together"
+     ],
+     "a": 2,
+     "why": "Lemon juice is an acid. Curd bacteria make an acid from milk sugar. Acid unfolds the protein, and the chains clump.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order for the nitrogen in dal.",
+     "a": [
+      "Nitrogen gas in the air",
+      "Bacteria on a pulse root catch the nitrogen",
+      "The plant builds amino acids and packs the seed with protein",
+      "You eat the dal and build your own proteins"
+     ],
+     "why": "Each step passes nitrogen along. It starts as a gas and ends in your own body.",
+     "outcome": 6
+    },
+    {
+     "t": "match",
+     "p": "Match each iodine result to what it means.",
+     "pairs": [
+      [
+       "blue-black at once",
+       "starch is present"
+      ],
+      [
+       "stays brown",
+       "no starch, but sugar or fat may be there"
+      ],
+      [
+       "goes pale",
+       "something like vitamin C may have changed the iodine"
+      ],
+      [
+       "darkens only faintly",
+       "a little starch, or a seed that stores oil"
+      ]
+     ],
+     "a": "as given",
+     "why": "A test answers one small question. A careful reader says what a result means and what it does not.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Design a fair test to find which of two flours holds more starch using iodine. What must stay the same?",
+     "lines": 3,
+     "a": "Use the same amount of each flour, the same iodine, the same number of drops and the same time. Compare how dark each turns. Repeat on fresh pinches, since one drop can miss. The test shows which is darker, not the amount of starch.",
+     "why": "A fair test changes one thing. Only the flour changes, and everything else stays the same.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Which fact most calls for extra checking of a nutrition claim?",
+     "opts": [
+      "The study used metric units",
+      "The study was paid for by a company selling that food",
+      "The study was published this year"
+     ],
+     "a": 1,
+     "why": "Who paid does not prove the claim false, but it is a reason to ask how the study was done and who else repeated it.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Rice with dal was known to cooks before amino acids were named. Is that science? Give a reason.",
+     "lines": 3,
+     "a": "Answers vary. One reason for yes: cooks tested and found what works. One reason for no: science also needs written records, measured tests and explanations. Many see it as knowledge that science later explained.",
+     "why": "Both observation and explanation matter. A strong answer weighs each.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "Draw a protein as a necklace of beads of many colours folded into a shape. Show what heat does.",
+     "a": "A necklace of many colours folded into a compact ball, then a second drawing with the same beads loosened and tangled together.",
+     "why": "Heat loosens the folds, and the tangled chains cannot do their old job.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Is a calorie a calorie, for body weight?",
+     "views": [
+      {
+       "who": "Kevin Hall and colleagues, who tested diets in research wards",
+       "says": "With the same energy, people on low-fat and low-carbohydrate diets change body fat by nearly the same amount."
+      },
+      {
+       "who": "David Ludwig and colleagues",
+       "says": "Sugars and refined starch raise hunger, so over months people eat more and store more fat."
+      }
+     ],
+     "ask": "What would a long, strict trial need to show to settle this?",
+     "a": "Answers vary. A strong answer notes that long trials with strict diets are hard, and says what to measure, such as hunger, weight, and what people really eat over months.",
+     "why": "Careful scientists disagree because long enough tests are very hard to run. The question is open.",
+     "outcome": 7
+    },
+    {
+     "t": "mcq",
+     "p": "A scientist feeds animals marked nitrogen in amino acids and finds about half built into the body. What does this show?",
+     "opts": [
+      "The body keeps rebuilding itself from what it eats",
+      "The body burns all food as fuel",
+      "Amino acids are never used"
+     ],
+     "a": 0,
+     "why": "The marked nitrogen was built into new body proteins, so a grown body is always being rebuilt.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Fats are only a store of energy.",
+     "a": false,
+     "why": "False. Fats also build the skin of every cell and carry some vitamins.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "One glucose joined to one fructose makes the sugar of your kitchen tin, called ____.",
+     "a": [
+      "sucrose"
+     ],
+     "why": "Sugars come as single units or as pairs. Sucrose is a pair.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write one question about food molecules that nobody can answer yet, and say how it might be tested.",
+     "lines": 3,
+     "a": "Answers vary. Examples: what mix of fat, starch and protein is healthiest for everyone, or how the first chains of amino acids formed. Tests: long and strict diet trials, or experiments that recreate early conditions.",
+     "why": "Good science begins with a question that has no answer yet and a way to look for one.",
+     "outcome": 7
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which is true of a molecule?",
+   "opts": [
+    "A molecule is a grain you can see with a hand lens",
+    "A molecule is a tiny piece of any food",
+    "A molecule is a group of atoms joined in a fixed pattern"
+   ],
+   "a": 2,
+   "why": "Molecules are far too small to see. Each kind of substance has its own pattern of atoms.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Rice and groundnut are both mostly water plus three families of molecules. What makes them different?",
+   "opts": [
+    "The share of each family",
+    "They hold different kinds of atoms",
+    "One has molecules and the other does not"
+   ],
+   "a": 0,
+   "why": "Foods differ in how much starch, fat and protein they hold. Every food is made of molecules.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Rice is made of sugar units, yet it is not sweet. Why?",
+   "opts": [
+    "The sugar units are changed into salt",
+    "The units are joined in long chains, too big for the sweetness sensors",
+    "Rice holds no sugar units at all"
+   ],
+   "a": 1,
+   "why": "A starch chain is too big to fit the sweetness sensors on the tongue. Small sugar molecules fit them.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A drop of iodine on a food stays brown. What can you say?",
+   "opts": [
+    "The food holds no carbohydrate at all",
+    "The food is not safe to eat",
+    "No starch is there, though sugar or fat might be"
+   ],
+   "a": 2,
+   "why": "The test finds starch only. Sugars are carbohydrates that do not turn iodine dark, and the test tells nothing about safety.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A friend says a blue-black food has a lot of starch. What is wrong with that?",
+   "opts": [
+    "Blue-black means sugar",
+    "The test shows that starch is there, not how much",
+    "Blue-black means the food is old"
+   ],
+   "a": 1,
+   "why": "The colour change answers 'is starch here?' only. It cannot tell the amount.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Besides storing energy, what job do fats do in your body?",
+   "opts": [
+    "Building the thin skin around every cell",
+    "Carrying oxygen in the blood",
+    "Cutting starch into sugar"
+   ],
+   "a": 0,
+   "why": "Fatty molecules line up into a double layer that wraps every cell. Oxygen is carried by a protein.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Hair, muscle and the carrier of oxygen in blood are made mostly of which family?",
+   "opts": [
+    "Starch",
+    "Fats",
+    "Proteins"
+   ],
+   "a": 2,
+   "why": "Proteins are chains of amino acids folded into shapes, and the shapes do the body's work.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Why does an egg white turn solid and white in a hot pan?",
+   "opts": [
+    "Heat melts the sugar in it",
+    "Heat unfolds the proteins and they tangle together",
+    "Heat adds a new fat"
+   ],
+   "a": 1,
+   "why": "A protein works by its folded shape. Heat loosens the folds, and the tangled chains cannot go back.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a meal of rice with dal better than rice alone?",
+   "opts": [
+    "Each one makes up for amino acids the other has little of",
+    "Dal has more calories than rice",
+    "Rice cannot be digested alone"
+   ],
+   "a": 0,
+   "why": "Grains are low in one amino acid and pulses in another. Together they cover each other's gaps.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Last night's dal protein is now part of your muscle. What happened?",
+   "opts": [
+    "The dal protein travelled whole into the muscle",
+    "The dal first turned into fat",
+    "Your gut cut it into amino acids and your cells built muscle proteins from them"
+   ],
+   "a": 2,
+   "why": "The body takes food molecules apart and builds its own, in the order its own instructions give.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Two scientists disagree about whether sugar or fat is the bigger danger. What is a good way to handle it?",
+   "opts": [
+    "Ask for the evidence, who paid and how the study was done",
+    "Pick the older scientist",
+    "Pick the one who sells the product"
+   ],
+   "a": 0,
+   "why": "When careful scientists disagree, the evidence and the way it was gathered matter more than fame or sales.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "An advert says 'high protein, best for you'. What would you ask?",
+   "opts": [
+    "Nothing, adverts are always right",
+    "Who measured it, how much is needed and who paid",
+    "Only how it tastes"
+   ],
+   "a": 1,
+   "why": "A claim is worth as much as the evidence behind it. Asking who measured, how and who paid helps you judge.",
+   "outcome": 7
+  },
+  {
+   "t": "mcq",
+   "p": "You test five foods and your friend says to test each again on a fresh bit. Why?",
+   "opts": [
+    "The first test used up the food",
+    "Iodine only works on the second try",
+    "One drop can miss, so a second bit checks the result"
+   ],
+   "a": 2,
+   "why": "A single result could be a fluke. A repeat on fresh bits makes the answer more trustworthy.",
+   "outcome": 2
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why is rice not sweet, though it is made of sugar?",
+   "a": "The sugar units stand in such a long queue that none of them ever gets to the front."
+  },
+  {
+   "j": "What do proteins and a good dosa have in common?",
+   "a": "Both depend on being folded the right way."
+  },
+  {
+   "j": "What kind of chain can you eat for lunch but cannot wear?",
+   "a": "A starch chain."
+  },
+  {
+   "j": "Why can nobody un-cook an egg?",
+   "a": "Because the proteins are tangled for good."
+  },
+  {
+   "j": "Why did the scientist wear old clothes for the iodine test?",
+   "a": "Iodine gives everything a free blue-black tattoo."
+  },
+  {
+   "j": "How many kinds of amino acids does it take to build a muscle?",
+   "a": "Twenty kinds, and a lot of dal."
+  },
+  {
+   "j": "A cook says rice and dal are a perfect pair. A scientist says they cover each other's amino acid gaps. Who is right?",
+   "a": "Both. One tasted it and the other counted it."
+  },
+  {
+   "j": "Why do kolam lines of rice flour get thinner in the morning?",
+   "a": "Because the ants clear the plates before anybody else wakes up."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What are the three big families of molecules in food?",
+   "a": "Carbohydrates (sugars and starch), fats and proteins."
+  },
+  {
+   "q": "What is starch made of?",
+   "a": "A long chain of glucose units."
+  },
+  {
+   "q": "What colour does iodine turn on starch?",
+   "a": "Blue-black."
+  },
+  {
+   "q": "True or false: an iodine test can tell how much starch a food holds.",
+   "a": "False. It only says whether starch is there."
+  },
+  {
+   "q": "What happens to a protein when it is heated?",
+   "a": "Its folded shape loosens and the chains tangle together."
+  },
+  {
+   "q": "Name two foods that people in India often eat together to get all nine essential amino acids.",
+   "a": "Rice and dal, or roti and dal."
+  },
+  {
+   "q": "Which family makes the skin of every cell?",
+   "a": "Fats."
+  }
+ ],
+ "ask_kids": [
+  "Look at your plate. Which of the three families do you think each food has most of? How could you test your guess?",
+  "Why do you think plants store starch in seeds and in potatoes?",
+  "If a drop of iodine stays brown on a food, what can you say, and what can you not say?",
+  "When you eat dal, whose food was it first? Whose food will it be next?",
+  "Why might a cook and a scientist both be right about rice and dal?",
+  "If a packet says 'good for you', what three questions would you ask?"
+ ],
+ "spotted": [
+  {
+   "text": "At a flour mill or atta chakki, look at the fine white dust on the walls and floor. Notice that it is the same powder as the flour in your kitchen. It is starch with some protein, ground from a seed.",
+   "art": "A flour mill with white dust on a wall and a woman filling a bag of atta."
+  },
+  {
+   "text": "At a fruit stall, look at a green banana, a yellow one and a spotted brown one. Notice how the colour and softness change. The starch of the green banana is being cut into sugar as the fruit ripens.",
+   "art": "Three bananas in a row: green, yellow and spotted brown."
+  },
+  {
+   "text": "Watch the cloudy water drained from cooked rice, called kanji. Notice how it feels when it dries on your fingers. That sticky film is starch, which is also used to stiffen cotton cloth.",
+   "art": "A steel vessel of cloudy rice water and a hand with a thin film on the fingers."
+  },
+  {
+   "text": "After rain, look at a drop of oil or petrol on a puddle on a road. Notice how it spreads in a thin rainbow film and does not mix. Fat molecules and oils do not mix with water.",
+   "art": "A puddle on a road with a rainbow film of oil on its surface."
+  },
+  {
+   "text": "Wash a greasy steel plate with soap. Notice how the grease comes away in the water. The soap molecule holds grease at one end and water at the other.",
+   "art": "A hand washing a greasy steel plate under a tap, with bubbles."
+  }
+ ],
+ "applications": [
+  "In Salem, Tamil Nadu, factories wash starch out of tapioca roots and shape it into sago pearls, called javvarisi. People use the pearls in payasam and in vada. This is starch made into food on a large scale.",
+  "Dairies and homes turn milk into paneer by squeezing in lemon juice or adding curd to hot milk. The acid unfolds the milk proteins, and they clump into lumps. The same idea of changing a protein's shape sets curd.",
+  "In some homes in India, cotton saris and shirts are stiffened with rice kanji or a starch solution. Starch chains swell in water and then dry into a stiff film on the cloth.",
+  "Soap makers boil fat or oil with an alkali. The fat is changed into a molecule with a head that loves water and a tail that holds grease. This is why soap can lift grease off a plate.",
+  "Many school meal programmes in India serve rice with dal or sambar. The pairing gives children all nine amino acids that their bodies cannot make, and it was found by cooks long before the science."
+ ],
+ "maths": [
+  {
+   "problem": "One teaspoon of ghee holds about 5 grams of fat, and one teaspoon of sugar holds about 5 grams of sugar. Fat holds about 9 kilocalories a gram and sugar about 4. How many kilocalories are in each, and how many times more energy is in the ghee?",
+   "answer": "Ghee about 45, sugar about 20, so about 2 times as much (2.25).",
+   "explain": "5 × 9 = 45 kilocalories for the ghee. 5 × 4 = 20 for the sugar. 45 ÷ 20 = 2.25, so a little more than twice as much.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the energy in a gram of fat and a gram of starch or sugar, to compare two spoonfuls.",
+   "why_maths": "Ratios compare one quantity with another. Here the ratio shows why a seed that stores oil carries about twice the energy of a seed of the same weight that stores starch."
+  },
+  {
+   "problem": "A protein is a chain of amino acids, and 20 kinds can sit in each place. How many different chains are there of 2 amino acids, 3, 4 and 5?",
+   "answer": "400, 8,000, 160,000 and 3,200,000.",
+   "explain": "20 × 20 = 400. 400 × 20 = 8,000. 8,000 × 20 = 160,000. 160,000 × 20 = 3,200,000, which is 32 lakh. Each new place multiplies the number by 20.",
+   "math_unit": "math.logic.counting-ways.L4",
+   "context": "This problem uses the 20 kinds of amino acids to count how many different proteins a chain could be.",
+   "why_maths": "Counting the ways something can be arranged shows why a real protein, with hundreds of places, has more possible orders than there are atoms in the world. This is why proteins can do so many jobs."
+  },
+  {
+   "problem": "Suppose 13 foods are tested in a Starch Hunt and 6 turn blue-black. What fraction turned blue-black? If each food is tested twice, how many drops are used in all?",
+   "answer": "6 out of 13. 26 drops.",
+   "explain": "6 out of 13 is the fraction 6/13, a little less than half. 13 foods × 2 tests = 26 drops.",
+   "math_unit": "math.fractions.fractions-of-a-whole.L4",
+   "how": "e1",
+   "context": "This problem uses the counts from the Starch Hunt to write the results as a fraction.",
+   "why_maths": "A fraction describes a part of a whole. Scientists use fractions to report how many of their tests gave a result."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.life-chemistry.L4",
+  "title": "Chains and Helpers",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "What is starch, and how does the iodine test work?",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see iodine turn blue-black on starch, and learn why.",
+   "check": "Find a short clear video that shows the iodine test on foods. Preview it first."
+  },
+  {
+   "title": "How proteins fold and why heat changes them",
+   "channel": "to be chosen",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a protein chain fold into a shape and then unfold when heated.",
+   "check": "Find a short explainer from a science museum or university. Preview it first."
+  },
+  {
+   "title": "How rice and dal give all the essential amino acids",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To understand why a grain and a pulse make a good pair.",
+   "check": "Find a short video from an Indian nutrition body or a school. Preview it first."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-iodine",
+   "item": "A small bottle of povidone-iodine solution or tincture of iodine",
+   "kind": "material",
+   "why": "A grown-up uses a few drops, weakened in water, for the Starch Hunt. Sold at medical shops. About ₹20 to ₹80.",
+   "url": "https://www.amazon.in/s?k=povidone+iodine+solution+small",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1"
+   ],
+   "plan": "Instead, the sorting by guess, the potato starch test and the kolam test can be done first without iodine, and iodine added when you have the bottle."
+  },
+  {
+   "id": "b-dropper",
+   "item": "Plastic droppers, or drinking straws used as droppers",
+   "kind": "tool",
+   "why": "For putting one drop of weak iodine on each food. A pack of droppers costs about ₹20 to ₹50.",
+   "url": "https://www.amazon.in/s?k=plastic+dropper+pack",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, dip a straw in the liquid, hold a finger on the top, and lift out a drop, or use a clean ear bud."
+  },
+  {
+   "id": "b-beads",
+   "item": "Beads of different colours, with thread",
+   "kind": "material",
+   "why": "For the starch chain and protein necklace. About ₹30 to ₹80.",
+   "url": "https://www.amazon.in/s?k=craft+beads+assorted+colours",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Instead, cut a coloured drinking straw into short pieces, or use buttons or pasta with holes."
+  },
+  {
+   "id": "b-lens",
+   "item": "A magnifying glass",
+   "kind": "tool",
+   "why": "To look closely at powders, roots and the kolam. About ₹50 to ₹150.",
+   "url": "https://www.amazon.in/s?k=magnifying+glass+kids",
+   "used_in": [
+    "p1",
+    "a3",
+    "ch1"
+   ],
+   "plan": "Instead, use the zoom of a phone camera."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game and worksheets",
+   "kind": "printing",
+   "why": "The cards and signs of Which family? and the three worksheets are printed. About ₹5 to ₹10 a page at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+ream",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards by hand on small pieces of paper and answer the worksheets in a notebook."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "g1",
+   "e2",
+   "a1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "ch1",
+   "p1",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "g1",
+   "a1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
