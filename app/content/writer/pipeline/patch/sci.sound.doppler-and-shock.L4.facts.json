@@ -1,0 +1,35 @@
+{
+ "unit": "sci.sound.doppler-and-shock.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.who",
+   "value": "Dorothy Bruck, an Australian sleep researcher, in studies from the late 1990s"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.1",
+   "value": "Babblers, the brown birds who move in noisy groups in many Indian gardens, usually have one bird sit higher as a lookout while the others feed. All of them give loud alarm calls when a cat or a snake comes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "For fifty years the boom has kept supersonic passenger flight away from land. Engineers are now trying to change that. A long, thin aircraft with a carefully shaped nose can stop its separate shock waves from joining into one. The sound on the ground is then meant to be a soft thump. An experimental aircraft built for this, the X-59, first flew on 28 October 2025. But a quieter boom is still a new sound laid over towns, farms and forests. People will be asked how much it disturbs them. Nobody can ask the birds, the cattle or the whales, and their hearing differs from ours."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Tests in the 1960s over Oklahoma City in the United States made eight booms a day for six months. Many residents complained, and lawsuits followed."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Studies found that lights and sirens save from under a minute to under four minutes on average. That changes the outcome for only a small share of patients. Ambulances using sirens are in more crashes. Loud sirens also harm the hearing of crews."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "For a stopped heart, a blocked airway or heavy bleeding, a minute matters greatly. In the dense, slow traffic of many Indian cities, a siren may save far more than that. Crews cannot always know in advance which patient is which."
+  }
+ ]
+}

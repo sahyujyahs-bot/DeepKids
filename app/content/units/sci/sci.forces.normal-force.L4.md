@@ -1,9 +1,9 @@
 # The ground pushes back: the normal force, and why you cannot push anything without being pushed
 `sci.forces.normal-force.L4`
 
-**Summary.** Sit on a towel on a smooth floor and push the wall with both hands. The wall does not move, but you slide backwards. So who pushed you? In this lesson you find that the floor, a table and a wall all push on whatever presses on them, and that every push comes with an equal push back. You use this to explain standing, walking, jumping, swimming and rockets.
+**Summary.** Sit on a towel on a smooth floor and push the wall with both hands. The wall does not move, but you slide backwards, so who pushed you? In this lesson you find that the floor, a table and a wall all push on whatever presses on them. Every push comes with an equal push back. You use this to explain standing, walking, jumping, swimming and rockets.
 
-**Intro.** *Stand up and stay still. The Earth is pulling you down right now, as hard as it pulls you when you fall. So why are you not falling through the floor?* Something must be pushing you up, exactly as hard as the Earth pulls you down. The only thing touching you is the floor. A floor does not look as if it is doing anything. Today you will find out that the floor pushes, how a hard floor can push at all, and how it gets the size of the push right every time. Then you will meet a rule that has no known exception in everyday life: whenever you push a thing, that thing pushes you back just as hard.
+**Intro.** *Stand up and stay still. The Earth is pulling you down right now, as hard as it pulls you when you fall. So why are you not falling through the floor?* Something must be pushing you up, exactly as hard as the Earth pulls you down. The only thing touching you is the floor. A floor does not look as if it is doing anything. Today you will find out that the floor pushes. You will see how a hard floor can push at all, and how it gets the size of the push right every time. Then you will meet a rule with no known exception in everyday life. Whenever you push a thing, that thing pushes you back just as hard.
 
 ## Learning outcomes
 0. I can say what the normal force is and which way it pushes.
@@ -49,7 +49,7 @@
 **Definition:** A thing resting on a surface is pulled down by the Earth and pushed up by the surface. When it stays still, the two forces are equal in size.
 
 A force is a push or a pull. The Earth pulls every thing towards its centre, and that pull is called the thing's weight. Hold a book in the air and let go. The book falls, because the Earth's pull is the only force on it. Now lay the book on a table. The Earth pulls just as hard as before. Yet the book stays still. A thing stays still only when the forces on it cancel. So there must be a second force on the book, pointing up, as big as the weight. The only thing touching the book is the table. The table is pushing the book up.
-- e.g. A steel tumbler on a shelf, a bus parked on a road and a crow standing on a wire are each held up by the surface under them.
+- e.g. A steel tumbler on a shelf, a parked bus and a crow on a wire are each held up by what is under them.
 - e.g. Rest a heavy book on your flat palm. You can feel your hand pushing up to keep the book still. A table does the same job without getting tired.
 - e.g. Slide the table away, and the book falls at once, because the upward push is gone.
 - **Aristotle, a Greek thinker, about 350 BCE:** Aristotle taught that heavy things have a natural place, the centre of the world, and move towards it. A stone on the ground has got as near as it can. He saw the ground as only blocking the way, and did not describe it as pushing.
@@ -68,12 +68,12 @@ The push of the table needs a name. Scientists call it the normal force. Here 'n
 How can a table, which has no muscles, push? Start with something soft. Sit on a mattress. It sinks under you, and you can feel it pushing up as it tries to spring back. Now sit on a wooden plank laid across two bricks. The plank bends less, and it still holds you. A table bends less again, too little to see. A stone floor bends least of all. Each is made of tiny particles called atoms, joined to their neighbours. The joins act like very stiff springs. Press the atoms closer, and they push back. So a mattress, a plank, a table and a floor all push in the same way. They differ only in how far they give.
 - e.g. Press a finger into a sponge, into a rubber, and on a steel spoon. Each pushes back, and each gives less than the one before.
 - e.g. A long bookshelf loaded with books sags in the middle. The sag is the bend that lets the shelf push up.
-- e.g. Physics teachers show a table bending by resting a small mirror on it and bouncing a beam of light off the mirror on to a far wall. When someone leans on the table, the spot on the wall moves.
+- e.g. Physics teachers show a table bending with a small mirror resting on it. A beam of light bounces off the mirror on to a far wall. When someone leans on the table, the spot on the wall moves.
 ### The normal force grows and shrinks to match how hard the surface is pressed · *defined*
 **Definition:** The normal force is not a fixed amount. It is exactly as big as needed to stop the thing from sinking into the surface.
 
 If the table is a spring, the next fact follows. A spring pressed harder pushes back harder. Force is measured in newtons, and a mass of 1 kilogram weighs about 10 newtons on Earth. Put one book of 1 kilogram on a table. The table bends a tiny bit and pushes up with 10 newtons. Add four more books. The pile now weighs 50 newtons, so the table bends a tiny bit more and pushes up with 50 newtons. Take all the books away, and the push drops to zero. So the table has no push of its own to give. The push is an answer to the press, and it is always the right size.
-- e.g. A floor pushes up about 300 newtons on a child of 30 kilograms and about 700 newtons on a grown-up of 70 kilograms, on the same tile.
+- e.g. On the same tile, a floor pushes up roughly 300 newtons on a child of 30 kilograms. It pushes up roughly 700 newtons on a grown-up of 70 kilograms.
 - e.g. When you press down on a table with your hand, the table pushes back harder. Lift your hand, and that push is gone.
 - e.g. A weighing machine has a spring inside. It shows how far the spring is squashed, which tells how hard the machine is pushing up on you.
 ### A surface can push only so hard, and then it breaks or gives way · *defined*
@@ -93,7 +93,7 @@ So far the surface was a flat floor. Turn the surface, and the push turns with i
 ### The floor's push can be bigger or smaller than your weight · *defined*
 **Definition:** The normal force equals a thing's weight only when the thing is not speeding up or slowing down in the up and down direction.
 
-On a still floor, the push equals your weight. Is that always so? Stand in a lift. A child of 30 kilograms weighs about 300 newtons. As the lift starts upward, the floor must do more than hold the child. It must also speed the child up. For that moment the floor pushes with perhaps 330 newtons, and the child feels heavier. As the lift slows near the top, the floor pushes with less than 300, and the child feels lighter. The Earth's pull never changed. What you feel as your weight is really the floor's push on your feet. Jumping uses this. You press the floor hard, the floor pushes up with more than your weight, and you rise.
+On a still floor, the push equals your weight. Is that always so? Stand in a lift. A child of 30 kilograms weighs roughly 300 newtons. As the lift starts upward, the floor must do more than hold the child. It must also speed the child up. For that moment the floor pushes with perhaps 330 newtons, and the child feels heavier. As the lift slows near the top, the floor pushes with less than 300, and the child feels lighter. The Earth's pull never changed. What you feel as your weight is really the floor's push on your feet. Jumping uses this. You press the floor hard, the floor pushes up with more than your weight, and you rise.
 - e.g. At the top of a jump from a bed, your stomach feels as if it floats, because for that moment nothing is pushing up on you.
 - e.g. On a see-saw, the seat pushes hard on you at the bottom of the swing and hardly at all at the top.
 - e.g. Astronauts in a space station float because the station and the astronauts are falling together, so the floor has no need to push on them.
@@ -105,7 +105,7 @@ Every card so far looked at one push, from the surface on the thing. There is a 
 - e.g. Sit on a cushion. The cushion holds you up, and you squash the cushion.
 - e.g. Press a thumb on a table, and the tip turns pale. The table is pushing your thumb while your thumb pushes the table.
 ### Newton's third law: every push comes with an equal push back · *defined*
-**Definition:** Newton's third law of motion: when one thing puts a force on a second thing, the second puts a force on the first that is equal in size and opposite in direction.
+**Definition:** Newton's third law of motion: when one thing puts a force on a second thing, the second puts a force back on the first. The two forces are equal in size and opposite in direction.
 
 Forces come in twos. How do the two compare? In 1687 Isaac Newton set it down as a law in his book called the 'Principia'. If thing A pushes thing B, then B pushes A back. The two forces are equal in size. They point in opposite directions. They last for exactly the same time. And they act on different things: one on B, one on A. You tested this on the towel. You pushed the wall away from you with your hands. The wall pushed you away from it, just as hard. The wall is fixed to a building, so it stayed. You were on a slippery towel, so you slid.
 - e.g. Hook two rubber bands together and pull one with each hand. Both stretch by the same amount, however you pull.
@@ -144,12 +144,12 @@ The law has a consequence that is hard to believe at first. You cannot push your
 ### Swimmers, birds and rockets push something backward to go forward · *defined*
 **Definition:** A thing with no ground to push on moves by pushing water, air or its own burnt gas one way. That material pushes the thing the other way.
 
-A walker has the ground. What about someone with no ground under them? They push whatever is there. A swimmer sweeps water backward with her hands, and the water pushes her forward. A crow beats air down and back, and the air pushes the crow up and forward. A squid squirts a jet of water one way and shoots off the other way. A rocket has nothing around it in space. So a rocket carries its own material to push. It burns fuel and throws the hot gas out of the back at great speed. The gas pushes the rocket forward. ISRO's LVM3 rocket, which lifted Chandrayaan-3 in July 2023, weighed about 640 tonnes at lift-off, and most of that was fuel to throw backward.
+A walker has the ground. What about someone with no ground under them? They push whatever is there. A swimmer sweeps water backward with her hands, and the water pushes her forward. A crow beats air down and back, and the air pushes the crow up and forward. A squid squirts a jet of water one way and shoots off the other way. A rocket has nothing around it in space. So a rocket carries its own material to push. It burns fuel and throws the hot gas out of the back at great speed. The gas pushes the rocket forward. ISRO's LVM3 rocket, which lifted Chandrayaan-3 in July 2023, weighed roughly 640 tonnes at lift-off, and most of that was fuel to throw backward.
 - e.g. Blow up a balloon and let go without tying it. The balloon pushes air out of the neck, and the air pushes the balloon across the room.
 - e.g. A person in a boat pushes water backward with the oar blades, and the water pushes the oars, and so the boat, forward.
 - e.g. A fire hose pushes back so hard on the people holding it that it often takes two firefighters to keep it steady.
 - **An editorial in The New York Times, January 1920:** The newspaper wrote that a rocket could not work in empty space, because it would have nothing to push against. It said that Robert Goddard, the American rocket builder, seemed not to know the physics taught in high schools.
-- **Robert Goddard, and the same newspaper in July 1969:** Goddard answered that a rocket pushes against its own gas, and he tested a rocket engine inside an airless chamber to show it. As Apollo 11 flew to the Moon in 1969, the newspaper printed a correction and said that it regretted the error.
+- **Robert Goddard, and the same newspaper in July 1969:** Goddard answered that a rocket pushes against its own gas. He tested a rocket engine inside an airless chamber to show it. As Apollo 11 flew to the Moon in 1969, the newspaper printed a correction and said that it regretted the error.
 ### Roots, worms and mushrooms push on the ground and are pushed back · *defined*
 **Definition:** Living beings without legs also move and grow by pushing on what surrounds them. The same pair of equal forces acts on them.
 
@@ -162,14 +162,14 @@ The law is not only for runners and rockets. A root tip grows by pushing soil as
 **Definition:** Machines and buildings are designed around the push back: where it will go, how big it will be, and what will hold against it.
 
 Once you know every push has a partner, you start to plan for the partner. Sports scientists set a flat plate with sensors into the floor, called a force plate. It records how hard the ground pushes on an athlete's foot. In running, the ground pushes up on each landing foot with about two to three times the runner's weight. Shoe makers and doctors use these numbers. An astronaut who turns a bolt in space has a problem. The bolt pushes back, and with no floor to grip, the astronaut turns the other way. So space stations have footholds and handrails. A water sprinkler on a lawn spins because each jet pushes its arm backward.
-- e.g. A launch pad at Sriharikota has deep channels to carry away the hot gas, because the gas pushes down on the pad as hard as it pushes the rocket up.
-- e.g. The pillars of a flyover pass the push of every lorry down to the ground, and the ground pushes up on the pillars with the same force.
+- e.g. A launch pad at Sriharikota has deep channels to carry away the hot gas. The gas pushes down on the pad as hard as it pushes the rocket up.
+- e.g. The pillars of a flyover pass the push of every lorry down to the ground. The ground pushes up on the pillars with the same force.
 - e.g. Good running shoes have soft soles that stretch the landing over a slightly longer time, which lowers the biggest push on the foot.
 ### Your hand does not sink into the table because the outer parts of atoms repel each other · *defined*
-**Definition:** The normal force comes from the electric push between the electrons of two surfaces, together with a rule of nature that stops electrons from crowding into the same state.
+**Definition:** The normal force comes from the electric push between the electrons of two surfaces. A rule of nature also stops electrons from crowding into the same state.
 
-A table pushes like a very stiff spring made of atoms. What makes those atoms springy? Every atom has very light particles called electrons on its outside. Electrons carry electric charge, and they repel each other. That means they push each other away without touching. When your hand comes down on a table, the electrons at the surface of your skin come very close to the electrons at the surface of the wood. They push apart. There is also a deeper rule, called the exclusion principle, found by Wolfgang Pauli in 1925. It forbids electrons from being squeezed into the same state. Together these stop your hand. So the push of the floor on your feet is, deep down, an electric push.
-- e.g. Bring the same ends of two magnets together and feel them push apart before they meet. The push between surfaces is a different force, and it gives the same feeling at a far smaller distance.
+A table pushes like a very stiff spring made of atoms. What makes those atoms springy? Every atom has very light particles called electrons on its outside. Electrons carry electric charge, and they repel each other. That means they push each other away without touching. When your hand comes down on a table, the electrons in your skin come very close to the electrons in the wood. They push apart. There is also a deeper rule, called the exclusion principle, found by Wolfgang Pauli in 1925. It forbids electrons from being squeezed into the same state. Together these stop your hand. So the push of the floor on your feet is, deep down, an electric push.
+- e.g. Bring the same ends of two magnets together and feel them push apart before they meet. The push between surfaces comes from the electric force, and it acts at a far smaller distance.
 - e.g. An atom is mostly empty space, yet a table feels solid, because the push between electrons grows very strong when surfaces get close.
 - e.g. A water strider stands on a pond because the surface of the water pushes up on the insect's legs before the legs break through.
 - **Physicists who explain touch by the electric force:** At the distance where your hand stops, the electrons of the hand and of the table repel strongly. In this sense your hand never reaches the atoms of the table. It hovers a tiny distance above them.
@@ -206,7 +206,7 @@ This whole lesson used the word force. It is fair to ask what a force is. We sai
 ## Challenging perspectives
 - **The third law, with equal and opposite forces at every instant, is an exact law of nature.** (Isaac Newton, and most textbooks; *debated*)  
   For: It has passed every test for things that touch, and it gives the right answer for almost all engineering.  
-  Against: For electric and magnetic forces between moving charges, the two forces can be unequal for a moment, because the field between them carries momentum. The exact law is that total momentum is kept.
+  Against: For electric and magnetic forces between moving charges, the two forces can be unequal for a moment. This is because the field between them carries momentum. The exact law is that total momentum is kept.
 - **Force is a real thing in nature.** (Isaac Newton's followers, against Ernst Mach in 1883 and Heinrich Hertz in 1894; *debated*)  
   For: Forces can be measured, added and predicted, and we feel them in our muscles.  
   Against: We only ever observe changes in motion. Physics can be written without the idea of force, using energy or the shape of space and time, and it gives the same answers.
@@ -219,7 +219,7 @@ You have learnt that the ground pushes up on you and that every push comes with 
 
 **Deep truth.** On the towel, you pushed your own knees and went nowhere. You pushed the wall, and the wall sent you sliding. So you cannot move yourself. Every step you have taken was a push from the ground, given in answer to your push on it. Moving 'by yourself' has always been something you and the Earth do together.  
 *Habit it breaks:* We say 'I walked', 'I jumped' and 'I stood up' as if a body moved itself and the ground were only a place to do it. The words make each mover look complete alone. The test shows that a body with nothing to push on cannot even start.  
-*Evidence:* In the Sliding Seat test, pushing your own knees moved you no tiles at all. Pushing the wall moved you one or more tiles, and pushing a light carton sent you and the carton opposite ways.
+*Evidence:* In the Sliding Seat test, pushing your own knees moved you nowhere. Pushing the wall slid you backwards, and pushing a light carton sent you and the carton opposite ways.
 
 - *who am i:* You have never taken a step alone. Each time you move, something pushes you: the floor, the water, the air. When you look for the one who is doing the walking, you find your legs and the Earth working as one pair. So the edge between you and the ground is less sharp than it feels.
 - *what is life:* A root, a worm and a crow all get about in the same way. They push on the world, and the world pushes back. A living being cannot act on their surroundings without being acted on. To be alive is to be in this exchange all the time.
@@ -232,7 +232,7 @@ The third law says that a push is not something one thing does to another. A pus
 - **Thich Nhat Hanh, 'Peace Is Every Step', 1991:** He asks the reader to walk slowly and with full attention, as if kissing the Earth with the feet at every step. (He is teaching attention, not physics. The lesson gives a reason to try it. Each step really is an exchange with the Earth, a push given and a push returned.)
 - Science (settled): Forces always come as pairs between two things. The total momentum of any closed set of things never changes.
 - Science (open): What a force is, beyond a way of keeping count of changes in motion, has no agreed definition.
-- Other view, Physicalism, the view of most working physicists: The third law is a statement about momentum being kept, and it follows from the fact that the laws of physics are the same at every place. It says nothing about meaning. A child and the Earth are two separate collections of atoms that exchange momentum, and calling them 'one' adds nothing that can be measured.
+- Other view, Physicalism, the view of most working physicists: The third law is a statement about momentum being kept. It follows from the fact that the laws of physics are the same at every place. It says nothing about meaning. A child and the Earth are two separate collections of atoms that exchange momentum, and calling them 'one' adds nothing that can be measured.
 - Practice, Feeling the floor answer (3 min): Stand with bare feet on the floor and close your eyes. Feel where the floor meets your feet. That pressure is the floor pushing up on you. Now slowly lean your weight on to your left foot. Feel the push grow there and fade under the right foot. Lean slowly to the right. Come back to the middle. Now press down a little harder, as if you were about to jump, and feel the floor answer. Stand still for three breaths and just notice that you are being held.
 - Ask: If you cannot move without something to push on, in what sense do you move 'by yourself'?
 - Ask: The floor pushes exactly as hard as you press. Is the floor answering you, or are the two pushes one thing seen from two sides?
@@ -243,7 +243,7 @@ The third law says that a push is not something one thing does to another. A pus
 - *deep:* The table pushes up on one book with 10 newtons and on five books with 50. How does a table 'know' how hard to push? (hint: Think about what a mattress does when a heavier person sits on it, and whether any knowing is needed.)
 - *deep:* If your hand never quite reaches the atoms of the table, have you ever really touched anything? (hint: Decide what you want the word 'touch' to mean, and then check that meaning against what the electrons do.)
 - *big:* You cannot push anything without being pushed back. Is there anything at all that you can do to the world that does nothing to you? (hint: Try looking, listening, speaking and thinking as well as pushing.)
-- *big:* If two things always push each other equally, why do we say that one of them 'did' the pushing? (hint: Look at a sentence such as 'the bat hit the ball' and try saying it the other way round.)
+- *big:* If two things always push each other equally, why do we say that one of them 'did' the pushing? (hint: Look at a sentence such as 'the stick hit the ball' and try saying it the other way round.)
 - *big:* An apple pulls the whole Earth as hard as the Earth pulls the apple. Does that make the apple as important as the Earth? (hint: Separate the size of the pull from the size of what the pull does.)
 - *deep:* Nobody has ever seen a force. We only see things change how they move. So is a force something in the world, or something in our way of describing the world? (hint: Think about whether 'three' is in the world or in our counting.)
 - *deep:* An astronaut floating in the middle of a room, touching nothing, wants to reach the wall. What could she do, and what does that tell you about moving? (hint: List what she has with her that she could push.)
@@ -287,7 +287,7 @@ Unni thought about how the raft had felt, like stepping on a stair that was not 
 
 'So the floor lifts me,' said Unni slowly. That sounded wrong too. The floor had never lifted him while he stood still thinking about rope knots.
 
-'My teacher used to say the floor is the first teacher in a kalari,' said the gurukkal. 'I took it as a saying about respect. Then one day I watched a crow, and I thought it might simply be true.'
+'My teacher used to say the floor is the first teacher in a kalari,' said the gurukkal. 'I took it as a saying about respect. Then one day I watched a crow, and I thought the saying might simply be true.'
 
 She pointed. A crow had landed on a thin branch of the jackfruit tree. The branch bent under them and swayed. After a moment the crow crouched and took off. The branch went down as the crow went up. Then it sprang back, shaking its leaves.
 
@@ -317,7 +317,7 @@ Nobody answered him.
 ## Games
 ### g1 · Partner or Lookalike: a card game of 24 cards (25 min)
 - **rules:** The aim is to match each FORCE card with its true partner, and to spot the lookalikes.; A partner is the push or pull that the second thing puts back on the first. To find it, swap the two names in the sentence.; A lookalike is equal and opposite but acts on the same thing, or on a different pair of things. It is never a partner.; Lay all 24 cards face up in a grid. The backs stay hidden.; Take turns, going clockwise. On your turn, point to a FORCE card and to a PARTNER card that you think goes with it. Say why, by swapping the names.; If any other player disagrees, they say so and give a reason. Then read the back of your partner card aloud.; If you were right, keep both cards. If you were wrong, put the cards back and your turn ends. If a challenger was right to say it was a lookalike, the challenger takes one point.; After two wrong tries on the same FORCE card, read the back of the FORCE card aloud so that the next player can use it.; The game ends when all 10 FORCE cards are matched. The 4 lookalike cards stay in the grid. Read them aloud together and say why each is not a partner.; Each matched pair is 1 point. The player with the most points wins. Tied players share the win.
-- **Printable cards: 24 cards. The front has the push. The back has the answer:** FORCE. The table pushes the book up. (back: Partner: The book pushes the table down.); FORCE. Your back foot pushes the ground backward. (back: Partner: The ground pushes your foot forward.); FORCE. A swimmer's hand pushes the water backward. (back: Partner: The water pushes the swimmer's hand forward.); FORCE. A rocket pushes hot gas out of its back. (back: Partner: The hot gas pushes the rocket forward.); FORCE. The Earth pulls an apple down. (back: Partner: The apple pulls the Earth up.); FORCE. A magnet pulls a steel pin. (back: Partner: The pin pulls the magnet.); FORCE. A bat hits a ball with 500 newtons. (back: Partner: The ball hits the bat with 500 newtons.); FORCE. A crow's feet push the branch down. (back: Partner: The branch pushes the crow's feet up.); FORCE. The wall pushes your hands away. (back: Partner: Your hands push the wall.); FORCE. A balloon pushes air out of its neck. (back: Partner: The air pushes the balloon the other way.); PARTNER? The book pushes the table down. (back: Match: the FORCE card about the table and the book.); PARTNER? The ground pushes your foot forward. (back: Match: the FORCE card about the back foot and the ground.); PARTNER? The water pushes the swimmer's hand forward. (back: Match: the FORCE card about the swimmer's hand and the water.); PARTNER? The hot gas pushes the rocket forward. (back: Match: the FORCE card about the rocket and its gas.); PARTNER? The apple pulls the Earth up. (back: Match: the FORCE card about the apple and the Earth.); PARTNER? The pin pulls the magnet. (back: Match: the FORCE card about the magnet and the pin.); PARTNER? The ball hits the bat with 500 newtons. (back: Match: the FORCE card about the bat and the ball.); PARTNER? The branch pushes the crow's feet up. (back: Match: the FORCE card about the crow and the branch.); PARTNER? Your hands push the wall. (back: Match: the FORCE card about the wall and your hands.); PARTNER? The air pushes the balloon the other way. (back: Match: the FORCE card about the balloon and the air.); PARTNER? The Earth pulls the book down. (back: Lookalike. It is equal and opposite to the table's push, but both forces act on the same thing, the book. It is not a partner of any force card.); PARTNER? The ground holds your whole body up. (back: Lookalike. It is a push on you, not a partner of your foot's push backward. Check which two things each force acts on.); PARTNER? Friction pulls the cart back. (back: Lookalike. It acts on the cart, like the pull on the cart. A partner acts on the other thing.); PARTNER? Gravity pulls the rocket down. (back: Lookalike. It acts on the rocket, as the push of the gas does. The partner of the gas's push acts on the gas.)
+- **Printable cards: 24 cards. The front has the push. The back has the answer:** FORCE. The table pushes the book up. (back: Partner: The book pushes the table down.); FORCE. Your back foot pushes the ground backward. (back: Partner: The ground pushes your foot forward.); FORCE. A swimmer's hand pushes the water backward. (back: Partner: The water pushes the swimmer's hand forward.); FORCE. A rocket pushes hot gas out of its back. (back: Partner: The hot gas pushes the rocket forward.); FORCE. The Earth pulls an apple down. (back: Partner: The apple pulls the Earth up.); FORCE. A magnet pulls a steel pin. (back: Partner: The pin pulls the magnet.); FORCE. A bat hits a ball with 500 newtons. (back: Partner: The ball hits the bat with 500 newtons.); FORCE. A crow's feet push the branch down. (back: Partner: The branch pushes the crow's feet up.); FORCE. The wall pushes your hands away. (back: Partner: Your hands push the wall.); FORCE. A balloon pushes air out of its neck. (back: Partner: The air pushes the balloon the other way.); PARTNER? The book pushes the table down. (back: Match: the FORCE card about the table and the book.); PARTNER? The ground pushes your foot forward. (back: Match: the FORCE card about the back foot and the ground.); PARTNER? The water pushes the swimmer's hand forward. (back: Match: the FORCE card about the swimmer's hand and the water.); PARTNER? The hot gas pushes the rocket forward. (back: Match: the FORCE card about the rocket and its gas.); PARTNER? The apple pulls the Earth up. (back: Match: the FORCE card about the apple and the Earth.); PARTNER? The pin pulls the magnet. (back: Match: the FORCE card about the magnet and the pin.); PARTNER? The ball hits the bat with 500 newtons. (back: Match: the FORCE card about the bat and the ball.); PARTNER? The branch pushes the crow's feet up. (back: Match: the FORCE card about the crow and the branch.); PARTNER? Your hands push the wall. (back: Match: the FORCE card about the wall and your hands.); PARTNER? The air pushes the balloon the other way. (back: Match: the FORCE card about the balloon and the air.); PARTNER? The Earth pulls the book down. (back: Lookalike. It is equal and opposite to the table's push, but both forces act on the same thing, the book. It is not a partner of any force card.); PARTNER? The ground holds your whole body up. (back: Lookalike. It is a push on you, not a partner of your foot's push backward. Check which two things each force acts on.); PARTNER? Friction pulls the cart back. (back: Lookalike. This force acts on the cart, and no FORCE card here shows the cart pulling on the ground. A partner acts on the other thing.); PARTNER? Gravity pulls the rocket down. (back: Lookalike. It acts on the rocket, as the push of the gas does. The partner of the gas's push acts on the gas.)
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 24 cards. Lay them face up in a grid, 10 FORCE cards and 14 PARTNER cards, with the backs hidden. Read two cards together as an example. Say the rule: swap the two names, and the partner is the push back on the first thing.  
   *Parent says:* Every push has one partner. Some cards only look like partners. We will find the real ones.  
@@ -337,7 +337,7 @@ Nobody answered him.
 
 ## Experiments
 ### e1 · The Sliding Seat test: who pushes you when you push? (40 min)
-- **question:** You sit on a towel and push things. Do you slide when you push your own knees, a wall or a light carton, and does a bag of books on your lap change how far you slide?
+- **question:** You sit on a towel and push things. Do you slide when you push your own knees, a wall or a light carton? Does a bag of books on your lap change how far you slide?
 - **predict:** Before each push, guess whether you will slide, which way and how far. Say why you think so.
 - **fair test:** The child, the towel, the floor and the sitting place stay the same. Feet are lifted so they do not touch the floor. The child pushes with both hands and a steady push, gently first and then hard. Each push is tried three times, because one try can be a fluke. The slide is counted in tiles or measured with a tape from the same mark each time.
 - **safety:** Keep the space behind the child clear, with no furniture, stairs or sharp corners. A grown-up stays nearby the whole time. Sit down to start, push steadily, and never run. Keep the floor dry.
@@ -347,7 +347,7 @@ Nobody answered him.
   *Parent does:* Choose a smooth, clear piece of floor with a wall or a heavy cupboard at one end. Clear 3 metres of floor behind the child. Fold a bath towel in four and lay it on the floor with its smooth side down. Mark the starting place with a strip of tape on the floor, level with the child's heels. If the floor is rough and the towel does not slide, sit on a flattened carton or a smooth plastic sheet instead.  
   *Parent says:* We are going to find out what pushes you when you push. A grown-up stays near and the floor behind you must be clear.  
   *Child mode:* Clear the floor behind you. Sit on the towel. Lift your feet off the floor.
-  - Note: On carpet, nothing will slide, so use the carton or the plastic sheet on a hard floor. Check that nothing is behind the child. The child sits down to start and keeps their feet up.
+  - Note: On carpet, nothing will slide, so use the carton or the plastic sheet on a hard floor. A terry towel grips some tiles, and a flattened carton or a smooth plastic sheet often slides better. Check that nothing is behind the child. The child sits down to start and keeps their feet up.
 - **s2 (3 min)**  
   *Parent does:* Ask for four guesses. First, if you push your own knees as hard as you can, will you slide? Second, if you push the wall, will you slide, and which way? Third, will a bag of books on your lap change the slide? Fourth, if you push a light carton, who will move more, you or the carton?  
   *Parent says:* Guess first, and say why. Nobody is right or wrong yet. The floor will tell us.  
@@ -364,7 +364,7 @@ Nobody answered him.
   *Parent says:* What is pushing you backwards? What is it doing that you did not expect?  
   *Child mode:* Push the wall gently and slide back. Then push hard. Do it three times each.
   - Ask: The wall did not move, but you did. Why did you go backwards? (good: The wall pushed me.; The wall pushed back on my hands as hard as I pushed on it.; My push on the wall came back as a push on me.)
-  - Note: Expect about half a tile to a tile for a gentle push and 2 to 3 tiles for a hard push. Your numbers will differ. The harder you push, the harder the wall pushes back.
+  - Note: Expect a few centimetres to about a tile for a gentle push, and a longer slide for a hard push. On a floor that grips, the slide may be tiny. Write it down anyway. Your numbers will differ. The harder you push, the harder the wall pushes back.
 - **s5 (8 min)**  
   *Parent does:* Put a bag of books weighing 3 to 5 kilograms on the child's lap. Push the wall hard, as before, three times. Write the slides and compare with the hard pushes of the last step.  
   *Parent says:* The books make you heavier. Will you slide as far as before? Why do you think so?  
@@ -393,7 +393,7 @@ Nobody answered him.
   *Parent does:* Build two stacks of books about 6 centimetres high and 22 centimetres apart, with the stacks facing each other. Lay the card strip across them, with about 5 centimetres resting on each stack. Stand the ruler upright on the table under the middle of the card. Read the height of the underside of the card in millimetres. This is the starting height with no load.  
   *Parent says:* A table, a shelf and a floor all hold things up. We will watch a thin card do the same thing, so that we can see it bend.  
   *Child mode:* Make two stacks of books. Lay the card across. Stand a ruler under the middle.
-  - Note: If the card sags with no load, use a stiffer card. If the card does not bend at all with four bottles, use a thinner card or move the stacks further apart. If the card folds, move the stacks closer.
+  - Note: A thin cereal-box card is too floppy and would sag to the table, so use corrugated cardboard. If the card sags with no load, use a stiffer card. If the card does not bend at all with four bottles, use a thinner card or move the stacks further apart. If the card folds, move the stacks closer.
 - **e2s2 (3 min)**  
   *Parent does:* Ask for the guess about the sag with one bottle and with four, and the reason. Write both guesses.  
   *Parent says:* Will four bottles bend the card four times as much as one? Guess and say why.  
@@ -447,7 +447,7 @@ Nobody answered him.
   *Parent says:* Did both of you move? Who moved farther? How many times farther?  
   *Child mode:* Push gently. Measure how far each of you slid. Do it three times.
   - Ask: The pushes are equal. So why did the lighter person slide farther? (good: A lighter person is easier to speed up.; The same push makes a small mass speed up more than a big mass.; Equal pushes do not mean equal slides.)
-  - Note: Expect the lighter person to slide about as many times farther as the other is heavier. For example, a child of 25 kilograms and a grown-up of 50 kilograms give a slide about twice as far for the child. The numbers will differ.
+  - Note: Expect the lighter person to slide much farther than the heavier one. Rubbing on the floor shortens both slides. A child of 25 kilograms and a grown-up of 50 kilograms give a child slide about four times as far. The numbers will differ.
 - **a2s3 (5 min)**  
   *Parent does:* Sit back to back instead and push against each other's backs. Notice that it is the same push, and that the slides are the same as before. Say what you have found about each push.  
   *Parent says:* Is anything different when your backs push instead of your hands?  
@@ -509,10 +509,10 @@ Nobody answered him.
   *Child mode:* Find 3 pairs outside. Write both lines for each.
   - Note: Keep the child safe near roads. Walk, do not run.
 - **p1s3 (15 min)**  
-  *Parent does:* Find three pairs in water or air. Try a hand paddling in a bucket, a fan blowing on hair or a balloon letting out air. Write both lines for each.  
+  *Parent does:* Find three pairs in water or air. Try a hand paddling in a bucket, a hand fan waved at your cheek, or a balloon letting out air. Write both lines for each.  
   *Parent says:* What does the water push when your hand pushes it?  
   *Child mode:* Find 3 pairs in water or air. Write both lines for each.
-  - Note: Do not touch a moving fan blade. Only look at what the air does.
+  - Note: Use a hand fan or folded paper, not a ceiling fan or table fan. Notice how the air pushes your cheek, and how your hand feels pushed back.
 - **p1s4 (15 min)**  
   *Parent does:* Think about a game, such as kicking a football, catching a ball or jumping. Find three pairs. Write both lines. Note that the lighter thing moves more.  
   *Parent says:* Who feels the push when you kick a ball?  
@@ -529,7 +529,7 @@ Nobody answered him.
 ## Challenges
 ### ch1 · The paper bridge: carry the most with one sheet (30 min)
 - **problem:** Build a bridge from one A4 sheet that spans a 20 centimetre gap between two stacks of books. It should hold as many small bottles of water as possible. There is more than one good answer.
-- **your turn:** Design your own paper bridge, and say what job it should do, such as holding the most, using the least paper or being the fastest to build. What did your design give up? Is there one best bridge?
+- **your turn:** Design your own paper bridge, and say what job it should do. It could hold the most, use the least paper or be the fastest to build. What did your design give up? Is there one best bridge?
 - **constraints:** Use one sheet of A4 paper. You may fold and cut it. Use no more than 20 centimetres of tape.; The gap between the stacks is 20 centimetres, and the bridge must rest on the stacks only.; Add small 250 millilitre bottles one at a time in the middle, and count until the bridge bends down to the table or collapses.; Test each design three times and write the number.
 - **general:** Pleats like a folded fan make the paper deep from top to bottom, so it bends very little and can push up hard.; A tube of rolled paper is much stiffer than a flat sheet, because the curve stops it from folding.; Folding the edges up like walls makes the sides carry the load.
 - **creative:** A paper truss, made from folded triangles, spreads the load along many short paths.; An arch of paper pushes sideways on the stacks as well as up, so the stacks must be held firm.; Layers of paper in a stack work like a thick plank, which bends less than one thin sheet.
@@ -585,8 +585,8 @@ Nobody answered him.
 12. (truefalse) If you push a wall hard, it pushes back hard. If you push gently, it pushes back gently.  
    **Answer:** True. *Why:* True. The wall's push always matches your push. A wall has no push of its own to give.
 13. (mcq) A book lies on a table. Which force is the partner of the table's push on the book?  
-   Options: Friction on the book / The book's push on the table / The Earth's pull on the book  
-   **Answer:** The Earth's pull on the book. *Why:* The partner of a force acts on the other thing. The book pushes the table down. The Earth's pull acts on the book, so it cannot be the partner of the table's push.
+   Options: Friction on the book / The Earth's pull on the book / The book's push on the table  
+   **Answer:** The book's push on the table. *Why:* The partner of a force acts on the other thing. The book pushes the table down. The Earth's pull acts on the book, so it cannot be the partner of the table's push.
 14. (odd) Which is the odd one out, and why? A swimmer's hands, a bird's wings, a rocket's gas, a parked car.  
    **Answer:** The parked car, because it is not pushing anything backward. The others push water, air or gas backward to move forward.. *Why:* Moving needs pushing something the other way. A parked car is not moving.
 15. (mcq) Why does a balloon that is let go shoot across a room?  
@@ -609,19 +609,19 @@ Nobody answered him.
    **Answer:** A fire hose pushes water out → The water pushes the hose back; A bird's wings push air down → The air pushes the wings up; A tyre pushes the road back → The road pushes the tyre forward; A foot pushes a football → The football pushes the foot back. *Why:* The partner of a push acts on the other thing and points the other way. Swap the two names to find it.
 7. (sort) Sort each pair of forces.  
    **Answer:** The table pushes the book up, and the book pushes the table down → Third-law pair; The table pushes the still book up, and the Earth pulls the book down → Not a pair, though equal and opposite; The Earth pulls an apple, and the apple pulls the Earth → Third-law pair; The floor pushes you up, and gravity pulls you down → Not a pair, though equal and opposite. *Why:* A real pair acts on two different things and is the same kind of force. The table's push and the Earth's pull both act on the book.
-8. (write) A friend says a cart cannot move, because it pulls the bullock back as hard as he pulls it. What do you say?  
+8. (write) Why can a cart move when it pulls the bullock back as hard as he pulls it?  
    **Answer:** The two pulls act on different things, so they do not cancel. To find what the cart does, look only at the forces on the cart. The bullock's pull is bigger than the rubbing at the wheels, so the cart speeds up.. *Why:* A strong answer says that cancelling needs the same thing, and that you look at one thing at a time.
 9. (write) Why can you not walk on smooth ice the way you walk on a road? Use the forces.  
    **Answer:** Walking needs the ground to push your foot forward. On ice, the foot slides back and the ice cannot grip, so the push forward is tiny.. *Why:* A strong answer says that the ground pushes you forward, that it needs grip, and that ice cannot give much.
-10. (draw) Draw a rocket in space. Add an arrow for the push on the gas and one for the push on the rocket. Label each.  
+10. (draw) Draw a rocket in space. Add one arrow for the push on the gas and one for the push on the rocket.  
    **Answer:** A rocket with gas coming out of its back. One arrow on the gas points backward, labelled the rocket pushes the gas. One arrow on the rocket points forward, labelled the gas pushes the rocket. The arrows are the same length.. *Why:* Each force acts on a different thing, and they are equal in size. The gas goes backward and the rocket goes forward.
 11. (perspective) What is a force?  
    **Answer:** Answers vary. A strong answer says that the first is useful for everyday work and the second looks deeper. Science has no final agreed definition of force.. *Why:* Scientists use the word force well, and they cannot yet say what a force is beyond how it behaves.
 12. (mcq) A child of 30 kilograms is in a lift that slows down while going up. The floor pushes with  
    Options: less than 300 newtons / exactly 300 newtons / more than 300 newtons  
    **Answer:** less than 300 newtons. *Why:* When the lift slows, the child still moves up but is being slowed. The floor does not need to push as hard as the weight. The child feels lighter.
-13. (count) A lift floor pushes a 30-kilogram child with 330 newtons. The weight is 300. How many metres per second does the child speed up each second? Divide the extra push by the mass.  
-   **Answer:** 1. *Why:* 30 ÷ 30 = 1. The child speeds up by 1 metre per second in each second while the push is 330 newtons.
+13. (count) A lift floor pushes a 30-kilogram child with 330 newtons; her weight is 300. How much speed does she gain each second?  
+   **Answer:** 1. *Why:* The extra push is 330 − 300 = 30 newtons. 30 ÷ 30 kilograms = 1. She gains 1 metre per second of speed in each second while the push is 330 newtons.
 14. (truefalse) A rocket needs air to push against in order to move.  
    **Answer:** False. *Why:* False. A rocket pushes its own burnt gas backward, and the gas pushes the rocket forward. This works in empty space.
 15. (mcq) Why does a mattress feel softer than a plank?  
@@ -651,7 +651,7 @@ Nobody answered him.
    **Answer:** Floating still, because nothing is being pushed backward. The other three move by pushing something back.. *Why:* Moving needs a push in one direction and a push back in the other.
 10. (write) Describe a test to check that the two forces of a pair are equal. What would you measure?  
    **Answer:** Hook two spring balances or rubber bands together and pull. Read both. They should read the same. Or push a scale against a wall and read the push from the wall.. *Why:* A strong answer measures both forces and compares them, and keeps the test fair by repeating it.
-11. (draw) Draw a graph of books across and the table's push in newtons up. Each book weighs 10 newtons. Show 0 to 5 books.  
+11. (draw) Draw a graph: books across, the table's push in newtons up. Each book weighs 10 newtons. Show 0 to 5 books.  
    **Answer:** A straight line starting at 0 and rising by 10 newtons for each book, reaching 50 at 5 books.. *Why:* The push matches the press, so doubling the books doubles the push. The graph is a straight line through zero.
 12. (perspective) Who really did the jumping?  
    **Answer:** Answers vary. A strong answer says both are true. The legs push the ground and the ground pushes the jumper, so jumping needs the two. The force on the jumper is the ground's push.. *Why:* Neither the jumper nor the ground does it alone. A push needs two things, and each has its own force.
@@ -753,8 +753,8 @@ Nobody answered him.
 - A table holds 7 books. Each book has a mass of 1.2 kilograms, and 1 kilogram weighs about 10 newtons. With how many newtons does the table push up? Then find the push with 3 books. **84 newtons with 7 books, and 36 newtons with 3 books.**. 7 × 1.2 = 8.4 kilograms. 8.4 × 10 = 84 newtons. With 3 books, 3 × 1.2 = 3.6 kilograms and 3.6 × 10 = 36 newtons. (queues `math.fractions.ratio-and-proportion.L4`)
 - A child weighs 300 newtons. Both shoes together touch the floor over 300 square centimetres. A pointed heel of one shoe has an area of 3 square centimetres. If the whole weight is on that heel, how many newtons does each square centimetre carry in the shoes and in the heel? How many times more is the heel? **1 newton for each square centimetre in the shoes, 100 newtons in the heel. The heel carries 100 times as much.**. Shoes: 300 ÷ 300 = 1. Heel: 300 ÷ 3 = 100. 100 ÷ 1 = 100. (queues `math.fractions.ratio-and-proportion.L4`)
 - A child of 30 kilograms stands in a lift. The floor pushes with 330 newtons as the lift starts up. The child's weight is 300 newtons. Find the extra push, and divide it by the mass to find how fast the lift speeds up each second. **The extra push is 30 newtons. The speed-up is 1 metre per second in each second.**. 330 − 300 = 30 newtons. 30 ÷ 30 kilograms = 1. The child's speed grows by 1 metre per second each second. (queues `math.time.duration.L4`)
-- A football of 0.5 kilogram and a leg of 10 kilograms both feel a push of 100 newtons. The speed-up is the force divided by the mass. Find each speed-up in metres per second for each second. How many times bigger is the ball's? **The ball speeds up by 200, and the leg by 10. The ball's is 20 times bigger.**. Ball: 100 ÷ 0.5 = 200. Leg: 100 ÷ 10 = 10. 200 ÷ 10 = 20. (queues `math.fractions.ratio-and-proportion.L4`)
-- Two children sit on towels on smooth ice. One has a mass of 20 kilograms and the other 40 kilograms. They push each other with equal pushes. If the heavier child slides 1 metre, how far does the lighter child slide? How many times farther? **2 metres, which is 2 times as far.**. The same push gives the speed-up in proportion to 1 divided by the mass. The lighter mass is half as big, so its speed-up is twice as big, and the slide is twice as long. (queues `math.fractions.ratio-and-proportion.L4`)
+- A football of 0.5 kilogram and a leg of 10 kilograms both feel a push of 100 newtons. The speed-up is the force divided by the mass. Find each speed-up in metres per second for each second. How many times bigger is the ball's? **The ball gains 200 metres per second each second, and the leg gains 10. The ball's is 20 times bigger.**. Ball: 100 ÷ 0.5 = 200. Leg: 100 ÷ 10 = 10. 200 ÷ 10 = 20. (queues `math.fractions.ratio-and-proportion.L4`)
+- Two children sit on smooth ice and push each other's hands for one second. Their pushes are equal. One has a mass of 20 kilograms and the other 40 kilograms. In that second the heavier child moves 1 metre. How far does the lighter child move? How many times farther? **2 metres, which is 2 times as far.**. The same push gives a speed-up in proportion to 1 divided by the mass. The lighter child's mass is half as big, so the speed-up is twice as big, and in the same second the distance is twice as long. (queues `math.fractions.ratio-and-proportion.L4`)
 
 ## Song
 Grip and Glide (sci.forces.L4): Topic-level song

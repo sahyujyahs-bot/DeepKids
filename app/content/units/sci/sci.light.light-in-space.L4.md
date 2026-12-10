@@ -108,7 +108,7 @@ Now use the rule on real planets. Mercury is the nearest planet to the Sun, at a
 Sunlight also needs time to arrive. Light travels at about 3 lakh kilometres each second, and the solar system is large. Sunlight reaches the Earth about 8 minutes after leaving the Sun. It reaches Jupiter after about 43 minutes, and Neptune after about 4 hours. Reflected light then needs more time to come back to us. So when you look at Jupiter, you are catching sunlight that left the Sun well over an hour ago. Radio signals travel at the same speed as light. This is why nobody can steer a rover on Mars with a joystick.
 - e.g. A radio signal from the Earth to Mars takes between about 3 and 22 minutes. The time depends on where the two planets are in their paths round the Sun.
 - e.g. A command to India's Chandrayaan-3 lander on the Moon arrived in about 1.3 seconds.
-- e.g. The spacecraft Voyager 1, launched in 1977, is now so far away that its radio signals take nearly a whole day to reach the Earth.
+- e.g. The spacecraft Voyager 1, launched in 1977, reached one light-day from the Earth in November 2026, so its radio signals now take a full day to reach us.
 ### Half of every planet and moon is lit and half is dark, all the time · *defined*
 **Definition:** Light travels in straight lines, so the Sun can light only the half of a ball that faces it. The lit half is the day side and the other half is the night side.
 
@@ -121,7 +121,7 @@ When sunlight arrives at a ball, it can reach only the side facing the Sun. Ligh
 
 A world is always half lit. But a watcher sees the whole lit half only when the Sun is behind her. From the side she sees half of the lit half, and from nearly behind she sees a thin curve. These shapes are called phases, and the Moon is the familiar case. Venus goes round the Sun inside the Earth's path. So we sometimes see Venus from the side and sometimes almost from behind. Through a small telescope Venus shows a half shape and a thin crescent, as the Moon does. Jupiter and Saturn go round far outside the Earth's path. We always look at them with the Sun more or less behind us, so they always look nearly full.
 - e.g. Venus as a thin crescent looks much larger in a telescope than Venus when nearly full. The crescent comes when Venus is on our side of the Sun and close to us.
-- e.g. Mercury shows phases too. Mars never shows less than about seven-eighths of its disc lit.
+- e.g. Mercury shows phases too. Mars never shows less than about five-sixths of its disc lit.
 - **Galileo Galilei, in Italy, in 1610:** With one of the first telescopes he watched Venus go through a full set of phases. This could happen only if Venus goes round the Sun, and not round the Earth as most scholars then taught. It also showed plainly that Venus shines by sunlight.
 - **Scholars who kept to the older Earth-centred picture:** Some refused to trust the new telescope, which did give blurred and coloured images. Others accepted the phases and changed to a mixed picture, in which Venus went round the Sun while the Sun went round the Earth. It took further evidence to rule that out.
 ### Each world sends back a different share of the light, and the Moon sends back only about an eighth · *defined*

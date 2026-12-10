@@ -1137,7 +1137,7 @@
      "buy": "b-squared"
     }
    ],
-   "safety": "Dice are small parts that a child under 5 can swallow. Keep them away from younger children and put them away when you finish.",
+   "safety": "Dice are small parts that a child under 5 can swallow. Keep them out of reach of younger children, and store them in a box afterwards.",
    "record": "Write the tally and the total for each sum from 2 to 12. Circle the sum that came most often and the one that came least. Fill in the last two columns from your grid. Write one sentence each for what you think, what you saw and why.",
    "context": "In this experiment you roll two dice 72 times and find that the sums do not come equally often. Then you count the ways each sum can happen, and see why.",
    "setup": [
@@ -1327,7 +1327,7 @@
      "think": "If someone gave you a list and said it came from a coin, how would you check?"
     }
    ],
-   "safety": "Coins and bottle caps are small parts that a child under 5 can swallow. Keep both away from younger children, and put them away after you finish."
+   "safety": "Coins and bottle caps are small parts that a child under 5 can swallow. Keep both out of reach of younger children, and tidy them away after the activity."
   },
   {
    "id": "a2",

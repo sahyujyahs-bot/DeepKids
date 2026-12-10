@@ -121,7 +121,7 @@
    "examples": [
     "A radio signal from the Earth to Mars takes between about 3 and 22 minutes. The time depends on where the two planets are in their paths round the Sun.",
     "A command to India's Chandrayaan-3 lander on the Moon arrived in about 1.3 seconds.",
-    "The spacecraft Voyager 1, launched in 1977, is now so far away that its radio signals take nearly a whole day to reach the Earth."
+    "The spacecraft Voyager 1, launched in 1977, reached one light-day from the Earth in November 2026, so its radio signals now take a full day to reach us."
    ],
    "perspectives": [],
    "one_view": "The speed of light and these distances are measured to great accuracy.",
@@ -150,7 +150,7 @@
    "description": "A world is always half lit. But a watcher sees the whole lit half only when the Sun is behind her. From the side she sees half of the lit half, and from nearly behind she sees a thin curve. These shapes are called phases, and the Moon is the familiar case. Venus goes round the Sun inside the Earth's path. So we sometimes see Venus from the side and sometimes almost from behind. Through a small telescope Venus shows a half shape and a thin crescent, as the Moon does. Jupiter and Saturn go round far outside the Earth's path. We always look at them with the Sun more or less behind us, so they always look nearly full.",
    "examples": [
     "Venus as a thin crescent looks much larger in a telescope than Venus when nearly full. The crescent comes when Venus is on our side of the Sun and close to us.",
-    "Mercury shows phases too. Mars never shows less than about seven-eighths of its disc lit."
+    "Mercury shows phases too. Mars never shows less than about five-sixths of its disc lit."
    ],
    "perspectives": [
     {
@@ -633,18 +633,13 @@
   ]
  },
  "playtest": {
-  "note": "Checked as if done in a city flat at night, or in a windowless bathroom by day. The test needs a room dark enough that a hand is hard to see. In clean air a torch beam is nearly invisible from the side. In a dusty or humid room it shows faintly, and the lesson treats that as a finding about dust, not a failure. The spreading rule was checked by arithmetic: a patch at two steps is twice as wide and twice as tall as at one step. A phone torch works. No laser pointer is used. The lesson says twice that nobody should ever look at the Sun, and no step asks the child to look towards the Sun or to search the daytime sky. The torch is never pointed at eyes. The lesson uses 'heat' throughout. No pointer is made to any other lesson.",
+  "note": "Checked as if done in a city flat at night, or in a windowless bathroom by day. The test needs a room dark enough that a hand is hard to see. In clean air a torch beam is nearly invisible from the side. In a dusty or humid room it shows faintly, and the lesson treats that as a finding about dust, not a failure. The spreading rule was checked by arithmetic: a patch at two steps is twice as wide and twice as tall as at one step. A phone torch works. No laser pointer is used. The lesson says twice that nobody should ever look at the Sun, and no step asks the child to look towards the Sun or to search the daytime sky. The torch is never pointed at eyes. The lesson uses 'heat' throughout. No pointer is made to any other lesson. Fact check 8 Dec 2026: 21 items listed; 5 checked against sources and found fine (Aryabhatiya Gola verses 5 and 37 in Clark's and Shukla's translations, Chandrayaan-3, Juno panels about 9 metres and 400 to 500 watts, Voyager 1 reached one light-day on 18 November 2026); 1 corrected (Mars shows at least about five-sixths lit, not seven-eighths); the Voyager line was updated to 'a full day'. The rest are left for a person to confirm.",
   "main_investigation": "The Ball in the Beam Test: in a dark room a torch is laid on a pile of books so its beam crosses the room and lands on a far wall or out through an open door. The child stands to the side and first predicts and checks whether the beam itself can be seen. Then the child holds, in turn, a white ball, a ball wrapped in a black sock, a ball wrapped in foil and a grey stone at the same spot in the beam, and ranks how bright each looks, three times each. Then the white ball is held at one, two and three steps from the torch, and the width of the torch's patch on a sheet of paper is measured at each distance. Backup if the room cannot be made dark: do the test inside a large cardboard carton with a viewing slit cut in the side. Backup if the torch has a very wide beam: tape a card tube round its front.",
   "verify": [
-   "The Earth catches less than one part in 200 crore of the Sun's light (about 4.5 parts in ten billion, check by arithmetic from the Earth's radius and distance).",
    "Sunlight strength at each planet compared with Earth: Mercury about 6.7 times, Venus about 1.9, Mars about 0.43, Jupiter about 1/27, Saturn about 1/90, Uranus about 1/370, Neptune about 1/900 (check the NASA planetary fact sheets).",
    "Albedos: Moon about 12 per cent, Earth about 30 per cent, Venus about three-quarters, Enceladus about four-fifths or more (check the NASA fact sheets, noting which kind of albedo is quoted).",
-   "Aryabhatiya Gola verses 5 and 37 as paraphrased (check the Shukla and Sarma translation).",
    "Ibn al-Haytham's treatise on the light of the Moon and its argument (check a history of Arabic optics such as A. I. Sabra's work).",
    "Leonardo da Vinci's explanation of earthshine, about 1510, in the Codex Leicester.",
-   "Chandrayaan-3 landed on 23 August 2023, worked for about two Earth weeks and did not wake after the lunar night (check the ISRO mission page).",
-   "Juno's three solar panels are each about 9 metres long and give about 500 watts at Jupiter (check the NASA Juno fact sheet).",
-   "Voyager 1's signals take nearly a whole day to reach Earth in late 2026 (check NASA's live Voyager status page).",
    "Sunlight on a mirror the size of a badminton court pushes with about the weight of a few grains of rice (about 9 millionths of a newton per square metre on a perfect mirror near the Earth, times about 82 square metres, check the arithmetic and the weight of a rice grain).",
    "IKAROS opened a 14-metre sail in 2010 (check the Japan Aerospace Exploration Agency page).",
    "Jupiter gives off nearly twice the energy it receives from the Sun (check a planetary science textbook, figures of about 1.7 are quoted).",

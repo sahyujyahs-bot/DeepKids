@@ -415,7 +415,7 @@ Arputham akka pulled the net tight. Out past the breakwater, the rain was still 
 - **question:** When you roll two dice and add them, the sums run from 2 to 12. Does each sum come equally often?
 - **predict:** Before you roll, guess. Which sum will come most often, and which least? Say why you think so.
 - **fair test:** The same two dice are shaken in a cup and tipped onto the towel each time. A die that lands off the mat is rolled again. We roll 72 times, because 72 divides neatly by 36 and gives enough rolls to see the difference. Every roll is added up and tallied once.
-- **safety:** Dice are small parts that a child under 5 can swallow. Keep them away from younger children and put them away when you finish.
+- **safety:** Dice are small parts that a child under 5 can swallow. Keep them out of reach of younger children, and store them in a box afterwards.
 - **record:** Write the tally and the total for each sum from 2 to 12. Circle the sum that came most often and the one that came least. Fill in the last two columns from your grid. Write one sentence each for what you think, what you saw and why.
 - **results table:** Sum | Tally of rolls | Total rolls | Number of ways to make the sum | Rolls expected out of 72
 - **s1 (3 min)**  
@@ -452,7 +452,7 @@ Arputham akka pulled the net tight. Out past the breakwater, the rain was still 
 
 ## Activities
 ### a1 · Real tosses or made-up tosses? Spot the list a person invented (20 min)
-- **safety:** Coins and bottle caps are small parts that a child under 5 can swallow. Keep both away from younger children, and put them away after you finish.
+- **safety:** Coins and bottle caps are small parts that a child under 5 can swallow. Keep both out of reach of younger children, and tidy them away after the activity.
 - **record:** Write the longest run and the number of switches for each list. Circle which list you think is made up, and say why.
 - **a1s1 (5 min)**  
   *Parent does:* Ask your child to write 40 pretend coin tosses on one strip of paper. Use H for heads and T for tails. Write fast, as if a coin had really been tossed.  

@@ -1,0 +1,25 @@
+{
+ "unit": "sci.forces.normal-force.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.parent",
+   "value": "Expect the lighter person to slide much farther than the heavier one. Rubbing on the floor shortens both slides. A child of 25 kilograms and a grown-up of 50 kilograms give a child slide about four times as far. The numbers will differ."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.1.item",
+   "value": "a strip of corrugated cardboard, 5 centimetres wide and 32 long, cut by a grown-up with the ridges along the strip"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.2.do",
+   "value": "Find three pairs in water or air. Try a hand paddling in a bucket, a hand fan waved at your cheek, or a balloon letting out air. Write both lines for each."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Expect a few centimetres to about a tile for a gentle push, and a longer slide for a hard push. On a floor that grips, the slide may be tiny. Write it down anyway. Your numbers will differ. The harder you push, the harder the wall pushes back."
+  }
+ ]
+}
