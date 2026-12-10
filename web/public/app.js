@@ -13062,6 +13062,24 @@ const STREAMS = [
     about:
       "Watch the Sun, the Moon and the stars with your own eyes and hands, and measure where you are on the Earth.",
   },
+  {
+    k: "research",
+    name: "Research",
+    about:
+      "Ask a question, find out by counting, watching, asking and testing, and write a research paper of your own.",
+  },
+  {
+    k: "words",
+    name: "Dictionaries",
+    about:
+      "Collect words from your home, your family, your friends and many languages, and publish a dictionary of your own.",
+  },
+  {
+    k: "books",
+    name: "Comics and picture books",
+    about:
+      "Tell stories in pictures: a book from one sheet, comic strips, characters, a flip book, and your own comic and picture book.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to

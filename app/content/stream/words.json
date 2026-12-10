@@ -1,0 +1,915 @@
+[
+ {
+  "id": "wordjar",
+  "name": "My word jar",
+  "level": 1,
+  "idea": "Every word you know, you once met for the first time. Collecting new words is how a vocabulary grows.",
+  "need": "a jar or box, slips of paper, a pencil, colours",
+  "about": "There are words all around you that you have heard and never caught. Catch one a day, put it in a jar, and watch the jar fill.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 90,
+   "items": [
+    [
+     "cut",
+     "M62 20H118V28C132 34 132 44 132 52V80H48V52C48 44 48 34 62 28Z"
+    ],
+    [
+     "paper",
+     "M58 44h30v12h-30Z"
+    ],
+    [
+     "soft",
+     "M92 54h30v12h-30Z"
+    ],
+    [
+     "paper",
+     "M66 64h30v12h-30Z"
+    ]
+   ],
+   "text": [
+    [
+     73,
+     54,
+     "moss"
+    ],
+    [
+     107,
+     64,
+     "echo"
+    ],
+    [
+     81,
+     74,
+     "husk"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Listen and look for a word you do not know: in a story, a song, a shop sign, something a grown-up says. Ask what it means."
+   },
+   {
+    "t": "Write the word on a slip. On the back, draw a picture of what it means. Drop the slip in your jar.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M62 20H118V28C132 34 132 44 132 52V80H48V52C48 44 48 34 62 28Z"
+      ],
+      [
+       "paper",
+       "M58 44h30v12h-30Z"
+      ],
+      [
+       "soft",
+       "M92 54h30v12h-30Z"
+      ],
+      [
+       "paper",
+       "M66 64h30v12h-30Z"
+      ]
+     ],
+     "text": [
+      [
+       73,
+       54,
+       "moss"
+      ],
+      [
+       107,
+       64,
+       "echo"
+      ],
+      [
+       81,
+       74,
+       "husk"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Catch one word a day for two weeks, in any language you hear. Write which language each one belongs to."
+   },
+   {
+    "t": "At the end of each week, tip the jar out. Pick three slips without looking and use each word in a sentence aloud.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "My word: ___",
+      "It means: ___",
+      "My sentence: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Sort your slips: words for things, words for doing, words for how something looks or feels. Which pile is the tallest?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "things: ___",
+      "doing: ___",
+      "describing: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Which word do you like the sound of most? Which word was hardest to draw, and why? Are some words easier to remember than others? Give your favourite word to someone as a present: teach it to them.",
+  "topics": [
+   "sci.animal-behaviour",
+   "sci.mind",
+   "sci.community"
+  ],
+  "words": [
+   "talk",
+   "message",
+   "memory",
+   "language"
+  ]
+ },
+ {
+  "id": "homewords",
+  "name": "Picture dictionary of my home",
+  "level": 1,
+  "idea": "The same thing has a different name in each language. A person who knows two names for a thing knows something extra about it.",
+  "need": "paper cut into cards, a pencil, colours, tape, your home",
+  "about": "Most children in India grow up among two, three or four languages. That is a treasure. Make a dictionary of your home that shows every language your family speaks.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 90,
+   "items": [
+    [
+     "paper",
+     "M20 14h60v62h-60Z"
+    ],
+    [
+     "paper",
+     "M100 14h60v62h-60Z"
+    ],
+    [
+     "cut",
+     "M36 30H64V44H36ZM36 44V56M64 44V56"
+    ],
+    [
+     "cut",
+     "M118 38a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+    ]
+   ],
+   "text": [
+    [
+     50,
+     70,
+     "table / mez"
+    ],
+    [
+     130,
+     70,
+     "plate / thali"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Walk through your home and choose ten things: door, pot, window, bed, water, lamp. Draw each one on its own card."
+   },
+   {
+    "t": "Under each picture, write its name in the language you speak most at home."
+   },
+   {
+    "t": "Now add its name in every other language your family knows. Ask parents, grandparents and neighbours. Write each in its own script if someone can show you.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "water",
+      "pani (Hindi)",
+      "neeru (Kannada)",
+      "thanni (Tamil)",
+      "jol (Bengali)"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Tape each card beside the real thing for a week. Say all its names each time you pass."
+   },
+   {
+    "t": "Collect the cards and put them in a pile in the order of the alphabet, by the name you chose first. Clip them together: this is your first dictionary.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "How many things: ___",
+      "How many languages: ___",
+      "The word I learned from someone: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Do any two languages have nearly the same word for one thing? Why might that be? Is there a thing at home that has a name in one language and no name in another? Who in your family knows the most languages?",
+  "topics": [
+   "sci.animal-behaviour",
+   "sci.mind",
+   "sci.community"
+  ],
+  "words": [
+   "talk",
+   "message",
+   "memory",
+   "language"
+  ]
+ },
+ {
+  "id": "abcorder",
+  "name": "Put it in order",
+  "level": 2,
+  "topics": [
+   "math.data",
+   "sci.classification",
+   "math.patterns"
+  ],
+  "words": [
+   "sort",
+   "order",
+   "group"
+  ],
+  "idea": "A dictionary works because everyone agrees on one order. With an order, any word among thousands can be found in seconds.",
+  "need": "your word slips or cards (at least twenty), a table, a printed dictionary of any language, a watch",
+  "about": "A dictionary may hold a hundred thousand words, and you can find any one of them in under a minute. The trick is alphabetical order, and it is a kind of sorting that computers use too.",
+  "cover": {
+   "k": "letters",
+   "rows": [
+    "ant",
+    "bat",
+    "bee",
+    "cat"
+   ]
+  },
+  "steps": [
+   {
+    "t": "Spread twenty word slips on a table. Put together all the words that begin with the same letter. Lay the groups in the order of the alphabet."
+   },
+   {
+    "t": "Inside one group, look at the second letter. Bat comes before bee, because a comes before e. If the second letters match, look at the third.",
+    "pic": {
+     "k": "letters",
+     "rows": [
+      "bat",
+      "bee",
+      "bell",
+      "bird"
+     ]
+    }
+   },
+   {
+    "t": "Race: someone calls a word, and you find its slip. Time it. Then mix the slips up, and race again with no order. What is the difference?"
+   },
+   {
+    "t": "Open a printed dictionary. Look at the two words at the top of a page: the first and last word on that page. They are called guide words.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "page begins: lamp",
+      "page ends: leaf",
+      "Is 'lantern' on this page? Is 'lion'?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Have someone time you finding five words in the printed dictionary. Open near where the letter should be, read the guide words, then go forward or back."
+   }
+  ],
+  "after": "Each time you opened the dictionary near the middle and chose a side, you threw away half the pages. How is that like the game Guess in seven in the Coding stream? Hindi, Tamil, Kannada and Bengali dictionaries have their own orders, built on how each sound is made in the mouth. Find out the order for a script you know."
+ },
+ {
+  "id": "meaning",
+  "name": "What does it mean?",
+  "level": 2,
+  "idea": "A good definition says what kind of thing a word names, and then what makes it different from others of that kind.",
+  "need": "paper, a pencil, ten words you know well, two or three people to play with",
+  "about": "You know what a spoon is. Can you say it so clearly that someone who has never seen one could pick it out? Writing meanings is harder than it looks, and it is the main work of a dictionary maker.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "spoon: a tool for eating,",
+    "with a small bowl on a handle"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Choose an easy word: spoon. Write what it means without using the word itself. Try it before you read on."
+   },
+   {
+    "t": "Use the two-part recipe. First the family: a spoon is a tool for eating. Then the difference: with a small bowl at the end of a handle.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "word: ___",
+      "It is a kind of: ___",
+      "What makes it different: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write meanings for ten words by this recipe: a thing, an animal, a feeling, a doing word, a colour. Which was hardest?"
+   },
+   {
+    "t": "Play the test game. Read a meaning aloud without the word. If the others guess the word at once, the meaning works. If they guess a different word, fix it."
+   },
+   {
+    "t": "Look up three of your words in a printed dictionary. How does their meaning differ from yours? What did they add?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "My meaning: ___",
+      "The dictionary's: ___",
+      "What I would keep from mine: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Try to write the meaning of red for someone who has never seen colour. Try the, or of. Why are the smallest words the hardest? If you look up every word in a meaning, and every word in those meanings, do you ever reach an end?",
+  "topics": [
+   "sci.animal-behaviour",
+   "sci.mind",
+   "sci.community"
+  ],
+  "words": [
+   "talk",
+   "message",
+   "memory",
+   "language"
+  ]
+ },
+ {
+  "id": "manytongues",
+  "name": "One word, many languages",
+  "level": 3,
+  "topics": [
+   "sci.india",
+   "sci.community",
+   "sci.animal-behaviour"
+  ],
+  "words": [
+   "india",
+   "language",
+   "talk"
+  ],
+  "idea": "Languages belong to families, as people do. Words that sound alike in two languages are often a sign that the languages share an ancestor, or that their speakers met and traded.",
+  "need": "a notebook, a pencil, an outline map of India, people who speak different languages (family, neighbours, shopkeepers, friends on the phone)",
+  "about": "India has hundreds of languages, from several great families. Collect one small set of words in as many of them as you can, and let the words show you who is related to whom.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "mother",
+    "maa · amma · aai · ammi · mata"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Choose five everyday words: mother, water, one, two, hand. Draw a table with the words across the top."
+   },
+   {
+    "t": "Ask every person you can for these five words in their language. Write the language, where it is spoken, and the words as they sound.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "language | mother | water | two",
+      "Hindi | maa | pani | do",
+      "Tamil | amma | thanni | irandu",
+      "___ | ___ | ___ | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Aim for at least six languages. Mark on the map where each one is spoken."
+   },
+   {
+    "t": "Look down each column. Circle words that sound alike. Do the languages with alike words sit near each other on the map?"
+   },
+   {
+    "t": "Sort your languages into groups by likeness. Then check: most languages of the north belong to one family, most of the south to another, and languages of the north-east and of Adivasi peoples to others again.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "My group 1: ___",
+      "My group 2: ___",
+      "A language that fits nowhere: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find one word that nearly every language shares. Many words for mother begin with m, all over the world. Why might that be?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "The word nearly all share: ___",
+      "My idea why: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "A language with few speakers is no smaller as a language: each has words for things that others cannot say in one word. Many of India's languages have never been written in a dictionary, and some have only a few hundred speakers left. What is lost when the last speaker of a language dies? Who near you speaks a language that you have never heard?"
+ },
+ {
+  "id": "familywords",
+  "name": "The family dictionary",
+  "level": 3,
+  "topics": [
+   "sci.family",
+   "sci.community",
+   "sci.mind"
+  ],
+  "words": [
+   "family",
+   "memory"
+  ],
+  "idea": "Every family and every place has words that no printed dictionary holds. A dictionary maker's first job is to listen and record them before they are lost.",
+  "need": "a notebook, a pencil, older people in your family or neighbourhood, a phone to record with if they agree",
+  "about": "What does your family call the last bit of rice stuck to the pot? The cousin of a cousin? Your grandmother has words that are in no book. Collect them, as dictionary makers do in the field.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 90,
+   "items": [
+    [
+     "paper",
+     "M30 8h120v76h-120Z"
+    ],
+    [
+     "cut",
+     "M40 24H86"
+    ],
+    [
+     "thin",
+     "M40 36H140M40 46H132M40 56H140"
+    ],
+    [
+     "cut",
+     "M40 70H74"
+    ],
+    [
+     "thin",
+     "M82 70H136"
+    ]
+   ],
+   "text": [
+    [
+     124,
+     22,
+     "word"
+    ],
+    [
+     124,
+     78,
+     "meaning"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Start a list of words that only your family, your street or your town uses: pet names, kitchen words, names of games, words for relatives, jokes that became words."
+   },
+   {
+    "t": "Interview the oldest people you can. Ask: what did you call this when you were small? What words do young people not use any more? Record or write exactly what they say."
+   },
+   {
+    "t": "For each word, make a full entry.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Word: ___",
+      "Meaning: ___",
+      "A sentence someone really said: ___",
+      "Who uses it, and where: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Ask about words for relatives. Many Indian languages have a separate word for a mother's brother and a father's brother, an elder sister and a younger one. List all the ones your family uses.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "mother's brother: ___",
+      "father's sister: ___",
+      "elder brother: ___",
+      "English has one word: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Ask about the tools and work of your grandparents' childhood: farming, weaving, cooking, fishing. Collect the words, and draw the thing each one names."
+   },
+   {
+    "t": "Read your entries back to the people who gave them. Fix what you got wrong. Put the entries in order and add a cover.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M30 8h120v76h-120Z"
+      ],
+      [
+       "cut",
+       "M40 24H86"
+      ],
+      [
+       "thin",
+       "M40 36H140M40 46H132M40 56H140"
+      ],
+      [
+       "cut",
+       "M40 70H74"
+      ],
+      [
+       "thin",
+       "M82 70H136"
+      ]
+     ],
+     "text": [
+      [
+       124,
+       22,
+       "word"
+      ],
+      [
+       124,
+       78,
+       "meaning"
+      ]
+     ]
+    }
+   }
+  ],
+  "after": "Which words surprised you? Which have no match in English? Why do some languages have many words where another has one? When a tool stops being used, what happens to its name? Your notebook may be the only place some of these words are written."
+ },
+ {
+  "id": "genz",
+  "name": "The Gen Z dictionary",
+  "level": 4,
+  "topics": [
+   "sci.me-and-others",
+   "sci.community",
+   "sci.animal-behaviour"
+  ],
+  "words": [
+   "talk",
+   "others",
+   "message"
+  ],
+  "idea": "Language never stops changing. Each generation invents words, and a dictionary maker records how people really speak without judging it.",
+  "need": "a notebook, a pencil, friends and cousins, one or two grown-ups to test your work on",
+  "about": "Rizz. Sus. No cap. Your grandparents had slang of their own, and their grandparents complained about it. Write the dictionary of how you and your friends talk right now, as carefully as any other.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "sus (describing word)",
+    "seeming not to be trusted",
+    "'That offer is sus.'"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "For one week, write down every slang word or phrase you and your friends use, in any language or mix of languages. Include words from games, songs and messages."
+   },
+   {
+    "t": "Write a proper entry for each: the word, what kind of word it is, its meaning in plain language, and a sentence someone really said.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "word: ___ (thing / doing / describing)",
+      "meaning: ___",
+      "heard: '___'",
+      "who says it: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find where each word came from, if you can: a game, a song, a film, another language, a longer word cut short. Mark the ones nobody can trace."
+   },
+   {
+    "t": "Test your meanings on a grown-up. Read an entry, then ask them to use the word in a sentence. If they get it wrong, your meaning needs work."
+   },
+   {
+    "t": "Now interview a parent and a grandparent: what slang did you use at my age? Add a second section for each generation.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "My words: ___",
+      "My parents' words: ___",
+      "My grandparents' words: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Mark each word: still used, fading, or gone. Which of your own words do you think will last ten years?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "still used: ___",
+      "fading: ___",
+      "gone: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Why does each generation make its own words? Who is slang for, and whom does it keep out? Is there a word your group uses that could hurt someone? A dictionary records such words too, and says so. Much slang is born in small communities and spreads without credit: can you trace one word back to the people who made it?"
+ },
+ {
+  "id": "origins",
+  "name": "Where words come from",
+  "level": 4,
+  "topics": [
+   "sci.india",
+   "sci.community",
+   "sci.evolution"
+  ],
+  "words": [
+   "india",
+   "history",
+   "family"
+  ],
+  "idea": "Words travel with traders, sailors, cooks and conquerors. A word's history is called its etymology, and many English words began in Indian languages.",
+  "need": "a notebook, a pencil, a dictionary that gives word origins (a printed one, or a website with a grown-up), a world map",
+  "about": "Shampoo, jungle, bungalow, loot, pyjamas, cheetah, catamaran, mango: all of these went into English from the languages of India. Follow words along their journeys.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "champo (Hindi: press, knead)",
+    "→ shampoo (English)"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Start with these eight: shampoo, jungle, bungalow, loot, pyjamas, cheetah, catamaran, mango. Guess which language each came from before you look."
+   },
+   {
+    "t": "Look up each word's origin and fill in a table.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "word | from | first meant",
+      "shampoo | Hindi champo | to press",
+      "catamaran | Tamil | tied wood",
+      "bungalow | bangla | a Bengal house"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now go the other way. List ten words that Indian languages took from elsewhere: almari and chaabi from Portuguese, kitab from Arabic, station and bus from English. Ask at home for more."
+   },
+   {
+    "t": "Draw each word's journey as an arrow on a world map. Sugar and orange travelled from India through Persia and the Arab lands to Europe. Who carried them?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "sharkara → shakar → sukkar → sugar",
+      "naranga → naranj → orange"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Choose one word you use every day and trace it back as far as you can. Write its story in five lines."
+   }
+  ],
+  "after": "What kind of words travel most: foods, clothes, tools, ideas? What does a borrowed word tell you about who met whom? Many of these words went into English while Britain ruled India. Was that borrowing, or taking? Is any language pure? Should one try to be?"
+ },
+ {
+  "id": "invent",
+  "name": "Invent a word",
+  "level": 5,
+  "idea": "New words are made by a few simple methods: joining, blending, shortening and borrowing. A word becomes real only when other people begin to use it.",
+  "need": "a notebook, a pencil, a few friends or family members willing to try out new words for two weeks",
+  "about": "Is there a word for the smell of the first rain on dry earth? There is: petrichor, made up by two scientists in 1964. Find things that have no name yet, name them, and see whether your words catch on.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "breakfast + lunch = brunch",
+    "web + log = blog"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Collect things that have no name: the feeling when the power comes back, the last person awake in the house, the crumbs at the bottom of a mixture packet. List ten."
+   },
+   {
+    "t": "Learn the four ways words are built, and find two real examples of each.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "join: sun + flower = sunflower",
+      "blend: smoke + fog = smog",
+      "shorten: refrigerator → fridge",
+      "borrow: from another language"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Make a word for each thing on your list, using a different method each time. Say each one aloud: a word that is hard to say will not last."
+   },
+   {
+    "t": "Write a full dictionary entry for your five best words.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "word: ___",
+      "how to say it: ___",
+      "meaning: ___",
+      "made from: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Release them. Use your words in front of family and friends for two weeks without explaining unless asked. Keep a tally of each time someone else uses one."
+   },
+   {
+    "t": "Look at the tally. Which word spread? Which died? What did the winner have that the others did not?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "The word that spread: ___",
+      "The word that died: ___",
+      "Why, I think: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "What makes a new word catch on: a real need, a good sound, a joke, a famous person? Sanskrit, Tamil and German all build long words by joining short ones. Try a three-part word. Scientists must name every newly found species and particle: who should get to choose those names?",
+  "topics": [
+   "sci.animal-behaviour",
+   "sci.mind",
+   "sci.community"
+  ],
+  "words": [
+   "talk",
+   "message",
+   "memory",
+   "language"
+  ]
+ },
+ {
+  "id": "publish",
+  "name": "Publish your dictionary",
+  "level": 5,
+  "topics": [
+   "sci.how-we-know",
+   "sci.community",
+   "sci.making-things"
+  ],
+  "words": [
+   "evidence",
+   "paper",
+   "questioning"
+  ],
+  "idea": "A dictionary describes how people really use words. Its makers collect evidence, decide what goes in, and take care to be fair to every speaker.",
+  "need": "all your entries from the earlier activities, paper, a pencil, a ruler, needle and thread or a stapler, card for the cover",
+  "about": "India's word books go back a long way: the Amarakosha, a Sanskrit word book written in verse so that it could be learned by heart, is more than 1,300 years old. Now edit and bind yours, as a real dictionary with rules of its own.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 90,
+   "items": [
+    [
+     "paper",
+     "M30 8h120v76h-120Z"
+    ],
+    [
+     "cut",
+     "M40 24H86"
+    ],
+    [
+     "thin",
+     "M40 36H140M40 46H132M40 56H140"
+    ],
+    [
+     "cut",
+     "M40 70H74"
+    ],
+    [
+     "thin",
+     "M82 70H136"
+    ]
+   ],
+   "text": [
+    [
+     124,
+     22,
+     "word"
+    ],
+    [
+     124,
+     78,
+     "meaning"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Decide what your dictionary is: family words, slang, invented words, words of your town, or all of them. Give it a title that says so."
+   },
+   {
+    "t": "Set your rule for what goes in. Real dictionary makers ask for evidence: a word goes in when several people have used it, in more than one place, over time. Write your rule on the first page."
+   },
+   {
+    "t": "Edit every entry to one pattern, so that each has the same parts in the same order.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "word (how to say it) kind of word",
+      "1. first meaning  2. second meaning",
+      "'an example someone really said'",
+      "from: where the word came from"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check for fairness. Does any meaning insult a group of people? Is one way of speaking treated as correct and another as wrong? Rewrite so that the entry describes and does not judge.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Judging: 'a wrong way to say ...'",
+      "Describing: 'used in ... by ...'"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Put the entries in order. Add guide words at the top of each page, a list of the people who gave you words, and a short note on how you collected them.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M30 8h120v76h-120Z"
+      ],
+      [
+       "cut",
+       "M40 24H86"
+      ],
+      [
+       "thin",
+       "M40 36H140M40 46H132M40 56H140"
+      ],
+      [
+       "cut",
+       "M40 70H74"
+      ],
+      [
+       "thin",
+       "M82 70H136"
+      ]
+     ],
+     "text": [
+      [
+       124,
+       22,
+       "word"
+      ],
+      [
+       124,
+       78,
+       "meaning"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Bind the pages: fold them inside a card cover and stitch or staple along the fold. Lend your dictionary to three people and ask each to add one word you missed."
+   }
+  ],
+  "after": "Who decides whether something is a real word: a dictionary, a teacher, or the people who use it? For a long time, dictionaries were written by a few men about the language of the powerful. Whose words were left out? What would you need to do to make the next edition better?"
+ }
+]

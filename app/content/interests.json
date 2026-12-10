@@ -361,6 +361,7 @@
    "scientific"
   ],
   "st": [
+   "research",
    "kitchen",
    "nature"
   ]
@@ -372,6 +373,10 @@
    "ancient",
    "empire",
    "harappa"
+  ],
+  "st": [
+   "words",
+   "research"
   ]
  },
  "Society & Rules": {
@@ -385,7 +390,8 @@
    "society"
   ],
   "st": [
-   "systems"
+   "systems",
+   "research"
   ]
  },
  "World Cultures": {
@@ -398,7 +404,8 @@
    "festival"
   ],
   "st": [
-   "kolam"
+   "kolam",
+   "words"
   ]
  },
  "Languages": {
@@ -409,6 +416,7 @@
    "script"
   ],
   "st": [
+   "words",
    "codes"
   ]
  },
@@ -420,7 +428,8 @@
    "election"
   ],
   "st": [
-   "systems"
+   "systems",
+   "research"
   ]
  },
  "Art": {
@@ -441,7 +450,8 @@
   "via": "science",
   "st": [
    "kolam",
-   "shadow"
+   "shadow",
+   "books"
   ]
  },
  "Craft": {
@@ -553,7 +563,11 @@
    "animat",
    "cartoon"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "books",
+   "shadow"
+  ]
  },
  "Coding": {
   "t": [],
@@ -639,7 +653,8 @@
   ],
   "via": "science",
   "st": [
-   "shadow"
+   "shadow",
+   "books"
   ]
  },
  "Magic Tricks": {
@@ -708,7 +723,11 @@
   "a": [
    "quiz"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "research",
+   "words"
+  ]
  },
  "Debates": {
   "t": [
@@ -722,7 +741,10 @@
   "a": [
    "debate"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "research"
+  ]
  },
  "Sports & Movement": {
   "t": [
@@ -847,6 +869,9 @@
   ],
   "w": [
    "why"
+  ],
+  "st": [
+   "research"
   ]
  },
  "Mysteries in Science": {
@@ -862,6 +887,9 @@
   "w": [
    "mystery",
    "unknown"
+  ],
+  "st": [
+   "research"
   ]
  },
  "Comics": {
@@ -869,6 +897,9 @@
   "w": [
    "comic",
    "cartoon"
+  ],
+  "st": [
+   "books"
   ]
  },
  "Fiction": {
@@ -876,6 +907,10 @@
   "w": [
    "story",
    "fiction"
+  ],
+  "st": [
+   "books",
+   "words"
   ]
  },
  "Sci Fi": {
@@ -889,6 +924,9 @@
    "alien",
    "time travel"
   ],
-  "via": "science"
+  "via": "science",
+  "st": [
+   "books"
+  ]
  }
 }

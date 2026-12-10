@@ -1,0 +1,1185 @@
+[
+ {
+  "id": "wonderwall",
+  "name": "My wonder wall",
+  "level": 1,
+  "topics": [
+   "sci.how-we-know"
+  ],
+  "words": [
+   "wonder",
+   "question"
+  ],
+  "idea": "Research begins with a question that you truly want answered. Some questions can be looked up, some can be tested, and some nobody has answered yet.",
+  "need": "small slips of paper or sticky notes, a pencil, a wall, door or the side of a cupboard, tape",
+  "about": "Every researcher starts where you are now: with something they wondered about. Collect your own questions for a week and see what kind of questions they are.",
+  "cover": {
+   "k": "draw",
+   "w": 190,
+   "h": 90,
+   "items": [
+    [
+     "paper",
+     "M14 10h46v30h-46Z"
+    ],
+    [
+     "soft",
+     "M72 10h46v30h-46Z"
+    ],
+    [
+     "paper",
+     "M130 10h46v30h-46Z"
+    ],
+    [
+     "soft",
+     "M14 50h46v30h-46Z"
+    ],
+    [
+     "paper",
+     "M72 50h46v30h-46Z"
+    ],
+    [
+     "soft",
+     "M130 50h46v30h-46Z"
+    ]
+   ],
+   "text": [
+    [
+     37,
+     30,
+     "why?"
+    ],
+    [
+     95,
+     30,
+     "how?"
+    ],
+    [
+     153,
+     30,
+     "what if?"
+    ],
+    [
+     37,
+     70,
+     "who?"
+    ],
+    [
+     95,
+     70,
+     "when?"
+    ],
+    [
+     153,
+     70,
+     "which?"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "For one week, each time you wonder about something, write the question on a slip. One question on each slip. Ask a grown-up to write if you say it aloud.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M14 10h46v30h-46Z"
+      ],
+      [
+       "soft",
+       "M72 10h46v30h-46Z"
+      ],
+      [
+       "paper",
+       "M130 10h46v30h-46Z"
+      ],
+      [
+       "soft",
+       "M14 50h46v30h-46Z"
+      ],
+      [
+       "paper",
+       "M72 50h46v30h-46Z"
+      ],
+      [
+       "soft",
+       "M130 50h46v30h-46Z"
+      ]
+     ],
+     "text": [
+      [
+       37,
+       30,
+       "why?"
+      ],
+      [
+       95,
+       30,
+       "how?"
+      ],
+      [
+       153,
+       30,
+       "what if?"
+      ],
+      [
+       37,
+       70,
+       "who?"
+      ],
+      [
+       95,
+       70,
+       "when?"
+      ],
+      [
+       153,
+       70,
+       "which?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Stick each slip on your wall. Aim for at least ten. No question is too small or too strange."
+   },
+   {
+    "t": "At the end of the week, read every question aloud. Sort the slips into three groups.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I can look this up",
+      "I can test this myself",
+      "Maybe nobody knows yet"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Take one question from the first group. Find the answer by asking two people or looking in a book. Did the two answers agree?"
+   },
+   {
+    "t": "Take one question from the second group. What could you do, watch, count or measure to find the answer? Say your plan aloud.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "My question: ___",
+      "I will find out by ___",
+      "I think the answer is ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Which group had the most questions? Which question do you most want answered? Keep the wall going: a new question can be worth more than an answer. Scientists keep lists of open questions too, and the best ones stay open for years."
+ },
+ {
+  "id": "countchart",
+  "name": "Count and chart",
+  "level": 1,
+  "topics": [
+   "math.data",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "count",
+   "sort"
+  ],
+  "idea": "Counting turns many small answers into one clear picture. A chart lets anyone see the answer at a glance.",
+  "need": "paper, a pencil, colours, the people at home or in your building",
+  "about": "Which fruit does your family like best? You could guess. Or you could ask everyone, count, and know. This is your first piece of real data.",
+  "cover": {
+   "k": "draw",
+   "w": 190,
+   "h": 90,
+   "items": [
+    [
+     "thin",
+     "M20 22H170M20 44H170M20 66H170"
+    ],
+    [
+     "cut",
+     "M90 10V18M96 10V18M102 10V18M108 10V18M86 16L112 12"
+    ],
+    [
+     "cut",
+     "M90 32V40M96 32V40"
+    ],
+    [
+     "cut",
+     "M90 54V62M96 54V62M102 54V62"
+    ]
+   ],
+   "text": [
+    [
+     46,
+     18,
+     "banana"
+    ],
+    [
+     46,
+     40,
+     "guava"
+    ],
+    [
+     46,
+     62,
+     "mango"
+    ],
+    [
+     150,
+     18,
+     "5"
+    ],
+    [
+     150,
+     40,
+     "2"
+    ],
+    [
+     150,
+     62,
+     "3"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose one question with a few possible answers: which fruit do you like best? Which game? Which season? Write the question at the top of a page."
+   },
+   {
+    "t": "Write the possible answers down the side. Ask each person the question, using the same words each time, and draw one short line beside their answer.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 90,
+     "items": [
+      [
+       "thin",
+       "M20 22H170M20 44H170M20 66H170"
+      ],
+      [
+       "cut",
+       "M90 10V18M96 10V18M102 10V18M108 10V18M86 16L112 12"
+      ],
+      [
+       "cut",
+       "M90 32V40M96 32V40"
+      ],
+      [
+       "cut",
+       "M90 54V62M96 54V62M102 54V62"
+      ]
+     ],
+     "text": [
+      [
+       46,
+       18,
+       "banana"
+      ],
+      [
+       46,
+       40,
+       "guava"
+      ],
+      [
+       46,
+       62,
+       "mango"
+      ],
+      [
+       150,
+       18,
+       "5"
+      ],
+      [
+       150,
+       40,
+       "2"
+      ],
+      [
+       150,
+       62,
+       "3"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Count the lines for each answer and write the number at the end of the row. To count fast, make every fifth line cross the four before."
+   },
+   {
+    "t": "Draw a chart: one box coloured for each person, stacked in a tower above each answer.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 90,
+     "items": [
+      [
+       "fill",
+       "M30 20h24v60h-24Z"
+      ],
+      [
+       "soft",
+       "M78 56h24v24h-24Z"
+      ],
+      [
+       "paper",
+       "M126 44h24v36h-24Z"
+      ],
+      [
+       "thin",
+       "M16 80H170"
+      ]
+     ],
+     "text": [
+      [
+       42,
+       90,
+       "banana"
+      ],
+      [
+       90,
+       90,
+       "guava"
+      ],
+      [
+       138,
+       90,
+       "mango"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Show the chart to someone who was not there. Without your help, can they say which answer won, and by how many?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Most people chose ___",
+      "Fewest chose ___",
+      "I asked ___ people"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Would the answer be the same if you asked only children? Only grandparents? If you asked five people, can you say what the whole town likes? How many would be enough? Researchers call the people they ask a sample, and choosing it well is half the work."
+ },
+ {
+  "id": "askfive",
+  "name": "Ask five people",
+  "level": 2,
+  "topics": [
+   "sci.how-we-know",
+   "sci.community"
+  ],
+  "words": [
+   "question",
+   "finding out"
+  ],
+  "idea": "How you ask a question changes the answer you get. A good interviewer asks open questions, listens, and writes down what was really said.",
+  "need": "a notebook, a pencil, five people of different ages who are willing to talk for five minutes",
+  "about": "Some things cannot be measured, only asked: what was school like fifty years ago? What makes a good friend? Find out from people, the way a social scientist does.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 90,
+   "items": [
+    [
+     "cut",
+     "M36 36a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+    ],
+    [
+     "cut",
+     "M116 36a14 14 0 1 0 28 0a14 14 0 1 0 -28 0"
+    ],
+    [
+     "paper",
+     "M70 20H110V40H92L86 48V40H70Z"
+    ],
+    [
+     "thin",
+     "M36 66C40 54 60 54 64 66M116 66C120 54 140 54 144 66"
+    ]
+   ],
+   "text": [
+    [
+     90,
+     34,
+     "why?"
+    ],
+    [
+     50,
+     84,
+     "you ask"
+    ],
+    [
+     130,
+     84,
+     "they tell"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose something you want to understand about people: games children played long ago, what people are afraid of, how people choose what to cook.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I want to understand: ___",
+      "I will ask: ___, ___, ___, ___, ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write three questions. Make them open: a question that begins with how, why or tell me about gets a longer answer than one that can be answered yes or no.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Closed: Did you like school?",
+      "Open: What was your school like?",
+      "Open: Tell me about one day."
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Ask your first person. Before you begin, say what it is for and ask if they are willing. Ask the same three questions of everyone."
+   },
+   {
+    "t": "Listen more than you talk. Write down their own words, not your version. If something surprises you, ask: can you tell me more?"
+   },
+   {
+    "t": "When all five are done, lay the answers side by side. What did several people say? What did only one person say?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Said by many: ___",
+      "Said by one: ___",
+      "What surprised me: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Tell someone what you found in three sentences. Do not use anyone's name unless they said you may."
+   }
+  ],
+  "after": "Did anyone answer differently because of who was asking? Would they tell a stranger the same thing? Why do researchers ask permission, and keep names private? Whose voices did you leave out by choosing these five people?"
+ },
+ {
+  "id": "lookagain",
+  "name": "Look, then look again",
+  "level": 2,
+  "topics": [
+   "sci.how-we-know",
+   "sci.animal-behaviour",
+   "sci.habitats"
+  ],
+  "words": [
+   "looking closely",
+   "observ"
+  ],
+  "idea": "What you see and what you think it means are two different things. A careful record keeps them apart.",
+  "need": "a notebook with a line drawn down the middle of each page, a pencil, a watch, something alive or changing to watch: ants, a bird feeder, a street corner, a puddle drying",
+  "about": "Jane Goodall watched chimpanzees for months before she wrote a word about what they meant. Salim Ali did the same with the birds of India. Practise the hardest skill in research: looking without jumping ahead.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 90,
+   "items": [
+    [
+     "paper",
+     "M30 10h120v70h-120Z"
+    ],
+    [
+     "cut",
+     "M90 10V80"
+    ],
+    [
+     "thin",
+     "M38 34H82M38 46H82M38 58H76M98 34H142M98 46H136"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     24,
+     "I saw"
+    ],
+    [
+     120,
+     24,
+     "I think"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose one thing to watch and one time of day. Sit where you will not disturb it. Watch for ten minutes before you write anything."
+   },
+   {
+    "t": "On the left of the page, write only what you see, hear or count. On the right, write what you think it means.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "I saw: six ants carried white bits",
+      "I think: they are moving eggs",
+      "I saw: the line bent round water",
+      "I think: ants avoid water"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Come back at the same time for five days. Write the date and time on every entry. Draw as well as write."
+   },
+   {
+    "t": "On day five, read the left side only. What happened every day? What happened once?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Every day: ___",
+      "Only once: ___",
+      "Never, though I expected it: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Now read the right side. Which of your ideas still look true? Which did a later day prove wrong? Cross out nothing: a wrong guess is part of the record."
+   }
+  ],
+  "after": "Why does it matter to watch at the same time each day? What might your being there have changed? Choose one idea from the right side and plan how to test it. Goodall's first reports were doubted because she gave the chimpanzees names and wrote of their feelings. Who decides what counts as a proper observation?"
+ },
+ {
+  "id": "fairwrite",
+  "name": "A fair test, written up",
+  "level": 3,
+  "topics": [
+   "sci.how-we-know"
+  ],
+  "words": [
+   "fair test"
+  ],
+  "idea": "A test is only useful to others if they can see exactly what you did. Writing it up in a fixed order lets anyone check it or repeat it.",
+  "need": "three kinds of paper (newspaper, tissue, notebook paper), water, a spoon, a bowl, a ruler, a watch, paper and pencil",
+  "about": "Which paper soaks up the most water? The test takes ten minutes. The real work is writing it so clearly that a stranger could do it again and get the same result.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "Question",
+    "Guess",
+    "What I did",
+    "What happened",
+    "What I think"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Write the question: which of these three papers soaks up the most water? Then write your guess, and one reason for it.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Question: ___",
+      "My guess: ___ because ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Plan a fair test. Change one thing only: the kind of paper. Keep the rest the same: the size of each piece, the amount of water, the time."
+   },
+   {
+    "t": "Do it. Cut three strips of the same size. Dip the end of each in one centimetre of water for one minute. Measure how high the water climbed.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 90,
+     "items": [
+      [
+       "paper",
+       "M30 10h20v60h-20Z"
+      ],
+      [
+       "paper",
+       "M80 10h20v60h-20Z"
+      ],
+      [
+       "paper",
+       "M130 10h20v60h-20Z"
+      ],
+      [
+       "soft",
+       "M30 40h20v30h-20Z"
+      ],
+      [
+       "soft",
+       "M80 22h20v48h-20Z"
+      ],
+      [
+       "soft",
+       "M130 56h20v14h-20Z"
+      ],
+      [
+       "cut",
+       "M16 70H164V84H16Z"
+      ]
+     ],
+     "text": [
+      [
+       40,
+       8,
+       "news"
+      ],
+      [
+       90,
+       8,
+       "tissue"
+      ],
+      [
+       140,
+       8,
+       "note"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Do the whole test three times and write every number in a table. Three tries show whether the first was luck.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "paper | try 1 | try 2 | try 3",
+      "newspaper | ___ | ___ | ___",
+      "tissue | ___ | ___ | ___",
+      "notebook | ___ | ___ | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write what happened, in numbers. Then, separately, write what you think it means and whether your guess was right."
+   },
+   {
+    "t": "Give your page to someone and ask them to repeat the test using only what you wrote. Where did they have to ask you something? Add that to the page."
+   }
+  ],
+  "after": "Did the three tries give the same numbers? If not, why not? What would you change next time? A wrong guess is as useful as a right one, as long as it is written down. Why might a researcher be tempted to leave a wrong guess out?"
+ },
+ {
+  "id": "whosays",
+  "name": "Who says so?",
+  "level": 3,
+  "topics": [
+   "sci.how-we-know"
+  ],
+  "words": [
+   "evidence",
+   "says who"
+  ],
+  "idea": "Not everything written down is true. A source is stronger when it says how it knows, when others can check it, and when it has no reason to mislead.",
+  "need": "one question you care about, three places to look (a book, a person who knows, a website with a grown-up), paper, a pencil",
+  "about": "How long do elephants live? How far away is the Moon? Look in three places and you may get three answers. Learn how researchers decide whom to trust.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 90,
+   "items": [
+    [
+     "paper",
+     "M16 20h40v52h-40Z"
+    ],
+    [
+     "soft",
+     "M70 20h40v52h-40Z"
+    ],
+    [
+     "paper",
+     "M124 20h40v52h-40Z"
+    ],
+    [
+     "thin",
+     "M22 34H50M22 44H50M76 34H104M76 44H104M130 34H158M130 44H158"
+    ]
+   ],
+   "text": [
+    [
+     36,
+     14,
+     "book"
+    ],
+    [
+     90,
+     14,
+     "person"
+    ],
+    [
+     144,
+     14,
+     "website"
+    ],
+    [
+     36,
+     62,
+     "60"
+    ],
+    [
+     90,
+     62,
+     "70"
+    ],
+    [
+     144,
+     62,
+     "48"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose a question with an answer that is a fact, not a taste: how long does an elephant live? How tall is the tallest tree?"
+   },
+   {
+    "t": "Find the answer in three different places. Write each answer exactly, and where it came from.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Source 1: ___ says ___",
+      "Source 2: ___ says ___",
+      "Source 3: ___ says ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Do they agree? If not, look closer. Are they answering the same question? An elephant in a forest and an elephant in a zoo are not the same."
+   },
+   {
+    "t": "For each source, ask four things.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Who wrote or said this?",
+      "How do they know: seen, or copied?",
+      "When? Could it be out of date?",
+      "Do they gain anything if I believe it?"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Give each source one, two or three stars, and write one sentence saying why. Then write your own best answer, and how sure you are."
+   }
+  ],
+  "after": "Was the most confident source the most trustworthy? Why might a website copy a mistake from another website? When ten sources agree, is the answer certainly true? An advertisement, a textbook and a scientist's report all say milk is good for you: which would you check first, and why?"
+ },
+ {
+  "id": "readpaper",
+  "name": "Read a real paper",
+  "level": 4,
+  "topics": [
+   "sci.how-we-know"
+  ],
+  "words": [
+   "scientists",
+   "evidence"
+  ],
+  "idea": "A research paper has the same parts in the same order, all over the world. Once you know the parts, you can find what you need in any paper.",
+  "need": "one paper from Research papers in the Library, a notebook, a pencil, two colours",
+  "about": "Scientists tell each other what they found by writing papers. The Library has real ones, retold on cards. Take one apart to see how it is built, because next you will build your own.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "Title: what was asked",
+    "Method: what they did",
+    "Results: what they found",
+    "Limits: what is still unsure"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Open the Library, choose Research papers, and pick one that interests you. Read all its cards once, straight through."
+   },
+   {
+    "t": "Read again and find each part. Write one sentence for each, in your own words.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "The question: ___",
+      "Who did the work, and where: ___",
+      "What they did: ___",
+      "What they found: ___",
+      "How sure they are: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find one number in the paper. What was counted or measured? How many times, or on how many beings or things?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "The number: ___",
+      "It counts or measures: ___",
+      "How many were studied: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find the limits: what do the researchers say they do not know yet, or could have got wrong? Good papers always say.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "They are sure that ___",
+      "They are not sure that ___",
+      "Next, someone should ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write two questions you would ask the researchers if you met them."
+   },
+   {
+    "t": "Tell someone about the paper in one minute, without looking. If you cannot, read the question and the findings once more."
+   }
+  ],
+  "after": "Why do papers follow one fixed order? Who checks a paper before it is printed? Other scientists do, and it is called peer review. Many papers sit behind a price that most people and many universities cannot pay. Who should be able to read research that public money paid for?"
+ },
+ {
+  "id": "truegraph",
+  "name": "A graph that tells the truth",
+  "level": 4,
+  "topics": [
+   "math.data",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "recording results",
+   "measur"
+  ],
+  "idea": "The same numbers can be drawn to look dramatic or dull. An honest graph starts where it should, labels everything, and shows all the data.",
+  "need": "squared paper, a ruler, a pencil, numbers from something you measured (a plant's height each day, the temperature each morning, your pulse after exercise)",
+  "about": "A graph can show in one second what a table hides. It can also mislead in one second. Learn to draw one honestly, and to catch one that is not.",
+  "cover": {
+   "k": "draw",
+   "w": 190,
+   "h": 90,
+   "items": [
+    [
+     "thin",
+     "M30 10V76H176"
+    ],
+    [
+     "cut",
+     "M40 60L70 52L100 40L130 34L160 20"
+    ],
+    [
+     "dark",
+     "M38 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "dark",
+     "M68 52a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "dark",
+     "M98 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "dark",
+     "M128 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ],
+    [
+     "dark",
+     "M158 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+    ]
+   ],
+   "text": [
+    [
+     104,
+     88,
+     "day"
+    ],
+    [
+     14,
+     44,
+     "cm"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Collect one set of numbers over time: a sprouting moong bean measured each day for a week works well. Put them in a table first.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "day | 1 | 2 | 3 | 4 | 5",
+      "cm | ___ | ___ | ___ | ___ | ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Draw two lines at a square corner. Along the bottom goes what you chose: the day. Up the side goes what you measured: the height. Label both, with units."
+   },
+   {
+    "t": "Mark the side line in equal steps starting from zero. Put a dot for each day's number and join the dots.",
+    "pic": {
+     "k": "draw",
+     "w": 190,
+     "h": 90,
+     "items": [
+      [
+       "thin",
+       "M30 10V76H176"
+      ],
+      [
+       "cut",
+       "M40 60L70 52L100 40L130 34L160 20"
+      ],
+      [
+       "dark",
+       "M38 60a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M68 52a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M98 40a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M128 34a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ],
+      [
+       "dark",
+       "M158 20a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"
+      ]
+     ],
+     "text": [
+      [
+       104,
+       88,
+       "day"
+      ],
+      [
+       14,
+       44,
+       "cm"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now draw the same numbers again, but start the side line at 3 in place of zero, and stretch it tall. Compare the two graphs. Which makes the growth look faster?"
+   },
+   {
+    "t": "Find the average: add all your numbers and divide by how many there are. Does the average describe every day well, or does it hide something?"
+   },
+   {
+    "t": "Hunt for graphs in a newspaper or an advertisement. For each, check three things.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Does the side line start at zero?",
+      "Are both lines labelled, with units?",
+      "Who made it, and what do they want?"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "When is it fair to start a side line above zero? If one day's number is far from the rest, should you leave it out? What would you need to write if you did? Florence Nightingale used a diagram of soldiers' deaths to help change how army hospitals were run. What can a picture do that a report cannot?"
+ },
+ {
+  "id": "paper",
+  "name": "Write your research paper",
+  "level": 5,
+  "topics": [
+   "sci.how-we-know"
+  ],
+  "words": [
+   "fair test",
+   "two ideas"
+  ],
+  "idea": "A research paper answers one question, shows the evidence, and says honestly how sure the answer is. Two pages are enough.",
+  "need": "a question you can answer by testing, counting, watching or asking, one or two weeks, a notebook, paper, a pencil, a ruler",
+  "about": "You have asked, counted, interviewed, watched, tested, checked sources, read a paper and drawn a graph. Put them together and write a real paper of your own, in the six parts every researcher uses.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "1 Title and question",
+    "2 What is already known",
+    "3 What I did",
+    "4 What I found",
+    "5 What it means",
+    "6 Sources and thanks"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Choose a question small enough to answer in two weeks. Not: why do birds sing? But: at what time of morning do the birds outside my window sing most?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Too big: ___",
+      "Small enough: ___",
+      "By: testing, counting, watching, asking"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Find out what is already known. Read or ask in at least two places, and note where each fact came from. Write a short paragraph: what is known, and what you want to add."
+   },
+   {
+    "t": "Plan the method and write it down before you begin: what you will do, how many times, what you will measure, what you will keep the same. Then do the work, and record everything as it happens."
+   },
+   {
+    "t": "Write the results: a table, a graph and two or three sentences that state the numbers. Keep your opinions out of this part.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Table: every number I collected",
+      "Graph: labelled, starting from zero",
+      "In words: what the numbers show"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Write the discussion: what you think the results mean, whether your guess was right, what could have gone wrong, and what you would do next."
+   },
+   {
+    "t": "Add a title that tells the finding, your name and the date, a list of your sources, and thanks to everyone who helped. Read it aloud once and fix what sounds unclear.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Title: says what was found",
+      "By ___, on ___",
+      "Sources: ___",
+      "Thanks to: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Which part was hardest to write: the method or the meaning? Did you find anything you did not expect? What is the one sentence you want a reader to remember? Keep the paper in your Progress folder: it is the best record of how you think."
+ },
+ {
+  "id": "review",
+  "name": "Review, improve and present",
+  "level": 5,
+  "topics": [
+   "sci.how-we-know"
+  ],
+  "words": [
+   "questioning",
+   "evidence"
+  ],
+  "idea": "No researcher works alone. Other people check the work, find its weak spots and make it stronger, and then the work is shared so that others can build on it.",
+  "need": "your research paper, another person who also has a piece of writing or work (a friend, a sibling, a parent), two colours of pen, a place to present",
+  "about": "Before a paper is published, other scientists read it and send back questions. This is peer review. Give a review, receive one, improve your paper, and then present it to an audience.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 90,
+   "items": [
+    [
+     "paper",
+     "M20 14h56v64h-56Z"
+    ],
+    [
+     "paper",
+     "M104 14h56v64h-56Z"
+    ],
+    [
+     "red",
+     "M78 34H102M96 28L102 34L96 40"
+    ],
+    [
+     "red",
+     "M102 58H78M84 52L78 58L84 64"
+    ],
+    [
+     "thin",
+     "M28 28H68M28 40H68M28 52H60M112 28H152M112 40H152M112 52H144"
+    ]
+   ],
+   "text": [
+    [
+     48,
+     90,
+     "mine"
+    ],
+    [
+     132,
+     90,
+     "theirs"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Swap papers with a partner. Read theirs twice: once to understand, once to check."
+   },
+   {
+    "t": "Write your review in three parts. Be kind, be exact, be useful.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "What is clear and strong: ___",
+      "What I did not understand: ___",
+      "One thing to make it better: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Check their evidence. Does the conclusion follow from the numbers? Could something else explain the result? Could you repeat the work from what is written?"
+   },
+   {
+    "t": "Read the review of your own paper. Do not argue yet. Mark each comment: I agree, I disagree, or I need to find out.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Comment: ___",
+      "agree / disagree / need to find out",
+      "What I changed: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Revise your paper. Where you disagree with a comment, say why in one sentence. Thank your reviewer in the paper."
+   },
+   {
+    "t": "Present it: five minutes, standing up, with your graph held high. Say the question, what you did, what you found, and how sure you are. Then take questions.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "1 My question",
+      "2 What I did",
+      "3 What I found",
+      "4 How sure I am"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "How did it feel to have your work questioned? Did the review make the paper better? Which question from the audience could you not answer? That one is the start of your next paper. Add a photo of the finished paper to Progress, so that it is in your portfolio."
+ }
+]
