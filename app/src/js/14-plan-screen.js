@@ -200,30 +200,6 @@ const tdRow = (t) => {
   const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d));
   return `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done " + fmt(t.doneOn || t.date) : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
 };
-// Planner → Get ready for lessons: what to gather and prepare in the next 7 days
-function readyView() {
-  const P = prepAhead(7),
-    open = P.filter((p) => !S.prep[p.id]),
-    got = P.filter((p) => S.prep[p.id]);
-  const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d));
-
-  const byDay = {};
-  open.forEach((p) => (byDay[p.due] = byDay[p.due] || []).push(p));
-  let h = "";
-  h += `<section class="sec"><div class="sech"><h3>Get ready for lessons</h3><span class="pill">${open.length}</span></div><p class="xs muted">Prep and things to gather for the next 7 days of lessons. Ticking here also ticks it on Today.</p>
-    ${
-      open.length
-        ? Object.entries(byDay)
-            .map(
-              ([d, L]) =>
-                `<div class="col" style="gap:8px"><span class="eyebrow">${when(d)}</span>${L.map((p) => `<div class="taskrow"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Done: ${esc(p.task)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(p.task)}</b><p class="xs muted">For ${esc(chT(p.x.u))} · ${esc(SUBJ[p.x.u.subj])}, ${esc(fmt(p.x.date))}${p.late ? " · was due earlier" : ""}</p></div></div>`).join("")}</div>`,
-            )
-            .join("")
-        : `<p class="note">All set for the coming week.</p>`
-    }
-    ${got.length ? `<details><summary class="xs muted">Done (${got.length})</summary><div class="col" style="gap:6px;margin-top:6px">${got.map((p) => `<div class="taskrow done"><button class="ckb" data-act="prep" data-id="${p.id}" aria-label="Undo: ${esc(p.task)}">${icon("check")}</button><div><b>${esc(p.task)}</b></div></div>`).join("")}</div></details>` : ""}</section>`;
-  return h;
-}
 const WORK_TYPES = {
   les: ["Lessons", "📘"],
   proj: ["Projects", "🧩"],
@@ -1454,13 +1430,31 @@ function shopView() {
       `<div class="shoprow ${g.got ? "done" : ""}"><button class="ckb" data-act="shoptick" data-ids="${esc(g.ids.join("~"))}" aria-pressed="${g.got}" aria-label="${g.got ? "Got it" : "Mark as got"}: ${esc(g.name)}">${icon("check")}</button><div><b>${esc(g.name)}</b><p class="xs muted">${fmt(g.first)} · ${esc([...g.lessons].slice(0, 2).join(", "))}${g.lessons.size > 2 ? ` and ${g.lessons.size - 2} more` : ""}</p></div>${g.buy ? `<a class="btn soft xs" href="${esc(g.url || AZ(g.name.replace(/\s*\(.*\)$/, "")))}" target="_blank" rel="noopener">🛒 Shop</a>` : ""}</div>`,
     buy = L.filter((g) => g.buy),
     home = L.filter((g) => !g.buy),
-    left = L.filter((g) => !g.got);
+    left = L.filter((g) => !g.got),
+    kind =
+      ui.shopk === "home" && home.length
+        ? "home"
+        : ui.shopk === "buy" && buy.length
+          ? "buy"
+          : buy.length
+            ? "buy"
+            : "home";
   return `<section class="sec"><p class="sm muted">Everything your lessons need, so you can shop once. Tick what you have; it ticks off in the daily prep too.</p><div class="seg">${shopRanges()
     .map(([k, [n]]) => `<button aria-pressed="${r === k}" data-act="shopr" data-r="${k}">${n}</button>`)
     .join("")}</div></section>
    <section class="sec">${
      L.length
-       ? `${buy.length ? `<h3>To buy · ${buy.filter((g) => !g.got).length} left</h3><div class="card" style="gap:0">${buy.map(row).join("")}</div>` : ""}${home.length ? `<h3>From home · ${home.filter((g) => !g.got).length} left</h3><div class="card" style="gap:0">${home.map(row).join("")}</div>` : ""}
+       ? `<div class="seg">${[
+           ["buy", "To buy", buy],
+           ["home", "From home", home],
+         ]
+           .map(
+             ([k, n, G]) =>
+               `<button aria-pressed="${kind === k}" data-act="shopk" data-k="${k}">${n} · ${G.filter((g) => !g.got).length} left</button>`,
+           )
+           .join(
+             "",
+           )}</div><div class="card" style="gap:0">${(kind === "buy" ? buy : home).map(row).join("") || `<p class="note">Nothing here for ${SHOPR[r][0].toLowerCase()}.</p>`}</div>
    ${left.length ? `<div class="row"><button class="btn sm" data-act="shopcopy" data-r="${r}">Copy the list</button></div><p class="xs muted">Paste it into WhatsApp, BigBasket or Amazon. Each 🛒 opens that item on Amazon, to add to your cart.</p>` : `<p class="sm">You have everything for ${SHOPR[r][0].toLowerCase()}.</p>`}`
        : `<p class="note">Nothing to buy or gather for ${SHOPR[r][0].toLowerCase()}.</p>`
    }</section>`;
@@ -1477,7 +1471,7 @@ function viewPlanner() {
     return head + planPart("cal");
   }
   // Up next: the order of what comes next
-  if (k === "next") return head + planPart("queue") + `<section class="sec">${readyView()}</section>`;
+  if (k === "next") return head + planPart("queue");
   // To finish: one subject filter, then the two lists one after the other
   if (k === "finish") return head + finishView();
   if (k === "refresh")
@@ -1859,6 +1853,11 @@ Object.assign(ACT, {
       (t || document.querySelector(".plangrid .card"))?.scrollIntoView({ block: t ? "center" : "start" });
       t?.focus();
     }, 200);
+  },
+  shopk(b, e, a, k) {
+    ui.shopk = b.dataset.k;
+    sfx("tap");
+    render();
   },
   shopr(b, e, a, k) {
     ui.shopr = b.dataset.r;
