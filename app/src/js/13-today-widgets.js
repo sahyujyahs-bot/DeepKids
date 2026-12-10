@@ -180,20 +180,71 @@ function uwBite() {
   save();
   toast(`${tr.name} is now one of ${S.child || "their"} interests. More like it are on the way.`, 5000);
 }
-// one thing to make by hand, from the Stream: from the streams their interests name (interests.json st) or on their
-// interests' topics, at the child's level or the one below
-function uwMake(day = dayNo) {
+// a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
+const uwTried = (cls, act, body, key) =>
+  `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button><button class="link xs uwno" data-act="triedno" data-k="${esc(key)}">Not for me</button></div>`;
+// the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
+// neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
+function uwMakePool() {
   const maps = intSt().map((x) => ixMap(x.t)),
     lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
-    pool = strmItems().filter(
+    fit = strmItems().filter(
       (B) =>
-        B.level <= lv &&
-        B.level >= lv - 1 &&
+        !triedOut("make:" + B.id) &&
         maps.some((m) => m.st?.includes(strmOf(B).k) || B.topics.some((t) => m.t.includes(t.split(".")[1]))),
-    ),
+    );
+  return (
+    [
+      fit.filter((B) => B.level === lv || B.level === lv - 1),
+      ...[1, 2, 3, 4].map((n) => fit.filter((B) => B.level === lv + n)),
+      fit.filter((B) => B.level < lv - 1),
+    ].find((T) => T.length) || []
+  );
+}
+// one thing to make from Streams, a different one each day; one that was shown and not made can come back
+function uwMake(day = dayNo) {
+  const pool = uwMakePool(),
     B = pool[uwSeed(day) % Math.max(1, pool.length)];
   return B
-    ? `<button class="uw k-project" data-act="strmopen" data-id="${esc(B.id)}"><span class="eyebrow">Make by hand · ${strmOf(B).name}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">${B.steps.length} steps · You need: ${esc(B.need)}</span></button>`
+    ? uwTried(
+        "k-project",
+        `data-act="strmopen" data-id="${esc(B.id)}"`,
+        `<span class="eyebrow">Streams · ${strmOf(B).name}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
+        "make:" + B.id,
+      )
+    : "";
+}
+// interests they might like next: the ones that share a topic or a stream with what they already like, and that have
+// something to make or a lens waiting
+function intSuggest() {
+  const mine = intSt().map((x) => x.t),
+    maps = mine.map(ixMap),
+    near = (m) =>
+      (m.t || []).filter((t) => maps.some((x) => x.t.includes(t))).length +
+      (m.st || []).filter((k) => maps.some((x) => x.st?.includes(k))).length,
+    fresh = (n, m) =>
+      (m.st || []).some((k) => strmAll(k).some((B) => !triedOut("make:" + B.id))) ||
+      lensAll().some((L) => L.for.includes(n) && L.moments.some((mo) => !triedOut(lensKey(L, mo))));
+  return Object.entries(DATA.interests || {})
+    .filter(([n, m]) => !mine.includes(n) && fresh(n, m))
+    .map(([n, m]) => [n, near(m)])
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 4)
+    .map((x) => x[0]);
+}
+// when there is nothing left to make for their interests: a few more interests to add, one tap each
+function uwMore() {
+  if (uwMakePool().length || (uxSt().moreOff || "") > today) return "";
+  const L = intSuggest();
+  return L.length
+    ? `<div class="uw k-prep"><span class="eyebrow">${intSt().length ? "You have made everything here" : "Things to make"}</span><b>What else might ${esc(S.child || "they")} like?</b><span class="row chips">${L.map((n) => `<button class="chip" data-act="intsuggest" data-t="${esc(n)}">${icon("plus")}${esc(n)}</button>`).join("")}</span><button class="link xs uwno" data-act="uwmoreoff">Not now</button></div>`
+    : "";
+}
+// on Today for families who follow a board or the DeepKids track: the same three cards, once they have added interests
+function intToday() {
+  const C = [uwMake(), uwLens(), uwTrivia(), uwMore()].filter(Boolean);
+  return intSt().length && C.length
+    ? `<section class="sec"><h3 class="fs5">From ${esc(S.child || "their")}${S.child ? "'s" : ""} interests</h3><div class="uwlist">${C.join("")}</div></section>`
     : "";
 }
 // one research paper, the closest to their interests; Shuffle moves on to the next
@@ -210,7 +261,7 @@ function uwPlan() {
     .filter((i) => DAYLABEL[i.kind] && !i.done && !seen.has(i.kind) && seen.add(i.kind))
     .map((it) => {
       const [act, label] = itemAction(it, `data-id="${it.id}" data-date="${today}"`);
-      return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title)}</b><span class="xs muted">${esc(label)}</span></button>`;
+      return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title.replace(DAYLABEL[it.kind] + ": ", ""))}</b><span class="xs muted">${esc(label.replace(" the project", ""))}</span></button>`;
     });
 }
 /* Parent prep for Unschooling: what to gather for the two units on the board today and the two tomorrow */
@@ -302,6 +353,7 @@ function uwWidgets(picks, day = dayNo) {
     uwMake(day),
     uwLens(day),
     uwTrivia(day),
+    now && uwMore(),
     now && uwPaper(),
     now && wbCard(),
     ...(now ? uwPlan() : []),
@@ -347,6 +399,17 @@ Object.assign(ACT, {
     sfx("flip");
     render();
     playEnter();
+  },
+  intsuggest(b) {
+    addInterest(b.dataset.t);
+    sfx("win");
+    toast(`${b.dataset.t} added to ${S.child || "their"} interests`, 3500);
+    commit();
+  },
+  uwmoreoff() {
+    uxSt().moreOff = addDays(today, 7);
+    sfx("flip");
+    commit();
   },
   uwno(b) {
     uxNo().push(b.dataset.u);

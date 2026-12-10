@@ -885,6 +885,15 @@ const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
 const strmOf = (B) => STREAMS.find((s) => strmAll(s.k).includes(B));
 // the level whose cards are showing: the one tapped, or else the child's own
+/* What the child has made (a thing from a stream), tried (a lens moment) or played right through (a trivia pack at a
+   level), and what they said is not for them. The keys are "make:<id>", "lens:<lens>:<unit>" and "triv:<pack>". Nobody
+   can see a child fold paper, so a thing counts as made when the family taps "We made this". Until then it can come back. */
+const triedSt = () => (S.tried = S.tried || { done: {}, no: {}, seen: {} });
+const triedDone = (k) => !!triedSt().done[k];
+const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
+// under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
+const triedRow = (k, did) =>
+  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ " : ""}${did}</button>${triedDone(k) ? "" : `<button class="link sm" data-act="triedno" data-k="${esc(k)}">Not for me</button>`}</div>`;
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
@@ -931,7 +940,7 @@ function strmPage(B, o) {
   return `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All ${name.toLowerCase()}</button><h1>${esc(B.name)}</h1><p class="sm muted">${name} · Level ${B.level} · ${n} steps · You need: ${esc(B.need)}</p></section>
    <section class="sec"><div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
-   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p></div>
+   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, "We made this")}</div>
    ${strmIdea(B)}
    <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
 }
@@ -960,7 +969,7 @@ function viewStream() {
      .filter((b) => b.level === lv)
      .map(
        (b) =>
-         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${b.paper ? oriDone(b) : codePic(b.cover, b.name)}<b>${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
+         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${b.paper ? oriDone(b) : codePic(b.cover, b.name)}<b>${triedDone("make:" + b.id) ? "✓ " : ""}${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
      )
      .join("")}</div></section>`;
 }
@@ -986,6 +995,20 @@ Object.assign(ACT, {
   },
   strmopen(b) {
     strmGo(b.dataset.id);
+  },
+  tried(b) {
+    const D = triedSt().done,
+      k = b.dataset.k;
+    if (D[k]) delete D[k];
+    else D[k] = today;
+    sfx(D[k] ? "win" : "flip");
+    commit();
+  },
+  triedno(b) {
+    triedSt().no[b.dataset.k] = today;
+    sfx("flip");
+    toast("Okay, we won't suggest that one again");
+    commit();
   },
   strmback() {
     goBack();

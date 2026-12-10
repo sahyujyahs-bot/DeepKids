@@ -494,7 +494,7 @@ function pageTabs(L, cur, attrs) {
 }
 // Page tabs in groups: G lists [name, [section keys], what it holds]; L is every section as [key, name].
 // A group with more than one section shows a small switch between them under the tabs.
-function groupTabs(G, L, cur, attrs, name = (v, n) => n) {
+function groupTabs(G, L, cur, attrs) {
   const sec = (v) => L.find((x) => x[0] === v),
     mine = G.find((g) => g[1].includes(cur))[1];
   return (
@@ -504,7 +504,7 @@ function groupTabs(G, L, cur, attrs, name = (v, n) => n) {
       attrs,
     ) +
     (mine.length > 1
-      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${name(v, sec(v)[1])}</button>`).join("")}</div>`
+      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${sec(v)[1]}</button>`).join("")}</div>`
       : "")
   );
 }
@@ -9255,7 +9255,7 @@ function fxUnitLinks(u) {
     sec("Going further", [...(L.deep || []), ...same.filter((id) => lv(id) > lv(u.id))], "Goes deeper") +
     sec("Connects to", [...(L.wide || []), ...near], "Connected") +
     (make.length
-      ? `<section class="fxgroup"><h2>Make it with your hands</h2><div class="col">${make.map((B) => `<button class="menurow" data-fx="make" data-id="${esc(B.id)}"><span><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} in the Stream · Level ${B.level} · ${B.steps.length} steps</span></span></button>`).join("")}</div></section>`
+      ? `<section class="fxgroup"><h2>In Streams</h2><div class="col">${make.map((B) => `<button class="menurow" data-fx="make" data-id="${esc(B.id)}"><span><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} in the Stream · Level ${B.level} · ${B.steps.length} steps</span></span></button>`).join("")}</div></section>`
       : "")
   );
 }
@@ -10108,6 +10108,7 @@ Object.assign(ACT, {
    explains it. lenses.json holds them. A lens is the family's when one of their interests names it. */
 const lensAll = () => DATA.lenses || [];
 const lensMine = () => lensAll().filter((L) => intSt().some((x) => L.for.includes(x.t) || ixHas(x.t, L.match)));
+const lensKey = (L, m) => `lens:${L.k}:${m.unit}`;
 // the unit a moment leads to: the child's level, or the nearest one we have
 function lensUnit(m) {
   const lv = S.levels?.[m.unit.split(".")[0]] || 3,
@@ -10121,36 +10122,48 @@ function lensCard(u) {
   for (const L of lensMine()) {
     const m = L.moments.find((x) => u.id.startsWith(x.unit + ".L"));
     if (m)
-      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b><p class="sm">This unit explains why. First, try this: ${esc(m.try)}</p></div>`;
+      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b><p class="sm"><b>Try first:</b> ${esc(m.try)}</p></div>`;
   }
   return "";
 }
 // every lens as a chip, the family's own first
 const lensChips = () =>
   `<span class="eyebrow">Learn through something they love</span><span class="row chips">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))].map((L) => `<button class="chip" data-act="lens" data-k="${L.k}">${esc(L.name)}</button>`).join("")}</span>`;
-// on the Unschooling board: one moment from the family's lenses, a different one each day
+// the family's moments that are neither tried nor turned down
+const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
+// on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
 function uwLens(day = dayNo) {
-  const P = lensMine().flatMap((L) => L.moments.map((m) => [L, m])),
+  const P = lensLeft(),
     [L, m] = P[uwSeed(day) % Math.max(1, P.length)] || [];
   return L
-    ? `<button class="uw k-warm" data-act="lens" data-k="${L.k}"><span class="eyebrow">Learn through ${esc(L.name.toLowerCase())}</span><b>${esc(m.t)}</b><span class="sm muted">${esc(m.see)}</span><span class="xs muted">${L.moments.length} things to notice, each with its unit</span></button>`
+    ? uwTried(
+        "k-warm",
+        `data-act="lens" data-k="${L.k}" data-m="${L.moments.indexOf(m)}"`,
+        `<span class="eyebrow">Learn through ${esc(L.name.toLowerCase())}</span><b>${esc(m.t)}</b><span class="sm muted">${esc(m.see)}</span>`,
+        lensKey(L, m),
+      )
     : "";
 }
-// one lens: each thing to notice, why it happens, something to try, and the unit
+// one lens: each moment is a short card that says what to notice; tapping it opens why, something to try, and the unit
 function lensView() {
-  const L = lensAll().find((x) => x.k === ui.sheet.k);
+  const L = lensAll().find((x) => x.k === ui.sheet.k),
+    M = L.moments.filter((m) => !triedSt().no[lensKey(L, m)]),
+    n = M.filter((m) => triedDone(lensKey(L, m))).length;
   setSheetTitle("Learn through an interest");
-  return `<section class="sec"><span class="eyebrow">Learn through</span><h2>${esc(L.name)}</h2><p class="sm">${esc(L.about)}</p></section>${L.moments
-    .map((m) => {
-      const id = lensUnit(m);
-      return `<section class="card lensmo"><b>${esc(m.t)}</b><p class="sm">${esc(m.see)} ${esc(m.why)}</p><p class="sm"><b>Try:</b> ${esc(m.try)}</p>${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</section>`;
-    })
-    .join("")}`;
+  return `<section class="sec"><span class="eyebrow">Learn through</span><h2>${esc(L.name)}</h2><p class="sm muted">${M.length} things to notice${n ? ` · ${n} tried` : ""}. Tap one to open it.</p></section>${M.map(
+    (m) => {
+      const id = lensUnit(m),
+        k = lensKey(L, m);
+      return `<details class="card lensmo" ${L.moments.indexOf(m) === +ui.sheet.m ? "open" : ""}><summary><b>${triedDone(k) ? "✓ " : ""}${esc(m.t)}</b><span class="sm">${esc(m.see)}</span></summary>
+       <p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p><p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>${triedRow(k, "We tried it")}
+       ${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</details>`;
+    },
+  ).join("")}`;
 }
 Object.assign(ACT, {
   lens(b) {
     sfx("flip");
-    openSheet({ mode: "lens", k: b.dataset.k });
+    openSheet({ mode: "lens", k: b.dataset.k, m: b.dataset.m ?? -1 });
   },
 });
 
@@ -13135,6 +13148,15 @@ const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to
 const strmOf = (B) => STREAMS.find((s) => strmAll(s.k).includes(B));
 // the level whose cards are showing: the one tapped, or else the child's own
+/* What the child has made (a thing from a stream), tried (a lens moment) or played right through (a trivia pack at a
+   level), and what they said is not for them. The keys are "make:<id>", "lens:<lens>:<unit>" and "triv:<pack>". Nobody
+   can see a child fold paper, so a thing counts as made when the family taps "We made this". Until then it can come back. */
+const triedSt = () => (S.tried = S.tried || { done: {}, no: {}, seen: {} });
+const triedDone = (k) => !!triedSt().done[k];
+const triedOut = (k) => !!(triedSt().done[k] || triedSt().no[k]);
+// under a thing to make or a lens moment: the button that says it was done, and the way to say "not for me"
+const triedRow = (k, did) =>
+  `<div class="row triedrow"><button class="btn sm ${triedDone(k) ? "green" : "soft"}" data-act="tried" data-k="${esc(k)}">${triedDone(k) ? "✓ " : ""}${did}</button>${triedDone(k) ? "" : `<button class="link sm" data-act="triedno" data-k="${esc(k)}">Not for me</button>`}</div>`;
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
@@ -13181,7 +13203,7 @@ function strmPage(B, o) {
   return `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All ${name.toLowerCase()}</button><h1>${esc(B.name)}</h1><p class="sm muted">${name} · Level ${B.level} · ${n} steps · You need: ${esc(B.need)}</p></section>
    <section class="sec"><div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
-   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p></div>
+   <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p>${triedRow("make:" + B.id, "We made this")}</div>
    ${strmIdea(B)}
    <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
 }
@@ -13210,7 +13232,7 @@ function viewStream() {
      .filter((b) => b.level === lv)
      .map(
        (b) =>
-         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${b.paper ? oriDone(b) : codePic(b.cover, b.name)}<b>${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
+         `<button class="strmcard" data-act="strmopen" data-id="${esc(b.id)}">${b.paper ? oriDone(b) : codePic(b.cover, b.name)}<b>${triedDone("make:" + b.id) ? "✓ " : ""}${esc(b.name)}</b><span class="sm muted">${b.steps.length} steps · ${esc(b.need)}</span></button>`,
      )
      .join("")}</div></section>`;
 }
@@ -13236,6 +13258,20 @@ Object.assign(ACT, {
   },
   strmopen(b) {
     strmGo(b.dataset.id);
+  },
+  tried(b) {
+    const D = triedSt().done,
+      k = b.dataset.k;
+    if (D[k]) delete D[k];
+    else D[k] = today;
+    sfx(D[k] ? "win" : "flip");
+    commit();
+  },
+  triedno(b) {
+    triedSt().no[b.dataset.k] = today;
+    sfx("flip");
+    toast("Okay, we won't suggest that one again");
+    commit();
   },
   strmback() {
     goBack();
@@ -13263,22 +13299,33 @@ function trivMix(L, R) {
   }
   return A;
 }
-// deal a round: ten of the pack's questions at this level, the choices mixed (True and False keep their order)
+// the questions of a pack at a level that the child has answered (their places in the list)
+const trivSeen = (k, lv) => (triedSt().seen[k + ":" + lv] = triedSt().seen[k + ":" + lv] || []);
+// the level to play a pack at: the child's own, or the next one up that still has questions they have not answered
+const trivLevelFor = (P, lv) =>
+  [lv, lv + 1, lv + 2, lv + 3, lv + 4].find((l) => P.levels[l] && trivSeen(P.k, l).length < P.levels[l].length);
+// deal a round: questions not yet answered come first; ten of the pack's questions at this level, the choices mixed (True and False keep their order)
 function trivStart(k, lv) {
   const R = rng((ui.trivN = (ui.trivN || 0) + 1) * 31 + lv),
-    marked = (opts, a) => opts.map((t, i) => [t, i === a]);
+    marked = (opts, a) => opts.map((t, i) => [t, i === a]),
+    seen = trivSeen(k, lv);
   ui.triv = {
     k,
     lv,
     i: 0,
     pick: null,
     score: 0,
-    qs: trivMix(trivPack(k).levels[lv], R)
+    qs: trivMix(
+      trivPack(k).levels[lv].map((q, n) => [...q, n]),
+      R,
+    )
+      .sort((x, y) => seen.includes(x[5]) - seen.includes(y[5]))
       .slice(0, TRIVROUND)
-      .map(([u, p, opts, a, why]) => ({
+      .map(([u, p, opts, a, why, n]) => ({
         u,
         p,
         why,
+        n,
         opts: opts[0] === "True" ? marked(opts, a) : trivMix(marked(opts, a), R),
       })),
   };
@@ -13305,7 +13352,7 @@ function trivRound() {
     top = `<section class="sec pagetop"><button class="link" data-act="strmback">${icon("back")}All trivia</button><h1>${esc(P.name)}</h1>`;
   if (!q)
     return `${top}<p class="sm muted">Level ${T.lv}</p></section><section class="sec"><div class="card r-you tint"><h2>${T.score} of ${n} right</h2><p>${T.score === n ? "Every one. Try the next level up." : "Each round brings different questions."}</p></div>
-   <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button></div></section>`;
+   <div class="col"><button class="btn" data-act="trivgo" data-k="${T.k}" data-l="${T.lv}">Another round</button><button class="btn soft" data-act="strmback">Back to all trivia</button>${triedSt().no["triv:" + T.k] ? "" : `<button class="link sm" data-act="triedno" data-k="triv:${T.k}">Not for me</button>`}</div></section>`;
   const done = T.pick != null;
   return `${top}<p class="sm muted">Level ${T.lv} · Question ${T.i + 1} of ${n} · ${T.score} right so far</p></section>
    <section class="sec"><div class="card"><b class="h5">${esc(q.p)}</b><div class="col">${q.opts.map(([t, ok], i) => `<button class="btn sm qopt ${!done ? "soft" : ok ? "green" : i === T.pick ? "bad" : "line"}" data-act="trivans" data-c="${i}" ${done ? "disabled" : ""}>${esc(t)}</button>`).join("")}</div>
@@ -13316,17 +13363,27 @@ function trivRound() {
    }</div></section>`;
 }
 const trivView = () => (ui.triv && ui.strmOpen === ui.triv.k ? trivRound() : trivList());
-// on the Unschooling board: a round on something they like (any pack, for a child who likes trivia), with one question to taste
+// on Today: a round on something they like (any pack, for a child who likes trivia), with one question to taste. A pack
+// they have played right through at their level moves up a level, and one with nothing left is not offered
 function uwTrivia(day = dayNo) {
   const maps = intSt().map((x) => ixMap(x.t)),
     all = intSt().some((x) => x.t === "Trivia"),
     lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
     pool = (DATA.trivia || []).filter(
-      (P) => P.levels[lv] && (all || P.topics.some((t) => maps.some((m) => m.t.includes(t)))),
+      (P) =>
+        !triedSt().no["triv:" + P.k] &&
+        trivLevelFor(P, lv) &&
+        (all || P.topics.some((t) => maps.some((m) => m.t.includes(t)))),
     ),
-    P = pool[uwSeed(day) % Math.max(1, pool.length)];
+    P = pool[uwSeed(day) % Math.max(1, pool.length)],
+    l = P && trivLevelFor(P, lv);
   return P
-    ? `<button class="uw k-games" data-act="trivgo" data-k="${P.k}" data-l="${lv}"><span class="eyebrow">Trivia · Level ${lv}</span><b>${esc(P.name)}</b><span class="sm muted">${esc(P.levels[lv][uwSeed(day) % P.levels[lv].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span></button>`
+    ? uwTried(
+        "k-games",
+        `data-act="trivgo" data-k="${P.k}" data-l="${l}"`,
+        `<span class="eyebrow">Trivia · Level ${l}</span><b>${esc(P.name)}</b><span class="sm muted">${esc(P.levels[l][uwSeed(day) % P.levels[l].length][1])}</span><span class="xs muted">${TRIVROUND} questions</span>`,
+        "triv:" + P.k,
+      )
     : "";
 }
 Object.assign(ACT, {
@@ -13342,7 +13399,11 @@ Object.assign(ACT, {
   },
   trivans(b) {
     const T = ui.triv,
-      ok = T.qs[T.i].opts[(T.pick = +b.dataset.c)][1];
+      q = T.qs[T.i],
+      ok = q.opts[(T.pick = +b.dataset.c)][1],
+      seen = trivSeen(T.k, T.lv);
+    if (!seen.includes(q.n)) seen.push(q.n);
+    save();
     T.score += ok ? 1 : 0;
     sfx(ok ? "ok" : "no");
     render();
@@ -13839,20 +13900,71 @@ function uwBite() {
   save();
   toast(`${tr.name} is now one of ${S.child || "their"} interests. More like it are on the way.`, 5000);
 }
-// one thing to make by hand, from the Stream: from the streams their interests name (interests.json st) or on their
-// interests' topics, at the child's level or the one below
-function uwMake(day = dayNo) {
+// a Today card for a thing to make, a lens moment or a trivia round: tap to open it, or say it is not for them
+const uwTried = (cls, act, body, key) =>
+  `<div class="uw uwtried ${cls}"><button class="plain uwopen uwgo" ${act}>${body}</button><button class="link xs uwno" data-act="triedno" data-k="${esc(key)}">Not for me</button></div>`;
+// the things to make that fit their interests (the streams interests.json names in st, or on the interests' topics) and are
+// neither made nor turned down: their level and the one below first, then one level up at a time, then the easier ones
+function uwMakePool() {
   const maps = intSt().map((x) => ixMap(x.t)),
     lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
-    pool = strmItems().filter(
+    fit = strmItems().filter(
       (B) =>
-        B.level <= lv &&
-        B.level >= lv - 1 &&
+        !triedOut("make:" + B.id) &&
         maps.some((m) => m.st?.includes(strmOf(B).k) || B.topics.some((t) => m.t.includes(t.split(".")[1]))),
-    ),
+    );
+  return (
+    [
+      fit.filter((B) => B.level === lv || B.level === lv - 1),
+      ...[1, 2, 3, 4].map((n) => fit.filter((B) => B.level === lv + n)),
+      fit.filter((B) => B.level < lv - 1),
+    ].find((T) => T.length) || []
+  );
+}
+// one thing to make from Streams, a different one each day; one that was shown and not made can come back
+function uwMake(day = dayNo) {
+  const pool = uwMakePool(),
     B = pool[uwSeed(day) % Math.max(1, pool.length)];
   return B
-    ? `<button class="uw k-project" data-act="strmopen" data-id="${esc(B.id)}"><span class="eyebrow">Make by hand · ${strmOf(B).name}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">${B.steps.length} steps · You need: ${esc(B.need)}</span></button>`
+    ? uwTried(
+        "k-project",
+        `data-act="strmopen" data-id="${esc(B.id)}"`,
+        `<span class="eyebrow">Streams · ${strmOf(B).name}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">Level ${B.level} · ${B.steps.length} steps · You need: ${esc(B.need)}</span>`,
+        "make:" + B.id,
+      )
+    : "";
+}
+// interests they might like next: the ones that share a topic or a stream with what they already like, and that have
+// something to make or a lens waiting
+function intSuggest() {
+  const mine = intSt().map((x) => x.t),
+    maps = mine.map(ixMap),
+    near = (m) =>
+      (m.t || []).filter((t) => maps.some((x) => x.t.includes(t))).length +
+      (m.st || []).filter((k) => maps.some((x) => x.st?.includes(k))).length,
+    fresh = (n, m) =>
+      (m.st || []).some((k) => strmAll(k).some((B) => !triedOut("make:" + B.id))) ||
+      lensAll().some((L) => L.for.includes(n) && L.moments.some((mo) => !triedOut(lensKey(L, mo))));
+  return Object.entries(DATA.interests || {})
+    .filter(([n, m]) => !mine.includes(n) && fresh(n, m))
+    .map(([n, m]) => [n, near(m)])
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 4)
+    .map((x) => x[0]);
+}
+// when there is nothing left to make for their interests: a few more interests to add, one tap each
+function uwMore() {
+  if (uwMakePool().length || (uxSt().moreOff || "") > today) return "";
+  const L = intSuggest();
+  return L.length
+    ? `<div class="uw k-prep"><span class="eyebrow">${intSt().length ? "You have made everything here" : "Things to make"}</span><b>What else might ${esc(S.child || "they")} like?</b><span class="row chips">${L.map((n) => `<button class="chip" data-act="intsuggest" data-t="${esc(n)}">${icon("plus")}${esc(n)}</button>`).join("")}</span><button class="link xs uwno" data-act="uwmoreoff">Not now</button></div>`
+    : "";
+}
+// on Today for families who follow a board or the DeepKids track: the same three cards, once they have added interests
+function intToday() {
+  const C = [uwMake(), uwLens(), uwTrivia(), uwMore()].filter(Boolean);
+  return intSt().length && C.length
+    ? `<section class="sec"><h3 class="fs5">From ${esc(S.child || "their")}${S.child ? "'s" : ""} interests</h3><div class="uwlist">${C.join("")}</div></section>`
     : "";
 }
 // one research paper, the closest to their interests; Shuffle moves on to the next
@@ -13869,7 +13981,7 @@ function uwPlan() {
     .filter((i) => DAYLABEL[i.kind] && !i.done && !seen.has(i.kind) && seen.add(i.kind))
     .map((it) => {
       const [act, label] = itemAction(it, `data-id="${it.id}" data-date="${today}"`);
-      return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title)}</b><span class="xs muted">${esc(label)}</span></button>`;
+      return `<button class="uw uw-plan k-${it.kind}" ${act}><span class="eyebrow">${DAYLABEL[it.kind]}</span><b>${esc(it.title.replace(DAYLABEL[it.kind] + ": ", ""))}</b><span class="xs muted">${esc(label.replace(" the project", ""))}</span></button>`;
     });
 }
 /* Parent prep for Unschooling: what to gather for the two units on the board today and the two tomorrow */
@@ -13961,6 +14073,7 @@ function uwWidgets(picks, day = dayNo) {
     uwMake(day),
     uwLens(day),
     uwTrivia(day),
+    now && uwMore(),
     now && uwPaper(),
     now && wbCard(),
     ...(now ? uwPlan() : []),
@@ -14006,6 +14119,17 @@ Object.assign(ACT, {
     sfx("flip");
     render();
     playEnter();
+  },
+  intsuggest(b) {
+    addInterest(b.dataset.t);
+    sfx("win");
+    toast(`${b.dataset.t} added to ${S.child || "their"} interests`, 3500);
+    commit();
+  },
+  uwmoreoff() {
+    uxSt().moreOff = addDays(today, 7);
+    sfx("flip");
+    commit();
   },
   uwno(b) {
     uxNo().push(b.dataset.u);
@@ -14749,6 +14873,8 @@ function viewToday() {
     h += `<button class="nudge" data-act="parent">${youBlob("", "happy", 'width="36" height="36"')}<span>${pname() ? "Set your wake-up and prep times" : "Tell us your name and wake-up time"}</span>${icon("next")}</button>`;
   if (paceNudgeDue() && !S.unschool)
     h += `<button class="nudge" data-act="pacenudge">${youBlob("", "happy", 'width="36" height="36"')}<span>Your plan uses the standard settings. Choose your days, hours and classes</span>${icon("next")}</button>`;
+  else if (S.setup && !intSt().length)
+    h += `<button class="nudge" data-act="uwint">${youBlob("", "happy", 'width="36" height="36"')}<span>Add what ${esc(S.child || "your child")} loves, to get things to make and trivia</span>${icon("next")}</button>`;
   if (S.unschool) return h + unschoolToday();
   if (ui.tday && ui.tday !== today) return h + otherDay(ui.tday);
   h += lessonLinkCard() + findBar() + readyCard() + (wbToday() ? `<section class="sec">${wbCard()}</section>` : "");
@@ -14759,6 +14885,7 @@ function viewToday() {
   if (real.length) h += `<div class="tt compact daydrag">${real.map((i) => tRow(i, today, f)).join("")}</div>`;
   h += `</section>${real.some((i) => !i.done) ? "" : fxTodayTop(!window.FXANIMED)}`; // "Continue learning" only comes once everything planned is done
   window.FXANIMED = 1;
+  h += intToday();
   h += `<button class="morebtn" data-act="moresheet">${icon("grid")}<span>More for today</span><span class="xs muted">quiz, photos, jokes, games, your reading</span></button></div>`;
   return h;
 }
@@ -22242,8 +22369,8 @@ function scrollBack(root, snap) {
 }
 const SEGS = {
   week: [
-    ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
     ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
+    ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
     [
       "next",
       "Up next",
@@ -22276,7 +22403,8 @@ const SEGS = {
 };
 // Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
 const PLANTABS = [
-  ["Calendar", ["cal", "days"], "Your month and each day, and where you add things"],
+  ["Planner", ["days"], "Tell DeepKids your plans, and see your classes and to-dos"],
+  ["Calendar", ["cal"], "Your month and each day, and where you add things"],
   ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
   ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
   ["Settings", ["family"], "Subjects, days, timings and your plan's settings"],
@@ -22290,7 +22418,12 @@ function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
   if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  return groupTabs(PLANTABS, SEGS.week, cur, attrs, (v, n) => (S.unschool && v === "cal" ? "Each day" : n));
+  return groupTabs(
+    PLANTABS.map((g) => (S.unschool && g[1][0] === "cal" ? ["Each day", g[1], g[2]] : g)),
+    SEGS.week,
+    cur,
+    attrs,
+  );
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({

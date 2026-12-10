@@ -232,7 +232,7 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
     "an Unschooling child who likes origami gets a thing to make on the board",
     await p.evaluate(() => {
       addInterest("Origami");
-      return /Make by hand/.test(uwMake());
+      return /Streams · /.test(uwMake());
     }),
   );
   // interest lenses: a child who likes badminton sees it on the board, on its own page, and at the top of the matching unit
@@ -250,7 +250,13 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   await p.waitForTimeout(300);
   check("the badminton page lists its moments", (await p.$$("#sheetBody .lensmo")).length >= 10);
   if (SHOTS) await p.screenshot({ path: SHOTS + "/lens-page.png" });
-  await p.click("#sheetBody .lensmo .menurow");
+  check(
+    "each moment starts closed, as a short card",
+    await p.$$eval("#sheetBody .lensmo", (L) => L.every((d) => !d.open)),
+  );
+  await p.click("#sheetBody .lensmo summary");
+  await p.waitForTimeout(150);
+  await p.click("#sheetBody .lensmo[open] .menurow");
   await p.waitForTimeout(900);
   check(
     "a moment opens its unit, and the unit starts with the moment",
@@ -315,6 +321,67 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
     await p.evaluate(() => {
       addInterest("Trivia");
       return /Trivia · Level/.test(uwTrivia());
+    }),
+  );
+  // what is made, tried or turned down is remembered, and Today moves on
+  const mem = await p.evaluate(() => {
+    S.tried = { done: {}, no: {}, seen: {} };
+    S.interests = [];
+    addInterest("Origami");
+    const lv = S.levels.sci,
+      first = uwMakePool().map((B) => B.id);
+    first.forEach((id, i) => (i % 2 ? (S.tried.done["make:" + id] = today) : (S.tried.no["make:" + id] = today)));
+    const next = uwMakePool();
+    strmItems().forEach((B) => (S.tried.done["make:" + B.id] = today));
+    return {
+      firstLevels:
+        first.length && first.every((id) => [lv, lv - 1].includes(strmItems().find((B) => B.id === id).level)),
+      moved: next.length && next.every((B) => B.level === lv + 1 && !first.includes(B.id)),
+      gone: uwMake() === "",
+      more: /What else might/.test(uwMore()) && intSuggest().length > 0,
+    };
+  });
+  check("the Streams card starts at the child's level and the one below", mem.firstLevels);
+  check("things made or marked Not for me are not offered again, and the next level comes", mem.moved);
+  check("when everything is made the card goes, and more interests are suggested", mem.gone && mem.more);
+  const triv = await p.evaluate(() => {
+    S.tried = { done: {}, no: {}, seen: {} };
+    const P = trivPack("animals");
+    trivStart("animals", 3);
+    const a = ui.triv.qs.map((q) => q.n);
+    S.tried.seen["animals:3"] = a.slice();
+    trivStart("animals", 3);
+    const fresh = ui.triv.qs.every((q) => !a.includes(q.n));
+    S.tried.seen["animals:3"] = P.levels[3].map((_, n) => n);
+    return { fresh, up: trivLevelFor(P, 3) };
+  });
+  check(
+    "a new trivia round brings questions not yet answered, and a finished level moves up",
+    triv.fresh && triv.up === 4,
+  );
+  await p.evaluate(() => {
+    S.tried = { done: {}, no: {}, seen: {} };
+    strmGo("pinhole");
+  });
+  await p.waitForTimeout(200);
+  await p.click('#main [data-act="tried"]');
+  await p.waitForTimeout(200);
+  check(
+    "We made this marks a thing as made",
+    (await p.evaluate(() => triedDone("make:pinhole"))) && /✓/.test(await p.textContent('#main [data-act="tried"]')),
+  );
+  check(
+    "a family on a board sees the cards on Today once they have interests",
+    await p.evaluate(() => {
+      S.tried = { done: {}, no: {}, seen: {} };
+      const was = S.unschool;
+      S.unschool = false;
+      tab = "today";
+      ui.strmOpen = ui.strm = null;
+      render();
+      const ok = /From Liri's interests/.test(document.getElementById("main").textContent);
+      S.unschool = was;
+      return ok;
     }),
   );
   check("no errors on the page" + (errs.length ? ": " + errs.join(" | ") : ""), !errs.length);

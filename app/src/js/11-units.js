@@ -1737,7 +1737,7 @@ function fxUnitLinks(u) {
     sec("Going further", [...(L.deep || []), ...same.filter((id) => lv(id) > lv(u.id))], "Goes deeper") +
     sec("Connects to", [...(L.wide || []), ...near], "Connected") +
     (make.length
-      ? `<section class="fxgroup"><h2>Make it with your hands</h2><div class="col">${make.map((B) => `<button class="menurow" data-fx="make" data-id="${esc(B.id)}"><span><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} in the Stream · Level ${B.level} · ${B.steps.length} steps</span></span></button>`).join("")}</div></section>`
+      ? `<section class="fxgroup"><h2>In Streams</h2><div class="col">${make.map((B) => `<button class="menurow" data-fx="make" data-id="${esc(B.id)}"><span><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} in the Stream · Level ${B.level} · ${B.steps.length} steps</span></span></button>`).join("")}</div></section>`
       : "")
   );
 }

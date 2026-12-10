@@ -26,8 +26,8 @@ function scrollBack(root, snap) {
 }
 const SEGS = {
   week: [
-    ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
     ["days", "Planner", "Tell DeepKids your plans, answer its questions, and see your classes and to-dos."],
+    ["cal", "Calendar", "Your plan by day, week, month or year, and where you add classes, trips and to-dos."],
     [
       "next",
       "Up next",
@@ -60,7 +60,8 @@ const SEGS = {
 };
 // Plan shows four tabs. A tab that holds more than one section has a small switch between them under the tabs.
 const PLANTABS = [
-  ["Calendar", ["cal", "days"], "Your month and each day, and where you add things"],
+  ["Planner", ["days"], "Tell DeepKids your plans, and see your classes and to-dos"],
+  ["Calendar", ["cal"], "Your month and each day, and where you add things"],
   ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
   ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
   ["Settings", ["family"], "Subjects, days, timings and your plan's settings"],
@@ -74,7 +75,12 @@ function segBar(k) {
   const cur = seg(k),
     attrs = (v) => `data-act="seg" data-k="${k}" data-v="${v}"`;
   if (k !== "week") return pageTabs(SEGS[k], cur, attrs);
-  return groupTabs(PLANTABS, SEGS.week, cur, attrs, (v, n) => (S.unschool && v === "cal" ? "Each day" : n));
+  return groupTabs(
+    PLANTABS.map((g) => (S.unschool && g[1][0] === "cal" ? ["Each day", g[1], g[2]] : g)),
+    SEGS.week,
+    cur,
+    attrs,
+  );
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({

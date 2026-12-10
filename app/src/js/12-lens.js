@@ -2,6 +2,7 @@
    explains it. lenses.json holds them. A lens is the family's when one of their interests names it. */
 const lensAll = () => DATA.lenses || [];
 const lensMine = () => lensAll().filter((L) => intSt().some((x) => L.for.includes(x.t) || ixHas(x.t, L.match)));
+const lensKey = (L, m) => `lens:${L.k}:${m.unit}`;
 // the unit a moment leads to: the child's level, or the nearest one we have
 function lensUnit(m) {
   const lv = S.levels?.[m.unit.split(".")[0]] || 3,
@@ -15,35 +16,47 @@ function lensCard(u) {
   for (const L of lensMine()) {
     const m = L.moments.find((x) => u.id.startsWith(x.unit + ".L"));
     if (m)
-      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b><p class="sm">This unit explains why. First, try this: ${esc(m.try)}</p></div>`;
+      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b><p class="sm"><b>Try first:</b> ${esc(m.try)}</p></div>`;
   }
   return "";
 }
 // every lens as a chip, the family's own first
 const lensChips = () =>
   `<span class="eyebrow">Learn through something they love</span><span class="row chips">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))].map((L) => `<button class="chip" data-act="lens" data-k="${L.k}">${esc(L.name)}</button>`).join("")}</span>`;
-// on the Unschooling board: one moment from the family's lenses, a different one each day
+// the family's moments that are neither tried nor turned down
+const lensLeft = () => lensMine().flatMap((L) => L.moments.filter((m) => !triedOut(lensKey(L, m))).map((m) => [L, m]));
+// on Today: one moment from the family's lenses, a different one each day; it opens the lens at that moment
 function uwLens(day = dayNo) {
-  const P = lensMine().flatMap((L) => L.moments.map((m) => [L, m])),
+  const P = lensLeft(),
     [L, m] = P[uwSeed(day) % Math.max(1, P.length)] || [];
   return L
-    ? `<button class="uw k-warm" data-act="lens" data-k="${L.k}"><span class="eyebrow">Learn through ${esc(L.name.toLowerCase())}</span><b>${esc(m.t)}</b><span class="sm muted">${esc(m.see)}</span><span class="xs muted">${L.moments.length} things to notice, each with its unit</span></button>`
+    ? uwTried(
+        "k-warm",
+        `data-act="lens" data-k="${L.k}" data-m="${L.moments.indexOf(m)}"`,
+        `<span class="eyebrow">Learn through ${esc(L.name.toLowerCase())}</span><b>${esc(m.t)}</b><span class="sm muted">${esc(m.see)}</span>`,
+        lensKey(L, m),
+      )
     : "";
 }
-// one lens: each thing to notice, why it happens, something to try, and the unit
+// one lens: each moment is a short card that says what to notice; tapping it opens why, something to try, and the unit
 function lensView() {
-  const L = lensAll().find((x) => x.k === ui.sheet.k);
+  const L = lensAll().find((x) => x.k === ui.sheet.k),
+    M = L.moments.filter((m) => !triedSt().no[lensKey(L, m)]),
+    n = M.filter((m) => triedDone(lensKey(L, m))).length;
   setSheetTitle("Learn through an interest");
-  return `<section class="sec"><span class="eyebrow">Learn through</span><h2>${esc(L.name)}</h2><p class="sm">${esc(L.about)}</p></section>${L.moments
-    .map((m) => {
-      const id = lensUnit(m);
-      return `<section class="card lensmo"><b>${esc(m.t)}</b><p class="sm">${esc(m.see)} ${esc(m.why)}</p><p class="sm"><b>Try:</b> ${esc(m.try)}</p>${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</section>`;
-    })
-    .join("")}`;
+  return `<section class="sec"><span class="eyebrow">Learn through</span><h2>${esc(L.name)}</h2><p class="sm muted">${M.length} things to notice${n ? ` · ${n} tried` : ""}. Tap one to open it.</p></section>${M.map(
+    (m) => {
+      const id = lensUnit(m),
+        k = lensKey(L, m);
+      return `<details class="card lensmo" ${L.moments.indexOf(m) === +ui.sheet.m ? "open" : ""}><summary><b>${triedDone(k) ? "✓ " : ""}${esc(m.t)}</b><span class="sm">${esc(m.see)}</span></summary>
+       <p class="sm"><span class="eyebrow">Why</span>${esc(m.why)}</p><p class="sm"><span class="eyebrow">Try</span>${esc(m.try)}</p>${triedRow(k, "We tried it")}
+       ${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</details>`;
+    },
+  ).join("")}`;
 }
 Object.assign(ACT, {
   lens(b) {
     sfx("flip");
-    openSheet({ mode: "lens", k: b.dataset.k });
+    openSheet({ mode: "lens", k: b.dataset.k, m: b.dataset.m ?? -1 });
   },
 });

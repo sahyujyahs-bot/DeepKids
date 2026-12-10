@@ -8657,6 +8657,27 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   width: 100%;
   text-align: left;
 }
+.uwtried {
+  padding: 0;
+  gap: 0;
+}
+.uwgo {
+  gap: 6px;
+  padding: 14px 14px 6px;
+}
+.triedrow {
+  align-items: center;
+  gap: 14px;
+}
+.lensmo summary {
+  display: grid;
+  gap: 4px;
+  cursor: pointer;
+  list-style: none;
+}
+.lensmo .eyebrow {
+  display: block;
+}
 .uwno {
   justify-self: end;
   padding: 0 14px 10px;

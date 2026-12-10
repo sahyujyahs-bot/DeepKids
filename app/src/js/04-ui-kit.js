@@ -253,7 +253,7 @@ function pageTabs(L, cur, attrs) {
 }
 // Page tabs in groups: G lists [name, [section keys], what it holds]; L is every section as [key, name].
 // A group with more than one section shows a small switch between them under the tabs.
-function groupTabs(G, L, cur, attrs, name = (v, n) => n) {
+function groupTabs(G, L, cur, attrs) {
   const sec = (v) => L.find((x) => x[0] === v),
     mine = G.find((g) => g[1].includes(cur))[1];
   return (
@@ -263,7 +263,7 @@ function groupTabs(G, L, cur, attrs, name = (v, n) => n) {
       attrs,
     ) +
     (mine.length > 1
-      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${name(v, sec(v)[1])}</button>`).join("")}</div>`
+      ? `<div class="seg">${mine.map((v) => `<button aria-pressed="${cur === v}" ${attrs(v)}>${sec(v)[1]}</button>`).join("")}</div>`
       : "")
   );
 }
