@@ -654,7 +654,2377 @@
    "A phone chip holds 'several billion' transistors (check a recent phone chip maker's published count)."
   ],
   "flashcard_words": [
-   "switch", "circuit", "open switch", "closed switch", "contact", "conductor", "insulator", "voltage", "volt", "spark", "arc", "tarnish", "contact resistance", "spring", "sensor", "tilt switch", "reed switch", "float switch", "thermostat", "normally open", "normally closed", "series (in a row)", "parallel (side by side)", "two-way switch", "traveller wires", "logic", "and, or, not", "fuzzy logic", "electromagnet", "relay", "transistor", "semiconductor", "silicon", "chip", "binary", "bit", "contact bounce", "debouncing", "oscilloscope", "membrane", "ion", "ion channel", "protein", "gene", "DNA", "mains electricity"
+   "switch",
+   "circuit",
+   "open switch",
+   "closed switch",
+   "contact",
+   "conductor",
+   "insulator",
+   "voltage",
+   "volt",
+   "spark",
+   "arc",
+   "tarnish",
+   "contact resistance",
+   "spring",
+   "sensor",
+   "tilt switch",
+   "reed switch",
+   "float switch",
+   "thermostat",
+   "normally open",
+   "normally closed",
+   "series (in a row)",
+   "parallel (side by side)",
+   "two-way switch",
+   "traveller wires",
+   "logic",
+   "and, or, not",
+   "fuzzy logic",
+   "electromagnet",
+   "relay",
+   "transistor",
+   "semiconductor",
+   "silicon",
+   "chip",
+   "binary",
+   "bit",
+   "contact bounce",
+   "debouncing",
+   "oscilloscope",
+   "membrane",
+   "ion",
+   "ion channel",
+   "protein",
+   "gene",
+   "DNA",
+   "mains electricity"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Switch",
+   "meaning": "A part of a circuit that can close or open a gap on purpose.",
+   "example": "The button on a torch closes the gap inside, and the bulb lights.",
+   "art": "A thumb pressing a torch button, with a tiny inset of two metal contacts touching."
+  },
+  {
+   "term": "Circuit",
+   "meaning": "A complete loop that an electric current can travel round.",
+   "example": "A cell, two wires and a bulb joined in a ring make a circuit.",
+   "art": "A cell, a bulb and two wires drawn as one closed ring with small arrows."
+  },
+  {
+   "term": "Current",
+   "meaning": "The flow of electric charge round a circuit.",
+   "example": "When the torch is on, a current flows from the cells through the bulb.",
+   "art": "Small arrows moving along a wire from a cell through a bulb."
+  },
+  {
+   "term": "Open switch",
+   "meaning": "A switch with a gap in it, so the current cannot get through.",
+   "example": "A torch with its button in the off position has an open switch.",
+   "art": "Two metal contacts with a clear gap between them."
+  },
+  {
+   "term": "Closed switch",
+   "meaning": "A switch whose contacts touch, so the current can get through.",
+   "example": "When the torch is glowing, its switch is closed.",
+   "art": "Two metal contacts pressed together with a bulb glowing beside them."
+  },
+  {
+   "term": "Contact",
+   "meaning": "One of the two pieces of metal in a switch that touch to close it.",
+   "example": "The two drawing pins in a paper-clip switch are its contacts.",
+   "art": "Two drawing pins on card with a paper clip touching one of them."
+  },
+  {
+   "term": "Conductor",
+   "meaning": "A material that lets an electric current pass through easily.",
+   "example": "Metal paper clips and kitchen foil are conductors.",
+   "art": "A paper clip and a strip of foil beside a lit bulb."
+  },
+  {
+   "term": "Insulator",
+   "meaning": "A material that does not let an electric current pass through easily.",
+   "example": "Card, plastic and air are insulators, so the card under a paper-clip switch keeps current away from your hand.",
+   "art": "A piece of card under two pins, with the current arrows stopping at the card."
+  },
+  {
+   "term": "Voltage",
+   "meaning": "The push that makes a current flow, measured in volts.",
+   "example": "Two torch cells together give 3 volts of push.",
+   "art": "Two cells joined end to end with a small label reading 3 volts."
+  },
+  {
+   "term": "Volt",
+   "meaning": "The unit we use to measure voltage.",
+   "example": "One torch cell gives 1.5 volts.",
+   "art": "A single AA cell with a label reading 1.5 volts."
+  },
+  {
+   "term": "Spark",
+   "meaning": "A bright flash where current jumps across a small gap of air.",
+   "example": "A big switch can make a spark as it opens.",
+   "art": "A bright flash between two metal contacts that are just parting."
+  },
+  {
+   "term": "Arc",
+   "meaning": "A spark that keeps going across a gap, glowing very hot.",
+   "example": "An arc lamp or a welder's flame is an arc that is kept going on purpose.",
+   "art": "A glowing curved line of light bridging a gap between two metal rods."
+  },
+  {
+   "term": "Tarnish",
+   "meaning": "A thin dull layer that forms on metal when it meets air.",
+   "example": "An old silver spoon goes dull because of tarnish.",
+   "art": "A dull spoon beside a shiny one."
+  },
+  {
+   "term": "Contact resistance",
+   "meaning": "How strongly the place where two contacts meet holds back the current.",
+   "example": "A loose, dirty touch has high contact resistance, so the bulb flickers.",
+   "art": "Two rough metal surfaces meeting at a few tiny points, drawn very large."
+  },
+  {
+   "term": "Spring",
+   "meaning": "A bent or coiled piece of metal or plastic that pushes back to its first shape.",
+   "example": "A clothes peg has a spring that snaps its jaws shut.",
+   "art": "A wooden clothes peg with its small spring marked."
+  },
+  {
+   "term": "Sensor",
+   "meaning": "A part that changes when the world around it changes.",
+   "example": "A float in a tank is a sensor, because it rises with the water.",
+   "art": "A float rising in a tank with an arrow showing the water level."
+  },
+  {
+   "term": "Tilt switch",
+   "meaning": "A switch that closes when it is tipped over.",
+   "example": "A foil ball that rolls onto two foil strips makes a tilt switch.",
+   "art": "A small box with a foil ball rolling onto two strips."
+  },
+  {
+   "term": "Reed switch",
+   "meaning": "Two thin iron strips sealed in a small glass tube that touch when a magnet comes near.",
+   "example": "Many door alarms have a reed switch in the frame and a magnet in the door.",
+   "art": "A small glass tube with two metal strips and a magnet nearby."
+  },
+  {
+   "term": "Float switch",
+   "meaning": "A switch worked by something that floats and rises with water.",
+   "example": "Many overhead tanks have a float switch that stops the pump when the tank is full.",
+   "art": "A float on a short arm inside a tank, with a pump wire above."
+  },
+  {
+   "term": "Thermostat",
+   "meaning": "A switch that opens or closes when the temperature changes.",
+   "example": "An electric iron clicks off when a bent metal strip inside gets hot enough.",
+   "art": "A strip made of two metals bending away from a contact as it heats."
+  },
+  {
+   "term": "Normally open",
+   "meaning": "A switch that has a gap when nobody presses it.",
+   "example": "A doorbell button is normally open.",
+   "art": "A doorbell button at rest with a gap inside."
+  },
+  {
+   "term": "Normally closed",
+   "meaning": "A switch that is joined when nobody presses it, and opens when pressed.",
+   "example": "The small button for a fridge light is normally closed, and the door opens it as it shuts.",
+   "art": "A fridge door pressing a small button in its frame."
+  },
+  {
+   "term": "Series",
+   "meaning": "Joined one after another in a row, so the current passes through each.",
+   "example": "Two switches in series need both to be closed before the bulb lights.",
+   "art": "Two switches and a bulb drawn in one single loop."
+  },
+  {
+   "term": "Parallel",
+   "meaning": "Joined side by side on separate branches, so the current can pass through any one.",
+   "example": "Two switches in parallel light the bulb if either one is closed.",
+   "art": "Two switches on two branches that meet again before the bulb."
+  },
+  {
+   "term": "Two-way switch",
+   "meaning": "A switch that always joins its middle contact to one of two other contacts.",
+   "example": "Two of them let you switch a staircase light at the bottom and at the top.",
+   "art": "A paper clip on a middle pin swinging between two other pins."
+  },
+  {
+   "term": "Traveller wires",
+   "meaning": "The two wires between a pair of two-way switches.",
+   "example": "In the staircase test the two foil strips are the travellers.",
+   "art": "Two foil strips joining two cards, one on each side."
+  },
+  {
+   "term": "Logic",
+   "meaning": "The study of how true and false statements combine to give an answer.",
+   "example": "'The door is shut and the button is pressed' is a logic rule.",
+   "art": "Two cards marked true and false joined by an arrow to a third card."
+  },
+  {
+   "term": "And, or, not",
+   "meaning": "The three basic rules of logic. And needs both, or needs either one, and not turns an answer round.",
+   "example": "A microwave works if the door is shut and start is pressed.",
+   "art": "Three small circuit pictures labelled and, or and not."
+  },
+  {
+   "term": "Fuzzy logic",
+   "meaning": "A kind of logic where a statement can be partly true, such as 0.7 true.",
+   "example": "A washing machine can judge clothes as a little dirty or very dirty and not just yes or no.",
+   "art": "A sliding scale from false to true with a marker partway along."
+  },
+  {
+   "term": "Electromagnet",
+   "meaning": "A coil of wire round iron that becomes a magnet while a current flows.",
+   "example": "A relay uses one to pull its switch closed.",
+   "art": "A coil of wire round an iron nail attached to a cell."
+  },
+  {
+   "term": "Relay",
+   "meaning": "A switch worked by an electromagnet instead of a finger.",
+   "example": "The click from a fridge starting is often a relay closing.",
+   "art": "An electromagnet pulling an iron strip so two contacts touch."
+  },
+  {
+   "term": "Transistor",
+   "meaning": "A tiny switch with no moving parts, worked by a small voltage.",
+   "example": "A phone chip holds several billion of them.",
+   "art": "A tiny three-legged part drawn very large, with a small voltage entering the middle."
+  },
+  {
+   "term": "Semiconductor",
+   "meaning": "A material that conducts poorly alone and well when given a small electrical push.",
+   "example": "Silicon is a semiconductor.",
+   "art": "A thin slice of silicon with tiny patterns on its top."
+  },
+  {
+   "term": "Silicon",
+   "meaning": "The main element in sand, used to make chips.",
+   "example": "The chip in a phone is cut from a slice of silicon.",
+   "art": "A round grey slice of silicon beside a handful of sand."
+  },
+  {
+   "term": "Chip",
+   "meaning": "A small flat piece of silicon holding very many tiny switches.",
+   "example": "A phone has a chip that does its sums.",
+   "art": "A square chip with a magnified patch of tiny switches."
+  },
+  {
+   "term": "Binary",
+   "meaning": "A way of writing numbers with only two signs, off and on.",
+   "example": "Three switches can show 8 different patterns of off and on.",
+   "art": "A row of three switches, some up and some down."
+  },
+  {
+   "term": "Bit",
+   "meaning": "One place in a binary number that is either off or on.",
+   "example": "A row of 8 bits can hold one letter of a keyboard.",
+   "art": "A row of eight small boxes with a one or a zero in each."
+  },
+  {
+   "term": "Contact bounce",
+   "meaning": "The quick making and breaking of a contact in the moment after a switch is pressed.",
+   "example": "A dropped steel spoon rattles on a table in the same way.",
+   "art": "A ball bouncing smaller and smaller until it settles."
+  },
+  {
+   "term": "Debouncing",
+   "meaning": "Waiting a short moment after a press so that a chip counts it once.",
+   "example": "A TV remote waits briefly before it believes a press.",
+   "art": "A clock waiting a moment between a button and its message."
+  },
+  {
+   "term": "Oscilloscope",
+   "meaning": "An instrument that draws how a voltage changes over time.",
+   "example": "On an oscilloscope a switch press shows up as several quick jumps.",
+   "art": "A small screen with a wavy line that jumps up and down."
+  },
+  {
+   "term": "Membrane",
+   "meaning": "The thin skin that wraps a living cell.",
+   "example": "Ion channels are set in a cell's membrane.",
+   "art": "A cell drawn with a thin outer skin and tiny gates set in it."
+  },
+  {
+   "term": "Ion",
+   "meaning": "An atom or small group of atoms that carries an electric charge.",
+   "example": "Sodium in salt is made of ions when it is dissolved in water.",
+   "art": "Small round particles marked with a plus sign moving in water."
+  },
+  {
+   "term": "Ion channel",
+   "meaning": "A protein in a cell's skin that opens to let ions through and closes to stop them.",
+   "example": "In a nerve, a patch of channels opens and sets off the next patch.",
+   "art": "A protein shaped like a doorway in a cell skin, drawn open and closed."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A very small working part of a living cell, made from a chain of simple units.",
+   "example": "A channel in a cell's skin is a protein.",
+   "art": "A folded chain of beads shaped like a knot."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A stretch of DNA that holds the instructions for making one working part of a cell.",
+   "example": "A mango tree switches on genes for flowers at one time of year.",
+   "art": "A short stretch of a twisted ladder marked as one gene."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule in a cell that holds the cell's instructions for making the parts of a living body.",
+   "example": "The DNA in a skin cell and in a nerve cell holds the same genes.",
+   "art": "A twisted ladder with a short stretch highlighted."
+  },
+  {
+   "term": "Quantum physics",
+   "meaning": "The science of the smallest things, such as atoms and light, where nature behaves in surprising ways.",
+   "example": "A detector in quantum physics is called an observer, and it need not be a mind.",
+   "art": "A tiny dot with two paths leading away from it."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull that makes things fall and keeps the Moon going round Earth.",
+   "example": "A dropped spoon falls because of gravity.",
+   "art": "A spoon falling towards the floor with a small arrow pointing down."
+  },
+  {
+   "term": "Vacuum",
+   "meaning": "A space with no air in it.",
+   "example": "Space between the stars is almost a vacuum.",
+   "art": "A sealed jar with nothing inside it."
+  },
+  {
+   "term": "Mains electricity",
+   "meaning": "The electricity that comes into a home through the wall, strong enough to kill.",
+   "example": "Wall sockets and wall switches carry mains electricity, so we never open them.",
+   "art": "A wall socket with a red cross over it and a hand held back."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Staircase Switch Test: can two switches share one light?",
+   "mins": 45,
+   "days": 1,
+   "question": "Can two switches share one light, so that either one can turn it on and either one can turn it off?",
+   "predict": "Before each try, guess whether the bulb will be lit or dark, and say why you think so. Guess first for two switches in a row, then side by side, then for the two-way pair.",
+   "fair_test": "The same two cells, the same bulb and the same paper clips are used every time. Only the way the switches are joined changes, and in each test you change one switch at a time. Try every position twice, because a loose touch can fool you once.",
+   "results_table": [
+    "Joining",
+    "Switch 1",
+    "Switch 2",
+    "My guess: lit or dark",
+    "What happened"
+   ],
+   "materials": [
+    {
+     "item": "2 AA cells in a holder with leads, or taped end to end with a lead taped to each end",
+     "qty": 1,
+     "buy": "b-cells"
+    },
+    {
+     "item": "a torch bulb of 2.5 to 3.8 volts in a bulb holder",
+     "qty": 1,
+     "buy": "b-bulb"
+    },
+    {
+     "item": "5 leads with crocodile clips, or short wires with ends stripped by a grown-up",
+     "qty": 5,
+     "buy": "b-leads"
+    },
+    {
+     "item": "drawing pins",
+     "qty": 12,
+     "buy": "b-pins"
+    },
+    {
+     "item": "2 pieces of stiff card about 10 by 8 centimetres, such as the back of a notebook",
+     "qty": 2
+    },
+    {
+     "item": "bare metal paper clips (not plastic-coated)",
+     "qty": 3
+    },
+    {
+     "item": "kitchen foil, folded into 2 strips about 2 centimetres wide and 25 centimetres long",
+     "qty": 1
+    },
+    {
+     "item": "masking tape or cellophane tape",
+     "qty": 1
+    },
+    {
+     "item": "an eraser",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and the results table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use only the cells. Never use a wall socket or a wall switch, because mains electricity can kill. Drawing pins are sharp, so a grown-up pushes them into the card. Always keep the bulb in the loop. A lead that joins the two ends of the cells without the bulb gets hot. Keep spare pins and cells away from children under 5. Use AA cells and never coin cells where a child under 5 lives.",
+   "record": "Fill in the table with your guess and what happened, for every position. Then write one sentence in your own words about the two-way pair. Draw the pair as two cards with a foil strip between them, and mark which positions lit the bulb. This test is about paper switches only. It cannot tell you what is inside a wall switch, because you must never open one. What else would you test?",
+   "context": "In this experiment you build a paper-clip switch and try two switches in a row and side by side. Then you build the two-way pair that staircases use, and find which joining lets either switch change the light.",
+   "setup": [
+    {
+     "art": "A card with two drawing pins and a paper clip hooked round one pin, leads running to a cell holder and a bulb.",
+     "caption": "1. Push two pins into a card and hook a paper clip round one. Join the cells and the bulb to the pins with leads."
+    },
+    {
+     "art": "Two cards with paper-clip switches drawn in a row on the left and side by side on the right, each with a small bulb.",
+     "caption": "2. Join two of these switches in a row, and then side by side, and guess the bulb before each try."
+    },
+    {
+     "art": "Two cards with three pins in a triangle, a clip on the top pin of each, and two foil strips running between the cards.",
+     "caption": "3. Make two cards with three pins each. Join the two A pins and the two B pins with foil strips."
+    },
+    {
+     "art": "Two cards joined by two foil strips with a cell and a bulb joined to the two clips, and the bulb glowing.",
+     "caption": "4. Put the cell and the bulb between the two clips, then try all four clip positions."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 5,
+     "do": "A grown-up pushes two drawing pins into a card about 3 centimetres apart. Hook one end of a bare paper clip round pin 1, so that the other end can swing onto pin 2. Tape the card flat on a table. Clip one lead from the cells to the bulb holder. Clip a second lead from the bulb holder to pin 1. Clip a third lead from pin 2 back to the cells. Swing the clip onto pin 2.",
+     "say": "This card is our first switch. When the paper clip touches the second pin, what do you think will happen to the bulb? Why?",
+     "kid": "Ask a grown-up to push the pins in. Hook the clip round pin 1. Join the cells, the bulb and the pins with leads. Swing the clip onto pin 2.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "What are the three parts of this switch?",
+       "good": [
+        "Two contacts (the pins), a mover (the paper clip) and an insulator to hold them (the card).",
+        "The pins touch, the clip moves, and the card keeps it all apart from your hand."
+       ]
+      }
+     ],
+     "parent": "The pins are sharp, so you push them in. If the bulb stays dark, check each lead and press the clip firmly on pin 2. A plastic-coated clip will not work until you scrape the coating off the part that touches the pin. If you use an LED bulb, it lights only one way round, so turn it round before looking for another fault."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Swing the clip on and off pin 2 five times. Watch the bulb each time. If it flickers, rub both pins and the clip with an eraser until they shine, and press the clip down firmly. Then write 'one switch' in the table, with the clip on and off, for each result.",
+     "say": "When the clip touches, is the switch open or closed? And when it swings away?",
+     "kid": "Swing the clip on and off five times. Does the bulb flicker? If it does, shine the pins and the clip with the eraser.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "When the bulb is lit, is the switch open or closed?",
+       "good": [
+        "Closed, because the two contacts touch and the loop is complete.",
+        "Closed. It is the other way round from a door."
+       ]
+      }
+     ],
+     "parent": "A flicker means a poor touch. Dull metal and a light press let less current through. If the bulb still flickers, tape a small piece of foil round each pin head. Then press the clip on the foil. A closed switch lets the current through, and this is the opposite of a closed door."
+    },
+    {
+     "id": "s3",
+     "mins": 6,
+     "do": "Make a second card with the same plain switch. Join the two switches in a row. The current then passes through one switch and then the other on its way to the bulb. Before each try, write your guess in the table. Try both clips on, only the first on, only the second on, and both off.",
+     "say": "Before you try, guess. Will the bulb light if only one of the two switches is closed? What about both?",
+     "kid": "Join two switches one after the other. Guess each position, then try it. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What rule did the row follow?",
+       "good": [
+        "Both clips must be on, or the loop is broken.",
+        "A switch that is open anywhere in the row stops the bulb."
+       ]
+      }
+     ],
+     "parent": "Expected result: the bulb lights only when both switches are closed. If a result surprises you, check that each lead is clipped to a pin. Check also that no clip touches the wrong pin."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Now rewire the same two switches side by side. Clip one lead from the cells to the first pin of each card. Clip a second lead from the second pin of each card to the bulb. Guess each of the four positions and try them. Write the results in the table.",
+     "say": "Now the switches are on two separate branches. Guess again. Which positions will light the bulb?",
+     "kid": "Join the two switches side by side. Guess each position, then try it. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What rule did side by side follow?",
+       "good": [
+        "One closed switch is enough.",
+        "The current can use either branch."
+       ]
+      }
+     ],
+     "parent": "Expected result: the bulb lights if either switch is closed, and also if both are. Clip two leads to the same pin where the branches meet if you have no other way to join them."
+    },
+    {
+     "id": "s5",
+     "mins": 4,
+     "do": "Now try the staircase job with each joining. Start with the bulb dark. Switch it on with the first switch, and then switch it off with the second switch. Try it in a row, and then side by side.",
+     "say": "Switch the light on at the bottom and off at the top. Can you do it with a row or with side by side? What goes wrong?",
+     "kid": "Try to switch the bulb on with switch 1 and off with switch 2. Does it work?",
+     "adult": false,
+     "parent": "In a row, closing switch 1 does nothing until switch 2 is closed too. Side by side, the first switch lights the bulb. Opening the second switch changes nothing, because the first is still closed. Neither joining does the job, and this is the puzzle. Let your child struggle for a minute before you go on.",
+     "think": "What would a switch need to do, so that flipping it always changes the light?"
+    },
+    {
+     "id": "s6",
+     "mins": 8,
+     "do": "Make two new cards. On each, a grown-up pushes three pins into a triangle, about 3 centimetres apart. Call the top pin C and the two lower pins A and B. Hook a paper clip round pin C so that it can swing to touch A or B. Lay one foil strip from pin A on card 1 to pin A on card 2, with each end under a pin head. Do the same with a second strip between the two B pins. Keep the strips apart. Then join the cells and the bulb in a loop between the C pin of card 1 and the C pin of card 2.",
+     "say": "This switch never has a gap at its middle. The clip always rests on A or on B. What do you think a switch like this does?",
+     "kid": "Make two three-pin cards. Join the A pins with one foil strip and the B pins with another. Put the cells and bulb between the C pins.",
+     "adult": true,
+     "parent": "The pins are sharp, so you push them in. Fold each foil strip in three along its length so that it does not tear. If the foil does not hold, use leads instead of foil, which works the same way. The two strips are called travellers. Keep them from touching each other. Do not join the cell's two ends without the bulb in the loop."
+    },
+    {
+     "id": "s7",
+     "mins": 8,
+     "do": "Guess and try all four positions of the pair. Card 1 on A and card 2 on A. Card 1 on A and card 2 on B. Card 1 on B and card 2 on B. Card 1 on B and card 2 on A. Write your guess first, then what the bulb did. Then say the rule you found.",
+     "say": "Before each try, guess. Is the bulb lit or dark? Then look for a rule that covers all four.",
+     "kid": "Try all four positions. Guess first, then try. Write what you see. Find the rule.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "In which positions is the bulb lit?",
+       "good": [
+        "When both clips are on A, or both are on B.",
+        "When the two switches match."
+       ]
+      },
+      {
+       "q": "Look at card 1 alone, with its clip on A. Is the bulb lit or dark?",
+       "good": [
+        "It can be either, because it depends on card 2.",
+        "You cannot tell from one switch alone."
+       ]
+      }
+     ],
+     "parent": "Expect the bulb lit on A and A, and on B and B. Expect it dark when the clips rest on different strips. If the bulb is dim, shine the pins and press each clip firmly. Try each position twice."
+    },
+    {
+     "id": "s8",
+     "mins": 3,
+     "do": "Now do the staircase job. Start with card 1 on A and card 2 on B, so the bulb is dark. Flip card 1 to B to switch the light on at the bottom. Then flip card 2 to A to switch it off at the top. Then flip card 1 to A and see what happens.",
+     "say": "Which way is 'up'? Does a clip pointing at A always mean on?",
+     "kid": "Switch the light on with card 1 and off with card 2. Then flip card 1 again.",
+     "adult": false,
+     "parent": "Every flip changes the light, whatever the other card is doing. Real staircase switches have three screws for wires and always sit inside a wall, so never open one.",
+     "think": "If the bottom switch is up and the light is off, what must have happened at the top?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "A clothes-peg switch that works both ways",
+   "mins": 20,
+   "days": 1,
+   "context": "This is a second way to make a switch. It shows the difference between a switch that rests open and one that rests closed.",
+   "materials": [
+    {
+     "item": "a wooden clothes peg",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil",
+     "qty": 1
+    },
+    {
+     "item": "a small piece of card about 3 centimetres wide",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "the cells, bulb and leads from the staircase test",
+     "qty": 1,
+     "buy": "b-leads"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Make the peg switch and test it at rest. Then test it with a card between the jaws."
+    }
+   ],
+   "record": "Draw the peg at rest and the peg squeezed. Write 'open' or 'closed' beside each, and say whether the peg is normally open or normally closed.",
+   "setup": [
+    {
+     "art": "A wooden clothes peg with foil wrapped round the end of each jaw.",
+     "caption": "1. Wrap foil round the tip of each jaw and tape it on the outside, so the shiny sides meet inside."
+    },
+    {
+     "art": "A peg with two crocodile clips on its jaws, joined to a cell holder and a bulb.",
+     "caption": "2. Clip a lead to the foil on each jaw and join the leads to the cells and the bulb."
+    },
+    {
+     "art": "A hand pulling a strip of card from between the jaws of a clipped-on peg while the bulb lights.",
+     "caption": "3. Slide a piece of card between the jaws and pull it out."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 6,
+     "do": "Wrap foil round the tip of each jaw of the peg. Tape it on the outside, so the shiny sides meet when the peg is closed. Clip a lead to the foil on each jaw. Join the leads to the bulb and the cells in one loop.",
+     "say": "When the peg rests with its jaws closed, do you think the bulb will be lit? Guess first.",
+     "kid": "Wrap foil on the jaws. Clip leads to them. Join the cells and the bulb.",
+     "adult": false,
+     "parent": "If the bulb stays dark, press the jaws together firmly or flatten the foil so that two shiny faces meet."
+    },
+    {
+     "id": "a1s2",
+     "mins": 6,
+     "do": "Let the peg rest. Is the bulb lit? Now squeeze the peg open. What happens? Then let go. Say whether the peg is normally open or normally closed.",
+     "say": "A switch that is joined when nobody touches it is called normally closed. Which is this one?",
+     "kid": "Let the peg rest. Squeeze it. Let go. Watch the bulb each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Is the peg normally open or normally closed?",
+       "good": [
+        "Normally closed, because it is joined when nobody squeezes it.",
+        "Closed at rest, and squeezing opens it."
+       ]
+      }
+     ],
+     "parent": "Expected result: lit at rest, dark when squeezed. The spring in the peg holds the contacts together. This is a normally closed switch, like the button for a fridge light."
+    },
+    {
+     "id": "a1s3",
+     "mins": 8,
+     "do": "Slide a strip of card between the closed jaws. The bulb should go dark. Now pull out the card. What happens? Then think where a switch like this would be useful, such as on a bag that must ring an alarm when the card is pulled out.",
+     "say": "Why does the bulb go dark when the card goes in, and light when it comes out?",
+     "kid": "Slide the card in. Pull it out. Watch the bulb. Where could a switch like this be useful?",
+     "adult": false,
+     "parent": "Card is an insulator and it keeps the foil apart. Pulling it out lets the spring close the contacts. The peg with card is now a normally open switch that closes when a person pulls the card.",
+     "think": "Which would you use for an alarm on a bag, a normally open or a normally closed switch, and why?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A tilt switch from a foil ball",
+   "mins": 20,
+   "days": 1,
+   "context": "This shows that a switch does not need a finger. A rolling ball can close a gap, so the switch senses a tilt.",
+   "materials": [
+    {
+     "item": "a small flat box or lid about 8 by 5 centimetres, such as a matchbox tray or a plastic food lid",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "2 leads with crocodile clips",
+     "qty": 2,
+     "buy": "b-leads"
+    },
+    {
+     "item": "the cells and bulb from the staircase test",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Build the box, tilt it, and find how far it must tip before the bulb lights."
+    }
+   ],
+   "record": "Write how far you tipped the box when the bulb lit. Draw the box with the ball resting on the strips.",
+   "setup": [
+    {
+     "art": "A small box with two foil strips taped across one end of its floor.",
+     "caption": "1. Tape two foil strips about 1 centimetre apart across the floor of the box at one end. Let each strip stick out."
+    },
+    {
+     "art": "A foil ball resting in the empty end of the box.",
+     "caption": "2. Squeeze a ball of foil about as big as a large marble and put it in the box."
+    },
+    {
+     "art": "A box tipped up with a foil ball on two strips and a bulb glowing.",
+     "caption": "3. Clip a lead to each strip and tilt the box so the ball rolls onto both."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "Tape two strips of foil across one end of the box floor, about 1 centimetre apart. Let each end stick out over the edge. Squeeze a ball of foil, about as big as a large marble, as hard as you can. Put it in the box. Clip a lead to the end of each strip and join them to the bulb and the cells.",
+     "say": "When the ball rolls onto both strips, what do you think it will do to the circuit?",
+     "kid": "Tape two foil strips in the box. Squeeze a foil ball. Clip a lead to each strip.",
+     "adult": false,
+     "parent": "If the ball does not touch both strips at once, move the strips 1 centimetre closer or squeeze a bigger ball. Keep the cells and bulb outside the box."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Tilt the box so the ball rolls away from the strips and the bulb is dark. Then tilt it back so the ball rolls onto both strips. What happens? Find how far you must tip the box before the bulb lights. Try it three times.",
+     "say": "What is the mover in this switch? What closes the gap?",
+     "kid": "Tilt the box one way and the other. When does the bulb light?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What makes this switch close?",
+       "good": [
+        "The ball rolling onto both strips when the box tips.",
+        "A tilt, and not a finger."
+       ]
+      }
+     ],
+     "parent": "The ball is the mover and the strips are the contacts. If the bulb flickers, shake the box gently to settle the ball. Nobody pressed anything, and the tilt closed the gap."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Name two real things that might use a switch like this, and say what each one would do when tipped. Then think of one that should switch off when tipped, such as a lamp that goes off if it falls over.",
+     "say": "Where would a tilt switch be useful? What should happen when something tips over?",
+     "kid": "Think of one thing that should switch on when tipped and one that should switch off.",
+     "adult": false,
+     "parent": "Real tilt switches are inside some heaters and lamps, so that they switch off if they fall over. Any answer that links a tip to a change is fine.",
+     "think": "If a lamp falls over, should its tilt switch be normally open or normally closed?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "Switch patterns: how many messages can a row of cups make?",
+   "mins": 20,
+   "days": 1,
+   "context": "This shows why a few switches can make a great many patterns. A phone stores numbers, words and pictures in this way.",
+   "materials": [
+    {
+     "item": "5 paper cups or small steel bowls",
+     "qty": 5
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Count the patterns made by 1, 2, 3 and 4 cups, find the doubling rule, and send a short coded message."
+    }
+   ],
+   "record": "Write a table with the number of cups and the number of patterns. Add the rule you found, and write one message in cup patterns.",
+   "setup": [
+    {
+     "art": "A single paper cup drawn standing up and upside down.",
+     "caption": "1. Stand one cup up for 'on' and turn it upside down for 'off'. List the patterns of one cup."
+    },
+    {
+     "art": "A row of three paper cups with some up and some upside down, forming a table of patterns.",
+     "caption": "2. Add a second and a third cup and list every pattern."
+    },
+    {
+     "art": "Five cups in a row with a pattern of up and down cups and a letter chart beside it.",
+     "caption": "3. Send a letter to a friend by turning five cups into a pattern."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 7,
+     "do": "Put out one cup. It can be up or upside down, so it makes 2 patterns. Add a second cup. List every pattern of the two cups on paper, with U for up and D for upside down. Then do three cups.",
+     "say": "How many patterns do you think three cups will make? Guess first, then list them all.",
+     "kid": "Line up two cups. Write every pattern. Then do three cups. Count the patterns.",
+     "adult": false,
+     "parent": "Two cups make 4 patterns and three cups make 8. Let your child find the order by themselves, for example by holding the first cup still and trying both of the next."
+    },
+    {
+     "id": "a3s2",
+     "mins": 5,
+     "do": "Look at your counts: 2, 4, 8. What happens each time you add a cup? Use the rule to say how many patterns four cups and five cups make. Then check the four-cup number by listing the patterns.",
+     "say": "What happens to the number of patterns each time you add one cup?",
+     "kid": "Find the rule. Say how many patterns four cups and five cups make.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How many patterns do five cups make?",
+       "good": [
+        "32, because each new cup doubles the count: 2, 4, 8, 16, 32.",
+        "32. Double four times."
+       ]
+      }
+     ],
+     "parent": "Each extra cup doubles the count, so four cups make 16 and five cups make 32. Eight switches make 256 patterns, enough for every key on a keyboard."
+    },
+    {
+     "id": "a3s3",
+     "mins": 8,
+     "do": "Agree a code with a friend or a grown-up. The letter A is up-up-up-up-up, B is up-up-up-up-down, then the next letter for each next pattern. Make a pattern of five cups for the first letter of your name. Ask the other person to read it. Then swap.",
+     "say": "How can five switches say a whole letter?",
+     "kid": "Agree a code. Make a pattern for one letter. Ask someone to read it.",
+     "adult": false,
+     "parent": "Five cups can hold 32 patterns, which is enough for the letters of the English alphabet. The pattern means nothing without the code, so someone who knows the code must read it.",
+     "think": "Is the letter in the cups, or does it need someone who can read the pattern?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The switch hunt: what moves each switch in your home?",
+   "days": 3,
+   "mins": 65,
+   "context": "In this project you look for switches around your home over three days. You sort them by what moves them, and find which rest open and which rest closed.",
+   "materials": [
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a torch",
+     "qty": 1
+    },
+    {
+     "item": "a toy or a remote that uses cells",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Walk round your home and draw 10 switches or buttons you can see. Do not open any of them."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Press the safe ones that use cells, such as a torch, a toy and a remote. Then sort all 10 by what moves them."
+    },
+    {
+     "day": 3,
+     "mins": 25,
+     "what": "Sort them again into normally open and normally closed, and pick one to redesign."
+    }
+   ],
+   "record": "Make a table with the name of each switch, a drawing, what moves it, and whether it is normally open or normally closed. Write which ones you could not test and why.",
+   "setup": [
+    {
+     "art": "A child with a notebook drawing a doorbell button, a torch and a fan regulator.",
+     "caption": "1. Day 1: draw 10 switches and buttons you find, from a doorbell to a fridge door."
+    },
+    {
+     "art": "A table of switches with columns for finger, door, tilt, float, heat and light.",
+     "caption": "2. Day 2: press the safe ones and sort them by what moves them."
+    },
+    {
+     "art": "A notebook with a hand-drawn improved switch beside the original.",
+     "caption": "3. Day 3: sort them again and redesign one in your own way."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 20,
+     "do": "Walk round your home with a pencil and paper. Draw 10 switches or buttons that you can see and name each one. Include the ones on a doorbell, a fan regulator, a torch, a remote, a fridge door, a lift button or a gate. Look and draw only. Never open a wall switch or put anything into a socket.",
+     "say": "A switch is a place where a gap can be closed or opened. How many can you find in your home?",
+     "kid": "Find 10 switches or buttons. Draw each one. Look, but never open a wall switch.",
+     "adult": false,
+     "parent": "Let your child point at them from a step away and draw them. Include things that switch by themselves, such as a fridge, an iron or a water tank pump if you know it.",
+     "wait": "Come back to this on day 2"
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "Press the safe ones that run on cells, such as a torch, a toy and a remote. For the rest, ask a grown-up what moves each one. Write for each switch what moves it: a finger, a door, a tilt, water, heat, light or a magnet. Check the fridge door button with a finger, taking care not to touch anything else inside.",
+     "say": "What moves the switch in each case? Does the mover always have to be a finger?",
+     "kid": "Press the safe switches. Write down what moves each switch.",
+     "adult": false,
+     "parent": "A fridge door button, an iron and a tank pump switch are moved by something other than a finger. Do not open any switch.",
+     "wait": "Come back to this on day 3"
+    },
+    {
+     "id": "p1s3",
+     "mins": 25,
+     "do": "Sort your 10 switches into normally open (a gap until pressed) and normally closed (joined until pressed). Pick one switch that you think could be better and draw a new design. Say what moves it, what it rests as, and why.",
+     "say": "Which of your switches are open when nobody touches them? Which are closed?",
+     "kid": "Sort your 10 switches into normally open and normally closed. Then redesign one.",
+     "adult": false,
+     "parent": "Ask: what should happen if nobody presses it? That is the question designers use. A fridge-light button is normally closed. A doorbell is normally open.",
+     "think": "Which of the switches in your home would you most like to improve, and how?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A tank-full alarm: light a bulb when water reaches the line",
+   "mins": 40,
+   "context": "This is a design problem. Overhead tanks need a switch that senses the water. You build a float switch that lights a bulb when a tub fills to a line.",
+   "problem": "Build a float switch that lights a bulb when water in a plastic tub rises to a line. The bulb stays dark below the line. There is more than one good way to do it.",
+   "constraints": [
+    "Use only the cells. Keep the cells, the bulb and the leads dry and above the water.",
+    "The switch must close when the water reaches the line you draw, and open again when the water falls.",
+    "Test it at least three times, filling and emptying the tub.",
+    "Water must never be the thing that carries the current. The contacts must be metal."
+   ],
+   "materials": [
+    {
+     "item": "a plastic tub or a tall plastic container",
+     "qty": 1
+    },
+    {
+     "item": "a plastic bottle cap or a piece of cork",
+     "qty": 1
+    },
+    {
+     "item": "kitchen foil",
+     "qty": 1
+    },
+    {
+     "item": "stiff card",
+     "qty": 1
+    },
+    {
+     "item": "masking tape",
+     "qty": 1
+    },
+    {
+     "item": "a drinking straw",
+     "qty": 1
+    },
+    {
+     "item": "the cells, bulb and leads from the staircase test",
+     "qty": 1,
+     "buy": "b-leads"
+    }
+   ],
+   "setup": [
+    {
+     "art": "A plastic tub with a line drawn on its wall and a bottle cap floating inside.",
+     "caption": "1. Draw a line on the inside of the tub and make a float from a cap or a cork."
+    },
+    {
+     "art": "A card arm above a tub with two foil patches and a small gap between them.",
+     "caption": "2. Tape foil contacts to a card arm above the water, with a gap to close."
+    },
+    {
+     "art": "A tub filling with water from a jug while a float lifts and a bulb glows.",
+     "caption": "3. Fill the tub slowly and watch the bulb."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Draw a line near the top of the tub. Make a float from a cap or a cork. Join the cells and the bulb to two foil contacts that sit above the water. Fill the tub slowly and see what happens when the float rises. Keep the cells dry and at a distance from the water.",
+     "say": "How can a rising float close a gap? What must touch what?",
+     "kid": "Draw a line in the tub. Make a float. Join the contacts to the cells and the bulb.",
+     "adult": false,
+     "parent": "Water and metal contacts at 3 volts are safe, but keep the cells and leads dry to protect the bulb. A towel and a tray under the tub help."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Try the usual solutions. Stand a straw upright on the float so that its top pushes a foil flap up against a second foil patch. Or tape a foil patch on the top of the float so that it lifts against two foil strips above it. Test each one three times.",
+     "say": "Which way closes the gap at the line, and not before or after?",
+     "kid": "Try the straw. Try a patch on top of the float. Fill and empty three times each.",
+     "adult": false,
+     "parent": "Both ways make the float the mover. Tune the gap by taping a thin card to raise or lower the contacts."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try something unusual. Let the float lift a paper lever that swings a foil flag onto the contact. Or hang the float on a string that pulls a peg switch open or closed. Or make the bulb light when the water drops, using a normally closed arrangement. Test one of them.",
+     "say": "Could your float switch work the other way round, lighting the bulb when the water is low?",
+     "kid": "Try one unusual design. Does it work at the line?",
+     "adult": false,
+     "parent": "A switch that lights when water is low suits a tank that is running dry. It needs a normally closed contact that the float's weight opens. There is no one right answer."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 12,
+     "do": "Design your own. Draw your float switch with arrows showing what moves, and test it. Then compare your design with another person's and say what each does well.",
+     "say": "What would you change if the water were salty or muddy?",
+     "kid": "Draw and test your own design. Compare it with someone else's.",
+     "adult": false,
+     "parent": "Muddy or salty water can carry a little current between bare metal. Keeping the contacts well above the water avoids this.",
+     "think": "Does your switch decide anything, or does the water do all the deciding?"
+    }
+   ],
+   "general": [
+    "A float with a straw upright on it, whose top lifts a foil flap onto a contact.",
+    "A foil patch on top of the float that rises against two foil strips fixed above the tub.",
+    "A float on a card lever with a foil tip that touches a fixed contact when the lever tips."
+   ],
+   "creative": [
+    "A float that pulls a clothes-peg switch closed as it rises, by a thread that runs over a pencil.",
+    "A switch that lights when the water is low, using a normally closed contact that the float's weight opens.",
+    "Two floats, one for low and one for high, wired so that a bulb lights between the lines."
+   ],
+   "your_turn": "Build your own float switch from things at home. What did you change to make it work every time? What would a water tank on a roof need that your tub does not?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Lit or Dark? A card game of switch rules",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a card game in which players guess whether a bulb is lit or dark for a described switch circuit. It practises the rules for rows, side by side, normally closed buttons and two-way pairs.",
+   "setup": [
+    {
+     "art": "A table with 24 small cards in a stack, fronts up, and a pencil and score sheet beside them.",
+     "caption": "1. Cut out the 24 circuit cards. The question is on the front and the answer is on the back."
+    },
+    {
+     "art": "A pile of cards with one player holding the top card so that the others cannot see its back.",
+     "caption": "2. Shuffle the cards and put them in a pile. Choose the first Reader."
+    },
+    {
+     "art": "Two players holding up small slips of paper with the words LIT and DARK.",
+     "caption": "3. Everyone else writes LIT or DARK on a slip of paper and shows it together."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 circuit cards (front and back)",
+     "items": [
+      {
+       "f": "Two switches are in a row with a bulb. Both are closed. Lit or dark?",
+       "b": "LIT. In a row, the current passes through both, and both are closed."
+      },
+      {
+       "f": "Two switches are in a row with a bulb. One is closed and one is open. Lit or dark?",
+       "b": "DARK. In a row, one open switch breaks the loop."
+      },
+      {
+       "f": "Two switches are side by side with a bulb. One is open and one is closed. Lit or dark?",
+       "b": "LIT. Side by side, the current can go through the closed one."
+      },
+      {
+       "f": "Two switches are side by side with a bulb. Both are open. Lit or dark?",
+       "b": "DARK. There is no closed path for the current."
+      },
+      {
+       "f": "A two-way pair has both clips on A. Lit or dark?",
+       "b": "LIT. The clips are on the same strip, so the loop is complete."
+      },
+      {
+       "f": "A two-way pair has the first clip on A and the second on B. Lit or dark?",
+       "b": "DARK. The clips are on different strips, so the loop is broken."
+      },
+      {
+       "f": "A two-way pair has both clips on B. Lit or dark?",
+       "b": "LIT. Both clips are on the same strip, whichever one it is."
+      },
+      {
+       "f": "A two-way pair has the first clip on B and the second on A. Lit or dark?",
+       "b": "DARK. The two clips do not match."
+      },
+      {
+       "f": "A bulb is joined through a normally closed button. Nobody presses it. Lit or dark?",
+       "b": "LIT. A normally closed button is joined when nobody presses it."
+      },
+      {
+       "f": "A bulb is joined through a normally closed button. Someone presses it. Lit or dark?",
+       "b": "DARK. Pressing opens the gap."
+      },
+      {
+       "f": "A bulb is joined through a normally open button. Someone holds it down. Lit or dark?",
+       "b": "LIT. Pressing closes the gap."
+      },
+      {
+       "f": "A bulb is joined through a normally open button. Nobody touches it. Lit or dark?",
+       "b": "DARK. It rests open."
+      },
+      {
+       "f": "A staircase pair has the light on. You flip the top switch. Lit or dark?",
+       "b": "DARK. Flipping either switch always changes the light."
+      },
+      {
+       "f": "A staircase pair has the light off. You flip the bottom switch. Lit or dark?",
+       "b": "LIT. Every flip changes the light."
+      },
+      {
+       "f": "A staircase pair has the light on. You flip the bottom switch and then the top switch. Lit or dark?",
+       "b": "LIT. Two flips change the light twice, so it comes back."
+      },
+      {
+       "f": "Three switches are in a row with a bulb. Two are closed and one is open. Lit or dark?",
+       "b": "DARK. In a row, all three must be closed."
+      },
+      {
+       "f": "Three switches are side by side with a bulb. Only one is closed. Lit or dark?",
+       "b": "LIT. Side by side, one closed switch is enough."
+      },
+      {
+       "f": "A reed switch is normally open. A magnet is brought close to it. Lit or dark?",
+       "b": "LIT. The magnet makes the two iron strips touch."
+      },
+      {
+       "f": "A float switch closes only when a tank is full. The tank is half empty. Lit or dark?",
+       "b": "DARK. The float is low and the gap is open."
+      },
+      {
+       "f": "A closed switch is in a row with a normally closed button that nobody presses. Lit or dark?",
+       "b": "LIT. Both parts of the row are closed."
+      },
+      {
+       "f": "A closed switch is in a row with a normally closed button that someone presses. Lit or dark?",
+       "b": "DARK. Pressing opens the button, which breaks the row."
+      },
+      {
+       "f": "Two branches are side by side. Branch A has two switches in a row, one open and one closed. Branch B has two switches in a row, both closed. Lit or dark?",
+       "b": "LIT. Branch B is complete, and that is enough."
+      },
+      {
+       "f": "Two branches are side by side. Branch A has two switches in a row, one open and one closed. Branch B has two switches in a row, one closed and one open. Lit or dark?",
+       "b": "DARK. Each branch has an open switch, so neither is complete."
+      },
+      {
+       "f": "A two-way pair is lit. The second clip moves from A to B and then back to A. Lit or dark at the end?",
+       "b": "LIT. It ends where it began, and the pair matches again."
+      }
+     ]
+    },
+    {
+     "kind": "score sheet",
+     "title": "Score sheet, to copy by hand: a row for each Reader, with a column for each player's points",
+     "items": [
+      "Row 1. The first Reader. Points for each guesser.",
+      "Row 2. The second Reader. Points for each guesser.",
+      "Row 3. The third Reader, if there are three or four players. Points for each guesser.",
+      "Row 4. The fourth Reader, if there are four players. Points for each guesser.",
+      "Total points for each player at the end of the pile."
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 24 cards and put them in a pile face down. Players take turns being the Reader. With 2 players, each is the Reader for 12 cards. With 3 players, each is the Reader for 8 cards. With 4 players, each is the Reader for 6 cards.",
+    "The Reader turns the top card up, reads the front aloud, and keeps the back to themselves. Everyone else writes LIT or DARK on a slip of paper and shows it together.",
+    "Each player who guesses correctly scores 1 point. A player who also says one sentence of why that agrees with the back scores a bonus point.",
+    "The Reader scores 1 point for each guesser who is wrong. The Reader also reads the back aloud, so that everyone hears the reason.",
+    "A card that makes everyone disagree goes into a tricky pile. When the main pile is finished, play the tricky pile once as a bonus round in which all points count double.",
+    "The game ends when the main pile and the tricky pile are finished. The player with the most points wins. If two players tie, they share the win.",
+    "Keep small parts, such as pencils and slips of paper, away from children under 5."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards from the printed sheet. Read the rules together. Check that each card has a question on the front and an answer on the back. Shuffle them into a pile.",
+     "say": "Each card describes a switch circuit. Your job is to say if the bulb is lit or dark, and why.",
+     "kid": "Cut out the cards. Shuffle them. Choose who is the first Reader.",
+     "adult": false,
+     "parent": "Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope after the game."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play through the pile. The Reader reads the front aloud, the others write their guess, and everyone shows their slips together. The Reader reads the back. Score points as the rules say. Put any card that split the room into the tricky pile.",
+     "say": "Why did you say lit or dark? Can you say the rule in one sentence?",
+     "kid": "Take turns being the Reader. Guess and give a reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which rule did you use for the two-way cards?",
+       "good": [
+        "The bulb is lit when the two clips match.",
+        "Lit if both clips are on the same strip."
+       ]
+      }
+     ],
+     "parent": "Do not hurry the reasons. A child who can say 'in a row, all must be closed' has the main idea. If you disagree about a card, look at the back and talk it through."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Play the tricky pile as the bonus round, with all points counted double. Add up the scores and say who won. Then talk about which kind of card was hardest.",
+     "say": "Which cards were hardest? What rule would help you next time?",
+     "kid": "Play the tricky pile. Add up the points. Who won?",
+     "adult": false,
+     "parent": "Most families find the two-way and the two-branch cards hardest. That is a good sign, because they ask the most thinking."
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A torch is glowing in your hand. What is true of its switch?",
+   "opts": [
+    "It is open, because the light is on",
+    "It is closed, because the loop is complete",
+    "It has no gap, so it is not a switch"
+   ],
+   "a": 1,
+   "why": "A closed switch has its contacts touching, so the loop is complete and the current flows. If you chose open, you may be thinking of a door, which stops people when it is closed. Look at the gap inside the torch next time.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A friend unscrews a bulb a little in its holder and the light goes out. What have they made?",
+   "opts": [
+    "A smaller bulb",
+    "A closed switch",
+    "A stronger push in the loop",
+    "A gap, so the holder worked as an open switch"
+   ],
+   "a": 3,
+   "why": "Unscrewing breaks the touch, so the loop has a gap. Any gap you can make and unmake on purpose works as a switch. Try it with a torch cap.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A paper-clip switch will not light the bulb. The clip has a coloured plastic coat. What is wrong?",
+   "opts": [
+    "The coat is an insulator, so no current passes where it touches",
+    "The clip is too long",
+    "Plastic uses up the push of the cells",
+    "The pins are made of metal"
+   ],
+   "a": 0,
+   "why": "Plastic does not let current through. Scrape the coat off the part that touches the pin. The clip is then a conductor again.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In a hand-made switch, which part keeps the current away from a person's hand?",
+   "opts": [
+    "The paper clip",
+    "The drawing pins",
+    "The card or plastic body",
+    "The leads"
+   ],
+   "a": 2,
+   "why": "The body of the switch is an insulator, so your finger touches only the insulator. The clip, pins and leads are metal and carry current.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A torch has new cells but lights only when shaken. Which is the most likely cause?",
+   "opts": [
+    "The cells are too strong",
+    "The bulb is too bright",
+    "The switch is normally open",
+    "A loose or tarnished contact",
+    "The cells have too much push"
+   ],
+   "a": 3,
+   "why": "Shaking makes a loose touch connect for a moment. The fault is in the touch. Clean the contacts and press them firmly with a spring.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A wall plug at home feels hot and crackles. What should you do?",
+   "opts": [
+    "Stay away and tell a grown-up at once",
+    "Press it in harder",
+    "Rub its pins with an eraser",
+    "Pull it out with a wet hand"
+   ],
+   "a": 0,
+   "why": "A bad contact in a mains plug can start a fire or give a shock. Never touch it or try to mend it. Tell a grown-up and they can switch it off at the board.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A mixer starts only when its jar is locked and its knob is turned. How are its two switches joined?",
+   "opts": [
+    "Side by side",
+    "As a two-way pair",
+    "In a row"
+   ],
+   "a": 2,
+   "why": "In a row, both must be closed. Side by side would start the mixer with the jar unlocked, which is unsafe.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A school has bell buttons in three rooms, and any one rings the same bell. How are they joined?",
+   "opts": [
+    "In a row",
+    "Side by side",
+    "As a two-way pair"
+   ],
+   "a": 1,
+   "why": "Side by side, one closed switch is enough. In a row, all three buttons would have to be held at once.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Morning: the bottom staircase switch is up and the light is on. Evening: it is up and the light is off. What is the best explanation?",
+   "opts": [
+    "Someone flipped the top switch in between",
+    "The bottom switch is broken",
+    "Up always means off in the evening"
+   ],
+   "a": 0,
+   "why": "In a two-way pair the light shows whether the switches match, so one switch alone does not say. Flipping the top one changed the match.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A two-way pair is dark. You flip one of the switches once. What happens?",
+   "opts": [
+    "Nothing changes",
+    "The bulb lights only after you flip the other one too",
+    "The bulb lights"
+   ],
+   "a": 2,
+   "why": "A flip of either switch always changes the light. The switches did not match before the flip and they match now.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "In a relay, what takes the place of a finger?",
+   "opts": [
+    "A bigger cell",
+    "An electromagnet that pulls the contacts together",
+    "A magnet that never changes"
+   ],
+   "a": 1,
+   "why": "A small current in a coil turns an iron core into a magnet for as long as the current flows. The magnet pulls a strip and closes a second circuit.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a transistor switch billions of times a second when a relay cannot?",
+   "opts": [
+    "It uses a larger cell",
+    "It is always half open",
+    "It is made of iron",
+    "Nothing in it has to swing"
+   ],
+   "a": 3,
+   "why": "A relay has a strip that must move, so it is slow and it wears out. A transistor is changed by a small voltage and has no moving part.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A skin cell and a nerve cell carry the same genes. Why do they behave so differently?",
+   "opts": [
+    "Each uses a different set of the genes",
+    "They carry different genes",
+    "One of them has no genes",
+    "They both use all genes equally"
+   ],
+   "a": 0,
+   "why": "Nearly every cell in a body has the same full set of genes. A cell makes what it needs by switching some genes on and leaving others off.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these is still an open question among scientists?",
+   "opts": [
+    "Whether a relay uses an electromagnet",
+    "Whether two switches in a row both need to be closed",
+    "Whether nature is yes-or-no at its smallest size"
+   ],
+   "a": 2,
+   "why": "Relays and rows of switches are well understood. Whether the deepest level of nature is made of yes-or-no answers is not known, and some think it is smooth.",
+   "outcome": 6
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Switches, contacts and the two ways to rest (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know what a switch is, what its parts do, and how switches rest and join.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A bell rings only while a button is held down. Is the button normally open or normally closed?",
+     "opts": [
+      "Normally closed",
+      "Normally open",
+      "Neither, because it has no gap"
+     ],
+     "a": 1,
+     "why": "Normally open means a gap until pressed. The bell rings only while the press closes the gap. Normally closed would ring until you pressed.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "A closed switch makes the loop ____ (complete or broken).",
+     "a": [
+      "complete"
+     ],
+     "why": "The contacts touch, so the current has a whole path.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "An open switch means the light is on.",
+     "a": false,
+     "why": "False. Open means a gap. The current cannot cross it, so the light is off.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a hand-made switch to its job.",
+     "pairs": [
+      [
+       "the two contacts",
+       "the metal pieces that touch"
+      ],
+      [
+       "the mover",
+       "swings the contacts together or apart"
+      ],
+      [
+       "the insulating body",
+       "keeps current away from your hand"
+      ],
+      [
+       "the spring",
+       "holds the mover where it rests"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each part has one job. The body is an insulator, and the other three are what close and open the gap.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each button by how it rests.",
+     "cats": [
+      "Normally open",
+      "Normally closed"
+     ],
+     "items": [
+      [
+       "a doorbell button",
+       "Normally open"
+      ],
+      [
+       "the button for a fridge light",
+       "Normally closed"
+      ],
+      [
+       "a key on a keyboard",
+       "Normally open"
+      ],
+      [
+       "a burglar alarm loop of wire",
+       "Normally closed"
+      ],
+      [
+       "a car's door-light button",
+       "Normally closed"
+      ]
+     ],
+     "a": "as given",
+     "why": "A normally open button rests with a gap and closes when pressed. A normally closed button rests joined and opens when pressed.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the fewest patterns to the most.",
+     "a": [
+      "One switch",
+      "Two switches",
+      "Three switches",
+      "Four switches"
+     ],
+     "why": "Each extra switch doubles the count of patterns: 2, 4, 8 and 16.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend's torch flickers. She says the cells must be flat. Give one other cause and one thing to try first.",
+     "lines": 2,
+     "a": "A loose or dull contact is another cause. Try shining the contacts with an eraser and pressing the cap on firmly.",
+     "why": "A strong answer names the touch between the contacts and a way to improve it before changing cells.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw two switches in a row with a cell and a bulb. Mark the path of the current when both are closed.",
+     "a": "A loop of cell, switch, switch and bulb, with arrows all the way round, and both switches drawn closed.",
+     "why": "In a row, the current passes through each switch one after the other, so both must be closed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Out of the four positions of two switches side by side, how many light the bulb?",
+     "opts": [
+      "1",
+      "2",
+      "3",
+      "4"
+     ],
+     "a": 2,
+     "why": "Side by side, the bulb lights if either switch is closed. Only the position with both open leaves it dark.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Should a door alarm use a normally open or a normally closed switch?",
+     "views": [
+      {
+       "who": "A shop owner (an imagined view)",
+       "says": "Use a normally closed loop. If a thief cuts the wire, the loop opens and the alarm sounds."
+      },
+      {
+       "who": "A home owner (an imagined view)",
+       "says": "Use a normally open switch. A closed loop uses a little current all the time and the cells wear out sooner."
+      }
+     ],
+     "ask": "Which would you choose for your shop or home door? Could both be fair?",
+     "a": "Answers vary. A strong answer notices that the closed loop catches a cut wire and costs current, and that the open one saves current but a cut wire goes unnoticed.",
+     "why": "Both are real trade-offs. Each gains one thing and loses another, and neither is wrong.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A switch always needs a finger to work.",
+     "a": false,
+     "why": "False. A float, a tilt, heat, light and a magnet can all move the contacts.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A float switch in a tank is moved by what?",
+     "opts": [
+      "The rising water",
+      "A finger",
+      "The weight of the pump"
+     ],
+     "a": 0,
+     "why": "A float rises with the water and closes the contacts at the right level. Nobody has to press anything.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A staircase has two switches. Each can be up or down. How many positions do the two make in all?",
+     "a": "4",
+     "why": "Two switches with two states each give 2 x 2 = 4 positions.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A switch that has a gap until it is pressed is called normally ____.",
+     "a": [
+      "open"
+     ],
+     "why": "Open means a gap, and the press closes it.",
+     "outcome": 0
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out and why? A doorbell, a torch button, a fridge-light button, a keyboard key.",
+     "a": "The fridge-light button, because it rests closed. The other three rest open.",
+     "why": "A fridge-light button is pressed by the door as it shuts, which opens it and turns the light off.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Rows, pairs and tiny switches (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet checks that you can predict what switch pairs do, count patterns, and tell a relay from a transistor.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A lift moves only if the door is shut and a floor button has been pressed. Which logic rule is this?",
+     "opts": [
+      "And",
+      "Or",
+      "Not"
+     ],
+     "a": 0,
+     "why": "And needs both to be true. Two switches in a row make an and rule.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Eight switches can make ____ different patterns.",
+     "a": [
+      "256"
+     ],
+     "why": "2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 = 256.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "In a two-way pair, the position of one switch alone tells you whether the light is on.",
+     "a": false,
+     "why": "False. The light is on when the two switches match, so you need to know both.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "The staircase light is on. Flip the top switch, then the bottom, then the top. Is it on or off?",
+     "opts": [
+      "On",
+      "Off",
+      "It depends on which way the switches began"
+     ],
+     "a": 1,
+     "why": "Each flip changes the light. Three flips leave it changed from how it began, so on becomes off.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each switch to what moves it.",
+     "pairs": [
+      [
+       "a float switch",
+       "rising water"
+      ],
+      [
+       "a reed switch",
+       "a magnet nearby"
+      ],
+      [
+       "a thermostat",
+       "heat"
+      ],
+      [
+       "a tilt switch",
+       "tipping over"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each mover is something that can push or pull the contacts together.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the slowest at switching to the fastest.",
+     "a": [
+      "A finger flipping a wall switch",
+      "A relay",
+      "A transistor in a phone chip"
+     ],
+     "why": "A finger takes a moment. A relay swings in a few thousandths of a second. A transistor has nothing to swing.",
+     "outcome": 5
+    },
+    {
+     "t": "sort",
+     "p": "Sort each switch by what moves it.",
+     "cats": [
+      "Moved by electricity",
+      "Moved by something else"
+     ],
+     "items": [
+      [
+       "a relay in a fridge",
+       "Moved by electricity"
+      ],
+      [
+       "a doorbell button",
+       "Moved by something else"
+      ],
+      [
+       "a transistor in a phone chip",
+       "Moved by electricity"
+      ],
+      [
+       "a float in a tank",
+       "Moved by something else"
+      ],
+      [
+       "a relay for a car horn",
+       "Moved by electricity"
+      ]
+     ],
+     "a": "as given",
+     "why": "A relay and a transistor are worked by a small current or voltage. A button and a float are moved by a finger and by water.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A friend says a transistor is only a tiny relay. Say one thing that is the same and one that is different.",
+     "lines": 2,
+     "a": "The same: both use a small signal to switch a bigger current. Different: a relay moves a strip and a transistor has no moving part.",
+     "why": "A strong answer names both a shared job and the difference in moving parts.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a two-way pair on a staircase with two switches and two traveller wires. Mark one position that lights the bulb.",
+     "a": "Two cards with three pins and a clip each, two foil strips between them, and a bulb lit when the clips match.",
+     "why": "A drawing shows what is hidden in the wall. The bulb lights when the clips match.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "A phone screen is dimmed to half. Is it half on?",
+     "views": [
+      {
+       "who": "An engineer (an imagined view)",
+       "says": "The screen is fully on and fully off very many times each second, so each moment is two-state."
+      },
+      {
+       "who": "A person looking at the screen (an imagined view)",
+       "says": "The screen looks half bright. That is what I see, and so that is its brightness."
+      }
+     ],
+     "ask": "Which describes the brightness better, or are both true?",
+     "a": "Answers vary. A strong answer says both are true at different levels, and that what we see is the average of the on and off.",
+     "why": "The lamp does one thing and the eye does another, and the same screen can be described both ways.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "How many patterns can four switches make?",
+     "opts": [
+      "8",
+      "12",
+      "32",
+      "16"
+     ],
+     "a": 3,
+     "why": "Each extra switch doubles the count: 2, 4, 8, 16.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "A relay lets a small current control a large one.",
+     "a": true,
+     "why": "True. The small current only works the electromagnet. The large current flows through the contacts it closes.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "Ten switches make 1,024 patterns. How many patterns do twelve switches make?",
+     "a": "4096",
+     "why": "Each extra switch doubles the count. So 1,024 x 2 = 2,048 for eleven, and 2,048 x 2 = 4,096 for twelve.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "An ion channel in a cell's skin is either open or ____.",
+     "a": [
+      "closed"
+     ],
+     "why": "Like a switch, it lets ions through when open and stops them when closed.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A buzzer is joined to three switches side by side. Two are open. Can the buzzer sound?",
+     "opts": [
+      "No, because two are open",
+      "Only if all three are closed",
+      "Yes, if the third is closed"
+     ],
+     "a": 2,
+     "why": "Side by side, one closed switch is enough, whatever the other two are doing.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Counting, logic and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet checks that you can work out harder circuits, count with switches and say where scientists still disagree.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Three switches in a row sit side by side with a fourth switch. Of the 16 positions, how many light the bulb?",
+     "opts": [
+      "8",
+      "9",
+      "11",
+      "12"
+     ],
+     "a": 1,
+     "why": "If the fourth is closed, the bulb lights whatever the row does, which gives 8 positions. If the fourth is open, only the position with all three closed lights it, which gives 1 more. 8 + 1 = 9.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A two-way pair that lights when the switches match follows the same rule as 'and'.",
+     "a": false,
+     "why": "False. 'And' lights only when both are closed. The pair is lit when both are closed or both are open.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain why every flip of a switch in a two-way pair changes the light.",
+     "lines": 2,
+     "a": "A flip changes one switch, so a match becomes a mismatch, and a mismatch becomes a match. The light shows whether they match.",
+     "why": "A strong answer uses the rule that the bulb is lit when the two switches match.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "Seven switches in a row make ____ patterns.",
+     "a": [
+      "128"
+     ],
+     "why": "Each extra switch doubles: 2, 4, 8, 16, 32, 64, 128.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each logic rule to a circuit.",
+     "pairs": [
+      [
+       "and",
+       "two switches in a row"
+      ],
+      [
+       "or",
+       "two switches side by side"
+      ],
+      [
+       "not",
+       "a normally closed button"
+      ]
+     ],
+     "a": "as given",
+     "why": "In a row, both must be closed. Side by side, either will do. A normally closed button is on until it is pressed.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A fan regulator slows a fan by passing current for part of each moment. What does it do to the current?",
+     "opts": [
+      "Makes it flow backwards",
+      "Keeps it half-strength all the time",
+      "Switches it on and off very quickly"
+     ],
+     "a": 2,
+     "why": "Many modern regulators work like a very fast switch. Through the fan the share of time on decides the speed.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of what happens when a relay closes.",
+     "a": [
+      "A small current flows in the coil",
+      "The coil becomes a magnet",
+      "The magnet pulls an iron strip",
+      "The contacts close and the large circuit works"
+     ],
+     "why": "Each step causes the next. The small current makes the magnet, and the magnet moves the strip that closes the second circuit.",
+     "outcome": 5
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out and why? A relay, a transistor, an ion channel, a paper-clip switch.",
+     "a": "The paper-clip switch, because it is the only one moved by a finger. The others are worked by a small current, a small voltage or a signal in a cell.",
+     "why": "Each of these four opens and closes, but only one is moved by a hand.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "A biologist watches a gene in one cell. Is the gene simply on or off?",
+     "views": [
+      {
+       "who": "A textbook (an imagined view)",
+       "says": "A gene is on when the cell is using it and off when she is not, so it is a switch."
+      },
+      {
+       "who": "A biologist who measures single cells (an imagined view)",
+       "says": "A gene is read in bursts with quiet spells between, so on and off are only an average over many cells."
+      }
+     ],
+     "ask": "Which is the better picture? What would you test to find out?",
+     "a": "Answers vary. A strong answer says the switch picture is helpful for many cells and that single cells show bursts, and may suggest watching one cell for a long time.",
+     "why": "Neither is simply wrong. The picture depends on how closely you look.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Name one thing in your home that makes a choice with only on and off signals. What question does it answer?",
+     "lines": 3,
+     "a": "Any real example, such as a fridge deciding whether it is cold enough, or an iron deciding whether it is hot enough. The question is the yes-or-no it checks.",
+     "why": "A strong answer names the sensor, the switch and the question that the two answer together.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a table of the four positions of a two-way pair. Mark the lit ones with a star.",
+     "a": "A table with A-A, A-B, B-B and B-A, with stars on A-A and B-B only.",
+     "why": "The stars mark the matching positions, because the pair is lit when the two switches match.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A chip checks a switch a million times each second and has no debouncing. You press once. What might it do?",
+     "opts": [
+      "Count several presses",
+      "Count no presses",
+      "Count exactly one press"
+     ],
+     "a": 0,
+     "why": "Contacts bounce for a few thousandths of a second. A fast chip sees each bounce as a press, unless it waits briefly.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "A dimmed lamp that looks half bright is a lamp sitting half-way between on and off.",
+     "a": false,
+     "why": "False. Many such lamps flash fully on and fully off very quickly, and your eyes add the flashes together.",
+     "outcome": 5
+    },
+    {
+     "t": "count",
+     "p": "A switch bounces for 3 thousandths of a second. A chip checks it 1,000,000 times each second. About how many checks fall in the bounce?",
+     "a": "3000",
+     "why": "1,000,000 checks each second means 1,000 checks in each thousandth of a second. So 3 thousandths holds 3 x 1,000 = 3,000 checks.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Write one question about switches that nobody can answer yet. Say how to start testing it.",
+     "lines": 3,
+     "a": "An honest open question, such as how small a switch can be made. A first test, such as building a smaller one or watching a single channel.",
+     "why": "A strong answer asks a real open question and suggests a first test.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What do we call the two metal pieces in a switch that touch?",
+   "a": "Contacts."
+  },
+  {
+   "q": "Name one conductor and one insulator that you used in this lesson.",
+   "a": "Conductors: a paper clip or foil. Insulators: card or plastic."
+  },
+  {
+   "q": "What do we call a switch that is moved by water rising?",
+   "a": "A float switch."
+  },
+  {
+   "q": "How many patterns can two switches make?",
+   "a": "4."
+  },
+  {
+   "q": "Which tiny switch has no moving parts?",
+   "a": "A transistor."
+  },
+  {
+   "q": "What does 'closed' mean for a switch?",
+   "a": "The contacts touch and the current can pass."
+  }
+ ],
+ "ask_kids": [
+  "Look at a switch in your home. What do you think is moving inside it when you press it?",
+  "Think of one thing that switches itself on or off. What does it sense, and how does it know?",
+  "If you could make one switch that did something new, what would it sense?",
+  "Why do you think staircase switches are not marked on and off?"
+ ],
+ "warm": {
+  "words": [
+   "CLICK",
+   "WIRES",
+   "FLOAT",
+   "RELAY",
+   "CLOSE"
+  ],
+  "quiz": [
+   [
+    "A bulb can light with a paper clip, two pins and a card as the switch.",
+    true,
+    "The pins and clip are contacts and mover, and the card is the insulator."
+   ],
+   [
+    "Shiny contacts pressed together firmly touch better than dull, loose ones.",
+    true,
+    "A firm, clean touch lets more current through and flickers less."
+   ],
+   [
+    "If two switches are in a row, either one alone can light the bulb.",
+    false,
+    "In a row both must be closed. Either one alone is what side by side means."
+   ],
+   [
+    "Side-by-side switches suit a job where any of several people should be able to start something.",
+    true,
+    "Any one closed switch is enough."
+   ],
+   [
+    "On a staircase, a switch pointing up always means the light is on.",
+    false,
+    "The light shows whether the two switches match, so up can mean on or off."
+   ],
+   [
+    "A relay needs a finger to close its contacts.",
+    false,
+    "A relay uses an electromagnet, so a small current does the work of a finger."
+   ],
+   [
+    "A transistor works without moving parts.",
+    true,
+    "A small voltage decides whether current can pass, so nothing has to swing."
+   ],
+   [
+    "Three switches can make 8 different patterns of up and down.",
+    true,
+    "Each extra switch doubles the count: 2, 4, 8."
+   ],
+   [
+    "A skin cell and a nerve cell in one body carry the same genes.",
+    true,
+    "They differ in which genes are switched on."
+   ],
+   [
+    "Scientists agree that nature is yes-or-no at its smallest size.",
+    false,
+    "Some think so and many think nature is smooth. It is an open question."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "A torch button",
+     "A doorbell",
+     "A keyboard key",
+     "A fridge-light button"
+    ],
+    "A fridge-light button",
+    "The other three rest open and close when pressed. The fridge-light button rests closed and opens when the door presses it."
+   ],
+   [
+    [
+     "A paper clip",
+     "Kitchen foil",
+     "A plastic ruler",
+     "A copper wire"
+    ],
+    "A plastic ruler",
+    "The other three are metal conductors. A plastic ruler is an insulator."
+   ],
+   [
+    [
+     "A relay",
+     "A transistor",
+     "A tilt switch",
+     "A light bulb"
+    ],
+    "A light bulb",
+    "The other three are switches. A bulb is what a switch works."
+   ],
+   [
+    [
+     "And",
+     "Or",
+     "Not",
+     "Bit"
+    ],
+    "Bit",
+    "And, or and not are rules of logic. A bit is one place in a binary number."
+   ],
+   [
+    [
+     "An ion channel",
+     "A gene",
+     "A transistor",
+     "A bicycle bell"
+    ],
+    "A bicycle bell",
+    "The other three can be opened and closed or switched on and off. A bell makes a sound."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "maths": [
+  {
+   "problem": "A keyboard has 100 keys. Each key needs its own pattern of switches, up or down. What is the fewest switches that give every key its own pattern?",
+   "answer": "7 switches.",
+   "explain": "6 switches make 2 x 2 x 2 x 2 x 2 x 2 = 64 patterns, which is too few for 100 keys. 7 switches make 128 patterns, which is enough.",
+   "math_unit": "math.number-sense.powers-and-roots.L4",
+   "how": "a3",
+   "context": "This problem uses the doubling rule from the cup patterns to decide how many switches a keyboard needs.",
+   "why_maths": "Every extra switch doubles the number of patterns, so the number of switches needed grows slowly even for very many keys."
+  },
+  {
+   "problem": "A two-way pair lights a bulb. Now add a normally closed button in a row with the pair. Out of the four positions of the pair, how many light the bulb when the button is not pressed? How many light it when the button is pressed?",
+   "answer": "Lit in 2 positions when the button is not pressed, and in 0 positions when it is pressed.",
+   "explain": "The pair is lit when the switches match, which is 2 of the 4 positions. The button in a row is closed when not pressed, so nothing changes, and 2 positions light the bulb. When pressed, the button opens the row, so no position lights the bulb.",
+   "math_unit": "math.logic.true-false.L4",
+   "how": "e1",
+   "context": "This problem asks you to list every position of a longer circuit and apply the rules of rows and pairs.",
+   "why_maths": "Checking every position is how engineers test a logic circuit. It uses the same true and false reasoning as the circuit."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "Open and close a fridge door slowly and watch the light. Find the small button in the door frame and press it with a finger. Notice that the light goes out when the button is pressed, because that button rests closed.",
+   "art": "A fridge door ajar with a small button in the frame and the inside light on."
+  },
+  {
+   "text": "Look at a doorbell or a lift button. Listen for the click when you press. Notice that the bell or the light works only while you hold the button down, because the button rests open.",
+   "art": "A hand pressing a round doorbell button beside a front door."
+  },
+  {
+   "text": "Next to an overhead water tank in a block of flats, ask a grown-up where the float is. Notice that the pump stops when the water is high and starts again when it falls.",
+   "art": "A rooftop water tank with a float on an arm and a pipe going down."
+  },
+  {
+   "text": "At a big bus stand or railway platform, look for lamps that switch on at dusk by themselves. Notice that a lamp can come on a little earlier on a cloudy evening.",
+   "art": "A street lamp coming on in a dim evening sky."
+  },
+  {
+   "text": "Look at an electric iron or a rice cooker with a light that comes on and goes off. Notice the click as it switches. A bent strip of two metals inside opens the contacts when it is hot enough.",
+   "art": "A steam iron with a small light and a dial, with a cut-away of a bent metal strip."
+  },
+  {
+   "text": "On a staircase in a block of flats, find the switch at the bottom and the switch at the top. Flip each in turn and notice that neither is marked on or off.",
+   "art": "A staircase with a switch on the wall at the foot and another at the top."
+  }
+ ],
+ "applications": [
+  "In many Indian kitchens, a mixer-grinder starts only when the jar is locked and the knob is turned. The two switches are in a row, so the machine cannot spin with the jar loose.",
+  "Overhead tanks in flats have a float switch. It starts the pump when the water is low and stops it when the tank is full, so no one has to climb up and look.",
+  "A lift runs only when its door is shut, a floor button has been pressed and the load is not too heavy. Each of these is a switch, and the lift follows a rule built from them.",
+  "A car horn button carries a small current. That current works a relay. The relay switches the large current the horn needs, so thin wires can be used inside the cabin.",
+  "The chip in a phone holds several billion transistors, each a tiny switch. Together they store numbers, words, songs and photographs as long rows of off and on.",
+  "Many door alarms use a reed switch in the frame and a magnet in the door. Opening the door moves the magnet away, and the alarm switches on or off by that change."
+ ],
+ "jokes": [
+  {
+   "j": "How many switches does it take to light a staircase?",
+   "a": "Two. One to turn the light on and one for someone to argue about which way is up."
+  },
+  {
+   "j": "What goes up and down but never moves, with a switch at each end?",
+   "a": "A staircase."
+  },
+  {
+   "j": "Why is the electrician so good at making friends?",
+   "a": "She is always making connections and never leaves anyone open."
+  },
+  {
+   "j": "I once tried to catch the fridge light switching off.",
+   "a": "I am still trying. The door keeps closing first."
+  },
+  {
+   "j": "There are 10 kinds of people in the world.",
+   "a": "Those who understand binary and those who do not. In binary, 10 means two."
+  },
+  {
+   "j": "Why did the electrician stay up all night studying?",
+   "a": "She wanted to be a bright spark."
+  },
+  {
+   "j": "Why did the child take a paper clip to her exam?",
+   "a": "She wanted to make a good connection with the examiner."
+  },
+  {
+   "j": "What kind of exam can a row of switches pass?",
+   "a": "A true or false one. They are always either on or off."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.electricity.L4",
+  "title": "One Path or Many Paths",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How a staircase two-way switch is wired",
+   "channel": "",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the three-wire switch and the two travellers drawn as a diagram, after you have built the paper version.",
+   "check": "Video id not yet found. Search for a short animated explanation of two-way switches. Preview it first and skip any part that opens a real wall switch."
+  },
+  {
+   "title": "How a transistor works",
+   "channel": "",
+   "mins": 8,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a small voltage on one part of a transistor lets current through the rest, with nothing moving.",
+   "check": "Video id not yet found. Search for a short animated explanation of how a transistor works. Preview it and check that it uses the word switch."
+  },
+  {
+   "title": "Ion channels opening and closing in a cell",
+   "channel": "",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the gates in a cell's skin open and close as a nerve signal runs along.",
+   "check": "Video id not yet found. Search for a short animation of ion channels and a nerve signal. Preview it first, as some are made for older students."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-cells",
+   "item": "4 AA cells and a holder for 2 cells with leads",
+   "kind": "tool",
+   "why": "To power the circuits. AA cells cost about Rs 10 to 20 each. A holder with leads costs about Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=AA+battery+holder+2+cell+with+leads",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use 2 AA cells taped end to end with a lead taped to each end. Use AA cells and never coin cells where a child under 5 lives."
+  },
+  {
+   "id": "b-bulb",
+   "item": "2 torch bulbs of 2.5 to 3.8 volts with holders",
+   "kind": "tool",
+   "why": "To show when the loop is complete. Bulbs and holders cost about Rs 10 to 30 each at an electronics shop.",
+   "url": "https://www.amazon.in/s?k=torch+bulb+holder+3.8v",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Take the bulb from an old torch and hold its two contacts with leads. Or use a 3 volt LED torch bulb. A loose LED from a pack can burn out on 3 volts and needs a grown-up to add a resistor."
+  },
+  {
+   "id": "b-leads",
+   "item": "A set of 10 leads with crocodile clips",
+   "kind": "tool",
+   "why": "To join cells, bulbs and switches without twisting wire. A set costs about Rs 60 to 120.",
+   "url": "https://www.amazon.in/s?k=alligator+clip+leads+set",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Ask a grown-up to strip about 1 centimetre of plastic from the ends of short wires. Press the ends under tape."
+  },
+  {
+   "id": "b-pins",
+   "item": "A box of drawing pins",
+   "kind": "supply",
+   "why": "To make the contacts in the paper-clip switches. A box costs about Rs 20 to 40 at a stationery shop.",
+   "url": "https://www.amazon.in/s?k=drawing+pins",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use foil pads taped to the card, with a foil-wrapped clothes peg or a folded strip of foil as the mover. Keep pins away from children under 5."
+  },
+  {
+   "id": "b-foil",
+   "item": "A roll of kitchen foil",
+   "kind": "supply",
+   "why": "For the foil strips, the foil ball and the peg switch. A small roll costs about Rs 40 to 100.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use the foil from the inside of a sweet or biscuit wrapper, or the foil lid of a curd cup."
+  },
+  {
+   "id": "b-tape",
+   "item": "A roll of masking tape",
+   "kind": "supply",
+   "why": "To fix cards and foil to the table. A roll costs about Rs 20 to 50.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "a1",
+    "a2",
+    "ch1"
+   ],
+   "plan": "Use cellophane tape or a few dabs of cooked rice paste."
+  },
+  {
+   "id": "b-cups",
+   "item": "A pack of 5 paper cups",
+   "kind": "supply",
+   "why": "For the pattern game of up and down cups. A pack costs about Rs 20 to 40.",
+   "url": "https://www.amazon.in/s?k=paper+cups",
+   "used_in": [
+    "a3"
+   ],
+   "plan": "Use five steel bowls or small plastic tumblers from the kitchen."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and the worksheets",
+   "kind": "print",
+   "why": "To print the 24 game cards and the score sheet on card or paper. A page costs about Rs 2 to 5 at any print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards by hand on small pieces of paper, with the question on one side and the answer on the other."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }

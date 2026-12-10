@@ -453,7 +453,7 @@
   "note": "A made-up story set beside a canal near Alappuzha in Kerala. The people, the boatyard and the elder's saying are imagined. What is real: the snake boats and their races on Punnamada Lake, the way a pushed-down pot is pushed back by water, and the feathers of cormorants and ducks. What a kingfisher or a cormorant senses while diving is not known to anyone.",
   "text": [
    "The practice boats had gone by twice that morning, a hundred oars rising and falling together. Appu, who was nine, watched them from the wall of Ammini's boatyard. His village had lost last August's race by half a boat length. He had been thinking about it ever since.",
-   "'I know why we lost,' he told Ammini. She was planing a plank of anjili wood, and curls of it lay round her feet. 'The water holds the boat back. Water is the enemy. You should build a boat that the water cannot touch.'",
+   "'I know why we lost,' he told Ammini. She was planing a plank of anjili wood, and curls of it lay round her feet. 'The water holds the boat back. So we should build a boat that the water cannot touch.'",
    "Ammini did not laugh. She put down the plane and picked up a steel cooking pot from beside the tea things. 'Take this to the canal step,' she said. 'Hold it mouth up, and push it straight down into the water. Do not let any water in.'",
    "Appu knelt on the step and pushed. The first finger-width was easy. Then the pot pushed back. The deeper he pressed, the harder it shoved against his palms. By the time the rim was level with the water, his arms were shaking.",
    "'Who is pushing your hands?' Ammini asked.",
@@ -461,11 +461,11 @@
    "'While the pot kept water out, it took up a big space in the canal,' she said. 'The water pushed up on all that space. A boat is a pot with a pointed nose. Our race boat, with a hundred rowers, weighs as much as about ten tonnes of water. So the boat sinks in until it has pushed aside ten tonnes of water. Then the water holds it. That is the water you want to send away.'",
    "Appu frowned. 'Fine. The water holds us up. But it still drags.'",
    "'It does,' said Ammini. 'Every stroke, the boat must part the water in front and let it close behind. So I build long and narrow, to part it gently. I can make the drag small. I cannot make it nothing. A boat that pushed no water aside would be held up by no water.'",
-   "Devu was sitting on an upturned canoe, binding the handle of an oar. She was thirteen, and she rowed in the girls' boat. 'You have both forgotten the oar,' she said. She held up the blade, flat and as wide as a plate. 'I want the water to push back on this as hard as it can. If the water gave way, my stroke would catch nothing. The boat goes forward only because the water will not get out of the way of my oar.'",
+   "Devu was sitting on an upturned canoe, binding the handle of an oar. She was thirteen, and she rowed in the girls' boat. 'You have both forgotten the oar,' she said. She held up the blade, flat and as wide as a plate. 'I want the water to push back on this as hard as it can. If the water gave way, my stroke would catch nothing. The boat goes forward only because the water does not move away fast enough from my oar.'",
    "Appu looked from the narrow boat on the slip to the wide blade in her hand. The same water was wanted out of the way at the hull, and wanted firmly in the way at the oar.",
-   "Kunjamma, who was the oldest fisher on the canal, had come for her tea. 'My mother used to say the lake carries those who lie easy on her,' she said. 'I do not know about pushes. I know that a boat who fights the water tires the rowers.'",
+   "Kunjamma, who was the oldest fisher on the canal, had come for her tea. 'My mother used to say that a body lying easy in the water is carried by it,' she said. 'I do not know about pushes. I know that a wide, blunt boat tires the rowers.'",
    "A small kingfisher dropped from the wire over the canal. The beak went in first, long and thin, and the bird followed with hardly a splash. Further out a cormorant swam with only their neck showing, and a duck beside them rode high like a cork.",
-   "'Three birds, one canal,' said Ammini. 'The duck's feathers hold air, so the duck is held high. The cormorant's feathers let water in, so the cormorant sits low and dives easily. The kingfisher's beak parts the water. Nobody on this canal has got away from the water. Each one has settled with it in a different way.'",
+   "'Three birds, one canal,' said Ammini. 'The duck's feathers hold air, so the duck is held high. The cormorant's feathers let water in, so the cormorant sits low and dives easily. The kingfisher's beak parts the water. Nobody on this canal gets away from the water. Each one meets it in a different way.'",
    "Appu stepped down into the little canoe tied at the step. It sank a finger-width under him and stopped. He stepped out, and it rose. He stepped in again. Exactly the same finger-width.",
    "'It takes just my weight,' he said slowly. 'Not more and not less.' He put a hand over the side and swept it through the water, first flat and then edge-on. Hard, then easy. It was the same canal, pressing back on whatever pressed on it. It pressed up on the canoe, back on his hand and back on Devu's oar.",
    "'So what shall I build you?' asked Ammini.",
@@ -628,6 +628,2577 @@
    "turbulence",
    "drogue",
    "coracle"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Gas",
+   "meaning": "A material with no fixed shape that spreads out to fill any space it is in.",
+   "example": "The air in your room is a mixture of gases. It fills the whole room, even the corners.",
+   "art": "A room with tiny dots spread evenly in every part of it."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A piece of material far too small to see.",
+   "example": "Air is made of particles. When you wave a tray, it shoves millions of them aside.",
+   "art": "A tray moving through a cloud of tiny dots, with the dots being pushed out of its way."
+  },
+  {
+   "term": "Force",
+   "meaning": "A push or a pull.",
+   "example": "You open a door with a push. A magnet pulls a steel pin towards it.",
+   "art": "A child pushing a door and another pulling a wagon, each with an arrow."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The rubbing between two things that touch, which slows a sliding or rolling thing.",
+   "example": "A cycle slows on a flat road partly because the tyres rub against the road.",
+   "art": "A tyre rolling on a road with small arrows at the touching patch."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much material is in a thing. A thing with more mass weighs more.",
+   "example": "A full school bag has more mass than an empty one.",
+   "art": "Two school bags on a shop scale, one full and one empty."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What is needed to make things move, change or warm up. Scientists have working ideas of it, but no final definition.",
+   "example": "A cyclist uses energy from her food to push air aside as she rides.",
+   "art": "A cyclist riding with a small glow around her legs."
+  },
+  {
+   "term": "Air resistance",
+   "meaning": "The force of air against anything that moves through it. It always points against the motion.",
+   "example": "On a cycle you feel it as a wind in your face, even on a calm day.",
+   "art": "A cyclist with an arrow pointing back against her direction of travel."
+  },
+  {
+   "term": "Drag",
+   "meaning": "Another name for the push of air or water against something moving through it.",
+   "example": "A swimmer feels drag as the water presses against their whole body.",
+   "art": "A swimmer with arrows from the water pointing back along the body."
+  },
+  {
+   "term": "Area",
+   "meaning": "How much flat surface something has, counted in squares.",
+   "example": "A sheet of paper 21 centimetres by 30 centimetres has an area of 630 square centimetres.",
+   "art": "A sheet of paper covered by a grid of small squares."
+  },
+  {
+   "term": "Weight",
+   "meaning": "The force of the Earth's pull on a thing. We measure it in newtons.",
+   "example": "A school bag with more books has more weight, because the Earth pulls it harder.",
+   "art": "A school bag with a downward arrow from its middle."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit for measuring a force.",
+   "example": "A tomato of 100 grams weighs about 1 newton.",
+   "art": "A small tomato in a hand with the label 1 newton."
+  },
+  {
+   "term": "Streamlined",
+   "meaning": "Shaped so that air or water slides smoothly round it. It is rounded in front and narrows towards the back.",
+   "example": "A kingfisher's long, thin beak is streamlined, and so is a racing cyclist's helmet.",
+   "art": "A teardrop shape with smooth flow lines going round it."
+  },
+  {
+   "term": "Parachute",
+   "meaning": "A wide, light sheet that catches air so that a falling thing comes down slowly.",
+   "example": "A parachute made from a handkerchief, four threads and a small clip falls far slower than the clip alone.",
+   "art": "A small clip hanging under a wide handkerchief that is falling slowly."
+  },
+  {
+   "term": "Water resistance",
+   "meaning": "The force of water against anything that moves through it. It always points against the motion.",
+   "example": "Walking through waist-deep water is slow and tiring because the water pushes back on your legs.",
+   "art": "A child wading in waist-deep water with arrows pointing back against the walk."
+  },
+  {
+   "term": "Liquid",
+   "meaning": "A material that flows and takes the shape of whatever holds it.",
+   "example": "Water, milk and cooking oil are liquids. Each one fills a tumbler up to the same level.",
+   "art": "Water poured into a tumbler and a bowl, taking the shape of each."
+  },
+  {
+   "term": "Dense",
+   "meaning": "Having a lot of material packed into each bit of space.",
+   "example": "A steel spoon is dense, and a sponge of the same size is not.",
+   "art": "A steel spoon and a sponge, with many dots packed inside the spoon and few in the sponge."
+  },
+  {
+   "term": "Density",
+   "meaning": "How much material is packed into each bit of space. Water has about 1,000 grams in each litre.",
+   "example": "A litre of water weighs 1,000 grams and a litre of air weighs about 1.2 grams, so water is far denser.",
+   "art": "Two one-litre bottles, one with 1,000 on its label and one with 1.2."
+  },
+  {
+   "term": "Upthrust",
+   "meaning": "The upward force that a liquid or a gas puts on anything placed in it.",
+   "example": "The water in a pool holds up part of your weight, so a friend feels lighter when you lift them there.",
+   "art": "A child in a pool with arrows pointing up on the body from the water."
+  },
+  {
+   "term": "Buoyant force",
+   "meaning": "Another name for upthrust.",
+   "example": "A cork pushed under water shoots up because the buoyant force on it is bigger than its weight.",
+   "art": "A cork under water with a long arrow pointing up."
+  },
+  {
+   "term": "Displace",
+   "meaning": "To push something out of its place.",
+   "example": "A stone dropped into a full tumbler displaces water, and the water spills over the rim.",
+   "art": "A stone sinking in a brim-full tumbler with water spilling over."
+  },
+  {
+   "term": "Archimedes' principle",
+   "meaning": "The upthrust on a thing equals the weight of the liquid or gas that the thing pushes out of the way.",
+   "example": "A closed one-litre bottle pushed under water displaces one litre, which weighs about 10 newtons, so the upthrust is about 10 newtons.",
+   "art": "A one-litre bottle under water beside a one-litre jug of spilled water on a scale."
+  },
+  {
+   "term": "Float",
+   "meaning": "To stay at the top of a liquid, with part of the thing above the surface.",
+   "example": "A coconut floats on the sea for weeks.",
+   "art": "A coconut bobbing at the surface of the sea."
+  },
+  {
+   "term": "Sink",
+   "meaning": "To go down to the bottom of a liquid.",
+   "example": "A steel nail sinks in a bucket of water.",
+   "art": "A nail lying on the bottom of a bucket of water."
+  },
+  {
+   "term": "Hull",
+   "meaning": "The hollow body of a boat or a ship, which sits in the water.",
+   "example": "A snake boat of Kerala has a long, narrow hull that is open at the top.",
+   "art": "A long narrow boat seen from the side with the hull outlined."
+  },
+  {
+   "term": "Tonne",
+   "meaning": "A weight of 1,000 kilograms.",
+   "example": "A small car weighs about one tonne.",
+   "art": "A small car on a weighing platform marked 1 tonne."
+  },
+  {
+   "term": "Load line",
+   "meaning": "A mark painted on the side of a ship that shows how deep the ship may sit in the water.",
+   "example": "A harbour inspector checks that the load line is above the water before a cargo ship leaves.",
+   "art": "A ship's side with a painted line just above the waterline."
+  },
+  {
+   "term": "Equation",
+   "meaning": "A sum written with numbers and letters that tells how something changes.",
+   "example": "The speed of a car equals the distance divided by the time. That is an equation.",
+   "art": "A blackboard with a short sum written on it."
+  },
+  {
+   "term": "Turbulence",
+   "meaning": "Tangled, whirling flow of air or water.",
+   "example": "Smoke from an incense stick rises in a smooth line and then breaks into curls. The curls are turbulence.",
+   "art": "A thread of smoke rising in a line and then breaking into whirls."
+  },
+  {
+   "term": "Wind tunnel",
+   "meaning": "A long tube in which air is blown past a model, so that engineers can see the push of the air on it.",
+   "example": "Engineers test a model of a train in a wind tunnel before building the train.",
+   "art": "A model train in a tube with arrows showing air streaming past."
+  },
+  {
+   "term": "Swim bladder",
+   "meaning": "A bag of gas inside most bony fishes. Fishes add or remove gas to float, sink or hang at one depth.",
+   "example": "A rohu adds gas to her swim bladder to rise a little.",
+   "art": "A fish seen from the side with a pale bag inside her body."
+  },
+  {
+   "term": "Helium",
+   "meaning": "A very light gas. A balloon filled with it weighs less than the air it displaces.",
+   "example": "A helium balloon rises to the ceiling when let go in a room.",
+   "art": "A balloon floating up to the ceiling with its string trailing."
+  },
+  {
+   "term": "Submarine",
+   "meaning": "A boat that can sit fully under water, so it can float, hang or sink as the crew choose.",
+   "example": "A submarine takes water into tanks to sink, and pushes it out again to rise.",
+   "art": "A submarine seen from the side with tanks drawn inside it."
+  },
+  {
+   "term": "Drogue",
+   "meaning": "A small first parachute that slows a fast falling thing, before the big parachute opens.",
+   "example": "A space capsule opens a drogue first, because a big parachute would tear at high speed.",
+   "art": "A capsule with a small parachute open above it."
+  },
+  {
+   "term": "Coracle",
+   "meaning": "A round, bowl-shaped boat made of a light frame covered in skin or plastic sheet.",
+   "example": "Coracles called parisal carry people across the Kaveri river at Hogenakkal.",
+   "art": "A round basket-boat turning on a rocky river with one rower."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Hanging Bottle test: how hard does water push up?",
+   "mins": 40,
+   "days": 1,
+   "question": "A bottle of sand hangs from two rubber bands. Does the band get shorter when the bottle goes under plain water, and shorter still under very salty water?",
+   "predict": "Before each part, guess whether the band will get longer, stay the same or get shorter. Say why. Then guess which pushes up more: plain water or very salty water.",
+   "fair_test": "The same bottle, the same two bands and the same hanging place are used every time. The bottle goes fully under and touches nothing. The two tall vessels are the same size and hold the same depth of water. The only change between them is salt. Each part is tried three times, because one try can be a fluke. Then the same foil sheet is made into a ball and into a boat.",
+   "results_table": [
+    "Try",
+    "Band length in air (cm)",
+    "Band length, bottle under plain water (cm)",
+    "Band length, bottle under very salty water (cm)"
+   ],
+   "materials": [
+    {
+     "item": "a small plastic bottle of about 250 millilitres, with a tight cap",
+     "qty": 1
+    },
+    {
+     "item": "dry sand to fill the bottle, or fine gravel (rice will not do, because the bottle would float)",
+     "qty": 1,
+     "buy": "b-sand"
+    },
+    {
+     "item": "two thin rubber bands",
+     "qty": 2,
+     "buy": "b-bands"
+    },
+    {
+     "item": "strong thread, about 40 centimetres",
+     "qty": 1
+    },
+    {
+     "item": "two tall vessels of the same size, each at least 14 centimetres deep and 10 centimetres wide, such as steel or plastic jugs",
+     "qty": 2
+    },
+    {
+     "item": "salt, about a quarter of a 1-kilogram packet",
+     "qty": 1
+    },
+    {
+     "item": "a 30 centimetre ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "a stool or a pile of books to lift a vessel",
+     "qty": 1
+    },
+    {
+     "item": "a cupboard handle or a hook to hang the bands from",
+     "qty": 1
+    },
+    {
+     "item": "a bucket half full of water",
+     "qty": 1
+    },
+    {
+     "item": "a sheet of kitchen foil about 25 centimetres square",
+     "qty": 1,
+     "buy": "b-foil"
+    },
+    {
+     "item": "10 to 20 one-rupee coins for cargo",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "safety": "Coins are small parts, so keep them away from children under 5. Wipe up any salty water you spill so that nobody slips. Do not drink the salty water.",
+   "record": "Fill in the table with three tries for each column. For each try, work out how many centimetres shorter the band is under water than in air. Then write one sentence each for what I think, what I saw and why. Finish with the foil: how many coins did the boat hold?",
+   "context": "In this experiment you hang a bottle of sand from rubber bands and watch the bands shorten when water pushes up on the bottle. You compare plain water with very salty water, and then make a foil ball sink and a foil boat float.",
+   "setup": [
+    {
+     "art": "A plastic bottle full of sand, tied to a chain of two rubber bands that hangs from a cupboard handle, with a ruler held beside the bands.",
+     "caption": "1. Fill the bottle with sand, close it tightly and hang it from two bands. Measure the band in air."
+    },
+    {
+     "art": "A tall jug of plain water raised on books so that the sand bottle hangs fully under the water, touching nothing.",
+     "caption": "2. Lift the jug on books until the bottle is fully under plain water. Measure again."
+    },
+    {
+     "art": "A second jug the same size holding very salty water with a little salt lying on its bottom, and the bottle hanging in it.",
+     "caption": "3. Do the same in very salty water. Compare the three lengths."
+    },
+    {
+     "art": "A foil ball lying at the bottom of a bucket and a foil boat with sides floating at the top, with coins stacked in the boat.",
+     "caption": "4. Drop a foil ball and a foil boat of the same foil in the bucket, and load the boat with coins."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 7,
+     "do": "Fill the bottle to the top with dry sand and screw the cap on hard, so no water can get in. Tie the thread tightly round the neck of the bottle, just under the cap. Make a loop about 10 centimetres above the bottle. Link two rubber bands in a chain by pushing one through the other. Tie the loop to the lower band, and hang the upper band from a cupboard handle or a hook. The bottle should hang free, at least 15 centimetres above a table.",
+     "say": "The bottle is full of sand, so the Earth pulls it down hard. What do you think the bands will do?",
+     "kid": "Fill the bottle with sand and close it tightly. Tie it to two rubber bands. Hang it from a handle.",
+     "adult": false,
+     "parent": "The bottle must weigh clearly more than 250 grams, which is the weight of the water it will push aside. A full bottle of sand weighs about 350 to 400 grams. If it feels light, use gravel or add a few steel nuts. If the bands stretch to more than three times their resting length, tie a third band into the chain. If they hardly stretch, use thinner bands or a larger bottle."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for three guesses and write them at the top of the page. First, will the band get shorter, longer or stay the same when the bottle goes under plain water? Second, will it change more or less in very salty water? Third, will the foil ball and the foil boat do the same thing in a bucket?",
+     "say": "Guess first, and tell me why you think so. I will not say who is right. The bands will show us.",
+     "kid": "Guess three things. What will the band do in plain water? What will it do in salty water? Will the foil ball and the foil boat behave the same?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Water is wet and soft. Could it push up on a heavy bottle that is hanging?",
+       "good": [
+        "Yes, because the bottle takes up room and the water has to be somewhere else.",
+        "I think the water will hold it up a little, like a pool holds a person.",
+        "No, because water is only wet. Write this down, because the bands may surprise you."
+       ]
+      }
+     ],
+     "parent": "Do not correct a guess. Write down the guess and the reason exactly as given."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Wait until the bottle stops swinging, about 5 seconds. Hold the ruler beside the bands. Read their total length in centimetres, from the top of the upper band to the bottom of the lower band. Lift the bottle a little and let it settle, and read again. Do it three times and write the three lengths in the first column.",
+     "say": "The Earth pulls the bottle down, so the bands are stretched. Read the length with your eye level with the bottom of the bands.",
+     "kid": "Wait until the bottle stops. Read the band length with a ruler. Do this three times.",
+     "adult": false,
+     "parent": "Readings may differ by a few millimetres. That is normal. If the bottle spins, steady it with a finger and let it go."
+    },
+    {
+     "id": "s4",
+     "mins": 6,
+     "do": "Pour plain water into a tall vessel until it is about 13 centimetres deep. Slide it under the bottle and lift it on a stool or books until the bottle is fully under the water. The cap must be below the surface, and the bottle must touch nothing. The bands must stay above the water. Wait 5 seconds and read the band length. Lower the vessel and lift it again, three times, and write the three lengths in the second column.",
+     "say": "Is the band longer or shorter than in the air? The Earth pulls the bottle just as hard as before. So what else is acting on the bottle?",
+     "kid": "Lift the jug until the bottle is fully under water. Read the band length. Do it three times.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The bottle still holds the same sand. Why is the band shorter?",
+       "good": [
+        "The water is pushing up on the bottle.",
+        "The upthrust of the water holds up part of the weight.",
+        "The water takes some of the bottle's weight, so the band is pulled less."
+       ]
+      }
+     ],
+     "parent": "Expect the band to be clearly shorter. If it stretched about 12 centimetres in air, expect it to stretch only about 4 centimetres under plain water. Your numbers will differ. If the band hardly changes, use thinner bands or a larger bottle and start again."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Fill the second vessel with tap water to the same depth. Stir in salt, a heaped tablespoon at a time, for about 3 minutes. Stop when some salt stays on the bottom however long you stir. This needs about 10 heaped tablespoons. Lift this vessel under the bottle, fully under, and read the band length three times. Write the lengths in the third column. Dry the bottle with a cloth between the vessels.",
+     "say": "Do you think the bottle will feel lighter or heavier in the salty water? Why?",
+     "kid": "Make very salty water. Stir until salt stays on the bottom. Read the band length three times.",
+     "adult": false,
+     "parent": "Salt dissolves more slowly in cold water, so be patient. Under very salty water, expect the band to be a little shorter again, by about 1 or 2 centimetres more than in plain water. If there is no difference, check that salt is still lying on the bottom and that the bottle is fully under.",
+     "check": {
+      "t": "mcq",
+      "q": "The band is shortest in very salty water. What does that tell us?",
+      "options": [
+       "Very salty water pushes up harder than plain water",
+       "Salt makes the sand lighter",
+       "The Earth pulls less in salty water"
+      ],
+      "a": 0,
+      "why": "Salt makes each litre of water heavier, so the water pushed aside weighs more and the upthrust is bigger. The bottle and its sand are the same each time. If you chose another option, ask what changed between the two vessels. Only the salt did."
+     }
+    },
+    {
+     "id": "s6",
+     "mins": 5,
+     "do": "For each try, subtract the band length under water from the band length in air. Write the three differences. Then write the three sentences: what I think, what I saw, why.",
+     "say": "The difference in centimetres shows how much the water held the bottle up. Which water held it up more?",
+     "kid": "Work out how much shorter the band was in each water. Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "Say what the test cannot tell us. The bands are not a true scale, so we do not know the push in newtons. The test also cannot say why water pushes up, which the explanation cards tell. Ask what else the child would test, such as a bigger bottle or a different liquid.",
+     "think": "If you hung a bottle of air under the water instead, what would the band do?"
+    },
+    {
+     "id": "s7",
+     "mins": 7,
+     "do": "Tear two sheets of foil of 25 centimetres square. Squeeze one into a tight ball. Fold the other into a boat with straight sides about 3 centimetres high and a flat bottom, with no holes. Guess first. Drop the ball into the bucket, then lay the boat on the water gently. Then add coins to the boat one at a time, counting, until it sinks or water pours over the side.",
+     "say": "The foil is the same foil, with the same weight. Why would the ball and the boat behave differently? Guess and explain.",
+     "kid": "Make a ball and a boat from the same foil. Guess which will float. Put them in the bucket. Add coins to the boat one by one.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The ball and the boat have the same weight. Why does only the boat float?",
+       "good": [
+        "The boat takes up a lot of space in the water, so it pushes more water aside.",
+        "The upthrust grows as more of the boat sits under the water, until it equals the weight.",
+        "The ball is crumpled so it takes up very little space."
+       ]
+      }
+     ],
+     "parent": "Expect the ball to sink and the boat to float and to carry about 10 to 20 coins. If the boat leaks, press the seams flat again or use a new sheet. Keep coins away from children under 5. Dry the coins and pour the water onto a plant.",
+     "think": "What is the best shape for the boat to carry the most coins?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The Plastic Bag Parachute test: does a wider canopy fall slower?",
+   "mins": 25,
+   "days": 1,
+   "question": "Three parachutes carry the same lump of dough. Does the widest parachute take the longest time to come down?",
+   "predict": "Guess which parachute will land last, and by how much. Say why you think so.",
+   "fair_test": "The three canopies are cut from the same plastic bag. They have the same thread length and carry the same lump of dough. Every drop is made from the same height, by the same person, with the windows closed and the fan off. The only change is the width of the canopy. Each canopy is dropped three times, because one drop can be a fluke.",
+   "results_table": [
+    "Canopy width",
+    "Fall time, drop 1 (seconds)",
+    "Drop 2 (seconds)",
+    "Drop 3 (seconds)",
+    "Middle time (seconds)"
+   ],
+   "materials": [
+    {
+     "item": "a plastic carry bag, cut flat",
+     "qty": 1
+    },
+    {
+     "item": "12 pieces of thread, each 25 centimetres long",
+     "qty": 12
+    },
+    {
+     "item": "clear sticky tape",
+     "qty": 1
+    },
+    {
+     "item": "atta dough, three lumps of the same size, each about as big as a large marble",
+     "qty": 3
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "scissors, used by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "record": "Write the three times for each canopy and circle the middle one. Write which canopy took longest. Then write what I think, what I saw and why.",
+   "context": "In this experiment you make three parachutes with different widths and time how long each takes to fall. You find out whether more area facing the air makes the air resistance bigger and the fall slower.",
+   "setup": [
+    {
+     "art": "Three squares of plastic bag lying on a table, 15, 25 and 35 centimetres wide, each with four threads taped to the corners.",
+     "caption": "1. Cut three squares from the bag, 15, 25 and 35 centimetres wide. Tape four threads to the corners of each."
+    },
+    {
+     "art": "The four threads of one canopy joined at the bottom around a small ball of dough.",
+     "caption": "2. Join the threads under each canopy and fix a lump of dough of the same size to each."
+    },
+    {
+     "art": "A grown-up holding a parachute high above the floor with an arm stretched up, while a child holds a phone stopwatch.",
+     "caption": "3. Hold each parachute at the full stretch of your arm, let go and time its fall."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "A grown-up cuts three squares from the plastic bag with sides of 15, 25 and 35 centimetres. Tape one thread to each corner of each square. Join the four threads of a canopy together with a knot and tape a lump of dough under the knot. Make sure the three lumps are the same size.",
+     "say": "We make three parachutes that differ only in width. Which one do you think will fall most slowly?",
+     "kid": "A grown-up cuts three squares. You tape threads to the corners and fix a lump of dough under each.",
+     "adult": true,
+     "parent": "The plastic of a carry bag is light and stays open in the air. A thin paper napkin would also work, but bag plastic is better. If a thread comes off, tape it back."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask for the guess and the reason. Write both down.",
+     "say": "Which will land last? How much longer than the smallest one? Why do you think so?",
+     "kid": "Guess which one lands last. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "A parachute and the dough have the same weight on every one. So what is different?",
+       "good": [
+        "The width, which is the area facing the air.",
+        "The wide one catches more air.",
+        "The air pushes up on the wide one harder."
+       ]
+      }
+     ],
+     "parent": "Do not tell the answer. If the child says the heavy one falls faster, write that down. All three carry the same dough."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "Stand with a closed window and the fan off. Hold the smallest parachute high at the full stretch of your arm, with the canopy spread, and let go. The second person starts the stopwatch at the let-go and stops it when the dough touches the floor. Do three drops of each canopy and write the times. If a canopy folds up or twists, ignore that drop and do another. Then drop the smallest and the biggest together, three times, and see which lands first.",
+     "say": "Let go with a clean open hand, and do not throw. Watch the canopy open and see how it falls.",
+     "kid": "Drop each parachute three times. Time the fall. Then drop the smallest and the biggest together.",
+     "adult": false,
+     "parent": "From about 2 metres, expect about 1 second for the 15 centimetre canopy. Expect about 1.3 seconds for the 25 centimetre canopy and about 1.7 for the 35 centimetre canopy. Your times will differ. If the times are too close to read, use the side by side drops, which are easy to judge by eye. Nobody should climb on a chair to drop higher.",
+     "check": {
+      "t": "mcq",
+      "q": "The widest parachute takes the longest. Which is the best reason?",
+      "options": [
+       "It faces the most air, so the air pushes up on it hardest",
+       "It is heavier than the others",
+       "The Earth pulls it less"
+      ],
+      "a": 0,
+      "why": "All three carry the same dough, so the Earth pulls them equally. The wide canopy pushes more air aside, so the air resistance is bigger and the fall is slower. If you chose another option, remember that only the width changed."
+     }
+    },
+    {
+     "id": "e2s4",
+     "mins": 4,
+     "do": "Circle the middle time of the three for each canopy. Write which canopy took longest and by how many seconds more than the smallest. Write what I think, what I saw and why.",
+     "say": "What would happen if you had a 70 centimetre canopy? Would it keep getting slower, or is there a limit?",
+     "kid": "Circle the middle times. Write what you think, what you saw and why.",
+     "adult": false,
+     "parent": "The test cannot tell us the speed at one instant, only the average time over about 2 metres. A real parachute from an aeroplane falls much farther, so the speed becomes steady. Ask the child what they would change to test that.",
+     "think": "If you drop the same parachutes through water, would the order change?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "Newspaper on the chest: feel the air push",
+   "mins": 15,
+   "days": 1,
+   "context": "In this activity you use a sheet of newspaper to feel that air pushes back when you move. You find out that it pushes harder when you go faster.",
+   "materials": [
+    {
+     "item": "a large sheet of newspaper",
+     "qty": 1
+    },
+    {
+     "item": "a clear room or terrace with 8 steps of space",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Hold paper on your chest, walk slowly and then quickly, let go while walking, then try a folded sheet."
+    }
+   ],
+   "record": "Draw the sheet and the arrows where the air pushes on it. Write one sentence about what changed when you walked faster.",
+   "setup": [
+    {
+     "art": "A child walking with a large sheet of newspaper pressed flat on the chest, the hands held out to the sides.",
+     "caption": "1. Hold a sheet flat on your chest and walk across the room."
+    },
+    {
+     "art": "The same child walking faster with the paper pressed hard on the chest.",
+     "caption": "2. Walk faster and notice how the paper is held."
+    },
+    {
+     "art": "A hand holding a small folded square of newspaper that falls away from the chest while walking.",
+     "caption": "3. Fold the sheet in four and try again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Hold a big sheet of newspaper flat against your chest with your hands. Walk slowly across the room, then let go of the paper with your hands while still walking. See if the paper stays.",
+     "say": "The paper stays on you if you go fast enough. What is holding it?",
+     "kid": "Hold the paper on your chest and walk. Let go while you are moving. Does it stay?",
+     "adult": false,
+     "parent": "At a brisk walk the paper stays. At a slow walk it drops. Speed matters, which the child feels in the second step."
+    },
+    {
+     "id": "a1s2",
+     "mins": 5,
+     "do": "Walk at three speeds: a slow walk, a brisk walk and a fast trot, and let go each time. Notice how much the air presses the paper onto you each time. Ask for a guess about how far you must walk before the paper stays, and test it.",
+     "say": "What changes when you go faster? How can you feel the push of the air on the paper?",
+     "kid": "Try three speeds. Which speed keeps the paper on you?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the paper stay on you only when you move?",
+       "good": [
+        "The air pushes against the paper when you walk into it.",
+        "Moving makes the air push back, and the push holds the paper on.",
+        "A still person does not run into the air, so the air does not push."
+       ]
+      }
+     ],
+     "parent": "Do not run if the floor is wet or crowded. Use a clear space only."
+    },
+    {
+     "id": "a1s3",
+     "mins": 5,
+     "do": "Fold the paper in four so that it is a quarter of the size and try again at the same speed. Then try the large sheet held flat with a rolled-up sheet beside it. Say what the smaller area does.",
+     "say": "Which sheet does the air hold best? What is the difference?",
+     "kid": "Try the small folded paper. Does the air hold it?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the small sheet fall off even when you walk fast?",
+       "good": [
+        "It has a smaller area, so the air pushes on it less.",
+        "Less area means less air is pushed aside, so the push is smaller."
+       ]
+      }
+     ],
+     "parent": "The folded sheet usually falls unless you run. That is the point: area and speed both matter.",
+     "think": "What else could you do to make the air hold the small sheet on you?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Hand in the water: shape, area and speed",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you sweep a hand and a card through water. You feel the water resistance change with area, speed and shape.",
+   "materials": [
+    {
+     "item": "a bucket or large steel bowl of water",
+     "qty": 1
+    },
+    {
+     "item": "a stiff card such as a postcard or a cardboard cut from a box",
+     "qty": 1
+    },
+    {
+     "item": "a towel",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Sweep your hand flat and edge-first, slowly and fast, then try the card flat and edge-first."
+    }
+   ],
+   "record": "Draw your hand and write 1 to 5 for how hard the water pushed in each of the four hand trials.",
+   "setup": [
+    {
+     "art": "A child sweeping a flat hand through a bucket of water, with the palm facing the direction of travel.",
+     "caption": "1. Sweep a flat hand through the water."
+    },
+    {
+     "art": "The same child sweeping the hand edge-first, like a knife.",
+     "caption": "2. Sweep the hand edge-first."
+    },
+    {
+     "art": "A stiff card pushed through water, once flat and once edge-first.",
+     "caption": "3. Try the stiff card flat and edge-first."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 7,
+     "do": "Put a hand in the water. Sweep it across the bucket with the palm flat and facing the way you move. Do it slowly and then fast. Score how hard the water pushes back from 1 to 5 each time. Then do the same with the hand edge-first, like a thin ruler.",
+     "say": "Where do you feel the water pushing on your hand? Which way does it push?",
+     "kid": "Sweep your hand flat, slowly and fast. Give each a score from 1 to 5.",
+     "adult": false,
+     "parent": "Expect flat and fast to feel hardest, about 5, and edge-first and slow to feel easiest, about 1 or 2. Dry the floor if water slops over."
+    },
+    {
+     "id": "a2s2",
+     "mins": 7,
+     "do": "Push the stiff card through the water once flat and once edge-first, at the same speed. Then twist it a little slanted. Say which way was easiest.",
+     "say": "Why is the edge-first card so much easier to move?",
+     "kid": "Push the card flat and edge-first. Which one is easier?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What stays the same and what changes between flat and edge-first?",
+       "good": [
+        "The card and the speed stay the same. The area facing the water changes.",
+        "Only the area that faces the water is different, and the water pushes less on a smaller area."
+       ]
+      }
+     ],
+     "parent": "This shows area, speed and shape using one card."
+    },
+    {
+     "id": "a2s3",
+     "mins": 6,
+     "do": "Compare with air. Wave the card flat in the air at the same speed. Is it harder or easier than in water? Why?",
+     "say": "Is the water or the air harder to push through? Why do you think so?",
+     "kid": "Wave the card in the air, then in water. Which is harder?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is water so much harder to move through than air?",
+       "good": [
+        "Water is much denser, so you must push much more material aside.",
+        "A bucket of water has far more material packed in the same space than a bucket of air."
+       ]
+      }
+     ],
+     "parent": "Water is about 800 times as dense as air, which is why the push is so much bigger.",
+     "think": "Why do fast swimmers have smooth, streamlined shapes?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The salt ladder: floating higher in saltier water",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you add salt to water a spoon at a time. You watch a small thing rise, because denser water pushes up harder.",
+   "materials": [
+    {
+     "item": "a clear tumbler of water of about 250 millilitres",
+     "qty": 1
+    },
+    {
+     "item": "a grape, a small tomato or a bead of clay that sinks in plain water",
+     "qty": 1
+    },
+    {
+     "item": "salt and a teaspoon",
+     "qty": 1
+    },
+    {
+     "item": "a spoon to stir",
+     "qty": 1
+    },
+    {
+     "item": "a cloth",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Drop a grape into plain water, add salt a spoon at a time, and watch for when it rises."
+    }
+   ],
+   "record": "Write how many level teaspoons of salt made it rise, and draw the tumbler before and after.",
+   "setup": [
+    {
+     "art": "A clear tumbler of plain water with a grape lying on the bottom.",
+     "caption": "1. Test the grape in plain water first."
+    },
+    {
+     "art": "A hand adding a level teaspoon of salt to the tumbler while stirring.",
+     "caption": "2. Stir in a level teaspoon of salt at a time."
+    },
+    {
+     "art": "A grape hanging in the middle of the tumbler and then floating at the top.",
+     "caption": "3. Watch the grape rise as the salt goes in."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 5,
+     "do": "Fill the tumbler with about 250 millilitres of plain tap water. Drop in the grape. See what it does. If your grape floats in plain water, use a small tomato or a lump of clay that sinks instead.",
+     "say": "What do you think will happen if we stir salt into the water?",
+     "kid": "Drop a grape in plain water. Does it sink or float? Guess what salt will do.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "The grape did not change. How could the water make it rise?",
+       "good": [
+        "The water pushes up on the grape more when it is denser.",
+        "Salty water has more weight for each litre, so the upthrust is bigger."
+       ]
+      }
+     ],
+     "parent": "Most grapes sink in plain water, but some float. Use whatever sinks. This test works best with a thing that only just sinks, such as a grape or a small tomato."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Stir in one level teaspoon of salt at a time, until it dissolves. After each spoon, look at the grape. Count the spoons until the grape lifts off the bottom. Carry on until it floats at the top, or until you reach 12 spoons.",
+     "say": "Stop each time and look. How many spoons did it need to lift off the bottom?",
+     "kid": "Add one level teaspoon of salt and stir. Look at the grape. Count the spoons.",
+     "adult": false,
+     "parent": "Expect the grape to rise somewhere between 5 and 12 level teaspoons. Water that is very salty gives a bigger upthrust for the same grape. If it does not float after 12 spoons, try a lighter grape or a small tomato. Do not drink the water.",
+     "think": "If you pour plain water slowly down the side of the glass, what might happen?"
+    },
+    {
+     "id": "a3s3",
+     "mins": 5,
+     "do": "Pour the water onto a plant or down the drain. Draw the tumbler with the grape at the bottom and with the grape at the top. Write which liquid pushes up harder and how you know.",
+     "say": "Which water has the bigger upthrust? What changed, the grape or the water?",
+     "kid": "Draw the grape in plain water and in salty water. Which pushes up more?",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the grape get lighter, or did the water change?",
+       "good": [
+        "The water changed. It got denser, so it pushed up harder.",
+        "The grape was the same, and only the water changed."
+       ]
+      }
+     ],
+     "parent": "Salty water on soil can harm plants. Pour it down the drain instead."
+    }
+   ]
+  },
+  {
+   "id": "a4",
+   "title": "Same clay, three shapes: a race through water",
+   "mins": 20,
+   "days": 1,
+   "context": "In this activity you shape clay into a ball, a disc and a teardrop. You race them down a jar of water to see which meets the least water resistance.",
+   "materials": [
+    {
+     "item": "modelling clay or atta dough, 60 grams",
+     "qty": 1,
+     "buy": "b-clay"
+    },
+    {
+     "item": "a tall, clear jar or a bottle with a wide mouth, filled with water, at least 20 centimetres deep",
+     "qty": 1,
+     "buy": "b-jar"
+    },
+    {
+     "item": "a kitchen scale, if you have one, or a spoon to share the clay equally",
+     "qty": 1
+    },
+    {
+     "item": "a phone stopwatch",
+     "qty": 1
+    },
+    {
+     "item": "a tray and a cloth for spills",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Roll three equal lumps into a ball, a disc and a teardrop, drop them one at a time and time each fall."
+    }
+   ],
+   "record": "Write the three times for each shape and which shape was fastest.",
+   "setup": [
+    {
+     "art": "Three equal lumps of clay shaped as a ball, a flat disc and a long teardrop on a tray.",
+     "caption": "1. Make three equal lumps into a ball, a disc and a teardrop."
+    },
+    {
+     "art": "A child holding a clay teardrop point-down just above the water in a tall jar.",
+     "caption": "2. Hold each shape just at the surface, point or flat side first."
+    },
+    {
+     "art": "A child watching three clay shapes at different depths in a tall jar of water.",
+     "caption": "3. Drop and time each shape three times."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a4s1",
+     "mins": 6,
+     "do": "Divide the clay into three equal lumps. If you have no scale, make three balls and check that they are the same size. Shape one into a smooth ball. Shape one into a flat disc about three fingers wide. Shape one into a long teardrop with a smooth point.",
+     "say": "The three shapes weigh the same. Which will reach the bottom first? Why do you think so?",
+     "kid": "Make a ball, a disc and a teardrop from equal lumps. Guess which is fastest.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "All three shapes weigh the same. Why might they fall at different speeds?",
+       "good": [
+        "The shapes meet different amounts of water resistance.",
+        "The flat disc faces more water, so it is slowed more."
+       ]
+      }
+     ],
+     "parent": "Smooth the surfaces. Rough clay slows the fall."
+    },
+    {
+     "id": "a4s2",
+     "mins": 10,
+     "do": "Fill the jar with water. Hold the ball just under the surface and let go. Start the stopwatch at the let-go and stop it when the clay reaches the bottom. Do the same for the disc, held flat, and for the teardrop, held with the point down. Do three drops for each shape, and write the times.",
+     "say": "Let go without a push. Is one shape much quicker than the others?",
+     "kid": "Drop each shape three times. Time the fall to the bottom.",
+     "adult": false,
+     "parent": "Expect the teardrop to be fastest and the flat disc to be slowest. A disc may tip and fall edge-first. That is a real result too, so write it down and try again. If the falls are too fast to time, use a taller jar or race two shapes at once and see which lands first.",
+     "check": {
+      "t": "mcq",
+      "q": "The teardrop reaches the bottom first. What is the best explanation?",
+      "options": [
+       "It meets less water resistance, because it is streamlined",
+       "It is heavier than the ball",
+       "Water pushes it down"
+      ],
+      "a": 0,
+      "why": "All three shapes have the same weight. The streamlined teardrop lets the water slip round it, so the resistance is smaller. If you chose another option, remember that every lump started equal."
+     }
+    },
+    {
+     "id": "a4s3",
+     "mins": 4,
+     "do": "Say which shape was fastest, which was slowest and why. Pour the water onto a plant and wash the clay off your hands. Keep the clay for another day.",
+     "say": "Does this match what the fish and the dolphin tell us about shape?",
+     "kid": "Write which shape won and why. Wipe up the spills.",
+     "adult": false,
+     "parent": "Do not wash clay down a sink. Wrap it in a cloth and keep it.",
+     "think": "What shape would you give a boat that must go fast, and what shape for a boat that must carry a lot?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "The floating diary: five days of sink and float tests",
+   "days": 5,
+   "mins": 75,
+   "context": "In this project you test things from your home in water over five days. You guess first, then keep a diary of what floats, what sinks and why.",
+   "materials": [
+    {
+     "item": "a bucket or a large steel bowl of water",
+     "qty": 1
+    },
+    {
+     "item": "a clear tumbler and a spoon",
+     "qty": 1
+    },
+    {
+     "item": "a notebook for the diary",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
+    {
+     "item": "kitchen foil, a lemon, a steel spoon and a steel katori, an empty closed bottle, a candle stub, a wooden spoon and a few other kitchen things",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Test six things from the kitchen shelf. Guess first and write the guess."
+    },
+    {
+     "day": 2,
+     "mins": 15,
+     "what": "Test the same material in two shapes: foil ball and boat, steel spoon and steel katori."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Test a closed bottle with different amounts of water inside, and find the amount that just floats."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Test things in plain water and in very salty water."
+    },
+    {
+     "day": 5,
+     "mins": 15,
+     "what": "Sort the diary into things that floated and sank, and write one rule that fits all of them."
+    }
+   ],
+   "record": "Each day, write the item, your guess, what happened and one sentence of why. On day 5, add a sorting table and the rule.",
+   "setup": [
+    {
+     "art": "A row of six kitchen things beside a bucket of water on a table, with a notebook and a pencil.",
+     "caption": "1. Day 1: line up six things and write your guesses."
+    },
+    {
+     "art": "A steel spoon and a steel katori next to a bucket, the katori floating.",
+     "caption": "2. Day 2: test one material in two shapes."
+    },
+    {
+     "art": "A closed bottle floating low, half full of water, in the bucket.",
+     "caption": "3. Day 3: find how much water a closed bottle needs to float low."
+    },
+    {
+     "art": "A notebook page with two columns headed Floated and Sank.",
+     "caption": "4. Day 5: sort the diary and write a rule."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose six things from the kitchen that are safe to wet. Good ones are a lemon, a steel spoon, a wooden spoon, a plastic lid, a cork and a closed bottle. For each, write what you think will happen and why. Then test each one, pushing it under gently and letting go. Write what happened.",
+     "say": "Do you think heavy things sink and light things float? Test it with these six.",
+     "kid": "Guess, test and write for six things. Say why each guess was right or wrong.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the heaviest thing sink? Did the lightest thing float?",
+       "good": [
+        "Not always. A big heavy thing can float if it is spread out.",
+        "It depends on whether the thing is heavier than the same space of water."
+       ]
+      }
+     ],
+     "parent": "Wipe each item dry afterwards. Pour the bucket water onto a plant."
+    },
+    {
+     "id": "p1s2",
+     "mins": 15,
+     "do": "Take a steel spoon and a steel katori. Guess first. Then test both. Next, make a ball and a boat from a foil sheet and test them. Write what the shape changed, and what stayed the same.",
+     "say": "The material is the same. So what do you think decides the result?",
+     "kid": "Test the spoon and the katori, and then a foil ball and a foil boat. What decides the result?",
+     "adult": false,
+     "parent": "A steel katori floats if it is wide and its sides are high enough. If it sinks, add less weight or use a wider bowl."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Take a clean empty plastic bottle with a cap. Fill it with different amounts of water, close it and test it each time. Try it empty, a quarter full and half full. Find the amount that makes it just float with its top at the surface. Write the amounts and what happened.",
+     "say": "What happens to the bottle as it gets more water inside? Where is the point where it hangs?",
+     "kid": "Put water in the bottle and test it. Find the amount where it just floats.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the bottle float lower when more water is inside?",
+       "good": [
+        "It weighs more, so it must push aside more water before the upthrust equals its weight.",
+        "More weight needs more displaced water, so it sinks lower."
+       ]
+      }
+     ],
+     "parent": "Hanging in the middle needs a very exact amount and is hard to get. Floating just under the surface is enough.",
+     "think": "How might a fish do the same thing with a swim bladder?"
+    },
+    {
+     "id": "p1s4",
+     "mins": 15,
+     "do": "Make very salty water in the tumbler as in the earlier test. Float a small thing in plain water, then in the salty water, such as a lemon slice or a small steel bowl that floats low. Note how high it floats in each and measure the height with a ruler if you can. Write the result.",
+     "say": "Which water holds the thing higher? Why?",
+     "kid": "Test the same thing in plain water and in very salty water. Which holds it higher?",
+     "adult": false,
+     "parent": "Differences can be small. If they are small, use a bigger thing that floats low. Pour the salty water down the drain, not on plants."
+    },
+    {
+     "id": "p1s5",
+     "mins": 15,
+     "do": "Read your diary. Sort every item into Floated and Sank. For each item, write if the water it would push aside weighs more or less than the item. Then write one rule that fits every item.",
+     "say": "Is there one rule that fits everything in your diary? Does it fit the foil boat too?",
+     "kid": "Sort your things into floated and sank. Write one rule that fits them all.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which rule fits every item in your diary?",
+       "good": [
+        "A thing floats if it can push aside water as heavy as itself before it is fully under.",
+        "It depends on how heavy it is compared with the same space of water."
+       ]
+      }
+     ],
+     "parent": "The best rule compares the thing with the water it displaces, not just its weight or its material.",
+     "think": "Are there any items in your diary that break your rule?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "The cargo boat: carry the most coins on one sheet of foil",
+   "mins": 30,
+   "context": "This is a design problem. You have one sheet of foil and a basin of water. Shape a boat that carries as many coins as possible before it sinks.",
+   "problem": "Build a boat from one sheet of kitchen foil about 25 centimetres square that carries the most coins before water comes in. There is more than one good answer.",
+   "constraints": [
+    "Use one sheet of foil only, with no tape or glue.",
+    "The boat must float empty before you add any coins.",
+    "Add coins one at a time in the middle, and count until water comes over the side.",
+    "Test each design three times and write the number of coins.",
+    "Keep coins away from children under 5."
+   ],
+   "materials": [
+    "a sheet of kitchen foil, about 25 centimetres square, and some spare sheets",
+    {
+     "item": "10 to 30 one-rupee coins",
+     "buy": "b-coins"
+    },
+    "a large basin or a bucket of water",
+    "a towel",
+    "paper and a pencil"
+   ],
+   "setup": [
+    {
+     "art": "A flat sheet of foil and a ruler on a table, with a pencil sketch of three boat shapes beside it.",
+     "caption": "1. Sketch three boat shapes before you build."
+    },
+    {
+     "art": "A foil boat with straight sides floating in a basin with coins stacked in the middle.",
+     "caption": "2. Build and float your boat. Add coins one at a time."
+    },
+    {
+     "art": "A page with a table of designs and coin counts.",
+     "caption": "3. Write the number of coins for each design and improve it."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 6,
+     "do": "Sketch three possible boats on paper, such as a wide flat one, a long narrow one and a round one. For each, guess how many coins it will carry and why. Then build the first one from a foil sheet with straight sides and no gaps.",
+     "say": "Which of your sketches will carry the most coins? Why do you think so?",
+     "kid": "Sketch three boats. Guess how many coins each will carry. Build the first.",
+     "adult": false,
+     "parent": "Foil boats leak at corners. Fold the corners over and press them flat."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Float the first boat. Add coins one by one in the middle, counting. Stop when water first comes over a side. Write the number. Empty the boat, dry it and test twice more.",
+     "say": "Where does the water first come in? What does that tell you about the boat?",
+     "kid": "Float the boat. Add coins one at a time. Write the number it carried.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the boat sit lower with each coin?",
+       "good": [
+        "Each coin adds weight, so the boat must push aside more water until the upthrust equals the weight.",
+        "The boat sinks in until it displaces water as heavy as the boat and its coins."
+       ]
+      }
+     ],
+     "parent": "Expect 10 to 25 coins for a wide, flat boat with high sides. Coins are small parts. Count them back into a box when you finish."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Build the other two boats from new sheets. Then try one change to your best boat, such as higher sides, a wider bottom or a pointed front. Test and write the numbers for each. Compare the table.",
+     "say": "What did you change to carry more? Is the best design the same for a calm basin and a rocking basin?",
+     "kid": "Build two more boats and improve your best one. Write all the numbers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which change made the biggest difference?",
+       "good": [
+        "A wider bottom means the boat displaces more water for each centimetre it sinks.",
+        "Higher sides keep water out for longer."
+       ]
+      }
+     ],
+     "parent": "Gently rock the basin to test the boat in a bit of motion. A tall, narrow boat tips more easily."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 6,
+     "do": "Look at your table. Say which boat carried the most and why. Then say which one you would choose to cross a rough river, and which for a calm pond.",
+     "say": "Is there a best boat for every job? What does each design give up?",
+     "kid": "Compare your boats. Which would you choose for a rough river?",
+     "adult": false,
+     "think": "Why might a boat that carries the most not be the best boat?"
+    }
+   ],
+   "general": [
+    "A wide, flat bottom with straight, high sides, like a cargo barge, carries a lot because it displaces a large amount of water for each centimetre it sinks.",
+    "Folding the foil twice at the edges makes the sides stiff, so they do not bend when the load is added.",
+    "Putting the coins in the middle and low keeps the boat steady."
+   ],
+   "creative": [
+    "Two narrow hulls joined side by side, like a Tamil kattumaram or catamaran, give a wide base with a smooth shape.",
+    "A round, bowl-shaped boat like a coracle spreads the load and turns easily.",
+    "A hull with a pointed front and a wide back carries a lot and slips through water well."
+   ],
+   "your_turn": "Design the best foil boat you can for a job you choose, such as carrying a heavy load, going fast or staying steady in waves. What did you give up to get it? Is there one best boat?"
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Float, Sink or Hang: a card game of 24 cards",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this card game you decide if each thing floats, sinks or hangs. You compare its weight with the weight of the water it would push aside.",
+   "setup": [
+    {
+     "art": "A table with 24 cards cut from a sheet, shuffled and placed face down in a pile.",
+     "caption": "1. Cut out the 24 cards and shuffle them. Put them face down in a pile."
+    },
+    {
+     "art": "Two players sitting opposite each other, one reading a card aloud and the other thinking.",
+     "caption": "2. Take turns to draw a card and read the front aloud."
+    },
+    {
+     "art": "A card turned over to show its back, with the answer, next to two small piles of won cards.",
+     "caption": "3. Turn the card over to check, and keep the cards you win."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "24 cards. Each card has the question on the front and the answer on the back",
+     "items": [
+      {
+       "f": "A wooden spoon weighs 40 grams. Fully under water it would push aside 55 grams of water. Float, sink or hang?",
+       "b": "Float. The upthrust at full depth, 55 grams, is more than the weight of 40 grams. The spoon rises until it pushes aside 40 grams and then rests."
+      },
+      {
+       "f": "A steel spoon weighs 50 grams. Fully under water it would push aside 6 grams. Float, sink or hang?",
+       "b": "Sink. The upthrust, 6 grams, is far less than the weight of 50 grams, so the spoon goes to the bottom."
+      },
+      {
+       "f": "A stone weighs 300 grams. Fully under water it would push aside 120 grams. Float, sink or hang?",
+       "b": "Sink. Even fully under, the upthrust of 120 grams is less than the weight of 300 grams."
+      },
+      {
+       "f": "A closed bottle of water weighs 520 grams in all. Fully under water it would push aside 500 grams. Float, sink or hang?",
+       "b": "Sink, but only just. The upthrust of 500 grams is a little less than the weight of 520 grams. A small air bubble inside would make it float."
+      },
+      {
+       "f": "The same bottle, with a little water poured out, weighs 440 grams. Fully under it would still push aside 500 grams. Float, sink or hang?",
+       "b": "Float. The upthrust of 500 grams is more than the weight of 440 grams, so the bottle rises until it pushes aside 440 grams."
+      },
+      {
+       "f": "A tight foil ball weighs 5 grams. Fully under water it would push aside 2 grams. Float, sink or hang?",
+       "b": "Sink. The ball takes up very little space, so the upthrust of 2 grams is less than its weight of 5 grams."
+      },
+      {
+       "f": "The same foil, made into a boat, still weighs 5 grams. If the boat were pushed fully under, its hollow would push aside 60 grams. Float, sink or hang?",
+       "b": "Float. The boat takes up much more space, so it needs to sink in only a little to push aside 5 grams of water."
+      },
+      {
+       "f": "A coconut weighs 400 grams. Fully under water it would push aside 500 grams. Float, sink or hang?",
+       "b": "Float. The airy husk makes the whole coconut less dense than water, so it rides high on the sea."
+      },
+      {
+       "f": "A steel ship weighs 50,000 tonnes. The part of its hull below the waterline pushes aside 50,000 tonnes of water. Float, sink or hang?",
+       "b": "Float. The hull pushes aside water as heavy as the whole ship, before it goes fully under."
+      },
+      {
+       "f": "A rohu fish weighs 1,000 grams. Her whole body under water pushes aside 1,000 grams. Float, sink or hang?",
+       "b": "Hang. The upthrust equals her weight, so she stays at one depth. Fishes change the gas in their swim bladders to keep this match."
+      },
+      {
+       "f": "A different fish lets some gas out of her swim bladder. She weighs 1,000 grams and now pushes aside 970 grams. Float, sink or hang?",
+       "b": "Sink slowly. Less gas means a smaller body, less displaced water and a smaller upthrust than her weight."
+      },
+      {
+       "f": "A steel nail weighs 2 grams. Fully under water it would push aside 0.25 grams. Float, sink or hang?",
+       "b": "Sink. Steel is about eight times as dense as water, so the upthrust is far too small."
+      },
+      {
+       "f": "A log weighs 200 kilograms. Fully under water it would push aside 300 kilograms. Float, sink or hang?",
+       "b": "Float. The log rests with about two thirds of it under water, where it pushes aside 200 kilograms."
+      },
+      {
+       "f": "An ice cube weighs 9 grams. Fully under water it would push aside 10 grams. Float, sink or hang?",
+       "b": "Float, with about nine tenths of the cube under the water. Ice is a little less dense than water."
+      },
+      {
+       "f": "A small bead weighs 10 grams. In plain water, fully under, it would push aside 9 grams. Float, sink or hang?",
+       "b": "Sink. The upthrust of 9 grams is a little less than 10 grams, so the bead sinks slowly."
+      },
+      {
+       "f": "The same bead is dropped in very salty water, where the water it pushes aside weighs 10.8 grams. Float, sink or hang?",
+       "b": "Float. Salty water is denser, so the same space gives more upthrust than the bead's weight."
+      },
+      {
+       "f": "A closed, empty plastic bottle weighs 20 grams. Fully under water it would push aside 500 grams. Float, sink or hang?",
+       "b": "Float, high. The bottle is mostly air, so it needs to sink in only a little to push aside 20 grams."
+      },
+      {
+       "f": "The same bottle is filled with sand and weighs 770 grams. Fully under water it would push aside 500 grams. Float, sink or hang?",
+       "b": "Sink. The upthrust of 500 grams cannot match 770 grams, though the bottle takes up the same space."
+      },
+      {
+       "f": "A spoon of cooking oil weighs 9 grams. The same space of water weighs 10 grams. Float, sink or hang?",
+       "b": "Float. Oil is less dense than water, so a drop of oil rises and spreads on top."
+      },
+      {
+       "f": "A spoon of honey weighs 21 grams. The same space of water weighs 15 grams. Float, sink or hang?",
+       "b": "Sink. Honey is denser than water, so a spoon of honey goes down through the water."
+      },
+      {
+       "f": "A duck weighs 1,200 grams. Her feathers hold air, so fully under she would push aside 2,400 grams. Float, sink or hang?",
+       "b": "Float, high. She needs to sink in only to the depth where she pushes aside 1,200 grams, which is about half her body."
+      },
+      {
+       "f": "A steel bowl weighs 300 grams. Its shape would push aside 2,000 grams if it were fully under. Float, sink or hang?",
+       "b": "Float. The wide, hollow shape takes up so much space that a little sinking gives an upthrust of 300 grams."
+      },
+      {
+       "f": "The same steel, hammered flat into a plate, weighs 300 grams and would push aside 38 grams. Float, sink or hang?",
+       "b": "Sink. The flat plate takes up very little space, so the upthrust of 38 grams is far less than 300 grams."
+      },
+      {
+       "f": "A girl weighs 30,000 grams. After a deep breath, her body would push aside 30,500 grams if fully under. Float, sink or hang?",
+       "b": "Float, low. The air in her lungs makes her body larger without adding weight, so she rests with the water just over her chin."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "The aim is to win the most cards by deciding correctly if each thing floats, sinks or hangs.",
+    "Float means the thing rests at the surface. Sink means it goes to the bottom. Hang means it stays at one depth, under the surface, without rising or sinking.",
+    "The rule to use is this: if the weight of the water pushed aside when fully under is more than the thing's weight, it floats. If it is less, it sinks. If it is equal, it hangs.",
+    "Shuffle the 24 cards and put them face down. The players take turns clockwise. Each turn, draw one card and read the front aloud without turning it over.",
+    "Say float, sink or hang, and give one reason using the two numbers on the card.",
+    "Any other player may challenge by saying a different answer and giving a reason. Then turn the card over and read the back.",
+    "If the player who drew was right, they keep the card. If the challenger was right, the challenger keeps it. If both were wrong, put the card in the tricky pile in the middle.",
+    "When all 24 cards are drawn, read each card in the tricky pile aloud together, and talk about what you learned. Tricky cards score nothing.",
+    "Every player draws the same number of cards, which is 12 for two players, 8 for three players and 6 for four players, so the game is fair.",
+    "The player with the most cards wins. If there is a tie, the tied players share the win and the game ends."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 24 cards from the printed sheet. Shuffle them and put them face down. Read the three words together: float, sink and hang. Say the rule aloud. Compare the weight of the thing with the weight of the water it would push aside if it were fully under.",
+     "say": "We do not ask if a thing is heavy. We ask: is it heavier than the same space full of water?",
+     "kid": "Cut out the cards and shuffle them. Say the rule aloud.",
+     "adult": false,
+     "parent": "If the child is under 8, cut the cards for them. Keep the cards in an envelope for next time."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the game. Take turns to draw and read a card, answer with a reason, and let the other players challenge. Turn over the card to check, and keep or share the cards as the rules say.",
+     "say": "Who thinks it floats, and who thinks it sinks? Say your reason first.",
+     "kid": "Draw a card, answer and give a reason. Challenge someone else's answer.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why did the foil boat float while the foil ball sank?",
+       "good": [
+        "The boat pushed aside much more water for the same weight.",
+        "The same weight takes up more space when it is spread out as a boat."
+       ]
+      }
+     ],
+     "parent": "Encourage reasons with the two numbers. If a reason is only 'because it is heavy', ask what it is heavier than."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the cards each player has won, and name the winner. Read the tricky pile aloud together. Talk about which card was the hardest and why.",
+     "say": "Which card surprised you most? What did it show?",
+     "kid": "Count your cards. Talk about the tricky ones.",
+     "adult": false,
+     "think": "Which card would you change to make a harder question?"
+    }
+   ]
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Pushes of air and water (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know which way air and water push, what changes the push, and why a thing sinks or floats.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A boat moves north across a still lake. Which way does water resistance push on the boat?",
+     "opts": [
+      "North, helping the boat",
+      "Down into the lake",
+      "South, against the boat's motion"
+     ],
+     "a": 2,
+     "why": "Water resistance always points against the motion, so it points south. If you chose north, remember that resistance can only slow a thing down. The upward push of water is a different force.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A book lying still on a table feels air resistance.",
+     "a": false,
+     "why": "False. Air resistance needs a thing to move through the air. A still book is not moving, so there is none. The air touches the book, but it pushes equally on every side.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Two cyclists ride at the same speed. The one who ____ meets less air resistance.",
+     "a": [
+      "bending low",
+      "bent low",
+      "low",
+      "one who bends low"
+     ],
+     "why": "The cyclist who bends low turns less area towards the air, so less air must be pushed aside each second.",
+     "outcome": 1
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the air resistance on one cyclist, from smallest to biggest.",
+     "a": [
+      "Riding at 10 kilometres per hour",
+      "Riding at 20 kilometres per hour",
+      "Riding at 40 kilometres per hour"
+     ],
+     "why": "Air resistance grows very quickly with speed. Twice the speed brings about four times the push, so 40 kilometres per hour gives about sixteen times the push of 10.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by how much air or water resistance it meets.",
+     "cats": [
+      "Small resistance",
+      "Large resistance"
+     ],
+     "items": [
+      [
+       "A teardrop shape",
+       "Small resistance"
+      ],
+      [
+       "A flat board facing the flow",
+       "Large resistance"
+      ],
+      [
+       "A racing cyclist's pointed helmet",
+       "Small resistance"
+      ],
+      [
+       "An open umbrella pulled along",
+       "Large resistance"
+      ],
+      [
+       "A mackerel's body",
+       "Small resistance"
+      ],
+      [
+       "A tall cardboard box pushed through water",
+       "Large resistance"
+      ]
+     ],
+     "a": "as given",
+     "why": "A rounded front and a tapered back let the flow slide round and close up. A flat face or a wide cup piles up the air or water and leaves whirls behind.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each thing to what it is made to do.",
+     "pairs": [
+      [
+       "A parachute canopy",
+       "Makes air resistance large to slow a fall"
+      ],
+      [
+       "A racing cycle helmet",
+       "Makes air resistance small"
+      ],
+      [
+       "A wide oar blade",
+       "Meets a lot of water to push against"
+      ],
+      [
+       "A kingfisher's long beak",
+       "Parts the water with hardly a splash"
+      ]
+     ],
+     "a": "as given",
+     "why": "A designer chooses big resistance when the thing needs to push or slow, and small resistance when the thing needs to slip through.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "A stone lies on the bottom of a pond. Which is true?",
+     "opts": [
+      "Water pushes only on things that float",
+      "Water still pushes up on it, but less than its weight",
+      "Water pushes down on it only"
+     ],
+     "a": 1,
+     "why": "Water pushes up on everything in it, including things that sink. The push on a stone is smaller than the stone's weight, so the stone stays down.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A closed 3-litre jar is fully under water. One litre of water weighs 10 newtons. The upthrust is about ____ newtons.",
+     "a": [
+      "30"
+     ],
+     "why": "The jar pushes aside 3 litres of water. 3 × 10 = 30. The upthrust equals the weight of the water pushed aside.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "You stop pedalling a cycle and slow down. Name two things that slow it. Which one is air resistance?",
+     "lines": 3,
+     "a": "Two good answers are the rubbing of the tyres and axles, and the air pushing against the rider and the cycle. The air pushing against the rider and the cycle is air resistance.",
+     "why": "A strong answer names air resistance as a push from the air that points against the motion, and names at least one other thing, such as friction.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a person falling steadily under a parachute. Add arrows for the Earth's pull and the air resistance.",
+     "a": "The canopy is wide above the person. One arrow points down from the person and is labelled the Earth's pull. One arrow points up from the canopy and is labelled air resistance. The two arrows are the same length, because the fall is steady.",
+     "why": "In a steady fall the two forces are equal. A longer arrow for either would mean the person is speeding up or slowing down.",
+     "outcome": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Two ways to build a fast boat.",
+     "views": [
+      {
+       "who": "A racing-boat builder (an imagined view)",
+       "says": "Make the boat long and narrow. The water resistance is small, so the boat goes fast."
+      },
+      {
+       "who": "A ferry builder (an imagined view)",
+       "says": "Make the boat wide and deep. It carries many people steadily, even if it is slower."
+      }
+     ],
+     "ask": "Which boat is better? Could either one be the wrong choice?",
+     "a": "Answers vary. A strong answer says that neither is better for every job. The racing boat gives up room and steadiness for speed. The ferry gives up speed for room and steadiness.",
+     "why": "Each choice fits a job and gives up something else. Engineers choose the dials of resistance and upthrust that fit the job.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A steel ship floats because steel is lighter than water.",
+     "a": false,
+     "why": "False. Steel is about 8 times as dense as water. The ship floats because its hollow hull, full of air, pushes aside as much water as the whole ship weighs.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A bottle has three holes, one above another, and is filled with water. The lowest jet shoots farthest. What does this show?",
+     "opts": [
+      "Water presses harder the deeper it is",
+      "Water jets only come from the bottom",
+      "The bottle is thicker at the bottom"
+     ],
+     "a": 0,
+     "why": "The water lower down carries the weight of the water above, so it presses harder. This is why the upward push under a block is bigger than the downward push on top.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A block weighs 400 grams. Fully under, it would push aside 500 grams. How much does it push aside floating?",
+     "a": "400",
+     "why": "A floating thing pushes aside exactly its own weight of water. It rises until the water it pushes aside weighs 400 grams.",
+     "outcome": 4
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A steel bowl, a foil boat, a coconut, a steel nail.",
+     "a": "The steel nail, because it sinks. The other three float, because their hollow shape or airy husk lets them push aside enough water.",
+     "why": "A thing floats when it can push aside water as heavy as itself. A solid nail cannot.",
+     "outcome": 5
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Weights, shapes and salt (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks that you can use the weight of the water pushed aside to predict floating, and that you can compare areas, speeds and liquids.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Parachute A is twice as wide each way as parachute B. How much more area does A face the air?",
+     "opts": [
+      "Four times as much",
+      "Twice as much",
+      "The same area"
+     ],
+     "a": 0,
+     "why": "Doubling the width and the length gives 2 × 2 = 4 times the area. A wide canopy catches far more air than its width suggests.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A block weighs 6 newtons. Fully under water it would push aside 10 newtons. Floating, ____ tenths of it are under water.",
+     "a": [
+      "6",
+      "six"
+     ],
+     "why": "The block floats when it pushes aside 6 newtons of water, which is 6 tenths of 10 newtons.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "Two closed bottles of the same size, one of air and one of sand, get the same upthrust fully under water.",
+     "a": true,
+     "why": "True. Upthrust depends only on the space the bottle takes up, because that decides how much water is pushed aside. The sand bottle still sinks because it weighs more than the upthrust.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A ship loaded in a salty harbour sails up a river into fresh water. What happens to the ship?",
+     "opts": [
+      "It sits a little higher",
+      "It sits a little lower",
+      "It sits at the same depth"
+     ],
+     "a": 1,
+     "why": "Fresh water is less dense than sea water, so the ship must push aside a bigger volume of it to match its weight. That means it sinks in a little further.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the upthrust on the same ball fully under, from smallest to biggest.",
+     "a": [
+      "Fresh river water",
+      "Sea water",
+      "The Dead Sea"
+     ],
+     "why": "A denser liquid weighs more for the same space, so the water pushed aside weighs more. The Dead Sea is far saltier than the ocean.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each push to what causes it.",
+     "pairs": [
+      [
+       "Upthrust",
+       "Water pressing harder on the bottom of a thing than on its top"
+      ],
+      [
+       "Water resistance",
+       "Water that must be pushed aside as a thing moves through it"
+      ],
+      [
+       "Weight",
+       "The Earth's pull on a thing"
+      ],
+      [
+       "Air resistance on a parachute",
+       "Air caught under a wide canopy"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each force has its own cause. Mixing them up is the commonest mistake, and the causes show which way each force points.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether the designer wants the resistance to be large or small.",
+     "cats": [
+      "Large resistance",
+      "Small resistance"
+     ],
+     "items": [
+      [
+       "A parachute on a slowing aircraft",
+       "Large resistance"
+      ],
+      [
+       "The nose of a bullet train",
+       "Small resistance"
+      ],
+      [
+       "A first parachute on a space capsule",
+       "Large resistance"
+      ],
+      [
+       "A swimmer's smooth cap",
+       "Small resistance"
+      ],
+      [
+       "A rower's oar blade",
+       "Large resistance"
+      ],
+      [
+       "The rounded bulb under a cargo ship's front",
+       "Small resistance"
+      ]
+     ],
+     "a": "as given",
+     "why": "Slowing and pushing need big resistance. Going fast and saving fuel need small resistance.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "A friend says a heavy and a light parachutist fall at the same steady speed under one parachute. What would you say?",
+     "lines": 4,
+     "a": "The heavy one falls faster, at least at first. The heavier person is pulled by the Earth harder, so the air resistance must grow bigger to match. That needs a higher speed, so the heavy person settles at a higher steady speed.",
+     "why": "A strong answer says the steady speed is where air resistance equals the Earth's pull. A bigger pull needs a bigger resistance, so a higher speed.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "How could you tell, without trying it, if a closed bottle of sand will float? What would you compare?",
+     "lines": 3,
+     "a": "Weigh the bottle. Find the weight of the water it would push aside when fully under, which is the weight of the water that fills the same space. If the bottle weighs less than that water, it will float. If it weighs more, it will sink.",
+     "why": "The strong answer compares the weight of the thing with the weight of the same space of water, and does not only talk about heavy or light.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a block under water. Draw arrows for the water pressing on its top, bottom and sides, in the right lengths.",
+     "a": "A short arrow pointing down on the top, a longer arrow pointing up on the bottom, and equal arrows pointing inwards on the two sides. The sides cancel, and the leftover of the longer arrow is the upthrust.",
+     "why": "Water presses harder deeper down, so the bottom arrow is longer than the top arrow. The difference is the upthrust.",
+     "outcome": 3
+    },
+    {
+     "t": "perspective",
+     "p": "Can we trust a design when nobody can fully explain turbulence?",
+     "views": [
+      {
+       "who": "An engineer who tests models (an imagined view)",
+       "says": "Yes. We test shapes in wind tunnels and water tanks, and what we measure tells us if a design works."
+      },
+      {
+       "who": "A mathematician who studies flow (an imagined view)",
+       "says": "Only partly. Without solving the equations we cannot be sure we have found the best shape, or when a design might fail."
+      }
+     ],
+     "ask": "Which view would you choose? What would you test to settle it?",
+     "a": "Answers vary. A strong answer says both are true. Testing shows a design works in the tests, and the equations would tell us more about what happens outside the tests.",
+     "why": "Science can use a thing it cannot fully explain, and it also keeps asking why. Neither view is wrong.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A raft weighs 20 kilograms. Fully under water it would push aside 150 kilograms. How much does it push aside while floating?",
+     "opts": [
+      "20 kilograms",
+      "150 kilograms",
+      "130 kilograms"
+     ],
+     "a": 0,
+     "why": "A floating thing pushes aside exactly its own weight of water. 150 kilograms is the most it could push aside, if it were pushed fully under.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A floating barge pushes aside 12 cubic metres of water. Each cubic metre weighs 1 tonne. How heavy is the barge?",
+     "a": "12",
+     "why": "The barge weighs as much as the water it pushes aside. 12 × 1 = 12 tonnes.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "At everyday speeds, doubling a car's speed makes the air resistance on it about twice as big.",
+     "a": false,
+     "why": "False. It makes the push about four times as big. The car meets more air each second and hits each bit of air harder, and both effects grow together.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A scientist wants to find when smooth water in a pipe turns turbulent. What could she change to test it?",
+     "opts": [
+      "Only the colour of the water",
+      "The weight of the pipe",
+      "The speed of the water and the width of the pipe"
+     ],
+     "a": 2,
+     "why": "Osborne Reynolds found that speed and size of the pipe, and how thick the liquid is, decide when smooth flow breaks up. Colour and the pipe's weight do not matter.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Puzzles and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet pushes you to use the upthrust rule on harder puzzles and to think about what is not yet known.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A hollow steel cube weighs 600 grams. Fully under, it would push aside 1,000 grams. How much of it is under when floating?",
+     "opts": [
+      "Six tenths",
+      "All of it",
+      "Half of it"
+     ],
+     "a": 0,
+     "why": "It floats when it pushes aside 600 grams, which is 6 tenths of 1,000. So 6 tenths of the cube, or 6 centimetres, is under water.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A steel ball lying on the bottom of a pond feels no upthrust.",
+     "a": false,
+     "why": "False. Water pushes up on a sunken thing as well, though the push is smaller than its weight. You can feel this when you lift a stone under water. It feels lighter.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "A wind of 5 metres per second pushes a sail with 20 newtons. At 10 metres per second it pushes about ____ newtons.",
+     "a": [
+      "80"
+     ],
+     "why": "Doubling the speed makes the push about four times as big. 20 × 4 = 80.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Two boats weigh the same. One has a wide hull and one has a narrow hull. Which sits lower in the water?",
+     "opts": [
+      "The wide boat",
+      "The narrow boat",
+      "They sit at the same depth"
+     ],
+     "a": 1,
+     "why": "Both must push aside the same weight of water. A narrow hull has less width, so it must sink deeper to push aside the same volume.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Explain how a submarine can sink, hang and rise. What does the crew change?",
+     "lines": 4,
+     "a": "A submarine has tanks that can be filled with water or emptied. Filling them makes the submarine heavier than the water it pushes aside, so it sinks. Emptying them lets it push aside more weight than it has, so it rises. Hanging needs the two to be equal.",
+     "why": "A strong answer says that the submarine's size does not change, but its weight does, and that hanging needs the weight to equal the upthrust.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order of the time they take to fall from the same height in still air, from shortest to longest.",
+     "a": [
+      "A stone",
+      "A crumpled sheet of paper",
+      "A flat sheet of paper"
+     ],
+     "why": "The stone has the most weight for its size, so air resistance matters least. The crumpled sheet has a small area, so it falls quicker than the flat sheet with the same weight.",
+     "outcome": 1
+    },
+    {
+     "t": "match",
+     "p": "Match each living being to the way her body deals with water.",
+     "pairs": [
+      [
+       "A mackerel",
+       "A body that is narrowest at both ends"
+      ],
+      [
+       "A duck",
+       "Feathers that hold air and keep her high on the water"
+      ],
+      [
+       "A cormorant",
+       "Feathers that soak up water, so she dives easily"
+      ],
+      [
+       "A lotus plant",
+       "Air channels in the stalks that hold the leaves up"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each living being has settled with the water in her own way. None of these ways is the best for every life.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A skydiver pulls her arms and legs in tight and speeds up. Why?",
+     "opts": [
+      "The Earth pulls harder on a thin body",
+      "Her weight grows when she tucks in",
+      "Less area faces the air, so the air resistance is smaller"
+     ],
+     "a": 2,
+     "why": "The Earth pulls her just as hard. A smaller area gives less air resistance, so she must go faster before the push matches her weight.",
+     "outcome": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? The area facing the flow, the speed, the colour of the thing, the shape.",
+     "a": "The colour of the thing. The other three change how big the resistance is.",
+     "why": "Colour does not change how much air or water must be pushed aside.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Write one question about flowing air or water that nobody can answer yet. Say how someone might begin to test it.",
+     "lines": 3,
+     "a": "Answers vary. Examples are exactly when a smooth flow turns turbulent, or what the best shape is for moving through water at a given speed. A test could use a wind tunnel or a water tank with dye.",
+     "why": "A strong answer is a real open question, not a question with a known answer, and gives a first step to test it.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw a graph of speed across and air resistance up. Speeds 10, 20 and 40 give resistance 1, 4 and 16. Describe the line.",
+     "a": "A graph with three points at (10, 1), (20, 4) and (40, 16), joined by a line that bends upwards and gets steeper. The line is a curve, not a straight line.",
+     "why": "Doubling the speed makes the push four times as big, so the line curves upwards. A straight line would mean doubling the speed only doubles the push.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Is a foil boat the same thing as a foil ball?",
+     "views": [
+      {
+       "who": "A scientist who looks at the material (an imagined view)",
+       "says": "They are the same thing, because they are the same foil with the same weight."
+      },
+      {
+       "who": "An engineer who looks at what each does (an imagined view)",
+       "says": "They are different things. A boat and a ball act in completely different ways in water."
+      }
+     ],
+     "ask": "Which view helps more in deciding what will float? Could both be right?",
+     "a": "Answers vary. A strong answer says both are right in their own way. The material is the same, but the shape decides how much water is pushed aside, and that decides floating.",
+     "why": "What matters for floating is the arrangement of the material and the space it takes up, not only the material itself.",
+     "outcome": 4
+    },
+    {
+     "t": "count",
+     "p": "A raft is 2 metres by 1 metre. A load sinks it 5 centimetres deeper. A cubic metre of water weighs 1,000 kilograms. How heavy is the load?",
+     "a": "100",
+     "why": "The extra water pushed aside is 2 × 1 × 0.05 = 0.1 cubic metres. 0.1 × 1,000 = 100 kilograms. The load weighs as much as the extra water pushed aside.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A helium balloon rises in a room. Which is true?",
+     "opts": [
+      "The air pushes it up harder than the Earth pulls it down",
+      "Helium cancels the Earth's pull",
+      "Helium has no weight at all"
+     ],
+     "a": 0,
+     "why": "Helium has weight, but it is much lighter than the same space of air. The upthrust from the air it displaces is more than its weight, so it rises.",
+     "outcome": 3
+    },
+    {
+     "t": "truefalse",
+     "p": "Scientists have proved that the equations for flowing water can always be solved.",
+     "a": false,
+     "why": "False. Nobody has shown this. A prize of one million dollars has been offered since the year 2000 for anyone who can.",
+     "outcome": 6
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A ball falls straight down in a room. Which way does the air push on the ball?",
+   "opts": [
+    "Down, helping the fall",
+    "Sideways",
+    "Up, against the fall"
+   ],
+   "a": 2,
+   "why": "Air resistance always points against the motion. A falling ball moves down, so the push is up. Choosing down mixes it up with the Earth's pull.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these can air resistance do?",
+   "opts": [
+    "Slow down a moving thing",
+    "Start a still thing moving in still air",
+    "Make a falling thing speed up"
+   ],
+   "a": 0,
+   "why": "Air resistance only comes from motion through air and points against it. It cannot start a thing moving or speed it up.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two toy boats have the same weight and width. One is blunt and one is streamlined. Pulled at one speed, which meets less water resistance?",
+   "opts": [
+    "The blunt one",
+    "The pointed, tapered one",
+    "They meet the same"
+   ],
+   "a": 1,
+   "why": "Water slides round a rounded front and closes up behind a tapered back. A blunt boat leaves whirls that pull it back. Shape changes resistance even when width and speed are the same.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A scooter goes from 30 to 60 kilometres per hour. The air resistance on her becomes about",
+   "opts": [
+    "twice as big",
+    "the same",
+    "four times as big"
+   ],
+   "a": 2,
+   "why": "Air resistance grows quickly with speed. Doubling the speed gives about four times the push, since she meets more air each second and hits each bit harder.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Zubin pushes a large board and a small board through a pool, flat side first, at one speed. Which is harder to push?",
+   "opts": [
+    "The large board, because more water must be pushed aside",
+    "The small board, because it is heavier",
+    "They are the same, because the speed is the same"
+   ],
+   "a": 0,
+   "why": "Area matters as well as speed. The large board faces more water, so the resistance is bigger. Speed is only one of the three things that change the push.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A parachutist falls at a steady 20 kilometres per hour. What is true of the two forces on her?",
+   "opts": [
+    "Air resistance is bigger, so she is slowing",
+    "They are equal, so her speed stays steady",
+    "The Earth has stopped pulling"
+   ],
+   "a": 1,
+   "why": "In a steady fall the air resistance matches the Earth's pull. If one were bigger, her speed would change. The Earth never stops pulling.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A designer wants a new train to waste less energy pushing air. Which front should she choose?",
+   "opts": [
+    "Wide and cup-shaped",
+    "Rounded and sloping back",
+    "Flat and upright"
+   ],
+   "a": 2,
+   "why": "A rounded, sloping front lets the air part and join up behind, so the resistance is small. A flat or cup-shaped front piles up the air and leaves whirls.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Zara lifts a heavy stone from the bottom of a pond. When does it feel lightest?",
+   "opts": [
+    "While it is fully under water",
+    "The moment it leaves the water",
+    "It feels the same all the time"
+   ],
+   "a": 0,
+   "why": "The water pushes up on the stone while it is under. When the stone comes out, the upthrust goes and its full weight is felt. If you chose the same, remember that water pushes up on things that sink.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A block is under water. Why does the water push it up overall?",
+   "opts": [
+    "Water only presses on the bottom of things",
+    "The bottom is deeper, so the water presses harder there",
+    "Water presses equally on every side"
+   ],
+   "a": 1,
+   "why": "Water presses harder at greater depth. The bottom of the block is deeper than the top, so the upward press is bigger than the downward press. The side pushes cancel.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A block weighs 800 grams. Fully under water it would push aside 1,200 grams. What happens?",
+   "opts": [
+    "It hangs under the surface",
+    "It floats with part above the water",
+    "It sinks to the bottom"
+   ],
+   "a": 2,
+   "why": "The most the upthrust can be is 1,200 grams, which is more than the block weighs. So the block rises until only 800 grams of water is pushed aside, and part of it sits above the water.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A fish weighs 500 grams. Under the surface, her body pushes aside 500 grams of water. What does she do?",
+   "opts": [
+    "Hangs at one depth",
+    "Rises to the top",
+    "Sinks to the bottom"
+   ],
+   "a": 0,
+   "why": "The upthrust equals her weight, so nothing makes her rise or sink. Fishes keep this match by changing the gas in their swim bladders.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a steel nail sink but a steel bowl float?",
+   "opts": [
+    "The bowl is made of lighter steel",
+    "The bowl takes up much more space, so it pushes aside more water",
+    "The nail is heavier than the bowl"
+   ],
+   "a": 1,
+   "why": "The steel is the same and the nail is lighter than the bowl. The bowl's hollow shape pushes aside a lot of water, so the upthrust can equal its weight.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A swimmer floats higher in the sea than in a river. Why?",
+   "opts": [
+    "The sea is deeper",
+    "Sea water is denser, so it pushes up harder",
+    "Salt makes her body lighter"
+   ],
+   "a": 2,
+   "why": "Sea water weighs more for each litre, so the water she pushes aside weighs more, and the upthrust is bigger. Her body is the same in both.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Which question about flowing air and water has no agreed answer yet?",
+   "opts": [
+    "Can the equations for turbulent flow always be solved?",
+    "Does air resistance point against the motion?",
+    "Does a wider parachute fall more slowly?"
+   ],
+   "a": 0,
+   "why": "The other two have clear answers from tests. Nobody has shown whether the flow equations always have an answer, and a prize waits for anyone who can.",
+   "outcome": 6
+  }
+ ],
+ "maths": [
+  {
+   "problem": "One cubic metre of air weighs about 1.2 kilograms. A school hall is 10 metres long, 8 metres wide and 4 metres high. About how many kilograms of air are in it? How many children of 40 kilograms is that?",
+   "answer": "About 384 kilograms, which is nearly 10 children.",
+   "explain": "The hall holds 10 × 8 × 4 = 320 cubic metres. 320 × 1.2 = 384 kilograms. 384 ÷ 40 = 9.6, so nearly 10 children.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem finds the weight of the air in a room, to show that air is real material that has weight.",
+   "why_maths": "Anything that fills a space has a weight equal to its volume times how much each cubic metre weighs. The same sum later gives the weight of displaced water."
+  },
+  {
+   "problem": "A car meets 100 newtons of air resistance at 30 kilometres per hour. Air resistance grows about four times when the speed doubles. Find the push at 60 and at 90 kilometres per hour. What pattern do you see?",
+   "answer": "400 newtons at 60 and 900 newtons at 90. Twice the speed gives 4 times the push, and three times the speed gives 9 times.",
+   "explain": "60 is 2 times 30, and 2 × 2 = 4, so 100 × 4 = 400. 90 is 3 times 30, and 3 × 3 = 9, so 100 × 9 = 900. The push grows with the speed multiplied by itself.",
+   "math_unit": "math.data.line-graphs.L4",
+   "context": "This problem uses a pattern of squares to find how air resistance grows with speed. The same pattern makes a graph line curve upwards.",
+   "why_maths": "Some things grow faster than the speed does. Seeing the pattern of squares lets you predict the push at a speed nobody has tested."
+  },
+  {
+   "problem": "A bottle of sand weighs 12 newtons. Fully under plain water it pushes aside 1 litre, which weighs about 10 newtons. How much pull must the rubber band supply under plain water? Then find it under very salty water that is 1.15 times as dense.",
+   "answer": "2 newtons in plain water and 0.5 newtons in very salty water.",
+   "explain": "Plain water: 12 − 10 = 2 newtons. Salty water: the pushed aside litre weighs 10 × 1.15 = 11.5 newtons, so 12 − 11.5 = 0.5 newtons. The band pulls less in the denser water.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "how": "e1",
+   "context": "This problem turns the Hanging Bottle test into numbers, to predict how much the band lengths should fall.",
+   "why_maths": "The band supplies what is left after the upthrust. Subtracting the upthrust from the weight predicts the result before you try it."
+  },
+  {
+   "problem": "A wooden block is 10 centimetres by 10 centimetres by 5 centimetres and weighs 400 grams. One cubic centimetre of water weighs 1 gram. What fraction of the block's height is under water when it floats flat?",
+   "answer": "Four fifths, which is 4 centimetres of the 5.",
+   "explain": "The block floats when it pushes aside 400 grams of water, which is 400 cubic centimetres. The flat bottom is 10 × 10 = 100 square centimetres. 400 ÷ 100 = 4 centimetres deep. 4 out of 5 is four fifths.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the rule that a floating thing pushes aside its own weight of water to find how deep a block sits.",
+   "why_maths": "Dividing the volume of water pushed aside by the area of the bottom gives the depth. This is how engineers find how low a loaded barge will sit."
+  },
+  {
+   "problem": "A flat-bottomed barge is 20 metres long and 8 metres wide and weighs 400 tonnes. A cubic metre of fresh water weighs 1 tonne, and a cubic metre of sea water weighs 1.025 tonnes. How deep does the barge sit in each? How much less in the sea?",
+   "answer": "2.5 metres in fresh water and about 2.44 metres in sea water, so about 6 centimetres less.",
+   "explain": "The bottom is 20 × 8 = 160 square metres. In fresh water the barge pushes aside 400 cubic metres, so the depth is 400 ÷ 160 = 2.5 metres. In sea water it pushes aside 400 ÷ 1.025 = about 390 cubic metres, so the depth is about 390 ÷ 160 = 2.44 metres.",
+   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "context": "This problem uses the weight of the displaced water to compare how deep one barge sits in a river and in the sea.",
+   "why_maths": "The barge's weight does not change, but the weight of each cubic metre of water does. Dividing the weight by that number gives the volume pushed aside."
+  },
+  {
+   "problem": "A skydiver falls 1,000 metres at 200 kilometres per hour, spread out. Then she falls 1,000 metres under a parachute at 20 kilometres per hour. How long does each take? How many times longer is the second?",
+   "answer": "About 18 seconds and about 180 seconds. The parachute fall takes 10 times as long.",
+   "explain": "200 kilometres per hour is 200 ÷ 3.6 = about 56 metres per second. 1,000 ÷ 56 is about 18 seconds. 20 kilometres per hour is about 5.6 metres per second, and 1,000 ÷ 5.6 is about 180 seconds. 180 ÷ 18 = 10.",
+   "math_unit": "math.time.duration.L4",
+   "context": "This problem uses speed and distance to compare how long a fall lasts with and without a parachute.",
+   "why_maths": "Time is distance divided by speed. A speed 10 times smaller means a time 10 times longer, which is the whole point of a parachute."
+  }
+ ],
+ "applications": [
+  "Parachutes slow people and loads from a fall. ISRO tests parachutes for its crew capsule, which must come down slowly onto the sea. Look at a picture of a capsule with its parachutes and notice how wide the cloth is compared with the capsule.",
+  "A racing cyclist crouches low over the handlebar and wears a smooth, pointed helmet. Look at cyclists on a road near you and notice who turns the smaller area to the wind, and who sits up.",
+  "Ships have a load line painted on the side, and harbour inspectors check it. At ports such as Kochi, Chennai and Mumbai, look at a cargo ship's side and see how high the paint mark stands above the water.",
+  "A life jacket is filled with foam or air that is very light. A person who wears one displaces much more water for almost the same weight, so the upthrust holds the head above the water.",
+  "Weather offices in India release gas-filled balloons that carry instruments high into the sky. The balloon rises because the air pushes it up harder than the Earth pulls it down.",
+  "Lorries on a highway can have a curved panel over the cab. The panel guides the air smoothly over the load, so the engine does less work against air resistance and burns less fuel."
+ ],
+ "spotted": [
+  {
+   "text": "Ride a cycle or a scooter as a passenger on a flat road, slowly and then faster. Notice how the push of the air on your face, shirt and hair grows as you go faster, though the day is calm.",
+   "art": "A child on a cycle with a shirt flapping and hair blown back, seen from the side."
+  },
+  {
+   "text": "Look up at a kite, the bird, circling over a city. Notice how she spreads her wings and tail wide and rides on the air without flapping.",
+   "art": "A black kite circling in the sky with wings and tail spread wide."
+  },
+  {
+   "text": "In a bucket or a bath tub, push an empty plastic mug upside down under the water, then let go. Notice how the water pushes the mug back up, and how the push grows as it goes deeper.",
+   "art": "A child pressing an upside-down mug under the water in a bucket."
+  },
+  {
+   "text": "At a harbour, river bank or lake, look at a row of boats. Notice which are wide and which are narrow, and how low each one sits in the water.",
+   "art": "A row of fishing boats, wide and narrow, at a harbour with different waterlines."
+  },
+  {
+   "text": "On a windy day, watch someone carry an open umbrella and then close it. Notice how the open umbrella pulls against the person and the closed one does not.",
+   "art": "A person leaning against the wind with an open umbrella, and next to them a closed umbrella."
+  },
+  {
+   "text": "Watch a seed with a tuft of silk or fluff, such as one from a silk-cotton tree or a milkweed plant, as they drift down. Notice how slowly they fall compared with a seed of the same weight with no tuft.",
+   "art": "A seed with a fluffy tuft drifting down through the air with a small stone falling beside it."
+  }
+ ],
+ "ask_kids": [
+  "When you ride a cycle fast, where do you feel the air pushing on you? What do you do to go faster with less effort?",
+  "A stone sinks, but water is still pushing up on it. Why does the stone still go down?",
+  "Why is it easier to float in the sea than in a swimming pool? How could you test your idea?"
+ ],
+ "jokes": [
+  {
+   "j": "What goes up when the rain comes down?",
+   "a": "An umbrella! Open, it faces a lot of air, and the wind will let you know."
+  },
+  {
+   "j": "Why was riding into the wind such a drag?",
+   "a": "Because drag is the air resistance, and it pushes against you every metre!"
+  },
+  {
+   "j": "Which is heavier, a kilogram of foil or a kilogram of feathers?",
+   "a": "Neither. They weigh the same. But the feathers take much longer to fall."
+  },
+  {
+   "j": "What do you call a very funny ship?",
+   "a": "Hull-arious!"
+  },
+  {
+   "j": "Why do fish live in salt water?",
+   "a": "Because pepper makes them sneeze!"
+  },
+  {
+   "j": "Why was Meena so cheerful at the swimming pool?",
+   "a": "She felt buoyant! That word means floating, and it also means cheerful."
+  },
+  {
+   "j": "Why did the clay teardrop win the race down the jar?",
+   "a": "Because it got straight to the point."
+  },
+  {
+   "j": "How is a parachute like a good idea?",
+   "a": "It works best when it is open."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.forces.L4",
+  "title": "Grip and Glide",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "PhET Buoyancy simulation",
+   "url": "https://phet.colorado.edu/en/simulations/buoyancy",
+   "kind": "simulation",
+   "why": "A free online simulation. Change the material, the size and the liquid and watch which blocks float or sink, and see the upthrust change."
+  },
+  {
+   "title": "ISRO, the Indian Space Research Organisation",
+   "url": "https://www.isro.gov.in/",
+   "kind": "website",
+   "why": "The Indian space agency shows pictures of its capsules and rockets, which use parachutes and streamlined shapes."
+  },
+  {
+   "title": "Nehru Science Centre, Mumbai",
+   "url": "https://nehrusciencecentre.gov.in/",
+   "kind": "place",
+   "where": "Worli, Mumbai",
+   "why": "A science museum with hands-on displays about forces and motion. Check the website for opening times before going."
+  },
+  {
+   "title": "Kerala Tourism: boat races",
+   "url": "https://www.keralatourism.org/",
+   "kind": "website",
+   "where": "Alappuzha, Kerala",
+   "why": "Pictures and information about the snake boat races on the Kerala backwaters, where long, narrow hulls cut through the water."
+  },
+  {
+   "title": "Khan Academy: buoyant force and Archimedes' principle",
+   "url": "https://www.khanacademy.org/",
+   "kind": "website",
+   "why": "Free lessons and practice about floating and sinking. Search for 'buoyant force' inside the site."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Apollo 15 hammer and feather drop on the Moon",
+   "channel": "to be chosen from NASA's own channel",
+   "mins": 2,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a hammer and a feather land together where there is no air, which shows that air resistance is what slows a feather on Earth.",
+   "check": "Search for the NASA footage of David Scott's 1971 drop. A parent should preview it."
+  },
+  {
+   "title": "Archimedes' principle and floating, explained",
+   "channel": "to be chosen",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the upthrust, displaced water and floating shown with a real tank and weights.",
+   "check": "Choose a clear explainer that uses the weight of displaced water. A parent should preview it."
+  },
+  {
+   "title": "How a parachute slows a fall",
+   "channel": "to be chosen",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how the area of the canopy and the speed of the fall decide the air resistance.",
+   "check": "Choose an explainer that shows the Earth's pull balancing the air resistance. A parent should preview it."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-bands",
+   "item": "Thin rubber bands, a small packet",
+   "kind": "material",
+   "why": "For the Hanging Bottle test, which hangs a bottle of sand from two bands. About ₹20 to ₹40 for a packet.",
+   "url": "https://www.amazon.in/s?k=thin+rubber+bands+office",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, use two hair bands, or a rubber band cut from a bicycle inner tube."
+  },
+  {
+   "id": "b-sand",
+   "item": "A small bag of dry sand or fine gravel",
+   "kind": "material",
+   "why": "The Hanging Bottle needs a bottle that weighs clearly more than 250 grams. About ₹20 to ₹50 from a hardware or pet shop.",
+   "url": "https://www.amazon.in/s?k=aquarium+sand+1+kg",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Instead, fill the bottle with small steel nuts, screws or clean gravel from the road side. Rice will not do, because the bottle would float."
+  },
+  {
+   "id": "b-foil",
+   "item": "A roll of kitchen foil",
+   "kind": "material",
+   "why": "For the foil ball and boat, the project and the cargo challenge. About ₹60 to ₹120.",
+   "url": "https://www.amazon.in/s?k=aluminium+foil+roll+9+metre",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Instead, use the foil wrapper of a chocolate or the foil from a take-away tray, cut flat."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler with millimetres",
+   "kind": "tool",
+   "why": "For reading the band lengths. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+plastic+ruler",
+   "used_in": [
+    "e1",
+    "e2",
+    "p1"
+   ],
+   "plan": "Instead, mark a strip of paper by holding it against a school ruler."
+  },
+  {
+   "id": "b-clay",
+   "item": "Modelling clay, a small pack",
+   "kind": "material",
+   "why": "For the three clay shapes in water. About ₹30 to ₹60.",
+   "url": "https://www.amazon.in/s?k=modelling+clay+kids",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "Instead, use atta dough made fresh, and finish the test within a few minutes."
+  },
+  {
+   "id": "b-jar",
+   "item": "A tall, clear plastic jar",
+   "kind": "material",
+   "why": "The clay shapes need a clear jar at least 20 centimetres deep. About ₹40 to ₹100.",
+   "url": "https://www.amazon.in/s?k=clear+plastic+jar+with+lid+tall",
+   "used_in": [
+    "a4"
+   ],
+   "plan": "Instead, a grown-up can cut the top off a 2-litre plastic bottle, with the cut edge covered by tape."
+  },
+  {
+   "id": "b-coins",
+   "item": "A bag of one-rupee coins",
+   "kind": "material",
+   "why": "For the cargo boat and the foil boat load. Collect them from change, or ask at a shop. Keep away from children under 5.",
+   "url": "https://www.amazon.in/s?k=steel+nuts+small+assorted",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Instead, use small steel nuts, washers or dried beans, counted in the same way."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game and the worksheets",
+   "kind": "print",
+   "why": "The game needs one printed page of 24 cards and each worksheet needs one page. About ₹2 to ₹5 for each page at a copy shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Instead, copy the cards by hand on to paper cut into squares, and write the worksheets in a notebook."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is air resistance, and which way does it push?",
+   "a": "It is the force of air on anything moving through it. It pushes against the motion."
+  },
+  {
+   "q": "Name two things that make air resistance bigger.",
+   "a": "A bigger area facing the air, and a higher speed. A blunt shape also makes it bigger."
+  },
+  {
+   "q": "Which is harder to walk through, air or waist-deep water? Why?",
+   "a": "Water, because it is about 800 times as dense, so you must push much more material aside."
+  },
+  {
+   "q": "What does displace mean? Give an example.",
+   "a": "To push out of place. A stone dropped in a full tumbler displaces water, which spills over."
+  },
+  {
+   "q": "What is the push of water on a bottle under the surface called?",
+   "a": "Upthrust, also called the buoyant force."
+  },
+  {
+   "q": "A force is measured in which unit?",
+   "a": "Newtons. A tomato of 100 grams weighs about 1 newton."
+  }
+ ],
+ "warm": {
+  "words": [
+   "FLOAT",
+   "SINKS",
+   "DRAGS",
+   "WATER",
+   "SHAPE"
+  ],
+  "quiz": [
+   [
+    "Air is empty space, so a moving thing meets nothing.",
+    false,
+    "Air is made of particles that have weight. A moving thing must push them aside."
+   ],
+   [
+    "A parachute works by making the air resistance big.",
+    true,
+    "The wide canopy catches a lot of air, so the push is big enough to match the Earth's pull at a slow speed."
+   ],
+   [
+    "A thing that sinks is not pushed up by the water.",
+    false,
+    "Water pushes up on a sinking thing too, but the push is smaller than the thing's weight."
+   ],
+   [
+    "Turning a bigger area to the air makes the air push back harder.",
+    true,
+    "More area means more air pushed aside each second."
+   ],
+   [
+    "A foil ball and a foil boat of the same foil displace the same amount of water.",
+    false,
+    "The boat takes up far more space under water, so it pushes aside much more water."
+   ],
+   [
+    "Salty water pushes up harder than plain water on the same thing.",
+    true,
+    "Each litre of salty water weighs more, so the displaced water weighs more."
+   ],
+   [
+    "Doubling the speed doubles the air resistance on a cyclist.",
+    false,
+    "It makes the push about four times as big."
+   ],
+   [
+    "Scientists can predict every whirl in flowing water.",
+    false,
+    "Turbulence is still not fully understood."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Parachute",
+     "Umbrella",
+     "Sail",
+     "Pointed helmet"
+    ],
+    "Pointed helmet",
+    "The first three catch a lot of air. The pointed helmet is made to slip through it."
+   ],
+   [
+    [
+     "Area",
+     "Speed",
+     "Shape",
+     "Colour"
+    ],
+    "Colour",
+    "The first three change the size of the resistance. Colour does not."
+   ],
+   [
+    [
+     "Steel bowl",
+     "Foil boat",
+     "Coconut",
+     "Steel nail"
+    ],
+    "Steel nail",
+    "The first three float. The solid nail sinks."
+   ],
+   [
+    [
+     "Upthrust",
+     "Weight",
+     "Drag",
+     "Newton"
+    ],
+    "Newton",
+    "The first three are forces. A newton is a unit for measuring a force."
+   ],
+   [
+    [
+     "Swim bladder",
+     "Air in feathers",
+     "Foam in a life jacket",
+     "Sand in a bottle"
+    ],
+    "Sand in a bottle",
+    "The first three make a body hold more space for little weight. Sand adds weight."
+   ]
+  ]
+ },
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "a1",
+   "story",
+   "big_questions",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "a2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "a3",
+   "a4",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
