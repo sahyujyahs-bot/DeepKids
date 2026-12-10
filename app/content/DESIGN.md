@@ -51,6 +51,7 @@ Rozha One (`--poster`) for page and unit titles only; Mukta (`--body`) for every
 - Anything you tap is at least 44px tall on a phone (small buttons and chips 40px). The focus ring is turmeric, everywhere. Motion stops under `prefers-reduced-motion`.
 - A button or link label never breaks across lines (`white-space: nowrap` on `.btn` and `.link`). Keep labels short; put buttons one after another (a column when the space is narrow), never side by side if they would wrap.
 - Pages, sheets and units end with 200px of room, so the last row clears the bottom bar and IAm's button.
+- **Every size.** The top bar is the logo on the left and the tips and menu buttons together on the right. On a phone (480px and under) rows give the words the room: Today's time column is slim with am/pm under the time, a long title stops at three lines, and a row's side button (Shop) goes under the name. On a big screen IAm is only as large as the empty margin beside the page, so he does not cover what you are reading.
 
 ### Components (one definition each)
 | Component | Class | Look |
@@ -61,7 +62,7 @@ Rozha One (`--poster`) for page and unit titles only; Mukta (`--body`) for every
 | List row | `.tcard` on Today, `.trow`/`.unit` for topics, `.fxpart` in a unit, `.res` inside a card | small tinted icon or number square, name, one muted line; dashed rule between rows inside one card |
 | Chip | `.chip` | a round pill for one choice among several; chosen = ink |
 | Pill | `.pill` | a status word, not tappable |
-| Tabs (segmented switch) | `.seg` | soft track, chosen = white tab. A page's own tabs add `.segmain`: on a phone they stay on one line, scroll sideways and fade at the edges |
+| Tabs (segmented switch) | `.seg` | soft track, chosen = white tab. A page's own tabs (`pageTabs()`) add `.segmain`: on a phone they stay on one line, scroll sideways and fade at the edges. With five or more tabs, a round arrow button beside the strip (below 900px) drops a list of every tab with one line on what it holds, so nothing is hidden off the edge |
 | Main button | `.btn` | filled margin red; one per screen or card |
 | Second button | `.btn.line` (`.soft` is the same) | ink outline |
 | Quiet button | `.link` | peacock underlined text |
@@ -107,6 +108,7 @@ A unit looks like the rest of the app, not like another product (made November 2
 - **Activities, experiments, games, projects and challenges** open with one card that says plainly what we are doing and why, then the question, what you need, safety and the how-it's-done pictures, each said once. Then each step is one numbered card with only that step on it (its own picture where there is one, the instruction, a question, a Done tick). The last card asks what you found. The title is only in the part's heading.
 - **Big screens (900px and up).** The unit sits in the page area: the side bar and the DeepKids logo stay in view and work. From 1200px a "Lesson plan" panel stays on the right with every part in teaching order, its minutes and a tick when done.
 - **Phones.** The same page in one column, full screen; an open part runs edge to edge so the cards are as wide as the phone.
+- The status strip (time and parts done) stays at the top; an open part's heading stays just under it, never behind it.
 - A picture that is not drawn yet is a short band with the part's emoji, never an empty screen.
 - Songs and refreshers use the same page: a slim bar with the name and a close button, then the cards in one column.
 

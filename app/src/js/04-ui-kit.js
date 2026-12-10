@@ -242,6 +242,21 @@ function streak() {
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18px;--fs-6:22px;--fs-7:28px;--fs-8:34px}";
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
+// A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
+// `attrs(v)` gives the data-act attributes that open tab v.
+function pageTabs(L, cur, attrs) {
+  const tabs = (cls, inner) =>
+    L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
+  const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
+  if (L.length < 5) return strip; // a few tabs all fit on a phone
+  return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
+}
+// a tap anywhere else closes the open drop-down of page tabs
+function tabMenuClose(e) {
+  document.querySelectorAll(".tabmenu[open]").forEach((m) => {
+    if (!m.contains(e.target)) m.open = false;
+  });
+}
 function segIntoView() {
   document.querySelectorAll(".seg").forEach((s) => {
     const on = s.querySelector('[aria-pressed="true"]');

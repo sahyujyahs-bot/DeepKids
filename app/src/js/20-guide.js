@@ -87,7 +87,7 @@ const GUIDE = {
     [
       '[data-act="lt"]',
       "The Library",
-      "Browse the syllabus, free resources, your own books (Home shelf), what's worth buying, and what to read and watch.",
+      "Browse the syllabus, free resources, what you have at home, what's worth buying, and what to read and watch.",
     ],
     [
       ".card.fxnew",

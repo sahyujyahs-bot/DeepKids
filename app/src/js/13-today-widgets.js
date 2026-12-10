@@ -273,7 +273,7 @@ const uwIntView = () => {
   return intBox();
 };
 const uwIntBar = () =>
-  `<button class="uwbar" data-act="uwint"><b>${esc(S.child || "Their")} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
+  `<button class="uwbar" data-act="uwint"><b>${S.child ? esc(S.child) + "'s" : "Their"} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
 // the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a paper, the plan's extras, something new
 function uwWidgets(picks, day = dayNo) {
   const now = day === dayNo;

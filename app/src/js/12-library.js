@@ -203,23 +203,19 @@ const storyHtml = (st) =>
 const LIBT = [
   ["topics", "Syllabus", "Every chapter of every board, by subject and class"],
   ["liked", "Liked", "Every unit, chapter and paper you have hearted"],
-  ["shelf", "Bookshelf", "Good books by age, with a place to keep what you want to read and what you have read"],
+  ["shelf", "Books to read", "Book recommendations by age. Mark what you want to read and what you have read"],
+  ["read", "Read", "Free books and stories online, to read together"],
+  ["watch", "Watch", "Videos and shows worth watching"],
   ["research", "Research Papers", "Real scientific papers, made easy to read as flashcards"],
   ["games", "Games", "Quick games to play now, puzzles to play here, and every card and board game"],
   ["science", "Curated Resources", "Free activities, simulations and videos, tagged to chapters"],
-  [
-    "have",
-    "Home shelf",
-    "Books, games and kits you have at home. Each goes into the plan on the day of the lesson it fits",
-  ],
+  ["have", "Things at home", "Books, games and kits you own. Each goes into the plan on the day of the lesson it fits"],
   [
     "mine",
     "Notes and study material",
     "Your own notes and study material, put with the matching lessons, with quizzes and refreshers",
   ],
   ["suggest", "Worth buying", "Books, games and kits picked for your child's age and syllabus"],
-  ["read", "Read", "Books and stories to read together"],
-  ["watch", "Watch", "Videos and shows worth watching"],
 ];
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
@@ -1106,7 +1102,7 @@ function viewNewUnits() {
 function viewLibrary() {
   const t = ui.lt || "topics",
     inv = S.inv || [];
-  let h = `<section class="sec pagetop"><h1>Library</h1><div class="seg segmain">${LIBT.map(([k, n, d]) => `<button aria-pressed="${t === k}" data-act="lt" data-t="${k}" title="${esc(d)}">${n}</button>`).join("")}</div></section>`;
+  let h = `<section class="sec pagetop"><h1>Library</h1>${pageTabs(LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
   if (t === "shelf") h += shelfTab();

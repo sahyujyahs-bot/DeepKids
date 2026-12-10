@@ -172,7 +172,7 @@ function subjCard() {
   )
     .map(
       (k) =>
-        `<button class="chip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
+        `<button class="chip subjchip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
     )
     .join(
       "",
@@ -727,7 +727,8 @@ function queuesView() {
     );
   }
   if (S.unschool) return h + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
-  h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
+  if (S.subjects.length > 1)
+    h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
   const L = qItems("les", s),
     first = {},
     mv = (x, d, on, lab, ch) =>

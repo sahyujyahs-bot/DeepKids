@@ -73,9 +73,8 @@ const seg = (k) => {
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
 function segBar(k) {
-  const cur = seg(k),
-    L = segList(k);
-  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Each day" : n}</button>`).join("")}</div>`;
+  const L = segList(k).map(([v, n, d]) => [v, S.unschool && v === "cal" ? "Each day" : n, d]);
+  return pageTabs(L, seg(k), (v) => `data-act="seg" data-k="${k}" data-v="${v}"`);
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({

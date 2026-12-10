@@ -483,6 +483,21 @@ function streak() {
 // the type scale for documents that open in their own window (printables), which don't get the app's stylesheet
 const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18px;--fs-6:22px;--fs-7:28px;--fs-8:34px}";
 // a tab strip that scrolls sideways keeps its chosen tab fully in view, in the middle when there is room
+// A page's own tabs: the strip, and below desktop width a drop-down that lists every tab with what it holds.
+// `attrs(v)` gives the data-act attributes that open tab v.
+function pageTabs(L, cur, attrs) {
+  const tabs = (cls, inner) =>
+    L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
+  const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
+  if (L.length < 5) return strip; // a few tabs all fit on a phone
+  return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
+}
+// a tap anywhere else closes the open drop-down of page tabs
+function tabMenuClose(e) {
+  document.querySelectorAll(".tabmenu[open]").forEach((m) => {
+    if (!m.contains(e.target)) m.open = false;
+  });
+}
 function segIntoView() {
   document.querySelectorAll(".seg").forEach((s) => {
     const on = s.querySelector('[aria-pressed="true"]');
@@ -9836,7 +9851,7 @@ function fxPractiseAll() {
       : `<section class="card"><b>Nothing to practise yet</b><p class="sm muted">When your child gets a question wrong anywhere, or finishes a unit or chapter, it comes here to practise and review.</p></section>`;
 }
 
-/* Library > Bookshelf: the DeepKids list of good books (DATA.books, the same list as the website's bookshelf).
+/* Library > Books to read: the DeepKids list of good books (DATA.books, the same list as the website's bookshelf).
    S.shelf holds the books a family has marked: id -> "want" or "read". */
 const shelfSt = () => (S.shelf = S.shelf || {});
 const BOOK_KINDS = [
@@ -9850,9 +9865,9 @@ const BOOK_KINDS = [
 ];
 function shelfCard(b) {
   const st = shelfSt()[b.id],
-    mark = (s, label) =>
-      `<button class="btn ${st === s ? "" : "soft"} sm" data-act="shelfmark" data-id="${esc(b.id)}" data-s="${s}" aria-pressed="${st === s}">${label}</button>`;
-  return `<div class="card bkcard"><b>${esc(b.title)}</b><span class="xs muted">${esc(b.author)}</span><span class="xs bkmeta">Ages ${b.ages[0]} to ${b.ages[1]} · ${esc(b.kind)}${b.india ? " · From India" : ""}</span><p class="sm">${esc(b.why)}</p><div class="row bkacts">${mark("want", "Want to read")}${mark("read", "Read it")}<a class="link" href="${esc(AZ(b.title + " " + b.author.split(/,| and /)[0]))}" target="_blank" rel="noopener">Find it</a></div></div>`;
+    mark = (s, label, on = "") =>
+      `<button class="btn ${st === s ? on : "soft"} sm" data-act="shelfmark" data-id="${esc(b.id)}" data-s="${s}" aria-pressed="${st === s}">${st === s ? icon("check") : ""}${label}</button>`;
+  return `<div class="card bkcard"><b>${esc(b.title)}</b><span class="xs muted">${esc(b.author)}</span><span class="xs bkmeta">Ages ${b.ages[0]} to ${b.ages[1]} · ${esc(b.kind)}${b.india ? " · From India" : ""}</span><p class="sm">${esc(b.why)}</p><div class="row bkacts">${st === "read" ? "" : mark("want", "Want to read")}${mark("read", st === "read" ? "We have read it" : "Mark as read", "green")}${st === "read" ? `<button class="link" data-act="shelfmark" data-id="${esc(b.id)}" data-s="read">Unmark</button>` : ""}<a class="link" href="${esc(AZ(b.title + " " + b.author.split(/,| and /)[0]))}" target="_blank" rel="noopener">Find it</a></div></div>`;
 }
 function shelfTab() {
   const f = ui.shelf || (ui.shelf = { age: "mine", st: "all", kind: "" }),
@@ -9866,7 +9881,7 @@ function shelfTab() {
     chip = (k, v, label) =>
       `<button class="chip" aria-pressed="${f[k] === v}" data-act="shelffilter" data-k="${k}" data-v="${esc(v)}">${esc(label)}</button>`,
     n = (s) => Object.values(mark).filter((x) => x === s).length;
-  return `<section class="sec"><div class="row chips">${chip("age", "mine", `For ${S.child || "your child"} (age ${S.age})`)}${chip("age", "all", "All ages")}</div><div class="row chips">${chip("st", "all", "All")}${chip("st", "want", `Want to read (${n("want")})`)}${chip("st", "read", `Read (${n("read")})`)}</div><div class="row chips">${BOOK_KINDS.map((k) => chip("kind", k, k)).join("")}</div></section><section class="sec">${
+  return `<section class="sec"><div class="sech"><h3>Book recommendations</h3></div><p class="sm muted">Good books we suggest for ${esc(S.child || "your child")}. Mark the ones you want to read, and the ones you have finished.</p><div class="row chips">${chip("age", "mine", `For ${S.child || "your child"} (age ${S.age})`)}${chip("age", "all", "All ages")}</div><div class="row chips">${chip("st", "all", "All")}${chip("st", "want", `Want to read (${n("want")})`)}${chip("st", "read", `Have read (${n("read")})`)}</div><div class="row chips">${BOOK_KINDS.map((k) => chip("kind", k, k)).join("")}</div></section><section class="sec">${
     books.length
       ? `<div class="bkgrid">${books.map(shelfCard).join("")}</div>`
       : `<div class="card"><p class="sm">No books here yet. Try All ages, or a different kind.</p></div>`
@@ -9881,6 +9896,7 @@ Object.assign(ACT, {
     else m[id] = s;
     sfx(m[id] ? "ok" : "tap");
     commit();
+    toast(m[id] === "read" ? "Marked as read" : m[id] ? "Added to Want to read" : "Unmarked");
   },
   shelffilter(b) {
     const f = ui.shelf;
@@ -10268,23 +10284,19 @@ const storyHtml = (st) =>
 const LIBT = [
   ["topics", "Syllabus", "Every chapter of every board, by subject and class"],
   ["liked", "Liked", "Every unit, chapter and paper you have hearted"],
-  ["shelf", "Bookshelf", "Good books by age, with a place to keep what you want to read and what you have read"],
+  ["shelf", "Books to read", "Book recommendations by age. Mark what you want to read and what you have read"],
+  ["read", "Read", "Free books and stories online, to read together"],
+  ["watch", "Watch", "Videos and shows worth watching"],
   ["research", "Research Papers", "Real scientific papers, made easy to read as flashcards"],
   ["games", "Games", "Quick games to play now, puzzles to play here, and every card and board game"],
   ["science", "Curated Resources", "Free activities, simulations and videos, tagged to chapters"],
-  [
-    "have",
-    "Home shelf",
-    "Books, games and kits you have at home. Each goes into the plan on the day of the lesson it fits",
-  ],
+  ["have", "Things at home", "Books, games and kits you own. Each goes into the plan on the day of the lesson it fits"],
   [
     "mine",
     "Notes and study material",
     "Your own notes and study material, put with the matching lessons, with quizzes and refreshers",
   ],
   ["suggest", "Worth buying", "Books, games and kits picked for your child's age and syllabus"],
-  ["read", "Read", "Books and stories to read together"],
-  ["watch", "Watch", "Videos and shows worth watching"],
 ];
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
@@ -11171,7 +11183,7 @@ function viewNewUnits() {
 function viewLibrary() {
   const t = ui.lt || "topics",
     inv = S.inv || [];
-  let h = `<section class="sec pagetop"><h1>Library</h1><div class="seg segmain">${LIBT.map(([k, n, d]) => `<button aria-pressed="${t === k}" data-act="lt" data-t="${k}" title="${esc(d)}">${n}</button>`).join("")}</div></section>`;
+  let h = `<section class="sec pagetop"><h1>Library</h1>${pageTabs(LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
   if (t === "shelf") h += shelfTab();
@@ -11771,7 +11783,7 @@ function myBooksTab() {
     f = ui.mbFiles || [],
     subj = ui.mbSubj || S.subjects[0] || "sci";
   const form = `<section class="card r-you tint"><span class="eyebrow">Add your notes or study material</span>
-    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go on the Home shelf.</p>
+    <p class="sm">Your own notes, a study guide, a workbook chapter: a PDF (up to 10 MB) or photos of the pages. DeepKids reads it, puts each part with the matching lesson in your plan, and makes steps, words to know, a worksheet and questions from it. The questions join Quick quiz and the refresher. Books and games you own go under Things at home.</p>
     <label class="btn soft sm" style="cursor:pointer;justify-self:start">${icon("plus")}Choose a PDF or photos<input type="file" id="mbFile" accept="application/pdf,image/*" multiple hidden></label>
     ${
       f.length
@@ -13662,7 +13674,7 @@ const uwIntView = () => {
   return intBox();
 };
 const uwIntBar = () =>
-  `<button class="uwbar" data-act="uwint"><b>${esc(S.child || "Their")} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
+  `<button class="uwbar" data-act="uwint"><b>${S.child ? esc(S.child) + "'s" : "Their"} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
 // the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a paper, the plan's extras, something new
 function uwWidgets(picks, day = dayNo) {
   const now = day === dayNo;
@@ -14126,7 +14138,7 @@ const ADDJOB = {
   remind: "It shows on Today at that time.",
   rest: "A routine on the calendar. Lessons are planned around it.",
   other: "It goes on the calendar on that day, and lessons fit around it.",
-  have: "It goes on your Home shelf, and shows up next to the lessons it fits. Separate several with commas.",
+  have: "It goes on Things at home, in the Library, and shows up next to the lessons it fits. Separate several with commas.",
 };
 // the kind chosen in Add by hand, with who and how often it repeats (the kind's own default until changed)
 function qaPick() {
@@ -14221,7 +14233,11 @@ function quickSave(root) {
         from: "told",
       })),
     ];
-    toast(L.length === 1 ? `${L[0].name} added to your Home shelf` : `${L.length} things added to your Home shelf`);
+    toast(
+      L.length === 1
+        ? `${L[0].name} added to Things at home, in the Library`
+        : `${L.length} things added to Things at home, in the Library`,
+    );
   } else if (kd === "did" || kd === "went") {
     ui.qdraft = null;
     lifeRecord({ kind: kd, title: t, date: d > today ? today : d, mins: +g("#qa-m") || 0 });
@@ -15109,7 +15125,7 @@ function subjCard() {
   )
     .map(
       (k) =>
-        `<button class="chip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
+        `<button class="chip subjchip ${subjClass(k)}${subjOpen(S.board, boardsOn(), k) ? "" : " locked"}" aria-pressed="${S.subjects.includes(k)}"${subjOpen(S.board, boardsOn(), k) ? ` data-act="subtog" data-s="${k}"` : " disabled"}>${S.subjects.includes(k) ? "✓ " : "+ "}${SUBJ[k]}${S.board === "waldorf" ? "" : ` <small>· ${subjState(S.board, boardsOn(), k)[0]}</small>`}</button>`,
     )
     .join(
       "",
@@ -15664,7 +15680,8 @@ function queuesView() {
     );
   }
   if (S.unschool) return h + uwQueue() + "</section>"; // no dated lesson queue: the units matched to their interests
-  h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
+  if (S.subjects.length > 1)
+    h += `<div class="seg">${S.subjects.map((x) => `<button aria-pressed="${x === s}" data-act="qsub" data-s="${x}">${SUBJ[x]}</button>`).join("")}</div>`;
   const L = qItems("les", s),
     first = {},
     mv = (x, d, on, lab, ch) =>
@@ -21611,7 +21628,7 @@ const GUIDE = {
     [
       '[data-act="lt"]',
       "The Library",
-      "Browse the syllabus, free resources, your own books (Home shelf), what's worth buying, and what to read and watch.",
+      "Browse the syllabus, free resources, what you have at home, what's worth buying, and what to read and watch.",
     ],
     [
       ".card.fxnew",
@@ -21819,9 +21836,8 @@ const seg = (k) => {
   return L.some((x) => x[0] === ui.seg[k]) ? ui.seg[k] : L[0][0];
 };
 function segBar(k) {
-  const cur = seg(k),
-    L = segList(k);
-  return `<div class="seg segmain">${L.map(([v, n, d]) => `<button aria-pressed="${cur === v}" data-act="seg" data-k="${k}" data-v="${v}" title="${esc(d)}">${S.unschool && v === "cal" ? "Each day" : n}</button>`).join("")}</div>`;
+  const L = segList(k).map(([v, n, d]) => [v, S.unschool && v === "cal" ? "Each day" : n, d]);
+  return pageTabs(L, seg(k), (v) => `data-act="seg" data-k="${k}" data-v="${v}"`);
 }
 const pageHead = (t, extra = "") => `<section class="sec pagetop"><div class="sech"><h1>${t}</h1>${extra}</div>`;
 const navSnap = () => ({
@@ -22911,6 +22927,7 @@ document.getElementById("me").onclick = () => {
   openSheet({ mode: "settings" });
 };
 document.getElementById("main").addEventListener("click", onAct);
+document.addEventListener("click", tabMenuClose);
 document.getElementById("sheetBody").addEventListener("click", onAct);
 document.getElementById("sheetExtra").addEventListener("click", onAct); // the heart and the read-aloud button in a sheet's header
 document.addEventListener("input", (e) => {
