@@ -1,5 +1,5 @@
 """Search landing pages for how parents look for homeschooling in India: the guide /homeschooling-in-india/, one page for each
-class, /homeschooling-class-<n>-india/, and one for each age, /homeschooling-age-<n>-india/.
+class, /homeschooling-class-<n>-india/, one for each age, /homeschooling-age-<n>-india/, and /unschooling-in-india/.
 
 Every class and age page is filled from the real lessons at that class (their summaries, activities and experiments), so no
 two pages share their body. Called by web/build_web.py after curriculum_pages.build.
@@ -11,6 +11,7 @@ from curriculum_pages import load, covers, hub_path, CLASSES
 GUIDE = '/homeschooling-in-india/'          # the start page: a welcome, then the app's set-up
 GUIDE_PAGE = '/homeschooling-guide/'        # the long read: law, boards, a day
 DEEP = '/deep-learning-for-kids/'
+UNSCHOOL = '/unschooling-in-india/'
 BOOKS = '/best-books-for-kids-in-india/'
 ages = {c: c + 5 for c in CLASSES}            # the age a child usually is when they start the class
 class_path = lambda c: f'/homeschooling-class-{c}-india/'
@@ -74,7 +75,7 @@ def class_age_links(current_class=None, current_age=None):
     return ('<section class="levels"><h2>Homeschooling by class and by age</h2>'
             + ''.join(f'<a href="{class_path(c)}">Homeschooling Class {c} in India</a>' for c in CLASSES if c != current_class)
             + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old in India</a>' for a in AGES if a != current_age)
-            + f'<a href="{GUIDE}">Homeschooling in India: start here</a><a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a><a href="{DEEP}">Deep learning for kids: tips for parents</a><a href="{BOOKS}">Best books for kids in India</a></section>')
+            + f'<a href="{GUIDE}">Homeschooling in India: start here</a><a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a><a href="{UNSCHOOL}">Unschooling in India</a><a href="{DEEP}">Deep learning for kids: tips for parents</a><a href="{BOOKS}">Best books for kids in India</a></section>')
 
 def class_page(c, by_class, plan):
     a = ages[c]
@@ -162,7 +163,7 @@ def start_page():
          '<p>Whichever you pick, each topic in DeepKids Gurukul shows how it connects to the chapter you are reading, and adds deeper questions, hands-on activities and worksheets.</p></section>',
          '<section><h2>Any method of learning</h2>'
          '<h3>Structured homeschooling</h3><p>A plan for each day: a lesson, an activity and some practice, in an order that builds. Good for families who like a rhythm, want to follow a board, or want to see progress week by week.</p>'
-         '<h3>Unschooling, guided</h3><p>Learning that follows your child\'s own questions. You pick a few interests, and we suggest what to try next: a unit, an experiment, a paper to read. There are no fixed lessons, and the parent is never left guessing what to offer.</p>'
+         '<h3>Unschooling, guided</h3><p>Learning that follows your child\'s own questions. You pick a few interests, and we suggest what to try next: a unit, an experiment, a paper to read. There are no fixed lessons, and the parent is never left guessing what to offer. Read more in <a href="' + UNSCHOOL + '">Unschooling in India</a>.</p>'
          '<h3>A mix of both</h3><p>Plenty of families do structured mornings and curiosity-led afternoons, or follow a plan on weekdays and explore on weekends. DeepKids Gurukul lets you change your way any time.</p></section>',
          '<section><h2>Your first week at home</h2><ul class="pts">'
          '<li><b>Keep days short.</b> About two hours of focused learning is plenty for ages 6 to 10.</li>'
@@ -174,7 +175,7 @@ def start_page():
          faq_block(START_FAQ),
          '<section class="levels"><h2>Find your child\'s class or age</h2>' + ''.join(f'<a href="{class_path(c)}">Homeschooling Class {c} in India</a>' for c in CLASSES) + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old in India</a>' for a in AGES) + '</section>',
          cta(),
-         f'<p class="note startmore">Want to read first? <a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a> · <a href="{DEEP}">Deep learning for kids: tips for parents</a> · <a href="{BOOKS}">Best books for kids in India</a></p></div>']
+         f'<p class="note startmore">Want to read first? <a href="{GUIDE_PAGE}">How to homeschool in India: the guide</a> · <a href="{UNSCHOOL}">Unschooling in India</a> · <a href="{DEEP}">Deep learning for kids: tips for parents</a> · <a href="{BOOKS}">Best books for kids in India</a></p></div>']
     ld = ld_for(title, desc, GUIDE, START_FAQ, [('Home', '/'), ('Homeschooling in India', GUIDE)])
     keys = 'homeschooling in india, homeschooling india, how to start homeschooling in india, start homeschooling india, homeschooling india for beginners, homeschool india NCERT, homeschool india CBSE, homeschool india NIOS, homeschool india cambridge, unschooling india, structured homeschooling india, homeschooling ages 6 to 10, DeepKids Gurukul'
     return page(title, desc, GUIDE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
@@ -193,7 +194,7 @@ def guide_page(by_class, plan):
              f'<a class="classcard" href="{class_path(c)}"><span class="num">{c}</span><span><b>Homeschooling Class {c}</b><br><span class="note">About age {ages[c]} · {sum(len(us) for us in by_class[c].values())} lessons ready</span></span></a>' for c in CLASSES) + '</div></section>',
          '<section><h2>Or start by age</h2><div class="levels">' + ''.join(f'<a href="{age_path(a)}">Homeschooling {an(a)} {a} year old</a>' for a in AGES) + '</div></section>',
          faq_block(GUIDE_FAQ), cta(),
-         f'<section class="levels"><h2>More to read</h2><a href="/homeschool-science-curriculum-india/">Homeschool science curriculum for India</a><a href="/printables/">Free printable worksheets</a><a href="/learn/howandwhy/">How and why: questions children ask</a><a href="{DEEP}">Deep learning for kids: tips for parents</a><a href="/faq">Common questions</a></section>']
+         f'<section class="levels"><h2>More to read</h2><a href="/homeschool-science-curriculum-india/">Homeschool science curriculum for India</a><a href="/printables/">Free printable worksheets</a><a href="/learn/howandwhy/">How and why: questions children ask</a><a href="{UNSCHOOL}">Unschooling in India</a><a href="{DEEP}">Deep learning for kids: tips for parents</a><a href="/faq">Common questions</a></section>']
     ld = ld_for(title, desc, GUIDE_PAGE, GUIDE_FAQ, [('Home', '/'), ('Homeschooling in India', GUIDE), ('Guide', GUIDE_PAGE)])
     keys = 'homeschooling in india, how to homeschool in india, homeschooling india curriculum, homeschool india NCERT, homeschool india NIOS, homeschooling india cambridge, is homeschooling legal in india, homeschooling for beginners india'
     return page(title, desc, GUIDE_PAGE, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='wide')
@@ -240,10 +241,87 @@ def deep_page():
     keys = 'deep learning for kids, deep learning tips for parents, deep learning tips for kids, deep learning tips for toddlers, deep learning tips for preschoolers, deep learning tips for elementary students, how to help a child learn deeply'
     return page(title, desc, DEEP, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
 
+UNSCHOOL_FAQ = [
+    ('What is unschooling?', 'Unschooling is learning with no fixed curriculum, timetable or tests. The child\'s own questions and interests lead, and the parent\'s work is to notice them, bring books, tools, people and places, and answer honestly. It is one way of homeschooling, not the opposite of learning.'),
+    ('Is unschooling legal in India?', 'Indian law does not name unschooling or homeschooling. The Right to Education Act, 2009 does not mention either, and states and courts have taken different positions, so check what applies in your state and speak to unschooling families near you. Many families register their child with NIOS when a board record is needed.'),
+    ('What is the difference between unschooling and homeschooling?', 'Homeschooling means learning at home and not at school. Many homeschooling families follow a plan or a board, with a lesson each day. Unschooling is homeschooling with no set plan: what is learned, and when, follows the child. Many families do some of each.'),
+    ('How do unschooled children learn to read and do maths?', 'Through things they care about: stories read aloud, recipes, shop bills, cricket scores, board games, maps, building things. Some children read early and some late, and the same is true of numbers. Families who worry often add a little regular practice, and that is still their choice to make.'),
+    ('Can an unschooled child get a certificate or go to college?', 'Yes. Many families in India use NIOS, the National Institute of Open Schooling, which holds Class 10 and Class 12 exams for learners who are not in a school. Some sit Cambridge exams as private candidates through a registered centre. Check what the college or course asks for.'),
+    ('What is deschooling?', 'Deschooling is the settling time after a child leaves school, before a new rhythm forms. The child rests, plays and gets bored, and their own interests come back. Parents use the time to watch and listen, and to let go of the habit of measuring each day by lessons finished.'),
+    ('Do unschoolers use a curriculum?', 'Not a fixed one. Many keep a shelf of things to offer: books, kits, experiments, videos, and lessons on what the child is asking about. DeepKids Gurukul works this way for unschooling families: you name the interests and the app brings units, projects and reading to match.'),
+    ('At what age can we start unschooling?', 'Any age. A small child is already learning this way. DeepKids Gurukul is made for ages 6 to 10, and no idea is held back for being too advanced.'),
+]
+
+# the interests shown on the unschooling page, as the app names them (app/content/interests.json), each with a question a child might ask
+UNSCHOOL_INTERESTS = [('Animals', 'Why does a dog sniff everything?'), ('Space', 'Why does the Moon follow our car?'), ('Cooking', 'Why does a roti puff up?'),
+                      ('Body', 'Why does my heart beat fast when I run?'), ('Plants', 'How does a seed know which way is up?'), ('Light & Shadows', 'Why is my shadow long in the evening?')]
+
+def interest_cards(by_class):
+    """For each interest, three lessons on it (one from each of three classes) and one activity with what to gather"""
+    topics = json.load(open(os.path.join(ROOT, 'app', 'content', 'interests.json')))
+    out = []
+    for name, ask in UNSCHOOL_INTERESTS:
+        us = [u for c in (1, 3, 5) for t in topics[name]['t'] for u in sorted(by_class[c].get(t, []), key=lambda u: u['id'])[:1]][:3]
+        act = next(((u, a) for u in us for a in u.get('activities') or [] if a.get('materials')), None)
+        out.append(f'<div class="card"><p class="eyebrow">Interest: {esc(name)}</p><h3>&ldquo;{esc(ask)}&rdquo;</h3>'
+                   '<p>' + ' · '.join(f'<a href="/learn/{slug(u["id"])}/">{esc(u["title"].split(":")[0])}</a>' for u in us) + '</p>'
+                   + (f'<p class="note">To try: {esc(act[1]["title"])}, about {act[1].get("mins", 20)} minutes. You will need: {esc("; ".join(m["item"] for m in act[1]["materials"][:4]))}</p>' if act else '') + '</div>')
+    return ''.join(out)
+
+def unschool_page(by_class):
+    title = 'Unschooling in India: What It Is, How to Start, and a Day at Home'
+    desc = cut('Unschooling in India, in plain words: what unschooling is, how it differs from homeschooling, the law and NIOS, how to start, and things to try for what your child loves.', 158)
+    b = ['<p class="crumbs"><a href="/">Home</a> › <a href="' + GUIDE + '">Homeschooling in India</a> › Unschooling</p>',
+         '<header class="chero"><p class="eyebrow">Unschooling in India</p><h1>Unschooling in India: what it is and how to start</h1>'
+         '<p class="lead">Unschooling is learning that follows the child. There is no fixed curriculum, no timetable and no tests. The child\'s questions lead, and the parent brings books, tools, people and places to meet them. This page explains what unschooling is, how it differs from homeschooling, where the law stands in India, and how to begin.</p>'
+         '<p><a class="btn" href="/">Start your free week</a></p></header>',
+         '<section><h2>What is unschooling?</h2>'
+         '<p>The word came from John Holt, a teacher in the United States, in the 1970s. He had watched children in classrooms learn to fear being wrong, and he wrote that children learn best when they are trusted to follow what interests them.</p>'
+         '<p>The idea is much older than the word, and India has its own roots for it. Rabindranath Tagore disliked his own schooling and began a school under the trees at Santiniketan, where children learned through nature, music and making things. Mahatma Gandhi\'s Nai Talim put work with the hands at the centre of learning. Jiddu Krishnamurti asked for learning without fear or comparison. None of them used the word unschooling, and each of them did keep a school, but many Indian unschooling families draw on them. Today, groups such as Shikshantar in Udaipur and Swashikshan, an association of Indian homeschoolers, connect families who learn outside school.</p>'
+         '<p>Unschooling does not mean leaving a child alone. An unschooling parent listens closely, answers honestly, says &ldquo;let us find out&rdquo;, and keeps interesting things within reach.</p></section>',
+         '<section><h2>Unschooling, homeschooling and deschooling</h2><ul class="pts">'
+         '<li><b>Homeschooling</b>: learning at home and not at school. It can follow a board, a bought curriculum, or no plan at all.</li>'
+         '<li><b>Structured homeschooling</b>: a plan for each day, in an order that builds, often following NCERT, NIOS or Cambridge.</li>'
+         '<li><b>Unschooling</b>: homeschooling with no set plan. What is learned, and when, follows the child.</li>'
+         '<li><b>Radical unschooling</b>: the same trust carried into all of family life, such as food, sleep and screens. Families disagree about how far to take this.</li>'
+         '<li><b>Deschooling</b>: the settling time after leaving school, before a new rhythm forms.</li></ul>'
+         f'<p>Many families sit between these and move over the years. If you want a plan for each day, see <a href="{GUIDE}">Homeschooling in India: start here</a>.</p></section>',
+         '<section><h2>Is unschooling allowed in India?</h2><p>Indian law does not name unschooling or homeschooling. The Right to Education Act, 2009 does not mention either, and states and courts have taken different positions, so read what applies where you live and talk to families nearby. For a recognised record, many families enrol with NIOS, the National Institute of Open Schooling, which holds exams for learners who are not in a school. '
+         f'Our <a href="{GUIDE_PAGE}">guide to homeschooling in India</a> has more on the law and the boards.</p></section>',
+         '<section><h2>How to start unschooling</h2><ol class="pts">'
+         '<li><b>Give it time.</b> If your child is leaving school, allow some weeks of rest and play first. Boredom is part of it: interests come back after it.</li>'
+         '<li><b>Watch and write down.</b> For a week, note what your child asks, plays, builds and returns to. That list is your starting point.</li>'
+         '<li><b>Keep good things within reach.</b> Books, paper, tools, seeds, a magnifying glass, kitchen scales, a map on the wall.</li>'
+         '<li><b>Say yes to questions.</b> When you do not know, say so, and find out together.</li>'
+         '<li><b>Offer, do not push.</b> Put a new idea in front of your child now and then. If they take to it, go deeper. If not, leave it and try again another month.</li>'
+         '<li><b>Go out and meet people.</b> Markets, farms, workshops, museums, grandparents, the carpenter down the road. Find other unschooling families in your city.</li>'
+         '<li><b>Keep a light record.</b> A few lines or photos a day. It shows you how much is being learned, and it helps if your child joins a school or sits an exam later.</li></ol></section>',
+         '<section><h2>Things to try, by what your child loves</h2><p>Real lessons from DeepKids Gurukul, picked by interest. Each one has a story, an experiment or activity, and questions to talk over. Start anywhere: nothing is locked by age or class.</p>'
+         + interest_cards(by_class) + '<p><a href="/learn/">See every lesson</a> · <a href="/learn/howandwhy/">How and why: questions children ask</a> · <a href="/printables/">Free printables</a></p></section>',
+         '<section><h2>What an unschooling day can look like</h2><p>No two days match, and that is the point. One day might go like this: a slow breakfast and a question about why the milk boiled over. An hour building a bridge from newspaper. A trip to the market with ten rupees to spend. A story read aloud after lunch. Cricket in the evening, with the score kept on paper. Reading, measuring, money, materials and heat were all in that day, and nobody called any of it a lesson.</p></section>',
+         '<section><h2>What people worry about, and what we know</h2><ul class="pts">'
+         '<li><b>&ldquo;Will there be gaps?&rdquo;</b> Every way of learning leaves gaps, school included. Unschooled children often know a few things very deeply and have not met some things their school friends have. Most gaps can be filled when the child needs them, and a need is a strong reason to learn.</li>'
+         '<li><b>&ldquo;What about reading and maths?&rdquo;</b> Some unschooled children read at four and some at ten. Critics say late readers lose years of books, and that maths needs steady practice that few children choose. Supporters say a child who learns when ready learns fast and keeps a love for it. Many families settle on a little regular practice next to free days.</li>'
+         '<li><b>&ldquo;Is there proof it works?&rdquo;</b> The research is thin. Most of it is surveys of families who chose to answer, so it cannot tell us how unschooled children do on the whole. What we can say is that many grown unschoolers study further and work in every kind of job, and that it asks a great deal of a parent\'s time and attention.</li>'
+         '<li><b>&ldquo;Can every family do this?&rdquo;</b> Unschooling needs an adult at home with time to give, and not every family has that. It is a choice, not a test of how much you love your child.</li></ul></section>',
+         '<section><h2>How DeepKids Gurukul helps unschooling families</h2><ul class="pts">'
+         '<li><b>You name the interests.</b> Animals, space, cooking, how things work, or anything you type in. Add and drop them any time.</li>'
+         '<li><b>No timetable.</b> Each day the app brings a few things that match: units on what your child is curious about, a project, something to read.</li>'
+         '<li><b>One new idea, gently.</b> Now and then the app offers something outside the list. If your child takes to it, it goes deeper. If not, mark it &ldquo;Not for me&rdquo; and it does not come back.</li>'
+         '<li><b>Nothing held back.</b> Every idea is told truthfully, with the different ways people see it, at whatever level your child wants.</li>'
+         '<li><b>A record that keeps itself.</b> Units, cooking, sport, art and games all count, so you can see what has been learned without testing it.</li>'
+         '<li><b>Works without AI.</b> Every feature runs on your phone for every family. The first week is free.</li></ul></section>',
+         faq_block(UNSCHOOL_FAQ),
+         '<div class="cta"><h2>Follow your child\'s curiosity</h2><p>Try DeepKids Gurukul free for a week. Choose Unschooling, pick a few interests, and see what the app brings.</p><a class="btn" href="/">Open the app</a></div>',
+         class_age_links()]
+    ld = ld_for(title, desc, UNSCHOOL, UNSCHOOL_FAQ, [('Home', '/'), ('Homeschooling in India', GUIDE), ('Unschooling', UNSCHOOL)])
+    keys = 'unschooling, unschooling in india, unschooling india, what is unschooling, unschooling meaning, unschooling vs homeschooling, is unschooling legal in india, how to start unschooling, unschooling curriculum, unschooling ideas, unschooling activities, deschooling, radical unschooling, child led learning, interest led learning, self directed learning india, unschooling NIOS'
+    return page(title, desc, UNSCHOOL, '\n'.join(b), f'<script type="application/ld+json">{ld}</script>', keywords=keys, body_class='mid')
+
 def build(pub):
-    """Write the guide and the class and age pages. Returns the page paths, for the sitemap."""
+    """Write the guide, the unschooling page and the class and age pages. Returns the page paths, for the sitemap."""
     by_class, plan, _ = load()
-    docs = [(GUIDE, start_page()), (GUIDE_PAGE, guide_page(by_class, plan)), (DEEP, deep_page())]
+    docs = [(GUIDE, start_page()), (GUIDE_PAGE, guide_page(by_class, plan)), (UNSCHOOL, unschool_page(by_class)), (DEEP, deep_page())]
     docs += [class_page(c, by_class, plan) for c in CLASSES]
     docs += [age_page(a, by_class, plan) for a in AGES]
     for path, doc in docs:

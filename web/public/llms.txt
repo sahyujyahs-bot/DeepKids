@@ -1,6 +1,6 @@
 # DeepKids Gurukul
 
-> DeepKids Gurukul is a homeschooling app for Indian families with children aged 6 to 10 (about Class 1 to Class 5). It plans each day, guides the parent through every lesson, and tracks progress. It follows NCERT, Cambridge Primary or NIOS chapter by chapter, or the DeepKids track, our own curriculum with no textbook, where no idea is held back for being "too advanced" and every idea comes with the different ways people think about it. Every feature works without AI. It runs in a phone or computer browser, and can be tried without signing in.
+> DeepKids Gurukul is a homeschooling app for Indian families with children aged 6 to 10 (about Class 1 to Class 5). It plans each day, guides the parent through every lesson, and tracks progress. It follows NCERT, Cambridge Primary or NIOS chapter by chapter, unschooling by the child's own interests with no timetable, or the DeepKids track, our own curriculum with no textbook, where no idea is held back for being "too advanced" and every idea comes with the different ways people think about it. Every feature works without AI. It runs in a phone or computer browser, and can be tried without signing in.
 
 ## Pages
 
@@ -8,6 +8,7 @@
 - [Common questions](https://app.deepkids.in/faq): boards, ages, subjects, AI, privacy, and trying it without signing in.
 - [Lessons](https://app.deepkids.in/learn/): a public preview page for every lesson.
 - [Homeschool science curriculum for India](https://app.deepkids.in/homeschool-science-curriculum-india/): Class 1 to 5 science by topic, matched to NCERT, Cambridge Primary and NIOS chapters, with a page for each class.
+- [Unschooling in India](https://app.deepkids.in/unschooling-in-india/): what unschooling is, how it differs from homeschooling, the law and NIOS, how to start, and lessons by interest.
 - [How and why](https://app.deepkids.in/learn/howandwhy/): 50 questions children ask, answered plainly, with the different views side by side.
 - [The app](https://app.deepkids.in/): open DeepKids Gurukul.
 - [Privacy](https://app.deepkids.in/privacy): what the app keeps and why.
