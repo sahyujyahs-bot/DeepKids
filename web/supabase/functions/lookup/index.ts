@@ -46,7 +46,12 @@ Deno.serve(async (req) => {
   if (!r.ok) return reply(req, 200, { none: true });
   const j = await r.json().catch(() => ({}));
   const clean = (t: unknown) => String(t ?? "").replace(/<[^>]*>/g, "").replace(/\s+/g, " ").trim();
-  const top = (j.web?.results ?? []).find((i: { description?: string }) => clean(i.description).length > 40);
+  // only a page that mentions every word of the name counts (not the kind of thing, "game" or "book")
+  const words = key.split(" ").filter((w) => w.length > 2 && w !== "game" && w !== "book");
+  const top = (j.web?.results ?? []).find((i: { title?: string; description?: string }) => {
+    const text = (clean(i.title) + " " + clean(i.description)).toLowerCase();
+    return clean(i.description).length > 40 && words.every((w) => text.includes(w));
+  });
   const result = top
     ? { title: clean(top.title).slice(0, 120), snippet: clean(top.description).slice(0, 280), link: String(top.url ?? ""), site: String(top.meta_url?.hostname ?? "") }
     : { none: true };
