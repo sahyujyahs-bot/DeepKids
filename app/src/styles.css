@@ -5882,7 +5882,7 @@ header.top {
   position: sticky;
   overflow: hidden;
   background: 0 0 !important;
-  margin: 0 !important;
+  margin: 0 0 0 var(--rail, 0) !important; /* a wide screen's side bar takes the left edge */
   border-radius: 0 !important;
   box-shadow: none !important;
 }
@@ -7585,7 +7585,6 @@ header.top #backTop {
   .wrap {
     max-width: 960px;
   }
-  header.top,
   main {
     margin-left: var(--rail);
   }
@@ -7837,6 +7836,11 @@ header.top #backTop {
   }
   .fxfab .iam {
     width: clamp(110px, calc((100vw - var(--rail) - 1080px) / 2 - 16px), 220px);
+  }
+}
+@media (min-width: 1800px) {
+  .wrap {
+    max-width: 1320px;
   }
 }
 
@@ -9039,6 +9043,7 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
 /* the streams to choose from, one card each: its picture on the left, its name and what it is on the right */
 .strmlist {
   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
   gap: 12px;
 }
 .strmcard.strmrow {
@@ -9230,4 +9235,47 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   flex-wrap: wrap;
   gap: 8px;
   align-items: center;
+}
+
+/* Profile on a wide screen: the menu stays on the left, the part you chose opens on the right */
+.profsplit {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.profnav {
+  position: sticky;
+  top: 0;
+  display: grid;
+  gap: 10px;
+}
+.profnav .menurow[aria-current="true"] {
+  outline: 3px solid var(--ink);
+}
+.profmain {
+  display: grid;
+  gap: 14px;
+  min-width: 0;
+}
+/* Today on a wide screen: the greeting across the top, the day on the left, the cards and search on the right */
+@media (min-width: 1000px) {
+  .wrap:has(> .thero) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 320px;
+    grid-auto-rows: min-content;
+    column-gap: 24px;
+    align-items: start;
+  }
+  .wrap:has(> .thero) > * {
+    grid-column: 2;
+  }
+  .wrap:has(> .thero) > .thero {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+  .wrap:has(> .thero) > .todaygrid {
+    grid-column: 1;
+    grid-row: 2 / span 40;
+  }
 }

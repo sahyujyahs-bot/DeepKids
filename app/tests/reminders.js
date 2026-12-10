@@ -73,6 +73,33 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
   check("interests are three folding sets", (await p.locator('[data-act="intset"]').count()) === 3);
   await p.locator('[data-act="inttoggle"]').first().click();
   check("a chip adds the interest", (await p.evaluate(() => S.interests.length)) === 1);
+  // a wide screen: the Profile keeps its menu on the left, and Today puts its cards beside the day
+  await p.setViewportSize({ width: 1280, height: 900 });
+  await p.waitForTimeout(400);
+  check(
+    "on a wide screen the Profile has a menu beside the page",
+    (await p.locator(".profsplit .profnav .menurow").count()) === 5,
+  );
+  await p.locator('.profnav [data-p="app"]').click();
+  await p.waitForTimeout(300);
+  check(
+    "a menu item opens its page on the right",
+    (await p.locator(".profmain").innerText()).includes("Walkthrough") ||
+      (await p.locator(".profmain").innerText()).includes("tips"),
+  );
+  await p.evaluate(() => {
+    sheet.close();
+    ui.sheet = null;
+    tab = "today";
+    render();
+  });
+  await p.waitForTimeout(400);
+  const cols = await p.evaluate(() => {
+    const a = document.querySelector(".todaygrid")?.getBoundingClientRect(),
+      c = document.querySelector(".nudge, .nightbar")?.getBoundingClientRect();
+    return a && c ? c.left > a.right - 5 : false;
+  });
+  check("on a wide screen Today's cards sit beside the day, not above it", cols);
   check("no errors", !errs.length);
   console.log(fails.length ? "reminders: FAILED " + fails.join("; ") : "reminders: all ok", errs.join(" "));
   await b.close();

@@ -404,20 +404,24 @@ function profChild() {
 function profPlan() {
   return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests(), true)}`;
 }
+// one row of the Profile menu: the hub on a phone, the left menu on a wide screen
+const profRow = ([p, [name, sub]], now) =>
+  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
+// a guest sees the sign-in first; once signed in, the log-in sits under Subscription
+const profMenu = (now) =>
+  `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
+    .map((x) => profRow(x, now))
+    .join("")}${delGrp()}`;
+const WIDEMQ = matchMedia("(min-width: 900px)");
 function profileView() {
-  const k = PROF[ui.prof] ? ui.prof : "";
-  if (!k) {
-    setSheetTitle("Profile");
-    // a guest sees the sign-in first; once signed in, the log-in sits under Subscription
-    return `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
-      .map(
-        ([p, [name, sub]]) =>
-          `<button class="menurow" data-act="profile" data-p="${p}">${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`,
-      )
-      .join("")}${delGrp()}`;
-  }
+  const wide = WIDEMQ.matches,
+    k = PROF[ui.prof] ? ui.prof : wide ? "child" : "";
+  setSheetTitle(k ? PROF[k][0] : "Profile");
+  if (!k) return profMenu("");
   const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
-  setSheetTitle(PROF[k][0]);
+  // a wide screen keeps the menu on the left and opens each part on the right
+  if (wide)
+    return `<div class="profsplit"><nav class="profnav" aria-label="Profile">${profMenu(k)}</nav><div class="profmain">${body}</div></div>`;
   return `<button class="link self-start" data-act="profile">${icon("back")}Profile</button>${body}`;
 }
 // Progress → Skills and life: each skill with its hours, and every moment, newest first

@@ -466,6 +466,7 @@ document.getElementById("snd").onclick = () => {
   render();
 };
 document.getElementById("remBtn").onclick = openReminders;
+WIDEMQ.addEventListener("change", () => ui.sheet?.mode === "profile" && renderSheet()); // the Profile is a menu with a page beside it on a wide screen
 document.getElementById("me").onclick = () => {
   sfx("tap");
   ui.prof = "";
