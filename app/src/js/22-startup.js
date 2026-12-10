@@ -450,6 +450,7 @@ document.getElementById("hello").onclick = () => {
   try {
     SAMPLE = (await window.claude?.use?.("sample")) || null;
     ASSETS = (await window.claude?.use?.("assets")) || null;
+    SHOWCASE = (await window.claude?.use?.("showcase")) || null;
     if (SAMPLE) {
       const l = await SAMPLE.limits().catch(() => null);
       IMGOK = !!l?.images;

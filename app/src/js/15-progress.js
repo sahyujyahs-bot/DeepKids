@@ -970,6 +970,8 @@ function uploadsView() {
     P = ui.up;
   let h = `<label class="drop ${P ? "busy" : ""}">${blob("var(--leaf)", 5, "wow", "", 'width="48" height="48"')}<b>${P ? (P.step === "tag" ? "Reading and filing…" : `Saving ${P.i} of ${P.n}…`) : "Add photos, videos and files"}</b><span class="xs muted">${P ? "Keep this open for a moment." : "Pick as many as you like: worksheets, drawings, notebook pages, experiments, outings. DeepKids matches each to the day and chapter. Nothing to fill in."}</span><input type="file" id="upFiles" multiple accept="image/*,application/pdf,video/*,.doc,.docx,.ppt,.pptx" hidden ${P ? "disabled" : ""}></label>
   ${ASSETS ? "" : `<p class="xs muted">${NOFILES}</p>`}`;
+  if (U.some(isImg) || showSt().length)
+    h += `<button class="menurow" data-act="showopen"><span><b>Showcase</b><br><span class="xs muted">Pick photos and send family a private link</span></span></button>`;
   const need = U.filter((w) => !w.k);
   if (need.length)
     h += `<section class="sec"><div class="sech"><h3 class="fs5">Need a chapter</h3><span class="pill">${need.length}</span></div><p class="xs muted">Pick one, or leave it as a general memory.</p><div class="col" style="gap:8px">${need.map(upCard).join("")}</div></section>`;

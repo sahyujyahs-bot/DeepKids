@@ -3755,6 +3755,16 @@ button.card:active,
   height: 100%;
   object-fit: cover;
 }
+.showtile {
+  padding: 0;
+  border: 0;
+  opacity: 0.55;
+}
+.showtile[aria-pressed="true"] {
+  opacity: 1;
+  outline: 4px solid var(--forest);
+  outline-offset: -4px;
+}
 .upplay {
   position: absolute;
   color: #fff;
@@ -27952,6 +27962,8 @@ function uploadsView() {
     P = ui.up;
   let h = `<label class="drop ${P ? "busy" : ""}">${blob("var(--leaf)", 5, "wow", "", 'width="48" height="48"')}<b>${P ? (P.step === "tag" ? "Reading and filing…" : `Saving ${P.i} of ${P.n}…`) : "Add photos, videos and files"}</b><span class="xs muted">${P ? "Keep this open for a moment." : "Pick as many as you like: worksheets, drawings, notebook pages, experiments, outings. DeepKids matches each to the day and chapter. Nothing to fill in."}</span><input type="file" id="upFiles" multiple accept="image/*,application/pdf,video/*,.doc,.docx,.ppt,.pptx" hidden ${P ? "disabled" : ""}></label>
   ${ASSETS ? "" : `<p class="xs muted">${NOFILES}</p>`}`;
+  if (U.some(isImg) || showSt().length)
+    h += `<button class="menurow" data-act="showopen"><span><b>Showcase</b><br><span class="xs muted">Pick photos and send family a private link</span></span></button>`;
   const need = U.filter((w) => !w.k);
   if (need.length)
     h += `<section class="sec"><div class="sech"><h3 class="fs5">Need a chapter</h3><span class="pill">${need.length}</span></div><p class="xs muted">Pick one, or leave it as a general memory.</p><div class="col" style="gap:8px">${need.map(upCard).join("")}</div></section>`;
@@ -29146,6 +29158,83 @@ Object.assign(ACT, {
   hmore(b, e, a, k) {
     ui.hn = (ui.hn || 25) + 25;
     render();
+  },
+});
+
+/* Showcase: the parent picks photos of the child's work and gets a private link to send to family. The page opens for
+   anyone who has the link and for nobody else, and "Stop sharing" ends it. The links made are kept in S.shows; the
+   website's sign-in layer (web/src/platform.js, "showcase") stores what each link shows. */
+let SHOWCASE = null;
+const showSt = () => (S.shows = S.shows || []);
+const showUrl = (token) => `${location.origin}/show/#${token}`;
+const showPhotos = () => (S.work || []).filter(isImg).sort((a, b) => ((b.date || "") < (a.date || "") ? -1 : 1));
+function showCopy(token) {
+  navigator.clipboard?.writeText(showUrl(token)).then(
+    () => toast("Link copied. Paste it in a message to family.", 4000),
+    () => toast(showUrl(token), 8000),
+  );
+}
+function showcaseView() {
+  setSheetTitle("Showcase");
+  const F = (ui.show = ui.show || { ids: [] }),
+    P = showPhotos(),
+    kid = esc(S.child || "your child");
+  return `<section class="sec"><p class="sm muted">Pick photos of ${kid}'s work and get a private link to send to family. Only people who have the link can see the page. You can stop sharing at any time.</p>
+   ${showSt()
+     .map(
+       (x) =>
+         `<div class="card"><b>${esc(x.title)}</b><span class="xs muted">${x.n} photo${x.n === 1 ? "" : "s"} · made ${esc(fmt(x.date))}</span><div class="row"><button class="btn soft sm" data-act="showcopy" data-t="${esc(x.token)}">Copy link</button><button class="btn line sm" data-act="showstop" data-t="${esc(x.token)}">Stop sharing</button></div></div>`,
+     )
+     .join("")}</section>
+   <section class="sec"><h3 class="fs5">A new showcase</h3><input class="inp" id="showTitle" maxlength="60" value="${kid}'s work" aria-label="Name of the showcase">
+   ${
+     P.length
+       ? `<p class="xs muted">Tap the photos to show. ${F.ids.length} chosen.</p><div class="upgrid">${P.map((w) => `<button class="uptile showtile" aria-pressed="${F.ids.includes(w.id)}" data-act="showpick" data-id="${esc(w.id)}"><img src="/_blob/${esc(w.id)}" alt="${esc(w.title || "Photo")}" loading="lazy"></button>`).join("")}</div><button class="btn" data-act="showmake" ${F.ids.length && SHOWCASE ? "" : "disabled"}>Create the link</button>`
+       : `<p class="note">No photos yet. Add some in Photos and files first.</p>`
+   }${SHOWCASE ? "" : `<p class="xs muted">${NOFILES}</p>`}</section>`;
+}
+Object.assign(ACT, {
+  showopen() {
+    sfx("flip");
+    openSheet({ mode: "showcase" });
+  },
+  showpick(b) {
+    const I = ui.show.ids,
+      id = b.dataset.id;
+    ui.show.ids = I.includes(id) ? I.filter((x) => x !== id) : [...I, id];
+    sfx("tap");
+    renderSheet();
+  },
+  async showmake(b) {
+    const title = document.getElementById("showTitle").value.trim() || "Our work",
+      items = showPhotos()
+        .filter((w) => ui.show.ids.includes(w.id))
+        .map((w) => ({ id: w.id, cap: w.title || "" }));
+    b.disabled = true;
+    try {
+      const { token } = await SHOWCASE.create({ title, child: S.child || "", items });
+      showSt().unshift({ token, title, n: items.length, date: today });
+      ui.show = null;
+      sfx("win");
+      commit();
+      showCopy(token);
+    } catch (e) {
+      b.disabled = false;
+      toast("Couldn't make the link just now. Check your connection and try again.");
+    }
+  },
+  showcopy(b) {
+    showCopy(b.dataset.t);
+  },
+  async showstop(b) {
+    try {
+      await SHOWCASE.remove(b.dataset.t);
+    } catch (e) {
+      return toast("Couldn't stop sharing just now. Check your connection and try again.");
+    }
+    S.shows = showSt().filter((x) => x.token !== b.dataset.t);
+    toast("Sharing stopped. The link no longer opens.");
+    commit();
   },
 });
 
@@ -31578,6 +31667,7 @@ function renderSheetBody(top) {
     uwprep: uwPrepView,
     uwint: uwIntView,
     lens: lensView,
+    showcase: showcaseView,
     parent: parentView,
     swap: swapView,
     jsub: jsubView,
@@ -32407,6 +32497,7 @@ document.getElementById("hello").onclick = () => {
   try {
     SAMPLE = (await window.claude?.use?.("sample")) || null;
     ASSETS = (await window.claude?.use?.("assets")) || null;
+    SHOWCASE = (await window.claude?.use?.("showcase")) || null;
     if (SAMPLE) {
       const l = await SAMPLE.limits().catch(() => null);
       IMGOK = !!l?.images;

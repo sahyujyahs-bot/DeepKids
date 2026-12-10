@@ -250,3 +250,24 @@ create policy "own chats can be deleted" on public.iam_chats for delete using (a
 -- What families ask about most, as totals (no names):
 -- select left(lower(question), 60) as asked, count(*) as times, count(distinct user_id) as families
 --   from public.iam_chats group by 1 order by families desc, times desc limit 50;
+
+-- Showcases: a parent picks photos of the child's work and gets a private link (app.deepkids.in/show/#<token>) to send to family.
+-- A row says which of the parent's own photos the link shows. Only the parent can add, see or remove their rows. The page
+-- reads a showcase through the function "showcase", which knows the token and hands out links to the photos that last an hour.
+create table if not exists public.showcases (
+  token      text primary key check (length(token) >= 20),
+  owner      uuid not null default auth.uid() references auth.users(id) on delete cascade,
+  title      text not null,
+  child      text,
+  items      jsonb not null,                           -- [{ id: "<owner>/<file>", cap: "what the photo is" }]
+  created_at timestamptz not null default now()
+);
+alter table public.showcases enable row level security;
+drop policy if exists "own showcases are readable" on public.showcases;
+drop policy if exists "own showcases can be added" on public.showcases;
+drop policy if exists "own showcases can be removed" on public.showcases;
+create policy "own showcases are readable" on public.showcases for select to authenticated using (owner = auth.uid());
+create policy "own showcases can be added" on public.showcases for insert to authenticated with check (owner = auth.uid());
+create policy "own showcases can be removed" on public.showcases for delete to authenticated using (owner = auth.uid());
+revoke all on public.showcases from anon;
+grant select, insert, delete on public.showcases to authenticated;

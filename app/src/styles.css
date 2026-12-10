@@ -3749,6 +3749,16 @@ button.card:active,
   height: 100%;
   object-fit: cover;
 }
+.showtile {
+  padding: 0;
+  border: 0;
+  opacity: 0.55;
+}
+.showtile[aria-pressed="true"] {
+  opacity: 1;
+  outline: 4px solid var(--forest);
+  outline-offset: -4px;
+}
 .upplay {
   position: absolute;
   color: #fff;

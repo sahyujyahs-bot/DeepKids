@@ -105,3 +105,9 @@ table.cmp { width: 100%; border-collapse: collapse; margin-top: 12px; font-size:
 table.cmp th, table.cmp td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
 table.cmp thead th { border-bottom: 2px solid var(--rule); }
 .startmore { margin-top: 36px; }
+
+/* a showcase (/show/): the photos a parent chose */
+.showgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px;margin:24px 0}
+.showgrid figure{margin:0;background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 6px 18px -10px rgba(43,35,64,.4)}
+.showgrid img{display:block;width:100%;height:auto}
+.showgrid figcaption{padding:10px 14px;font-size:15px}

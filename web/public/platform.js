@@ -174,6 +174,13 @@
     async list(){const {data}=await bucket().list(uid,{limit:1000});return {assets:(data||[]).map(f=>({id:uid+"/"+f.name,url:"/_blob/"+uid+"/"+f.name,sizeBytes:f.metadata?.size||0,contentType:f.metadata?.mimetype||""})),usage:{}}},
     async delete(id){if(!String(id).startsWith(uid+"/"))throw err("bad_request");const {error}=await bucket().remove([id]);if(error)throw err("delete_failed",error.message)}})}
 
+  /* ---------- showcase: a private link to chosen photos (table showcases; the page /show/ reads it through the function "showcase") ---------- */
+  function makeShowcase(){const t=()=>sb.from("showcases");return Object.freeze({
+    async create({title,child,items}){const token=Array.from(crypto.getRandomValues(new Uint8Array(18)),b=>"abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789-_"[b%64]).join("");
+      const own=(items||[]).filter(i=>String(i.id).startsWith(uid+"/")).slice(0,60).map(i=>({id:i.id,cap:String(i.cap||"").slice(0,140)}));if(!own.length)throw err("bad_request","No photos");
+      const {error}=await t().insert({token,owner:uid,title:String(title||"").slice(0,80),child:String(child||"").slice(0,40),items:own});if(error)throw err("db_error",error.message);return {token}},
+    async remove(token){const {error}=await t().delete().eq("token",token);if(error)throw err("db_error",error.message)}})}
+
   /* ---------- content edits: the owner rewrites any text in the app; every family sees the new text ---------- */
   /* table content_edits (k = the original text, t = the new text), writable only by emails listed in table editors */
   function makeEdits(){const t=()=>sb.from("content_edits");return Object.freeze({
@@ -193,7 +200,7 @@
 
   /* ---------- the window.claude the app expects ---------- */
   const caps={};
-  function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&plusOn()))?makeSample():null,assets:makeAssets(),request:makeRequest(),chats:makeChats(),downloads});
+  function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&plusOn()))?makeSample():null,assets:makeAssets(),showcase:makeShowcase(),request:makeRequest(),chats:makeChats(),downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
     window.DK_PLATFORM={name:"web",edits:makeEdits(),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
     if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,switchPlan,cancelSubscription,refreshPlus:plusStatus})}

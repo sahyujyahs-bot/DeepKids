@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A showcase · DeepKids Gurukul</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#fcfcf8">
+<link rel="icon" href="/icons/favicon-32.png" type="image/png" sizes="32x32">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="/learn/learn.css">
+</head>
+<body class="mid">
+<div class="top"><a class="brand" href="/learn/"><img src="/icons/icon-192.png" alt="" width="30" height="30">DeepKids Gurukul</a></div>
+<header class="chero"><p class="eyebrow">A showcase</p><h1 id="title">Opening…</h1><p class="lead" id="lead"></p></header>
+<div class="showgrid" id="grid"></div>
+<p class="note">This page is private. It opens only for people who were sent the link, and the family can stop sharing it at any time.</p>
+<script src="/config.js"></script>
+<script>
+(async () => {
+  const C = window.DK_CONFIG || {}, token = location.hash.slice(1), $ = (id) => document.getElementById(id);
+  const gone = () => { $("title").textContent = "This showcase is not here"; $("lead").textContent = "The link may be wrong, or the family has stopped sharing it."; };
+  if (!token) return gone();
+  try {
+    const r = await fetch(C.supabaseUrl + "/functions/v1/showcase", { method: "POST", headers: { "content-type": "application/json", apikey: C.supabaseAnonKey || "" }, body: JSON.stringify({ token }) });
+    if (!r.ok) return gone();
+    const d = await r.json();
+    $("title").textContent = d.title;
+    document.title = d.title + " · DeepKids Gurukul";
+    $("lead").textContent = (d.child ? d.child + " made these. " : "") + d.items.length + (d.items.length === 1 ? " photo." : " photos.");
+    for (const i of d.items) {
+      const f = document.createElement("figure"), img = document.createElement("img");
+      img.src = i.url; img.alt = i.cap || "A photo of the work"; img.loading = "lazy"; f.append(img);
+      if (i.cap) { const c = document.createElement("figcaption"); c.textContent = i.cap; f.append(c); }
+      $("grid").append(f);
+    }
+  } catch (e) { $("title").textContent = "Couldn't open this just now"; $("lead").textContent = "Check your connection and try again."; }
+})();
+</script>
+</body>
+</html>

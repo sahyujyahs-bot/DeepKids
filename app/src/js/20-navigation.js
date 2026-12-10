@@ -292,6 +292,7 @@ function renderSheetBody(top) {
     uwprep: uwPrepView,
     uwint: uwIntView,
     lens: lensView,
+    showcase: showcaseView,
     parent: parentView,
     swap: swapView,
     jsub: jsubView,
