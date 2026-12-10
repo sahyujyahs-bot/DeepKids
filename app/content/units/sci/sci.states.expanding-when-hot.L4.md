@@ -70,7 +70,7 @@ Heat a steel spoon from a cold morning to a hot afternoon and it grows. You cann
 
 Now that we can see the growth, we can ask how much. Engineers have measured it. Take a steel rod 1 metre long and heat it by 1 degree Celsius. It grows by about 12 millionths of a metre, which is about 0.012 millimetres. That is thinner than a hair. But a railway track is long, and India is hot. Take 1 kilometre of track, and a change of 40 degrees between a cold night and a hot afternoon. The sum is 1,000 metres times 12 millionths times 40. The answer is about 0.48 metres. So the track tries to grow by nearly half a metre.
 - e.g. A 30 centimetre steel ruler heated by 10 degrees grows by about 0.004 millimetres, far too little to spoil your drawing.
-- e.g. The Eiffel Tower in Paris is made of iron and is about 330 metres tall. On a hot summer day it stands taller than in deep winter, by a few centimetres.
+- e.g. The Eiffel Tower in Paris is made of iron and is about 330 metres tall. On a hot summer day it stands a little taller than in deep winter.
 - e.g. A steel bridge 100 metres long, between a 10 degree night and a 45 degree afternoon, grows by about 4 centimetres.
 ### Three things decide the growth: the starting length, the change in temperature and the material · *defined*
 **Definition:** Growth in length equals the starting length, times the change in temperature, times a number that belongs to the material. That number is called the coefficient of expansion.

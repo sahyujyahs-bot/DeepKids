@@ -1,0 +1,57 @@
+{
+ "unit": "sci.energy.sources-and-saving.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, the air between is the honeycomb, and the Sun's rays are the cells of the comb. The bees are the verses of the Rig Veda."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Honey is food that has been gathered and stored. The text pictures the Sun as the store from which the gods feed, and the rays as the cells that hold it. Coal and wood are, quite literally, stored sunlight that we feed our fires with."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The bright face of the gods has risen, the eye of Mitra, Varuna and Agni. The Sun is the self of all that moves and all that stands still."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Making one unit of electricity from Indian coal burns roughly 600 to 800 grams of coal and releases close to a kilogram of carbon dioxide."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "Making a panel takes mined sand, metals and a good deal of energy. A panel gives that energy back in about a year or two, sooner in sunny places, and then works for 25 years or more."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.who",
+   "value": "Opponents, including the fishing communities who have opposed the Kudankulam station since it was planned and protested in large numbers from 2011"
+  },
+  {
+   "op": "set",
+   "path": "story.text.9",
+   "value": "Mariam looked up at the blades and thought. 'This is one of the big new ones. In a wind like today's? About two units for each turn. That is close to what your paatti's house uses in a whole day.'"
+  },
+  {
+   "op": "append_text",
+   "path": "story.note",
+   "text": " Two units a turn is for a large modern turbine of two megawatts or more. Most turbines at Muppandal are older and smaller, and give much less for each turn."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Story: whether turbines of two megawatts or more stand at Muppandal itself. Searched 'Muppandal wind farm turbine sizes' and repowering reports (GIZ, Mongabay): most machines there are older ones of 220 to 500 kilowatts, and no list of larger ones was found. The story note now says the two units a turn is for a large modern turbine."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check 10 Dec 2026: 5 confirmed, 3 corrected, 2 softened, 1 left."
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "unit": "sci.water.water-cycle.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.who",
+   "value": "Thiruvalluvar, Thirukkural, chapter 2, 'The Excellence of Rain'"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Thirukkural, chapter 2, 'The Excellence of Rain'"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Thirukkural, chapter 2: the verse about the sea shrinking if the cloud does not give back. Needs a reader of the text. The unit paraphrases and no longer gives a verse number (it was 17). The search found G. U. Pope's translation but did not show the verse itself. Searched 'Thirukkural kural 17 translation wide sea diminish cloud'.",
+    "The Kaveri's length of about 800 km to Poompuhar: not searched in this pass (the search limit was reached). Talakaveri 8 km from Bhagamandala and its rain (about 7,000 mm a year) were confirmed.",
+    "Home-scale results, for a play-test and not a web search: the 3 to 12 mm fall of A in the Leaf Pump Test, the drops on the plate in 3 to 8 minutes, and the run-off numbers in a2, depend on the family's materials and the dampness of the air."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nSecond fact check 10 Dec 2026: 7 confirmed, 0 corrected, 1 softened, 3 left (the Thirukkural verse number was taken out because the verse could not be read online; the Kaveri's length and the home-scale results remain)."
+  }
+ ]
+}

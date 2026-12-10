@@ -1,0 +1,23 @@
+{
+ "unit": "sci.energy.heat.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Relative conductivities taking still air as 1: wood about 6, water about 24, glass about 40, stainless steel about 600, aluminium about 9,000, copper about 16,000; diamond about 5 times copper; thermocol more than 95% air.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Locke, Essay, book 2, chapter 8, section 21 (two hands in one water); Bhagavad Gita 2.14; Heraclitus B126; Chandogya Upanishad 6.2.3 wording.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Tarka-sangraha: three kinds of touch, cold in water, hot in tejas (author's date and Telugu family origin checked; the touch classes not re-read).",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): TRPV1 switches on above about 43 degrees Celsius; menthol and the cold sensor; birds not sensitive to capsaicin; Nobel 2021.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Wiedemann and Franz 1853; electron 1897; Drude 1900; Fourier 1822; Newton cooling paper 1701; Rumford 1798; Joule 1840s; Pictet about 1790 and Prevost 1791; Ingenhousz wax wires in the 1780s at Franklin's suggestion.",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Dewar flask 1892, not patented, Thermos sold from 1904; Chandrayaan-3 gold-coloured insulation 2023; aerogel (Kistler 1931, up to about 99.8% air, used on Mars rovers).",
+    "Not searched in the second pass (the web-search limit was reached; nothing here is known to be wrong): Emperor penguin huddles; Laurie Baker rat-trap bond about a quarter fewer bricks; Hassan Fathy 1940s; vaccines kept at 2 to 8 degrees Celsius; Vanadium dioxide 2017 (Junqiao Wu, about a tenth of expected heat)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": "\n\nSecond fact check 10 Dec 2026: 0 confirmed, 0 corrected, 0 softened, 7 left (the shared web-search limit was reached, so the rest were not searched and the text was not changed)."
+  }
+ ]
+}

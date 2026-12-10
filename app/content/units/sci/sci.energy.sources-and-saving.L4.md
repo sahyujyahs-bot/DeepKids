@@ -117,7 +117,7 @@ A fuel gives out stored energy. Who stored it? Plants did. A plant catches sunli
 Stored sunlight sounds harmless. But a fuel's energy cannot be taken without burning it, and burning has two costs. The first is smoke. In many homes food is cooked on wood or dung in a chulha, and the cook breathes the smoke for hours every day. Those cooks are mostly women, with small children beside them. Health researchers link this smoke to several lakh deaths in India each year. The second cost is a gas with no smell or colour, called carbon dioxide. It lets sunlight in and holds back heat that would leave the Earth. Fossil fuels took millions of years to form, and people have burned a large share of them in about 200 years. So this gas has built up, and the air and seas are heating.
 - e.g. A gas stove gives far less smoke than a wood chulha for the same meal. So moving a kitchen to LPG or biogas protects the lungs of the cook.
 - e.g. Biogas is made when bacteria break down cow dung and kitchen waste in a closed tank. They give off a gas that burns with a clean blue flame.
-- e.g. Making one unit of electricity from Indian coal burns roughly 600 to 700 grams of coal and releases close to a kilogram of carbon dioxide.
+- e.g. Making one unit of electricity from Indian coal burns roughly 600 to 800 grams of coal and releases close to a kilogram of carbon dioxide.
 - **People in countries that burned coal and oil early, and grew rich on it:** Many of them now say every country must cut its burning quickly, because the air is shared and the heating harms everyone.
 - **India's negotiators at world climate meetings, and many economists in poorer countries:** They point out that most of the extra carbon dioxide in the air came from the rich countries. Each person in India still uses far less energy than a person in Europe or North America. They argue that those who caused more should cut more and help pay.
 ### Electricity is made by spinning: the turbine and the generator · *defined*
@@ -159,7 +159,7 @@ Moving air can push a turbine as well. Wind begins with the Sun too. Sunlight he
 Coal, rivers and wind all hold the Sun's energy at second hand. Sunlight can also be collected directly. At noon on a clear day, about 1,000 watts of sunlight fall on each square metre of ground that faces the Sun. A solar cell turns light into electric current with no turbine and no moving part. A good panel today passes on about a fifth of the light that strikes it. So a panel of one square metre gives about 200 watts at noon. That is enough for two fans and a few lights. The lesson on using the Sun's heat and light explains how a cell works. Very large solar parks stand at Bhadla in Rajasthan and at Pavagada in Karnataka. Solar panels give no electricity at night and less under cloud.
 - e.g. Cochin International Airport in Kerala has run on its own solar panels since 2015.
 - e.g. A solar pump in a field lifts water whenever the Sun shines, which is also when crops are thirstiest.
-- e.g. Making a panel takes mined sand, metals and a good deal of energy. A panel gives that energy back in about one to three years and then works for 25 years or more.
+- e.g. Making a panel takes mined sand, metals and a good deal of energy. A panel gives that energy back in about a year or two, sooner in sunny places, and then works for 25 years or more.
 ### Wind, rivers, wood and coal are sunlight of different ages · *defined*
 **Definition:** Most of our energy sources hold energy that arrived from the Sun. They differ in how long ago that sunlight arrived and how it has been stored since.
 
@@ -174,7 +174,7 @@ Does every source lead back to the Sun? No. There are three that do not. The fir
 - e.g. At Manikaran, rice for the community kitchen is cooked in pots lowered into the hot spring.
 - e.g. A tidal power station has worked at La Rance in France since 1966. The Gulf of Khambhat in Gujarat has tides of about 10 metres, but India has no tidal station yet.
 - **Supporters of nuclear power, including many climate scientists:** A nuclear station releases almost no carbon dioxide while running, works day and night in any weather, and needs very little fuel and land. They count it among the safest sources for the electricity it makes.
-- **Opponents, including the fishing communities who protested at Kudankulam from 2011:** The used fuel stays dangerous for many thousands of years and no country has yet stored it for that long. Accidents are rare but can empty a whole district, as at Chernobyl in 1986 and Fukushima in 2011. People who live beside a station carry the risk for everyone else.
+- **Opponents, including the fishing communities who have opposed the Kudankulam station since it was planned and protested in large numbers from 2011:** The used fuel stays dangerous for many thousands of years and no country has yet stored it for that long. Accidents are rare but can empty a whole district, as at Chernobyl in 1986 and Fukushima in 2011. People who live beside a station carry the risk for everyone else.
 ### Electricity must be made at the instant it is used, so sources that come and go need a store · *defined*
 **Definition:** The electricity grid has almost no storage of its own. At every moment the power stations must supply exactly what is being used. Energy storage holds energy from a time of plenty for a time of need.
 
@@ -247,8 +247,8 @@ You have collected energy from falling water and followed the main sources back 
 
 We set out to list the sources of energy and found that the list kept shrinking. Coal turned into old forests, forests into sunlight, wind and rain into sunlight too. What looked like four givers was mostly one. And the Sun does not make energy either. It releases energy that was held in its atoms and in its own gravity. So there is no first source anywhere that we can point to, only a passing on. Consciousness is the ground from which that passing on arises, and it is not itself passed from anything. Many scientists do not accept this last step, and their view is given below.
 
-- **Rig Veda 1.115.1:** The Sun has risen, the eye of the powers of light. The Sun is the self of all that moves and all that stands still. (The poet says the Sun is the inner self of every moving and unmoving thing. This lesson's science found a narrower fact that points the same way. Nearly every movement on Earth, from wind to a running child, is driven by energy that came from the Sun.)
-- **Chandogya Upanishad 3.1:** The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, the air between is the honeycomb, and the rays are the bees. (Honey is food that has been gathered and stored. The text pictures the Sun as the store from which all beings feed, and the rays as the ones who carry it. Coal and wood are, quite literally, stored sunlight that we feed our fires with.)
+- **Rig Veda 1.115.1:** The bright face of the gods has risen, the eye of Mitra, Varuna and Agni. The Sun is the self of all that moves and all that stands still. (The poet says the Sun is the inner self of every moving and unmoving thing. This lesson's science found a narrower fact that points the same way. Nearly every movement on Earth, from wind to a running child, is driven by energy that came from the Sun.)
+- **Chandogya Upanishad 3.1:** The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, the air between is the honeycomb, and the Sun's rays are the cells of the comb. The bees are the verses of the Rig Veda. (Honey is food that has been gathered and stored. The text pictures the Sun as the store from which the gods feed, and the rays as the cells that hold it. Coal and wood are, quite literally, stored sunlight that we feed our fires with.)
 - **The Haudenosaunee Thanksgiving Address, spoken at gatherings of the Haudenosaunee peoples of North America:** The speaker greets and thanks, in turn, the waters, the plants, the winds, the thunder, the Sun as elder brother and the Moon as grandmother. After each, the people say that their minds are now one. (The address names as relatives the very things this lesson called sources: water, wind, plants, Sun and Moon. It treats taking from them as a relationship with duties. The science does not tell us how to feel about a source, but it does show that we depend on every one that the address names.)
 - Science (settled): The total energy in any closed system stays the same. Sources differ only in where the energy is gathered and in what form.
 - Science (open): What energy is, beyond a number that is conserved, has no agreed answer.
@@ -269,7 +269,7 @@ We set out to list the sources of energy and found that the list kept shrinking.
 - *big:* A leaf collects sunlight without smoke, noise or waste, and has done so for hundreds of millions of years. What could engineers learn from a leaf, and what can a leaf not do that a power station can? (hint: Compare how fast each collects energy, where each can work, and what each leaves behind.)
 
 ## Story: Who Owns the Wind at Muppandal?
-*A made-up story set near Muppandal in Kanyakumari district, Tamil Nadu, where thousands of wind turbines stand in a gap in the Western Ghats. Ponni, Chellamma, Devan and Mariam are imagined. What is real: the strong winds of the pass, winnowing grain in the wind, the lignite mines and power stations at Neyveli, and the fact that the air behind a wind turbine moves more slowly. The figure of about two units for one turn of a large turbine in a good wind is an estimate.*
+*A made-up story set near Muppandal in Kanyakumari district, Tamil Nadu, where thousands of wind turbines stand in a gap in the Western Ghats. Ponni, Chellamma, Devan and Mariam are imagined. What is real: the strong winds of the pass, winnowing grain in the wind, the lignite mines and power stations at Neyveli, and the fact that the air behind a wind turbine moves more slowly. The figure of about two units for one turn of a large turbine in a good wind is an estimate. Two units a turn is for a large modern turbine of two megawatts or more. Most turbines at Muppandal are older and smaller, and give much less for each turn.*
 
 The wind at Muppandal never asked anyone's permission. It came through the gap in the hills every afternoon from May to September, flattened the banana plants and slammed every door in the village.
 
@@ -289,7 +289,7 @@ A woman in a helmet was climbing down from a jeep by the nearest tower. This was
 
 Devan ran up to her. 'How much does one turn make?'
 
-Mariam looked up at the blades and thought. 'This one, in a wind like today's? About two units for each turn. That is close to what your paatti's house uses in a whole day.'
+Mariam looked up at the blades and thought. 'This is one of the big new ones. In a wind like today's? About two units for each turn. That is close to what your paatti's house uses in a whole day.'
 
 'One turn!' said Devan. 'My amma's power station burns a whole train of coal every day.'
 

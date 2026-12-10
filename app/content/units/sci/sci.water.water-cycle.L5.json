@@ -351,7 +351,7 @@
    ],
    "perspectives": [
     {
-     "who": "Thiruvalluvar, Thirukkural, chapter 2, kural 17",
+     "who": "Thiruvalluvar, Thirukkural, chapter 2, 'The Excellence of Rain'",
      "explanation": "The sea's own wealth depends on the cloud that takes from it and gives back. The verse states both the lifting and the return."
     },
     {
@@ -582,7 +582,7 @@
     "link": "The first half matches the lesson: river water does lose its name in the sea and return by the sky. The second half is the sage's teaching about the self, which science does not test. The lesson's own finding, that a name begins where the water does not, sits close to it."
    },
    {
-    "source": "Thirukkural, chapter 2, 'The Excellence of Rain', kural 17",
+    "source": "Thirukkural, chapter 2, 'The Excellence of Rain'",
     "teaching": "Thiruvalluvar says that even the wide sea will lose its wealth if the cloud does not draw from it and give back.",
     "link": "The verse states evaporation and return in one line, and adds that the sea itself depends on the circle. The lesson's balance sheet says the same with numbers: 40 thousand cubic kilometres out, and 40 thousand back."
    },
@@ -662,18 +662,12 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation uses three equal steel or plastic tumblers, tap water and a spoon of cooking oil. A marker or strip of paper marks the levels. A bunch of leafy sprigs with stems is also needed (mint, coriander with roots, tulsi, curry leaf or money plant). Tumbler A has water, sprigs and a thin layer of oil. Tumbler B has water and oil only. Tumbler C has open water. They stand in bright light away from a fan for two days, and the fall in level is measured in millimetres. The child does not know beforehand whether the sprig or the open water will lose more. Results differ with the leaf area and the dampness of the air. The deep truth relies only on A falling while B does not, which is robust if the oil covers the whole surface. Use a narrow tumbler so that a small loss shows as several millimetres, and at least ten leafy stems. If the sprigs wilt in the first hours, cut the stems again under water. The dinosaur card uses a breath-on-a-cold-plate example, with no flame anywhere in the lesson. No family shape is assumed.\n\nFact check 8 Dec 2026: 22 items checked by web search (Paul and others 2018, Abbott and others 2019, the Arthashastra rain-gauge bowl, Halley 1687, Perrault 1674, Palissy 1580, Salati 1979, Rodell and others 2009, Pearson 2014, the Meghalayan Age at Mawmluh Cave, Krem Liat Prah, the Alwar johads, and others). 16 were fine, 2 corrected (the Western Ghats share is 25 to 40 per cent from a computer study; the longest Meghalaya cave is just over 30 km, not several), 3 softened (the Bengaluru rain comparison, 'late monsoon months', and the plant-share wording), 1 removed (a repeated example). 9 items left unverified, listed above.",
+  "note": "Deep fields only. The main investigation uses three equal steel or plastic tumblers, tap water and a spoon of cooking oil. A marker or strip of paper marks the levels. A bunch of leafy sprigs with stems is also needed (mint, coriander with roots, tulsi, curry leaf or money plant). Tumbler A has water, sprigs and a thin layer of oil. Tumbler B has water and oil only. Tumbler C has open water. They stand in bright light away from a fan for two days, and the fall in level is measured in millimetres. The child does not know beforehand whether the sprig or the open water will lose more. Results differ with the leaf area and the dampness of the air. The deep truth relies only on A falling while B does not, which is robust if the oil covers the whole surface. Use a narrow tumbler so that a small loss shows as several millimetres, and at least ten leafy stems. If the sprigs wilt in the first hours, cut the stems again under water. The dinosaur card uses a breath-on-a-cold-plate example, with no flame anywhere in the lesson. No family shape is assumed.\n\nFact check 8 Dec 2026: 22 items checked by web search (Paul and others 2018, Abbott and others 2019, the Arthashastra rain-gauge bowl, Halley 1687, Perrault 1674, Palissy 1580, Salati 1979, Rodell and others 2009, Pearson 2014, the Meghalayan Age at Mawmluh Cave, Krem Liat Prah, the Alwar johads, and others). 16 were fine, 2 corrected (the Western Ghats share is 25 to 40 per cent from a computer study; the longest Meghalaya cave is just over 30 km, not several), 3 softened (the Bengaluru rain comparison, 'late monsoon months', and the plant-share wording), 1 removed (a repeated example). 9 items left unverified, listed above.\n\nSecond fact check 10 Dec 2026: 7 confirmed, 0 corrected, 1 softened, 3 left (the Thirukkural verse number was taken out because the verse could not be read online; the Kaveri's length and the home-scale results remain).",
   "main_investigation": "The Leaf Pump Test uses three tumblers over two days: sprigs with an oil seal, an oil seal alone, and open water. It finds how fast water leaves through leaves compared with open water.",
   "verify": [
-   "Marina Beach at Chennai growing south of the harbour walls, with erosion to the north.",
-   "Wang Chong, Lunheng, about 80 CE: the wording that rain rises from the earth as vapour.",
-   "Kangaroo rats living largely on water made from food; a camel drinking more than 100 litres at once; elephants digging for water in dry river beds.",
-   "Cleeves 2014 (water older than the Sun) and the Rosetta and Piani 2020 results as worded.",
-   "Thirukkural kural 17 wording, Chandogya Upanishad 6.10.1 to 6.10.2 wording.",
-   "Varahamihira's underground-water signs: the unit says only that some Indian scientists have tested them.",
-   "Talakaveri about 8 km above Bhagamandala, Kaveri about 800 km to Poompuhar, and that Talakaveri's monsoon rain is more than Bengaluru's in two years.",
-   "The Gangotri glacier's retreat for over a century; more than 60 metres of sea level rise from all land ice.",
-   "Home-scale results: the 3 to 12 mm fall of A in the Leaf Pump Test, the drops on the plate in 3 to 8 minutes, and the run-off numbers in a2, depend on the family's materials and the dampness of the air."
+   "Thirukkural, chapter 2: the verse about the sea shrinking if the cloud does not give back. Needs a reader of the text. The unit paraphrases and no longer gives a verse number (it was 17). The search found G. U. Pope's translation but did not show the verse itself. Searched 'Thirukkural kural 17 translation wide sea diminish cloud'.",
+   "The Kaveri's length of about 800 km to Poompuhar: not searched in this pass (the search limit was reached). Talakaveri 8 km from Bhagamandala and its rain (about 7,000 mm a year) were confirmed.",
+   "Home-scale results, for a play-test and not a web search: the 3 to 12 mm fall of A in the Leaf Pump Test, the drops on the plate in 3 to 8 minutes, and the run-off numbers in a2, depend on the family's materials and the dampness of the air."
   ],
   "flashcard_words": [
    "water cycle",
