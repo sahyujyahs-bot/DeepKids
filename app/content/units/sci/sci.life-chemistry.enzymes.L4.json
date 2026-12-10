@@ -659,7 +659,960 @@
    "Jacques Loeb 1912."
   ],
   "flashcard_words": [
-   "saliva", "salivary gland", "starch", "sugar", "glucose", "maltose", "molecule", "protein", "amylase", "enzyme", "chemical change", "catalyst", "substrate", "active site", "lock and key", "induced fit", "model", "rate", "temperature", "denature", "acid", "stomach", "pepsin", "pancreas", "protease", "lipase", "lactase", "digestion", "microbe", "cell", "DNA", "RNA", "ribozyme", "ribosome", "lysozyme", "sprout", "malt", "fermentation", "yeast", "mould", "inhibitor", "medicine", "energy", "tunnelling", "agni"
+   "saliva",
+   "salivary gland",
+   "starch",
+   "sugar",
+   "glucose",
+   "maltose",
+   "molecule",
+   "protein",
+   "amylase",
+   "enzyme",
+   "chemical change",
+   "catalyst",
+   "substrate",
+   "active site",
+   "lock and key",
+   "induced fit",
+   "model",
+   "rate",
+   "temperature",
+   "denature",
+   "acid",
+   "stomach",
+   "pepsin",
+   "pancreas",
+   "protease",
+   "lipase",
+   "lactase",
+   "digestion",
+   "microbe",
+   "cell",
+   "DNA",
+   "RNA",
+   "ribozyme",
+   "ribosome",
+   "lysozyme",
+   "sprout",
+   "malt",
+   "fermentation",
+   "yeast",
+   "mould",
+   "inhibitor",
+   "medicine",
+   "energy",
+   "tunnelling",
+   "agni"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Saliva",
+   "meaning": "The watery liquid made in your mouth that wets food and holds an enzyme that cuts starch.",
+   "example": "Your mouth waters when you smell hot sambar.",
+   "art": "A child's mouth with small drops of liquid."
+  },
+  {
+   "term": "Salivary gland",
+   "meaning": "A small organ near the jaw and under the tongue that makes saliva.",
+   "example": "You can feel one under your jaw when your mouth waters.",
+   "art": "A drawing of a head with glands marked near the jaw."
+  },
+  {
+   "term": "Starch",
+   "meaning": "A carbohydrate made of hundreds or thousands of sugar units joined in a chain. Plants store food as starch.",
+   "example": "Rice, roti and potato are rich in starch.",
+   "art": "A long chain of beads in a spiral."
+  },
+  {
+   "term": "Sugar",
+   "meaning": "A small carbohydrate molecule that dissolves in water and tastes sweet.",
+   "example": "Fruit has sugar. So does the tea you stir with a spoon.",
+   "art": "A spoon of sugar crystals dissolving in a glass."
+  },
+  {
+   "term": "Glucose",
+   "meaning": "The sugar that nearly all cells use for energy.",
+   "example": "Starch is made of glucose units joined together.",
+   "art": "A small ring-shaped molecule drawn in blue."
+  },
+  {
+   "term": "Maltose",
+   "meaning": "A sugar made of two glucose units joined. Amylase cuts starch into maltose.",
+   "example": "Maltose is about one-third as sweet as kitchen sugar.",
+   "art": "Two rings joined side by side."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together in a fixed pattern.",
+   "example": "Starch, sugar and water are made of molecules.",
+   "art": "Three balls joined into a water molecule."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A long chain of amino acids that folds into a shape and does a job in the body. Most enzymes are proteins.",
+   "example": "Amylase is a protein.",
+   "art": "A folded chain of coloured beads."
+  },
+  {
+   "term": "Amylase",
+   "meaning": "An enzyme that cuts starch into sugars. It is made in saliva, in the gut, in seeds and in fruits.",
+   "example": "Chew plain rice long enough and amylase in your saliva begins to cut the starch.",
+   "art": "A small folded protein with a pocket, sitting on a starch chain."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A molecule made by living cells, usually a protein, that speeds up one kind of chemical change and comes out unchanged.",
+   "example": "Amylase is an enzyme. So are the ones that digest your dal.",
+   "art": "A small folded protein with a pocket and a label saying enzyme."
+  },
+  {
+   "term": "Chemical change",
+   "meaning": "A change in which molecules are taken apart or joined, and new substances form.",
+   "example": "Milk turning into curd is a chemical change.",
+   "art": "Milk in a bowl on the left and curd in a bowl on the right with an arrow between."
+  },
+  {
+   "term": "Catalyst",
+   "meaning": "Any substance that speeds up a chemical change without being used up. Enzymes are the catalysts of living beings.",
+   "example": "A catalyst can be used again and again.",
+   "art": "A small tool lifting a heavy box again and again."
+  },
+  {
+   "term": "Substrate",
+   "meaning": "The molecule that an enzyme works on.",
+   "example": "The substrate of amylase is starch.",
+   "art": "A starch chain with an enzyme beside it."
+  },
+  {
+   "term": "Active site",
+   "meaning": "The pocket on an enzyme where the work is done. Only a molecule of the right shape fits in it.",
+   "example": "The active site of amylase fits a short stretch of starch.",
+   "art": "A close view of an enzyme with a pocket and a starch chain fitting in."
+  },
+  {
+   "term": "Lock and key",
+   "meaning": "An old picture of an enzyme: one key (the substrate) fits one lock (the enzyme's pocket).",
+   "example": "Emil Fischer used this picture in 1894.",
+   "art": "A key in a lock, next to an enzyme with a starch chain."
+  },
+  {
+   "term": "Induced fit",
+   "meaning": "The idea that an enzyme changes shape a little as the substrate enters, closing round it like a glove round a hand.",
+   "example": "Daniel Koshland suggested this in 1958.",
+   "art": "A glove closing around a hand."
+  },
+  {
+   "term": "Model",
+   "meaning": "A simple picture or object that helps us think about something we cannot see.",
+   "example": "A lock and key is a model of an enzyme. A globe is a model of the Earth.",
+   "art": "A small globe and a toy model of a body."
+  },
+  {
+   "term": "Rate",
+   "meaning": "How fast something happens, such as how many molecules an enzyme cuts each second.",
+   "example": "The rate of an enzyme rises when more starch is added, up to a limit.",
+   "art": "A clock and a row of cut starch chains."
+  },
+  {
+   "term": "Temperature",
+   "meaning": "How hot or cold something is, measured in degrees Celsius.",
+   "example": "The temperature inside your body is about 37 degrees Celsius.",
+   "art": "A thermometer with a mark at 37."
+  },
+  {
+   "term": "Denature",
+   "meaning": "To lose the folded shape of a protein through heat or acid, so that the protein can no longer work.",
+   "example": "Boiled saliva cannot thin porridge, because the amylase has lost its shape.",
+   "art": "A folded chain loosening and tangling."
+  },
+  {
+   "term": "Acid",
+   "meaning": "A sour substance that can change the shape of proteins. Lemon juice and tamarind are weak acids. The stomach makes a strong one.",
+   "example": "Lemon juice curdles hot milk because acid changes the milk proteins.",
+   "art": "A lemon slice and a pH colour strip."
+  },
+  {
+   "term": "Stomach",
+   "meaning": "The bag-like organ where swallowed food is mixed with strong acid and an enzyme that cuts protein.",
+   "example": "Food stays in your stomach for some hours.",
+   "art": "A drawing of the stomach with food and acid inside."
+  },
+  {
+   "term": "Pepsin",
+   "meaning": "An enzyme in the stomach that cuts proteins. It works only in strong acid.",
+   "example": "Pepsin was the first enzyme found in an animal.",
+   "art": "A stomach with a pepsin molecule cutting a protein chain."
+  },
+  {
+   "term": "Pancreas",
+   "meaning": "An organ behind the stomach that makes many digestive enzymes, including a second supply of amylase.",
+   "example": "The pancreas does most of the starch cutting further down the gut.",
+   "art": "A drawing of a pancreas next to the stomach."
+  },
+  {
+   "term": "Protease",
+   "meaning": "An enzyme that cuts proteins into amino acids.",
+   "example": "Pepsin is a protease. So is the enzyme in raw papaya.",
+   "art": "A scissors cutting a chain of coloured beads."
+  },
+  {
+   "term": "Lipase",
+   "meaning": "An enzyme that cuts fats.",
+   "example": "A lipase in the gut cuts the fat in ghee.",
+   "art": "A scissors cutting a fat molecule with three tails."
+  },
+  {
+   "term": "Lactase",
+   "meaning": "An enzyme that cuts milk sugar into two smaller sugars.",
+   "example": "Many grown people make little lactase and cannot take much milk.",
+   "art": "A cup of milk and a scissors cutting a pair of rings."
+  },
+  {
+   "term": "Digestion",
+   "meaning": "The way your body cuts food into small molecules that can pass into your blood.",
+   "example": "Enzymes do the cutting in digestion.",
+   "art": "A mouth, a tube and arrows showing food being cut."
+  },
+  {
+   "term": "Microbe",
+   "meaning": "A living being too small to see without a microscope, such as a bacterium or a yeast.",
+   "example": "The microbes in idli batter make it rise.",
+   "art": "A drop of batter with tiny round and rod shapes."
+  },
+  {
+   "term": "Cell",
+   "meaning": "The smallest living unit of a body. Each cell makes thousands of different enzymes.",
+   "example": "Your body has a lakh crore cells.",
+   "art": "A round cell with small parts inside."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule inside cells that stores instructions for building a living being.",
+   "example": "The instruction for making amylase is in your DNA.",
+   "art": "A twisted ladder with coloured steps."
+  },
+  {
+   "term": "RNA",
+   "meaning": "A chain molecule in cells that carries copies of instructions and does other jobs.",
+   "example": "Some enzymes are made of RNA.",
+   "art": "A single chain of beads in four colours."
+  },
+  {
+   "term": "Ribozyme",
+   "meaning": "An enzyme made of RNA and not of protein.",
+   "example": "The working centre of the ribosome is a ribozyme.",
+   "art": "An RNA chain folded into a shape with a small pocket."
+  },
+  {
+   "term": "Ribosome",
+   "meaning": "A tiny machine in every cell that builds proteins by reading instructions.",
+   "example": "Your cells hold millions of ribosomes.",
+   "art": "A two-part machine reading a thread of instructions."
+  },
+  {
+   "term": "Lysozyme",
+   "meaning": "An enzyme in tears, saliva and egg white that cuts open the walls of many bacteria.",
+   "example": "Alexander Fleming found lysozyme in tears.",
+   "art": "A bacterium with a cut wall and an enzyme beside it."
+  },
+  {
+   "term": "Sprout",
+   "meaning": "To begin to grow, as a seed does when it takes in water.",
+   "example": "A moong seed sprouts after a night in water.",
+   "art": "A moong seed with a small white shoot."
+  },
+  {
+   "term": "Malt",
+   "meaning": "Grain, such as barley or ragi, that has been sprouted and dried. It is rich in amylase.",
+   "example": "Ragi malt is a traditional food for small children.",
+   "art": "A bowl of brown ragi malt powder."
+  },
+  {
+   "term": "Fermentation",
+   "meaning": "The change of food by the enzymes of microbes such as bacteria, yeast and mould.",
+   "example": "Idli batter ferments overnight.",
+   "art": "A bowl of risen batter with bubbles."
+  },
+  {
+   "term": "Yeast",
+   "meaning": "A tiny single-celled fungus used to make bread and batter rise. Yeast makes enzymes that change sugar.",
+   "example": "Yeast in dosa batter makes the gas that puffs it up.",
+   "art": "A magnified round yeast cell with a bud."
+  },
+  {
+   "term": "Mould",
+   "meaning": "A fungus that grows in threads on food, and some moulds make useful enzymes.",
+   "example": "Moulds in rice-beer starter cakes cut rice starch into sugar.",
+   "art": "A white fuzzy patch on bread."
+  },
+  {
+   "term": "Inhibitor",
+   "meaning": "A molecule that fits an enzyme's pocket and blocks it. Many medicines are inhibitors.",
+   "example": "Penicillin blocks an enzyme that bacteria need.",
+   "art": "A pocket blocked by a plug-shaped molecule."
+  },
+  {
+   "term": "Medicine",
+   "meaning": "A substance that helps cure or prevent illness. Many medicines work by blocking one enzyme. Use medicine only as the grown-up who cares for you gives it.",
+   "example": "Penicillin is a medicine that blocks an enzyme in bacteria.",
+   "art": "A tablet and a bottle with a spoon."
+  },
+  {
+   "term": "Energy",
+   "meaning": "There is no final definition. We use the word for what lets things move, heat up or change. Enzymes help cells to release energy from food. Science cannot yet say what energy is.",
+   "example": "An enzyme helps release the energy in glucose, step by step.",
+   "art": "A cell with a spoonful of glucose and arrows of energy."
+  },
+  {
+   "term": "Tunnelling",
+   "meaning": "A way in which very tiny particles pass through a barrier that they do not seem to have the energy to climb.",
+   "example": "A hydrogen particle can tunnel inside some enzymes.",
+   "art": "A tiny ball passing through a thin wall."
+  },
+  {
+   "term": "Agni",
+   "meaning": "In Ayurveda, the transforming fire of the body that changes food into the body. It is a different idea from an enzyme.",
+   "example": "Agni is described in the Charaka Samhita.",
+   "art": "A small flame inside a drawing of a body."
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Katori Test: what does your own saliva do to porridge?",
+   "mins": 90,
+   "days": 3,
+   "question": "Does a little of your own saliva stirred into cooled porridge change the porridge, and is the saliva used up?",
+   "predict": "Before any saliva goes in, guess what it will do to the porridge in katori A, compared with plain water in katori B. Say why you think so.",
+   "fair_test": "Katori A and katori B hold the same amount of the same cooled porridge, two tablespoons each. The only difference is what is stirred in: about half a teaspoon of the child's own saliva in A, and half a teaspoon of plain water in B, with the same number of stirs. Each katori has its own spoon. Both stand in the same place. Every 5 minutes for 20 minutes the same person lifts a spoonful from each and counts how many seconds it takes to slide off the tilted spoon. The whole test is done three times on three days, because one try can be a fluke.",
+   "results_table": [
+    "Minutes",
+    "A (saliva): seconds to slide off, or 'does not slide'",
+    "B (water): seconds to slide off, or 'does not slide'",
+    "What I see in A and B"
+   ],
+   "materials": [
+    {
+     "item": "2 steel katoris of the same size, one for A and one for B, used only by this child",
+     "qty": 2
+    },
+    {
+     "item": "2 steel teaspoons, one for A and one for B, used only by this child",
+     "qty": 2,
+     "buy": "b-spoons"
+    },
+    {
+     "item": "4 tablespoons of plain, thick porridge of ragi flour or rice flour, cooked by a grown-up earlier in the day and cooled fully to room temperature",
+     "qty": 1,
+     "buy": "b-ragi"
+    },
+    {
+     "item": "half a teaspoon of the child's own saliva, and half a teaspoon of plain water",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a lemon, a tamarind pod or a picture of a sour food, to help the mouth water",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper for the table",
+     "qty": 1
+    },
+    {
+     "item": "a dustbin or compost bin for the porridge afterwards",
+     "qty": 1
+    }
+   ],
+   "safety": "Each child uses only their own saliva, their own katoris and their own spoons, never shared with another child. A grown-up cooks the porridge and checks it is fully cool to the touch before the child begins. The child never uses hot water or a flame. Do not do the test if the child has a cold, a cough, a sore mouth or is unwell. Wash hands with soap before and after. Nothing from the katoris is tasted or eaten, and all the porridge goes in the dustbin or compost. Wash katoris and spoons with soap and hot tap water, done by the grown-up, afterwards. If a grown-up does the optional iodine step on day 3, iodine is handled only by the grown-up, stains cloth and skin, and must not get into the eyes.",
+   "record": "Fill in the table for each of the three days. Draw what the spoonful looks like at the start and at 20 minutes. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you stir a little of your own saliva into cooled porridge and watch what happens, compared with plain water. You find out what saliva holds, and whether it is used up.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 35,
+     "what": "Set up katoris A and B, stir in saliva and water, and check every 5 minutes for 20 minutes."
+    },
+    {
+     "day": 2,
+     "mins": 30,
+     "what": "Repeat the test with fresh porridge. Then add another tablespoon of thick porridge to A and check after 20 minutes."
+    },
+    {
+     "day": 3,
+     "mins": 25,
+     "what": "Repeat the test a third time. A grown-up may do the optional iodine step."
+    }
+   ],
+   "setup": [
+    {
+     "art": "A grown-up spooning two tablespoons of cooled thick porridge into each of two steel katoris labelled A and B.",
+     "caption": "1. Put 2 tablespoons of cooled porridge into each katori. Label them A and B."
+    },
+    {
+     "art": "A child thinking of a sour fruit with a lemon beside her and a spoon near her lips, ready to collect saliva.",
+     "caption": "2. Think of a sour food. Collect half a teaspoon of your own saliva in a spoon."
+    },
+    {
+     "art": "A child stirring saliva into katori A and plain water into katori B, each with its own spoon.",
+     "caption": "3. Stir the saliva into A and the water into B, with the same number of stirs."
+    },
+    {
+     "art": "A hand lifting a spoonful of porridge and tilting it, with a timer showing seconds.",
+     "caption": "4. Every 5 minutes, lift a spoonful from each katori, tilt it, and count the seconds it takes to slide off."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 6,
+     "do": "Wash hands with soap. Put 2 tablespoons of fully cooled thick porridge into each of two katoris. Label one A and one B. Give each katori its own clean spoon. Draw a line through the porridge with the spoon. A good porridge holds the line. Cook the porridge ahead of time or use plain leftover porridge. A grown-up checks that it is cool.",
+     "say": "Today we test what your own saliva does to porridge. A is for saliva and B is for plain water. We do not taste anything. Have you washed your hands?",
+     "kid": "Wash your hands. Put porridge into katoris A and B. Label them.",
+     "adult": true,
+     "parent": "The porridge must be fully cool, about room temperature. Hot porridge would unfold the enzyme and give no change. Use plain ragi or rice-flour porridge made thick with no sugar or salt. If a katori is shared with another child, use a fresh one. Do not do the test if anyone has a cold or a sore mouth."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask your child to guess what saliva will do to the porridge in A, compared with the water in B, and why. Write the guess and the reason. Do not say who is right.",
+     "say": "What do you think will happen in A after the saliva goes in? What about B? Why do you think so?",
+     "kid": "Guess what saliva will do. Write your reason.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What could saliva hold that would change porridge?",
+       "good": [
+        "Something that cuts the starch.",
+        "Water that thins it, but B has water too."
+       ]
+      }
+     ],
+     "parent": "Any guess is fine. Do not correct it. Water in B is a fair control, because it shows that wetting alone is not the cause."
+    },
+    {
+     "id": "s3",
+     "mins": 4,
+     "do": "Ask your child to think of a sour food, such as a lemon or tamarind, so that their mouth waters. Collect about half a teaspoon of saliva in the spoon for A. This may take a minute or two. Stir it into the porridge in A, 20 times. Stir half a teaspoon of plain water into B with its own spoon, also 20 times. Start the timer.",
+     "say": "Think of something very sour, like a lemon. When your mouth waters, let some saliva into the spoon. Half a teaspoon is enough. Stir it into A. Stir water into B.",
+     "kid": "Think of a sour food. Collect saliva in the spoon. Stir it into A. Stir water into B.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we stir A and B the same number of times?",
+       "good": [
+        "So that the only difference is the saliva.",
+        "Stirring alone could thin the porridge, so both must get the same."
+       ]
+      }
+     ],
+     "parent": "If it is hard to collect enough saliva, use a full teaspoon and a longer wait. Never put the spoons in the mouth after they have touched porridge. Each katori keeps its own spoon."
+    },
+    {
+     "id": "s4",
+     "mins": 20,
+     "do": "Every 5 minutes, at 5, 10, 15 and 20 minutes, lift a spoonful from A and one from B using their own spoons. Tilt each spoon. Count how many seconds it takes for the porridge to slide off. If it does not slide in 30 seconds, write 'does not slide'. Write the numbers in the table. Between checks, answer the warm-up questions or do another part of the lesson.",
+     "say": "Lift a spoonful from A and tilt it. Count the seconds. Now B. Which slides faster? Write the time in the table.",
+     "kid": "Lift a spoonful from each katori. Tilt it. Count the seconds. Write them down.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What changes in A as the minutes pass?",
+       "good": [
+        "The porridge gets runnier and slides off sooner.",
+        "B stays thick."
+       ]
+      },
+      {
+       "q": "What could be doing the work in A?",
+       "good": [
+        "Something in the saliva.",
+        "Not water, because B also got water."
+       ]
+      }
+     ],
+     "parent": "Expected: A becomes runny within 10 to 20 minutes, and B stays thick. If A stays thick, the porridge was still warm or too little saliva went in. Backup: cool it longer, use a full teaspoon of saliva, and stand the katori in a bowl of lukewarm tap water for 30 minutes. Do not use hot water."
+    },
+    {
+     "id": "s5",
+     "mins": 2,
+     "do": "Look at the table. Ask your child what the saliva did, and how we know the water did not do it.",
+     "say": "What happened in A that did not happen in B? How do we know the change came from the saliva and not the water?",
+     "kid": "Compare A and B. Say what the saliva did.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does B matter?",
+       "good": [
+        "It shows that water alone does not thin the porridge."
+       ]
+      }
+     ],
+     "think": "What do you think the saliva carries that cuts the porridge?"
+    },
+    {
+     "id": "s6",
+     "mins": 30,
+     "do": "On day 2, repeat steps 1 to 4 with fresh porridge. At 20 minutes, add 1 more tablespoon of thick, cooled porridge to A and stir it in 20 times. Check A again after 20 more minutes. Write what you see.",
+     "say": "Now we add fresh thick porridge to A. If the saliva was used up, the new porridge will stay thick. What do you think?",
+     "kid": "Repeat the test. Then add more thick porridge to A and check in 20 minutes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Does the new porridge in A thin as well?",
+       "good": [
+        "Yes, it also thins within about 20 minutes.",
+        "So the enzyme was not used up, and it can work again."
+       ]
+      }
+     ],
+     "parent": "Expected: the new porridge in A also thins within about 20 minutes. This shows that the amylase is not used up. If A stays thick, wait longer or use more saliva. Repeating on day 2 gives a second check."
+    },
+    {
+     "id": "s7",
+     "mins": 25,
+     "do": "On day 3, repeat the test a third time. Compare the three days' results. Do they agree? A grown-up may do the optional step: put one drop of weak iodine on a smear of porridge from A and from B on a steel plate. Never taste it. Throw the plate scrapings away.",
+     "say": "Did all three days give the same story? One test could be a fluke. Three days make it stronger.",
+     "kid": "Repeat the test. Compare the three days.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why repeat the test on three days?",
+       "good": [
+        "One try can be a fluke.",
+        "If the same thing happens each time, we can trust it more."
+       ]
+      },
+      {
+       "q": "What could the test not show?",
+       "good": [
+        "How much starch was cut, because the porridge may still hold uncut starch.",
+        "Whether a different person's saliva would work the same."
+       ]
+      }
+     ],
+     "parent": "The optional iodine step may show B darker than A, but this is not reliable, because uncut starch often remains in A. Wash and dry the katoris and spoons with soap after each day, and do not use them for food again until washed.",
+     "think": "The saliva worked in a katori, far from your mouth. What does this tell us about what saliva carries?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "The brown apple: can you slow an enzyme with acid or cold?",
+   "mins": 30,
+   "days": 1,
+   "question": "A cut apple turns brown because of an enzyme in the apple. Does lemon juice or cold slow the browning?",
+   "predict": "Guess which apple pieces will turn brown fastest and which slowest. Say why you think so.",
+   "fair_test": "Four pieces are cut from the same apple by a grown-up, all about the same size. One stays plain on a plate. One is dipped in lemon juice. One goes in the fridge. One is covered with water. Only the treatment changes. All are looked at after 10, 20 and 30 minutes.",
+   "results_table": [
+    "Piece",
+    "10 minutes",
+    "20 minutes",
+    "30 minutes"
+   ],
+   "materials": [
+    {
+     "item": "1 apple, cut by the grown-up",
+     "qty": 1
+    },
+    {
+     "item": "juice of half a lemon in a small cup",
+     "qty": 1
+    },
+    {
+     "item": "a plate for each of 3 pieces",
+     "qty": 1
+    },
+    {
+     "item": "a bowl of cold water",
+     "qty": 1
+    },
+    {
+     "item": "a place in the fridge for 30 minutes",
+     "qty": 1
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "safety": "The grown-up cuts the apple. The pieces may be eaten at the end if they were kept clean, or thrown away.",
+   "record": "Draw a small square for each piece at each time. Colour it to match the piece, from white to brown. Then write one sentence each for what you think, what you saw and why.",
+   "context": "In this experiment you slow down the browning enzyme of a cut apple by changing the conditions. You use what you learned about acid and cold to predict which piece will brown slowest.",
+   "setup": [
+    {
+     "art": "A grown-up cutting an apple into four equal pieces on a board while a child watches.",
+     "caption": "1. A grown-up cuts an apple into 4 equal pieces."
+    },
+    {
+     "art": "Four pieces on separate plates, one dipped in lemon juice, one in water, one plain and one going into a fridge.",
+     "caption": "2. Treat each piece in a different way: plain, lemon juice, under water and in the fridge."
+    },
+    {
+     "art": "A child colouring a table of small squares from white to brown.",
+     "caption": "3. Look at each piece after 10, 20 and 30 minutes, and colour the squares."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 8,
+     "do": "The grown-up cuts an apple into 4 equal pieces. Put piece 1 on a plate and leave it plain. Dip piece 2 in lemon juice and put it on a plate. Put piece 3 in a bowl of cold water. Put piece 4 on a plate in the fridge. Write the start time.",
+     "say": "One apple, four treatments. Plain, lemon juice, water and cold. Which do you think will brown first?",
+     "kid": "Watch the grown-up cut the apple. Put each piece in its place.",
+     "adult": true,
+     "parent": "Use the same apple for all four so that the only difference is the treatment. Do not use a knife yourself."
+    },
+    {
+     "id": "e2s2",
+     "mins": 4,
+     "do": "Ask your child to guess for each piece how brown it will be at 30 minutes, and to say why. Write the guesses.",
+     "say": "Which piece will be brownest? Which will stay whitest? Why do you think so?",
+     "kid": "Guess which piece will brown first and which last. Write why.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might lemon juice slow the browning?",
+       "good": [
+        "Acid changes the shape of the browning enzyme.",
+        "The enzyme works less well."
+       ]
+      }
+     ],
+     "parent": "Do not say who is right. A guess with a reason is the goal."
+    },
+    {
+     "id": "e2s3",
+     "mins": 15,
+     "do": "At 10, 20 and 30 minutes, look at each piece. Take the water piece out gently to look and put it back. Colour the squares in the table to match.",
+     "say": "How brown is each piece now? Which is the whitest? Which is the brownest?",
+     "kid": "Look at each piece. Colour the squares.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which piece browned first?",
+       "good": [
+        "The plain piece, in the air at room temperature."
+       ]
+      },
+      {
+       "q": "What did lemon juice and cold do?",
+       "good": [
+        "They slowed the browning, because acid and cold change how an enzyme works."
+       ]
+      }
+     ],
+     "parent": "Expected: the plain piece browns first. The lemon, the fridge piece and the water piece stay paler. Results vary with the apple. If nothing browns in 30 minutes, give it 30 more, or use a banana or a potato slice."
+    },
+    {
+     "id": "e2s4",
+     "mins": 3,
+     "do": "Look at all four pieces side by side. Ask your child what the test cannot tell us.",
+     "say": "Which treatment worked best? What does this tell us about the enzyme in the apple? What can this test not tell us?",
+     "kid": "Compare the pieces. Say which treatment slowed the browning the most.",
+     "adult": false,
+     "parent": "The test shows how acid, cold and covering change the browning. It cannot tell exactly which one worked best, because the apple pieces differ a little. Eat or throw away the pieces.",
+     "think": "Is browning a change that needs oxygen as well as the enzyme? How could you test that?"
+    }
+   ]
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "The Thinning Race: a board game about what helps and stops an enzyme",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "This is a race game. Each player is an enzyme in a katori of porridge. Warmth, starch and sprouted flour help, and boiling or strong acid unfolds the enzyme and sends the player back to start.",
+   "setup": [
+    {
+     "art": "A paper track of 13 spaces from a thick porridge to a runny one, with a small marker at the start.",
+     "caption": "1. Draw the track. Put a marker for each player on Start."
+    },
+    {
+     "art": "24 condition cards in a pile, face down, beside the track.",
+     "caption": "2. Shuffle the 24 condition cards and put them face down."
+    },
+    {
+     "art": "A player turning over a card that says body warmth and moving forward three spaces.",
+     "caption": "3. On your turn, turn over a card and do what it says."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "board",
+     "title": "Race track: 13 spaces from thick to runny",
+     "items": [
+      "Start: thick porridge",
+      "Space 1",
+      "Space 2",
+      "Space 3",
+      "Space 4",
+      "Space 5",
+      "Space 6",
+      "Space 7",
+      "Space 8",
+      "Space 9",
+      "Space 10",
+      "Space 11",
+      "Finish: runny porridge"
+     ]
+    },
+    {
+     "kind": "cards",
+     "title": "24 condition cards",
+     "items": [
+      "Warm room. The enzyme works well. Move forward 2.",
+      "Warm room. The enzyme works well. Move forward 2.",
+      "Warm room. The enzyme works well. Move forward 2.",
+      "Warm room. The enzyme works well. Move forward 2.",
+      "Body warmth, the best temperature for amylase. Move forward 3.",
+      "Body warmth, the best temperature for amylase. Move forward 3.",
+      "Body warmth, the best temperature for amylase. Move forward 3.",
+      "Body warmth, the best temperature for amylase. Move forward 3.",
+      "Fridge cold. The enzyme works slowly. Move forward 1.",
+      "Fridge cold. The enzyme works slowly. Move forward 1.",
+      "Fridge cold. The enzyme works slowly. Move forward 1.",
+      "More starch added. A busy enzyme works faster. Move forward 2.",
+      "More starch added. A busy enzyme works faster. Move forward 2.",
+      "More starch added. A busy enzyme works faster. Move forward 2.",
+      "A pinch of sprouted flour added. More amylase has joined. Move forward 3.",
+      "A pinch of sprouted flour added. More amylase has joined. Move forward 3.",
+      "A pinch of sprouted flour added. More amylase has joined. Move forward 3.",
+      "Boiling hot. The enzyme unfolds for good. Go back to the start with a fresh enzyme.",
+      "Boiling hot. The enzyme unfolds for good. Go back to the start with a fresh enzyme.",
+      "Strong stomach acid. The enzyme changes shape. Go back to the start with a fresh enzyme.",
+      "Strong stomach acid. The enzyme changes shape. Go back to the start with a fresh enzyme.",
+      "Lemon juice, a weak acid. Amylase works poorly. Stay where you are.",
+      "Lemon juice, a weak acid. Amylase works poorly. Stay where you are.",
+      "Lemon juice, a weak acid. Amylase works poorly. Stay where you are."
+     ]
+    },
+    {
+     "kind": "tokens",
+     "title": "4 markers: small pieces of paper in four colours, one for each player, each marked with a different shape",
+     "items": [
+      "Marker 1: a red paper square.",
+      "Marker 2: a blue paper circle.",
+      "Marker 3: a green paper triangle.",
+      "Marker 4: a yellow paper star."
+     ]
+    }
+   ],
+   "rules": [
+    "Draw the track on a sheet of paper, with 13 spaces from Start to Finish. Each player puts a marker on Start.",
+    "Shuffle the 24 condition cards and put them face down in a pile.",
+    "Take turns. On your turn, turn over the top card, read it aloud and do what it says.",
+    "A card that says 'move forward' moves your marker that many spaces towards the Finish.",
+    "A card that says 'go back to the start with a fresh enzyme' sends your marker to Start. Your old enzyme has unfolded and cooling does not bring it back, but the cell makes a fresh one.",
+    "A card that says 'stay where you are' means your marker does not move this turn.",
+    "Put used cards in a discard pile. If the pile runs out, shuffle the discard pile and use it again.",
+    "The first player to reach or pass the Finish wins. Players who reach it on the same round share the win.",
+    "Each time a card is read, the player says in one sentence why it helps or stops the enzyme."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Draw the track on a sheet of paper. Make 13 spaces in a winding line, with Start at one end and Finish at the other. Cut out the 24 cards and the markers, and shuffle the cards.",
+     "say": "Each of you is an enzyme in a katori of thick porridge. The Finish is a katori of runny porridge. Conditions help and slow you.",
+     "kid": "Draw the track. Cut out the cards and markers.",
+     "adult": false,
+     "parent": "If there is no printer, write each card on a slip of paper. The 24 cards have eight kinds, some repeated. Shuffle well."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the race. Each player turns a card and follows it. Ask each player to say why the card helps or stops the enzyme before moving. Play until someone reaches the Finish.",
+     "say": "Why would a very hot katori stop the amylase? Why does body warmth help? Say it, then move.",
+     "kid": "Turn a card. Say why it helps or stops the enzyme. Then move.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does going back to the start make sense after boiling?",
+       "good": [
+        "The enzyme unfolds and cooling does not bring the shape back.",
+        "A new enzyme has to be made."
+       ]
+      }
+     ],
+     "parent": "A player who is sent back to the start still has a move on the next turn, so nobody is out of the game."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Say who won. Then ask which card helped the most and which hurt the most, and what each tells us about enzymes.",
+     "say": "Which card was the best for an enzyme? Which was the worst? Why?",
+     "kid": "Say who won. Say which card was worst for an enzyme.",
+     "adult": false,
+     "think": "Why is a fridge good for keeping food but not for making enzymes work fast?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Wake the grain: sprout ragi and thin porridge with it",
+   "days": 6,
+   "mins": 70,
+   "context": "In this project you sprout ragi or wheat, dry it, crush it and test a pinch of it in cooled porridge. This follows the story of the sprouted flour. Start it six days before you want the result.",
+   "materials": [
+    {
+     "item": "3 tablespoons of whole ragi or whole wheat grain, fresh and not roasted",
+     "qty": 1,
+     "buy": "b-wheat"
+    },
+    {
+     "item": "a clean thin cloth",
+     "qty": 1
+    },
+    {
+     "item": "a steel bowl",
+     "qty": 1
+    },
+    {
+     "item": "a plate",
+     "qty": 1
+    },
+    {
+     "item": "a rolling pin or the base of a steel tumbler, to crush the dry grains",
+     "qty": 1
+    },
+    {
+     "item": "2 katoris of cooled thick porridge, 2 tablespoons each",
+     "qty": 1
+    },
+    {
+     "item": "2 steel spoons, one for each katori",
+     "qty": 2,
+     "buy": "b-spoons"
+    },
+    {
+     "item": "a clock or phone timer",
+     "qty": 1
+    },
+    {
+     "item": "a notebook and pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 10,
+     "what": "Soak the grain in a bowl of water for 8 hours or overnight."
+    },
+    {
+     "day": 2,
+     "mins": 10,
+     "what": "Drain the grain, wrap it in a damp cloth and leave it in a warm place."
+    },
+    {
+     "day": 3,
+     "mins": 10,
+     "what": "Rinse the grain, look for small white sprout tails, and wrap it again."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Spread the sprouted grain on a plate to dry in the shade."
+    },
+    {
+     "day": 5,
+     "mins": 5,
+     "what": "Check the grain is dry. If not, give it another day."
+    },
+    {
+     "day": 6,
+     "mins": 25,
+     "what": "Crush the dry grain and test a pinch in cooled porridge."
+    }
+   ],
+   "record": "Draw the grain on each day. On day 6 fill in a small table with the time the spoonful takes to slide off, for the porridge with the sprouted flour and the porridge with plain flour.",
+   "setup": [
+    {
+     "art": "A steel bowl of ragi grains covered with water on a kitchen counter.",
+     "caption": "1. Day 1: soak the grain."
+    },
+    {
+     "art": "Grains wrapped in a damp cloth in a warm corner, with tiny white tails showing.",
+     "caption": "2. Days 2 and 3: keep the grain damp and warm until it sprouts."
+    },
+    {
+     "art": "Sprouted grain spread on a plate in the shade to dry.",
+     "caption": "3. Days 4 and 5: dry it in the shade."
+    },
+    {
+     "art": "Two katoris of porridge, one with a pinch of sprouted flour and one with plain flour.",
+     "caption": "4. Day 6: crush the grain, add a pinch to one katori and plain flour to the other."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 10,
+     "do": "Put 3 tablespoons of whole ragi or wheat grain in a steel bowl. Cover with water by about 2 finger-widths. Leave it for 8 hours or overnight. Write the date.",
+     "say": "A grain is asleep. Water wakes it. What do you think will happen to it in three days?",
+     "kid": "Soak the grain in water. Guess what will happen.",
+     "adult": false,
+     "parent": "Use fresh whole grain that has not been roasted or polished. Old or roasted grain will not sprout. Wheat sprouts faster than ragi, usually in 2 days. If your grain does not sprout by day 3, start again with fresh wheat."
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "On day 2, drain the water. Wrap the grain in a damp cloth and put it in a warm, shaded spot. On day 3, rinse it under tap water, look for tiny white tails, and wrap it again. Draw what you see.",
+     "say": "Look for small white tails coming out of the grains. That is the sprout. What do you think is happening inside?",
+     "kid": "Drain the grain. Keep it damp and warm. Rinse it on day 3 and look for sprout tails.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What does a seed use to feed the sprout?",
+       "good": [
+        "The starch it has stored.",
+        "Amylase cuts the starch into sugar for the young plant."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "On day 4, spread the sprouted grain on a plate in the shade or by a window. It needs 1 to 2 days to dry. On day 5, check whether it snaps when bent. If not, wait another day.",
+     "say": "The sprouts have to dry before we can crush them. Why would the amylase survive drying but not boiling?",
+     "kid": "Spread the sprouts on a plate. Check each day if they are dry.",
+     "adult": false,
+     "parent": "Do not dry in the oven or in the hot sun. Heat would unfold the enzyme. Shade drying is enough."
+    },
+    {
+     "id": "p1s4",
+     "mins": 25,
+     "do": "On day 6, crush the dry grain on a plate with a rolling pin or a steel tumbler. Put 2 tablespoons of cooled thick porridge in each of two katoris. Stir a pinch of crushed sprouted grain into one. Stir a pinch of plain flour into the other. Stir both 20 times. Lift a spoonful from each at 5, 10, 15 and 20 minutes and tilt it. Write the seconds.",
+     "say": "Which katori thins? Which stays thick? What does the sprouted flour hold that plain flour does not?",
+     "kid": "Crush the grain. Add a pinch to one katori and plain flour to the other. Check every 5 minutes.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which katori thinned, and why?",
+       "good": [
+        "The one with sprouted flour, because the sprouting grain made amylase.",
+        "Plain flour has little amylase."
+       ]
+      }
+     ],
+     "parent": "Expected: the katori with the sprouted flour thins in 10 to 20 minutes, and the plain one stays thick. If neither thins, the grain may not have sprouted well. Nothing from the katoris is eaten. Wash the spoons, bowls and hands well.",
+     "think": "Who was this amylase made for? Who is using it now?"
+    }
+   ]
+  }
+ ]
 }
