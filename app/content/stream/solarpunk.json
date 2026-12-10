@@ -68,7 +68,7 @@
   },
   "steps": [
    {
-    "t": "Choose seeds of plants that belong where you live: neem, tamarind, jamun, babool, local grasses, marigold, tulsi. Plants from far away can crowd out the ones who already live there.",
+    "t": "Choose seeds of plants that belong where you live: neem, jamun, babool, bael, amaltas, local grasses, tulsi. Plants from far away can crowd out the ones who already live there.",
     "pic": {
      "k": "cards",
      "c": [
@@ -528,7 +528,7 @@
   "level": 3,
   "idea": "Nothing in nature is waste. Tiny living beings turn peels and leaves back into soil, if they have air, water and the right mix of food.",
   "need": "a clay pot (matka) or a bucket with holes near the bottom, a lid or plate, dry leaves or torn newspaper, vegetable and fruit peels, a little garden soil, a stick, a tray",
-  "about": "Half of what an Indian kitchen throws away could become soil instead of sitting in a dump. In a compost pot, bacteria, fungi and small animals do the work. Your job is to keep them fed and comfortable.",
+  "about": "About half of what Indian homes throw away is peels, leftovers and leaves, which could become soil instead of sitting in a dump. In a compost pot, bacteria, fungi and small animals do the work. Your job is to keep them fed and comfortable.",
   "cover": {
    "k": "draw",
    "w": 150,
@@ -819,7 +819,7 @@
   "level": 4,
   "idea": "Sunlight carries energy. Catch the light with something shiny, turn it to heat with something black, and trap the heat under something clear.",
   "need": "a cardboard box with a lid (a pizza or shoe box), kitchen foil, black paper, clear plastic sheet or a glass sheet from a photo frame, tape, a stick, newspaper, a thermometer if you have one, a piece of chocolate or cheese on bread",
-  "about": "India has more sunny days than almost any country, and box solar cookers have been made and used here since the 1950s. Build a small one that can melt, warm and dry.",
+  "about": "Most of India has strong sun on about 300 days of the year, and box solar cookers have been made and used here since the 1950s. Build a small one that can melt, warm and dry.",
   "cover": {
    "k": "draw",
    "w": 170,
@@ -953,7 +953,7 @@
   "level": 4,
   "idea": "Rain that falls on a roof can be caught and stored. A simple sum shows how much, and the answer is usually far more than people expect.",
   "need": "a straight-sided jar or cut bottle, a ruler, a measuring tape or your own steps, a notebook, a rainy day (or rainfall numbers for your town)",
-  "about": "For more than a thousand years, people across India caught the rain: stepwells in Gujarat and Rajasthan, tankas under desert homes, temple tanks in the south, bamboo pipes in Meghalaya. Measure the rain yourself, and work out what your own roof could give.",
+  "about": "For more than a thousand years, people across India caught and stored water: stepwells in Gujarat and Rajasthan, tankas under desert homes, temple tanks in the south, bamboo pipes in Meghalaya. Measure the rain yourself, and work out what your own roof could give.",
   "cover": {
    "k": "draw",
    "w": 190,
@@ -1132,7 +1132,7 @@
   },
   "steps": [
    {
-    "t": "Block the hole in the bottom of the big pot with clay or a stone. Pour in sand, two fingers deep. Stand the small pot on the sand, so that the two rims are level."
+    "t": "If the big pot has a hole in the bottom, block it with clay or a stone. Pour in sand, two fingers deep. Stand the small pot on the sand, so that the two rims are level."
    },
    {
     "t": "Fill the gap between the pots with sand, all the way round, to the top.",

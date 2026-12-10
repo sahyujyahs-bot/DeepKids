@@ -208,7 +208,7 @@
   "level": 2,
   "idea": "Doubling grows much faster than anyone expects. A few doublings turn a small number into a huge one.",
   "need": "a sheet of newspaper, a sheet of thin paper, a pencil",
-  "about": "How many times can you fold a sheet of paper in half? Most people guess twenty or thirty. Try, count the layers, and meet the power of doubling.",
+  "about": "How many times can you fold a sheet of paper in half? Many people guess a big number. Try, count the layers, and meet the power of doubling.",
   "cover": {
    "k": "cards",
    "c": [
@@ -262,7 +262,7 @@
   "level": 2,
   "idea": "Numbers can be arranged so that every row, every column and both slanting lines add up to the same total.",
   "need": "nine small cards or bottle caps numbered 1 to 9, paper, a pencil",
-  "about": "A square of numbers where every line gives the same sum. One is carved on a wall of the Parshvanatha temple at Khajuraho, about a thousand years old, and the mathematician Narayana Pandita wrote a whole chapter on how to build them in 1356.",
+  "about": "A square of numbers where every line gives the same sum. One is carved at the entrance of the Parshvanatha temple at Khajuraho, about a thousand years old, and the mathematician Narayana Pandita wrote a whole chapter on how to build them in 1356.",
   "cover": {
    "k": "letters",
    "rows": [
@@ -538,7 +538,7 @@
   "level": 4,
   "idea": "In a triangle with a square corner, the squares on the two short sides together are exactly as big as the square on the long side.",
   "need": "a long string or rope, a marker, squared paper, a pencil, a ruler, scissors, three friends or three pegs",
-  "about": "How do you mark a perfectly square corner on the ground with nothing but a rope? Builders of fire altars in India knew, and Baudhayana wrote the rule down around 800 BCE, long before Pythagoras, whose name the rule now carries. Rope-stretchers in Egypt and builders in China and Mesopotamia knew such triangles too.",
+  "about": "How do you mark a perfectly square corner on the ground with nothing but a rope? Builders of fire altars in India knew, and Baudhayana wrote the rule down, perhaps as early as 800 BCE, before Pythagoras, whose name the rule now carries. Scribes in Mesopotamia and scholars in China knew such triangles too.",
   "cover": {
    "k": "draw",
    "w": 130,
@@ -818,7 +818,7 @@
     "t": "Now build any solid you like: a house with a roof, a pyramid on a square base, a tower. Predict the answer before you count."
    },
    {
-    "t": "Try to break the rule. Build a shape with a hole right through, like a picture frame made of solid bars. What do you get?",
+    "t": "Try to break the rule. Build a shape with a hole right through, like a thick picture frame: a small square inside a big square at the front, the same at the back, and sticks joining every corner to its partner, so that each face has four sides. What do you get?",
     "pic": {
      "k": "cards",
      "c": [

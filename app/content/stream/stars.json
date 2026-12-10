@@ -104,7 +104,7 @@
     "t": "Look at your marks. Which way is the place moving along the skyline? How far has it gone?"
    }
   ],
-  "after": "Keep going for a whole year if you can. When does the place stop and turn back? Those turning days have names in every culture: Makar Sankranti, Pongal and Lohri are all tied to the Sun's turn northward. Does the length of the day change as the place moves?"
+  "after": "Keep going for a whole year if you can. When does the place stop and turn back? Those turning days have names in every culture: Makar Sankranti, Pongal and Lohri are all tied to the Sun's turn northward, though the true turning day now comes about three weeks earlier, near 21 December. Does the length of the day change as the place moves?"
  },
  {
   "id": "firstlights",
@@ -375,10 +375,10 @@
   },
   "steps": [
    {
-    "t": "Find which way is north: at midday your shadow points roughly north, or ask someone. At night, face that way."
+    "t": "Find which way is north before dark: stand with the place where the Sun sets on your left hand, and you are facing north. At night, face that way."
    },
    {
-    "t": "Look for seven bright stars: four in a box and three in a bent line. They are best seen in the evening from February to June. In other months they are low or below the skyline in the evening.",
+    "t": "Look for seven bright stars: four in a box and three in a bent line. They are best seen in the evening from March to July. In other months they are low or below the skyline in the evening.",
     "pic": {
      "k": "draw",
      "w": 200,
@@ -447,7 +447,7 @@
   "level": 3,
   "idea": "People everywhere joined the same stars into pictures, and each culture saw different ones. The patterns are a way of finding your way around the sky.",
   "need": "black or dark card, a pin, a pencil, a torch, a star chart or a free sky app used once with a grown-up to check the season",
-  "about": "Three stars in a row: the belt of the hunter Orion to the Greeks, the deer Mriga in India, the three Marias in Latin America. Make cards that shine like stars, learn three patterns indoors, and then find them in the real sky.",
+  "about": "Three stars in a row: the belt of the hunter Orion to the Greeks, a part of the deer Mriga in India, the three Marias in Latin America. Make cards that shine like stars, learn three patterns indoors, and then find them in the real sky.",
   "cover": {
    "k": "draw",
    "w": 200,
@@ -612,7 +612,7 @@
     "t": "If you have room, go on to Uranus at 96 steps and Neptune at 150. If not, work out where they would be: which shop, which gate, which tree?"
    }
   ],
-  "after": "Light takes about 8 minutes to go from the lemon to the grain of sand, and about 4 hours to reach Neptune. At this scale the next nearest star is another lemon about 900 kilometres away. Where would that be from your home? Why do you think books draw the planets so close together? Is that a simplification that helps, or one that misleads?"
+  "after": "Light takes about 8 minutes to go from the lemon to the grain of sand, and about 4 hours to reach Neptune. At this scale the nearest other stars are about 1,300 kilometres away. Where would that be from your home? Why do you think books draw the planets so close together? Is that a simplification that helps, or one that misleads?"
  },
  {
   "id": "handsky",
