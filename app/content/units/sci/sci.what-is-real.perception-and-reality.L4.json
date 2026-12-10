@@ -1996,31 +1996,25 @@
  ],
  "videos": [
   {
-   "title": "Plato's allegory of the cave, as an animated short",
-   "channel": "To be found",
+   "title": "Plato's Allegory of the Cave - Alex Gendler",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the cave, the fire, the shadows and the freed prisoner told in pictures.",
-   "check": "Search for a short animated retelling of Plato's cave. Preview it for accuracy before adding the id."
+   "youtube": "1RWOpQXTltA",
+   "why": "To see the cave, the fire and the shadows told in animation, and the prisoner who leaves the cave."
   },
   {
-   "title": "How bees see flowers in ultraviolet light",
-   "channel": "To be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the marks on flowers that bees sense and people do not.",
-   "check": "Search for a clear clip with ultraviolet photographs of flowers. Preview it before adding the id."
+   "title": "How Bees See Flowers: The UV Bullseye on a Black-Eyed Susan",
+   "channel": "Nature Is Weird",
+   "mins": 9,
+   "youtube": "w3nFXs6EyTc",
+   "why": "To see the ultraviolet marks on a flower that bees can see and people cannot."
   },
   {
-   "title": "A shadow puppet show in Kerala, with the puppets seen from behind the screen",
-   "channel": "To be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the leather puppets and the lamps behind the cloth make the shadows that the audience sees.",
-   "check": "Search for a film of a tholpavakoothu or togalu gombeyaata performance. Preview it before adding the id."
+   "title": "Tholpavakoothu | Kerala Shadow Puppetry | Padma Shri K. K. Ramachandra Pulavar",
+   "channel": "Unkept Miles",
+   "mins": 5,
+   "youtube": "dQDIk1VMKSY",
+   "why": "To see Kerala's leather shadow puppets lit from behind a cloth, the way the audience sees them."
   }
  ],
  "links": [],

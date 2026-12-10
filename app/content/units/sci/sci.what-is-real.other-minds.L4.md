@@ -661,9 +661,9 @@ Nilofer broke a murukku and pushed half to the edge of the table. The crow took 
    **Answer:** Where the sentence came from, whether it was written by people, and what other clues there are, such as a body that needs to stay alive. I would also say that nobody can be sure.. *Why:* A strong answer asks about the origin of the words and looks for other clues.
 
 ## Videos
-- **What is it like to be a bat? An explainer on Thomas Nagel's question** (To be found, 6 min) id `to find`: To hear the question of inner experience put simply, with the bat as the example. *Check:* Search for a short, clear explainer on Nagel's essay. Preview it for accuracy, and check that it does not claim an answer, before adding the id.
-- **An octopus solving a puzzle: a nature film** (To be found, 5 min) id `to find`: To see an octopus open a jar or find food, and to ask what the behaviour shows. *Check:* Search for a short, reliable film of an octopus problem-solving. Preview it before adding the id.
-- **The touch-me-not plant folding the leaves when touched** (To be found, 3 min) id `to find`: To see a plant sense a touch and respond within seconds. *Check:* Search for a close-up film of the touch-me-not, Mimosa pudica. Preview it before adding the id.
+- **What Is It Like To Be a Bat? Thomas Nagel explained!** (Quixotic Questions, 8 min) id `ATLQu_040Wg`: To hear Thomas Nagel's question about inner experience, with the bat as the example. *Check:* 
+- **Genius Octopus Can Open Jars | Octopus In My House** (BBC Earth, 5 min) id `-KS-yI8VTf0`: To see an octopus open a jar for food, and to ask what that behaviour shows and what it does not. *Check:* 
+- **Why do the leaves of touch me not plant close as soon as we touch it?** (Red Dot, 6 min) id `qrigOg5dwEc`: To see the leaves of a touch-me-not plant fold shut within seconds of a touch. *Check:* 
 
 ## Quiz
 1. (mcq) Which describes an inner experience?  

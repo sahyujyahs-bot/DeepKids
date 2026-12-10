@@ -2037,31 +2037,25 @@
  ],
  "videos": [
   {
-   "title": "A video that shows a coin or die rolled thousands of times so the fraction settles",
-   "channel": "To be found",
+   "title": "Law of Large Numbers - Explained and Visualized",
+   "channel": "Jeremy Blitz-Jones",
+   "mins": 4,
+   "youtube": "MntX3zWNWec",
+   "why": "To watch the share of heads settle near one value as the number of tosses grows."
+  },
+  {
+   "title": "Check your intuition: The birthday problem",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the settling of a measured chance as the number of tries grows.",
-   "check": "Search for a short demonstration of the law of large numbers. Preview it and check it shows a running fraction settling, before adding the id."
+   "youtube": "KtT_cgMzHx8",
+   "why": "To see why 23 people are enough for a good chance that two of them share a birthday."
   },
   {
-   "title": "A video on the birthday problem with 23 people",
-   "channel": "To be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why a shared birthday among 23 people is about as likely as not.",
-   "check": "Search for a clear video that counts the 253 pairs. Preview it before adding the id."
-  },
-  {
-   "title": "A video on the double-slit or Bell test for quantum chance, for a general audience",
-   "channel": "To be found",
-   "mins": 10,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how scientists test whether the chance in quantum physics is built into nature.",
-   "check": "Search for a general-audience video on the 2022 Nobel Prize in Physics. Preview it for accuracy and length before adding the id."
+   "title": "NEW RESULTS! Cosmic Quantum Bell Test",
+   "channel": "Physics Girl",
+   "mins": 11,
+   "youtube": "i6WxIblKVZI",
+   "why": "To see how scientists test whether the chance in quantum physics is built into nature."
   }
  ],
  "links": [],

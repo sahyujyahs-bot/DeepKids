@@ -645,9 +645,9 @@ The deer leapt. Appu held his breath. Ammu watched the cloth and wondered how ma
    **Answer:** Any careful answer, such as asking other people, using another instrument or checking if predictions come true. A strong answer says why it could change their mind.. *Why:* A strong answer names a check and explains why it would matter.
 
 ## Videos
-- **Plato's allegory of the cave, as an animated short** (To be found, 5 min) id `to find`: To see the cave, the fire, the shadows and the freed prisoner told in pictures. *Check:* Search for a short animated retelling of Plato's cave. Preview it for accuracy before adding the id.
-- **How bees see flowers in ultraviolet light** (To be found, 4 min) id `to find`: To see the marks on flowers that bees sense and people do not. *Check:* Search for a clear clip with ultraviolet photographs of flowers. Preview it before adding the id.
-- **A shadow puppet show in Kerala, with the puppets seen from behind the screen** (To be found, 6 min) id `to find`: To see how the leather puppets and the lamps behind the cloth make the shadows that the audience sees. *Check:* Search for a film of a tholpavakoothu or togalu gombeyaata performance. Preview it before adding the id.
+- **Plato's Allegory of the Cave - Alex Gendler** (TED-Ed, 5 min) id `1RWOpQXTltA`: To see the cave, the fire and the shadows told in animation, and the prisoner who leaves the cave. *Check:* 
+- **How Bees See Flowers: The UV Bullseye on a Black-Eyed Susan** (Nature Is Weird, 9 min) id `w3nFXs6EyTc`: To see the ultraviolet marks on a flower that bees can see and people cannot. *Check:* 
+- **Tholpavakoothu | Kerala Shadow Puppetry | Padma Shri K. K. Ramachandra Pulavar** (Unkept Miles, 5 min) id `dQDIk1VMKSY`: To see Kerala's leather shadow puppets lit from behind a cloth, the way the audience sees them. *Check:* 
 
 ## Quiz
 1. (mcq) A straw looks bent in a tumbler of water and feels straight. What is the best way to say it?  
