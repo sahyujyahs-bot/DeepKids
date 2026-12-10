@@ -47,8 +47,11 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   const cards = await p.$$eval('[data-act="strmpick"]', (L) =>
       L.map((x) => [x.dataset.k, x.querySelector("b").textContent]),
     ),
-    picks = cards.filter((x) => x[0] !== "trivia");
-  check("Trivia is the last stream card", cards.at(-1)[0] === "trivia");
+    picks = cards.filter((x) => x[0] !== "trivia" && x[0] !== "lens");
+  check(
+    "Trivia and the lenses are the last two stream cards",
+    cards.at(-2)[0] === "trivia" && cards.at(-1)[0] === "lens",
+  );
   check(
     "the Stream screen offers every stream there is content for (" + picks.map((x) => x[1]).join(", ") + ")",
     picks.length >= 6 && picks.map((x) => x[0]).join() === (await p.evaluate(() => Object.keys(DATA.stream).join())),
