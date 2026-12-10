@@ -23,14 +23,14 @@ function lensCard(u) {
 // every lens as a chip, the family's own first
 const lensChips = () =>
   `<span class="eyebrow">Learn through something they love</span><span class="row chips">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))].map((L) => `<button class="chip" data-act="lens" data-k="${L.k}">${esc(L.name)}</button>`).join("")}</span>`;
-// Streams → Learn through what you love: every lens as a card, the family's own first
+// Streams → Learn through what you love, and Library → Knowledge Base → Lens: every lens as a card, the family's own first
 const LENSCARD = {
   name: "Learn through what you love",
   about: "Cricket, cooking, music and more: things to notice in what you already love, and the lesson behind each.",
   pic: { k: "cards", c: ["🏏", "🍳", "🎵"] },
 };
-function lensList() {
-  return `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>
+function lensList(inStreams) {
+  return `${inStreams ? `<section class="sec pagetop"><button class="link self-start" data-act="strmall">${icon("back")}All streams</button><h1>${LENSCARD.name}</h1><p class="sm muted">${LENSCARD.about}</p></section>` : `<section class="sec"><p class="sm muted">${LENSCARD.about} ★ marks your child's interests.</p></section>`}
    <section class="sec strmlist">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))]
      .map(
        (L) =>

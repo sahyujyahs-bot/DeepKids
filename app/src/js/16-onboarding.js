@@ -238,33 +238,41 @@ const OB_AGES = { 1: 6, 2: 7, 3: 8, 4: 9, 5: 10 };
 const obLvlWord = (d) => (d.board === "combined" ? "Level" : "Class");
 // a class or level button; Unschooling also shows the age each level suits, since a level means little by itself
 const obLvlPill = (d, l, age) => `<b>${obLvlWord(d)} ${l}</b>${age ? `<small>age ${OB_AGES[l]}</small>` : ""}`;
+// the interest sets as folding lists of chips, the same in set-up and in Profile; chipAt and headAt give each button its data attributes
+const intSets = (mine, open, chipAt, headAt) => {
+  const chip = (n) =>
+    `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" ${chipAt(n)}>${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
+  return `${OB_SETS.map((set, i) => {
+    const n = obSetNames(set).filter((x) => mine.includes(x)).length;
+    return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" ${headAt(i)}><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
+      open === i
+        ? set[1]
+            .map(
+              ([g, ns]) =>
+                `${g ? `<p class="xs muted obgrp">${g}</p>` : ""}<div class="row chips">${ns.map(chip).join("")}</div>`,
+            )
+            .join("")
+        : ""
+    }</div>`;
+  }).join("")}${(() => {
+    const own = mine.filter((x) => !OB_SETS.some((set) => obSetNames(set).includes(x)));
+    return own.length
+      ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
+      : "";
+  })()}`;
+};
 const obInterests = (d) => {
   const mine = d.interests || [],
-    open = ob.set ?? 0,
-    chip = (n) =>
-      `<button type="button" class="chip" aria-pressed="${mine.includes(n)}" data-obint="${esc(n)}">${mine.includes(n) ? "✓ " : ""}${esc(n)}</button>`;
+    open = ob.set ?? 0;
   const level = `<section class="obcard"><h2 class="obct">Level</h2><p class="sm">Level 1 suits about age 6, Level 5 about age 10. Pick the one that feels right for ${esc(d.child || "your child")}. You can change it any time.</p>
    <div class="row chips lvlrow">${[1, 2, 3, 4, 5].map((l) => `<button type="button" class="chip lvlchip" aria-pressed="${(d.picked.sci ? d.levels.sci : obCls(d)) === l}" data-oblvl="sci:${l}" aria-label="Level ${l}, for age ${OB_AGES[l]}">${obLvlPill(d, l, true)}</button>`).join("")}</div></section>`;
   return `${level}<section class="obcard"><h2 class="obct">What is ${esc(d.child || "your child")} curious about?</h2><p class="sm">Pick at least one from each of the three sets. You can change them any day.</p>
-   ${OB_SETS.map((set, i) => {
-     const n = obSetNames(set).filter((x) => mine.includes(x)).length;
-     return `<div class="obset"><button type="button" class="obsethead" aria-expanded="${open === i}" data-obcat="${i}"><b>${set[0]}</b><span class="substate ${n ? "full" : ""}">${n ? n + " picked" : "pick 1 or more"}</span></button>${
-       open === i
-         ? set[1]
-             .map(
-               ([g, ns]) =>
-                 `${g ? `<p class="xs muted obgrp">${g}</p>` : ""}<div class="row chips">${ns.map(chip).join("")}</div>`,
-             )
-             .join("")
-         : ""
-     }</div>`;
-   }).join("")}
-   ${(() => {
-     const own = mine.filter((x) => !OB_SETS.some((set) => obSetNames(set).includes(x)));
-     return own.length
-       ? `<p class="xs muted obgrp">Added by you</p><div class="row chips">${own.map(chip).join("")}</div>`
-       : "";
-   })()}
+   ${intSets(
+     mine,
+     open,
+     (n) => `data-obint="${esc(n)}"`,
+     (i) => `data-obcat="${i}"`,
+   )}
    <div class="row nowrap mt8"><input class="inp" id="obOwn" maxlength="40" placeholder="Something else, like volcanoes or Lego"><button type="button" class="btn soft sm" data-obintadd>Add</button></div></section>`;
 };
 function viewOnboarding() {

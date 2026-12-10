@@ -951,7 +951,7 @@ function viewStream() {
   const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
   if (ui.strm === "trivia") return trivView();
-  if (ui.strm === "lens") return lensList();
+  if (ui.strm === "lens") return lensList(true);
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)

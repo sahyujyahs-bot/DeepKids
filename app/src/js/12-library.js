@@ -208,21 +208,25 @@ const LIBT = [
   ["games", "Games"],
   ["science", "Curated resources"],
   ["research", "Research papers"],
-  ["have", "HomeShelf"],
+  ["have", "Books, games & items"],
   ["mine", "Notes"],
+  ["lens", "Lens"],
   ["liked", "Liked"],
 ];
-// The Library shows five tabs; the small switch under a tab moves between its sections.
+// The Library shows four tabs; the small switch under a tab moves between its sections.
 const LIBTABS = [
   [
     "Knowledge Base",
-    ["topics", "games", "research"],
-    "Every unit and chapter, our own games, and real research papers made easy",
+    ["topics", "games", "research", "lens", "liked"],
+    "Every unit and chapter, our own games, research papers, learning through what you love, and all you have hearted",
   ],
-  ["Books", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
+  [
+    "HomeShelf",
+    ["have", "mine"],
+    "What you have at home, matched to your lessons, and your own notes and study material",
+  ],
   ["Curated", ["watch", "science"], "Videos and free activities we have picked from around the world"],
-  ["Yours", ["have", "mine"], "HomeShelf (what you have at home), and your own notes and study material"],
-  ["Liked", ["liked"], "Every unit, chapter and paper you have hearted"],
+  ["Book Recommendations", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
 ];
 function resChapters(r) {
   const ks = new Set([...(r.chapters || []), ...r.concepts.flatMap((c) => RCON[c]?.chapters || [])]);
@@ -389,12 +393,12 @@ Message:
 }
 /* the home shelf: each thing a family has is a card with its picture, and tapping it shows the lessons in the plan that use it */
 const SHELFEMOJI = { book: "📚", game: "🎲", electronics: "🔌", equipment: "🧰", tool: "🔧", other: "✨" };
-// item id -> the planned lessons it goes with
+// item id -> the lessons it goes with, whether or not they are in the plan yet
 function shelfUse() {
   const M = {};
-  S.subjects
-    .flatMap((s) => plannedUnits(s))
-    .forEach((u) => shelfFor(u).forEach((i) => (M[i.id] = [...(M[i.id] || []), u])));
+  [...new Map(everyUnit().map((u) => [u.k, u])).values()].forEach((u) =>
+    shelfFor(u).forEach((i) => (M[i.id] = [...(M[i.id] || []), u])),
+  );
   return M;
 }
 function thingCover(i) {
@@ -405,42 +409,44 @@ function thingCover(i) {
   return `<span class="cover" style="--c:${col}">${i.img ? `<img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : `<span class="cemo">${SHELFEMOJI[i.cat] || "✨"}</span>`}</span>`;
 }
 function shelfThing(i, use) {
-  const n = (use[i.id] || []).length;
-  return `<button class="thing" data-act="invsel" data-i="${esc(i.id)}" aria-pressed="${ui.invSel === i.id}">${thingCover(i)}<b>${esc(i.name)}</b><span class="xs muted">${esc(CATS[i.cat] || "Other")}${n ? ` · in ${n} lesson${n > 1 ? "s" : ""}` : ""}</span></button>`;
-}
-function invItem(i, use) {
-  const L = use[i.id] || [];
-  return `<div class="thingd">${thingCover(i)}<div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc([CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · "))}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}<div class="row"><label class="btn soft sm pointer">${icon("plus")}${i.img ? "Change picture" : "Add a picture"}<input type="file" accept="image/*" data-invpic="${esc(i.id)}" hidden></label><button class="btn line sm" data-act="invdel" data-i="${esc(i.id)}">Remove</button></div></div>
-    <div class="thingl"><span class="eyebrow">Lessons in your plan that use it</span>${
+  const L = (use[i.id] || []).slice().sort((x, y) => chapterInPlan(y) - chapterInPlan(x)),
+    pic = i.img ? "Change picture" : "Add a picture",
+    meta = [CATS[i.cat], i.by, i.kind].filter(Boolean).join(" · ");
+  return `<div class="thing"><div class="thinghead"><div class="thingpic">${thingCover(i)}<label class="thingbtn pointer" title="${pic}" aria-label="${pic}: ${esc(i.name)}">${icon("plus")}<input type="file" accept="image/*" data-invpic="${esc(i.id)}" hidden></label></div>
+    <div class="thingm"><b class="h4">${esc(i.name)}</b><span class="xs muted">${esc(meta)}</span>${i.note ? `<p class="xs muted">${esc(i.note)}</p>` : ""}</div>
+    <button class="iconbtn sm" title="Remove" aria-label="Remove ${esc(i.name)}" data-act="invdel" data-i="${esc(i.id)}">${icon("close")}</button></div>
+    <details class="thingl"><summary class="link pointer">Lessons that use it · ${L.length}</summary>${
       L.length
-        ? L.slice(0, 6)
+        ? L.slice(0, 8)
             .map(
               (u) =>
-                `<button class="plain irow" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>`,
+                `<div class="lrow"><button class="plain" data-act="chapter" data-k="${esc(u.k)}"><b>${esc(chT(u))}</b><span class="xs muted">${esc(SUBJ[u.subj])}</span></button>${chapterInPlan(u) ? `<span class="pill completed">✓ In your plan</span>` : qPick("les", u.subj, "les:" + u.k, icon("plus") + "Add to plan", "btn xs soft")}</div>`,
             )
             .join("")
-        : `<p class="xs muted">None yet. When a lesson in your plan uses something like this, it shows here.</p>`
-    }</div></div>`;
+        : `<p class="xs muted">None yet. When a lesson uses something like this, it shows here.</p>`
+    }</details></div>`;
 }
 // a picture for something the family added, found without AI: a book's cover from Open Library, anything else from its Wikipedia page
 async function invFindPicture(id) {
   const find = () => (S.inv || []).find((x) => x.id === id),
     i = find();
-  if (!i || i.img || i.noimg) return;
-  const words = (t) =>
+  if (!i || i.looked) return;
+  const spaced = i.name.replace(/([a-z])([A-Z])/g, "$1 $2"),
+    words = (t) =>
       String(t)
         .toLowerCase()
         .replace(/[^a-z0-9 ]/g, " ")
         .split(/\s+/)
         .filter((w) => w.length > 2),
-    mine = words(i.name),
+    mine = words(spaced),
     fits = (title) => {
       const t = new Set(words(title));
       return mine.filter((w) => t.has(w)).length >= Math.max(1, Math.ceil(mine.length / 2));
     };
-  let url = "";
+  let url = "",
+    about = "";
   try {
-    if (i.cat === "book") {
+    if (i.cat === "book" && !i.img) {
       const r = await (
         await fetch(
           `https://openlibrary.org/search.json?title=${encodeURIComponent(i.name)}${i.by ? `&author=${encodeURIComponent(i.by)}` : ""}&limit=3&fields=title,cover_i`,
@@ -449,35 +455,44 @@ async function invFindPicture(id) {
       const d = (r.docs || []).find((x) => x.cover_i && fits(x.title));
       if (d) url = `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg`;
     }
-    if (!url) {
+    {
       const r = await (
         await fetch(
-          `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(i.name + (i.cat === "game" ? " game" : ""))}&gsrlimit=3&prop=pageimages&piprop=thumbnail&pithumbsize=300`,
+          `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(spaced + (i.cat === "game" ? " game" : ""))}&gsrlimit=3&prop=pageimages|extracts&piprop=thumbnail&pithumbsize=300&exintro=1&explaintext=1&exsentences=2&exlimit=3`,
         )
       ).json();
       const p = Object.values(r.query?.pages || {})
         .sort((a, b) => a.index - b.index)
-        .find((x) => x.thumbnail && fits(x.title));
-      if (p) url = p.thumbnail.source;
+        .find((x) => x.extract && fits(x.title));
+      if (p) {
+        about = p.extract;
+        if (!i.img && p.thumbnail) url = p.thumbnail.source;
+      }
     }
   } catch (e) {}
   const j = find();
   if (!j) return;
+  j.looked = 1;
   if (url) j.img = url;
-  else j.noimg = 1;
+  if (about && !j.note) j.note = `${about} (from Wikipedia)`;
   commit();
 }
-// the family's own photo of a thing, shrunk to a small square-ish picture kept with it
-async function invPicture(id, file) {
+// a photo shrunk to fit inside max pixels, as a small JPEG kept with the family
+async function shrinkPhoto(file, max) {
   const b = await createImageBitmap(file),
-    k = Math.min(1, 320 / Math.max(b.width, b.height)),
+    k = Math.min(1, max / Math.max(b.width, b.height)),
     c = document.createElement("canvas");
   c.width = Math.round(b.width * k);
   c.height = Math.round(b.height * k);
   c.getContext("2d").drawImage(b, 0, 0, c.width, c.height);
-  const i = (S.inv || []).find((x) => x.id === id);
+  return c.toDataURL("image/jpeg", 0.7);
+}
+// the family's own photo of a thing, kept with it
+async function invPicture(id, file) {
+  const img = await shrinkPhoto(file, 320),
+    i = (S.inv || []).find((x) => x.id === id);
   if (!i) return;
-  i.img = c.toDataURL("image/jpeg", 0.7);
+  i.img = img;
   commit();
 }
 const RTYPE = {
@@ -1120,6 +1135,7 @@ function viewLibrary() {
   let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
+  if (t === "lens") h += lensList();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();
@@ -1131,8 +1147,7 @@ function viewLibrary() {
     PREP_KW.forEach((k) => {
       if (doneTasks.some((x) => x.toLowerCase().includes(k.toLowerCase())) && !seen.has(k.toLowerCase())) kw.add(k);
     });
-    const sel = inv.find((i) => i.id === ui.invSel),
-      use = shelfUse(),
+    const use = shelfUse(),
       cat = CATS[ui.invCat] ? ui.invCat : "book";
     h += `<section class="sec"><div class="card"><h3 class="fs5">What you have at home</h3><p class="sm muted">Books, games and things you own. We match them to the lessons in your plan, so you can see which lesson uses what.</p>
      <input class="inp" id="invName" maxlength="60" placeholder="Name, for example Ludo or The Blue Umbrella"><div class="row chips">${Object.entries(
@@ -1142,7 +1157,6 @@ function viewLibrary() {
          ([k, n]) => `<button class="chip" aria-pressed="${cat === k}" data-act="invcat" data-c="${k}">${n}</button>`,
        )
        .join("")}</div><button class="btn self-start" data-act="invnew">Add</button></div>
-     ${sel ? `<div class="card">${invItem(sel, use)}</div>` : ""}
      ${inv.length ? `<div class="shelfgrid">${inv.map((i) => shelfThing(i, use)).join("")}</div>` : `<p class="note">Nothing added yet. Add the first thing above.</p>`}
      ${kw.size ? `<div class="card r-you tint"><span class="eyebrow">From your lesson prep</span><p class="sm">You gathered these for lessons. Add them to your home shelf?</p><div class="row">${[...kw].map((k) => `<button class="chip" data-act="invadd" data-n="${esc(k)}" data-c="equipment">${icon("plus")}${esc(k)}</button>`).join("")}</div></div>` : ""}
      <details class="card"><summary class="link pointer">Add a whole list at once</summary>${invCard()}</details></section>`;
@@ -1361,11 +1375,6 @@ Object.assign(ACT, {
   },
   invcat(b, e, a, k) {
     ui.invCat = b.dataset.c;
-    sfx("tap");
-    render();
-  },
-  invsel(b, e, a, k) {
-    ui.invSel = ui.invSel === b.dataset.i ? null : b.dataset.i;
     sfx("tap");
     render();
   },

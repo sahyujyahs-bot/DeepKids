@@ -380,27 +380,29 @@ const PROF = {
 };
 // the interests: the ones added (tap × to remove), then ours to add with a tap, and a box for any other
 function profInterests() {
-  const has = new Set(intSt().map((x) => x.t));
-  return `<div class="intbox"><span class="eyebrow">Added</span><span class="row chips">${
-    intSt()
-      .map(
-        (x) =>
-          `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
-      )
-      .join("") || `<span class="sm muted">None yet. Tap any below.</span>`
-  }</span><span class="eyebrow">Add</span><span class="row chips">${Object.keys(DATA.interests || {})
-    .filter((t) => !has.has(t))
-    .map((t) => `<button class="chip" data-act="intsuggest" data-t="${esc(t)}">${esc(t)}</button>`)
-    .join("")}</span>${intAddRow()}</div>`;
+  return `<div class="intbox">${intSets(
+    intSt().map((x) => x.t),
+    ui.pset ?? 0,
+    (n) => `data-act="inttoggle" data-t="${esc(n)}"`,
+    (i) => `data-act="intset" data-i="${i}"`,
+  )}${intAddRow()}</div>`;
+}
+// the profile button and the Child page: their photo, or a friendly drawing of a smiling face
+const AVATAR = `<svg class="avatar" viewBox="0 0 48 48" role="img" aria-label="Profile"><circle cx="24" cy="24" r="24" fill="#ffd9a8"/><path d="M8 48c1-9 8-13 16-13s15 4 16 13z" fill="#e8564a"/><circle cx="24" cy="21" r="10" fill="#8a5a3c"/><circle cx="24" cy="23" r="8.5" fill="#f2b98d"/><path d="M14.5 21c0-7 5-10 10-10s9 3 9 9c-4-1-9-4-12-6-2 3-4 6-7 7z" fill="#3b2a24"/><circle cx="20.5" cy="23.5" r="1.3" fill="#3b2a24"/><circle cx="27.5" cy="23.5" r="1.3" fill="#3b2a24"/><path d="M20.5 27c2 2 5 2 7 0" stroke="#3b2a24" stroke-width="1.4" fill="none" stroke-linecap="round"/><circle cx="18" cy="26.5" r="1.6" fill="#f08a7a" opacity=".6"/><circle cx="30" cy="26.5" r="1.6" fill="#f08a7a" opacity=".6"/></svg>`;
+const meAvatar = () => (S.photo ? `<img class="avatar" src="${esc(S.photo)}" alt="Profile">` : AVATAR);
+async function setPhoto(file) {
+  S.photo = await shrinkPhoto(file, 160);
+  sfx("ok");
+  commit();
 }
 function profChild() {
   const C = evSorted().filter((e) => e.kind === "class" || e.kind === "online");
-  return `<div class="card"><div class="fgrid"><div class="field"><label for="sName">Name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sAge">Age</label><input class="inp" id="sAge" type="number" min="3" max="18" value="${esc(S.age || "")}"></div></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
-   ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests())}
+  return `<div class="card"><div class="avrow">${meAvatar()}<div class="col"><label class="btn soft sm pointer">${icon("plus")}${S.photo ? "Change photo" : "Add a photo"}<input type="file" accept="image/*" data-selfpic hidden></label>${S.photo ? `<button class="link sm self-start" data-act="photodel">Use the drawing</button>` : ""}</div></div><div class="fgrid"><div class="field"><label for="sName">Name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sAge">Age</label><input class="inp" id="sAge" type="number" min="3" max="18" value="${esc(S.age || "")}"></div></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
+   ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests(), true)}
    ${planFold("Classes", `${C.length} added: tuitions, activity classes, online school`, `${C.length ? C.map(evRow).join("") : `<p class="note">None yet. Add a tuition, a swimming or music class, or an online school, with its days and times.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add a class</button>`)}`;
 }
 function profPlan() {
-  return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests())}`;
+  return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests(), true)}`;
 }
 function profileView() {
   const k = PROF[ui.prof] ? ui.prof : "";
@@ -476,6 +478,23 @@ function lifeTranscript() {
 
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
+  intset(b) {
+    ui.pset = ui.pset === +b.dataset.i ? -1 : +b.dataset.i;
+    sfx("tap");
+    render();
+  },
+  inttoggle(b) {
+    const x = intSt().find((y) => y.t === b.dataset.t);
+    if (x) S.interests = intSt().filter((y) => y !== x);
+    else addInterest(b.dataset.t);
+    sfx(x ? "flip" : "win");
+    commit();
+  },
+  photodel() {
+    delete S.photo;
+    sfx("flip");
+    commit();
+  },
   lifeadd(b, e, a, k) {
     ui.lf = { kind: b.dataset.k || "did", title: b.dataset.title || "" };
     openSheet({ mode: "lifeadd" });

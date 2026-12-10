@@ -247,6 +247,7 @@ const sheetViews = () => ({
   evdone: evdoneView,
   exam: examView,
   told: toldView,
+  reminders: remView,
   uploads: uploadsView,
   paper: paperView,
   qgame: qgameView,
@@ -362,10 +363,10 @@ function renderMain() {
   if (!ACC) {
     nav.hidden = true;
     document.getElementById("me").hidden = true;
+    document.getElementById("remBtn").hidden = true;
     document.getElementById("guideBtn").hidden = true;
     document.getElementById("snd").hidden = true;
-    document.getElementById("hello").innerHTML =
-      `${youBlob("bl bob")}<div><b>Welcome</b><span>DeepKids home planner</span></div>`;
+    document.getElementById("hello").innerHTML = `<div><b>Welcome</b><span>DeepKids home planner</span></div>`;
     m.replaceChildren(
       htmlToEl(`<div class="wrap">${googleFamily() ? `<p class="note">Opening your family…</p>` : loginView()}</div>`),
     );
@@ -380,12 +381,14 @@ function renderMain() {
   if (!S.setup && !ob) return startOnboarding();
   nav.hidden = !!ob;
   document.getElementById("me").hidden = !!ob;
+  document.getElementById("remBtn").hidden = !!ob;
+  remDraw();
   document.getElementById("guideBtn").hidden = !!ob;
   document.getElementById("snd").innerHTML = icon(soundOn ? "sound" : "mute");
   document.getElementById("snd").setAttribute("aria-label", soundOn ? "Turn sound off" : "Turn sound on");
-  document.getElementById("me").innerHTML = icon("grid");
+  document.getElementById("me").innerHTML = meAvatar();
   document.getElementById("hello").innerHTML =
-    `${youBlob("bl bob")}<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
+    `<div style="min-width:0"><b>${ob ? "Hello!" : pname() ? "Hi, " + esc(pname()) : "Hi there!"}</b><span>${ob ? "Let's set up your year" : (S.child ? esc(S.child) + "'s learning · " : "") + (S.board === "none" ? "DeepKids Plus" : S.board === "combined" ? "Combined boards" : BOARDS[S.board])}</span></div>`;
   nav.innerHTML = NAV.map(
     ([k, n]) =>
       `<button data-tab="${k}" ${tab === k ? 'aria-current="page"' : ""}>${icon(k)}<span>${n}</span></button>`,

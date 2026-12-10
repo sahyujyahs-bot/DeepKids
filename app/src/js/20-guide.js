@@ -40,7 +40,7 @@ const GUIDE = {
     [
       "#guideBtn",
       "Need help again?",
-      "Tap ? any time to see the tips for the screen you're on. Turn the walkthrough off in App settings (the ⚙️ at the top).",
+      "Tap ? any time to see the tips for the screen you're on. Turn the walkthrough off in Profile → App settings (your picture at the top). The bell next to it holds your reminders.",
     ],
   ],
   "week:cal": [
@@ -182,10 +182,10 @@ const GUIDEPAGE = {
   library: [
     [
       ".segmain",
-      "The Library has five tabs",
-      "Knowledge Base (lessons, games, research papers), Books, Curated, Yours (HomeShelf and your notes) and Liked.",
+      "The Library has four tabs",
+      "Knowledge Base (lessons, games, research papers, lenses and what you have hearted), HomeShelf (what you have at home, and your notes), Curated and Book Recommendations.",
     ],
-    [".tabmenu", "See them all", "Tap the arrow for a list of all five tabs and what each holds."],
+    [".tabmenu", "See them all", "Tap the arrow for a list of all four tabs and what each holds."],
     [".pagetop > .seg:not(.segmain)", "The small switch", "A tab with more than one page has a switch like this one."],
   ],
 };

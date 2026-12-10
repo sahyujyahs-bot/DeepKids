@@ -24,6 +24,7 @@ document.addEventListener("change", (e) => {
 });
 document.addEventListener("change", (e) => {
   if (e.target.dataset?.invpic && e.target.files[0]) invPicture(e.target.dataset.invpic, e.target.files[0]);
+  if (e.target.dataset?.selfpic && e.target.files[0]) setPhoto(e.target.files[0]);
   if (e.target.id === "wsPhoto") {
     aiCheckPhoto(e.target.dataset.k, [...e.target.files].slice(0, 4));
   }
@@ -359,6 +360,7 @@ document.addEventListener("change", async (e) => {
     return;
   }
 });
+setInterval(remTick, 30000);
 setInterval(() => {
   const nm = nowMin();
   if (nm === lastMin) return;
@@ -463,6 +465,7 @@ document.getElementById("snd").onclick = () => {
   sfx("tick");
   render();
 };
+document.getElementById("remBtn").onclick = openReminders;
 document.getElementById("me").onclick = () => {
   sfx("tap");
   ui.prof = "";

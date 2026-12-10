@@ -1160,6 +1160,7 @@ Object.assign(ACT, {
       dl.close();
     }
     tab = b.dataset.tab;
+    if (b.dataset.shopr) ui.shopr = b.dataset.shopr;
     if (b.dataset.seg) ui.seg = { ...(ui.seg || {}), [tab]: b.dataset.seg };
     sfx("flip");
     render();
