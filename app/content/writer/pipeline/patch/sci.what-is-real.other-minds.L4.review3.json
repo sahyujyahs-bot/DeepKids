@@ -1,0 +1,37 @@
+{
+ "unit": "sci.what-is-real.other-minds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Now leave animals. A plant senses through other parts, not through nerve cells. A plant does sense light, gravity, touch, water, chemicals in the air and damage to their own leaves. In the early 1900s, in Kolkata, Jagadish Chandra Bose built instruments that recorded electrical signals in plants. He showed that a touch-me-not sends a pulse along the stem when touched. In 2014 Monica Gagliano reported that she dropped potted touch-me-nots a short, harmless distance, again and again, and that they stopped folding their leaves. Shaken in a different way, they folded at once, so they were not simply tired. Others have not repeated such results. Plants sense and respond, and some scientists add that they remember and choose. Many plant scientists describe the same findings as automatic responses, and say experience cannot be concluded from them."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A bacterium is one cell. They sense food in the water, compare the amount now with the amount a moment ago, and change how they swim. A slime mould is one giant cell that creeps across the forest floor. In 2000 Toshiyuki Nakagaki placed a slime mould in a maze with oat flakes at two exits. It spread through every passage, then drew back from dead ends, until the cell lay along the shortest path between the flakes. So sensing, remembering and choosing do not need a brain or even a nerve cell. Thinking, in this basic sense, is something living cells do. What nobody can say is whether there is any inner experience in a cell. Views range from 'surely not' to 'in every one'. The lesson 'A sense of self' shows how bacteria tell self from not-self."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "That living beings sense, decide and remember is observed, from a bacterium to a banyan to a person. Who has an inner experience is not known. Science cannot yet say. Each leading view gives a different answer. One group ties experience to a particular kind of brain activity, and would include mammals, birds and perhaps more. A second ties it to how tightly a system's parts work together, and would include some very simple things. A third holds that it comes with life itself, in every cell. A fourth holds that it is a basic feature of all matter. A fifth doubts that 'inner experience' names anything beyond what a being does. Many scientists and many old traditions hold that consciousness is widespread. Others hold that it is rare. The lesson 'Awareness and experience' introduces these views."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Meanwhile people farm, fish, build and write programs every day. So how should we act when we do not know? One answer is precaution. Jonathan Birch argues in a 2024 book that where there is a realistic chance that a being can suffer, we should take reasonable care. We should also keep studying. Laws have started to move in this direction. India's Prevention of Cruelty to Animals Act dates from 1960. In 2013 India's environment ministry refused permission for dolphin shows. Its order said that dolphins are highly intelligent and sensitive, and that some scientists hold they should be seen as non-human persons. Engineers now design fishing and farming methods to reduce likely suffering. Those who build chat programs have begun to ask what they would owe a machine if it could feel."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.do",
+   "value": "Choose one living being you can watch each day. A crow, a pet, a plant or the curd in the kitchen will do. Rule a page into three columns headed 'What I saw', 'What I added' and 'What I do not know'. Watch for 5 minutes. In the first column write only things that a camera could record. In the second write what you think the being feels or wants. In the third write what you cannot know. Then write one question you would like answered."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "On days 2, 3 and 4, spend 5 minutes a day watching at about the same time. Fill in the three columns. On day 3, make one gentle change, such as putting a new object nearby or moving the pot a little. Note what the being does."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

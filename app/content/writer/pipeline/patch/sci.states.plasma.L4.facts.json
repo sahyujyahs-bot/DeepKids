@@ -1,0 +1,10 @@
+{
+ "unit": "sci.states.plasma.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "story.text.16",
+   "value": "Sister Clara laughed out loud. 'Rosamma chechi, you have it exactly. Salt is made of two things joined, and one of them is called sodium. The rocket carried sodium and let it go. Sodium gives that orange and no other. On your hearth, in a street lamp in Madras, far above our heads. The same atom gives the same colour wherever it is.'"
+  }
+ ]
+}

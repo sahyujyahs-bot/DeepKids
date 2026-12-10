@@ -632,9 +632,9 @@ Revathi teacher was pulling the bedsheet back over her telescope. 'Ask me a ques
    **Answer:** An honest open question, such as what light is, or whether a large planet lies beyond Neptune. A first step, such as looking with a bigger telescope.. *Why:* A strong answer asks a real open question and suggests a first step.
 
 ## Videos
-- **Why does the Moon shine?** (, 5 min) id `to find`: To see sunlight reflect from the Moon to the Earth, and why the Moon looks bright though its ground is dark. *Check:* Video id not yet found. Search for a short animated explanation of moonlight as reflected sunlight. Preview it first, and skip any part that asks viewers to look at the Sun.
-- **The inverse square law of light** (, 6 min) id `to find`: To see a torch patch grow with distance and the light thin to a quarter, a ninth and a sixteenth. *Check:* Video id not yet found. Search for a short animated explanation of how light spreads with distance. Preview it first.
-- **How spacecraft are powered far from the Sun** (, 6 min) id `to find`: To see solar panels near the Earth, bigger panels near Jupiter and heat sources on spacecraft far beyond the planets. *Check:* Video id not yet found. Search for a short film on the power of the Juno or Voyager spacecraft. Preview it first and check the claims against the lesson.
+- **Moonlight is Reflected Sunlight Lesson for Kids** (Miss Dahlman's World, 3 min) id `mRD83wbWeDs`: To see that the Moon shines by sunlight it reflects, which is why its ground looks dark. *Check:* 
+- **Demonstration of the Inverse Square Law for Light** (Jeff Regester, 4 min) id `FhTPAuK7LQo`: To see a torch patch grow with distance, and the light thin to a quarter, a ninth and a sixteenth. *Check:* 
+- **Why with Nye (Ep. 1): Bill Nye and Juno the Solar-Powered Spacecraft** (NASA Jet Propulsion Laboratory, 3 min) id `jQe8tBsMJw0`: To see how a spacecraft far from the Sun gets its power from solar panels, and why they must be bigger farther out. *Check:* 
 
 ## Quiz
 1. (mcq) A friend says Venus must be a star because it shines so brightly. What is the best reply?  

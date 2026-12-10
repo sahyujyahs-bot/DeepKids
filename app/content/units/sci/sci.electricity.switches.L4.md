@@ -642,9 +642,9 @@ She wrote CHANGE on a new square of paper. Then she sat a little longer, watchin
    **Answer:** An honest open question, such as how small a switch can be made. A first test, such as building a smaller one or watching a single channel.. *Why:* A strong answer asks a real open question and suggests a first test.
 
 ## Videos
-- **How a staircase two-way switch is wired** (, 5 min) id `to find`: To see the three-wire switch and the two travellers drawn as a diagram, after you have built the paper version. *Check:* Video id not yet found. Search for a short animated explanation of two-way switches. Preview it first and skip any part that opens a real wall switch.
-- **How a transistor works** (, 8 min) id `to find`: To see how a small voltage on one part of a transistor lets current through the rest, with nothing moving. *Check:* Video id not yet found. Search for a short animated explanation of how a transistor works. Preview it and check that it uses the word switch.
-- **Ion channels opening and closing in a cell** (, 4 min) id `to find`: To see the gates in a cell's skin open and close as a nerve signal runs along. *Check:* Video id not yet found. Search for a short animation of ion channels and a nerve signal. Preview it first, as some are made for older students.
+- **The Power of Circuits! | Technology for Kids | SciShow Kids** (SciShow Kids, 5 min) id `HOFp8bHTN30`: To see that a circuit needs a closed loop, and how a switch opens and closes it. *Check:* 
+- **How does a transistor work as a switch | What is the application of transistor as a switch** (Jan visual physics, 3 min) id `oE1_CO4bpHI`: To see how a small voltage on one part of a transistor lets current through the rest, with nothing moving. *Check:* 
+- **Ion Channels Explained With Fun Animations!** (The Artful Medic, 2 min) id `jTrGwO6CwZQ`: To see the gates in a nerve cell's skin open and close as a signal runs along it. *Check:* 
 
 ## Quiz
 1. (mcq) A torch is glowing in your hand. What is true of its switch?  

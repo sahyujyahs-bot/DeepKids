@@ -655,9 +655,9 @@ The bee-eaters lifted off the last thorn tree in the row and circled. Then they 
    **Answer:** Answers vary. A strong question is open, such as how the monkeys crossed the Atlantic, or which newcomer will spread next. It gives a test, such as DNA dates or old records.. *Why:* Good science begins with a question that has no answer yet and a way to look for one.
 
 ## Videos
-- **Wallace's Line and the animals of Indonesia** (to be chosen, 8 min) id `to find`: To see how a narrow sea between two islands splits the animals of Asia from those of Australia. *Check:* Find a short clear video about Wallace's Line from a museum, university or science channel. Preview it first.
-- **How coconuts and other seeds travel across the sea** (to be chosen, 5 min) id `to find`: To see floating seeds and how they sprout on a far shore. *Check:* Find a short video on seed dispersal by water. Preview it first.
-- **Invasive species in India: lantana and water hyacinth** (to be chosen, 8 min) id `to find`: To see how newcomer plants spread in Indian forests and lakes, and how people work with them. *Check:* Find a video from an Indian wildlife or science organisation. Preview it first.
+- **The Invisible Line in the Indian Ocean** (SciShow, 5 min) id `6vcMQboy2Jg`: To see Wallace's Line, the narrow sea that splits the animals of Asia from those of Australia. *Check:* 
+- **Seed Dispersal: Water Dispersed Seeds** (NParksSG, 1 min) id `f4QN6fYf964`: To see seeds that float on water and sprout on a far shore. *Check:* 
+- **Living with Lantana camara @RainmatterFoundation | #invasivespecies #environment #sustainability** (The Better India, 4 min) id `Lb7lo5Kf994`: To see how a plant that came from far away spreads in Indian forests, and how people work with it. *Check:* 
 
 ## Quiz
 1. (mcq) A land has rain, rich soil and farmers' mango trees that grow well. Yet no wild mangoes grew there before people came. Why?  

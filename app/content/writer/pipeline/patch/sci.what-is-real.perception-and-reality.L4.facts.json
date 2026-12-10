@@ -1,0 +1,22 @@
+{
+ "unit": "sci.what-is-real.perception-and-reality.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.10",
+   "value": "11. a box with a sloping roof, on the table"
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.0",
+   "value": "Two to four players can play, or one player can play alone. Cut out the 16 cards and shuffle them. Give every player a copy of the object list."
+  },
+  {
+   "op": "set",
+   "path": "applications.4",
+   "value": "Road engineers stretch the arrows and words painted on highways, so that they look the right shape to a driver at a low angle. This is a use of the gap between how a thing is and how it looks."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -650,9 +650,9 @@ Appu thought for a long time. 'A boat the water can touch,' he said, 'in the rig
    **Answer:** False. *Why:* False. Nobody has shown this. A prize of one million dollars has been offered since the year 2000 for anyone who can.
 
 ## Videos
-- **Apollo 15 hammer and feather drop on the Moon** (to be chosen from NASA's own channel, 2 min) id `to find`: To see a hammer and a feather land together where there is no air, which shows that air resistance is what slows a feather on Earth. *Check:* Search for the NASA footage of David Scott's 1971 drop. A parent should preview it.
-- **Archimedes' principle and floating, explained** (to be chosen, 5 min) id `to find`: To see the upthrust, displaced water and floating shown with a real tank and weights. *Check:* Choose a clear explainer that uses the weight of displaced water. A parent should preview it.
-- **How a parachute slows a fall** (to be chosen, 4 min) id `to find`: To see how the area of the canopy and the speed of the fall decide the air resistance. *Check:* Choose an explainer that shows the Earth's pull balancing the air resistance. A parent should preview it.
+- **Apollo 15 Hammer-Feather Drop** (NASA Solar System, 1 min) id `oYEgdZ3iEKA`: To see a hammer and a feather land together on the Moon, with no air, which shows air slows a feather on Earth. *Check:* 
+- **Archimedes Principle: Explained in Really Simple Words** (Science ABC, 6 min) id `wChr0hCga5g`: To see why a floating thing pushes aside water that weighs as much as the thing, explained in plain words. *Check:* 
+- **Physics | Force & Motion | Introduction to Air Resistance & Gravity | Science for Kids** (Big Bang Academy Kids, 5 min) id `IP9qwbn6lik`: To see air pushing up against a falling thing, and why a parachute's wide canopy slows the fall. *Check:* 
 
 ## Quiz
 1. (mcq) A ball falls straight down in a room. Which way does the air push on the ball?  

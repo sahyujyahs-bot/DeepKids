@@ -2886,31 +2886,25 @@
  ],
  "videos": [
   {
-   "title": "Apollo 15 hammer and feather drop on the Moon",
-   "channel": "to be chosen from NASA's own channel",
-   "mins": 2,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a hammer and a feather land together where there is no air, which shows that air resistance is what slows a feather on Earth.",
-   "check": "Search for the NASA footage of David Scott's 1971 drop. A parent should preview it."
+   "title": "Apollo 15 Hammer-Feather Drop",
+   "channel": "NASA Solar System",
+   "mins": 1,
+   "youtube": "oYEgdZ3iEKA",
+   "why": "To see a hammer and a feather land together on the Moon, with no air, which shows air slows a feather on Earth."
   },
   {
-   "title": "Archimedes' principle and floating, explained",
-   "channel": "to be chosen",
+   "title": "Archimedes Principle: Explained in Really Simple Words",
+   "channel": "Science ABC",
+   "mins": 6,
+   "youtube": "wChr0hCga5g",
+   "why": "To see why a floating thing pushes aside water that weighs as much as the thing, explained in plain words."
+  },
+  {
+   "title": "Physics | Force & Motion | Introduction to Air Resistance & Gravity | Science for Kids",
+   "channel": "Big Bang Academy Kids",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the upthrust, displaced water and floating shown with a real tank and weights.",
-   "check": "Choose a clear explainer that uses the weight of displaced water. A parent should preview it."
-  },
-  {
-   "title": "How a parachute slows a fall",
-   "channel": "to be chosen",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the area of the canopy and the speed of the fall decide the air resistance.",
-   "check": "Choose an explainer that shows the Earth's pull balancing the air resistance. A parent should preview it."
+   "youtube": "IP9qwbn6lik",
+   "why": "To see air pushing up against a falling thing, and why a parachute's wide canopy slows the fall."
   }
  ],
  "buy": [

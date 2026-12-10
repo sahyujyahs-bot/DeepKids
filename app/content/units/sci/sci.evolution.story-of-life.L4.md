@@ -650,9 +650,9 @@ Nobody answered. Ammini handed him the spoon to wash. In the morning the milk wo
    **Answer:** Answers vary. Examples: how chemistry became life, why cells with mitochondria arose only once, or whether life exists elsewhere. Tests: new fossils, lab experiments or a search on other worlds.. *Why:* Good science begins with a question that has no answer yet and a way to look for one.
 
 ## Videos
-- **The history of life on Earth on a time scale** (to be chosen, 8 min) id `to find`: To see the whole story of life along one time scale, from the first cells to flowers and people. *Check:* Find a short clear video that shows life's history on a long timeline. Preview it first.
-- **Lynn Margulis and the story of cells inside cells** (to be chosen, 6 min) id `to find`: To hear how mitochondria came from bacteria, and how an idea once rejected was accepted. *Check:* Find a short explainer on endosymbiosis from a science channel or university. Preview it first.
-- **Tiktaalik, the fish with a neck** (to be chosen, 5 min) id `to find`: To see how a fish with arm-like fins was found, and what the find tells us about our own arm bones. *Check:* Find a short video from a university or museum about Tiktaalik. Preview it first.
+- **What Is The Geologic Time Scale? 🌎⏳⚖ The Geologic Time Scale with Events** (Science with Mr. Harris, 3 min) id `XMjkO72KVjE`: To see the history of life laid out along one long time scale, from the first cells to flowers and people. *Check:* 
+- **Endosymbiotic Theory** (Amoeba Sisters, 5 min) id `FGnS-Xk0ZqU`: To see how mitochondria may have started as bacteria that lived inside other cells. *Check:* 
+- **Tiktaalik and the Fossil Record — HHMI BioInteractive Video** (biointeractive, 5 min) id `1-_gPU4j7PA`: To see the fossil fish with arm-like fins, and what the fossil tells us about our own arm bones. *Check:* 
 
 ## Quiz
 1. (mcq) A mango tree grows from a seed. Which statement fits the unbroken line of life?  

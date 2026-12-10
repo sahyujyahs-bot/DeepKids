@@ -259,7 +259,7 @@
    "concept": "Builders and sailors aim forces as carefully as they size them",
    "status": "defined",
    "definition": "In engineering, the direction of each force is designed along with its size, so that the wanted components are large and the unwanted ones cancel.",
-   "description": "Engineers use every card so far together. Look at the Bandra-Worli Sea Link in Mumbai, which opened in 2009. Its road hangs from slanting steel cables fixed to tall towers. Each cable pulls the road up and also towards the tower. The cables on the two sides of a tower pull the road towards it from opposite sides, so those sideways parts cancel. The upward parts add, and they hold the road. In a harbour, two tugboats pull a large ship with ropes spread at an angle. By pulling harder on one rope, they steer the ship without any rudder. A bow works the same way. The two halves of the string pull at an angle, and their resultant sends the arrow straight forward.",
+   "description": "Engineers use every card so far together. Look at the Bandra-Worli Sea Link in Mumbai, which first opened to traffic in 2009. Its road hangs from slanting steel cables fixed to tall towers. Each cable pulls the road up and also towards the tower. The cables on the two sides of a tower pull the road towards it from opposite sides, so those sideways parts cancel. The upward parts add, and they hold the road. In a harbour, two tugboats pull a large ship with ropes spread at an angle. By pulling harder on one rope, they steer the ship without any rudder. A bow works the same way. The two halves of the string pull at an angle, and their resultant sends the arrow straight forward.",
    "examples": [
     "A tent stands because ropes pull the pole outward in several directions that cancel, while all of them pull it down firmly into the ground.",
     "A crane's cable carries the load straight up. A second, slanting rope held by a worker stops the load from swinging.",
@@ -382,7 +382,7 @@
   },
   {
    "text": "Stone arches stand because every stone is pushed by its neighbours along slanting directions that add to zero with its weight.",
-   "evidence": "Arched bridges and domes built without steel, such as the Gol Gumbaz in Vijayapura, Karnataka, finished in 1656, have stood for centuries. Engineers check an arch by drawing the forces on each stone tip to tail and seeing that the arrows close."
+   "evidence": "Arched bridges and domes built without steel, such as the Gol Gumbaz in Vijayapura, Karnataka, built between the 1620s and 1656, have stood for centuries. Engineers check an arch by drawing the forces on each stone tip to tail and seeing that the arrows close."
   }
  ],
  "challenging": [
@@ -594,25 +594,17 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The cards run in one line: size, direction, number-only amounts against amounts with direction, the arrow, the scale, the place a force acts, then adding (same way, opposite ways, plus and minus, the zero case), then angles (the 3-4-5 case, the tip-to-tail rule, turning two pulls, splitting one pull), then uses, living beings, how true the arrow is, how arrows were invented, and what is not settled. No step needs flame, heat or mains electricity.",
+  "note": "Deep fields only. The cards run in one line: size, direction, number-only amounts against amounts with direction, the arrow, the scale, the place a force acts, then adding (same way, opposite ways, plus and minus, the zero case), then angles (the 3-4-5 case, the tip-to-tail rule, turning two pulls, splitting one pull), then uses, living beings, how true the arrow is, how arrows were invented, and what is not settled. No step needs flame, heat or mains electricity. Fact check 8 Dec 2026: 18 items checked. 6 fine (Hamilton's words scalar and vector, Stevin 1586, Newton and Varignon 1687, Feinerman's 2015 ant study, Lagrange's book with no figures, Tryon 1973), 2 corrected or softened (Bandra-Worli Sea Link 'first opened to traffic in 2009'; Gol Gumbaz 'built between the 1620s and 1656', since work stopped at the builder's death), 0 removed, 10 still unverified.",
   "main_investigation": "The Turning Pull test. Loop three identical rubber bands through one paper clip or key ring. Hook the 'answer band' over a door handle or a table leg. Two people each pull one of the other bands, always stretched to the same marked length (for example 12 centimetres against a ruler). Measure the answer band with the two pulls pointing the same way, at a right angle (use the corner of a book), spread like three fan blades, and opposite. Guess first, and do each three times. Backup if the bands are stiff: use thinner bands, or chain two together. The fan-blade case gives equal stretch in all three bands with any rubber, because of the even spread.",
   "verify": [
    "Vaisheshika Sutra: the five kinds of motion (upward throwing, downward throwing, contraction, expansion, going), commonly cited as 1.1.7 (check a translation before adding a verse number).",
-   "Hamilton introducing the words 'scalar' and 'vector' in the 1840s.",
    "Asian elephant mass of about 4,000 kilograms as a typical adult figure.",
    "Brahmagupta's rules for fortunes, debts and zero in chapter 18 of the Brahmasphutasiddhanta, 628 CE.",
-   "European distrust of negative numbers into the 1700s (check a history of mathematics).",
-   "Stevin's 1586 book and the loop of beads on its title page.",
-   "Newton and Varignon both publishing the parallelogram rule in 1687.",
-   "Bandra-Worli Sea Link opened in 2009 and is cable-stayed.",
-   "Feinerman's 2015 study of longhorn crazy ants (Gelblum and others, Nature Communications).",
    "Starch grains (statoliths) in root-tip cells as the gravity sensor.",
-   "Hamilton 1843, Grassmann 1844, Gibbs and Heaviside in the 1880s, and the debate in Nature in the 1890s with Tait (check Crowe's history). Heaviside leaving school at 16.",
-   "Lagrange born in Turin, and his remark that his 1788 book has no figures.",
-   "Gol Gumbaz, Vijayapura, completed in 1656.",
+   "Grassmann 1844, Gibbs and Heaviside in the 1880s, and the debate in Nature in the 1890s with Tait (check Crowe's history).",
    "Spokes of a cycle wheel never pushing under load (check a book on the bicycle wheel, such as Jobst Brandt's).",
    "Rig Veda 10.191.2 and Tao Te Ching 11 as paraphrased (check translations).",
-   "Tryon's 1973 zero-energy universe proposal.",
+   "European distrust of negative numbers into the 1700s (check a history of mathematics).",
    "Shore net hauling at Poovar with two ropes (the practice is real in south Kerala; the story's numbers are imagined).",
    "A football kick of more than 1,000 newtons, and a doorbell press of about 1 newton, as rough figures."
   ],
@@ -2775,31 +2767,25 @@
  ],
  "videos": [
   {
-   "title": "Adding forces: net force and balanced forces",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see forces added along a line, with the net force drawn as an arrow.",
-   "check": "Choose a clear explainer that shows plus and minus along a line. A parent should preview it."
+   "title": "Forces for Kids | Balanced and Unbalanced | Science Lesson for Grades 3-5 | Mini-Clip",
+   "channel": "GenerationGenius",
+   "mins": 2,
+   "youtube": "rnlHxAYwCbg",
+   "why": "To see forces pulling in the same and opposite directions, and what the net force does to a thing."
   },
   {
-   "title": "Adding vectors tip to tail",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the tip-to-tail rule used for two forces at an angle.",
-   "check": "Choose a video that draws the closing arrow carefully. A parent should preview it."
+   "title": "Adding and Subtracting Vectors Made Simple",
+   "channel": "Math By The Pixel",
+   "mins": 2,
+   "youtube": "Emphi2zDMTo",
+   "why": "To see how two arrows are joined tip to tail to find the one arrow that does the same job as both."
   },
   {
-   "title": "How a cable-stayed bridge holds its road",
-   "channel": "to be chosen",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see slanting cables and how their sideways parts cancel while their upward parts hold the road.",
-   "check": "Choose a video that names the forces on the cables. A parent should preview it."
+   "title": "Cable Stayed Bridges [How they work] [Cable Stayed vs Suspension Bridges]",
+   "channel": "Engineering Concepts",
+   "mins": 10,
+   "youtube": "vHASuGfYZdc",
+   "why": "To see the slanting cables of a bridge, and how their sideways pulls cancel while their upward pulls hold the road."
   }
  ],
  "buy": [

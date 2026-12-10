@@ -2791,31 +2791,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The history of life on Earth on a time scale",
-   "channel": "to be chosen",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the whole story of life along one time scale, from the first cells to flowers and people.",
-   "check": "Find a short clear video that shows life's history on a long timeline. Preview it first."
+   "title": "What Is The Geologic Time Scale? 🌎⏳⚖ The Geologic Time Scale with Events",
+   "channel": "Science with Mr. Harris",
+   "mins": 3,
+   "youtube": "XMjkO72KVjE",
+   "why": "To see the history of life laid out along one long time scale, from the first cells to flowers and people."
   },
   {
-   "title": "Lynn Margulis and the story of cells inside cells",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To hear how mitochondria came from bacteria, and how an idea once rejected was accepted.",
-   "check": "Find a short explainer on endosymbiosis from a science channel or university. Preview it first."
-  },
-  {
-   "title": "Tiktaalik, the fish with a neck",
-   "channel": "to be chosen",
+   "title": "Endosymbiotic Theory",
+   "channel": "Amoeba Sisters",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a fish with arm-like fins was found, and what the find tells us about our own arm bones.",
-   "check": "Find a short video from a university or museum about Tiktaalik. Preview it first."
+   "youtube": "FGnS-Xk0ZqU",
+   "why": "To see how mitochondria may have started as bacteria that lived inside other cells."
+  },
+  {
+   "title": "Tiktaalik and the Fossil Record — HHMI BioInteractive Video",
+   "channel": "biointeractive",
+   "mins": 5,
+   "youtube": "1-_gPU4j7PA",
+   "why": "To see the fossil fish with arm-like fins, and what the fossil tells us about our own arm bones."
   }
  ],
  "buy": [

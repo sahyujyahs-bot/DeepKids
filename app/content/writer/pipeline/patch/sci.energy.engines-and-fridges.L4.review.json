@@ -1,0 +1,214 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "A petrol car turns about 25 to 30 parts out of every 100 of its fuel's heat into movement. A diesel lorry turns about 35 to 40. The largest ship engines reach about 50."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "A real power station with those temperatures gets about 35 to 40 parts out of every 100, not 50, because of rubbing and leaks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "People often call the body an engine that burns food. Carnot's rule lets us test that. Your body is at about 37 degrees. Suppose the room is at 27. Counted from the coldest possible point, those are 310 and 300. The gap is tiny. A heat engine between those temperatures could turn only about 3 parts out of every 100 of its heat into movement. But measurements on cyclists and rowers show that muscles turn about 20 to 25 parts out of every 100 of their food energy into movement. So a muscle cannot be a heat engine. Inside each muscle fibre, millions of tiny molecules pull on thin threads, each using a small packet of stored energy directly. The heat you feel when you run is what is left over."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "After a hard run you are hot and you sweat. That heat is the 75 to 80 parts out of every 100 of the food energy that did not become movement."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.definition",
+   "value": "An electric motor turns electrical energy into movement using magnets, with no hot side and cold side. It can turn about 90 parts out of every 100 of its energy into movement."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Engines have costs of their own. Their exhaust holds carbon dioxide, which heats the Earth, and fumes that harm lungs. An electric motor avoids both at the place where it runs. It works by magnets pushing on wires that carry current. There is no burning and no hot and cold side, so Carnot's limit does not apply. A good motor turns about 90 parts out of every 100 of its electricity into movement. That is why trains, and now many scooters, cars and buses, are electric. But trace the electricity back. In India about three-quarters of it comes from coal power stations. Those are heat engines, and they pass on about two-thirds of their heat unused. So is an electric scooter cleaner than a petrol one? Researchers give different answers."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "The body has no hot and cold sides wide enough apart. Carnot's limit for its temperatures is about 3 parts out of every 100, and muscles manage about 25. Muscles turn chemical energy into movement directly."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.8",
+   "value": "Engine efficiencies: petrol about 25 to 30, diesel about 35 to 40, large ship engines about 50 parts out of every 100"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.14",
+   "value": "Muscle efficiency of about 20 to 25 parts out of every 100 in cycling and rowing"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.26",
+   "value": "Electric motors at about 90 parts out of every 100, and the ICCT 2021 finding of roughly a fifth to a third lower life-cycle emissions for electric cars in India"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.1.p",
+   "value": "An engine turns 25 parts out of every 100 of its heat into movement. From 80 units, it gives ____."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.1.why",
+   "value": "1 − 300 ÷ 900 = 1 − 1/3 = 2/3, which is about 67 parts out of every 100."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.answer",
+   "value": "62.5 parts out of every 100."
+  },
+  {
+   "op": "set",
+   "path": "maths.0.explain",
+   "value": "527 + 273 = 800 and 27 + 273 = 300. The largest share is 1 − 300 ÷ 800 = 1 − 0.375 = 0.625, which is 62.5 parts out of every 100."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.parent",
+   "value": "Do not correct the guess. Your lip is the thermometer, because lips sense small changes in temperature much better than fingers do."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Follow the heat. Draw the three pictures. In the stretch, your pull put heat into the band. In the hold, that heat leaked into the air. In the release, the band became colder than the room and took heat from your lip. Then, with a grown-up, hold your hand about 5 centimetres from the back or side of a fridge that is running. Do not touch it. Feel the heat coming out."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.kid",
+   "value": "Draw where the heat goes. Then feel the heat near the back of a fridge."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.context",
+   "value": "In this activity you feel the heat from the back and sides of a running fridge. You find out where a fridge puts the heat it takes out of its box. You see for yourself that a fridge does not make cold."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.setup.0.art",
+   "value": "A child holding a palm about 5 centimetres from the side wall of a running fridge with wavy lines of heat."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.say",
+   "value": "Where does the heat come from? Is the fridge making heat or moving it?"
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.kid",
+   "value": "Hold your hand near the fridge's side. Feel for heat."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.do",
+   "value": "Draw the fridge from the side. Draw arrows for the heat leaving the food, running through the pipes and coming out at the back into the kitchen. Write 'heat out' where the heat is. Say why the fridge needs a hand's width of space behind it."
+  },
+  {
+   "op": "set",
+   "path": "spotted.0.text",
+   "value": "Next time you stand by a running fridge, put your hand near the back or the side. Notice that it is warm, and that the heat is the heat from inside the box."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.question",
+   "value": "You stretch a wide rubber band fast and press it to your upper lip. Then you hold it stretched, let it shrink fast and press it to your lip again. Compared with the band at rest, is it hotter, colder or the same each time, and where does the heat go?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.results_table",
+   "value": [
+    "Try",
+    "Just after a quick stretch: hotter, colder or the same as at rest?",
+    "After 30 seconds stretched and a quick release: hotter, colder or the same as at rest?"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "A rubber band can snap. Hold both ends firmly with both hands and never let go of one end. Stretch it only to about three times its resting length. Keep it below eye level and close your eyes when it is near your face. Wear your glasses if you have them. Use a fresh band with no cracks. A child who is allergic to latex, or whose lips react to rubber, does not touch the band. A grown-up who is not allergic does the lip test and says what they feel, and the child writes it down. A strip cut from a nitrile glove is a latex-free band, but it shows a smaller effect."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Get ready. Check the band for cracks and throw it away if it has any. Practise holding the band in both hands, one end in each hand between thumb and finger. Stretch it slowly to about three times its length and ease it back. Never let go of one end. Check that your lips are not sore. Wipe your upper lip dry. Touch the unstretched band to your upper lip for two seconds, to learn how it feels at rest. Remember that feeling, because you will compare with it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "A real result: most people feel the band slightly warmer on the lip than the band at rest. Quick stretching raises its temperature by about one to three degrees, and the extra heat fades within a few seconds. Stretch fast and touch at once. Thick, wide bands show it best. If you feel nothing, use the backup below."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "A real result: most people feel the band slightly cooler on the lip than the band at rest. Shrinking quickly lowers its temperature by about one to three degrees, and heat from your lip flows into it. This is a smaller feeling than the stretch, so try it a few times. Release without letting go: relax both hands together so that the band shrinks between them."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.backup",
+   "value": "If the band feels no different, stretch faster and farther, but never beyond three times its length, and touch your lip at once. Use a wider or thicker band, or two bands held together, or a strip cut from an unused balloon by a grown-up. A grown-up can do the test on their own lip to check. If your child is not allergic and cannot use the lip, use the inside of the wrist and let a grown-up hold the band. Rest for a minute between tries so that your lip and the band return to normal."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "An engine lets heat flow from hot to cold and takes movement out. Now turn every step round. Put movement in. Can heat then be carried from cold to hot? Yes, and your rubber band shows how. Stretch a wide rubber band quickly and touch it to your upper lip. It feels warmer than it did at rest. Your pull went into the band as heat. Keep it stretched for half a minute, and that heat leaks away into the air. Now let the band shrink quickly and touch your lip again. It is colder than the room, and it takes heat from your lip. Follow the heat. It left your lip, and earlier it went into the air. Your pulling carried it. A machine that does this is called a heat pump."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Rubber Band test, the band felt hotter than at rest when you stretched it and colder than at rest when you let it shrink. Your pull put heat into the band. Holding it let that heat go into the air. Letting it shrink then made the band colder than the room, so it took heat from your lip. Your pulling carried heat from your lip to the air. A fridge does the same with a fluid, and an engine runs that loop the other way. So an engine and a fridge are one machine run in two directions."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The same rubber band, with nothing added, felt warmer than at rest after a quick stretch and cooler than at rest after a quick release. The only thing that changed was the direction of the pull."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "You give off heat every second, about as much as a bright old-style bulb. If that heat could not leave, you would be in danger within hours. You stay yourself only by passing heat on to the air, the floor and the sky. You are not a sealed box. You are a place that heat is always moving through."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Breathe out slowly onto your palm and feel the heat. Wet the back of your other hand and blow on it. Feel it cool. Sit for five slow breaths. Heat is leaving you all the time, and new heat keeps coming from inside. Notice both."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.3.why_open",
+   "value": "Better machines, cleaner electricity, different buildings and extra trees all help, and they pull in different directions on cost and speed. Nobody has shown which mix works at the size of India."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.5.hint",
+   "value": "List everyone, people and non-human beings, who lives in the heat that is pushed outdoors."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "Steam freed work from muscle, wind and river. A factory could stand anywhere coal could be brought, and run day and night. To them it was the greatest gift to comfort ever made."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "On your turn, ask one player for a card by naming the loop and the step, such as 'Fridge loop, step 3'. You must already hold at least one card of the loop you ask for. If they have the card, they must give it to you, and you may ask again."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "If you have no thermometer, use a scale of 1 to 5 for how warm the room feels. Ask another person to give a score as well. The weather outside changes from day to day, so write it each time. The five days need not be in a row. If you miss one, do it the next day and say so."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.parent",
+   "value": "Wet cloth works best in dry air and a breeze. In damp air, the cooling is much smaller, and 1 degree is a good result. Write the weather."
+  }
+ ]
+}

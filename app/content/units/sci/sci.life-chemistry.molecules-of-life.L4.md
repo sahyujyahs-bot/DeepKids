@@ -657,9 +657,9 @@ Kannan laughed. Then he looked again at the ants, and did not say anything.
    **Answer:** Answers vary. Examples: what mix of fat, starch and protein is healthiest for everyone, or how the first chains of amino acids formed. Tests: long and strict diet trials, or experiments that recreate early conditions.. *Why:* Good science begins with a question that has no answer yet and a way to look for one.
 
 ## Videos
-- **What is starch, and how does the iodine test work?** (to be chosen, 5 min) id `to find`: To see iodine turn blue-black on starch, and learn why. *Check:* Find a short clear video that shows the iodine test on foods. Preview it first.
-- **How proteins fold and why heat changes them** (to be chosen, 6 min) id `to find`: To see a protein chain fold into a shape and then unfold when heated. *Check:* Find a short explainer from a science museum or university. Preview it first.
-- **How rice and dal give all the essential amino acids** (to be chosen, 5 min) id `to find`: To understand why a grain and a pulse make a good pair. *Check:* Find a short video from an Indian nutrition body or a school. Preview it first.
+- **Test for starch | Food chemistry | Chemistry** (KClassScienceChannel, 2 min) id `SgDeHXWm8Hk`: To see iodine turn blue-black on starch, and how the test tells starch from sugar. *Check:* 
+- **Protein Structure and Folding** (Amoeba Sisters, 8 min) id `hok2hyED9go`: To see a protein chain fold into a shape, and how heat can undo the folds. *Check:* 
+- **What are proteins? - Healthy Eating for Kids** (Smile and Learn - English, 3 min) id `U-_uuU1i7oE`: To see what proteins are and why the body needs them from food. *Check:* 
 
 ## Quiz
 1. (mcq) Which is true of a molecule?  

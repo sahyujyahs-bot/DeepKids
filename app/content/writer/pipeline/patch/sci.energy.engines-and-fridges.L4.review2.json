@@ -1,0 +1,105 @@
+{
+ "unit": "sci.energy.engines-and-fridges.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Put your hand near the back or the side of a fridge and you will feel heat. Why is a machine that keeps things cold hot on the outside? In this lesson you stretch and release a rubber band against your lip and find that a pull can move heat from one place to another. You learn how an engine takes heat and gives movement, and why every engine must throw some heat away. Then you learn how a fridge runs the same steps backwards to carry heat out of a cold box."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.definition",
+   "value": "A heat engine is a machine that takes in heat and turns part of it into movement. It returns to where it started so that it can repeat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.1.explanation",
+   "value": "Steam ships and railways in India were built first to carry cotton, grain and soldiers for the benefit of Britain. Indian taxpayers were made to guarantee the profits."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.perspectives.0.explanation",
+   "value": "He pictured heat as a fluid falling from a high temperature to a low one, like water falling through a mill. None of it was used up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "In the 1780s and 1790s the armies of Hyder Ali and Tipu Sultan of Mysore used rockets with iron cases. These flew much farther than the paper rockets used elsewhere."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "They read the sea's colour, the swell and the behaviour of birds and fish to judge a coming storm. They have names for each seasonal wind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "They measured the heat given off by a guinea pig and the gas the guinea pig breathed out. They found that breathing is a slow kind of burning."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.explanation",
+   "value": "The body does release its food's energy step by step, in a way related to burning. But it turns that energy into movement without ever using a gap in temperature."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "A heat pump is a machine that uses movement to carry heat from a colder place to a hotter place. It works against the direction heat flows by itself."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.0",
+   "value": "In about 1805 CE John Gough, a naturalist in the north of England, reported this heating and cooling of stretched rubber. He had been blind since early childhood, and he used his lips to feel it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.definition",
+   "value": "The fluid evaporates in pipes inside the box, taking in heat. It is then squeezed and turned back to liquid in pipes outside, giving that heat out."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "In the 1990s Mohammed Bah Abba, a teacher in northern Nigeria, spread the use of one clay pot set inside another. Wet sand between them keeps vegetables fresh for many days."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "Counting everything, from making the battery to the coal burned for charging, an electric car in India causes less carbon dioxide over its life than a petrol car. The study found roughly a fifth to a third less."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "While the grid runs mainly on coal, an electric vehicle moves the smoke from the street to the power station and the mine. Other people breathe it there."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "The first working steam engines, from Thomas Newcomen's of 1712, burned huge amounts of coal for little work. Engineers assumed that better design would keep improving them without limit, until all the heat became movement. That was a fair belief, since every new engine did better than the last. In 1824 Sadi Carnot, a French engineer, reasoned that an engine works only because heat passes from a hot place to a colder one. He found that the two temperatures set a limit no design can beat. He pictured heat as a fluid, which was mistaken, and his small book was hardly read. He died of cholera in 1832, aged 36. In the 1840s James Joule showed that heat and movement turn into each other at a fixed rate. Around 1850 Rudolf Clausius and William Thomson joined the two ideas. Part of the heat becomes movement, the rest must pass on, and heat never flows from cold to hot unaided. In 1834 Jacob Perkins had already built a machine that used movement to push heat the other way."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.habit",
+   "value": "We sort machines into ones that give heat or movement and ones that give cold. It is as if hot and cold were two opposite things that machines produce. That split makes a stove and a fridge look like opposites. The lesson shows one flow of heat, with a machine either riding it or pushing against it."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.0.text",
+   "value": "Heat flows by itself only from hot to cold. Any machine that moves it the other way must be driven, and must release more heat than it removes."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Stand both tumblers side by side on the tray in a shady spot with a gentle breeze, such as a windowsill or a balcony. Do not stand them in the Sun. Write the time. Leave them for 30 minutes. After 15 minutes, fan both tumblers equally for one minute with the paper fan."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "After 30 minutes, read the water in each tumbler three times, one after the other, and write the middle number. Work out the change for each tumbler. If you have no thermometer, ask a helper to close their eyes and dip a finger in each tumbler three times. Then the helper says which feels cooler."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Part A, the stretch. Hold the band in both hands near your chest. Stretch it quickly to about three times its length. At once touch it to your upper lip with your eyes closed and feel for two seconds. Say hotter, colder or the same. Rest for a minute while the band returns to room temperature. Do this three times and write what you felt each time."
+  }
+ ]
+}

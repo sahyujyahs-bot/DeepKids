@@ -1,0 +1,165 @@
+{
+ "unit": "sci.energy.sources-and-saving.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.8.one_view",
+   "value": "The efficiency of power stations is measured and published. The best new coal stations reach a little over 40 parts out of every 100, and no design can reach 100."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "Lights are easy to count, but they are now a small part of the bill. Look back at the watt numbers. The big ones were the iron, the water heater and the air conditioner. Anything that heats or cools takes a lot of energy. So the best savings are there. In the kitchen, a lid on the pot keeps heat in, and a pressure cooker cooks dal and rice with much less gas, often about half. Soaking dal and rice beforehand shortens the cooking. For an air conditioner, the Bureau of Energy Efficiency says that each degree higher on the setting saves about 6 parts out of every 100 of its electricity. A fan with the air conditioner at 26 degrees can feel as comfortable as 22 degrees without one."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "If the blades took all the wind's energy, the air behind them would stop and block the air in front. In 1919 the German physicist Albert Betz worked out the largest share that can be taken, about 59 parts out of every 100. The English engineer Frederick Lanchester had reached the same figure in 1915. Modern turbines collect about 45 to 50."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.16",
+   "value": "BLDC fans at about 30 watts, the Bureau of Energy Efficiency star label beginning in 2006, and its figure of about 6 parts out of every 100 saved for each degree on an air conditioner"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.20",
+   "value": "Betz 1919 and Lanchester 1915 for the wind limit of about 59 parts out of every 100"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.description",
+   "value": "Of the four old sources, fire grew the most. Wood is a fuel: a substance with energy stored in it, which comes out as heat on burning. People found other fuels that hold more energy in each kilogram. We can count them in the same units as electricity. A kilogram of dry wood gives about 4 to 5 units of heat. A kilogram of Indian coal gives about the same. A kilogram of cooking gas, or LPG, gives about 13 units. A litre of petrol gives about 9. So a full home cylinder, which holds about 14 kilograms of gas, stores roughly 180 units of heat. Fuels can be carried and kept, which is why they became so important."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.2",
+   "value": "Making one unit of electricity from Indian coal burns roughly 600 to 700 grams of coal and releases close to a kilogram of carbon dioxide."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.3.item",
+   "value": "2 stacks of books about 25 centimetres tall, and 2 plastic bags to wrap them in"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.materials.7.item",
+   "value": "a mug, and a bucket or a basin of water to refill it"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.safety",
+   "value": "Do this in the bathroom, on the floor near the drain, with the books wrapped in plastic bags. Keep it away from sockets and switches. Wipe any water off the floor at once so that nobody slips. The axle ends must be blunt. The water is not for drinking, and afterwards it goes on plants or is used to mop."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.art",
+   "value": "The pencil resting on two bagged stacks of books, with the wheel hanging between them clear of the floor, a thread wound round a taped ring on the pencil and a paper clip hook hanging down."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.1.caption",
+   "value": "2. Rest the pencil on two stacks of books, with a taped ring for the thread to wind on."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.3.art",
+   "value": "A mug tipped over the wheel from 50 centimetres, held by a standing grown-up, with many clips rising."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Set up the wheel in the bathroom. Stand two stacks of books on the floor, each about 25 centimetres tall and 12 centimetres apart. Wrap each stack in a plastic bag. Rest the pencil ends on the stacks, so that the wheel hangs between them and the spoons clear the floor and the books. Wrap a ring of masking tape 3 centimetres wide round the pencil, close to one stack, to make a small drum. Tie one end of the thread round the drum with a knot, and press tape over the knot. Bend a paper clip into a hook and tie it to the other end of the thread. Flick the wheel to check that it spins freely for at least 3 turns."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.kid",
+   "value": "Set the pencil on the book stacks. Wind a tape ring on the pencil. Tie the thread to it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.parent",
+   "value": "Fix if the thread slips: add a second layer of tape and press the knot flat. Wind the thread two or three turns before you start, and tape the end down. Fix if the wheel does not spin freely: re-centre the clay, and check that the clay and the spoons do not touch the books. Test with 2 clips and a little pouring, to see the clips rise."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Test the high pour. Lay the 50 centimetre string from the top of the wheel upwards, and pour from its other end. A standing grown-up can reach this height, so nobody needs to climb. Hang 10 clips on the hook first. If they rise at least 10 centimetres, add 10 more, and keep going. Stop when the clips do not rise 10 centimetres. Write the top score, then repeat it two more times."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "A real result, as a guide only: the high pour usually lifts about 2 to 5 times as many clips as the low pour. It is often fewer than five times, because more water splashes out of the bowls. If you use all 100 clips, write '100 or more'. Never climb on anything wobbly. If the pour is too high to reach, pour from the edge of a table onto a wheel set on the floor."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.do",
+   "value": "Stand and hold the tray at chest height. Pour a thin stream from the tray while the helper fans. Measure how far the grains and the bits landed from the line. Try three times."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "A reading is the total so far, so each day's use is the difference from the day before. If you miss a day, read the meter the next day and share the two days' units equally between them. Write that you did so."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.2",
+   "value": "On your turn, ask one other player for a card by naming the trail and the step, such as 'Coal trail, step 2'. You must already hold at least one card of the trail you ask for. If they have the card, they must give it to you, and you may ask again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Put the sources from the last few cards side by side. Each source led back to the Sun. A solar panel takes sunlight that left the Sun about eight minutes ago. Wind is air that sunlight set moving in the last few days. The water behind a dam was lifted by sunlight in the last few weeks or months. Firewood holds sunlight from the last few years or decades. Coal holds sunlight from about 300 million years ago. So these are not five separate gifts. They are one supply, caught at different moments and stored in different ways. The older the store, the longer it took to fill. That is why coal burned today is not replaced in any time that matters to us."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.definition",
+   "value": "Before engines and electricity, people collected energy from food through the muscles of people and of other animals, from burning wood, and from moving air and water."
+  },
+  {
+   "op": "set",
+   "path": "explanations.3.perspectives.0.explanation",
+   "value": "They describe the history of people as a series of new energy sources: fire, farm animals, water and wind, coal, oil, electricity. Each one allowed more people to live and to do more. On this view, the sources people have shape the lives they lead."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.0.explanation",
+   "value": "A nuclear station releases almost no carbon dioxide while running, works day and night in any weather, and needs very little fuel and land. They count it among the safest sources for the electricity it makes."
+  },
+  {
+   "op": "set",
+   "path": "open_questions.2.why_open",
+   "value": "Finland has built the first deep rock store, and most countries have none. No structure built by people has ever had to last that long, and no record has either, so the plans cannot be fully tested in advance."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.say",
+   "value": "Take one bite of your next meal and chew it slowly with your eyes closed. Ask: what plant did this food come from? Picture that plant standing in a field in the sunlight. Picture the light landing on the leaves, day after day, for months. Swallow. Now put a hand on your chest and feel it rise and fall. That sunlight is what is moving your hand. Stay with that for three slow breaths."
+  },
+  {
+   "op": "set",
+   "path": "roots.practice.kid",
+   "value": "Take one bite of food and chew slowly with your eyes closed. Think of the plant that this food came from, standing in the Sun for months. Swallow. Put a hand on your chest and feel your breath. That sunlight is moving your hand now."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "The Sun is the honey of the gods. The sky is the beam the honeycomb hangs from, the air between is the honeycomb, and the rays are the bees."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Honey is food that has been gathered and stored. The text pictures the Sun as the store from which all beings feed, and the rays as the ones who carry it. Coal and wood are, quite literally, stored sunlight that we feed our fires with."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_this_world",
+   "value": "A coal seam, a monsoon wind and a river are the same sunlight at different ages. Even the three sources that do not come from the Sun trace back to older stars, to the Earth's making and to the Moon's pull. Very little that moves on Earth runs on energy that began here. The world is joined to the sky by everything that moves in it."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "We set out to list the sources of energy and found that the list kept shrinking. Coal turned into old forests, forests into sunlight, wind and rain into sunlight too. What looked like four givers was mostly one. And the Sun does not make energy either. It releases energy that was held in its atoms and in its own gravity. So there is no first source anywhere that we can point to, only a passing on. Consciousness is the ground from which that passing on arises, and it is not itself passed from anything. Many scientists do not accept this last step, and their view is given below."
+  }
+ ]
+}

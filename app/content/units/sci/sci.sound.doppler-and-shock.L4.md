@@ -599,9 +599,9 @@ Itishree stood still and listened as hard as she could. The wail came up towards
    **Answer:** An honest open question, such as how sonic booms affect wild animals over years. A first step, such as recording animals' calls before and after.. *Why:* A strong answer asks a real open question and suggests a first step.
 
 ## Videos
-- **The Doppler effect explained** (, 5 min) id `to find`: To see waves crowded in front of a moving source and spread out behind it, with a siren as the example. *Check:* Video id not yet found. Search for a short animated explanation of the Doppler effect with sound. Preview it first and check that it says the driver hears no change.
-- **How a sonic boom is made** (, 5 min) id `to find`: To see the cone of shock waves trailing a supersonic aircraft. *Check:* Video id not yet found. Search for a short animation of a shock wave and a sonic boom. Preview it first and check that it says the boom follows the aircraft.
-- **How bats use echoes to find insects** (, 5 min) id `to find`: To see a bat's call and echo, and the flicker caused by a moth's wings. *Check:* Video id not yet found. Search for a short film on echolocation in horseshoe bats. Preview it first.
+- **The Doppler Effect explained visually** (ScienceClic English, 3 min) id `Ur3F-JLdq_Q`: To see waves crowded in front of a moving siren and spread out behind it. *Check:* 
+- **The sonic boom problem - Katerina Kaouri** (TED-Ed, 6 min) id `JO4_VHM69oI`: To see the cone of shock waves that trails a fast aircraft and makes a sonic boom. *Check:* 
+- **How do Bats Hunt Their Prey?| Top Bat | BBC Earth** (BBC Earth, 3 min) id `p08Y0oRAX3g`: To see a bat make calls and listen for the echoes that find an insect in the dark. *Check:* 
 
 ## Quiz
 1. (mcq) A fire alarm rings in a school. What should everyone do?  

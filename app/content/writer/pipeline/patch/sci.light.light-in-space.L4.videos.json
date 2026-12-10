@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.light-in-space.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Moonlight is Reflected Sunlight Lesson for Kids",
+    "channel": "Miss Dahlman's World",
+    "mins": 3,
+    "youtube": "mRD83wbWeDs",
+    "why": "To see that the Moon shines by sunlight it reflects, which is why its ground looks dark."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Demonstration of the Inverse Square Law for Light",
+    "channel": "Jeff Regester",
+    "mins": 4,
+    "youtube": "FhTPAuK7LQo",
+    "why": "To see a torch patch grow with distance, and the light thin to a quarter, a ninth and a sixteenth."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Why with Nye (Ep. 1): Bill Nye and Juno the Solar-Powered Spacecraft",
+    "channel": "NASA Jet Propulsion Laboratory",
+    "mins": 3,
+    "youtube": "jQe8tBsMJw0",
+    "why": "To see how a spacecraft far from the Sun gets its power from solar panels, and why they must be bigger farther out."
+   }
+  }
+ ]
+}
