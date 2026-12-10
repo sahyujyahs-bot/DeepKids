@@ -954,7 +954,7 @@ function viewStream() {
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
   if (!now)
-    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p></section>
+    return `<section class="sec pagetop"><h1>Streams</h1><p class="sm muted">Things to make and do with your hands, a little harder at each level. Choose one.</p><div class="intbox">${lensChips()}</div></section>
    <section class="sec strmlist">${STREAMS.map((s) => {
      const b = strmAll(s.k)[0];
      return `<button class="strmcard strmrow" data-act="strmpick" data-k="${s.k}">${b.paper ? oriDone(b) : codePic(b.cover, s.name)}<b>${s.name}</b><span class="sm muted">${s.about}</span></button>`;

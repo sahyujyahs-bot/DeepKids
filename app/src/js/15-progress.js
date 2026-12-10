@@ -258,6 +258,13 @@ function onTrackView() {
     ? `<section class="sec"><div class="sech"><h3>How we compare with school</h3></div><div class="card ontrack"><p class="sm">This compares what ${esc(S.child || "your child")} has finished with what a child at school in the same class would have covered by today. Whenever you started, it is always measured against the whole school year. A topic here is one unit of the class, and each takes several lessons.</p><div class="yearstrip"><div class="ys-top"><b>${Math.round(Y.gone * 100)}%</b><span class="sm">of the school year has gone</span></div><div class="ysbar"><i style="width:${Math.round(Y.gone * 100)}%"></i>${[...Array(12)].map((_, k) => `<span>${MN[((S.yearStartMonth ?? 3) + k) % 12][0]}</span>`).join("")}</div><p class="xs muted">${fmt(Y.start)} to ${fmt(Y.end)} · Each subject below is measured against the class your child is working at.</p><label class="xs muted">School year starts in <select class="inp" style="width:auto" data-yearstart="1">${MN.map((n, i) => `<option value="${i}" ${(S.yearStartMonth ?? 3) === i ? "selected" : ""}>${n}</option>`).join("")}</select></label></div>${rows}</div></section>`
     : "";
 }
+// Progress → Overview: what was started and is not finished yet, each with a Finish button
+function startedSec() {
+  const U = S.subjects.flatMap((s) => plannedUnits(s).filter((u) => statusOf(u.k) === "learning"));
+  return U.length
+    ? `<section class="sec"><div class="sech"><h3>Started, to finish</h3><span class="xs muted">${U.length}</span></div><div class="card intlist">${U.map((u) => intUnit(u, true)).join("")}</div></section>`
+    : "";
+}
 function viewJourneyTabs() {
   const k = seg("journey"),
     kid = esc(S.child || "Your child");
@@ -280,7 +287,7 @@ function viewJourneyTabs() {
       )
       .match(/^([\s\S]*?<\/section>)([\s\S]*)$/);
     // Unschooling: the subjects, then skills and life; the school comparison has its own section
-    h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${S.unschool ? lifeTab() : ""}${rest}`;
+    h += `<div class="progrid">${subjects}${S.unschool ? "" : onTrackView()}</div>${startedSec()}${S.unschool ? lifeTab() : ""}${rest}`;
   } else if (k === "time") h += `<section class="sec">${trackView()}</section>` + doneHistory();
   else if (k === "life")
     h +=

@@ -52,7 +52,17 @@ const { chromium } = require("playwright");
     });
     const un = name === "Unschooling",
       o = await see("overview"),
-      l = await see(un ? "overview" : "life"),
+      l = await p.evaluate(() => {
+        tab = "journey";
+        render();
+        document.querySelector('#main [data-act="profile"]').click();
+        const sh = document.querySelector(".intlist");
+        return {
+          going: sh ? sh.querySelectorAll(".intu.going .btn").length : -1,
+          done: sh ? sh.querySelectorAll(".intu.done").length : -1,
+          inProgress: !!document.querySelector("#main .intu"),
+        };
+      }),
       c = await see("school"),
       t = await see("time"),
       w = await see("life");
@@ -69,8 +79,10 @@ const { chromium } = require("playwright");
       bad.push(name + `: the interest should list 1 started (Finish) and 1 done, got ${l.going} and ${l.done}`);
     if (c.text.includes("Beyond the syllabus") !== un)
       bad.push(name + ": School should hold the comparison and Beyond the syllabus for Unschooling only");
-    await see(un ? "overview" : "life");
-    await p.evaluate("document.querySelector('.intu.going .btn').click()");
+    if (l.inProgress) bad.push(name + ": the interests list should be in Profile, not in Progress");
+    await p.evaluate(
+      "document.querySelector('#main [data-act=\"profile\"]').click(); document.querySelector('.intlist .intu.going .btn').click()",
+    );
     await p
       .waitForSelector("#fxDlg[open], #fxDlg .fxlike", { timeout: 8000 })
       .catch(() => bad.push(name + ": Finish did not open the unit"));
