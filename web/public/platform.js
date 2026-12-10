@@ -202,7 +202,7 @@
   const caps={};
   function install(){Object.assign(caps,{db:makeDb(),user:makeUser(),sample:(AI===true||(AI&&plusOn()))?makeSample():null,assets:makeAssets(),showcase:makeShowcase(),request:makeRequest(),chats:makeChats(),downloads});
     window.claude=Object.freeze({use:async name=>caps[name]||null});
-    window.DK_PLATFORM={name:"web",edits:makeEdits(),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
+    window.DK_PLATFORM={name:"web",edits:makeEdits(),lookup:q=>fn("lookup",{q}),signOut:async()=>{await sb.auth.signOut();location.reload()},user:()=>session?.user||null,plus:()=>({...plus,on:plusOn(),member:memberOn()})};
     if(plus.payments)Object.assign(window.DK_PLATFORM,{upgrade,subscribe,switchPlan,cancelSubscription,refreshPlus:plusStatus})}
 
   /* ---------- without signing in: the family's plan stays on this phone; no database, photos or AI ---------- */
