@@ -120,7 +120,14 @@
     "t": "Put on a short show for someone: two animals meet, something happens, they part. Give each a voice."
    }
   ],
-  "after": "Can you make a shadow with a hole in it? Can a shadow show the colour of your hand, or the lines on your palm? What does a shadow keep of a thing, and what does it lose? Is there anything that has no shadow at all?"
+  "after": "Can you make a shadow with a hole in it? Can a shadow show the colour of your hand, or the lines on your palm? What does a shadow keep of a thing, and what does it lose? Is there anything that has no shadow at all?",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "shadow",
+   "light"
+  ]
  },
  {
   "id": "bigsmall",
@@ -241,7 +248,14 @@
     "t": "Hold a ruler from the torch, past the top of the toy, to the top of the shadow. All three lie on one straight line. Light travels straight."
    }
   ],
-  "after": "Where must the toy be for the shadow to be exactly the toy's own size? Why does your own shadow grow huge when you walk away from a street lamp at night? Why is your shadow outdoors long in the evening and short at noon?"
+  "after": "Where must the toy be for the shadow to be exactly the toy's own size? Why does your own shadow grow huge when you walk away from a street lamp at night? Why is your shadow outdoors long in the evening and short at noon?",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "shadow",
+   "light"
+  ]
  },
  {
   "id": "puppets",
@@ -372,7 +386,14 @@
     }
    }
   ],
-  "after": "Make a puppet with a moving arm: cut the arm separately and join it with a knot of thread or a paper fastener, with its own stick. Tape coloured sweet wrappers over the holes: what happens on the screen? Traditional leather puppets are scraped so thin that light glows through them in colour. Find a video of tholu bommalata and watch how the puppeteers move."
+  "after": "Make a puppet with a moving arm: cut the arm separately and join it with a knot of thread or a paper fastener, with its own stick. Tape coloured sweet wrappers over the holes: what happens on the screen? Traditional leather puppets are scraped so thin that light glows through them in colour. Find a video of tholu bommalata and watch how the puppeteers move.",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "shadow",
+   "light"
+  ]
  },
  {
   "id": "seethrough",
@@ -481,7 +502,16 @@
     "t": "Press the lit torch against your palm in the dark. What colour comes through your fingers? Your hand blocks most of the light, but not all."
    }
   ],
-  "after": "Why is a bathroom window made of cloudy glass? Why are curtains thick in some rooms and thin in others? Hold a leaf up to the sun and look at the veins: the leaf is using much of the light that does not come through. Add milk to a glass of water one drop at a time: when does it change families?"
+  "after": "Why is a bathroom window made of cloudy glass? Why are curtains thick in some rooms and thin in others? Hold a leaf up to the sun and look at the veins: the leaf is using much of the light that does not come through. Add milk to a glass of water one drop at a time: when does it change families?",
+  "topics": [
+   "sci.light",
+   "sci.materials"
+  ],
+  "words": [
+   "transparent",
+   "opaque",
+   "see through"
+  ]
  },
  {
   "id": "periscope",
@@ -598,7 +628,14 @@
     }
    }
   ],
-  "after": "Trace the path of the light with your finger from a tree, to the top mirror, to the bottom mirror, to your eye. Is left still left in the picture? Turn the top of the periscope to face backwards: what happens to the picture now? How long can you make a periscope before the picture gets too small to use?"
+  "after": "Trace the path of the light with your finger from a tree, to the top mirror, to the bottom mirror, to your eye. Is left still left in the picture? Turn the top of the periscope to face backwards: what happens to the picture now? How long can you make a periscope before the picture gets too small to use?",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "mirror",
+   "reflect"
+  ]
  },
  {
   "id": "kaleidoscope",
@@ -703,7 +740,16 @@
     "t": "Point the kaleidoscope at the light, look through the peephole and turn the tube slowly."
    }
   ],
-  "after": "How many times does each bead appear? Why does the pattern have three directions? Take the bead end off and look at a flower, a face or a page of writing through the mirror tube alone. What would four mirrors in a square tube show? Build one and see."
+  "after": "How many times does each bead appear? Why does the pattern have three directions? Take the bead end off and look at a flower, a face or a page of writing through the mirror tube alone. What would four mirrors in a square tube show? Build one and see.",
+  "topics": [
+   "sci.light",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "mirror",
+   "reflect",
+   "symmetry"
+  ]
  },
  {
   "id": "pinhole",
@@ -845,7 +891,14 @@
     }
    }
   ],
-  "after": "Draw two straight lines of light, from the top and the bottom of a tree, through the hole to the screen, and see why the picture flips. Your eye is a pinhole camera with a lens: the picture at the back of your eye is upside down too. Who turns it the right way up? On a sunny day, look at the ground under a leafy tree: each round spot of light is a pinhole picture of the Sun."
+  "after": "Draw two straight lines of light, from the top and the bottom of a tree, through the hole to the screen, and see why the picture flips. Your eye is a pinhole camera with a lens: the picture at the back of your eye is upside down too. Who turns it the right way up? On a sunny day, look at the ground under a leafy tree: each round spot of light is a pinhole picture of the Sun.",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "how we see",
+   "straight"
+  ]
  },
  {
   "id": "waterflip",
@@ -960,7 +1013,15 @@
     "t": "Put a coin in an empty bowl. Step back until the rim just hides the coin. Stay still while someone pours in water. The coin comes into view."
    }
   ],
-  "after": "In all three tricks, the light changed direction where air met water. Draw the path of the light from the coin to your eye, before and after the water. Why does a pond look shallower than it is? Why must a kingfisher, diving for a fish, aim at a different spot from where the fish appears? A glass of water acted as a lens: where else are there lenses?"
+  "after": "In all three tricks, the light changed direction where air met water. Draw the path of the light from the coin to your eye, before and after the water. Why does a pond look shallower than it is? Why must a kingfisher, diving for a fish, aim at a different spot from where the fish appears? A glass of water acted as a lens: where else are there lenses?",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "bend",
+   "refract",
+   "lens"
+  ]
  },
  {
   "id": "treeheight",
@@ -1094,7 +1155,16 @@
     "t": "Measure the tree again two hours later. The shadows have changed. Has your answer?"
    }
   ],
-  "after": "Why does the method work only if both shadows are measured at the same time? What could make your answer wrong: sloping ground, a leaning tree, a fuzzy shadow tip? At what moment is a thing's shadow exactly as long as the thing is tall? How might you use that moment? How would you measure the tree on a cloudy day?"
+  "after": "Why does the method work only if both shadows are measured at the same time? What could make your answer wrong: sloping ground, a leaning tree, a fuzzy shadow tip? At what moment is a thing's shadow exactly as long as the thing is tall? How might you use that moment? How would you measure the tree on a cloudy day?",
+  "topics": [
+   "sci.light",
+   "sci.day-night-seasons",
+   "math.length"
+  ],
+  "words": [
+   "shadow",
+   "measur"
+  ]
  },
  {
   "id": "colours",
@@ -1228,6 +1298,14 @@
     "t": "Test other discs: only red and green, only blue and yellow, half black and half white. Guess each result before you spin."
    }
   ],
-  "after": "Why did the water spread the colours? Each colour bends by a slightly different amount. Which bent most? Your disc probably went greyish, not white: why might paint behave differently from light? C. V. Raman, crossing the sea in 1921, asked why the water was blue, and the search for an answer led to a Nobel Prize. Why is the sky blue at noon and red at sunset?"
+  "after": "Why did the water spread the colours? Each colour bends by a slightly different amount. Which bent most? Your disc probably went greyish, not white: why might paint behave differently from light? C. V. Raman, crossing the sea in 1921, asked why the water was blue, and the search for an answer led to a Nobel Prize. Why is the sky blue at noon and red at sunset?",
+  "topics": [
+   "sci.light"
+  ],
+  "words": [
+   "colour",
+   "rainbow",
+   "spectrum"
+  ]
  }
 ]

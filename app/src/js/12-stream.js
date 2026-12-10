@@ -868,6 +868,43 @@ const strmAll = (k) => DATA.stream?.[k] || [];
 const strmOf = (B) => STREAMS.find((s) => strmAll(s.k).includes(B));
 // the level whose cards are showing: the one tapped, or else the child's own
 const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1));
+const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
+// the topic a unit sits in, as a thing to make names it ("sci.light")
+const strmTopic = (id) => id.split(".").slice(0, 2).join(".");
+// a unit whose title has one of the words of a thing to make is the closest match (0), any other on its topics next (1)
+const strmFar = (B, id) => (ixHas(DATA.units[id].title + " " + (DATA.units[id].subtopic || ""), B.words) ? 0 : 1);
+// the two units behind a thing to make: on its topics, the closest title first, then the nearest level
+function strmUnits(B) {
+  const gap = (id) => Math.abs(+id.split(".L")[1] - B.level);
+  return Object.keys(DATA.units || {})
+    .filter((id) => B.topics.includes(strmTopic(id)))
+    .sort((x, y) => strmFar(B, x) - strmFar(B, y) || gap(x) - gap(y) || DATA.units[x].order - DATA.units[y].order)
+    .slice(0, 2);
+}
+// the two things to make that go with a unit
+function strmFor(id) {
+  const lv = +id.split(".L")[1];
+  return strmItems()
+    .filter((B) => B.topics.includes(strmTopic(id)))
+    .sort((x, y) => strmFar(x, id) - strmFar(y, id) || Math.abs(x.level - lv) - Math.abs(y.level - lv))
+    .slice(0, 2);
+}
+// open one thing to make, from the Stream or from anywhere else
+function strmGo(id) {
+  navPush();
+  tab = "stream";
+  ui.strmOpen = id;
+  sfx("tap");
+  render();
+  scrollTo(0, 0);
+}
+// under a thing to make: the units that explain why it works
+function strmIdea(B) {
+  const U = strmUnits(B);
+  return U.length
+    ? `<div class="card"><span class="eyebrow">The idea behind this</span><div class="col">${U.map((id) => `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">A unit to learn from · Class ${id.split(".L")[1]}</span></span></button>`).join("")}</div></div>`
+    : "";
+}
 // one thing to make, opened: what it is, then every step with its picture, then what to try next
 function strmPage(B, o) {
   const n = B.steps.length,
@@ -876,10 +913,11 @@ function strmPage(B, o) {
    <section class="sec"><div class="card">${o.first}</div>${o.key}
    ${B.steps.map((s, i) => `<div class="card"><span class="eyebrow">Step ${i + 1} of ${n}</span>${o.steps[i]}<p>${esc(s.t)}</p></div>`).join("")}
    <div class="card r-you tint">${o.last}<p>${esc(B.after)}</p></div>
+   ${strmIdea(B)}
    <div class="row">${o.more || ""}<button class="btn soft" data-act="strmback">Back to all ${name.toLowerCase()}</button></div></section>`;
 }
 function viewStream() {
-  const B = STREAMS.flatMap((s) => strmAll(s.k)).find((b) => b.id === ui.strmOpen);
+  const B = strmItems().find((b) => b.id === ui.strmOpen);
   if (B) return B.paper ? oriPage(B) : codePage(B);
   const now = STREAMS.find((s) => s.k === ui.strm);
   // no stream chosen yet: every stream as a card, with the picture of its first thing to make
@@ -922,16 +960,12 @@ Object.assign(ACT, {
     render();
   },
   strmopen(b) {
-    navPush();
-    ui.strmOpen = b.dataset.id;
-    sfx("tap");
-    render();
-    scrollTo(0, 0);
+    strmGo(b.dataset.id);
   },
   strmback() {
     goBack();
   },
   strmprint(b) {
-    printDoc(codePrintDoc(STREAMS.flatMap((s) => strmAll(s.k)).find((x) => x.id === b.dataset.id)));
+    printDoc(codePrintDoc(strmItems().find((x) => x.id === b.dataset.id)));
   },
 });

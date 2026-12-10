@@ -102,7 +102,16 @@
    ]
   ],
   "after": "Try it again with a bigger or smaller square. What changes if you fold the ears at a different slant?",
-  "up": 0
+  "up": 0,
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "symmetry",
+   "shape",
+   "fold"
+  ]
  },
  {
   "id": "cat",
@@ -210,7 +219,16 @@
    ]
   ],
   "after": "Fold a dog and a cat from the same size of paper. Which folds are the same in both? Which one fold makes the ears point up?",
-  "up": 0
+  "up": 0,
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "symmetry",
+   "shape",
+   "fold"
+  ]
  },
  {
   "id": "cup",
@@ -332,7 +350,16 @@
    }
   ],
   "after": "Pour in a little water and count how long the cup holds it. Does thicker paper last longer? Does newspaper?",
-  "up": 0
+  "up": 0,
+  "topics": [
+   "sci.materials",
+   "sci.water"
+  ],
+  "words": [
+   "water",
+   "waterproof",
+   "material"
+  ]
  },
  {
   "id": "dart",
@@ -552,7 +579,16 @@
    }
   ],
   "after": "Hold the body under the wings and push the plane forward gently. Never throw it at a person or an animal. Bend the back edges of the wings up a tiny bit: how does the flight change?",
-  "up": 0
+  "up": 0,
+  "topics": [
+   "sci.air",
+   "sci.forces"
+  ],
+  "words": [
+   "air",
+   "fly",
+   "flight"
+  ]
  },
  {
   "id": "boat",
@@ -974,7 +1010,15 @@
    }
   ],
   "after": "Float it in a bucket or a puddle. How many small stones can it carry before it sinks? Rub a wax crayon all over the bottom of a second boat: does it float for longer?",
-  "up": 0
+  "up": 0,
+  "topics": [
+   "sci.states",
+   "sci.forces"
+  ],
+  "words": [
+   "float",
+   "densit"
+  ]
  },
  {
   "id": "fortune",
@@ -1325,7 +1369,16 @@
    }
   ],
   "after": "Play with a friend. They pick a number, you open and close that many times, they pick again, and you lift the flap to read the message. Write kind messages, jokes or questions.",
-  "up": 0
+  "up": 0,
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "symmetry",
+   "shape",
+   "fold"
+  ]
  },
  {
   "id": "box",
@@ -1743,7 +1796,14 @@
    }
   ],
   "after": "Fold a second box from a square that is one finger-width bigger. It fits over the first as a lid. What could you keep inside?",
-  "up": 0
+  "up": 0,
+  "topics": [
+   "math.shapes-3d",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "shape"
+  ]
  },
  {
   "id": "balloon",
@@ -2428,7 +2488,13 @@
     ]
    }
   ],
-  "after": "Bat it in the air like a balloon. Then fold one from a bigger square and one from a smaller square. If the paper is twice as wide, is the cube twice as wide?"
+  "after": "Bat it in the air like a balloon. Then fold one from a bigger square and one from a smaller square. If the paper is twice as wide, is the cube twice as wide?",
+  "topics": [
+   "sci.air"
+  ],
+  "words": [
+   "air"
+  ]
  },
  {
   "id": "frog",
@@ -2831,7 +2897,16 @@
     0.03
    ]
   ],
-  "after": "Measure the jumps with a ruler. Try glossy paper, newspaper and an old greeting card. Which frog jumps farthest? Why might that be?"
+  "after": "Measure the jumps with a ruler. Try glossy paper, newspaper and an old greeting card. Which frog jumps farthest? Why might that be?",
+  "topics": [
+   "sci.energy",
+   "sci.forces"
+  ],
+  "words": [
+   "spring",
+   "energy",
+   "stretch"
+  ]
  },
  {
   "id": "crane",
@@ -3688,6 +3763,15 @@
     ]
    }
   ],
-  "after": "Thread several cranes on a string to hang by a window. Fold one from a square half the size: which steps get harder as the paper gets smaller?"
+  "after": "Thread several cranes on a string to hang by a window. Fold one from a square half the size: which steps get harder as the paper gets smaller?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "symmetry",
+   "shape",
+   "fold"
+  ]
  }
 ]

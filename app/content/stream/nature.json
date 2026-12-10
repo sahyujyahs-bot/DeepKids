@@ -124,7 +124,17 @@
     "t": "Come back tomorrow at the same time, and start a new page. What is the same? What has changed?"
    }
   ],
-  "after": "After a week, read all your pages. Which beings did you meet more than once? Did any of them seem to notice you? Try the same spot at a different hour: early morning, noon, dusk."
+  "after": "After a week, read all your pages. Which beings did you meet more than once? Did any of them seem to notice you? Try the same spot at a different hour: early morning, noon, dusk.",
+  "topics": [
+   "sci.habitats",
+   "sci.animals",
+   "sci.plants"
+  ],
+  "words": [
+   "observe",
+   "watch",
+   "living"
+  ]
  },
  {
   "id": "leafrub",
@@ -232,7 +242,14 @@
     }
    }
   ],
-  "after": "Do the veins in all your leaves branch in the same way? Compare a grass or banana leaf with a peepal or mango leaf. Where else have you seen this branching shape: a river from the air, your own hand, a tree in winter?"
+  "after": "Do the veins in all your leaves branch in the same way? Compare a grass or banana leaf with a peepal or mango leaf. Where else have you seen this branching shape: a river from the air, your own hand, a tree in winter?",
+  "topics": [
+   "sci.plants"
+  ],
+  "words": [
+   "leaf",
+   "leaves"
+  ]
  },
  {
   "id": "birdcount",
@@ -385,7 +402,15 @@
     }
    }
   ],
-  "after": "Which bird came most? Was any bird seen on only one day? What might change your count: rain, a cat, a festival with crackers? Every February, people all over India count birds together in the Great Backyard Bird Count. Your tally is the same kind of science."
+  "after": "Which bird came most? Was any bird seen on only one day? What might change your count: rain, a cat, a festival with crackers? Every February, people all over India count birds together in the Great Backyard Bird Count. Your tally is the same kind of science.",
+  "topics": [
+   "sci.animals",
+   "sci.animal-behaviour",
+   "math.data"
+  ],
+  "words": [
+   "bird"
+  ]
  },
  {
   "id": "moondiary",
@@ -561,7 +586,14 @@
     "t": "Predict tomorrow's moon before you look: draw your guess in pencil beside the circle. Keep predicting each evening until the month is done."
    }
   ],
-  "after": "How many days passed from one full moon to the next? Find your family's calendar and look for words like purnima and amavasya, or the names of the months. Many calendars in India follow the moon. Why was the moon on some evenings not there at all at your usual time?"
+  "after": "How many days passed from one full moon to the next? Find your family's calendar and look for words like purnima and amavasya, or the names of the months. Many calendars in India follow the moon. Why was the moon on some evenings not there at all at your usual time?",
+  "topics": [
+   "sci.sky",
+   "sci.day-night-seasons"
+  ],
+  "words": [
+   "moon"
+  ]
  },
  {
   "id": "shadowstick",
@@ -752,7 +784,16 @@
     }
    }
   ],
-  "after": "Leave the stick, or mark the spot, and repeat on one day each month. Does the shortest shadow stay the same length through the year? Jantar Mantar in Jaipur and Delhi are giant stone instruments built about 300 years ago to do exactly what your stick does."
+  "after": "Leave the stick, or mark the spot, and repeat on one day each month. Does the shortest shadow stay the same length through the year? Jantar Mantar in Jaipur and Delhi are giant stone instruments built about 300 years ago to do exactly what your stick does.",
+  "topics": [
+   "sci.day-night-seasons",
+   "sci.light",
+   "sci.sky"
+  ],
+  "words": [
+   "shadow",
+   "sun appears"
+  ]
  },
  {
   "id": "adopttree",
@@ -906,7 +947,14 @@
     "t": "Visit once a month and make a new page each time. Note new leaves, flowers, fruit, falling leaves."
    }
   ],
-  "after": "After some months, lay your pages side by side. When did the tree flower? When did most visitors come? Children all over India send notes like yours to a project called SeasonWatch, which studies how trees respond as the climate changes."
+  "after": "After some months, lay your pages side by side. When did the tree flower? When did most visitors come? Children all over India send notes like yours to a project called SeasonWatch, which studies how trees respond as the climate changes.",
+  "topics": [
+   "sci.plants",
+   "sci.habitats"
+  ],
+  "words": [
+   "tree"
+  ]
  },
  {
   "id": "square",
@@ -970,7 +1018,17 @@
     }
    }
   ],
-  "after": "Why might a tidy lawn hold fewer kinds of beings than a wild corner? If you wanted more beings to live near your home, what would you change, and what would you leave alone? Come back after rain and count again."
+  "after": "Why might a tidy lawn hold fewer kinds of beings than a wild corner? If you wanted more beings to live near your home, what would you change, and what would you leave alone? Come back after rain and count again.",
+  "topics": [
+   "sci.habitats",
+   "sci.ecology",
+   "sci.classification"
+  ],
+  "words": [
+   "soil",
+   "small",
+   "habitat"
+  ]
  },
  {
   "id": "weather",
@@ -1096,7 +1154,16 @@
     "t": "Keep the record for fourteen days. Then draw a bar for each day's rain."
    }
   ],
-  "after": "Did the wind come from the same direction on rainy days? Compare your record with the weather report for your town. In India the monsoon winds turn round completely between summer and winter. From which direction does your rain come?"
+  "after": "Did the wind come from the same direction on rainy days? Compare your record with the weather report for your town. In India the monsoon winds turn round completely between summer and winter. From which direction does your rain come?",
+  "topics": [
+   "sci.weather",
+   "sci.air"
+  ],
+  "words": [
+   "weather",
+   "rain",
+   "wind"
+  ]
  },
  {
   "id": "seasonwheel",
@@ -1246,7 +1313,14 @@
     "t": "Keep the wheel on a wall and add to it through the year. Next year, start a second wheel beside it and compare."
    }
   ],
-  "after": "Ask a grandparent what came at a different time when they were young: the rains, a flower, a bird. Scientists call the study of these timings phenology, and they use old diaries and memories like your grandparent's to learn how the climate is changing."
+  "after": "Ask a grandparent what came at a different time when they were young: the rains, a flower, a bird. Scientists call the study of these timings phenology, and they use old diaries and memories like your grandparent's to learn how the climate is changing.",
+  "topics": [
+   "sci.day-night-seasons",
+   "sci.weather"
+  ],
+  "words": [
+   "season"
+  ]
  },
  {
   "id": "fieldquestion",
@@ -1412,6 +1486,15 @@
     "t": "Write what you found in one or two sentences. Was your guess right? What would you do differently next time? What new question has come up?"
    }
   ],
-  "after": "Share your finding with someone, and ask them to look for a weakness in how you did it. Scientists do this for one another all the time, and it is a kindness. Could someone else repeat your study in another town?"
+  "after": "Share your finding with someone, and ask them to look for a weakness in how you did it. Scientists do this for one another all the time, and it is a kindness. Could someone else repeat your study in another town?",
+  "topics": [
+   "sci.how-we-know",
+   "sci.ecology"
+  ],
+  "words": [
+   "question",
+   "test",
+   "experiment"
+  ]
  }
 ]

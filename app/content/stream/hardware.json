@@ -124,7 +124,15 @@
     "t": "A coin cell is dangerous if swallowed. Keep it away from babies and small children, and from pets, and put it away when you finish."
    }
   ],
-  "after": "What is the smallest change that turns the light off? How long does your light keep glowing? Check every morning. Where in your home are there LEDs? Look at chargers, switches, the TV, the fridge."
+  "after": "What is the smallest change that turns the light off? How long does your light keep glowing? Check every morning. Where in your home are there LEDs? Look at chargers, switches, the TV, the fridge.",
+  "topics": [
+   "sci.electricity"
+  ],
+  "words": [
+   "circuit",
+   "current",
+   "electric"
+  ]
  },
  {
   "id": "papercircuit",
@@ -239,7 +247,15 @@
     }
    }
   ],
-  "after": "Trace the path with your finger: where does the electricity go? If the light does not come on, there is a break somewhere. Finding the break is what engineers call debugging. Can you add a second LED? Keep the coin cell away from small children."
+  "after": "Trace the path with your finger: where does the electricity go? If the light does not come on, there is a break somewhere. Finding the break is what engineers call debugging. Can you add a second LED? Keep the coin cell away from small children.",
+  "topics": [
+   "sci.electricity"
+  ],
+  "words": [
+   "circuit",
+   "current",
+   "electric"
+  ]
  },
  {
   "id": "switch",
@@ -388,7 +404,15 @@
     }
    }
   ],
-  "after": "Does it matter where in the loop the switch sits: before the bulb or after? Guess, then test. Can you make a switch that stays on only while you press, like a doorbell? Open an old broken torch with a grown-up and find the switch inside."
+  "after": "Does it matter where in the loop the switch sits: before the bulb or after? Guess, then test. Can you make a switch that stays on only while you press, like a doorbell? Open an old broken torch with a grown-up and find the switch inside.",
+  "topics": [
+   "sci.electricity"
+  ],
+  "words": [
+   "circuit",
+   "current",
+   "electric"
+  ]
  },
  {
   "id": "conductors",
@@ -521,7 +545,15 @@
     "t": "Look at your wires. Why is the metal inside covered in plastic? Why are the handles of an electrician's tools covered in rubber?"
    }
   ],
-  "after": "The grey part of a pencil is graphite, which is not a metal, and yet it lets some electricity through. The bulb may glow only faintly or not at all: try a short pencil. Dip the two wire ends in salty water. The bulb stays dark, yet salt water does carry a little electricity, too little to light a bulb. So a dark bulb means not enough, not always none. Your own body carries electricity too: a small battery cannot push enough through you to feel, but a wall socket can push enough to kill."
+  "after": "The grey part of a pencil is graphite, which is not a metal, and yet it lets some electricity through. The bulb may glow only faintly or not at all: try a short pencil. Dip the two wire ends in salty water. The bulb stays dark, yet salt water does carry a little electricity, too little to light a bulb. So a dark bulb means not enough, not always none. Your own body carries electricity too: a small battery cannot push enough through you to feel, but a wall socket can push enough to kill.",
+  "topics": [
+   "sci.electricity",
+   "sci.materials"
+  ],
+  "words": [
+   "conduct",
+   "insulat"
+  ]
  },
  {
   "id": "twolights",
@@ -674,7 +706,15 @@
     }
    }
   ],
-  "after": "Which way is your home wired? Think about what happens when one tube light fuses. In old strings of festival lights, one dead bulb made the whole string go dark. Why? Which way do you think empties the battery faster? How could you test that fairly?"
+  "after": "Which way is your home wired? Think about what happens when one tube light fuses. In old strings of festival lights, one dead bulb made the whole string go dark. Why? Which way do you think empties the battery faster? How could you test that fairly?",
+  "topics": [
+   "sci.electricity"
+  ],
+  "words": [
+   "circuit",
+   "current",
+   "electric"
+  ]
  },
  {
   "id": "electromagnet",
@@ -798,7 +838,15 @@
     }
    }
   ],
-  "after": "What do your numbers say about turns and strength? Does the magnet work with a pencil in place of the nail? Bring a compass near the coil and switch on. Hans Christian Oersted noticed that same twitch of a compass needle in 1820, and it led to every motor and generator on Earth. Where are the electromagnets in your home? Hint: a doorbell, a fan, a speaker."
+  "after": "What do your numbers say about turns and strength? Does the magnet work with a pencil in place of the nail? Bring a compass near the coil and switch on. Hans Christian Oersted noticed that same twitch of a compass needle in 1820, and it led to every motor and generator on Earth. Where are the electromagnets in your home? Hint: a doorbell, a fan, a speaker.",
+  "topics": [
+   "sci.magnets",
+   "sci.electricity"
+  ],
+  "words": [
+   "electromagnet",
+   "magnet"
+  ]
  },
  {
   "id": "motorfan",
@@ -941,7 +989,16 @@
     }
    }
   ],
-  "after": "Why do flat blades move almost no air? Look at a ceiling fan's blades from the side. Wind a thread around the motor's shaft and pull it fast while the motor's wires touch an LED's legs. You may see a flicker (if not, swap the legs): a motor run backwards makes electricity. That is how a wind turbine and a dam work."
+  "after": "Why do flat blades move almost no air? Look at a ceiling fan's blades from the side. Wind a thread around the motor's shaft and pull it fast while the motor's wires touch an LED's legs. You may see a flicker (if not, swap the legs): a motor run backwards makes electricity. That is how a wind turbine and a dam work.",
+  "topics": [
+   "sci.electricity",
+   "sci.magnets",
+   "sci.energy"
+  ],
+  "words": [
+   "motor",
+   "spin"
+  ]
  },
  {
   "id": "steadyhand",
@@ -1101,7 +1158,15 @@
     }
    }
   ],
-  "after": "Draw the circuit. Where is the switch in this game? What is it made of? How is this game like the conductor tester you built? Design a different game or alarm that uses a touch to close a circuit: a door that buzzes when opened, a quiz board that lights up at the right answer."
+  "after": "Draw the circuit. Where is the switch in this game? What is it made of? How is this game like the conductor tester you built? Design a different game or alarm that uses a touch to close a circuit: a door that buzzes when opened, a quiz board that lights up at the right answer.",
+  "topics": [
+   "sci.electricity"
+  ],
+  "words": [
+   "circuit",
+   "current",
+   "electric"
+  ]
  },
  {
   "id": "torch",
@@ -1237,7 +1302,15 @@
     "t": "Improve one thing, and test again. Engineers call each round a version. Write the number on your torch."
    }
   ],
-  "after": "What was the hardest part: the circuit, or making everything hold together? Most real engineering is like that. Loose contacts are the most common fault in every electrical thing: how did you keep yours tight? What would you need to change to make the torch waterproof, or hands-free, or rechargeable?"
+  "after": "What was the hardest part: the circuit, or making everything hold together? Most real engineering is like that. Loose contacts are the most common fault in every electrical thing: how did you keep yours tight? What would you need to change to make the torch waterproof, or hands-free, or rechargeable?",
+  "topics": [
+   "sci.electricity",
+   "sci.making-things"
+  ],
+  "words": [
+   "design",
+   "circuit"
+  ]
  },
  {
   "id": "solar",
@@ -1381,6 +1454,15 @@
     "t": "Think about the night. A solar lamp needs something more than a panel and a light. What is missing, and what job does it do?"
    }
   ],
-  "after": "Why do solar panels on roofs in India usually face south? Dust on a panel is like the shadow of your hand: what does that mean for solar parks in the Thar desert, where water for washing is scarce? Solar panels need mined metals and must be dealt with when they wear out. What questions would you ask before calling any source of energy clean?"
+  "after": "Why do solar panels on roofs in India usually face south? Dust on a panel is like the shadow of your hand: what does that mean for solar parks in the Thar desert, where water for washing is scarce? Solar panels need mined metals and must be dealt with when they wear out. What questions would you ask before calling any source of energy clean?",
+  "topics": [
+   "sci.energy",
+   "sci.electricity",
+   "sci.light"
+  ],
+  "words": [
+   "solar",
+   "sun"
+  ]
  }
 ]

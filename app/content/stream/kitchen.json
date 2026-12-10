@@ -101,7 +101,15 @@
     "t": "Roll a lump of clay or dough into a ball and drop it in. It sinks. Now press the same lump into the shape of a bowl or a boat, and lay it on the water."
    }
   ],
-  "after": "The lump did not get lighter. What changed? How many coins can your clay boat carry before it goes under? Try a lemon with its peel and without. A steel ship weighs more than a thousand elephants. How does a ship float?"
+  "after": "The lump did not get lighter. What changed? How many coins can your clay boat carry before it goes under? Try a lemon with its peel and without. A steel ship weighs more than a thousand elephants. How does a ship float?",
+  "topics": [
+   "sci.states",
+   "sci.forces"
+  ],
+  "words": [
+   "float",
+   "densit"
+  ]
  },
  {
   "id": "colourclimb",
@@ -221,7 +229,16 @@
     }
    }
   ],
-  "after": "Why do some colours climb higher than others? Does a pen from a different company give the same colours? Scientists use this same method, with better paper, to find out what a mixture is made of."
+  "after": "Why do some colours climb higher than others? Does a pen from a different company give the same colours? Scientists use this same method, with better paper, to find out what a mixture is made of.",
+  "topics": [
+   "sci.chemistry",
+   "sci.chemistry-detectives",
+   "sci.materials"
+  ],
+  "words": [
+   "mixture",
+   "separat"
+  ]
  },
  {
   "id": "sprouts",
@@ -305,7 +322,16 @@
     "t": "After three days, compare the bowls. Which seeds woke up? What did they have that the others did not?"
    }
   ],
-  "after": "Eat the sprouts from bowl three: they are good with lemon and salt. Then try a new test of your own. Do seeds sprout faster in a warm place or in the fridge? In light or in the dark? Change only one thing at a time."
+  "after": "Eat the sprouts from bowl three: they are good with lemon and salt. Then try a new test of your own. Do seeds sprout faster in a warm place or in the fridge? In light or in the dark? Change only one thing at a time.",
+  "topics": [
+   "sci.seeds-and-life-cycles",
+   "sci.plants"
+  ],
+  "words": [
+   "seed",
+   "sprout",
+   "germinat"
+  ]
  },
  {
   "id": "curd",
@@ -409,7 +435,16 @@
     "t": "What was the only difference between the two bowls? What does that tell you about what the bacteria need?"
    }
   ],
-  "after": "The bacteria eat the sugar in milk and make it sour, and the sourness thickens the milk. Why does curd set faster in summer than in winter? Why do we keep set curd in the fridge? What would happen with no spoonful of old curd at all? Test it."
+  "after": "The bacteria eat the sugar in milk and make it sour, and the sourness thickens the milk. Why does curd set faster in summer than in winter? Why do we keep set curd in the fridge? What would happen with no spoonful of old curd at all? Test it.",
+  "topics": [
+   "sci.microorganisms",
+   "sci.food"
+  ],
+  "words": [
+   "curd",
+   "bacteria",
+   "microb"
+  ]
  },
  {
   "id": "turmeric",
@@ -518,7 +553,16 @@
     "t": "Sort what you tested into two lists: turned the paper red, and left the paper yellow."
    }
   ],
-  "after": "Turmeric can find a base, but it cannot tell an acid from plain water: both leave it yellow. Can you think of a way to test for acids using a patch that is already red? Why does a turmeric stain on a white shirt turn red when you wash it with soap?"
+  "after": "Turmeric can find a base, but it cannot tell an acid from plain water: both leave it yellow. Can you think of a way to test for acids using a patch that is already red? Why does a turmeric stain on a white shirt turn red when you wash it with soap?",
+  "topics": [
+   "sci.chemistry",
+   "sci.chemistry-detectives"
+  ],
+  "words": [
+   "acid",
+   "base",
+   "indicator"
+  ]
  },
  {
   "id": "fizz",
@@ -615,7 +659,16 @@
     "t": "The fizzing makes a gas called carbon dioxide, and the gas fills the balloon. It is the same gas that you breathe out, and that makes the bubbles in soda water."
    }
   ],
-  "after": "Can you get the vinegar and the baking soda back again? Some changes can be undone and some cannot. Does more baking soda make a bigger balloon, or is there a limit? Did the bottle feel warmer or cooler?"
+  "after": "Can you get the vinegar and the baking soda back again? Some changes can be undone and some cannot. Does more baking soda make a bigger balloon, or is there a limit? Did the bottle feel warmer or cooler?",
+  "topics": [
+   "sci.chemistry",
+   "sci.changes"
+  ],
+  "words": [
+   "gas",
+   "reaction",
+   "new substance"
+  ]
  },
  {
   "id": "crystals",
@@ -729,7 +782,17 @@
     }
    }
   ],
-  "after": "Look at the crystals through a magnifying glass. What shape are they? Are they all the same shape? Grow salt crystals the same way and compare. Why did the sugar come out of the water? Where did the water go?"
+  "after": "Look at the crystals through a magnifying glass. What shape are they? Are they all the same shape? Grow salt crystals the same way and compare. Why did the sugar come out of the water? Where did the water go?",
+  "topics": [
+   "sci.states",
+   "sci.chemistry",
+   "sci.materials"
+  ],
+  "words": [
+   "crystal",
+   "dissolv",
+   "solution"
+  ]
  },
  {
   "id": "paneer",
@@ -842,7 +905,17 @@
     }
    }
   ],
-  "after": "Can you turn the paneer and whey back into milk? Compare with sugar in water, which you can get back by drying. Does vinegar work in place of lemon? Does cold milk curdle the same way? Do not throw away the whey: it is good in dal, roti dough or for watering plants."
+  "after": "Can you turn the paneer and whey back into milk? Compare with sugar in water, which you can get back by drying. Does vinegar work in place of lemon? Does cold milk curdle the same way? Do not throw away the whey: it is good in dal, roti dough or for watering plants.",
+  "topics": [
+   "sci.changes",
+   "sci.food",
+   "sci.chemistry"
+  ],
+  "words": [
+   "undone",
+   "irreversible",
+   "protein"
+  ]
  },
  {
   "id": "liquidtower",
@@ -969,7 +1042,16 @@
     "t": "Stir the tower hard and wait five minutes. Which layers come back, and which have mixed for good?"
    }
   ],
-  "after": "Oil is less dense than water. What does that mean for an oil spill at sea, and for the birds, fish and turtles who live there? Is hot water more or less dense than cold water? Design a test with two colours to find out."
+  "after": "Oil is less dense than water. What does that mean for an oil spill at sea, and for the birds, fish and turtles who live there? Is hot water more or less dense than cold water? Design a test with two colours to find out.",
+  "topics": [
+   "sci.states",
+   "sci.forces",
+   "sci.materials"
+  ],
+  "words": [
+   "densit",
+   "float"
+  ]
  },
  {
   "id": "yeast",
@@ -1136,6 +1218,15 @@
     "t": "Compare bottle one with bottle two: only the sugar differs. Compare bottle two with bottle three: only the warmth differs. What does each pair tell you?"
    }
   ],
-  "after": "Why would comparing bottle one with bottle three tell you nothing clear? Design a fourth bottle to test a new idea: salt, more sugar, or very hot water. What do you expect, and why? Then knead a little atta with yeast and watch the dough itself."
+  "after": "Why would comparing bottle one with bottle three tell you nothing clear? Design a fourth bottle to test a new idea: salt, more sugar, or very hot water. What do you expect, and why? Then knead a little atta with yeast and watch the dough itself.",
+  "topics": [
+   "sci.microorganisms",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "yeast",
+   "fair test",
+   "microb"
+  ]
  }
 ]

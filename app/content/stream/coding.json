@@ -97,7 +97,18 @@
     }
    }
   ],
-  "after": "Move the toy and the chair and write a new row of cards. What is the smallest number of cards that works? Is there more than one way?"
+  "after": "Move the toy and the chair and write a new row of cards. What is the smallest number of cards that works? Is there more than one way?",
+  "topics": [
+   "sci.order-chaos",
+   "math.logic",
+   "math.patterns"
+  ],
+  "words": [
+   "pattern",
+   "order",
+   "logic",
+   "rule"
+  ]
  },
  {
   "id": "arrows",
@@ -192,7 +203,18 @@
     }
    }
   ],
-  "after": "Draw a new grid for a friend. Can you write two different programs that both get home? Which one is shorter?"
+  "after": "Draw a new grid for a friend. Can you write two different programs that both get home? Which one is shorter?",
+  "topics": [
+   "sci.order-chaos",
+   "math.logic",
+   "math.patterns"
+  ],
+  "words": [
+   "pattern",
+   "order",
+   "logic",
+   "rule"
+  ]
  },
  {
   "id": "rangoli",
@@ -392,7 +414,18 @@
     }
    }
   ],
-  "after": "Invent your own small move and loop it. Then look for loops at home: a border on a sari or a bedsheet, tiles on the floor, the beat of a song. What is the one small part that repeats?"
+  "after": "Invent your own small move and loop it. Then look for loops at home: a border on a sari or a bedsheet, tiles on the floor, the beat of a song. What is the one small part that repeats?",
+  "topics": [
+   "sci.order-chaos",
+   "math.logic",
+   "math.patterns"
+  ],
+  "words": [
+   "pattern",
+   "order",
+   "logic",
+   "rule"
+  ]
  },
  {
   "id": "bug",
@@ -502,7 +535,15 @@
     }
    }
   ],
-  "after": "Write a program with one bug hidden in it, on purpose, for someone else to find. Coders spend more time finding bugs than writing new code, and they are not upset by it: a bug is a puzzle."
+  "after": "Write a program with one bug hidden in it, on purpose, for someone else to find. Coders spend more time finding bugs than writing new code, and they are not upset by it: a bug is a puzzle.",
+  "topics": [
+   "sci.how-we-know"
+  ],
+  "words": [
+   "mistake",
+   "test",
+   "wrong"
+  ]
  },
  {
   "id": "ifthen",
@@ -570,7 +611,18 @@
     "t": "Swap places. Now you write three rules of your own and the grown-up must follow them."
    }
   ],
-  "after": "Find the if-then rules that already run your day: IF the bell rings, open the door. IF it is raining, take an umbrella, ELSE wear a cap. Can you write the rules a traffic light follows?"
+  "after": "Find the if-then rules that already run your day: IF the bell rings, open the door. IF it is raining, take an umbrella, ELSE wear a cap. Can you write the rules a traffic light follows?",
+  "topics": [
+   "sci.order-chaos",
+   "math.logic",
+   "math.patterns"
+  ],
+  "words": [
+   "pattern",
+   "order",
+   "logic",
+   "rule"
+  ]
  },
  {
   "id": "pixels",
@@ -684,7 +736,16 @@
     }
    }
   ],
-  "after": "Look very closely at a phone screen through a drop of water. Can you see the tiny squares? A bigger grid makes a sharper picture, and needs more numbers. How many numbers would a grid of 100 by 100 need?"
+  "after": "Look very closely at a phone screen through a drop of water. Can you see the tiny squares? A bigger grid makes a sharper picture, and needs more numbers. How many numbers would a grid of 100 by 100 need?",
+  "topics": [
+   "sci.light",
+   "math.position"
+  ],
+  "words": [
+   "pixel",
+   "screen",
+   "picture"
+  ]
  },
  {
   "id": "binary",
@@ -832,7 +893,15 @@
     }
    }
   ],
-  "after": "What is the biggest number five cards can make? What would the sixth card be, and the seventh? With eight cards, how high can you count?"
+  "after": "What is the biggest number five cards can make? What would the sixth card be, and the seventh? With eight cards, how high can you count?",
+  "topics": [
+   "math.number-sense",
+   "sci.electricity"
+  ],
+  "words": [
+   "number",
+   "count"
+  ]
  },
  {
   "id": "sort",
@@ -969,7 +1038,15 @@
     }
    }
   ],
-  "after": "Try both methods with 16 cards. Does the gap between them grow or shrink? Now think of a library with ten lakh books to sort: why do coders care so much about the method?"
+  "after": "Try both methods with 16 cards. Does the gap between them grow or shrink? Now think of a library with ten lakh books to sort: why do coders care so much about the method?",
+  "topics": [
+   "sci.classification",
+   "math.data"
+  ],
+  "words": [
+   "sort",
+   "group"
+  ]
  },
  {
   "id": "guess",
@@ -1028,7 +1105,15 @@
     "t": "Why seven? Start with 100 numbers and keep halving: 50, 25, 13, 7, 4, 2, 1. Seven halvings bring 100 down to one. Play five games and check."
    }
   ],
-  "after": "How many questions for a number from 1 to 1,000? From 1 to 10 lakh? Work it out by halving. This is how you find a word in a dictionary, too: you open in the middle, never at page one. The catch: it only works when the list is in order. Why?"
+  "after": "How many questions for a number from 1 to 1,000? From 1 to 10 lakh? Work it out by halving. This is how you find a word in a dictionary, too: you open in the middle, never at page one. The catch: it only works when the list is in order. Why?",
+  "topics": [
+   "math.number-sense",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "number",
+   "half"
+  ]
  },
  {
   "id": "parity",
@@ -1133,6 +1218,17 @@
     "t": "Practise until you are quick. Then show the trick, and afterwards show how it is done."
    }
   ],
-  "after": "What happens if two cards are flipped? Can you still tell that something changed? Can you still tell where? The extra cards are called parity bits. Find the long number under the barcode on a book or a packet: its last digit is a check of this kind."
+  "after": "What happens if two cards are flipped? Can you still tell that something changed? Can you still tell where? The extra cards are called parity bits. Find the long number under the barcode on a book or a packet: its last digit is a check of this kind.",
+  "topics": [
+   "sci.order-chaos",
+   "math.logic",
+   "math.patterns"
+  ],
+  "words": [
+   "pattern",
+   "order",
+   "logic",
+   "rule"
+  ]
  }
 ]

@@ -180,6 +180,22 @@ function uwBite() {
   save();
   toast(`${tr.name} is now one of ${S.child || "their"} interests. More like it are on the way.`, 5000);
 }
+// one thing to make by hand, from the Stream: from the streams their interests name (interests.json st) or on their
+// interests' topics, at the child's level or the one below
+function uwMake(day = dayNo) {
+  const maps = intSt().map((x) => ixMap(x.t)),
+    lv = Math.min(5, Math.max(1, S.levels?.sci || 1)),
+    pool = strmItems().filter(
+      (B) =>
+        B.level <= lv &&
+        B.level >= lv - 1 &&
+        maps.some((m) => m.st?.includes(strmOf(B).k) || B.topics.some((t) => m.t.includes(t.split(".")[1]))),
+    ),
+    B = pool[uwSeed(day) % Math.max(1, pool.length)];
+  return B
+    ? `<button class="uw k-project" data-act="strmopen" data-id="${esc(B.id)}"><span class="eyebrow">Make by hand · ${strmOf(B).name}</span><b>${esc(B.name)}</b><span class="sm muted">${esc(B.idea || B.about)}</span><span class="xs muted">${B.steps.length} steps · You need: ${esc(B.need)}</span></button>`
+    : "";
+}
 // one research paper, the closest to their interests; Shuffle moves on to the next
 function uwPaper() {
   const L = rsForYou(),
@@ -274,7 +290,7 @@ const uwIntView = () => {
 };
 const uwIntBar = () =>
   `<button class="uwbar" data-act="uwint"><b>${esc(S.child || "Their")} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
-// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a paper, the plan's extras, something new
+// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a paper, the plan's extras, something new
 function uwWidgets(picks, day = dayNo) {
   const now = day === dayNo;
   return [
@@ -283,6 +299,7 @@ function uwWidgets(picks, day = dayNo) {
     uwPrepCard(day - dayNo),
     now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
+    uwMake(day),
     now && uwPaper(),
     now && wbCard(),
     ...(now ? uwPlan() : []),

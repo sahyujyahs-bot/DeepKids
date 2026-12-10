@@ -39,7 +39,15 @@
     "t": "Send someone a note written by one of the two rules. Tell them only this: the rule has something to do with going backwards."
    }
   ],
-  "after": "Which capital letters look the same in a mirror? Test all 26 of them. Then look at the front of an ambulance. Why is the word written backwards there?"
+  "after": "Which capital letters look the same in a mirror? Test all 26 of them. Then look at the front of an ambulance. Why is the word written backwards there?",
+  "topics": [
+   "sci.light",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "mirror",
+   "reflect"
+  ]
  },
  {
   "id": "firstletter",
@@ -99,7 +107,17 @@
     "t": "Swap. Ask them to hide a word for you, and find it."
    }
   ],
-  "after": "Try hiding the word in the last letters instead. That is much harder to write. For another kind of hiding, write with a white wax crayon or a candle on white paper, then brush watery paint over the page."
+  "after": "Try hiding the word in the last letters instead. That is much harder to write. For another kind of hiding, write with a white wax crayon or a candle on white paper, then brush watery paint over the page.",
+  "topics": [
+   "math.patterns",
+   "sci.order-chaos",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "pattern",
+   "code",
+   "message"
+  ]
  },
  {
   "id": "morsename",
@@ -150,7 +168,15 @@
     }
    }
   ],
-  "after": "Which letters are the mirror image of another letter in Morse, like A and N? Find all the pairs. Thread your name as a bangle, the way Binary bangles does in the Coding stream, and compare: which code needs fewer beads?"
+  "after": "Which letters are the mirror image of another letter in Morse, like A and N? Find all the pairs. Thread your name as a bangle, the way Binary bangles does in the Coding stream, and compare: which code needs fewer beads?",
+  "topics": [
+   "sci.sound",
+   "sci.electricity"
+  ],
+  "words": [
+   "signal",
+   "message"
+  ]
  },
  {
   "id": "shift3",
@@ -191,7 +217,17 @@
     "t": "Now unlock this one: ZHOO GRQH."
    }
   ],
-  "after": "The key here is the number 3. What else could the key be? How many different keys are there in all? Which key would lock nothing at all?"
+  "after": "The key here is the number 3. What else could the key be? How many different keys are there in all? Which key would lock nothing at all?",
+  "topics": [
+   "math.patterns",
+   "sci.order-chaos",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "pattern",
+   "code",
+   "message"
+  ]
  },
  {
   "id": "morsetorch",
@@ -245,7 +281,15 @@
     }
    }
   ],
-  "after": "SOS does not stand for any words. It was chosen because it is easy to send and hard to mistake. Agree on your own signal for \"I am here\" and one for \"come home\". Make them short, and very different from each other."
+  "after": "SOS does not stand for any words. It was chosen because it is easy to send and hard to mistake. Agree on your own signal for \"I am here\" and one for \"come home\". Make them short, and very different from each other.",
+  "topics": [
+   "sci.light",
+   "sci.electricity"
+  ],
+  "words": [
+   "signal",
+   "light travels"
+  ]
  },
  {
   "id": "pigpen",
@@ -300,7 +344,17 @@
     }
    }
   ],
-  "after": "Make the code your own: write the alphabet into the key in a different order, which only you and a friend know. Is your new code harder to break than the old one? Why?"
+  "after": "Make the code your own: write the alphabet into the key in a different order, which only you and a friend know. Is your new code harder to break than the old one? Why?",
+  "topics": [
+   "math.patterns",
+   "sci.order-chaos",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "pattern",
+   "code",
+   "message"
+  ]
  },
  {
   "id": "wheel",
@@ -363,7 +417,17 @@
     }
    }
   ],
-  "after": "A code that can be broken in 25 tries is not safe. What if the small wheel's alphabet were in a jumbled order? How many tries might that take? Is the number bigger than you can count in a day?"
+  "after": "A code that can be broken in 25 tries is not safe. What if the small wheel's alphabet were in a jumbled order? How many tries might that take? Is the number bigger than you can count in a day?",
+  "topics": [
+   "math.patterns",
+   "sci.order-chaos",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "pattern",
+   "code",
+   "message"
+  ]
  },
  {
   "id": "zigzag",
@@ -417,7 +481,17 @@
     "t": "Lock a message with two rows or with three, and tell your friend only the number of rows."
    }
   ],
-  "after": "Do the same letters come out as in the real message? Count the Es before and after. How is this different from Shift by three? Could you use both, one after the other? Would that be harder to break?"
+  "after": "Do the same letters come out as in the real message? Count the Es before and after. How is this different from Shift by three? Could you use both, one after the other? Would that be harder to break?",
+  "topics": [
+   "math.patterns",
+   "sci.order-chaos",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "pattern",
+   "code",
+   "message"
+  ]
  },
  {
   "id": "counting",
@@ -476,7 +550,16 @@
     "t": "Lock a message of your own for someone to crack this way. Make it at least three lines long. Why does a short message not work?"
    }
   ],
-  "after": "Would counting work on a message in Hindi, Tamil or Bangla? Which letters are used most in your own language? Take one page of any book and count. Nobody may ever have counted that page before you."
+  "after": "Would counting work on a message in Hindi, Tamil or Bangla? Which letters are used most in your own language? Take one page of any book and count. Nobody may ever have counted that page before you.",
+  "topics": [
+   "math.data",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "count",
+   "evidence",
+   "data"
+  ]
  },
  {
   "id": "keyword",
@@ -532,6 +615,16 @@
     "t": "Your friend unlocks it with the same key word, reading from the small wheel back to the big one. Send each other a message."
    }
   ],
-  "after": "This code was broken in the end. The key word repeats, and that repeating leaves a pattern. What if the key were as long as the message and never used twice? People have shown that such a code cannot be broken, and it is still used."
+  "after": "This code was broken in the end. The key word repeats, and that repeating leaves a pattern. What if the key were as long as the message and never used twice? People have shown that such a code cannot be broken, and it is still used.",
+  "topics": [
+   "math.patterns",
+   "sci.order-chaos",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "pattern",
+   "code",
+   "message"
+  ]
  }
 ]

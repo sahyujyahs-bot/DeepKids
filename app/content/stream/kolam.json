@@ -257,7 +257,16 @@
     }
    }
   ],
-  "after": "Kolams are traditionally drawn with rice flour. Ants, sparrows and squirrels eat the flour during the day, so the drawing is also a small meal for the beings who live near the door. What other patterns can you find in nine dots?"
+  "after": "Kolams are traditionally drawn with rice flour. Ants, sparrows and squirrels eat the flour during the day, so the drawing is also a small meal for the beings who live near the door. What other patterns can you find in nine dots?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  },
  {
   "id": "mirrorhalf",
@@ -506,7 +515,16 @@
     "t": "Swap. Make the first half harder each time."
    }
   ],
-  "after": "Look for mirror lines around you: a leaf, a face, a door, a moth, a letter of the alphabet. Some things have more than one mirror line. How many does a square have? A circle?"
+  "after": "Look for mirror lines around you: a leaf, a face, a door, a moth, a letter of the alphabet. Some things have more than one mirror line. How many does a square have? A circle?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  },
  {
   "id": "star",
@@ -670,7 +688,16 @@
     "t": "Decorate each point with the same small curl or petal, so that the star looks the same from every side."
    }
   ],
-  "after": "Turn the paper slowly. How many times does the star look exactly the same before you are back at the start? Try a star from eight dots in a ring, joining every third dot. What happens?"
+  "after": "Turn the paper slowly. How many times does the star look exactly the same before you are back at the start? Try a star from eight dots in a ring, joining every third dot. What happens?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  },
  {
   "id": "fourway",
@@ -1251,7 +1278,16 @@
     }
    }
   ],
-  "after": "What if you turn only half as far each time, and draw the part eight times? The Coding stream has an activity called Repeat rangoli about the same idea. Coders call it a loop."
+  "after": "What if you turn only half as far each time, and draw the part eight times? The Coding stream has an activity called Repeat rangoli about the same idea. Coders call it a loop.",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  },
  {
   "id": "around",
@@ -1310,7 +1346,16 @@
     "t": "Try four and five dots in a row. Then trace each one with a finger, slowly, to check that it is one line."
    }
   ],
-  "after": "A long row of dots makes a border. Draw one along the edge of a page or along a doorstep. Does it matter where on the line you start?"
+  "after": "A long row of dots makes a border. Draw one along the edge of a page or along a doorstep. Does it matter where on the line you start?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  },
  {
   "id": "diamond5",
@@ -1367,7 +1412,16 @@
     "t": "Draw it three times. By the third time your hand will know the way without your eyes."
    }
   ],
-  "after": "Add one more dot at the end of each arm, making nine dots in a bigger plus. Draw the line. Is it still one line?"
+  "after": "Add one more dot at the end of each arm, making nine dots in a bigger plus. Draw the line. Is it still one line?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  },
  {
   "id": "onetwo",
@@ -1460,7 +1514,16 @@
     }
    }
   ],
-  "after": "Many families prize a kolam made of one unbroken line. Why might that be? Can you think of a way to change the two-loop kolam a little so that the loops join into one?"
+  "after": "Many families prize a kolam made of one unbroken line. Why might that be? Can you think of a way to change the two-loop kolam a little so that the loops join into one?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  },
  {
   "id": "bigdiamond",
@@ -1517,7 +1580,16 @@
     "t": "Draw it again, larger. On the floor, drop the flour or chalk line in long smooth strokes and move your feet, not only your hand."
    }
   ],
-  "after": "Leave out the top and bottom dots, so the rows are 3, 5, 3. How many loops now? Guess first, then draw and count."
+  "after": "Leave out the top and bottom dots, so the rows are 3, 5, 3. How many loops now? Guess first, then draw and count.",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  },
  {
   "id": "predict",
@@ -1610,7 +1682,14 @@
     }
    }
   ],
-  "after": "Does the rule still work when the dots are not in a rectangle? Test it on the diamonds from the earlier levels. Nobody has a rule as simple as this one for every shape of dots, so here you are exploring with the mathematicians."
+  "after": "Does the rule still work when the dots are not in a rectangle? Test it on the diamonds from the earlier levels. Nobody has a rule as simple as this one for every shape of dots, so here you are exploring with the mathematicians.",
+  "topics": [
+   "math.patterns",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "pattern"
+  ]
  },
  {
   "id": "ownkolam",
@@ -1697,6 +1776,15 @@
     }
    }
   ],
-  "after": "A kolam is swept away and drawn again every day. Nobody keeps one. What does it feel like to make something beautiful that is not meant to last?"
+  "after": "A kolam is swept away and drawn again every day. Nobody keeps one. What does it feel like to make something beautiful that is not meant to last?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d",
+   "math.patterns"
+  ],
+  "words": [
+   "symmetry",
+   "pattern"
+  ]
  }
 ]

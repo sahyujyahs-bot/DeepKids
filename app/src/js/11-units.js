@@ -1722,6 +1722,7 @@ function fxUnitLinks(u) {
     same = all.filter((id) => line(id) === line(u.id) && id !== u.id).sort((a, b) => lv(a) - lv(b)),
     near = all.filter((id) => id.split(".")[1] === topic && line(id) !== line(u.id) && lv(id) === lv(u.id)).slice(0, 6),
     seen = new Set([u.id]),
+    make = strmFor(u.id),
     row = (id, tag) =>
       `<button class="menurow" data-fx="goto" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">${tag} · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${lv(id)}${rank[fxUnitSt("unit|" + id)] >= 2 ? " · ✓ done" : ""}</span></span></button>`,
     sec = (h, ids, tag) => {
@@ -1734,7 +1735,10 @@ function fxUnitLinks(u) {
   return (
     sec("Before this", [...(L.pre || []), ...same.filter((id) => lv(id) < lv(u.id))], "Builds on") +
     sec("Going further", [...(L.deep || []), ...same.filter((id) => lv(id) > lv(u.id))], "Goes deeper") +
-    sec("Connects to", [...(L.wide || []), ...near], "Connected")
+    sec("Connects to", [...(L.wide || []), ...near], "Connected") +
+    (make.length
+      ? `<section class="fxgroup"><h2>Make it with your hands</h2><div class="col">${make.map((B) => `<button class="menurow" data-fx="make" data-id="${esc(B.id)}"><span><b>${esc(B.name)}</b><br><span class="xs muted">${strmOf(B).name} in the Stream · Level ${B.level} · ${B.steps.length} steps</span></span></button>`).join("")}</div></section>`
+      : "")
   );
 }
 // the same unit in an earlier class: what this one builds on
@@ -1759,6 +1763,11 @@ function fxClick(e) {
     return fxDraw(-1, "");
   }
   if (a === "goto") return fxOpen(b.dataset.u, false, u.id);
+  // a thing to make that goes with the unit: the unit closes and the Stream opens on it
+  if (a === "make") {
+    fxClose();
+    return strmGo(b.dataset.id);
+  }
   if (a === "backunit") return fxOpen(b.dataset.u);
   if (a === "unitdone") {
     const D = (F.done[u.id] = F.done[u.id] || {});

@@ -101,7 +101,15 @@
     }
    }
   ],
-  "after": "Does your cat cover more paper than your boat? How do you know? Use the two small triangles to make the square, then the middle triangle, then the slanted shape. What does that tell you about their sizes? Trace only the outline of a picture and give it to someone else to solve."
+  "after": "Does your cat cover more paper than your boat? How do you know? Use the two small triangles to make the square, then the middle triangle, then the slanted shape. What does that tell you about their sizes? Trace only the outline of a picture and give it to someone else to solve.",
+  "topics": [
+   "math.shapes-2d",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "shape",
+   "area"
+  ]
  },
  {
   "id": "tiling",
@@ -200,7 +208,16 @@
     "t": "Choose the tiling you like best and colour it so that no two touching tiles have the same colour. How few colours can you manage with?"
    }
   ],
-  "after": "Go on a tile hunt: floors, walls, jaali screens, a honeycomb, a pineapple, a tortoise's shell. Which shapes do you find? Why do you think bees build six-sided cells and not round ones?"
+  "after": "Go on a tile hunt: floors, walls, jaali screens, a honeycomb, a pineapple, a tortoise's shell. Which shapes do you find? Why do you think bees build six-sided cells and not round ones?",
+  "topics": [
+   "math.shapes-2d",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "tile",
+   "shape",
+   "pattern"
+  ]
  },
  {
   "id": "folding",
@@ -254,7 +271,15 @@
     }
    }
   ],
-  "after": "If you could fold a sheet 42 times, the pile would reach the Moon. Check a part of that claim: ten folds make about a thousand layers, twenty make about a million. An old Indian story tells of a king asked for one grain of rice on the first square of a chessboard, two on the second, four on the third. Why could the king not pay?"
+  "after": "If you could fold a sheet 42 times, the pile would reach the Moon. Check a part of that claim: ten folds make about a thousand layers, twenty make about a million. An old Indian story tells of a king asked for one grain of rice on the first square of a chessboard, two on the second, four on the third. Why could the king not pay?",
+  "topics": [
+   "math.addition-subtraction",
+   "math.patterns",
+   "math.number-sense"
+  ],
+  "words": [
+   "doubl"
+  ]
  },
  {
   "id": "magicsquare",
@@ -316,7 +341,16 @@
     "t": "Turn your square a quarter turn, or flip it in a mirror. Is it still magic? How many different-looking squares can you get this way?"
    }
   ],
-  "after": "Why must the middle number be 5? Why is the total 15? Hint: add all the numbers from 1 to 9 and share the answer among three rows. Add 10 to every number in your square: is it still magic? Now the Khajuraho challenge: numbers 1 to 16 in a square of four by four, where every line adds to 34."
+  "after": "Why must the middle number be 5? Why is the total 15? Hint: add all the numbers from 1 to 9 and share the answer among three rows. Add 10 to every number in your square: is it still magic? Now the Khajuraho challenge: numbers 1 to 16 in a square of four by four, where every line adds to 34.",
+  "topics": [
+   "math.addition-subtraction",
+   "math.patterns",
+   "math.logic"
+  ],
+  "words": [
+   "add",
+   "sum"
+  ]
  },
  {
   "id": "pistring",
@@ -437,7 +471,15 @@
     "t": "Your answers will be near 3.1 or 3.2. This number is called pi. Why are your answers not all exactly the same?"
    }
   ],
-  "after": "No fraction and no decimal ever gives pi exactly: the digits go on for ever with no repeating pattern. Madhava of Sangamagrama, in Kerala around 1400, found a way to work out as many digits as anyone wants, by adding and subtracting an endless list of fractions. If a cycle wheel is 70 cm across, how far does the cycle go in one turn of the wheel?"
+  "after": "No fraction and no decimal ever gives pi exactly: the digits go on for ever with no repeating pattern. Madhava of Sangamagrama, in Kerala around 1400, found a way to work out as many digits as anyone wants, by adding and subtracting an endless list of fractions. If a cycle wheel is 70 cm across, how far does the cycle go in one turn of the wheel?",
+  "topics": [
+   "math.length",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "circle",
+   "measur"
+  ]
  },
  {
   "id": "flexagon",
@@ -530,7 +572,14 @@
     }
    }
   ],
-  "after": "Keep flexing. In what order do the three colours come round? Does the order ever change? Draw a small picture on one face and flex: what happens to the picture? A longer strip, of nineteen triangles, folds into a flexagon with six faces. Why might a mathematician care about a paper toy?"
+  "after": "Keep flexing. In what order do the three colours come round? Does the order ever change? Draw a small picture on one face and flex: what happens to the picture? A longer strip, of nineteen triangles, folds into a flexagon with six faces. Why might a mathematician care about a paper toy?",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "symmetry"
+  ]
  },
  {
   "id": "ropesquare",
@@ -657,7 +706,16 @@
     }
    }
   ],
-  "after": "Does the rule hold for a triangle with no square corner? Draw one and test. Try short sides 5 and 12. A mason today still checks a corner by measuring 3 feet, 4 feet and 5 feet. Why is one rule known by one person's name when many peoples found it? Who decides whose name goes on an idea?"
+  "after": "Does the rule hold for a triangle with no square corner? Draw one and test. Try short sides 5 and 12. A mason today still checks a corner by measuring 3 feet, 4 feet and 5 feet. Why is one rule known by one person's name when many peoples found it? Who decides whose name goes on an idea?",
+  "topics": [
+   "math.shapes-2d",
+   "math.length"
+  ],
+  "words": [
+   "triangle",
+   "square",
+   "angle"
+  ]
  },
  {
   "id": "rhythm",
@@ -729,7 +787,15 @@
     }
    }
   ],
-  "after": "How many rhythms fill 8 counts? Count the spirals on a pine cone, a pineapple or the seed head of a sunflower, going one way and then the other. Which numbers do you get? Not every flower follows the pattern: count the petals on ten different flowers and see how many do."
+  "after": "How many rhythms fill 8 counts? Count the spirals on a pine cone, a pineapple or the seed head of a sunflower, going one way and then the other. Which numbers do you get? Not every flower follows the pattern: count the petals on ten different flowers and see how many do.",
+  "topics": [
+   "math.patterns",
+   "sci.sound"
+  ],
+  "words": [
+   "pattern",
+   "rhythm"
+  ]
  },
  {
   "id": "solids",
@@ -829,7 +895,14 @@
     }
    }
   ],
-  "after": "Only five solids can be made where every face is the same shape with equal sides and every corner looks the same. You built three. The other two have 12 five-sided faces and 20 triangle faces. Can you build the 20-triangle one? Why are towers, cranes and bridges made of triangles, when rooms are made of squares?"
+  "after": "Only five solids can be made where every face is the same shape with equal sides and every corner looks the same. You built three. The other two have 12 five-sided faces and 20 triangle faces. Can you build the 20-triangle one? Why are towers, cranes and bridges made of triangles, when rooms are made of squares?",
+  "topics": [
+   "math.shapes-3d",
+   "sci.forces"
+  ],
+  "words": [
+   "solid"
+  ]
  },
  {
   "id": "onestroke",
@@ -954,6 +1027,15 @@
     "t": "Think about why. Each time your pencil passes through a corner, it uses two lines: one in, one out. What must be true of a corner where you start or stop?"
    }
   ],
-  "after": "Euler's puzzle was about a town with seven bridges joining four pieces of land: could a person cross each bridge once? Three pieces of land had 3 bridges and one had 5. What is the answer? Draw a kolam made of one closed line and count the lines at each crossing. Plan a walk around your neighbourhood that uses every lane once."
+  "after": "Euler's puzzle was about a town with seven bridges joining four pieces of land: could a person cross each bridge once? Three pieces of land had 3 bridges and one had 5. What is the answer? Draw a kolam made of one closed line and count the lines at each crossing. Plan a walk around your neighbourhood that uses every lane once.",
+  "topics": [
+   "math.logic",
+   "sci.order-chaos",
+   "sci.patterns-symmetry"
+  ],
+  "words": [
+   "path",
+   "network"
+  ]
  }
 ]

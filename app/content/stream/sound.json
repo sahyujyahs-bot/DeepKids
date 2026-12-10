@@ -126,7 +126,14 @@
     "t": "Bang the plate again and then pinch its edge with your fingers. What happens to the sound when the shaking stops?"
    }
   ],
-  "after": "Nothing touched the rice, and yet it jumped. What carried the shaking from the plate to the drum skin? Touch a speaker while music plays, a purring cat, a ringing temple bell. Many deaf dancers and musicians follow music by feeling the vibrations through the floor. How do you think that feels?"
+  "after": "Nothing touched the rice, and yet it jumped. What carried the shaking from the plate to the drum skin? Touch a speaker while music plays, a purring cat, a ringing temple bell. Many deaf dancers and musicians follow music by feeling the vibrations through the floor. How do you think that feels?",
+  "topics": [
+   "sci.sound"
+  ],
+  "words": [
+   "sound",
+   "vibrat"
+  ]
  },
  {
   "id": "stringphone",
@@ -233,7 +240,14 @@
     }
    }
   ],
-  "after": "Follow the sound's journey: voice, air in the cup, bottom of the cup, string, bottom of the other cup, air, ear. What is shaking at each step? Does the phone work around a corner? Does wool work as well as cotton string? Can three people share one line?"
+  "after": "Follow the sound's journey: voice, air in the cup, bottom of the cup, string, bottom of the other cup, air, ear. What is shaking at each step? Does the phone work around a corner? Does wool work as well as cotton string? Can three people share one line?",
+  "topics": [
+   "sci.sound"
+  ],
+  "words": [
+   "sound",
+   "vibrat"
+  ]
  },
  {
   "id": "strawpipes",
@@ -362,7 +376,15 @@
     "t": "Play up and down the row. Find a tune you know by trying. Trim a straw a little if its note sounds wrong to you: you can cut more off, but never put it back."
    }
   ],
-  "after": "What is vibrating inside the straw? There is nothing in it but air. Why does a shorter tube give a higher note? Look at a bansuri: where is the long tube, and how does covering the holes change its length? Blow across bottles holding different amounts of water and put them in order."
+  "after": "What is vibrating inside the straw? There is nothing in it but air. Why does a shorter tube give a higher note? Look at a bansuri: where is the long tube, and how does covering the holes change its length? Blow across bottles holding different amounts of water and put them in order.",
+  "topics": [
+   "sci.sound"
+  ],
+  "words": [
+   "pitch",
+   "high",
+   "low"
+  ]
  },
  {
   "id": "bandbox",
@@ -478,7 +500,14 @@
     "t": "Tune your box by ear: tighten and loosen until the bands give notes that sound good going up in steps. Play a rhythm, then a tune."
    }
   ],
-  "after": "Watch a plucked band closely: can you see it shake? Which shakes faster, a high note or a low one? Watch someone play a sitar, a guitar or a violin: when do they use each of the three rules? Why does the box matter? Pluck a band stretched between your fingers and compare."
+  "after": "Watch a plucked band closely: can you see it shake? Which shakes faster, a high note or a low one? Watch someone play a sitar, a guitar or a violin: when do they use each of the three rules? Why does the box matter? Pluck a band stretched between your fingers and compare.",
+  "topics": [
+   "sci.sound"
+  ],
+  "words": [
+   "pitch",
+   "string"
+  ]
  },
  {
   "id": "jaltarang",
@@ -643,7 +672,14 @@
     "t": "The answers are opposite. Think about what is vibrating each time: the glass and water when you tap, the air above the water when you blow."
    }
   ],
-  "after": "More water makes the glass heavier, and heavy things vibrate slowly: a low note. More water leaves less air in the bottle, and a short column of air vibrates fast: a high note. Which other instruments are tapped, and which are blown? Does salt water or oil give a different note from plain water? Test it."
+  "after": "More water makes the glass heavier, and heavy things vibrate slowly: a low note. More water leaves less air in the bottle, and a short column of air vibrates fast: a high note. Which other instruments are tapped, and which are blown? Does salt water or oil give a different note from plain water? Test it.",
+  "topics": [
+   "sci.sound"
+  ],
+  "words": [
+   "pitch",
+   "music"
+  ]
  },
  {
   "id": "spoongong",
@@ -749,7 +785,14 @@
     "t": "Change the spoon for a fork, a big ladle, a metal hanger. Which sounds deepest? Try wool or a rubber band in place of the string."
    }
   ],
-  "after": "The spoon made the same vibration both times. Why did so little reach you through the air? Put your ear flat on a table and ask someone to scratch the far end. People once put an ear to the ground or to a railway line to hear what was coming: never do this on a railway. Elephants send rumbles through the ground and feel them with their feet. What might that be useful for?"
+  "after": "The spoon made the same vibration both times. Why did so little reach you through the air? Put your ear flat on a table and ask someone to scratch the far end. People once put an ear to the ground or to a railway line to hear what was coming: never do this on a railway. Elephants send rumbles through the ground and feel them with their feet. What might that be useful for?",
+  "topics": [
+   "sci.sound"
+  ],
+  "words": [
+   "travel",
+   "solid"
+  ]
  },
  {
   "id": "strawreed",
@@ -864,7 +907,15 @@
     }
    }
   ],
-  "after": "Feel the reed buzz against your lips: that is the vibration, hundreds of times a second. Why does a shorter tube give a higher note? Slide a wider straw over the first to make a trombone you can lengthen. Bismillah Khan played the shehnai, once kept for weddings and temples, on the world's concert stages. Listen to a recording and hear the reed."
+  "after": "Feel the reed buzz against your lips: that is the vibration, hundreds of times a second. Why does a shorter tube give a higher note? Slide a wider straw over the first to make a trombone you can lengthen. Bismillah Khan played the shehnai, once kept for weddings and temples, on the world's concert stages. Listen to a recording and hear the reed.",
+  "topics": [
+   "sci.sound"
+  ],
+  "words": [
+   "pitch",
+   "music",
+   "instrument"
+  ]
  },
  {
   "id": "tala",
@@ -976,7 +1027,16 @@
     }
    }
   ],
-  "after": "Beat 1 has a name of its own, sam, and musicians and listeners enjoy arriving on it together. Rupak has 7 beats, grouped 3, 2, 2: can you keep it? Listen to a tabla or mridangam solo and try to find beat 1. Tighten or wet your drum skin: what happens to its note?"
+  "after": "Beat 1 has a name of its own, sam, and musicians and listeners enjoy arriving on it together. Rupak has 7 beats, grouped 3, 2, 2: can you keep it? Listen to a tabla or mridangam solo and try to find beat 1. Tighten or wet your drum skin: what happens to its note?",
+  "topics": [
+   "sci.sound",
+   "math.patterns"
+  ],
+  "words": [
+   "rhythm",
+   "music",
+   "pattern"
+  ]
  },
  {
   "id": "tune",
@@ -1041,7 +1101,15 @@
     "t": "Play for a listener. Ask what was hard to hear or play, and improve one thing: a firmer stand, a better striker, a sixth note."
    }
   ],
-  "after": "Look at your measurements. Is there a pattern in the lengths as the notes climb? Find the tube or string that sounds the same note as your sa but higher: how does its length compare? Different musical traditions divide that gap into different steps, and none is the correct one. Listen to the same tune on two instruments: how do you tell them apart when the notes are the same?"
+  "after": "Look at your measurements. Is there a pattern in the lengths as the notes climb? Find the tube or string that sounds the same note as your sa but higher: how does its length compare? Different musical traditions divide that gap into different steps, and none is the correct one. Listen to the same tune on two instruments: how do you tell them apart when the notes are the same?",
+  "topics": [
+   "sci.sound"
+  ],
+  "words": [
+   "music",
+   "instrument",
+   "pitch"
+  ]
  },
  {
   "id": "quietbox",
@@ -1171,6 +1239,16 @@
     "t": "Combine the two best materials in layers. Is the result better than either alone?"
    }
   ],
-  "after": "Why is judging by ear a weak way to measure? How could you make the test fairer: a second listener who does not know which lining is inside? Why are cinema walls covered in cloth, and why does an empty room echo? Where is the loudest place in your day? What could be changed there, and who would you need to persuade?"
+  "after": "Why is judging by ear a weak way to measure? How could you make the test fairer: a second listener who does not know which lining is inside? Why are cinema walls covered in cloth, and why does an empty room echo? Where is the loudest place in your day? What could be changed there, and who would you need to persuade?",
+  "topics": [
+   "sci.sound",
+   "sci.how-we-know",
+   "sci.materials"
+  ],
+  "words": [
+   "noise",
+   "absorb",
+   "fair test"
+  ]
  }
 ]

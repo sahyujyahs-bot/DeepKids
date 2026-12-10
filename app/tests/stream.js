@@ -189,6 +189,48 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
   await p.click('#nav [data-tab="stream"]');
   await p.waitForTimeout(150);
   check("coming back to the Stream tab shows the list", !!(await p.$('[data-act="strmlvl"]')));
+  // streams and units point at each other: a thing to make names the units behind it, and those units name it back
+  const lone = await p.evaluate(() =>
+    strmItems()
+      .filter((B) => !strmUnits(B).length)
+      .map((B) => B.id),
+  );
+  check("every thing to make has a unit behind it" + (lone.length ? ": not " + lone.join(", ") : ""), !lone.length);
+  await p.evaluate(() => strmGo("pinhole"));
+  await p.waitForTimeout(200);
+  const idea = await p.$$eval('#main [data-act="fxopen"]', (L) => L.map((x) => x.dataset.u));
+  check("the pinhole camera names two units on light (" + idea.join(", ") + ")", idea.length === 2);
+  await p.click('#main [data-act="fxopen"]');
+  await p.waitForTimeout(600);
+  check("tapping one opens that unit", await p.evaluate(() => document.getElementById("fxDlg").open));
+  const made = await p.$$eval('#fxDlg [data-fx="make"]', (L) => L.map((x) => x.dataset.id));
+  check("the unit lists things to make with your hands (" + made.join(", ") + ")", made.length > 0);
+  if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-unitlink.png` });
+  await p.evaluate(() => document.querySelector('#fxDlg [data-fx="make"]').click());
+  await p.waitForTimeout(400);
+  check(
+    "tapping one closes the unit and opens it in the Stream",
+    await p.evaluate(
+      (id) =>
+        !document.getElementById("fxDlg").open &&
+        tab === "stream" &&
+        document.querySelector("#main h1").textContent === strmItems().find((B) => B.id === id).name,
+      made[0],
+    ),
+  );
+  if (SHOTS) await p.screenshot({ path: `${SHOTS}/stream-idea.png`, fullPage: true });
+  // every interest offered at the start leads somewhere: units, or a stream
+  const empty = await p.evaluate(() =>
+    Object.keys(DATA.interests).filter((n) => !ixUnits(n).length && !(DATA.interests[n].st || []).length),
+  );
+  console.log("interests with no unit and no stream yet: " + (empty.join(", ") || "none"));
+  check(
+    "an Unschooling child who likes origami gets a thing to make on the board",
+    await p.evaluate(() => {
+      addInterest("Origami");
+      return /Make by hand/.test(uwMake());
+    }),
+  );
   check("no errors on the page" + (errs.length ? ": " + errs.join(" | ") : ""), !errs.length);
   console.log(bad ? "stream: " + bad + " FAILED" : "stream: all ok");
   await b.close();

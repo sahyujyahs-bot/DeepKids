@@ -104,7 +104,16 @@
     "t": "Look at your marks. Which way is the place moving along the skyline? How far has it gone?"
    }
   ],
-  "after": "Keep going for a whole year if you can. When does the place stop and turn back? Those turning days have names in every culture: Makar Sankranti, Pongal and Lohri are all tied to the Sun's turn northward, though the true turning day now comes about three weeks earlier, near 21 December. Does the length of the day change as the place moves?"
+  "after": "Keep going for a whole year if you can. When does the place stop and turn back? Those turning days have names in every culture: Makar Sankranti, Pongal and Lohri are all tied to the Sun's turn northward, though the true turning day now comes about three weeks earlier, near 21 December. Does the length of the day change as the place moves?",
+  "topics": [
+   "sci.day-night-seasons",
+   "sci.sky"
+  ],
+  "words": [
+   "sun",
+   "season",
+   "sunrise"
+  ]
  },
  {
   "id": "firstlights",
@@ -192,7 +201,15 @@
     }
    }
   ],
-  "after": "Where were the stars at noon? Do the same count from the middle of a town and from a dark village or field. Why is the number so different? City lights that hide the stars also confuse migrating birds, moths and newly hatched sea turtles. What could a town do about that?"
+  "after": "Where were the stars at noon? Do the same count from the middle of a town and from a dark village or field. Why is the number so different? City lights that hide the stars also confuse migrating birds, moths and newly hatched sea turtles. What could a town do about that?",
+  "topics": [
+   "sci.sky",
+   "sci.day-night-seasons"
+  ],
+  "words": [
+   "sky",
+   "star"
+  ]
  },
  {
   "id": "moonball",
@@ -324,7 +341,15 @@
     "t": "Do it again and look at the ball itself each time, from the side. How much of the ball is lit at each stop?"
    }
   ],
-  "after": "The ball was always half lit. What changed was where you stood. Tonight, find the real Moon and the place where the Sun set: can you see that the bright side of the Moon faces the Sun? When the Moon is a thin curve, look for the faint glow on its dark part: that is sunlight bounced off the Earth. If you kept a moon diary in Nature journal, look at it again with the ball in your hand."
+  "after": "The ball was always half lit. What changed was where you stood. Tonight, find the real Moon and the place where the Sun set: can you see that the bright side of the Moon faces the Sun? When the Moon is a thin curve, look for the faint glow on its dark part: that is sunlight bounced off the Earth. If you kept a moon diary in Nature journal, look at it again with the ball in your hand.",
+  "topics": [
+   "sci.sky",
+   "sci.day-night-seasons"
+  ],
+  "words": [
+   "moon",
+   "phase"
+  ]
  },
  {
   "id": "findnorth",
@@ -439,7 +464,15 @@
     "t": "Look again two hours later. The seven stars have swung around. Dhruva has stayed where it was."
    }
   ],
-  "after": "In the south of India, Dhruva sits very low, near the skyline, and may hide in haze: the farther north you live, the higher it stands. Why might that be? Dhruva is not the brightest star in the sky. Why do you think so many people believe that it is? Draw the Saptarishi at 8 o'clock and at 10 o'clock and compare."
+  "after": "In the south of India, Dhruva sits very low, near the skyline, and may hide in haze: the farther north you live, the higher it stands. Why might that be? Dhruva is not the brightest star in the sky. Why do you think so many people believe that it is? Draw the Saptarishi at 8 o'clock and at 10 o'clock and compare.",
+  "topics": [
+   "sci.sky",
+   "sci.day-night-seasons"
+  ],
+  "words": [
+   "sky",
+   "star"
+  ]
  },
  {
   "id": "starcards",
@@ -556,7 +589,15 @@
     }
    }
   ],
-  "after": "Make up a pattern of your own from the stars you can see, name it and tell its story. The stars of one pattern are not really close together: some are many times farther away than others. How might the same pattern look from another star? Ask older people what names and stories they know for stars."
+  "after": "Make up a pattern of your own from the stars you can see, name it and tell its story. The stars of one pattern are not really close together: some are many times farther away than others. How might the same pattern look from another star? Ask older people what names and stories they know for stars.",
+  "topics": [
+   "sci.sky",
+   "sci.day-night-seasons"
+  ],
+  "words": [
+   "sky",
+   "star"
+  ]
  },
  {
   "id": "solarwalk",
@@ -612,7 +653,16 @@
     "t": "If you have room, go on to Uranus at 96 steps and Neptune at 150. If not, work out where they would be: which shop, which gate, which tree?"
    }
   ],
-  "after": "Light takes about 8 minutes to go from the lemon to the grain of sand, and about 4 hours to reach Neptune. At this scale the nearest other stars are about 1,300 kilometres away. Where would that be from your home? Why do you think books draw the planets so close together? Is that a simplification that helps, or one that misleads?"
+  "after": "Light takes about 8 minutes to go from the lemon to the grain of sand, and about 4 hours to reach Neptune. At this scale the nearest other stars are about 1,300 kilometres away. Where would that be from your home? Why do you think books draw the planets so close together? Is that a simplification that helps, or one that misleads?",
+  "topics": [
+   "sci.sky",
+   "sci.story-of-universe",
+   "sci.space-time"
+  ],
+  "words": [
+   "solar system",
+   "planet"
+  ]
  },
  {
   "id": "handsky",
@@ -723,7 +773,16 @@
     }
    }
   ],
-  "after": "The Moon is only half a degree wide. Did it look bigger than that to you? Measure it when it is rising, huge and low, and again when it is high. What do your fingers say? Sailors crossing the Arabian Sea kept Dhruva at a fixed height, measured with a knotted string and a small board, to hold their course. Why would that work?"
+  "after": "The Moon is only half a degree wide. Did it look bigger than that to you? Measure it when it is rising, huge and low, and again when it is high. What do your fingers say? Sailors crossing the Arabian Sea kept Dhruva at a fixed height, measured with a knotted string and a small board, to hold their course. Why would that work?",
+  "topics": [
+   "sci.sky",
+   "math.position"
+  ],
+  "words": [
+   "angle",
+   "star",
+   "measur"
+  ]
  },
  {
   "id": "eclipse",
@@ -837,7 +896,15 @@
     "t": "Now the puzzle. The Moon goes around the Earth every month. Why is there not an eclipse every month? Tilt the Moon's path a little, so that it passes above or below the line most times."
    }
   ],
-  "after": "In which eclipse does the shadow cover a small spot, and in which can half the world watch? Find out when the next eclipse can be seen from where you live. A lunar eclipse is safe to watch with bare eyes. A solar eclipse never is: use a pinhole camera from Shadow and light, or watch the spots of light under a leafy tree turn into crescents."
+  "after": "In which eclipse does the shadow cover a small spot, and in which can half the world watch? Find out when the next eclipse can be seen from where you live. A lunar eclipse is safe to watch with bare eyes. A solar eclipse never is: use a pinhole camera from Shadow and light, or watch the spots of light under a leafy tree turn into crescents.",
+  "topics": [
+   "sci.sky",
+   "sci.light"
+  ],
+  "words": [
+   "eclipse",
+   "shadow"
+  ]
  },
  {
   "id": "nakshatra",
@@ -952,7 +1019,14 @@
     "t": "With a chart or an app, find the name of the bright star or group nearest the Moon on each of your nights. These are its nakshatras for those nights."
    }
   ],
-  "after": "The Moon returns to the same stars in about 27 days, but from one full moon to the next takes about 29 and a half. Why the difference? Think about what the Earth has been doing all that month. Many Indian months are named after the nakshatra where the Moon is full: Chaitra for Chitra, Kartika for Krittika. Chinese and Arab sky watchers made their own lists of lunar stations. What does it mean that so many peoples did the same?"
+  "after": "The Moon returns to the same stars in about 27 days, but from one full moon to the next takes about 29 and a half. Why the difference? Think about what the Earth has been doing all that month. Many Indian months are named after the nakshatra where the Moon is full: Chaitra for Chitra, Kartika for Krittika. Chinese and Arab sky watchers made their own lists of lunar stations. What does it mean that so many peoples did the same?",
+  "topics": [
+   "sci.sky"
+  ],
+  "words": [
+   "moon",
+   "star"
+  ]
  },
  {
   "id": "quadrant",
@@ -1087,6 +1161,16 @@
     }
    }
   ],
-  "after": "Your readings will differ by a degree or two each time. Why? How would making the instrument bigger help? That is the reason Jai Singh built in stone. A friend in another town measures Dhruva on the same night: what can the two of you work out from the difference? Around 240 BCE Eratosthenes used a difference like that, with shadows, to measure the size of the whole Earth."
+  "after": "Your readings will differ by a degree or two each time. Why? How would making the instrument bigger help? That is the reason Jai Singh built in stone. A friend in another town measures Dhruva on the same night: what can the two of you work out from the difference? Around 240 BCE Eratosthenes used a difference like that, with shadows, to measure the size of the whole Earth.",
+  "topics": [
+   "sci.sky",
+   "sci.planet-earth",
+   "sci.how-we-know"
+  ],
+  "words": [
+   "latitude",
+   "measur",
+   "star"
+  ]
  }
 ]

@@ -152,7 +152,16 @@
     "t": "Put the whole pen back together and write one sentence with it: what can the whole pen do that no part can do alone?"
    }
   ],
-  "after": "Find the parts of something larger: a bicycle, a kitchen, a cricket team. Then a living whole: a banyan tree cannot make seeds without one tiny kind of wasp who lives inside the figs, and the wasp cannot live without the tree. Who is a part of whom?"
+  "after": "Find the parts of something larger: a bicycle, a kitchen, a cricket team. Then a living whole: a banyan tree cannot make seeds without one tiny kind of wasp who lives inside the figs, and the wasp cannot live without the tree. Who is a part of whom?",
+  "topics": [
+   "sci.body",
+   "sci.making-things",
+   "sci.what-is-life"
+  ],
+  "words": [
+   "parts",
+   "system"
+  ]
  },
  {
   "id": "chain",
@@ -338,7 +347,15 @@
     "t": "Play again with a happy start: a new well, a rainy week, a library opening on your street."
    }
   ],
-  "after": "Look at the end of your longest chain. Would anyone have guessed it from the first box? Who is touched by your chain besides people: which animals, plants, rivers?"
+  "after": "Look at the end of your longest chain. Would anyone have guessed it from the first box? Who is touched by your chain besides people: which animals, plants, rivers?",
+  "topics": [
+   "sci.ecology",
+   "sci.changes"
+  ],
+  "words": [
+   "chain",
+   "cause"
+  ]
  },
  {
   "id": "stringweb",
@@ -548,7 +565,18 @@
     "t": "Imagine one being disappears: that person lets go of the string. What happens to the web? Who is in trouble first? Who is in trouble later?"
    }
   ],
-  "after": "There is no top and no bottom in the web, and no being who is only useful or only a pest. Make a web for another place: a banyan tree, a paddy field, a tide pool, the soil under your feet. Where do you stand in a web?"
+  "after": "There is no top and no bottom in the web, and no being who is only useful or only a pest. Make a web for another place: a banyan tree, a paddy field, a tide pool, the soil under your feet. Where do you stand in a web?",
+  "topics": [
+   "sci.ecology",
+   "sci.environment",
+   "sci.order-chaos"
+  ],
+  "words": [
+   "web",
+   "system",
+   "connect",
+   "cycle"
+  ]
  },
  {
   "id": "journey",
@@ -733,7 +761,17 @@
     "t": "Look at the whole journey. Which path makes a circle, coming back to a field? Which path is a line that just stops?"
    }
   ],
-  "after": "Follow a glass of tap water in the same way: back to the cloud, and forward down the drain. Then follow a plastic wrapper. Which of the three journeys can go round and round? Which cannot?"
+  "after": "Follow a glass of tap water in the same way: back to the cloud, and forward down the drain. Then follow a plastic wrapper. Which of the three journeys can go round and round? Which cannot?",
+  "topics": [
+   "sci.waste",
+   "sci.food",
+   "sci.water"
+  ],
+  "words": [
+   "where",
+   "journey",
+   "waste"
+  ]
  },
  {
   "id": "loops",
@@ -891,7 +929,18 @@
     }
    }
   ],
-  "after": "Nothing in the world grows for ever. Every growing loop meets a settling loop somewhere. What stops the secret from spreading? What stops a herd of deer from growing without end?"
+  "after": "Nothing in the world grows for ever. Every growing loop meets a settling loop somewhere. What stops the secret from spreading? What stops a herd of deer from growing without end?",
+  "topics": [
+   "sci.ecology",
+   "sci.environment",
+   "sci.order-chaos"
+  ],
+  "words": [
+   "web",
+   "system",
+   "connect",
+   "cycle"
+  ]
  },
  {
   "id": "bottleneck",
@@ -1022,7 +1071,15 @@
     "t": "The narrow place is called a bottleneck, after the neck of a bottle, which decides how fast the water pours."
    }
   ],
-  "after": "Find the bottleneck in your morning: is it the bathroom, the breakfast, or finding your shoes? Find one on your street. What happens just before a bottleneck? What happens just after?"
+  "after": "Find the bottleneck in your morning: is it the bathroom, the breakfast, or finding your shoes? Find one on your street. What happens just before a bottleneck? What happens just after?",
+  "topics": [
+   "sci.community",
+   "sci.order-chaos"
+  ],
+  "words": [
+   "traffic",
+   "flow"
+  ]
  },
  {
   "id": "bucket",
@@ -1180,7 +1237,15 @@
     }
    }
   ],
-  "after": "Many things are buckets: the people in a shop, the money in a piggy bank, the rubbish in a lane, the trees in a forest. For each, what flows in and what flows out? In Tamil Nadu, people long ago built chains of tanks called eri, where the overflow of one tank fills the next. Draw two buckets joined like that."
+  "after": "Many things are buckets: the people in a shop, the money in a piggy bank, the rubbish in a lane, the trees in a forest. For each, what flows in and what flows out? In Tamil Nadu, people long ago built chains of tanks called eri, where the overflow of one tank fills the next. Draw two buckets joined like that.",
+  "topics": [
+   "sci.water",
+   "sci.environment"
+  ],
+  "words": [
+   "water",
+   "save"
+  ]
  },
  {
   "id": "iceberg",
@@ -1316,7 +1381,18 @@
     "t": "Now choose where to act. Scolding yourself on Monday morning works on the tip. What would a change at the third layer look like? At the fourth?"
    }
   ],
-  "after": "Do an iceberg for something bigger: the lane floods each monsoon, or a bird you used to see has gone. The lower you go, the harder a change is to make, and the longer it lasts. Different people will write different things in the bottom layer. Ask two people and compare."
+  "after": "Do an iceberg for something bigger: the lane floods each monsoon, or a bird you used to see has gone. The lower you go, the harder a change is to make, and the longer it lasts. Different people will write different things in the bottom layer. Ask two people and compare.",
+  "topics": [
+   "sci.ecology",
+   "sci.environment",
+   "sci.order-chaos"
+  ],
+  "words": [
+   "web",
+   "system",
+   "connect",
+   "cycle"
+  ]
  },
  {
   "id": "backfire",
@@ -1521,7 +1597,17 @@
     "t": "For each of your three drawings, think of a slower fix that does not feed the problem. For the wells, ask a grown-up what a recharge pit or a village tank does."
    }
   ],
-  "after": "Find a fix that backfires in the news this week, or in your own home. People are not foolish to choose quick fixes: the relief is real and it comes at once. What would help a person, or a town, wait for the slower fix?"
+  "after": "Find a fix that backfires in the news this week, or in your own home. People are not foolish to choose quick fixes: the relief is real and it comes at once. What would help a person, or a town, wait for the slower fix?",
+  "topics": [
+   "sci.environment",
+   "sci.ecology",
+   "sci.health"
+  ],
+  "words": [
+   "pest",
+   "resist",
+   "balance"
+  ]
  },
  {
   "id": "mapsystem",
@@ -1742,6 +1828,14 @@
     "t": "Try it for one week, and write down each day what you see. Then draw the map again. What did the system do that you did not expect?"
    }
   ],
-  "after": "A system often pushes back against a change. Did yours? Who else would need to agree for your change to last? Show your two maps to them and listen to how they see it. They live in the same system and may see parts you missed."
+  "after": "A system often pushes back against a change. Did yours? Who else would need to agree for your change to last? Show your two maps to them and listen to how they see it. They live in the same system and may see parts you missed.",
+  "topics": [
+   "sci.community",
+   "sci.ecology"
+  ],
+  "words": [
+   "system",
+   "community"
+  ]
  }
 ]

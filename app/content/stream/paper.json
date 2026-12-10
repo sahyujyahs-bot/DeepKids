@@ -146,7 +146,17 @@
     }
    }
   ],
-  "after": "Change one thing at a time and watch. Fold the wings the other way round: what changes? Make the wings shorter. Add a second paperclip. Which spinner stays in the air longest?"
+  "after": "Change one thing at a time and watch. Fold the wings the other way round: what changes? Make the wings shorter. Add a second paperclip. Which spinner stays in the air longest?",
+  "topics": [
+   "sci.air",
+   "sci.gravity",
+   "sci.forces"
+  ],
+  "words": [
+   "air",
+   "fall",
+   "spin"
+  ]
  },
  {
   "id": "mouth",
@@ -244,7 +254,13 @@
     "t": "Glue the card inside a second folded sheet to make a cover. Put no glue near the mouth. Then draw the face around the mouth."
    }
   ],
-  "after": "Make the cut longer or shorter. What happens to the mouth? Cut a wavy or zigzag line in place of a straight one. Can you make a card with two mouths?"
+  "after": "Make the cut longer or shorter. What happens to the mouth? Cut a wavy or zigzag line in place of a straight one. Can you make a card with two mouths?",
+  "topics": [
+   "sci.making-things"
+  ],
+  "words": [
+   "design"
+  ]
  },
  {
   "id": "boxpop",
@@ -340,7 +356,14 @@
     "t": "Glue the card into a cover sheet, with no glue on the step. Draw something small, cut it out, and glue it to the front of the step."
    }
   ],
-  "after": "Measure the cut and the step. How does the length of the cut decide the size of the step? What happens if the two cuts are not the same length? Try it, and say why."
+  "after": "Measure the cut and the step. How does the length of the cut decide the size of the step? What happens if the two cuts are not the same length? Try it, and say why.",
+  "topics": [
+   "sci.making-things",
+   "math.shapes-3d"
+  ],
+  "words": [
+   "fold"
+  ]
  },
  {
   "id": "columns",
@@ -508,7 +531,18 @@
     "t": "Look at how each pillar gave way. Where did the paper bend first?"
    }
   ],
-  "after": "In most trials the round tube wins. A corner is a weak place where paper starts to bend, and a circle has no corners. Was that true for yours? Now look around: what shape are bamboo stems, bones, and the legs of a steel cot?"
+  "after": "In most trials the round tube wins. A corner is a weak place where paper starts to bend, and a circle has no corners. Was that true for yours? Now look around: what shape are bamboo stems, bones, and the legs of a steel cot?",
+  "topics": [
+   "sci.forces",
+   "sci.materials",
+   "sci.making-things"
+  ],
+  "words": [
+   "strong",
+   "structure",
+   "shape",
+   "build"
+  ]
  },
  {
   "id": "bridge",
@@ -618,7 +652,18 @@
     "t": "Move the piles further apart and test your best bridge again. How does the gap change what the bridge can hold?"
    }
   ],
-  "after": "Look for folded sheets doing this job around you: the wavy layer inside a cardboard box, a tin roof, a steel shutter. Why are they folded and not flat? Howrah Bridge in Kolkata is built from thousands of steel beams. Find a picture and look for the triangles."
+  "after": "Look for folded sheets doing this job around you: the wavy layer inside a cardboard box, a tin roof, a steel shutter. Why are they folded and not flat? Howrah Bridge in Kolkata is built from thousands of steel beams. Find a picture and look for the triangles.",
+  "topics": [
+   "sci.forces",
+   "sci.materials",
+   "sci.making-things"
+  ],
+  "words": [
+   "strong",
+   "structure",
+   "shape",
+   "build"
+  ]
  },
  {
   "id": "mobius",
@@ -702,7 +747,15 @@
     "t": "You do not get two loops. You get one loop, twice as long. Does this new loop have one side or two? Draw a line to find out."
    }
   ],
-  "after": "Make a new one-sided loop and cut along it one third of the way from the edge, going round until you meet your cut. Then make a loop with two turns before taping, and cut that along the middle. Guess first every time."
+  "after": "Make a new one-sided loop and cut along it one third of the way from the edge, going round until you meet your cut. Then make a loop with two turns before taping, and cut that along the middle. Guess first every time.",
+  "topics": [
+   "sci.patterns-symmetry",
+   "math.shapes-2d"
+  ],
+  "words": [
+   "shape",
+   "surface"
+  ]
  },
  {
   "id": "walkthrough",
@@ -869,7 +922,15 @@
     }
    }
   ],
-  "after": "How could you make the ring even larger from the same card? What is the largest ring you can cut from a bus ticket? The card's area did not change. What did?"
+  "after": "How could you make the ring even larger from the same card? What is the largest ring you can cut from a bus ticket? The card's area did not change. What did?",
+  "topics": [
+   "math.shapes-2d",
+   "math.length"
+  ],
+  "words": [
+   "perimeter",
+   "shape"
+  ]
  },
  {
   "id": "city",
@@ -975,7 +1036,14 @@
     "t": "Add a second row: cut a small step out of the front of a big one, in the same way. A building now has a porch."
    }
   ],
-  "after": "Design a real place as a pop-up: your street, a fort, a temple, a mosque, a railway station. Which buildings are tallest? Which must be cut first?"
+  "after": "Design a real place as a pop-up: your street, a fort, a temple, a mosque, a railway station. Which buildings are tallest? Which must be cut first?",
+  "topics": [
+   "sci.making-things",
+   "math.shapes-3d"
+  ],
+  "words": [
+   "build"
+  ]
  },
  {
   "id": "tower",
@@ -1065,7 +1133,18 @@
     "t": "Write down each version's height and what you changed. Three versions is a good day's work."
    }
   ],
-  "after": "Set a new limit and start again: only ten sheets, or no tape at the base, or a tower that survives a fan. Engineers always work inside limits. Which limit was the hardest for you, and what did it make you invent?"
+  "after": "Set a new limit and start again: only ten sheets, or no tape at the base, or a tower that survives a fan. Engineers always work inside limits. Which limit was the hardest for you, and what did it make you invent?",
+  "topics": [
+   "sci.forces",
+   "sci.materials",
+   "sci.making-things"
+  ],
+  "words": [
+   "strong",
+   "structure",
+   "shape",
+   "build"
+  ]
  },
  {
   "id": "scene",
@@ -1181,6 +1260,13 @@
     "t": "Only now make the real card on stiff paper. Colour the pieces before you glue the card into its cover."
    }
   ],
-  "after": "Give the card to someone and watch their face as they open it. Then ask what they would change. What will you do differently in your next one?"
+  "after": "Give the card to someone and watch their face as they open it. Then ask what they would change. What will you do differently in your next one?",
+  "topics": [
+   "sci.making-things"
+  ],
+  "words": [
+   "design",
+   "build"
+  ]
  }
 ]

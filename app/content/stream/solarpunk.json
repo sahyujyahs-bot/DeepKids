@@ -151,7 +151,14 @@
     "t": "Just before the rains, or just after the first rain, place or toss the balls onto bare ground where plants are welcome and where nobody will dig. Ask first if the land is not yours."
    }
   ],
-  "after": "Go back after two weeks of rain. How many balls sprouted? Who else was there: ants, beetles, birds? Why might some balls not have sprouted? Which season would be the wrong time to throw seed balls, and why?"
+  "after": "Go back after two weeks of rain. How many balls sprouted? Who else was there: ants, beetles, birds? Why might some balls not have sprouted? Which season would be the wrong time to throw seed balls, and why?",
+  "topics": [
+   "sci.seeds-and-life-cycles",
+   "sci.plants"
+  ],
+  "words": [
+   "seed"
+  ]
  },
  {
   "id": "paperpot",
@@ -293,7 +300,17 @@
     "t": "When the seedling has four leaves, plant the whole pot in the ground or in a bigger pot. Tear the base open a little so that the roots can get out."
    }
   ],
-  "after": "Dig up a little soil beside the pot after a month. What has happened to the paper? Who ate it? What other things in your home are used once and thrown away? Could any of them be made of something that rots?"
+  "after": "Dig up a little soil beside the pot after a month. What has happened to the paper? Who ate it? What other things in your home are used once and thrown away? Could any of them be made of something that rots?",
+  "topics": [
+   "sci.waste",
+   "sci.plants",
+   "sci.materials"
+  ],
+  "words": [
+   "rot",
+   "decompos",
+   "plastic"
+  ]
  },
  {
   "id": "waterbowl",
@@ -399,7 +416,16 @@
     }
    }
   ],
-  "after": "After two weeks, read your record. Who came most often? At what time of day? Did anyone come that you had never noticed before? Clay keeps water cooler than steel or plastic. Why? The cooler activity at level five will show you."
+  "after": "After two weeks, read your record. Who came most often? At what time of day? Did anyone come that you had never noticed before? Clay keeps water cooler than steel or plastic. Why? The cooler activity at level five will show you.",
+  "topics": [
+   "sci.animals",
+   "sci.basic-needs",
+   "sci.habitats"
+  ],
+  "words": [
+   "water",
+   "need"
+  ]
  },
  {
   "id": "dripbottle",
@@ -520,7 +546,15 @@
     }
    }
   ],
-  "after": "Measure how much water you used to give the plant with a mug each day. How much does the bottle give in a day? Which loses more water to the sun and air: water poured on top, or water dripped under the soil? How could you test that?"
+  "after": "Measure how much water you used to give the plant with a mug each day. How much does the bottle give in a day? Which loses more water to the sun and air: water poured on top, or water dripped under the soil? How could you test that?",
+  "topics": [
+   "sci.water",
+   "sci.plants"
+  ],
+  "words": [
+   "water",
+   "root"
+  ]
  },
  {
   "id": "compost",
@@ -673,7 +707,17 @@
     }
    }
   ],
-  "after": "After six to eight weeks the bottom of the pot holds dark, crumbly compost that smells like earth after rain. What can you still recognise in it? What vanished first? Why does the pile get warm? Who lives in it? Weigh your kitchen's peels for one week: how much could your street keep out of the dump in a year?"
+  "after": "After six to eight weeks the bottom of the pot holds dark, crumbly compost that smells like earth after rain. What can you still recognise in it? What vanished first? Why does the pile get warm? Who lives in it? Weigh your kitchen's peels for one week: how much could your street keep out of the dump in a year?",
+  "topics": [
+   "sci.waste",
+   "sci.microorganisms",
+   "sci.ecology"
+  ],
+  "words": [
+   "compost",
+   "decompos",
+   "rot"
+  ]
  },
  {
   "id": "shirtbag",
@@ -811,7 +855,16 @@
     }
    }
   ],
-  "after": "Count how many times you use the bag in a month. How many plastic bags did that save? What else at home is worn out for one use but good for another? In many Indian homes old saris become quilts (kantha, godhadi) and old clothes become mops and bags. Ask the oldest person you know what was reused when they were a child."
+  "after": "Count how many times you use the bag in a month. How many plastic bags did that save? What else at home is worn out for one use but good for another? In many Indian homes old saris become quilts (kantha, godhadi) and old clothes become mops and bags. Ask the oldest person you know what was reused when they were a child.",
+  "topics": [
+   "sci.waste",
+   "sci.materials"
+  ],
+  "words": [
+   "reuse",
+   "recycl",
+   "cloth"
+  ]
  },
  {
   "id": "solarcooker",
@@ -945,7 +998,16 @@
     }
    }
   ],
-  "after": "Each part of the cooker has one job. Which part catches light, which makes heat, which traps heat? Where do you see the same three ideas: a car parked in the sun, a greenhouse, a black road at noon? Cooking on wood smoke harms the lungs of the people at the stove, most often women and children. What would change for a family who could cook with the sun?"
+  "after": "Each part of the cooker has one job. Which part catches light, which makes heat, which traps heat? Where do you see the same three ideas: a car parked in the sun, a greenhouse, a black road at noon? Cooking on wood smoke harms the lungs of the people at the stove, most often women and children. What would change for a family who could cook with the sun?",
+  "topics": [
+   "sci.energy",
+   "sci.light"
+  ],
+  "words": [
+   "sun",
+   "heat",
+   "solar"
+  ]
  },
  {
   "id": "raincatch",
@@ -1078,7 +1140,15 @@
     }
    }
   ],
-  "after": "Not all of it can be caught: some splashes, dries up or is too dirty at first. Engineers count on about eight parts in ten. Where does the rain on your roof go now? Follow the pipe. Where could a tank or a soak pit go? Why did so many old systems fall out of use, and why are towns bringing them back?"
+  "after": "Not all of it can be caught: some splashes, dries up or is too dirty at first. Engineers count on about eight parts in ten. Where does the rain on your roof go now? Follow the pipe. Where could a tank or a soak pit go? Why did so many old systems fall out of use, and why are towns bringing them back?",
+  "topics": [
+   "sci.water",
+   "sci.weather"
+  ],
+  "words": [
+   "rain",
+   "water"
+  ]
  },
  {
   "id": "potcooler",
@@ -1210,7 +1280,16 @@
     "t": "Now ask why. Wet the back of one hand and blow on both hands. Which feels cooler? The water drying on your skin takes heat from your hand, and the water drying from the sand takes heat from the inner pot."
    }
   ],
-  "after": "How many more days did the cooled tomato last? Will this cooler work as well in Chennai's damp air as in Jodhpur's dry air? Think about where the water has to go. In northern Nigeria, vegetables that used to spoil in three days kept for three weeks: what did that change for the families who grew and sold them? Where else does drying cool things: sweat, a wet khus curtain, a desert cooler?"
+  "after": "How many more days did the cooled tomato last? Will this cooler work as well in Chennai's damp air as in Jodhpur's dry air? Think about where the water has to go. In northern Nigeria, vegetables that used to spoil in three days kept for three weeks: what did that change for the families who grew and sold them? Where else does drying cool things: sweat, a wet khus curtain, a desert cooler?",
+  "topics": [
+   "sci.states",
+   "sci.energy",
+   "sci.water"
+  ],
+  "words": [
+   "evaporat",
+   "cool"
+  ]
  },
  {
   "id": "corner",
@@ -1365,6 +1444,15 @@
     }
    }
   ],
-  "after": "What did you want that the other beings did not need? What did they need that you had not thought of? If every home on your street had one such corner, what would change for the birds, for the air, for the people? Draw your street as you would like it to be in thirty years."
+  "after": "What did you want that the other beings did not need? What did they need that you had not thought of? If every home on your street had one such corner, what would change for the birds, for the air, for the people? Draw your street as you would like it to be in thirty years.",
+  "topics": [
+   "sci.habitats",
+   "sci.ecology",
+   "sci.environment"
+  ],
+  "words": [
+   "habitat",
+   "home"
+  ]
  }
 ]
