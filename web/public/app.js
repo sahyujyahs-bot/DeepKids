@@ -13007,6 +13007,12 @@ const STREAMS = [
     about:
       "Make instruments from straws, bowls, boxes and string, and find out what a sound is. Ends with an instrument of your own.",
   },
+  {
+    k: "stars",
+    name: "Stars and sky",
+    about:
+      "Watch the Sun, the Moon and the stars with your own eyes and hands, and measure where you are on the Earth.",
+  },
 ];
 const strmAll = (k) => DATA.stream?.[k] || [];
 // the stream a thing to make belongs to

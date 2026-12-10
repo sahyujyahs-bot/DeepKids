@@ -1,0 +1,1092 @@
+[
+ {
+  "id": "sunrise",
+  "name": "Where does the Sun come up?",
+  "level": 1,
+  "idea": "The Sun does not rise at the same place every day. The place slides along the skyline through the year, and comes back.",
+  "need": "one fixed spot to stand on (a window, a terrace corner), paper, a pencil, a few minutes at sunrise or sunset once a week",
+  "about": "Ask anyone where the Sun rises and they will say the east. Watch closely from one spot for a few weeks, and you will find something most people never notice. Never look straight at the Sun, and never through binoculars or a telescope.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "cut",
+     "M10 60H40V44H60V60H90L104 40L118 60H150V50H170V60H190"
+    ],
+    [
+     "fill",
+     "M96 30a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+    ],
+    [
+     "thin",
+     "M104 60V72M60 60V72M150 60V72"
+    ]
+   ],
+   "text": [
+    [
+     104,
+     80,
+     "today"
+    ],
+    [
+     56,
+     80,
+     "last month"
+    ],
+    [
+     104,
+     12,
+     "sunrise"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Choose one spot where you can see the skyline at sunrise or at sunset. Mark the spot with chalk: you must stand exactly there every time."
+   },
+   {
+    "t": "Draw the skyline from your spot on a long strip of paper: every building, tree, pole and hill, as carefully as you can.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "cut",
+       "M10 60H40V44H60V60H90L104 40L118 60H150V50H170V60H190"
+      ],
+      [
+       "fill",
+       "M96 30a8 8 0 1 0 16 0a8 8 0 1 0 -16 0"
+      ],
+      [
+       "thin",
+       "M104 60V72M60 60V72M150 60V72"
+      ]
+     ],
+     "text": [
+      [
+       104,
+       80,
+       "today"
+      ],
+      [
+       56,
+       80,
+       "last month"
+      ],
+      [
+       104,
+       12,
+       "sunrise"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "On a clear day, watch where the Sun first appears, or where it disappears. Look at the skyline beside the glow, not at the Sun. Mark the place on your drawing with the date."
+   },
+   {
+    "t": "Do it again once a week, from the same spot, for at least six weeks.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "week 1: beside the ___",
+      "week 3: beside the ___",
+      "week 6: beside the ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look at your marks. Which way is the place moving along the skyline? How far has it gone?"
+   }
+  ],
+  "after": "Keep going for a whole year if you can. When does the place stop and turn back? Those turning days have names in every culture: Makar Sankranti, Pongal and Lohri are all tied to the Sun's turn northward. Does the length of the day change as the place moves?"
+ },
+ {
+  "id": "firstlights",
+  "name": "The first lights of evening",
+  "level": 1,
+  "idea": "The sky has more than one kind of light. Stars twinkle, planets shine steadily, and both are there all day, hidden by the brightness of the Sun.",
+  "need": "a place with open sky at sunset, a notebook, a pencil, warm clothes, half an hour",
+  "about": "Sit and watch a whole evening arrive. The stars do not switch on: they are always there. See who shows first.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "dark",
+     "M28.4 20a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M68.4 40a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M118.4 16a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M158.4 36a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M94.4 50a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+    ],
+    [
+     "fill",
+     "M176 16a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ]
+   ],
+   "text": [
+    [
+     150,
+     60,
+     "steady: a planet?"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Just after sunset, sit where you can see a wide piece of sky. Give your eyes time: do not look at a phone or a lamp."
+   },
+   {
+    "t": "Find the very first point of light. Where is it? Note the time.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "first light at: ___",
+      "where: ___",
+      "does it twinkle? ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Count the points of light every five minutes. Write each count."
+   },
+   {
+    "t": "Look hard at the brightest ones. Does the light flicker and twinkle, or is it steady? A steady, bright light is probably a planet.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 70,
+     "items": [
+      [
+       "dark",
+       "M28.4 20a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M68.4 40a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M118.4 16a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M158.4 36a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0M94.4 50a1.6 1.6 0 1 0 3.2 0a1.6 1.6 0 1 0 -3.2 0"
+      ],
+      [
+       "fill",
+       "M176 16a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       60,
+       "steady: a planet?"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Watch for anything that moves: a slow steady dot is a satellite, a blinking one is an aeroplane, a sudden streak is a meteor.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "after 5 min: ___ lights",
+      "after 15 min: ___",
+      "after 30 min: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Where were the stars at noon? Do the same count from the middle of a town and from a dark village or field. Why is the number so different? City lights that hide the stars also confuse migrating birds, moths and newly hatched sea turtles. What could a town do about that?"
+ },
+ {
+  "id": "moonball",
+  "name": "The Moon in your hand",
+  "level": 2,
+  "idea": "The Moon is always half lit by the Sun. Its shape seems to change because we see different amounts of the lit half as the Moon goes around the Earth.",
+  "need": "a lamp without a shade or a bright torch on a table, a ball (white or pale is best) on a stick or pencil, a dark room",
+  "about": "Why is the Moon sometimes a thin curve and sometimes a full circle? The usual guess is the Earth's shadow, and that guess is wrong. A ball and a lamp show what really happens.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 90,
+   "items": [
+    [
+     "fill",
+     "M11 45a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+    ],
+    [
+     "thin",
+     "M32 45h10M30 36l8 -5M30 54l8 5"
+    ],
+    [
+     "soft",
+     "M98 45a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+    ],
+    [
+     "paper",
+     "M153 45a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "dark",
+     "M160 38a7 7 0 0 1 0 14Z"
+    ],
+    [
+     "thin",
+     "M110 45m-52 0a52 36 0 1 0 104 0a52 36 0 1 0 -104 0"
+    ]
+   ],
+   "text": [
+    [
+     26,
+     86,
+     "lamp: Sun"
+    ],
+    [
+     110,
+     49,
+     "you"
+    ],
+    [
+     166,
+     86,
+     "ball: Moon"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Darken the room and switch on the lamp. The lamp is the Sun. Your head is the Earth. The ball is the Moon."
+   },
+   {
+    "t": "Hold the ball at arm's length, a little above your head, towards the lamp. You see the ball's dark side. This is the new moon.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 90,
+     "items": [
+      [
+       "fill",
+       "M11 45a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"
+      ],
+      [
+       "thin",
+       "M32 45h10M30 36l8 -5M30 54l8 5"
+      ],
+      [
+       "soft",
+       "M98 45a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "paper",
+       "M153 45a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "dark",
+       "M160 38a7 7 0 0 1 0 14Z"
+      ],
+      [
+       "thin",
+       "M110 45m-52 0a52 36 0 1 0 104 0a52 36 0 1 0 -104 0"
+      ]
+     ],
+     "text": [
+      [
+       26,
+       86,
+       "lamp: Sun"
+      ],
+      [
+       110,
+       49,
+       "you"
+      ],
+      [
+       166,
+       86,
+       "ball: Moon"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Turn slowly to your left, keeping the ball in front of you. Stop after a small turn. A thin bright curve appears on one edge."
+   },
+   {
+    "t": "Keep turning. At a quarter turn, half the face you see is lit. With your back to the lamp, the whole face is lit: full moon. Go on round to the start.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "facing the lamp: new moon",
+      "quarter turn: half lit",
+      "back to the lamp: full moon",
+      "three quarters: half lit, other side"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Do it again and look at the ball itself each time, from the side. How much of the ball is lit at each stop?"
+   }
+  ],
+  "after": "The ball was always half lit. What changed was where you stood. Tonight, find the real Moon and the place where the Sun set: can you see that the bright side of the Moon faces the Sun? When the Moon is a thin curve, look for the faint glow on its dark part: that is sunlight bounced off the Earth. If you kept a moon diary in Nature journal, look at it again with the ball in your hand."
+ },
+ {
+  "id": "findnorth",
+  "name": "Find north with seven stars",
+  "level": 2,
+  "idea": "One star stays almost still while the whole sky turns around it. Find that star and you have found north.",
+  "need": "a clear night with a view to the north, away from bright lights, a torch covered with red cloth or paper, a notebook",
+  "about": "Seven bright stars make the shape of a ladle or a kite with a tail. In India they are the Saptarishi, the seven sages. Two of them point to Dhruva, the star that sailors and desert travellers steered by for thousands of years.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 110,
+   "items": [
+    [
+     "dark",
+     "M27.8 80a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M49.8 70a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M71.8 66a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M93.8 72a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M97.8 92a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M127.8 96a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M131.8 74a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "thin",
+     "M30 80L52 70L74 66L96 72L100 92L130 96L134 74L96 72"
+    ],
+    [
+     "red",
+     "M130 96L134 74L146 16"
+    ],
+    [
+     "fill",
+     "M143 14a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     104,
+     "Saptarishi"
+    ],
+    [
+     172,
+     16,
+     "Dhruva"
+    ],
+    [
+     164,
+     88,
+     "pointers"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Find which way is north: at midday your shadow points roughly north, or ask someone. At night, face that way."
+   },
+   {
+    "t": "Look for seven bright stars: four in a box and three in a bent line. They are best seen in the evening from February to June. In other months they are low or below the skyline in the evening.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 110,
+     "items": [
+      [
+       "dark",
+       "M27.8 80a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M49.8 70a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M71.8 66a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M93.8 72a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M97.8 92a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M127.8 96a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M131.8 74a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "thin",
+       "M30 80L52 70L74 66L96 72L100 92L130 96L134 74L96 72"
+      ],
+      [
+       "red",
+       "M130 96L134 74L146 16"
+      ],
+      [
+       "fill",
+       "M143 14a3 3 0 1 0 6 0a3 3 0 1 0 -6 0"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       104,
+       "Saptarishi"
+      ],
+      [
+       172,
+       16,
+       "Dhruva"
+      ],
+      [
+       164,
+       88,
+       "pointers"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Find the two stars of the box that are farthest from the tail. Draw a line through them in your mind and carry on, about five times the gap between them."
+   },
+   {
+    "t": "The line reaches a star of middling brightness with no bright stars close by. This is Dhruva, the Pole Star. You are now facing north.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "behind me: south",
+      "my right hand: east",
+      "my left hand: west"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Look again two hours later. The seven stars have swung around. Dhruva has stayed where it was."
+   }
+  ],
+  "after": "In the south of India, Dhruva sits very low, near the skyline, and may hide in haze: the farther north you live, the higher it stands. Why might that be? Dhruva is not the brightest star in the sky. Why do you think so many people believe that it is? Draw the Saptarishi at 8 o'clock and at 10 o'clock and compare."
+ },
+ {
+  "id": "starcards",
+  "name": "Star pattern cards",
+  "level": 3,
+  "idea": "People everywhere joined the same stars into pictures, and each culture saw different ones. The patterns are a way of finding your way around the sky.",
+  "need": "black or dark card, a pin, a pencil, a torch, a star chart or a free sky app used once with a grown-up to check the season",
+  "about": "Three stars in a row: the belt of the hunter Orion to the Greeks, the deer Mriga in India, the three Marias in Latin America. Make cards that shine like stars, learn three patterns indoors, and then find them in the real sky.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 110,
+   "items": [
+    [
+     "dark",
+     "M27.8 20a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M59.8 26a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M37.8 52a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M43.8 54a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M49.8 56a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M25.8 86a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M63.8 90a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+    ],
+    [
+     "thin",
+     "M30 20L40 52L28 86M62 26L52 56L66 90M40 52L52 56"
+    ],
+    [
+     "dark",
+     "M118.2 40a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M134.2 34a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M150.2 40a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M162.2 54a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M158.2 72a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M146.2 84a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M130.2 88a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M122.2 80a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+    ],
+    [
+     "thin",
+     "M120 40L136 34L152 40L164 54L160 72L148 84L132 88L124 80"
+    ]
+   ],
+   "text": [
+    [
+     46,
+     108,
+     "Mriga (Orion)"
+    ],
+    [
+     146,
+     108,
+     "Vrishchika"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Copy one star pattern onto a piece of dark card, one dot for each star. Make bigger dots for brighter stars.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 110,
+     "items": [
+      [
+       "dark",
+       "M27.8 20a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M59.8 26a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M37.8 52a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M43.8 54a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M49.8 56a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M25.8 86a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0M63.8 90a2.2 2.2 0 1 0 4.4 0a2.2 2.2 0 1 0 -4.4 0"
+      ],
+      [
+       "thin",
+       "M30 20L40 52L28 86M62 26L52 56L66 90M40 52L52 56"
+      ],
+      [
+       "dark",
+       "M118.2 40a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M134.2 34a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M150.2 40a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M162.2 54a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M158.2 72a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M146.2 84a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M130.2 88a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M122.2 80a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "thin",
+       "M120 40L136 34L152 40L164 54L160 72L148 84L132 88L124 80"
+      ]
+     ],
+     "text": [
+      [
+       46,
+       108,
+       "Mriga (Orion)"
+      ],
+      [
+       146,
+       108,
+       "Vrishchika"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Push a pin through each dot. Make a bigger hole for a brighter star."
+   },
+   {
+    "t": "In a dark room, hold the card in front of a torch and look at the card, or let the light fall on a wall. The pattern shines."
+   },
+   {
+    "t": "Make three cards. Mriga (Orion) is high on winter evenings. The Saptarishi are best in spring. Vrishchika (the scorpion) crawls across the south on summer evenings.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "winter evenings: Mriga",
+      "spring evenings: Saptarishi",
+      "summer evenings: Vrishchika"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Play a game: someone shows a card for three seconds, and the others name it or draw it from memory."
+   },
+   {
+    "t": "On a clear night, take the card for the season outdoors and find the real pattern. It will be far bigger than you expect.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "found: ___",
+      "date and time: ___",
+      "which way I faced: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Make up a pattern of your own from the stars you can see, name it and tell its story. The stars of one pattern are not really close together: some are many times farther away than others. How might the same pattern look from another star? Ask older people what names and stories they know for stars."
+ },
+ {
+  "id": "solarwalk",
+  "name": "The solar system on your street",
+  "level": 3,
+  "idea": "The planets are tiny and the gaps between them are enormous. Almost all of the solar system is empty space.",
+  "need": "a long straight lane, park or beach, a small lemon, a grain of sand, a grain of moong, eight slips of paper, chalk or stones to mark places",
+  "about": "Books draw the planets in a neat row, close together and big. If they were drawn truly, you could not see them on the page. Pace out a true model, and feel how much space there is.",
+  "cover": {
+   "k": "cards",
+   "c": [
+    "Sun: a small lemon",
+    "Earth: a grain of sand, 5 steps away",
+    "Jupiter: a grain of moong, 26 steps",
+    "Neptune: 150 steps"
+   ],
+   "wide": 1
+  },
+  "steps": [
+   {
+    "t": "Put a small lemon on the ground. This is the Sun. At this size, the Earth is a grain of sand, and Jupiter, the largest planet, is a grain of moong."
+   },
+   {
+    "t": "Walk 2 big steps from the lemon and mark Mercury. Venus is at 3 and a half steps. The Earth, your grain of sand, is at 5 steps.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Mercury: 2 steps",
+      "Venus: 3 and a half",
+      "Earth: 5",
+      "Mars: 7 and a half"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Stand at the Earth and look back at the lemon. Everything that lives, as far as anyone knows, lives on that grain of sand."
+   },
+   {
+    "t": "Keep walking, counting from the Sun: Jupiter at 26 steps, Saturn at 48.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Jupiter: 26 steps",
+      "Saturn: 48",
+      "Uranus: 96",
+      "Neptune: 150"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "If you have room, go on to Uranus at 96 steps and Neptune at 150. If not, work out where they would be: which shop, which gate, which tree?"
+   }
+  ],
+  "after": "Light takes about 8 minutes to go from the lemon to the grain of sand, and about 4 hours to reach Neptune. At this scale the next nearest star is another lemon about 900 kilometres away. Where would that be from your home? Why do you think books draw the planets so close together? Is that a simplification that helps, or one that misleads?"
+ },
+ {
+  "id": "handsky",
+  "name": "Measure the sky with your hand",
+  "level": 4,
+  "idea": "Distances in the sky are measured as angles. Your own hand, held at arm's length, is a measuring tool that works for everyone.",
+  "need": "your hand, a clear night, a notebook",
+  "about": "How far apart are two stars? Not in kilometres: across the sky. Astronomers measure in degrees, and you carry a rough ruler with you. Because people with longer arms tend to have bigger hands, it works for a child and for a grown-up.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 90,
+   "items": [
+    [
+     "cut",
+     "M30 70V40C30 30 44 30 44 40V70ZM44 44C44 36 56 36 56 44V70M56 46C56 40 66 40 66 46V70H30"
+    ],
+    [
+     "cut",
+     "M130 70V30C130 24 138 24 138 30V70Z"
+    ]
+   ],
+   "text": [
+    [
+     48,
+     84,
+     "fist: 10 degrees"
+    ],
+    [
+     140,
+     84,
+     "little finger: 1 degree"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Stretch your arm out fully. Your little finger covers about 1 degree of sky. Three middle fingers together cover about 5. Your closed fist covers about 10. Your spread hand, thumb tip to little finger tip, about 20.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 90,
+     "items": [
+      [
+       "cut",
+       "M30 70V40C30 30 44 30 44 40V70ZM44 44C44 36 56 36 56 44V70M56 46C56 40 66 40 66 46V70H30"
+      ],
+      [
+       "cut",
+       "M130 70V30C130 24 138 24 138 30V70Z"
+      ]
+     ],
+     "text": [
+      [
+       48,
+       84,
+       "fist: 10 degrees"
+      ],
+      [
+       140,
+       84,
+       "little finger: 1 degree"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Check your ruler. From the skyline straight up to the point overhead is 90 degrees. Stack fist on fist from the skyline to overhead. Did you need about nine?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "fists from skyline to overhead: ___",
+      "it should be about 9"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Measure the Moon. Guess first: how many little fingers wide is it? Then try."
+   },
+   {
+    "t": "Measure the gap between the two pointer stars of the Saptarishi, and the distance from them to Dhruva.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "the Moon: ___ degrees",
+      "pointer stars: ___ degrees apart",
+      "pointers to Dhruva: ___ degrees"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Measure how high Dhruva stands above the skyline, in fists. Write it down: you will need it."
+   },
+   {
+    "t": "The height of Dhruva in degrees is the same as your latitude: how far north of the equator you are. Compare with a map.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Chennai, Bengaluru: 13",
+      "Mumbai: 19",
+      "Kolkata: 22",
+      "Delhi: 28",
+      "Srinagar: 34"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "The Moon is only half a degree wide. Did it look bigger than that to you? Measure it when it is rising, huge and low, and again when it is high. What do your fingers say? Sailors crossing the Arabian Sea kept Dhruva at a fixed height, measured with a knotted string and a small board, to hold their course. Why would that work?"
+ },
+ {
+  "id": "eclipse",
+  "name": "Make an eclipse",
+  "level": 4,
+  "idea": "An eclipse happens when the Sun, the Moon and the Earth come into one straight line, and one body's shadow falls on another.",
+  "need": "a lamp or bright torch, a big ball (the Earth), a small ball about a quarter as wide (the Moon) on a stick, a dark room, a coin",
+  "about": "Aryabhata wrote in 499 that eclipses are shadows: the Moon's shadow on the Earth, and the Earth's shadow on the Moon. Make both kinds on a table, and find out why they are rare. Never look straight at the Sun, and never through binoculars or a telescope.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 80,
+   "items": [
+    [
+     "fill",
+     "M10 40a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+    ],
+    [
+     "dark",
+     "M100 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "soft",
+     "M150 40a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+    ],
+    [
+     "thin",
+     "M34 32L150 38M34 48L150 42"
+    ]
+   ],
+   "text": [
+    [
+     22,
+     70,
+     "lamp: Sun"
+    ],
+    [
+     104,
+     62,
+     "Moon"
+    ],
+    [
+     160,
+     68,
+     "Earth"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Stand the lamp at one end of a table and the big ball at the other. The lamp is the Sun and the big ball is the Earth."
+   },
+   {
+    "t": "Move the small ball, the Moon, between the lamp and the Earth until its shadow falls on the Earth. The shadow is a small dark spot. People inside that spot would see the Sun covered: a solar eclipse.",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 80,
+     "items": [
+      [
+       "fill",
+       "M10 40a12 12 0 1 0 24 0a12 12 0 1 0 -24 0"
+      ],
+      [
+       "dark",
+       "M100 40a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "soft",
+       "M150 40a10 10 0 1 0 20 0a10 10 0 1 0 -20 0"
+      ],
+      [
+       "thin",
+       "M34 32L150 38M34 48L150 42"
+      ]
+     ],
+     "text": [
+      [
+       22,
+       70,
+       "lamp: Sun"
+      ],
+      [
+       104,
+       62,
+       "Moon"
+      ],
+      [
+       160,
+       68,
+       "Earth"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Now carry the Moon around to the far side of the Earth, into the Earth's shadow. The Moon goes dark: a lunar eclipse. Who on the Earth could see it?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Moon between: ___ eclipse",
+      "Earth between: ___ eclipse"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Close one eye and hold a coin at arm's length to cover the lamp exactly. A small near thing can hide a huge far thing. The Sun is about 400 times wider than the Moon, and about 400 times farther away."
+   },
+   {
+    "t": "Now the puzzle. The Moon goes around the Earth every month. Why is there not an eclipse every month? Tilt the Moon's path a little, so that it passes above or below the line most times."
+   }
+  ],
+  "after": "In which eclipse does the shadow cover a small spot, and in which can half the world watch? Find out when the next eclipse can be seen from where you live. A lunar eclipse is safe to watch with bare eyes. A solar eclipse never is: use a pinhole camera from Shadow and light, or watch the spots of light under a leafy tree turn into crescents."
+ },
+ {
+  "id": "nakshatra",
+  "name": "Follow the Moon through the stars",
+  "level": 5,
+  "idea": "The Moon moves against the stars by about 13 degrees a day, and returns to the same stars in about 27 days. The 27 nakshatras mark its nightly stops.",
+  "need": "clear evenings over two weeks, a notebook, a pencil, your hand for measuring, a star chart or sky app for checking names afterwards",
+  "about": "Long before telescopes, sky watchers in India divided the Moon's path into 27 parts, the nakshatras, one for each night of its journey: Ashwini, Bharani, Krittika, Rohini and the rest. Each has its own stars. Track the Moon yourself and see the journey.",
+  "cover": {
+   "k": "draw",
+   "w": 200,
+   "h": 70,
+   "items": [
+    [
+     "dark",
+     "M18.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M58.2 44a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M98.2 26a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M138.2 46a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M178.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+    ],
+    [
+     "paper",
+     "M53 28a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "soft",
+     "M93 44a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+    ],
+    [
+     "thin",
+     "M70 30L90 40"
+    ]
+   ],
+   "text": [
+    [
+     60,
+     64,
+     "tonight"
+    ],
+    [
+     104,
+     64,
+     "tomorrow"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Start a few days after the new moon, when a thin Moon hangs in the west after sunset. Draw the Moon and the brightest stars near it. Note the time."
+   },
+   {
+    "t": "The next evening, at the same time, draw again. Has the Moon moved against the stars? Which way: towards the east or the west?",
+    "pic": {
+     "k": "draw",
+     "w": 200,
+     "h": 70,
+     "items": [
+      [
+       "dark",
+       "M18.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M58.2 44a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M98.2 26a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M138.2 46a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0M178.2 30a1.8 1.8 0 1 0 3.6 0a1.8 1.8 0 1 0 -3.6 0"
+      ],
+      [
+       "paper",
+       "M53 28a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "soft",
+       "M93 44a7 7 0 1 0 14 0a7 7 0 1 0 -14 0"
+      ],
+      [
+       "thin",
+       "M70 30L90 40"
+      ]
+     ],
+     "text": [
+      [
+       60,
+       64,
+       "tonight"
+      ],
+      [
+       104,
+       64,
+       "tomorrow"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Measure the move with your hand: how many fists from last night's place to tonight's?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "night 1 to 2: ___ fists",
+      "night 2 to 3: ___",
+      "night 3 to 4: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Keep going for at least ten evenings. Each night the Moon also sets later. By how many minutes?"
+   },
+   {
+    "t": "Work it out. If the Moon moves a little more than one fist, about 13 degrees, each day, how many days to go all the way round, 360 degrees?",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "360 / 13 = about ___ days"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "With a chart or an app, find the name of the bright star or group nearest the Moon on each of your nights. These are its nakshatras for those nights."
+   }
+  ],
+  "after": "The Moon returns to the same stars in about 27 days, but from one full moon to the next takes about 29 and a half. Why the difference? Think about what the Earth has been doing all that month. Many Indian months are named after the nakshatra where the Moon is full: Chaitra for Chitra, Kartika for Krittika. Chinese and Arab sky watchers made their own lists of lunar stations. What does it mean that so many peoples did the same?"
+ },
+ {
+  "id": "quadrant",
+  "name": "A sky instrument of your own",
+  "level": 5,
+  "idea": "The height of a thing in the sky is an angle, and an angle can be measured with a quarter circle, a sighting tube and a hanging weight.",
+  "need": "stiff card, a protractor, a straw, string, a small weight (a nut or a stone), tape, scissors, a pencil, a clear night",
+  "about": "At Jantar Mantar in Jaipur, built in the 1720s and 30s by Sawai Jai Singh II, the instruments are buildings: a sundial 27 metres tall, great bowls and arcs of stone, made huge so that the angles could be read finely. Make a pocket instrument on the same idea, and measure your own place on the Earth. Never look straight at the Sun, and never through binoculars or a telescope.",
+  "cover": {
+   "k": "draw",
+   "w": 180,
+   "h": 110,
+   "items": [
+    [
+     "paper",
+     "M30 20H120V110A90 90 0 0 1 30 20Z"
+    ],
+    [
+     "dark",
+     "M26 12h100v6h-100Z"
+    ],
+    [
+     "cut",
+     "M120 20V96"
+    ],
+    [
+     "dark",
+     "M116 100a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+    ],
+    [
+     "thin",
+     "M140 15H176"
+    ]
+   ],
+   "text": [
+    [
+     150,
+     8,
+     "straw"
+    ],
+    [
+     150,
+     100,
+     "weight"
+    ],
+    [
+     70,
+     60,
+     "angles"
+    ]
+   ]
+  },
+  "steps": [
+   {
+    "t": "Cut a quarter circle from stiff card, with a radius of about 15 cm. Using a protractor, mark the curved edge in degrees from 0 to 90, every 5 degrees."
+   },
+   {
+    "t": "Tape a straw along one straight edge: the one that ends at the 90 mark. Make a small hole at the corner where the two straight edges meet, and hang a weight there on a string.",
+    "pic": {
+     "k": "draw",
+     "w": 180,
+     "h": 110,
+     "items": [
+      [
+       "paper",
+       "M30 20H120V110A90 90 0 0 1 30 20Z"
+      ],
+      [
+       "dark",
+       "M26 12h100v6h-100Z"
+      ],
+      [
+       "cut",
+       "M120 20V96"
+      ],
+      [
+       "dark",
+       "M116 100a4 4 0 1 0 8 0a4 4 0 1 0 -8 0"
+      ],
+      [
+       "thin",
+       "M140 15H176"
+      ]
+     ],
+     "text": [
+      [
+       150,
+       8,
+       "straw"
+      ],
+      [
+       150,
+       100,
+       "weight"
+      ],
+      [
+       70,
+       60,
+       "angles"
+      ]
+     ]
+    }
+   },
+   {
+    "t": "Test it. Look through the straw at the skyline: the string should hang across 0. Look straight up: it should hang across 90. If not, check your marks."
+   },
+   {
+    "t": "At night, look through the straw at Dhruva. When the star is in the straw, pinch the string against the card and read the angle.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "Dhruva: ___ degrees",
+      "my latitude on a map: ___"
+     ],
+     "wide": 1
+    }
+   },
+   {
+    "t": "Measure three times and take the middle value. How close are you to your true latitude?"
+   },
+   {
+    "t": "Measure the height of the Moon every half hour for an evening. Draw its path. Never use the straw on the Sun: measure the Sun's height from the shadow of a stick.",
+    "pic": {
+     "k": "cards",
+     "c": [
+      "7:00 pm: ___ degrees",
+      "7:30 pm: ___",
+      "8:00 pm: ___",
+      "8:30 pm: ___"
+     ],
+     "wide": 1
+    }
+   }
+  ],
+  "after": "Your readings will differ by a degree or two each time. Why? How would making the instrument bigger help? That is the reason Jai Singh built in stone. A friend in another town measures Dhruva on the same night: what can the two of you work out from the difference? Around 240 BCE Eratosthenes used a difference like that, with shadows, to measure the size of the whole Earth."
+ }
+]
