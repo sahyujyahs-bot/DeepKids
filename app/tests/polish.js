@@ -98,7 +98,10 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html";
     location.reload;
   });
   // 3. Settings opens without building the slow group; it is built when the group opens, and the sheet keeps its name
-  await p.evaluate(() => openSheet({ mode: "settings" }));
+  await p.evaluate(() => {
+    ui.prof = "app";
+    openSheet({ mode: "profile" });
+  });
   await p.waitForTimeout(500);
   const st = await p.evaluate(() => {
     const g = document.querySelector('.sgrp[data-lazy="rem"]');

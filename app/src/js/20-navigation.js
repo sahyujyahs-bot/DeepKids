@@ -186,7 +186,7 @@ function appSetBody() {
 }
 // Profile → Subscription: the membership, AI credits and the log-in
 function subBody() {
-  return `${billingCard()}${accountCard()}
+  return `${billingCard()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
   ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}`;
 }
 // the last thing on the Profile: wipe this family and start again

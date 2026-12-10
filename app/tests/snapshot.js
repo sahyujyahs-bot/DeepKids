@@ -96,7 +96,6 @@ const FREEZE = () => {
       ["week", "cal"],
       ["week", "next"],
       ["week", "finish"],
-      ["week", "family"],
       ["journey", null],
       ["library", "topics"],
       ["library", "have"],

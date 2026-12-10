@@ -3769,9 +3769,6 @@ button.card:active,
   font: 700 var(--fs-4) var(--body);
   color: var(--muted);
 }
-.sethead {
-  margin: 18px 0 2px;
-}
 .sgrp summary {
   cursor: pointer;
   list-style: none;
@@ -6380,17 +6377,6 @@ header.top #backTop {
   text-align: center;
 }
 
-.introw {
-  display: grid;
-  gap: 6px;
-  padding: 10px 0;
-}
-.introw + .introw {
-  border-top: 1px dashed var(--line);
-}
-.introw p {
-  margin: 0 0 2px;
-}
 /* a topic of an interest: its subject's colour down the side, half a dot when started (with Finish), a tick when done */
 .intu {
   display: flex;

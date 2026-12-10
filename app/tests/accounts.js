@@ -170,9 +170,9 @@ const { chromium } = require("playwright");
     await p.evaluate(() => {
       S.guide = { on: false };
       document.getElementById("guide")?.remove();
-      openSheet({ mode: "settings" });
-      ui.sopen = "delete";
-      renderSheet();
+      ui.prof = "";
+      openSheet({ mode: "profile" });
+      document.querySelector("#sheet details.sgrp:last-of-type").open = true;
     });
     await p.waitForTimeout(300);
     const ask = await p.evaluate(() => !!document.querySelector('[data-act="delprofile"]'));

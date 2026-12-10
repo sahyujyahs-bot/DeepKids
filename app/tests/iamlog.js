@@ -71,7 +71,8 @@ const { chromium } = require("playwright");
   );
   await p.evaluate(() => {
     document.getElementById("fxChat")?.close();
-    openSheet({ mode: "settings" });
+    ui.prof = "app";
+    openSheet({ mode: "profile" });
   });
   await p.waitForTimeout(400);
   check(

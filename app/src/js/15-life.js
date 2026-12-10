@@ -385,7 +385,7 @@ function profInterests() {
     intSt()
       .map(
         (x) =>
-          `<span class="chip uwchip on">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
+          `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
       )
       .join("") || `<span class="sm muted">None yet. Tap any below.</span>`
   }</span><span class="eyebrow">Add</span><span class="row chips">${Object.keys(ixMap)
@@ -406,7 +406,8 @@ function profileView() {
   const k = PROF[ui.prof] ? ui.prof : "";
   if (!k) {
     setSheetTitle("Profile");
-    return `${Object.entries(PROF)
+    // a guest sees the sign-in first; once signed in, the log-in sits under Subscription
+    return `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
       .map(
         ([p, [name, sub]]) =>
           `<button class="menurow" data-act="profile" data-p="${p}">${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`,

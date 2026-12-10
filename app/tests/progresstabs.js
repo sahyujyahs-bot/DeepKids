@@ -56,11 +56,12 @@ const { chromium } = require("playwright");
         tab = "journey";
         render();
         document.querySelector('#main [data-act="profile"]').click();
-        const sh = document.querySelector("#sheet .intlist");
+        const rows = [...document.querySelectorAll('#sheet .menurow[data-act="profile"] b')].map((x) => x.textContent);
+        document.getElementById("sheet").close();
+        ui.sheet = null;
         return {
-          going: sh ? sh.querySelectorAll(".intu.going .btn").length : -1,
-          done: sh ? sh.querySelectorAll(".intu.done").length : -1,
-          inProgress: !!document.querySelector("#main .introw"),
+          rows: rows.join(),
+          going: document.querySelectorAll("#main .intlist .intu.going .btn").length,
         };
       }),
       c = await see("school"),
@@ -75,14 +76,13 @@ const { chromium } = require("playwright");
     if (o.text.includes("Lists and settings")) bad.push(name + ": Lists and settings is still in the overview");
     if (o.text.includes("How we compare with school") === un) bad.push(name + ": the comparison is in the wrong place");
     if (o.text.includes("Beyond the syllabus") === un) bad.push(name + ": Beyond the syllabus is in the wrong place");
-    if (l.going !== 1 || l.done !== 1)
-      bad.push(name + `: the interest should list 1 started (Finish) and 1 done, got ${l.going} and ${l.done}`);
+    if (l.rows !== "Child,Parent,Plan settings,App settings,Subscription")
+      bad.push(name + ": the Profile should list its five parts, got " + l.rows);
+    if (l.going !== 1) bad.push(name + ": Progress should list the 1 started lesson with Finish, got " + l.going);
     if (c.text.includes("Beyond the syllabus") !== un)
       bad.push(name + ": School should hold the comparison and Beyond the syllabus for Unschooling only");
-    if (l.inProgress) bad.push(name + ": the interests list should be in Profile, not in Progress");
-    await p.evaluate(
-      "document.querySelector('#main [data-act=\"profile\"]').click(); document.querySelector('#sheet .intlist .intu.going .btn').click()",
-    );
+    await see("overview");
+    await p.evaluate("document.querySelector('#main .intlist .intu.going .btn').click()");
     await p
       .waitForSelector("#fxDlg[open], #fxDlg .fxlike", { timeout: 8000 })
       .catch(() => bad.push(name + ": Finish did not open the unit"));
