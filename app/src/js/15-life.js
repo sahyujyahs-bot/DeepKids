@@ -29,6 +29,9 @@ function searchInterest(q) {
   save();
   toast(`“${q}” is now one of ${S.child || "their"} interests`, 3500);
 }
+// the box to type a new interest in
+const intAddRow = () =>
+  `<span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span>`;
 // the interests as chips to remove, with a box to add one: on Unschooling's Today and in Plan settings
 const intBox = () =>
   `<div class="intbox"><span class="eyebrow">What ${esc(S.child || "they")} is curious about</span><span class="row chips">${intSt()
@@ -36,9 +39,7 @@ const intBox = () =>
       (x) =>
         `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
     )
-    .join(
-      "",
-    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span>${lensChips()}</div>`;
+    .join("")}</span>${intAddRow()}${lensChips()}</div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -389,20 +390,27 @@ function intRow(x) {
     ].filter(Boolean);
   return `<div class="introw"><div class="sech"><b>${esc(x.t)}</b><button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div><p class="xs muted">${U.length ? count.join(" · ") : "No topic found yet. Research papers and projects on it are picked first."}</p>${going.map((u) => intUnit(u, true)).join("")}${fin.map((u) => intUnit(u)).join("")}${left.length ? `<button class="btn soft sm self-start" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : ""}</div>`;
 }
+// Profile: the child (name, age, what they love) and the parent, in one place. It opens from the top of App settings and
+// from the face at the top of Progress
+function profileView() {
+  const I = intSt(),
+    kid = esc(S.child || "Your child");
+  setSheetTitle("Profile");
+  return `<section class="sec"><div class="sech"><h3>${kid}</h3>${kidBlob("", "happy", 'width="44" height="44"')}</div>
+   <button class="menurow" data-act="profedit"><span><b>Name, age and class</b><br><span class="xs muted">${kid}${S.age ? ", " + S.age : ""} · ${esc(trackName())}</span></span>${icon("next")}</button></section>
+   <section class="sec"><div class="sech"><h3>What ${kid} loves</h3><span class="xs muted">${I.length}</span></div><p class="sm muted">These choose the lessons, things to make and trivia on Today.</p>
+   <div class="intbox">${intAddRow()}</div>${I.length ? `<div class="card intlist">${I.map(intRow).join("")}</div>` : ""}<div class="intbox">${lensChips()}</div></section>
+   <section class="sec"><div class="sech"><h3>You</h3>${youBlob("", "happy", 'width="44" height="44"')}</div>
+   <button class="menurow" data-act="parent"><span><b>${pname() ? esc(pname()) : "About you"}</b><br><span class="xs muted">Your name, wake-up time and when you prepare</span></span>${icon("next")}</button></section>`;
+}
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
-  const I = intSt(),
-    K = lifeSkills(),
+  const K = lifeSkills(),
     M = lifeSt()
       .slice()
       .sort((a, b) => (a.date < b.date ? 1 : -1)),
     mx = Math.max(1, ...K.map((x) => x.mins));
   return `<section class="sec"><button class="btn" data-act="lifeadd">＋ Something they did or said</button></section>
-   <section class="sec"><div class="sech"><h3>Interests</h3><span class="xs muted">${I.length}</span></div>${
-     I.length
-       ? `<div class="card" style="gap:0">${I.map(intRow).join("")}</div>`
-       : `<p class="sm muted">Tell the Planner what your child loves (“She is interested in stitching and space”), and DeepKids links it to topics.</p>`
-   }</section>
    <section class="sec"><div class="sech"><h3>Skills</h3><span class="xs muted">from classes and practice</span></div>${
      K.length
        ? `<div class="col" style="gap:10px">${K.map((x) => `<div class="hbar"><span class="sm"><b>${esc(x.name)}</b> · ${esc(SKILLCAT[x.cat] || "Skill")} · ${x.n} session${x.n === 1 ? "" : "s"}, ${hmin(x.mins)} since ${esc(fmt(x.from))}</span><div class="hb"><i style="width:${(x.mins / mx) * 100}%"></i></div></div>`).join("")}</div>`
@@ -486,6 +494,15 @@ Object.assign(ACT, {
     addInterest(v);
     sfx("ok");
     commit();
+  },
+  profile() {
+    sfx("flip");
+    openSheet({ mode: "profile" });
+  },
+  profedit() {
+    ui.sopen = "you";
+    sfx("flip");
+    openSheet({ mode: "settings" });
   },
   intx(b, e, a, k) {
     S.interests = intSt().filter((y) => y.id !== b.dataset.id);

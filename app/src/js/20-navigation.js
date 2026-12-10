@@ -182,7 +182,7 @@ function settingsView() {
     return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
   };
   const R = S.rem || {},
-    out = `${billingCard()}${accountCard()}
+    out = `<button class="menurow" data-act="profile">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Profile</b><br><span class="xs muted">${esc(S.child || "Your child")}, what they love, and you</span></span>${icon("next")}</button>${billingCard()}${accountCard()}
   ${grp(
     "you",
     "You and your child",
@@ -298,6 +298,7 @@ function renderSheetBody(top) {
     uwprep: uwPrepView,
     uwint: uwIntView,
     lens: lensView,
+    profile: profileView,
     showcase: showcaseView,
     parent: parentView,
     swap: swapView,

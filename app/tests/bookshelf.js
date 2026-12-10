@@ -26,7 +26,7 @@ const { chromium } = require("playwright");
   await p.goto(URL);
   await p.waitForFunction("typeof S !== 'undefined' && S && S.setup", null, { timeout: 15000 });
   await p.evaluate(
-    "S.guide = { on: false }; document.getElementById('guide')?.remove(); ui.lt = 'shelf'; tab = 'library'; render()",
+    "S.guide = { on: false }; document.getElementById('guide')?.remove(); ui.lt = 'suggest'; tab = 'library'; render()",
   );
   const count = () => p.locator(".bkcard").count();
   const mine = await count();

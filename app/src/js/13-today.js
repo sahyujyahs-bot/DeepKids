@@ -388,7 +388,7 @@ const ADDJOB = {
   remind: "It shows on Today at that time.",
   rest: "A routine on the calendar. Lessons are planned around it.",
   other: "It goes on the calendar on that day, and lessons fit around it.",
-  have: "It goes on Things at home, in the Library, and shows up next to the lessons it fits. Separate several with commas.",
+  have: "It goes on HomeShelf, in the Library, and shows up next to the lessons it fits. Separate several with commas.",
 };
 // the kind chosen in Add by hand, with who and how often it repeats (the kind's own default until changed)
 function qaPick() {
@@ -485,8 +485,8 @@ function quickSave(root) {
     ];
     toast(
       L.length === 1
-        ? `${L[0].name} added to Things at home, in the Library`
-        : `${L.length} things added to Things at home, in the Library`,
+        ? `${L[0].name} added to HomeShelf, in the Library`
+        : `${L.length} things added to HomeShelf, in the Library`,
     );
   } else if (kd === "did" || kd === "went") {
     ui.qdraft = null;

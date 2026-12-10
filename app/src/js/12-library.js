@@ -201,32 +201,27 @@ function curatedFor(u) {
 const storyHtml = (st) =>
   `<article class="story"><h2>${esc(st.title)}</h2>${st.text.map((p, i) => `<p${i ? "" : ' class="first"'}>${esc(p)}</p>`).join("")}<div class="storyask"><b>Talk about it</b><ol>${st.ask.map((q) => `<li>${esc(q)}</li>`).join("")}</ol></div></article>`;
 const LIBT = [
-  ["topics", "Syllabus"],
-  ["shelf", "To read"],
+  ["topics", "Lessons"],
   ["read", "Read online"],
   ["suggest", "Worth buying"],
   ["watch", "Watch"],
   ["games", "Games"],
-  ["science", "Resources"],
+  ["science", "Curated resources"],
   ["research", "Research papers"],
-  ["have", "Things at home"],
+  ["have", "HomeShelf"],
   ["mine", "Notes"],
   ["liked", "Liked"],
 ];
 // The Library shows five tabs; the small switch under a tab moves between its sections.
 const LIBTABS = [
-  ["Syllabus", ["topics"], "Every chapter of every board, by subject and class"],
   [
-    "Books",
-    ["shelf", "read", "suggest"],
-    "Book recommendations by age, free books to read online, and what is worth buying",
+    "Knowledge Base",
+    ["topics", "games", "research"],
+    "Every unit and chapter, our own games, and real research papers made easy",
   ],
-  [
-    "Watch and play",
-    ["watch", "games", "science", "research"],
-    "Videos, games, free activities, and real research papers made easy",
-  ],
-  ["Yours", ["have", "mine"], "Things you have at home, and your own notes and study material"],
+  ["Books", ["suggest", "read"], "Books, games and kits worth buying, and free books to read online"],
+  ["Curated", ["watch", "science"], "Videos and free activities we have picked from around the world"],
+  ["Yours", ["have", "mine"], "HomeShelf (what you have at home), and your own notes and study material"],
   ["Liked", ["liked"], "Every unit, chapter and paper you have hearted"],
 ];
 function resChapters(r) {
@@ -1117,7 +1112,6 @@ function viewLibrary() {
   let h = `<section class="sec pagetop"><h1>Library</h1>${groupTabs(LIBTABS, LIBT, t, (k) => `data-act="lt" data-t="${k}"`)}</section>`;
   if (t === "topics") h += topicsTab();
   if (t === "liked") h += likedTab();
-  if (t === "shelf") h += shelfTab();
   if (t === "research") h += researchTab();
   else if (t === "games") h += gamesTab();
   if (t === "science") h += scienceTab();
@@ -1147,7 +1141,7 @@ function viewLibrary() {
   }
   if (t === "suggest") {
     const have = new Set(inv.map((i) => i.name.toLowerCase()));
-    h += `<section class="sec"><p class="sm muted">Picked for ${esc(S.child || "your child")}'s age and syllabus. Links go to the shop or maker; check the price there.</p>${Object.keys(
+    h += `${shelfTab()}<section class="sec"><div class="sech"><h3>Games, kits and more books</h3></div><p class="sm muted">Picked for ${esc(S.child || "your child")}'s age and lessons. Links go to the shop or maker; check the price there.</p>${Object.keys(
       CATS,
     )
       .map((c) => {

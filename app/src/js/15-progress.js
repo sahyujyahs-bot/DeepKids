@@ -262,7 +262,12 @@ function viewJourneyTabs() {
   const k = seg("journey"),
     kid = esc(S.child || "Your child");
   let h =
-    pageHead(`${kid}'s progress`, kidBlob("", "happy", 'width="50" height="50"')) + segBar("journey") + `</section>`;
+    pageHead(
+      `${kid}'s progress`,
+      `<button class="plain" data-act="profile" aria-label="Profile">${kidBlob("", "happy", 'width="50" height="50"')}</button>`,
+    ) +
+    segBar("journey") +
+    `</section>`;
   if (k === "overview") {
     const o = viewJourney0().replace(
       /<button class="menurow" data-act="(rem|told|track|uploads|school|folder|todo|hist)"[\s\S]*?<\/button>/g,

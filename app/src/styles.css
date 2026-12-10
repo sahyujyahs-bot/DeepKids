@@ -8657,6 +8657,9 @@ body:has(#main.enter) .nav button[aria-current="page"] svg {
   width: 100%;
   text-align: left;
 }
+.intlist {
+  gap: 0;
+}
 .uwtried {
   padding: 0;
   gap: 0;

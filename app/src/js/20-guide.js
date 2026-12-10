@@ -179,7 +179,7 @@ const GUIDEPAGE = {
     [
       ".segmain",
       "The Library has five tabs",
-      "Syllabus, Books, Watch and play, Yours (what you have at home, and your notes) and Liked.",
+      "Knowledge Base (lessons, games, research papers), Books, Curated, Yours (HomeShelf and your notes) and Liked.",
     ],
     [".tabmenu", "See them all", "Tap the arrow for a list of all five tabs and what each holds."],
     [".pagetop > .seg:not(.segmain)", "The small switch", "A tab with more than one page has a switch like this one."],
