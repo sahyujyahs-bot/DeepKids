@@ -477,7 +477,7 @@ function lifeTranscript() {
 /* What this file's buttons do, by their data-act name; the click handler in 21-actions.js calls ACT[name](button, event, name, b.dataset.k) */
 Object.assign(ACT, {
   lifeadd(b, e, a, k) {
-    ui.lf = { kind: "did" };
+    ui.lf = { kind: b.dataset.k || "did", title: b.dataset.title || "" };
     openSheet({ mode: "lifeadd" });
   },
   lifekind(b, e, a, k) {

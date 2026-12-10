@@ -144,8 +144,8 @@ function stateCtl(ty, u, id) {
   return `<div class="wkctl ${cls}"><span class="xs"><b>${lab}${s === "done" ? " ✓" : ""}</b>${qTag(ty, u, id, s)}</span><div class="row" style="gap:8px;flex-wrap:wrap">${qCtl(ty, u, id, s)}${s === "none" && ui.qpick !== ty + ":" + u.k + "|" + id ? b("skip", "Not doing this") : s === "skip" ? b("none", "Undo") : s === "done" && ty === "ws" ? b("undo", "Undo finished") : ""}</div></div>`;
 }
 // a settings block that stays closed until it is opened: a card with a line on what is inside, and an arrow
-const planFold = (title, note, html) =>
-  `<details class="card planfold"><summary><span><b>${title}</b><span class="xs muted">${note}</span></span>${icon("next")}</summary>${html}</details>`;
+const planFold = (title, note, html, open) =>
+  `<details class="card planfold"${open ? " open" : ""}><summary><span><b>${title}</b><span class="xs muted">${note}</span></span>${icon("next")}</summary>${html}</details>`;
 // which track the family chose, and the way to change it
 // the family's track in a few words: Unschooling, DeepKids, Waldorf, or the board chosen
 const trackName = () => {
@@ -195,18 +195,22 @@ function prepAhead(days) {
     .filter((p) => !seen.has(p.id) && seen.add(p.id))
     .sort((a, b) => (a.due < b.due ? -1 : a.due > b.due ? 1 : 0));
 }
-function todoTab() {
-  const T = (S.todos || []).filter((t) => !t.done).sort((a, b) => ((a.date || "") < (b.date || "") ? -1 : 1)),
-    D = (S.todos || []).filter((t) => t.done && t.doneOn === today),
-    P = prepAhead(7),
+// one to-do: tick it, send it to tomorrow, or remove it
+const tdRow = (t) => {
+  const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d));
+  return
+      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done " + fmt(t.doneOn || t.date) : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
+};
+// Planner → Get ready for lessons: what to gather and prepare in the next 7 days
+function readyView() {
+  const P = prepAhead(7),
     open = P.filter((p) => !S.prep[p.id]),
     got = P.filter((p) => S.prep[p.id]);
-  const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d)),
-    tdRow = (t) =>
-      `<div class="taskrow ${t.done ? "done" : ""}"><button class="ckb" data-act="tdtick" data-t="${t.id}" aria-label="Done: ${esc(t.title)}">${icon("check")}</button><div style="flex:1;min-width:0"><b style="font-weight:800">${esc(t.title)}</b><p class="xs muted">${t.done ? "Done today" : t.date < today ? "From " + fmt(t.date) + " · still open" : when(t.date)}${t.who && ROLE[t.who] ? " · " + esc(ROLE[t.who]) : ""}</p>${t.done ? "" : `<div class="taskacts"><button class="link xs" data-act="todomove" data-t="${t.id}">Tomorrow</button><button class="link xs" data-act="tododel" data-t="${t.id}">Remove</button></div>`}</div></div>`;
+  const when = (d) => (d === today ? "Today" : d === addDays(today, 1) ? "Tomorrow" : fmt(d));
+
   const byDay = {};
   open.forEach((p) => (byDay[p.due] = byDay[p.due] || []).push(p));
-  let h = `<section class="sec"><div class="sech"><h3>Your to-dos</h3><span class="pill">${T.length}</span></div>${T.length || D.length ? `<div class="col" style="gap:8px">${[...T, ...D].map(tdRow).join("")}</div>` : `<p class="note">Nothing on your list. Things you add without a time land here, like “buy chart paper” or “call the swimming coach”.</p>`}</section>`;
+  let h = "";
   h += `<section class="sec"><div class="sech"><h3>Get ready for lessons</h3><span class="pill">${open.length}</span></div><p class="xs muted">Prep and things to gather for the next 7 days of lessons. Ticking here also ticks it on Today.</p>
     ${
       open.length
@@ -868,18 +872,38 @@ const evRow = (e) =>
           "",
         )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Done</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
     : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
-function toldView() {
-  setSheetTitle("Your classes, routines and notes");
-  const E = evSorted(),
-    N = S.notes || [],
-    L = (S.said || []).slice().reverse();
-  let h = `<p class="sm muted">Everything you've added: by typing, chatting, photos or by hand. Change or remove anything here, and the plan follows.</p>`;
-  h += `<section class="sec"><div class="sech"><h3 class="fs5">Routines, classes and rest</h3><span class="pill">${E.length}</span></div>${E.length ? E.map(evRow).join("") : `<p class="note">Nothing yet.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add or change plans</button></section>`;
-  h += `<section class="sec"><div class="sech"><h3 class="fs5">Notes we keep in mind</h3><span class="pill">${N.length}</span></div>${N.length ? N.map((n) => `<div class="pk"><p class="sm">${esc(n.text)}</p><p class="xs muted">${esc(fmt(n.date))}</p><div class="row"><button class="link sm err" data-act="notedel" data-id="${n.id}">Remove</button></div></div>`).join("") : `<p class="note">No notes.</p>`}</section>`;
-  h += `<section class="sec"><div class="sech"><h3 class="fs5">What you said</h3><span class="pill">${L.length}</span></div>${L.length ? L.map((x) => `<details class="card"><summary><b class="sm">${esc(fmt(x.date))} · ${esc(new Date(x.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }))}</b><br><span class="sm">${esc(x.text.split("\n")[0].slice(0, 120))}</span></summary><div class="chat mt8"><div class="bub me">${esc(x.text).replace(/\n/g, "<br>")}</div>${(x.chat || []).map((c) => `<div class="bub cl">${esc(c.q)}</div><div class="bub me">${esc(c.a)}</div>`).join("")}</div>${x.added?.length ? `<p class="xs muted">Added to the plan:</p><ul class="sm">${x.added.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}</details>`).join("") : `<p class="xs muted">Messages you send in the Planner are kept here from now on.</p>`}</section>`;
-  return h;
+// Planner → Plans added: what is still to come (classes, outings, appointments, reminders, to-dos)
+function plansAdded() {
+  const E = evSorted().filter((e) => e.rep === "weekly" || !e.date || e.date >= today),
+    T = (S.todos || []).filter((t) => !t.done).sort((a, b) => ((a.date || "") < (b.date || "") ? -1 : 1));
+  return `${E.length ? E.map(evRow).join("") : `<p class="note">Nothing coming up. Add a class, an outing, an appointment or a reminder above.</p>`}
+   <span class="eyebrow">To-dos</span>${T.length ? `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>` : `<p class="note">No open to-dos. Things you add without a time land here, like “buy chart paper”.</p>`}`;
 }
-const quizList = (k, n, Q) =>
+// Planner → Past plans: outings and classes that have been, and to-dos that are done; an outing can become a place they went
+function plansPast() {
+  const E = evSorted().filter((e) => e.rep !== "weekly" && e.date && e.date < today),
+    T = (S.todos || []).filter((t) => t.done);
+  return E.length || T.length
+    ? `${E.map((e) => `${evRow(e)}${e.kind === "outing" ? `<button class="link sm" data-act="lifeadd" data-k="went" data-title="${esc(e.title)}">+ Add the place they went</button>` : ""}`).join("")}${T.length ? `<div class="col" style="gap:8px">${T.map(tdRow).join("")}</div>` : ""}`
+    : `<p class="note">Nothing yet. Plans that have passed come here.</p>`;
+}
+// Planner → Notes you added through chat: what DeepKids keeps in mind, and what you said
+function plansNotes() {
+  const N = S.notes || [],
+    L = (S.said || []).slice().reverse();
+  return `${N.length ? N.map((n) => `<div class="pk"><p class="sm">${esc(n.text)}</p><p class="xs muted">${esc(fmt(n.date))}</p><div class="row"><button class="link sm err" data-act="notedel" data-id="${n.id}">Remove</button></div></div>`).join("") : `<p class="note">No notes.</p>`}
+   ${L.length ? `<span class="eyebrow">What you said</span>${L.map((x) => `<details class="card"><summary><b class="sm">${esc(fmt(x.date))} · ${esc(new Date(x.at).toLocaleTimeString(undefined, { hour: "numeric", minute: "2-digit" }))}</b><br><span class="sm">${esc(x.text.split("\n")[0].slice(0, 120))}</span></summary><div class="chat mt8"><div class="bub me">${esc(x.text).replace(/\n/g, "<br>")}</div>${(x.chat || []).map((c) => `<div class="bub cl">${esc(c.q)}</div><div class="bub me">${esc(c.a)}</div>`).join("")}</div>${x.added?.length ? `<p class="xs muted">Added to the plan:</p><ul class="sm">${x.added.map((a) => `<li>${esc(a)}</li>`).join("")}</ul>` : ""}</details>`).join("")}` : ""}`;
+}
+// the Planner's lists, each in its own fold (the sheet "told" shows the same)
+const plansFolds = () =>
+  planFold("Plans added", "Classes, outings, appointments, reminders and to-dos still to come", plansAdded(), true) +
+  planFold("Past plans", "What has been", plansPast()) +
+  planFold("Notes you added through chat", "What DeepKids keeps in mind, and what you said", plansNotes());
+function toldView() {
+  setSheetTitle("Your plans");
+  return plansFolds();
+}
+onst quizList = (k, n, Q) =>
   `<ol class="sm qzl">${Q.map((q, qi) => `<li><b>${esc(q.q)}</b><details><summary class="xs muted">Answer</summary><p class="sm">${esc(q.a)}</p></details>${quizBtns(k, n, qi, q)}</li>`).join("")}</ol>${((u) => (u ? stateCtl("qz", u, "q" + n) : ""))(unitByK(k))}`;
 /* a worksheet's questions: how many there are, how many are answered, and the multiple-choice ones right */
 function wsCount(k, W) {
@@ -1363,7 +1387,7 @@ function planPart(k) {
         .join(
           "",
         )}</div>${ui.addmode === "say" ? dumpCard() : ui.askOpen ? `<p class="xs muted">Answering a question below.</p>` : quickAdd(ui.pday || today)}</div></section>` +
-      `<div class="plancol">${Q.length ? plPart("asks") : ""}${ui.sheet?.mode === "told" ? "" : `<section class="sec">${toldView()}</section>`}</div></div>`
+      `<div class="plancol">${Q.length ? plPart("asks") : ""}</div></div>`
     );
   }
   // how the plan is made: times, subjects, levels, pace and the refresher (Plan settings)
@@ -1375,7 +1399,6 @@ function planPart(k) {
       .join(
         "",
       )}</div>${v === "month" ? `<div class="monthwide"><div>${monthView()}</div><div class="monthday">${dayView()}</div></div>` : { year: yearOrbit, week: weekView, day: dayView }[v]()}</section>`;
-  if (k === "todo") return todoTab();
   if (k === "queue")
     return (
       queuesView() +
@@ -1452,7 +1475,8 @@ function viewPlanner() {
     return (
       head +
       planPart("add") +
-      `<details class="sec fxfold"><summary><b>To-dos, and getting ready for lessons</b></summary>${planPart("todo")}</details>`
+      plansFolds() +
+      planFold("Get ready for lessons", "What to gather and prepare in the next 7 days", readyView())
     );
   if (k === "cal" && S.unschool) return head + uwPlanList();
   if (k === "cal") {
