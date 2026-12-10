@@ -6721,6 +6721,18 @@ header.top #backTop {
   font: 600 var(--fs-3) var(--body);
   color: var(--muted);
 }
+.fxlens {
+  display: grid;
+  gap: 6px;
+  margin: 16px 0;
+  padding: 14px 16px;
+  border-radius: var(--r-card);
+  border-left: 6px solid var(--sun);
+  background: color-mix(in srgb, var(--sun) 14%, var(--surface));
+}
+.lensmo {
+  margin-top: 12px;
+}
 .fxlearn {
   margin: 16px 0;
   padding: 14px 16px;
@@ -17914,7 +17926,7 @@ function fxDraw(open, cards) {
     fxShow(`<div class="fxpage"><div class="fxclock" role="status">${fxClock(u)}</div><header class="fxhd">${likeBtn("unit|" + u.id, u.title, "fxlike", 'data-fx="like"')}<button class="fxround" data-fx="close" aria-label="Close this unit">${icon("close")}</button><div class="fxcover">${fxImg(u, "summary", u.summary.art, "fxhero")}</div>
     <div class="fxtitle"><span class="fxeb2">${esc(u.id.split(".")[1].replace(/-/g, " "))} · Class ${cls}</span><h1>${esc(u.title)}</h1>${fxBuildsOn(u)}<span class="fxlab">About this unit</span><p class="fxsum">${esc(u.summary.text)}</p><button class="link sm" data-fx="sum">Read all</button>
     <div class="fxtiles"><span><b>${SD}</b>${it ? "session" : "day"}${SD === 1 ? "" : "s"}</span><span><b>${SL.length}</b>parts</span><span><b>${done}</b>done</span>${fxStar()}</div>${ref ? `<p class="fxmeta">${esc(ref)}</p>` : ""}</div></header>
-    <div class="fxcols"><div class="fxcol">${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
+    <div class="fxcols"><div class="fxcol">${lensCard(u)}${fxLearn(u)}${fxHowTo(u, SL, TR)}${done || spent ? `<div class="fxbar"><i style="width:${(100 * done) / SL.length}%"></i></div><p class="fxsm">${done} of ${SL.length} parts done · ${fxMin(spent)} spent. ${fxScore(u)}</p>` : ""}
     <p class="fxsm">${rank[fxUnitSt("unit|" + u.id)] >= 2 ? "✓ This unit counts as done and comes back in the refresher. " : ""}<button class="link xs" data-fx="unitdone">${fxSt().done[u.id]?.["unit:man"] ? "Undo mark as done" : "Already know this? Mark the unit done"}</button></p>
     ${cont >= 0 && cont < SL.length ? `<button class="btn big fxstart" data-fx="sec" data-s="${cont}" data-c="${pos.c || 0}">${icon("play")}Continue: ${fxKC(SL[cont].kind)[0]}</button>` : `<button class="btn big fxstart" data-fx="sec" data-s="0">${icon("play")}Start</button>`}
     <div class="fxjump">${groups.map((g) => `<button data-fx="jump" data-g="${g}" style="--kc:${FXKC[g][2]}">${icon(FXKC[g][3])}${FXKC[g][4]}</button>`).join("")}</div>
@@ -19239,6 +19251,56 @@ Object.assign(ACT, {
   },
   pzcell(b, e, a, k) {
     pzCell(+b.dataset.i);
+  },
+});
+
+/* Interest lenses: things a child notices in something they love (badminton, cooking, music…), each with the unit that
+   explains it. lenses.json holds them. A lens is the family's when one of their interests names it. */
+const lensAll = () => DATA.lenses || [];
+const lensMine = () => lensAll().filter((L) => intSt().some((x) => L.for.includes(x.t) || ixHas(x.t, L.match)));
+// the unit a moment leads to: the child's level, or the nearest one we have
+function lensUnit(m) {
+  const lv = S.levels?.[m.unit.split(".")[0]] || 3,
+    gap = (id) => Math.abs(+id.slice(-1) - lv);
+  return Object.keys(DATA.units || {})
+    .filter((id) => id.startsWith(m.unit + ".L"))
+    .sort((a, b) => gap(a) - gap(b))[0];
+}
+// at the top of a unit: the moment from the family's lenses that this unit explains
+function lensCard(u) {
+  for (const L of lensMine()) {
+    const m = L.moments.find((x) => u.id.startsWith(x.unit + ".L"));
+    if (m)
+      return `<div class="fxlens"><span class="eyebrow">You know this from ${esc(L.name.toLowerCase())}</span><b>${esc(m.see)}</b><p class="sm">This unit explains why. First, try this: ${esc(m.try)}</p></div>`;
+  }
+  return "";
+}
+// every lens as a chip, the family's own first
+const lensChips = () =>
+  `<span class="eyebrow">Learn through something they love</span><span class="row chips">${[...lensMine(), ...lensAll().filter((L) => !lensMine().includes(L))].map((L) => `<button class="chip" data-act="lens" data-k="${L.k}">${esc(L.name)}</button>`).join("")}</span>`;
+// on the Unschooling board: one moment from the family's lenses, a different one each day
+function uwLens(day = dayNo) {
+  const P = lensMine().flatMap((L) => L.moments.map((m) => [L, m])),
+    [L, m] = P[uwSeed(day) % Math.max(1, P.length)] || [];
+  return L
+    ? `<button class="uw k-warm" data-act="lens" data-k="${L.k}"><span class="eyebrow">Learn through ${esc(L.name.toLowerCase())}</span><b>${esc(m.t)}</b><span class="sm muted">${esc(m.see)}</span><span class="xs muted">${L.moments.length} things to notice, each with its unit</span></button>`
+    : "";
+}
+// one lens: each thing to notice, why it happens, something to try, and the unit
+function lensView() {
+  const L = lensAll().find((x) => x.k === ui.sheet.k);
+  setSheetTitle("Learn through an interest");
+  return `<section class="sec"><span class="eyebrow">Learn through</span><h2>${esc(L.name)}</h2><p class="sm">${esc(L.about)}</p></section>${L.moments
+    .map((m) => {
+      const id = lensUnit(m);
+      return `<section class="card lensmo"><b>${esc(m.t)}</b><p class="sm">${esc(m.see)} ${esc(m.why)}</p><p class="sm"><b>Try:</b> ${esc(m.try)}</p>${id ? `<button class="menurow" data-act="fxopen" data-u="${esc(id)}"><span><b>${esc(DATA.units[id].title)}</b><br><span class="xs muted">The unit that explains it · ${esc(SUBJ[id.split(".")[0]] || "")} · Class ${id.slice(-1)}</span></span></button>` : ""}</section>`;
+    })
+    .join("")}`;
+}
+Object.assign(ACT, {
+  lens(b) {
+    sfx("flip");
+    openSheet({ mode: "lens", k: b.dataset.k });
   },
 });
 
@@ -22918,7 +22980,7 @@ const uwIntView = () => {
 };
 const uwIntBar = () =>
   `<button class="uwbar" data-act="uwint"><b>${S.child ? esc(S.child) + "'s" : "Their"} interests</b><span class="pill">${intSt().length}</span><span class="uwbarbtn">See and add ${icon("next")}</span></button>`;
-// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a paper, the plan's extras, something new
+// the board's widgets in the order they are shown: a joke and a game, parent prep, what is going, two interests, a thing to make, a lens moment, a paper, the plan's extras, something new
 function uwWidgets(picks, day = dayNo) {
   const now = day === dayNo;
   return [
@@ -22928,6 +22990,7 @@ function uwWidgets(picks, day = dayNo) {
     now && uwFinish(),
     ...picks.map((p, i) => uwUnit(p, i)),
     uwMake(day),
+    uwLens(day),
     now && uwPaper(),
     now && wbCard(),
     ...(now ? uwPlan() : []),
@@ -26330,7 +26393,7 @@ const intBox = () =>
     )
     .join(
       "",
-    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span></div>`;
+    )}</span><span class="row nowrap"><input class="inp" maxlength="40" placeholder="Add one, like volcanoes or Lego"><button class="btn soft sm" data-act="intadd">Add</button></span>${lensChips()}</div>`;
 // an interest finds its topics and spreads them through Up next, so there is nothing more to do
 function addInterest(t) {
   t = t.trim();
@@ -31395,6 +31458,7 @@ function renderSheetBody(top) {
     night: nightView,
     uwprep: uwPrepView,
     uwint: uwIntView,
+    lens: lensView,
     parent: parentView,
     swap: swapView,
     jsub: jsubView,

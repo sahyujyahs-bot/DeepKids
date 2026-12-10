@@ -311,6 +311,8 @@ if os.path.exists(os.path.join(LIFE, 'tags.json')):
 data['stream'] = {k: json.load(open(os.path.join(APP, 'content', 'stream', k + '.json'))) for k in ('origami', 'coding', 'codes', 'kolam', 'paper', 'systems', 'nature', 'kitchen', 'solarpunk', 'hardware', 'maths', 'shadow', 'sound', 'stars', 'research', 'words', 'books')}
 # Unschooling interests (app/content/interests.json): each interest's topics and words, to find units and papers for it
 data['interests'] = json.load(open(os.path.join(APP, 'content', 'interests.json')))
+# Interest lenses (app/content/lenses.json): things a child notices in badminton, cooking, music…, each with the unit that explains it
+data['lenses'] = json.load(open(os.path.join(APP, 'content', 'lenses.json')))
 # good pages on other websites (app/content/web_picks.json), matched to lesson lines; a pick with no lesson in the app is dropped
 lines = {k.rsplit('.L', 1)[0] for k in data['units']}
 cfg = json.load(open(os.path.join(APP, 'content', 'web_picks.json')))

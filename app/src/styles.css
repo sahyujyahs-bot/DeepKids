@@ -6715,6 +6715,18 @@ header.top #backTop {
   font: 600 var(--fs-3) var(--body);
   color: var(--muted);
 }
+.fxlens {
+  display: grid;
+  gap: 6px;
+  margin: 16px 0;
+  padding: 14px 16px;
+  border-radius: var(--r-card);
+  border-left: 6px solid var(--sun);
+  background: color-mix(in srgb, var(--sun) 14%, var(--surface));
+}
+.lensmo {
+  margin-top: 12px;
+}
 .fxlearn {
   margin: 16px 0;
   padding: 14px 16px;

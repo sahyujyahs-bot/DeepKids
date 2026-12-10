@@ -231,6 +231,28 @@ const URL = process.argv[2] || "http://127.0.0.1:8765/app.html",
       return /Make by hand/.test(uwMake());
     }),
   );
+  // interest lenses: a child who likes badminton sees it on the board, on its own page, and at the top of the matching unit
+  const lens = await p.evaluate(() => {
+    addInterest("badminton");
+    const bad = DATA.lenses.flatMap((L) => L.moments.filter((m) => !lensUnit(m)).map((m) => L.k + ": " + m.unit));
+    return { bad, board: /Learn through badminton/.test(uwLens()), n: DATA.lenses.length };
+  });
+  check(
+    "every lens moment has its unit (" + lens.n + " lenses)" + (lens.bad.length ? ": " + lens.bad.join(", ") : ""),
+    !lens.bad.length,
+  );
+  check("a child who likes badminton gets a badminton moment on the board", lens.board);
+  await p.evaluate(() => ACT.lens({ dataset: { k: "badminton" } }));
+  await p.waitForTimeout(300);
+  check("the badminton page lists its moments", (await p.$$("#sheetBody .lensmo")).length >= 10);
+  if (SHOTS) await p.screenshot({ path: SHOTS + "/lens-page.png" });
+  await p.click("#sheetBody .lensmo .menurow");
+  await p.waitForTimeout(900);
+  check(
+    "a moment opens its unit, and the unit starts with the moment",
+    /You know this from badminton/i.test(await p.$eval("#fxDlg", (d) => (d.open ? d.textContent : ""))),
+  );
+  if (SHOTS) await p.screenshot({ path: SHOTS + "/lens-unit.png" });
   check("no errors on the page" + (errs.length ? ": " + errs.join(" | ") : ""), !errs.length);
   console.log(bad ? "stream: " + bad + " FAILED" : "stream: all ok");
   await b.close();

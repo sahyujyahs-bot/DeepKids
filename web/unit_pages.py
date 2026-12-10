@@ -212,7 +212,8 @@ def build(pub):
          '<p class="lead">Previews of the lessons inside DeepKids Gurukul, the homeschooling app for Indian families. Each page shows a taste of the lesson and everything the app holds for it.</p>'
          f'<div class="cstats"><div><b>{len(units)}</b><small>lessons</small></div><div><b>{nsci}</b><small>science</small></div><div><b>{len(units) - nsci}</b><small>maths</small></div><div><b>{len(QUESTIONS)}</b><small>how and why</small></div></div></header>']
     b.append('<div class="cgrid2"><a class="classcard" href="/homeschool-science-curriculum-india/"><span class="num">1-5</span><span><b>Homeschool science curriculum, Classes 1 to 5</b><br><span class="note">Topics by class, matched to NCERT, Cambridge Primary and NIOS</span></span></a>'
-             '<a class="classcard" href="/learn/howandwhy/"><span class="num">?</span><span><b>How and why: the questions children ask</b><br><span class="note">%d questions, answered plainly, with the different views side by side</span></span></a></div>' % len(QUESTIONS))
+             '<a class="classcard" href="/learn/howandwhy/"><span class="num">?</span><span><b>How and why: the questions children ask</b><br><span class="note">%d questions, answered plainly, with the different views side by side</span></span></a>'
+             '<a class="classcard" href="/learn/through/"><span class="num">♥</span><span><b>Learn through what your child loves</b><br><span class="note">Badminton, cricket, stitching, cooking, music, pets: the science and maths in each</span></span></a></div>' % len(QUESTIONS))
     b.append('<nav class="classnav" aria-label="Science by class">' + ''.join(f'<a href="/class-{c}-science/">Class {c} science</a>' for c in range(1, 6)) + '</nav>')
     for subj in sorted({u['id'].split('.')[0] for u in units}, key=lambda s: s != 'sci'):
         b.append(f'<section><h2>{esc(SUBJECT.get(subj, subj.capitalize()))}</h2><div class="tgrid">')

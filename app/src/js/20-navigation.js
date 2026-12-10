@@ -291,6 +291,7 @@ function renderSheetBody(top) {
     night: nightView,
     uwprep: uwPrepView,
     uwint: uwIntView,
+    lens: lensView,
     parent: parentView,
     swap: swapView,
     jsub: jsubView,

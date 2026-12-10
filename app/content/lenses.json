@@ -1,0 +1,567 @@
+[
+  {
+    "k": "badminton",
+    "name": "Badminton",
+    "about": "A shuttle, a racket and a net hold a great deal of physics, some maths, and the story of a body at work. Each moment below is something you can see in a game, with the unit that explains it.",
+    "for": ["Sports & Movement"],
+    "match": ["badminton", "shuttle"],
+    "moments": [
+      {
+        "t": "The shuttle that slows down",
+        "see": "A hard smash leaves the racket faster than a train, yet reaches the other side slow enough to return.",
+        "why": "The feathers catch the air. Air pushes back on anything moving through it, and the faster a thing moves, the harder the air pushes.",
+        "try": "Throw a shuttle and a small ball equally hard. Mark where each lands.",
+        "unit": "sci.forces.air-water-resistance"
+      },
+      {
+        "t": "Cork first, every time",
+        "see": "However you hit a shuttle, it turns round and flies cork first.",
+        "why": "The cork is heavy and the feathers are light and wide. The air drags the feathers back, so the heavy end leads.",
+        "try": "Drop a shuttle feathers down from as high as you can reach. Count how soon it flips.",
+        "unit": "sci.forces.flight"
+      },
+      {
+        "t": "The high clear",
+        "see": "A high clear climbs, slows, and then drops almost straight down at the back of the court.",
+        "why": "Earth pulls the shuttle down all the time. Once the air has taken away its forward speed, falling is all that is left.",
+        "try": "Stand side on and watch a friend's clear. Draw the path in the air with your finger.",
+        "unit": "sci.gravity.falling"
+      },
+      {
+        "t": "Strings that give",
+        "see": "The strings dip in when the shuttle lands on them, then throw it back.",
+        "why": "A stretched string stores energy for a moment and gives it back as speed.",
+        "try": "Press your thumb into the strings of a tight racket and a loose one. Which pushes back harder?",
+        "unit": "sci.energy.stored-energy"
+      },
+      {
+        "t": "Feet that grip",
+        "see": "You can stop and turn in one step on a dry court, and you slide on a dusty or wet one.",
+        "why": "Friction between the shoe and the floor is what lets you push off. Dust and water get in between.",
+        "try": "Slide a shoe across the floor with one finger, then with a book inside the shoe. What changed?",
+        "unit": "sci.forces.friction"
+      },
+      {
+        "t": "A long arm",
+        "see": "A small flick of the wrist sends the racket head round very fast.",
+        "why": "The racket is a lever. The far end travels a much longer path than your hand does in the same time.",
+        "try": "Hold the racket near the head and hit, then hold the end of the handle and hit. Which goes further?",
+        "unit": "sci.forces.simple-machines"
+      },
+      {
+        "t": "Out of breath",
+        "see": "After a long rally your chest heaves and you can feel your heart.",
+        "why": "Working muscles use up oxygen fast. Heart and lungs speed up to bring more.",
+        "try": "Count your pulse for 15 seconds before a game and right after a long rally.",
+        "unit": "sci.body.heart-blood-breath"
+      },
+      {
+        "t": "No time to think",
+        "see": "A smash gives you less than half a second to see it, decide and move.",
+        "why": "A signal takes time to go from eye to brain to arm. Good players start moving from the other player's swing, before the shuttle is hit.",
+        "try": "A friend drops a ruler between your open fingers with no warning. Where do you catch it?",
+        "unit": "sci.senses.five-senses"
+      },
+      {
+        "t": "Feathers or nylon",
+        "see": "A feather shuttle and a nylon one fly and sound different.",
+        "why": "A feather shuttle has 16 feathers taken from geese or ducks. A nylon one needs no bird and lasts longer. Each material was chosen for what it does.",
+        "try": "Hit ten clears with each kind. Which drops more steeply?",
+        "unit": "sci.materials.using-materials"
+      },
+      {
+        "t": "The sound of a clean hit",
+        "see": "You can tell a clean hit from a frame hit with your eyes shut.",
+        "why": "Every sound starts with something shaking. Strings and a frame shake in different ways.",
+        "try": "Tap the strings, then the frame, then the handle. Put the three sounds in order from high to low.",
+        "unit": "sci.sound.sources-of-sound"
+      },
+      {
+        "t": "Keeping score",
+        "see": "A game goes to 21 points, and you must lead by 2.",
+        "why": "A tally mark for each point shows the whole game at a glance: who led, and when it turned.",
+        "try": "Keep a tally of one whole game. When was the score closest?",
+        "unit": "math.data.sorting-and-tallies"
+      },
+      {
+        "t": "The lines on the court",
+        "see": "The court is 13.4 metres long. The net stands 1.55 metres high at the posts.",
+        "why": "Every court in the world is the same size because everyone measures with the same units.",
+        "try": "Measure your own height against a net post. Are you taller than the net?",
+        "unit": "math.length.comparing-length"
+      }
+    ]
+  },
+  {
+    "k": "cricket",
+    "name": "Cricket",
+    "about": "A bat, a ball and 22 yards of ground. Swing, spin, a safe catch and the scorebook all have a unit behind them.",
+    "for": ["Sports & Movement"],
+    "match": ["cricket"],
+    "moments": [
+      {
+        "t": "The ball that swings",
+        "see": "Bowlers shine one side of the ball and leave the other rough, and the ball curves in the air.",
+        "why": "Air slides past a smooth side and a rough side differently, so the ball is pushed more from one side than the other.",
+        "try": "Tape one half of a tennis ball smooth and bowl it with the seam upright. Does it curve?",
+        "unit": "sci.forces.air-water-resistance"
+      },
+      {
+        "t": "Spin off the pitch",
+        "see": "A spinning ball changes direction when it lands.",
+        "why": "The spinning ball grips the ground for an instant. Friction pushes it sideways.",
+        "try": "Spin a ball on to a smooth floor, then on to a mat. Where does it turn more?",
+        "unit": "sci.forces.friction"
+      },
+      {
+        "t": "Soft hands",
+        "see": "A good fielder pulls the hands back while catching a hard ball.",
+        "why": "The ball's motion has to be taken away. Taking a longer time to stop it means a much smaller force on the hands.",
+        "try": "Catch a soft ball with stiff hands, then while drawing your hands back. Feel the difference.",
+        "unit": "sci.motion.momentum"
+      },
+      {
+        "t": "The lofted shot",
+        "see": "A ball hit flat stays low and a ball hit too steeply goes up and comes down close by.",
+        "why": "The angle of a throw or a hit decides how the speed is shared between going up and going forward.",
+        "try": "Throw a ball equally hard at a low, a middle and a steep angle. Mark where each lands.",
+        "unit": "sci.motion.physics-of-sport"
+      },
+      {
+        "t": "A heavy bat and a light bat",
+        "see": "A heavy bat sends the ball far and is slow to swing. A light bat is quick and sends it less far.",
+        "why": "The same push speeds up a light thing more than a heavy one.",
+        "try": "Swing a light stick and a heavy one as fast as you can. Which can you stop sooner?",
+        "unit": "sci.motion.newtons-laws"
+      },
+      {
+        "t": "Less than half a second",
+        "see": "A ball bowled at 140 kilometres an hour reaches the batter in less than half a second.",
+        "why": "Speed tells you how far a thing goes in a given time, so you can work out the time from the distance.",
+        "try": "Time a friend's ball over a measured pitch with a phone stopwatch. Work out the speed.",
+        "unit": "sci.motion.speed"
+      },
+      {
+        "t": "See it, then hear it",
+        "see": "From the boundary you see the bat hit the ball a moment before you hear it.",
+        "why": "Light reaches you almost at once. Sound needs about a fifth of a second to cross 70 metres.",
+        "try": "Watch someone far away clap two stones. Do you see and hear it together?",
+        "unit": "sci.sound.sound-moves"
+      },
+      {
+        "t": "What a cricket ball is made of",
+        "see": "Inside a cricket ball there is cork wound round with string, under a cover of leather, which is animal skin. The bat is willow wood, much of it grown in Kashmir.",
+        "why": "Each material is there for what it does: cork bounces, string holds the shape, willow is light and does not split easily.",
+        "try": "Bounce a tennis ball, a rubber ball and a cricket ball from the same height. Which comes up highest?",
+        "unit": "sci.materials.using-materials"
+      },
+      {
+        "t": "Twenty-two yards",
+        "see": "The pitch is 22 yards long, a little over 20 metres.",
+        "why": "It was once measured with a surveyor's chain exactly that long. A measure only works when everyone agrees on it.",
+        "try": "Pace out a pitch, then measure it with a tape. How far off were your steps?",
+        "unit": "sci.how-we-know.measuring-things"
+      },
+      {
+        "t": "Dew in a night match",
+        "see": "In an evening match the grass gets wet though no rain fell, and the ball turns slippery.",
+        "why": "As the ground cools, water in the air turns back to drops on the grass.",
+        "try": "Leave a steel glass of cold water out for ten minutes. Where did the drops on the outside come from?",
+        "unit": "sci.states.evaporation-and-condensation"
+      },
+      {
+        "t": "The toss",
+        "see": "The match starts with a coin toss. Nobody can say which way it will fall.",
+        "why": "Heads and tails are equally likely, yet five heads in a row can still happen.",
+        "try": "Toss a coin 50 times and keep a tally. How close to half and half?",
+        "unit": "math.probability.likely-and-unlikely"
+      },
+      {
+        "t": "The scorebook",
+        "see": "A scorer writes down every ball: a dot, a run, a wicket.",
+        "why": "Counting each kind separately turns a whole match into a few numbers you can compare.",
+        "try": "Score five overs of a match on paper. How many runs came in each over?",
+        "unit": "math.data.sorting-and-tallies"
+      }
+    ]
+  },
+  {
+    "k": "stitching",
+    "name": "Stitching",
+    "about": "A needle, thread and a piece of cloth. Where the thread came from, why cloth stretches one way, and the patterns in a border all lead to units.",
+    "for": ["Stitching"],
+    "match": ["stitch", "sew", "embroider", "knit", "crochet", "tailor"],
+    "moments": [
+      {
+        "t": "Cloth is made of threads",
+        "see": "Pull one thread out of the cut edge of a cloth and you can see the others going over and under.",
+        "why": "Woven cloth is two sets of threads crossing each other. Knitted cloth is one thread looped through itself.",
+        "try": "Look at a cotton cloth and a T-shirt through a magnifying glass. Draw what each looks like.",
+        "unit": "sci.making-things.cloth"
+      },
+      {
+        "t": "Where the thread came from",
+        "see": "Cotton thread, silk thread and wool feel different in your fingers.",
+        "why": "Cotton grows round the seeds of a plant. Silk is spun by caterpillars of the silk moth. Wool is the hair of sheep. Polyester is made in a factory from oil.",
+        "try": "Sort the cloth scraps at home by what they are made of. The labels on clothes will help.",
+        "unit": "sci.materials.what-is-it-made-of"
+      },
+      {
+        "t": "Stretch one way, not the other",
+        "see": "Pull a woven cloth along its threads and it hardly gives. Pull it corner to corner and it stretches.",
+        "why": "Along the threads you are pulling the threads themselves. Across the corners, the little squares between them change shape.",
+        "try": "Pull a handkerchief three ways: along, across, and corner to corner.",
+        "unit": "sci.materials.properties"
+      },
+      {
+        "t": "One thread or two",
+        "see": "A doubled thread holds a button that a single thread would not.",
+        "why": "You can find out how much stronger with a test, as long as only one thing changes each time.",
+        "try": "Hang a small bag from one thread and add coins until it snaps. Then try two threads, then twisted.",
+        "unit": "sci.materials.testing-materials"
+      },
+      {
+        "t": "Scissors",
+        "see": "Scissors cut thick cloth easily near the hinge and with trouble near the tips.",
+        "why": "Each blade is a lever. Near the hinge your squeeze becomes a much bigger force.",
+        "try": "Cut folded cloth at the tips, then close to the hinge. Where is it easier?",
+        "unit": "sci.forces.simple-machines"
+      },
+      {
+        "t": "Colour from the kitchen",
+        "see": "Turmeric dyes cloth yellow, and a turmeric stain turns red when soap touches it.",
+        "why": "Turmeric changes colour with soapy things and changes back with sour ones.",
+        "try": "Dye a scrap with turmeric water, dry it, then draw on it with a wet piece of soap.",
+        "unit": "sci.chemistry.acids-and-bases"
+      },
+      {
+        "t": "Layers keep you warm",
+        "see": "A quilt of thin layers is warmer than one thick cloth.",
+        "why": "The cloth makes no heat. The air caught between the layers slows your own warmth from leaving. Kantha quilts of Bengal are old saris stitched in layers.",
+        "try": "Wrap one glass of warm water in one layer of cloth and another in three. Check both after 20 minutes.",
+        "unit": "sci.energy.heat"
+      },
+      {
+        "t": "Very long molecules",
+        "see": "Silk, wool, cotton and polyester can all be drawn out into fine, strong thread.",
+        "why": "All of them are made of very long chain molecules lying side by side.",
+        "try": "Pull one fibre from a cotton ball as slowly as you can. How long is it before it breaks?",
+        "unit": "sci.chemistry.polymers"
+      },
+      {
+        "t": "Matching halves",
+        "see": "Many embroidery motifs, in kasuti, phulkari or kutch work, have two matching halves or four matching corners.",
+        "why": "A shape with symmetry can be folded or turned and still look the same.",
+        "try": "Fold paper in four, cut a motif, open it, and stitch round it on cloth.",
+        "unit": "sci.patterns-symmetry.symmetry-in-nature"
+      },
+      {
+        "t": "A border that repeats",
+        "see": "A border is one small unit of stitches, repeated all the way along.",
+        "why": "Once you find the part that repeats, you know what comes next anywhere in the pattern.",
+        "try": "Design a border with three stitches that repeat. What will the 20th stitch be?",
+        "unit": "math.patterns.repeating-patterns"
+      },
+      {
+        "t": "Finding the middle",
+        "see": "To find the centre of a cloth, you fold it in half and in half again.",
+        "why": "Two folds make four equal parts, and the folds cross at the centre.",
+        "try": "Fold a handkerchief to find its centre and stitch a small dot there.",
+        "unit": "math.fractions.halves-and-quarters"
+      },
+      {
+        "t": "Measure, then cut",
+        "see": "A tailor measures, adds a little for the seam, and only then cuts.",
+        "why": "Lengths can be compared and added only when both are measured from the same starting point.",
+        "try": "Measure your arm with a tape, then with a strip of paper. Mark both on the cloth. Do they agree?",
+        "unit": "math.length.comparing-length"
+      }
+    ]
+  },
+  {
+    "k": "cooking",
+    "name": "Cooking",
+    "about": "The kitchen is a laboratory that feeds you. A roti that puffs, batter that rises and milk that sets all have a unit behind them.",
+    "for": ["Cooking"],
+    "match": ["cook", "bake", "baking", "kitchen", "recipe"],
+    "moments": [
+      {
+        "t": "The roti that puffs",
+        "see": "A roti on the flame swells into a ball.",
+        "why": "Water inside the dough turns to steam. Steam takes up far more room than the water did, and it pushes the two layers apart.",
+        "try": "Watch for the first small bubble on the roti. Where does the puffing begin?",
+        "unit": "sci.states.evaporation-and-condensation"
+      },
+      {
+        "t": "Batter that rises",
+        "see": "Idli batter left overnight rises in the vessel and smells sour.",
+        "why": "Tiny living beings in the batter eat a little of it and give off gas. The gas makes the idli soft.",
+        "try": "Mark the level of the batter at night and again in the morning. How far did it climb?",
+        "unit": "sci.microorganisms.helpful-microbes"
+      },
+      {
+        "t": "Milk into curd",
+        "see": "A spoon of old curd turns a whole pot of warm milk into curd by morning.",
+        "why": "The spoon of curd holds living bacteria. In warm milk they multiply and turn the milk sour and thick.",
+        "try": "Set one cup in a warm place and one in the fridge. Which sets first?",
+        "unit": "sci.microorganisms.microbes-everywhere"
+      },
+      {
+        "t": "Brown and tasty",
+        "see": "Onions turn from white to gold to brown, and the smell changes at each stage.",
+        "why": "Heat makes new substances that were not in the raw onion. They carry the colour and the smell.",
+        "try": "With a grown-up, take out a little onion every two minutes while frying. Line the bits up by colour.",
+        "unit": "sci.changes.kitchen-science"
+      },
+      {
+        "t": "No going back",
+        "see": "Lemon juice in hot milk splits it into paneer and thin greenish water. You cannot make it milk again.",
+        "why": "Some changes can be undone, like melting ghee. Others make something new.",
+        "try": "List five changes in today's cooking. Which could be undone?",
+        "unit": "sci.changes.reversible-and-irreversible"
+      },
+      {
+        "t": "Where the sugar went",
+        "see": "Sugar stirred into tea vanishes, but the tea is sweet.",
+        "why": "The sugar has broken into pieces too small to see, spread all through the water.",
+        "try": "How many spoons of sugar will one glass of cold water take? And one glass of warm water?",
+        "unit": "sci.states.dissolving"
+      },
+      {
+        "t": "The hot ladle",
+        "see": "A steel ladle left in hot dal burns your fingers. A wooden spoon does not.",
+        "why": "Heat travels quickly along metal and slowly along wood.",
+        "try": "Stand a steel spoon, a wooden spoon and a plastic one in warm water. Touch the tops after two minutes.",
+        "unit": "sci.energy.heat-moves"
+      },
+      {
+        "t": "Ghee that melts and sets",
+        "see": "Ghee is runny in summer and grainy and solid in winter.",
+        "why": "Each substance melts at its own temperature. For ghee that temperature is close to a warm room's.",
+        "try": "Put a spoon of ghee, butter and coconut oil on a plate in the sun. Which melts first?",
+        "unit": "sci.states.melting-and-solidifying"
+      },
+      {
+        "t": "The pressure cooker",
+        "see": "Dal that takes an hour in an open pot cooks in minutes in a pressure cooker.",
+        "why": "With the steam shut in, the pressure rises and water gets hotter than 100 degrees before it boils.",
+        "try": "With a grown-up, time rice in an open pot and in a cooker.",
+        "unit": "sci.states.properties-of-water"
+      },
+      {
+        "t": "Lemon in tea",
+        "see": "A squeeze of lemon makes black tea turn lighter.",
+        "why": "Some colours change when something sour or something soapy touches them.",
+        "try": "Add lemon to a little turmeric water, and a pinch of baking soda to another. What happens to each?",
+        "unit": "sci.chemistry.acids-and-bases"
+      },
+      {
+        "t": "A full plate",
+        "see": "A thali has rice or roti, dal, vegetables, curd and something sour or sweet.",
+        "why": "A body needs many kinds of food, and each does a different job.",
+        "try": "Draw today's lunch. Which part helps you grow? Which gives energy?",
+        "unit": "sci.food.balanced-diet"
+      },
+      {
+        "t": "Half a cup, quarter of a spoon",
+        "see": "Recipes say half a cup and a quarter of a spoon.",
+        "why": "A half is one of two equal parts. Two quarters fill the same cup as one half.",
+        "try": "Double a recipe for lemonade. Then halve it.",
+        "unit": "math.fractions.halves-and-quarters"
+      }
+    ]
+  },
+  {
+    "k": "music",
+    "name": "Music",
+    "about": "Every note is something shaking. A tight string, the black patch on a tabla and the count of a tala all lead to units.",
+    "for": ["Music"],
+    "match": ["music", "sing", "song", "tabla", "guitar", "piano", "keyboard", "flute", "violin", "veena", "drum", "mridangam", "harmonium"],
+    "moments": [
+      {
+        "t": "A buzz in your throat",
+        "see": "Put two fingers on your throat and hum. You can feel it.",
+        "why": "Every sound starts with something shaking. When you sing, it is two small folds in your throat.",
+        "try": "Hum low, then high. Does the buzz feel different?",
+        "unit": "sci.sound.sources-of-sound"
+      },
+      {
+        "t": "Tight string, high note",
+        "see": "Turning the peg of a guitar, veena or tanpura makes the note climb.",
+        "why": "A tighter string shakes faster, and faster shaking is a higher note. So is a shorter string.",
+        "try": "Stretch a rubber band over a box. Pluck it loose, then tight, then pressed at the middle.",
+        "unit": "sci.sound.music"
+      },
+      {
+        "t": "The holes of a flute",
+        "see": "On a bansuri, lifting fingers one by one from the far end makes the note go up.",
+        "why": "The air inside the pipe is what shakes. Opening a hole makes the shaking part of the air shorter.",
+        "try": "Blow across the tops of bottles filled to different levels. Put them in order.",
+        "unit": "sci.sound.vibration"
+      },
+      {
+        "t": "The black patch on a tabla",
+        "see": "A tabla has a black patch in the middle of its skin, and it rings with a clear note that you can tune.",
+        "why": "A plain drum skin gives a mix of sounds with no clear note. The weight of the patch changes how the skin shakes. C. V. Raman studied this in Kolkata about a hundred years ago.",
+        "try": "Tap a tabla or any drum at the centre, halfway, and at the edge. Which sound is clearest?",
+        "unit": "sci.sound.volume-and-pitch"
+      },
+      {
+        "t": "Seeing a note",
+        "see": "A plucked string turns into a blur, widest in the middle.",
+        "why": "The string is moving to and fro too quickly to follow. The ends are held still, so the middle swings most.",
+        "try": "Shake one end of a long rope tied to a door. Can you make one hump? Two?",
+        "unit": "sci.sound.waves"
+      },
+      {
+        "t": "From the stage to your ear",
+        "see": "In a big hall, the sound from the stage reaches the back a moment late, and a clap comes back from the far wall.",
+        "why": "Sound travels through the air as a push passed from one bit of air to the next. That takes time.",
+        "try": "Clap once facing a big wall from far away. Can you hear the clap come back?",
+        "unit": "sci.sound.sound-moves"
+      },
+      {
+        "t": "Looking after your ears",
+        "see": "After very loud music, your ears ring.",
+        "why": "Deep in the ear, tiny hair cells pick up sound. Very loud sound can harm them, and they do not grow back.",
+        "try": "Find the lowest volume at which you can still hear every word of a song.",
+        "unit": "sci.sound.hearing"
+      },
+      {
+        "t": "Who else sings",
+        "see": "A koel calls again and again in summer. Whales sing songs that go on for many minutes.",
+        "why": "Many animals use sound to find a partner, warn others or keep a group together.",
+        "try": "Listen at dawn for five minutes. How many different calls can you count?",
+        "unit": "sci.animal-behaviour.animal-communication"
+      },
+      {
+        "t": "Fingers that remember",
+        "see": "A tune you have practised many times seems to play itself.",
+        "why": "Each repeat makes the path in the brain for that movement easier to use.",
+        "try": "Tap a new rhythm ten times a day for a week. Note how many mistakes on day one and day seven.",
+        "unit": "sci.mind.thinking-and-memory"
+      },
+      {
+        "t": "A song and a feeling",
+        "see": "One song makes you want to dance and another makes you quiet.",
+        "why": "Feelings show up in the body, in the heartbeat and the breath, and music can move both.",
+        "try": "Play three very different pieces. Give each a feeling word, then compare with someone else's words.",
+        "unit": "sci.health.feelings-and-wellbeing"
+      },
+      {
+        "t": "Counting a tala",
+        "see": "Teentaal has 16 beats, clapped in four groups of four.",
+        "why": "A tala is a pattern that repeats. Knowing the pattern tells you where the first beat will fall again.",
+        "try": "Clap teentaal: clap, clap, wave, clap, counting four each time. Then make up a pattern of your own.",
+        "unit": "math.patterns.repeating-patterns"
+      },
+      {
+        "t": "Twice as fast",
+        "see": "Singing a line at double speed fits it twice into the same count.",
+        "why": "Each note now takes half the time. Two halves make one whole beat.",
+        "try": "Clap a steady beat while a friend claps exactly two for each of yours. Then swap.",
+        "unit": "math.fractions.halves-and-quarters"
+      }
+    ]
+  },
+  {
+    "k": "pets",
+    "name": "Pets and street animals",
+    "about": "The dog, cat, fish or rabbit you live with, and the animals on your street, are the best biology teachers nearby. Watch them closely, and each thing you notice leads to a unit.",
+    "for": ["Pets"],
+    "match": ["pet", "dog", "cat", "puppy", "puppies", "kitten", "rabbit", "hamster", "parrot", "aquarium", "fish"],
+    "moments": [
+      {
+        "t": "A world of smells",
+        "see": "A dog on a walk stops to sniff every pole and corner.",
+        "why": "A dog's nose has many times more smell cells than a human nose. Dogs learn who passed by, and when, from smells we never notice.",
+        "try": "Hide a treat under one of three cups. Does your dog find it by looking or by sniffing?",
+        "unit": "sci.senses.five-senses"
+      },
+      {
+        "t": "Tails, ears and voices",
+        "see": "A dog's tail, a cat's ears and a parrot's feathers all change with mood.",
+        "why": "Animals send messages with their bodies, voices and smells, to each other and to you.",
+        "try": "For one day, write down each sound and signal your animal makes, and what happened next.",
+        "unit": "sci.animal-behaviour.animal-communication"
+      },
+      {
+        "t": "Eyes that shine at night",
+        "see": "A cat's or dog's eyes glow when a light catches them in the dark.",
+        "why": "A shiny layer at the back of the eye sends light back through it a second time, so they see better in dim light.",
+        "try": "Look at a cat's pupils in bright light and in dim light. Draw both.",
+        "unit": "sci.light.how-we-see"
+      },
+      {
+        "t": "Panting",
+        "see": "A hot dog pants with the tongue out. Dogs hardly sweat.",
+        "why": "Water drying from the tongue and mouth carries heat away. Every body has ways of keeping its warmth steady.",
+        "try": "Wet the back of one hand and blow on both hands. Which feels cooler?",
+        "unit": "sci.body.keeping-balance"
+      },
+      {
+        "t": "Learning 'sit'",
+        "see": "A puppy who gets a treat for sitting soon sits when asked.",
+        "why": "Animals repeat what turned out well and learn by trying, linking and copying.",
+        "try": "Teach one small new thing with treats and kindness. Count the tries it takes each day.",
+        "unit": "sci.animal-behaviour.animal-learning"
+      },
+      {
+        "t": "Nobody taught them",
+        "see": "A kitten kneads with her paws and a newborn puppy finds milk with his eyes still shut.",
+        "why": "Some things animals can do from birth. Others they must learn.",
+        "try": "Make two lists for your animal: born knowing, and learned.",
+        "unit": "sci.animal-behaviour.born-knowing"
+      },
+      {
+        "t": "Teeth that fit the food",
+        "see": "A cat's teeth are pointed. A rabbit's front teeth are like chisels, and they never stop growing.",
+        "why": "A mouth fits what its owner eats: tearing meat, or gnawing and grinding plants.",
+        "try": "Look at your own teeth in a mirror. Which are for cutting and which for grinding?",
+        "unit": "sci.animals.animal-bodies"
+      },
+      {
+        "t": "Breathing under water",
+        "see": "A fish opens and closes her mouth all day, and flaps behind her head move in time.",
+        "why": "Water flows in through the mouth and out over the gills, which take in the oxygen dissolved in the water.",
+        "try": "Count how many times a fish's gill covers move in one minute.",
+        "unit": "sci.body.heart-blood-breath"
+      },
+      {
+        "t": "Whiskers",
+        "see": "A cat can judge a gap in the dark without touching the sides.",
+        "why": "Whiskers are touch sensors. They feel the gap, and even small movements of air.",
+        "try": "With eyes shut, find how narrow a gap you can sense with only the hairs on your arm.",
+        "unit": "sci.senses.more-senses"
+      },
+      {
+        "t": "Dreaming",
+        "see": "A sleeping dog's paws twitch, and sometimes there is a soft bark.",
+        "why": "Many animals show signs of dreaming, remembering and feeling. How much they feel is still being studied.",
+        "try": "Note three times your animal seemed happy, afraid or bored. What told you?",
+        "unit": "sci.animals.animal-minds"
+      },
+      {
+        "t": "A litter of different puppies",
+        "see": "Puppies from the same mother can be brown, black and spotted.",
+        "why": "Each puppy gets a different mix of what the mother and the father pass on.",
+        "try": "Compare the puppies or kittens in one litter with their mother. List what is shared and what is not.",
+        "unit": "sci.evolution.inheritance"
+      },
+      {
+        "t": "Vaccines",
+        "see": "The vet gives dogs and cats an injection against rabies every year.",
+        "why": "A vaccine shows the body's defence what a germ looks like, so the body can fight the real one quickly.",
+        "try": "Ask to see your animal's vaccine card. Which diseases is she or he protected from?",
+        "unit": "sci.body.immune-system"
+      },
+      {
+        "t": "The dogs and cats of the street",
+        "see": "Street dogs, cats, crows and cows share the city with us and know its lanes well.",
+        "why": "A city is a habitat too. The animals who live there find food, water, shade and company in the same streets we use.",
+        "try": "Put out a bowl of water in summer and watch who comes.",
+        "unit": "sci.animals.pets-and-birds"
+      }
+    ]
+  }
+]
