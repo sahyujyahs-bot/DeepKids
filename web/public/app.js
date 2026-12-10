@@ -491,7 +491,9 @@ const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18p
 function pageTabs(L, cur, attrs) {
   const tabs = (cls, inner) =>
     L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
-  if (L.length < 5) return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`; // a few tabs all fit on a phone
+  // a few short tabs all fit on a phone; long names scroll instead of overlapping
+  if (L.length < 5 && L.reduce((n, [, name]) => n + name.length, 0) <= 32)
+    return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`;
   const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
   return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
 }
@@ -10490,7 +10492,7 @@ function shelfThing(i, use) {
         : `<p class="xs muted">None yet. When a lesson uses something like this, it shows here.</p>`
     }</details></div>`;
 }
-// a picture for something the family added, found without AI: a book's cover from Open Library, anything else from its Wikipedia page
+// a picture and a note for something the family added, found without AI: a book's cover from Open Library, the rest from the best web page the server finds
 async function invFindPicture(id) {
   const find = () => (S.inv || []).find((x) => x.id === id),
     i = find();
@@ -10519,26 +10521,21 @@ async function invFindPicture(id) {
       const d = (r.docs || []).find((x) => x.cover_i && fits(x.title));
       if (d) url = `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg`;
     }
-    {
-      const r = await (
-        await fetch(
-          `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(spaced + (i.cat === "game" ? " game" : ""))}&gsrlimit=3&prop=pageimages|extracts&piprop=thumbnail&pithumbsize=300&exintro=1&explaintext=1&exsentences=2&exlimit=3`,
-        )
-      ).json();
-      const p = Object.values(r.query?.pages || {})
-        .sort((a, b) => a.index - b.index)
-        .find((x) => x.extract && fits(x.title));
-      if (p) {
-        about = p.extract;
-        if (!i.img && p.thumbnail) url = p.thumbnail.source;
-      }
-    }
   } catch (e) {}
+  // games and kits: the best page on the web, found by the server with no AI, and only if it names every word of the item
+  if (!about && window.DK_PLATFORM?.lookup) {
+    try {
+      const w = await window.DK_PLATFORM.lookup(
+        `${spaced} ${i.cat === "game" ? "game" : i.cat === "book" ? "book" : ""}`,
+      );
+      if (!w.none) about = `${w.snippet} (${w.site})`;
+    } catch (e) {}
+  }
   const j = find();
   if (!j) return;
   j.looked = 1;
   if (url) j.img = url;
-  if (about && !j.note) j.note = `${about} (from Wikipedia)`;
+  if (about && !j.note) j.note = about;
   commit();
 }
 // a photo shrunk to fit inside max pixels, as a small JPEG kept with the family
@@ -17756,20 +17753,24 @@ function profChild() {
 function profPlan() {
   return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests(), true)}`;
 }
+// one row of the Profile menu: the hub on a phone, the left menu on a wide screen
+const profRow = ([p, [name, sub]], now) =>
+  `<button class="menurow" data-act="profile" data-p="${p}" ${now === p ? 'aria-current="true"' : ""}>${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`;
+// a guest sees the sign-in first; once signed in, the log-in sits under Subscription
+const profMenu = (now) =>
+  `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
+    .map((x) => profRow(x, now))
+    .join("")}${delGrp()}`;
+const WIDEMQ = matchMedia("(min-width: 900px)");
 function profileView() {
-  const k = PROF[ui.prof] ? ui.prof : "";
-  if (!k) {
-    setSheetTitle("Profile");
-    // a guest sees the sign-in first; once signed in, the log-in sits under Subscription
-    return `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
-      .map(
-        ([p, [name, sub]]) =>
-          `<button class="menurow" data-act="profile" data-p="${p}">${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`,
-      )
-      .join("")}${delGrp()}`;
-  }
+  const wide = WIDEMQ.matches,
+    k = PROF[ui.prof] ? ui.prof : wide ? "child" : "";
+  setSheetTitle(k ? PROF[k][0] : "Profile");
+  if (!k) return profMenu("");
   const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
-  setSheetTitle(PROF[k][0]);
+  // a wide screen keeps the menu on the left and opens each part on the right
+  if (wide)
+    return `<div class="profsplit"><nav class="profnav" aria-label="Profile">${profMenu(k)}</nav><div class="profmain">${body}</div></div>`;
   return `<button class="link self-start" data-act="profile">${icon("back")}Profile</button>${body}`;
 }
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
@@ -23527,6 +23528,7 @@ document.getElementById("snd").onclick = () => {
   render();
 };
 document.getElementById("remBtn").onclick = openReminders;
+WIDEMQ.addEventListener("change", () => ui.sheet?.mode === "profile" && renderSheet()); // the Profile is a menu with a page beside it on a wide screen
 document.getElementById("me").onclick = () => {
   sfx("tap");
   ui.prof = "";

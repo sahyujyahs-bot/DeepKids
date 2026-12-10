@@ -250,7 +250,9 @@ const FSVARS = ":root{--fs-1:11px;--fs-2:12px;--fs-3:14px;--fs-4:16px;--fs-5:18p
 function pageTabs(L, cur, attrs) {
   const tabs = (cls, inner) =>
     L.map(([v, n, d]) => `<button ${cls} aria-pressed="${cur === v}" ${attrs(v)}>${inner(n, d)}</button>`).join("");
-  if (L.length < 5) return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`; // a few tabs all fit on a phone
+  // a few short tabs all fit on a phone; long names scroll instead of overlapping
+  if (L.length < 5 && L.reduce((n, [, name]) => n + name.length, 0) <= 32)
+    return `<div class="seg segmain fit">${tabs("", (n) => n)}</div>`;
   const strip = `<div class="seg segmain">${tabs("", (n) => n)}</div>`;
   return `<div class="pagetabs">${strip}<details class="tabmenu"><summary class="iconbtn" aria-label="Show all ${L.length} sections">${icon("next")}</summary><div class="tabmenulist">${tabs('class="plain"', (n, d) => `<b>${n}</b><span class="xs muted">${esc(d)}</span>`)}</div></details></div>`;
 }

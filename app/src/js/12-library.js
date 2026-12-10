@@ -426,7 +426,7 @@ function shelfThing(i, use) {
         : `<p class="xs muted">None yet. When a lesson uses something like this, it shows here.</p>`
     }</details></div>`;
 }
-// a picture for something the family added, found without AI: a book's cover from Open Library, anything else from its Wikipedia page
+// a picture and a note for something the family added, found without AI: a book's cover from Open Library, the rest from the best web page the server finds
 async function invFindPicture(id) {
   const find = () => (S.inv || []).find((x) => x.id === id),
     i = find();
@@ -455,22 +455,8 @@ async function invFindPicture(id) {
       const d = (r.docs || []).find((x) => x.cover_i && fits(x.title));
       if (d) url = `https://covers.openlibrary.org/b/id/${d.cover_i}-M.jpg`;
     }
-    {
-      const r = await (
-        await fetch(
-          `https://en.wikipedia.org/w/api.php?action=query&format=json&origin=*&generator=search&gsrsearch=${encodeURIComponent(spaced + (i.cat === "game" ? " game" : ""))}&gsrlimit=3&prop=pageimages|extracts&piprop=thumbnail&pithumbsize=300&exintro=1&explaintext=1&exsentences=2&exlimit=3`,
-        )
-      ).json();
-      const p = Object.values(r.query?.pages || {})
-        .sort((a, b) => a.index - b.index)
-        .find((x) => x.extract && fits(x.title));
-      if (p) {
-        about = `${p.extract} (from Wikipedia)`;
-        if (!i.img && p.thumbnail) url = p.thumbnail.source;
-      }
-    }
   } catch (e) {}
-  // nothing on Wikipedia (most games and kits): the best page on the web, found by the server with no AI
+  // games and kits: the best page on the web, found by the server with no AI, and only if it names every word of the item
   if (!about && window.DK_PLATFORM?.lookup) {
     try {
       const w = await window.DK_PLATFORM.lookup(
