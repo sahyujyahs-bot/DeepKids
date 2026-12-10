@@ -2854,31 +2854,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a refrigerator works: moving heat out of a box",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the four parts of a fridge's loop and the liquid evaporating and being squeezed.",
-   "check": "No video id has been chosen yet. Find a short, accurate explainer and watch it before showing it."
+   "title": "How Does A Refrigerator Work? | Refrigeration Explained",
+   "channel": "The Explained Channel",
+   "mins": 2,
+   "youtube": "EIP3pSio7-M",
+   "why": "To see the four parts of a fridge's loop, and the liquid that evaporates and is squeezed to move heat out."
   },
   {
-   "title": "How a four-stroke petrol engine works",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the piston slide through take in, squeeze, push and clear out.",
-   "check": "No video id has been chosen yet. Choose one with clear animation and check that it names the strokes in the same order."
+   "title": "4 Stroke Engine Working Animation",
+   "channel": "Yash Verma",
+   "mins": 3,
+   "youtube": "Pu7g3uIG6Zo",
+   "why": "To see the piston move through intake, squeeze, push and exhaust, and how the engine turns heat into movement."
   },
   {
-   "title": "Why a stretched rubber band feels hot",
-   "channel": "",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the lip test from another voice, and the heat of a quick stretch measured.",
-   "check": "No video id has been chosen yet. Choose one that shows both the stretch and the release, and watch it first."
+   "title": "Rubber Band Thermodynamics",
+   "channel": "Chris Cramer",
+   "mins": 3,
+   "youtube": "ovVO8NDdon4",
+   "why": "To see why a stretched rubber band gives off heat, which shows that a pull can move heat from one place to another."
   }
  ],
  "buy": [

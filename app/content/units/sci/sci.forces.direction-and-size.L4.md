@@ -661,9 +661,9 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
    **Answer:** False. *Why:* False. One arrow stands for the total of many small pushes. It does not show how the push is shared out.
 
 ## Videos
-- **Adding forces: net force and balanced forces** (to be chosen, 5 min) id `to find`: To see forces added along a line, with the net force drawn as an arrow. *Check:* Choose a clear explainer that shows plus and minus along a line. A parent should preview it.
-- **Adding vectors tip to tail** (to be chosen, 5 min) id `to find`: To see the tip-to-tail rule used for two forces at an angle. *Check:* Choose a video that draws the closing arrow carefully. A parent should preview it.
-- **How a cable-stayed bridge holds its road** (to be chosen, 4 min) id `to find`: To see slanting cables and how their sideways parts cancel while their upward parts hold the road. *Check:* Choose a video that names the forces on the cables. A parent should preview it.
+- **Forces for Kids | Balanced and Unbalanced | Science Lesson for Grades 3-5 | Mini-Clip** (GenerationGenius, 2 min) id `rnlHxAYwCbg`: To see forces pulling in the same and opposite directions, and what the net force does to a thing. *Check:* 
+- **Adding and Subtracting Vectors Made Simple** (Math By The Pixel, 2 min) id `Emphi2zDMTo`: To see how two arrows are joined tip to tail to find the one arrow that does the same job as both. *Check:* 
+- **Cable Stayed Bridges [How they work] [Cable Stayed vs Suspension Bridges]** (Engineering Concepts, 10 min) id `vHASuGfYZdc`: To see the slanting cables of a bridge, and how their sideways pulls cancel while their upward pulls hold the road. *Check:* 
 
 ## Quiz
 1. (mcq) A bag of rice has a mass of 5 kilograms. About how big is the Earth's pull on it?  

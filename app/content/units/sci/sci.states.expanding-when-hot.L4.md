@@ -636,9 +636,9 @@ Nila rubbed out her chalk mark. Then she wrote it again, with two numbers this t
    **Answer:** Answers vary. A good question is open, such as how the particles of very cold water are arranged or how fast the sea will rise. A good beginning names a test or a measurement.. *Why:* Questions that nobody can yet answer are where science grows.
 
 ## Videos
-- **How a liquid thermometer works** (, 5 min) id `to find`: To see how a liquid and a thin tube turn a tiny growth into a climb you can read. *Check:* No video id has been chosen yet. Find a short video of how a glass thermometer works and watch it before showing it.
-- **Why railway tracks and bridges have gaps** (, 6 min) id `to find`: To see expansion joints and track buckles in real places and hear engineers explain them. *Check:* No video id has been chosen yet. Choose one that shows real joints and check that its numbers match this lesson.
-- **Water that shrinks when it warms** (, 6 min) id `to find`: To see how water is the exception between 0 and 4 degrees, and why lakes freeze from the top. *Check:* No video id has been chosen yet. Choose a short, accurate explainer and watch it before showing it.
+- **How does a liquid-in-glass thermometer work?** (tec-science, 3 min) id `4ZcQ1HQbQwo`: To see how a liquid in a thin glass tube grows a little when heated and climbs up the tube. *Check:* 
+- **Thermal Expansion - Why are gaps left between railway tracks? | #aumsum #kids #science** (It's AumSum Time, 5 min) id `9JuKqkZVgTU`: To see why railway tracks have gaps, because steel grows on a hot day. *Check:* 
+- **Anomalous Behaviour of Water | How Ice Supports Life on Earth | BYJU'S NOW WE KNOW** (BYJU'S, 6 min) id `nd9nlgxDTw0`: To see how water shrinks as it warms from zero to four degrees, which is why lakes freeze from the top. *Check:* 
 
 ## Quiz
 1. (mcq) A 1 kilogram steel pot is heated until it grows. What happens on a very exact scale?  

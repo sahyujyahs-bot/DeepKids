@@ -1,0 +1,21 @@
+{
+ "unit": "sci.what-is-real.other-minds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.opts",
+   "value": [
+    "Experience is the same as a heartbeat",
+    "Every measurement is taken from outside the being",
+    "Nobody has built a large enough machine"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": 1
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

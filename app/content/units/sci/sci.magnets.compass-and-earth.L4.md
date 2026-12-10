@@ -632,9 +632,9 @@ She closed the lid carefully so the water would not spill, and they walked back 
    **Answer:** An honest open question, such as when the next flip will come. A first step, such as recording the field every day.. *Why:* A strong answer asks a real open question and suggests a first test.
 
 ## Videos
-- **How a compass works** (, 5 min) id `to find`: To see a needle turn in the Earth's field and to see the field drawn as curved lines. *Check:* Video id not yet found. Search for a short animated explanation of how a compass works. Preview it first and check that it says the Earth turns the needle and does not pull it.
-- **Why does the Earth have a magnetic field?** (, 6 min) id `to find`: To see the liquid iron in the outer core and how its currents make a field, drawn as a picture. *Check:* Video id not yet found. Search for a short animated explanation of the geodynamo. Preview it first, since some are made for older students.
-- **How animals sense the Earth's magnetic field** (, 5 min) id `to find`: To meet robins, turtles and bacteria who respond to the field, and the two main ideas for how. *Check:* Video id not yet found. Search for a short film on magnetoreception. Preview it first and check that it says how the sensing works is still debated.
+- **How does a compass work? | General KnOWLedge** (Owlkids, 2 min) id `LroX6ThIDpw`: To see a needle turn in the Earth's field, and why it points north without being pulled. *Check:* 
+- **Why does Earth have a Magnetic field? + more videos | #aumsum #kids #children #space** (AumSum's What-If, 5 min) id `g1mRttpO4ok`: To see how liquid iron moving in the outer core makes the Earth's magnetic field. *Check:* 
+- **How Do Turtles Use The Earth's Magnetic Field For Navigation? | Earth Machine | BBC Earth Science** (BBC Earth Science, 3 min) id `STp7MTKUcY8`: To meet sea turtles that may use the Earth's field to find their way, and to see that scientists are still working out how. *Check:* 
 
 ## Quiz
 1. (mcq) A friend strokes a copper wire with a magnet and floats it. It does not turn north. Why?  

@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.switches.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "The Power of Circuits! | Technology for Kids | SciShow Kids",
+    "channel": "SciShow Kids",
+    "mins": 5,
+    "youtube": "HOFp8bHTN30",
+    "why": "To see that a circuit needs a closed loop, and how a switch opens and closes it."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How does a transistor work as a switch | What is the application of transistor as a switch",
+    "channel": "Jan visual physics",
+    "mins": 3,
+    "youtube": "oE1_CO4bpHI",
+    "why": "To see how a small voltage on one part of a transistor lets current through the rest, with nothing moving."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Ion Channels Explained With Fun Animations!",
+    "channel": "The Artful Medic",
+    "mins": 2,
+    "youtube": "jTrGwO6CwZQ",
+    "why": "To see the gates in a nerve cell's skin open and close as a signal runs along it."
+   }
+  }
+ ]
+}

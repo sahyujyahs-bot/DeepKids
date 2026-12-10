@@ -2786,31 +2786,25 @@
  ],
  "videos": [
   {
-   "title": "Newton's third law with a balloon rocket and a skateboard",
-   "channel": "to be chosen",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see push and push back with real objects, and watch how a lighter thing moves more.",
-   "check": "Choose a clear explainer that shows both forces acting on different things. A parent should preview it."
-  },
-  {
-   "title": "How rockets work in empty space",
-   "channel": "to be chosen",
+   "title": "Best Film on Newton's Third Law. Ever.",
+   "channel": "Veritasium",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see that a rocket pushes its own gas backward and the gas pushes the rocket forward.",
-   "check": "Choose a video that says clearly that a rocket does not push on the air. A parent should preview it."
+   "youtube": "8bTdMmNZm2M",
+   "why": "To see that every push comes with an equal push back, with the two pushes acting on different things."
   },
   {
-   "title": "Normal force explained with a book on a table",
-   "channel": "to be chosen",
+   "title": "STEMonstrations: Newton's Third Law of Motion",
+   "channel": "NASA Johnson",
+   "mins": 3,
+   "youtube": "dCF--YOjiOw",
+   "why": "To see a push and a push back shown with real objects, in a clear NASA demonstration."
+  },
+  {
+   "title": "Gravity, Normal Force & Applied Force Explained | Stage 5",
+   "channel": "Mu & Me -Educational Channel for Kids",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the table's push on a book, and the two forces on the book being equal.",
-   "check": "Choose a video that also names the book's push on the table as the partner force. A parent should preview it."
+   "youtube": "B2jeDJrY26o",
+   "why": "To see the table pushing up on a book, and why the push up equals the book's weight when it rests."
   }
  ],
  "buy": [

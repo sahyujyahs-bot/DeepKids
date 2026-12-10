@@ -1,0 +1,38 @@
+{
+ "unit": "sci.energy.sources-and-saving.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How electricity is generated (3D Animation - AC&DC Generators)",
+    "channel": "ScienceWorld",
+    "mins": 5,
+    "youtube": "sAO9gYaMZkg",
+    "why": "To see a magnet and a coil make electricity when something keeps the shaft spinning."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "How a Coal Power Plant Works | Step-by-Step Explanation",
+    "channel": "WebMaxi ENG",
+    "mins": 5,
+    "youtube": "LnTU8BfpZ0g",
+    "why": "To see the furnace, the steam, the turbine and the cooling towers of a power station."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "The Power of Sunlight! | Science Project for Kids",
+    "channel": "SciShow Kids",
+    "mins": 5,
+    "youtube": "0Qmgdz9E47s",
+    "why": "To see how sunlight is the source of energy we get from wind, rain and plants."
+   }
+  }
+ ]
+}

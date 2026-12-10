@@ -646,9 +646,9 @@ Bhoomika looked at the baby, who was now asleep, and at the dry brown flour. A s
    **Answer:** Answers vary. Examples: what makes enzymes so fast, or whether designed enzymes can match natural ones. Tests: build and measure new enzymes, or compare real and computer models.. *Why:* Good science begins with a question that has no answer yet and a way to look for one.
 
 ## Videos
-- **How enzymes work: lock and key, and the glove** (to be chosen, 6 min) id `to find`: To see an enzyme with a pocket, a substrate fitting in and the pieces leaving. *Check:* Find a short clear video on how enzymes work from a university or science channel. Preview it first.
-- **Why does rice taste sweet when you chew it?** (to be chosen, 5 min) id `to find`: To see how saliva with amylase cuts starch into sugar. *Check:* Find a short video on salivary amylase. Preview it first.
-- **Enzymes in kitchens: idli, curd and sprouted grain** (to be chosen, 6 min) id `to find`: To see how the enzymes of microbes and seeds are used in Indian kitchens. *Check:* Find a short video from an Indian food or science group. Preview it first.
+- **Enzymes (Updated)** (Amoeba Sisters, 6 min) id `qgVFkRn8f10`: To see an enzyme with a pocket, a food piece fitting in, and the pieces leaving. *Check:* 
+- **Action of saliva on starch | Digestion | Biology** (KClassScienceChannel, 3 min) id `7KJXYYN5Z20`: To see saliva cut starch into sugar, which is why rice tastes sweet when chewed. *Check:* 
+- **Science behind Dosa and Idli | Fermentation of Dosa and Idli |** (INTELLECTUATOR, 2 min) id `gejmHg_DM30`: To see how microbes in batter make idli and dosa rise, in a kitchen that millions of families use. *Check:* 
 
 ## Quiz
 1. (mcq) A child chews plain rice for two minutes and it tastes slightly sweeter. What best explains this?  

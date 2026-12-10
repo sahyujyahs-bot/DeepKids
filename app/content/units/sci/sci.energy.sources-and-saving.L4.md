@@ -652,9 +652,9 @@ Devan held his cap and watched the husk blow away across the field, towards the 
    **Answer:** It does not stop them. Engineers need to know how much energy there is, where it goes and what it costs. They do not need to know what it finally is. The question of meaning is still open.. *Why:* A number that behaves the same way every time is enough for building things, even if its nature is still a question.
 
 ## Videos
-- **How a generator makes electricity from a spinning magnet** (, 5 min) id `to find`: To see a magnet and a coil make current, and why a power station needs something to keep the shaft spinning. *Check:* No video id has been chosen yet. Find a short, accurate explainer and watch it before showing it.
-- **How a coal power station works** (, 6 min) id `to find`: To see the furnace, the steam, the turbine and the cooling towers, and why a third of the heat becomes electricity. *Check:* No video id has been chosen yet. Choose one that shows the stages and matches this lesson's numbers, and watch it first.
-- **Why sunlight is the source of wind, rain and coal** (, 6 min) id `to find`: To see how the Sun's energy reaches different sources at different times. *Check:* No video id has been chosen yet. Choose an accurate video, and check that it does not claim that every source comes from the Sun.
+- **How electricity is generated (3D Animation - AC&DC Generators)** (ScienceWorld, 5 min) id `sAO9gYaMZkg`: To see a magnet and a coil make electricity when something keeps the shaft spinning. *Check:* 
+- **How a Coal Power Plant Works | Step-by-Step Explanation** (WebMaxi ENG, 5 min) id `LnTU8BfpZ0g`: To see the furnace, the steam, the turbine and the cooling towers of a power station. *Check:* 
+- **The Power of Sunlight! | Science Project for Kids** (SciShow Kids, 5 min) id `0Qmgdz9E47s`: To see how sunlight is the source of energy we get from wind, rain and plants. *Check:* 
 
 ## Quiz
 1. (mcq) Which statement about the word 'energy' is honest?  

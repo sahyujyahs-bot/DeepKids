@@ -2916,31 +2916,25 @@
  "links": [],
  "videos": [
   {
-   "title": "What is starch, and how does the iodine test work?",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see iodine turn blue-black on starch, and learn why.",
-   "check": "Find a short clear video that shows the iodine test on foods. Preview it first."
+   "title": "Test for starch | Food chemistry | Chemistry",
+   "channel": "KClassScienceChannel",
+   "mins": 2,
+   "youtube": "SgDeHXWm8Hk",
+   "why": "To see iodine turn blue-black on starch, and how the test tells starch from sugar."
   },
   {
-   "title": "How proteins fold and why heat changes them",
-   "channel": "to be chosen",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a protein chain fold into a shape and then unfold when heated.",
-   "check": "Find a short explainer from a science museum or university. Preview it first."
+   "title": "Protein Structure and Folding",
+   "channel": "Amoeba Sisters",
+   "mins": 8,
+   "youtube": "hok2hyED9go",
+   "why": "To see a protein chain fold into a shape, and how heat can undo the folds."
   },
   {
-   "title": "How rice and dal give all the essential amino acids",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To understand why a grain and a pulse make a good pair.",
-   "check": "Find a short video from an Indian nutrition body or a school. Preview it first."
+   "title": "What are proteins? - Healthy Eating for Kids",
+   "channel": "Smile and Learn - English",
+   "mins": 3,
+   "youtube": "U-_uuU1i7oE",
+   "why": "To see what proteins are and why the body needs them from food."
   }
  ],
  "buy": [

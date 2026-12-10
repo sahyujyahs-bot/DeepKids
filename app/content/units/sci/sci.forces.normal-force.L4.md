@@ -664,9 +664,9 @@ Nobody answered him.
    **Answer:** False. *Why:* False. In some theories, such as ones that use fields, the word force does not appear at all.
 
 ## Videos
-- **Newton's third law with a balloon rocket and a skateboard** (to be chosen, 4 min) id `to find`: To see push and push back with real objects, and watch how a lighter thing moves more. *Check:* Choose a clear explainer that shows both forces acting on different things. A parent should preview it.
-- **How rockets work in empty space** (to be chosen, 5 min) id `to find`: To see that a rocket pushes its own gas backward and the gas pushes the rocket forward. *Check:* Choose a video that says clearly that a rocket does not push on the air. A parent should preview it.
-- **Normal force explained with a book on a table** (to be chosen, 4 min) id `to find`: To see the table's push on a book, and the two forces on the book being equal. *Check:* Choose a video that also names the book's push on the table as the partner force. A parent should preview it.
+- **Best Film on Newton's Third Law. Ever.** (Veritasium, 5 min) id `8bTdMmNZm2M`: To see that every push comes with an equal push back, with the two pushes acting on different things. *Check:* 
+- **STEMonstrations: Newton's Third Law of Motion** (NASA Johnson, 3 min) id `dCF--YOjiOw`: To see a push and a push back shown with real objects, in a clear NASA demonstration. *Check:* 
+- **Gravity, Normal Force & Applied Force Explained | Stage 5** (Mu & Me -Educational Channel for Kids, 4 min) id `B2jeDJrY26o`: To see the table pushing up on a book, and why the push up equals the book's weight when it rests. *Check:* 
 
 ## Quiz
 1. (mcq) A tin of paint sits on a shelf. Which way does the normal force push on the tin?  

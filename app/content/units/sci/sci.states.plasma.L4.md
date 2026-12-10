@@ -645,9 +645,9 @@ Lissy looked up for a long time. Then she said, 'Then somebody should tell me wh
    **Answer:** Take them seriously and gather them, but be careful. Look for patterns that agree, ask how an eye or a camera could be fooled, and try to record one with instruments.. *Why:* Reports from many people can be real clues, yet they need checking. A good scientist keeps the question open.
 
 ## Videos
-- **What is plasma, the fourth state of matter?** (, 5 min) id `to find`: To see plasma in a lamp, in lightning and in the Sun, and to hear it explained in a different voice. *Check:* No video id has been chosen yet. Find a short, accurate explainer and watch it before showing it.
-- **Splitting the light of lamps with a diffraction grating** (, 5 min) id `to find`: To see a spectrum of a tube light and a bulb side by side, as in the CD test. *Check:* No video id has been chosen yet. Choose one that shows the patterns clearly and does not point at the Sun.
-- **Aditya-L1 and the Sun's corona** (, 6 min) id `to find`: To meet India's spacecraft that watches the Sun's plasma and hear about the puzzle of the corona. *Check:* No video id has been chosen yet. Find an ISRO or other science-agency video and check that it matches this lesson.
+- **What is Plasma?** (NASA Goddard, 3 min) id `E3T2ldsdtMg`: To see plasma explained as a gas of charged pieces, found in lightning and the Sun. *Check:* 
+- **Discharge Tubes and Emission Spectra** (Caroline Odden, 3 min) id `m69GjvN3n0M`: To see the light of a glowing tube split into its colours, which shows the gas inside it. *Check:* 
+- **AdityaL1: India's Solar Mission Explained (3D Animation)** (Professor Of How, 9 min) id `9nvQdcoQkMk`: To meet India's Sun-watching spacecraft and see how its instruments study the Sun's plasma. *Check:* 
 
 ## Quiz
 1. (mcq) Why is a whole atom neutral, though it holds charges?  

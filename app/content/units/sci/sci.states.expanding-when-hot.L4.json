@@ -2866,31 +2866,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a liquid thermometer works",
-   "channel": "",
+   "title": "How does a liquid-in-glass thermometer work?",
+   "channel": "tec-science",
+   "mins": 3,
+   "youtube": "4ZcQ1HQbQwo",
+   "why": "To see how a liquid in a thin glass tube grows a little when heated and climbs up the tube."
+  },
+  {
+   "title": "Thermal Expansion - Why are gaps left between railway tracks? | #aumsum #kids #science",
+   "channel": "It's AumSum Time",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a liquid and a thin tube turn a tiny growth into a climb you can read.",
-   "check": "No video id has been chosen yet. Find a short video of how a glass thermometer works and watch it before showing it."
+   "youtube": "9JuKqkZVgTU",
+   "why": "To see why railway tracks have gaps, because steel grows on a hot day."
   },
   {
-   "title": "Why railway tracks and bridges have gaps",
-   "channel": "",
+   "title": "Anomalous Behaviour of Water | How Ice Supports Life on Earth | BYJU'S NOW WE KNOW",
+   "channel": "BYJU'S",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see expansion joints and track buckles in real places and hear engineers explain them.",
-   "check": "No video id has been chosen yet. Choose one that shows real joints and check that its numbers match this lesson."
-  },
-  {
-   "title": "Water that shrinks when it warms",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how water is the exception between 0 and 4 degrees, and why lakes freeze from the top.",
-   "check": "No video id has been chosen yet. Choose a short, accurate explainer and watch it before showing it."
+   "youtube": "nd9nlgxDTw0",
+   "why": "To see how water shrinks as it warms from zero to four degrees, which is why lakes freeze from the top."
   }
  ],
  "buy": [

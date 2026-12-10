@@ -2812,31 +2812,25 @@
  ],
  "videos": [
   {
-   "title": "Position, velocity and acceleration explained with graphs",
-   "channel": "to be chosen",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a position-time graph shows speed and how the slope changes with acceleration.",
-   "check": "Choose an explainer that shows a position-time graph with a curve. A parent should preview it."
+   "title": "Position/Velocity/Acceleration Part 2: Graphical Analysis",
+   "channel": "Professor Dave Explains",
+   "mins": 8,
+   "youtube": "bqf8m7xNvLg",
+   "why": "To see how the slope of a position-time graph shows speed, and how a curve shows acceleration."
   },
   {
-   "title": "Why you feel acceleration and not steady speed",
-   "channel": "to be chosen",
+   "title": "Can You Perceive Acceleration?",
+   "channel": "Veritasium",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why a body senses starts, stops and turns, but not a steady velocity.",
-   "check": "Choose a video that mentions the inner ear. A parent should preview it."
+   "youtube": "YJbKieEC49M",
+   "why": "To see why the inner ear senses starts, stops and turns, but not a steady speed."
   },
   {
-   "title": "How a phone knows which way is up",
-   "channel": "to be chosen",
+   "title": "How a Smartphone Knows Up from Down (accelerometer)",
+   "channel": "engineerguy",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the tiny sensor in a phone that lags when the phone accelerates.",
-   "check": "Choose a clear explainer of the phone accelerometer. A parent should preview it."
+   "youtube": "KZVgKu6v808",
+   "why": "To see the tiny sensor inside a phone that notices when the phone speeds up, slows down or tilts."
   }
  ],
  "buy": [

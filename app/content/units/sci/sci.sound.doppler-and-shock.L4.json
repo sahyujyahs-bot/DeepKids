@@ -2693,31 +2693,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The Doppler effect explained",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see waves crowded in front of a moving source and spread out behind it, with a siren as the example.",
-   "check": "Video id not yet found. Search for a short animated explanation of the Doppler effect with sound. Preview it first and check that it says the driver hears no change."
+   "title": "The Doppler Effect explained visually",
+   "channel": "ScienceClic English",
+   "mins": 3,
+   "youtube": "Ur3F-JLdq_Q",
+   "why": "To see waves crowded in front of a moving siren and spread out behind it."
   },
   {
-   "title": "How a sonic boom is made",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the cone of shock waves trailing a supersonic aircraft.",
-   "check": "Video id not yet found. Search for a short animation of a shock wave and a sonic boom. Preview it first and check that it says the boom follows the aircraft."
+   "title": "The sonic boom problem - Katerina Kaouri",
+   "channel": "TED-Ed",
+   "mins": 6,
+   "youtube": "JO4_VHM69oI",
+   "why": "To see the cone of shock waves that trails a fast aircraft and makes a sonic boom."
   },
   {
-   "title": "How bats use echoes to find insects",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a bat's call and echo, and the flicker caused by a moth's wings.",
-   "check": "Video id not yet found. Search for a short film on echolocation in horseshoe bats. Preview it first."
+   "title": "How do Bats Hunt Their Prey?| Top Bat | BBC Earth",
+   "channel": "BBC Earth",
+   "mins": 3,
+   "youtube": "p08Y0oRAX3g",
+   "why": "To see a bat make calls and listen for the echoes that find an insect in the dark."
   }
  ],
  "buy": [

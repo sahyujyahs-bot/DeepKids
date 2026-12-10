@@ -2841,31 +2841,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a compass works",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a needle turn in the Earth's field and to see the field drawn as curved lines.",
-   "check": "Video id not yet found. Search for a short animated explanation of how a compass works. Preview it first and check that it says the Earth turns the needle and does not pull it."
+   "title": "How does a compass work? | General KnOWLedge",
+   "channel": "Owlkids",
+   "mins": 2,
+   "youtube": "LroX6ThIDpw",
+   "why": "To see a needle turn in the Earth's field, and why it points north without being pulled."
   },
   {
-   "title": "Why does the Earth have a magnetic field?",
-   "channel": "",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the liquid iron in the outer core and how its currents make a field, drawn as a picture.",
-   "check": "Video id not yet found. Search for a short animated explanation of the geodynamo. Preview it first, since some are made for older students."
+   "title": "Why does Earth have a Magnetic field? + more videos | #aumsum #kids #children #space",
+   "channel": "AumSum's What-If",
+   "mins": 5,
+   "youtube": "g1mRttpO4ok",
+   "why": "To see how liquid iron moving in the outer core makes the Earth's magnetic field."
   },
   {
-   "title": "How animals sense the Earth's magnetic field",
-   "channel": "",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet robins, turtles and bacteria who respond to the field, and the two main ideas for how.",
-   "check": "Video id not yet found. Search for a short film on magnetoreception. Preview it first and check that it says how the sensing works is still debated."
+   "title": "How Do Turtles Use The Earth's Magnetic Field For Navigation? | Earth Machine | BBC Earth Science",
+   "channel": "BBC Earth Science",
+   "mins": 3,
+   "youtube": "STp7MTKUcY8",
+   "why": "To meet sea turtles that may use the Earth's field to find their way, and to see that scientists are still working out how."
   }
  ],
  "buy": [

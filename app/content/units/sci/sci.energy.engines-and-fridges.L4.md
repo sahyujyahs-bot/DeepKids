@@ -655,9 +655,9 @@ Thenmozhi bought a coil of jasmine before they went in. It was cool in her hand 
    **Answer:** A clay pot cools by evaporation, and evaporation is slow in damp air, so the milk would not stay cold enough. A fridge carries heat out in any weather.. *Why:* Evaporation cools only as much as the dryness of the air allows, so it cannot hold a fixed cold temperature.
 
 ## Videos
-- **How a refrigerator works: moving heat out of a box** (, 6 min) id `to find`: To see the four parts of a fridge's loop and the liquid evaporating and being squeezed. *Check:* No video id has been chosen yet. Find a short, accurate explainer and watch it before showing it.
-- **How a four-stroke petrol engine works** (, 5 min) id `to find`: To see the piston slide through take in, squeeze, push and clear out. *Check:* No video id has been chosen yet. Choose one with clear animation and check that it names the strokes in the same order.
-- **Why a stretched rubber band feels hot** (, 4 min) id `to find`: To see the lip test from another voice, and the heat of a quick stretch measured. *Check:* No video id has been chosen yet. Choose one that shows both the stretch and the release, and watch it first.
+- **How Does A Refrigerator Work? | Refrigeration Explained** (The Explained Channel, 2 min) id `EIP3pSio7-M`: To see the four parts of a fridge's loop, and the liquid that evaporates and is squeezed to move heat out. *Check:* 
+- **4 Stroke Engine Working Animation** (Yash Verma, 3 min) id `Pu7g3uIG6Zo`: To see the piston move through intake, squeeze, push and exhaust, and how the engine turns heat into movement. *Check:* 
+- **Rubber Band Thermodynamics** (Chris Cramer, 3 min) id `ovVO8NDdon4`: To see why a stretched rubber band gives off heat, which shows that a pull can move heat from one place to another. *Check:* 
 
 ## Quiz
 1. (mcq) Which way does heat flow by itself?  

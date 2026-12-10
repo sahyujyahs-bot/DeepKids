@@ -677,9 +677,9 @@ Rafi did not go to sleep for a long time.
    **Answer:** False. *Why:* False. Isaac Newton held this, Gottfried Leibniz argued against it, and physicists still argue about it.
 
 ## Videos
-- **Position, velocity and acceleration explained with graphs** (to be chosen, 5 min) id `to find`: To see how a position-time graph shows speed and how the slope changes with acceleration. *Check:* Choose an explainer that shows a position-time graph with a curve. A parent should preview it.
-- **Why you feel acceleration and not steady speed** (to be chosen, 4 min) id `to find`: To see why a body senses starts, stops and turns, but not a steady velocity. *Check:* Choose a video that mentions the inner ear. A parent should preview it.
-- **How a phone knows which way is up** (to be chosen, 4 min) id `to find`: To see the tiny sensor in a phone that lags when the phone accelerates. *Check:* Choose a clear explainer of the phone accelerometer. A parent should preview it.
+- **Position/Velocity/Acceleration Part 2: Graphical Analysis** (Professor Dave Explains, 8 min) id `bqf8m7xNvLg`: To see how the slope of a position-time graph shows speed, and how a curve shows acceleration. *Check:* 
+- **Can You Perceive Acceleration?** (Veritasium, 4 min) id `YJbKieEC49M`: To see why the inner ear senses starts, stops and turns, but not a steady speed. *Check:* 
+- **How a Smartphone Knows Up from Down (accelerometer)** (engineerguy, 4 min) id `KZVgKu6v808`: To see the tiny sensor inside a phone that notices when the phone speeds up, slows down or tilts. *Check:* 
 
 ## Quiz
 1. (mcq) Which is a complete way to give a position?  
