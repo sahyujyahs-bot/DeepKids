@@ -271,3 +271,11 @@ create policy "own showcases can be added" on public.showcases for insert to aut
 create policy "own showcases can be removed" on public.showcases for delete to authenticated using (owner = auth.uid());
 revoke all on public.showcases from anon;
 grant select, insert, delete on public.showcases to authenticated;
+
+-- what a thing the family owns is, found on the web once and kept (edge function lookup); only the server reads it
+create table if not exists public.item_lookups (
+  q text primary key,
+  result jsonb not null,
+  created_at timestamptz not null default now()
+);
+alter table public.item_lookups enable row level security;

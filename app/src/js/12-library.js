@@ -465,16 +465,25 @@ async function invFindPicture(id) {
         .sort((a, b) => a.index - b.index)
         .find((x) => x.extract && fits(x.title));
       if (p) {
-        about = p.extract;
+        about = `${p.extract} (from Wikipedia)`;
         if (!i.img && p.thumbnail) url = p.thumbnail.source;
       }
     }
   } catch (e) {}
+  // nothing on Wikipedia (most games and kits): the best page on the web, found by the server with no AI
+  if (!about && window.DK_PLATFORM?.lookup) {
+    try {
+      const w = await window.DK_PLATFORM.lookup(
+        `${spaced} ${i.cat === "game" ? "game" : i.cat === "book" ? "book" : ""}`,
+      );
+      if (!w.none) about = `${w.snippet} (${w.site})`;
+    } catch (e) {}
+  }
   const j = find();
   if (!j) return;
   j.looked = 1;
   if (url) j.img = url;
-  if (about && !j.note) j.note = `${about} (from Wikipedia)`;
+  if (about && !j.note) j.note = about;
   commit();
 }
 // a photo shrunk to fit inside max pixels, as a small JPEG kept with the family
