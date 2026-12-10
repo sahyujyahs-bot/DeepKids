@@ -187,7 +187,7 @@ _tile(512, 0.68, (255, 246, 236, 255)).save(os.path.join(PUB, 'icons', 'maskable
 for size in (32, 48):
     _tile(size, 1.0, (255, 255, 255, 0)).save(os.path.join(PUB, 'icons', f'favicon-{size}.png'))
 
-open(os.path.join(PUB, '_redirects'), 'w').write('/homeschooling /homeschooling-in-india/ 301\n/unschooling /unschooling-in-india/ 301\n')  # the short address people try
+open(os.path.join(PUB, '_redirects'), 'w').write(''.join(f'/{w}{end} /{w}-in-india/ 301\n' for w in ('homeschooling', 'unschooling') for end in ('', '/')))  # the short address people try
 open(os.path.join(PUB, '_headers'), 'w').write('''/*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
