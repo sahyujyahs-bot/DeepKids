@@ -2649,112 +2649,7 @@ function nudgeCard() {
   if (!P.length) return "";
   return `<section class="card nudge-card"><div class="row" style="flex-wrap:nowrap;gap:10px">${blob("var(--sun)", 6, "wow", "nb", 'width="40" height="40"')}<div><b class="h5">${free >= 120 ? "Free time now" : `${hmin(free)} free now`}. Finish one?</b><p class="xs muted">Nothing else is planned${free < 120 ? " until then" : ""}.</p></div></div>
     ${P.map((p) => `<div class="row nrow"><div style="flex:1;min-width:0"><b class="sm">${esc(p.t)}</b><br><span class="xs muted">${esc(p.sub)} · ≈ ${hmin(p.m)}</span></div><button class="btn sm" ${p.act}>${p.go}</button></div>`).join("")}
-    <div class="row" style="gap:16px"><button class="link sm" data-act="nudgeoff">Not now</button><button class="link sm" data-act="rem">Reminders on my phone</button></div></section>`;
-}
-/* phone reminders go through the phone's own calendar: a repeating event with an alert */
-function freeSlots(days = 7) {
-  const out = [];
-  for (let k = 0; k < days; k++) {
-    const d = addDays(today, k),
-      D0 = daySettings(d),
-      its = dayPlan(d)
-        .filter((i) => i.kind !== "brk" && !i.anytime)
-        .sort((a, b) => a.at - b.at),
-      lo = toMins(D0.start || "09:30"),
-      hi = toMins(D0.eveAt || "20:30") - 30;
-    let cur = lo;
-    const lastL = Math.max(lo, ...its.filter((i) => i.kind === "lesson").map((i) => i.at + i.dur));
-    for (const i of [...its, { at: hi, dur: 0 }]) {
-      if (i.at - cur >= 25 && cur >= lastL) {
-        out.push({ d, at: Math.ceil(cur / 15) * 15 });
-        break;
-      }
-      cur = Math.max(cur, i.at + i.dur);
-    }
-  }
-  return out;
-}
-function suggestRemTime() {
-  const dd = REM().days || [1, 2, 3, 4, 5],
-    S2 = freeSlots(7).filter((x) => dd.includes(parse(x.d).getDay())),
-    c = {};
-  S2.forEach((x) => {
-    c[x.at] = (c[x.at] || 0) + 1;
-  });
-  const best = Object.entries(c).sort((a, b) => b[1] - a[1] || a[0] - b[0])[0];
-  return best ? clock24(+best[0]) : "16:30";
-}
-const BYD = ["SU", "MO", "TU", "WE", "TH", "FR", "SA"];
-function remLinks() {
-  const R = REM(),
-    t = R.time || suggestRemTime(),
-    days = R.days || [1, 2, 3, 4, 5],
-    [h, m] = t.split(":").map(Number),
-    start = new Date(parse(today));
-  start.setHours(h, m, 0, 0);
-  if (start < new Date()) start.setDate(start.getDate() + 1);
-  while (!days.includes(start.getDay())) start.setDate(start.getDate() + 1);
-  const f = (d) =>
-      `${d.getFullYear()}${String(d.getMonth() + 1).padStart(2, "0")}${String(d.getDate()).padStart(2, "0")}T${String(d.getHours()).padStart(2, "0")}${String(d.getMinutes()).padStart(2, "0")}00`,
-    end = new Date(start.getTime() + 20 * 6e4),
-    rr = `RRULE:FREQ=WEEKLY;BYDAY=${days.map((x) => BYD[x]).join(",")}`,
-    title = "DeepKids: a few minutes to finish what's open",
-    body = "Open DeepKids to see what's waiting: worksheets, projects and anything you skipped.";
-  let tz = "";
-  try {
-    tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-  } catch (e) {}
-  const g = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(title)}&dates=${f(start)}/${f(end)}&details=${encodeURIComponent(body)}&recur=${encodeURIComponent(rr)}${tz ? "&ctz=" + encodeURIComponent(tz) : ""}`;
-  const ics = [
-    "BEGIN:VCALENDAR",
-    "VERSION:2.0",
-    "PRODID:-//DeepKids//Reminders//EN",
-    "BEGIN:VEVENT",
-    "UID:dk-rem-" + Date.now() + "@deepkids",
-    "DTSTAMP:" + f(new Date()),
-    "DTSTART:" + f(start),
-    "DURATION:PT20M",
-    rr,
-    "SUMMARY:" + title,
-    "DESCRIPTION:" + body,
-    "BEGIN:VALARM",
-    "ACTION:DISPLAY",
-    "DESCRIPTION:" + title,
-    "TRIGGER:PT0M",
-    "END:VALARM",
-    "END:VEVENT",
-    "END:VCALENDAR",
-  ].join("\r\n");
-  return { g, ics, t, days };
-}
-async function saveIcs() {
-  const { ics } = remLinks(),
-    name = "DeepKids reminder.ics";
-  try {
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar" }));
-    a.download = name;
-    document.body.appendChild(a);
-    a.click();
-    a.remove();
-    toast("Saved. Open it to add the reminder to your calendar.");
-  } catch (e) {
-    toast("Couldn't save the file here");
-  }
-}
-function remView() {
-  setSheetTitle("Reminders");
-  const R = REM(),
-    L = remLinks(),
-    NOK = typeof Notification !== "undefined";
-  return `<p class="sm muted">DeepKids reminds you only when the day has free time and something is waiting to be finished.</p>
-  <section class="card"><span class="eyebrow">On your phone</span><b class="h5">A daily reminder in your calendar</b><p class="xs muted">Your phone's calendar alerts you, even when DeepKids is closed. We picked a time that's usually free in your plan.</p>
-    <div class="row" style="gap:10px;align-items:center"><label class="sm">At <input class="inp" type="time" data-remf="time" value="${L.t}" style="width:auto;height:40px"></label></div>
-    <div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${L.days.includes(d)}" data-act="remday" data-d="${d}">${DAYS3[d]}</button>`).join("")}</div>
-    <div class="row" style="gap:10px;flex-wrap:wrap"><a class="btn accent sm" href="${esc(L.g)}" target="_blank" rel="noopener">Add to Google Calendar</a><button class="btn soft sm" data-act="remics">Apple or other calendar</button></div>
-    <p class="xs muted">Google Calendar opens with the reminder filled in: tap Save. Changed the time? Delete the old one in your calendar and add again.</p></section>
-  <section class="card"><span class="eyebrow">While DeepKids is open</span><label class="zrow"><input type="checkbox" data-remck="notif" ${R.notif && NOK && Notification.permission === "granted" ? "checked" : ""} ${NOK ? "" : "disabled"}><span><b class="sm">Pop-up when there's free time</b><br><span class="xs muted">${NOK ? "Even if you've switched to another app, as long as DeepKids is still open." : "This phone or view doesn't allow pop-ups from DeepKids."}</span></span></label>
-    <label class="zrow"><input type="checkbox" data-remck="nudge" ${R.nudge !== false ? "checked" : ""}><span><b class="sm">A card on Today when you open the app</b><br><span class="xs muted">Shows one or two things that fit the free time.</span></span></label></section>`;
+    <div class="row" style="gap:16px"><button class="link sm" data-act="nudgeoff">Not now</button></div></section>`;
 }
 let lastNote = 0;
 function paceFactor() {
@@ -3592,24 +3487,6 @@ Object.assign(ACT, {
   },
   evsave(b, e, a, k) {
     evSave(!!b.dataset.quick);
-  },
-  rem(b, e, a, k) {
-    sfx("flip");
-    openSheet({ mode: "rem" });
-  },
-  remday(b, e, a, k) {
-    const R = REM(),
-      d = +b.dataset.d,
-      set = new Set(R.days || [1, 2, 3, 4, 5]);
-    set.has(d) ? set.delete(d) : set.add(d);
-    if (set.size) {
-      R.days = [...set];
-      sfx("tap");
-      commit();
-    }
-  },
-  remics(b, e, a, k) {
-    saveIcs();
   },
   nudgeoff(b, e, a, k) {
     S.nudgeOff = { ...(S.nudgeOff || {}), [today]: Date.now() + 2 * 36e5 };
@@ -15084,7 +14961,8 @@ Object.assign(ACT, {
     };
     sfx("win");
     S.updatedAt = Date.now();
-    sheet.close();
+    if (ui.sheet?.mode === "profile") ui.prof = "";
+    else sheet.close();
     render();
     saveNow().then((ok) =>
       toast(
@@ -16214,29 +16092,32 @@ function ideasHtml() {
     )
     .join("");
 }
+// the family's classes and routines: the weekly ones first, then by time of day
+const evSorted = () =>
+  (S.events || [])
+    .slice()
+    .sort((a, b) => (a.rep === "weekly" ? 0 : 1) - (b.rep === "weekly" ? 0 : 1) || toMins(a.start) - toMins(b.start));
+// one class, outing or routine: how it reads, or its boxes while it is being changed
+const evRow = (e) =>
+  ui.ted === e.id
+    ? `<div class="pk"><input class="inp" data-evf="title" data-id="${e.id}" value="${esc(e.title)}" aria-label="Name"><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${(e.rep === "weekly" ? e.days : []).includes(d)}" data-act="evday" data-id="${e.id}" data-d="${d}">${DAYS3[d]}</button>`).join("")}</div><div class="row"><label class="xs">From <input class="inp" type="time" data-evf="start" data-id="${e.id}" value="${e.start || ""}" style="width:auto"></label><label class="xs">to <input class="inp" type="time" data-evf="end" data-id="${e.id}" value="${e.end || ""}" style="width:auto"></label></div><div class="whos">${[
+        ["you", "Mine"],
+        ["kid", S.child ? esc(S.child) + "'s" : "Child's"],
+        ["both", "Together"],
+      ]
+        .map(
+          ([k, n]) =>
+            `<button type="button" aria-pressed="${e.who === k}" data-act="evwho" data-id="${e.id}" data-w="${k}">${n}</button>`,
+        )
+        .join(
+          "",
+        )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Done</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
+    : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
 function toldView() {
   setSheetTitle("Your classes, routines and notes");
-  const E = (S.events || [])
-      .slice()
-      .sort((a, b) => (a.rep === "weekly" ? 0 : 1) - (b.rep === "weekly" ? 0 : 1) || toMins(a.start) - toMins(b.start)),
+  const E = evSorted(),
     N = S.notes || [],
-    L = (S.said || []).slice().reverse(),
-    ed = ui.ted;
-  const evRow = (e) =>
-    ed === e.id
-      ? `<div class="pk"><input class="inp" data-evf="title" data-id="${e.id}" value="${esc(e.title)}" aria-label="Name"><div class="dpick">${[1, 2, 3, 4, 5, 6, 0].map((d) => `<button aria-pressed="${(e.rep === "weekly" ? e.days : []).includes(d)}" data-act="evday" data-id="${e.id}" data-d="${d}">${DAYS3[d]}</button>`).join("")}</div><div class="row"><label class="xs">From <input class="inp" type="time" data-evf="start" data-id="${e.id}" value="${e.start || ""}" style="width:auto"></label><label class="xs">to <input class="inp" type="time" data-evf="end" data-id="${e.id}" value="${e.end || ""}" style="width:auto"></label></div><div class="whos">${[
-          ["you", "Mine"],
-          ["kid", S.child ? esc(S.child) + "'s" : "Child's"],
-          ["both", "Together"],
-        ]
-          .map(
-            ([k, n]) =>
-              `<button type="button" aria-pressed="${e.who === k}" data-act="evwho" data-id="${e.id}" data-w="${k}">${n}</button>`,
-          )
-          .join(
-            "",
-          )}</div><div class="row"><button class="btn sm" data-act="ted" data-id="">Done</button><button class="link sm err" data-act="evdel" data-id="${e.id}">Remove</button></div></div>`
-      : `<div class="pk ${e.start ? "" : "warn"}"><span class="eyebrow">${esc(EVK[e.kind] || "Plan")}${e.src === "gcal" ? " · Google Calendar" : ""}</span><b>${esc(e.title)}</b><p class="sm">${esc(evLine(e))}${e.who === "kid" ? ` · ${esc(S.child || "child")} alone` : e.who === "both" ? " · together" : ""}</p>${e.start ? "" : `<p class="xs err">Add a time so the day plan can work around it.</p>`}${e.src === "gcal" ? "" : `<div class="row"><button class="link sm" data-act="ted" data-id="${e.id}">Change</button></div>`}</div>`;
+    L = (S.said || []).slice().reverse();
   let h = `<p class="sm muted">Everything you've added: by typing, chatting, photos or by hand. Change or remove anything here, and the plan follows.</p>`;
   h += `<section class="sec"><div class="sech"><h3 class="fs5">Routines, classes and rest</h3><span class="pill">${E.length}</span></div>${E.length ? E.map(evRow).join("") : `<p class="note">Nothing yet.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add or change plans</button></section>`;
   h += `<section class="sec"><div class="sech"><h3 class="fs5">Notes we keep in mind</h3><span class="pill">${N.length}</span></div>${N.length ? N.map((n) => `<div class="pk"><p class="sm">${esc(n.text)}</p><p class="xs muted">${esc(fmt(n.date))}</p><div class="row"><button class="link sm err" data-act="notedel" data-id="${n.id}">Remove</button></div></div>`).join("") : `<p class="note">No notes.</p>`}</section>`;
@@ -16834,8 +16715,7 @@ function viewPlanner() {
       fxPractiseAll() +
       `<section class="sec">${quizBtn}</section>`
     );
-  if (k === "shop") return head + shopView();
-  return head + planPart("tell");
+  return head + shopView();
 }
 async function runDump() {
   const ta = document.getElementById("dumpText"),
@@ -17349,11 +17229,9 @@ Object.assign(ACT, {
     toast(on ? `${SUBJ[s]} left out. Its progress is kept.` : `${SUBJ[s]} added. It's in Today and the Queue now.`);
   },
   pacego(b, e, a, k) {
-    navPush();
-    tab = "week";
-    ui.seg = { ...(ui.seg || {}), week: "family" };
+    ui.prof = "plan";
     sfx("flip");
-    render();
+    openSheet({ mode: "profile" });
     setTimeout(() => document.getElementById("paceSec")?.scrollIntoView({ behavior: "smooth", block: "start" }), 60);
   },
   ist(b, e, a, k) {
@@ -17822,40 +17700,54 @@ function intUnit(u, going) {
     : `data-act="chapter" data-k="${esc(u.k)}"`;
   return `<div class="intu ${subjClass(u.subj)} ${going ? "going" : "done"}"><button class="plain" ${open}><i>${going ? "" : "✓"}</i><span>${esc(chT(u))}</span></button>${going ? `<button class="btn sm" ${open}>Finish</button>` : ""}</div>`;
 }
-// an interest in Progress: what was started (to finish) and what is done; topics not started yet are only counted
-function intRow(x) {
-  const U = [
-      ...new Map(
-        x.links
-          .map((l) => lifeTarget(l.k).u)
-          .filter(Boolean)
-          .map((u) => [u.k, u]),
-      ).values(),
-    ],
-    going = U.filter((u) => statusOf(u.k) === "learning"),
-    fin = U.filter((u) => rank[statusOf(u.k)] >= 2),
-    rest = U.length - going.length - fin.length,
-    left = x.links.filter((l) => !x.queued.includes(l.k) && lifeTarget(l.k).u),
-    count = [
-      fin.length && `${fin.length} done`,
-      going.length && `${going.length} started`,
-      rest && `${rest} not started yet`,
-    ].filter(Boolean);
-  return `<div class="introw"><div class="sech"><b>${esc(x.t)}</b><button class="link xs" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">Remove</button></div><p class="xs muted">${U.length ? count.join(" · ") : "No topic found yet. Research papers and projects on it are picked first."}</p>${going.map((u) => intUnit(u, true)).join("")}${fin.map((u) => intUnit(u)).join("")}${left.length ? `<button class="btn soft sm self-start" data-act="intq" data-id="${x.id}">Add ${left.length === 1 ? "the topic" : left.length + " topics"} to the queue</button>` : ""}</div>`;
+/* Profile: everything about the family in one place. The hub lists its parts (ui.prof says which is open); it opens
+   from the four-square button at the top and from the face at the top of Progress */
+const PROF = {
+  child: ["Child", () => `${S.child || "Your child"}${S.age ? ", " + S.age : ""} · interests and classes`],
+  parent: ["Parent", () => `${pname() || "You"} · wake-up and prep times, languages at home`],
+  plan: ["Plan settings", () => `${trackName()} · subjects, timetable and pace`],
+  app: ["App settings", () => "Walkthrough, sounds, calendar link, your data"],
+  sub: ["Subscription", () => "Your plan and AI credits"],
+};
+// the interests: the ones added (tap × to remove), then ours to add with a tap, and a box for any other
+function profInterests() {
+  const has = new Set(intSt().map((x) => x.t));
+  return `<div class="intbox"><span class="eyebrow">Added</span><span class="row chips">${
+    intSt()
+      .map(
+        (x) =>
+          `<span class="chip uwchip">${esc(x.t)}<button class="plain" data-act="intx" data-id="${x.id}" aria-label="Remove ${esc(x.t)}">×</button></span>`,
+      )
+      .join("") || `<span class="sm muted">None yet. Tap any below.</span>`
+  }</span><span class="eyebrow">Add</span><span class="row chips">${Object.keys(DATA.interests || {})
+    .filter((t) => !has.has(t))
+    .map((t) => `<button class="chip" data-act="intsuggest" data-t="${esc(t)}">${esc(t)}</button>`)
+    .join("")}</span>${intAddRow()}</div>`;
 }
-// Profile: the child (name, age, what they love) and the parent, in one place. It opens from the top of App settings and
-// from the face at the top of Progress
+function profChild() {
+  const C = evSorted().filter((e) => e.kind === "class" || e.kind === "online");
+  return `<div class="card"><div class="fgrid"><div class="field"><label for="sName">Name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sAge">Age</label><input class="inp" id="sAge" type="number" min="3" max="18" value="${esc(S.age || "")}"></div></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
+   ${planFold("Interests", `${intSt().length} added. They choose the lessons, things to make and trivia.`, profInterests())}
+   ${planFold("Classes", `${C.length} added: tuitions, activity classes, online school`, `${C.length ? C.map(evRow).join("") : `<p class="note">None yet. Add a tuition, a swimming or music class, or an online school, with its days and times.</p>`}<button class="btn soft sm self-start" data-act="toplan">+ Add a class</button>`)}`;
+}
+function profPlan() {
+  return `${planPart("tell")}<div class="card"><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>${planFold("Interests", `${intSt().length} added`, profInterests())}`;
+}
 function profileView() {
-  const I = intSt(),
-    kid = esc(S.child || "Your child");
-  setSheetTitle("Profile");
-  return `<section class="sec"><div class="sech"><h3>${kid}</h3></div>
-   <div class="card"><div class="field"><label for="sName">Child's name</label><input class="inp" id="sName" maxlength="40" value="${esc(S.child)}"></div><div class="field"><label for="sStart">Plan starts on</label><input class="inp" id="sStart" type="date" value="${S.start}"></div><button class="btn sm self-start" data-act="saveset">Save</button></div>
-   <button class="menurow" data-act="gotab" data-tab="week" data-seg="family">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Class, level and subjects</b><br><span class="xs muted">${esc(trackName())}${S.age ? " · age " + S.age : ""} · in Plan → Settings</span></span>${icon("next")}</button></section>
-   <section class="sec"><div class="sech"><h3>What ${kid} loves</h3><span class="xs muted">${I.length}</span></div><p class="sm muted">These choose the lessons, things to make and trivia on Today.</p>
-   <div class="intbox">${intAddRow()}</div>${I.length ? `<div class="card intlist">${I.map(intRow).join("")}</div>` : ""}<div class="intbox">${lensChips()}</div></section>
-   <section class="sec"><div class="sech"><h3>You</h3></div>
-   <button class="menurow" data-act="parent">${youBlob("", "happy", 'width="40" height="40"')}<span><b>${pname() ? esc(pname()) : "About you"}</b><br><span class="xs muted">${S.parent?.saved || S.parent?.name ? `Wakes ${clock(toMins((S.alarm || {}).time || "06:30"))} · prep ${clock(toMins(dayDefaults().prepAt))} and ${clock(toMins(dayDefaults().eveAt))}` : "Your name, wake-up time and when you prepare"}</span></span>${icon("next")}</button></section>`;
+  const k = PROF[ui.prof] ? ui.prof : "";
+  if (!k) {
+    setSheetTitle("Profile");
+    // a guest sees the sign-in first; once signed in, the log-in sits under Subscription
+    return `${window.DK_PLATFORM?.guest ? accountCard() : ""}${Object.entries(PROF)
+      .map(
+        ([p, [name, sub]]) =>
+          `<button class="menurow" data-act="profile" data-p="${p}">${p === "child" ? kidBlob("", "happy", 'width="40" height="40"') : p === "parent" ? youBlob("", "happy", 'width="40" height="40"') : icon(p === "sub" ? "spark" : "grid")}<span><b>${name}</b><br><span class="xs muted">${esc(sub())}</span></span>${icon("next")}</button>`,
+      )
+      .join("")}${delGrp()}`;
+  }
+  const body = { child: profChild, parent: parentView, plan: profPlan, app: appSetBody, sub: subBody }[k]();
+  setSheetTitle(PROF[k][0]);
+  return `<button class="link self-start" data-act="profile">${icon("back")}Profile</button>${body}`;
 }
 // Progress → Skills and life: each skill with its hours, and every moment, newest first
 function lifeTab() {
@@ -17948,7 +17840,8 @@ Object.assign(ACT, {
     sfx("ok");
     commit();
   },
-  profile() {
+  profile(b) {
+    ui.prof = b.dataset.p || "";
     sfx("flip");
     openSheet({ mode: "profile" });
   },
@@ -22412,11 +22305,6 @@ const SEGS = {
       "Everything to buy or gather for the lessons ahead: tomorrow, this week, this month or this year.",
     ],
     ["refresh", "Refresher", "Past topics your child goes back over, so they stick."],
-    [
-      "family",
-      "Settings",
-      "Lesson times, subjects, your child's level, how fast each subject goes, and the refresher.",
-    ],
   ],
   tasks: [
     ["going", "Started", "Started and not finished yet: lessons, worksheets, quizzes, projects and more"],
@@ -22440,7 +22328,6 @@ const PLANTABS = [
   ["Calendar", ["cal"], "Your month and each day, and where you add things"],
   ["Lessons", ["next", "finish", "refresh"], "What is coming up, what is started, and the refresher"],
   ["Shopping", ["shop"], "What to buy or gather for the lessons ahead"],
-  ["Settings", ["family"], "Subjects, days, timings and your plan's settings"],
 ];
 const seg = (k) => {
   ui.seg = ui.seg || {};
@@ -22537,41 +22424,25 @@ function updBack() {
     c.setAttribute("aria-label", bk ? "Back" : "Close");
   }
 }
-// a group's body can be given as a function: it is built when the group is opened, so a slow one does not hold up opening Settings
-const SGLAZY = {};
-function sgroupOpen(e) {
-  const d = e.target;
-  if (!d.matches?.(".sgrp[data-lazy]") || !d.open || d.dataset.done) return;
-  d.querySelector(".sgbody").innerHTML = SGLAZY[d.dataset.lazy]();
-  d.dataset.done = 1;
-  setSheetTitle("App settings"); // building a group can name the sheet after itself
+// one folding box of settings
+const setGrp = (id, t, sub, body, open) =>
+  `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${body}</div></details>`;
+// Profile → App settings: the switches, then the calendar link, what was asked, and the family's data
+function appSetBody() {
+  return `<div class="card"><label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p></div>
+  ${setGrp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
+  ${setGrp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
+  ${setGrp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
+<p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your DeepKids account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
 }
-function settingsView() {
-  const grp = (id, t, sub, body, open) => {
-    const now = open || ui.sopen === id || typeof body !== "function";
-    if (!now) SGLAZY[id] = body;
-    return `<details class="card sgrp" ${open || ui.sopen === id ? "open" : ""} ${now ? "" : `data-lazy="${id}"`}><summary><b>${t}</b><span class="xs muted">${sub}</span></summary><div class="sgbody">${now ? (typeof body === "function" ? body() : body) : ""}</div></details>`;
-  };
-  const R = S.rem || {},
-    out = `<button class="menurow" data-act="profile">${kidBlob("", "happy", 'width="40" height="40"')}<span><b>Profile</b><br><span class="xs muted">${esc(S.child || "Your child")}, what they love, and you</span></span>${icon("next")}</button>
-  <h3 class="sethead">Membership and account</h3>
-  ${billingCard()}${accountCard()}
-  ${grp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}
-  <h3 class="sethead">Your days</h3>
-  ${grp("day", "Plan settings", `Lessons from ${clock(toMins(dayDefaults().start))} · lunch ${clock(toMins(dayDefaults().lunch))}`, `<p class="sm">Lesson times, your week, subjects, level and pace are all in one place: Plan → Settings.</p><button class="btn soft sm self-start" data-act="gotab" data-tab="week" data-seg="family">Open Plan settings</button>`)}
-  ${grp("rem", "Reminders", R.time ? `Daily at ${clock(toMins(R.time))}` : "Free-time nudges on Today", () => remView())}
-  ${grp("cal", "Calendar link", S.cal?.on ? "Google Calendar linked" : "Not linked", calendarCard())}
-  <h3 class="sethead">The app</h3>
-  ${grp(
-    "look",
-    "Tips, sounds and motion",
-    `Tips ${S.guide?.on === false ? "off" : "on"} · sounds ${soundOn ? "on" : "off"} · animations ${S.still ? "off" : "on"}`,
-    `<label class="zrow"><input type="checkbox" data-act="guidetoggle" ${S.guide?.on === false ? "" : "checked"}><span>Show tips on each screen</span></label><p class="xs muted">Turning it on again shows every screen's tips once more. The ? at the top shows the tips for the screen you're on at any time.</p><label class="zrow"><input type="checkbox" data-act="sndtoggle" ${soundOn ? "checked" : ""}><span><b class="sm">Sounds</b><br><span class="xs muted">Little chimes when things are done</span></span></label><label class="zrow"><input type="checkbox" data-act="autoread" ${S.autoRead ? "checked" : ""}><span><b class="sm">Read each lesson step aloud</b><br><span class="xs muted">Or tap 🔊 on any screen to hear it</span></span></label><label class="zrow"><input type="checkbox" data-act="stilltoggle" ${S.still ? "" : "checked"}><span>Moving cards, buttons and bars</span></label><p class="xs muted">Turn off for a calm, still app. Phones set to reduce motion are always still.</p>`,
-  )}
-  <h3 class="sethead">Your data</h3>
-  ${grp("iam", "What you asked IAm", "Kept privately for you; delete any time", iamLogCard())}
-  ${grp("data", "Your data", "Save a copy, or bring one in from another device", dataBox())}
-  ${grp(
+// Profile → Subscription: the membership, AI credits and the log-in
+function subBody() {
+  return `${billingCard()}${window.DK_PLATFORM?.guest ? "" : accountCard()}
+  ${setGrp("ai", "AI features", fxAIOn() ? "Unlocked" : "Locked", fxAIRow())}`;
+}
+// the last thing on the Profile: wipe this family and start again
+function delGrp() {
+  return `${setGrp(
     "delete",
     "Delete this profile",
     "Start again from the welcome screens",
@@ -22579,10 +22450,7 @@ function settingsView() {
       ? `<p class="sm">This wipes ${esc(S.child || "this family")}'s plan, progress, classes and notes from this log-in, then signs you out. It cannot be undone. Use “Save a copy” under Your data first if you want one.</p><div class="row"><button class="btn bad sm" data-act="delprofileyes">Yes, delete everything</button><button class="btn soft sm" data-act="delprofileno">Keep it</button></div>`
       : `<p class="sm">Wipe this log-in's family and sign out, then try the welcome screens, sign-in and set-up from the start.</p><button class="btn line sm" data-act="delprofile">Delete this profile…</button>`,
     ui.delAsk,
-  )}
-  <p class="xs muted">${syncMode === "account" ? `Everything is saved privately to your DeepKids account${lastSaved ? " · last saved " + new Date(lastSaved).toLocaleTimeString([], { hour: "numeric", minute: "2-digit" }) : ""}. It follows you to any device where you're signed in.` : store ? "Couldn't reach your account just now. Saved on this device; it will retry." : "Saved in this browser only."}</p>`;
-  setSheetTitle("App settings");
-  return out;
+  )}`;
 }
 const sheet = document.getElementById("sheet");
 function openSheet(o) {
@@ -22635,7 +22503,6 @@ function renderSheetBody(top) {
     rfset: rfsetView,
     wfguide: wfGuideView,
     wsv: wsViewSheet,
-    rem: remView,
     iopts: ioptsView,
     evpre: evpreView,
     evdone: evdoneView,
@@ -22654,7 +22521,6 @@ function renderSheetBody(top) {
     refresh: refreshView,
     prep: prepView,
     games: gamesView,
-    settings: settingsView,
     billing: billingView,
     night: nightView,
     uwprep: uwPrepView,
@@ -22666,7 +22532,7 @@ function renderSheetBody(top) {
     swap: swapView,
     jsub: jsubView,
   };
-  const h = (V[m] || settingsView)();
+  const h = (V[m] || profileView)();
   updBack();
   const kept = top ? null : keepInputs(b);
   b.replaceChildren(htmlToEl(h));
@@ -22709,6 +22575,8 @@ function drawAll() {
   const main = document.getElementById("main"),
     place = scrollSnap(main);
   renderMain();
+  // the Profile holds live settings, so it is drawn again with the page
+  if (ui.sheet?.mode === "profile") renderSheet();
   scrollBack(main, place);
   segIntoView();
   applyAll();
@@ -22872,9 +22740,10 @@ Object.assign(ACT, {
     }, 50);
   },
   saveset(b, e, a, k) {
-    S.child = document.getElementById("sName").value.trim();
-    const v = document.getElementById("sStart").value;
-    if (v) S.start = v;
+    const g = (id) => document.getElementById(id)?.value;
+    if (g("sName") != null) S.child = g("sName").trim();
+    if (+g("sAge")) S.age = +g("sAge");
+    if (g("sStart")) S.start = g("sStart");
     sfx("ok");
     S.updatedAt = Date.now();
     render();
@@ -23050,7 +22919,6 @@ addEventListener("pagehide", () => {
   }
 });
 window.addEventListener("dk-needs-credits", needsCredits);
-document.addEventListener("toggle", sgroupOpen, true); // a Settings group built on opening
 document.addEventListener("visibilitychange", () => {
   if (document.visibilityState === "hidden" && store) {
     clearTimeout(saveTimer);
@@ -23289,32 +23157,6 @@ document.addEventListener("change", async (e) => {
     commit();
     return;
   }
-  if (t.dataset.remf) {
-    REM()[t.dataset.remf] = t.value;
-    commit();
-    return;
-  }
-  if (t.dataset.remck) {
-    const R = REM(),
-      k = t.dataset.remck;
-    if (k === "notif" && t.checked && typeof Notification !== "undefined") {
-      Notification.requestPermission()
-        .then((p) => {
-          R.notif = p === "granted";
-          if (!R.notif) toast("Pop-ups were not allowed on this phone");
-          commit();
-        })
-        .catch(() => {
-          R.notif = false;
-          toast("Pop-ups aren't available here");
-          commit();
-        });
-      return;
-    }
-    R[k] = t.checked;
-    commit();
-    return;
-  }
   if (t.dataset.tsel) {
     const T = tSetup();
     T[t.dataset.tsel] = t.value;
@@ -23533,7 +23375,8 @@ document.getElementById("snd").onclick = () => {
 };
 document.getElementById("me").onclick = () => {
   sfx("tap");
-  openSheet({ mode: "settings" });
+  ui.prof = "";
+  openSheet({ mode: "profile" });
 };
 document.getElementById("main").addEventListener("click", onAct);
 document.addEventListener("click", tabMenuClose);
