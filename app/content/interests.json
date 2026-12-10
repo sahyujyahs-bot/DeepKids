@@ -149,7 +149,9 @@
   ]
  },
  "Quantum Physics": {
-  "t": [],
+  "t": [
+   "the-very-small"
+  ],
   "w": [
    "quantum",
    "particle",
@@ -182,8 +184,7 @@
    "material"
   ],
   "st": [
-   "paper",
-   "kitchen"
+   "paper"
   ]
  },
  "Forces, Motion & Speed": {
@@ -232,11 +233,8 @@
  "Inventions & Inventors": {
   "t": [],
   "w": [
-   "invent",
-   "inventor"
-  ],
-  "st": [
-   "hardware"
+   "inventor",
+   "invention"
   ]
  },
  "Space": {
@@ -260,10 +258,11 @@
   ],
   "w": [
    "moon",
-   "sun",
+   "the sun",
    "planet",
-   "star",
-   "asteroid"
+   "stars",
+   "asteroid",
+   "comet"
   ],
   "st": [
    "stars"
@@ -281,9 +280,6 @@
    "volcano",
    "earthquake",
    "ocean"
-  ],
-  "st": [
-   "nature"
   ]
  },
  "Geography": {
@@ -310,8 +306,7 @@
    "climate"
   ],
   "st": [
-   "solarpunk",
-   "systems"
+   "solarpunk"
   ]
  },
  "Math": {
@@ -347,9 +342,6 @@
   "w": [
    "algebra",
    "pattern"
-  ],
-  "st": [
-   "maths"
   ]
  },
  "Scientific Methods": {
@@ -361,9 +353,7 @@
    "scientific"
   ],
   "st": [
-   "research",
-   "kitchen",
-   "nature"
+   "research"
   ]
  },
  "History of Civilizations": {
@@ -373,10 +363,6 @@
    "ancient",
    "empire",
    "harappa"
-  ],
-  "st": [
-   "words",
-   "research"
   ]
  },
  "Society & Rules": {
@@ -388,10 +374,6 @@
    "rule",
    "law",
    "society"
-  ],
-  "st": [
-   "systems",
-   "research"
   ]
  },
  "World Cultures": {
@@ -404,8 +386,7 @@
    "festival"
   ],
   "st": [
-   "kolam",
-   "words"
+   "kolam"
   ]
  },
  "Languages": {
@@ -416,8 +397,7 @@
    "script"
   ],
   "st": [
-   "words",
-   "codes"
+   "words"
   ]
  },
  "Politics": {
@@ -426,21 +406,14 @@
    "government",
    "vote",
    "election"
-  ],
-  "st": [
-   "systems",
-   "research"
   ]
  },
  "Art": {
-  "t": [
-   "light"
-  ],
+  "t": [],
   "w": [
-   "art",
    "paint",
-   "colour",
-   "draw"
+   "rainbow",
+   "mixing colour"
   ],
   "a": [
    "art",
@@ -450,7 +423,6 @@
   "via": "science",
   "st": [
    "kolam",
-   "shadow",
    "books"
   ]
  },
@@ -493,13 +465,12 @@
   ]
  },
  "Stitching": {
-  "t": [
-   "materials"
-  ],
+  "t": [],
   "w": [
    "stitch",
    "thread",
-   "fabric"
+   "fabric",
+   "cloth"
   ],
   "a": [
    "stitch",
@@ -507,10 +478,7 @@
    "knit",
    "weav"
   ],
-  "via": "science",
-  "st": [
-   "solarpunk"
-  ]
+  "via": "science"
  },
  "Building Things": {
   "t": [
@@ -552,12 +520,9 @@
   ]
  },
  "Animation": {
-  "t": [
-   "light"
-  ],
+  "t": [],
   "w": [
-   "animation",
-   "motion"
+   "animation"
   ],
   "a": [
    "animat",
@@ -565,16 +530,13 @@
   ],
   "via": "science",
   "st": [
-   "books",
-   "shadow"
+   "books"
   ]
  },
  "Coding": {
   "t": [],
   "w": [
-   "code",
    "coding",
-   "computer",
    "algorithm"
   ],
   "a": [
@@ -582,17 +544,15 @@
   ],
   "via": "science",
   "st": [
-   "coding",
-   "codes"
+   "coding"
   ]
  },
  "Photography": {
-  "t": [
-   "light"
-  ],
+  "t": [],
   "w": [
    "camera",
-   "photo"
+   "lens",
+   "how we see"
   ],
   "a": [
    "photograph"
@@ -623,21 +583,14 @@
   ]
  },
  "Dance": {
-  "t": [
-   "body",
-   "motion"
-  ],
+  "t": [],
   "w": [
-   "dance",
-   "rhythm"
+   "dance"
   ],
   "a": [
    "dance"
   ],
-  "via": "science",
-  "st": [
-   "sound"
-  ]
+  "via": "science"
  },
  "Drama & Theatre": {
   "t": [],
@@ -653,34 +606,23 @@
   ],
   "via": "science",
   "st": [
-   "shadow",
-   "books"
+   "shadow"
   ]
  },
  "Magic Tricks": {
-  "t": [
-   "senses",
-   "light"
-  ],
+  "t": [],
   "w": [
    "illusion",
-   "magic",
-   "trick"
+   "perception"
   ],
   "a": [
    "magic",
    "illusion"
   ],
-  "via": "science",
-  "st": [
-   "codes",
-   "shadow"
-  ]
+  "via": "science"
  },
  "Chess": {
-  "t": [
-   "order-chaos"
-  ],
+  "t": [],
   "w": [
    "chess",
    "strategy"
@@ -689,10 +631,7 @@
    "chess",
    "board game"
   ],
-  "via": "science",
-  "st": [
-   "coding"
-  ]
+  "via": "science"
  },
  "Puzzles": {
   "t": [
@@ -710,8 +649,7 @@
   "via": "science",
   "st": [
    "codes",
-   "maths",
-   "coding"
+   "maths"
   ]
  },
  "Trivia": {
@@ -724,13 +662,12 @@
    "quiz"
   ],
   "via": "science",
-  "st": ["trivia"]
+  "st": [
+   "trivia"
+  ]
  },
  "Debates": {
-  "t": [
-   "what-is-real",
-   "how-we-know"
-  ],
+  "t": [],
   "w": [
    "debate",
    "argue"
@@ -738,22 +675,20 @@
   "a": [
    "debate"
   ],
-  "via": "science",
-  "st": [
-   "research"
-  ]
+  "via": "science"
  },
  "Sports & Movement": {
   "t": [
-   "body",
-   "forces",
    "motion"
   ],
   "w": [
    "sport",
-   "run",
-   "jump",
-   "ball"
+   "exercise",
+   "muscle",
+   "skeleton",
+   "bones",
+   "heart, blood",
+   "pant"
   ],
   "a": [
    "sport",
@@ -764,14 +699,14 @@
   "via": "science"
  },
  "Yoga & Martial Arts": {
-  "t": [
-   "body",
-   "health",
-   "mind"
-  ],
+  "t": [],
   "w": [
    "yoga",
-   "breath"
+   "breathe and stretch",
+   "how we breathe",
+   "sleep",
+   "feelings",
+   "exercise"
   ],
   "a": [
    "yoga",
@@ -853,10 +788,7 @@
   "a": [
    "pet"
   ],
-  "via": "science",
-  "st": [
-   "nature"
-  ]
+  "via": "science"
  },
  "Why Questions": {
   "t": [
@@ -902,28 +834,20 @@
  "Fiction": {
   "t": [],
   "w": [
-   "story",
    "fiction"
   ],
   "st": [
-   "books",
-   "words"
+   "books"
   ]
  },
  "Sci Fi": {
-  "t": [
-   "space-time",
-   "story-of-universe"
-  ],
+  "t": [],
   "w": [
    "sci-fi",
    "robot",
    "alien",
    "time travel"
   ],
-  "via": "science",
-  "st": [
-   "books"
-  ]
+  "via": "science"
  }
 }

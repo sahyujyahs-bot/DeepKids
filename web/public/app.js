@@ -13139,22 +13139,23 @@ const strmLevel = () => ui.strmLvl || Math.min(5, Math.max(1, S.levels?.sci || 1
 const strmItems = () => STREAMS.flatMap((s) => strmAll(s.k));
 // the topic a unit sits in, as a thing to make names it ("sci.light")
 const strmTopic = (id) => id.split(".").slice(0, 2).join(".");
-// a unit whose title has one of the words of a thing to make is the closest match (0), any other on its topics next (1)
-const strmFar = (B, id) => (ixHas(DATA.units[id].title + " " + (DATA.units[id].subtopic || ""), B.words) ? 0 : 1);
-// the two units behind a thing to make: on its topics, the closest title first, then the nearest level
+// a unit and a thing to make go together only when the unit is on its topics and the unit's title has one of its words
+const strmFits = (B, id) =>
+  B.topics.includes(strmTopic(id)) && ixHas(DATA.units[id].title + " " + (DATA.units[id].subtopic || ""), B.words);
+// the two units behind a thing to make: the nearest level first
 function strmUnits(B) {
   const gap = (id) => Math.abs(+id.split(".L")[1] - B.level);
   return Object.keys(DATA.units || {})
-    .filter((id) => B.topics.includes(strmTopic(id)))
-    .sort((x, y) => strmFar(B, x) - strmFar(B, y) || gap(x) - gap(y) || DATA.units[x].order - DATA.units[y].order)
+    .filter((id) => strmFits(B, id))
+    .sort((x, y) => gap(x) - gap(y) || DATA.units[x].order - DATA.units[y].order)
     .slice(0, 2);
 }
 // the two things to make that go with a unit
 function strmFor(id) {
   const lv = +id.split(".L")[1];
   return strmItems()
-    .filter((B) => B.topics.includes(strmTopic(id)))
-    .sort((x, y) => strmFar(x, id) - strmFar(y, id) || Math.abs(x.level - lv) - Math.abs(y.level - lv))
+    .filter((B) => strmFits(B, id))
+    .sort((x, y) => Math.abs(x.level - lv) - Math.abs(y.level - lv))
     .slice(0, 2);
 }
 // open one thing to make, from the Stream or from anywhere else

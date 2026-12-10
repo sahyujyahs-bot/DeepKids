@@ -3,8 +3,13 @@
     "k": "badminton",
     "name": "Badminton",
     "about": "A shuttle, a racket and a net hold a great deal of physics, some maths, and the story of a body at work. Each moment below is something you can see in a game, with the unit that explains it.",
-    "for": ["Sports & Movement"],
-    "match": ["badminton", "shuttle"],
+    "for": [
+      "Sports & Movement"
+    ],
+    "match": [
+      "badminton",
+      "shuttle"
+    ],
     "moments": [
       {
         "t": "The shuttle that slows down",
@@ -75,20 +80,6 @@
         "why": "Every sound starts with something shaking. Strings and a frame shake in different ways.",
         "try": "Tap the strings, then the frame, then the handle. Put the three sounds in order from high to low.",
         "unit": "sci.sound.sources-of-sound"
-      },
-      {
-        "t": "Keeping score",
-        "see": "A game goes to 21 points, and you must lead by 2.",
-        "why": "A tally mark for each point shows the whole game at a glance: who led, and when it turned.",
-        "try": "Keep a tally of one whole game. When was the score closest?",
-        "unit": "math.data.sorting-and-tallies"
-      },
-      {
-        "t": "The lines on the court",
-        "see": "The court is 13.4 metres long. The net stands 1.55 metres high at the posts.",
-        "why": "Every court in the world is the same size because everyone measures with the same units.",
-        "try": "Measure your own height against a net post. Are you taller than the net?",
-        "unit": "math.length.comparing-length"
       }
     ]
   },
@@ -96,8 +87,12 @@
     "k": "cricket",
     "name": "Cricket",
     "about": "A bat, a ball and 22 yards of ground. Swing, spin, a safe catch and the scorebook all have a unit behind them.",
-    "for": ["Sports & Movement"],
-    "match": ["cricket"],
+    "for": [
+      "Sports & Movement"
+    ],
+    "match": [
+      "cricket"
+    ],
     "moments": [
       {
         "t": "The ball that swings",
@@ -175,13 +170,6 @@
         "why": "Heads and tails are equally likely, yet five heads in a row can still happen.",
         "try": "Toss a coin 50 times and keep a tally. How close to half and half?",
         "unit": "math.probability.likely-and-unlikely"
-      },
-      {
-        "t": "The scorebook",
-        "see": "A scorer writes down every ball: a dot, a run, a wicket.",
-        "why": "Counting each kind separately turns a whole match into a few numbers you can compare.",
-        "try": "Score five overs of a match on paper. How many runs came in each over?",
-        "unit": "math.data.sorting-and-tallies"
       }
     ]
   },
@@ -189,8 +177,17 @@
     "k": "stitching",
     "name": "Stitching",
     "about": "A needle, thread and a piece of cloth. Where the thread came from, why cloth stretches one way, and the patterns in a border all lead to units.",
-    "for": ["Stitching"],
-    "match": ["stitch", "sew", "embroider", "knit", "crochet", "tailor"],
+    "for": [
+      "Stitching"
+    ],
+    "match": [
+      "stitch",
+      "sew",
+      "embroider",
+      "knit",
+      "crochet",
+      "tailor"
+    ],
     "moments": [
       {
         "t": "Cloth is made of threads",
@@ -268,13 +265,6 @@
         "why": "Two folds make four equal parts, and the folds cross at the centre.",
         "try": "Fold a handkerchief to find its centre and stitch a small dot there.",
         "unit": "math.fractions.halves-and-quarters"
-      },
-      {
-        "t": "Measure, then cut",
-        "see": "A tailor measures, adds a little for the seam, and only then cuts.",
-        "why": "Lengths can be compared and added only when both are measured from the same starting point.",
-        "try": "Measure your arm with a tape, then with a strip of paper. Mark both on the cloth. Do they agree?",
-        "unit": "math.length.comparing-length"
       }
     ]
   },
@@ -282,8 +272,16 @@
     "k": "cooking",
     "name": "Cooking",
     "about": "The kitchen is a laboratory that feeds you. A roti that puffs, batter that rises and milk that sets all have a unit behind them.",
-    "for": ["Cooking"],
-    "match": ["cook", "bake", "baking", "kitchen", "recipe"],
+    "for": [
+      "Cooking"
+    ],
+    "match": [
+      "cook",
+      "bake",
+      "baking",
+      "kitchen",
+      "recipe"
+    ],
     "moments": [
       {
         "t": "The roti that puffs",
@@ -375,8 +373,24 @@
     "k": "music",
     "name": "Music",
     "about": "Every note is something shaking. A tight string, the black patch on a tabla and the count of a tala all lead to units.",
-    "for": ["Music"],
-    "match": ["music", "sing", "song", "tabla", "guitar", "piano", "keyboard", "flute", "violin", "veena", "drum", "mridangam", "harmonium"],
+    "for": [
+      "Music"
+    ],
+    "match": [
+      "music",
+      "sing",
+      "song",
+      "tabla",
+      "guitar",
+      "piano",
+      "keyboard",
+      "flute",
+      "violin",
+      "veena",
+      "drum",
+      "mridangam",
+      "harmonium"
+    ],
     "moments": [
       {
         "t": "A buzz in your throat",
@@ -468,8 +482,22 @@
     "k": "pets",
     "name": "Pets and street animals",
     "about": "The dog, cat, fish or rabbit you live with, and the animals on your street, are the best biology teachers nearby. Watch them closely, and each thing you notice leads to a unit.",
-    "for": ["Pets"],
-    "match": ["pet", "dog", "cat", "puppy", "puppies", "kitten", "rabbit", "hamster", "parrot", "aquarium", "fish"],
+    "for": [
+      "Pets"
+    ],
+    "match": [
+      "pet",
+      "dog",
+      "cat",
+      "puppy",
+      "puppies",
+      "kitten",
+      "rabbit",
+      "hamster",
+      "parrot",
+      "aquarium",
+      "fish"
+    ],
     "moments": [
       {
         "t": "A world of smells",
@@ -491,13 +519,6 @@
         "why": "A shiny layer at the back of the eye sends light back through it a second time, so they see better in dim light.",
         "try": "Look at a cat's pupils in bright light and in dim light. Draw both.",
         "unit": "sci.light.how-we-see"
-      },
-      {
-        "t": "Panting",
-        "see": "A hot dog pants with the tongue out. Dogs hardly sweat.",
-        "why": "Water drying from the tongue and mouth carries heat away. Every body has ways of keeping its warmth steady.",
-        "try": "Wet the back of one hand and blow on both hands. Which feels cooler?",
-        "unit": "sci.body.keeping-balance"
       },
       {
         "t": "Learning 'sit'",
