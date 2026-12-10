@@ -1,7 +1,7 @@
-# Enzymes: the tiny workers who change your food, starting in your mouth
+# Enzymes: the molecules that change your food, starting in your mouth
 `sci.life-chemistry.enzymes.L4`
 
-**Summary.** Chew a mouthful of plain rice for two whole minutes without swallowing. Many people find that it slowly begins to taste a little sweet. Nobody added sugar, so where did the sweetness come from? In this lesson you stir a little of your own saliva into thick porridge and watch what happens to it in a katori. You find out that saliva holds enzymes, tiny workers who cut starch into sugar, and that enzymes like them run every living cell.
+**Summary.** Chew a mouthful of plain rice for two whole minutes without swallowing. Many people find that it slowly begins to taste a little sweet. Nobody added sugar, so where did the sweetness come from? In this lesson you stir a little of your own saliva into thick porridge and watch what happens to it in a katori. You find out that saliva holds enzymes, molecules who cut starch into sugar, and that enzymes like them run every living cell.
 
 **Intro.** *A spoon that has been in someone's mouth is dipped back into a bowl of thick payasam or custard. An hour later the bowl has gone watery. Nobody added water. What did the spoon carry in?* The spoon carried a trace of saliva. Saliva is the watery liquid your mouth makes all day. It wets food so that you can swallow. It also does something much more surprising: it changes what the food is made of. Today you will test this with your own saliva, in a katori, where you can watch it happen.
 
@@ -50,7 +50,7 @@
 - **Ribozyme**: An enzyme made of RNA and not of protein. *e.g.* The working centre of the ribosome is a ribozyme.
 - **Ribosome**: A tiny machine in every cell that builds proteins by reading instructions. *e.g.* Your cells hold millions of ribosomes.
 - **Lysozyme**: An enzyme in tears, saliva and egg white that cuts open the walls of many bacteria. *e.g.* Alexander Fleming found lysozyme in tears.
-- **Sprout**: To begin to grow, as a seed does when it takes in water. *e.g.* A moong seed sprouts after a night in water.
+- **Sprout**: To begin to grow, as a seed does when water soaks in. *e.g.* A moong seed sprouts after a night in water.
 - **Malt**: Grain, such as barley or ragi, that has been sprouted and dried. It is rich in amylase. *e.g.* Ragi malt is a traditional food for small children.
 - **Fermentation**: The change of food by the enzymes of microbes such as bacteria, yeast and mould. *e.g.* Idli batter ferments overnight.
 - **Yeast**: A tiny single-celled fungus used to make bread and batter rise. Yeast makes enzymes that change sugar. *e.g.* Yeast in dosa batter makes the gas that puffs it up.
@@ -68,12 +68,12 @@
 
 Take a mouthful of plain cooked rice or plain roti. Chew slowly for two minutes and do not swallow. At first there is hardly any taste. After a while, many people notice a faint sweetness. Rice is mostly starch. A starch molecule is a chain of hundreds or thousands of sugar units joined end to end. The chain is too big to fit the sweetness sensors on your tongue, so starch is not sweet. While you chew, something in your saliva cuts the chains into short pieces. The short pieces are sugars, and they do fit the sensors. So the sweetness was in the rice all along, locked up in the chains. The sweetness you get is faint, and some people notice it more than others. A later card explains why.
 - e.g. Shop bread in India usually has sugar added, so it is sweet from the first bite. Use plain rice, plain roti or a plain idli for this test.
-- e.g. A mouthful of dal or boiled egg does not turn sweet however long you chew, because they hold little starch.
+- e.g. A mouthful of boiled egg does not turn sweet however long you chew, because egg holds almost no starch. Dal is a pulse, rich in starch as well as protein, and chewed plain it can taste faintly sweet. In a cooked dish, salt and spices usually hide this.
 - e.g. Babies are often given food that a grown-up has mashed very soft. Long ago, in many parts of the world, grown-ups chewed food first for the same reason.
 ### The worker in saliva is amylase, a protein who cuts starch chains into pairs of sugar units · *defined*
 **Definition:** Amylase is a protein made by cells in the glands around your mouth. Amylase cuts the links in starch and releases a sugar called maltose, which is two glucose units joined together.
 
-What in the saliva does the cutting? Saliva is about 99 parts water in 100. The rest includes a protein called amylase. A protein is a long chain molecule folded into a particular shape. Small organs near your jaw and under your tongue, called salivary glands, make amylase and release them into your mouth. Your glands make about 1 litre of saliva a day. An amylase molecule lands on a starch chain, cuts a link, moves along and cuts again. The pieces that come off are mostly pairs of glucose units. A pair is called maltose. Maltose is about one-third as sweet as kitchen sugar, which is why the taste is faint. Amylase does not make anything new. They only cut apart what the rice plant had joined together.
+What in the saliva does the cutting? Saliva is about 99 parts water in every 100. The rest includes a protein called amylase. A protein is a long chain molecule folded into a particular shape. Small organs near your jaw and under your tongue, called salivary glands, make amylase and release them into your mouth. Your glands make about 1 litre of saliva a day. An amylase molecule lands on a starch chain, cuts a link, moves along and cuts again. The pieces that come off are mostly pairs of glucose units. A pair is called maltose. Maltose is about one-third as sweet as kitchen sugar, which is why the taste is faint. Amylase does not make anything new. They only cut apart what the rice plant had joined together.
 - e.g. The name amylase comes from 'amylum', the Latin word for starch.
 - e.g. Your mouth waters when you smell sambar boiling, because the glands start making saliva before the food arrives.
 - e.g. A second supply of amylase is made by the pancreas, an organ behind the stomach, and does most of the starch cutting further down the gut.
@@ -145,7 +145,7 @@ So far we have met enzymes who work in the gut, outside the cells. Most enzymes 
 ### A sprouting seed and a ripening banana use amylase too · *defined*
 **Definition:** Plants make amylase of their own. A sprouting seed uses amylase to turn stored starch into sugar for the young plant. A ripening fruit does the same, which makes the fruit sweet.
 
-A seed of ragi, wheat or moong holds a store of starch for the baby plant inside. Starch cannot travel through the seed, because it does not dissolve. So when the seed takes in water and wakes, the seed makes amylase. Amylase cuts the starch into sugars, and the sugars flow to the growing shoot. This is why sprouted moong tastes a little sweeter than dry moong. A green banana is full of starch. As the banana ripens, the banana's own amylase cuts the starch into sugars. Indian scientists put this to work. In the 1980s Tara Gopaldas and her team in Vadodara showed that a small spoon of flour from sprouted grain, stirred into a thick bowl of porridge, makes it thin within minutes.
+A seed of ragi, wheat or moong holds a store of starch for the baby plant inside. Starch cannot travel through the seed, because it does not dissolve. So when the seed takes in water and wakes, the seed makes amylase. Amylase cuts the starch into sugars, and the sugars flow to the growing shoot. This is why sprouted moong tastes a little sweeter than dry moong. A green banana is full of starch. As the banana ripens, the banana's own amylase cuts the starch into sugars. Indian scientists put this to work. In the 1980s Tara Gopaldas and her team in Vadodara showed something useful. A small spoon of flour from sprouted grain, stirred into a thick bowl of porridge, makes it thin within minutes.
 - e.g. Ragi malt, made from sprouted and dried ragi, is a traditional food for young children in Karnataka and Tamil Nadu.
 - e.g. Barley is sprouted to make malt, and the sweet malt drinks sold in shops begin this way.
 - e.g. Honey is sweet partly because bees add an enzyme who cuts the sugar of nectar into two smaller sugars.
@@ -171,7 +171,7 @@ The amylase in your katori worked far from your mouth. That fact was once at the
 ### What is an enzyme made of? Mostly protein, as James Sumner showed, but a few are made of RNA · *defined*
 **Definition:** Most enzymes are proteins. A small number are made of RNA, the chain molecule who also carries instructions in cells. RNA enzymes are called ribozymes.
 
-After Buchner, the next question was what enzymes are. In the 1920s the famous German chemist Richard Willstätter said enzymes were not proteins. He thought proteins were only carriers for some small unknown substance. James Sumner, an American, thought otherwise. Sumner had lost an arm at seventeen, and his teachers had told him that a one-armed man could not be a chemist. He spent nine years purifying one enzyme from jack beans. In 1926 he obtained the enzyme as crystals, and the crystals were pure protein. Then came a twist. In the early 1980s Thomas Cech and Sidney Altman found enzymes made of RNA and not of protein. In 2009 Venkatraman Ramakrishnan, Ada Yonath and Thomas Steitz were honoured for mapping the ribosome, and its working centre is RNA.
+After Buchner, the next question was what enzymes are. In the 1920s the famous German chemist Richard Willstätter said enzymes were not proteins. He thought proteins were only carriers for some small unknown substance. James Sumner, an American, thought otherwise. Sumner had lost an arm at seventeen. Some people doubted that a man with one arm could be a chemist. He spent nine years purifying one enzyme from jack beans. In 1926 he obtained the enzyme as crystals, and the crystals were pure protein. Then came a twist. In the early 1980s Thomas Cech and Sidney Altman found enzymes made of RNA and not of protein. In 2009 Venkatraman Ramakrishnan, Ada Yonath and Thomas Steitz were honoured for mapping the ribosome, and its working centre is RNA.
 - e.g. Venkatraman Ramakrishnan was born in Chidambaram in Tamil Nadu and studied in Vadodara.
 - e.g. Many enzymes need a small helper to work, such as an atom of iron or zinc, or a vitamin. This is one reason your body needs vitamins and minerals in tiny amounts.
 - e.g. Because the ribosome's working centre is RNA, many scientists think RNA enzymes are older than protein enzymes.
@@ -237,7 +237,7 @@ People asked how food becomes body long before enzymes were known. The Charaka S
   Against: Most food enzymes are themselves proteins. Stomach acid unfolds them and proteases cut them up like any other protein. Careful studies have not shown that they add to the body's own digestion. Cooking also makes starch and protein easier for your own enzymes to reach.
 - **The extra copies of the amylase instruction spread among people because of farming.** (George Perry and colleagues in 2007; *debated*)  
   For: Groups with starchy diets have more copies on average, and farming greatly raised the starch people ate.  
-  Against: Studies of ancient DNA published since 2020 suggest that extra copies were already present several hundred thousand years ago, long before farming, perhaps from eating cooked roots and tubers. The timing is not settled.
+  Against: Studies of ancient DNA published since 2020 suggest that extra copies were already present several hundred thousand years ago, long before farming. Eating cooked roots and tubers may be the reason. The timing is not settled.
 - **Only a whole living cell can carry out the chemical changes of life.** (Louis Pasteur and other vitalists in the 1800s; *rejected*)  
   For: For decades nobody could get fermentation without living yeast, however they tried.  
   Against: Eduard Buchner's cell-free yeast juice in 1897, and every purified enzyme since, show the changes happening with no living cell present.
@@ -245,15 +245,15 @@ People asked how food becomes body long before enzymes were known. The Charaka S
 ## Roots
 We have been learning how enzymes change food, in the mouth, in a seed and in a katori. Now we ask who is doing the work when a body digests.
 
-**Deep truth.** In the Katori Test, half a spoon of your saliva turned thick porridge runny in a bowl on the table. The amylase did their work outside your body, with no mouth around them. When you added fresh porridge, they did it again. You did not decide any of this, and you could not have stopped it by wishing. So much of what we call 'my body doing something' is done by tiny workers who carry on wherever they are.  
+**Deep truth.** In the Katori Test, half a spoon of your saliva turned thick porridge runny in a bowl on the table. The amylase did their work outside your body, with no mouth around them. When you added fresh porridge, they did it again. You did not decide any of this, and you could not have stopped it by wishing. So much of what we call 'my body doing something' is done by molecules who carry on wherever they are.  
 *Habit it breaks:* We say 'I digest my food', as if digestion were one act by one doer called 'I'. That label draws a firm line round the self as the one in charge. The test shows the work done by molecules who do not need the self present at all.  
 *Evidence:* The katori with saliva turned runny within about twenty minutes and the katori with plain water stayed thick. A second spoon of thick porridge added to the first katori also turned runny.
 
-- *who am i:* At this moment, thousands of kinds of enzymes are working in every one of your cells. You did not start them and you cannot name most of them. What you call 'I' rests on a vast amount of work that goes on without your deciding. Knowing this makes the 'I' look less like a ruler and more like one part of a very large working community.
+- *who am i:* At this moment, thousands of kinds of enzymes are working in every one of your cells. You did not start them and you cannot name most of them. What you call 'I' rests on a vast amount of work that goes on without your deciding. Knowing this makes the 'I' look less like a ruler and closer to one part of a very large working community.
 - *what is life:* A ragi seed, a curd bacterium and a child all cut starch with the same kind of tool. Life does the same few things, by the same means, in every living being. What differs is the body the work is done in.
 - *what is this world:* An enzyme works by the fit between two shapes. Neither shape does anything alone. Much of what happens in the world happens like this: in the meeting of two things, and in neither thing separately.
 
-This lesson found that the sweetness of chewed rice is made by a worker you never meet. That worker still works outside you, and a seed's copy of the same worker does the same job. So doing is spread much wider than the one who says 'I did it'. The line between what I do and what happens in me turned out to be hard to draw. Consciousness is the ground from which the enzyme, the starch and the one who tastes the sweetness all arise, and the 'I' is one of the shapes that ground takes. Many scientists see only chemistry here, and their view is given below.
+This lesson found that the sweetness of chewed rice is made by a molecule you never meet. That molecule still works outside you, and a seed's copy of the same molecule does the same job. So doing is spread much wider than the one who says 'I did it'. The line between what I do and what happens in me turned out to be hard to draw. Consciousness is the ground from which the enzyme, the starch and the one who tastes the sweetness all arise. The 'I' is one of the shapes that ground takes. Many scientists see only chemistry here, and their view is given below.
 
 - **Bhagavad Gita 3.27:** All actions are carried out by the qualities of nature. A person confused by the sense of 'I' thinks: I am the doer. (The Gita speaks of every action a person takes. The lesson gives one small, checkable case: digestion is carried out by enzymes, and the feeling 'I digest' is added on top. The science does not prove the Gita's wider claim, but it fits this one example.)
 - **Tao Te Ching, chapter 11:** Clay is shaped into a pot, and it is the empty space inside that makes the pot useful. We gain from what is there, and we use what is not there. (An enzyme does their work at a pocket, an empty space of exactly the right shape. The chain of the protein exists to hold that emptiness in place. This is a likeness, and Lao Tzu was not writing about molecules.)
@@ -277,7 +277,7 @@ This lesson found that the sweetness of chewed rice is made by a worker you neve
 - *deep:* Enzymes work the same way in a bacterium, a banana and a child. What does that tell you about how different you are from a banana? (hint: Count what is shared, and then ask what is left over.)
 
 ## Story: The Pinch That Thinned the Porridge
-*A made-up story set in a village in Tumakuru district, Karnataka. The people are imagined. What is real: a small spoon of flour from sprouted ragi makes thick porridge runny within minutes, because the sprouted grain holds amylase. Tara Gopaldas and her team in Vadodara studied and taught this in the 1980s. Thinning porridge with water gives a small child less food in each spoon. Very young babies make little amylase of their own. Ragi mudde is traditionally swallowed in small pieces without chewing.*
+*A made-up story set in a village in Tumakuru district, Karnataka. The people are imagined. What is real: a small spoon of flour from sprouted ragi makes thick porridge runny within minutes, because the sprouted grain holds amylase. Tara Gopaldas and her team in Vadodara studied and taught this in the 1980s. Thinning porridge with water gives a small child less food in each spoon. Ask a doctor or an anganwadi worker before changing a baby's food. Very young babies make little amylase of their own. Ragi mudde is traditionally swallowed in small pieces without chewing.*
 
 The baby would not eat. Ravi, her father, held the spoon to her mouth for the sixth time, and for the sixth time she pushed the grey porridge out with her tongue.
 
@@ -366,11 +366,11 @@ Bhoomika looked at the baby, who was now asleep, and at the dry brown flour. A s
 ### e1 · The Katori Test: what does your own saliva do to porridge? (90 min, 3 days)
 - **question:** Does a little of your own saliva stirred into cooled porridge change the porridge, and is the saliva used up?
 - **predict:** Before any saliva goes in, guess what it will do to the porridge in katori A, compared with plain water in katori B. Say why you think so.
-- **fair test:** Katori A and katori B hold the same amount of the same cooled porridge, two tablespoons each. The only difference is what is stirred in: about half a teaspoon of the child's own saliva in A, and half a teaspoon of plain water in B, with the same number of stirs. Each katori has its own spoon. Both stand in the same place. Every 5 minutes for 20 minutes the same person lifts a spoonful from each and counts how many seconds it takes to slide off the tilted spoon. The whole test is done three times on three days, because one try can be a fluke.
+- **fair test:** Katori A and katori B hold the same amount of the same cooled porridge, two tablespoons each. The only difference is what is stirred in. A gets about half a teaspoon of the child's own saliva. B gets half a teaspoon of plain water. Both get the same number of stirs. Each katori has its own spoon. Both stand in the same place. Every 5 minutes for 20 minutes the same person lifts a spoonful from each and counts how many seconds it takes to slide off the tilted spoon. The whole test is done on two days, because one try can be a fluke. A third day is an optional extra.
 - **safety:** Each child uses only their own saliva, their own katoris and their own spoons, never shared with another child. A grown-up cooks the porridge and checks it is fully cool to the touch before the child begins. The child never uses hot water or a flame. Do not do the test if the child has a cold, a cough, a sore mouth or is unwell. Wash hands with soap before and after. Nothing from the katoris is tasted or eaten, and all the porridge goes in the dustbin or compost. Wash katoris and spoons with soap and hot tap water, done by the grown-up, afterwards. If a grown-up does the optional iodine step on day 3, iodine is handled only by the grown-up, stains cloth and skin, and must not get into the eyes.
-- **record:** Fill in the table for each of the three days. Draw what the spoonful looks like at the start and at 20 minutes. Then write one sentence each for what you think, what you saw and why.
+- **record:** Fill in the table for each day. Draw what the spoonful looks like at the start and at 20 minutes. Then write one sentence each for what you think, what you saw and why.
 - **results table:** Minutes | A (saliva): seconds to slide off, or 'does not slide' | B (water): seconds to slide off, or 'does not slide' | What I see in A and B
-- **schedule:** day 1: Set up katoris A and B, stir in saliva and water, and check every 5 minutes for 20 minutes. (35 min); day 2: Repeat the test with fresh porridge. Then add another tablespoon of thick porridge to A and check after 20 minutes. (30 min); day 3: Repeat the test a third time. A grown-up may do the optional iodine step. (25 min)
+- **schedule:** day 1: Set up katoris A and B, stir in saliva and water, and check every 5 minutes for 20 minutes. (35 min); day 2: Repeat the test with fresh porridge. Then add another tablespoon of thick porridge to A and check after 20 minutes. (30 min); day 3: Optional third day: repeat the test again. A grown-up may do the optional iodine step. (25 min)
 - **s1 (6 min) · grown-up needed**  
   *Parent does:* Wash hands with soap. Put 2 tablespoons of fully cooled thick porridge into each of two katoris. Label one A and one B. Give each katori its own clean spoon. Draw a line through the porridge with the spoon. A good porridge holds the line. Cook the porridge ahead of time or use plain leftover porridge. A grown-up checks that it is cool.  
   *Parent says:* Today we test what your own saliva does to porridge. A is for saliva and B is for plain water. We do not taste anything. Have you washed your hands?  
@@ -408,10 +408,10 @@ Bhoomika looked at the baby, who was now asleep, and at the dry brown flour. A s
   - Ask: Does the new porridge in A thin as well? (good: Yes, it also thins within about 20 minutes.; So the enzyme was not used up, and it can work again.)
   - Note: Expected: the new porridge in A also thins within about 20 minutes. This shows that the amylase is not used up. If A stays thick, wait longer or use more saliva. Repeating on day 2 gives a second check.
 - **s7 (25 min) · grown-up needed**  
-  *Parent does:* On day 3, repeat the test a third time. Compare the three days' results. Do they agree? A grown-up may do the optional step: put one drop of weak iodine on a smear of porridge from A and from B on a steel plate. Never taste it. Throw the plate scrapings away.  
-  *Parent says:* Did all three days give the same story? One test could be a fluke. Three days make it stronger.  
-  *Child mode:* Repeat the test. Compare the three days.
-  - Ask: Why repeat the test on three days? (good: One try can be a fluke.; If the same thing happens each time, we can trust it more.)
+  *Parent does:* Day 3 is optional. Repeat the test a third time if the first two days disagreed, or if you want more proof. Compare the days' results. Do they agree? A grown-up may do the optional step: put one drop of weak iodine on a smear of porridge from A and from B on a steel plate. Never taste it. Throw the plate scrapings away.  
+  *Parent says:* Did the days give the same story? One test could be a fluke. More days make it stronger.  
+  *Child mode:* Repeat the test if you wish. Compare the days.
+  - Ask: Why repeat the test on more than one day? (good: One try can be a fluke.; If the same thing happens each time, we can trust it more.)
   - Ask: What could the test not show? (good: How much starch was cut, because the porridge may still hold uncut starch.; Whether a different person's saliva would work the same.)
   - Note: The optional iodine step may show B darker than A, but this is not reliable, because uncut starch often remains in A. Wash and dry the katoris and spoons with soap after each day, and do not use them for food again until washed.
   - Think: What does it tell us that saliva can work in a katori on the table?
@@ -486,6 +486,7 @@ Bhoomika looked at the baby, who was now asleep, and at the dry brown flour. A s
 
 ## Projects
 ### p1 · Wake the grain: sprout ragi and thin porridge with it (70 min, 6 days)
+- **safety:** If the grain smells bad or grows fuzzy mould, throw the grain away and start again. Wash your hands after touching the damp grain and the cloth. Keep the crushed grain away from children under five.
 - **record:** Draw the grain on each day. On day 6 fill in a small table with the time the spoonful takes to slide off, for the porridge with the sprouted flour and the porridge with plain flour.
 - **schedule:** day 1: Soak the grain in a bowl of water for 8 hours or overnight. (10 min); day 2: Drain the grain, wrap it in a damp cloth and leave it in a warm place. (10 min); day 3: Rinse the grain, look for small white sprout tails, and wrap it again. (10 min); day 4: Spread the sprouted grain on a plate to dry in the shade. (10 min); day 5: Check the grain is dry. If not, give it another day. (5 min); day 6: Crush the dry grain and test a pinch in cooled porridge. (25 min)
 - **p1s1 (10 min)**  
@@ -572,7 +573,7 @@ Bhoomika looked at the baby, who was now asleep, and at the dry brown flour. A s
    **Answer:** ['site']. *Why:* Only a molecule of the right shape fits in the active site.
 15. (mcq) Why does a pinch of flour from sprouted ragi thin thick porridge?  
    Options: It adds water / It adds fat / Sprouted grain holds amylase that cuts starch  
-   **Answer:** Sprouted grain holds amylase that cuts starch. *Why:* A sprouting seed makes amylase to cut its stored starch into sugar. In porridge the same amylase cuts the starch.
+   **Answer:** Sprouted grain holds amylase that cuts starch. *Why:* A sprouting seed makes amylase to cut the stored starch into sugar. In porridge the same amylase cuts the starch.
 ### Shapes, conditions and finding out (stretch) (stretch, 15 questions)
 1. (mcq) A scientist boils saliva, cools it and stirs it into porridge. The porridge stays thick. What is the best explanation?  
    Options: Boiling removed all the water / Heat unfolded the amylase, and cooling did not fold it back / Saliva only works when hot  
@@ -601,7 +602,7 @@ Bhoomika looked at the baby, who was now asleep, and at the dry brown flour. A s
 12. (mcq) Why does a cell need thousands of different enzymes?  
    Options: Each enzyme fits only one kind of change / Each enzyme gets used up quickly / Enzymes cannot be reused  
    **Answer:** Each enzyme fits only one kind of change. *Why:* One shape fits one job. A cell does thousands of different jobs, so it needs thousands of enzymes.
-13. (mcq) A ragi seed makes amylase when it sprouts. Why?  
+13. (mcq) A ragi seed makes amylase when the seed sprouts. Why?  
    Options: To make the seed heavier / To cut stored starch into sugar for the young shoot / To keep water out  
    **Answer:** To cut stored starch into sugar for the young shoot. *Why:* Starch cannot travel through a seed. Sugar can, so amylase cuts the starch for the shoot to use.
 14. (fill) Acid changes the shape of proteins, so acid changes the shape of ____ too.  
@@ -719,7 +720,7 @@ Bhoomika looked at the baby, who was now asleep, and at the dry brown flour. A s
 - What would happen to your food if all your enzymes stopped for a minute?
 - Why might hot food be bad for an enzyme and cold food not?
 - Cooks used idli batter and curd for thousands of years without knowing about enzymes. What did they know instead?
-- If a seed makes a cutter to feed its own sprout, and we use it to thin a baby's porridge, who is the cutter working for?
+- If a seed makes a cutter to feed the sprout she carries, and we use it to thin a baby's porridge, who is the cutter working for?
 
 ## Jokes
 - Why did the payasam go thin? *A spoon came back from someone's mouth.*

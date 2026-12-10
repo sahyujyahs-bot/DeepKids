@@ -1,0 +1,10 @@
+{
+ "unit": "sci.life-chemistry.enzymes.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "After Buchner, the next question was what enzymes are. In the 1920s the famous German chemist Richard Willstätter said enzymes were not proteins. He thought proteins were only carriers for some small unknown substance. James Sumner, an American, thought otherwise. Sumner had lost an arm at seventeen. Some people doubted that a man with one arm could be a chemist. He spent nine years purifying one enzyme from jack beans. In 1926 he obtained the enzyme as crystals, and the crystals were pure protein. Then came a twist. In the early 1980s Thomas Cech and Sidney Altman found enzymes made of RNA and not of protein. In 2009 Venkatraman Ramakrishnan, Ada Yonath and Thomas Steitz were honoured for mapping the ribosome, and its working centre is RNA."
+  }
+ ]
+}

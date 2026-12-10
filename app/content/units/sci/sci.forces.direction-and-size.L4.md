@@ -3,7 +3,7 @@
 
 **Summary.** Two children pull a box with ropes, each exactly as hard as the other. Sometimes the box races forward, sometimes it creeps, and sometimes it does not move at all. How can the same two pulls give three results? In this lesson you find that a force has a size and a direction, and you learn to draw a force as an arrow. Then you find the rule for adding arrows, which is not the rule for adding numbers.
 
-**Intro.** *Put a coin on the table. Give it one small flick with a finger. Before you flick, can you say where the coin will end up? What two things would you need to know?* To say where the coin will go, you need to know how hard the flick is and which way it points. A hard flick to the left and a hard flick to the right are equally strong, and they send the coin to opposite sides of the table. So a force is not fully described by saying how strong it is. Today you will learn to put both facts into one drawing, an arrow, and to work out what happens when several arrows act at once.
+**Intro.** *Put a coin on the table. Give it one small flick with a finger. Before you flick, can you say where the coin will end up? What two things would you need to know?* To say where the coin will go, you need to know how hard the flick is and which way it points. A hard flick to the left and a hard flick to the right are equally strong. They send the coin to opposite sides of the table. So a force is not fully described by saying how strong it is. Today you will learn to put both facts into one drawing, an arrow, and to work out what happens when several arrows act at once.
 
 ## Learning outcomes
 0. I can say that every force has a size, measured in newtons, and a direction.
@@ -48,9 +48,9 @@
 ### Every force has a size, which says how hard the push or pull is · *defined*
 **Definition:** The size of a force says how strong it is. It is measured in newtons. A mass of 100 grams weighs about 1 newton on Earth.
 
-A force is a push or a pull. The first thing to know about a force is how hard it is. That is called its size, or its strength. We measure the size in newtons, named after Isaac Newton. Hold a tomato of about 100 grams on your palm. The Earth pulls the tomato down with about 1 newton, and you feel that on your hand. A one-litre bottle of water weighs about 10 newtons. A school bag of 3 kilograms weighs about 30 newtons. So when you lift your bag, you pull up with a little more than 30 newtons. A bigger number of newtons always means a harder push or pull.
+A force is a push or a pull. The first thing to know about a force is how hard it is. That is called its size, or its strength. We measure the size in newtons, named after Isaac Newton. Hold a tomato of roughly 100 grams on your palm. The Earth pulls the tomato down with about 1 newton, and you feel that on your hand. A one-litre bottle of water weighs about 10 newtons. A school bag of 3 kilograms weighs about 30 newtons. So when you lift your bag, you pull up with a little more than 30 newtons. A bigger number of newtons always means a harder push or pull.
 - e.g. Pressing a doorbell takes about 1 newton.
-- e.g. A child of 30 kilograms is pulled down by the Earth with about 300 newtons.
+- e.g. A child of 30 kilograms is pulled down by the Earth with roughly 300 newtons.
 - e.g. A hard kick on a football can push with more than 1,000 newtons for a very short moment.
 ### Every force has a direction, and the same size of force can do opposite things · *defined*
 **Definition:** The direction of a force is the way the push or pull points. Two forces of the same size in different directions have different effects.
@@ -72,9 +72,9 @@ Force needs a size and a direction. Is that unusual? Compare some other amounts.
 **Definition:** A force arrow is a straight arrow whose direction shows the direction of the force and whose length shows its size.
 
 A vector has two facts in it. A single number cannot hold both. An arrow can. Draw a dot for the thing that is being pushed. From the dot, draw a straight line the way the force points, and put an arrowhead at the end. The arrowhead shows the direction. Now make the length show the size. A longer arrow means a bigger force. An arrow twice as long means a force twice as big. Write a short label beside the arrow that says what the force is and who gives it, such as 'pull of the Earth, 30 newtons'. One arrow now tells a reader the direction, the size and the source at a glance.
-- e.g. A school bag hanging from a hook gets two arrows from one dot: one down for the Earth's pull and one up for the hook's pull, both the same length.
+- e.g. A school bag hanging from a hook gets two arrows from one dot. One points down for the Earth's pull, and one points up for the hook's pull. Both are the same length.
 - e.g. A football being kicked gets a long arrow in the direction of the kick.
-- e.g. A feather drifting down gets a short arrow down for the Earth's pull and an arrow nearly as long pointing up for the push of the air.
+- e.g. A feather drifting down gets a short arrow down for the Earth's pull. It gets an arrow nearly as long pointing up for the push of the air.
 ### A scale turns newtons into centimetres, and you choose the scale · *defined*
 **Definition:** A scale says how many newtons each centimetre of arrow stands for. Every arrow in one drawing must use the same scale.
 
@@ -102,7 +102,7 @@ Now put two forces on one thing. Start with the easiest case. A scooter has stop
 Turn one of the pushes round. Lakshmi pushes the scooter forward with 200 newtons. The rubbing of the road and wheels pushes backward with 50 newtons. These two point opposite ways, so they work against each other. Take the smaller from the bigger: 200 − 50 = 150 newtons. The leftover points forward, the way the bigger force pointed. This leftover is called the net force. The scooter behaves exactly as if one single force of 150 newtons forward were acting. In a drawing, lay the second arrow from the tip of the first, pointing back. The arrow from the very start to the very end is the net force. A thing's motion changes according to the net force, and not according to any one force alone.
 - e.g. A bucket weighing 80 newtons is pulled up with 100 newtons. The net force is 20 newtons upward, so the bucket speeds up gently.
 - e.g. In a tug of war, one side pulls left with 900 newtons and the other pulls right with 850. The net force on the rope is 50 newtons to the left.
-- e.g. A leaf pulled down by the Earth with 1 unit of force and pushed up by the air with nearly 1 unit has only a tiny net force downward.
+- e.g. A leaf is pulled down by the Earth with 1 unit of force and pushed up by the air with nearly 1 unit. It has only a tiny net force downward.
 ### Directions along one line can be written as plus and minus · *defined*
 **Definition:** Along a single line, choose one direction as positive. Forces that way are written with a plus sign and forces the other way with a minus sign. Then adding the signed numbers gives the net force.
 
@@ -111,7 +111,7 @@ Adding for the same direction and subtracting for the opposite direction are rea
 - e.g. Right is plus: three forces of +30, −50 and +5 newtons give a net force of −15 newtons, so 15 newtons to the left.
 - e.g. Which direction you call plus is your choice. The net force comes out the same, with the sign flipped.
 - **Brahmagupta, in the Brahmasphutasiddhanta, chapter 18, 628 CE:** Brahmagupta set out how to add, subtract and multiply positive numbers, negative numbers and zero. He wrote about money, not forces. The same arithmetic was later found to fit anything that has two opposite senses along a line.
-- **Many mathematicians in Europe, as late as the 1700s:** Many European scholars distrusted negative numbers for centuries and called them absurd or false. They accepted them fully only when such numbers proved useful for directions, debts and positions on a line.
+- **Many mathematicians in Europe, as late as the 1700s:** Many European scholars distrusted negative numbers for centuries. They called them absurd or false. They accepted them fully only when such numbers proved useful for directions, debts and positions on a line.
 ### Equal and opposite forces give a net force of zero, which is not the same as no force · *defined*
 **Definition:** When the forces on a thing add up to zero, the net force is zero and the thing's motion does not change. The separate forces are still acting.
 
@@ -146,7 +146,7 @@ The tip-to-tail rule explains the puzzle of the two children and the box. Take t
 **Definition:** A component is the part of a force that acts along a chosen direction. Any force can be replaced by two components at right angles that together equal it.
 
 If two arrows can be joined into one, then one arrow can be split into two. Pull a wheeled suitcase by its slanting handle. Your pull points up and forward at once. Think of it as two pulls working together. One part points straight forward and rolls the case along. The other part points straight up and lifts some of the case's weight off the wheels. These parts are called components. Draw your slanting arrow. From its tail draw a flat arrow, and from the end of that a straight-up arrow, to reach the same tip. Those are the two components. Raise the handle more, and the lifting part grows while the forward part shrinks.
-- e.g. On a playground slide, the Earth's pull on you splits into a part along the slide, which moves you, and a part into the slide, which presses you on to it.
+- e.g. On a playground slide, the Earth's pull on you splits into two parts. One part runs along the slide and moves you. The other part presses you on to the slide.
 - e.g. A person pushing a lawn roller with a handle slanting down presses the roller into the ground with part of the push. Pulling it is easier, because part of the pull then lifts.
 - e.g. The wind on a slanted sail pushes partly sideways and partly forward. The keel under the boat resists the sideways part, and the forward part moves the boat.
 ### Builders and sailors aim forces as carefully as they size them · *defined*
@@ -157,18 +157,18 @@ Engineers use every card so far together. Look at the Bandra-Worli Sea Link in M
 - e.g. A crane's cable carries the load straight up. A second, slanting rope held by a worker stops the load from swinging.
 - e.g. The spokes of a cycle wheel pull the rim inward from all round, so their pulls cancel and the rim stays round.
 ### Living beings sense the direction and size of forces, and add their pulls · *defined*
-**Definition:** Bodies have sensors that respond to how hard and which way they are pushed or pulled, and muscles and groups of animals combine forces that point in different directions.
+**Definition:** Bodies have sensors that respond to how hard and which way they are pushed or pulled. Muscles and groups of animals combine forces that point in different directions.
 
 Arrows on paper are new. Reading the direction of a force is very old. A seed lying sideways in the dark still sends the root down and the shoot up. Cells at the root tip hold tiny heavy grains of starch. The grains settle on the lower side of each cell, and the root senses which way the Earth pulls. Your skin tells you how hard something presses and which way it drags. Inside your body, most muscles pull at a slant to the bone, and several pull together. The bone moves along their resultant. Groups add forces too. When many ants carry a large crumb, each ant pulls in their own direction, and the crumb moves along the sum of all their pulls.
-- e.g. A potted plant laid on its side for a few days bends the stem upward again.
+- e.g. A potted plant laid sideways for a few days bends the stem upward again.
 - e.g. With your eyes shut, you can tell if someone tugs your sleeve gently or hard, and which way.
-- e.g. A spider at the centre of a web senses which thread is being pulled, and how strongly, and so finds the place where an insect has landed.
+- e.g. A spider at the centre of a web senses which thread is being pulled, and how strongly. She finds the place where an insect has landed.
 - **Ofer Feinerman's team at the Weizmann Institute in Israel, in 2015:** This team filmed longhorn crazy ants carrying food much bigger than one ant. They found that most carriers simply pull along with the group. An ant who newly joins knows the way to the nest and steers for a short while, and then another fresh ant takes over.
 - **Plant biologists:** Roots sense the direction of the Earth's pull and decide which way to grow. Most biologists describe the settling grains and the plant hormones that follow. How the plant turns that signal into a decision to bend is still being worked out, and some scientists call it an automatic response.
 ### A force arrow is a model: real pushes are spread out · *defined*
 **Definition:** A force arrow stands for the total effect of many small pushes or pulls spread over an area or through a body. It is a simplified picture that gives the right answer for how the whole thing moves.
 
-It is time to ask how true the drawing is. Lay your palm on a table and press. There is no single spot where 'the force' acts. Every bit of skin that touches the table presses a little. We draw one arrow at the middle, because one arrow of the total size moves the table in the same way as all the small pushes together. The Earth's pull is the same. The Earth pulls on every grain of a book, and we draw one arrow from the book's balance point, called the centre of gravity. So an arrow is a model. A model is a simple picture that leaves things out on purpose. It answers 'how will the whole thing move?' very well, and it does not show how the press is shared out.
+It is time to ask how true the drawing is. Lay your palm on a table and press. There is no single spot where 'the force' acts. Every bit of skin that touches the table presses a little. We draw one arrow at the middle. One arrow of the total size moves the table in the same way as all the small pushes together. The Earth's pull is the same. The Earth pulls on every grain of a book, and we draw one arrow from the book's balance point, called the centre of gravity. So an arrow is a model. A model is a simple picture that leaves things out on purpose. It answers 'how will the whole thing move?' very well, and it does not show how the press is shared out.
 - e.g. A person lying on a mattress and a person standing on it press down with the same total force. The standing person makes a deeper dent, because the force is on a smaller area. One arrow cannot show that difference.
 - e.g. A bridge engineer first draws single arrows for each lorry, and later studies how each load spreads through the steel.
 - e.g. Balance a ruler on one finger. The finger is under the centre of gravity, the one point where a single upward arrow holds the whole ruler.
@@ -177,7 +177,7 @@ It is time to ask how true the drawing is. Lay your palm on a table and press. T
 ### The arrow way of writing forces was fought over before it won · *debated*
 **Definition:** Vectors as a branch of mathematics were worked out in the 1800s by several people with rival systems. Scientists argued for years about which system physics should use.
 
-Stevin and Newton added forces with drawings. Nobody had a full arithmetic for arrows until the 1800s. In 1843 the Irish mathematician William Rowan Hamilton invented four-part numbers called quaternions, which could turn and stretch arrows. In 1844 the German schoolteacher Hermann Grassmann published a different and more general system. Almost nobody read it in his lifetime. In the 1880s Josiah Willard Gibbs in the United States and Oliver Heaviside in England took the useful parts and made the simpler vector methods taught today. Hamilton's followers were angry. In the 1890s the two sides argued in letters to the science journal Nature. The simpler system won in physics. Quaternions were not wrong, and they are now used to turn things in computer games and to steer spacecraft.
+Stevin and Newton added forces with drawings. Nobody had a full arithmetic for arrows until the 1800s. In 1843 the Irish mathematician William Rowan Hamilton invented four-part numbers called quaternions, which could turn and stretch arrows. In 1844 the German schoolteacher Hermann Grassmann published a different system that was more general. Almost nobody read it in his lifetime. In the 1880s Josiah Willard Gibbs in the United States and Oliver Heaviside in England took the useful parts. They made the simpler vector methods taught today. Hamilton's followers were angry. In the 1890s the two sides argued in letters to the science journal Nature. The simpler system won in physics. Quaternions were not wrong, and they are now used to turn things in computer games and to steer spacecraft.
 - e.g. Heaviside had left school at 16 and taught himself. He rewrote the laws of electricity and magnetism in the short vector form used today.
 - e.g. A phone working out which way it is tilted, and a spacecraft turning to point its antenna at Earth, often use quaternions.
 - e.g. Grassmann's ignored book is now seen as the start of a large part of modern mathematics.
@@ -187,7 +187,7 @@ Stevin and Newton added forces with drawings. Nobody had a full arithmetic for a
 ### Arrows are one way to describe forces, and science has not settled what a force is · *idea*
 **Definition:** A force is treated as a push or pull with size and direction. This is a working description. Physics can also be done without force arrows, and what a force finally is has no agreed answer.
 
-Force arrows work so well that they can seem to be what the world is made of. They are a way of describing. In 1788 Joseph-Louis Lagrange, born in Turin, wrote a whole book on motion that used energy and had no arrows. He was proud that the book contained no drawings at all. It gives the same answers. In 1915 Albert Einstein described gravity with no force. In his picture a falling stone follows the curved shape of space and time. So how we use the word is clear: a force is a push or pull with a size and a direction, and it adds by the tip-to-tail rule. What science cannot yet say is what a force is underneath. What do you think an arrow on your page is a picture of?
+Force arrows work so well that they can seem to be what the world is made of. They are a way of describing. In 1788 Joseph-Louis Lagrange, born in Turin, wrote a whole book on motion that used energy and had no arrows. He was proud that the book contained no drawings at all. It gives the same answers. In 1915 Albert Einstein described gravity with no force. In his picture a falling stone follows the curved shape of space and time. So how we use the word is clear: a force is a push or pull with a size and a direction. It adds by the tip-to-tail rule. What science cannot yet say is what a force is underneath. What do you think an arrow on your page is a picture of?
 - e.g. A swinging pendulum can be worked out with force arrows, or with no arrows by following how its energy changes. Both give the same swing.
 - e.g. The physics of the smallest particles describes them meeting and exchanging other particles, and does not draw pushes.
 - e.g. Nobody has seen a force arrow. We see a rubber band stretch or a cart speed up, and we draw the arrow to explain it.
@@ -197,7 +197,7 @@ Force arrows work so well that they can seem to be what the world is made of. Th
 
 ## Mostly agreed
 - A cycle wheel's thin spokes hold the rider up by pulling, not by pushing. *How we know:* Each spoke is tightened so that it pulls the rim towards the hub. Engineers who measure spokes on a loaded wheel find that the spokes under the hub pull less than before, and never push. The wheel stays round because pulls from all directions add to nearly zero on the rim.
-- A sailing boat can travel partly against the wind. *How we know:* The wind's force on a slanted sail has a forward component, and the keel under the boat resists the sideways component. Sailors on the Indian Ocean have sailed zigzag courses into the wind for many centuries, and the forces have been measured on model boats in wind tunnels.
+- A sailing boat can travel partly against the wind. *How we know:* The wind's force on a slanted sail has a forward component, and the keel under the boat resists the sideways component. Sailors on the Indian Ocean have sailed zigzag courses into the wind for many centuries. The forces have been measured on model boats in wind tunnels.
 - Stone arches stand because every stone is pushed by its neighbours along slanting directions that add to zero with its weight. *How we know:* Arched bridges and domes built without steel, such as the Gol Gumbaz in Vijayapura, Karnataka, finished in 1656, have stood for centuries. Engineers check an arch by drawing the forces on each stone tip to tail and seeing that the arrows close.
 
 ## How we found out
@@ -211,7 +211,7 @@ Force arrows work so well that they can seem to be what the world is made of. Th
 - **Force arrows are the basic language of nature.** (The tradition of Isaac Newton, against Joseph-Louis Lagrange in 1788 and Albert Einstein in 1915; *debated*)  
   For: Force arrows predict the motion of nearly every everyday thing, and we feel forces directly in our bodies.  
   Against: Energy methods give the same answers with no arrows. Einstein's gravity and the physics of particles do not use forces as their basic idea.
-- **Two forces at an angle simply add, so two pullers always pull twice as hard as one.** (A common first guess, and an error found in some early writings on machines before Simon Stevin in 1586; *rejected*)  
+- **Two forces at an angle simply add, so two pullers always pull twice as hard as one.** (People who think of strength as a plain amount; *rejected*)  
   For: It is true when the pulls point the same way, which is the case people meet most often.  
   Against: Spring scales show that two equal pulls spread wide give no more than one pull, and opposite pulls give zero. The tip-to-tail rule predicts every case.
 
@@ -220,7 +220,7 @@ You have learnt to draw a force as an arrow and to add arrows tip to tail. Now w
 
 **Deep truth.** In the Turning Pull test, your two bands pulled just as hard every time. Pointing the same way, they stretched the answer band the most. Spread wide, they stretched it only as much as one band would. Pulling opposite ways, they did not stretch it at all. So for a force, 'how much' has no meaning until you also say 'which way'.  
 *Habit it breaks:* We think of an amount as a plain number that only grows when more is added: two and two make four. We carry that habit over to effort and strength. The test shows an amount where two and two can make four, or two, or zero.  
-*Evidence:* With both pulling bands stretched to the same marked length each time, the answer band was longest when they pointed together, equal to one band's stretch when spread like fan blades, and slack when they pointed opposite ways.
+*Evidence:* Both pulling bands were stretched to the same marked length each time. The answer band was longest when the pulls pointed together. It stretched as much as one band when they were spread like fan blades. It was slack when they pointed opposite ways.
 
 - *who am i:* Right now the muscles at the front and back of your neck are pulling against each other to hold your head still. Your stillness is made of many forces that add up to zero. So even when you do nothing, you are a balance that is being kept, moment by moment.
 - *what is life:* A root grows down and a shoot grows up from the same seed, each reading the direction of the Earth's pull. A living being does not only push hard or gently. They aim. Being alive includes sensing which way, and choosing a direction.
@@ -228,7 +228,7 @@ You have learnt to draw a force as an arrow and to add arrows tip to tail. Now w
 
 Adding arrows shows that zero can be full. A net force of zero may hide forces large enough to hold up a bridge. It also shows that parts cannot be understood alone. One pull tells you nothing about the result until you know the others and their directions. Old Indian mathematics gave the world the idea that a fortune and an equal debt make zero. Before anything there is infinite potential that adds up to zero, a perfect balance, and that is consciousness. The balanced forces in a still room are a small picture of that shape, and they are not a proof of it. Most physicists do not take this step, and their view is given below.
 
-- **Brahmagupta, Brahmasphutasiddhanta, chapter 18, 628 CE:** The sum of a fortune and an equal debt is zero. Brahmagupta treats zero as a number in its own right, with rules for adding and subtracting it. (He was writing arithmetic, not philosophy and not physics. The lesson's science uses his rule exactly: a force of plus 20 newtons and a force of minus 20 newtons make a net force of zero, and both forces are still there.)
+- **Brahmagupta, Brahmasphutasiddhanta, chapter 18, 628 CE:** The sum of a fortune and an equal debt is zero. Brahmagupta treats zero as a number in its own right, with rules for adding and subtracting it. (He was writing arithmetic, not philosophy and not physics. The lesson's science uses his rule exactly. A force of plus 20 newtons and a force of minus 20 newtons make a net force of zero, and both forces are still there.)
 - **Tao Te Ching, chapter 11:** Thirty spokes share one hub. It is the empty space at the centre that makes the wheel useful. (Lao Tzu is pointing at the worth of what looks like nothing. A real cycle wheel gives a plain example. The spokes pull the rim inward from every direction, their pulls add to zero, and that balance is what keeps the wheel round.)
 - **Rig Veda 10.191, verse 2:** Come together, speak together, and let your minds be of one accord. (The verse is about people meeting to decide things, not about ropes. The lesson shows a measurable case of what it describes: pulls that point the same way add fully, and pulls that point apart partly cancel.)
 - Science (settled): Forces add by direction, so large forces can sum to a net force of exactly zero while each one still acts.
@@ -240,7 +240,7 @@ Adding arrows shows that zero can be full. A net force of zero may hide forces l
 - Ask: When you sit still, who or what is keeping the balance?
 
 ## Deep and big questions
-- *deep:* Two equal pulls can add up to double, to nothing, or to anything in between. So when you say how strong a team is, what else must you say? (hint: Think about the Turning Pull test, where nobody pulled harder and the total still changed.)
+- *deep:* The same two equal pulls can give a double pull, no pull, or something in between. So when you call a team strong, what else must you say? (hint: Think about the Turning Pull test, where nobody pulled harder and the total still changed.)
 - *deep:* A rubber squashed between your palms has a net force of zero on it. Is anything happening to the rubber? (hint: Ask what the net force can tell you about, and what it cannot.)
 - *deep:* Mass needs only a number, and force needs a direction as well. Why might nature have some amounts of each kind? (hint: Try to imagine a mass that points left, or a push that points nowhere.)
 - *deep:* An arrow on paper is not a force. So what exactly is the arrow a picture of? (hint: Think about what you actually saw in the test: bands getting longer and shorter.)
@@ -309,15 +309,15 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 
 ## Games
 ### g1 · Tug of Arrows: a team card game of 24 cards (25 min)
-- **rules:** The team plays together. The goal is to cancel the wind, so that the net force on the knot is zero.; Put a knot card, such as a coin or a button, in the middle of the table. A pull card placed on the left side pulls left, and a card on the right side pulls right.; Turn up one wind card at the start of a round, and put it on its side of the knot. It stays there for the round.; Deal 3 pull cards to each player. Put the rest face down as a draw pile.; Take turns, going round the table. On your turn, play one pull card to the left or the right of the knot. Then say the net force aloud, with its size and direction, and write it down.; Then draw a card to have 3 again. A single player plays all the turns.; The round ends when the net force is zero, or when 6 pull cards are on the table, whichever comes first.; Score the round: 3 points for a net force of zero, 2 points for a net force of 1 newton, 1 point for a net force of 2 newtons, and 0 points for more.; If the draw pile runs out, shuffle the discarded cards, but not the cards on the table, and carry on.; After each round, move all the cards on the table to the discard pile. Play 4 rounds, one for each wind card, and add up the points. The best score is 12. Try to beat your own best score next time.
+- **rules:** The team plays together. The goal is to cancel the wind, so that the net force on the knot is zero.; Put a knot card, such as a coin or a button, in the middle of the table. A pull card placed on the left side pulls left, and a card on the right side pulls right.; Turn up one wind card at the start of a round, and put it on its side of the knot. It stays there for the round.; Deal 3 pull cards to each player. Put the rest face down as a draw pile.; Take turns, going round the table. On your turn, play one pull card to the left or the right of the knot. Then say the net force aloud, with its size and direction, and write it down.; Then draw a card to have 3 again. A single player plays all the turns.; The round ends when the net force is zero, or when 6 pull cards are on the table, whichever comes first.; Score the round: 3 points for a net force of zero, 2 points for 1 newton, 1 point for 2 newtons, and 0 points for more.; If the draw pile runs out, shuffle the discarded cards, but not the cards on the table, and carry on.; After each round, move all the cards on the table to the discard pile. Play 4 rounds, one for each wind card, and add up the points. The best score is 12. Try to beat your own best score next time.
 - **Printable cards: 20 pull cards:** Pull of 1 newton (card A); Pull of 1 newton (card B); Pull of 1 newton (card C); Pull of 1 newton (card D); Pull of 2 newtons (card A); Pull of 2 newtons (card B); Pull of 2 newtons (card C); Pull of 2 newtons (card D); Pull of 3 newtons (card A); Pull of 3 newtons (card B); Pull of 3 newtons (card C); Pull of 3 newtons (card D); Pull of 4 newtons (card A); Pull of 4 newtons (card B); Pull of 4 newtons (card C); Pull of 4 newtons (card D); Pull of 5 newtons (card A); Pull of 5 newtons (card B); Pull of 5 newtons (card C); Pull of 5 newtons (card D)
 - **Printable cards: 4 wind cards:** Wind: 6 newtons to the right; Wind: 7 newtons to the left; Wind: 8 newtons to the right; Wind: 9 newtons to the left
-- **Printable score sheet: Score sheet, to copy by hand: four rows for rounds 1 to 4, with columns for the wind card, the cards played, the net force at the end and the points:** Round 1. Wind, cards played, net force, points.; Round 2. Wind, cards played, net force, points.; Round 3. Wind, cards played, net force, points.; Round 4. Wind, cards played, net force, points.; Total points for the team out of 12.
+- **Printable score sheet: Score sheet, to copy by hand: four rows for rounds 1 to 4. The columns are the wind card, the cards played, the net force at the end and the points:** Round 1. Wind, cards played, net force, points.; Round 2. Wind, cards played, net force, points.; Round 3. Wind, cards played, net force, points.; Round 4. Wind, cards played, net force, points.; Total points for the team out of 12.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 24 cards. Sort them into the 20 pull cards and the 4 wind cards. Put a button in the middle of the table as the knot. Read the rules together, and say what a net force of zero means.  
   *Parent says:* A net force of zero means the pulls are balanced. We will cancel the wind with pull cards.  
   *Child mode:* Cut out the cards. Put a button in the middle as the knot. Read the rules.
-  - Note: Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time.
+  - Note: A coin or button is a small part, so keep it away from children under 5. Cutting is for the grown-up if the child is under 8. Keep the cards in an envelope for next time.
 - **g1s2 (15 min)**  
   *Parent does:* Play the four rounds. In each round, turn up a wind card, deal, and take turns to play a pull card to the left or right. Say the net force after every card. Write the points on the score sheet.  
   *Parent says:* What is the net force now? Which side needs more pull?  
@@ -360,7 +360,7 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
   - Ask: Why is the answer band shorter than when the pulls pointed the same way? (good: The two pulls are not working together as much.; Part of each pull goes sideways, so less is left to pull on the answer band.; The pulls partly work against each other.)
   - Note: Expect the answer band to be between the length for the same way and the length for the pulling bands. Hold the book flat so that it does not tilt.
 - **s5 (8 min)**  
-  *Parent does:* Cut a circle of paper about 20 centimetres wide. Fold it in half, then fold the half into three equal parts, and open it out. Lay the circle on the floor under the clip. Lay the three bands along three folds that are equally spread, like three fan blades. Pull each pulling band until its thread is straight. Read the answer band three times.  
+  *Parent does:* Cut a circle of paper about 20 centimetres wide. Fold it in half, then fold the half into three equal parts, and open it out. Lay the circle on the floor under the clip, turned so that one fold points straight at the handle. Lay the three bands along three folds that are equally spread, like three fan blades. Pull each pulling band until its thread is straight. Read the answer band three times.  
   *Parent says:* The three bands are spread evenly like the blades of a ceiling fan. What do you think the answer band will do?  
   *Child mode:* Spread the three bands like fan blades. Pull the two bands. Read the answer band.
   - Ask: Why is the answer band the same length as the two pulling bands? (good: The three bands are all the same, spread evenly, so they all pull equally.; The two pulls together are balanced by the third, and nothing makes one different from the others.; The total of two pulls at this angle is just one pull.)
@@ -381,13 +381,13 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 - **question:** A bag hangs from the middle of a string. Does the pull in each half of the string get bigger as the string is stretched flatter?
 - **predict:** Guess whether the rubber bands in the string will be longer when the chairs are close together or far apart. Say why you think so.
 - **fair test:** The same bag, the same string and the same two identical rubber bands are used each time. Only the distance between the chairs changes. The rubber band length is read three times for each distance, because one try can be a fluke.
-- **record:** Fill in the table for three distances, such as 60, 90 and 120 centimetres. Circle the middle value for each. Then write one sentence each for what I think, what I saw and why.
+- **record:** Fill in the table for three distances, such as 50, 80 and 100 centimetres. Circle the middle value for each. Then write one sentence each for what I think, what I saw and why.
 - **results table:** Distance between the chair backs (cm) | Band length, try 1 (cm) | Try 2 (cm) | Try 3 (cm) | Middle value (cm)
 - **e2s1 (8 min)**  
-  *Parent does:* Put a heavy bag of books on the seat of each chair so that it will not slide. Place the two chairs facing each other with their backs towards each other, about 60 centimetres apart. Tie a rubber band to the back of each chair. Tie a piece of string to each band, and join the two strings in the middle with a knot and a loop. Hang the bag from the loop.  
+  *Parent does:* Put a heavy bag of books on the seat of each chair so that it will not slide. Set the two chairs with their backs facing each other, about 50 centimetres apart. Tie a rubber band to the top of each chair back. Tie a 40 centimetre string to each band, and join the two strings in the middle with a knot and a loop. Hang the light bag from the loop.  
   *Parent says:* The bag is the same each time. We change only how far apart the chairs are. Which do you think will make the bands stretch more?  
   *Child mode:* Set two chairs facing each other. Tie a band and a string to each. Hang the bag in the middle.
-  - Note: Test that the chairs do not slide. If the bands barely stretch with a 1 kilogram bag, use a heavier bag or thinner bands. If they stretch so much that they are near snapping, use a lighter bag.
+  - Note: Test that the chairs do not slide. If the bands barely stretch with the 300 gram bag, use thinner bands or a bag of up to 500 grams. If they stretch so much that they are near snapping, use a lighter bag. Keep faces away from the bands.
 - **e2s2 (3 min)**  
   *Parent does:* Ask for the guess. Write what you think and why.  
   *Parent says:* Will the bands be longer when the chairs are close or when they are far apart? Why do you think so?  
@@ -395,11 +395,11 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
   - Ask: A bag hangs from a string. Does the string pull as hard as the bag's weight, or harder, or less? (good: As hard as the weight if the string is straight up.; Harder if the string is flat, because the string also pulls sideways.; I do not know. Test it.)
   - Note: Do not correct a guess.
 - **e2s3 (10 min)**  
-  *Parent does:* Read the length of one rubber band with the ruler, from its tie to the string's knot. Do it three times, lifting the bag gently and letting it settle. Then move the chairs to 90 centimetres apart and read again three times. Then move to 120 centimetres apart and read again three times. Write all the numbers.  
+  *Parent does:* Read the length of one rubber band with the ruler, from its tie to the string's knot. Do it three times, lifting the bag gently and letting it settle. Then move the chairs to 80 centimetres apart and read again three times. Then move them to 100 centimetres apart and read again three times. Write all the numbers.  
   *Parent says:* What happens to the bands as the chairs move apart? The bag does not change.  
   *Child mode:* Read the band three times at each distance. Move the chairs apart each time.
   - Ask: Why do the bands stretch more when the string is flatter? (good: A flatter string pulls sideways more, so it must pull harder to hold the same bag.; Only the upward part of each pull holds the bag, so a flatter string needs a bigger pull.; The pull is split into a part that goes up and a part that goes sideways.)
-  - Note: Expect the band to be longer at each larger distance. At 60 centimetres the string is steeper, and at 120 centimetres it is nearly flat. Do not pull the string flat, because it would need a very large pull. A grown-up stays near the hanging bag.
+  - Note: Expect the band to be longer at each larger distance. At 50 centimetres the string is steep, and at 100 centimetres it is nearly flat. Do not pull the string flat, because it would need a very large pull. A grown-up stays near the hanging bag.
 - **e2s4 (4 min)**  
   *Parent does:* Look at the three middle values. Say which distance gave the longest band and why. Write what I think, what I saw and why. Say what the test cannot tell us, such as the pull in newtons.  
   *Parent says:* The bag weighs the same. Why does the string pull harder when it is flatter?  
@@ -491,7 +491,7 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 ## Projects
 ### p1 · Which way is down? Sprouts that turn: a five-day project (60 min, 5 days)
 - **record:** Each day draw the plate with the seeds, the roots and shoots, and an arrow for which way is down. Write the direction each root and shoot points.
-- **schedule:** day 1: Soak the moong seeds in water in the evening. (10 min); day 2: Drain the seeds and set them on damp tissue on a plate, with the plate lying flat. Then stand the plate upright and mark which way is down. (15 min); day 3: Check the roots. Draw them. Then turn the plate a quarter turn, so that the roots now point sideways. (10 min); day 4: Check the roots and shoots again. Draw which way each one has turned. (15 min); day 5: Measure the turns, say what you found, and draw the Earth's pull as an arrow. (10 min)
+- **schedule:** day 1: Soak the moong seeds in water in the evening. (10 min); day 2: Drain the seeds, set them between damp tissue on a plate, stand it upright and mark which way is down. (15 min); day 3: Check the roots. Draw them. Then turn the plate a quarter turn, so that the roots now point sideways. (10 min); day 4: Check the roots and shoots again. Draw which way each one has turned. (15 min); day 5: Measure the turns, say what you found, and draw the Earth's pull as an arrow. (10 min)
 - **p1s1 (10 min)**  
   *Parent does:* In the evening, put 2 tablespoons of moong in a steel bowl and cover them with water by about 2 finger-widths. Leave them for 8 to 10 hours.  
   *Parent says:* Seeds are alive. They wake up when they drink. Where do you think the root will come from?  
@@ -499,7 +499,7 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
   - Note: In cool weather, soak for about 12 hours. If the seeds are old and do not swell, use fresh ones.
   - Wait: Leave the seeds overnight
 - **p1s2 (15 min)**  
-  *Parent does:* Drain the seeds. Spread two layers of damp tissue on a plate and place about 10 seeds on it, a finger-width apart. Cover the seeds with a second layer of damp tissue. Put a second plate on top and hold both with a rubber band. Keep the seeds in a warm, dark place until a small root shows. Then stand the plate upright against a wall, with the seeds in the middle. Mark which edge is down.  
+  *Parent does:* Drain the seeds. Spread a layer of damp tissue on a plate and place about 10 seeds on it, a finger-width apart. Cover the seeds with a second layer of damp tissue. Put a second plate on top and hold both plates with a rubber band. Stand the plates upright against a wall, with the seeds in the middle, and mark which edge is down. Keep them in a warm, dark place.  
   *Parent says:* The root can point any way when it first comes out. Which way do you think it will grow when the plate stands up?  
   *Child mode:* Drain the seeds. Spread them on damp tissue. Stand the plate upright.
   - Ask: A seed lies in the dark and has no eyes. How could it know which way is down? (good: It might feel the pull of the Earth.; It could sense the weight of tiny heavy grains inside its cells.; It cannot, so the roots grow in any direction. Write this down and see.)
@@ -509,7 +509,7 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
   *Parent does:* Open the plate and look at the roots. Draw which way each root points. Most should now point down. Then turn the plate a quarter turn, so that the roots now point sideways. Keep it damp, and leave it for a day.  
   *Parent says:* Which way do the roots point now? What will they do after the turn?  
   *Child mode:* Draw the roots. Turn the plate a quarter turn. Leave it for a day.
-  - Note: Roots in warm weather turn within about 6 to 24 hours. If the roots are still tiny, wait another day before turning the plate.
+  - Note: If you miss a day, the seeds simply keep growing, so do the step when you can and keep the tissue damp. Roots in warm weather turn within about 6 to 24 hours. If the roots are still tiny, wait another day before turning the plate.
   - Wait: Leave the plate for a day
 - **p1s4 (15 min)**  
   *Parent does:* Look at the roots and the shoots. Draw which way each one has turned. Measure the length of three roots with the ruler. Say which way the roots turned and which way the shoots turned.  
@@ -518,15 +518,15 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
   - Ask: Both turned, though nobody touched them. What are they sensing? (good: They sense which way the Earth pulls.; They sense gravity, the pull of the Earth, which gives them a direction.; They sense the pull, and roots go with it while shoots go against it.)
   - Note: Expect roots to curve towards the downward side and shoots to curve upward. Roots may curve less than one quarter turn. That is a real result.
 - **p1s5 (10 min)**  
-  *Parent does:* Draw the plate with an arrow for the pull of the Earth. Draw the arrows for the root directions and the shoot directions. Write one sentence about what this shows about forces. Wash the seeds and cook or eat them.  
+  *Parent does:* Draw the plate with an arrow for the pull of the Earth. Draw the arrows for the root directions and the shoot directions. Write one sentence about what this shows about forces. Wash the sprouts and cook them well before eating.  
   *Parent says:* The pull of the Earth is a force with a direction. How did the plants use the direction?  
   *Child mode:* Draw the Earth's pull as an arrow and the roots' turn. Say what you found.
-  - Note: Seeds that have sprouted on tissue can go into a salad or be cooked as usual. Scientists think the sensors are tiny heavy grains of starch in root-tip cells, but how the plant turns that sensing into a bend is still being studied.
+  - Note: Cook sprouts well, because raw sprouts can carry germs. Scientists think the sensors are tiny heavy grains of starch in root-tip cells. How the plant turns that sensing into a bend is still being studied.
   - Think: Roots turn with the pull and shoots turn against it. Why might that help a plant?
 
 ## Challenges
 ### ch1 · Steer the tub to the dock: two threads, no touching (30 min)
-- **problem:** Move a floating tub from the middle of a basin to a dock marked on the rim, using two threads only, so that the tub touches the dock. The two pullers may only pull straight back along their threads. There is more than one good answer.
+- **problem:** Move a floating tub from the middle of a basin to a dock marked on the rim, using two threads only. The tub must touch the dock. The two pullers may only pull straight back along their threads. There is more than one good answer.
 - **your turn:** Design your own way to bring the tub to the dock with two threads. How did you plan your arrows? What did you give up to get it? Is there one best plan?
 - **constraints:** Use only two threads, each tied to the tub. No hand, stick or wave may touch the tub.; The pullers stand at two places on the rim that you choose, and may only pull along their threads.; Try your plan at least three times and write how close the tub got to the dock.; Draw your plan as arrows before you try.
 - **general:** Two pulls at a right angle send the tub along the diagonal. Choose the sizes so that the diagonal points at the dock.; A puller on each side of the dock pulls towards themselves, and the tub goes between them. Pulling harder on one side moves it towards that side.; One puller pulls the tub close, then the other pulls it sideways to the dock. Moving in two steps also works.
@@ -567,16 +567,16 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 5. (match) On one drawing, 1 centimetre stands for 10 newtons. Match each arrow to its force.  
    **Answer:** An arrow 2 centimetres long → 20 newtons; An arrow 5 centimetres long → 50 newtons; An arrow 0.5 centimetre long → 5 newtons; An arrow 10 centimetres long → 100 newtons. *Why:* Multiply the length in centimetres by 10 newtons. A longer arrow means a bigger force, and the scale makes it exact.
 6. (order) Put these forces in order of the length of their arrows on one drawing, from shortest to longest.  
-   **Answer:** ['The push on a doorbell', 'The weight of a school bag', 'The weight of a child']. *Why:* A doorbell press is about 1 newton, a school bag is about 30 newtons and a child is about 300 newtons. The arrows follow the sizes.
+   **Answer:** ['The push on a doorbell', 'The weight of a school bag', 'The weight of a child']. *Why:* A doorbell press is about 1 newton, a school bag is about 30 newtons and a child is roughly 300 newtons. The arrows follow the sizes.
 7. (mcq) Two friends push a stalled scooter forward, with 120 and 60 newtons. What is the net force?  
    Options: 180 newtons forward / 60 newtons forward / 180 newtons backward  
    **Answer:** 180 newtons forward. *Why:* Forces in the same direction add, so the net force is 120 + 60 = 180 newtons, forward. Taking one from the other is only for opposite directions.
-8. (count) A box is pushed right with 50 newtons. The floor rubs back with 20. What is the net force to the right, in newtons?  
+8. (count) A box is pushed right with 50 newtons. The floor rubs back with 20. What is the net force to the right?  
    **Answer:** 30. *Why:* The two forces point opposite ways, so take the smaller from the bigger. 50 − 20 = 30 newtons to the right.
 9. (write) Why must every arrow in one drawing use the same scale? Give an example of a mix-up.  
-   **Answer:** The length of an arrow only means a size if the scale is the same. If one arrow used 1 centimetre for 10 newtons and another used 1 centimetre for 100 newtons, a 3 centimetre arrow could be a smaller force than a 2 centimetre arrow, and the picture would mislead.. *Why:* A strong answer says that lengths can be compared only on one scale, and gives a mix-up as an example.
-10. (draw) Draw a bag on a hook. Add arrows for the Earth's pull of 30 newtons and the hook's pull. Use 1 centimetre for 10 newtons.  
-   **Answer:** A bag with a 3 centimetre arrow pointing down labelled the Earth's pull, 30 newtons, and a 3 centimetre arrow pointing up labelled the hook's pull, 30 newtons. The scale is written on the page.. *Why:* The bag hangs still, so the two arrows are the same length and point opposite ways.
+   **Answer:** The length of an arrow only means a size if the scale is the same. Imagine one arrow drawn at 1 centimetre for 10 newtons and another at 1 centimetre for 100 newtons. Then a 3 centimetre arrow could be a smaller force than a 2 centimetre arrow. The picture would mislead.. *Why:* A strong answer says that lengths can be compared only on one scale, and gives a mix-up as an example.
+10. (draw) Draw a hanging bag. Add arrows for its weight, 30 newtons, and the hook's pull. Use 1 centimetre for 10 newtons.  
+   **Answer:** A bag with a 3 centimetre arrow pointing down, labelled the Earth's pull, 30 newtons. A 3 centimetre arrow pointing up, labelled the hook's pull, 30 newtons. The scale is written on the page.. *Why:* The bag hangs still, so the two arrows are the same length and point opposite ways.
 11. (perspective) How strong is a team of two pullers?  
    **Answer:** Answers vary. A strong answer says the second is right in general, because the total depends on the directions. The first is right only when both pull the same way.. *Why:* Counting people is not enough. The directions decide how the pulls add.
 12. (truefalse) A lamp hanging still has no forces on it.  
@@ -611,7 +611,7 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 9. (write) Say how you would find the resultant of 6 newtons east and 8 newtons north with only a ruler and paper.  
    **Answer:** Choose a scale, such as 1 centimetre for 2 newtons. Draw a 3 centimetre arrow east. From its tip, draw a 4 centimetre arrow north. Join the start to the end and measure. It is 5 centimetres, so the resultant is 10 newtons.. *Why:* A strong answer chooses a scale, lays the arrows tip to tail, and measures the closing arrow.
 10. (draw) Draw a 4-newton pull north and a 3-newton pull east, tip to tail, at 1 centimetre for 1 newton. Measure the resultant.  
-   **Answer:** A 4 centimetre arrow going up the page, a 3 centimetre arrow from its tip going right, and a closing arrow from the start to the end that measures 5 centimetres, so 5 newtons.. *Why:* The closing arrow is the resultant. It is not 7 newtons, because the two pulls do not point the same way.
+   **Answer:** A 4 centimetre arrow going up the page. A 3 centimetre arrow from its tip going right. A closing arrow from the start to the end that measures 5 centimetres, so 5 newtons.. *Why:* The closing arrow is the resultant. It is not 7 newtons, because the two pulls do not point the same way.
 11. (perspective) Are the sideways parts of a net's ropes wasted?  
    **Answer:** Answers vary. A strong answer says that both are true. The sideways parts do not move the net inward, but they keep the mouth of the net open. What is wasted depends on the job.. *Why:* A force can be useless for one job and necessary for another.
 12. (mcq) A suitcase is pulled by a slanting handle. When the handle is raised higher, the lifting part of the pull  
@@ -635,24 +635,24 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 4. (mcq) Up is plus. Three forces are +120, −80 and −60 newtons. What is the net force?  
    Options: 20 newtons, upward / 20 newtons, downward / 260 newtons, upward  
    **Answer:** 20 newtons, downward. *Why:* 120 − 80 − 60 = −20. A minus answer means the net force points the minus way, which is down.
-5. (write) An elephant weighs about 40,000 newtons. At 1 centimetre for 10 newtons its arrow is 40 metres long. How would you draw it?  
+5. (write) An elephant weighs about 40,000 newtons. On 1 centimetre for 10 newtons, its arrow is 40 metres. What scale would you pick?  
    **Answer:** Choose a new scale, such as 1 centimetre for 10,000 newtons. Then the arrow is 4 centimetres. Write the scale on the drawing and keep to it for every arrow in the drawing.. *Why:* A strong answer chooses a new scale, writes it on the drawing and says that all the arrows must then use it.
 6. (order) Put these cases in order of the net force on a scooter, from smallest to biggest.  
    **Answer:** ['A push of 200 forward and a push of 200 back', 'A push of 200 forward and a push of 50 back', 'A push of 200 forward and a push of 50 forward']. *Why:* The first has a net force of 0. The second has 150 forward. The third has 250 forward.
 7. (match) Match each angle between two equal pulls to their total.  
    **Answer:** 0 degrees, the same way → The sum of the two sizes; 90 degrees, a right angle → About 1.4 times one pull; 120 degrees → Equal to one pull; 180 degrees, opposite → Zero. *Why:* As the angle opens from 0 to 180 degrees, the total falls from double to nothing, and it passes through each of these values.
-8. (mcq) A kite hangs still. Weight pulls it down. The string pulls it down and forward. Wind pushes it up and back. What do the forces add up to?  
+8. (mcq) A still kite feels weight down, string down and forward, and wind up and back. What is the net force?  
    Options: The weight of the kite / The wind's push / Zero  
    **Answer:** Zero. *Why:* The kite is not changing its motion, so the forces are balanced and the net force is zero.
 9. (odd) Which is the odd one out, and why? 5 kilograms, 31 degrees, 2 hours, 5 newtons to the right.  
    **Answer:** 5 newtons to the right, because it has a direction. The others are complete with a number and a unit.. *Why:* Only the force is a vector.
 10. (write) A friend says forty people pulling a rope make forty pulls. Use arrows to say why this may not be so.  
-   **Answer:** Each pull is an arrow with its own direction. If the people pull in slightly different directions, the arrows do not point the same way, and the total is less than forty pulls added. Only when they all point the same way is the total the full sum.. *Why:* A strong answer says the total depends on the direction of each pull, and that people who pull in different directions do not add to the full sum.
+   **Answer:** Each pull is an arrow with its own direction. If the people pull in slightly different directions, the arrows do not point the same way, and the total is less than forty pulls added. Only when they all point the same way is the total the full sum.. *Why:* A strong answer says the total depends on the direction of each pull. People who pull in different directions do not add to the full sum.
 11. (draw) Draw three arrows tip to tail that bring you back to the start. What does this show about the net force?  
    **Answer:** Three arrows forming a closed triangle, each one starting where the last ended and the last ending at the first start. The net force is zero.. *Why:* If the arrows close, the total of the forces is zero, so the net force is zero.
 12. (perspective) Newton's arrows or Lagrange's energy: three ways to predict where a falling stone lands.  
    **Answer:** Answers vary. A strong answer says that both predict the same landing, so the choice depends on the job. Which one is what the world is really like is not settled.. *Why:* Different descriptions can both work, which is why the arrow is called a model.
-13. (count) A bag weighs 12 newtons. It hangs from two strings that go straight up, each holding half. How many newtons does each string pull?  
+13. (count) A 12-newton bag hangs from two straight-up strings, each holding half. How many newtons does each pull?  
    **Answer:** 6. *Why:* 12 ÷ 2 = 6. If the strings slanted, each would pull more than 6 newtons.
 14. (mcq) Ants carry a crumb, and no ant leads. What does the crumb follow?  
    Options: The sum of all the ants' pulls / The strongest ant's pull / The pull of the ant in front  
@@ -667,9 +667,9 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 
 ## Quiz
 1. (mcq) A bag of rice has a mass of 5 kilograms. About how big is the Earth's pull on it?  
-   Options: About 5 newtons / About 500 newtons / About 50 newtons  
-   **Answer:** About 50 newtons. *Why:* A mass of 1 kilogram weighs about 10 newtons, so 5 kilograms weighs about 50 newtons.
-2. (mcq) A boy pushes a door with 5 newtons, once into the room and once into the corridor. What is the same and what is different?  
+   Options: Roughly 5 newtons / Roughly 500 newtons / Roughly 50 newtons  
+   **Answer:** Roughly 50 newtons. *Why:* A mass of 1 kilogram weighs about 10 newtons, so 5 kilograms weighs about 50 newtons.
+2. (mcq) A boy pushes a door with 5 newtons, first one way and then the other. What is the same, and what is different?  
    Options: The size is the same, and the direction is different / Both are the same / The size is different and the direction is the same  
    **Answer:** The size is the same, and the direction is different. *Why:* A push of 5 newtons has the same size either way. The direction decides whether the door opens or shuts.
 3. (mcq) Which of these needs a direction to be complete?  
@@ -684,7 +684,7 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 6. (mcq) On one drawing, one arrow is 2 centimetres and another is 6 centimetres. What do you know?  
    Options: The second force is 4 newtons bigger / The second force is three times the first / The second force points a different way  
    **Answer:** The second force is three times the first. *Why:* On one scale, a length three times as long means a force three times as big. Length shows the size and not the difference in newtons or the direction.
-7. (mcq) Two children push a cart the same way with 30 and 40 newtons. The ground rubs back with 20. What is the net force?  
+7. (mcq) Pushes of 30 and 40 newtons move a cart forward. The ground rubs back with 20. What is the net force?  
    Options: 90 newtons forward / 10 newtons forward / 50 newtons forward  
    **Answer:** 50 newtons forward. *Why:* The two pushes add to 70, and the rubbing takes away 20. 70 − 20 = 50 newtons forward.
 8. (mcq) Forces along a line are +30 and −45 newtons. What is the net force?  
@@ -703,8 +703,8 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
    Options: Forces need to be bigger to move a box / Their pulls point in opposite directions and cancel / A rope can only pull with 50 newtons  
    **Answer:** Their pulls point in opposite directions and cancel. *Why:* Opposite pulls of equal size give a net force of zero. The box would move if they pulled the same way.
 13. (mcq) Why is a force arrow called a model?  
-   Options: It is a small copy of the real force / It shows each small push exactly / It is a simple picture that leaves out how the push is shared out  
-   **Answer:** It is a simple picture that leaves out how the push is shared out. *Why:* A model leaves things out on purpose. One arrow of the total size tells how the whole thing moves, but not how the press is spread.
+   Options: It is a small copy of the real force / It shows each small push exactly / A simple picture that leaves out how the push is shared  
+   **Answer:** A simple picture that leaves out how the push is shared. *Why:* A model leaves things out on purpose. One arrow of the total size tells how the whole thing moves, but not how the press is spread.
 14. (mcq) Which question about force is still unsettled?  
    Options: What a force is underneath the arrow / How to add forces along one line / Whether a force has a direction  
    **Answer:** What a force is underneath the arrow. *Why:* The other two have clear answers. What a force finally is has no agreed answer.
@@ -750,7 +750,7 @@ Jomon was quiet for once. He looked at the sardines, each a living body in the s
 - A school bag has a mass of 4 kilograms. Find its weight in newtons. How long is its arrow at 1 centimetre for 10 newtons? A grown-up has a mass of 70 kilograms. What scale would let the grown-up's weight arrow be 7 centimetres long? **The bag weighs 40 newtons and its arrow is 4 centimetres. The scale needed is 1 centimetre for 100 newtons.**. 4 × 10 = 40 newtons, and 40 ÷ 10 = 4 centimetres. The grown-up weighs 70 × 10 = 700 newtons. 700 ÷ 7 = 100 newtons for each centimetre. (queues `math.fractions.ratio-and-proportion.L4`)
 - Two pulls act on a ring, 6 newtons north and 8 newtons east. Use a scale of 1 centimetre for 2 newtons and draw them tip to tail. How long is the closing arrow, and what force does it show? **The closing arrow is 5 centimetres, so the resultant is 10 newtons.**. 6 newtons is 3 centimetres and 8 newtons is 4 centimetres. Laid tip to tail at a right angle, the closing line measures 5 centimetres. 5 × 2 = 10 newtons. (queues `math.lines-angles.angles.L4`)
 - Forces along a line are +120, −45, +30 and −90 newtons. Add them one at a time. What is the net force, and which way does it point? **The net force is +15 newtons, in the plus direction.**. 120 − 45 = 75. 75 + 30 = 105. 105 − 90 = 15. The answer is plus, so the net force points the plus way. (queues `math.fractions.ratio-and-proportion.L4`)
-- Two equal pulls of 10 newtons are placed at 0, 90, 120 and 180 degrees to each other. The totals are about 20, 14, 10 and 0 newtons. What happens to the total as the angle opens? Is the fall steady? **The total falls from 20 to 0 as the angle opens. The fall is not steady. It is small at first, and then faster.**. From 0 to 90 degrees the total falls by 6. From 90 to 120 it falls by 4 over 30 degrees. From 120 to 180 it falls by 10 over 60 degrees. The graph is a curve, not a straight line. (queues `math.lines-angles.angles.L4`)
+- Two equal pulls of 10 newtons are placed at 0, 90, 120 and 180 degrees to each other. The totals are about 20, 14, 10 and 0 newtons. What happens to the total as the angle opens? Is the fall steady? **The total falls from 20 to 0 as the angle opens. The fall is not steady. It is small at first, and then faster.**. From 0 to 90 degrees the total falls by 6. From 90 degrees to 120 degrees it falls by 4. From 120 degrees to 180 degrees it falls by 10. The graph is a curve, not a straight line. (queues `math.lines-angles.angles.L4`)
 - A suitcase is pulled with 50 newtons by a slanting handle. The flat part of the pull is 40 newtons and the upright part is 30 newtons. Check that 30, 40 and 50 fit together as a right angled triangle. How much of the pull lifts the case? **30 newtons lift the case. Squares: 30 × 30 + 40 × 40 = 900 + 1,600 = 2,500, and 50 × 50 = 2,500.**. The two parts are the sides of a right angled triangle and the full pull is the long side. 900 + 1,600 = 2,500, which is 50 × 50. So the sides fit. The upright part, 30 newtons, lifts the case. (queues `math.lines-angles.angles.L4`)
 - Three equal pulls act on a ring at equal angles, and the ring stays still. What is the angle between neighbouring pulls? When the three arrows are drawn tip to tail, they make a triangle. What are its three inside angles? **The angle between pulls is 120 degrees. The triangle has three inside angles of 60 degrees.**. Three equal angles fill a full turn of 360 degrees, so each is 360 ÷ 3 = 120 degrees. Each time you turn to start the next arrow, you turn 120 degrees, so the inside angle is 180 − 120 = 60 degrees. (queues `math.lines-angles.angles.L4`)
 

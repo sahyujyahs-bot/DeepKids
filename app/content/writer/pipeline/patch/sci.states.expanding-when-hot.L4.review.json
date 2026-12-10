@@ -1,0 +1,130 @@
+{
+ "unit": "sci.states.expanding-when-hot.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.definition",
+   "value": "At steady pressure, a gas grows by about 1 part for every 273 parts of its volume at 0 degrees Celsius for each degree of heating. This holds for all common gases and is known as Charles's law."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In a gas the particles are far apart and hardly hold on to each other at all. So a gas grows much more than a liquid. Air heated from 20 to 40 degrees grows by about 7 parts out of every 100, if it is free to push outward. The surprise is that the kind of gas makes almost no difference. Solids each have their own number. Air, oxygen, hydrogen and carbon dioxide all grow by nearly the same share: about 1 part for every 273 parts of their volume at 0 degrees, for each degree. The French scientist Jacques Charles found this in about 1787. Joseph Gay-Lussac measured it carefully and published it in 1802."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "The gas rule holds a hidden message. A gas at 0 degrees loses 1 part for every 273 parts of its volume for each degree it cools. Cool it by 273 degrees, and the sum says its volume would reach nothing at all. No gas really does this, because every gas turns into a liquid before then. But the sum points to a real floor. At about minus 273 degrees Celsius the particles would have almost no jiggle left to lose. Nothing can be colder. In 1848 William Thomson, later called Lord Kelvin, proposed a temperature scale that starts from this floor. On the kelvin scale, ice melts at about 273 and a hot Chennai afternoon is about 313."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.context",
+   "value": "This sheet uses the growth sum for new cases. Steel grows 12 millionths of its length for each degree, and aluminium grows 23. Gases grow 1 part for every 273 parts of their volume at 0 degrees for each degree."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.why",
+   "value": "It grows 1 part for every 273 parts for each degree. 273 millilitres × 10 ÷ 273 = 10 millilitres."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.do",
+   "value": "Make the air bottle. Pour coloured water into the second bottle until it is half full. Make a dough seal on a straw as before, but push the straw in so that its lower end is under the water. Press the dough firmly into the neck. Blow gently into the top of the straw, then take your mouth away. The water climbs up the straw. If it stands less than 3 centimetres above the dough, blow gently once more. Watch for 30 seconds. If the level stays, mark it as 0, and draw lines at every centimetre above it, with paper tape as before. If the level slowly falls, the seal leaks, so press the dough and try again."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.kid",
+   "value": "Fill the bottle halfway. Seal the straw into it. Blow gently, then take your mouth away, so the water rises about 3 centimetres up the straw. Mark it as zero."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.do",
+   "value": "A grown-up prepares the hot bath: about 3 centimetres of bath-hot water in a wide flat tray, comfortable for a hand to rest in. Stand both bottles upright in the tray side by side, so that the water covers only the bottom of each bottle. Start the timer at once. Draw a Stop line on each straw 3 centimetres below its top. Read the level on each straw at 30 seconds, then at 1, 2, 3, 4 and 5 minutes. Write the rises in the table. If the air bottle's level reaches its Stop line, lift that bottle out onto a dry tray and write the time. Keep reading the water bottle until 5 minutes, then go on to step 5."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.kid",
+   "value": "A grown-up pours the hot bath. Stand both bottles in it. Read both levels every minute. If the air level reaches the Stop line, lift that bottle out and keep reading the water bottle."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Only the grown-up pours and carries the hot water. A shallow bath is on purpose: the bottles sit on the bottom and do not float or tip, and the bath does not cool quickly. The air level usually climbs far faster than the water level, so it may reach its Stop line within a few minutes. The water bottle needs the full 5 minutes, and that difference is the result. If the air level has not moved in 2 minutes, the bath is probably too cool: the grown-up should add hotter water, still comfortable to a hand. If water spills at the top of a straw, wipe up the spill. If you see bubbles at the dough seal, lift the bottle out and press the dough again. The plastic bottle also grows a little. So the level you see is the growth of the water minus the growth of the bottle."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "A real result, as a guide only: in 5 minutes the water level usually rises about 1 to 2 centimetres, sometimes less, because only the bottom of the bottle sits in the bath. The air level usually rises several times as far, about 6 to 15 centimetres, or to its Stop line, which you note with its time. The test cannot say how much room each grew by, because we did not measure the straw's width. The bottles also grew. It cannot tell whether other liquids or gases follow the same pattern. Scientists agree that gases grow far more than liquids, and tests with oil or other gases would check this."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Lay 10 seeds end to end in a straight line along the ruler, touching each other, and read the length in millimetres. Lift them, lay the same 10 again, and read again. Do this three times and use the middle value. Write it as the start length for row A. Do the same for rows B and C, each with its own 10 seeds. Put row A in a dry bowl. Put row B in a bowl and cover it with water about two finger-widths deep. Put row C in a dry bowl with a lid."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.do",
+   "value": "Lift the lid and lay each row end to end against the ruler, and read its length. Measure the dry row A and the warmed row C first. Then pour the water off row B, pat the seeds dry and measure that row. Lay each row down three times and use the middle value. Write the lengths in the table and work out the change."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.3.parent",
+   "value": "A real result, as a guide only: a row of 10 moong seeds is roughly 40 to 55 millimetres when dry (chana is longer). After a long soak the soaked row is usually several millimetres longer, often more than 10. The dry row and the warmed row should differ by 1 millimetre or less, which is the error of reading. Heat does swell seeds a tiny amount, by far less than a ruler can read."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.context",
+   "value": "In this project you keep one sealed air-bottle thermometer through a whole day and night, and draw a graph of its level. You find out how much a bottle of air changes with the temperature of an ordinary room."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.parent",
+   "value": "Each reading takes only a few minutes. If you miss a reading, leave a gap and write 'missed'. Three or four readings are enough for a graph. A fan, an air conditioner or sun on the bottle will spoil the readings, so keep the bottle in the same place."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.parent",
+   "value": "Hands warm a bottle by only a few degrees, so the rise may be small. That is the problem to solve. Cup the bottle gently. Squeezing it changes its size and moves the level too."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.your_turn",
+   "value": "Design your own way to make a small warming easy to read. Draw it, build it and test it three times. Say how you know your rise is caused by the heat of your hands and not by something else."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "If your fix does not solve the problem, the fix card goes into the tricky pile, and the problem stays. Nobody scores. Turn the problem card face up again. Everyone has now heard its back, and remembering it is part of the learning."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In a frozen freshwater lake in the high Himalaya, the water at the bottom stays at about 4 degrees, because water at that temperature is the heaviest and sinks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.0",
+   "value": "Stretch a wide, thick rubber band quickly and hold it against your upper lip: it feels a little warmer. Let it relax and it feels cooler. Check first that the band is not old or cracked, hold it away from your eyes, and skip this if anyone has a latex allergy. Heat and length are tied together in rubber."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "In about 1726 the English clockmaker John Harrison built a pendulum from rods of brass and steel. He arranged the rods so that their growths cancelled. The clock then kept time in summer and winter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Radhanath Sikdar was the survey's chief computer, the person who did its calculations. He is credited with working out in 1852 that Peak XV was the highest mountain then measured. Peak XV is now called Mount Everest or Sagarmatha."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "Desert rocks are often found split, with cracks that tend to line up with the path of the Sun. A boulder in the desert can swing by 30 or more degrees between a cold dawn and a sunny noon. Instruments fixed to boulders have recorded tiny cracking sounds at the times of day when the rock's temperature changes fastest."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.wrong_idea",
+   "value": "Many scientists once thought heat was a fluid called caloric, which soaked into a body and pushed it larger. It was believable because hot things do grow, heat does seem to flow, and heating changes a thing's weight too little to notice."
+  }
+ ]
+}

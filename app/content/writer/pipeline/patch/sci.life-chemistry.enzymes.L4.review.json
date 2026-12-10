@@ -1,0 +1,120 @@
+{
+ "unit": "sci.life-chemistry.enzymes.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "title",
+   "value": "Enzymes: the molecules that change your food, starting in your mouth"
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "Chew a mouthful of plain rice for two whole minutes without swallowing. Many people find that it slowly begins to taste a little sweet. Nobody added sugar, so where did the sweetness come from? In this lesson you stir a little of your own saliva into thick porridge and watch what happens to it in a katori. You find out that saliva holds enzymes, molecules who cut starch into sugar, and that enzymes like them run every living cell."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "A mouthful of boiled egg does not turn sweet however long you chew, because egg holds almost no starch. Dal is a pulse, rich in starch as well as protein, and chewed plain it can taste faintly sweet. In a cooked dish, salt and spices usually hide this."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "What in the saliva does the cutting? Saliva is about 99 parts water in every 100. The rest includes a protein called amylase. A protein is a long chain molecule folded into a particular shape. Small organs near your jaw and under your tongue, called salivary glands, make amylase and release them into your mouth. Your glands make about 1 litre of saliva a day. An amylase molecule lands on a starch chain, cuts a link, moves along and cuts again. The pieces that come off are mostly pairs of glucose units. A pair is called maltose. Maltose is about one-third as sweet as kitchen sugar, which is why the taste is faint. Amylase does not make anything new. They only cut apart what the rice plant had joined together."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "A seed of ragi, wheat or moong holds a store of starch for the baby plant inside. Starch cannot travel through the seed, because it does not dissolve. So when the seed takes in water and wakes, the seed makes amylase. Amylase cuts the starch into sugars, and the sugars flow to the growing shoot. This is why sprouted moong tastes a little sweeter than dry moong. A green banana is full of starch. As the banana ripens, the banana's own amylase cuts the starch into sugars. Indian scientists put this to work. In the 1980s Tara Gopaldas and her team in Vadodara showed something useful. A small spoon of flour from sprouted grain, stirred into a thick bowl of porridge, makes it thin within minutes."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Studies of ancient DNA published since 2020 suggest that extra copies were already present several hundred thousand years ago, long before farming. Eating cooked roots and tubers may be the reason. The timing is not settled."
+  },
+  {
+   "op": "set",
+   "path": "story.note",
+   "value": "A made-up story set in a village in Tumakuru district, Karnataka. The people are imagined. What is real: a small spoon of flour from sprouted ragi makes thick porridge runny within minutes, because the sprouted grain holds amylase. Tara Gopaldas and her team in Vadodara studied and taught this in the 1980s. Thinning porridge with water gives a small child less food in each spoon. Ask a doctor or an anganwadi worker before changing a baby's food. Very young babies make little amylase of their own. Ragi mudde is traditionally swallowed in small pieces without chewing."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Katori Test, half a spoon of your saliva turned thick porridge runny in a bowl on the table. The amylase did their work outside your body, with no mouth around them. When you added fresh porridge, they did it again. You did not decide any of this, and you could not have stopped it by wishing. So much of what we call 'my body doing something' is done by molecules who carry on wherever they are."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.who_am_i",
+   "value": "At this moment, thousands of kinds of enzymes are working in every one of your cells. You did not start them and you cannot name most of them. What you call 'I' rests on a vast amount of work that goes on without your deciding. Knowing this makes the 'I' look less like a ruler and closer to one part of a very large working community."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "This lesson found that the sweetness of chewed rice is made by a molecule you never meet. That molecule still works outside you, and a seed's copy of the same molecule does the same job. So doing is spread much wider than the one who says 'I did it'. The line between what I do and what happens in me turned out to be hard to draw. Consciousness is the ground from which the enzyme, the starch and the one who tastes the sweetness all arise. The 'I' is one of the shapes that ground takes. Many scientists see only chemistry here, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Katori Test. A grown-up cooks 2 tablespoons of rice flour or ragi flour in 1 cup of water, stirring, until it is a thick paste that holds a line drawn by a spoon, and then lets it cool completely to room temperature. Put 2 tablespoons into each of two katoris, A and B. The child guesses what saliva will do to the porridge and says why. The child thinks of a sour food to make the mouth water, collects about half a teaspoon of their own saliva in a spoon and stirs it well into A. Stir half a teaspoon of plain water into B, with the same number of stirs. Every 5 minutes for 20 minutes, lift a spoonful from each and count how many seconds it takes to slide off the tilted spoon. Do the whole test on two days, because one try can be a fluke. A third day is optional. Expected: A becomes runny within 10 to 20 minutes and B stays thick. Then add 1 more tablespoon of thick porridge to A and stir: it also thins within about 20 minutes, which shows that the amylase was not used up. Backup if A stays thick: the porridge was still hot, or too little saliva went in, so cool it longer, use a full teaspoon of saliva and wait 30 minutes with the katori standing in a bowl of lukewarm tap water. Optional step for a grown-up only: one drop of weak iodine on a smear from each katori on a steel plate, never tasted and thrown away afterwards. This may show B darker than A, but it is not reliable, because uncut starch often remains in A."
+  },
+  {
+   "op": "set",
+   "path": "terms.35.meaning",
+   "value": "To begin to grow, as a seed does when water soaks in."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.fair_test",
+   "value": "Katori A and katori B hold the same amount of the same cooled porridge, two tablespoons each. The only difference is what is stirred in. A gets about half a teaspoon of the child's own saliva. B gets half a teaspoon of plain water. Both get the same number of stirs. Each katori has its own spoon. Both stand in the same place. Every 5 minutes for 20 minutes the same person lifts a spoonful from each and counts how many seconds it takes to slide off the tilted spoon. The whole test is done on two days, because one try can be a fluke. A third day is an optional extra."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.record",
+   "value": "Fill in the table for each day. Draw what the spoonful looks like at the start and at 20 minutes. Then write one sentence each for what you think, what you saw and why."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.schedule.2.what",
+   "value": "Optional third day: repeat the test again. A grown-up may do the optional iodine step."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.do",
+   "value": "Day 3 is optional. Repeat the test a third time if the first two days disagreed, or if you want more proof. Compare the days' results. Do they agree? A grown-up may do the optional step: put one drop of weak iodine on a smear of porridge from A and from B on a steel plate. Never taste it. Throw the plate scrapings away."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.say",
+   "value": "Did the days give the same story? One test could be a fluke. More days make it stronger."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.kid",
+   "value": "Repeat the test if you wish. Compare the days."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.6.ask.0.q",
+   "value": "Why repeat the test on more than one day?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.why",
+   "value": "A sprouting seed makes amylase to cut the stored starch into sugar. In porridge the same amylase cuts the starch."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.12.p",
+   "value": "A ragi seed makes amylase when the seed sprouts. Why?"
+  },
+  {
+   "op": "set",
+   "path": "maths.2.why_maths",
+   "value": "The graph shape, rising and then flat, is the same shape as for an enzyme given steadily more starch. Reading the shape of a graph is one of the main uses of maths in science."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.safety",
+   "value": "Nothing from this project is eaten. If the grain smells bad or grows fuzzy mould, throw it all away and start again. Wash your hands after touching the damp grain and the cloth. The grown-up keeps the crushed grain away from children under five."
+  }
+ ]
+}

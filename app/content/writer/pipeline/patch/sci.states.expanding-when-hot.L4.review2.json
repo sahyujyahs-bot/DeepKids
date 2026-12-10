@@ -1,0 +1,90 @@
+{
+ "unit": "sci.states.expanding-when-hot.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.flow.2.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "The gas rule holds a hidden message. A gas at 0 degrees loses 1 part for every 273 parts of its volume for each degree it cools. Cool it by 273 degrees, and the sum says its volume would reach nothing at all. No gas really does this, because every gas turns into a liquid before then. But the sum points to a real floor. At about minus 273 degrees Celsius the particles would have almost no jiggle left to lose. Nothing can be colder. In 1848 William Thomson, later called Lord Kelvin, proposed a temperature scale that starts from this floor. On the kelvin scale, ice melts at 273 and a hot Chennai afternoon is near 313."
+  },
+  {
+   "op": "set",
+   "path": "terms.24.example",
+   "value": "A room at 27 degrees Celsius is close to 300 kelvin."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.1",
+   "value": "An aluminium window frame 2 metres long grows by nearly 2 millimetres between a cold night and a hot afternoon. So fitters leave a small gap round it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "A litre of petrol measured on a hot afternoon holds slightly less petrol than a litre measured on a cold morning. The same petrol takes more room when hot."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.2",
+   "value": "Cooking oil filled to the very top of a vessel and then heated by a grown-up rises and can spill. That is one reason oil is never filled to the brim."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "In a gas the particles are far apart and hardly hold on to each other at all. So a gas grows much more than a liquid. Air heated from 20 to 40 degrees grows by about 7 parts out of every 100, if it is free to push outward. The surprise is that the kind of gas makes almost no difference. Solids each have their own number. Air, oxygen, hydrogen and carbon dioxide all grow by nearly the same share. It is about 1 part for every 273 parts of their volume at 0 degrees, for each degree. The French scientist Jacques Charles found this in about 1787. Joseph Gay-Lussac measured it carefully and published it in 1802."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.2",
+   "value": "A hot-air balloon rises because the heated air inside has grown, so some has spilled out. What is left weighs less than the cool air around."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Laboratories in India and elsewhere cool atoms to within a tiny part of a degree of absolute zero."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Water is not the only rule-breaker. Hang a weight from a rubber band so that the band is stretched. Heat the band, and it gets shorter and lifts the weight. Rubber is made of very long, thin molecules that are pulled nearly straight when the band is stretched. Heat makes each molecule wriggle harder. A wriggling chain curls up, and its ends come closer. There are hard solids that shrink as well. In 1996 a team led by Arthur Sleight in the United States reported something new. A ceramic called zirconium tungstate shrinks steadily from near absolute zero up to about 770 degrees. Its particles are joined like hinged rods, and harder jiggling folds the hinges inward."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "In some places, stone cutters have split rock by driving dry wooden wedges into a row of holes and wetting them. The swelling wood cracks the stone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Every length in this lesson was measured with something. That something also grows when heated. A steel tape laid along a steel rail on a hot day has grown by the same share as the rail. So it gives the same reading as on a cold day. The people who mapped India met this problem. In 1802 William Lambton began the Great Trigonometrical Survey near Madras, now Chennai, by measuring a base line about 12 kilometres long with a steel chain. His team kept the chain shaded and noted its temperature, then corrected each reading by calculation. For the same reason, the world's standard metre bar of 1889 counted as one metre only at 0 degrees Celsius. Since 1983 the metre has been defined by how far light travels in a fixed time."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "Most expansion in this lesson was slow. The fastest expansion most people ever witness comes with a thunderstorm. A lightning flash heats a channel of air about as thick as a finger. It reaches roughly 30,000 degrees Celsius in less than a thousandth of a second. Recall the gas rule: hotter air needs far more room. This air needs many times more room at once, so it bursts outward. That sudden push travels through the air as a sound wave. Close by it is a sharp crack. From far away it is a long rumble, because sound from different parts of the long flash reaches you at different times. If you hear thunder, go indoors and stay away from open ground and tall trees."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "In the Straw Thermometer Race the same water and the same air stood at different levels in bath-hot water and in cold water. Both went back when the bottles were swapped."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "We began by asking how much a hot thing grows, and ended by finding that the ruler grows too. No measuring rod stands outside the world it measures. Heat passes between the rail, the tape, the air and your hand all the time, and each one's size follows. So the line where one object ends is a little softer than it looks. Consciousness is the ground from which all these changing things arise. It is the one thing in the story that is not measured against something else. Many scientists do not accept that last step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Only the grown-up pours and carries the hot water. A shallow bath is on purpose: the bottles sit on the bottom and do not float or tip, and the bath does not cool quickly. The air level usually climbs far faster than the water level, so it may reach its Stop line within a few minutes. The water bottle needs the full 5 minutes, and that difference is the result. If the air level has not moved in 2 minutes, the bath is probably too cool. The grown-up should add hotter water, still comfortable to a hand. If water spills at the top of a straw, wipe up the spill. If you see bubbles at the dough seal, lift the bottle out and press the dough again. The plastic bottle also grows a little. So the level you see is the growth of the water minus the growth of the bottle."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.parent",
+   "value": "A real result, as a guide only. In 5 minutes the water level usually rises about 1 to 2 centimetres, sometimes less. Only the bottom of the bottle sits in the bath. The air level usually rises several times as far, about 6 to 15 centimetres, or to its Stop line, which you note with its time. The test cannot say how much room each grew by, because we did not measure the straw's width. The bottles also grew. It cannot tell whether other liquids or gases follow the same pattern. Scientists agree that gases grow far more than liquids, and tests with oil or other gases would check this."
+  }
+ ]
+}
