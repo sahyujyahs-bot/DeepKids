@@ -1,7 +1,7 @@
 # Energy transfers: counting how much is passed on, how much is wasted, and why none is ever lost
 `sci.energy.transfers.L5`
 
-**Summary.** A marble rolls down a slope and hits a row of still marbles, and one marble leaves the far end. Did that marble get all the energy, most of it, or only some? In this lesson you measure the share of energy that gets through a chain, link by link, and find where the rest went. You learn to give that share a number called efficiency, to draw it, and to follow it through a power line, a cooking stove, a bicycle and a forest. Then you ask why the total of energy never changes, and who decides which part of it is called waste.
+**Summary.** A marble rolls down a slope and hits a row of still marbles, and one marble leaves the far end. Did that marble get all the energy, most of it, or only some? In this lesson you measure the share of energy that gets through a chain, link by link, and find where the rest went. You learn to give that share a number called efficiency, and to draw it. You follow it through a power line, a cooking stove, a bicycle and a forest. Then you ask why the total of energy never changes, and who decides which part of it is called waste.
 
 **Intro.** *Rub your palms together hard for ten seconds. Now hold them against your cheeks. Where did that heat come from? And where will it be one minute from now?* Your arms moved, and the movement became heat in your palms. In a minute the heat will have gone into your cheeks and the air. No energy was made, and none will be destroyed. But some of it went where you wanted, and some did not. Today you will learn to count both parts.
 
@@ -11,7 +11,7 @@
 2. I can measure what share of the energy gets through a row of marbles, and say where the rest went.
 3. I can work out an efficiency: the useful energy out, divided by the total energy in.
 4. I can show that the efficiencies of the links in a chain multiply, and draw the result as a Sankey diagram.
-5. I can explain why wasted energy is nearly always heat, and why the same heat can be waste in one place and the useful part in another.
+5. I can explain why wasted energy is nearly always heat. I can say why the same heat can be waste in one place and useful in another.
 6. I can give examples from India of machines and stoves that waste less, and describe the debate about what happens when they do.
 7. I can say why physicists hold that the total of energy cannot change, and where even that is still discussed.
 
@@ -23,7 +23,7 @@
 - **Watt**: A unit of power: how much energy goes each second. One watt is one joule each second. *e.g.* A ceiling fan marked 75 watts takes 75 joules of electrical energy every second.
 - **Kilowatt-hour**: The unit on an electricity bill. One kilowatt-hour is 36 lakh joules. *e.g.* A 1000 watt iron used for one hour uses one kilowatt-hour.
 - **Kilocalorie**: A unit for the energy in food. One kilocalorie is about 4,200 joules. *e.g.* A food packet may say 'energy 500 kilocalories' for the whole pack.
-- **Efficiency**: The useful energy that comes out, divided by the total energy that went in. It is usually written as a per cent. *e.g.* A motor that takes in 100 joules and gives out 80 joules of movement has an efficiency of 80 per cent.
+- **Efficiency**: The useful energy that comes out, divided by the total energy that went in. It is usually written as a per cent. *e.g.* A motor that is given 100 joules and gives out 80 joules of movement has an efficiency of 80 per cent.
 - **Per cent**: Out of every hundred. *e.g.* 50 per cent means 50 out of every 100, which is a half.
 - **Useful energy**: The part of the energy that does the job we wanted. *e.g.* In a fan, the energy that moves the air is the useful energy.
 - **Wasted energy**: Energy that goes to a place or a form we did not want, usually as low-temperature heat. It is not destroyed. *e.g.* The heat in a phone's back during a long call is wasted energy.
@@ -93,16 +93,16 @@ Engineers give the split a number. Suppose a marble is released 20 centimetres u
 ### Along a chain, the efficiencies multiply, so long chains deliver little · *defined*
 **Definition:** The efficiency of a whole chain is found by multiplying the efficiencies of its links.
 
-One link at 90 per cent sounds good. But chains have many links, and each takes its share of what the one before delivered. Follow the light from an LED bulb back to a coal power station. Burn coal holding 100 joules. The power station turns about 35 of them into electrical energy. The power lines and transformers of India lose about 15 to 20 of every 100 units on the way, so about 29 joules reach the home. The LED turns about 35 per cent of that into light. Thirty-five per cent of 29 is about 10. So about 10 joules of light come from 100 joules of coal. The other 90 became heat somewhere along the way.
-- e.g. In the Marble Relay, if each collision passes on 9 parts in 10, then three collisions pass on about 7 parts in 10, because 0.9 times 0.9 times 0.9 is about 0.73.
+One link at 90 per cent sounds good. But chains have many links, and each takes its share of what the one before delivered. Follow the light from an LED bulb back to a coal power station. Burn coal holding 100 joules. The power station turns about 35 of them into electrical energy. The power lines and transformers of India lose about 15 to 20 of every 100 units on the way, so about 29 joules reach the home. The LED turns about 35 per cent of that into light. Thirty-five per cent of 29 is about 10. So about 10 joules of light come out of 100 joules of coal. The other 90 became heat somewhere along the way.
+- e.g. In the Marble Relay, suppose each collision passes on 9 parts in 10. Then three collisions pass on about 7 parts in 10, because 0.9 times 0.9 times 0.9 is about 0.73.
 - e.g. An electric scooter charged from rooftop solar panels has a short chain. A petrol scooter's chain runs through an oil well, a refinery, a tanker lorry and an engine.
 - e.g. Shortening the chain, or improving its worst link, saves more than polishing a link that is already good.
 ### A Sankey diagram draws an energy chain as arrows whose widths show the amounts · *defined*
 **Definition:** A Sankey diagram is a picture of a flow in which the width of each arrow is in proportion to the amount flowing.
 
 Numbers on a chain are easier to grasp as a picture. In 1898 the Irish engineer Captain Matthew Sankey drew the energy of a steam engine as one broad band entering from the left. Narrower bands peeled off, each as wide as the energy it carried: heat up the chimney, heat to the cooling water, friction. A thin band at the end showed the useful work. One look tells you where the big losses are. To draw one, choose a scale, such as 1 millimetre for each joule. Draw the input as a band of that width. At each link, split off a band for the energy that leaves, and carry the rest on. The widths going out must add up to the width coming in.
-- e.g. For the LED chain, a band 100 millimetres wide enters, bands of 65, 6 and 19 millimetres peel away as heat, and a band 10 millimetres wide arrives as light.
-- e.g. India's energy planners publish a Sankey diagram of the whole country's energy, from coal, oil, sunlight and wind on the left to homes, farms, factories and transport on the right.
+- e.g. For the LED chain, a band 100 millimetres wide enters. Bands of 65, 6 and 19 millimetres peel away as heat. A band 10 millimetres wide arrives as light.
+- e.g. Energy planners draw Sankey diagrams of a whole country's energy, from coal, oil, sunlight and wind on the left to homes, farms, factories and transport on the right.
 - e.g. In 1869 the French engineer Charles Minard used the same kind of drawing to show an army shrinking on a long march.
 ### The energy that leaves a chain is nearly always heat, spread too thinly to use again · *defined*
 **Definition:** Wasted energy is energy that goes to a place or a form we did not want. It usually ends as low-temperature heat in the surroundings.
@@ -152,20 +152,20 @@ Your own body runs an energy chain. Food energy is released in your cells, and y
 - e.g. In 1973 the engineer S. S. Wilson compared the energy needed to move one gram of body over one kilometre for many animals and machines. A person on a bicycle came out best, ahead of a salmon, a horse and a jet plane.
 - e.g. A hummingbird hovering, a mouse running and a bee flying use much more energy for each gram than a cyclist does.
 - e.g. Shivering is muscles working with almost no movement, so nearly all the energy becomes heat. In the cold that heat is the useful part.
-### Living energy chains: about 1 part in 100 of sunlight is stored by plants, and about 1 part in 10 passes up at each step of feeding · *defined*
+### Living energy chains: about 1 part in a hundred of sunlight is stored by plants, and about 1 part in 10 passes up at each step of feeding · *defined*
 **Definition:** A food chain is an energy chain. Plants store a small share of the sunlight that reaches them. Each living being that eats another stores only a small share of the energy eaten.
 
-Now count the longest chain of all. Sunlight falls on a field of grass. The grass plants store about 1 per cent of that energy as new growth. A chital deer who eats the grass uses most of that energy to move, to stay at a steady temperature and to live. Only about a tenth becomes more deer. A tiger who eats the deer keeps about a tenth again. Multiply the links, as for any chain. From 10,000 joules stored in grass, about 1,000 become deer and about 100 become tiger. In 1942 the young American ecologist Raymond Lindeman worked this out for a lake. The figure of one tenth is a rough average, and real figures range widely.
+Now count the longest chain of all. Sunlight falls on a field of grass. The grass plants store about 1 per cent of that energy as new growth. A chital deer who eats the grass uses most of that energy to move, to stay at a steady temperature and to live. Only about a tenth becomes more deer. A tiger who eats the deer keeps about a tenth again. Multiply the links, as for any chain. From 10,000 joules stored in grass, about 1,000 become deer and roughly 100 become tiger. In 1942 the young American ecologist Raymond Lindeman worked this out for a lake. The figure of one tenth is a rough average, and real figures range widely.
 - e.g. A tiger in Bandipur or Kanha needs a home range of many square kilometres, because each tiger depends on a very large amount of plant growth.
 - e.g. A field of ragi feeds many more people when they eat the grain themselves than when the grain is fed to chickens and the people eat the chickens.
-- e.g. The 'lost' nine tenths at each step is not lost. It is the energy the deer and the tiger lived on, and it left them as heat.
+- e.g. The 'lost' nine tenths at each step is not lost. It is the energy the deer and the tiger lived on, and that energy left them as heat.
 - **Raymond Lindeman, in 1942:** An ecosystem can be understood by following its energy from one feeding level to the next, with a fairly steady share passed up each time.
-- **Ecologists since the 1970s:** The share passed on ranges from about 1 part in 100 to more than 3 parts in 10, depending on the living beings. Many also feed at several levels at once, so neat levels are a simplification.
+- **Ecologists since the 1970s:** The share passed on ranges from roughly 1 part in a hundred to more than 3 parts in 10, depending on the living beings. Many also feed at several levels at once, so neat levels are a simplification.
 ### Cold light: a firefly turns chemical energy into light with very little heat · *defined*
 **Definition:** A firefly makes light by a chemical reaction inside special cells. Much of the reaction's energy leaves as light, and the firefly's light organ stays cool.
 
-A filament bulb makes light by getting very hot, and wastes 95 per cent. A firefly has a different way. In a firefly's light organ, a molecule called luciferin joins with oxygen, helped by an enzyme. The reaction gives off light directly, and the organ does not heat up. For decades books said that nearly 90 of every 100 reactions gave a flash of light, from a measurement made in 1960. In 2008 a team in Japan measured again with better instruments and found about 41 in 100. That is still far better than a filament. LED lamps also make light directly, without needing to be hot, though by a different route.
-- e.g. In the weeks before the monsoon, thousands of fireflies flash together in forests of the Western Ghats, such as those near Bhandardara in Maharashtra and in the Anamalai hills of Tamil Nadu.
+A filament bulb makes light by getting very hot, and wastes 95 per cent. A firefly has a different way. In a firefly's light organ, a molecule called luciferin joins with oxygen, helped by an enzyme. The reaction gives off light directly, and the organ does not heat up. For decades books said that nearly 90 of every 100 reactions gave a flash of light, from a measurement made in 1960. In 2008 a team in Japan measured again with better instruments and found roughly 41 of every 100. That is still far better than a filament. LED lamps also make light directly, without needing to be hot, though by a different route.
+- e.g. In the weeks before the monsoon, thousands of fireflies flash together in forests of the Western Ghats, such as those near Bhandardara in Maharashtra.
 - e.g. Glowing fungi on rotting wood, and many living beings of the deep sea, also make cold light.
 - e.g. Doctors and biologists use the firefly's enzyme in the laboratory to show, by a glow, where a certain reaction is happening.
 ### Does better efficiency always mean less energy used? The rebound effect · *debated*
@@ -191,7 +191,7 @@ Emmy Noether showed that energy is conserved when the laws of nature give the sa
 - e.g. The glow left from the early universe has been stretched about 1,100 times, from light and infrared to microwaves.
 - e.g. No machine on Earth can use this effect to get free energy, because no laboratory spans a stretching universe.
 - **The physicist Sean Carroll, in an essay of 2010:** The honest statement is that energy is not conserved in an expanding universe. The equations say exactly how it changes, and we should not pretend otherwise.
-- **The astrophysicist Tamara Davis, in Scientific American in 2010:** Energy is conserved locally, everywhere and always. For the universe as a whole there is no agreed way to add up a total, so asking whether the total is conserved is asking a question that has no definite answer.
+- **The astrophysicist Tamara Davis, in Scientific American in 2010:** Energy is conserved locally, everywhere and always. For the universe as a whole there is no agreed way to add up a total. So asking whether the total is conserved may be asking a question that has no definite answer.
 - **Physicists who count the energy of gravity:** If gravity is given a negative energy, the loss by light can be balanced and the total kept constant, perhaps at exactly zero. Others object that the energy of gravity cannot be pinned to any place.
 ### Nothing comes from nothing: an Indian debate about causes that is older than the science of energy · *idea*
 **Definition:** Thinkers of the Samkhya school held that an effect already exists in its cause in a hidden form. Thinkers of the Nyaya and Vaisheshika schools held that an effect is something new.
@@ -199,18 +199,18 @@ Emmy Noether showed that energy is conserved when the laws of nature give the sa
 Long before anyone measured energy, Indian philosophers argued about whether anything truly new can appear. The Samkhya school said no. Oil comes from sesame seeds because the oil was already in the seeds. Curd comes from milk and never from water. What we call making is only a change of form, they said, and nothing comes from nothing. The Nyaya and Vaisheshika schools disagreed. A pot is a new thing, they said. Before the potter worked, there was clay and no pot, and a pot can hold water as a lump of clay cannot. These were arguments about being and cause, reached by reasoning. They are not the measured law of energy, though the Samkhya view runs close to it.
 - e.g. The Samkhya view is close to the modern rule for energy: the amount is the same before and after, and only the form differs.
 - e.g. The Nyaya view also fits something real. When energy changes form, new things do become possible. A lit lamp can do what a charged cell alone cannot.
-- **Ishvarakrishna, in the Samkhya Karika, verse 9, about the 4th century CE:** The effect exists in the cause, because what does not exist cannot be produced, because a thing is made only from its own proper material, and because not everything can come from everything.
+- **Ishvarakrishna, in the Samkhya Karika, verse 9, about the 4th or 5th century CE:** The effect exists in the cause. He gives five reasons. Three are these: what does not exist cannot be produced, a thing is made only from its own proper material, and not everything can come from everything.
 - **The Nyaya and Vaisheshika schools:** If the pot already existed in the clay, the potter's work would be pointless and we would see the pot before it was made. So the effect is a new beginning.
 - **Lucretius, in Rome, about 55 BCE, in On the Nature of Things, Book 1:** Nothing can be made from nothing, and nothing can be brought to nothing. He argued this from the regular way that each kind of seed gives each kind of plant.
 
 ## Mostly agreed
-- A machine that gives out more energy than it takes in has never been built, and patent offices no longer examine such claims without a working model. *How we know:* The Paris Academy of Sciences stopped considering designs for self-running machines in 1775, after a long run of failures. Every device tested since has been found to have a hidden supply or to stop. The Class 5 lesson on the laws of energy tells more of this history.
+- A machine that gives out more energy than it takes in has never been built. Patent offices no longer examine such claims without a working model. *How we know:* The Paris Academy of Sciences stopped considering designs for self-running machines in 1775, after a long run of failures. Every device tested since has been found to have a hidden supply or to stop. The Class 5 lesson on the laws of energy tells more of this history.
 - Steam from one boiling pan can be used to boil the next, and the next, if each is kept at a lower pressure. *How we know:* Norbert Rillieux, a Black American engineer born in New Orleans, patented this method for sugar factories in the 1840s. It cut the fuel needed to thicken cane juice by more than half. It is still used in sugar mills across India and in making milk powder and salt.
-- A warm-blooded animal uses several times more food energy than a cold-blooded animal of the same size. *How we know:* Measurements of oxygen use show that a mammal or a bird at rest uses roughly five to ten times the energy of a lizard or a snake of the same weight, because the mammal or bird holds a steady body temperature. So a python can go for weeks between meals, and a shrew of the same weight as a small lizard must eat every few hours.
-- Most of the energy of the petrol in a car never reaches the wheels. *How we know:* Tests of cars on rolling roads, published by government laboratories in several countries, find that about two thirds or more of the fuel's energy leaves as heat from the engine and the exhaust. A further share is lost in the gears and in idling. Only about one fifth or less moves the car.
+- A warm-blooded animal uses several times more food energy than a cold-blooded animal of the same size. *How we know:* Measurements of oxygen use show that a mammal or a bird at rest uses roughly five to ten times the energy of a lizard or a snake of the same weight. The mammal or bird holds a steady body temperature. So a python can go for weeks between meals, and a shrew of the same weight as a small lizard must eat every few hours.
+- Most of the energy of the petrol in a car never reaches the wheels. *How we know:* Government laboratories in several countries have tested cars on rolling roads. They find that about two thirds or more of the fuel's energy leaves as heat from the engine and the exhaust. A further share is lost in the gears and in idling. Only about one fifth or less moves the car.
 
 ## How we found out
-**Willem 's Gravesande, Émilie du Châtelet, Gottfried Leibniz, Julius Robert Mayer, James Joule, Hermann von Helmholtz, 1722 to 1847.** In the early 1700s most followers of Isaac Newton measured the 'force' of a moving body as its mass times its speed. It fitted what they saw in colliding balls. It also meant that when two lumps of soft clay met and stopped, motion had simply vanished. In 1722 the Dutch teacher Willem 's Gravesande dropped brass balls into soft clay. A ball moving twice as fast sank four times as deep, not twice. In France, Émilie du Châtelet saw what this meant. In her book of 1740 she argued, following Gottfried Leibniz, that the quantity to count is mass times speed times speed, and that it is never destroyed, only handed on or hidden. Many leading men disagreed with her in print. A century later a German ship's doctor, Julius Robert Mayer, noticed in Java that sailors' blood from the veins was brighter red than in Europe. He reasoned that bodies in the tropics burn less food to keep their heat, so heat and work must be the same kind of thing. His paper of 1842 was ignored for years. James Joule's measurements in England and Hermann von Helmholtz's paper of 1847 then made the conservation of energy a law.  
+**Willem 's Gravesande, Émilie du Châtelet, Gottfried Leibniz, Julius Robert Mayer, James Joule, Hermann von Helmholtz, 1722 to 1847.** In the early 1700s most followers of Isaac Newton measured the 'force' of a moving body as its mass times its speed. It fitted what they saw in colliding balls. It also meant that when two lumps of soft clay met and stopped, motion had simply vanished. In 1722 the Dutch teacher Willem 's Gravesande dropped brass balls into soft clay. A ball moving twice as fast sank four times as deep, not twice. In France, Émilie du Châtelet saw what this meant. In her book of 1740 she argued, following Gottfried Leibniz, that the quantity to count is mass times speed times speed. It is never destroyed, she said, only handed on or hidden. Many leading men disagreed with her in print. A century later a German ship's doctor, Julius Robert Mayer, noticed in Java that sailors' blood from the veins was brighter red than in Europe. He reasoned that bodies in the tropics burn less food to keep their heat, so heat and work must be the same kind of thing. His paper of 1842 was ignored for years. James Joule's measurements in England and Hermann von Helmholtz's paper of 1847 then made the conservation of energy a law.  
 *What people believed before:* The motion of a body is measured by its mass times its speed, and in a soft collision that motion is simply destroyed. It was believable because two lumps of clay that collide and stop show no sign of where the motion went.
 
 ## Challenging perspectives
@@ -223,7 +223,7 @@ Long before anyone measured energy, Indian philosophers argued about whether any
 - **The total energy of the universe is exactly zero.** (Edward Tryon in 1973, and later Alan Guth, Stephen Hawking and others; *minority*)  
   For: The positive energy of all matter and light may be exactly balanced by the negative energy of gravity. A universe with zero total energy could arise without breaking the conservation of energy.  
   Against: In Einstein's theory of gravity there is no agreed way to say where the energy of gravity is or to add it up for the whole universe. Many physicists think the statement cannot be tested.
-- **'Forms of energy' is a misleading way to teach, and we should speak only of energy stores and the pathways between them.** (The Institute of Physics in Britain and several science educators, since about 2005; *debated*)  
+- **'Forms of energy' is a misleading way to teach, and we should speak only of energy stores and the pathways between them.** (The Institute of Physics in Britain and several science educators, since the 2000s; *debated*)  
   For: A long list of forms, light energy, sound energy, heat energy, can make energy sound like a substance that keeps turning into different substances. Stores and pathways keep attention on where the energy is and how it gets there.  
   Against: Engineers, biologists and most textbooks, including India's, use forms without confusion, and the two ways of speaking give the same numbers. The Class 4 lesson on energy on the move gives both.
 
@@ -238,14 +238,14 @@ We have been counting how energy is shared out along a chain, and what we call u
 - *what is life:* A deer lives on a hundredth of the sunlight that the grass received, and a tiger on a tenth of the deer. What each living being gives off as heat and leavings is another being's supply. Life is a long chain of energy handed on, in which nothing is thrown away.
 - *what is this world:* The total of energy has stayed the same through every change you have ever seen. The marbles, the mill, the firefly and the Sun are one amount, taking different forms. The world keeps perfect accounts, and has no column for waste.
 
-You began by asking how much energy gets through a row of marbles. You found that the rest is never lost, and that calling it 'wasted' says something about your aim. Follow any chain far enough and every joule is still there, passed from the Sun to a leaf, to a body, to the air, to the dark sky. The separate things in the chain are stages of one unbroken amount. Consciousness is the ground from which the energy, its forms and the one who sorts them into useful and wasted all arise. Many scientists do not take that step, and their view is given below.
+You began by asking how much energy gets through a row of marbles. You found that the rest is never lost, and that calling it 'wasted' says something about your aim. Follow any chain far enough and every joule is still there. It passes from the Sun to a leaf, to a body, to the air, to the dark sky. The separate things in the chain are stages of one unbroken amount. Consciousness is the ground from which the energy, its forms and the one who sorts them into useful and wasted all arise. Many scientists do not take that step, and their view is given below.
 
 - **Bhagavad Gita, chapter 2, verse 16:** What is not real never comes to be, and what is real never ceases to be. Those who see the truth have seen the boundary between the two. (Krishna is speaking of the self, and not of joules. The law of energy has the same shape on its own ground: what exists is never destroyed and only changes form. The verse makes a far wider claim, which science does not test.)
 - **Isha Upanishad, the opening invocation:** That is whole, and this is whole. From the whole, the whole comes forth. When the whole is taken from the whole, the whole remains. (Every transfer in this lesson took energy from one place and left the total untouched. The invocation speaks of a fullness that giving does not lessen. The science gives one measurable case of something that is passed on without being used up.)
 - **Thich Nhat Hanh, No Death, No Fear (2002), the teaching on the cloud:** A cloud does not die, he taught. It becomes rain, then a river, then tea in your cup. Nothing is born from nothing and nothing passes into nothing. There is only change of form. (A Vietnamese Buddhist teacher uses the water cycle as his example, and this lesson used a marble's energy. Both follow one thing through many forms. He draws from it a way to meet loss without fear, which is beyond what the measurements say.)
 - Science (settled): In every tested region of space and time, the total energy before a change equals the total after it.
 - Science (debated): The total energy of the whole universe may be exactly zero, with the positive energy of matter balanced by the negative energy of gravity. Edward Tryon proposed this in 1973.
-- Other view, The Charvaka thinkers of ancient India, and many scientists today: The conservation of energy is a rule of accounting, tested and reliable, and nothing more should be read into it. That energy lasts does not mean that a self lasts. A body's energy carries on after death as heat in the soil and the air, but the person was a particular arrangement, and the arrangement ends. On this view there is no comfort and no oneness to be found in a sum that balances.
+- Other view, The Charvaka thinkers of ancient India, who held that mind and self end with the body, and many scientists today: The conservation of energy is a rule of accounting, tested and reliable, and nothing more should be read into it. That energy lasts does not mean that a self lasts. A body's energy carries on after death as heat in the soil and the air, but the person was a particular arrangement, and the arrangement ends. On this view there is no comfort and no oneness to be found in a sum that balances.
 - Practice, Follow one breath of heat (3 min): Rub your palms together for ten seconds and hold them a little apart. Feel the heat. Now sit still and follow that heat in your mind for five slow breaths. It is leaving your palms. It is in the air of this room. It is passing through the wall or the window. It is outside, rising. Ask yourself where it was before it was in your arms: in your breakfast, in a plant, in the Sun. Tell me at which moment, if any, that energy was yours.
 - Ask: If 'waste' depends on what someone wants, can you think of anything that would be waste for every living being?
 - Ask: The energy in your body today was in a plant last month and in the Sun before that. In what sense is it yours?
@@ -257,7 +257,7 @@ You began by asking how much energy gets through a row of marbles. You found tha
 - *big:* A gas stove wastes less heat than a chulha. A family may still prefer the chulha. Who should decide what counts as the better stove? (hint: List what each stove gives and costs: money, time, health, taste, smoke. Who feels each cost?)
 - *big:* If more efficient lamps lead people to light more places, has energy been saved? Has anything better than saving happened? (hint: Think about one family with too much light and another with too little.)
 - *deep:* Energy is conserved because the laws of nature are the same today as tomorrow. How do we know that the laws will be the same tomorrow? (hint: Think about what evidence we have, and whether evidence from the past can ever prove something about the future.)
-- *big:* Only one part in a thousand of the sunlight that falls on a grassland ends up as tiger. Is the tiger an inefficient use of sunlight? (hint: Ask whose purpose the word 'use' assumes. Then ask what the other 999 parts did along the way.)
+- *big:* Only one part in ten thousand of the sunlight that falls on a grassland ends up as tiger. Is the tiger an inefficient use of sunlight? (hint: Ask whose purpose the word 'use' assumes. Then ask what the other 9,999 parts did along the way.)
 - *big:* Emmy Noether found the reason for one of the deepest laws of physics and was not allowed a paid post. What did the world risk losing, and how often might it have lost such things? (hint: Think about who is in the room when discoveries are made, and who is kept outside.)
 - *deep:* Physicists can count energy to many decimal places and cannot say what energy is. Is it enough to be able to count something without knowing what it is? (hint: Think of other things you can count or measure without being able to say what they are. Time is one.)
 
@@ -272,17 +272,17 @@ Shanthamma, who lived two doors from Chaitra, was the mill's boiler engineer. On
 
 They began where the cane was crushed between steel rollers. Juice ran one way. A pale, stringy heap of squashed stalks came out the other. 'Bagasse,' said Shanthamma. 'This is our fuel. The cane plant stored sunlight in the stalks all year. We burn the stalks to raise steam.'
 
-Through a small thick window in the boiler wall they saw a roar of orange. 'The steam leaves here at more than 400 degrees, pushing very hard. Now follow it.'
+Through a small thick window in the boiler wall they saw a roar of orange. 'The steam leaves here at about 400 degrees or more, pushing very hard. Now follow it.'
 
 The steam went first to a hall where a machine the size of a bus whined steadily. 'The turbine. The steam pushes its blades round, and that makes electricity. Enough for the mill, and some for the town. When the steam comes out, it has dropped to about 130 degrees. Is it waste now?'
 
 'It is still hot,' said Imran.
 
-'Too cool to make more electricity worth having. So yes, for the turbine it is finished.' She led them on to a row of tall closed vessels joined by fat pipes. 'But cane juice boils at a little over 100. So the same steam goes round the first vessel and boils the juice. The vapour that rises off that juice is cooler again, and we pipe it to the second vessel, where we keep the pressure lower so the juice boils more easily. And that vapour heats the third. An engineer named Norbert Rillieux worked this out in America, long ago. People there did not want to listen to him at first, because he was a Black man.'
+'Too cool to make more electricity worth having. So yes, for the turbine it is finished.' She led them on to a row of tall closed vessels joined by fat pipes. 'But cane juice boils at a little over 100. So the same steam goes round the first vessel and boils the juice. The vapour that rises off that juice is cooler again, and we pipe it to the second vessel, where we keep the pressure lower so the juice boils more easily. And that vapour heats the third. An engineer named Norbert Rillieux worked this out in America, long ago. Some people there were slow to trust his idea, and he met prejudice as a Black man.'
 
 'The steam works three times,' said Chaitra.
 
-'Four, here. After the last vessel we have warm water, about 45 degrees. We use it to wash the cane.' Shanthamma spread her hands. 'From every 100 parts of heat in the bagasse, about 15 become electricity and about 60 go into boiling juice. So tell me, at which step did the heat become waste?'
+'Four, here. After the last vessel we have warm water, about 45 degrees. We use it to warm the water that is sprayed on the crushed cane to rinse out the last of its sugar.' Shanthamma spread her hands. 'From every 100 parts of heat in the bagasse, about 15 become electricity and about 60 go into boiling juice. So tell me, at which step did the heat become waste?'
 
 Chaitra opened her mouth and found that she had no answer. At every step, someone had stood ready with a job that needed a little less.
 
@@ -302,7 +302,7 @@ They came out behind the mill, where the last warm water ran down a channel to a
 
 'There,' said Shanthamma. 'That is where I finally give up. Forty-five degrees. I have no job left that wants it. And the 25 parts that go up the chimney, I have not caught either. I am working on that.'
 
-Chaitra watched the mist curl and disappear. Somewhere inside that warm water was sunlight that a cane plant had stored last year. The sunlight had driven a turbine, boiled juice three times and washed tomorrow's cane. Now it was heating a pond and the air above a pond.
+Chaitra watched the mist curl and disappear. Somewhere inside that warm water was sunlight that a cane plant had stored last year. The sunlight had driven a turbine, boiled juice three times and rinsed the crushed cane. Now it was heating a pond and the air above a pond.
 
 'It is still all there,' she said. 'Every bit of it. Only nobody here needs it any more.'
 
@@ -322,7 +322,7 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
 - **Printable cards: 12 round cards:** Round 1. Goal: light a room. Route A: coal to power station 40 per cent, wires 80 per cent, LED bulb 40 per cent. Route B: coal to power station 40, wires 80, filament bulb 5. Route C: sunlight to solar panel 20, battery 90, LED bulb 40. (back: Start each route with 100 joules. A: 100, 40, 32, 12.8. B: 100, 40, 32, 1.6. C: 100, 20, 18, 7.2. Best order: A, C, B.); Round 2. Goal: cook a pot of rice, counting from the fuel. Route A: wood to mud chulha 10 per cent. Route B: gas cylinder to gas stove 50 per cent. Route C: coal to power station 40, wires 80, induction stove 80. (back: A: 10. B: 50. C: 100, 40, 32, 25.6. Best order: B, C, A. Counting from a different start could change the order, so say where you start.); Round 3. Goal: move one person 5 kilometres. Route A: petrol to scooter engine 25 per cent, drive 80. Route B: food to muscles 25, bicycle chain 95. Route C: coal to power station 40, wires 80, charger 80, battery and motor 80. (back: A: 100, 25, 20. B: 100, 25, 23.75. C: 100, 40, 32, 25.6, 20.48. Best order: B, C, A.); Round 4. Goal: run a ceiling fan. Route A: coal to power station 40, wires 80, fan motor 60. Route B: sunlight to solar panel 20, wires 95, fan motor 60. Route C: wind to turbine 40, wires 90, fan motor 60. (back: A: 100, 40, 32, 19.2. B: 100, 20, 19, 11.4. C: 100, 40, 36, 21.6. Best order: C, A, B. The game counts only the share that gets through, and not what the fuel costs or harms.); Round 5. Goal: heat a bucket of bath water. Route A: coal to power station 40, wires 80, immersion heater 95. Route B: wood fire under a drum 20. Route C: sunlight to a solar water heater 50. (back: A: 100, 40, 32, 30.4. B: 20. C: 50. Best order: C, A, B.); Round 6. Goal: light a lamp. Route A: food to hand 25 per cent, hand crank 60, small generator 70, LED bulb 40. Route B: battery charge to electricity 90, LED bulb 40. Route C: battery charge to electricity 90, filament bulb 5. (back: A: 100, 25, 15, 10.5, 4.2. B: 100, 90, 36. C: 100, 90, 4.5. Best order: B, C, A. Routes C and A are close.); Round 7. Goal: pump water from a well. Route A: diesel to engine 30 per cent, belt 90, pump 60. Route B: coal to power station 40, wires 80, motor 90, pump 60. Route C: food to muscles 25, hand pump lever 90. (back: A: 100, 30, 27, 16.2. B: 100, 40, 32, 28.8, 17.28. C: 100, 25, 22.5. Best order: C, B, A.); Round 8. Goal: get food energy from the Sun. Route A: eat grain, with 1 per cent of sunlight stored. Route B: drink milk from a cow who eats grass, with 1 per cent stored and 10 per cent passed on. Route C: eat the meat of a hunting animal who ate a grass-eater, with 1, 10 and 10 per cent. (back: Start with 100 joules of sunlight. A: 100, 1. B: 100, 1, 0.1. C: 100, 1, 0.1, 0.01. Best order: A, B, C. Every step along a food chain takes a share.); Round 9. Goal: charge a phone for a call. Route A: coal to power station 40, wires 80, charger 80, battery 90. Route B: sunlight to solar panel 20, battery 90. Route C: food to hand 25, crank 60, generator 70, battery 90. (back: A: 100, 40, 32, 25.6, 23.04. B: 100, 20, 18. C: 100, 25, 15, 10.5, 9.45. Best order: A, B, C.); Round 10. Goal: grind chutney. Route A: coal to power station 40, wires 80, mixer motor 70. Route B: food to muscles 25, arm to stone 80. Route C: diesel to engine 30, belt 90. (back: A: 100, 40, 32, 22.4. B: 100, 25, 20. C: 100, 30, 27. Best order: C, A, B.); Round 11. A tricky one: does a longer chain always lose? Route A: three links of 90 per cent. Route B: one link of 70 per cent. Route C: five links of 95 per cent. (back: A: 100, 90, 81, 72.9. B: 70. C: 100, 95, 90.25, 85.7, 81.5, 77.4. Best order: C, A, B. A long chain of good links can beat a short chain of a poor link.); Round 12. A tricky one: warm a box of chicks. Heat is the goal. Route A: coal to power station 40 per cent, wires 80, filament bulb 95 into heat. Route B: coal to power station 40, wires 80, LED bulb 60 into heat. Route C: coal to power station 40, wires 80, heater coil 100 into heat. (back: A: 100, 40, 32, 30.4. B: 100, 40, 32, 19.2. C: 100, 40, 32, 32. Best order: C, A, B. When heat is the goal, a filament bulb is nearly as good as a heater.)
 - **Printable score sheet: Score sheet, to copy by hand: a row for each of 12 rounds and a column for each player:** Round 1 to Round 12. Write each player's points after each round.; Total points for each player.
 - **g1s1 (5 min)**  
-  *Parent does:* Cut out the 12 cards. Read round 1 together. Write a ranking, then work out each route from 100 joules.  
+  *Parent does:* Cut out the 12 cards. Read round 1 together. Write a ranking, then work out each route, starting with 100 joules.  
   *Parent says:* Which route do you think is best? Which has the longest chain? Now work it out.  
   *Child mode:* Cut out the cards. Try round 1 together.
 - **g1s2 (15 min)**  
@@ -340,10 +340,11 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
 - **question:** A marble rolls down a card channel into a row of still marbles, and the last marble climbs the other side. What share of the energy gets through a row of 1, 3 and 5 marbles? What happens when one is swapped for dough?
 - **predict:** Guess how high the last marble will climb for a row of 1, 3 and 5 marbles, and for the dough. Say why you think so.
 - **fair test:** The channel, the marbles, the release mark and the floor stay the same. Only the number of marbles in the row, and then whether one is dough, changes. The marble is let go and never pushed. Each setup is tried three times, because one try can be a fluke, and the middle value is used.
+- **safety:** Marbles and dough balls can choke children under 5, so keep them away from small children. Pick up any marble that rolls off the table, because marbles on the floor are slippery underfoot. A grown-up cuts the card.
 - **record:** Fill in the table. For each setup write the middle value and the share, as a per cent. Then write one sentence each for what you think, what you saw and why.
 - **results table:** Setup | Highest mark, try 1 | Highest mark, try 2 | Highest mark, try 3 | Middle value | Share (middle value ÷ 20)
 - **s1 (10 min) · grown-up needed**  
-  *Parent does:* A grown-up cuts a strip of corrugated card about 1 metre long and 8 centimetres wide. Fold it lengthwise into a V, pressing the crease with a ruler. Rest each end on a pile of books about 10 centimetres high. The middle should sag to the table in a smooth curve. Mark each centimetre along both slopes from the bottom.  
+  *Parent does:* A grown-up cuts a strip of thin, bendy card about 1 metre long and 8 centimetres wide. Fold it lengthwise into a V, pressing the crease with a ruler. Rest each end on a pile of books about 10 centimetres high. The middle should sag to the table in a smooth curve. If the card stays straight, push the middle down. Tape it to the table with a loop of masking tape, so that both slopes are smooth and alike. Mark each centimetre along both slopes from the bottom.  
   *Parent says:* Why do we mark from the bottom? What do the marks stand for?  
   *Child mode:* Make the V-shaped channel. Rest it on books. Mark every centimetre.
   - Note: The marks are distance along the slope and stand in for height, since the two slopes are alike. If the card kinks at the middle, tape a second strip inside, or use a smoother card. Backup with nothing to build: on a carrom board, flick the striker gently and squarely at a row of 1, 3 and 5 coins that touch. Measure how far the last coin slides. A second backup is five identical coins in the groove between two rulers taped to a table.
@@ -351,7 +352,7 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
   *Parent does:* Release one marble from the 20 centimetre mark, with no push. Watch how far up the far slope it goes. Practise until it rolls straight, with no wobble. Check that all the marbles are the same size.  
   *Parent says:* Does it reach the 20 centimetre mark on the other side? If not, where does it stop?  
   *Child mode:* Let one marble go from the 20 mark. Watch where it stops.
-  - Note: A wobble means the channel is too wide or kinked. A lone marble usually climbs to somewhere between half and three quarters of the release mark.
+  - Note: A wobble means the channel is too wide or kinked. A lone marble usually climbs to somewhere between half and nine tenths of the release mark.
 - **s3 (3 min)**  
   *Parent does:* Ask for the guess. How high will the last marble go for a row of 1, 3 and 5 marbles, and with the dough? Write it down with the reason.  
   *Parent says:* Will a longer row of marbles pass on more energy, less, or the same? Why do you think so?  
@@ -361,7 +362,7 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
   *Parent does:* With nothing at the bottom, release one marble from the 20 centimetre mark three times. Write the highest mark it reaches each time. Then put one marble at the bottom, touching nothing else, and release a marble into it. Write the highest mark the far marble reaches, three times.  
   *Parent says:* The lone marble and the marble from a row of one: which climbs higher?  
   *Child mode:* Do a lone marble three times. Then a row of one, three times.
-  - Note: The marbles in a row must touch at the bottom. In a smooth sag, gravity pushes them together. The last marble usually climbs less than the lone one did.
+  - Note: The marbles in a row must touch at the bottom. In a smooth sag, gravity pushes them together. The last marble usually climbs less than the lone one did. The biggest drop is usually from the lone marble to a row of one. A rolling marble keeps some of its energy as spin when it hits.
 - **s5 (10 min)**  
   *Parent does:* Make a row of three marbles touching at the bottom. Release a marble from the 20 centimetre mark three times and write the highest mark the last marble reaches. Do the same with a row of five.  
   *Parent says:* What happens to the climb as the row gets longer?  
@@ -384,6 +385,7 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
 - **question:** A ball dropped from 100 centimetres bounces back to some height. What share of its energy comes back, and is the second bounce what the first share predicts?
 - **predict:** Guess how high the ball will bounce on a tile floor and on a folded towel. Say why you think so.
 - **fair test:** The ball, the drop height and the person who watches stay the same. Only the floor changes. The ball is let go and never thrown. Each floor is tried five times, because one try can be a fluke, and the middle value is used.
+- **safety:** Drop the ball away from windows and glass. Do not step backwards while watching the bounce. Wipe the floor if it is wet.
 - **record:** Fill in the table. Work out each share as a per cent. Then write what you think, what you saw and why.
 - **results table:** Floor | Height of the first bounce (centimetres) | Height of the second bounce (centimetres) | Share of the first bounce (height ÷ 100) | Share of the second bounce
 - **e2s1 (5 min)**  
@@ -402,7 +404,7 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
   - Ask: Why is the second bounce lower than the first? (good: A share of the energy goes elsewhere at every bounce.; The ball loses some at each hit.)
   - Note: Usually the ball bounces to about half to three quarters of the drop height on tile and much lower on the towel. The second bounce is lower again. Your numbers will differ with your ball.
 - **e2s4 (5 min)**  
-  *Parent does:* Work out the share of the first bounce as the height divided by 100. Then work out the second bounce share. Check: is the second bounce height about the first share multiplied by the first bounce height?  
+  *Parent does:* Work out the share of the first bounce as the height divided by the 100 centimetres of the drop. Then work out the second bounce share. Check: is the second bounce height about the first share multiplied by the first bounce height?  
   *Parent says:* If the first share is 0.6, how high do you expect the second bounce to be?  
   *Child mode:* Work out the shares. Does the second bounce fit?
   - Ask: Where did the energy go that did not come back? (good: Into squashing the ball and heating it a little.; Into sound and heat in the floor.)
@@ -498,8 +500,8 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
    **Answer:** a battery lighting a torch → chemical to light and heat; a ceiling fan → electrical to movement and heat; a leaf in sunlight → light to chemical; a bicycle braking → movement to heat. *Why:* Each is one link in an energy chain, with a form going in and forms coming out.
 6. (order) Put these links of a solar fan's energy chain in order, from the start.  
    **Answer:** ['Sunlight', 'A solar panel', 'A wire', 'A motor', 'Moving air']. *Why:* An energy chain follows the energy from where it starts to where it does the job.
-7. (write) In the Marble Relay the last marble climbs less than the first one fell. Name two places where the missing energy went.  
-   **Answer:** A good answer names two places. These are sound at the collisions, heat in the glass, heat from friction on the card, and spin left in the marbles.. *Why:* Nothing is destroyed. The missing share has gone to places that we cannot easily use again.
+7. (write) In the Marble Relay we run each setup three times and use the middle value. Why?  
+   **Answer:** A good answer says that one try can be a fluke, for example if a marble wobbles. The middle value is not pulled far by one odd try.. *Why:* Repeating a test and using the middle value makes the result more trustworthy.
 8. (count) A fan takes in 50 joules each second and gives out 30 of moving air. What is its efficiency, in per cent?  
    **Answer:** 60. *Why:* Efficiency is useful out ÷ total in = 30 ÷ 50 = 0.6, which is 60 per cent.
 9. (draw) Draw an energy chain for a ceiling fan, from the power station to the moving air. Label each link.  
@@ -519,9 +521,9 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
 15. (write) A dosa that has been eaten is not gone. Say where its energy is.  
    **Answer:** A good answer says that the food energy is in the eater's movement, growth and body heat, and finally spread as heat to the air around.. *Why:* Energy is passed on and changed, never used up.
 ### Chains, shares and Sankey diagrams (stretch) (stretch, 15 questions)
-1. (count) A chain has links of 90, 80 and 50 per cent. What per cent of the energy gets through all three?  
-   **Answer:** 36. *Why:* 90 per cent of 100 is 90. 80 per cent of 90 is 72. 50 per cent of 72 is 36.
-2. (mcq) A motor takes in 500 joules and gives out 400 joules of movement. What is wasted, and what is the efficiency?  
+1. (count) A chain has links of 80, 50 and 25 per cent. What per cent of the energy gets through all three?  
+   **Answer:** 10. *Why:* 80 per cent of 100 is 80. 50 per cent of 80 is 40. 25 per cent of 40 is 10.
+2. (mcq) A motor is given 500 joules and gives out 400 joules of movement. What is wasted, and what is the efficiency?  
    Options: 400 joules wasted, 20 per cent / 100 joules wasted, 80 per cent / 100 joules wasted, 20 per cent / 0 joules wasted, 80 per cent  
    **Answer:** 100 joules wasted, 80 per cent. *Why:* 500 − 400 = 100 joules go elsewhere. 400 ÷ 500 = 0.8, which is 80 per cent.
 3. (truefalse) Wasted energy is destroyed energy.  
@@ -550,8 +552,8 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
    **Answer:** 200. *Why:* 40 watts is 40 joules each second. 40 × 5 = 200 joules.
 14. (write) Explain in two sentences why 'energy is conserved' depends on 'the laws of nature are the same at every moment'.  
    **Answer:** A good answer says this. If the laws changed from one moment to the next, you could do something at a cheap moment and undo it at a rich one. You would gain energy. Noether proved that same laws in time mean conserved energy.. *Why:* This link was proved by Emmy Noether in 1918.
-15. (write) A family swaps five bulbs for LEDs, then lights the stairs and balcony too. Has energy been saved? Has anything good happened?  
-   **Answer:** A good answer says that some saving is taken back by the extra use, so the total may be little changed. The extra light may be useful, for example safer stairs, so something good has also happened.. *Why:* Saving and benefit are not the same thing.
+15. (write) A school buys fans that use half the electricity and runs them in two more rooms. Has energy been saved?  
+   **Answer:** A good answer says that some of the saving is taken back by the extra use, so the total may be little changed. The extra classrooms may be cooler and better for learning, so something good has also happened.. *Why:* Saving and benefit are not the same thing.
 ### Hard cases and open questions (challenge) (challenge, 15 questions)
 1. (mcq) An electric room heater is called 100 per cent efficient. Why is that fair?  
    Options: It makes extra energy / It wastes nothing in the power station / It never gets warm / Heat is what it is for  
@@ -569,13 +571,13 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
 7. (mcq) A train's brakes turn its movement back into electricity. What is gained?  
    Options: More energy than the train had / Energy is caught before it spreads as heat / The brakes last for ever / The train needs no track  
    **Answer:** Energy is caught before it spreads as heat. *Why:* This is regenerative braking. The energy goes back to the line and is used again, not made new.
-8. (draw) Draw a Sankey diagram for a fan: 100 joules in, 60 moving air, 30 heat, 10 sound.  
-   **Answer:** A band of width 100 units on the left splitting into three arrows of widths 60, 30 and 10, labelled air, heat and sound.. *Why:* The widths show where the energy goes.
+8. (draw) Draw a Sankey diagram for a petrol engine: 100 joules of fuel in, 25 to movement and 75 as heat.  
+   **Answer:** A band of width 100 units on the left splitting into two arrows of widths 25 and 75, labelled movement and heat.. *Why:* The widths show where the energy goes.
 9. (truefalse) A firefly's light organ stays cool because little of the reaction's energy leaves as heat.  
    **Answer:** True. *Why:* True. A firefly's light comes from a chemical reaction that gives out much of its energy as light. A filament bulb gets very hot.
 10. (mcq) Machine A is 80 per cent efficient and B is 40. Both do the same job. How does B's energy use compare?  
    Options: B takes in half as much / Both take in the same / B takes in twice as much energy / B takes in four times as much  
-   **Answer:** B takes in twice as much energy. *Why:* The same useful energy is needed. B delivers 40 per cent and so must take in 100 ÷ 40 as much, which is twice A's 100 ÷ 80.
+   **Answer:** B takes in twice as much energy. *Why:* The same useful energy is needed. B delivers 40 per cent and so must be given 100 ÷ 40 as much, which is twice A's 100 ÷ 80.
 11. (write) 'Used up' is a common phrase. Say what it means in energy terms.  
    **Answer:** A good answer says that the energy is not gone. It has moved to a place or form where it can no longer do the job we wanted, usually as spread-out heat.. *Why:* Used up means no longer useful to us.
 12. (fill) In a Sankey diagram, the width of each arrow is in ____ to the amount flowing.  
@@ -597,13 +599,13 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
 1. (mcq) A toy runs until its battery goes flat. A child says the energy is used up. What is the best reply?  
    Options: It has gone out of the world / It has moved on, mostly as heat in and around the toy / It is hiding inside the wheels / It turned into more battery  
    **Answer:** It has moved on, mostly as heat in and around the toy. *Why:* Energy is never used up. It passes on or changes form, and the total stays the same. 'Used up' means that it has gone to a place where it no longer helps us.
-2. (mcq) Link 1 takes in 100 joules, passes on 80. Link 2 passes on 50 of those. How many joules does link 2 waste?  
+2. (mcq) Link 1 is given 100 joules and passes on 80. Link 2 passes on 50 of those. How many joules does link 2 waste?  
    Options: 20 joules / 50 joules / 80 joules / 30 joules  
    **Answer:** 30 joules. *Why:* Link 2 takes in 80 and passes on 50, so 80 − 50 = 30 joules go elsewhere. The 20 joules are the waste of link 1.
 3. (mcq) In the Marble Relay, the last of five marbles climbs less than a lone marble. Where does the missing energy go?  
    Options: Into sound, heat and the spin left in the first marbles / It vanishes / It goes back into the card / It makes the marbles heavier  
    **Answer:** Into sound, heat and the spin left in the first marbles. *Why:* Each collision clicks, which is sound, and warms the glass a tiny bit. Rolling marbles also keep some energy in their spin. Nothing is destroyed.
-4. (mcq) A machine takes in 200 joules and gives out 50 joules of useful energy. What is its efficiency?  
+4. (mcq) A machine is given 200 joules and gives out 50 joules of useful energy. What is its efficiency?  
    Options: 75 per cent / 150 per cent / 25 per cent / 4 per cent  
    **Answer:** 25 per cent. *Why:* Efficiency is the useful energy out divided by the total energy in. 50 ÷ 200 = 0.25, which is 25 per cent.
 5. (mcq) Two links each pass on 80 out of every 100 joules. What share gets through both?  
@@ -666,15 +668,15 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
 - If every link in a chain loses a little, what would make a chain shorter?
 
 ## Jokes
-- Why did the marble feel so tired at the end of the row? *It gave a bit of itself at every click and did not get a day off.*
-- What did the dough ball say to the marble? *'Stop right there. I will take that.'*
-- Why did the filament bulb go to work in a hatchery? *It was tired of being told it was wasting heat.*
-- What is the most honest thing in physics? *Energy. It never leaves, and it never tells where it went.*
-- Why was the phone warm after the video call? *It had been taking everything to heart.*
-- What did the chain say to the weakest link? *'You are lowering our average.'*
-- Why did the cyclist beat the jet plane in the efficiency race? *She had a very good pair of legs and no luggage fees.*
-- Why does a Sankey diagram never get lost? *It always follows its arrows.*
-- What did the firefly say to the filament bulb? *'You are working far too hard to be this bright.'*
+- Why is an energy chain like a relay race? *Each runner passes on the baton, and a little is dropped at every handover.*
+- What is the difference between a watt and a kilowatt-hour? *One tells how fast you are spending energy. The other tells how much you spent.*
+- How is a Sankey diagram different from a road map? *On a Sankey diagram, the wider the road, the more is travelling down it.*
+- Why was a filament bulb put in the box of chicks? *For chicks, a bulb that gives heat first and light second is just right.*
+- What is the most honest rule in physics? *The conservation of energy. The books always balance.*
+- Why is a phone warm after a long video call? *Some of the battery's energy ended up as heat, and the phone has nowhere else to put it.*
+- Why did the cyclist beat the jet plane in the efficiency race? *She had very good legs and no luggage fees.*
+- What is the best way to improve a long chain? *Strengthen the weakest link. The strong ones are fine already.*
+- How many joules does it take to lift a tomato one metre? *About one. It is the cheapest weight-lifting in physics.*
 
 ## Connected maths
 - A marble is let go from the 20 centimetre mark. The last marble in a row climbs to 14 centimetres. What share of the energy got through, as a per cent? If each of three collisions passes on 9 parts in 10, what share gets through all three? **70 per cent. About 73 per cent, since 0.9 × 0.9 × 0.9 is 0.729.**. 14 ÷ 20 = 0.7, which is 70 per cent. Three collisions of 90 per cent: 100 × 0.9 = 90, 90 × 0.9 = 81 and 81 × 0.9 = 72.9. (queues `math.fractions.decimals-and-percentages.L5`)
@@ -691,15 +693,15 @@ Where Did It Come From? (sci.energy.L5): Topic-level song
 - [A rubber or tennis ball](https://www.amazon.in/s?k=rubber+ball+tennis+small) (material): For the Bounce Share. About ₹20 to ₹60. Used in e2. Any ball that bounces. A cricket ball or a football works too, though the numbers differ.
 - [Paper masking tape](https://www.amazon.in/s?k=paper+masking+tape+1+inch) (material): Fixes the wall strip and the paper strips and marks the channel. About ₹30 to ₹60 a roll. Used in e1, e2, a2, ch1. Ordinary sticky tape or a bit of flour paste also works.
 - [A 30 centimetre ruler with a groove](https://www.amazon.in/s?k=ruler+30cm+plastic) (tool): Makes a straight track for the design challenge. About ₹10 to ₹30. Used in e1, ch1. A strip of folded card or a plastic gutter works too.
-- [Corrugated card, from a carton](https://www.amazon.in/s?k=corrugated+cardboard+sheet) (material): The channel of the Marble Relay. Free from any shop that has cartons. Used in e1, ch1, a2. Any stiff cardboard from a box or a notebook back works.
+- [Thin bendy card, such as a cereal box](https://www.amazon.in/s?k=corrugated+cardboard+sheet) (material): The channel of the Marble Relay. A cereal box or a file cover is free. Used in e1, ch1, a2. A notebook back works too. If the card is stiff, tape the middle down to make the sag.
 - [Printing the round cards and the score sheet](https://www.amazon.in/s?k=a4+paper+pack) (printing): The game needs 12 cards and a score sheet. A few pages at a print shop cost about ₹5 to ₹10 a page. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the cards by hand onto 12 pieces of paper.
 
 ## Warm-up
 - True or false: energy can be used up. → False. It passes on or changes form, and the total stays the same.
 - What is efficiency? → The useful energy out divided by the total energy in.
-- A machine takes in 100 joules and gives out 40 joules of useful energy. What is its efficiency? → 40 per cent.
+- What do we call the energy that ends as heat nobody wanted? → Wasted energy.
 - Where does most wasted energy end up? → As heat in the surroundings.
-- True or false: the same heat can be useful in one place and waste in another. → True. Useful and wasted depend on what we want.
+- True or false: a heater that is 100 per cent efficient makes energy from nothing. → False. It turns all the electricity into heat, which is its job. No energy is made.
 - What does a Sankey diagram show? → Where the energy goes, with arrows as wide as the amounts.
 - What is the unit for counting energy? → The joule.
 

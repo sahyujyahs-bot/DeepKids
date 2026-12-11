@@ -1,0 +1,77 @@
+{
+ "unit": "sci.energy.transfers.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "A school buys fans that use half the electricity, then runs them in two more rooms. Is energy saved? Has anything good happened?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "A grown-up cuts a strip of thin, bendy card about 1 metre long and 8 centimetres wide. Fold it lengthwise into a V, pressing the crease with a ruler. Rest each end on a pile of books about 10 centimetres high. The middle should sag to the table in a smooth curve. If the card stays straight, push the middle down. Tape it to the table with a loop of masking tape, so that both slopes are smooth and alike. Mark each centimetre along both slopes from the bottom."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "The marbles in a row must touch at the bottom. In a smooth sag, gravity pushes them together. The last marble usually climbs less than the lone one did. The biggest drop is usually from the lone marble to a row of one. A rolling marble keeps some of its energy as spin when it hits."
+  },
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A marble rolls down a slope and hits a row of still marbles, and one marble leaves the far end. Did that marble get all the energy, most of it, or only some? In this lesson you measure the share of energy that gets through a chain, link by link, and find where the rest went. You learn to give that share a number called efficiency, and to draw it. You follow it through a power line, a cooking stove, a bicycle and a forest. Then you ask why the total of energy never changes, and who decides which part of it is called waste."
+  },
+  {
+   "op": "set",
+   "path": "outcomes.5",
+   "value": "I can explain why wasted energy is nearly always heat. I can say why the same heat can be waste in one place and useful in another."
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.examples.0",
+   "value": "In the Marble Relay, suppose each collision passes on 9 parts in 10. Then three collisions pass on about 7 parts in 10, because 0.9 times 0.9 times 0.9 is about 0.73."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.0",
+   "value": "For the LED chain, a band 100 millimetres wide enters. Bands of 65, 6 and 19 millimetres peel away as heat. A band 10 millimetres wide arrives as light."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "Measurements of oxygen use show that a mammal or a bird at rest uses roughly five to ten times the energy of a lizard or a snake of the same weight. The mammal or bird holds a steady body temperature. So a python can go for weeks between meals, and a shrew of the same weight as a small lizard must eat every few hours."
+  },
+  {
+   "op": "set",
+   "path": "agreed.3.evidence",
+   "value": "Government laboratories in several countries have tested cars on rolling roads. They find that about two thirds or more of the fuel's energy leaves as heat from the engine and the exhaust. A further share is lost in the gears and in idling. Only about one fifth or less moves the car."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.perspectives.1.explanation",
+   "value": "Energy is conserved locally, everywhere and always. For the universe as a whole there is no agreed way to add up a total. So asking whether the total is conserved may be asking a question that has no definite answer."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the early 1700s most followers of Isaac Newton measured the 'force' of a moving body as its mass times its speed. It fitted what they saw in colliding balls. It also meant that when two lumps of soft clay met and stopped, motion had simply vanished. In 1722 the Dutch teacher Willem 's Gravesande dropped brass balls into soft clay. A ball moving twice as fast sank four times as deep, not twice. In France, Émilie du Châtelet saw what this meant. In her book of 1740 she argued, following Gottfried Leibniz, that the quantity to count is mass times speed times speed. It is never destroyed, she said, only handed on or hidden. Many leading men disagreed with her in print. A century later a German ship's doctor, Julius Robert Mayer, noticed in Java that sailors' blood from the veins was brighter red than in Europe. He reasoned that bodies in the tropics burn less food to keep their heat, so heat and work must be the same kind of thing. His paper of 1842 was ignored for years. James Joule's measurements in England and Hermann von Helmholtz's paper of 1847 then made the conservation of energy a law."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "The effect exists in the cause. He gives five reasons. Three are these: what does not exist cannot be produced, a thing is made only from its own proper material, and not everything can come from everything."
+  },
+  {
+   "op": "set",
+   "path": "roots.thread",
+   "value": "You began by asking how much energy gets through a row of marbles. You found that the rest is never lost, and that calling it 'wasted' says something about your aim. Follow any chain far enough and every joule is still there. It passes from the Sun to a leaf, to a body, to the air, to the dark sky. The separate things in the chain are stages of one unbroken amount. Consciousness is the ground from which the energy, its forms and the one who sorts them into useful and wasted all arise. Many scientists do not take that step, and their view is given below."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.text",
+   "value": "A machine that gives out more energy than it takes in has never been built. Patent offices no longer examine such claims without a working model."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

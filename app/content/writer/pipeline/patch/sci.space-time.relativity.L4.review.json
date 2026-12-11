@@ -1,0 +1,180 @@
+{
+ "unit": "sci.space-time.relativity.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The twin journey has been made in a small way. The International Space Station circles the Earth at about 28,000 kilometres per hour, about 400 kilometres up. At that speed its clocks tick slightly slow. Sunita Williams has spent 608 days in space over three missions. She is about 15 thousandths of a second younger than she would have been on the ground. The American astronaut Scott Kelly has an identical twin, Mark, who is also an astronaut. Scott was born 6 minutes after Mark. After Scott's 340 days on the station, ending in 2016, the gap between them had grown by about 8 thousandths of a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "A person who lives on the tenth floor ages faster than a person on the ground floor, by about 7 millionths of a second in a whole lifetime."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.1",
+   "value": "Some newer phones sold in India can use NavIC signals along with the worldwide systems."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.who",
+   "value": "Physicists who have studied the energy needed, such as Matt Visser"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "The first designs for a person-sized wormhole needed negative energy comparable to the mass of a planet. Later designs need less. Nobody knows whether nature can supply any of it in the right arrangement."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.1.who",
+   "value": "Other physicists"
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.examples.0",
+   "value": "Raychaudhuri worked almost alone and his paper waited a long time to be printed. His equation is now in every advanced textbook on gravity."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.who",
+   "value": "Some engineers and writers who question the popular story"
+  },
+  {
+   "op": "set",
+   "path": "roots.other_view.view",
+   "value": "Relativity is a theory about clocks, light and gravity. It describes how measurements made by different observers fit together, and it says nothing about awareness. On this view the lack of a shared present is a fact about signals, with no deeper message. Weinberg wrote that the more the universe seems comprehensible, the more it also seems pointless."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.15",
+   "value": {
+    "f": "A clock far out in empty space, compared with an identical clock on the Earth's surface.",
+    "b": "Runs fast. Far from any big mass, gravity is weaker, so the clock gains time."
+   }
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.1.do",
+   "value": "Shrink all three circles by the same amount, 1 centimetre at a time: 16, 16, 15, then 15, 15, 14, then 14, 14, 13, and on. Look at the gap each time. Stop when the circles meet at one point. Write the amount you shrank by and the point."
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.p",
+   "value": "A phone's clock adds 3 ticks to every travel time. What happens to the three circles?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.why",
+   "value": "A wrong clock moves every circle outward by the same amount. Shrinking all three by 3 closes the gap."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "A friend says travel to the future is only science fiction. What would you answer, using one real measurement?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": "Tiny jumps into the future have been measured. Astronauts on the space station come home younger by about a hundredth of a second for each year, and muons in a ring at CERN lived 29 times longer. A big jump, or any travel to the past, has not been shown."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.why",
+   "value": "A strong answer gives one real measurement and says that it is tiny."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "In the Find the Phone test a signal covers 1 centimetre in each tick. Every time is 2 ticks too long. By how much is each circle's radius too big?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.opts",
+   "value": [
+    "1 centimetre",
+    "4 centimetres",
+    "2 centimetres"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.why",
+   "value": "Each tick adds 1 centimetre to the radius, so 2 extra ticks add 2 centimetres to every circle."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.views.1.who",
+   "value": "Physicists who doubt it"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.8.views.1.says",
+   "value": "Nature probably blocks time machines, as Stephen Hawking guessed, so time may be better spent on questions that can be tested."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.3.views.0.who",
+   "value": "Some engineers and writers"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.p",
+   "value": "You see the Moon as it was about ____ second ago."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.a",
+   "value": [
+    "1",
+    "one"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.why",
+   "value": "Moonlight takes about 1.3 seconds to reach you, so you see the Moon a little in the past."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12.outcome",
+   "value": 5
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "An astronaut came home from the station and said, 'I am younger than my friends!' How much younger?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "About a hundredth of a second for each year up there. Not enough for a cheaper cinema ticket."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "Why does a phone need a clock to find a place?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "Because a map without a clock is only a drawing."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "How is a wormhole like a good shortcut?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "You still have to find the entrance."
+  }
+ ]
+}

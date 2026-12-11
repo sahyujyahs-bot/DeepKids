@@ -1,0 +1,30 @@
+{
+ "unit": "sci.space-time.relativity.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "When the first test satellite for satellite navigation was being built, some engineers doubted that Einstein's effects would matter. So a switch was added. The satellite, called NTS-2, was launched in June 1977 with its clock uncorrected. For some weeks the team compared it with clocks on the ground. The satellite clock ran fast by about 442 parts in a million million. Relativity had predicted about 446. The switch was turned on. The system also needs to know the Earth's exact shape, which is slightly squashed and lumpy. The mathematician Gladys West, working for the United States Navy, built the computer models of that shape."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "When the first test satellite for satellite navigation was being built, some engineers doubted that Einstein's effects would matter. So a switch was added. The satellite, called NTS-2, was launched in June 1977 with its clock uncorrected. For some weeks the team compared it with clocks on the ground. The satellite clock ran fast by about 442 parts in a million million. Relativity had predicted about 445. The switch was turned on. The system also needs to know the Earth's exact shape, which is slightly squashed and lumpy. The mathematician Gladys West, working for the United States Navy, built the computer models of that shape."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.one_view",
+   "value": "The test and its result were recorded by the engineers who ran it and later described by the physicist Neil Ashby."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For decades after 1905, many engineers thought of relativity as a theory about things moving near the speed of light, with no use in everyday machines. It was a fair view. At the speed of a train or a plane, the effect on a clock is a few billionths of a second, and no ordinary clock could show it. Atomic clocks changed that. In 1971 Joseph Hafele and Richard Keating flew four of them round the world on passenger planes and found the predicted differences. In 1976 Robert Vessot sent a clock 10,000 kilometres up on a rocket, and it ran fast as Einstein's theory of gravity said it would. Still, when the first navigation test satellite was built, some of its engineers were unconvinced. The satellite was launched in June 1977 with its relativity correction switched off. After some weeks its clock had run fast by almost exactly the predicted amount, and the correction was switched on. Every navigation satellite since has carried it. A theory once thought to be remote from daily life now sits behind every map on every phone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "India runs its own navigation system, called NavIC. Its satellites sit much higher than the worldwide ones, about 36,000 kilometres up, and stay over the Indian region. Each carries atomic clocks that use the element rubidium, and each needs its own relativity correction. The clocks matter more than anything else on board. In 2016 and 2017 all three clocks on the first satellite stopped working, and that satellite could no longer be used for finding positions. A newer satellite, launched in 2023, carries a rubidium clock designed and built in India, at the Space Applications Centre in Ahmedabad. Clocks on several other NavIC satellites have failed since, which is why the system needs new satellites."
+  }
+ ]
+}

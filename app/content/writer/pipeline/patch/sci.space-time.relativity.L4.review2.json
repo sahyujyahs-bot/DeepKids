@@ -1,0 +1,15 @@
+{
+ "unit": "sci.space-time.relativity.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.1.items.13.p",
+   "value": "A signal covers 1 centimetre per tick. Every time is 2 ticks too long. By how much is each circle's radius too big?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A traveller who makes three small trips with many turns can age more than one who makes a single long fast trip with one turn. The number of turns does not settle the answer."
+  }
+ ]
+}
