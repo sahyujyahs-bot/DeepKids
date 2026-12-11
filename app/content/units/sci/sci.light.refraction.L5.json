@@ -825,6 +825,24 @@
    "art": "A pencil falling toward the ground with a downward arrow."
   },
   {
+   "term": "Quantum",
+   "meaning": "A very small, fixed amount. Quantum physics is the physics of the very small, and it predicts what light and atoms will do in terms of chances.",
+   "example": "Light comes in tiny quanta called photons, which is part of quantum physics.",
+   "art": "A beam of light drawn as a line of separate tiny packets."
+  },
+  {
+   "term": "Fossil",
+   "meaning": "The remains or marks of a living being that died long ago, kept in rock.",
+   "example": "Trilobites left fossils with eye lenses made of calcite.",
+   "art": "A rock with the stone outline of a trilobite."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A natural solid material found in rocks, such as calcite or salt.",
+   "example": "Calcite is a mineral. Trilobites had eye lenses made of calcite.",
+   "art": "A lump of clear calcite crystal."
+  },
+  {
    "term": "Foldscope",
    "meaning": "A microscope folded from paper, with a tiny glass ball as its lens.",
    "example": "A Foldscope costs far less than a school microscope and magnifies about 140 times.",
@@ -991,7 +1009,7 @@
    "days": 1,
    "question": "A round bottle of water is a lens. A far torch shines through it. How far behind the bottle does the thinnest line of light form, and does a wider bottle bring it nearer or farther? Can you find a rule that predicts the distance for a bottle you have not tested?",
    "predict": "Before you test, guess. Will a wide bottle or a narrow bottle bring the light to a line nearer to itself? Say why you think so. Then guess if the distance is the same for every bottle.",
-   "fair_test": "The torch, its distance, its height, the card and the dim room stay the same. Only the bottle changes. Each bottle is full to the top with water, and each is measured three times by sliding the card back and forth until the line is thinnest. The middle value is used, because one try can be spoiled by a fuzzy line.",
+   "fair_test": "The torch, its distance, its height, the card and the dim room stay the same. Only the bottle changes. Each bottle is full to the top with water. Each is measured three times by sliding the card back and forth until the line is thinnest. The middle value is used, because one try can be spoiled by a fuzzy line.",
    "results_table": [
     "Bottle width (cm)",
     "Distance to the thinnest line, 3 tries (cm)",
@@ -1045,7 +1063,7 @@
      "qty": 1
     }
    ],
-   "safety": "Never look at the Sun through a bottle, a drop or any lens. Never leave a lens or a round bottle of water in direct sunlight, because it can gather the light into a hot spot. Do this test in a dim room away from direct sun. Use plastic, never glass. Pour the water out when you finish.",
+   "safety": "Never look at the Sun through a bottle, a drop or any lens. Do not leave a lens, a water drop or a round bottle of water in direct sun, because it can start a fire. Do this test in a dim room away from direct sun. Use plastic, never glass. Pour the water out when you finish.",
    "record": "Fill in the table for each bottle. Work out distance divided by width. Use the pattern to predict the distance for the fourth container, then test it. Then write one sentence each for what you think, what you saw and why.",
    "context": "In this test you use round bottles of water as lenses. You measure where each one makes its thinnest line of light and look for a rule between the width of the bottle and the distance. Then you use a water drop to magnify newspaper dots.",
    "setup": [
@@ -1088,7 +1106,7 @@
     {
      "id": "s3",
      "mins": 12,
-     "do": "Hold the white card right behind the first bottle, standing upright. Slide it slowly backward, away from the bottle, until you see a bright upright line on it that is as thin as it gets. Measure from the back of the bottle to the card with the ruler. Write the distance. Do this three times and use the middle value. Do the same for the other two bottles.",
+     "do": "Hold the white card upright right behind the first bottle. Slide it slowly back, away from the bottle. Stop when the bright upright line on the card is as thin as it gets. Measure from the back of the bottle to the card with the ruler. Write the distance. Do this three times and use the middle value. Do the same for the other two bottles.",
      "say": "Slide the card back slowly. When is the line thinnest? How far is that from the bottle?",
      "kid": "Slide the card back until the line is thinnest. Measure the distance three times for each bottle.",
      "adult": false,
@@ -1101,7 +1119,7 @@
        ]
       }
      ],
-     "parent": "If the line is too fuzzy to judge, stick two strips of dark tape on the bottle, leaving a clear gap about 2 centimetres wide facing the torch. Only the middle of the bottle is then used, and the line is thinner. Expect the line to form at about a third to half of the bottle's width behind it, nearer for the narrow bottle."
+     "parent": "If the line is too fuzzy to judge, stick two strips of dark tape on the bottle. Leave a clear gap about 2 centimetres wide facing the torch, so that only the middle is used and the line is thinner. Expect the line at about a third to half of the bottle's width behind it, nearer for the narrow bottle."
     },
     {
      "id": "s4",
@@ -1168,7 +1186,7 @@
    "title": "How strong is your magnifier? Find its focal length and power",
    "mins": 25,
    "days": 1,
-   "context": "You use a magnifying glass to throw a picture of a far lamp onto a card, measure the focal length, and work out the lens's power in dioptres and how many times it magnifies.",
+   "context": "You use a magnifying glass to throw a picture of a far lamp onto a card. You measure the focal length and work out the power in dioptres and how many times it magnifies.",
    "materials": [
     {
      "item": "a magnifying glass, or two with different strengths",
@@ -1204,7 +1222,7 @@
    "setup": [
     {
      "art": "A magnifying glass held between a far lamp and a white card, with an upside-down picture of the lamp on the card.",
-     "caption": "1. Hold the magnifier between a far lamp and the card. Move the card until the lamp's picture is sharp."
+     "caption": "1. Hold the magnifier between a far lamp and the card. Move the card until the lamp's picture is clear."
     },
     {
      "art": "A ruler measuring the distance from the magnifier to the card in centimetres.",
@@ -1215,16 +1233,16 @@
     {
      "id": "a1s1",
      "mins": 8,
-     "do": "Switch on a lamp or tube light on the far side of the room, at least 3 metres away. Stay away from windows with direct sun. Hold the magnifier near the card and face the lamp. Slowly move the magnifier away from the card until a sharp, small, upside-down picture of the lamp appears on the card. Measure from the magnifier to the card with the ruler.",
+     "do": "Switch on a lamp or tube light on the far side of the room, at least 3 metres away. Stay away from windows with direct sun. Hold the magnifier near the card and face the lamp. Slowly move the magnifier away from the card until a clear, small, upside-down picture of the lamp appears on the card. Measure from the magnifier to the card with the ruler.",
      "say": "The magnifier will gather the lamp's light into a small picture on the card. Why do you think the picture is upside down?",
-     "kid": "Face a far lamp. Hold the magnifier near the card. Move it until you see a sharp picture of the lamp.",
+     "kid": "Face a far lamp. Hold the magnifier near the card. Move it until you see a clear picture of the lamp.",
      "adult": false,
-     "parent": "Never point the lens at the Sun, and never leave it where the Sun can shine through it. Use a lamp or a tube light only. The distance from lens to card is the focal length, for light from something far away."
+     "parent": "Use a lamp or a tube light only. Do not aim the lens at the Sun or leave it in direct sun. The distance from lens to card is the focal length, for light from something far away."
     },
     {
      "id": "a1s2",
      "mins": 7,
-     "do": "Work out the power. Change the focal length from centimetres to metres by dividing by 100. Divide 1 by that number. For example, a focal length of 20 centimetres is 0.2 metres, and 1 ÷ 0.2 = 5, so the power is 5 dioptres. Then find the magnification by dividing 25 by the focal length in centimetres.",
+     "do": "Work out the power. Change the focal length from centimetres to metres by dividing by 100. Divide 1 by that number. For example, 20 centimetres is 0.2 metres. Then 1 ÷ 0.2 = 5, so the power is 5 dioptres. Then find the magnification by dividing 25 by the focal length in centimetres.",
      "say": "A short focal length means a strong lens. Work out the power and the magnification. Which is bigger, the number for the strong lens or the weak lens?",
      "kid": "Divide 1 by the focal length in metres. Divide 25 by the focal length in centimetres.",
      "adult": false,
@@ -1263,7 +1281,7 @@
      "qty": 1
     },
     {
-     "item": "a pin or a sharp pencil point for the grown-up to make a small hole",
+     "item": "a pin or a fine pencil point for the grown-up to make a small hole",
      "qty": 1,
      "buy": "b-pins"
     },
@@ -1303,9 +1321,9 @@
     {
      "id": "a2s2",
      "mins": 6,
-     "do": "Now hold the card with the pinhole right in front of the same eye. Look through the pinhole at the print on the page held close. Move the page a little nearer and farther until the words are as sharp as you can get them. Write what you see.",
+     "do": "Now hold the card with the pinhole right in front of the same eye. Look through the pinhole at the print on the page held close. Move the page a little nearer and farther until the words are as clear as you can get them. Write what you see.",
      "say": "The pinhole lets in only a thin pencil of light. What happens to the blur?",
-     "kid": "Look at the page through the pinhole. Move the page until the words are sharp.",
+     "kid": "Look at the page through the pinhole. Move the page until the words are clear.",
      "adult": false,
      "ask": [
       {
@@ -1368,7 +1386,7 @@
     {
      "id": "a3s1",
      "mins": 6,
-     "do": "Draw a long line for the water's edge. Put a dot A for the lifeguard 30 metres from the line, on the sand side. Put a dot B for the swimmer 10 metres from the line, on the water side, and 80 metres along the line from A. Draw the straight line from A to B, and mark where it crosses the water's edge.",
+     "do": "Draw a long line for the water's edge. Put a dot A for the lifeguard 30 metres from the line, on the sand side. Put a dot B for the swimmer on the water side, 10 metres from the line. B is 80 metres along the line from A. Draw the straight line from A to B, and mark where it crosses the water's edge.",
      "say": "The lifeguard runs at 6 metres each second and swims at 1.5 metres each second. Which path do you think is quickest, the straight line or another?",
      "kid": "Draw the beach, A and B and the straight line. Guess which path is quickest.",
      "adult": false,
@@ -1377,7 +1395,7 @@
     {
      "id": "a3s2",
      "mins": 14,
-     "do": "The lifeguard can enter the water at 0, 20, 40, 60, 70, 80 or 90 metres along the edge, measured from the point straight in front of A. For each point, work out the running distance and the swimming distance with a ruler on your drawing or with sums. Divide the running distance by 6 and the swimming distance by 1.5. Add the two times. Write the seven totals.",
+     "do": "The lifeguard can enter the water at 0, 20, 40, 60, 70, 80 or 90 metres along the edge. Measure from the point straight in front of A. For each point, work out the running distance and the swimming distance with a ruler on your drawing or with sums. Divide the running distance by 6 and the swimming distance by 1.5. Add the two times. Write the seven totals.",
      "say": "For each entry point, find how long the run takes and how long the swim takes. Then add them. Which total is smallest?",
      "kid": "Work out the run time and the swim time for each entry point. Add them.",
      "adult": false,
@@ -1395,7 +1413,7 @@
     {
      "id": "a3s3",
      "mins": 5,
-     "do": "Look at the totals. Say what the lifeguard does differently from the straight line, and say why light might do the same when it goes from air into water.",
+     "do": "Look at the totals. Say what the lifeguard does differently from the straight line. Say why light might do the same when it goes from air into water.",
      "say": "Light is faster in air than in water. What do you think its quickest path looks like?",
      "kid": "Say why the quickest path is not a straight line. Compare it with light.",
      "adult": false,
@@ -1482,17 +1500,17 @@
     {
      "id": "p1s1",
      "mins": 20,
-     "do": "Ask a grown-up to make a hole about 5 millimetres wide in the middle of the card strip. Tape the clear plastic square over the hole. Put a tiny drop of water in the middle of the plastic with the dropper. Hold the card close to one eye, with the drop facing the object, and look through the drop at a newspaper photograph held a centimetre from the drop. Adjust the distance until you see the ink dots.",
+     "do": "Ask a grown-up to make a hole about 5 millimetres wide in the middle of the card strip. Tape the clear plastic square over the hole. Put a tiny drop of water in the middle of the plastic with the dropper. Hold the card close to one eye, with the drop facing away from you. Look through the drop at a newspaper photograph held a centimetre from the drop. Adjust the distance until you see the ink dots.",
      "say": "A tiny drop of water is a very curved lens. What do you think it will do to the newspaper dots?",
      "kid": "Make the viewer. Put a tiny drop on it. Look at the newspaper photograph through the drop.",
      "adult": true,
-     "parent": "A grown-up makes the hole. Keep this away from windows with direct sun, and wipe the drop away when you finish, because a water drop in sunlight can burn. Never look at the Sun through it. A small round drop magnifies more than a large flat one.",
+     "parent": "A grown-up makes the hole. Work in the shade and wipe the drop off when you have finished, since a drop in direct sun can burn. Never look at the Sun through it. A small round drop magnifies more than a large flat one.",
      "wait": "Look at things tomorrow"
     },
     {
      "id": "p1s2",
      "mins": 20,
-     "do": "Look through the drop at rice flour, a few grains of salt, a hair and a small printed word. Hold the thing close to the drop and move the viewer until the picture is sharp. Draw what you see for each.",
+     "do": "Look through the drop at rice flour, a few grains of salt, a hair and a small printed word. Hold the thing close to the drop and move the viewer until the picture is clear. Draw what you see for each.",
      "say": "What do you notice about each thing that you could not see before?",
      "kid": "Look at each thing. Draw it.",
      "adult": false,
@@ -1510,7 +1528,7 @@
     {
      "id": "p1s3",
      "mins": 15,
-     "do": "Lay the ruler under the viewer. Look at the millimetre marks through the drop. Count how many millimetre marks you can see in a space that looks like 1 centimetre wide, or measure how wide one millimetre looks against the edge of a ruler held beside. Divide the apparent width by the real width to get the magnification.",
+     "do": "Lay the ruler under the viewer. Look at the millimetre marks through the drop. Measure how wide one millimetre looks, against a second ruler held beside the viewer. Divide the apparent width by the real width to get the magnification.",
      "say": "If one millimetre looks like 10 millimetres through the drop, how many times does it magnify?",
      "kid": "Look at a ruler through the drop. Work out how many times bigger it looks.",
      "adult": false,
@@ -1568,7 +1586,7 @@
     },
     {
      "art": "A child looking through the tube at a poster far away that looks upside down and larger.",
-     "caption": "3. Slide the lenses in and out until the poster is sharp. The picture will be upside down."
+     "caption": "3. Slide the lenses in and out until the poster is clear. The picture will be upside down."
     }
    ],
    "flow": [
@@ -1579,14 +1597,14 @@
      "say": "A telescope has a long front lens and a short eyepiece. Which of your two magnifiers should go at the front? Why?",
      "kid": "Measure the focal length of each magnifier. Write it on a label.",
      "adult": false,
-     "parent": "Never point a lens at the Sun, or leave it where sun can shine through it. A telescope's magnification is the front lens's focal length divided by the eyepiece's focal length."
+     "parent": "Do not aim either lens at the Sun and do not leave one on a sunny sill. Divide the front lens's focal length by the eyepiece's focal length to predict the magnification."
     },
     {
      "id": "ch1s2",
      "mins": 15,
-     "do": "Tape the front lens in one end of the tube. Hold the eyepiece lens near your eye at the other end. Point the tube at a sign across a hall or at something far in the shade. Slide the eyepiece in and out until the picture is sharp. The best spacing is about the two focal lengths added together. Tape the eyepiece in place.",
+     "do": "Tape the front lens in one end of the tube. Hold the eyepiece lens near your eye at the other end. Point the tube at a sign across a hall or at something far in the shade. Slide the eyepiece in and out until the picture is clear. The best spacing is about the two focal lengths added together. Tape the eyepiece in place.",
      "say": "The two lenses should be about the sum of their focal lengths apart. Does your tube have about the right length?",
-     "kid": "Slide the eyepiece until the sign is sharp. Tape it in place. Note that the picture is upside down.",
+     "kid": "Slide the eyepiece until the sign is clear. Tape it in place. Note that the picture is upside down.",
      "adult": false,
      "ask": [
       {
@@ -1601,7 +1619,7 @@
     {
      "id": "ch1s3",
      "mins": 10,
-     "do": "Measure the magnification. Look at a row of bricks, tiles or windows with your eye and then through the telescope, and count how many seem to fit in the same space. Or compare the height of a sign as seen through the telescope with its height seen by the eye. Write the number of times bigger.",
+     "do": "Measure the magnification. Look at a row of bricks, tiles or windows with your eye and then through the telescope. Count how many seem to fit in the same space. Or compare the height of a sign seen through the telescope with its height seen by the eye. Write the number of times bigger.",
      "say": "How many times bigger does the sign look through the telescope than with your eye alone? How does it compare with the front focal length divided by the eyepiece focal length?",
      "kid": "Count tiles or bricks with and without the telescope. Work out how many times bigger things look.",
      "adult": false,
@@ -1615,7 +1633,7 @@
      "kid": "Change one thing. Write what changed in the view.",
      "adult": false,
      "parent": "A narrower front lens makes the picture sharper but dimmer. A wider one gathers more light.",
-     "think": "Galileo saw four moons of Jupiter with a lens only a few centimetres wide. What did a wider lens give astronomers later?"
+     "think": "Galileo's first telescope showed the moons of Jupiter. What did wider lenses give astronomers later?"
     }
    ],
    "general": [
@@ -1637,7 +1655,7 @@
    "title": "Curves, focal length and power (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you can say how the curve of a lens sets its focus, work out its power in dioptres and use the idea for eyes and telescopes.",
+   "context": "This sheet checks that you can say how a lens's curve sets its focus. It also asks you to work out power in dioptres and use the ideas for eyes and telescopes.",
    "items": [
     {
      "t": "mcq",
@@ -1732,7 +1750,7 @@
      "t": "write",
      "p": "Why does a magnifier let you see more detail in a small thing?",
      "lines": 3,
-     "a": "A thing looks bigger when it is nearer, but the eye cannot focus very close by itself. The magnifier does the extra bending, so the thing can be held close and still look sharp.",
+     "a": "A thing looks bigger when it is nearer, but the eye cannot focus very close by itself. The magnifier does the extra bending, so the thing can be held close and still look clear.",
      "why": "A strong answer says that nearer means bigger, and the magnifier lets the eye focus close.",
      "outcome": 2
     },
@@ -1750,8 +1768,8 @@
     },
     {
      "t": "draw",
-     "p": "Draw a round bottle with torch rays coming in from the left. Show them meeting in a line behind the bottle, and mark the focal length.",
-     "a": "A round bottle shape with straight parallel rays entering from the left, bent inward as they leave, meeting at a point or line behind the bottle, with a double arrow from the bottle to that point labelled focal length.",
+     "p": "Draw a round bottle. Show torch rays from the left meeting in a line behind it. Mark the focal length.",
+     "a": "A round bottle with straight rays entering from the left. The rays bend inward as they leave and meet behind the bottle. A double arrow from the bottle to that point is labelled focal length.",
      "why": "The rays bend toward each other and the focal length is measured to the place where they meet.",
      "outcome": 0
     },
@@ -1864,7 +1882,7 @@
     },
     {
      "t": "count",
-     "p": "A glass bead has a focal length of 2 millimetres. About how many times does it magnify? Use 250 millimetres divided by the focal length.",
+     "p": "A glass bead has a focal length of 2 millimetres. Its magnification is 250 millimetres divided by that. What is it?",
      "a": "125",
      "why": "250 ÷ 2 = 125 times.",
      "outcome": 5
@@ -1946,7 +1964,7 @@
     },
     {
      "t": "count",
-     "p": "A telescope's front lens is 100 millimetres wide, and your pupil in the dark is 5 millimetres wide. How many times more light does the lens gather?",
+     "p": "A front lens is 100 millimetres wide and a dark-adapted pupil is 5. How many times more light does the lens gather?",
      "a": "400",
      "why": "The width is 20 times larger. Area goes with width multiplied by itself, so 20 × 20 = 400.",
      "outcome": 6
@@ -1954,7 +1972,7 @@
     {
      "t": "draw",
      "p": "Draw a gathering lens and a spreading lens side by side, with three rays through each.",
-     "a": "A lens that bulges in the middle with three parallel rays bending toward a point, and a lens thinner in the middle with three rays bending outward as if they come from a point in front.",
+     "a": "A lens that bulges in the middle, with three parallel rays bending toward a point. Beside it, a lens thinner in the middle, with three rays bending outward.",
      "why": "A gathering lens brings rays together. A spreading lens fans them out.",
      "outcome": 1
     },
@@ -2018,7 +2036,7 @@
     },
     {
      "t": "fill",
-     "p": "A bottle 10 centimetres wide has a line 4.5 centimetres behind it, and a bottle 6 centimetres wide has one 2.7 centimetres behind it. For a bottle 8 centimetres wide, predict ____ centimetres.",
+     "p": "Bottles 10 and 6 centimetres wide have lines 4.5 and 2.7 centimetres behind them. For an 8 centimetre bottle, predict ____ centimetres.",
      "a": [
       "3.6",
       "3.5",
@@ -2036,7 +2054,7 @@
     },
     {
      "t": "mcq",
-     "p": "A child can focus on a thing 7 centimetres away and a grown-up on one 25 centimetres away. Each looks at the thing as near as they can. Who sees it bigger?",
+     "p": "A child focuses at 7 centimetres, a grown-up at 25. Each holds a thing as near as possible. Who sees it bigger?",
      "opts": [
       "The grown-up",
       "The child, about 3 times bigger",
@@ -2112,7 +2130,7 @@
       }
      ],
      "ask": "Which do you find more convincing, and what would you test?",
-     "a": "Answers vary. A strong answer picks a view and gives a reason, such as a photograph of the mirage or a person who knows what it is and still sees it.",
+     "a": "Answers vary. A strong answer picks a view and gives a reason. For example, a photograph of the mirage, or a person who knows what it is and still sees it.",
      "why": "Indian philosophers argued over this for a thousand years. Science adds that the light is real.",
      "outcome": 7
     },
@@ -2126,7 +2144,7 @@
     },
     {
      "t": "count",
-     "p": "A telescope's front lens is 70 millimetres wide and your pupil in the dark is 7 millimetres wide. How many times more light does the lens gather?",
+     "p": "A front lens is 70 millimetres wide and a dark-adapted pupil is 7. How many times more light does the lens gather?",
      "a": "100",
      "why": "The width is 10 times larger, and area goes with width multiplied by itself, so 10 × 10 = 100.",
      "outcome": 6
@@ -2152,7 +2170,7 @@
     },
     {
      "t": "write",
-     "p": "A round bacterium gathers light into a bright spot inside the wall on the far side and moves away from it. How does that help the bacterium move toward the light?",
+     "p": "A round bacterium focuses light into a spot inside the far wall and moves away from the spot. How does that take the bacterium toward the light?",
      "lines": 3,
      "a": "The bright spot forms on the side away from the light. By moving away from the spot, the bacterium moves toward the light.",
      "why": "A strong answer notes that the spot is on the far side from the light.",
@@ -2162,7 +2180,7 @@
      "t": "write",
      "p": "Explain in your own words why the lifeguard's quickest path is not a straight line.",
      "lines": 3,
-     "a": "She runs faster than she swims. A path that runs farther on the sand and swims less takes less total time, even though it is longer, so light bends at the water in the same way.",
+     "a": "She runs faster than she swims. A path that runs farther on the sand and swims less takes less total time, though it is longer. Light bends at water in the same way.",
      "why": "A strong answer says the bent path takes the least time because the speeds differ.",
      "outcome": 0
     }
@@ -2172,7 +2190,7 @@
  "quiz": [
   {
    "t": "mcq",
-   "p": "A narrow water bottle and a wide one are lit by a far torch. Which brings the light to a line nearer to itself?",
+   "p": "A narrow bottle and a wide one are lit by a far torch. Which brings the light to a line nearer?",
    "opts": [
     "The wide bottle",
     "The narrow bottle",
@@ -2350,7 +2368,7 @@
   },
   {
    "problem": "A magnifier shows things about 25 divided by its focal length in centimetres times bigger. Find the magnification for focal lengths of 10 centimetres, 5 centimetres, 1 centimetre and 2 millimetres. Say what happens as the lens gets smaller.",
-   "answer": "2.5 times, 5 times, 25 times and 125 times. The smaller and more curved the lens, the greater the magnification.",
+   "answer": "2.5 times, 5 times, 25 times and 125 times. A smaller, rounder lens magnifies more.",
    "explain": "25 ÷ 10 = 2.5, 25 ÷ 5 = 5 and 25 ÷ 1 = 25. For 2 millimetres, which is 0.2 centimetres, 25 ÷ 0.2 = 125. A shorter focal length gives a bigger number.",
    "math_unit": "math.length.standard-units-length.L5",
    "context": "This problem uses the focal length to find how strongly a lens magnifies.",
@@ -2379,7 +2397,7 @@
   "A watch repairer or a jeweller uses a small magnifier held to the eye to see tiny parts at a short distance.",
   "School microscopes let you see onion skin cells, and a few school and college microscopes in India are paper Foldscopes that cost very little.",
   "The Aravind Eye Hospital in Madurai and its sister workshop Aurolab make and fit plastic eye lenses for people with cloudy lenses, at low cost.",
-  "India's telescopes at Devasthal in Uttarakhand and Kavalur in Tamil Nadu use curved mirrors, because a mirror reflects all colours alike and can be supported from behind.",
+  "India's telescopes at Devasthal in Uttarakhand and Kavalur in Tamil Nadu use curved mirrors. A mirror reflects all colours alike and can be held up from behind.",
   "Binoculars use wide front lenses to gather light, so that a bird in the dusk can be seen. The first number on a pair, such as 8 by 42, is the magnification, and the second is the front lens width in millimetres.",
   "A dewdrop on a leaf, or a drop on a window, bends light like a tiny lens. It shows the small veins of the leaf beneath it larger."
  ],
@@ -2557,7 +2575,7 @@
    "used_in": [
     "a2"
    ],
-   "plan": "Use a sharp pencil point or a thick needle."
+   "plan": "Use a fine pencil point or a thick needle."
   },
   {
    "id": "b-print",
@@ -2607,7 +2625,7 @@
   ],
   "quiz": [
    [
-    "A more sharply curved lens has a shorter focal length.",
+    "A rounder lens brings light to a focus sooner.",
     true,
     "It bends light more, so it brings it to a focus sooner."
    ],

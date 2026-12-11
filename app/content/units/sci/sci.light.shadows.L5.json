@@ -2511,7 +2511,7 @@
    "problem": "A tower's shadow is 18 metres long at the moment a 1.5 metre stick has a 0.9 metre shadow. How tall is the tower? Show the shadow number.",
    "answer": "30 metres.",
    "explain": "The shadow number is 0.9 ÷ 1.5 = 0.6. The tower's shadow is 0.6 times its height, so its height is 18 ÷ 0.6 = 30 metres.",
-   "math_unit": "math.length.standard-units-length.L5",
+   "math_unit": "math.lines-angles.triangles-and-heights.L5",
    "how": "e1",
    "context": "This problem uses a shadow number from a small stick to find the height of a tall thing.",
    "why_maths": "A ratio found on a small stick gives a length that nobody could reach with a ruler."

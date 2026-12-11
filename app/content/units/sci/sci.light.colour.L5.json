@@ -2448,7 +2448,7 @@
    "problem": "The strength of scattering goes up by the ratio of the wavelengths, multiplied by itself four times. Green light is 500 nanometres and red light is 700. How many times more strongly is green scattered than red?",
    "answer": "About 3.8 times.",
    "explain": "The ratio is 700 ÷ 500 = 1.4. Then 1.4 × 1.4 = 1.96, 1.96 × 1.4 = 2.744, and 2.744 × 1.4 = 3.84. Green is scattered about 3.8 times as strongly as red.",
-   "math_unit": "math.fractions.ratio-and-proportion.L4",
+   "math_unit": "math.number-sense.powers-and-roots.L5",
    "context": "This problem uses Rayleigh's rule to compare how strongly air scatters two colours.",
    "why_maths": "A small difference in wavelength becomes a large difference in scattering when it is multiplied four times. That is why the sky is blue."
   },
