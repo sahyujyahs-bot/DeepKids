@@ -614,9 +614,9 @@ Ameena took the tin across the corridor. Three calendars lived on that floor and
    **Answer:** Every calendar must choose which rhythm to follow and how to mend the gap. *Why:* The day, the month and the year do not fit, so each community made its own choice.
 
 ## Videos
-- **Why calendars are hard: the Sun, the Moon and the year** (to be found, 6 min) id `to find`: To see why twelve Moon-months do not fill a year and how calendars mend the gap. *Check:* Find a short video on lunar and solar calendars that includes Indian calendars, and preview it for accuracy.
+- **Solar and lunar calendar | For Kids** (Supermindz, 2 min) id `d_LbvoZpyu4`: To see why the Sun and Moon calendars do not match, which is why some festival dates move. *Check:* 
 - **How the Kumbh Mela is built and kept safe** (to be found, 8 min) id `to find`: To see how a city is built on river sand for a few weeks and how crowds are guided. *Check:* Find a documentary clip on the pop-up city at Prayagraj and preview it, avoiding any scenes of a crush.
-- **Harvest festivals across India** (to be found, 6 min) id `to find`: To see that Pongal, Onam, Baisakhi, Nuakhai and others mark the same event on different dates. *Check:* Find a short video from a reliable source that shows several harvest festivals fairly, and preview it.
+- **Pongal, Makar Sankranti, Bihu, Lohri: How different states of India bursts into celebrations** (India Today, 9 min) id `V-pmpu_hTtE`: To see how harvest festivals are celebrated in different states of India. *Check:* 
 
 ## Quiz
 1. (mcq) Which are the three rhythms in the sky that calendars use?  

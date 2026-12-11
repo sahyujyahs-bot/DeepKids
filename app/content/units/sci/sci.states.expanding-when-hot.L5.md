@@ -573,9 +573,9 @@ Sister Shaila opened Mani's book and wrote the number down. Then she looked at i
    **Answer:** A good answer is a real open question, with a first idea for a test. Two examples are whether temperature has a meaning for a few particles, and what the normal body temperature really is.. *Why:* Open questions are how science grows.
 
 ## Videos
-- **The first thermometers, from thermoscopes to Fahrenheit and Celsius** (to be found, 6 min) id `to find`: To see how makers turned a growing liquid into a scale of degrees. *Check:* No video id yet. Search for this idea and preview before use.
-- **Why water expands when it freezes** (to be found, 4 min) id `to find`: To see how ice floats and why frozen pipes burst. *Check:* No video id yet. Search for this idea and preview before use.
-- **Is normal body temperature really 37?** (to be found, 5 min) id `to find`: To meet the question about the famous number, with the studies behind it. *Check:* No video id yet. Search for this idea and preview before use.
+- **Galileo Thermoscope - How it works** (MrGrodskiChemistry, 10 min) id `W_xc-6662f8`: To see how an early thermometer uses glass bulbs that rise and sink as the air warms and cools. *Check:* 
+- **Why does water expand when it freezes? - Naked Science Scrapbook** (NakedScientists, 3 min) id `T4GCShGvw-M`: To see why water grows bigger as it freezes, unlike most liquids. *Check:* 
+- **Why Is My Body Temperature 37 Degrees?** (SciShow, 2 min) id `a73MCMDDBfs`: To see why normal body temperature is about 37 degrees and how it varies. *Check:* 
 
 ## Quiz
 1. (mcq) A thermometer's tube is made very narrow. Why?  

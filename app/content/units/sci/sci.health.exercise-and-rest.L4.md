@@ -637,9 +637,9 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
    **Answer:** 30. *Why:* 20 seconds is one third of a minute, and 90 ÷ 3 = 30.
 
 ## Videos
-- **How the heart pumps blood** (a science education channel, 5 min) id `to find`: To see the heart squeeze and the blood move through arteries, as in the Pulse Comeback Test. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
+- **How the heart actually pumps blood - Edmond Hui** (TED-Ed, 4 min) id `ruM4Xxhx32U`: To see how the heart pumps blood round the body, and how it speeds up when muscles need more. *Check:* 
 - **What the Air Quality Index means** (a science or news channel, 5 min) id `to find`: To see how the Air Quality Index is read and what its bands mean. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
-- **What happens in your body during exercise** (a health education channel, 6 min) id `to find`: To see how the heart, muscles and breathing change in exercise. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
+- **Why Do We Sweat? | Sports Science | SciShow Kids** (SciShow Kids, 4 min) id `c2_aN98p0RM`: To see why the body sweats to cool down when it works hard. *Check:* 
 
 ## Quiz
 1. (mcq) Kavin counts 20 taps in 15 seconds. What is his pulse in beats per minute?  

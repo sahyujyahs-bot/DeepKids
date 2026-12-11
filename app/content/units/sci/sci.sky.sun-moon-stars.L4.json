@@ -2706,31 +2706,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Lunar, solar and lunisolar calendars explained",
-   "channel": "an educational channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the Moon's months and the Sun's year are joined by different calendars.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "title": "Solar and lunar calendar | For Kids",
+   "channel": "Supermindz",
+   "mins": 2,
+   "youtube": "d_LbvoZpyu4",
+   "why": "To see why a Sun calendar and a Moon calendar count the year differently."
   },
   {
-   "title": "Why the Moon changes shape",
-   "channel": "an educational channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the torch and ball idea with a real Moon, and to check why a crescent faces away from the Sun.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "title": "Why Does the Moon Change?",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "yXe0yxzYkjo",
+   "why": "To see why the Moon seems to change shape as it travels round the Earth."
   },
   {
-   "title": "How tides work",
-   "channel": "an educational channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the Moon's pull on the sea gives two high tides a day.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "title": "What Causes Tides?",
+   "channel": "NOAA SciJinks",
+   "mins": 3,
+   "youtube": "tcGEjzt_4is",
+   "why": "To see how the pull of the Moon and Sun makes the sea rise and fall."
   }
  ],
  "buy": [

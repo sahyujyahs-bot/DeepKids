@@ -2597,13 +2597,11 @@
  "links": [],
  "videos": [
   {
-   "title": "Brownian motion of specks in water, under a microscope",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see specks jiggle, pushed by water molecules too small to see.",
-   "check": "No video id yet. Search for this idea and preview before use."
+   "title": "What Is Brownian Motion? | Properties of Matter | Chemistry",
+   "channel": "FuseSchool",
+   "mins": 3,
+   "youtube": "4m5JnJBq2AU",
+   "why": "To see how tiny particles move about at random, which shows that matter is made of particles."
   },
   {
    "title": "Diffusion of food colour in hot and cold water",
@@ -2615,13 +2613,11 @@
    "check": "No video id yet. Search for this idea and preview before use."
   },
   {
-   "title": "Single atoms seen with a scanning tunnelling microscope",
-   "channel": "to be found",
+   "title": "Surface studies with a scanning tunnelling microscope [english]",
+   "channel": "ArchimedesBerlin",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a needle builds a picture of single atoms, long after the argument about whether they are real.",
-   "check": "No video id yet. Search for this idea and preview before use."
+   "youtube": "wNEqRq6NyUw",
+   "why": "To see a microscope picture of single atoms sitting on a surface."
   }
  ],
  "buy": [

@@ -639,9 +639,9 @@ If forgetting a foot was what made it yours, she thought, then what exactly was 
    **Answer:** It also depends on what people value. *Why:* Science can say what is possible. What should be done depends on values such as fairness, safety and what people want.
 
 ## Videos
-- **How vaccines work** (a science education channel, 5 min) id `to find`: To see how a vaccine trains the immune system to remember a germ. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
-- **Why axolotls can regrow limbs** (a science channel, 6 min) id `to find`: To see how an axolotl regrows a leg, and what scientists are learning from it. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
-- **What are stem cells?** (a science education channel, 5 min) id `to find`: To see what stem cells are and what they can do. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
+- **How do vaccines work? - Kelwalin Dhanasarnsombut** (TED-Ed, 5 min) id `rb7TVW77ZCs`: To see how a vaccine trains the body's own defence without causing the illness. *Check:* 
+- **How do axolotls regrow limbs? Harvard's Jessica Whited looks for answers** (Harvard University, 4 min) id `7cLaU_agj6k`: To see how axolotls grow back a lost limb, and what scientists are learning from them. *Check:* 
+- **What are stem cells? - Craig A. Kohn** (TED-Ed, 4 min) id `evH0I7Coc54`: To see what stem cells are and what they can grow into. *Check:* 
 
 ## Quiz
 1. (mcq) A scraped knee closes in a few days with new skin. What kind of change is this?  

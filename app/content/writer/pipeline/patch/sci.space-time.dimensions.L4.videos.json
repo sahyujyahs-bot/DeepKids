@@ -1,0 +1,27 @@
+{
+ "unit": "sci.space-time.dimensions.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Exploring other dimensions - Alex Rosenthal and George Zaidan",
+    "channel": "TED-Ed",
+    "mins": 5,
+    "youtube": "C6kn6nXMWF0",
+    "why": "To see how a shape with one more direction than the cube can be pictured."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Understanding other dimensions - Flatland",
+    "channel": "Three Cats",
+    "mins": 6,
+    "youtube": "zO1y-Tm8dSI",
+    "why": "To see how creatures in a flat world would find it hard to picture height, as we find a fourth direction hard."
+   }
+  }
+ ]
+}

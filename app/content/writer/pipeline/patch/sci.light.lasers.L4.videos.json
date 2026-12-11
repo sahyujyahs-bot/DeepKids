@@ -1,0 +1,38 @@
+{
+ "unit": "sci.light.lasers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Stimulated Emission",
+    "channel": "Bozeman Science",
+    "mins": 4,
+    "youtube": "YHmGNDMV1cY",
+    "why": "To see how atoms give out light in step, which is how a laser beam is made."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Thin film interference and the beauty of soap bubbles",
+    "channel": "Bryan Rolfe",
+    "mins": 5,
+    "youtube": "WTxDyYHaYAI",
+    "why": "To see why soap bubbles show shifting colours, from light waves meeting on a thin film."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "How Does A Barcode Scanner Work?",
+    "channel": "Two Way Mirrors",
+    "mins": 4,
+    "youtube": "UGwgJMGQG-c",
+    "why": "To see how a light beam in a shop scanner reads the black and white bars of a barcode."
+   }
+  }
+ ]
+}

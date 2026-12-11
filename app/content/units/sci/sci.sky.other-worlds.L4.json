@@ -2614,22 +2614,18 @@
  "links": [],
  "videos": [
   {
-   "title": "How astronomers find planets round other stars",
-   "channel": "an educational channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the wobble and the dip methods drawn out.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "title": "What's an exoplanet? Astro-Investigates Ep. 2 (Exoplanets)",
+   "channel": "NASA Science",
+   "mins": 5,
+   "youtube": "aPj770zAbaM",
+   "why": "To see how scientists find planets that go round other stars."
   },
   {
-   "title": "What is the habitable zone?",
-   "channel": "an educational channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the Goldilocks zone for different stars.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "title": "What Is the Habitable Zone?",
+   "channel": "NASA",
+   "mins": 2,
+   "youtube": "J04YN9azln8",
+   "why": "To see what the habitable zone is, the band round a star where water could stay liquid."
   },
   {
    "title": "Finding planets from India: PARAS at Mount Abu",

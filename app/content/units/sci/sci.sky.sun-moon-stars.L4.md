@@ -672,9 +672,9 @@ She looked at the cloud once more. Behind it the Moon had been going round all e
    **Answer:** Other teams repeating it with more people and finding the same. *Why:* A result is stronger when others can repeat it. Bigger studies have not always found the same effect, which is why it is still open.
 
 ## Videos
-- **Lunar, solar and lunisolar calendars explained** (an educational channel, 6 min) id `to find`: To see how the Moon's months and the Sun's year are joined by different calendars. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
-- **Why the Moon changes shape** (an educational channel, 5 min) id `to find`: To see the torch and ball idea with a real Moon, and to check why a crescent faces away from the Sun. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
-- **How tides work** (an educational channel, 5 min) id `to find`: To see how the Moon's pull on the sea gives two high tides a day. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
+- **Solar and lunar calendar | For Kids** (Supermindz, 2 min) id `d_LbvoZpyu4`: To see why a Sun calendar and a Moon calendar count the year differently. *Check:* 
+- **Why Does the Moon Change?** (SciShow Kids, 4 min) id `yXe0yxzYkjo`: To see why the Moon seems to change shape as it travels round the Earth. *Check:* 
+- **What Causes Tides?** (NOAA SciJinks, 3 min) id `tcGEjzt_4is`: To see how the pull of the Moon and Sun makes the sea rise and fall. *Check:* 
 
 ## Quiz
 1. (mcq) A friend says the day, the Moon's month and the year are parts of one big clock. What is true?  

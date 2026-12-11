@@ -612,7 +612,7 @@ Meenakshi looked at the blue pen for a long time. Then she tore up the first pag
 ## Videos
 - **Animal testing: the three Rs explained** (to be found, 5 min) id `to find`: To hear scientists explain replace, reduce and refine. *Check:* Find a short video from a research or welfare charity, preview it, and check it does not show graphic scenes.
 - **How Bt cotton works** (to be found, 6 min) id `to find`: To see how a gene from a soil bacterium is used in cotton, and what resistance means. *Check:* Find a clear video from a university or an agricultural research body in India, and preview it for balance.
-- **The blind men and the elephant** (to be found, 4 min) id `to find`: To meet the old story that many Indian traditions tell about seeing only one side of the truth. *Check:* Find a short animated telling that does not mock the men, and preview it.
+- **The blind men and the elephant | A Story About Perspective.** (The Story Lamp, 2 min) id `fiosJ3Ewn5w`: To hear the old story of blind men who each touch a different part of an elephant, and why each one is partly right. *Check:* 
 
 ## Quiz
 1. (mcq) Which question can a test answer?  

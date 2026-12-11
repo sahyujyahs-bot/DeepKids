@@ -631,9 +631,9 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
    **Answer:** Play more softly late at night, stop at set hours, move the drums further from homes, or tell the neighbours the plan.. *Why:* A strong answer gives two ways that keep the drum and also give quiet, and not a choice of only one side.
 
 ## Videos
-- **How a kolam is drawn with rice flour in Tamil Nadu** (, 4 min) id `to find`: Shows a kolam drawn round dots, so that a child can try one on paper. *Check:* Search by this title and preview before showing it to a child.
+- **How to make rice paste to draw rangoli || maa kolam || wet rice rangoli** (SV Rangolis, 3 min) id `vHhd_hXiUZM`: To see how rice paste is made and drawn into a kolam, a pattern drawn at home. *Check:* 
 - **An Onam sadya on banana leaves in Kerala** (, 4 min) id `to find`: Shows a feast served on banana leaves, with many dishes on one leaf. *Check:* Search by this title and preview before showing it to a child.
-- **How sound travels from a drum to your ears** (, 3 min) id `to find`: Shows the skin of a drum shaking and the shaking spreading through the air. *Check:* Search by this title and preview before showing it to a child.
+- **What is Sound? | Physics for Kids | SciShow Kids** (SciShow Kids, 4 min) id `3-xKZKxXuu0`: To see how sound travels as vibrations from a drum to your ears. *Check:* 
 
 ## Quiz
 1. (mcq) Which makes a day a festival, and not just a dinner at home?  

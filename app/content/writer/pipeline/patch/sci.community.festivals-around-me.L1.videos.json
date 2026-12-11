@@ -1,0 +1,27 @@
+{
+ "unit": "sci.community.festivals-around-me.L1",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "How to make rice paste to draw rangoli || maa kolam || wet rice rangoli",
+    "channel": "SV Rangolis",
+    "mins": 3,
+    "youtube": "vHhd_hXiUZM",
+    "why": "To see how rice paste is made and drawn into a kolam, a pattern drawn at home."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "What is Sound? | Physics for Kids | SciShow Kids",
+    "channel": "SciShow Kids",
+    "mins": 4,
+    "youtube": "3-xKZKxXuu0",
+    "why": "To see how sound travels as vibrations from a drum to your ears."
+   }
+  }
+ ]
+}

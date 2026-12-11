@@ -622,9 +622,9 @@ Thenmozhi watched her go. Then she added one more line at the bottom of the cale
    **Answer:** Samkhya → the effect is already present in the cause; Nyaya → the effect is a new thing that did not exist before; Hume → we see one event follow another, not the causing; dependent arising → when this is, that is. *Why:* These are four different views about what ties a cause to its effect. None of them is marked right here.
 
 ## Videos
-- **Newton's third law explained** (to be found, 5 min) id `to find`: To see action and reaction with a balloon, a skater and a rocket. *Check:* Find a short clear video of Newton's third law, preview it, and check it says the two forces act on different things.
-- **The vultures of India and diclofenac** (to be found, 8 min) id `to find`: To follow a chain of causes from a cattle painkiller to dogs and rabies. *Check:* Find a video from a conservation group such as the Bombay Natural History Society, and preview it for any graphic pictures.
-- **How feedback loops work** (to be found, 5 min) id `to find`: To see steady loops and runaway loops with everyday examples. *Check:* Find a short video of examples such as a thermostat, and preview it.
+- **Best Film on Newton's Third Law. Ever.** (Veritasium, 5 min) id `8bTdMmNZm2M`: To see Newton's third law, that every push comes with an equal push back. *Check:* 
+- **Why India's Vultures Are Disappearing: The Veterinary Drugs Impact Explained** (DD India | Connecting The Dots, 6 min) id `Jo0LTZQ3KA4`: To see how a painkiller given to cattle caused vultures in India to die, a clear chain of cause and effect. *Check:* 
+- **Feedback loops: How nature gets its rhythms - Anje-Margriet Neutel** (TED-Ed, 5 min) id `inVZoI1AkC8`: To see how feedback loops in nature can keep things steady or push them further. *Check:* 
 
 ## Quiz
 1. (mcq) A ball hits a shelf and a pot falls. Which statement is most accurate?  

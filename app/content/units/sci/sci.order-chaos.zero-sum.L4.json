@@ -1756,31 +1756,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The prisoner's dilemma, explained",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the dilemma with simple numbers and why meeting again and again changes it.",
-   "check": "Find a short clear video on the prisoner's dilemma, preview it, and check that it does not use a story about crime in a way that is unsuitable for children."
+   "title": "Prisoners' dilemma and Nash equilibrium",
+   "channel": "Khan Academy",
+   "mins": 9,
+   "youtube": "UkXI-zPcDIM",
+   "why": "To see a game where each player does best by acting alone, even though both would gain by working together."
   },
   {
-   "title": "Fungi and trees sharing under the forest",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a partnership between fungi and tree roots, and to hear that scientists argue about how much is shared.",
-   "check": "Find a clear video about mycorrhiza from a university or nature channel, and preview it for overclaims."
-  },
-  {
-   "title": "How cooperatives such as Amul began",
-   "channel": "to be found",
+   "title": "The Earth's Internet: How Fungi Help Plants Communicate",
+   "channel": "SciShow",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a real win-win from India, where farmers who work together gain more than alone.",
-   "check": "Find a short video about the Anand milk cooperative from a reliable source, and preview it."
+   "youtube": "_tjt8WT5mRs",
+   "why": "To see how fungi link tree roots and may pass nutrients between them."
+  },
+  {
+   "title": "The Inspiring Story of AMUL: From Small Cooperative to Global Dairy Brand",
+   "channel": "History Bank",
+   "mins": 4,
+   "youtube": "GY04w9s6SUA",
+   "why": "To see how a farmers' cooperative in Gujarat grew into the Amul dairy brand."
   }
  ],
  "buy": [

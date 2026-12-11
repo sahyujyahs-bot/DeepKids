@@ -633,8 +633,8 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
 
 ## Videos
 - **Spinning a boiled egg and a raw egg** (A science teaching channel, 4 min) id `to find`: To see how a solid egg and a liquid egg spin and restart differently. *Check:* Search the title and preview it first. The video should show the restart of the raw egg.
-- **How a tippe top flips over** (A science teaching channel, 5 min) id `to find`: To see friction lift a spinning top onto its stem. *Check:* Search the title and preview it first. It should show a tippe top turning over in slow motion.
-- **How a wind turbine turns wind into electricity** (A science teaching channel, 5 min) id `to find`: To see how slanted blades take spin from the wind. *Check:* Search the title and preview it first. Look for a clear drawing of the blade angle.
+- **How a tippe top works** (Matthias random stuff, 4 min) id `Kwihc4kbNVA`: To see why a spinning top flips itself upside down, which shows how spin and weight work together. *Check:* 
+- **How do wind turbines work? - Rebecca J. Barthelmie and Sara C. Pryor** (TED-Ed, 5 min) id `xy9nj94xvKA`: To see how moving air turns slanted blades, and how that spin makes electricity. *Check:* 
 
 ## Quiz
 1. (mcq) Ananya wants to see if a heavier top spins for longer. Which test is fair?  

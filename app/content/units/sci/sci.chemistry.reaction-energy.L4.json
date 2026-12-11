@@ -2623,31 +2623,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a disposable hand-warmer works",
-   "channel": "A science teaching channel",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the iron powder, salt and air that make a hand-warmer hot.",
-   "check": "Search the title and preview it first. It should explain rusting as the heat source."
-  },
-  {
-   "title": "How an instant cold pack works",
-   "channel": "A science teaching channel",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the grains dissolving and the pack turning cold.",
-   "check": "Search the title and preview it first. It should say dissolving takes in heat."
-  },
-  {
-   "title": "Rusting: what iron needs to rust",
-   "channel": "A science teaching channel",
+   "title": "How Hand Warmers Work (THERMAL IMAGING) - Periodic Table of Videos",
+   "channel": "Periodic Videos",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the rusting test with nails in dry, wet and salty conditions.",
-   "check": "Search the title and preview it first. It should show salt speeding up the rust."
+   "youtube": "QfC9kifJyWI",
+   "why": "To see the reaction inside a hand-warmer that gives off heat slowly, as iron takes in oxygen."
+  },
+  {
+   "title": "The chemistry of cold packs - John Pollard",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "hVh-bpAv4_E",
+   "why": "To see how a salt dissolving in water takes heat in, so the pack turns cold."
+  },
+  {
+   "title": "Rusting Steel Wool",
+   "channel": "Cardiff University School of Chemistry",
+   "mins": 2,
+   "youtube": "DT69oPtMRfs",
+   "why": "To see steel wool rust slowly in air, a reaction between iron and oxygen."
   }
  ],
  "buy": [

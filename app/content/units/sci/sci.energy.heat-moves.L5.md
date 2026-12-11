@@ -607,9 +607,9 @@ Ponni looked down at the thin skin of ice, and then up again. A saucer of water 
    **Answer:** A good answer is a real open question, with a first idea for a test. Two examples are how air really moves in a termite mound, and how heat moves in very tiny materials.. *Why:* Questions with no answer yet are how science grows.
 
 ## Videos
-- **Herschel and the heat beyond red light** (to be found, 5 min) id `to find`: To see how a thermometer in the dark beyond red showed a ray that nobody could see. *Check:* No video id yet. Search for this idea and preview before use.
-- **Why a clear night is colder than a cloudy night** (to be found, 4 min) id `to find`: To see the ground sending its heat out to space, and clouds sending some back. *Check:* No video id yet. Search for this idea and preview before use.
-- **Termite mounds: do they work as air conditioners?** (to be found, 6 min) id `to find`: To meet the debate about how air moves in a mound, with measurements from India. *Check:* No video id yet. Search for this idea and preview before use.
+- **Demonstration of Existence of Infrared Radiation (Herschel Experiment)** (Alom Shaha, 5 min) id `2LkQVlQRpfE`: To see Herschel's experiment that found heat beyond red light. *Check:* 
+- **Why Do Clear Nights Feel Colder Than Cloudy Nights?** (ExperiHub, 2 min) id `CLEJCSDqTXY`: To see why a blanket of cloud holds in warmth, so clear nights get colder. *Check:* 
+- **See How Termites Inspired a Building That Can Cool Itself** (Decoder | National Geographic, 4 min) id `620omdSZzBs`: To see how a building in Zimbabwe copies termite mounds to stay cool. *Check:* 
 
 ## Quiz
 1. (mcq) A steel spoon stands in hot dal. Soon the handle feels warm. Which way is heat travelling up the spoon?  

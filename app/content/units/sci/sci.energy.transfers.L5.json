@@ -2551,31 +2551,25 @@
  "links": [],
  "videos": [
   {
-   "title": "Energy transfers and Sankey diagrams",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how arrows as wide as the amounts show where the energy goes in a machine.",
-   "check": "No video id yet. Search for this idea and preview before use."
+   "title": "Physics - Energy - Sankey Diagrams",
+   "channel": "Ace Physics and Maths",
+   "mins": 4,
+   "youtube": "NC8ItrcR2Ak",
+   "why": "To see how a Sankey diagram shows energy going in, being passed on and being wasted."
   },
   {
-   "title": "Emmy Noether and why energy is conserved",
-   "channel": "to be found",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet the mathematician who explained one of the deepest laws of physics.",
-   "check": "No video id yet. Search for this idea and preview before use."
+   "title": "The most significant genius: Emmy Noether",
+   "channel": "Fermilab",
+   "mins": 10,
+   "youtube": "Rqfj7n5aSwY",
+   "why": "To hear the story of Emmy Noether and why energy is never lost in a closed system."
   },
   {
-   "title": "How fireflies make light without heat",
-   "channel": "to be found",
+   "title": "How do fireflies create light? - Emily A. Geest",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see cold light, and how it differs from a filament bulb.",
-   "check": "No video id yet. Search for this idea and preview before use."
+   "youtube": "XsFP8fpuQR4",
+   "why": "To see how fireflies make light with very little heat."
   }
  ],
  "buy": [

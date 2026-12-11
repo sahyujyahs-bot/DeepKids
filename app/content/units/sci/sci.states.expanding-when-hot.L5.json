@@ -2482,31 +2482,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The first thermometers, from thermoscopes to Fahrenheit and Celsius",
-   "channel": "to be found",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how makers turned a growing liquid into a scale of degrees.",
-   "check": "No video id yet. Search for this idea and preview before use."
+   "title": "Galileo Thermoscope - How it works",
+   "channel": "MrGrodskiChemistry",
+   "mins": 10,
+   "youtube": "W_xc-6662f8",
+   "why": "To see how an early thermometer uses glass bulbs that rise and sink as the air warms and cools."
   },
   {
-   "title": "Why water expands when it freezes",
-   "channel": "to be found",
-   "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how ice floats and why frozen pipes burst.",
-   "check": "No video id yet. Search for this idea and preview before use."
+   "title": "Why does water expand when it freezes? - Naked Science Scrapbook",
+   "channel": "NakedScientists",
+   "mins": 3,
+   "youtube": "T4GCShGvw-M",
+   "why": "To see why water grows bigger as it freezes, unlike most liquids."
   },
   {
-   "title": "Is normal body temperature really 37?",
-   "channel": "to be found",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To meet the question about the famous number, with the studies behind it.",
-   "check": "No video id yet. Search for this idea and preview before use."
+   "title": "Why Is My Body Temperature 37 Degrees?",
+   "channel": "SciShow",
+   "mins": 2,
+   "youtube": "a73MCMDDBfs",
+   "why": "To see why normal body temperature is about 37 degrees and how it varies."
   }
  ],
  "buy": [

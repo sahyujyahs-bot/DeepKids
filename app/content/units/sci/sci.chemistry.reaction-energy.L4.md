@@ -622,9 +622,9 @@ She wondered where his heat would be in a year. Then she wondered where the heat
    **Answer:** An exothermic reaction.. *Why:* The setting gives out heat, so the cast feels hot. Every reaction measured so far has either given out or taken in energy.
 
 ## Videos
-- **How a disposable hand-warmer works** (A science teaching channel, 4 min) id `to find`: To see the iron powder, salt and air that make a hand-warmer hot. *Check:* Search the title and preview it first. It should explain rusting as the heat source.
-- **How an instant cold pack works** (A science teaching channel, 4 min) id `to find`: To see the grains dissolving and the pack turning cold. *Check:* Search the title and preview it first. It should say dissolving takes in heat.
-- **Rusting: what iron needs to rust** (A science teaching channel, 5 min) id `to find`: To see the rusting test with nails in dry, wet and salty conditions. *Check:* Search the title and preview it first. It should show salt speeding up the rust.
+- **How Hand Warmers Work (THERMAL IMAGING) - Periodic Table of Videos** (Periodic Videos, 5 min) id `QfC9kifJyWI`: To see the reaction inside a hand-warmer that gives off heat slowly, as iron takes in oxygen. *Check:* 
+- **The chemistry of cold packs - John Pollard** (TED-Ed, 5 min) id `hVh-bpAv4_E`: To see how a salt dissolving in water takes heat in, so the pack turns cold. *Check:* 
+- **Rusting Steel Wool** (Cardiff University School of Chemistry, 2 min) id `DT69oPtMRfs`: To see steel wool rust slowly in air, a reaction between iron and oxygen. *Check:* 
 
 ## Quiz
 1. (mcq) Why does a steel spoon feel colder than a wooden spoon in the same room?  

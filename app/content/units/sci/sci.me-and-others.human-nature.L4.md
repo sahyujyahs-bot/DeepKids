@@ -651,9 +651,9 @@ She stopped on the landing. She had played a whole game, argued, and made a new 
    **Answer:** False. *Why:* False. In tests, different societies make different offers and accept different shares, so ideas of fair shares can differ between places.
 
 ## Videos
-- **How honeybees tell each other where flowers are** (a nature or science channel, 5 min) id `to find`: To see the bee dance that gives other bees the direction and distance of flowers. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
+- **The Waggle Dance | Inside the Animal Mind | BBC** (BBC Earth, 3 min) id `12Q8FfyLLso`: To see how honeybees tell each other where flowers are, by dancing. *Check:* 
 - **Why people copy: over-imitation in children** (a science channel, 6 min) id `to find`: To see how children copy steps that do nothing, as in the Extra Tap Test. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
-- **How a new sign language began in Nicaragua** (a science or language channel, 8 min) id `to find`: To see how deaf children made a new language together. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
+- **Nicaraguan Sign Language: Past to Present** (Barnard College, 2 min) id `U1I7IHY6xc4`: To see how a new sign language grew among deaf children in Nicaragua in a few years. *Check:* 
 
 ## Quiz
 1. (mcq) Which shows cooperation?  

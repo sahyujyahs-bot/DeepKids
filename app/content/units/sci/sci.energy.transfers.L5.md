@@ -591,9 +591,9 @@ Chaitra looked at the heron too, and then at the mist, and then up at the sky, w
    **Answer:** A good answer says that we do not know it for certain. We trust it because it has held in every test so far, and we keep testing. It is a reasoned expectation, and not a proof.. *Why:* A law of nature is the best explanation that has survived every test.
 
 ## Videos
-- **Energy transfers and Sankey diagrams** (to be found, 5 min) id `to find`: To see how arrows as wide as the amounts show where the energy goes in a machine. *Check:* No video id yet. Search for this idea and preview before use.
-- **Emmy Noether and why energy is conserved** (to be found, 8 min) id `to find`: To meet the mathematician who explained one of the deepest laws of physics. *Check:* No video id yet. Search for this idea and preview before use.
-- **How fireflies make light without heat** (to be found, 5 min) id `to find`: To see cold light, and how it differs from a filament bulb. *Check:* No video id yet. Search for this idea and preview before use.
+- **Physics - Energy - Sankey Diagrams** (Ace Physics and Maths, 4 min) id `NC8ItrcR2Ak`: To see how a Sankey diagram shows energy going in, being passed on and being wasted. *Check:* 
+- **The most significant genius: Emmy Noether** (Fermilab, 10 min) id `Rqfj7n5aSwY`: To hear the story of Emmy Noether and why energy is never lost in a closed system. *Check:* 
+- **How do fireflies create light? - Emily A. Geest** (TED-Ed, 5 min) id `XsFP8fpuQR4`: To see how fireflies make light with very little heat. *Check:* 
 
 ## Quiz
 1. (mcq) A toy runs until its battery goes flat. A child says the energy is used up. What is the best reply?  

@@ -2765,31 +2765,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How the telegraph worked",
-   "channel": "A science teaching channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a telegraph key and a wire carry pulses that spell out letters.",
-   "check": "Search the title and preview it first. It should show the code of short and long pulses."
-  },
-  {
-   "title": "How packets carry a message across the internet",
-   "channel": "A science teaching channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a photo cut into packets, each with an address, and joined at the end.",
-   "check": "Search the title and preview it first. It should show routers passing packets along."
-  },
-  {
-   "title": "How a canal lock lifts a boat",
-   "channel": "A science teaching channel",
+   "title": "Invention Of Morse Code",
+   "channel": "The Dr. Binocs Show",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why a barge carries heavy loads and how boats climb between levels of water.",
-   "check": "Search the title and preview it first. It should show a lock filling with water."
+   "youtube": "ORIDAmGf_yQ",
+   "why": "To see how the telegraph sent messages as short and long taps along a wire."
+  },
+  {
+   "title": "How Does the Internet Work? | Data Packets",
+   "channel": "PowerCert Animated Videos",
+   "mins": 5,
+   "youtube": "KjD3KANH-xc",
+   "why": "To see how a message is cut into packets that travel separately and join up at the end."
+  },
+  {
+   "title": "How a Lock Works",
+   "channel": "Canal & River Trust",
+   "mins": 3,
+   "youtube": "dmZ7hBMTY8Q",
+   "why": "To see how a canal lock lifts a boat up or down a slope using water and gates."
   }
  ],
  "buy": [

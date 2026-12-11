@@ -639,8 +639,8 @@ Devika looked at the white cloth, empty now, and then at her two hands.
    **Answer:** Trickery. A possibility in mathematics is not something seen. *Why:* Tests found tricks. A shape that fits in mathematics does not show that a real fourth direction exists.
 
 ## Videos
-- **What is a tesseract, the four-dimensional cube?** (an educational channel, 6 min) id `to find`: To see the cube-in-a-cube shadow turn and the rule for corners and edges drawn. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
-- **Flatland: a story about a flat world** (an educational channel, 8 min) id `to find`: To see the sphere's visit to Flatland acted out. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
+- **Exploring other dimensions - Alex Rosenthal and George Zaidan** (TED-Ed, 5 min) id `C6kn6nXMWF0`: To see how a shape with one more direction than the cube can be pictured. *Check:* 
+- **Understanding other dimensions - Flatland** (Three Cats, 6 min) id `zO1y-Tm8dSI`: To see how creatures in a flat world would find it hard to picture height, as we find a fourth direction hard. *Check:* 
 - **How your two eyes make depth** (an educational channel, 5 min) id `to find`: To see how the brain builds depth from two flat pictures. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
 
 ## Quiz

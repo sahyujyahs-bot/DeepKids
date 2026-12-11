@@ -606,9 +606,9 @@ Kaveri looked at the stone in her hand. The price had been a fight. The sale had
    **Answer:** True. *Why:* True. In some partnerships, such as lichens and root fungi, it is hard to measure what each partner gets, and researchers disagree.
 
 ## Videos
-- **The prisoner's dilemma, explained** (to be found, 6 min) id `to find`: To see the dilemma with simple numbers and why meeting again and again changes it. *Check:* Find a short clear video on the prisoner's dilemma, preview it, and check that it does not use a story about crime in a way that is unsuitable for children.
-- **Fungi and trees sharing under the forest** (to be found, 6 min) id `to find`: To see a partnership between fungi and tree roots, and to hear that scientists argue about how much is shared. *Check:* Find a clear video about mycorrhiza from a university or nature channel, and preview it for overclaims.
-- **How cooperatives such as Amul began** (to be found, 5 min) id `to find`: To see a real win-win from India, where farmers who work together gain more than alone. *Check:* Find a short video about the Anand milk cooperative from a reliable source, and preview it.
+- **Prisoners' dilemma and Nash equilibrium** (Khan Academy, 9 min) id `UkXI-zPcDIM`: To see a game where each player does best by acting alone, even though both would gain by working together. *Check:* 
+- **The Earth's Internet: How Fungi Help Plants Communicate** (SciShow, 5 min) id `_tjt8WT5mRs`: To see how fungi link tree roots and may pass nutrients between them. *Check:* 
+- **The Inspiring Story of AMUL: From Small Cooperative to Global Dairy Brand** (History Bank, 4 min) id `GY04w9s6SUA`: To see how a farmers' cooperative in Gujarat grew into the Amul dairy brand. *Check:* 
 
 ## Quiz
 1. (mcq) Which one is a zero-sum game?  

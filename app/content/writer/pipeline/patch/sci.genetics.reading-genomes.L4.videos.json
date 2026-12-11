@@ -1,0 +1,27 @@
+{
+ "unit": "sci.genetics.reading-genomes.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "PCR (Polymerase Chain Reaction)",
+    "channel": "Amoeba Sisters",
+    "mins": 8,
+    "youtube": "a5jmdh9AnS4",
+    "why": "To see how PCR makes millions of copies of one short piece of DNA."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "DNA Fingerprinting",
+    "channel": "Bozeman Science",
+    "mins": 6,
+    "youtube": "DbR9xMXuK7c",
+    "why": "To see how short repeated pieces of DNA are compared to tell people apart."
+   }
+  }
+ ]
+}

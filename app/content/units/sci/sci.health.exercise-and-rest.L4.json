@@ -2903,13 +2903,11 @@
  },
  "videos": [
   {
-   "title": "How the heart pumps blood",
-   "channel": "a science education channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the heart squeeze and the blood move through arteries, as in the Pulse Comeback Test.",
-   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+   "title": "How the heart actually pumps blood - Edmond Hui",
+   "channel": "TED-Ed",
+   "mins": 4,
+   "youtube": "ruM4Xxhx32U",
+   "why": "To see how the heart pumps blood round the body, and how it speeds up when muscles need more."
   },
   {
    "title": "What the Air Quality Index means",
@@ -2921,13 +2919,11 @@
    "check": "Video id still to find. A parent should search for this title and preview it before showing it."
   },
   {
-   "title": "What happens in your body during exercise",
-   "channel": "a health education channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how the heart, muscles and breathing change in exercise.",
-   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+   "title": "Why Do We Sweat? | Sports Science | SciShow Kids",
+   "channel": "SciShow Kids",
+   "mins": 4,
+   "youtube": "c2_aN98p0RM",
+   "why": "To see why the body sweats to cool down when it works hard."
   }
  ],
  "links": [],

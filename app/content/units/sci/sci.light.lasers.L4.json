@@ -2701,31 +2701,25 @@
  "links": [],
  "videos": [
   {
-   "title": "How a laser works, with the atoms drawn",
-   "channel": "A science teaching channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see excited atoms, copied waves and two mirrors drawn step by step.",
-   "check": "Search the title and preview it first. It should explain stimulated emission and the two mirrors."
-  },
-  {
-   "title": "Soap film colours and thin-film interference",
-   "channel": "A science teaching channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why a soap film shows colours and then a dark patch.",
-   "check": "Search the title and preview it first. It should show the colours moving and the dark top."
-  },
-  {
-   "title": "How a barcode scanner reads a barcode",
-   "channel": "A science teaching channel",
+   "title": "Stimulated Emission",
+   "channel": "Bozeman Science",
    "mins": 4,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see a spot of light sweep over bars and be turned into a number.",
-   "check": "Search the title and preview it first. Look for one that shows the check digit."
+   "youtube": "YHmGNDMV1cY",
+   "why": "To see how atoms give out light in step, which is how a laser beam is made."
+  },
+  {
+   "title": "Thin film interference and the beauty of soap bubbles",
+   "channel": "Bryan Rolfe",
+   "mins": 5,
+   "youtube": "WTxDyYHaYAI",
+   "why": "To see why soap bubbles show shifting colours, from light waves meeting on a thin film."
+  },
+  {
+   "title": "How Does A Barcode Scanner Work?",
+   "channel": "Two Way Mirrors",
+   "mins": 4,
+   "youtube": "UGwgJMGQG-c",
+   "why": "To see how a light beam in a shop scanner reads the black and white bars of a barcode."
   }
  ],
  "buy": [

@@ -2627,31 +2627,25 @@
  "links": [],
  "videos": [
   {
-   "title": "The twin paradox explained",
-   "channel": "an educational channel",
+   "title": "Einstein's twin paradox explained - Amber Stuver",
+   "channel": "TED-Ed",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the twin journey drawn out with the flash counting.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "youtube": "h8GqaAp3cGs",
+   "why": "To see why a twin who travels fast can age more slowly than the twin who stays home."
   },
   {
-   "title": "How GPS uses relativity",
-   "channel": "an educational channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see why satellite clocks need relativity corrections.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "title": "GPS and Relativity | How Time Dilation Affects GPS Accuracy",
+   "channel": "FlightInsight",
+   "mins": 7,
+   "youtube": "C6012z6NmUU",
+   "why": "To see how GPS clocks in space must be corrected for relativity to find your place."
   },
   {
-   "title": "Wormholes and time travel: what is possible?",
-   "channel": "an educational channel",
+   "title": "Wormholes Explained - Breaking Spacetime",
+   "channel": "Kurzgesagt - In a Nutshell",
    "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see an honest account of what wormholes would need.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "youtube": "9P6rdqiybaw",
+   "why": "To see what wormholes could do in theory, and what the science says they cannot promise."
   }
  ],
  "buy": [

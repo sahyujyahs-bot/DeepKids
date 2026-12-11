@@ -631,8 +631,8 @@ Thenmozhi looked at the flat line and its one small dip. It did not look like no
    **Answer:** Take it seriously, and wait for other teams to check it. *Why:* Other teams found the signal weak. A big claim needs strong, repeated evidence before it is accepted.
 
 ## Videos
-- **How astronomers find planets round other stars** (an educational channel, 6 min) id `to find`: To see the wobble and the dip methods drawn out. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
-- **What is the habitable zone?** (an educational channel, 5 min) id `to find`: To see the Goldilocks zone for different stars. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
+- **What's an exoplanet? Astro-Investigates Ep. 2 (Exoplanets)** (NASA Science, 5 min) id `aPj770zAbaM`: To see how scientists find planets that go round other stars. *Check:* 
+- **What Is the Habitable Zone?** (NASA, 2 min) id `J04YN9azln8`: To see what the habitable zone is, the band round a star where water could stay liquid. *Check:* 
 - **Finding planets from India: PARAS at Mount Abu** (a science news channel, 5 min) id `to find`: To see the Indian instrument that weighed a planet. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
 
 ## Quiz

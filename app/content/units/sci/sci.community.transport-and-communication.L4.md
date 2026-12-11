@@ -640,9 +640,9 @@ Leela aunty untied the canoe. There were nine more houses before noon. Sherin sa
    **Answer:** Trains cannot cross to another gauge, so loads were unloaded.. *Why:* A standard gauge lets journeys join up. Where two gauges met, everything had to be unloaded and loaded again.
 
 ## Videos
-- **How the telegraph worked** (A science teaching channel, 5 min) id `to find`: To see a telegraph key and a wire carry pulses that spell out letters. *Check:* Search the title and preview it first. It should show the code of short and long pulses.
-- **How packets carry a message across the internet** (A science teaching channel, 6 min) id `to find`: To see a photo cut into packets, each with an address, and joined at the end. *Check:* Search the title and preview it first. It should show routers passing packets along.
-- **How a canal lock lifts a boat** (A science teaching channel, 4 min) id `to find`: To see why a barge carries heavy loads and how boats climb between levels of water. *Check:* Search the title and preview it first. It should show a lock filling with water.
+- **Invention Of Morse Code** (The Dr. Binocs Show, 4 min) id `ORIDAmGf_yQ`: To see how the telegraph sent messages as short and long taps along a wire. *Check:* 
+- **How Does the Internet Work? | Data Packets** (PowerCert Animated Videos, 5 min) id `KjD3KANH-xc`: To see how a message is cut into packets that travel separately and join up at the end. *Check:* 
+- **How a Lock Works** (Canal & River Trust, 3 min) id `dmZ7hBMTY8Q`: To see how a canal lock lifts a boat up or down a slope using water and gates. *Check:* 
 
 ## Quiz
 1. (mcq) Which of these is communication and not transport?  

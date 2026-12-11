@@ -1,0 +1,38 @@
+{
+ "unit": "sci.energy.heat-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "Demonstration of Existence of Infrared Radiation (Herschel Experiment)",
+    "channel": "Alom Shaha",
+    "mins": 5,
+    "youtube": "2LkQVlQRpfE",
+    "why": "To see Herschel's experiment that found heat beyond red light."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.1",
+   "value": {
+    "title": "Why Do Clear Nights Feel Colder Than Cloudy Nights?",
+    "channel": "ExperiHub",
+    "mins": 2,
+    "youtube": "CLEJCSDqTXY",
+    "why": "To see why a blanket of cloud holds in warmth, so clear nights get colder."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "See How Termites Inspired a Building That Can Cool Itself",
+    "channel": "Decoder | National Geographic",
+    "mins": 4,
+    "youtube": "620omdSZzBs",
+    "why": "To see how a building in Zimbabwe copies termite mounds to stay cool."
+   }
+  }
+ ]
+}

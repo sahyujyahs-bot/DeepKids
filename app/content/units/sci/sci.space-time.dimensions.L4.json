@@ -2702,22 +2702,18 @@
  "links": [],
  "videos": [
   {
-   "title": "What is a tesseract, the four-dimensional cube?",
-   "channel": "an educational channel",
-   "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the cube-in-a-cube shadow turn and the rule for corners and edges drawn.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "title": "Exploring other dimensions - Alex Rosenthal and George Zaidan",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "C6kn6nXMWF0",
+   "why": "To see how a shape with one more direction than the cube can be pictured."
   },
   {
-   "title": "Flatland: a story about a flat world",
-   "channel": "an educational channel",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the sphere's visit to Flatland acted out.",
-   "check": "Id still to find. Check the title and channel match before use. A parent should preview it."
+   "title": "Understanding other dimensions - Flatland",
+   "channel": "Three Cats",
+   "mins": 6,
+   "youtube": "zO1y-Tm8dSI",
+   "why": "To see how creatures in a flat world would find it hard to picture height, as we find a fourth direction hard."
   },
   {
    "title": "How your two eyes make depth",

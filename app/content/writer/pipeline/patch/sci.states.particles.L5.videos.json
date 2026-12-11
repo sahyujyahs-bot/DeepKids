@@ -1,0 +1,27 @@
+{
+ "unit": "sci.states.particles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "videos.0",
+   "value": {
+    "title": "What Is Brownian Motion? | Properties of Matter | Chemistry",
+    "channel": "FuseSchool",
+    "mins": 3,
+    "youtube": "4m5JnJBq2AU",
+    "why": "To see how tiny particles move about at random, which shows that matter is made of particles."
+   }
+  },
+  {
+   "op": "set",
+   "path": "videos.2",
+   "value": {
+    "title": "Surface studies with a scanning tunnelling microscope [english]",
+    "channel": "ArchimedesBerlin",
+    "mins": 6,
+    "youtube": "wNEqRq6NyUw",
+    "why": "To see a microscope picture of single atoms sitting on a surface."
+   }
+  }
+ ]
+}

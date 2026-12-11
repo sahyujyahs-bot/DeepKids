@@ -583,8 +583,8 @@ So who had the right to read it? And what would they do once they had?
    **Answer:** About 20 places are enough and far quicker and cheaper. *Why:* About 20 places are enough to tell strangers apart. Reading a whole genome is far more work.
 
 ## Videos
-- **How PCR copies DNA** (a science education channel, 5 min) id `to find`: To see how PCR doubles a chosen stretch of DNA in each round. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
-- **How DNA fingerprinting works** (a science education channel, 6 min) id `to find`: To see how a DNA profile is made and compared. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
+- **PCR (Polymerase Chain Reaction)** (Amoeba Sisters, 8 min) id `a5jmdh9AnS4`: To see how PCR makes millions of copies of one short piece of DNA. *Check:* 
+- **DNA Fingerprinting** (Bozeman Science, 6 min) id `DbR9xMXuK7c`: To see how short repeated pieces of DNA are compared to tell people apart. *Check:* 
 - **How scientists read tiger DNA from droppings** (a wildlife science channel, 8 min) id `to find`: To see how DNA from droppings and hair can tell which tiger passed. *Check:* Video id still to find. A parent should search for this title and preview it before showing it.
 
 ## Quiz

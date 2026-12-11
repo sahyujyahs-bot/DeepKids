@@ -639,9 +639,9 @@ That evening Kayal picked leaves from both trees for the rasam, a handful from e
    **Answer:** A jump forward is allowed, but stories get no support. *Why:* The twin effect shows a jump to the future is allowed, and it does not support the details of any old story.
 
 ## Videos
-- **The twin paradox explained** (an educational channel, 6 min) id `to find`: To see the twin journey drawn out with the flash counting. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
-- **How GPS uses relativity** (an educational channel, 6 min) id `to find`: To see why satellite clocks need relativity corrections. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
-- **Wormholes and time travel: what is possible?** (an educational channel, 8 min) id `to find`: To see an honest account of what wormholes would need. *Check:* Id still to find. Check the title and channel match before use. A parent should preview it.
+- **Einstein's twin paradox explained - Amber Stuver** (TED-Ed, 6 min) id `h8GqaAp3cGs`: To see why a twin who travels fast can age more slowly than the twin who stays home. *Check:* 
+- **GPS and Relativity | How Time Dilation Affects GPS Accuracy** (FlightInsight, 7 min) id `C6012z6NmUU`: To see how GPS clocks in space must be corrected for relativity to find your place. *Check:* 
+- **Wormholes Explained - Breaking Spacetime** (Kurzgesagt - In a Nutshell, 8 min) id `9P6rdqiybaw`: To see what wormholes could do in theory, and what the science says they cannot promise. *Check:* 
 
 ## Quiz
 1. (mcq) A friend says torchlight in a fast train goes faster than torchlight at the station. What does the second rule say?  

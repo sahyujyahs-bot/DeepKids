@@ -2654,22 +2654,18 @@
  },
  "videos": [
   {
-   "title": "How PCR copies DNA",
-   "channel": "a science education channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how PCR doubles a chosen stretch of DNA in each round.",
-   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+   "title": "PCR (Polymerase Chain Reaction)",
+   "channel": "Amoeba Sisters",
+   "mins": 8,
+   "youtube": "a5jmdh9AnS4",
+   "why": "To see how PCR makes millions of copies of one short piece of DNA."
   },
   {
-   "title": "How DNA fingerprinting works",
-   "channel": "a science education channel",
+   "title": "DNA Fingerprinting",
+   "channel": "Bozeman Science",
    "mins": 6,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how a DNA profile is made and compared.",
-   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+   "youtube": "DbR9xMXuK7c",
+   "why": "To see how short repeated pieces of DNA are compared to tell people apart."
   },
   {
    "title": "How scientists read tiger DNA from droppings",

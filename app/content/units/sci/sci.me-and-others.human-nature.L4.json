@@ -2931,13 +2931,11 @@
  },
  "videos": [
   {
-   "title": "How honeybees tell each other where flowers are",
-   "channel": "a nature or science channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see the bee dance that gives other bees the direction and distance of flowers.",
-   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+   "title": "The Waggle Dance | Inside the Animal Mind | BBC",
+   "channel": "BBC Earth",
+   "mins": 3,
+   "youtube": "12Q8FfyLLso",
+   "why": "To see how honeybees tell each other where flowers are, by dancing."
   },
   {
    "title": "Why people copy: over-imitation in children",
@@ -2949,13 +2947,11 @@
    "check": "Video id still to find. A parent should search for this title and preview it before showing it."
   },
   {
-   "title": "How a new sign language began in Nicaragua",
-   "channel": "a science or language channel",
-   "mins": 8,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how deaf children made a new language together.",
-   "check": "Video id still to find. A parent should search for this title and preview it before showing it."
+   "title": "Nicaraguan Sign Language: Past to Present",
+   "channel": "Barnard College",
+   "mins": 2,
+   "youtube": "U1I7IHY6xc4",
+   "why": "To see how a new sign language grew among deaf children in Nicaragua in a few years."
   }
  ],
  "links": [],

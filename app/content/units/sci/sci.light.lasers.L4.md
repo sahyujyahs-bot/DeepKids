@@ -641,9 +641,9 @@ Devika put her fingertip back on the page and moved it slowly along the line. Tw
    **Answer:** A true idea can wait until the tools to use it exist.. *Why:* Ideas often wait for materials, tools and other ideas. Nobody built a laser until the pieces came together.
 
 ## Videos
-- **How a laser works, with the atoms drawn** (A science teaching channel, 6 min) id `to find`: To see excited atoms, copied waves and two mirrors drawn step by step. *Check:* Search the title and preview it first. It should explain stimulated emission and the two mirrors.
-- **Soap film colours and thin-film interference** (A science teaching channel, 5 min) id `to find`: To see why a soap film shows colours and then a dark patch. *Check:* Search the title and preview it first. It should show the colours moving and the dark top.
-- **How a barcode scanner reads a barcode** (A science teaching channel, 4 min) id `to find`: To see a spot of light sweep over bars and be turned into a number. *Check:* Search the title and preview it first. Look for one that shows the check digit.
+- **Stimulated Emission** (Bozeman Science, 4 min) id `YHmGNDMV1cY`: To see how atoms give out light in step, which is how a laser beam is made. *Check:* 
+- **Thin film interference and the beauty of soap bubbles** (Bryan Rolfe, 5 min) id `WTxDyYHaYAI`: To see why soap bubbles show shifting colours, from light waves meeting on a thin film. *Check:* 
+- **How Does A Barcode Scanner Work?** (Two Way Mirrors, 4 min) id `UGwgJMGQG-c`: To see how a light beam in a shop scanner reads the black and white bars of a barcode. *Check:* 
 
 ## Quiz
 1. (mcq) A torch patch is 10 centimetres wide at 1 metre. How wide should it be at 3 metres?  

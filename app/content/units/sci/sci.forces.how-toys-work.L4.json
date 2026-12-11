@@ -2586,22 +2586,18 @@
    "check": "Search the title and preview it first. The video should show the restart of the raw egg."
   },
   {
-   "title": "How a tippe top flips over",
-   "channel": "A science teaching channel",
-   "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see friction lift a spinning top onto its stem.",
-   "check": "Search the title and preview it first. It should show a tippe top turning over in slow motion."
+   "title": "How a tippe top works",
+   "channel": "Matthias random stuff",
+   "mins": 4,
+   "youtube": "Kwihc4kbNVA",
+   "why": "To see why a spinning top flips itself upside down, which shows how spin and weight work together."
   },
   {
-   "title": "How a wind turbine turns wind into electricity",
-   "channel": "A science teaching channel",
+   "title": "How do wind turbines work? - Rebecca J. Barthelmie and Sara C. Pryor",
+   "channel": "TED-Ed",
    "mins": 5,
-   "youtube": "",
-   "status": "find-id",
-   "why": "To see how slanted blades take spin from the wind.",
-   "check": "Search the title and preview it first. Look for a clear drawing of the blade angle."
+   "youtube": "xy9nj94xvKA",
+   "why": "To see how moving air turns slanted blades, and how that spin makes electricity."
   }
  ],
  "buy": [

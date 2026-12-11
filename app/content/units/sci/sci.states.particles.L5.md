@@ -599,9 +599,9 @@ Selvi akka opened her mouth, shut it again, and went to turn the dosas.
    **Answer:** A good answer is a real open question, with a first idea for a test. Two examples are what a particle finally is, and how a liquid turns into glass.. *Why:* Questions with no answer are how science grows.
 
 ## Videos
-- **Brownian motion of specks in water, under a microscope** (to be found, 4 min) id `to find`: To see specks jiggle, pushed by water molecules too small to see. *Check:* No video id yet. Search for this idea and preview before use.
+- **What Is Brownian Motion? | Properties of Matter | Chemistry** (FuseSchool, 3 min) id `4m5JnJBq2AU`: To see how tiny particles move about at random, which shows that matter is made of particles. *Check:* 
 - **Diffusion of food colour in hot and cold water** (to be found, 3 min) id `to find`: To see a race like the Still Water Race, with the timing shown. *Check:* No video id yet. Search for this idea and preview before use.
-- **Single atoms seen with a scanning tunnelling microscope** (to be found, 6 min) id `to find`: To see how a needle builds a picture of single atoms, long after the argument about whether they are real. *Check:* No video id yet. Search for this idea and preview before use.
+- **Surface studies with a scanning tunnelling microscope [english]** (ArchimedesBerlin, 6 min) id `wNEqRq6NyUw`: To see a microscope picture of single atoms sitting on a surface. *Check:* 
 
 ## Quiz
 1. (mcq) A sealed jar of still water stands on a shelf for a month. What are its water molecules doing?  
