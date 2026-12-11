@@ -633,7 +633,7 @@
   },
   {
    "term": "Gait",
-   "meaning": "The pattern in which an animal or a robot moves its legs when it walks or runs.",
+   "meaning": "The pattern of leg movements when an animal or a robot walks or runs.",
    "example": "A horse's walk, trot and gallop are three gaits.",
    "art": "A simple labelled drawing for this word: A horse's walk, trot and gallop are three gaits."
   },
@@ -786,6 +786,18 @@
    "meaning": "A room where people carry out tests to find things out.",
    "example": "Researchers spun a silk thread in a laboratory.",
    "art": "A simple labelled drawing for this word: Researchers spun a silk thread in a laboratory."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together. Proteins are very long chains of molecules.",
+   "example": "A water molecule is made of two hydrogen atoms and one oxygen atom.",
+   "art": "A simple labelled drawing for this word: A water molecule is made of two hydrogen atoms and one oxygen atom."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on a given area. Squeezing a thing into a narrow tube raises the pressure on it.",
+   "example": "Pressing your thumb on a balloon's end pushes the air harder against the rubber.",
+   "art": "A simple labelled drawing for this word: Pressing your thumb on a balloon's end pushes the air harder against the rubber."
   }
  ],
  "experiments": [
@@ -958,7 +970,7 @@
    ],
    "materials": [
     {
-     "item": "modelling clay or atta dough, about 100 grams",
+     "item": "modelling clay or atta dough, 100 grams or so",
      "qty": 1,
      "buy": "b-clay"
     },
@@ -1186,9 +1198,9 @@
     {
      "id": "a2s2",
      "mins": 14,
-     "do": "Give the car a gentle, steady push at each step, three times. Write whether it climbed the step. Find the tallest step it climbs every time. Compare this step with the wheel's radius.",
-     "say": "Which step is the highest the car climbs? How does it compare with the radius of the wheel?",
-     "kid": "Roll the car at each step three times. Find the tallest step it climbs.",
+     "do": "Give the car a gentle, steady push at each step, three times. Write whether it rolled over the step. Find the tallest step it rolls over every time. Compare this step with the wheel's radius.",
+     "say": "Which step is the highest the car rolls over? How does it compare with the radius of the wheel?",
+     "kid": "Roll the car at each step three times. Find the tallest step it rolls over.",
      "adult": false,
      "ask": [
       {
@@ -1301,7 +1313,7 @@
      "qty": 1
     }
    ],
-   "safety": "A grown-up does all the cutting of straws and card. Keep straws, tape and small parts away from children under 5.",
+   "safety": "Use the same care as in the Wobble Test: the grown-up cuts, and small parts stay away from the youngest children.",
    "schedule": [
     {
      "day": 1,
@@ -1450,7 +1462,7 @@
        "q": "Why does a three-legged stool never rock?",
        "good": [
         "Three points always lie in one flat plane, so all three feet touch.",
-        "With four legs, one leg can hang in the air."
+        "Three feet cannot hang in the air, because any three touch."
        ]
       }
      ]
@@ -1585,5 +1597,1202 @@
     }
    ]
   }
- ]
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A four-legged stool rocks on a bumpy floor, but a three-legged stool does not. Why?",
+   "why": "Three points always lie in one flat plane, so three feet touch the floor. A fourth foot can hang in the air. Strength and length are not the reason.",
+   "outcome": 0,
+   "opts": [
+    "Three legs are stronger than four",
+    "Any three feet always touch the floor in one flat plane",
+    "The four legs are shorter"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which fix stops a four-legged stand from rocking on a flat floor?",
+   "why": "A stand rocks when one leg is longer than the others. Trimming that leg makes all four feet touch. Pressing harder only moves the rock.",
+   "outcome": 0,
+   "opts": [
+    "Press harder on top",
+    "Add a fifth leg",
+    "Trim the longest leg so all four touch"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A cockroach runs on six legs. How many feet touch the ground at one moment?",
+   "why": "The legs work in two groups of three. One group pushes while the other swings forward, and then they swap. The three on the ground hold her steady.",
+   "outcome": 1,
+   "opts": [
+    "Three, in a triangle",
+    "Six, all together",
+    "Two"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A robot with springy legs and a simple clock crosses sand. What does this suggest?",
+   "why": "The robot has no plan for each step. Its legs bend and spring back, and this steadies the run. Biologists found that insects use their legs in a similar way.",
+   "outcome": 1,
+   "opts": [
+    "Robots need no motors",
+    "Insects have no nerves",
+    "The springy legs do part of the steadying themselves"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A clay cube has sides 2 times as long as a small cube. How many times heavier is it?",
+   "why": "Weight grows with length times width times height, which is 2 × 2 × 2 = 8. If you chose 4, you used only the footprint.",
+   "outcome": 2,
+   "opts": [
+    "8 times",
+    "2 times",
+    "4 times"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a robot as big as a house need a different design from one as small as an ant?",
+   "why": "Weight grows faster than the strength of a leg when a body gets bigger. So a big body needs thick legs or a different shape.",
+   "outcome": 2,
+   "opts": [
+    "It would have too many legs",
+    "Its legs would be too weak for its weight",
+    "It could not see"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A sardine bends her body in a wave from head to tail. What does the wave do?",
+   "why": "Each bend pushes water back and sideways, and the water pushes her forward. A propeller does the same job by spinning.",
+   "outcome": 3,
+   "opts": [
+    "Pushes water backwards, so she moves forward",
+    "Sucks water into her mouth",
+    "Turns her like a wheel"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which part of a soft robot fish copies a real fish's swimming?",
+   "why": "The idea taken from the fish is the sideways bend. The robot does not need to look like a fish.",
+   "outcome": 3,
+   "opts": [
+    "A spinning wheel",
+    "A tail that swings from side to side",
+    "A stiff straight rod"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a stretchy web good at catching a flying insect?",
+   "why": "A stiff thread would take the whole hit at once and break. Stretch spreads the stop over a longer time.",
+   "outcome": 4,
+   "opts": [
+    "A stiff web would catch more",
+    "Stretching makes the web sticky",
+    "The stretch slows her gradually, so the thread does not tear"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A spider's silk gene is put into bacteria in a tank. What can the bacteria then do?",
+   "why": "A gene is the instruction for a protein. The bacteria follow it and make the silk protein, which people then collect and spin into thread.",
+   "outcome": 4,
+   "opts": [
+    "Spin finished cloth",
+    "Make silk protein",
+    "Grow legs"
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "The human eye has light-sensing cells facing backwards, with a blind spot. What does this show?",
+   "why": "Evolution works with what earlier bodies had. A design only has to work well enough for the being to leave young.",
+   "outcome": 5,
+   "opts": [
+    "Nature's designs are always the best",
+    "Eyes are badly made on purpose",
+    "Living designs are often compromises, not perfect"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A feature of a living being fails when it is copied in another material. What is a likely reason?",
+   "why": "A living feature often does many jobs. A copy must be tested for each job it is meant to do.",
+   "outcome": 5,
+   "opts": [
+    "It did several jobs together, and the copy does only some",
+    "Living things are always better",
+    "Copies are never tested"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A news report on a robot inspired by a cockroach names only the engineers. What is missing?",
+   "why": "The robot came from biologists who studied the animal, engineers who built the robot and the beings who ran across the floor.",
+   "outcome": 6,
+   "opts": [
+    "Nothing, since only people design",
+    "The price of the robot",
+    "The biologists and the cockroaches who were studied"
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "What did the living beings give to the people who made a copy?",
+   "why": "The beings lived the idea. People found it, asked why it works and tested it in a new material.",
+   "outcome": 6,
+   "opts": [
+    "An idea that people then tested in their own material",
+    "A finished machine",
+    "A plan with every detail"
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What does a fish's lateral line do?",
+   "why": "It is a row of tiny sensors along each side. It lets the fish sense swirls and flow.",
+   "outcome": 3,
+   "opts": [
+    "Breathes for her",
+    "Senses water moving past",
+    "Pushes her forward"
+   ],
+   "a": 1
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Feet, legs and size (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks three-point stands, six-legged walking, how size changes strength and how fish and robots swim.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A stool rocks. Mala puts a folded paper under one leg and the rocking stops. Why?",
+     "why": "The stool rocked because one leg hung in the air. The paper filled the gap, so every foot touched.",
+     "outcome": 0,
+     "opts": [
+      "The stool became heavier",
+      "The paper made all four feet touch the floor",
+      "A fifth leg appeared"
+     ],
+     "a": 1
+    },
+    {
+     "t": "mcq",
+     "p": "An ant carries a leaf bigger than her head. What is true of small bodies?",
+     "why": "Weight grows faster than strength with size, so small bodies are strong for their weight. Their muscles are not stronger.",
+     "outcome": 2,
+     "opts": [
+      "They have stronger muscles than big bodies",
+      "They are not affected by gravity",
+      "They are strong for their weight"
+     ],
+     "a": 2
+    },
+    {
+     "t": "fill",
+     "p": "A cube with sides 3 times as long weighs ____ times as much.",
+     "a": [
+      "27"
+     ],
+     "why": "3 × 3 × 3 = 27. Weight grows with length times width times height.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "A wheel with a radius of 2 centimetres can roll over a step 5 centimetres high.",
+     "a": false,
+     "why": "A wheel can climb a step lower than about its radius. Here the step is higher than the radius, so the wheel stops.",
+     "outcome": 1
+    },
+    {
+     "t": "count",
+     "p": "A 1 centimetre clay cube weighs 2 grams. How many grams does a 3 centimetre cube of the same clay weigh?",
+     "a": "54",
+     "why": "A 3 centimetre cube is 27 times as heavy, and 27 × 2 = 54.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "When the sides of a cube double, its footprint grows ____ times bigger.",
+     "a": [
+      "4"
+     ],
+     "why": "The footprint is length times width, which is 2 × 2 = 4.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each animal by how she moves forward in the water or on the ground.",
+     "cats": [
+      "Bends her body in a wave",
+      "Walks on two groups of three legs"
+     ],
+     "items": [
+      [
+       "a sardine",
+       "Bends her body in a wave"
+      ],
+      [
+       "a beetle",
+       "Walks on two groups of three legs"
+      ],
+      [
+       "an eel",
+       "Bends her body in a wave"
+      ],
+      [
+       "an ant",
+       "Walks on two groups of three legs"
+      ],
+      [
+       "a tuna",
+       "Bends her body in a wave"
+      ]
+     ],
+     "a": "as given",
+     "why": "Fish push water back with a wave of bending. Insects walk with legs in two groups of three.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each living being to the robot idea taken from her.",
+     "pairs": [
+      [
+       "cockroach",
+       "a six-legged robot with springy legs"
+      ],
+      [
+       "tuna",
+       "a soft robot fish with a swinging tail"
+      ],
+      [
+       "octopus",
+       "a soft arm with no bones"
+      ],
+      [
+       "termites",
+       "swarm robots that build together"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each being gives an idea, not a look. The robot copies the idea and is tested in its own material.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the strongest for its weight to the weakest.",
+     "a": [
+      "An ant",
+      "A mouse",
+      "A goat",
+      "An elephant"
+     ],
+     "why": "Bigger bodies are weaker for their weight, so small ones are stronger for it. Large animals need thick, pillar-like legs.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why do engineers study cockroaches for robots that cross rubble?",
+     "why": "A wheel stops at a step higher than its radius. Legs can reach over it, so rescue robots can use legs.",
+     "outcome": 1,
+     "opts": [
+      "Legs can step over things that stop wheels",
+      "Cockroaches are faster than all robots",
+      "Cockroaches have no weight"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "p": "After an earthquake, where would a wheeled robot struggle most?",
+     "why": "Wheels need smooth ground. Broken stone has steps higher than the wheel's radius.",
+     "outcome": 1,
+     "opts": [
+      "On a smooth tiled corridor",
+      "On a flat road",
+      "On a heap of broken stone"
+     ],
+     "a": 2
+    },
+    {
+     "t": "write",
+     "p": "Explain why a three-legged stand never rocks, using the idea of a flat plane.",
+     "lines": 2,
+     "a": "Any three points lie in one flat plane. So the three feet of the stand always touch the floor, even on a bumpy floor. A fourth foot can be lifted off the floor, and then the stand can rock.",
+     "why": "A strong answer says three points make one plane, and a fourth may not lie in it.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a six-legged walker from above. Mark the three legs that are on the ground at one moment, and join them.",
+     "a": "A body with six legs, three on each side, with the front-left, middle-right and back-left legs joined in a triangle below the body.",
+     "why": "The feet on the ground form a triangle, and the body is above it, so the walker is steady.",
+     "outcome": 1
+    },
+    {
+     "t": "perspective",
+     "p": "Imagined views on whether a robot 'copies' an insect.",
+     "views": [
+      {
+       "who": "A robot designer (an imagined view)",
+       "says": "We learned the six-legged gait by studying insects, so our robot copies them."
+      },
+      {
+       "who": "A mathematician (an imagined view)",
+       "says": "Three points always make a plane, so any builder could find the same idea alone."
+      }
+     ],
+     "ask": "Which view do you find more convincing, and could both be true?",
+     "a": "Answers vary. A strong answer says both can be true, because the insect showed it and the floor's rule makes it work.",
+     "why": "Neither view is marked right. The tripod rule is in the geometry, and the insects are where people found it.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A spider is an insect with six legs.",
+     "a": false,
+     "why": "A spider has eight legs and is not an insect. Insects have six legs and three body parts.",
+     "outcome": 1
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Scaling, silk and soft robots (stretch)",
+   "tier": "stretch",
+   "mins": 25,
+   "context": "This sheet checks how size changes strength, what is special about silk and what copies of living beings must still test.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A body becomes 10 times longer in every direction. How does its strength for its weight change?",
+     "why": "Weight grows 10 × 10 × 10 = 1,000 times and a leg's area only 10 × 10 = 100 times. So the strength for the weight falls to a tenth.",
+     "outcome": 2,
+     "opts": [
+      "It stays the same",
+      "It becomes 10 times bigger",
+      "It becomes 10 times smaller"
+     ],
+     "a": 2
+    },
+    {
+     "t": "fill",
+     "p": "A cube with sides 4 times as long weighs ____ times as much.",
+     "a": [
+      "64"
+     ],
+     "why": "4 × 4 × 4 = 64.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "A leg's cross-section grows 4 times and its load 8 times. Strength for the load is now how many times as much?",
+     "a": "0.5",
+     "why": "4 ÷ 8 = 0.5, so the leg is half as strong for its weight.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each part of a web to the silk used.",
+     "pairs": [
+      [
+       "frame and spokes",
+       "strong, stiff silk"
+      ],
+      [
+       "spiral",
+       "sticky, stretchy silk"
+      ],
+      [
+       "wrapping a caught insect",
+       "a band of silk"
+      ],
+      [
+       "safety line",
+       "dragline"
+      ]
+     ],
+     "a": "as given",
+     "why": "A spider has several silk glands, and each silk has a job.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these steps for making silk protein in a tank in order.",
+     "a": [
+      "Take the silk gene from a spider",
+      "Put the gene into bacteria",
+      "The bacteria make silk protein in a tank",
+      "Collect the protein",
+      "Spin a thread from the protein"
+     ],
+     "why": "The gene is the instruction. The bacteria follow the instruction, and people collect and spin the protein.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each item as a living being's own feature, or a copy made by people.",
+     "cats": [
+      "Living being's feature",
+      "Copy made by people"
+     ],
+     "items": [
+      [
+       "a spider's dragline",
+       "Living being's feature"
+      ],
+      [
+       "silk protein made by bacteria in a tank",
+       "Copy made by people"
+      ],
+      [
+       "a tuna's tail",
+       "Living being's feature"
+      ],
+      [
+       "a soft robot fish tail",
+       "Copy made by people"
+      ]
+     ],
+     "a": "as given",
+     "why": "The beings had the features first. People copy the idea and test it in new materials.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why is a mosquito's leg a thin thread while an elephant's legs are thick pillars?",
+     "why": "Weight grows much faster than leg area, so big animals need thick legs.",
+     "outcome": 2,
+     "opts": [
+      "A big body needs far more leg area for its weight",
+      "Elephants are less strong",
+      "Mosquitoes need no legs"
+     ],
+     "a": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A robot that copies only the outline of a fish swims as well as a fish.",
+     "a": false,
+     "why": "The idea is the bend of the body and tail in a wave. A stiff copy of the outline does not do the same job.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'Nature is a great engineer.' Give a reason to agree and a reason to doubt.",
+     "lines": 2,
+     "a": "To agree: living beings make strong silk and tough shell in water at room temperature, using common materials. To doubt: evolution has no plan, and many living designs are compromises, such as the blind spot in the eye.",
+     "why": "A strong answer gives one fair reason for each side.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a web and label which silk each part is made from.",
+     "a": "A web with spokes and a frame labelled strong silk, a spiral labelled sticky stretchy silk, and a dragline.",
+     "why": "Different parts of a web do different jobs, so a spider uses different silks.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Imagined views on collecting silk from living spiders by hand and then letting them go.",
+     "views": [
+      {
+       "who": "A cloth maker (an imagined view)",
+       "says": "The cloth is rare and beautiful, and the spiders are let go afterwards."
+      },
+      {
+       "who": "A thinker who cares for animals (an imagined view)",
+       "says": "Taking thread from a being is not ours to do, however well she is looked after."
+      }
+     ],
+     "ask": "Which view do you find stronger, and what else would you want to know?",
+     "a": "Answers vary. A strong answer names a reason, such as the spider's life or the value of the cloth, and a question to find out more.",
+     "why": "No view is marked right. The question is about what we may take from other beings.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why make silk protein in bacteria?",
+     "why": "Spiders cannot be crowded together like silkworms. A tank of bacteria that carry the silk gene can make protein in large amounts.",
+     "outcome": 4,
+     "opts": [
+      "Bacteria spin finished cloth",
+      "Bacteria can make a lot of silk protein in tanks",
+      "Bacteria are stronger than spiders"
+     ],
+     "a": 1
+    },
+    {
+     "t": "count",
+     "p": "A robot fish tail swings 3 times each second. How many swings are there in one minute?",
+     "a": "180",
+     "why": "3 × 60 = 180.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A designer says her robot arm copies an octopus arm because it is soft. What should she test?",
+     "why": "A copy keeps the idea, so the test checks the jobs of the arm: bending anywhere and gripping.",
+     "outcome": 5,
+     "opts": [
+      "Whether it bends and grips as the octopus arm does",
+      "Whether it is the same colour",
+      "How heavy it is when empty"
+     ],
+     "a": 0
+    },
+    {
+     "t": "fill",
+     "p": "A silk thread is 0.005 millimetres thick, and a hair is 0.07 millimetres thick. The hair is ____ times thicker.",
+     "a": [
+      "14"
+     ],
+     "why": "0.07 ÷ 0.005 = 14.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Compromises, credit and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 25,
+   "context": "This sheet asks about wheels, evolution, credit and questions that nobody has answered yet.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A wheel has a radius of 1 centimetre. Which step can it just climb?",
+     "why": "A wheel climbs a step lower than about its radius. Steps higher than the radius stop it.",
+     "outcome": 1,
+     "opts": [
+      "One lower than about 1 centimetre",
+      "One of 3 centimetres",
+      "One of 5 centimetres"
+     ],
+     "a": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Evolution has no plan. Which statement fits best?",
+     "why": "Beings whose bodies worked well left more young. The result need not be the best possible, as the blind spot in the eye shows.",
+     "outcome": 5,
+     "opts": [
+      "Every living design is the best possible",
+      "Living designs work well enough, and many are compromises",
+      "Living designs are chosen to help people"
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Nature's solutions are always the best ones for people.",
+     "a": false,
+     "why": "A living being solved her own problem, with her own materials and history. Her solution may not suit our problems.",
+     "outcome": 5
+    },
+    {
+     "t": "fill",
+     "p": "A cube with sides of 10 cm has footprint 100 and weight 1,000 units. Footprint ÷ weight: ____",
+     "a": [
+      "0.1"
+     ],
+     "why": "100 ÷ 1,000 = 0.1. The bigger the cube, the smaller this number, so the weaker it is for its weight.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Two groups of three legs each step 4 times in 2 seconds. How many leg swings is that in all?",
+     "a": "24",
+     "why": "Each group has 3 legs and takes 4 steps, so 3 × 4 = 12 leg swings. Two groups make 12 + 12 = 24.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each claim by how settled it is.",
+     "cats": [
+      "Well tested",
+      "Still open"
+     ],
+     "items": [
+      [
+       "a wheel cannot climb a step much higher than its radius",
+       "Well tested"
+      ],
+      [
+       "why no large animal has a wheel",
+       "Still open"
+      ],
+      [
+       "bacteria in a tank can make silk protein",
+       "Well tested"
+      ],
+      [
+       "whether nature is a great engineer",
+       "Still open"
+      ]
+     ],
+     "a": "as given",
+     "why": "Geometry and tests settle some claims. Others are about why things are as they are, or how to judge, and scientists still debate them.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put the four moves of biomimicry in order.",
+     "a": [
+      "Watch what the living being does",
+      "Ask why it works",
+      "Find the plain idea behind it",
+      "Test the idea in your own material"
+     ],
+     "why": "The idea comes from the being, and only a test shows if it works in a new material.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A museum shows a muga silk cloth from Assam. What should its label do?",
+     "why": "A cloth is made by people from the work of a living being. Credit goes to both.",
+     "outcome": 6,
+     "opts": [
+      "Name only the silk moth",
+      "Name only the museum",
+      "Name the weaver and the place"
+     ],
+     "a": 2
+    },
+    {
+     "t": "write",
+     "p": "The tripod rule is already in the floor. Is it fair to say a robot 'copies' a cockroach?",
+     "lines": 2,
+     "a": "The cockroach was where people noticed the idea, and the robot's builders tested it. The rule that three points make a plane belongs to the floor and could be found anywhere. So 'copy' is partly fair and partly not.",
+     "why": "A strong answer names where the idea was found and where the rule lives.",
+     "outcome": 1
+    },
+    {
+     "t": "draw",
+     "p": "Draw a stool that never rocks and say how it does it.",
+     "a": "A stool with three legs, or four legs with a springy foot, with a note that three points make one plane or that the soft foot lets all feet touch.",
+     "why": "Any design that keeps every foot on the floor works.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Two views on whether nature is an engineer.",
+     "views": [
+      {
+       "who": "Janine Benyus, whose 1997 book named biomimicry",
+       "says": "Nature is a model, a measure and a mentor, with a very long history of trying."
+      },
+      {
+       "who": "Evolutionary biologists",
+       "says": "Evolution has no plan, and living designs are compromises that happen to work."
+      }
+     ],
+     "ask": "Which view would you give more weight, and why?",
+     "a": "Answers vary. Neither view is marked right. A strong answer says what each view means by 'engineer'.",
+     "why": "The two views use the word differently. Benyus points to results, and biologists point to how they came about.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A silk thread made in a tank is weaker than a spider's. What is the best next step?",
+     "why": "The spider's duct lines up the protein as the silk passes through. A copy has to copy that job too, and each change must be tested.",
+     "outcome": 4,
+     "opts": [
+      "Decide the silk cannot be copied",
+      "Study what the spider's duct does, then test changes",
+      "Make the thread thicker only"
+     ],
+     "a": 1
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A cockroach, a spider, an ant, a beetle.",
+     "a": "The spider, because she has eight legs and is not an insect. The others have six legs.",
+     "why": "Insects have six legs and three body parts.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Some bacteria have a tiny motor that turns a thread like a propeller.",
+     "a": true,
+     "why": "This is a rotating part found in living cells. No large animal has a wheel, and nobody is sure why.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why is it wrong to say a spider made her web for people?",
+     "why": "Living beings live for their own sake. People can learn from what they do, and they should not think the being made it for them.",
+     "outcome": 6,
+     "opts": [
+      "Webs are not useful",
+      "Spiders cannot spin",
+      "She made it for her own life, to catch food"
+     ],
+     "a": 2
+    }
+   ]
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is biomimicry?",
+   "a": "Taking an idea from a living being and testing it in a design."
+  },
+  {
+   "q": "How many legs does an insect have?",
+   "a": "Six."
+  },
+  {
+   "q": "What shape do any three points make when you join them?",
+   "a": "A triangle, which lies in one flat plane."
+  },
+  {
+   "q": "What is silk made of?",
+   "a": "Protein."
+  },
+  {
+   "q": "Is a bigger body stronger or weaker for its weight?",
+   "a": "Weaker."
+  },
+  {
+   "q": "Why must a copy of a living thing's idea be tested?",
+   "a": "It may not do every job the living thing does."
+  }
+ ],
+ "ask_kids": [
+  "Look at a stool or a table in your home. Does it ever rock? How would you fix it?",
+  "Watch an ant line, a spider's web or a fish in a tank for two minutes. What is the one thing you could copy?",
+  "If you made a robot that walks like a beetle, whose names would you write beside it on the label?"
+ ],
+ "jokes": [
+  {
+   "j": "Why is a tripod a good guest?",
+   "a": "It never rocks the boat."
+  },
+  {
+   "j": "What do you call a spider's online shop?",
+   "a": "A web-site."
+  },
+  {
+   "j": "Why do engineers like cockroaches?",
+   "a": "They always keep three feet on the ground."
+  },
+  {
+   "j": "What do you call a six-legged robot with no bugs?",
+   "a": "A rare find."
+  },
+  {
+   "j": "What is the best subject to study before you build a robot fish?",
+   "a": "Current affairs."
+  },
+  {
+   "j": "Why did the four-legged stool start a rock band?",
+   "a": "It already knew how to rock."
+  },
+  {
+   "j": "What is the difference between a spider and a cockroach?",
+   "a": "One is on the web, and the other is on the run."
+  },
+  {
+   "j": "What do you call a clay cube that has grown twice as long on every side?",
+   "a": "Eight times heavier."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A 1 centimetre cube has a footprint of 1 square centimetre and a weight of 1 unit. Find the weight and the footprint of a cube with sides of 5 centimetres, and work out footprint divided by weight.",
+   "answer": "The weight is 125 units, the footprint is 25 square centimetres, and 25 ÷ 125 = 0.2.",
+   "explain": "The weight is 5 × 5 × 5 = 125. The footprint is 5 × 5 = 25. Then 25 ÷ 125 = 0.2, which is one fifth. So the bigger cube has only a fifth of the strength for its weight.",
+   "math_unit": "math.multiplication.multiplication-facts.L5",
+   "how": "e2",
+   "context": "This problem uses the clay cubes from the doubling test.",
+   "why_maths": "Weight grows with the cube of the length and strength with the square. Dividing one by the other shows why big bodies are weaker for their weight."
+  },
+  {
+   "problem": "A beetle 2 centimetres long runs 30 body lengths each second. How many centimetres does she run in a second, and how many metres in a minute? A child runs 4 metres each second. Who goes farther in a minute, and who goes farther for her size?",
+   "answer": "The beetle runs 60 centimetres a second and 36 metres in a minute. The child runs 240 metres in a minute and goes farther. For size, the beetle runs 30 body lengths each second and the child only about 3.",
+   "explain": "30 × 2 = 60 centimetres each second. 60 × 60 = 3,600 centimetres, which is 36 metres. The child runs 4 × 60 = 240 metres. A child of 120 centimetres runs 400 ÷ 120, which is about 3.3 body lengths each second.",
+   "math_unit": "math.division.division-facts.L5",
+   "context": "This problem compares speeds by body length instead of by distance.",
+   "why_maths": "Dividing a speed by body length lets us compare animals of different sizes fairly."
+  },
+  {
+   "problem": "A spider silk thread is 0.005 millimetres thick and a human hair is 0.07 millimetres thick. How many times thicker is the hair? How many threads side by side would it take to make the width of one hair?",
+   "answer": "The hair is 14 times thicker, and it takes 14 threads side by side.",
+   "explain": "0.07 ÷ 0.005 = 14. Fourteen threads of 0.005 side by side make 0.07.",
+   "math_unit": "math.length.standard-units-length.L5",
+   "context": "This problem compares the width of a thread of silk with a hair, using made-up round numbers.",
+   "why_maths": "Division compares two sizes and tells how many of one fit into the other."
+  }
+ ],
+ "applications": [
+  "After an earthquake, a robot with legs can cross broken stone that stops wheels. Look at a pile of bricks or rubble near a building site, and notice what steps a small wheel could not climb.",
+  "A soft gripper made of rubber can lift a ripe tomato or a mango without bruising. Watch a fruit seller pick up a tomato, and think about how a soft gripper would hold it.",
+  "A four-legged table in a tea shop rocks, and the owner puts a folded paper under one leg. Look for this next time you have tea or a snack, and see which leg is short.",
+  "Silk cloth, such as Kanchipuram, Assam muga and eri, is made from the threads of moths. Look at a silk saree or scarf and see how the thread catches the light. Ask who wove it."
+ ],
+ "spotted": [
+  {
+   "text": "Look at a garden spider's web in the morning. Notice the spokes, the frame and the spiral, and how some threads look shiny and others look beaded with dew.",
+   "art": "A garden spider's web with dew drops, with spokes, frame and spiral marked."
+  },
+  {
+   "text": "Watch a fish in a tank or at a market for a minute. Notice how the body bends in a wave from head to tail.",
+   "art": "A fish seen from above with a wave line drawn along her body."
+  },
+  {
+   "text": "Look at a camera tripod, a three-legged stool or a Pooja stand. Notice how wide apart the legs are and why they never rock.",
+   "art": "A camera tripod, a stool and a tripod stand with legs spread wide."
+  },
+  {
+   "text": "Look at the end of a bamboo or a drinking straw. Notice the ring of material. Think about how a ring of material would carry a load.",
+   "art": "The cut end of a bamboo with a ring of wall and a hollow middle."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Cockroach-inspired robots",
+   "channel": "to find",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To watch a robot with springy legs run over rough ground.",
+   "check": "Search for a short clip of the RHex robot or a similar six-legged robot. A parent should preview it before use."
+  },
+  {
+   "title": "How spider silk is made",
+   "channel": "to find",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a spider spins silk from a liquid and why it is hard to copy.",
+   "check": "Search for a short explainer on spider silk. A parent should preview it before use."
+  },
+  {
+   "title": "Robot fish swimming",
+   "channel": "to find",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To watch a soft robot fish swim by bending her tail.",
+   "check": "Search for a short clip of the SoFi soft robot fish. A parent should preview it before use."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-card",
+   "item": "Thin card or a cereal box",
+   "kind": "material",
+   "why": "For the stand tops and steps. A cereal box costs nothing, and a pack of card is about ₹40.",
+   "url": "https://www.amazon.in/s?k=thin+card+sheets",
+   "used_in": [
+    "e1",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use any cereal box or old greeting card."
+  },
+  {
+   "id": "b-straws",
+   "item": "Drinking straws, a pack of 100",
+   "kind": "material",
+   "why": "For the legs of the stands. About ₹30 for a pack.",
+   "url": "https://www.amazon.in/s?k=drinking+straws",
+   "used_in": [
+    "e1",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Use rolled paper tubes, or rolled newspaper."
+  },
+  {
+   "id": "b-masking-tape",
+   "item": "Masking tape",
+   "kind": "material",
+   "why": "For taping the legs and steps. About ₹40 a roll.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "a2",
+    "p1",
+    "ch1"
+   ],
+   "plan": "Any paper tape."
+  },
+  {
+   "id": "b-clay",
+   "item": "Modelling clay or atta dough, 100 grams or so",
+   "kind": "material",
+   "why": "For the cubes in the doubling test. About ₹40 a pack.",
+   "url": "https://www.amazon.in/s?k=modelling+clay",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Atta dough made with water works, and kitchen soap bars cut to size also work."
+  },
+  {
+   "id": "b-scale",
+   "item": "A kitchen scale",
+   "kind": "tool",
+   "why": "To weigh the cubes. About ₹300 to ₹600.",
+   "url": "https://www.amazon.in/s?k=kitchen+scale+digital",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Balance a ruler on a pencil and use coins as weights."
+  },
+  {
+   "id": "b-tape",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "For measuring cubes, wheels and steps. About ₹30.",
+   "url": "https://www.amazon.in/s?k=ruler+30+cm",
+   "used_in": [
+    "e1",
+    "e2",
+    "a1",
+    "a2"
+   ],
+   "plan": "Mark a strip of paper every centimetre."
+  },
+  {
+   "id": "b-squared",
+   "item": "Squared paper",
+   "kind": "material",
+   "why": "To count footprints. A notebook of squared paper is about ₹30.",
+   "url": "https://www.amazon.in/s?k=graph+paper+notebook",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Draw a grid of 1 centimetre squares on plain paper."
+  },
+  {
+   "id": "b-toy-cars",
+   "item": "A toy car with free-rolling wheels",
+   "kind": "material",
+   "why": "For the wheel-and-step test. About ₹100.",
+   "url": "https://www.amazon.in/s?k=small+toy+car",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use a marble or a round pen cap on its side."
+  },
+  {
+   "id": "b-bands",
+   "item": "Rubber bands",
+   "kind": "material",
+   "why": "For the soft-leg ideas in the stool challenge. About ₹20.",
+   "url": "https://www.amazon.in/s?k=rubber+bands",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use a hair tie."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing of the matching cards and three worksheets",
+   "kind": "printing",
+   "why": "About ₹2 a page at a local print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the cards and sheets by hand."
+  }
+ ],
+ "warm": {
+  "words": [
+   "ROBOT",
+   "WHEEL",
+   "NACRE",
+   "WAVES",
+   "THREE"
+  ],
+  "quiz": [
+   [
+    "Three feet always touch a flat or bumpy floor.",
+    true,
+    "Three points lie in one flat plane."
+   ],
+   [
+    "An insect has eight legs.",
+    false,
+    "Insects have six legs."
+   ],
+   [
+    "A bigger body is stronger for its weight.",
+    false,
+    "It is weaker for its weight."
+   ],
+   [
+    "A wheel can climb a step that is lower than its radius.",
+    true,
+    "It cannot climb a much higher step."
+   ],
+   [
+    "Most fish swim by sending a wave of bending along the body.",
+    true,
+    "The wave pushes water back."
+   ],
+   [
+    "Spiders are farmed for silk the way silkworms are.",
+    false,
+    "Many spiders kept together attack each other."
+   ],
+   [
+    "Silk is made of protein.",
+    true,
+    "Both spiders and silkworms make it."
+   ],
+   [
+    "A copy of a living thing's idea needs no testing.",
+    false,
+    "It may not do every job."
+   ],
+   [
+    "Evolution has a plan for each living being.",
+    false,
+    "Beings with bodies that work well leave more young."
+   ],
+   [
+    "Weavers and the beings who gave the idea both deserve credit.",
+    true,
+    "Both gave something."
+   ]
+  ],
+  "odd": [
+   [
+    [
+     "Cockroach",
+     "Ant",
+     "Beetle",
+     "Spider"
+    ],
+    "Spider",
+    "The others are insects with six legs."
+   ],
+   [
+    [
+     "Silk",
+     "Nacre",
+     "Protein",
+     "Wheel"
+    ],
+    "Wheel",
+    "The others are made by living beings."
+   ],
+   [
+    [
+     "Wave",
+     "Bend",
+     "Swim",
+     "Rock"
+    ],
+    "Rock",
+    "The others describe how a fish moves."
+   ],
+   [
+    [
+     "Tripod",
+     "Stool",
+     "Stand",
+     "Bump"
+    ],
+    "Bump",
+    "The others hold things up."
+   ],
+   [
+    [
+     "Gene",
+     "Protein",
+     "Bacteria",
+     "Stone"
+    ],
+    "Stone",
+    "The others are about living things making silk."
+   ]
+  ]
+ },
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a1",
+   "a2",
+   "a3",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "links": [],
+ "song": {
+  "topic_level": "sci.making-things.L5",
+  "title": "Look Close, Then Make",
+  "note": "Topic-level song for Making things L5"
+ }
 }

@@ -601,29 +601,30 @@
   "read_aloud": true,
   "note": "A made-up story set at a tea shop near the backwaters of Alappuzha, Kerala. Nirmala, Fathima and Dr. Anitha are imagined. What is real: fresh cassava holds a chemical that releases cyanide when its cells are broken, and peeling, grating, soaking and cooking remove it. Who first found out how to make cassava safe is not known.",
   "text": [
-    "Nirmala chechi ran a tea shop near the backwaters at Alappuzha, and every morning she made kappa to go with fish curry. Fathima, who was nine, liked to sit on the step and watch. Today a visitor sat beside her. Dr. Anitha was a food scientist from Thiruvananthapuram, with a notebook on her knee.",
-    "Nirmala peeled a heap of cassava roots, white and heavy as stones. She cut them in chunks and slid them into a big pot of water. 'Why do you always pour away the first water?' asked Dr. Anitha.",
-    "'It is how kappa is made,' said Nirmala. 'The first water goes. And nobody eats it raw.'",
-    "'But you can eat a banana raw,' said Fathima.",
-    "'Kappa is not a banana.' Nirmala laughed and turned the pieces with her ladle. 'The bitter kind can make you ill. We learned to cook it right.'",
-    "Dr. Anitha opened her notebook and drew two small boxes. 'May I tell you what I think is going on inside the root? In one box there is a chemical, stored in the cells. In the other there is a small molecule called an enzyme. While the root is whole, they are kept apart. When the root is cut, grated or chewed, the two meet. The enzyme breaks the chemical, and out comes cyanide, a fast poison.'",
-    "Fathima stared at the pot. 'So kappa has poison?'",
-    "'The cassava plant makes it. An insect that chews the leaf gets a mouthful, and is harmed. The plant is not planning anything, but a plant that makes this survives better. People happened to find that the root is rich food.'",
-    "'And the cooking?' asked Fathima.",
-    "'Peeling takes away the part that holds the most. Grating, soaking and boiling let the poison escape into the water. Heat also stops the enzyme. Nirmala chechi's hands have been doing this chemistry for years.'",
-    "Nirmala snorted. 'My hands make kappa. Chemistry is for you.'",
-    "'Both,' said Dr. Anitha, smiling. 'I only put numbers to what your hands know.'",
-    "Fathima watched the steam rise. 'Then why does anybody grow it?' 'Because it grows where little else will,' said Dr. Anitha. 'It stands through dry years and poor soil, and its roots feed many families. It is one of the most important foods in the world, from Kerala to Brazil to Africa.'",
-    "Fathima looked at the boiling pot. 'Does a poison taste bad? Could I taste a little, to check?'",
-    "Nirmala put down her ladle. 'Never. Nobody tastes to check. Not even a lick. A poison does not have to taste bad. The only check is the way we were taught, or a test in a laboratory.'",
-    "'That would be the first rule in any book I wrote,' said Dr. Anitha. She told them about places far away, where in years of hunger people had shortened the soaking to save time, and some had fallen ill. 'The recipe was not wrong. The recipe was cut short.'",
-    "'Who first learned how to make it safe?' asked Fathima.",
-    "Both women were quiet. 'Nobody knows,' said Dr. Anitha. 'Someone long ago may have been harmed, and others watched and tried again, and remembered. It took many people and many years. A recipe like this is a very old experiment.'",
-    "Nirmala drained the pot, and the steam rose in a white cloud. She laid a plate in front of Fathima with a spoonful of fish curry beside the kappa. Fathima ate slowly. 'It tastes like kappa,' she said.",
-    "'It always did,' said Nirmala.",
-    "'So kappa is food and a poison,' said Fathima. 'Which one is it?'",
-    "'It is a root,' said Nirmala. 'What it is to you depends on what is done to it.'",
-    "'And on who eats it,' said Dr. Anitha. 'The same substance that keeps insects off the plant is dinner for you. What a substance is does not sit in the substance alone. It sits in the substance, the body that meets it and what is done in between.'"
+   "Nirmala chechi ran a tea shop near the backwaters at Alappuzha, and every morning she made kappa to go with fish curry. Fathima, who was nine, liked to sit on the step and watch. Today a visitor sat beside her. Dr. Anitha was a food scientist from Thiruvananthapuram, with a notebook on her knee.",
+   "Nirmala peeled a heap of cassava roots, white and heavy as stones. She cut them in chunks and slid them into a big pot of water. 'Why do you always pour away the first water?' asked Dr. Anitha.",
+   "'It is how kappa is made,' said Nirmala. 'The first water goes. And nobody eats it raw.'",
+   "'But you can eat a banana raw,' said Fathima.",
+   "'Kappa is not a banana.' Nirmala laughed and turned the pieces with her ladle. 'The bitter kind can make you ill. We learned to cook it right.'",
+   "Dr. Anitha opened her notebook and drew two small boxes. 'May I tell you what I think is going on inside the root? In one box there is a chemical, stored in the cells. In the other there is a small molecule called an enzyme. While the root is whole, they are kept apart. When the root is cut, grated or chewed, the two meet. The enzyme breaks the chemical, and out comes cyanide, a fast poison.'",
+   "Fathima stared at the pot. 'So kappa has poison?'",
+   "'The cassava plant makes it. An insect that chews the leaf gets a mouthful, and is harmed. The plant is not planning anything, but a plant that makes this survives better. People happened to find that the root is rich food.'",
+   "'And the cooking?' asked Fathima.",
+   "'Peeling takes away the part that holds the most. Grating, soaking and boiling let the poison escape into the water. Heat also stops the enzyme. Nirmala chechi's hands have been doing this chemistry for years.'",
+   "Nirmala snorted. 'My hands make kappa. Chemistry is for you.'",
+   "'Both,' said Dr. Anitha, smiling. 'I only put numbers to what your hands know.'",
+   "Fathima watched the steam rise. 'Then why does anybody grow it?' 'Because it grows where little else will,' said Dr. Anitha. 'It stands through dry years and poor soil, and its roots feed many families. It is one of the most important foods in the world, from Kerala to Brazil to Africa.'",
+   "Fathima looked at the boiling pot. 'Does a poison taste bad? Could I taste a little, to check?'",
+   "Nirmala put down her ladle. 'Never. Nobody tastes to check. Not even a lick. A poison does not have to taste bad. The only check is the way we were taught, or a test in a laboratory.'",
+   "'That would be the first rule in any book I wrote,' said Dr. Anitha. She told them about places far away, where in years of hunger people had shortened the soaking to save time, and some had fallen ill. 'The recipe was not wrong. The recipe was cut short.'",
+   "'Who first learned how to make it safe?' asked Fathima.",
+   "Both women were quiet. 'Nobody knows,' said Dr. Anitha. 'Someone long ago may have been harmed, and others watched and tried again, and remembered. It took many people and many years. A recipe like this is a very old experiment.'",
+   "Nirmala drained the pot, and the steam rose in a white cloud. She laid a plate in front of Fathima with a spoonful of fish curry beside the kappa. Fathima ate slowly. 'It tastes like kappa,' she said.",
+   "'It always did,' said Nirmala.",
+   "A boat horn sounded out on the backwater. Nirmala wiped her hands on her cloth and lifted the next pot. Fathima noticed that nobody in the shop had asked her to taste anything, ever.",
+   "'So kappa is food and a poison,' said Fathima. 'Which one is it?'",
+   "'It is a root,' said Nirmala. 'What it is to you depends on what is done to it.'",
+   "'And on who eats it,' said Dr. Anitha. 'The same substance that keeps insects off the plant is dinner for you. What a substance is does not sit in the substance alone. It sits in the substance, the body that meets it and what is done in between.'"
   ],
   "epiphany": "Whether a plant is food or poison depends on what is done to it and who meets it. Cooks found the way to make cassava safe, and a scientist can now say why the way works. The cook's knowledge and the scientist's tests are two ways of knowing the same thing.",
   "ask": [
@@ -768,7 +769,7 @@
    "A hair is about 70 micrometres thick; PM2.5; WHO guideline; Ujjwala scheme 2016.",
    "Bhopal night of 2 to 3 December 1984; methyl isocyanate; Rashida Bi and Champa Devi Shukla and the 2004 Goldman Prize; Environment (Protection) Act 1986; the sabotage claim by the company.",
    "Clair Patterson 1960s; India phased out leaded petrol by 2000.",
-   "The national poisons helpline number 1800 116 117 run from AIIMS in Delhi, and that 112 is the national emergency number.",
+   "The national poisons helpline number 1800 116 117 (checked on the AIIMS National Poisons Information Centre page on 11 December 2026, free of charge, open at any hour; check again before publishing) and that 112 is the national emergency number.",
    "Larsson 2007 on drug factory waste near Hyderabad; WHO figure of more than 8 million tobacco deaths a year; infant botulism described in 1976 and the advice on honey.",
    "The story of Jivaka and Taxila in the Pali Vinaya, the Acaranga Sutra 1.4.1 wording, and Isha Upanishad verse 1."
   ],
@@ -796,5 +797,2107 @@
    "helpline",
    "natural selection"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Medicine",
+   "meaning": "A substance given to prevent or treat an illness, and used only as a doctor says.",
+   "example": "A tablet from a pharmacy has passed many rounds of tests before it is sold.",
+   "art": "A pharmacy shelf with a boxed tablet strip and a doctor's note beside it."
+  },
+  {
+   "term": "Poison",
+   "meaning": "A substance that harms a living body when enough of it reaches that body.",
+   "example": "Cleaning liquid is kept on a high shelf with its lid closed, because it can poison a child.",
+   "art": "A closed bottle of cleaning liquid on a high shelf with a warning mark."
+  },
+  {
+   "term": "Chemical",
+   "meaning": "Any substance, whether it comes from a plant, a rock or a factory.",
+   "example": "Water is a chemical, and so are salt and the sap of a leaf.",
+   "art": "A drop of water, a pinch of salt and a leaf, each with a label saying chemical."
+  },
+  {
+   "term": "Toxin",
+   "meaning": "A poison made by a living being.",
+   "example": "The bacterium that causes botulism makes a toxin.",
+   "art": "A bacterium with small dots coming out of her, labelled toxin."
+  },
+  {
+   "term": "Venom",
+   "meaning": "A mixture of substances that an animal injects, by a bite or a sting, to catch food or to defend herself.",
+   "example": "A cobra's venom holds dozens of different proteins.",
+   "art": "A cobra with a fang and small drops, with a magnifying glass over them."
+  },
+  {
+   "term": "Screening",
+   "meaning": "Testing a large number of substances to see which ones do something useful against one question.",
+   "example": "A plastic plate with 96 tiny wells lets a scientist test 96 substances at once.",
+   "art": "A plate of 96 small wells with a few glowing ones."
+  },
+  {
+   "term": "Clinical trial",
+   "meaning": "A careful test of a new medicine on people, step by step, with doctors watching closely.",
+   "example": "A new medicine must pass clinical trials before a regulator approves it.",
+   "art": "A doctor with a clipboard and a row of volunteers' charts."
+  },
+  {
+   "term": "Regulator",
+   "meaning": "An official body that checks the tests of a medicine before it can be sold.",
+   "example": "In India, the Central Drugs Standard Control Organisation checks the tests.",
+   "art": "An official at a desk looking over a stack of test reports."
+  },
+  {
+   "term": "Patent",
+   "meaning": "A legal right that lets a person or company stop others from making or selling an invention for a number of years.",
+   "example": "A patent on turmeric's healing use was cancelled in 1997 because the use was already old knowledge in India.",
+   "art": "A certificate with a seal and a turmeric root beside it."
+  },
+  {
+   "term": "Antibiotic",
+   "meaning": "A substance made by one microbe, or a copy of it made by people, that stops bacteria from growing or kills them.",
+   "example": "Penicillin comes from a mould.",
+   "art": "A mould on a dish with a clear ring around it where bacteria stopped growing."
+  },
+  {
+   "term": "Bacteria",
+   "meaning": "Tiny living cells, too small to see without a microscope. Some cause illness and many are harmless or useful.",
+   "example": "Bacteria in curd turn milk into curd, and other bacteria can cause a sore throat.",
+   "art": "A drop of water under a microscope with rod and round bacteria."
+  },
+  {
+   "term": "Virus",
+   "meaning": "A tiny package of genes that can copy itself only inside a living cell. Antibiotics do not act on viruses.",
+   "example": "A common cold is caused by a virus, so antibiotics do nothing against it.",
+   "art": "A virus particle entering a cell, with a crossed-out antibiotic sign."
+  },
+  {
+   "term": "Resistant",
+   "meaning": "Not killed or stopped by a medicine that works on others of the same kind.",
+   "example": "A resistant germ survives a medicine that kills the other germs.",
+   "art": "One dark bacterium standing among many pale ones that have been crossed out."
+  },
+  {
+   "term": "Natural selection",
+   "meaning": "The process by which kinds of living beings who leave more young become more common over many generations.",
+   "example": "Weeds that survive a spray leave more young, so weeds in a sprayed field become harder to kill.",
+   "art": "A field with a few survivors left among crossed-out weeds."
+  },
+  {
+   "term": "Mutation",
+   "meaning": "A small change in the genes of a living being, made when genes are copied.",
+   "example": "Among millions of bacteria, one may have a mutation that helps her survive a medicine.",
+   "art": "A short row of genes with one changed spot highlighted."
+  },
+  {
+   "term": "Plasmid",
+   "meaning": "A small ring of genes that a bacterium can hand to a neighbour.",
+   "example": "A plasmid can carry a gene for resisting an antibiotic from one bacterium to another.",
+   "art": "Two bacteria with a small ring passing between them."
+  },
+  {
+   "term": "Antimicrobial resistance",
+   "meaning": "The loss of power of medicines against germs, including bacteria, viruses, fungi and parasites.",
+   "example": "Kerala has a state plan against antimicrobial resistance, called KARSAP.",
+   "art": "A medicine box with a lock that no longer fits a germ."
+  },
+  {
+   "term": "Bacteriophage",
+   "meaning": "A virus that infects only bacteria.",
+   "example": "Bacteriophages are found in sewage and rivers, wherever bacteria live.",
+   "art": "A small virus with legs landing on a bacterium."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A molecule that does a job inside a cell or body, such as building, carrying or mending.",
+   "example": "Venom holds many proteins, and each is fitted to one job.",
+   "art": "A cell with coloured blobs that carry, build and mend."
+  },
+  {
+   "term": "Receptor",
+   "meaning": "A gate on the surface of a cell where a message or a chemical arrives.",
+   "example": "A receptor on a muscle cell is where a nerve's message arrives.",
+   "art": "A muscle cell with a small gate and a key shape fitting into it."
+  },
+  {
+   "term": "Antivenom",
+   "meaning": "A medicine made to counter snake venom, given in a hospital.",
+   "example": "Indian antivenom works against four kinds of snake and is given only by doctors.",
+   "art": "A hospital bed with a vial and a doctor's hands."
+  },
+  {
+   "term": "Enzyme",
+   "meaning": "A molecule that speeds up one change inside a living being, such as breaking a chemical apart.",
+   "example": "In cassava, an enzyme breaks a chemical apart and releases cyanide when the root is cut.",
+   "art": "Scissors cutting a chemical chain shown as links."
+  },
+  {
+   "term": "Cyanide",
+   "meaning": "A fast poison that cassava releases from a chemical in its cells when the root is cut or grated.",
+   "example": "Cassava is peeled, grated, soaked and cooked to remove the cyanide.",
+   "art": "A cassava root with a small danger mark and a pot of boiling water beside it."
+  },
+  {
+   "term": "Food chain",
+   "meaning": "Who eats whom, such as plants, insects, fish and birds.",
+   "example": "In a pond, plants feed small animals, who feed fish, who feed a heron.",
+   "art": "A pond chain from plants to a small fish to a heron."
+  },
+  {
+   "term": "Biomagnification",
+   "meaning": "The build-up of a poison at each step along a food chain.",
+   "example": "A poison that does not break down is found in higher amounts in a bird at the top of a pond's chain.",
+   "art": "A chain of boxes getting bigger with more red dots at each step."
+  },
+  {
+   "term": "Pollution",
+   "meaning": "Harmful substances put into the air, water or soil.",
+   "example": "Smoke from burning waste in a street is air pollution.",
+   "art": "A chimney and smoke drifting over a town."
+  },
+  {
+   "term": "Groundwater",
+   "meaning": "Water held in the rock and soil under the ground, which wells and hand pumps draw up.",
+   "example": "A hand pump brings up groundwater from a well.",
+   "art": "A hand pump with water rising from a layer under the ground."
+  },
+  {
+   "term": "Arsenic",
+   "meaning": "A poison that occurs naturally in some rocks and mud, with no colour, smell or taste in water.",
+   "example": "Some tube wells in Bengal held arsenic that nobody could see or taste.",
+   "art": "A tube well with a hidden arsenic mark in the water below."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very tiny bit of matter.",
+   "example": "A grain of smoke is a particle many times thinner than a hair.",
+   "art": "A sunbeam with a speck of smoke drawn large beside a hair."
+  },
+  {
+   "term": "PM2.5",
+   "meaning": "Particles in the air smaller than 2.5 micrometres across. A micrometre is a thousandth of a millimetre.",
+   "example": "A hair is about 70 micrometres thick, so a PM2.5 particle is about thirty times thinner.",
+   "art": "A hair and a tiny dot beside it with a scale."
+  },
+  {
+   "term": "Helpline",
+   "meaning": "A telephone service staffed by trained people who advise at any hour.",
+   "example": "India has a national poisons helpline run from AIIMS in Delhi on 1800 116 117, free of charge.",
+   "art": "A phone showing a helpline number with a doctor icon."
+  },
+  {
+   "term": "Carrion eater",
+   "meaning": "An animal who eats the bodies of animals that have died.",
+   "example": "Vultures are carrion eaters and help keep villages clean.",
+   "art": "A vulture on a branch over a field."
+  },
+  {
+   "term": "Safety limit",
+   "meaning": "A number, set by a group of experts, for the most of a substance that is allowed in something such as drinking water or air.",
+   "example": "A country sets a limit for lead in drinking water.",
+   "art": "A water glass with a line and a number beside it."
+  },
+  {
+   "term": "Precautionary principle",
+   "meaning": "The idea of acting at the first sign of harm, even when proof is thin.",
+   "example": "Some people say we should ban a chemical at the first sign of harm, even before proof is complete.",
+   "art": "A raised hand at a crossroads and a stop sign."
+  },
+  {
+   "term": "Evidence",
+   "meaning": "What we observe or measure that helps us decide whether an idea is true.",
+   "example": "Counting sprouts on four plates is evidence about what each leaf water does.",
+   "art": "A notebook page of counts beside a magnifying glass."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "The push of air or water on a surface.",
+   "example": "Deep in a swimming pool you feel the pressure of the water on your ears.",
+   "art": "A diver with arrows of water pushing on her ears."
+  },
+  {
+   "term": "Germination",
+   "meaning": "The start of a seed's growth, when a tiny root first pushes out.",
+   "example": "A moong seed on a damp cloth shows a tiny white root by the second day.",
+   "art": "A moong seed with a small white root."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Keep the Medicine Working: a team card game of twelve safe choices",
+   "mins": 25,
+   "players": "1 to 4 players. A parent and a child are enough.",
+   "context": "This is a team card game of 12 situations about medicines, poisons and germs. The players choose together, check the answer and put a bean in one of two jars. You win if the 'still works' jar has more beans.",
+   "setup": [
+    {
+     "art": "Twelve cut cards in a pile with the answer sides hidden.",
+     "caption": "1. Cut out the 12 cards. Keep the answer sides face down."
+    },
+    {
+     "art": "Two bowls on a table, with a heap of beans beside them.",
+     "caption": "2. Put two jars or bowls on the table, one marked 'still works' and one marked 'weaker'."
+    },
+    {
+     "art": "A heap of beans and two labelled jars in front of two players.",
+     "caption": "3. Put 12 beans in a heap beside the jars."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "12 situation cards",
+     "items": [
+      {
+       "f": "A neighbour's child has a cold, and a friend offers tablets left over from an old illness. What is the best choice? a) Take them, since they worked before. b) Never share or save medicine, and ask the doctor. c) Crush them in tea to be safe.",
+       "b": "Answer b. Medicine is chosen by a doctor for one person and one illness. Leftover tablets may be wrong or harmful for another illness or person."
+      },
+      {
+       "f": "You find an unlabelled bottle of clear liquid in the kitchen. What do you do? a) Tell a grown-up and do not smell or taste it. b) Smell it to find out what it is. c) Taste one drop to check.",
+       "b": "Answer a. A poison does not have to taste or smell bad. Telling a grown-up is the safe step, and the bottle stays as it is."
+      },
+      {
+       "f": "A doctor says an illness is caused by a virus. Will antibiotics help? a) No, antibiotics act on bacteria and not on viruses. b) Yes, they work on every germ.",
+       "b": "Answer a. Antibiotics act on bacteria. A virus is a different kind of germ, and using an antibiotic for it only gives resistant bacteria a chance."
+      },
+      {
+       "f": "A person is bitten by a snake. What is the first thing to do? a) Cut the bite and suck out the venom. b) Tie a tight cloth above the bite. c) Keep the person still and calm, and get to hospital quickly.",
+       "b": "Answer c. Cutting, sucking and tying do harm and do not remove venom. The right step is to keep the person still and go to hospital."
+      },
+      {
+       "f": "A hospital wants fewer resistant germs. Which helps most? a) Handwashing and clean wards, so fewer infections start. b) More antibiotics for everyone. c) Putting all the patients in one room.",
+       "b": "Answer a. Fewer infections mean fewer antibiotics are needed, and fewer chances for resistant germs to win."
+      },
+      {
+       "f": "A leaf is natural. Is it safe to eat for that reason? a) Yes, nature makes only safe things. b) Yes, if it smells nice. c) No, some natural plants are poisons.",
+       "b": "Answer c. Natural does not mean safe. Many plants make poisons. A grown-up who knows the plant decides."
+      },
+      {
+       "f": "Someone swallowed a tablet by mistake and looks well. What should happen? a) Wait to see if they get sick. b) Tell a grown-up at once and call 112 or the poison helpline. c) Give salt water to make them vomit.",
+       "b": "Answer b. A person can look well for hours and still need a doctor. Making a person vomit can do harm."
+      },
+      {
+       "f": "How can well water be checked for arsenic? a) Test it with a kit or a laboratory. b) Taste a little. c) Look at its colour.",
+       "b": "Answer a. Arsenic has no colour, smell or taste, so only a test can show it."
+      },
+      {
+       "f": "A bottle of cleaning liquid is on the floor. Where should it be? a) Beside the drinking water bottle. b) On a high shelf with the lid closed. c) In an old cold-drink bottle.",
+       "b": "Answer b. A closed bottle on a high shelf, in its own container, keeps it away from small children. Old drink bottles lead to mistakes."
+      },
+      {
+       "f": "A new medicine fails in tests on cells. What do scientists do? a) Approve it anyway. b) Give it to people. c) Drop it and test other candidates.",
+       "b": "Answer c. A failed test is part of how good medicines are found. Most substances drop out at each step."
+      },
+      {
+       "f": "Smoke from a cooking fire fills a room. What helps most? a) A cloth over the nose all day. b) Sitting closer to the fire. c) Better air flow and cleaner fuel.",
+       "b": "Answer c. The source matters more than masks. Better air flow and cleaner fuel lower the smoke at its source."
+      },
+      {
+       "f": "Vultures are dying in groups. Someone guesses a germ. What is the best next step? a) Wait and see. b) Test for germs and also look for other causes. c) Blame the farmers.",
+       "b": "Answer b. A guess is tested, and other causes are looked for too. In the real case the cause was a medicine, not a germ."
+      }
+     ]
+    }
+   ],
+   "rules": [
+    "Play as a team. Turn the cards so that the front is up and the back, with the answer, is down.",
+    "The first player reads a card aloud. Everyone talks about it, and the team chooses a, b or c.",
+    "Turn the card over and read the answer and why. If the team was right, put a bean in the 'still works' jar. If wrong, put a bean in the 'weaker' jar.",
+    "If the team cannot agree, each player says their choice and why, and then the team picks the one most players choose.",
+    "Pass the next card to the next player to read. Go on until all 12 cards are used.",
+    "The team wins if the 'still works' jar has more beans than the 'weaker' jar. If they are equal, read all the wrong cards again and play once more with them.",
+    "Playing alone, read the card, choose, and check. Keep the same two jars.",
+    "After the game, talk about the wrong choices. Each wrong choice is an idea that many people believe, and the card shows why it does not hold."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 12 cards and set out the two jars and the beans. Read the rules together.",
+     "say": "Each card is a real situation. We choose together. Why is it good to talk first before looking at the answer?",
+     "kid": "Cut out the cards. Set out two jars and 12 beans.",
+     "adult": false,
+     "parent": "Do not read the answer first. Keep the answer sides down."
+    },
+    {
+     "id": "g1s2",
+     "mins": 15,
+     "do": "Play the 12 cards. Read each card, choose together, check the answer and put a bean in a jar.",
+     "say": "What do you think? Why do you think so?",
+     "kid": "Read a card. Choose. Check. Put a bean in a jar.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does a medicine that worked before not mean it is safe now?",
+       "good": [
+        "The doctor chooses a medicine for one illness.",
+        "The leftover may be old, or wrong for a new illness."
+       ]
+      }
+     ],
+     "parent": "No card gives a dose. Keep it that way. If the family has any worry about a real medicine, speak to a doctor."
+    },
+    {
+     "id": "g1s3",
+     "mins": 5,
+     "do": "Count the beans in each jar. Talk about the cards the team got wrong and why.",
+     "say": "Which card surprised you most? What would you tell a friend about it?",
+     "kid": "Count the beans. Talk about the wrong ones.",
+     "adult": false,
+     "think": "Which of the 12 do you think many people would get wrong?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "The Leaf Screen: do different leaf waters slow sprouting seeds?",
+   "mins": 55,
+   "days": 5,
+   "question": "Three leaf waters and plain water are used to water sprouting seeds. Does any leaf water change how many seeds sprout or how long the roots grow?",
+   "predict": "Before you start, guess. Which cup will give the fewest and shortest sprouts, and why? Or will all four plates look alike? Say why you think so.",
+   "fair_test": "Only the water changes. Each plate has 10 whole moong seeds, the same cloth, 3 tablespoons of water and the same cover. Every leaf water has about 10 crushed leaves and 150 millilitres of water, soaked for about 12 hours. All plates stay in the same dim place. Ten seeds on each plate means one odd seed will not settle the result.",
+   "results_table": [
+    "Water on the cloth",
+    "Day 2: seeds with a tiny root (out of 10)",
+    "Day 4: seeds with a root (out of 10)",
+    "Day 4: longest root in millimetres",
+    "Compared with plain water: fewer, the same or more?"
+   ],
+   "materials": [
+    {
+     "item": "whole green gram (moong) seeds, not split dal",
+     "qty": 40,
+     "buy": "any grocery shop"
+    },
+    {
+     "item": "fresh neem leaves",
+     "qty": 10,
+     "buy": "a neem tree or a plant shop"
+    },
+    {
+     "item": "fresh tulsi leaves",
+     "qty": 10,
+     "buy": "a tulsi pot or a plant shop"
+    },
+    {
+     "item": "fresh curry leaves",
+     "qty": 10,
+     "buy": "a vegetable shop"
+    },
+    {
+     "item": "cups of about 250 millilitres",
+     "qty": 4,
+     "buy": "at home"
+    },
+    {
+     "item": "plates for the sprouts",
+     "qty": 4,
+     "buy": "at home"
+    },
+    {
+     "item": "clean cloth or kitchen paper, one piece for each plate",
+     "qty": 4,
+     "buy": "at home"
+    },
+    {
+     "item": "a second plate to cover each",
+     "qty": 4,
+     "buy": "at home"
+    },
+    {
+     "item": "a marker and labels",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "a spoon",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "a ruler with millimetres",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "water",
+     "qty": 1,
+     "buy": "at home"
+    }
+   ],
+   "safety": "Leaf waters are never drunk, touched to the mouth, tried on a person or animal, or smelled closely. Label every cup 'not for drinking'. Keep the cups away from small children and pets. Wash your hands after crushing leaves. Use only leaves that a grown-up names and knows, and never plants you cannot name.",
+   "schedule": [
+    {
+     "day": 0,
+     "mins": 15,
+     "what": "In the evening, soak crushed leaves in three cups, fill a fourth with plain water and label all four."
+    },
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "In the morning, strain the cups and set 10 seeds on each wet cloth."
+    },
+    {
+     "day": 2,
+     "mins": 5,
+     "what": "Look at the plates and count the tiny roots. Add water from the same cup if a cloth is drying."
+    },
+    {
+     "day": 3,
+     "mins": 5,
+     "what": "Look again and add water if needed."
+    },
+    {
+     "day": 4,
+     "mins": 15,
+     "what": "Count the seeds with a root, measure the longest root on each plate and talk about the results."
+    }
+   ],
+   "record": "Fill in the table for each plate on Day 2 and Day 4. Draw one seed from each plate. Write a sentence that starts 'I think … because I saw …'. If all four plates look alike, write that as your result.",
+   "context": "In this experiment you water sprouting seeds with three leaf waters and plain water. You find out that nobody can tell by looking which natural leaf will slow a seed, and that a test is the only way. The seeds are the test, and nothing is tried on a person or an animal.",
+   "setup": [
+    {
+     "art": "Three cups with crushed leaves in water and labels beside a fourth cup of plain water.",
+     "caption": "1. Crush about 10 leaves of one kind in a cup with the back of a spoon, add water and label the cup with the leaf and 'not for drinking'. Do the same for the other two leaves."
+    },
+    {
+     "art": "Four plates with wet cloths, each beside its own labelled cup.",
+     "caption": "2. Next morning, strain each cup through a clean cloth. Wet a cloth in each plate with 3 tablespoons from its own cup."
+    },
+    {
+     "art": "Four covered plates side by side on a shelf, each with a label.",
+     "caption": "3. Put 10 seeds on each cloth, spread apart. Cover each plate with a second plate and keep all four in one dim place."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 10,
+     "do": "With a grown-up, choose three kinds of fresh leaf that you both know by name, such as neem, tulsi and curry leaf. In each of three cups, crush about 10 leaves of one kind with the back of a spoon. Add about 150 millilitres of water. Label each cup with its leaf and 'not for drinking'. Fill a fourth cup with 150 millilitres of plain water.",
+     "say": "Why do we use only leaves that a grown-up knows? What could go wrong with a plant that nobody can name?",
+     "kid": "With a grown-up, pick three known leaves. Crush them in water. Label each cup 'not for drinking'.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we use only leaves that a grown-up can name?",
+       "good": [
+        "Some plants are poisonous and we cannot tell by looking.",
+        "Some sap can hurt the skin or eyes.",
+        "A grown-up who knows the plant can choose a safe one."
+       ]
+      }
+     ],
+     "parent": "Common leaves are used because they are easy to find and a grown-up knows them. Never use oleander, aak or any plant you cannot name. Do not drink, smell closely or taste the leaf waters, and do not touch them to a person or animal. Wash hands after crushing leaves."
+    },
+    {
+     "id": "s2",
+     "mins": 5,
+     "do": "Write your guess. Which cup will give the fewest and shortest sprouts, and why? Or will the plates look alike? Leave all four cups for about 12 hours, overnight.",
+     "say": "Say what you think and why. A result that is not what you guessed is still a result.",
+     "kid": "Write your guess and why. Leave the cups overnight.",
+     "adult": false,
+     "wait": "Leave the cups overnight, about 12 hours"
+    },
+    {
+     "id": "s3",
+     "mins": 15,
+     "do": "On Day 1, strain each cup through a clean cloth into a clean cup, and label it again. Lay a cloth in each plate. Wet each cloth with 3 tablespoons from its own cup. Put 10 seeds on each cloth, spread apart. Cover each plate with a second plate and keep all four in one dim place.",
+     "say": "Why do we use the same amount of water, the same seeds and the same place on every plate? So that only the water is different.",
+     "kid": "Strain the cups. Wet the cloths. Put 10 seeds on each. Cover.",
+     "adult": false,
+     "parent": "Use the cup labels on each plate. If you run out of leaf water, use only what is in the same cup. Do not mix cups."
+    },
+    {
+     "id": "s4",
+     "mins": 5,
+     "do": "On Day 2, lift each cover and count the seeds with a tiny root. Write the counts. If a cloth is drying, add 1 tablespoon from its own cup.",
+     "say": "What do you see on each plate? Are the plates the same?",
+     "kid": "Count tiny roots. Add water from the same cup if dry.",
+     "adult": false,
+     "wait": "Leave the plates for one more day"
+    },
+    {
+     "id": "s5",
+     "mins": 5,
+     "do": "On Day 3, look again, add 1 tablespoon from the same cup if a cloth is drying, and draw what you see.",
+     "say": "What has changed since yesterday? Which plate looks different?",
+     "kid": "Look. Draw. Add water if dry.",
+     "adult": false,
+     "wait": "Leave the plates for one more day"
+    },
+    {
+     "id": "s6",
+     "mins": 10,
+     "do": "On Day 4, count the seeds with a root on each plate. Measure the longest root in millimetres. Fill in the table and compare each leaf water with the plain water.",
+     "say": "Which plate has the most roots? Which has the longest root? Was your guess right?",
+     "kid": "Count roots. Measure the longest. Fill in the table.",
+     "adult": false,
+     "parent": "In cool weather, look again on Day 5 or Day 6. If fewer than 7 of the 10 plain-water seeds have sprouted by Day 5, the seeds are old. Start again with a new packet. If the plates are all alike, try about 20 leaves in a cup, or another known leaf."
+    },
+    {
+     "id": "s7",
+     "mins": 5,
+     "do": "Talk about what the test can and cannot tell. It shows what each leaf water did to seeds. It does not show what the leaf water would do to a person or an animal. Pour the leaf waters on soil or down the sink, and put the seeds in the compost or the bin.",
+     "say": "Could you have told by looking which leaf would slow the seeds? What does the test not tell you?",
+     "kid": "Say what the test shows and does not show.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Could you tell by looking which leaf water would slow the seeds?",
+       "good": [
+        "No, all the leaves looked natural and ordinary.",
+        "Only the test could show it."
+       ]
+      },
+      {
+       "q": "What does the test not tell us?",
+       "good": [
+        "It does not tell us what the leaf water would do to a person or an animal.",
+        "A slow seed does not mean the leaf is a poison to us."
+       ]
+      }
+     ],
+     "parent": "Do not tell the child that a leaf that slowed the seeds is poisonous or that one that did not is safe. The test says only what happened to moong seeds.",
+     "think": "Is 'natural' a good word for 'safe'?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The survivors multiply: a bean model of resistance",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity models how a medicine picks out the few resistant germs and leaves them to multiply. You use light beans for germs that the medicine kills and one dark bean for a resistant germ, and count what is left after each round.",
+   "materials": [
+    {
+     "item": "light beans such as chana or white beans",
+     "qty": 99,
+     "buy": "at home"
+    },
+    {
+     "item": "a dark bean such as rajma",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "a bowl",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1,
+     "buy": "at home"
+    }
+   ],
+   "safety": "Keep beans away from children under 5, who may put them in the mouth.",
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Play three rounds of medicine and copying with the beans and write the counts in a table."
+    }
+   ],
+   "record": "Write a table with the rows: start, after the medicine, after copying round 1, round 2 and round 3. Write how many light beans and how many dark beans there are in each row.",
+   "setup": [
+    {
+     "art": "A bowl of light beans with one dark bean among them.",
+     "caption": "1. Mix 99 light beans and 1 dark bean in a bowl. This is a crowd of 100 germs."
+    },
+    {
+     "art": "A hand removing light beans, with one dark bean in the bowl.",
+     "caption": "2. Medicine round: take out all the light beans. Only the dark bean is left."
+    },
+    {
+     "art": "A bowl with a growing group of dark beans and a count on paper.",
+     "caption": "3. Copying round: for each bean left, add one more of the same colour. Repeat until the bowl is full again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 5,
+     "do": "Mix 99 light beans and 1 dark bean in a bowl. Write 99 and 1 in the table. Guess what the bowl will hold after the medicine and after the germs have copied themselves.",
+     "say": "The dark bean is a germ with a chance change that lets her survive the medicine. What do you think will happen when the medicine comes?",
+     "kid": "Mix 99 light beans and 1 dark bean. Write the counts.",
+     "adult": false,
+     "parent": "Do not say who will win. Let the beans show it."
+    },
+    {
+     "id": "a1s2",
+     "mins": 8,
+     "do": "Medicine round. Take out all the light beans. Write how many light and dark beans are left. Then copying round: double the beans left, again and again, until there are a hundred or so in the bowl. Write each row.",
+     "say": "What colour is almost everything in the bowl now? Where did the light beans go?",
+     "kid": "Remove all light beans. Double the rest again and again. Write the counts.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Did the medicine make the dark bean dark?",
+       "good": [
+        "No. She was dark before the medicine came.",
+        "The medicine only removed the light ones."
+       ]
+      }
+     ],
+     "parent": "Doubling goes 1, 2, 4, 8, 16, 32, 64. After 7 copies there are 64 dark beans. Stop when there are a hundred or so."
+    },
+    {
+     "id": "a1s3",
+     "mins": 7,
+     "do": "Try again with no medicine. Mix 99 light and 1 dark bean and just copy, doubling each colour until full. Compare the two bowls.",
+     "say": "Without the medicine, how many dark beans are there compared with light ones? What does the medicine change?",
+     "kid": "Try again with no medicine. Compare the two bowls.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the medicine matter to the dark bean?",
+       "good": [
+        "It removes the others, so the dark bean has all the room.",
+        "It makes room for the survivor to multiply."
+       ]
+      }
+     ],
+     "parent": "Without the medicine, the dark beans stay about 1 in a hundred. With the medicine, they take over the bowl."
+    },
+    {
+     "id": "a1s4",
+     "mins": 5,
+     "do": "Talk about what the model leaves out. Real bacteria can also pass genes to neighbours.",
+     "say": "How is this like real germs? What does it leave out? How does it help us see why medicines are used only when needed?",
+     "kid": "Say what the model shows and leaves out.",
+     "adult": false,
+     "parent": "This is a model. In real life, resistant bacteria are rare, and other changes and plasmids matter too.",
+     "think": "If medicines are used only when needed, what happens to the dark bean?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "A poison that grows along the chain: paper cups and red dots",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity models how a poison that does not break down builds up along a food chain. You use red dots as the poison and paper cups as animals, and count the dots in each cup.",
+   "materials": [
+    {
+     "item": "small paper chits, each with one red dot",
+     "qty": 16,
+     "buy": "at home"
+    },
+    {
+     "item": "small paper cups for the fish",
+     "qty": 4,
+     "buy": "at home"
+    },
+    {
+     "item": "a bigger bowl for the heron",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "a red pen",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1,
+     "buy": "at home"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Move the chits from the plankton to the fish to the heron and count the red dots in each."
+    }
+   ],
+   "record": "Draw the chain with boxes for plankton, fish and heron. Write how many red dots each holds.",
+   "setup": [
+    {
+     "art": "Sixteen paper chits with red dots in a pile.",
+     "caption": "1. Draw a red dot on each of 16 paper chits. These are tiny water animals, each carrying one dot of poison."
+    },
+    {
+     "art": "Four small cups, each with four chits in them.",
+     "caption": "2. Each of 4 fish cups eats 4 chits. Count the dots in each fish cup."
+    },
+    {
+     "art": "A big bowl holding sixteen red dots, with four empty fish cups next to it.",
+     "caption": "3. The heron eats all 4 fish cups. Count the dots in the heron's bowl."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 5,
+     "do": "Draw one red dot on each of 16 paper chits. Put them in a pile. Each chit is a tiny water animal that carries a little of a poison that does not break down.",
+     "say": "How many dots do you think a heron will carry at the end? Why?",
+     "kid": "Draw 16 red dots on 16 chits. Put them in a pile.",
+     "adult": false,
+     "parent": "Choose a poison that does not break down, as DDT does. This is a model. In a real pond the amounts depend on many things."
+    },
+    {
+     "id": "a2s2",
+     "mins": 8,
+     "do": "Each fish cup eats 4 chits. Put 4 chits in each of the 4 cups. Count the dots in one fish cup. Then the heron's bowl eats all 4 cups: tip them all into it.",
+     "say": "How many dots does one fish carry? How many does the heron carry? Which animal carries the most?",
+     "kid": "Put 4 chits in each fish cup. Tip all the fish cups into the bowl. Count the dots.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why does the heron carry the most poison?",
+       "good": [
+        "Each fish carries what she ate, and the heron eats many fish.",
+        "The poison adds up at each step along the chain."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "a2s3",
+     "mins": 7,
+     "do": "Talk about what the model shows and what it leaves out. Then think about DDT in the story of Rachel Carson, and about a medicine called diclofenac that poisoned vultures.",
+     "say": "Why might a poison that is safe for one animal still harm one at the top of the chain?",
+     "kid": "Say what the model shows. Think about the vultures.",
+     "adult": false,
+     "parent": "Real poisons also break down, wash away or spread. Only some poisons build up this way.",
+     "think": "Who might be harmed far from where a poison was put?"
+    }
+   ]
+  },
+  {
+   "id": "a3",
+   "title": "The emergency card: who to call, what to say and what not to do",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity makes a card for the fridge with the numbers to call and a short script to say. You practise the call with a pretend phone and a grown-up, so that nobody freezes in a real emergency.",
+   "materials": [
+    {
+     "item": "a sheet of paper or card",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "coloured pencils",
+     "qty": 3,
+     "buy": "at home"
+    },
+    {
+     "item": "a pretend phone, such as a block or a calculator",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "a grown-up to practise with",
+     "qty": 1,
+     "buy": "at home"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Make the card, then practise the pretend call twice."
+    }
+   ],
+   "record": "Keep the card on the fridge. Write two things you should never do, such as 'do not make the person vomit' and 'do not cut or tie a snakebite'.",
+   "setup": [
+    {
+     "art": "A card with 112 and the helpline number in large coloured numbers.",
+     "caption": "1. Write 112 in large letters at the top of the card. Below it, write the national poisons helpline, 1800 116 117."
+    },
+    {
+     "art": "A card with four short lines under the numbers.",
+     "caption": "2. Write four things to say: where you are, who needs help, what happened, what the container was."
+    },
+    {
+     "art": "A child holding a block phone to the ear while a grown-up listens.",
+     "caption": "3. Practise the call with a pretend phone, speaking slowly and clearly."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a3s1",
+     "mins": 8,
+     "do": "Write 112 in big letters at the top of a card. Under it write 1800 116 117, the free national poisons helpline run from AIIMS in Delhi. Add a line that says 'Take the container or a photo to the hospital'.",
+     "say": "Why do we write the numbers down? What might make it hard to remember a number in an emergency?",
+     "kid": "Write 112 and 1800 116 117 on a card in big numbers.",
+     "adult": false,
+     "parent": "Check the numbers again before you put the card up. 112 is the national emergency number. The poisons helpline is free and answers at any hour."
+    },
+    {
+     "id": "a3s2",
+     "mins": 10,
+     "do": "Write four short lines for the call: where you are, who needs help, what happened and what the container says. Practise the call with a pretend phone. Speak slowly and clearly.",
+     "say": "Say your address in words. Say what happened. Say who needs help.",
+     "kid": "Write four lines. Practise the pretend call.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "What four things do you say on the call?",
+       "good": [
+        "Where I am.",
+        "Who needs help.",
+        "What happened.",
+        "What the container says."
+       ]
+      }
+     ],
+     "parent": "Use a pretend phone. Do not call the real numbers to practise. For a snakebite, say that the person is being kept still."
+    },
+    {
+     "id": "a3s3",
+     "mins": 7,
+     "do": "Write two things not to do on the back of the card. For a poisoning, do not make the person vomit. Do not give salt water, milk or anything else to eat or drink. For a snakebite, do not cut, suck or tie the bite. Do not use herbs or stones. Stick the card on the fridge.",
+     "say": "Why do we say what not to do as well as what to do?",
+     "kid": "Write two things not to do. Stick the card on the fridge.",
+     "adult": false,
+     "parent": "Medicines are given only by doctors. No home remedy replaces a doctor. Tell a grown-up straight away, even if the child fears being scolded.",
+     "think": "Who in your home or lane should see this card?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Read a medicine box with a pharmacist: where did this medicine come from?",
+   "days": 3,
+   "mins": 55,
+   "context": "In this project you visit a pharmacy with a grown-up and read a medicine box and what it tells you, without opening it or buying it. You find out how a medicine reaches a shelf, and what the label says that you can trust.",
+   "materials": [
+    {
+     "item": "a grown-up to go with you",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "a notebook and a pencil",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "a pharmacy or a health centre nearby",
+     "qty": 1,
+     "buy": "at home"
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Write four questions about a medicine's journey."
+    },
+    {
+     "day": 2,
+     "mins": 25,
+     "what": "With a grown-up, visit a pharmacy and ask the pharmacist to show a closed medicine box and read the label."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Draw the journey of one medicine from its first discovery to the shelf, using what you learned."
+    }
+   ],
+   "record": "A one-page drawing of the journey of one medicine, such as penicillin or aspirin, with four steps and a note about what the label on the box says.",
+   "setup": [
+    {
+     "art": "A notebook page with four questions in a child's handwriting.",
+     "caption": "1. Write four questions about a medicine, such as 'Where did the first one come from?' and 'Who checks it?'."
+    },
+    {
+     "art": "A child and a grown-up at a pharmacy counter with a pharmacist pointing at a box.",
+     "caption": "2. With a grown-up, ask a pharmacist to show a closed box and point to the licence, the date and the warnings."
+    },
+    {
+     "art": "Four boxes with arrows labelled discovery, testing, approval and shelf.",
+     "caption": "3. Draw the journey as four boxes with arrows from discovery to the shelf."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Write four questions to ask a pharmacist. Ask where the first medicine of this kind came from. Ask who checks that it works. Ask what the date on the box means. Ask why the box says to keep it away from children.",
+     "say": "What do you want to know about how a medicine gets to a shelf?",
+     "kid": "Write four questions about a medicine's journey.",
+     "adult": false,
+     "parent": "The pharmacist may be busy. Choose a quiet time. Do not ask for advice about any family member's illness. Do not open or buy the box."
+    },
+    {
+     "id": "p1s2",
+     "mins": 25,
+     "do": "Go with your grown-up to a pharmacy. Ask the pharmacist to show you a closed box and to point to the name, the date, the licence and the warnings. Ask your questions. Write short notes.",
+     "say": "What does the label tell us? What does it not tell us?",
+     "kid": "Visit a pharmacy. Ask your questions. Write notes.",
+     "adult": true,
+     "ask": [
+      {
+       "q": "Why does the box carry a date?",
+       "good": [
+        "The medicine may not work or may be unsafe after that date.",
+        "It lets the pharmacy and the buyer check how old it is."
+       ]
+      }
+     ],
+     "parent": "A grown-up goes with the child for the whole visit. Ask the pharmacist about the box only, not about doses. Do not take medicine from the shelf yourself."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Draw four boxes with arrows: where the medicine came from, how it was tested, who approved it and how it reached the shelf. Write one sentence under each box.",
+     "say": "What was the part of the journey that surprised you most?",
+     "kid": "Draw four boxes with arrows. Write one sentence under each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which step in the journey would you most like to know more about?",
+       "good": [
+        "How it was tested.",
+        "Who checks it.",
+        "Who first found it."
+       ]
+      }
+     ],
+     "think": "Who were the people at each step?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A warning label that anyone can read: design and test it",
+   "mins": 35,
+   "context": "This is a design problem. A warning on a cleaning bottle must be understood by anyone who sees it, whatever their age or language. You design a label for an empty, washed bottle, test it on five people and improve it.",
+   "problem": "Design a warning label for an empty, washed plastic bottle that stands for a cleaning liquid. Most people should understand 'do not drink, keep away from children' from 2 metres in 3 seconds.",
+   "constraints": [
+    "Use an empty plastic bottle that has been washed well. Put nothing in it.",
+    "The label must be readable from 2 metres in 3 seconds.",
+    "It must work for a person who does not read English, and for a young child who cannot read.",
+    "Test it on at least 5 people, one at a time, without telling them what it means."
+   ],
+   "materials": [
+    {
+     "item": "an empty, washed plastic bottle with a lid",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "sheets of paper",
+     "qty": 3,
+     "buy": "at home"
+    },
+    {
+     "item": "markers, with red and black",
+     "qty": 3,
+     "buy": "at home"
+    },
+    {
+     "item": "tape",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "a measuring tape or a ruler",
+     "qty": 1,
+     "buy": "at home"
+    },
+    {
+     "item": "5 people to test, one at a time",
+     "qty": 5,
+     "buy": "at home"
+    }
+   ],
+   "setup": [
+    {
+     "art": "A plastic bottle with a paper label in large capital letters.",
+     "caption": "1. Make the first label with words only, in large letters. Tape it on the bottle."
+    },
+    {
+     "art": "A child holding up a bottle while a friend stands 2 metres away.",
+     "caption": "2. Hold the bottle 2 metres away for 3 seconds and ask each person what it means. Count the right answers."
+    },
+    {
+     "art": "A bottle with a label showing a cross-out cup and a hand with a stop sign.",
+     "caption": "3. Make a second label with a picture and a symbol, and test again."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 10,
+     "do": "Make a label with words only, in big letters. Tape it on the bottle. Show it from 2 metres for 3 seconds to five people, one at a time. Ask what it means. Count how many are right.",
+     "say": "How many people understood? What did the others think it meant?",
+     "kid": "Make a words-only label. Test it on five people. Count the right answers.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why might a words-only label fail?",
+       "good": [
+        "A person may not read that language.",
+        "A small child cannot read.",
+        "Words are slow to read from far away."
+       ]
+      }
+     ],
+     "parent": "Do not tell the people the meaning before they answer. Do not use a bottle that has held a real cleaning liquid unless it was washed very well and kept empty. Keep it away from small children."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 10,
+     "do": "Make a better label with a picture. Draw a cup with a cross through it and a big red stop sign. Test it on five new people. Count the right answers.",
+     "say": "Did more people understand this time? Which part helped most?",
+     "kid": "Add a picture. Test on five new people. Count the right answers.",
+     "adult": false,
+     "parent": "Use new people each time, so no one has seen the first label."
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a creative idea. Add a raised bump or rough tape to the bottle so that it can be felt in the dark. Or use colour and shape to stand for danger. Test again with five new people.",
+     "say": "Which idea worked best? How could someone who cannot see it tell it is a warning?",
+     "kid": "Add a feel-in-the-dark mark or a colour. Test again.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How could a person who cannot see the label know the bottle is a warning?",
+       "good": [
+        "A raised bump or rough patch they can feel.",
+        "A different shape of lid that is always used for dangerous things."
+       ]
+      }
+     ],
+     "parent": "There is more than one good answer. Value the child's reasons."
+    },
+    {
+     "id": "ch1s4",
+     "mins": 5,
+     "do": "Compare your three labels and the counts. Say which you would choose and why. Say what else, such as a locked shelf, would also help.",
+     "say": "Which label did the best? What else keeps people safe, apart from a label?",
+     "kid": "Compare the three labels. Pick the best.",
+     "adult": false,
+     "parent": "A label is only one layer. A high shelf and a closed lid matter too.",
+     "think": "What else keeps a child safe around a cleaning liquid besides a label?"
+    }
+   ],
+   "general": [
+    "Use a clear picture, such as a cup with a cross through it, together with a short word in large capital letters.",
+    "Use red for danger and put the warning where it is seen first, on the front of the bottle.",
+    "Keep the bottle in its own container, never in a drink bottle."
+   ],
+   "creative": [
+    "Add a raised bump or a rough patch, so that a person who cannot see the label can feel it is a warning.",
+    "Use a lid shape that is always used for dangerous things, so that people learn to notice it.",
+    "Use a picture story of three small pictures that show a bottle, a mouth with a cross and a high shelf."
+   ],
+   "your_turn": "Design your own warning label and test it on five people. Say how many understood and what you changed to help more people."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-moong",
+   "item": "One packet of whole moong",
+   "kind": "food",
+   "why": "For the Leaf Screen. Whole moong, not split dal. A 200 gram packet costs about Rs 30 to 40.",
+   "url": "https://www.amazon.in/s?k=whole+green+moong",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Whole chana or masoor also sprout. Do not use split dal."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A ruler with millimetres",
+   "kind": "tool",
+   "why": "To measure root length. About Rs 10 to 20.",
+   "url": "https://www.amazon.in/s?k=school+ruler+30+cm",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Mark a paper strip against any ruler."
+  },
+  {
+   "id": "b-beans",
+   "item": "Light and dark dried beans, a hundred or so",
+   "kind": "food",
+   "why": "For the resistance model. About Rs 30.",
+   "url": "https://www.amazon.in/s?k=chana+rajma",
+   "used_in": [
+    "a1"
+   ],
+   "plan": "Use buttons of two colours. Keep small things away from children under 5."
+  },
+  {
+   "id": "b-cups",
+   "item": "Small paper cups, a pack of 10",
+   "kind": "household",
+   "why": "For the food chain model. About Rs 30.",
+   "url": "https://www.amazon.in/s?k=paper+cups",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use small steel katoris or the cut-off bottoms of washed plastic bottles."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards and worksheets",
+   "kind": "printing",
+   "why": "The 12 game cards and the worksheets can be printed. About Rs 2 per page at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+A4",
+   "used_in": [
+    "g1",
+    "a3"
+   ],
+   "plan": "Copy the 12 cards by hand onto 12 squares of paper."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "Why did the scientist test 10,000 substances and keep only one?",
+   "a": "Because most of the others did nothing, and that is a good thing to find out."
+  },
+  {
+   "j": "What is a vulture's best subject at school?",
+   "a": "Clean-up science, because she tidies the whole class."
+  },
+  {
+   "j": "Why did the girl bring a ruler to the leaf experiment?",
+   "a": "She wanted to measure the roots, not just guess."
+  },
+  {
+   "j": "Why did the seed go to the dentist after the experiment?",
+   "a": "She needed a root canal."
+  },
+  {
+   "j": "What is the best way to share leftover tablets?",
+   "a": "Don't. Share a story instead."
+  },
+  {
+   "j": "Why did the pharmacist smile at the strip of tablets?",
+   "a": "She knew the date was on her side."
+  },
+  {
+   "j": "What do vultures and recyclers have in common?",
+   "a": "Both turn leftovers into a clean start."
+  },
+  {
+   "j": "Why was the cassava such a good chemistry student?",
+   "a": "She knew when to let go of the first water."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A bacterium splits into two every 20 minutes. How many bacteria come from one after 8 hours, which is 24 splits? How long does it take to pass one billion?",
+   "answer": "After 8 hours there are 2 to the power 24, which is 16,777,216, about 16.8 million. One billion is passed after 30 splits, which is 10 hours.",
+   "explain": "Each split doubles the number. 8 hours is 24 splits of 20 minutes. Doubling 24 times gives 16,777,216. After 30 splits, 2 to the power 30 is 1,073,741,824, which is just over a billion. 30 × 20 minutes is 600 minutes, which is 10 hours.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "context": "This problem uses the doubling of bacteria to show why a few resistant germs can fill a body in hours.",
+   "why_maths": "Doubling grows very fast. Seeing 24 doublings reach 16 million shows why a rare survivor can take over, and why early action matters."
+  },
+  {
+   "problem": "One bacterium in a million survives a medicine. A body has a billion bacteria. How many survivors does it start with? If each survivor has all the room, and they double every 20 minutes, how many are there after 2 hours?",
+   "answer": "1,000 survivors to start, since a billion divided by a million is 1,000. After 2 hours, which is 6 doublings, there are 1,000 × 64 = 64,000.",
+   "explain": "1,000,000,000 ÷ 1,000,000 = 1,000. Two hours has 6 splits of 20 minutes, and 2 to the power 6 is 64. So 1,000 × 64 = 64,000. A small number of survivors becomes many once the others are gone.",
+   "math_unit": "math.number-sense.place-value.L5",
+   "how": "a1",
+   "context": "This problem uses the size of a bacterial crowd and the doubling time to see how many resistant survivors there are after a medicine.",
+   "why_maths": "Dividing and doubling together show why the few survivors matter, and why using medicines only when needed slows resistance."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "In a kitchen at home, find where the cleaning liquids, insect sprays and medicines are kept. Notice how high they are and whether the lids are closed.",
+   "art": "A kitchen shelf with closed bottles on a high shelf and a child pointing."
+  },
+  {
+   "text": "At a pharmacy or on a medicine strip at home, look for the date and the words 'keep out of reach of children'. Notice that the date says when the medicine should no longer be used.",
+   "art": "A medicine strip with a printed date and a warning line, held in a hand."
+  },
+  {
+   "text": "At a village hand pump or a tube well, see whether it has a coloured mark or a sign. Notice that a sign can tell you what a taste cannot.",
+   "art": "A hand pump with a red mark painted on the base."
+  },
+  {
+   "text": "On a street with traffic on a busy day, look at the haze at the end of the road and the dust on a window ledge. Notice that tiny particles are in the air even when you cannot see them.",
+   "art": "A street at dusk with a hazy sky and a dusty windowsill in the foreground."
+  },
+  {
+   "text": "At a roadside, find an oleander or an aak plant and look at it from a safe distance. Notice that a leaf does not look dangerous, and that a grown-up can tell you which plants to keep away from.",
+   "art": "A roadside oleander bush with pink flowers and a child standing back."
+  },
+  {
+   "text": "In a kitchen where kappa, rajma or other pulses are cooked, notice that the first water of cassava is poured away and that beans are soaked and boiled well. Notice that these steps are careful, old recipes.",
+   "art": "A pot of cassava boiling with a cook pouring away the first water."
+  }
+ ],
+ "applications": [
+  "Pharmacists in India check a medicine's licence and date, and their shelves follow the rules of the regulator, which is why a box carries these marks.",
+  "Hospitals in Kerala follow the state plan KARSAP, which asks doctors to prescribe antibiotics only when they are needed.",
+  "Tube wells in Bengal and Bangladesh are tested for arsenic and marked, which helps villagers choose a safe well.",
+  "Conservation groups, such as the Jatayu Conservation Breeding Centre at Pinjore in Haryana, breed vultures and watch for safe medicines for cattle.",
+  "Vets in India use a safer pain medicine for cattle, which keeps vultures safe far down the food chain.",
+  "Poison centres, such as the national poisons helpline from AIIMS in Delhi, give advice to families and doctors at any hour of the day."
+ ],
+ "ask_kids": [
+  "If a leaf is natural, is it safe? What would you test to find out for one question?",
+  "Why is it important that a medicine is not shared, even when the illness looks the same?",
+  "If a poison does not taste bad, how could anyone find out that a well has arsenic?",
+  "What do you think the people who first learned to make cassava safe went through?",
+  "Who should be thanked when a healer's plant becomes a medicine?",
+  "If a medicine given to cattle can poison a vulture, what other far-away effects of a medicine could there be?"
+ ],
+ "warmup": [
+  {
+   "q": "What number do you call in any emergency in India?",
+   "a": "112."
+  },
+  {
+   "q": "True or false: honey is safe for every baby.",
+   "a": "False. Honey is not safe for a baby under one year old."
+  },
+  {
+   "q": "What does an antibiotic act on, bacteria or viruses?",
+   "a": "Bacteria. It does not act on viruses."
+  },
+  {
+   "q": "What is a seed?",
+   "a": "A living being waiting to grow."
+  },
+  {
+   "q": "Name one natural thing that can be a poison.",
+   "a": "For example the venom of a cobra, wild mushrooms, or oleander."
+  },
+  {
+   "q": "True or false: people are animals too.",
+   "a": "True. People are animals as well."
+  }
+ ],
+ "videos": [
+  {
+   "title": "How antibiotic resistance works",
+   "channel": "TED-Ed",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how bacteria become resistant by variety, survival and copying.",
+   "check": "Search by title and channel. Not watched. A parent should preview it."
+  },
+  {
+   "title": "How do scientists find new medicines?",
+   "channel": "A science channel for children",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how many substances are tested and how few pass.",
+   "check": "Search by title. Not watched. A parent should preview it."
+  },
+  {
+   "title": "What is in snake venom?",
+   "channel": "A natural history channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see how a venom is a mixture of protein tools.",
+   "check": "Search by title. Not watched. A parent should preview it, and skip any part that shows people being bitten."
+  }
+ ],
+ "links": [],
+ "song": {
+  "topic_level": "sci.health.L5",
+  "title": "Clean, Strong and Happy",
+  "note": "Topic-level song"
+ },
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "a3",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "a1",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ },
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Medicines, poisons and resistance (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you know how medicines are tested, why natural does not mean safe, how germs become resistant and what to do in an emergency.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A scientist tests 96 substances at once on a plate with 96 small wells. Why?",
+     "opts": [
+      "To test many candidates against one question quickly",
+      "To make one medicine",
+      "To mix them all",
+      "To keep them safe"
+     ],
+     "a": 0,
+     "why": "Screening tests many substances against one question, and most drop out. A plate of wells makes it fast.",
+     "outcome": 0
+    },
+    {
+     "t": "fill",
+     "p": "Water is a ____, because every substance is one.",
+     "a": [
+      "chemical"
+     ],
+     "why": "Every substance, from water to venom, is a chemical. Natural and safe are different ideas.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Honey is natural, so it is safe for every baby.",
+     "a": false,
+     "why": "False. Honey is natural and it is not safe for a baby under one year. Natural does not mean safe.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each action by whether it helps slow resistance or speeds it up.",
+     "cats": [
+      "Helps slow resistance",
+      "Speeds resistance"
+     ],
+     "items": [
+      [
+       "using an antibiotic only when a doctor says so",
+       "Helps slow resistance"
+      ],
+      [
+       "sharing leftover tablets",
+       "Speeds resistance"
+      ],
+      [
+       "handwashing in a hospital",
+       "Helps slow resistance"
+      ],
+      [
+       "asking for an antibiotic for a cold caused by a virus",
+       "Speeds resistance"
+      ],
+      [
+       "a vaccine that prevents an infection",
+       "Helps slow resistance"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each use of an antibiotic gives rare resistant germs a chance. Fewer infections mean fewer antibiotics are used.",
+     "outcome": 3
+    },
+    {
+     "t": "match",
+     "p": "Match each to what it does.",
+     "pairs": [
+      [
+       "cobra venom",
+       "blocks the receptors on muscles"
+      ],
+      [
+       "Russell's viper venom",
+       "acts mostly on blood clotting"
+      ],
+      [
+       "the platypus male",
+       "has a venom spur on the hind leg"
+      ],
+      [
+       "a cone snail",
+       "harpoons a fish with a venom that stops it moving"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each venom is a mixture of proteins fitted to a job. Different animals have different tools.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in the order in which resistance spreads in a crowd of germs.",
+     "a": [
+      "A few germs carry a change by chance",
+      "The medicine kills the others",
+      "The survivors have all the food and room",
+      "The survivors copy themselves and carry the change"
+     ],
+     "why": "The change is there first. The medicine removes the others. The survivors then multiply.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why is a medicine that fails its tests not a waste?",
+     "lines": 3,
+     "a": "Each failed test removes a substance that does nothing or does harm, so only the good ones go on. Failure is part of how a good medicine is found.",
+     "why": "Most substances drop out at each step, and that protects people.",
+     "outcome": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw a food chain from a pond to a bird. Show a poison building up as dots at each step.",
+     "a": "A chain of plankton, small fish and a bird, with a few dots in the first, more in the second and the most in the bird.",
+     "why": "A poison that does not break down adds up at each step because each animal carries what she ate.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Who should gain when a healer's plant becomes a medicine?",
+     "views": [
+      {
+       "who": "A community that has used the plant for generations, such as the Kani people (a real example)",
+       "says": "The community that kept the knowledge should share in the gains."
+      },
+      {
+       "who": "A company that tests and develops the medicine (an imagined view)",
+       "says": "The company paid for the tests and made it safe, so it should keep the gains."
+      },
+      {
+       "who": "Someone who says medical knowledge should be open to all (an imagined view)",
+       "says": "Knowledge that can save lives should be shared with everyone."
+      }
+     ],
+     "ask": "Which view is the strongest for you? What would be fair?",
+     "a": "Answers vary. A strong answer weighs more than one view and gives a reason. Scientists, communities and companies still argue about this.",
+     "why": "No view is marked right, because people still disagree.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Someone may have swallowed a cleaning liquid. What is the best first step?",
+     "opts": [
+      "Make them vomit",
+      "Tell a grown-up, call 112 or the helpline and take the container",
+      "Give them milk",
+      "Wait and watch"
+     ],
+     "a": 1,
+     "why": "Treatment is given by a doctor. Making a person vomit or giving a drink can do harm.",
+     "outcome": 6
+    },
+    {
+     "t": "truefalse",
+     "p": "Most snakes in India are harmful to people.",
+     "a": false,
+     "why": "False. India has about 300 kinds of snakes and most are harmless to people. A few cause most serious bites.",
+     "outcome": 4
+    },
+    {
+     "t": "fill",
+     "p": "One bacterium that splits every 20 minutes makes ____ bacteria after 3 hours.",
+     "a": [
+      "512"
+     ],
+     "why": "3 hours is 9 splits of 20 minutes, and 2 to the power 9 is 512.",
+     "outcome": 2
+    },
+    {
+     "t": "count",
+     "p": "Bacteria split every 20 minutes. How many bacteria from one after 2 hours?",
+     "a": "64",
+     "why": "2 hours is 6 splits, and 2 to the power 6 is 64.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Odd one out: arsenic in a well, kitchen smoke, diclofenac in cattle, or a cup of safe tap water.",
+     "a": "The cup of plain tap water, because the others are poisons that reached beings by an unseen route.",
+     "why": "Plain tap water from a safe supply is not a poison. The other three each harmed beings far from where they began.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why is it unsafe to keep half a course of tablets for the next illness?",
+     "opts": [
+      "Tablets go bad in a day",
+      "They are always too strong",
+      "A medicine is chosen for one illness and one person",
+      "They do not work twice"
+     ],
+     "a": 2,
+     "why": "The right medicine depends on the illness and the person. Leftovers may be wrong or may give resistant germs a chance.",
+     "outcome": 3
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Testing, resistance and poisons that travel (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use numbers and reasoning about medicines, germs and the way a poison travels from one being to another.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A lab tests 5,000 substances. Only one in every hundred passes the first test. How many go on to the next test?",
+     "a": "50",
+     "why": "5,000 ÷ 100 = 50. Most substances drop out at the first step.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "A leaf water slows moong seeds in your test. What is the best thing to say?",
+     "opts": [
+      "It slowed seeds here, and people are not tested",
+      "The leaf is a poison",
+      "The leaf is safe for people",
+      "All leaves slow seeds"
+     ],
+     "a": 0,
+     "why": "A test shows what happened to the test beings. Seeds are not people, so the result does not tell us about safety for people.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Resistance is made by the medicine.",
+     "a": false,
+     "why": "False. A few resistant germs are already there by chance. The medicine removes the rest and the survivors multiply.",
+     "outcome": 2
+    },
+    {
+     "t": "fill",
+     "p": "In replica plating, colonies grew in the same places on each new dish, so resistant bacteria existed ____ the medicine arrived.",
+     "a": [
+      "before"
+     ],
+     "why": "Colonies in the same places on dishes that held a medicine showed that resistance came first.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each venom by what it mostly acts on.",
+     "cats": [
+      "Mostly nerves",
+      "Mostly blood"
+     ],
+     "items": [
+      [
+       "cobra venom",
+       "Mostly nerves"
+      ],
+      [
+       "Russell's viper venom",
+       "Mostly blood"
+      ],
+      [
+       "banded krait protein used to study nerve gates",
+       "Mostly nerves"
+      ],
+      [
+       "a venom that makes blood clot and then fail to clot",
+       "Mostly blood"
+      ]
+     ],
+     "a": "as given",
+     "why": "Venoms are mixtures of proteins, each fitted to a job. Some act on nerves and some on blood.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each poison to the place it harmed.",
+     "pairs": [
+      [
+       "arsenic",
+       "tube wells in Bengal"
+      ],
+      [
+       "diclofenac",
+       "vultures in India"
+      ],
+      [
+       "methyl isocyanate",
+       "Bhopal in 1984"
+      ],
+      [
+       "PM2.5 smoke",
+       "city air and kitchens"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each poison reached beings by a route that nobody could see at first.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in the order a poison builds up in a pond.",
+     "a": [
+      "A chemical reaches the pond water",
+      "Tiny animals take up a little of it",
+      "Fish eat many tiny animals",
+      "A bird eats many fish and carries the most"
+     ],
+     "why": "The amount carried grows at each step, since each animal carries what she ate.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Why is it not fair to say that bacteria learned to resist a medicine? Use variety, survival and copying.",
+     "lines": 3,
+     "a": "Among millions of bacteria, a very few have a change by chance. The medicine kills the others, so those survive and copy themselves. Nothing teaches them.",
+     "why": "Resistance is selection from variety, not learning.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Wells in Bengal were dug for germ-free water, and some held arsenic. What should be done before building a water source?",
+     "lines": 3,
+     "a": "Test the water for harmful substances, test it again over the years, and ask the people who will use it.",
+     "why": "A good aim can still bring harm that nobody foresaw, so checking matters.",
+     "outcome": 5
+    },
+    {
+     "t": "draw",
+     "p": "Draw a shelf at home where medicines and cleaning liquids are kept safely.",
+     "a": "A high shelf with closed lids, labelled bottles in their own containers and a card with 112 beside it.",
+     "why": "High, closed and in their own containers keeps poisons away from small children.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "DDT harmed birds and also saved lives from malaria. What should be done?",
+     "views": [
+      {
+       "who": "Rachel Carson, who wrote Silent Spring",
+       "says": "Stop using chemicals that build up and harm other beings."
+      },
+      {
+       "who": "Malaria workers, who spray inside homes",
+       "says": "Use it carefully inside homes where it saves lives, with rules."
+      }
+     ],
+     "ask": "Which would you choose? What would you want to know first?",
+     "a": "Answers vary. A strong answer notes both the harm and the benefit and asks what else could be used.",
+     "why": "The debate continues. Both sides have evidence.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why might antivenom made from snakes in one region work less well in another?",
+     "opts": [
+      "Snakes forget their venom",
+      "Antivenom is always weak",
+      "Venom of one kind can differ from place to place",
+      "Venom is the same everywhere"
+     ],
+     "a": 2,
+     "why": "Researchers have found that Russell's viper venom varies across India, so antivenom is still being improved.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A snakebite is best treated by tying the leg tightly.",
+     "a": false,
+     "why": "False. Do not cut, suck or tie. Keep the person calm and still and go to hospital at once.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "One in a million bacteria survives a medicine. A body has a billion bacteria. How many survivors?",
+     "a": "1000",
+     "why": "1,000,000,000 ÷ 1,000,000 = 1,000 survivors to begin with.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out? Peeling cassava, soaking it, boiling it, tasting it raw to check.",
+     "a": "Tasting it raw to check, because the other three remove the poison and this one risks it.",
+     "why": "Nobody tastes to check. A poison does not have to taste bad.",
+     "outcome": 6
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Evidence, doubt and who decides (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to judge claims about medicines, to see where evidence ends and to weigh questions that experts and communities answer differently.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A company says its plant extract passed one test on cells, so it is a proven medicine. What is missing?",
+     "opts": [
+      "Tests on animals and then on people, step by step",
+      "Nothing, one test is enough",
+      "A good advertisement",
+      "A bigger bottle"
+     ],
+     "a": 0,
+     "why": "A medicine passes many rounds of tests. A single test on cells is only the first step.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "The same resistant germ is found in a river and in a patient. What may have happened?",
+     "opts": [
+      "Rivers make germs resistant",
+      "Resistance genes can pass between bacteria through water, soil and guts",
+      "The patient caused the river's germs",
+      "It is only luck"
+     ],
+     "a": 1,
+     "why": "Bacteria can hand each other resistance genes. Water and guts help them travel.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Giving antibiotics to farm animals to make them grow faster is proven harmless to people.",
+     "a": false,
+     "why": "False. Many public health scientists say it may help resistance spread, and some farm groups disagree. It is still debated.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Biomagnification is the build-up of a poison at each step of the food ____.",
+     "a": [
+      "chain"
+     ],
+     "why": "Each animal carries what she ate, so a poison can build up along the chain.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "A friend says, 'Chemical-free food is safer.' Reply with what you know.",
+     "lines": 3,
+     "a": "Everything is a chemical, including water. Natural things such as some mushrooms and cassava can be poisons. Safe or not depends on the substance, the amount and the body.",
+     "why": "Natural and safe are not the same, and chemical and harmful are not the same.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Explain why using a medicine on a large number of germs is a kind of selecting.",
+     "lines": 3,
+     "a": "The medicine kills the sensitive germs and leaves the rare resistant ones, who have all the room. So only the resistant ones copy themselves.",
+     "why": "This is natural selection acting on variety that was already there.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw how a medicine given to cattle can reach a vulture.",
+     "a": "Cattle treated with a medicine, then a dead animal in a field, then a vulture feeding, with arrows between them.",
+     "why": "A medicine safe for cattle can harm a vulture who eats the body.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Who should decide the safe level of a poison in air or water?",
+     "views": [
+      {
+       "who": "People who favour the precautionary principle",
+       "says": "Act at the first sign of harm, even if proof is thin."
+      },
+      {
+       "who": "People who stress costs and benefits",
+       "says": "Acting early on weak evidence costs money and jobs, so wait for firmer proof."
+      },
+      {
+       "who": "Communities who live near factories and mines",
+       "says": "Those who live with the risk should have a say in the limit."
+      }
+     ],
+     "ask": "Which would you listen to most, and what would you want to know?",
+     "a": "Answers vary. A strong answer weighs evidence, costs and fairness, and names whose voice is missing.",
+     "why": "Experts and communities disagree, and no view is marked right.",
+     "outcome": 5
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from fewest to most bacteria, starting from one that splits every 20 minutes.",
+     "a": [
+      "After 1 hour, 8",
+      "After 2 hours, 64",
+      "After 3 hours, 512",
+      "After 4 hours, 4,096"
+     ],
+     "why": "Each hour is 3 splits, which multiplies the number by 8.",
+     "outcome": 2
+    },
+    {
+     "t": "mcq",
+     "p": "Why do scientists say that most venoms are still unstudied and may hold medicines?",
+     "opts": [
+      "All venoms are alike",
+      "Venoms cannot be studied",
+      "Only a small share of venoms has been studied so far",
+      "All venoms are medicines"
+     ],
+     "a": 2,
+     "why": "A venom is a library of proteins tested by evolution. Few have been read.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A kitchen is full of smoke from a cooking fire. What helps the most?",
+     "opts": [
+      "Cleaner fuel and better air flow",
+      "A cloth over the nose all day",
+      "Sitting nearer the fire",
+      "Closing every window"
+     ],
+     "a": 0,
+     "why": "Cleaner sources and air flow matter more than masks. The source decides how much people breathe.",
+     "outcome": 5
+    },
+    {
+     "t": "truefalse",
+     "p": "If a person bitten by a snake looks well, hospital can wait.",
+     "a": false,
+     "why": "False. Venom can act later. Keep the person calm and still and go to hospital at once.",
+     "outcome": 6
+    },
+    {
+     "t": "count",
+     "p": "A hair is 70 micrometres thick and a PM2.5 particle is 2.5. How many times thinner is the particle?",
+     "a": "28",
+     "why": "70 ÷ 2.5 = 28. The particle is about 28 times thinner than a hair, which the lesson rounds to about thirty.",
+     "outcome": 5
+    },
+    {
+     "t": "write",
+     "p": "Write what you would say in a 20-second call to 112 about a child who swallowed a medicine by mistake.",
+     "lines": 3,
+     "a": "Say where you are, who needs help, what happened, and what the container says. Say it slowly and clearly.",
+     "why": "The four things are place, person, what happened and the container.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which question could a Leaf Screen answer?",
+     "opts": [
+      "Is this leaf safe to drink?",
+      "Does this leaf water slow sprouting moong seeds?",
+      "Is this leaf a medicine?",
+      "Will this leaf cure a child?"
+     ],
+     "a": 1,
+     "why": "The test uses seeds and shows what happens to seeds. It cannot show what a leaf does to a person.",
+     "outcome": 0
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Most substances tested for a medicine drop out along the way. Why is this useful?",
+   "opts": [
+    "It wastes everyone's time",
+    "It keeps the price high",
+    "Each test removes ones that do nothing or do harm",
+    "It makes the rest stronger"
+   ],
+   "a": 2,
+   "why": "Tests protect people by removing the useless and the harmful ones before a medicine is sold.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why are substances tested on cells and animals before people?",
+   "opts": [
+    "To remove harmful ones before anyone is at risk",
+    "Cells are cheaper to feed",
+    "People do not matter",
+    "Animals are the same as people"
+   ],
+   "a": 0,
+   "why": "Early tests remove the substances that do harm. Each step is done before the next, with doctors watching closely.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A shopkeeper says a leaf juice is safe because it is natural. What is the best reply?",
+   "opts": [
+    "Natural means safe",
+    "Natural things can be poisons, and only tests show",
+    "Everything natural is a medicine",
+    "Only factory things are safe"
+   ],
+   "a": 1,
+   "why": "Natural does not mean safe. Some of the most poisonous substances are natural.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Aspirin began in willow bark, and tablets are made in factories. What does this show?",
+   "opts": [
+    "Factory medicine is always worse",
+    "Willow bark is always safe",
+    "The same substance can come from a plant or from a factory",
+    "They are different substances"
+   ],
+   "a": 2,
+   "why": "What matters is what a substance does in a body, not where it comes from.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A few bacteria in a million survive an antibiotic. Why do they become many?",
+   "opts": [
+    "The others die, leaving food and room for them to copy themselves",
+    "The medicine feeds them",
+    "They grow stronger by being hit",
+    "The medicine teaches them to resist"
+   ],
+   "a": 0,
+   "why": "The medicine removes rivals, and the survivors copy themselves with the change. Nothing teaches them.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Does an antibiotic teach bacteria to resist it?",
+   "opts": [
+    "Yes, they learn the medicine",
+    "No, a few were resistant already, and the medicine picks them out",
+    "Yes, they get used to it",
+    "No, because resistance is a myth"
+   ],
+   "a": 1,
+   "why": "Resistance is already there by chance. The medicine only selects.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Which helps most to slow resistance?",
+   "opts": [
+    "Use antibiotics only when a doctor says, and prevent infections",
+    "Taking antibiotics for every cold",
+    "Keeping leftovers for next time",
+    "Using more each time"
+   ],
+   "a": 0,
+   "why": "Every use gives resistant germs a chance, so fewer uses and fewer infections help.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cold is caused by a virus. Why will an antibiotic not help?",
+   "opts": [
+    "Viruses are too big",
+    "Antibiotics act on bacteria and not on viruses",
+    "The cold is too mild",
+    "Antibiotics are too slow"
+   ],
+   "a": 1,
+   "why": "A virus is a different kind of germ, so an antibiotic does nothing to it.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A cone snail's venom gave a medicine for severe pain. What does this show about venoms?",
+   "opts": [
+    "Venoms are all safe",
+    "A venom can be eaten",
+    "A venom holds protein tools, and some become medicines",
+    "Snails are medicines"
+   ],
+   "a": 2,
+   "why": "Each protein in a venom is fitted to one job. Some of those jobs help in medicine.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Venom evolved separately in snakes, spiders and snails. What does this suggest?",
+   "opts": [
+    "Venom is a useful tool that evolved many times",
+    "They share one ancestor with venom",
+    "Venom is a mistake",
+    "Only snakes need it"
+   ],
+   "a": 0,
+   "why": "Different kinds of beings arrived at the same kind of tool by different routes.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A poison sprayed on a pond is found most in the heron at the top. Why?",
+   "opts": [
+    "Herons make the poison",
+    "Herons are bigger so they collect it",
+    "Each animal carries what she ate, so the amount builds up",
+    "The poison sinks to the bottom"
+   ],
+   "a": 2,
+   "why": "A poison that does not break down adds up at each step along the chain.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Wells dug to give germ-free water held arsenic that nobody could see or taste. What is the lesson?",
+   "opts": [
+    "Wells are always unsafe",
+    "A good aim can bring unforeseen harm, so test the water",
+    "Water from rivers is safer",
+    "Tasting water is a good test"
+   ],
+   "a": 1,
+   "why": "Arsenic has no colour, smell or taste, so only a test shows it. Testing and checking is how harm is found.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "Someone has swallowed a tablet by mistake and looks well. What should happen?",
+   "opts": [
+    "Tell a grown-up at once and call 112 or the helpline",
+    "Wait to see if they get sick",
+    "Give salt water",
+    "Hope it was a mild one"
+   ],
+   "a": 0,
+   "why": "A person can look well for hours and still need a doctor. Making a person vomit can do harm.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "Which step should never be done after a snakebite?",
+   "opts": [
+    "Keeping the person calm",
+    "Going to hospital",
+    "Cutting the bite or tying it tightly",
+    "Keeping the person still"
+   ],
+   "a": 2,
+   "why": "Cutting, sucking and tying do harm and do not take out the venom. Calm, still and hospital is right.",
+   "outcome": 6
+  }
+ ]
 }
