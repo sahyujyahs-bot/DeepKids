@@ -1,0 +1,616 @@
+{
+ "id": "sci.energy.engines-and-fridges.L5",
+ "title": "Engines and fridges: how a cycle turns heat into movement, why every engine throws heat away, and how a fridge runs the cycle backwards",
+ "level": 5,
+ "summary": {
+  "text": "A bottle with a balloon on its neck sags in ice water and rises again in the room. Can that rise lift something, and what would stop it lifting everything? In this lesson you draw an engine's cycle as a loop and find that the loop's area is the work, see why a cold place is needed to bring the piston back, and count how much heat different machines can use. You also build a small engine that runs on ice and room-warm water, and find out why a fridge can move about three units of heat for each unit of electricity.",
+  "art": "A plastic bottle with a balloon on its neck standing in a bowl of ice water beside a ruler and a small coin on a card."
+ },
+ "intro": {
+  "hook": "Put a bottle with a balloon on its neck into a bowl of ice water. The balloon sags. Lift the bottle out into the room and watch the balloon. What makes it rise, and could it lift a coin?",
+  "text": "It can. A gas that is warmed grows, and it can push. A machine that uses such a push to move things again and again is an engine. In this lesson you build one that runs on ice and room-warm water. You find the one rule that every engine shares, which no cleverness can get round. You then run the same machine backwards, as a fridge, and see why it costs electricity to make a place cooler.",
+  "art": "A child lifting a bottle with a balloon out of a bowl of ice water, with a coin on a small card resting on the balloon."
+ },
+ "outcomes": [
+  "I can draw an engine's cycle as a loop on a graph of pressure against volume, and say what the area of the loop means.",
+  "I can explain why a gas must be cooled before the piston can be pushed back, so that every engine must throw some heat away.",
+  "I can use one minus the cold kelvin temperature divided by the hot kelvin temperature to find the best share of heat an engine can turn into movement.",
+  "I can say why real engines fall below this limit, and why running an engine faster costs more.",
+  "I can compare the shares of heat used by a steam locomotive, a car engine and a power station.",
+  "I can explain that a fridge is an engine run backwards, and use the cold temperature divided by the gap to find its best score.",
+  "I can explain why a heat pump can deliver more heat than the electricity it uses, and why a smaller gap saves electricity in an air conditioner.",
+  "I can say why heat at a high temperature is worth more than the same amount of heat at a low temperature."
+ ],
+ "explanations": [
+  {
+   "concept": "An engine's cycle drawn as a loop on a graph of pressure against volume: the area of the loop is the work of one turn",
+   "status": "defined",
+   "definition": "A pressure-volume graph shows the push of a gas against the room it takes. The work done by an expanding gas is the pressure times the change in volume. For a whole cycle, the area inside the loop is the net work.",
+   "description": "A gas in a cylinder pushes a piston out. Say it pushes with 300 kilopascals while its volume grows from 0.5 litre to 1.0 litre. The work is 300,000 pascals times 0.0005 cubic metre, which is 150 joules. Now the piston must come back. If the gas pushes back at only 100 kilopascals, the return costs 100,000 times 0.0005, which is 50 joules. The net work is 150 minus 50, which is 100 joules. On a graph with volume across and pressure up, the gas goes along a high line to the right and along a low line back to the left. They enclose a rectangle 0.5 litre wide and 200 kilopascals tall. Its area is 100 joules. So the area of the loop is the work of one turn.",
+   "examples": [
+    "A real engine's loop is rounded, not a rectangle, and an engineer can read from it how much work each turn gave.",
+    "A loop that is drawn twice as tall, with the same width, means twice the work for each turn.",
+    "A loop that is drawn backwards, going round the other way, means that work is being put in to move heat, as in a fridge."
+   ],
+   "perspectives": [
+    {
+     "who": "James Watt and his assistant John Southern, in Birmingham, England, in 1796",
+     "explanation": "Southern built a small instrument that made the engine draw its own loop on paper while it ran. Boulton and Watt kept it as a trade secret for many years, so the world's engineers did not use the loop until later. The loop is still the first thing an engine designer looks at."
+    }
+   ],
+   "art": "A graph with volume across and pressure up, a rectangle with a shaded inside labelled 100 joules, and a small piston drawn at each corner.",
+   "context": "This card shows how the work of an engine can be read from a loop on a graph, which the later cards use to count what an engine gets and gives."
+  },
+  {
+   "concept": "The return stroke is the catch: a gas that stays hot pushes back as hard as it pushed out, so the engine must cool it first",
+   "status": "defined",
+   "definition": "An engine does net work only if the gas pushes harder on the way out than the piston must push on the way back. That needs the gas to be cooler on the return, so the engine must give heat to a cold place.",
+   "description": "In the last card, the gas pushed out at 300 kilopascals and was pushed back at 100. Why was it lower on the way back? Because the gas was cooled. A gas in a fixed room pushes in proportion to its kelvin temperature, as the lesson on gases showed. Cool a gas from 900 kelvin to 300 and its push falls to a third. If the gas stayed hot, the return would need 300 kilopascals, the same as the push out. Then the work in would equal the work out, and the net work would be nothing. So an engine needs two places. A hot place makes the gas push hard. A cold place makes the return cheap. The heat that goes to the cold place is the heat the engine cannot turn into work.",
+   "examples": [
+    "A steam engine's cold place is a chamber where the used steam is cooled to water. Watt's separate cold chamber of 1765 made his engines use far less coal.",
+    "A car engine's cold place is the air that cools its radiator and its exhaust.",
+    "Many power stations on the coast take in sea water as their cold place and send the warmed water back."
+   ],
+   "perspectives": [],
+   "one_view": "The need for a cold place is measured in every engine ever built, and is agreed. The next cards put numbers on it and say why it cannot be avoided.",
+   "art": "The loop of the last card drawn twice: once with a low return line labelled cooled, and once with the return line level with the top labelled kept hot, with no area inside.",
+   "context": "This card shows why an engine cannot keep all its heat, by the simplest case: the return stroke."
+  },
+  {
+   "concept": "The best possible engine does four steps, and its share of heat is one minus the cold temperature over the hot, in kelvin",
+   "status": "defined",
+   "definition": "The Carnot cycle is the best possible engine. A gas takes in heat while expanding at the hot temperature, cools by expanding with no heat flow, gives out heat while squeezed at the cold temperature, and warms by squeezing with no heat flow. The share it turns into work is one minus the cold kelvin temperature divided by the hot.",
+   "description": "In the first step, the gas expands while touching the hot side, and it takes in heat at that temperature. In the second step, the gas is cut off from the hot side and expands more, and it cools to the cold temperature. In the third step, the gas touches the cold side and is squeezed, and it gives out heat. In the fourth step, the gas is cut off again and squeezed more, until it is back to the hot temperature. Heat never crosses a gap in any step, so nothing is wasted by that. Take a boiler at 540 degrees Celsius, which is 813 kelvin, and cooling water at 40 degrees, which is 313 kelvin. The best share is 1 minus 313 divided by 813, which is about 0.615. So at most 61 of every 100 units of heat can become work.",
+   "examples": [
+    "A hotter boiler or a colder cooling place raises the best share. A boiler at 640 degrees, which is 913 kelvin, with the same cooling water gives 1 minus 313 over 913, which is about 0.66.",
+    "A cold side of 0 kelvin would give a share of 1, but nobody can reach it, as the lesson on the laws of energy says.",
+    "The limit depends on the two temperatures only. It does not depend on the gas, the fuel or how clever the maker is."
+   ],
+   "perspectives": [
+    {
+     "who": "Sadi Carnot, in France, in 1824, and Emile Clapeyron, in 1834",
+     "explanation": "Carnot, a French army engineer of 28, worked out the limit in a short book that sold few copies. He died of cholera in 1832, aged 36. Two years later Clapeyron, an engineer, drew Carnot's argument as a graph, and that is how later scientists found it."
+    },
+    {
+     "who": "Rudolf Clausius, in Germany, and William Thomson, later Lord Kelvin, in Scotland, in 1850 and 1851",
+     "explanation": "They kept Carnot's result and replaced his picture of heat as a fluid by the idea that heat is energy. Their form of the rule is what we now call the second law."
+    }
+   ],
+   "art": "Four small graphs in a row, each showing one step of a loop with a hot block at the top and a cold block at the bottom, and a final picture of the whole loop.",
+   "context": "This card gives the best engine that can exist and the sum for how much heat it can turn into work."
+  },
+  {
+   "concept": "Work is particles moving together and heat is particles moving separately, so turning heat into work needs a place for the leftover jumble",
+   "status": "defined",
+   "definition": "Work is the organised motion of very many particles in one direction. Heat is their disorganised motion in all directions. Turning disorganised motion into organised motion always leaves some disorganised motion to be handed on.",
+   "description": "A piston that moves out is a heap of particles all moving the same way. That is work. A hot gas is particles moving in every direction. That is heat. Turning all-the-same into all-different happens by itself all the time, as when a rolling ball stops and warms the floor. Turning all-different into all-the-same by itself is as unlikely as a hundred coins thrown at random all landing heads. That chance is about 1 in a thousand billion billion billion. An engine does not wait for chance. It lets heat flow from hot to cold, and it takes some of the flow and steers it into one direction with a piston. The jumble that remains must go somewhere, and the cold place takes it. The lesson on the laws of energy counts these chances in full.",
+   "examples": [
+    "A cyclist brakes, and all the movement of the bicycle becomes heat in the brake pads. It never turns back into movement by itself.",
+    "A shaken tray of 100 coins almost never shows all heads. A tray of 2 coins often does.",
+    "A fan in a hot room moves air in one direction, and the work it does ends as heat in the room."
+   ],
+   "perspectives": [
+    {
+     "who": "Rudolf Clausius, in 1850",
+     "explanation": "Clausius stated the law without any particles in it: heat does not pass by itself from a colder to a hotter body. He did not say why, and it works the same whether or not particles exist."
+    },
+    {
+     "who": "Ludwig Boltzmann, in Austria, in the 1870s",
+     "explanation": "Boltzmann explained the law by counting chances. There are overwhelmingly more jumbled ways for particles to move than organised ones, so the jumble wins unless something works to prevent it."
+    }
+   ],
+   "art": "A strip of two pictures: a piston with a stream of arrows all pointing one way, and a hot gas with arrows pointing every way, joined by a one-way arrow.",
+   "context": "This card gives the particle reason behind the need for a cold place, so the limit is not just a rule to be learnt."
+  },
+  {
+   "concept": "A real engine falls below the best share for three reasons: heat leaks, parts rub, and heat takes time to flow",
+   "status": "defined",
+   "definition": "Real engines lose part of their heat through their walls, lose part of their work to rubbing, and cannot keep every part of the gas at one temperature while running at speed. So each real engine stays below the limit for its two temperatures.",
+   "description": "The best engine in the last cards was perfect. Heat entered it with no gap in temperature, and left it the same way. But heat only flows across a gap in temperature. For heat to flow into the gas at a useful rate, the gas must be a little colder than the hot side. For heat to flow out, the gas must be a little hotter than the cold side. These gaps waste part of the fall. In a car engine, about a third of the fuel's energy leaves with the cooling water, about a third with the hot exhaust and about a quarter or less moves the car. Some is lost to rubbing in the bearings and pistons. A perfect engine would have to run with no gaps, which means running infinitely slowly.",
+   "examples": [
+    "The hot cylinder wall of a petrol engine gives heat to the cooling water all the time, as the radiator shows.",
+    "Oil in an engine cuts the rubbing, but never to nothing.",
+    "A thick coat on a steam pipe cuts the heat leaking from it, which is why old steam pipes are wrapped."
+   ],
+   "perspectives": [],
+   "one_view": "These reasons are measured in every engine and are agreed. The speed question is on the next card.",
+   "art": "A car engine seen from the side with three arrows leaving it: one to the radiator, one to the exhaust pipe and a short one to the wheels.",
+   "context": "This card says why no real engine reaches the limit, and prepares for the card on speed."
+  },
+  {
+   "concept": "Speed has a price: an engine run for its most power wastes more, and its share falls to about one minus the square root of the temperature ratio",
+   "status": "idea",
+   "definition": "An engine that runs at its greatest power gives less than the best share. A simple model says the share at greatest power is one minus the square root of the cold kelvin temperature divided by the hot kelvin temperature.",
+   "description": "A perfect engine would run so slowly that it did no work in any time. Real engines must hurry, so they use gaps in temperature, and gaps waste part of the fall. A model by Frank Curzon and Biray Ahlborn in 1975 gives the share at greatest power. Take the coal-fired power station at West Thurrock in England, with steam at 565 degrees Celsius, which is 838 kelvin, and cooling water at 25 degrees, which is 298 kelvin. The best share is 1 minus 298 over 838, about 64 per cent. The share at greatest power is 1 minus the square root of 298 over 838, which is about 40 per cent. The station really gave about 36 per cent. A model that predicts the real number better than the best one is a good clue that the model has caught something true.",
+   "examples": [
+    "A car engine is most thrifty at a moderate speed and most powerful at a higher one. A driver can use a gear to keep the engine in the thrifty range.",
+    "A cyclist uses gears for the same reason, so that the legs work at the pace where the muscles do best.",
+    "A heart beats faster in a hurry and spends more fuel for each beat of work."
+   ],
+   "perspectives": [
+    {
+     "who": "Igor Novikov, in the Soviet Union, and Pierre Chambadal, in France, both in 1957",
+     "explanation": "Each worked out the share at greatest power for a nuclear power station, one on his own in Moscow and the other in Paris. Their papers were not widely read outside their own countries."
+    },
+    {
+     "who": "Frank Curzon and Biray Ahlborn, in Canada, in 1975",
+     "explanation": "They found the same result again and compared it with real power stations. The model fitted closely, and the result is now often called the Curzon-Ahlborn share. Some physicists think it is a fair guide, and others think it fits only certain machines."
+    }
+   ],
+   "art": "A graph with the engine's speed across and its power and its share of heat up, the power curve rising then falling and the share curve falling all the way.",
+   "context": "This card shows that an engine's share is not one number, since it falls as the engine is run faster for more power."
+  },
+  {
+   "concept": "A ladder of engines from the first steam pump to a power station that stacks two engines: each uses a bigger share of its heat",
+   "status": "defined",
+   "definition": "The share of fuel heat that each engine turns into work has risen in steps over about three hundred years, and every engine stays below the limit for its own two temperatures.",
+   "description": "Newcomen's steam pump of 1712 turned about 1 per cent of the coal's heat into work. Watt's engines of the late 1700s used about a few per cent. A steam locomotive turned about 6 to 8 per cent. A petrol car turns about 25 to 30 per cent on the road, and a diesel truck about 35 to 40. The largest ship's diesel reaches about 50 per cent. A modern coal power station gives about 35 to 45 per cent. A power station that burns gas in a turbine and then uses the hot exhaust to make steam for a second engine reaches about 55 to 60 per cent. Each step used a hotter hot side, a colder cold side or fewer gaps and leaks.",
+   "examples": [
+    "The Fairy Queen, built in Leeds in 1855, is still run for tourists from Delhi, and a steam locomotive like it used about 6 to 8 per cent of the coal's heat.",
+    "The Nilgiri Mountain Railway, opened in 1899, climbs by rack and pinion with Swiss-designed steam locomotives, and is a World Heritage railway.",
+    "A fuel-cell car turns the fuel's chemical store into electricity without heat, so Carnot's limit does not apply to it, though it has limits of its own."
+   ],
+   "perspectives": [],
+   "one_view": "The shares of each engine are measured by running it and weighing the fuel, and are agreed to within a few per cent.",
+   "art": "A staircase of seven steps, each with a small picture of an engine and its share: pump, Watt engine, steam locomotive, petrol car, diesel truck, coal station, gas and steam station.",
+   "context": "This card compares real engines by the share of heat each uses, so the limit becomes a number with a history."
+  },
+  {
+   "concept": "Different engines, one rule: Stirling's closed engine, Otto's four strokes, Diesel's squeeze, and a long drive that proved a car",
+   "status": "defined",
+   "definition": "Every heat engine takes heat from a hot place, turns part of it into work and gives the rest to a cold place. Engines differ in where the heat comes from and how the gas is heated and cooled.",
+   "description": "Robert Stirling was a Scottish minister who patented an engine in 1816 that heated and cooled air sealed in a cylinder. It has no fire inside and no explosion, and it was meant to be safer than steam boilers, which sometimes burst. It runs on any heat, even sunlight, if there is a gap in temperature. Nikolaus Otto built the first successful four-stroke engine in 1876, and Rudolf Diesel patented his engine in 1892. In 1888, Bertha Benz drove one of her husband Karl's cars about 100 kilometres from Mannheim to Pforzheim without telling him. She bought fuel at a chemist's shop, cleared a blocked pipe with a hatpin and mended an ignition wire with her garter. Her trip showed that the car worked, and it made people want one.",
+   "examples": [
+    "Many farms in India use diesel pump sets and tractors, which are Diesel's engine in the field.",
+    "Stirling engines are used with dishes that focus sunlight and with engines on waste heat, since they need only a gap.",
+    "A petrol engine's four strokes are suck, squeeze, push and push out, and each is a part of its loop."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Stirling, a minister of the Church of Scotland, in 1816",
+     "explanation": "Stirling saw many people hurt by boiler explosions, and looked for an engine that could never burst. His engine used air at low pressure, and its heat came from outside."
+    },
+    {
+     "who": "Bertha Benz, in Germany, in 1888",
+     "explanation": "Bertha Benz was a partner in her husband's work and had paid for part of it. She made the first long road journey in a motor car and found two faults to correct on the way. She asked a shoemaker to add leather to the brake blocks, which is one of the first brake linings."
+    }
+   ],
+   "art": "Three small drawings: a Stirling engine with a hot end and a cold end, a four-stroke cylinder with the four strokes, and a car with a woman at the wheel on a country road.",
+   "context": "This card shows that very different engines all obey the same rule about heat and a cold place."
+  },
+  {
+   "concept": "Use the leftover heat again: a second engine on the exhaust of the first, or a mill that wants the heat",
+   "status": "defined",
+   "definition": "Combined-cycle engines run a second engine on the exhaust heat of the first. Cogeneration uses the leftover heat of an engine for a job that needs heat, such as boiling or drying.",
+   "description": "The exhaust of a gas turbine leaves at about 600 degrees Celsius, which is still hot enough to make steam. A combined-cycle power station sends it through a boiler for a steam engine. The first engine gives about 38 per cent, and the second adds about 20 more, so the pair reaches about 58 per cent. A sugar mill does something different. It burns the dry waste of the sugar cane, called bagasse, to make steam. The steam turns a turbine for electricity. The steam that comes out of the turbine is still hot, and it boils the cane juice. Many sugar mills in Maharashtra, Karnataka, Uttar Pradesh and Tamil Nadu sell the extra electricity to the grid. Well over half of the fuel's heat is used.",
+   "examples": [
+    "A hospital that makes its own electricity may use the engine's hot water for washing, which is cogeneration on a small scale.",
+    "A paper mill needs steam for drying, so it runs its engine to give both power and steam.",
+    "The lesson on energy transfers shows how engineers catch energy before it spreads, and this card adds the numbers for engines."
+   ],
+   "perspectives": [],
+   "one_view": "Combined-cycle and cogeneration plants are standard engineering. Their shares are measured and published by the makers and by the plants' owners.",
+   "art": "A gas turbine with a hot exhaust pipe leading into a boiler and a steam turbine, and beside it a sugar mill with steam going from a turbine to a boiling pan.",
+   "context": "This card shows two ways to put the leftover heat to use instead of throwing it away."
+  },
+  {
+   "concept": "Heat has a quality as well as a size: 100 joules at a high temperature can do more work than 100 joules at a low one",
+   "status": "defined",
+   "definition": "The most work that a given amount of heat can give is the amount times one minus the cold kelvin temperature divided by the temperature at which the heat is held. The hotter the heat, the more of it can do work.",
+   "description": "Say the cold place is at 300 kelvin, which is about 27 degrees Celsius. Take 100 joules of heat held at 600 kelvin. It can give at most 50 joules of work. Take 100 joules held at 400 kelvin. It can give at most 25. Take 100 joules held at 330 kelvin, which is only 57 degrees Celsius, the heat of very hot tap water. It can give at most about 9 joules. All three are 100 joules of heat, and they are worth very different amounts. That is why burning a fuel at over 1,000 degrees to warm a bath to 40 is a poor use of its quality. Hot heat is better saved for jobs that need it, and mild heat is enough for washing and warming rooms.",
+   "examples": [
+    "A solar water heater on a roof in Bengaluru uses mild heat, from sunlight, for a job that needs only mild heat. Nothing of high quality is wasted.",
+    "An electric immersion heater turns electricity, which is a very high-quality form, into mild heat. All the energy is kept, and nearly all of its quality is lost.",
+    "A river at 300 kelvin holds more heat than a cup of boiling water, and almost none of it can be turned into work, because there is nothing colder to give it to."
+   ],
+   "perspectives": [
+    {
+     "who": "Zoran Rant, in Slovenia, in 1956",
+     "explanation": "Rant gave a name, exergy, to the part of an amount of energy that can be turned into work, given the surroundings. Engineers use exergy to find where the quality of energy is being thrown away, and the lesson on energy transfers shows the same idea in different words."
+    }
+   ],
+   "art": "Three bars of equal height labelled 100 joules at 600 kelvin, 400 kelvin and 330 kelvin, each with a shaded part showing the work it can give: 50, 25 and 9.",
+   "context": "This card shows that the same amount of heat can be worth very different amounts of work, depending on its temperature."
+  },
+  {
+   "concept": "Small gaps still run engines, at small shares: the warm top of the sea over its cold depths, and a cup of ice",
+   "status": "defined",
+   "definition": "Any gap in temperature can run a heat engine, and the best share for it is one minus the cold kelvin temperature over the hot. A small gap gives a small share.",
+   "description": "In the sea near India, the surface is about 28 degrees Celsius, which is 301 kelvin. At 1,000 metres down, the water is about 5 degrees, which is 278 kelvin. The best share is 1 minus 278 over 301, about 7.6 per cent. After pumping costs, real plants would give only 2 or 3 per cent, but the fuel is free. In 1930, Georges Claude, a French engineer, built a small plant in Cuba that made electricity from this gap. India's National Institute of Ocean Technology, in Chennai, uses the same gap to make drinking water on islands such as Kavaratti in Lakshadweep. The warm surface water is let into a low-pressure chamber and boils at about 28 degrees, as the lesson on phase maps explains. Cold water from the deep turns the vapour back to drinking water.",
+   "examples": [
+    "A bottle at room temperature of 27 degrees put into ice water at 3 degrees has a best share of 1 minus 276 over 300, which is 8 per cent. A real balloon engine gives much less.",
+    "Hot springs and warm rocks underground give engines of 10 to 15 per cent, as Larderello in Italy has done since 1913.",
+    "A Stirling engine can run on the gap between a cup of ice and the warm air of a room."
+   ],
+   "perspectives": [
+    {
+     "who": "Jacques-Arsene d'Arsonval, in France, in 1881, and Georges Claude, in 1930",
+     "explanation": "D'Arsonval proposed making power from the warmth of the tropical sea. Claude built a plant in Cuba in 1930 that made about 22 kilowatts for a short time before the sea damaged its pipe. Other plants have been built since, and the idea is still tried."
+    }
+   ],
+   "art": "A cross-section of the sea with warm water at the top, a long pipe down to cold water and a small plant on the shore with a turbine and a drinking-water tank.",
+   "context": "This card shows that the rule works for any gap, even a small one, and for engines that need no fuel."
+  },
+  {
+   "concept": "A fridge is an engine run backwards, and its best score is the cold temperature divided by the gap",
+   "status": "defined",
+   "definition": "The score of a fridge is the heat it moves out of the cold box divided by the electricity it uses. The best possible score is the cold kelvin temperature divided by the difference between the hot and cold temperatures.",
+   "description": "Run the engine's loop backwards, and work goes in and heat is carried from the cold place to the hot place. This is a fridge. Take a box at 4 degrees Celsius, which is 277 kelvin, in a kitchen at 30 degrees, which is 303 kelvin. The gap is 26. The best score is 277 divided by 26, about 10.7. So at best, each unit of electricity could carry about 10 units of heat. A freezer at minus 18 degrees, which is 255 kelvin, has a gap of 48, and its best score is 255 divided by 48, about 5.3. Real home fridges score about 2 to 4, well below the limit, for the same reasons that real engines fall short. The wider the gap, the lower the best score, and the more electricity each unit of heat costs.",
+   "examples": [
+    "A fridge in a hot kitchen at 38 degrees, with a gap of 34 for a box at 4 degrees, has a best score of 277 over 34, which is about 8.1, lower than the 10.7 of a 30-degree kitchen.",
+    "A fridge with its back against a wall, or next to the cooker, has to work harder, because its hot side is warmer.",
+    "The lesson on engines and fridges at the earlier level shows the rubber-band heat pump and the four parts of a fridge's loop."
+   ],
+   "perspectives": [],
+   "one_view": "The best score for a fridge is the same sum as for an engine, run the other way. Real scores are measured on test benches and labelled on appliances.",
+   "art": "The engine's loop drawn going round the other way, with a cold box at the bottom, a warm kitchen at the top and a motor in the middle.",
+   "context": "This card puts a number on how well a fridge can work, and shows that it depends on the size of the gap."
+  },
+  {
+   "concept": "A heat pump uses a fridge's trick to warm things: three or four units of heat for each unit of electricity",
+   "status": "defined",
+   "definition": "A heat pump is a fridge facing the other way. It takes heat from a cold place, such as outside air, water or the ground, and gives it to a place to be warmed. It delivers more heat than the electricity it uses.",
+   "description": "An electric heater turns each unit of electricity into one unit of heat. A heat pump uses the same unit of electricity to move heat, and it delivers about three or four units into the room or the water, with the extra two or three taken from the cold air, water or ground outside. No law is broken, because the heat was already there. The outside gets a little colder to pay for it. The score falls as the outside gets colder, since the gap grows. William Thomson, later Lord Kelvin, proposed the idea in 1852. Peter von Rittinger built the first one in 1856, to evaporate salt water in an Austrian salt works. Reversible air conditioners in northern India warm rooms in winter the same way, and heat-pump water heaters are made for hotels and hospitals.",
+   "examples": [
+    "A hot water geyser of 2,000 watts that runs an hour uses 2 units of electricity and gives 2 units of heat. A heat pump water heater giving the same heat uses about 0.6 units.",
+    "An air conditioner in a hot room is a heat pump that moves heat from inside to the street.",
+    "A heat pump working in air at minus 10 degrees may score about 2 instead of 4, which is why they are fitted with care in cold places."
+   ],
+   "perspectives": [
+    {
+     "who": "William Thomson, Lord Kelvin, in 1852, and Peter von Rittinger, in 1856",
+     "explanation": "Kelvin saw that a machine could warm a house with less fuel than burning it directly, and called it a heat multiplier. Rittinger, an Austrian mining engineer, built a working version four years later for salt works at Ebensee, long before it was common."
+    }
+   ],
+   "art": "A house with a heat pump on the outside wall, a thin arrow of electricity going in, a big arrow of heat going in from the cold air and a bigger arrow into the room.",
+   "context": "This card shows that moving heat can deliver more than making it, which is the same trick as a fridge's."
+  },
+  {
+   "concept": "An air conditioner's score rises as the gap shrinks: each degree warmer on the dial saves about 6 per cent, and India's star label scores it",
+   "status": "defined",
+   "definition": "An air conditioner is a heat pump that moves heat from a room to the outside air. The smaller the gap between the room and the outside, the less electricity each unit of heat costs.",
+   "description": "Take an outside temperature of 38 degrees Celsius. A room cooled to 24 degrees, which is 297 kelvin, has a gap of 14. The best score is 297 divided by 14, which is about 21. A room cooled to 26 degrees, which is 299 kelvin, has a gap of 12, and the best score is about 25. That is a rise of about 17 per cent for two degrees. In real machines, each degree warmer on the dial saves about 6 per cent of the electricity. India's Bureau of Energy Efficiency labels air conditioners with stars, using a number called the seasonal efficiency ratio. In 2020, India's Ministry of Power advised a default setting of 24 degrees. A ceiling fan on top lets people feel cooler at a higher dial setting.",
+   "examples": [
+    "A room kept at 22 degrees on a day of 38 has a gap of 16 and a best score of 295 over 16, about 18.",
+    "Shade on the outside unit, and a clean filter inside, help the machine as much as a better dial setting.",
+    "The lesson on engines and fridges at the earlier level shows that an air conditioner must heat the street, and this card shows how much electricity it takes."
+   ],
+   "perspectives": [
+    {
+     "who": "India's Bureau of Energy Efficiency",
+     "explanation": "The bureau runs the star label that compares appliances on a scale of 1 to 5. It aims to cut the electricity used by cooling, which is among the fastest growing uses of power in India."
+    }
+   ],
+   "art": "A dial from 22 to 28 degrees with a small bar chart beside each setting showing the best score and a star label at the side.",
+   "context": "This card uses the fridge's score to explain why a warmer dial saves electricity, and links the rule to India's star label."
+  },
+  {
+   "concept": "Fridges with no moving parts: a small flame, a current through two metals, and a fridge Einstein co-invented",
+   "status": "defined",
+   "definition": "A fridge needs a way to take in work and move heat. The moving compressor is one way. Others use a small heat source, or an electric current, to do the same job.",
+   "description": "An absorption fridge runs on heat alone. In 1922, Baltzar von Platen and Carl Munters, two students at the Royal Institute of Technology in Stockholm, made one that needs only a small flame or other heat source. It has no moving parts, which makes it quiet and long-lasting, and the maker Electrolux sold it widely. It is used in caravans and in places without a steady supply of electricity. A thermoelectric cooler works from an electric current through two kinds of metal or crystal. In 1834, Jean Charles Peltier found that such a current carries heat from one end to the other. Small coolers use this, though their scores are low. In 1930, Albert Einstein and Leo Szilard patented a fridge with no moving parts and an electromagnetic pump. It was never sold.",
+   "examples": [
+    "Some vaccine stores in remote clinics use fridges that run on solar panels, and keep vaccines cold in places where power often fails.",
+    "A small cool bag for a car, with a fan at its back, is often a Peltier cooler.",
+    "A computer's processor is sometimes cooled by a Peltier plate."
+   ],
+   "perspectives": [
+    {
+     "who": "Baltzar von Platen and Carl Munters, in Sweden, in 1922",
+     "explanation": "The two students saw that a flame, which makes heat, could be made to drive a loop of liquid and gas that carries heat out of a box. They sold the idea to a manufacturer, and many homes without electricity used their design for decades."
+    },
+    {
+     "who": "Albert Einstein and Leo Szilard, in 1930",
+     "explanation": "They tried to make a fridge that would not leak its gas through a moving seal, after hearing of a family harmed by a leaking fridge. Their design worked as a model, but better compressor seals made it unneeded."
+    }
+   ],
+   "art": "Three drawings side by side: a small flame under a fridge back, a plate with two metals and a battery, and a simple pump with a coil around it.",
+   "context": "This card shows that a fridge needs work to move heat, and that the work can come in different forms."
+  },
+  {
+   "concept": "The body as an engine in old ideas: agni in old Indian medicine, innate heat in Greece and slow burning in Lavoisier's laboratory",
+   "status": "idea",
+   "definition": "People asked for thousands of years what keeps a living body warm. Old answers were a digestive fire, an innate heat, and, from the 1780s, a slow burning of food with air.",
+   "description": "In old Indian medicine, the Charaka Samhita speaks of agni, a digestive fire in the belly, which cooks food and turns it into the body's tissues. Aristotle in Greece taught that the heart holds an innate heat that keeps an animal alive. In the 1780s, Antoine Lavoisier showed that a body takes in oxygen and gives out carbon dioxide and heat, so that breathing is a kind of slow burning. His wife, Marie-Anne Paulze Lavoisier, drew the apparatus and kept the notes of the experiments. The body is not a heat engine, because its cells work at nearly one temperature and use chemical stores directly, as the earlier lesson says. But food's energy does end as heat, and the account of energy fits.",
+   "examples": [
+    "A body at rest gives out about 100 watts of heat, about as much as a bright old filament lamp.",
+    "A crowd in a closed hall warms it, as every full cinema in Chennai shows.",
+    "A lizard on a sunny rock in Mysuru warms by the Sun's heat, and a person warms from food, and both then lose heat to the air."
+   ],
+   "perspectives": [
+    {
+     "who": "The Charaka Samhita, an ancient Indian text of medicine",
+     "explanation": "Digestion is a kind of fire that cooks food. When agni is strong, the person is well. When it is weak, they are ill. The text gives a practical view of the body as a place where transformation happens."
+    },
+    {
+     "who": "Antoine Lavoisier and Marie-Anne Paulze Lavoisier, in France, in the 1780s",
+     "explanation": "Their experiments showed that the heat a body gives out matches the oxygen it uses, as in burning. Marie-Anne drew the equipment, recorded the numbers and translated English chemistry papers for the couple."
+    }
+   ],
+   "art": "A cut-away of a person with a small golden flame in the belly and arrows of heat leaving the skin, beside a drawing of Lavoisier's apparatus with a woman sketching it.",
+   "context": "This card shows how people before the second law described the heat of a living body, and how their ideas fit with later accounts."
+  },
+  {
+   "concept": "How small can an engine be? A single trapped ion, molecular motors and the question of whether tiny engines can beat the limit",
+   "status": "idea",
+   "definition": "At the size of a few atoms, the pushes of particles jump about, and a rule that holds on average may be broken by a single event. Scientists are testing how the laws of engines hold at this scale.",
+   "description": "In 2016, a team at the University of Mainz in Germany used a single calcium ion, held by electric fields, as an engine. Heating and cooling made it move back and forth, and they measured the work. Inside cells, molecules such as kinesin carry loads along tracks, taking steps about 8 billionths of a metre long, using one ATP molecule for each step. They work at one temperature, so they are not heat engines. They push against jostling from all the other particles. In 1962 Richard Feynman asked whether a tiny ratchet could pick work from random jostling at one temperature, and showed that it cannot. In the 1990s, equations called fluctuation theorems showed that for tiny systems the second law holds on average, and that single runs can sometimes go the wrong way.",
+   "examples": [
+    "A single kinesin molecule walks along a track in a nerve cell, carrying a load, and they can take about a hundred steps in a second.",
+    "A tiny bead in water jiggles, and sometimes takes a little heat from the water and moves uphill for a moment, though over time it can never do more than the law allows.",
+    "Experiments in labs now test engines with only a few atoms, to find which rules hold and which need changing."
+   ],
+   "perspectives": [
+    {
+     "who": "Richard Feynman, in the United States, in 1962",
+     "explanation": "In his lectures, Feynman imagined a tiny ratchet and pawl that might turn only one way under random jostling. He showed that, at one temperature, it would jitter back and forth and do no net work. Only a gap in temperature could make it turn."
+    },
+    {
+     "who": "Denis Evans, E. G. D. Cohen and Gary Morriss, in 1993, and Christopher Jarzynski, in 1997",
+     "explanation": "They found exact equations for how often a small system can seem to break the second law for a moment. The law holds on average, but a single event can go the other way, and the equations say how often."
+    }
+   ],
+   "art": "A single ion held in a small funnel of electric fields with a laser on one side, and a kinesin molecule with two legs stepping along a tube.",
+   "context": "This card follows the rules of engines down to the scale of single atoms, and shows what scientists are still finding out."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A single atom can be made to run as a heat engine, and the work it gives is measured.",
+   "evidence": "In 2016, a team at the University of Mainz, in Germany, trapped one calcium ion in electric fields. They heated it with electrical noise and cooled it with a laser, and watched it move back and forth. The motion was measured and showed the engine working at the scale of one atom."
+  },
+  {
+   "text": "A plant using the sea's small gap in temperature made electricity as early as 1930.",
+   "evidence": "In Cuba in 1930, Georges Claude's team laid a long pipe from the shore into deep cold water and ran a turbine on the gap between it and the warm surface water. The plant made about 22 kilowatts for a short time. It showed that an engine can run on a very small gap, at a small share."
+  },
+  {
+   "text": "The first practical fridges used machines to make ice in the 1850s, for breweries and for meat that was to be shipped.",
+   "evidence": "In 1851, James Harrison, a newspaper printer in Geelong, Australia, built a machine that made ice from a liquid that boils at a low temperature. It worked, and he received a patent in 1855. Later, Carl von Linde in Germany made fridges using ammonia that were reliable enough for breweries and cold stores."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Use a fridge to cool an engine's cold side, and the whole machine can run for ever.",
+   "who": "Many inventors over the last two centuries, and their patent applications.",
+   "for": "The engine gives out work, the fridge uses some work to cool the cold side, and a colder cold side makes the engine's share bigger. It looks as though the sums might leave some work over.",
+   "against": "The fridge always uses more work to cool the cold side than the engine gains from the colder side. The second law shows this for any fridge and any engine, and many careful tests have found no machine that beats it.",
+   "status": "rejected",
+   "context": "Patent offices in many countries do not accept designs for a perpetual machine without a working model."
+  },
+  {
+   "claim": "An electric water heater is 100 per cent efficient, so it is as good as any other way of heating water.",
+   "who": "Makers of electric heaters, and many labels that count only the heat delivered.",
+   "for": "Nearly all of the electricity becomes heat in the water, so by the count of energy, nothing is lost.",
+   "against": "Electricity is a very high-quality form of energy, and mild heat for a bath is a very low-quality form. A heat pump can deliver the same heat using about a third of the electricity. Engineers who count quality, as in exergy, say that heating water with electricity wastes most of its worth.",
+   "status": "debated",
+   "context": "Engineers still argue over which count labels and rules should use. Both numbers are correct, and they answer different questions."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "An engine must give heat to a cold place to keep working. A living being stays warm while they work. Is a body giving away heat on purpose, or because it cannot help it?",
+   "kind": "big",
+   "hint": "Think of what happens to a person on a long walk, and of what would happen if the heat could not leave."
+  },
+  {
+   "q": "A perfect engine would run so slowly that it did no work in any time. If a perfect machine is both impossible and useless, why is its limit worth knowing?",
+   "kind": "deep",
+   "hint": "Think of the limit as a ceiling that nothing reaches, and of what a ceiling lets you measure."
+  },
+  {
+   "q": "Heat at 600 kelvin can do much more work than the same amount at 330. What else in life has the same size and a different worth?",
+   "kind": "big",
+   "hint": "Think of a rupee spent in a village shop and in an airport, of a minute in the morning and one at night, or of water high up and low down."
+  },
+  {
+   "q": "A fridge makes its box cooler by making the kitchen warmer. Is there any way to make one place cooler without making another place warmer?",
+   "kind": "deep",
+   "hint": "Think of where the heat goes: the night sky, evaporation, a clay pot."
+  },
+  {
+   "q": "The sea holds a huge store of heat, yet an engine can use only the small gap between its top and bottom. Where else does a gap, rather than a store, make things happen?",
+   "kind": "big",
+   "hint": "Think of a river that needs a slope, wind that needs a difference in heat, and a body that needs food and breath."
+  },
+  {
+   "q": "A heat pump gives out more heat than the electricity it takes, and no law is broken. Where does the extra come from, and who pays for it?",
+   "kind": "deep",
+   "hint": "Think of the cold air or the cold ground outside, and of what happens to it."
+  },
+  {
+   "q": "Robert Stirling built his engine because steam boilers burst. How much of an invention comes from fear and danger, and how much from ideas?",
+   "kind": "big",
+   "hint": "Think of other things that were made safer after a bad accident, and of what people would have built otherwise."
+  },
+  {
+   "q": "If you could make the cold side as cold as you liked, what would stop you using all the heat?",
+   "kind": "deep",
+   "hint": "Think of absolute zero, and of what the lesson on the laws of energy says about reaching it."
+  }
+ ],
+ "story": {
+  "title": "The Fare on the Ferry",
+  "mins": 10,
+  "read_aloud": true,
+  "note": "A made-up story set in Kochi. The people are imagined. The science is real: a ferry's diesel engine gives out warm cooling water and hot exhaust into the harbour, an ice plant carries heat out of brine into the air, and a real engine turns well under half of its fuel's heat into movement.",
+  "text": [
+    "At seven in the morning, the ferry from Ernakulam to Fort Kochi was loud with engine and gulls. Anagha, who was ten, sat on the lower deck with a small cloth bag of tamarind seeds in her lap. Her teacher, Beena miss, had counted out one hundred of them and given her three rules. 'Each seed is one unit of heat from the diesel. Seeds may only move from the engine pile to the harbour pile. And the engine child may keep seeds in her tin, as work, for as long as she likes.'",
+    "'How many can I keep?' asked Anagha.",
+    "'That is what we are going to find out,' said Beena miss.",
+    "Salim, who was ten and sat beside her, grabbed the bag. 'All of them! It is easy.' He put one hundred seeds in the tin and shook it. 'See? The ferry is a perfect engine.'",
+    "'Is it?' said Beena miss. She pointed to the side of the boat. Where the hull met the water, a pipe was pouring a stream of warm water into the harbour, and a thin haze of exhaust went up above the stern. 'Tell me where that came from.'",
+    "Salim frowned. 'From the engine.'",
+    "'And where is it going?'",
+    "'Into the harbour.' He looked at the tin. 'But that is not in my tin.'",
+    "'No,' said Beena miss. 'The piston has to come back after every push. To come back cheaply, the gas must be cooled, and the heat from cooling has to go somewhere. The harbour takes it. So some seeds must always go to the harbour pile, however clever the engine.'",
+    "Anagha counted. 'How many?'",
+    "'It depends on two temperatures,' said Beena miss. 'The inside of the engine is hot, say six hundred kelvin. The sea is about three hundred. The best any engine can do is one minus three hundred over six hundred, which is half. So fifty seeds at most in the tin.'",
+    "'But the ferry's engine does not keep fifty,' said Salim, who had been looking at the fuel gauge. 'My uncle says it keeps about thirty-five.'",
+    "'Why do you think so?'",
+    "Anagha thought of the stream of warm water, and of the way the engine shook. 'Because it hurries?'",
+    "'Because it hurries,' said Beena miss. 'If the engine went more slowly, it would keep more of the seeds each time. But the ferry has to run on time.'",
+    "At Fort Kochi they walked along the harbour wall to the fish stalls. Mercy chechi, who sold ice and fish, was breaking blocks of ice with a mallet. 'You are the children with the seeds,' she said. 'Your teacher told me. Come and look at my ice.'",
+    "She took them to the back of the ice plant next door. A row of big grey pipes ran along the roof, and the air above them wobbled with heat. 'There is a fridge inside this plant as big as a bus,' said Mercy chechi. 'Salt water is cooled in tanks until it freezes into blocks. All the heat from the salt water goes up through those pipes into the air.'",
+    "Salim held his hand over the roof of the plant. 'It is hotter here than on the street.'",
+    "'Because the plant carries heat out of the ice and into the harbour,' said Beena miss. 'The ferry's engine lets heat fall from hot to cold and keeps a share. The ice plant pays to move it back up the hill. It takes a lot of electricity, because the gap is big.'",
+    "Mercy chechi laughed. 'The ferryman keeps a fare,' she said. 'He cannot keep the passenger. The passenger always crosses to the far bank.'",
+    "Anagha looked at her tin of thirty-five seeds and the large pile of sixty-five at the harbour end. 'So the engine takes only a fare,' she said. 'The ice plant pays one.'",
+    "'And where does the harbour's heat finally go?' asked Beena miss.",
+    "Nobody knew. They looked up at the sky, which was wide and clear and cold, and which they could not see the end of."
+  ],
+  "epiphany": "No machine can keep the heat that passes through it. An engine takes a share of the fall, a fridge pays for a climb, and the harbour and the sky take everything that remains.",
+  "ask": [
+    "If the sea were as hot as the engine, how many seeds could the engine keep?",
+    "The ice plant's pipes made the air above them wobble. What was happening to the air there?",
+    "Where do you think the harbour's heat finally goes, and what would have to be true for it to keep going there?"
+  ],
+  "art": [
+    "A small ferry on a harbour with a pipe in its hull sending a stream of warm water out and two children on the lower deck with a cloth bag of seeds.",
+    "A fish and ice stall at a harbour with a row of grey pipes on the roof of an ice plant behind it, and the air above the pipes wavy with heat."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For about a hundred and fifty years after Carnot, engineers used his limit as the target for a power station. A good station, they said, should come as close to the best share as it can. But real stations always fell far short, even the best ones. The reason was not poor design alone. Carnot's engine runs at no speed at all. In 1957, Igor Novikov in the Soviet Union, and Pierre Chambadal in France, each worked on nuclear power stations and asked a new question: what share can an engine give while it still delivers power? Each found that it was one minus the square root of the temperature ratio. Few people noticed. In 1975, Frank Curzon and Biray Ahlborn in Canada found the same result again, and compared it with real power stations. At a coal station near London, the best share was 64 per cent, the new share 40 and the real figure 36. The new share was far closer, and the idea spread.",
+  "who": "Sadi Carnot, Igor Novikov, Pierre Chambadal, Frank Curzon, Biray Ahlborn",
+  "when": "1824 CE to 1975 CE",
+  "wrong_idea": "That the best share is the number a real engine should come close to."
+ },
+ "roots": {
+  "context": "You have built an engine that runs on a gap, and counted what it keeps and what it must give away. Now we ask what an engine that must hurry and must give away says about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Ice-Water Engine, leaving the bottle in the ice for five minutes gave a bigger lift than leaving it for one minute. But the one-minute rounds gave more lift each minute. So an engine that waits until everything has settled does the most in each round and the least in each hour. To get work quickly, an engine must waste some of its heat. Carnot's best share belongs to an engine that never hurries.",
+   "habit": "We speak of 'the efficiency of an engine' as one fixed number, like its weight. The test shows that the number changes with how fast the engine is run.",
+   "evidence": "In the Ice-Water Engine, a short wait gave a smaller lift in each round but more lift in each minute. If your numbers differ, write them down as they are."
+  },
+  "three": {
+   "who_am_i": "Your body gives off about 100 watts of heat all day, like a bright lamp. It is not a heat engine, but it trades speed for thrift all the same. A long walk can go on for hours, and a sprint cannot. You live by choosing a pace.",
+   "what_is_life": "A tortoise and a sparrow keep different paces, and each pace has a different bill. Fast living costs more fuel each day. Slow living costs more time. No living being gets both for free.",
+   "what_is_this_world": "A machine, a river and a body all run on gaps. A hot Sun and a cold sky, a high lake and a low sea, a charged cloud and the ground. Each one takes a share of a fall, and none of them keeps all of it."
+  },
+  "thread": "The test showed that the best an engine can do is a ceiling it reaches only by never hurrying. Every real engine pays for speed, by giving away more of its heat. That is a plain finding about machines, and it points somewhere. Every being that does something in time is paying for the time. Many sages taught that actions turn like a wheel, with each giving followed by a taking. Some scientists treat this only as a picture, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita 3.14 to 3.16",
+    "teaching": "Beings come from food, food comes from rain, and rain comes from giving. The wheel of giving and taking is set turning, and whoever does not keep it turning lives in vain.",
+    "link": "An engine's cycle turns only because it gives heat away as well as taking it in. The lesson's science shows a wheel that cannot turn if it only takes."
+   },
+   {
+    "source": "Ecclesiastes 1:7",
+    "teaching": "All the rivers run to the sea, yet the sea is never full. To the place from where the rivers come, there they return again.",
+    "link": "A cycle goes round and comes back to where it began. The engine's loop on the graph does just this, and its area is what is left over each turn."
+   },
+   {
+    "source": "Tao Te Ching, chapter 77",
+    "teaching": "The Way of heaven is like the bending of a bow. The high is brought down and the low is raised. It takes from those who have too much and gives to those who have too little.",
+    "link": "Heat flows by itself from high to low, evening things out. A fridge is a machine that goes against it, and the lesson shows that this costs work."
+   }
+  ],
+  "science": [
+   {
+    "text": "No engine can turn all its heat into movement, and the best share is fixed only by the temperatures of the hot side and the cold side.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the share at greatest power follows one simple rule for every kind of engine is still being tested.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Strict physicalists",
+   "view": "The hot side and the cold side are facts about machines. To say that life or the world runs on a fall is a picture that helps us think, and is not a finding of the lesson."
+  },
+  "practice": {
+   "title": "The heat you make",
+   "mins": 3,
+   "say": "Rub your palms together hard for about twenty seconds. Feel them warm. Now hold them an inch from your cheeks, without touching, and feel the heat they give out. Then rest your hands on your knees, and feel them slowly cool. The movement of your arms became heat, and the heat went out into the room. It did not come back as movement.",
+   "kid": "Rub your hands together hard for twenty seconds. Feel them get warm. Hold them near your cheeks without touching. Then rest them and feel them cool. Your pushing became heat, and the heat went into the room."
+  },
+  "ask": [
+   "If every engine must give heat away to keep going, what does a person give away to keep going?",
+   "The engine that hurries wastes more. What do you waste when you hurry?",
+   "If the fall is what matters and not the store, where in your own day is there a fall?"
+  ],
+  "art": "A child sitting with palms held near their cheeks, a faint glow between palms and face, and a window with a sky behind them."
+ },
+ "open_questions": [
+  {
+   "q": "Is the share of an engine at greatest power a true law, or a lucky fit for some machines?",
+   "why_open": "The Curzon-Ahlborn share matches several power stations, and other machines give different numbers. Physicists have tried to prove it in general and have found it holds only under certain assumptions."
+  },
+  {
+   "q": "Do very small engines obey the same limits as big ones?",
+   "why_open": "A single trapped atom can be an engine, and equations show that the second law holds only on average for such tiny things. Some physicists think quantum effects may let tiny engines do things that big ones cannot, and others doubt it. Experiments are still being done."
+  },
+  {
+   "q": "How do molecular motors in cells use so large a share of their fuel in a world of constant jostling?",
+   "why_open": "Some measurements suggest that kinesin and similar motors use a large share of their fuel, perhaps as much as half. Nobody has a full account of how they avoid being thrown about by the jostling, and the numbers differ between experiments."
+  },
+  {
+   "q": "Can a fridge or an air conditioner be made far more efficient than today's?",
+   "why_open": "Real machines reach only a fraction of the limit. New cooling methods that use materials that warm and cool when stretched or put in a magnetic field have been built as prototypes. Whether they can beat the compressor in cost and size is not yet known."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Packet brief for this lesson: how a steam engine and a fridge work, and why no engine can use all its heat.",
+   "The founder's rules of 9 December 2026 on teaching flow, living beings and the wording of heat."
+  ],
+  "science": [
+   "S. Carnot, Reflexions sur la puissance motrice du feu (1824).",
+   "E. Clapeyron, 'Memoire sur la puissance motrice de la chaleur', Journal de l'Ecole Polytechnique (1834).",
+   "R. Clausius, 'Uber die bewegende Kraft der Warme' (1850), and W. Thomson, 'On the dynamical theory of heat' (1851).",
+   "I. I. Novikov, 'The efficiency of atomic power stations', Journal of Nuclear Energy (1958), and P. Chambadal, Les centrales nucleaires (1957).",
+   "F. L. Curzon and B. Ahlborn, 'Efficiency of a Carnot engine at maximum power output', American Journal of Physics (1975).",
+   "J. Roßnagel and co-workers, 'A single-atom heat engine', Science (2016).",
+   "R. Feynman, The Feynman Lectures on Physics, volume 1, chapter 46, on the ratchet and pawl.",
+   "D. J. Evans, E. G. D. Cohen and G. P. Morriss (1993) and C. Jarzynski (1997), on fluctuation theorems.",
+   "W. Thomson (Lord Kelvin), 'On the economy of the heating or cooling of buildings by means of currents of air' (1852).",
+   "Bureau of Energy Efficiency, India, star labelling for room air conditioners, and the Ministry of Power's 2020 advice on the default setting.",
+   "National Institute of Ocean Technology, Chennai, reports on low-temperature thermal desalination in Lakshadweep.",
+   "Z. Rant, 'Exergie, ein neues Wort fur technische Arbeitsfahigkeit', Forschung auf dem Gebiete des Ingenieurwesens (1956)."
+  ]
+ },
+ "playtest": {
+  "note": "All sums were checked by calculation. No home test has been run by a family yet. The Ice-Water Engine uses only ice water, room-temperature water and the warmth of hands. A balloon pre-stretched by being blown up once is needed, and a bottle that floats must be held down with a plate or a heavy weight. Never seal the bottle and warm it. The balloon is the safety valve. Hot water, flames and mains electricity are never used. Hot springs, power stations and fridge coils are described and never to be touched.",
+  "main_investigation": "The Ice-Water Engine: a 500-millilitre plastic bottle with its cap off has a balloon, already stretched by being blown up once and let down, stretched over its neck. It stands in a deep bowl of ice and water for 1, 3 and 5 minutes, held down so it stays upright. The balloon should sag or be pulled inwards as the air cools. The bottle is then lifted out and set on the table, or held in both hands, and the balloon should rise over the next minute. A light card carrying one or two coins on the balloon's top shows the lift, which is measured against a ruler. The child records the lift for each wait, works out the lift for each minute, and compares a bath of room-temperature water with the ice bath, which should lift nothing. If a bottle has a stiff neck or a balloon that will not lift, measure the string around the balloon instead and use the same reasoning. In a cool room, use the warmth of both hands as the warm side.",
+  "verify": [
+   "The sums for the loop: 300 and 100 kilopascals over 0.0005 cubic metres, giving 150, 50 and 100 joules.",
+   "John Southern's indicator of 1796 and the long secrecy of Boulton and Watt.",
+   "Watt's separate condenser of 1765.",
+   "The Carnot sum for 813 and 313 kelvin, about 0.615, and for 913 kelvin, about 0.66.",
+   "Carnot's death in 1832 of cholera at the age of 36, and the sale of his book; Clapeyron's graph of 1834.",
+   "Clausius in 1850 and Kelvin in 1851.",
+   "The chance of 100 coins all heads, about 1 in 1.3 times ten to the power 30.",
+   "The shares: Newcomen about 1 per cent, Watt a few per cent, steam locomotive 6 to 8, petrol car 25 to 30, diesel truck 35 to 40, large ship diesel about 50, coal station 35 to 45, gas and steam station 55 to 60.",
+   "The West Thurrock figures of 64, 40 and 36 per cent, with steam at 565 degrees and cooling water at 25 degrees.",
+   "Novikov and Chambadal in 1957, and Curzon and Ahlborn in 1975.",
+   "A car engine's split of the fuel's energy into about a third each for coolant and exhaust and a quarter or less for the wheels.",
+   "Fairy Queen built in 1855 in Leeds and used for tourist trains from Delhi.",
+   "The Nilgiri Mountain Railway opened in 1899, its rack and pinion and Swiss-designed locomotives, and its World Heritage status.",
+   "Stirling's patent of 1816 and his being a minister.",
+   "Otto's four-stroke engine of 1876 and Diesel's patent of 1892.",
+   "Bertha Benz's drive of 1888, the distance of about 100 kilometres, the chemist's shop, the hatpin, the garter and the shoemaker's brake leather.",
+   "Gas-turbine exhaust at about 600 degrees Celsius, and the shares of about 38 and 20 per cent in a combined-cycle station.",
+   "Sugar mills in Maharashtra, Karnataka, Uttar Pradesh and Tamil Nadu selling electricity from bagasse.",
+   "Zoran Rant and the word exergy in 1956.",
+   "The sea's temperatures near India of about 28 degrees at the surface and about 5 at 1,000 metres, and the share of about 7.6 per cent.",
+   "Georges Claude's plant in Cuba in 1930, its output of about 22 kilowatts, d'Arsonval in 1881 and Larderello in Italy.",
+   "That the National Institute of Ocean Technology in Chennai makes drinking water on Kavaratti and other islands by using the sea's gap in temperature.",
+   "The fridge score sums: 277 over 26, about 10.7, 255 over 48, about 5.3, and the real scores of 2 to 4.",
+   "Kelvin's heat-pump proposal in 1852 and Rittinger's plant in 1856 at Ebensee.",
+   "The air conditioner sums for 38 and 24 and 26 degrees, the saving of about 6 per cent for each degree, and the 2020 default setting of 24 degrees.",
+   "India's Bureau of Energy Efficiency star label and its measure of seasonal efficiency.",
+   "Platen and Munters in 1922, Peltier in 1834, and Einstein and Szilard in 1930, with the reason the last fridge was made.",
+   "That a resting body gives off about 100 watts.",
+   "The Charaka Samhita on agni, Aristotle on innate heat, and Lavoisier's work with Marie-Anne Paulze Lavoisier in the 1780s.",
+   "The Mainz single-ion engine of 2016.",
+   "That kinesin steps about 8 nanometres, uses one ATP for each step and can take about a hundred steps in a second.",
+   "Feynman's ratchet and pawl of 1962, and the fluctuation theorems of 1993 and 1997.",
+   "James Harrison's ice machine of 1851 and patent of 1855, and Linde's ammonia fridges.",
+   "The wording of Bhagavad Gita 3.14 to 3.16, Ecclesiastes 1:7 and Tao Te Ching chapter 77, against good translations."
+  ],
+  "flashcard_words": [
+   "engine", "cycle", "piston", "work", "pressure", "volume", "kelvin", "efficiency", "cold side", "hot side", "heat pump", "refrigerator", "coefficient of performance", "combined cycle", "cogeneration", "exergy", "condenser", "bagasse", "compressor", "absorption"
+  ]
+ }
+}

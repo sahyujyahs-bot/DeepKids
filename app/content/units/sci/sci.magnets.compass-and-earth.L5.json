@@ -387,7 +387,6 @@
    "definition": "We can find what an animal does in a changed field. We cannot yet say what, if anything, she senses.",
    "description": "A robin that turns when the field turns shows that her body uses the field. It does not tell us what it is like for her. She may see a pattern laid over the view. She may feel a pull, a taste or a sureness about a direction. She may have no clear feeling and only turn. Science can measure the response, and the inner side of it is something no instrument reaches. This is the same problem as in a bee's colours or a bat's sound. We can tell what a being does with what she senses, and we cannot step inside. It is wise to say so plainly. The same is true between people, who can describe red to each other and still do not know that they see the same red. A magnetic sense reminds us that the world we sense is only the part our senses pick up.",
    "examples": [
-    "A person who has had a small magnet implanted in the fingertip, in experiments by some body-modification fans, reports a tingle near strong fields. These reports are anecdotes and are not a safe thing to try.",
     "If the sensor is in the eye, the field may be 'seen' in the same way as light, but nobody has checked."
    ],
    "perspectives": [
@@ -428,12 +427,12 @@
    "context": "This view is still held by many researchers, with changes. It is shown here so that the child sees that the sensor is still unknown."
   },
   {
-   "claim": "The Earth's field has no effect on how life lives or evolves, apart from its compass uses.",
-   "who": "Some researchers who study the first life on Earth",
-   "for": "Life got started on Venus-like or Mars-like worlds in some models without a field, and many beings do not seem to use the field.",
-   "against": "Researchers who study the magnetosphere think the field helps keep the Sun's wind from stripping the upper air, and many beings use it. The size of the effect is argued.",
-   "status": "minority",
-   "context": "Whether the field is needed for life is an open question. Mars lost its global field and its air got thin, but cause and effect are not settled."
+   "claim": "The Earth's field is the reason Mars lost its air and the Earth kept hers.",
+   "who": "Some planetary scientists, and others who disagree",
+   "for": "A global field helps keep the Sun's wind from stripping away the upper air, and Mars lost both her field and most of her air.",
+   "against": "Venus has almost no field and a thick air, and some studies find that a field can also help air escape at the poles. Cause and effect are not settled.",
+   "status": "debated",
+   "context": "Whether the field is needed for a world to keep air and life is an open question."
   }
  ],
  "big_questions": [
