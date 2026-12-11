@@ -1,0 +1,38 @@
+{
+ "unit": "sci.electricity.static-and-charge.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In 1901 Tesla began a tower 57 metres tall at Wardenclyffe, near New York. He hoped to send messages, and later power, to the whole world. His plan was to use the Earth itself as the conductor. The banker J. P. Morgan paid for the start and then stopped. The tower was built, but the station never worked, and the tower was pulled down in 1917. Would it have worked? Most engineers think not. A field spreads out in all directions and thins quickly, as Coulomb's rule shows. Far from the tower, very little energy would reach any one lamp, and the rest would be lost. Over short gaps the idea works well. In 2007 a team at an American university, led by Marin Soljacic, lit a 60 watt bulb from 2 metres away. Less than half the energy arrived."
+  },
+  {
+   "op": "set",
+   "path": "story.text.20",
+   "value": "'The pan does not send its smell to you. It sends it everywhere, and everywhere is very large. A charged coil changes the space all around it. Close by, the change is strong enough to push the charges inside a lamp. Twice as far away it is much weaker. Twenty-six miles away, almost nothing arrives at one lamp. Tesla knew this. His real plan was different. He hoped the whole Earth would carry the power for him. He ran out of money before the station ever worked. So for that plan, my three answers are nobody, nothing and not yet.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "In 1902 a power station at Sivasamudram on the Kaveri in Karnataka began sending electricity nearly 150 kilometres to the Kolar Gold Fields. This was one of the longest power lines in the world at that time."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The tape test gives clear attraction and repulsion with ordinary Indian clear tape and with brown packing tape, in dry and in humid weather, and how long the charge lasts.",
+    "Sticky tape glow is visible to dark-adapted eyes in ordinary room air.",
+    "Rig Veda 1.164.46, Chandogya Upanishad 6.1.4 and Empedocles fragment 17: needs a reader of the text (the unit gives each as a paraphrase, not a quotation).",
+    "The tape-lean ladder: a hanging tape pushed by a rubbed balloon leans clearly at 4 and 2 centimetres, little at 8 and not at 16, with ordinary clear tape and a lined paper behind.",
+    "A thin tap-water stream bends towards a rubbed comb in dry and humid weather, and the puffed-rice backup works.",
+    "A charged tape hung in the middle of a steel tumbler about 8 centimetres wide does not lean when a rubbed balloon is held against the outside wall.",
+    "A 15-minute dry mode on an air conditioner makes the tape test work on a damp day."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 19 confirmed, 1 corrected (Tesla's tower reached full height; the station was what never worked), 1 softened (the Sivasamudram line is given as 140, 147 and 150 kilometres in different sources), 7 left (six home trials and the three text paraphrases). Sources read: the 1943 court opinion (Lodge, Stone and Tesla's patent all discussed), Faraday's own paragraph 1173 (a cube of twelve feet), and reference pages for the rest."
+  }
+ ]
+}

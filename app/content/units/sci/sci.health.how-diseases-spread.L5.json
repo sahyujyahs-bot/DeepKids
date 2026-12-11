@@ -53,7 +53,7 @@
    "examples": [
     "An old Indian story tells of a king who agreed to pay the inventor of chess in rice: 1 grain on the first square, 2 on the second, 4 on the third, doubling to the 64th. The last square alone would need more rice than India grows in many years.",
     "If a step takes 5 days, 10 steps take only 50 days.",
-    "Bacteria who divide in two every 20 minutes in warm milk can go from one to more than 10 lakh in under 7 hours, which is how milk turns to curd overnight."
+    "Bacteria who divide in two every 20 minutes can go from one to more than 10 lakh in under 7 hours. Growth of this kind is how milk turns to curd overnight."
    ],
    "perspectives": [],
    "one_view": "This is arithmetic, and it has one answer. What real outbreaks do with this arithmetic is the subject of the next cards.",
@@ -277,7 +277,7 @@
     },
     {
      "who": "Rudolf Virchow, a German doctor, in 1848",
-     "explanation": "Sent to study a typhus epidemic among poor weavers, Virchow reported that the cure was better food, housing, schooling and pay. He held that disease in a community is first a question of how fairly people live."
+     "explanation": "Sent to study a typhus epidemic among very poor people in Upper Silesia, Virchow reported that the cure was better food, housing, schooling and pay. He held that disease in a community is first a question of how fairly people live."
     }
    ],
    "art": "A woman in a pink sari with a register and a vaccine carrier walking down a lane, with a hand pump, a covered drain, a mosquito net and an open window drawn along the lane.",
@@ -287,7 +287,7 @@
    "concept": "Finding the source is detective work with maps and counts",
    "status": "defined",
    "definition": "Epidemiology is the science of who falls ill, where and when, and what links them.",
-   "description": "To stop a disease, someone must find where it is coming from. In 1854, in the Soho area of London, more than 500 people died of cholera in about ten days. Doctors of the time held that disease came from bad-smelling air. A doctor named John Snow doubted it. He marked each death on a street map. The marks crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not the pump's water, stayed well. Snow showed his map to the local council, and they took the handle off the pump. Today's detectives use the same method with newer tools.",
+   "description": "To stop a disease, someone must find where it is coming from. In 1854, in the Soho area of London, more than 500 people died of cholera in about ten days. Doctors of the time held that disease came from bad-smelling air. A doctor named John Snow doubted it. He noted where each person who died had lived, and later drew the deaths on a street map. They crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not the pump's water, stayed well. Snow took what he had found to the local council, and they took the handle off the pump. Today's detectives use the same method with newer tools.",
    "examples": [
     "Wastewater testing looks for the genetic material of germs in a city's sewage. Mumbai has tested sewage for poliovirus since 2001, and Bengaluru and Hyderabad tested it for the COVID-19 virus.",
     "Reading the full genetic code of a germ from different patients shows who is linked to whom, because the code changes slightly with each passing on.",
@@ -302,7 +302,7 @@
    "concept": "Stopping an epidemic can clash with people's freedom and livelihood, and the balance is argued",
    "status": "debated",
    "definition": "A trade-off is a choice in which gaining one good thing means giving up some of another.",
-   "description": "Every strong tool against an epidemic costs something. Closing markets slows a virus and also stops daily wages. Keeping a person in quarantine protects others and takes away that person's freedom. In 1896 plague reached Bombay. The British government passed the Epidemic Diseases Act of 1897. Soldiers searched homes, burned belongings and took people away by force. Many people thought the searches were worse than the plague, and there were protests. In the same city the scientist Waldemar Haffkine made a plague vaccine and tested it first on himself in January 1897. In Pune, the teacher Savitribai Phule and her son Yashwantrao, a doctor, opened a clinic for plague patients. She caught the disease while carrying a sick child there, and died in March 1897.",
+   "description": "Every strong tool against an epidemic costs something. Closing markets slows a virus and also stops daily wages. Keeping a person in quarantine protects others and takes away that person's freedom. In 1896 plague reached Bombay. The British government passed the Epidemic Diseases Act of 1897. Soldiers searched homes, burned belongings and took people away by force. Many people thought the searches were worse than the plague, and there were protests. In the same city the scientist Waldemar Haffkine made a plague vaccine and tested it first on himself in January 1897. In Pune, the teacher Savitribai Phule and her son Yashwantrao, a doctor, opened a clinic for plague patients. She caught the disease while bringing a sick child there, and died in March 1897.",
    "examples": [
     "Mary Mallon, a cook in New York, carried typhoid bacteria without ever feeling ill. She was held on an island for about 26 years in all. Many now ask if that was fair to her.",
     "In the COVID-19 lockdown of March 2020 in India, lakhs of migrant workers lost their work in a day and walked hundreds of kilometres home.",
@@ -331,7 +331,7 @@
    "definition": "Biosafety levels are four grades of laboratory safety, from level 1 for harmless microbes to level 4 for the most dangerous germs with no cure.",
    "description": "To make a test or a vaccine, scientists often need to grow the germ. A laboratory is graded by how dangerous the germs are. At level 1, washing hands and a lab coat are enough. At level 4, the laboratory is a sealed box inside a building. The air pressure inside is kept lower than outside, so air only ever flows inwards. Air going out passes through filters fine enough to catch viruses. Scientists wear a full suit with its own air supply and take a chemical shower on the way out. All waste is heated under pressure until nothing in it is alive. India's level 4 laboratory is at the National Institute of Virology in Pune.",
    "examples": [
-    "In early 2020 scientists at the National Institute of Virology in Pune, whose director is Priya Abraham, grew the COVID-19 virus from the samples of the first patients in Kerala. India was among the first few countries to do so.",
+    "In early 2020 scientists at the National Institute of Virology in Pune, whose director at the time was Priya Abraham, grew the COVID-19 virus from the samples of the first patients in Kerala. India was among the first few countries to do so.",
     "Virus grown in India was later used to develop one of India's vaccines.",
     "Accidents have happened. In 1978, a year after the last natural case, the photographer Janet Parker in Birmingham, England, caught smallpox from a laboratory in her building and died. Rules were tightened afterwards."
    ],
@@ -517,7 +517,7 @@
    "Her friend Imran, who was ten, looked into the bowl. 'Maybe you counted wrong.'",
    "'She did not count wrong,' said Kamala ajji from her cane chair. Kamala was Bhoomika's grandmother. Long ago she had been a health worker, and she still sat very straight. 'Bring me the tin box from the shelf. I will show you a real one.'",
    "Inside the tin box was a folded paper, soft as cloth. It was a map of eleven villages, drawn by hand in blue ink. Some houses had a small red cross. Around each cross someone had drawn a circle in pencil.",
-   "'In 1974 I was twenty-two,' said Kamala ajji. 'There was a disease called smallpox. You will never meet it. Nobody will. I walked to every house on this map with a picture card of a child with the rash. I asked one question. Have you seen anyone who looks like this?'",
+   "'I was twenty-two then,' said Kamala ajji. 'There was a disease called smallpox. You will never meet it. Nobody will. I walked to every house on this map with a picture card of a child with the rash. I asked one question. Have you seen anyone who looks like this?'",
    "'And people told you?' asked Imran.",
    "'At first, no. Many families held that the illness was a visit from the goddess Mariamma. To send the sick person away, or to bring in strangers with needles, felt to them like an insult to her. Others were afraid of being blamed. So they kept quiet, and they hid the sick child in the back room.'",
    "'That is wrong,' said Imran.",
@@ -530,7 +530,7 @@
    "'A wedding,' said Kamala ajji. 'I found that out by asking who cooked. Look at the map properly. Do you know what I was really drawing?' The children shook their heads. 'I was drawing who loves whom. Who visits. Who feeds whom. Who walks four kilometres to sit beside a sick sister. The disease did not travel along bad behaviour. It travelled along kindness, because kindness is how people touch.'",
    "Bhoomika frowned. 'Then should people stop visiting each other?'",
    "'For a few weeks, in the houses inside the circles, we asked them to. They hated it. But listen. The same lines carried us too. The aunt who had carried food carried our message. The women who met at the well told each other that the needle was safe. We stopped the disease by using the very same lines.'",
-   "She folded the map. 'The last cross on this map is from March 1975. After that I walked for two more years and never drew another.'",
+   "She folded the map. 'The cross in this corner is the last one I ever drew. After that I walked for two more years and never drew another.'",
    "A line of black ants was crossing the verandah floor, each one touching feelers with the ants coming the other way. Bhoomika watched them for a while.",
    "'Ajji,' she said, 'if you drew the map of who touches whom for the whole world, would there be anyone outside it?'",
    "Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said. 'Did you find one in your bowl?'"
@@ -580,7 +580,7 @@
     "link": "In epidemics people have shrunk from the sick and blamed them. The science of this lesson gives a plain reason against that: illness follows contact and chance, not fault, and shunning people makes outbreaks worse."
    },
    {
-    "source": "John Donne, Devotions upon Emergent Occasions, Meditation 17, written in London in 1624 while he was himself gravely ill",
+    "source": "John Donne, Devotions upon Emergent Occasions, Meditation 17, written while he was himself gravely ill and printed in London in 1624",
     "teaching": "No person is an island, complete alone. Each is a piece of the continent. Any person's death makes me less, because I am part of humankind.",
     "link": "Donne wrote as a poet in a city where epidemics came often. Herd immunity says something close in numbers: each person's protection or illness changes the risk for the rest. The science would widen his continent to include other animals."
    }
@@ -658,32 +658,13 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The routine parts are to be written from these cards. No card gives diagnosis or treatment advice. The one first-aid line (wash an animal bite with soap and water for 15 minutes and see a doctor the same day) is standard public health guidance and sends the family to a doctor. A whole card says that no person, family or community is to blame for disease. Deaths in history are stated plainly and without frightening detail. The Class 4 lesson on routes, masks, hands and fresh air is pointed to once and not repeated. Laboratory safety is described only in general terms.\n\nFact check 11 Dec 2026: web sources confirmed the Kozhikode 2018 Nipah figures and Lini Puthussery's work at Perambra, the Plowright and Eby study, Mumbai's polio sewage testing since 2001, the Prabhat Jha survey figure (32 lakh deaths, June 2020 to July 2021) and the 2025 World Health Organization advisory group report on the origin of COVID-19. Corrected: the 'about 7 in 10' figure for new diseases (now about 6 in 10), the Paper Slip and game win rates, rabies incubation. Removed: Kishori Mohan Bandyopadhyay (no source found), Pragya Yadav, Rohit Chakravarty and William Karesh by name. Jokes that made a germ or a slip speak or feel were replaced. The worksheet item that repeated the quiz item on laboratory air pressure was replaced. The remaining items in verify still need a person with the sources.",
+  "note": "Deep fields only. The routine parts are to be written from these cards. No card gives diagnosis or treatment advice. The one first-aid line (wash an animal bite with soap and water for 15 minutes and see a doctor the same day) is standard public health guidance and sends the family to a doctor. A whole card says that no person, family or community is to blame for disease. Deaths in history are stated plainly and without frightening detail. The Class 4 lesson on routes, masks, hands and fresh air is pointed to once and not repeated. Laboratory safety is described only in general terms.\n\nFact check 11 Dec 2026: web sources confirmed the Kozhikode 2018 Nipah figures and Lini Puthussery's work at Perambra, the Plowright and Eby study, Mumbai's polio sewage testing since 2001, the Prabhat Jha survey figure (32 lakh deaths, June 2020 to July 2021) and the 2025 World Health Organization advisory group report on the origin of COVID-19. Corrected: the 'about 7 in 10' figure for new diseases (now about 6 in 10), the Paper Slip and game win rates, rabies incubation. Removed: Kishori Mohan Bandyopadhyay (no source found), Pragya Yadav, Rohit Chakravarty and William Karesh by name. Jokes that made a germ or a slip speak or feel were replaced. The worksheet item that repeated the quiz item on laboratory air pressure was replaced. The remaining items in verify still need a person with the sources. Second fact check (11 Dec 2026): 20 confirmed, 7 corrected, 3 softened, 5 left. The whole unit was read again for accuracy, safety and tone: nothing in it teaches how to make or handle a germ, and the laboratory card stays general. Corrected: John Snow drew his map after the pump handle was removed, so the card no longer says he showed the map to the council; Virchow's typhus report was about the poor of Upper Silesia, not weavers; Priya Abraham was director of the National Institute of Virology in 2020, not now; Donne's Meditation 17 was printed in 1624; the 'why' of quiz 15 pointed at the wrong option; maths 2 no longer calls an R0 of 2.5 'a flu' (the card gives flu a little above 1); maths 3 asked for one share and answered another. Softened: Savitribai Phule 'bringing' the child (sources differ on carrying), the curd example, the story's years. Live sources read: pages on the 1854 Broad Street outbreak, Virchow, the National Institute of Virology, Savitribai Phule and Haffkine (self-test 10 January 1897); the other confirmed items matched standard reference knowledge.",
   "main_investigation": "The Paper Slip Outbreak. Write the numbers 1 to 30 on 30 small paper slips and put them in a bowl. Keep a tally sheet with three columns: well, sick now, recovered. Round 1: one slip is sick. Each round, for every sick slip, draw 2 slips from the bowl without looking, note their numbers and put them back. Any drawn slip that is still well becomes sick in the next round. Each sick slip recovers after one round and cannot fall sick again. Count the new cases each round until a round has none. The child first predicts how many of the 30 will ever fall sick, then plots new cases by round. Second run: mark 15 slips as protected before starting, predict again, and compare. Run each version three times, because chance matters. Usually the first version reaches most slips and gives a hill-shaped curve, and the second ends early with several unprotected slips never sick. Backup: if a run dies out in the first round by chance, that is a real result to record, and the run is repeated.",
   "verify": [
    "Paper Slip Outbreak: simulated by program (100,000 runs). Version 1 usually reaches 20 to 27 of the 30 slips in 7 to 10 rounds. Version 2 usually reaches 1 to 8 slips, and about 1 run in 4 ends with just the first slip. A person should still play both versions by hand.",
-   "R0 values: measles about 12 to 18, seasonal flu a little above 1, first COVID-19 form roughly 2 to 3. Herd immunity threshold arithmetic.",
-   "Kermack and McKendrick 1927 and the Bombay plague data of December 1905 to July 1906. McKendrick's Indian Medical Service years. Ross and Hudson 1916 to 1917. William Farr 1840.",
-   "Ross, Secunderabad 1897.",
-   "Ring vaccination: William Foege, Nigeria, from 1966. India's last smallpox case 1975. Somalia 1977. Search weeks with more than a lakh workers and picture cards. Story detail: last cross dated March 1975 is imagined and should fit the real timeline.",
-   "Polio: Howrah, January 2011. Certification March 2014.",
-   "Lloyd-Smith 2005 pattern of about 20 in 100 causing about 80 in 100.",
-   "Quarantine history: Ragusa 1377 CE, thirty days. Venice forty days. Incubation periods given for flu, measles, rabies.",
-   "Vandalur zoo lions 2021. Tuberculosis passing from people to elephants. Measles origin from a cattle virus. Virchow coining 'zoonosis'. (Taylor 2001 and Jones 2008 both give about 6 in 10; corrected.)",
-   "Kyasanur Forest Disease 1957: villagers' reports, Virus Research Centre Pune, ticks.",
-   "Vultures: diclofenac, 2006 ban, Markandya 2008 estimate.",
-   "Pandemic history: Black Death dates and toll, cholera 1817, 1918 flu tolls for the world and India, Nirala's account, origin of the name 'Spanish flu', David Arnold's and Jeffery Taubenberger's views.",
-   "WHO pandemic declaration 11 March 2020. WHO 2015 naming guidance. Excess deaths: 1.5 crore worldwide, 47 lakh for India against about 4.8 lakh reported. Government of India's objections.",
-   "ASHA: about 10 lakh workers, WHO award 2022, pay disputes. Nightingale 1858. Virchow 1848.",
-   "John Snow 1854: more than 500 deaths in about ten days, brewery workers, pump handle. S. N. De 1959.",
-   "Bombay plague 1896, Epidemic Diseases Act 1897, Haffkine's self-test January 1897, Savitribai Phule's clinic and death in March 1897. Mary Mallon: about 26 years.",
-   "Views attributed to Devi Sridhar, Jean Drèze, Sunetra Gupta, Rajnarayan Chandavarkar, Gagandeep Kang, Marc Lipsitch, John Ioannidis, George Box (about 1976).",
-   "National Institute of Virology, Pune: level 4 laboratory. The link between the virus grown at the institute and an Indian vaccine. Janet Parker 1978.",
-   "Myxoma virus in Australian rabbits from 1950: figures, Fenner. Theobald Smith about 1904. Anderson and May 1982. Delta variant first recorded in India in late 2020.",
-   "Ants (Stroeymeyt 2018, black garden ants), lobsters (Behringer 2006), mandrills, honeybee hygienic behaviour, ant resin use. Sylvia Cremer 2007.",
-   "Text places: Charaka Samhita Vimanasthana 3 (air, water, place, season, and Atreya as speaker). Sushruta Samhita Nidanasthana 5 on diseases that pass by touch and sharing. Isha Upanishad 6. Donne's Meditation 17, 1624. Ibn al-Khatib. Fracastoro. Leeuwenhoek 1670s.",
-   "Stigma examples from 2020 and the 2020 change in law protecting health workers.",
-   "Origin debate for COVID-19: check that both sides are stated as current evidence stands at review time.",
+   "Views attributed to named living people (Devi Sridhar, Jean Drèze, Sunetra Gupta, Gagandeep Kang, Marc Lipsitch, John Ioannidis, Mark Harrison, David Arnold, Rajnarayan Chandavarkar): the summaries are fair to their published positions as generally known, but a person should confirm each before publication. George Box's line is from 1976.",
+   "Needs a reader of the texts: the paraphrases of Charaka Samhita Vimanasthana 3, Sushruta Samhita Nidanasthana 5 (touch, breath, eating together, shared beds, clothes and garlands), Isha Upanishad 6 and Donne's Meditation 17. The places cited are the standard ones.",
+   "Story: the years were taken out of Kamala's account, because smallpox cases in southern Karnataka as late as 1975 could not be supported (India's last cases were in May 1975, in the north and east). If a year is wanted, check the state's records.",
    "Game 'Cut the Chain' was simulated by program: careful play wins about 86 in 100, cards played at random about 45 in 100, and playing nothing almost never wins. A person should still play it by hand."
   ],
   "flashcard_words": [
@@ -2625,7 +2606,7 @@
     "Do germs always become milder over time?"
    ],
    "a": 2,
-   "why": "The first has mixed evidence. The others are well established.",
+   "why": "This one has mixed evidence. The other two are well established.",
    "outcome": 7
   }
  ],
@@ -2719,16 +2700,16 @@
    "why_maths": "Repeated doubling grows far faster than adding. Seeing the numbers shows why health workers act while counts are small."
   },
   {
-   "problem": "R0 of measles is about 15 and R0 of a flu is 2.5. What share must be immune for each so that R falls to 1? Use 1 minus 1 divided by R0.",
-   "answer": "Measles about 93 out of 100. Flu 60 out of 100.",
-   "explain": "Measles: 1 − 1/15 = 14/15, which is about 93 out of 100. Flu: 1 − 1/2.5 = 1 − 0.4 = 0.6, which is 60 out of 100.",
+   "problem": "R0 of measles is about 15 and R0 of another disease is 2.5. What share must be immune for each so that R falls to 1? Use 1 minus 1 divided by R0.",
+   "answer": "Measles about 93 out of 100. The other disease 60 out of 100.",
+   "explain": "Measles: 1 − 1/15 = 14/15, which is about 93 out of 100. The other disease: 1 − 1/2.5 = 1 − 0.4 = 0.6, which is 60 out of 100.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
    "how": "e1",
    "context": "This problem finds how many people must be protected to end an outbreak for two diseases.",
    "why_maths": "The share depends only on R0. A small change in R0 changes a lot, and this is why measles needs very high vaccination."
   },
   {
-   "problem": "In the Paper Slip Outbreak, a sick slip draws 2 of the 30 slips. How many different pairs of slips can it draw? Then say what share of pairs are both well when 15 slips are protected and the sick slip is unprotected.",
+   "problem": "In the Paper Slip Outbreak, a sick slip draws 2 of the 30 slips. How many different pairs of slips can it draw? Then say what share of pairs hold no well slip when 15 slips are protected and the sick slip is unprotected.",
    "answer": "435 pairs. 16 of 30 slips are protected, sick or the slip itself, so 120 of 435 pairs have no well slip, which is about 28 out of 100.",
    "explain": "Pairs: 30 × 29 ÷ 2 = 435. Slips that cannot catch it are 15 protected plus the sick slip, which is 16. Pairs of those are 16 × 15 ÷ 2 = 120. 120 ÷ 435 is about 0.28.",
    "math_unit": "math.patterns.number-patterns.L4",

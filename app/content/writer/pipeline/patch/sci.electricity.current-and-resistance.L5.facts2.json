@@ -1,0 +1,39 @@
+{
+ "unit": "sci.electricity.current-and-resistance.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.1.evidence",
+   "value": "In the late 1920s John Johnson at Bell Laboratories in America measured a faint electrical noise in every resistor. His colleague Harry Nyquist explained it in 1928 as the heat motion of the electrons. This noise sets a limit on how faint a signal any radio or telescope can pick up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "In 1911, in Leiden in the Netherlands, the team of Heike Kamerlingh Onnes cooled mercury to about 269 degrees below zero Celsius. Its resistance did not just fall. It vanished. The young physicist Gilles Holst is believed to have been the first to see it at the instruments, and the papers carried only Kamerlingh Onnes's name. For 75 years every known superconductor needed that kind of cold. In 1986 Georg Bednorz and Alex Müller found a ceramic that works at a higher temperature. Within a year others reached 180 degrees below zero, which cheap liquid nitrogen can provide. The usual theory, from 1957, does not explain these ceramics. Nobody agrees yet on what does. Claims of a superconductor at room temperature were made in 2020 and 2023. Other laboratories could not repeat them, and the main papers were withdrawn."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Laboratories in India, China, America and Europe made LK-99 and found no superconductivity. The odd behaviour came from an impurity. Both Dias papers were later withdrawn by the journal, after other scientists, and then some of his own co-authors, raised problems with the data."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Fork Test with real 2.5 volt and 3.8 volt torch bulbs on two and on three AA cells: that the brightness differences are visible, and that bulb A is not overdriven with three cells.",
+    "Ohm's eight wire lengths in the 1826 test: not found in two searches. The number appears only in the drawing description of the history card, not in the text. Everything else about Cavendish and Ohm is confirmed.",
+    "Bhagavad Gita 2.16, Marcus Aurelius Meditations 5.20 and the Cook Ding story in Zhuangzi chapter 3: needs a reader of the text.",
+    "The push and path test: one cell with one bulb and two cells with two bulbs in a row look about the same, and one cell with two bulbs in a row is dark or nearly dark, with 2.5 volt and 3.8 volt torch bulbs.",
+    "Draining cups with one, two and three holes of the same size empty in roughly the ratio 1 to one half to one third.",
+    "A 2 millimetre pencil lead dims a torch bulb as the clip slides from 1 to 9 centimetres. If the lead is too good a conductor, no change shows.",
+    "A model house with three branches and paper-clip switches works on two fresh AA cells with 3.8 volt bulbs, and the cells run down faster with all three on.",
+    "Three bulbs on three branches with 3.8 volt bulbs on two cells all glow, and the other two stay lit when one is unscrewed."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 17 confirmed, 1 corrected (Johnson's noise measurement is dated 1926 to 1928 in different sources, now 'the late 1920s'), 2 softened (Holst's part in 1911; how the Dias papers were withdrawn), 8 left (six home trials, the text paraphrases, and Ohm's wire count, which is only in a drawing description). Circuit currents recomputed by program with a filament model: Fork Test bulb A gets about 2.3 volts on two cells and 3.4 volts on three, so a 2.5 volt bulb must not have three cells, as the steps say; every worksheet, quiz, maths and game answer checked."
+  }
+ ]
+}

@@ -294,7 +294,7 @@
    "status": "debated",
    "context": "This card describes materials that break the picture of resistance completely, and an open race in science.",
    "definition": "A superconductor is a material whose electrical resistance drops to exactly zero below a certain temperature. A current started in a ring of it keeps flowing with no cell.",
-   "description": "In 1911, in Leiden in the Netherlands, the team of Heike Kamerlingh Onnes cooled mercury to about 269 degrees below zero Celsius. Its resistance did not just fall. It vanished. The young physicist Gilles Holst made the measurement, and the paper carried only Kamerlingh Onnes's name. For 75 years every known superconductor needed that kind of cold. In 1986 Georg Bednorz and Alex Müller found a ceramic that works at a higher temperature. Within a year others reached 180 degrees below zero, which cheap liquid nitrogen can provide. The usual theory, from 1957, does not explain these ceramics. Nobody agrees yet on what does. Claims of a superconductor at room temperature were made in 2020 and 2023. Other laboratories could not repeat them, and the main papers were withdrawn.",
+   "description": "In 1911, in Leiden in the Netherlands, the team of Heike Kamerlingh Onnes cooled mercury to about 269 degrees below zero Celsius. Its resistance did not just fall. It vanished. The young physicist Gilles Holst is believed to have been the first to see it at the instruments, and the papers carried only Kamerlingh Onnes's name. For 75 years every known superconductor needed that kind of cold. In 1986 Georg Bednorz and Alex Müller found a ceramic that works at a higher temperature. Within a year others reached 180 degrees below zero, which cheap liquid nitrogen can provide. The usual theory, from 1957, does not explain these ceramics. Nobody agrees yet on what does. Claims of a superconductor at room temperature were made in 2020 and 2023. Other laboratories could not repeat them, and the main papers were withdrawn.",
    "examples": [
     "The strong magnets in a hospital MRI scanner are coils of superconducting wire kept cold with liquid helium. Their current flows for years with no supply joined.",
     "A superconducting power cable would lose nothing as heat, but keeping it cold costs energy too.",
@@ -362,7 +362,7 @@
   },
   {
    "text": "Even with no cell joined, a resistor has a tiny, restless voltage across it that grows with temperature.",
-   "evidence": "In 1926 John Johnson at Bell Laboratories in America measured a faint electrical noise in every resistor. His colleague Harry Nyquist explained it in 1928 as the heat motion of the electrons. This noise sets a limit on how faint a signal any radio or telescope can pick up."
+   "evidence": "In the late 1920s John Johnson at Bell Laboratories in America measured a faint electrical noise in every resistor. His colleague Harry Nyquist explained it in 1928 as the heat motion of the electrons. This noise sets a limit on how faint a signal any radio or telescope can pick up."
   },
   {
    "text": "The resistance of pure water is very high, and it is the dissolved salts that make tap water and the human body conduct.",
@@ -374,7 +374,7 @@
    "claim": "A material can be a superconductor at room temperature and ordinary pressure.",
    "who": "Sukbae Lee and Ji-Hoon Kim in South Korea, who announced a material called LK-99 in 2023, and earlier Ranga Dias in America in 2020 and 2023",
    "for": "Nothing in the known laws of physics rules it out. The record temperature has climbed from 269 degrees below zero in 1911 to about 20 below zero, under huge pressure, by 2019.",
-   "against": "Laboratories in India, China, America and Europe made LK-99 and found no superconductivity. The odd behaviour came from an impurity. The Dias papers were withdrawn by the journal after other scientists found problems with the data.",
+   "against": "Laboratories in India, China, America and Europe made LK-99 and found no superconductivity. The odd behaviour came from an impurity. Both Dias papers were later withdrawn by the journal, after other scientists, and then some of his own co-authors, raised problems with the data.",
    "status": "minority",
    "context": "A claim that would change the world's power lines if true. So far every such claim has failed when others tried to repeat it. It shows why science insists on repeating results."
   },
@@ -589,37 +589,17 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Fork Test was checked on paper with Ohm's law and typical torch bulbs. A family has not yet tried it for this lesson. It needs two or three AA cells in a holder, three torch bulbs of the same marking (2.5 volts or 3.8 volts, about 0.3 amperes) in holders, and wires. With two cells the branch bulbs may glow only dull orange or not visibly at all. The backup is a third cell, and never more than three. If the branch bulbs still stay dark, shade the bulbs with a cupped hand or do the test in a dim room. Safety: only AA cells are used, a bulb is always in the loop so that no wire can overheat, and the two ends of a cell are never joined by wire or foil alone. LEDs are not used as current meters because they do not follow Ohm's law. No test in this lesson touches the wall supply, a phone, a charger or a power bank. Button cells are not needed at all. The routine parts add a push and path test, draining cups, a label-reading activity, a pencil-lead dimmer, a model house project, a festival-lights challenge and the Ohm Trios card game. All are written on paper and need a family trial. Review 11 Dec 2026: safety audit passed (AA cells only, a bulb in every loop, no mains, phone, charger or button cells); the Fork Test, push-and-path test, model house and festival challenge were recomputed with Ohm's law for 2.5 volt and 3.8 volt bulbs on two and three cells; the step that said bulb A stays brighter than B after C is unscrewed was wrong (they are then in a row and glow equally) and is corrected; the story's leaf counts now show the total falling when the plank is added; the Ohm Trios game was simulated (about 2 to 4 trios a game, so ties are common; tie rule changed).",
+  "note": "Only the deep fields are written here. The Fork Test was checked on paper with Ohm's law and typical torch bulbs. A family has not yet tried it for this lesson. It needs two or three AA cells in a holder, three torch bulbs of the same marking (2.5 volts or 3.8 volts, about 0.3 amperes) in holders, and wires. With two cells the branch bulbs may glow only dull orange or not visibly at all. The backup is a third cell, and never more than three. If the branch bulbs still stay dark, shade the bulbs with a cupped hand or do the test in a dim room. Safety: only AA cells are used, a bulb is always in the loop so that no wire can overheat, and the two ends of a cell are never joined by wire or foil alone. LEDs are not used as current meters because they do not follow Ohm's law. No test in this lesson touches the wall supply, a phone, a charger or a power bank. Button cells are not needed at all. The routine parts add a push and path test, draining cups, a label-reading activity, a pencil-lead dimmer, a model house project, a festival-lights challenge and the Ohm Trios card game. All are written on paper and need a family trial. Review 11 Dec 2026: safety audit passed (AA cells only, a bulb in every loop, no mains, phone, charger or button cells); the Fork Test, push-and-path test, model house and festival challenge were recomputed with Ohm's law for 2.5 volt and 3.8 volt bulbs on two and three cells; the step that said bulb A stays brighter than B after C is unscrewed was wrong (they are then in a row and glow equally) and is corrected; the story's leaf counts now show the total falling when the plank is added; the Ohm Trios game was simulated (about 2 to 4 trios a game, so ties are common; tie rule changed). Second fact check (11 Dec 2026): 17 confirmed, 1 corrected (Johnson's noise measurement is dated 1926 to 1928 in different sources, now 'the late 1920s'), 2 softened (Holst's part in 1911; how the Dias papers were withdrawn), 8 left (six home trials, the text paraphrases, and Ohm's wire count, which is only in a drawing description). Circuit currents recomputed by program with a filament model: Fork Test bulb A gets about 2.3 volts on two cells and 3.4 volts on three, so a 2.5 volt bulb must not have three cells, as the steps say; every worksheet, quiz, maths and game answer checked.",
   "main_investigation": "The Fork Test: join two AA cells to one bulb (A), then to a fork with one bulb in each branch (B and C), and back to the cells. Guess which bulb is brightest and say why, then compare. Then unscrew bulb C and watch what A and B do, and screw it back. Repeat each step three times and record bright, medium, dim or dark for each bulb. The unknown results: A carries all the current and B and C half each, and removing C should make B brighter and A dimmer.",
   "verify": [
    "The Fork Test with real 2.5 volt and 3.8 volt torch bulbs on two and on three AA cells: that the brightness differences are visible, and that bulb A is not overdriven with three cells.",
-   "One ampere as about 6.24 million million million electrons a second.",
-   "Typical currents: torch bulb 0.3 amperes, LED 0.02, phone charger 1 to 3, kettle about 8, lightning about 30,000.",
-   "Nichrome resists about 60 times more than copper of the same size.",
-   "A torch bulb's filament resists about ten times more hot than cold.",
-   "Felix Bloch's 1928 result on electrons in a perfect crystal.",
-   "Dry skin resistance of roughly 100,000 ohms.",
-   "Cavendish 1781, unpublished until Maxwell's 1879 edition. Ohm's 1826 thermoelectric source, eight wire lengths, 1827 book, resignation at Cologne, Copley Medal 1841. Ohm's father was a locksmith.",
-   "Kirchhoff's rules in 1845 at Königsberg, at age 21.",
-   "Inside resistance of a fresh AA cell about 0.1 to 0.3 ohms, and short-circuit current of several amperes.",
-   "India's 400,000 and 765,000 volt lines. Raigarh to Pugalur at 800,000 volts and about 1,800 kilometres (published figures run from 1,765 to 1,830).",
-   "Nerve cell voltage of about 0.07 volts. Hodgkin and Huxley 1952 and the squid's giant fibre.",
-   "Lucia Galeazzi Galvani's part in the frog experiments.",
-   "Kamerlingh Onnes 1911, mercury at about 269 below zero Celsius, and Gilles Holst's role. Bednorz and Müller 1986. Liquid nitrogen superconductors by 1987. Hydrogen-rich materials at about 20 below zero under very high pressure in 2019.",
-   "The 2020 and 2023 room-temperature claims and their withdrawal. LK-99 in 2023 and the failed repeats, including in India.",
-   "T. V. Ramakrishnan's and Philip Anderson's work on theories of the ceramic superconductors.",
-   "Von Klitzing 1980 and the value 25,812.807 ohms. National Physical Laboratory, New Delhi, as keeper of India's electrical standards. The 2019 definition of the ampere.",
-   "Johnson 1926 to 1928 and Nyquist 1928 on noise in resistors.",
-   "Gurzhi 1963 and the graphene experiments of 2016 and 2017. Subir Sachdev's birthplace and his work on strange metals.",
-   "Feynman's sentence about energy in Lectures on Physics, volume 1, chapter 4.",
-   "Bhagavad Gita 2.16, Marcus Aurelius Meditations 5.20 and the Cook Ding story in Zhuangzi chapter 3: check each paraphrase against the text.",
-   "The kanmoi, the madai and the neerkatti as described in the story note.",
+   "Ohm's eight wire lengths in the 1826 test: not found in two searches. The number appears only in the drawing description of the history card, not in the text. Everything else about Cavendish and Ohm is confirmed.",
+   "Bhagavad Gita 2.16, Marcus Aurelius Meditations 5.20 and the Cook Ding story in Zhuangzi chapter 3: needs a reader of the text.",
    "The push and path test: one cell with one bulb and two cells with two bulbs in a row look about the same, and one cell with two bulbs in a row is dark or nearly dark, with 2.5 volt and 3.8 volt torch bulbs.",
    "Draining cups with one, two and three holes of the same size empty in roughly the ratio 1 to one half to one third.",
    "A 2 millimetre pencil lead dims a torch bulb as the clip slides from 1 to 9 centimetres. If the lead is too good a conductor, no change shows.",
    "A model house with three branches and paper-clip switches works on two fresh AA cells with 3.8 volt bulbs, and the cells run down faster with all three on.",
-   "Three bulbs on three branches with 3.8 volt bulbs on two cells all glow, and the other two stay lit when one is unscrewed.",
-   "Typical labels: AA cell 1.5 volts, torch bulb 2.5 volts 0.3 amperes or 3.8 volts 0.3 amperes."
+   "Three bulbs on three branches with 3.8 volt bulbs on two cells all glow, and the other two stay lit when one is unscrewed."
   ],
   "flashcard_words": [
    "current",

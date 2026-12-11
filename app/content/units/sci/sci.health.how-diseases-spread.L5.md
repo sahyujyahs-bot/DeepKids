@@ -77,7 +77,7 @@ A germ is a tiny living being or a virus who can make a body ill. An infectious 
 Suppose one person passes a germ to two people. Each of them passes the germ to two more. Count the new cases at each step: 1, 2, 4, 8, 16, 32. The start looks slow. But after 10 steps there are 1,024 new cases in that step alone. After 20 steps there are more than 10 lakh. This is why health workers hurry when the numbers are still small. Waiting one more step costs about as many new cases as all the steps before it added together.
 - e.g. An old Indian story tells of a king who agreed to pay the inventor of chess in rice: 1 grain on the first square, 2 on the second, 4 on the third, doubling to the 64th. The last square alone would need more rice than India grows in many years.
 - e.g. If a step takes 5 days, 10 steps take only 50 days.
-- e.g. Bacteria who divide in two every 20 minutes in warm milk can go from one to more than 10 lakh in under 7 hours, which is how milk turns to curd overnight.
+- e.g. Bacteria who divide in two every 20 minutes can go from one to more than 10 lakh in under 7 hours. Growth of this kind is how milk turns to curd overnight.
 ### The R number is the average number of people that one sick person infects · *defined*
 **Definition:** The basic reproduction number, written R0 and said 'R nought', is the average number of others that one sick person infects in a population where nobody is yet immune.
 
@@ -166,18 +166,18 @@ A doctor looks after one patient at a time. Public health looks after everybody 
 - e.g. In smallpox 'search weeks' in the 1970s, more than a lakh Indian health workers visited homes across the country, carrying picture cards to help people recognise the disease.
 - e.g. Florence Nightingale's coloured charts of 1858 showed that most British soldiers in the Crimean War died of preventable disease, and not of wounds. Army hospitals were changed because of them.
 - **Health workers' unions in India:** ASHA workers are praised as the backbone of public health, yet they are paid small incentives and not a regular wage. Many have gone on strike to ask for fair pay.
-- **Rudolf Virchow, a German doctor, in 1848:** Sent to study a typhus epidemic among poor weavers, Virchow reported that the cure was better food, housing, schooling and pay. He held that disease in a community is first a question of how fairly people live.
+- **Rudolf Virchow, a German doctor, in 1848:** Sent to study a typhus epidemic among very poor people in Upper Silesia, Virchow reported that the cure was better food, housing, schooling and pay. He held that disease in a community is first a question of how fairly people live.
 ### Finding the source is detective work with maps and counts · *defined*
 **Definition:** Epidemiology is the science of who falls ill, where and when, and what links them.
 
-To stop a disease, someone must find where it is coming from. In 1854, in the Soho area of London, more than 500 people died of cholera in about ten days. Doctors of the time held that disease came from bad-smelling air. A doctor named John Snow doubted it. He marked each death on a street map. The marks crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not the pump's water, stayed well. Snow showed his map to the local council, and they took the handle off the pump. Today's detectives use the same method with newer tools.
+To stop a disease, someone must find where it is coming from. In 1854, in the Soho area of London, more than 500 people died of cholera in about ten days. Doctors of the time held that disease came from bad-smelling air. A doctor named John Snow doubted it. He noted where each person who died had lived, and later drew the deaths on a street map. They crowded round one water pump in Broad Street. Workers at a nearby brewery, who drank beer and not the pump's water, stayed well. Snow took what he had found to the local council, and they took the handle off the pump. Today's detectives use the same method with newer tools.
 - e.g. Wastewater testing looks for the genetic material of germs in a city's sewage. Mumbai has tested sewage for poliovirus since 2001, and Bengaluru and Hyderabad tested it for the COVID-19 virus.
 - e.g. Reading the full genetic code of a germ from different patients shows who is linked to whom, because the code changes slightly with each passing on.
 - e.g. In 1959 Sambhu Nath De, working in Kolkata, found that cholera bacteria harm the gut by making a poison, called a toxin. His finding was little noticed for years and is now seen as a turning point.
 ### Stopping an epidemic can clash with people's freedom and livelihood, and the balance is argued · *debated*
 **Definition:** A trade-off is a choice in which gaining one good thing means giving up some of another.
 
-Every strong tool against an epidemic costs something. Closing markets slows a virus and also stops daily wages. Keeping a person in quarantine protects others and takes away that person's freedom. In 1896 plague reached Bombay. The British government passed the Epidemic Diseases Act of 1897. Soldiers searched homes, burned belongings and took people away by force. Many people thought the searches were worse than the plague, and there were protests. In the same city the scientist Waldemar Haffkine made a plague vaccine and tested it first on himself in January 1897. In Pune, the teacher Savitribai Phule and her son Yashwantrao, a doctor, opened a clinic for plague patients. She caught the disease while carrying a sick child there, and died in March 1897.
+Every strong tool against an epidemic costs something. Closing markets slows a virus and also stops daily wages. Keeping a person in quarantine protects others and takes away that person's freedom. In 1896 plague reached Bombay. The British government passed the Epidemic Diseases Act of 1897. Soldiers searched homes, burned belongings and took people away by force. Many people thought the searches were worse than the plague, and there were protests. In the same city the scientist Waldemar Haffkine made a plague vaccine and tested it first on himself in January 1897. In Pune, the teacher Savitribai Phule and her son Yashwantrao, a doctor, opened a clinic for plague patients. She caught the disease while bringing a sick child there, and died in March 1897.
 - e.g. Mary Mallon, a cook in New York, carried typhoid bacteria without ever feeling ill. She was held on an island for about 26 years in all. Many now ask if that was fair to her.
 - e.g. In the COVID-19 lockdown of March 2020 in India, lakhs of migrant workers lost their work in a day and walked hundreds of kilometres home.
 - e.g. Kerala, Taiwan and South Korea relied more on fast tracing and support for those staying apart.
@@ -188,7 +188,7 @@ Every strong tool against an epidemic costs something. Closing markets slows a v
 **Definition:** Biosafety levels are four grades of laboratory safety, from level 1 for harmless microbes to level 4 for the most dangerous germs with no cure.
 
 To make a test or a vaccine, scientists often need to grow the germ. A laboratory is graded by how dangerous the germs are. At level 1, washing hands and a lab coat are enough. At level 4, the laboratory is a sealed box inside a building. The air pressure inside is kept lower than outside, so air only ever flows inwards. Air going out passes through filters fine enough to catch viruses. Scientists wear a full suit with its own air supply and take a chemical shower on the way out. All waste is heated under pressure until nothing in it is alive. India's level 4 laboratory is at the National Institute of Virology in Pune.
-- e.g. In early 2020 scientists at the National Institute of Virology in Pune, whose director is Priya Abraham, grew the COVID-19 virus from the samples of the first patients in Kerala. India was among the first few countries to do so.
+- e.g. In early 2020 scientists at the National Institute of Virology in Pune, whose director at the time was Priya Abraham, grew the COVID-19 virus from the samples of the first patients in Kerala. India was among the first few countries to do so.
 - e.g. Virus grown in India was later used to develop one of India's vaccines.
 - e.g. Accidents have happened. In 1978, a year after the last natural case, the photographer Janet Parker in Birmingham, England, caught smallpox from a laboratory in her building and died. Rules were tightened afterwards.
 ### Germs change as they spread, and they do not always become milder · *defined*
@@ -261,7 +261,7 @@ An outbreak cannot be described by describing one person. It exists only in the 
 
 - **Charaka Samhita, Vimanasthana, chapter 3:** The physician Atreya is asked why people of different bodies, foods and habits fall ill together. He answers that they share air, water, place and season, and that when these are harmed, all are harmed together. (The text explains causes differently from modern science and knew nothing of germs. It did see what the Paper Slip Outbreak shows: an epidemic is a fact about what many beings hold in common.)
 - **Isha Upanishad, verse 6:** One who sees all beings in the Self, and the Self in all beings, does not shrink away from anyone. (In epidemics people have shrunk from the sick and blamed them. The science of this lesson gives a plain reason against that: illness follows contact and chance, not fault, and shunning people makes outbreaks worse.)
-- **John Donne, Devotions upon Emergent Occasions, Meditation 17, written in London in 1624 while he was himself gravely ill:** No person is an island, complete alone. Each is a piece of the continent. Any person's death makes me less, because I am part of humankind. (Donne wrote as a poet in a city where epidemics came often. Herd immunity says something close in numbers: each person's protection or illness changes the risk for the rest. The science would widen his continent to include other animals.)
+- **John Donne, Devotions upon Emergent Occasions, Meditation 17, written while he was himself gravely ill and printed in London in 1624:** No person is an island, complete alone. Each is a piece of the continent. Any person's death makes me less, because I am part of humankind. (Donne wrote as a poet in a city where epidemics came often. Herd immunity says something close in numbers: each person's protection or illness changes the risk for the rest. The science would widen his continent to include other animals.)
 - Science (settled): When enough of a community is immune, a germ's chains die out and people who are not immune are protected too.
 - Science (debated): Whether treating human, animal and forest health as one system prevents more disease than treating each apart is supported by cases such as India's vultures, and is still being measured.
 - Other view, Many biologists and doctors: Each body is a separate organism with its own defences, and a germ passing between two bodies does not make them one. The web of contacts is a fact about how germs travel. It says nothing more about what a person is. Health care must still treat each patient as one person with one body.
@@ -291,7 +291,7 @@ Her friend Imran, who was ten, looked into the bowl. 'Maybe you counted wrong.'
 
 Inside the tin box was a folded paper, soft as cloth. It was a map of eleven villages, drawn by hand in blue ink. Some houses had a small red cross. Around each cross someone had drawn a circle in pencil.
 
-'In 1974 I was twenty-two,' said Kamala ajji. 'There was a disease called smallpox. You will never meet it. Nobody will. I walked to every house on this map with a picture card of a child with the rash. I asked one question. Have you seen anyone who looks like this?'
+'I was twenty-two then,' said Kamala ajji. 'There was a disease called smallpox. You will never meet it. Nobody will. I walked to every house on this map with a picture card of a child with the rash. I asked one question. Have you seen anyone who looks like this?'
 
 'And people told you?' asked Imran.
 
@@ -317,7 +317,7 @@ Bhoomika frowned. 'Then should people stop visiting each other?'
 
 'For a few weeks, in the houses inside the circles, we asked them to. They hated it. But listen. The same lines carried us too. The aunt who had carried food carried our message. The women who met at the well told each other that the needle was safe. We stopped the disease by using the very same lines.'
 
-She folded the map. 'The last cross on this map is from March 1975. After that I walked for two more years and never drew another.'
+She folded the map. 'The cross in this corner is the last one I ever drew. After that I walked for two more years and never drew another.'
 
 A line of black ants was crossing the verandah floor, each one touching feelers with the ants coming the other way. Bhoomika watched them for a while.
 
@@ -685,7 +685,7 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
    **Answer:** People behaved differently from the model's guesses. *Why:* A model is only as good as what is put into it. People change what they do.
 15. (mcq) Which question about epidemics is still open?  
    Options: Do germs spread along contacts? / Does R below 1 end an outbreak? / Do germs always become milder over time?  
-   **Answer:** Do germs always become milder over time?. *Why:* The first has mixed evidence. The others are well established.
+   **Answer:** Do germs always become milder over time?. *Why:* This one has mixed evidence. The other two are well established.
 
 ## Applications
 - Public health workers, including ASHA workers, track fevers and vaccinations door to door. If you see one in your area, notice what she carries and whom she visits.
@@ -733,8 +733,8 @@ Kamala ajji put the tin box on her lap. 'I never found the edge of it,' she said
 
 ## Connected maths
 - One sick person infects 2 others at each step. How many new cases are there in step 11, if step 1 has 1 new case? If each step takes 5 days, how many days is that? **1,024 new cases, after 50 days.**. Each step doubles: 1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 1,024 is 11 numbers. From step 1 to step 11 there are 10 steps of 5 days, so 50 days. (queues `math.patterns.number-patterns.L4`)
-- R0 of measles is about 15 and R0 of a flu is 2.5. What share must be immune for each so that R falls to 1? Use 1 minus 1 divided by R0. **Measles about 93 out of 100. Flu 60 out of 100.**. Measles: 1 − 1/15 = 14/15, which is about 93 out of 100. Flu: 1 − 1/2.5 = 1 − 0.4 = 0.6, which is 60 out of 100. (queues `math.fractions.ratio-and-proportion.L4`)
-- In the Paper Slip Outbreak, a sick slip draws 2 of the 30 slips. How many different pairs of slips can it draw? Then say what share of pairs are both well when 15 slips are protected and the sick slip is unprotected. **435 pairs. 16 of 30 slips are protected, sick or the slip itself, so 120 of 435 pairs have no well slip, which is about 28 out of 100.**. Pairs: 30 × 29 ÷ 2 = 435. Slips that cannot catch it are 15 protected plus the sick slip, which is 16. Pairs of those are 16 × 15 ÷ 2 = 120. 120 ÷ 435 is about 0.28. (queues `math.patterns.number-patterns.L4`)
+- R0 of measles is about 15 and R0 of another disease is 2.5. What share must be immune for each so that R falls to 1? Use 1 minus 1 divided by R0. **Measles about 93 out of 100. The other disease 60 out of 100.**. Measles: 1 − 1/15 = 14/15, which is about 93 out of 100. The other disease: 1 − 1/2.5 = 1 − 0.4 = 0.6, which is 60 out of 100. (queues `math.fractions.ratio-and-proportion.L4`)
+- In the Paper Slip Outbreak, a sick slip draws 2 of the 30 slips. How many different pairs of slips can it draw? Then say what share of pairs hold no well slip when 15 slips are protected and the sick slip is unprotected. **435 pairs. 16 of 30 slips are protected, sick or the slip itself, so 120 of 435 pairs have no well slip, which is about 28 out of 100.**. Pairs: 30 × 29 ÷ 2 = 435. Slips that cannot catch it are 15 protected plus the sick slip, which is 16. Pairs of those are 16 × 15 ÷ 2 = 120. 120 ÷ 435 is about 0.28. (queues `math.patterns.number-patterns.L4`)
 
 ## Song
 Clean, Strong and Happy (sci.health.L5): Topic-level song
