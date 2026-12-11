@@ -2557,7 +2557,7 @@
    "problem": "A coil's field is half the Earth's, then equal, then twice as strong. The needle turns about 27, 45 and 63 degrees. How does doubling the coil's field change the turn each time?",
    "answer": "From 27 to 45 is 18 degrees more, and from 45 to 63 is 18 degrees more. The turn does not double, even though the coil's field doubles each time.",
    "explain": "27, 45 and 63 are about 26.6, 45 and 63.4 degrees. The differences are 18.4 and 18.4. The needle turns by the angle whose tangent is the coil's field divided by the Earth's. For large coil fields the turn flattens out, so it can never pass 90 degrees. It can never pass 90.",
-   "math_unit": "math.position.directions-and-grids.L4",
+   "math_unit": "math.lines-angles.measuring-angles.L5",
    "how": "e1",
    "context": "This problem uses the numbers from the coil step of the Home Field Map to see how the needle responds when the coil gets stronger.",
    "why_maths": "Angles and ratios show that a needle can never turn more than 90 degrees, however strong the coil is."
@@ -2566,7 +2566,7 @@
    "problem": "A fridge magnet makes about 5,000 microtesla at its face. The Earth's field is about 45 microtesla. About how many times stronger is the magnet?",
    "answer": "A little over 100 times.",
    "explain": "5,000 ÷ 45 = 111.1. So a fridge magnet's face is a little over a hundred times the Earth's field.",
-   "math_unit": "math.position.directions-and-grids.L4",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
    "how": "e1",
    "context": "This problem compares two fields from the lesson, to show why a weak magnet balances steel at a distance.",
    "why_maths": "Dividing one strength by another shows how many times bigger it is, which is how fields are compared."
@@ -2575,7 +2575,7 @@
    "problem": "The North Magnetic Pole moved about 50 kilometres a year. How long would it take to move the distance from Chennai to Delhi, about 1,750 kilometres?",
    "answer": "About 35 years.",
    "explain": "1,750 ÷ 50 = 35. This is a thought exercise, since the pole moves in its own region and not towards Delhi.",
-   "math_unit": "math.position.directions-and-grids.L4",
+   "math_unit": "math.division.L5",
    "how": "p1",
    "context": "This problem uses the pole's drift to show why maps of the field are updated every few years.",
    "why_maths": "Division of a distance by a speed gives a time, the same sum as for speed."
@@ -2584,7 +2584,7 @@
    "problem": "The solar wind blows at about 400 kilometres a second. The Aditya-L1 spacecraft is about 1.5 million kilometres sunward of the Earth. About how many minutes of warning would a patch of fast wind give before reaching the Earth?",
    "answer": "About 62 minutes.",
    "explain": "1,500,000 ÷ 400 = 3,750 seconds. Divide by 60 to get about 62.5 minutes.",
-   "math_unit": "math.position.directions-and-grids.L4",
+   "math_unit": "math.time.speed.L5",
    "how": "a1",
    "context": "This problem uses the spacecraft's place to work out how much warning a storm gives.",
    "why_maths": "Distance divided by speed gives time, and it tells how much warning there is."
@@ -2593,7 +2593,7 @@
    "problem": "A rock formed 3.4 billion years ago still holds a record of a field. If the field would fade in about 30,000 years without the dynamo, how many times longer is the record than the fade time?",
    "answer": "More than 100,000 times.",
    "explain": "3,400,000,000 ÷ 30,000 = 113,333.3. The record is more than a hundred thousand times longer, so the dynamo must have run all that time.",
-   "math_unit": "math.position.directions-and-grids.L4",
+   "math_unit": "math.division.L5",
    "how": "e2",
    "context": "This problem compares two very different times to show why the field cannot be stored.",
    "why_maths": "Dividing two huge numbers shows how far apart they are, which is the argument for a running dynamo."
@@ -2601,7 +2601,7 @@
  ],
  "song": {
   "topic_level": "sci.magnets.L5",
-  "title": "The Churning Iron",
+  "title": "The Pull You Cannot See",
   "note": "Topic-level song"
  },
  "links": [],
