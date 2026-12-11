@@ -1,0 +1,210 @@
+{
+ "unit": "sci.energy.stored-energy.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.7.examples.2",
+   "value": "A single rice grain of about 25 milligrams holds about 375 joules, enough to lift a 1-kilogram bag about 37 metres."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "One kilogram of water lifted 100 metres stores about 1,000 joules. One kilogram of sugar holds about 17 million joules. That is about 17,000 times as much. A lifted store would need a hill, and a chemical store needs only a bag. A kilogram of petrol holds about 46 million joules. A good lithium battery, as in a phone or an electric car, holds about 0.5 to 0.9 million joules for each kilogram, so petrol holds more than 50 times as much. This is why cars carry heavy batteries, and why aeroplanes still run on fuel. It is also why one dam needs a whole valley of water, and why a power station burns trains of coal. How much a store holds and how fast it can be let out are different things, as an earlier lesson shows."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "A marble at the bottom of a bowl returns when pushed, so it is in stable balance. A pencil standing on its point falls with the smallest touch, so it is in unstable balance. A marble on a flat table stays wherever you put it, so it is in neutral balance. A thing can also rest in a small dip high on a hill. It is stable against small pushes, and is not at the lowest place. At Mahabalipuram in Tamil Nadu, a huge round boulder called Krishna's Butter Ball rests on a sloping rock. It is said to weigh about 250 tonnes and has stayed there longer than anyone can say. Friction and the shape where it touches the slope hold it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.perspectives.0.explanation",
+   "value": "Buchner showed that a juice squeezed out of yeast cells, with no living cell in the juice, could still turn sugar to alcohol. Until then many thought only a living cell could do this. The juice held enzymes, which work outside the cell too, and he received the Nobel Prize in Chemistry in 1907."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "The electric force is like gravity in one way. It stores energy when two things that attract are pulled apart. Rub a plastic comb on dry hair and it takes charge. Pull it away, and it holds energy that can lift small scraps of paper. A capacitor is a part that stores charge on two plates close together. A camera flash uses a capacitor to store a few joules and then let them go in about a thousandth of a second, as a bright flash. In a thundercloud, wind carries ice and water apart until the cloud holds a huge charge. A lightning flash lets out about a billion joules, roughly the electricity that a typical Indian home uses in some months. Unlike gravity, electric forces can push as well as pull."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Inside each cell, ATP molecules hold energy in one of their joins. When a cell needs energy, an ATP molecule gives up part of its store and becomes ADP. The cell then recharges it. A person recycles about their own body weight of ATP each day. To recharge, the cell does something like a dam. Inside special parts called mitochondria, food's energy pumps tiny charged particles called protons across a membrane. They gather on one side. When they run back through a tiny machine called ATP synthase, they turn it like a wheel, and it joins ADP and a phosphate to make ATP. This machine turns about 100 times each second, and was first seen spinning, slowly, under a microscope in 1997. So the cell stores energy in a height of charge."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A lift in a block of flats has a heavy block on the other end of its cable, called a counterweight, about as heavy as the empty car plus about half its load. When the car goes up, the counterweight goes down. The motor needs to lift only the difference, so it can be small. A bow stores energy slowly as the string is drawn, and gives it back fast to an arrow. An old catapult called a trebuchet drops a heavy block to throw a stone. On electric trains, when the driver brakes, the motors act as generators and send current back to the line. Delhi Metro reports that such braking saves roughly a quarter to a third of the energy its trains would otherwise use. Water is pumped uphill at night and let down again by day, as at Kadamparai in the hills of Tamil Nadu."
+  },
+  {
+   "op": "set",
+   "path": "story.text.1",
+   "value": "'People have said that about it for a very long time, and it has not moved,' said a woman beside her. She was small, with chisel dust in her hair. Her name was Kamala, and she carved stone in the workshop across the road. 'Do not stand under it. But come and tell me what you think is going on.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'In it and the Earth together,' said Kamala. 'A boulder in space far from any Earth would hold none. The energy is in the pair, the stone and what pulls it. And a different thing sits there too. Seeds wait in the same way. A banyan seed lies in a tray of grain, and one day water comes and the seed climbs over the small hill around her, and then there is a tree.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "Uddalaka asks Svetaketu to break open a banyan fruit and then break one of the tiny seeds inside. He finds nothing to see, and is told that from this fine essence, which he cannot see, the great banyan tree stands."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.think",
+   "value": "If you took the same bag and shelf to the Moon, would the bag store the same?"
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.say",
+   "value": "In which place does the marble stay best? In which is it hardest to keep it still?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "Keep the load low, 2 kilograms or less, and never stand under it. Put a heavy bag on the chair seat so the chair cannot tip. Place a cushion or folded cloth on the floor under the load. If the reel will not spin, put a drop of oil on the pencil."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.1.do",
+   "value": "Hang a 2-kilogram load on one side. Tie the counterweight to the string on the other side, and tie the rubber band under it, so that the band shows only your extra pull. Pull the band down to lift the load slowly, and read how far it stretches. Do this with no counterweight, then with 1 kilogram, then 1.5 kilograms and 1.9 kilograms on the other side. Work out the pull in kilograms from the band's stretch. Write each in the table."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.constraints.0",
+   "value": "Use only rubber bands, cardboard, tape, pencils and string. Nothing sharp. Keep your face away from the stretched band."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.4.pairs.1.0",
+   "value": "a stretched steel spring"
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "at about the same speed, because only the height counts",
+    "faster on the straight slide, because it is shorter",
+    "faster on the curved slide, because it is longer",
+    "at a speed that depends on the road"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "Friction is always too small",
+    "Friction works only on wet floors",
+    "A longer road costs more work, and none of it comes back",
+    "Boxes have no energy to give"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "4 joules",
+    "8 joules",
+    "6 joules",
+    "16 joules"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "20 joules",
+    "2 joules",
+    "10 joules",
+    "1 joule"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "It will roll down at once",
+    "It cannot move at all",
+    "It is stable against small pushes, but it is not at the lowest place",
+    "It is at the very top of the hill"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Sugar holds no energy",
+    "A hill of activation energy lies between the sugar and the lower valley",
+    "Sugar is too cold to burn",
+    "Oxygen cannot reach the sugar"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "A kilogram of water lifted 100 metres",
+    "A kilogram of phone battery",
+    "A kilogram of steel spring stretched",
+    "A kilogram of sugar, about 17 million joules"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "A kilogram of fuel holds thousands of times more energy than a kilogram of lifted water",
+    "Fuel is cheaper than water",
+    "Water cannot be lifted",
+    "Diesel is lighter than air"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 0
+  },
+  {
+   "op": "append_text",
+   "path": "explanations.0.description",
+   "text": " The word energy has no single plain meaning. Here it names a number that we work out for each arrangement, and that is found to stay the same in total when nothing is added or lost. Science cannot yet say more than that about what energy is."
+  }
+ ]
+}

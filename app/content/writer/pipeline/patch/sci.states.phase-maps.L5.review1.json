@@ -1,0 +1,220 @@
+{
+ "unit": "sci.states.phase-maps.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "The average air pressure on Mars is about 0.6 kilopascals, ranging from under 0.1 on the highest volcano to about 1.2 in the deepest basin. Its average temperature is about minus 60 degrees. On the map, that is far inside the ice region. Where the temperature climbs above 0, the pressure is so close to the triple point that open water would boil and freeze at the same time. Evaporation cools the water until it turns to ice, as in the pumped-down jar. Mars has ice at its poles and under its soil. India's Mars Orbiter Mission, launched in 2013, reached orbit around Mars in September 2014, and studied the thin outer air of the planet."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.perspectives.0.explanation",
+   "value": "Gibbs published his work in a small journal of the Connecticut Academy, and few people read it at first. Maxwell understood it at once and, in the 1870s, made a model of one of Gibbs's surfaces and sent a plaster cast of it to him. Wilhelm Ostwald translated Gibbs into German in 1892 and Henry Le Chatelier into French in 1899, so that the world could read him."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A body, a leaf or a fish is mostly water that must stay liquid. At 37 degrees Celsius, water boils when the pressure around it falls to about 6.3 kilopascals, about 6 per cent of sea-level pressure. This is the Armstrong limit, reached about 19 kilometres above the ground. A person above it, without a pressure suit, would find the water on the tongue and in the mouth beginning to boil. Pressure suits and sealed cabins keep the pressure above this limit. Some small living beings cross the map's lines. Some microbes grow in deep-sea water above 100 degrees, held liquid by the pressure, with a record of about 122 degrees. Tardigrades, dried into a tiny tun, have survived days in open space in a test in 2007."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "Henri Victor Regnault measured the vapour pressures of water and other liquids in the 1840s. In 1849, James Thomson in Belfast reasoned from the work of Sadi Carnot that, because ice is lighter than water, pressure should lower its melting point. His brother William Thomson, later Lord Kelvin, tested it in 1850 and found the lowering. Cagniard de la Tour found a first sign of the critical point in 1822. Dmitri Mendeleev wrote about an absolute boiling temperature in 1860, and Thomas Andrews showed it clearly for carbon dioxide in 1869. Gibbs joined all of it in a few rules, and Maxwell made a plaster model of a surface like his."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.2",
+   "value": "Maxwell sent Gibbs a plaster cast of his model of a water-like surface, and a cast is shown at Yale, where Gibbs worked."
+  },
+  {
+   "op": "set",
+   "path": "story.text.6",
+   "value": "She tapped a dot far down the line. 'In this jar the air pushes with about three and a half kilopascals. At twenty-seven degrees, our water is on the boiling line. So it boils.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.11",
+   "value": "'India's own Mars Orbiter went round Mars in 2014,' she added. 'It could not land, but it studied the thin outer air from above.'"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.6.why",
+   "value": "Dry ice cannot melt at everyday pressure, because carbon dioxide's triple point is above the air's pressure. At room temperature, camphor and naphthalene slowly give off vapour that the air carries away, so they shrink without melting. Ice and butter melt first."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.a",
+   "value": "At room temperature camphor is a solid, and its particles slowly leave as vapour that the open air carries away. The tablet shrinks and never becomes liquid, which would need much more heat."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.4.why",
+   "value": "A solid that is far below its melting point can still lose vapour slowly, and the air carries it off."
+  },
+  {
+   "op": "set",
+   "path": "buy.4.plan",
+   "value": "Do not use mothballs, which are more harmful. Camphor is found in most puja shops."
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.opts",
+   "value": [
+    "The air pushes less there, so water's own push matches at a lower temperature",
+    "Cold air presses down harder on the pot and makes it boil sooner",
+    "The water in hills is cleaner, and clean water boils sooner",
+    "There is more oxygen in the air, so the water boils sooner"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.4.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.opts",
+   "value": [
+    "100 degrees Celsius",
+    "80 degrees Celsius",
+    "60 degrees Celsius",
+    "120 degrees Celsius"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.5.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts",
+   "value": [
+    "The water is hot enough to boil",
+    "Only ice and vapour are there",
+    "Ice, liquid and vapour sit together, and a small change loses one",
+    "It is at 100 degrees and 101 kilopascals"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts",
+   "value": [
+    "Only one temperature and one pressure work, and changing either loses a state",
+    "All three states are the same liquid there",
+    "Ice, water and vapour take the same room",
+    "It is too far from the rest of the map to join"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts",
+   "value": [
+    "The ice melts and the water soaks into the freezer",
+    "Ice turns straight into vapour, because the vapour around it pushes less",
+    "The cold air dissolves the ice",
+    "The ice shrinks because it is squeezed"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts",
+   "value": [
+    "Ice is heavier than water, so squeezing melts it",
+    "Ice has no particles to squeeze",
+    "Squeezing heats ice above 0 degrees",
+    "Ice takes more room than the same water, so squeezing helps the water"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 3
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts",
+   "value": [
+    "water boils faster than ever",
+    "water turns to ice",
+    "liquid and gas cannot be told apart, and there is no boiling",
+    "water turns at once to a plasma"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts",
+   "value": [
+    "To melt the ice quickly",
+    "So the ice turns straight to vapour and leaves the dry food whole",
+    "To heat the food to boiling",
+    "To add air and puff the food up"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.0.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.0.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.adult",
+   "value": true
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.adult",
+   "value": true
+  }
+ ]
+}

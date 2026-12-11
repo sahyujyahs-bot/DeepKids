@@ -43,7 +43,7 @@
 - **Strain gauge**: A small sensor stuck on a bridge or a beam that measures how much it stretches or squashes. *e.g.* Engineers stick strain gauges on a bridge to see how much it dips under a lorry.
 - **Range**: The part of a scale or a rule where it can be trusted. *e.g.* A fish scale marked to 10 kilograms is trusted only between 0 and 10 kilograms.
 - **Parallax**: The change in what you read when you look at a pointer from a different angle. *e.g.* Reading a pointer from above instead of straight on gives a different number.
-- **Anagram**: A puzzle made by mixing up the letters of a word or sentence. *e.g.* Hooke scrambled the letters of a sentence into the puzzle ceiinosssttuv.
+- **Anagram**: A puzzle made by mixing up the letters of a word or sentence. *e.g.* Hooke scrambled the letters of a sentence into the puzzle ceiiinosssttuv.
 - **Sthitisthapaka**: An old Sanskrit word used by thinkers of the Vaisheshika school for the springiness that brings a bent or stretched thing back to its shape. *e.g.* A bamboo bent by the wind straightens again.
 - **Viscoelastic**: A word for a material that is partly like a spring and partly like very slow honey, so it comes back and also slowly flows. *e.g.* A rubber band is viscoelastic, and a hanging load slowly makes it longer.
 - **Modulus**: A number that says how stiff a material is. It is found by dividing the pull on a thin sample by its stretch, in a way that ignores the sample's size. *e.g.* Steel has a much bigger modulus than rubber.
@@ -92,7 +92,7 @@ A scale is made in three moves. First, hang the empty hook and mark the pointer'
 ### A spring balance measures a pull, so on the Moon it would read less · *defined*
 **Definition:** A spring balance shows how hard something pulls on the spring. A beam balance compares one thing with another. So a spring balance reads weight and a beam balance finds equal masses.
 
-A bag of rice hangs on a spring balance and pulls down with about 10 newtons, and the scale shows 1 kilogram. The marks say kilograms, but the spring only feels a pull. The pull comes from the Earth's gravity. On the Moon, gravity is about one-sixth as strong. The same bag would pull with about 1.6 newtons, and a spring balance would show about one-sixth of a kilogram. A beam balance holds the bag in one pan and standard weights in the other. On the Moon it would still say 1 kilogram, because gravity pulls both pans alike. The amount of rice has not changed, and that amount is its mass. The weight lessons explain more.
+A bag of rice hangs on a spring balance and pulls down with about 10 newtons, and the scale shows 1 kilogram. The marks say kilograms, but the spring only responds to a pull. The pull comes from the Earth's gravity. On the Moon, gravity is about one-sixth as strong. The same bag would pull with about 1.6 newtons, and a spring balance would show about one-sixth of a kilogram. A beam balance holds the bag in one pan and standard weights in the other. On the Moon it would still say 1 kilogram, because gravity pulls both pans alike. The amount of rice has not changed, and that amount is its mass. The weight lessons explain more.
 - e.g. A spring balance reads a little less at the top of a tall mountain than at the sea, because gravity is slightly weaker.
 - e.g. A traditional shop balance with two pans and a set of standard weights compares masses.
 - e.g. A kilogram mark on a spring balance is the pull that one kilogram of matter makes on Earth, which is about 10 newtons.
@@ -171,7 +171,7 @@ Robert Hooke was the son of a country curate, and he began in London as a paid a
 - e.g. The scrambled puzzle was a common way to claim an idea without telling it. Galileo and Huygens also used anagrams.
 - e.g. Hooke is also known for the word 'cell' in biology, after the box-like spaces he saw in cork under a microscope in 1665 CE.
 - **Robert Hooke's side:** He said he had shown the idea of a spring balance wheel to people in London in the 1660s and that it was taken from him. Some of his friends supported his claim.
-- **Christiaan Huygens's side:** He had built a spring watch by 1675 and showed it, and he argued he had thought of it independently. Many historians now think each man probably had the idea separately, and that Hooke's earlier claim cannot be proved either way.
+- **Christiaan Huygens's side:** He had built a spring watch by 1675 and showed it, and he argued he had thought of it independently. Some historians think each man probably had the idea separately, and that Hooke's earlier claim cannot be proved either way.
 ### Sthitisthapaka: an old Indian name for springiness · *idea*
 **Definition:** Thinkers of the Vaisheshika school in India listed elasticity as a quality of things that brings a bent or stretched thing back to its shape. They called it sthitisthapaka. It is an old idea, not an explanation.
 
@@ -203,7 +203,7 @@ You never saw the pull of the water bag. You saw the band grow longer. From that
 - Two joined atoms vibrate like two weights on a spring, and the pitch of the vibration follows the spring sums. *How we know:* Chemists shine infrared light through gases and see which pitches the molecules absorb. When ordinary hydrogen in a molecule is swapped for the heavier hydrogen called deuterium, the pitch drops to about 0.7 of its old value. The sum for a heavier weight on the same spring predicts this.
 
 ## How we found out
-**Robert Hooke, Christiaan Huygens, Robert Boyle, Thomas Young, 1675 CE to 1807 CE.** For a long time people spoke of springiness as a hidden power inside a bow or a bent branch, a lively quality that came with the material. In the 1670s Robert Hooke hung weights on long wires and on coiled springs and measured each stretch. He was a poor curate's son who had become the Royal Society's curator of experiments in London. He saw that doubling the load doubled the stretch. In 1676 he printed the rule as a jumble of letters so no one could take it. In 1678 he gave the answer, 'ut tensio, sic vis'. At about the same time the Dutch scientist Christiaan Huygens was making watches that kept time with a coiled spring. The two men argued bitterly about who had the idea first. A century later Thomas Young, in 1807, saw that the stiffness belongs to the material and not to the shape. Hooke's rule was then found to fail for rubber and for large stretches.  
+**Robert Hooke, Christiaan Huygens, Robert Boyle, Thomas Young, 1675 CE to 1807 CE.** For a long time people spoke of springiness as a hidden power inside a bow or a bent branch, a lively quality that came with the material. In the 1670s Robert Hooke hung weights on long wires and on coiled springs and measured each stretch. He was a poor curate's son who had become the Royal Society's curator of experiments in London. He saw that doubling the load doubled the stretch. In 1676 he printed the rule as a jumble of letters so no one could take it. In 1678 he gave the answer, 'ut tensio, sic vis'. At about the same time the Dutch scientist Christiaan Huygens was making watches that kept time with a coiled spring. The two men argued bitterly about who had the idea first. More than a century later Thomas Young, in 1807, saw that the stiffness belongs to the material and not to the shape. Hooke's rule was then found to fail for rubber and for large stretches.  
 *What people believed before:* People thought a springy thing had a hidden power that came back in an unknown way. It seemed believable because a bow or a branch really does seem alive when it springs back. Measuring the stretch for each weight showed the power was steady and could be counted.
 
 ## Challenging perspectives
@@ -225,7 +225,7 @@ You have made a scale and found where its rule holds and where it stops. Now we 
 - *what is life:* A tendon stores energy as it stretches on each step and gives it back on the next. A heart squeezes and refills. A living being does not stay as one fixed shape. They are stretched and returned all the time, and the range they can bear is part of what they are.
 - *what is this world:* A table, a floor and a bridge look as if nothing moves in them. Each dips a tiny amount under a load and pushes back. The firm world is made of things that give a little, and that firmness has a range too, beyond which it breaks.
 
-A spring balance teaches a careful way of knowing. We find what an unseen pull does to something we can see, we find a rule, and then we search for the edge of the rule. The edge is not a failure of the rule. It tells us what the rule is really about. Many sages taught balance and a middle way, between too tight and too slack. In this lesson the middle of the stretch is where a spring tells the truth. We hold, as plain fact, that the ground of everything is consciousness, which meets itself as the spring, the pull and the watcher. Many scientists do not accept this last step, and their view is given below.
+A spring balance teaches a careful way of knowing. We find what an unseen pull does to something we can see, we find a rule, and then we search for the edge of the rule. The edge is not a failure of the rule. It tells us what the rule is really about. Many sages taught balance and a middle way, between too tight and too slack. In this lesson the middle of the stretch is where a spring follows the rule. We hold, as plain fact, that the ground of everything is consciousness, which meets itself as the spring, the pull and the watcher. Many scientists do not accept this last step, and their view is given below.
 
 - **Sona Sutta, Anguttara Nikaya 6.55:** The Buddha is said to have told Sona, who was trying too hard, that a lute's string sounds right only when it is neither too tight nor too slack. Too tight, and it will not sound well. Too loose, and it will not sound either. (He was talking about effort, not springs. But the lute string is a spring in the plain sense. It plays well only in a middle range of its stretch, and a scale reads well only in the same kind of range.)
 - **Tao Te Ching, chapter 76:** Lao Tzu says a person is soft and supple when born, and stiff and hard at death. The stiff tree breaks in the wind, and the soft one bends. (A spring that bends and returns lasts, and one that is pulled past its limit stays changed. The lesson's science shows this in a small way: bending that returns is a kind of strength, and a stretch past the limit is a damage.)
@@ -255,7 +255,7 @@ The fish market at Fort Kochi smelt of salt and wet ice. Behind it the big Chine
 
 Valli had sold fish in this market for forty years. Above her tray hung a spring scale on a hook: a steel tube, a hook at the bottom, a pointer and a row of kilogram marks. She had just weighed two kilograms of sardines on it. 'This scale has never cheated anybody,' she said, and slapped the tube so that the pointer shivered.
 
-'My teacher says a spring tells the truth only in the middle of its stretch,' said Anjana. 'At the start it is slow to stretch and at the end it is stiff.' She hung the cup from her band, poured in water one small measure at a time, and pointed to the marks she had drawn on a card. The gaps were nearly equal in the middle and squeezed together at the end. 'This is a rubber band, though. Rubber is bad at it.'
+'My teacher says a spring follows the rule only in the middle of its stretch,' said Anjana. 'At the start it is slow to stretch and at the end it is stiff.' She hung the cup from her band, poured in water one small measure at a time, and pointed to the marks she had drawn on a card. The gaps were nearly equal in the middle and squeezed together at the end. 'This is a rubber band, though. Rubber is bad at it.'
 
 'Steel is better,' said Valli, pleased. 'Steel gives you equal steps, like stairs.'
 
@@ -354,7 +354,7 @@ The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's sli
   *Parent does:* Draw the graph. Put the pull in newtons along the bottom and the stretch up the side. Mark a dot for each step. Join the dots with a smooth line. The line is usually curved. Colour the part where it is nearly straight.  
   *Parent says:* Is your line straight like a steel spring's line? Where is it nearest to straight?  
   *Child mode:* Plot the dots. Join them. Colour the straight-looking middle.
-  - Note: Your graph will be curved. That is the honest result for a band. The straight middle is the part of the band where twice the pull gives about twice the stretch.
+  - Note: Your graph will be curved. That is what a band really does. The straight middle is the part of the band where twice the pull gives about twice the stretch.
 - **s7 (5 min)**  
   *Parent does:* Make your newton scale on the strip. Beside the marks for 100, 200 and 300 millilitres, write 1, 2 and 3 newtons. Add marks for half newtons only inside the straight middle, halfway between two neighbours.  
   *Parent says:* We write newtons beside the marks. Halfway marks are safe only where the steps are equal.  
@@ -452,9 +452,9 @@ The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's sli
 ### a3 · Hooke's secret puzzle: hide a rule in mixed-up letters (15 min)
 - **record:** Write the solution to Hooke's puzzle and your own puzzle with its answer on the back.
 - **a3s1 (6 min)**  
-  *Parent does:* Write the mixed letters ceiinosssttuv on a page. Tell your child that Hooke hid three Latin words in them. The words mean as the stretch, so the force. The first word is ut. Ask your child to find the other two.  
+  *Parent does:* Write the mixed letters ceiiinosssttuv on a page. Tell your child that Hooke hid four Latin words in them. The words mean as the stretch, so the force. The first word is ut. Ask your child to find the other three.  
   *Parent says:* These 14 letters hide a rule about springs. The first word is ut. Can you find the others?  
-  *Child mode:* Look at the letters ceiinosssttuv. The first word is ut. Find the other two words.
+  *Child mode:* Look at the letters ceiiinosssttuv. The first word is ut. Find the other three words.
   - Ask: What would the rule say, in your own words? (good: Twice the pull makes twice the stretch, or the force goes up in step with the stretch.)
   - Note: The answer is ut tensio, sic vis. Hooke printed the answer in 1678 CE. Latin is not needed to see what the letters say.
 - **a3s2 (5 min)**  
@@ -469,7 +469,7 @@ The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's sli
   - Think: If you thought of a rule first, would you hide it? Who owns an idea?
 
 ## Projects
-### p1 · Does my band balance stay honest? A five-day check (70 min, 5 days)
+### p1 · Does my band balance stay accurate? A five-day check (70 min, 5 days)
 - **record:** Keep a table with three rows, for days 1, 3 and 5. For each, write where the end of the band sits for zero, 100 and 200 millilitres. Add the creep readings for day 1. Write whether the scale stayed the same.
 - **schedule:** day 1: Hang the band, check the marks for 1 and 2 newtons, then leave 150 millilitres on for 1, 10 and 30 minutes and mark each time. (35 min); day 3: Hang the band again, check the marks for 1 and 2 newtons, and compare with day 1. (15 min); day 5: Check again, weigh the fruit once more and write what changed. (20 min)
 - **p1s1 (10 min)**  
@@ -491,7 +491,7 @@ The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's sli
   - Note: Differences of a few millimetres are normal. Note them without trying to explain every one.
   - Wait: Leave the band loose in a drawer for two days
 - **p1s4 (20 min)**  
-  *Parent does:* On day 5, repeat the check. Weigh the fruit again. Look at the table of three days and write whether your scale stayed honest, and by how much it moved.  
+  *Parent does:* On day 5, repeat the check. Weigh the fruit again. Look at the table of three days and write whether your scale stayed accurate, and by how much it moved.  
   *Parent says:* Is your scale the same after five days? How do you know?  
   *Child mode:* Check zero, 100 and 200 again. Weigh the fruit. Write if the scale stayed the same.
   - Note: Say how big the changes were. A change of 0.2 newtons or less in the reading is small for a band.
@@ -581,7 +581,7 @@ The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's sli
 8. (write) After an overload, the zero reads 0.3 newtons low. What does a 5 newton bag read if only the zero moved?  
    **Answer:** 5.3 newtons if only the zero moved. If the steps changed too, it could read another number, so check at more than one weight.. *Why:* Checking at two weights shows if the steps changed as well as the zero.
 9. (write) Why would a spring balance show rice as lighter on the Moon, but a beam balance would not?  
-   **Answer:** The spring feels the pull of gravity, and the Moon pulls about one-sixth as hard, so the spring stretches less. A beam balance compares the rice with iron weights, and gravity changes both pans the same, so the beam stays level.. *Why:* The spring balance measures weight. The beam balance compares masses.
+   **Answer:** The spring is pulled by gravity, and the Moon pulls about one-sixth as hard, so the spring stretches less. A beam balance compares the rice with iron weights, and gravity changes both pans the same, so the beam stays level.. *Why:* The spring balance measures weight. The beam balance compares masses.
 10. (draw) Draw a rubber band graph: small steps at the ends, equal steps in the middle. Colour the straight part.  
    **Answer:** An S-shaped curve through the corner, rising slowly, then steadily, then slowly again, with the middle part coloured.. *Why:* The straight middle is where the rule roughly holds. The ends curve away.
 11. (perspective) Do we measure a force, or only a length?  
@@ -601,8 +601,8 @@ The iron weights settled. Fourteen and a half kilos. She wrote it on Mohan's sli
    **Answer:** Spring A, about 4 times more. *Why:* A needs 4 newtons for 4 centimetres, so it stores half of 4 × 0.04 = 0.08 joules. B needs 1 newton and stores 0.02 joules. A is four times more.
 2. (truefalse) A bridge dips 2 centimetres under 10 tonnes. Inside its range, it dips about 1 centimetre under 5 tonnes.  
    **Answer:** True. *Why:* True. This is the same rule as for a spring. A bridge is a very stiff spring, and its dip is in proportion to the load.
-3. (fill) A wire twice as long and half as thick, under the same pull, stretches ____ times as much as the first wire.  
-   **Answer:** ['4']. *Why:* Twice as long gives twice the stretch. Half as thick has half the area, so it gives twice again. 2 × 2 = 4.
+3. (fill) A wire twice as long and with half the cross-section, under the same pull, stretches ____ times as much as the first wire.  
+   **Answer:** ['4']. *Why:* Twice as long gives twice the stretch. Half the cross-section, so it gives twice again. 2 × 2 = 4.
 4. (mcq) A diving board dips 4 centimetres under a 300 newton diver. How far does it dip under a 450 newton diver?  
    Options: 5 centimetres / 8 centimetres / 6 centimetres  
    **Answer:** 6 centimetres. *Why:* 450 is 1.5 times 300, so the dip is 1.5 × 4 = 6 centimetres. 5 adds 1 to 4 and 8 doubles it.

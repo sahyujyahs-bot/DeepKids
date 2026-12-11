@@ -138,7 +138,7 @@
    "concept": "Three sets of coils, a third of a turn apart, give smooth power, which is why the grid's wires come in threes",
    "status": "defined",
    "definition": "Three-phase power uses three coils spaced a third of a turn apart, so that the three pushes peak one after the other.",
-   "description": "A single coil makes a push that rises and falls, and at some moments it is zero. If three coils are spaced a third of a turn apart, then as the magnet turns, the three pushes reach their peaks one after another. At any moment, at least one of the three is strong. The total power delivered does not dip, and a motor on the supply turns smoothly. The three wires can share the job of returning the current, so three wires carry as much as six would. This is why high-voltage lines in India, as elsewhere, are strung in threes. A house usually has one of the three, and the wire to the road pole carries all three.",
+   "description": "A single coil makes a push that rises and falls, and at some moments it is zero. If three coils are spaced a third of a turn apart, then as the magnet turns, the three pushes reach their peaks one after another. At any moment, at least one of the three is strong. The total power delivered does not dip, and a motor on the supply turns smoothly. The three wires can share the job of returning the current, so three wires carry as much as six would. This is why high-voltage lines in India, as elsewhere, are strung in threes. A house usually takes one of the three, and the line along the road carries all three.",
    "examples": [
     "Look at an electricity pylon in the countryside. Each arm carries a set of three wires.",
     "Large factory motors and water pumps use all three wires, since they turn more smoothly and start better.",
@@ -155,7 +155,7 @@
    "definition": "A large generator changes about 98 of every 100 units of work into electricity. A steam power station changes only about 35 of every 100 units of fuel energy.",
    "description": "India has made roughly three-quarters of its electricity in recent years by burning coal to boil water and turn turbines. Nuclear stations, such as Kudankulam in Tamil Nadu, also boil water. Water falling through a dam, as at Mettur in Tamil Nadu or Idukki in Kerala, turns a different kind of turbine. Wind turbines turn the shaft directly. The generator at the end is much the same in all, and it is very efficient. The loss comes earlier, in the heat engine. A steam plant must throw away a large part of the heat it makes. Heat only turns into work when it flows from hot to cold, and some must pass to the cold side. A hydro plant, with no heat engine, can turn more than 90 of every 100 units of the water's energy into electricity.",
    "examples": [
-    "Shivanasamudra falls, near Mysuru, had one of the first hydroelectric stations in Asia, in 1902, and sent power about 140 kilometres to the Kolar Gold Fields.",
+    "The Shivanasamudra falls are near Mysuru. A power station there opened in 1902, one of the first in Asia. It sent power about 140 kilometres to the Kolar Gold Fields.",
     "At Muppandal in Kanyakumari district, many wind turbines stand in rows where the wind blows hard for months.",
     "A solar panel makes electricity with no shaft or magnet, and its power is changed into the alternating kind by a separate box called an inverter."
    ],
@@ -188,10 +188,10 @@
    "one_view": "The square-law heat loss in wires is settled physics and engineering practice, so one view is honest."
   },
   {
-   "concept": "A whole country's generators spin in step as one machine, and every switch you flick is felt in their shafts",
+   "concept": "A whole country's generators spin in step as one machine, and every switch you flick shows up in their shafts",
    "status": "defined",
    "definition": "In a synchronous grid, all the generators turn in step so that the supply has one frequency. If the demand is greater than the supply, the generators slow down together, and the frequency falls a little.",
-   "description": "Since the end of 2013, the whole of India's main grid has run as one synchronous machine. The south is joined to the rest of the country. Every generator on it is locked to the same 50 cycles. Each lamp you turn on draws current, and that current makes a push-back in a generator somewhere. The push-back is shared among all the generators, and each one feels a little more resistance on its shaft. If the demand goes up faster than the fuel and water can be increased, all the shafts slow a little, and the frequency falls below 50. So the push-back you felt in your finger is the same push-back that the grid shows as its frequency.",
+   "description": "Since the end of 2013, the whole of India's main grid has run as one synchronous machine. The south is joined to the rest of the country. Every generator on it is locked to the same 50 cycles. Each lamp you turn on draws current, and that current makes a push-back in a generator somewhere. The push-back is shared among all the generators, and each one meets a little more resistance on its shaft. If the demand goes up faster than the fuel and water can be increased, all the shafts slow a little, and the frequency falls below 50. So the push-back you felt in your finger is the same push-back that the grid shows as its frequency.",
    "examples": [
     "On a festival evening, millions of lamps are lit within the same hour. Operators watch the frequency in their control room. They raise the output of stations to hold it close to 50.",
     "The frequency of the supply is a number any control room can read, and it rises a little when supply is greater than demand.",
@@ -221,7 +221,7 @@
    "concept": "Who found induction first? Faraday published it in 1831, but Joseph Henry had seen it too",
    "status": "debated",
    "definition": "Michael Faraday in London and Joseph Henry in the United States both saw an induced current around 1830 and 1831. Faraday published first. Credit is shared.",
-   "description": "Michael Faraday, the son of a blacksmith, learnt his science as a bookbinder's apprentice by reading the books he bound. One of them was Conversations on Chemistry by Jane Marcet, a teacher and writer, and he later said it started him. In 1831 he showed that a changing field makes a current, and described it in a long paper. Joseph Henry, a teacher at a school for girls in Albany, New York, had done similar experiments with coils in 1830. He saw a current when he opened a circuit, but he did not publish it until Faraday's paper had appeared. Historians say both found the effect independently. Faraday studied it more completely, and Henry understood self-induction, the way a coil resists a change in its own current.",
+   "description": "Michael Faraday, the son of a blacksmith, learnt his science as a bookbinder's apprentice by reading the books he bound. One of them was Conversations on Chemistry by Jane Marcet, who wrote science books for readers of all ages, and he later said it started him. In 1831 he showed that a changing field makes a current, and described it in a long paper. Joseph Henry, a teacher at the Albany Academy in New York, had done similar experiments with coils in 1830. He saw a current when he opened a circuit, but he did not publish it until Faraday's paper had appeared. Historians say both found the effect independently. Faraday studied it more completely, and Henry understood self-induction, the way a coil resists a change in its own current.",
    "examples": [
     "The iron ring that Faraday used, with two coils on it, was the first transformer.",
     "On 28 October 1831 Faraday spun a copper disc between the poles of a magnet and made a steady current, the first generator."
@@ -236,7 +236,7 @@
      "explanation": "He found induction by himself, and built the strongest electromagnets of his day. He published later, and he is credited for self-induction."
     },
     {
-     "who": "Jane Marcet, writer and teacher, 1769 to 1858",
+     "who": "Jane Marcet, writer of science books, 1769 to 1858",
      "explanation": "Her book taught science in plain words, through a talk between a teacher and two girls. Faraday read it as a young apprentice and said it opened chemistry to him."
     }
    ],
@@ -249,7 +249,7 @@
    "definition": "Whether the magnet moves or the coil moves, the same current flows. Before Einstein, the two cases had two separate explanations.",
    "description": "Hold a coil still and move the magnet towards it. The magnet's moving field makes an electric force in the space around, and that force pushes the charges in the wire. Now hold the magnet still and move the coil. The charges move with the wire through a magnetic field, and a magnetic force pushes them. These are two different explanations for one current, and the current is exactly the same. Albert Einstein opened his 1905 paper on moving bodies by noting this. He thought that nature would not use two different causes for one result. He decided that electric and magnetic fields are two views of one thing, and that which view you see depends on how you move. The idea led to his theory of relativity.",
    "examples": [
-    "A meter attached to the coil can't say which one moved, as the lesson on magnets and electricity before this one showed.",
+    "A meter attached to the coil cannot say whether the magnet moved or the coil moved. It shows the same current.",
     "A passenger in a train carrying a magnet sees a magnetic field only, and a watcher on the platform sees a small electric field as well."
    ],
    "perspectives": [
@@ -322,7 +322,7 @@
  "agreed": [
   {
    "text": "A transformer's output voltage follows its turns: twice as many turns on the second coil gives twice the voltage.",
-   "evidence": "Every grey box on every pole is built to this rule, and makers check each one with meters before it is installed."
+   "evidence": "Pole transformers are built to this rule, and makers test them with meters before they are installed."
   },
   {
    "text": "Electric trains that brake with their motors send power back along the line.",
@@ -436,16 +436,16 @@
  "roots": {
   "context": "You have felt a generator push back on your finger and followed the same push to the wires of a whole country. Now we ask what that tells us about ourselves and the world.",
   "deep_truth": {
-   "truth": "When you join the wires of a toy motor and turn the shaft, you feel a push back on your hand. That push is the price of the current you make. In a power station the same push is spread over huge shafts, and every lamp in a country adds a little to it. So the lamp in your room and the turbine far away are part of one connected happening. Nothing is switched on in one place without being felt in another.",
+   "truth": "When you join the wires of a toy motor and turn the shaft, you feel a push back on your hand. That push is the price of the current you make. In a power station the same push is spread over huge shafts, and every lamp in a country adds a little to it. So the lamp in your room and the turbine far away are part of one connected happening. Nothing is switched on in one place without an effect in another.",
    "habit": "We speak of a switch as a small, private act, and of a power station as a faraway place. The words make the lamp and the turbine look like two separate things.",
    "evidence": "In the Push-Back Test, the same motor coasted for about the same short time every time its wires were joined. It coasted for much longer when they were apart. The only change was a closed loop that could carry current, and the hand felt it."
   },
   "three": {
    "who_am_i": "Each time you flick a switch, you push a little on machines you have never seen. You are joined by wires to a river, a coal seam, a wind farm. What you call your own lamp is a small part of a shared effort.",
    "what_is_life": "A living being also takes from the world and gives back, and each exchange has a cost. A leaf takes light and makes sugar. A body takes food and makes motion. Life is a chain of such exchanges, the way a grid is.",
-   "what_is_this_world": "Every change in the world is answered by a push-back, from a coil to a tide to a crowd. The world is a place where nothing moves for free, and where each move is felt by something else."
+   "what_is_this_world": "Every change in the world is answered by a push-back, from a coil to a tide to a crowd. The world is a place where nothing moves for free, and where each move has an effect on something else."
   },
-  "thread": "A generator cannot give without a cost to the hand that turns it. A grid cannot light one lamp without some shaft feeling the load. The more the lesson is followed, the less the lamp looks separate from the turbine. This is a plain finding about wires and shafts, and it points somewhere. If every act is felt by something else, then separateness is a way of speaking, and the connection is the fact. One view holds that consciousness is the ground in which the lamp, the shaft and the one who switches all arise. On that view the connection is real at the deepest level. Many scientists do not accept this last step, and their view is given below.",
+  "thread": "A generator cannot give without a cost to the hand that turns it. A grid cannot light one lamp without some shaft feeling the load. The more the lesson is followed, the less the lamp looks separate from the turbine. This is a plain finding about wires and shafts, and it points somewhere. If every act has an effect on something else, then separateness is a way of speaking, and the connection is the fact. One view holds that consciousness is the ground in which the lamp, the shaft and the one who switches all arise. On that view the connection is real at the deepest level. Many scientists do not accept this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Tattvartha Sutra 5.21, a Jain text, a line often read as 'living beings help one another'",
@@ -484,7 +484,7 @@
    "kid": "Stand at a light switch. Say where the power comes from. Switch it on, and say what you think has just changed far away. Switch it off, and say what has eased."
   },
   "ask": [
-   "If every switch is felt by a far-off shaft, whose lamp is it?",
+   "If every switch changes the load on a far-off shaft, whose lamp is it?",
    "Where does the grid stop and the home begin?",
    "What else in your day is joined to something far away in this way?"
   ],
@@ -845,7 +845,7 @@
       "Hot night, air coolers on: the marker moves down 1",
       "School exam week, lights on late: the marker moves down 1",
       "Pumps start in the fields: the marker moves down 1",
-      "Cloudy, cool afternoon: the marker moves no move",
+      "Cloudy, cool afternoon: the marker stays",
       "Cool night, fans slow: the marker moves up 1",
       "Rain begins, fewer pumps: the marker moves up 1",
       "A holiday, offices closed: the marker moves up 1",
@@ -868,10 +868,10 @@
       "Kudankulam: small rise in output: the marker moves up 1",
       "A hydro station: one more gate: the marker moves up 1",
       "A steam station: a boiler warms up: the marker moves up 1",
-      "A station holds steady: the marker moves no move",
-      "A station holds steady: the marker moves no move",
-      "A station holds steady: the marker moves no move",
-      "A station holds steady: the marker moves no move",
+      "A station holds steady: the marker stays",
+      "A station holds steady: the marker stays",
+      "A station holds steady: the marker stays",
+      "A station holds steady: the marker stays",
       "Muppandal: the wind drops: the marker moves down 1",
       "A steam station: coal supply slows: the marker moves down 1",
       "A dam: gates partly closed to save water: the marker moves down 1",
@@ -887,18 +887,18 @@
      "kind": "sheet",
      "title": "The frequency strip and 3 blackout tokens",
      "items": [
-      "Draw a strip of 7 boxes in a row and write 47, 48, 49, 50, 51, 52, 53 in them. Colour boxes 49, 50 and 51. Put a coin on 50. Make 3 paper tokens and write 'blackout' on each."
+      "Draw a strip of 7 boxes in a row and write 47, 48, 49, 50, 51, 52, 53 in them. Colour boxes 49, 50 and 51. Put a coin on 50. If the marker passes the end of the strip during a round, write its number beside the strip. Make 3 paper tokens and write 'blackout' on each."
      ]
     }
    ],
    "rules": [
     "The marker on the strip is the frequency of the supply in hertz. It starts at 50. Boxes 49, 50 and 51 are the safe zone.",
     "Shuffle the demand cards and the station cards into two face-down piles. Deal 3 station cards to each player. Players may talk but must not show their cards.",
-    "Each round, turn over the top demand card and move the marker as it says. A 'down' card means demand is up and the shafts slow, so the frequency falls.",
+    "Each round, turn over the top demand card and move the marker as it says. Nothing is checked until every player has played. A 'down' card means demand is up and the shafts slow, so the frequency falls.",
     "Then, in turn, each player plays exactly one station card from their hand, face up. The marker moves at once as the card says. Put each played card in a discard pile.",
     "After everyone has played, check the marker. If it is outside boxes 49 to 51, take a blackout token. The marker does not go back to 50.",
     "Everyone draws back up to 3 station cards. If the station pile runs out, shuffle the discard pile into a new station pile.",
-    "If the marker ever reaches 47 or below, or 53 or above, the grid collapses and the team loses. If the team takes the third blackout token, the team also loses.",
+    "If, at the end of a round, the marker is at 47 or below, or at 53 or above, the grid collapses and the team loses. If the team takes the third blackout token, the team also loses.",
     "If the team plays 8 rounds with fewer than 3 blackouts and no collapse, the team wins. For a harder game, lose at the second blackout."
    ],
    "flow": [
@@ -906,7 +906,7 @@
      "id": "g1s1",
      "mins": 5,
      "do": "Draw the strip, make the tokens and cut out the cards. Read the rules together. Put the coin on 50.",
-     "say": "The marker shows the frequency. When more lamps come on, every generator's shaft feels more push-back and slows a little. What happens to the frequency then?",
+     "say": "The marker shows the frequency. When more lamps come on, every generator's shaft meets more push-back and slows a little. What happens to the frequency then?",
      "kid": "Draw the strip. Make the tokens. Cut out the cards. Put the coin on 50.",
      "adult": false,
      "parent": "With 4 players the game is easier. With 2 players it is a real challenge. The harder rule makes it hard for all."
@@ -923,7 +923,7 @@
        "q": "The marker is on 49 and the next demand card says 'down 2'. What can the team do?",
        "good": [
         "Play station cards that move it up, such as 'up 2' and 'up 1'.",
-        "The marker would fall to 47, which is a collapse. So the team must play cards that add at least 2, and ideally 3 to reach 50."
+        "If nothing is played, the marker falls to 47. So the team must play cards that add at least 2, and ideally 3, to get back to 50."
        ]
       }
      ],
@@ -1640,7 +1640,7 @@
    "creative": [
     "Build a big wheel on a pencil and join it to the small shaft with a rubber band, as in a gear. Each turn of the wheel turns the shaft many times.",
     "Make a paper windmill or a water wheel from a bottle and tape. Join it to the shaft, and blow on it or pour water on it from a bowl.",
-    "Use the wheel of a bicycle held upside down, with the motor's shaft pressed against the tyre."
+    "With a grown-up, use the wheel of a bicycle held upside down, with the motor's shaft pressed against the tyre."
    ],
    "your_turn": "Design your own way to spin the motor fast. What did you change? What would a real hand-crank torch do differently?"
   }
@@ -1655,9 +1655,9 @@
    "items": [
     {
      "t": "truefalse",
-     "p": "A strong magnet that rests inside a coil makes a steady push in the coil.",
-     "a": false,
-     "why": "False. The push appears only while the flux through the coil is changing, and a magnet at rest changes nothing.",
+     "p": "A strong magnet is taped to the table beside a coil. It makes a steady push in the coil.",
+     "a": "False",
+     "why": "False. The push appears only while the flux through the coil is changing. A magnet that stays put changes nothing.",
      "outcome": 0
     },
     {
@@ -1697,14 +1697,14 @@
     },
     {
      "t": "mcq",
-     "p": "A 20-turn coil gives 2 volts. A 60-turn coil, with the same magnet and motion, gives how many?",
+     "p": "A bicycle dynamo lamp glows brighter when you pedal faster. Why?",
      "opts": [
-      "2 volts",
-      "6 volts",
-      "60 volts"
+      "The flux changes faster, so the push is bigger",
+      "The coil gains extra turns",
+      "The wire gets longer"
      ],
-     "a": 1,
-     "why": "Every turn adds its own push, so 3 times the turns gives 3 times the push. Choosing 2 forgets the extra turns.",
+     "a": 0,
+     "why": "A faster change of flux makes a bigger push. The coil does not gain turns, and its wire does not grow.",
      "outcome": 1
     },
     {
@@ -1740,10 +1740,10 @@
     },
     {
      "t": "write",
-     "p": "Why does a toy motor with its wires joined stop sooner than one with its wires apart?",
+     "p": "A magnet pushed into a joined coil meets resistance. Cut the wire so the ends are apart. What changes, and why?",
      "lines": 3,
-     "a": "With the wires joined, the spinning shaft makes a current round the loop. The current makes a field that pushes back on the shaft. With the wires apart, no current can flow, so there is no push-back.",
-     "why": "Lenz's law says the induced current opposes the motion that makes it.",
+     "a": "With the ends apart, no current can flow, so there is no push-back and the magnet goes in easily. A closed loop carries the current that pushes back.",
+     "why": "Lenz's law needs a current to make the opposing field.",
      "outcome": 3
     },
     {
@@ -1755,11 +1755,11 @@
     },
     {
      "t": "fill",
-     "p": "A two-pole generator that turns 50 times each second makes ____ cycles each second.",
+     "p": "A four-pole generator turns 25 times each second. Each turn makes two cycles, so it makes ____ cycles each second.",
      "a": [
       "50"
      ],
-     "why": "One turn of a two-pole magnet makes one full cycle, so 50 turns make 50 cycles.",
+     "why": "Four poles are two pairs, so each turn gives 2 cycles. 25 turns give 50 cycles.",
      "outcome": 4
     },
     {
@@ -1793,14 +1793,14 @@
     },
     {
      "t": "mcq",
-     "p": "Which loses less heat in the wire for the same power sent: 10,000 volts or 100,000 volts?",
+     "p": "Two lines carry the same power, one at 11,000 volts and one at 400,000. Which loses less heat?",
      "opts": [
-      "100,000 volts",
-      "10,000 volts",
+      "Line X",
+      "Line Y",
       "They lose the same"
      ],
-     "a": 0,
-     "why": "The same power at ten times the voltage needs one-tenth of the current, and the heat lost depends on the square of the current.",
+     "a": 1,
+     "why": "The higher voltage needs far less current for the same power, and the heat lost depends on the square of the current.",
      "outcome": 5
     },
     {
@@ -1825,7 +1825,7 @@
      "t": "write",
      "p": "Switching on a lamp at home is felt in a power station far away. Say how.",
      "lines": 3,
-     "a": "The lamp takes a current from the grid. Each generator then feels a little more push-back on its shaft, so it must be driven a little harder.",
+     "a": "The lamp takes a current from the grid. Each generator then meets a little more push-back on its shaft, so it must be driven a little harder.",
      "why": "The push you feel in a toy motor is the same push in the generators at a larger size.",
      "outcome": 6
     },
@@ -1884,11 +1884,11 @@
      "t": "mcq",
      "p": "A fan blade gets stuck while the fan is on, and the motor gets hot. Why?",
      "opts": [
-      "The wire gets thinner",
+      "The motor's back voltage is gone, so the current is large",
       "The motor makes more back voltage",
-      "The motor's back voltage is gone, so the current is large"
+      "The wire gets thinner"
      ],
-     "a": 2,
+     "a": 0,
      "why": "A spinning motor makes a back voltage that cuts the current. A stuck motor has none, so a large current heats the coil.",
      "outcome": 3
     },
@@ -1962,11 +1962,11 @@
      "t": "mcq",
      "p": "A friend says a motor joined to a generator can power a lamp for ever. What is the best reply?",
      "opts": [
-      "Each step loses some heat, so it slows and stops",
+      "Yes, if the wires are short",
       "Yes, but only with big magnets",
-      "Yes, if the wires are short"
+      "Each step loses some heat, so it slows and stops"
      ],
-     "a": 0,
+     "a": 2,
      "why": "Wires heat and bearings rub, so each round loses a little. Nobody has made energy from nothing.",
      "outcome": 3
     },
@@ -1974,7 +1974,7 @@
      "t": "write",
      "p": "Without any numbers, say why the grid's frequency falls when more lamps are switched on.",
      "lines": 3,
-     "a": "More lamps draw more current, so each generator feels more push-back and its shaft slows a little. A slower shaft makes fewer cycles each second.",
+     "a": "More lamps draw more current, so each generator meets more push-back and its shaft slows a little. A slower shaft makes fewer cycles each second.",
      "why": "The speed of the rotor sets the frequency.",
      "outcome": 6
     },
@@ -2099,10 +2099,10 @@
      "p": "A motor draws the most current at which moment?",
      "opts": [
       "When it is at full speed",
-      "When it starts, because it is still",
-      "When it is switched off"
+      "When it is switched off",
+      "When it starts, because it is still"
      ],
-     "a": 1,
+     "a": 2,
      "why": "A still motor has no back voltage, so the supply drives a large current. At full speed the back voltage cuts the current.",
      "outcome": 3
     },
@@ -2190,7 +2190,7 @@
      "t": "write",
      "p": "What does the lamp in your room have in common with a turbine far away?",
      "lines": 3,
-     "a": "The lamp's current makes a push-back that is felt in the generator driven by the turbine, so they are linked in one grid.",
+     "a": "The lamp's current makes a push-back that has an effect on the generator driven by the turbine, so they are linked in one grid.",
      "why": "They are one happening at two sizes.",
      "outcome": 6
     },
@@ -2221,14 +2221,14 @@
     },
     {
      "t": "mcq",
-     "p": "A hand-crank torch is cranked at a steady pace. The lamp gets brighter. What happens to the push-back?",
+     "p": "A hand-crank torch has its lamp switched off, so no current flows. How does the crank feel?",
      "opts": [
-      "It stays zero",
-      "It gets smaller",
-      "It gets larger"
+      "Easier, because there is no push-back",
+      "Harder, because the lamp is dark",
+      "The same"
      ],
-     "a": 2,
-     "why": "A brighter lamp takes more current, so the push-back is larger.",
+     "a": 0,
+     "why": "With no current there is no push-back, so the crank turns more easily.",
      "outcome": 3
     }
    ]
@@ -2239,11 +2239,11 @@
    "t": "mcq",
    "p": "A strong magnet is held still inside a coil. What push does the coil make?",
    "opts": [
-    "None, because the flux is not changing",
+    "A small steady push",
     "A big push, because the magnet is strong",
-    "A small steady push"
+    "None, because the flux is not changing"
    ],
-   "a": 0,
+   "a": 2,
    "why": "A push appears only while the flux changes. A still magnet changes nothing, however strong it is.",
    "outcome": 0
   },
@@ -2251,11 +2251,11 @@
    "t": "mcq",
    "p": "Which of these does NOT change the flux through a loop?",
    "opts": [
-    "Turning the loop in the field",
     "Holding both still",
+    "Turning the loop in the field",
     "Moving the magnet nearer"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Flux changes when the field, the area or the tilt changes. Holding everything still changes none of them.",
    "outcome": 0
   },
@@ -2264,10 +2264,10 @@
    "p": "A magnet is pushed into a coil five times faster than before. How does the push change?",
    "opts": [
     "It is about the same",
-    "It is about five times smaller",
-    "It is about five times bigger"
+    "It is about five times bigger",
+    "It is about five times smaller"
    ],
-   "a": 2,
+   "a": 1,
    "why": "The same change in flux in one-fifth of the time makes a push five times bigger.",
    "outcome": 1
   },
@@ -2275,11 +2275,11 @@
    "t": "mcq",
    "p": "Coil A has 50 turns and coil B has 200. The same magnet moves the same way. How do their pushes compare?",
    "opts": [
-    "B gives 4 times the push of A",
+    "A gives 4 times the push of B",
     "B gives the same push as A",
-    "A gives 4 times the push of B"
+    "B gives 4 times the push of A"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Each turn adds its own push, so 4 times the turns gives 4 times the push.",
    "outcome": 1
   },
@@ -2299,11 +2299,11 @@
    "t": "mcq",
    "p": "What would go wrong if an induced current helped the change that made it?",
    "opts": [
-    "The magnet would stop",
+    "The magnet would speed up and make still more current, from nothing",
     "The coil would get cold",
-    "The magnet would speed up and make still more current, from nothing"
+    "The magnet would stop"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A help would grow and grow with nobody pushing, which would make energy from nothing. This has never been seen.",
    "outcome": 2
   },
@@ -2311,11 +2311,11 @@
    "t": "mcq",
    "p": "Rina spins a toy motor with its wires joined, and the shaft stops quickly. What stopped it?",
    "opts": [
-    "A current in the loop makes a field that pushes back",
+    "The wires made the shaft heavier",
     "The wires touched the air",
-    "The wires made the shaft heavier"
+    "A current in the loop makes a field that pushes back"
    ],
-   "a": 0,
+   "a": 2,
    "why": "The spinning shaft makes a current, and the current makes a push-back on the shaft. Nothing touched the shaft.",
    "outcome": 3
   },
@@ -2323,11 +2323,11 @@
    "t": "mcq",
    "p": "Why does a hand-crank torch feel harder to crank when the lamp is brighter?",
    "opts": [
-    "The crank gets heavier",
     "The lamp takes more current, so there is more push-back",
+    "The crank gets heavier",
     "The air pushes harder"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A bigger load draws more current. More current gives more push-back to work against.",
    "outcome": 3
   },
@@ -2336,10 +2336,10 @@
    "p": "A two-pole generator turns 25 times each second. How many cycles each second does it make?",
    "opts": [
     "12",
-    "50",
-    "25"
+    "25",
+    "50"
    ],
-   "a": 2,
+   "a": 1,
    "why": "A two-pole generator makes one cycle for each turn, so 25 turns make 25 cycles.",
    "outcome": 4
   },
@@ -2347,11 +2347,11 @@
    "t": "mcq",
    "p": "Why is electricity sent a long way at very high voltage?",
    "opts": [
-    "For the same power, the current is smaller and far less heat is lost",
+    "It travels faster",
     "The wires get lighter",
-    "It travels faster"
+    "For the same power, the current is smaller and far less heat is lost"
    ],
-   "a": 0,
+   "a": 2,
    "why": "Power is voltage times current. A higher voltage needs less current, and the heat lost depends on the square of the current.",
    "outcome": 5
   },
@@ -2359,11 +2359,11 @@
    "t": "mcq",
    "p": "The voltage on a line is raised 10 times for the same power. The heat lost in the wire becomes about what?",
    "opts": [
-    "10 times as much",
     "One hundredth",
+    "10 times as much",
     "The same"
    ],
-   "a": 1,
+   "a": 0,
    "why": "The current falls to one-tenth, and the heat depends on the square of the current, which is one hundredth.",
    "outcome": 5
   },
@@ -2372,10 +2372,10 @@
    "p": "A million lamps come on at once, and no station raises its output. What happens to the grid's frequency?",
    "opts": [
     "It does not change",
-    "It rises a little",
-    "It falls a little"
+    "It falls a little",
+    "It rises a little"
    ],
-   "a": 2,
+   "a": 1,
    "why": "The extra current makes more push-back on every generator, so all the shafts slow a little.",
    "outcome": 6
   }
@@ -2412,7 +2412,7 @@
  ],
  "ask_kids": [
   "You joined the wires of a toy motor and it stopped sooner. What did you feel in your fingers, and why do you think it was there?",
-  "When you switch on a fan, who feels it besides you?",
+  "When you switch on a fan, what changes in a power station far away?",
   "A friend says a generator makes energy. What would you say?",
   "Why do you think a bicycle with a dynamo lamp is harder to pedal at night?",
   "If the lamps of a whole town come on at once, what do you think happens in the power station?",
@@ -2445,8 +2445,8 @@
    "a": "She said it was getting too stiff to move on its own."
   },
   {
-   "j": "What do you call a fan that stops when a hand is held in the way of its blades?",
-   "a": "An early-warning system. Never try it with a fan that is switched on."
+   "j": "What did the physics teacher say about the magnet resting inside the coil?",
+   "a": "'Nothing changes, so nothing happens.'"
   },
   {
    "j": "How did the child say a hand-crank torch was different from a battery torch?",

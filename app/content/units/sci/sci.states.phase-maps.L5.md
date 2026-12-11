@@ -130,7 +130,7 @@ Carbon dioxide's triple point is at minus 56.6 degrees Celsius and 5.1 times the
 ### On Mars the air pushes about 170 times less than on Earth, close to water's triple point, so liquid water cannot last · *defined*
 **Definition:** The air of Mars has an average pressure of about 0.6 kilopascals, which is near water's triple pressure. At such a pressure, water can be ice or vapour, and liquid only for a brief moment.
 
-The average air pressure on Mars is about 0.6 kilopascals, with a range from about 0.3 to 1.2 across the planet. Its average temperature is about minus 60 degrees. On the map, that is far inside the ice region. Where the temperature climbs above 0, the pressure is so close to the triple point that open water would boil and freeze at the same time. Evaporation cools the water until it turns to ice, as in the pumped-down jar. Mars has ice at its poles and under its soil. India's Mars Orbiter Mission, launched in 2013, reached orbit around Mars in September 2014, and studied the thin outer air of the planet.
+The average air pressure on Mars is about 0.6 kilopascals, ranging from under 0.1 on the highest volcano to about 1.2 in the deepest basin. Its average temperature is about minus 60 degrees. On the map, that is far inside the ice region. Where the temperature climbs above 0, the pressure is so close to the triple point that open water would boil and freeze at the same time. Evaporation cools the water until it turns to ice, as in the pumped-down jar. Mars has ice at its poles and under its soil. India's Mars Orbiter Mission, launched in 2013, reached orbit around Mars in September 2014, and studied the thin outer air of the planet.
 - e.g. A cup of water set out on the plain of Mars at midday would bubble and freeze within minutes, or turn to ice from the top.
 - e.g. Salty water freezes at a much lower temperature than fresh water, as the lesson on melting and solidifying shows. Some scientists think salty water could stay liquid for a while on Mars.
 - e.g. On Venus the air pressure is about 92 times that of the Earth, and the map for carbon dioxide puts the surface above its critical point.
@@ -150,7 +150,7 @@ Particles pull on each other, which favours the tidy solid. Heat and low pressur
 - e.g. Region: a cup of water at 25 degrees can be warmed or cooled a little, or have its pressure changed a little, and it stays liquid. Two dials are free.
 - e.g. Line: water and ice at 0 degrees, with the pressure fixed by the air. Raise the pressure and the temperature of the balance falls with it. One dial is free.
 - e.g. Point: ice, water and vapour in a sealed cell. Neither number can change without losing one of the three. No dial is free.
-- **Josiah Willard Gibbs, at Yale, USA, from 1875 to 1878, and James Clerk Maxwell:** Gibbs published his work in a small journal of the Connecticut Academy, and few people read it at first. Maxwell understood it at once and, in 1874, made a plaster model of one of Gibbs's surfaces and sent it to him. Wilhelm Ostwald translated Gibbs into German in 1892 and Henry Le Chatelier into French in 1899, so that the world could read him.
+- **Josiah Willard Gibbs, at Yale, USA, from 1875 to 1878, and James Clerk Maxwell:** Gibbs published his work in a small journal of the Connecticut Academy, and few people read it at first. Maxwell understood it at once and, in the 1870s, made a model of one of Gibbs's surfaces and sent a plaster cast of it to him. Wilhelm Ostwald translated Gibbs into German in 1892 and Henry Le Chatelier into French in 1899, so that the world could read him.
 ### Diamond is not the steady form of carbon at the surface, and lasts anyway: the map says what is steady, not how fast · *defined*
 **Definition:** A phase map shows the form a substance would settle into. A form that sits where the map does not favour it, but changes extremely slowly, is called metastable.
 
@@ -168,7 +168,7 @@ Cool most gases and each turns to liquid and then to solid. Helium turns to liqu
 ### Living beings stay on the liquid part of the map, and a few live near its edges · *defined*
 **Definition:** Every living being we know has water inside that must stay liquid. Each lives where the temperature and pressure keep it so, and some live near the edges of that region.
 
-A body, a leaf or a fish is mostly water that must stay liquid. At 37 degrees Celsius, water boils when the pressure around it falls to about 6.3 kilopascals, about 6 per cent of sea-level pressure. This is the Armstrong limit, reached about 19 kilometres above the ground. A person above it, without a pressure suit, would find the water in the mouth and eyes beginning to boil. Pressure suits and sealed cabins keep the pressure above this limit. Some small living beings cross the map's lines. Some microbes grow in deep-sea water above 100 degrees, held liquid by the pressure, with a record of about 122 degrees. Tardigrades, dried into a tiny tun, have survived days in open space in a test in 2007.
+A body, a leaf or a fish is mostly water that must stay liquid. At 37 degrees Celsius, water boils when the pressure around it falls to about 6.3 kilopascals, about 6 per cent of sea-level pressure. This is the Armstrong limit, reached about 19 kilometres above the ground. A person above it, without a pressure suit, would find the water on the tongue and in the mouth beginning to boil. Pressure suits and sealed cabins keep the pressure above this limit. Some small living beings cross the map's lines. Some microbes grow in deep-sea water above 100 degrees, held liquid by the pressure, with a record of about 122 degrees. Tardigrades, dried into a tiny tun, have survived days in open space in a test in 2007.
 - e.g. A fish in a Himalayan lake lives just above the melting line, and the lake's water is densest at 4 degrees, as the lesson on the properties of water explains.
 - e.g. Astronauts' pressure suits are made so that the pressure inside never falls below the point where the water in their bodies would boil.
 - e.g. Plants lift water in their tubes under tension, where the pressure in the water can fall below that of a vacuum without boiling, as the lesson on gases mentions.
@@ -183,10 +183,10 @@ A hospital steriliser holds steam at about twice the air's pressure and 121 degr
 ### How the map was drawn: tables, a guess from pure thinking, a lucky gun barrel and a plaster model · *defined*
 **Definition:** Phase maps were built up over about a century by measurement and by reasoning, and by many people in many countries.
 
-Henri Victor Regnault measured the vapour pressures of water and other liquids in the 1840s. In 1849, James Thomson in Belfast reasoned from the work of Sadi Carnot that, because ice is lighter than water, pressure should lower its melting point. His brother William Thomson, later Lord Kelvin, tested it in 1850 and found the lowering. Cagniard de la Tour found a first sign of the critical point in 1822. Dmitri Mendeleev wrote about an absolute boiling temperature in 1860, and Thomas Andrews showed it clearly for carbon dioxide in 1869. Gibbs joined all of it in a few rules, and Maxwell made a plaster model of his surface.
+Henri Victor Regnault measured the vapour pressures of water and other liquids in the 1840s. In 1849, James Thomson in Belfast reasoned from the work of Sadi Carnot that, because ice is lighter than water, pressure should lower its melting point. His brother William Thomson, later Lord Kelvin, tested it in 1850 and found the lowering. Cagniard de la Tour found a first sign of the critical point in 1822. Dmitri Mendeleev wrote about an absolute boiling temperature in 1860, and Thomas Andrews showed it clearly for carbon dioxide in 1869. Gibbs joined all of it in a few rules, and Maxwell made a plaster model of a surface like his.
 - e.g. James Thomson's guess came from pure reasoning, and it was tested by his brother within a year.
 - e.g. Mendeleev, better known for the table of the elements, wrote about the critical temperature in 1860, nine years before Andrews named it.
-- e.g. The plaster model of Gibbs's water surface that Maxwell made is kept at the University of Cambridge.
+- e.g. Maxwell sent Gibbs a plaster cast of his model of a water-like surface, and a cast is shown at Yale, where Gibbs worked.
 - **Dmitri Mendeleev, in Russia, in 1860:** Mendeleev saw that every liquid has a temperature above which it cannot stay liquid, however much it is squeezed. He called it the absolute boiling point. Andrews's later, wider work is more often cited, and Mendeleev's earlier step is often left out.
 ### Is there a real boundary between liquid and gas above the critical point? Scientists still argue · *debated*
 **Definition:** Above the critical point, the boiling line ends. Some scientists think a faint line continues, called the Widom line. Others see only a smooth change with no line at all.
@@ -276,7 +276,7 @@ She switched on the pump. For a minute, nothing happened. Then tiny bubbles crep
 
 'In this jar it can,' said Ms Nirmala. She went to the board and drew a map. Across the bottom she wrote temperature, and up the side she wrote pressure. 'Here is Chennai, where Hamsa lives.' She made a dot. 'The air pushes with about one hundred and one kilopascals, and water boils at one hundred degrees. Here is Leh, where the air pushes with about sixty-six. Water boils at about eighty-eight.' She made a second dot, lower and to the left. 'Join them, and you get the boiling line. Everywhere on that line, water boils.'
 
-She tapped a dot far down the line. 'In this jar the air pushes with about three kilopascals. At twenty-seven degrees, our water is on the boiling line. So it boils.'
+She tapped a dot far down the line. 'In this jar the air pushes with about three and a half kilopascals. At twenty-seven degrees, our water is on the boiling line. So it boils.'
 
 'But why does it freeze?' asked Hamsa.
 
@@ -286,7 +286,7 @@ Zubair's hand shot up. 'On Mars, the air pushes with about six tenths of a kilop
 
 'Very nearly,' said Ms Nirmala. 'It is close to a special spot on the map called the triple point. On Mars, water can be ice or vapour. Liquid water is almost never there, and when it is, it does not last.'
 
-'India's own Mars Orbiter went round Mars in 2014,' she added. 'It could not land, but it studied the thin air from above, and everything it found fits the map.'
+'India's own Mars Orbiter went round Mars in 2014,' she added. 'It could not land, but it studied the thin outer air from above.'
 
 Zubair looked as if he wished he had said that himself.
 
@@ -362,7 +362,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
   *Child mode:* Do the three pulls for fridge-cold water, then for water that stood open. Write the bubbles in the table.
   - Ask: Which water made most bubbles? (good: Often the fridge-cold water, because cold water holds more dissolved air.; Any honest answer from the table. Differences can be small.)
   - Note: Cold water holds more dissolved air than warm water, so fridge-cold water often shows more bubbles of air. Warm water has a higher vapour pressure, so it can boil more easily. The two effects pull in different ways, so the differences may be small. Write what you saw.
-- **s4 (8 min)**  
+- **s4 (8 min) · grown-up needed**  
   *Parent does:* Look at the table. For each water, say how many tries gave bubbles and how many bubbles vanished. Work out the pressure at which water boils at the room's temperature. At 25 degrees Celsius, water's own push is about 3.2 kilopascals. The air pushes with about 101. So the pull must take the push on the water below about 3 per cent of the air's.  
   *Parent says:* To make 25-degree water boil, the push on it must fall below its own push, about 3.2 kilopascals. Is that a big fall?  
   *Child mode:* Read your table. Say which water made the most bubbles, and whether the bubbles vanished or stayed.
@@ -402,7 +402,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
 ## Activities
 ### a1 · Draw the Map: temperature across, pressure up, and put a place on it (25 min)
 - **record:** Keep your map. Write the names of five places you put on it.
-- **a1s1 (8 min)**  
+- **a1s1 (8 min) · grown-up needed**  
   *Parent does:* Draw a line across the bottom of the page, marked from 0 to 120 degrees Celsius in steps of 20. Draw a line up the side, marked from 0 to 200 kilopascals in steps of 50. Plot these boiling points as dots: 20 degrees at 2.3, 40 at 7.4, 60 at 19.9, 80 at 47.4, 100 at 101.3 and 120 at 198.5. Join the dots with a smooth curve.  
   *Parent says:* Each dot says: at this pressure, water boils at this temperature. What shape does the curve have? Does it rise steadily, or faster and faster?  
   *Child mode:* Draw the map's edges. Plot the six dots. Join them with a smooth curve.
@@ -412,7 +412,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
   *Parent says:* Which colour is water in the room at 25 degrees and the push of the air, 101 kilopascals? How can you tell from the map?  
   *Child mode:* Shade the three regions. Mark the triple point where all three meet.
   - Ask: Where is the triple point, and what is special about it? (good: Where the three regions meet, at about 0 degrees and a very low pressure. Ice, liquid and vapour sit together there.; The dot at the bottom left where the three colours touch.)
-- **a1s3 (10 min)**  
+- **a1s3 (10 min) · grown-up needed**  
   *Parent does:* Mark five places with a dot and a label. First, a freezer at minus 18 degrees and 101 kilopascals. It is off the left edge, so put an arrow. Next, a glass of tap water at 25 and 101. Then a pot boiling in Leh at 88 and about 65. Then a pressure cooker at 120 and about 200. Last, the cold boil in the syringe at 20 and 2.3. Say which region or line each is in.  
   *Parent says:* Where does each place fall: in a region, on a line, or at the point?  
   *Child mode:* Mark the five places on your map. Say what state each is in.
@@ -420,12 +420,12 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
   - Think: Where on your map would the top of Mount Everest be?
 ### a2 · The Boiling Ladder: how hot is boiling water at your height? (15 min)
 - **record:** Write a table with place, height in metres, boiling point from the rule and boiling point from the lesson. Add your own town.
-- **a2s1 (8 min)**  
+- **a2s1 (8 min) · grown-up needed**  
   *Parent does:* Copy this table: Chennai 0 metres, Bengaluru 920, Ooty 2,240, Leh 3,500, top of Mount Everest 8,849. For each, divide the height by 300 and subtract it from 100. The answers are Chennai about 100 degrees, Bengaluru about 97 degrees, Ooty about 92 degrees, Leh about 88 degrees, Everest about 70 degrees. The lesson says about 100, 97, 93, 88 and 70.  
   *Parent says:* Water boils about 1 degree lower for each 300 metres. What do you think the boiling point is at 600 metres? Work it out, then check.  
   *Child mode:* Divide each height by 300. Take the answer from 100. Write the boiling point.
   - Ask: Why does water boil at a lower temperature higher up? (good: There is less air above, so the air pushes less, and the water's own push matches it at a lower temperature.; The push of the air falls, so the water needs less heat to match it.)
-- **a2s2 (7 min)**  
+- **a2s2 (7 min) · grown-up needed**  
   *Parent does:* Find the height of your own town on a phone map or in an atlas. Work out its boiling point with the rule. Say how many degrees below 100 it is, and what that means for a cook who needs a 'rolling boil'.  
   *Parent says:* Is the water in your town hotter or cooler when it boils than the water in Leh? By how much?  
   *Child mode:* Find your town's height. Work out its boiling point. Compare with Leh.
@@ -433,12 +433,12 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
   - Think: If the boiling water is cooler, what would you change in the way you cook?
 ### a3 · The Bubble Contest: act out boiling (12 min)
 - **record:** Draw the tray and two arrows, one for the water's push and one for the air's push. Write which wins in each round.
-- **a3s1 (6 min)**  
+- **a3s1 (6 min) · grown-up needed**  
   *Parent does:* One person is the air team and the other is the water's vapour team. Hold a tray between you, flat, standing upright. Both push gently. The tray is the edge of a bubble. A bubble grows only when the vapour team pushes harder. Round 1: the air team pushes with medium strength. The vapour team starts with a weak push, then pushes harder, as if the water were being warmed. Say 'boil' when the vapour team wins.  
   *Parent says:* The air team is the push of the air on the pot. The water's team is the water's own push. When does the bubble grow?  
   *Child mode:* Hold the tray and push. Start weak and push harder. Say 'boil' when you win.
   - Ask: When can the bubble grow? (good: Only when the vapour team pushes at least as hard as the air team.; When the water's own push matches the push around.)
-- **a3s2 (6 min)**  
+- **a3s2 (6 min) · grown-up needed**  
   *Parent does:* Round 2: the air team pushes very weakly, as if the pot were in Leh. The vapour team starts weak. Say 'boil' when you win. Notice how little push the vapour team needs. Round 3: the air team pushes very hard, as if in a pressure cooker. How much does the vapour team need?  
   *Parent says:* On a mountain the air team is weaker. Does the vapour team need to push as hard to win? What does that mean for the water's heat?  
   *Child mode:* Play rounds 2 and 3. Say 'boil' when you win. Which round needed the least push from the water?
@@ -488,7 +488,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
   *Child mode:* Press five grains from each bowl. Score them 0, 1 or 2. Add up the scores.
   - Ask: Which sample scored highest, and what does that mean for the cook? (good: Usually the split moong soaked 8 hours. It needs the least cooking.; The most soaked sample, which is already softest.)
   - Note: Soft dal needs less time in water that is only 88 degrees. A rough rule is that cooking takes about twice as long for each 10 degrees cooler, but it depends on the food, so treat this as a guide and not a law.
-- **ch1s3 (10 min)**  
+- **ch1s3 (10 min) · grown-up needed**  
   *Parent does:* Write your plan for the camp cook, with the soak time, the choice of whole or split dal, and how the pot works. Give one reason from the map. Add a good extra: a tight lid, a pressure cooker used by the grown-up, or a pot wrapped in a blanket after it reaches the boil.  
   *Parent says:* In Leh the water cannot get hotter than 88 degrees in an open pot. What changes would you make, and why?  
   *Child mode:* Write your plan. Say why water boils cooler there.
@@ -549,7 +549,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
 6. (match) Match each place on the map to what it means.  
    **Answer:** a region → one state wins; a line → two states tie; the triple point → three states tie; the critical point → the boiling line ends. *Why:* A region has one winner. On a line two states tie, and at the triple point all three tie. The boiling line ends at the critical point.
 7. (sort) Sort each into 'melts first' or 'goes straight to vapour at everyday pressure'.  
-   **Answer:** An ice cube on a table → Melts first; Dry ice → Goes straight to vapour; Camphor in a cupboard → Goes straight to vapour; Butter on a warm roti → Melts first; Naphthalene balls in an open box → Goes straight to vapour. *Why:* At everyday pressure, carbon dioxide, camphor and naphthalene are below their triple-point pressures, so they cannot be liquid. Ice and butter melt first.
+   **Answer:** An ice cube on a table → Melts first; Dry ice → Goes straight to vapour; Camphor in a cupboard → Goes straight to vapour; Butter on a warm roti → Melts first; Naphthalene balls in an open box → Goes straight to vapour. *Why:* Dry ice cannot melt at everyday pressure, because carbon dioxide's triple point is above the air's pressure. At room temperature, camphor and naphthalene slowly give off vapour that the air carries away, so they shrink without melting. Ice and butter melt first.
 8. (write) A hospital steam steriliser works at about twice the air's push. Why does that kill germs faster than boiling water in an open pot?  
    **Answer:** At twice the push, water boils at about 120 degrees, hotter than the 100 of an open pot. Germs die faster in hotter steam.. *Why:* Raising the pressure raises the boiling point, so the steam is hotter.
 9. (write) Why does squeezing ice make it melt a little colder, while squeezing candle wax makes it melt hotter?  
@@ -580,7 +580,7 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
    Options: Liquid, because 5 degrees is cold / Ice, because the pressure is low / Vapour, because the push around it is less than its own push / On the triple point  
    **Answer:** Vapour, because the push around it is less than its own push. *Why:* When the push around is less than water's own push at that temperature, water boils away to vapour.
 5. (write) Camphor tablets shrink in an open box, but there is never a puddle. Explain with the map.  
-   **Answer:** Camphor goes straight from solid to vapour at everyday pressure, because its triple-point pressure is above the air's pressure. So it cannot be liquid there.. *Why:* A solid that cannot melt at the air's pressure can only turn straight to vapour.
+   **Answer:** At room temperature camphor is a solid, and its particles slowly leave as vapour that the open air carries away. The tablet shrinks and never becomes liquid, which would need much more heat.. *Why:* A solid that is far below its melting point can still lose vapour slowly, and the air carries it off.
 6. (odd) Which does not lead water to boil? Heating the pot, pulling a syringe plunger, taking the pot up a mountain, squeezing the water harder.  
    **Answer:** Squeezing the water harder, because more pressure raises the boiling point. *Why:* The first three move the water right or down on the map towards boiling. More pressure moves it up, away from boiling.
 7. (mcq) Which is true about the melting line of water?  
@@ -622,25 +622,25 @@ On the bus home Hamsa drew the map again on the back of her ticket. She marked t
    Options: Yes, because cold water has no push of its own / Heating is one route. Lowering the pressure is another, so cold water can boil / Yes, but only in a pressure cooker / No, boiling happens only at 100 degrees  
    **Answer:** Heating is one route. Lowering the pressure is another, so cold water can boil. *Why:* On the map, boiling can be reached by moving right, which is heating, or down, which is lowering the pressure.
 5. (mcq) Water boils at about 93 degrees Celsius in Ooty. Which reason is best?  
-   Options: Cold air presses down harder on the pot and makes it boil sooner / The water in hills is cleaner, and clean water boils sooner / The air pushes less there, so water's own push matches at a lower temperature / There is more oxygen in the air, so the water boils sooner  
+   Options: The air pushes less there, so water's own push matches at a lower temperature / Cold air presses down harder on the pot and makes it boil sooner / The water in hills is cleaner, and clean water boils sooner / There is more oxygen in the air, so the water boils sooner  
    **Answer:** The air pushes less there, so water's own push matches at a lower temperature. *Why:* Higher up there is less air above, so its push is less. Choosing 'harder' reverses what the pressure does.
 6. (mcq) A pressure cooker keeps the push inside at about twice the air's push. The water inside boils at about  
-   Options: 120 degrees Celsius / 100 degrees Celsius / 80 degrees Celsius / 60 degrees Celsius  
+   Options: 100 degrees Celsius / 80 degrees Celsius / 60 degrees Celsius / 120 degrees Celsius  
    **Answer:** 120 degrees Celsius. *Why:* At 200 kilopascals the boiling point is about 120 degrees. A higher push needs a higher temperature for the water's own push to match.
 7. (mcq) What is true at the triple point of water?  
-   Options: The water is hot enough to boil / Only ice and vapour are there / It is at 100 degrees and 101 kilopascals / Ice, liquid and vapour sit together, and a small change loses one  
+   Options: The water is hot enough to boil / Only ice and vapour are there / Ice, liquid and vapour sit together, and a small change loses one / It is at 100 degrees and 101 kilopascals  
    **Answer:** Ice, liquid and vapour sit together, and a small change loses one. *Why:* The triple point is one temperature and one pressure, about 0.01 degrees and 0.6 kilopascals. Nothing else lets all three states stay together.
 8. (mcq) Why is the triple point a point and not a line?  
-   Options: All three states are the same liquid there / Only one temperature and one pressure work, and changing either loses a state / Ice, water and vapour take the same room / It is too far from the rest of the map to join  
+   Options: Only one temperature and one pressure work, and changing either loses a state / All three states are the same liquid there / Ice, water and vapour take the same room / It is too far from the rest of the map to join  
    **Answer:** Only one temperature and one pressure work, and changing either loses a state. *Why:* On a line one number can still change. At the point both numbers are fixed.
 9. (mcq) An ice cube left uncovered in a dry freezer for weeks shrinks, with no puddle. Which reason is best?  
-   Options: The ice melts and the water soaks into the freezer / The cold air dissolves the ice / Ice turns straight into vapour, because the vapour around it pushes less / The ice shrinks because it is squeezed  
+   Options: The ice melts and the water soaks into the freezer / Ice turns straight into vapour, because the vapour around it pushes less / The cold air dissolves the ice / The ice shrinks because it is squeezed  
    **Answer:** Ice turns straight into vapour, because the vapour around it pushes less. *Why:* A solid can turn straight to vapour where the vapour's push is low. The ice's own push at minus 18 is about 0.12 kilopascals, and the freezer air holds less.
 10. (mcq) Most solids melt at a higher temperature when squeezed. Why does ice melt a little colder?  
-   Options: Ice takes more room than the same water, so squeezing helps the water / Ice is heavier than water, so squeezing melts it / Ice has no particles to squeeze / Squeezing heats ice above 0 degrees  
+   Options: Ice is heavier than water, so squeezing melts it / Ice has no particles to squeeze / Squeezing heats ice above 0 degrees / Ice takes more room than the same water, so squeezing helps the water  
    **Answer:** Ice takes more room than the same water, so squeezing helps the water. *Why:* Ice takes about 9 per cent more room than water. Squeezing favours whichever takes less room, which is the liquid.
 11. (mcq) Water at 374 degrees Celsius and 22,000 kilopascals is at its critical point. Above it,  
-   Options: water boils faster than ever / water turns to ice / water turns at once to a plasma / liquid and gas cannot be told apart, and there is no boiling  
+   Options: water boils faster than ever / water turns to ice / liquid and gas cannot be told apart, and there is no boiling / water turns at once to a plasma  
    **Answer:** liquid and gas cannot be told apart, and there is no boiling. *Why:* At the critical point the liquid and its vapour have the same density, so no surface forms. Above it there is one smooth fluid.
 12. (mcq) Why does a freeze-dryer lower the pressure round frozen food?  
    Options: To melt the ice quickly / So the ice turns straight to vapour and leaves the dry food whole / To heat the food to boiling / To add air and puff the food up  
@@ -700,7 +700,7 @@ Particles on the Move (sci.states.L5): Topic-level song
 - [Soft modelling clay or plasticine](https://www.amazon.in/s?k=plasticine+modelling+clay) (material): Seals the syringe's tip. About ₹30 to ₹100 for a packet. Used in e1. Soft dough from atta, salt and water also works for one day.
 - [Zip-lock bags, small](https://www.amazon.in/s?k=zip+lock+bags+small) (material): For the Drying Cloth. A pack costs about ₹60 to ₹150. Used in e2. A small food-grade polythene bag, tied tightly shut, works too.
 - [A kitchen scale that shows grams](https://www.amazon.in/s?k=digital+kitchen+scale) (tool): For weighing the cloths. About ₹300 to ₹600. Many families already have one. Used in e2. A jeweller's or a grocer's scale also works. Without a scale, compare how stiff and light each cloth feels.
-- [Camphor tablets from a puja shop](https://www.amazon.in/s?k=camphor+tablets+puja) (material): For the Vanishing Camphor. About ₹20 to ₹60 for a packet. Keep away from children under 5, and never light them. Used in p1. Mothballs would also work, but camphor is milder and found in most puja shops.
+- [Camphor tablets from a puja shop](https://www.amazon.in/s?k=camphor+tablets+puja) (material): For the Vanishing Camphor. About ₹20 to ₹60 for a packet. Keep away from children under 5, and never light them. Used in p1. Do not use mothballs, which are more harmful. Camphor is found in most puja shops.
 - [Printing the Map Pins cards and score sheet](https://www.amazon.in/s?k=printing+paper+a4) (printing): One page of cards and a score sheet. About ₹5 to ₹10 at a print shop. Used in g1. Copy the 24 cards by hand onto small pieces of paper, with the answer on the back.
 
 ## Warm-up

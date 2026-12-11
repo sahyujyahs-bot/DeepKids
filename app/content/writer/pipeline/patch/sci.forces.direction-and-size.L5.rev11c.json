@@ -1,0 +1,133 @@
+{
+ "unit": "sci.forces.direction-and-size.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Read as a parent and child in a city flat would use it, but not yet tried at home. The Three Bands test uses three equal thin rubber bands, a small plastic ring or a loop of thread, tape, a ruler and a protractor. It uses no flame, no mains electricity and no hot water. Rubber bands are not perfectly Hooke-like, so the answers are expected to be near the predictions, not exact. Review and fact check 11 Dec 2026: every number (5-12-13, 3-4-5, angle table, boat 48.6 degrees, washing line pulls 1.74, 1.35, 0.97, 0.71 newtons, all keys) recomputed by program and found right. Du Chatelet 1759 (after her death in 1749), Tartaglia 1537, Galileo 1638, Howrah Bridge 1943 riveted cantilever agree with sources. Experiment title no longer promised 170; triangle size made fit a room; three jokes that gave arrows or vectors a will were reworded; quiz answer positions mixed by hand."
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.1",
+   "value": "200 newtons"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.2",
+   "value": "100 newtons"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.1",
+   "value": "A flat handle, at 0 degrees"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.2",
+   "value": "A handle slanting at 80 degrees"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.1",
+   "value": "The ring moves north"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.2",
+   "value": "The ring stays still"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts.0",
+   "value": "A closed triangle"
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts.1",
+   "value": "An open zigzag"
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.opts.2",
+   "value": "A straight line"
+  },
+  {
+   "op": "set",
+   "path": "quiz.10.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts.0",
+   "value": "90 degrees"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts.1",
+   "value": "120 degrees"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.1",
+   "value": "50 newtons to the north-east"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.2",
+   "value": "About 71 newtons to the north-east"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts.0",
+   "value": "There are exactly two forces and no other way to say it"
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts.1",
+   "value": "We can say two forces, or one force that replaces them"
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Baudhayana's Sulba Sutra date (about 800 to 500 BCE) and its listing of 3, 4, 5 and 5, 12, 13; Plimpton 322 about 1800 BCE; Zhoubi Suanjing last centuries BCE or earlier.",
+    "Vaisheshika lists nine basic substances including dik; Mundaka Upanishad 2.2.11 and Heraclitus fragment 60 are paraphrased.",
+    "Living root bridges of the Khasi and Jaintia peoples: the claim that some are hundreds of years old.",
+    "Mandyam Srinivasan's work on honeybee flight and the sliding ground below them.",
+    "A fist at arm's length covers about 10 degrees, so about five fists for 49 degrees.",
+    "The example band from the Band Balance numbers gives a third-band stretch of about 8 centimetres; real bands differ.",
+    "Thin bands must be at least 15 centimetres long flat; backup of 10 and 5 centimetres is given."
+   ]
+  }
+ ]
+}

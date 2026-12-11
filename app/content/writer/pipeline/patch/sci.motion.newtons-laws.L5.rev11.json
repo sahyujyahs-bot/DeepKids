@@ -1,0 +1,247 @@
+{
+ "unit": "sci.motion.newtons-laws.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.6.perspectives.0.explanation",
+   "value": "Snake-boat teams practise for weeks to make their paddles enter the water together and pull at the same beat. They know that a push that is not together is a push that is wasted. Women's teams also row in some races."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.1.who",
+   "value": "The Bishop of Trivandrum and the fishing families of Thumba, who gave up their church and their land for the rocket station"
+  },
+  {
+   "op": "set",
+   "path": "playtest.note",
+   "value": "Read as a parent and child in a city flat would use it, but not yet tried at home. The Balloon Track uses balloons, thread, a drinking straw, tape and a clothes peg. It uses no flame, no mains electricity and no hot water. Balloons are a choking risk if they burst, so adults pick up every piece at once and keep pieces from children under 8. Check for latex allergy, and offer a non-latex balloon if needed. Review and fact check 11 Dec 2026: confirmed by sources or recomputation: Chandrasekhar 1930 on the ship and Eddington's opposition 1935 and Nobel 1983, the 1920 editorial and the 1969 correction, Chandrayaan-2 (M. Vanitha, Ritu Karidhal) and Chandrayaan-3 (Veeramuthuvel P.), Lepaute credit, Thumba launch of 21 November 1963. Reworded: the Thumba credit now names the Bishop of Trivandrum with the fishing families (the church belonged to the diocese), women's snake-boat teams softened, three jokes where a balloon, cat or vector acted like a person, a quiz option that said a boy is stronger, a thread height now waist level with a flag; quiz answer positions mixed by hand."
+  },
+  {
+   "op": "set",
+   "path": "playtest.main_investigation",
+   "value": "The Balloon Track. Tie about 4 metres of smooth thread tight between two heavy chairs at waist height, with a bright paper flag on the thread so everyone can see it. Thread a drinking straw on it before you tie the second end. Tape a balloon along the straw so its nozzle points back along the thread. Blow up the balloon and hold the nozzle shut with a clothes peg. Hold the balloon at one end of the track, and make sure that nobody stands in the way of the thread. Test A: with the peg still on, let go and watch what happens. Nothing should move. Test B: take the peg off. The balloon should shoot along the thread, and a strip of tissue paper hung just behind the nozzle should blow backward. Measure how far it goes. Test C: blow the balloon up bigger, measuring around it with a piece of string, and measure again. Test D: tape two coins to the straw and run the track again. Do each test three times and write down the middle value. If the straw sticks, pull the thread tighter, rub it with a little candle wax or use a thinner thread, and shorten the balloon's nozzle. If the balloon wobbles and flies sideways, tape it more firmly along the straw. Safety: keep faces away from the nozzle when you let go, walk round the track and not through it, and never aim a balloon at anyone."
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts.0",
+   "value": "It slows at once because nothing pushes it"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts.1",
+   "value": "It speeds up all by itself"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.opts.2",
+   "value": "It keeps its speed and its straight line"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts.0",
+   "value": "Half as big"
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts.1",
+   "value": "Twice as big"
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.opts.2",
+   "value": "The same"
+  },
+  {
+   "op": "set",
+   "path": "quiz.1.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.0",
+   "value": "The Earth's pull on the lamp"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.1",
+   "value": "The lamp's weight on the Earth's pull"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.opts.2",
+   "value": "The lamp's downward push on the table"
+  },
+  {
+   "op": "set",
+   "path": "quiz.6.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.0",
+   "value": "Both forces act on the book"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.1",
+   "value": "They are not equal"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.opts.2",
+   "value": "They are different units"
+  },
+  {
+   "op": "set",
+   "path": "quiz.7.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "quiz.8.opts.0",
+   "value": "The boy, because he is heavier"
+  },
+  {
+   "op": "set",
+   "path": "quiz.9.opts.1",
+   "value": "The mosquito, because the mosquito is smaller"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts.1",
+   "value": "It cannot speed up in space"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.opts.2",
+   "value": "It pushes its own gas backward, and the gas pushes the rocket"
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.a",
+   "value": 2
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.0",
+   "value": "The ball was pushed forward by the brakes"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.opts.1",
+   "value": "The ball kept moving, and the bus slowed under it"
+  },
+  {
+   "op": "set",
+   "path": "quiz.12.a",
+   "value": 1
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts.0",
+   "value": "Things moving close to the speed of light"
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts.1",
+   "value": "A cricket ball in flight"
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.opts.2",
+   "value": "A rocket leaving the Earth"
+  },
+  {
+   "op": "set",
+   "path": "quiz.13.a",
+   "value": 0
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.setup.0.art",
+   "value": "A thread tied tight between two heavy chairs at waist height, with a bright paper flag on the thread so everyone can see it with a straw on it."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.0.do",
+   "value": "Tie about 5 metres of thread tight between two heavy chairs at waist height, with a bright paper flag on the thread so everyone can see it. Slide a straw on to the thread before you tie the second end. Check that nothing is in the way of the thread."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.record",
+   "value": "Draw what you saw from above and from the tray's edge. Say what you would see as a passenger on the tray."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.do",
+   "value": "Describe what a tiny passenger on the tray would see. Then describe what a person beside the table sees. Draw both."
+  },
+  {
+   "op": "set",
+   "path": "activities.3.flow.2.say",
+   "value": "What would a passenger on the tray see? What would a person at the table see?"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.18.b",
+   "value": "Neither comes first, because they are two forces from one meeting. Or you can say that \"at the same instant\" is tricky for things far apart. Score a point for either answer with a reason."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.pairs.2.0",
+   "value": "The bishop and fishing families of Thumba"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.pairs.2.1",
+   "value": "Gave up land and a church for the launch station"
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "Rockets from India lift satellites and Moon missions such as Chandrayaan-3, which landed in 2023 CE. In the 1780s CE the rulers of Mysore had rocket troops whose iron-cased rockets were used in battle, and the harm they caused is part of the history. The Indian space programme began at Thumba in 1963 CE, on land and a church given up by the Bishop of Trivandrum and local fishing families, whom we should thank."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "Why was the balloon race so short?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "The balloon ran out of air before the finish line."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why was the balloon ride so short?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "Because the air ran out, and the grown-up had to run to catch it."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Newton's laws published in the Principia in 1687 CE, with the Latin third law line.",
+    "The sums: skaters 1.5 and 1.0 metres per second, mosquito and bus ratio, Earth's acceleration, Earth-Moon force and the 4,670 kilometre point, astronaut 0.06 metres per second, rocket thrust 1.8 million newtons and about 8 metres per second each second (recomputed by program).",
+    "A snake boat in Alappuzha has close to 100 rowers, and women's teams row in some races.",
+    "Saturn V first stage about 13 tonnes each second and about 34 million newtons.",
+    "Tsiolkovsky 1903 CE, Goddard's vacuum tests from about 1915 CE; the editorial of 1920 CE and the correction of 17 July 1969 CE.",
+    "Mysore rockets with iron cases in the 1780s and 1790s CE and Congreve's rockets of 1804 CE.",
+    "Thumba launch details: the bicycle and bullock cart, the orange sodium trail, Vikram Sarabhai's leadership, and that the land and church were given up by the Bishop of Trivandrum and local fishing families.",
+    "Halley's prediction of 1705 CE, the work of Clairaut, Lalande and Lepaute in 1758 CE and the passage on 13 March 1759 CE; Neptune found by Galle on 23 September 1846 CE; Mercury 43 arcseconds each century; GPS 38 millionths of a second a day.",
+    "The Mohist Canon and Vaisheshika vega are read by some historians as early signs of the first law; this reading is debated.",
+    "Isha Upanishad verse 1 and Tao Te Ching chapter 40 are paraphrased.",
+    "The sealed balloon test (balloon does not move) and the two-car band test are calculated and not tried by the writer; the balloon track distances in the maths problem are made up."
+   ]
+  }
+ ]
+}

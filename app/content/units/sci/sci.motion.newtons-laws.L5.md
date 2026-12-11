@@ -105,7 +105,7 @@ When you walk, your foot grips the floor and pushes it backward. The floor pushe
 - e.g. A fish bends her tail from side to side and pushes water backward and sideways.
 - e.g. A swimmer pushing the wall at the end of a length is pushed away by the wall.
 - e.g. A person in a rowing boat who pushes the dock with an oar moves away from it.
-- **The rowers of the Nehru Trophy Boat Race in Alappuzha, Kerala:** Snake-boat teams practise for weeks to make their paddles enter the water together and pull at the same beat. They know that a push that is not together is a push that is wasted. Women's teams now take part as well as men's.
+- **The rowers of the Nehru Trophy Boat Race in Alappuzha, Kerala:** Snake-boat teams practise for weeks to make their paddles enter the water together and pull at the same beat. They know that a push that is not together is a push that is wasted. Women's teams also row in some races.
 ### With nothing to push on, you cannot start moving, unless you throw something away · *defined*
 **Definition:** A body can only be pushed by something else. With nothing to push against, a floating astronaut cannot walk, but can move by throwing something in the opposite direction.
 
@@ -137,7 +137,7 @@ Hyder Ali and his son Tipu Sultan, rulers of Mysore, had rocket troops in the 17
 - e.g. M. Vanitha, an engineer from Chennai, was the project director of Chandrayaan-2, and Ritu Karidhal was its mission director in 2019 CE.
 - e.g. The engines that slowed Chandrayaan-3 for landing threw gas downward, so the lander was pushed upward.
 - **The makers of Mysore rockets and the officers who used them:** They showed that rocket tubes of iron held more pressure and so gave more thrust. The rockets were used as weapons, and the people who were hurt by them are also part of the story.
-- **The fishing families of Thumba, who gave up their church and their land for the rocket station:** They moved so that the rocket range could be built. Their part in India's space story is often left out, and it is part of how a small village became a place that sent rockets into the sky.
+- **The Bishop of Trivandrum and the fishing families of Thumba, who gave up their church and their land for the rocket station:** They moved so that the rocket range could be built. Their part in India's space story is often left out, and it is part of how a small village became a place that sent rockets into the sky.
 ### The first law holds only from a steady viewpoint · *defined*
 **Definition:** Newton's first law is true when you watch from a place that is not speeding up or turning. A viewpoint that is speeding up or turning seems to have forces with no pusher.
 
@@ -289,7 +289,7 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
 ## Games
 ### g1 · Pair or Not? A card game about pushes and push backs (25 min)
 - **rules:** Shuffle the 20 cards and put them in one pile with the problem side up. Nobody looks at the back.; Turn up the top card. Everyone writes an answer on a slip. Use paper for sums.; Turn the card over and read the back aloud. Each player who is right earns 1 point.; A card that asks you to defend an answer gives a point for any answer with a good reason. Say your reason aloud.; If two players disagree and each can give a reason, the group decides together.; After 20 cards the game ends. The most points wins. A tie is a shared win.; To play alone, or as a team, count how many cards you get right out of 20 and try to beat your last score.
-- **Printable cards: 20 two-sided cards. The problem is on the front and the answer is on the back:** You push a wall with 50 newtons. How hard does the wall push your hand, and in which direction? (back: 50 newtons, in the opposite direction. The pair is equal and opposite.); A swimmer pushes the water backward. What is the other force of the pair? (back: The water pushes the swimmer forward, with the same size.); Going forward on foot, you press the floor back. What is the pair of that press? (back: The floor pushes your foot forward, with the same size. That push moves you.); A book rests on a table. The Earth pulls the book down and the table pushes it up. Is this a third-law pair? (back: No. Both forces act on the book. The table's push has a pair with the book's push on the table.); The Earth pulls a 60 kilogram person with close to 600 newtons. How hard does the person pull the Earth? (back: Close to 600 newtons, upward. The Earth hardly moves, because its mass is huge.); A 40 kilogram skater and a 60 kilogram skater push each other apart with 60 newtons for one second. How fast does each go? (back: The 40 kilogram skater goes 1.5 metres per second and the 60 kilogram skater goes 1.0 metre per second. Acceleration is 60 ÷ 40 = 1.5 and 60 ÷ 60 = 1.0.); The two skaters above keep going at their speeds for 2 seconds more. How far does each go in those 2 seconds? (back: The lighter one goes 3 metres and the heavier one goes 2 metres. Distance is speed times time.); A mosquito hits a bus. Which feels the bigger force? (back: Both feel the same size of force. The mosquito changes her motion much more, because she has so little mass.); An astronaut of 80 kilograms throws a 1 kilogram wrench away at 5 metres per second. About how fast does she drift the other way? (back: About 0.06 metres per second. 1 × 5 ÷ 80 = 0.0625.); A rocket burns 600 kilograms of fuel each second and throws the gas out at 3,000 metres per second. What is the thrust? (back: 1,800,000 newtons. 600 × 3,000 = 1,800,000.); The same rocket has a mass of 100 tonnes and a weight of close to 981,000 newtons. What is the net force at lift-off? (back: Close to 819,000 newtons upward. 1,800,000 − 981,000 = 819,000, and the rocket lifts off.); The same rocket burns only 300 kilograms of fuel each second. Does it lift off? (back: No. The thrust is 900,000 newtons, which is less than the weight of 981,000 newtons.); A balloon is blown up and its nozzle is tied. It sits on a table and does not move. Why? (back: The air pushes outward on every part of the rubber, and every push is cancelled by one opposite. There is no air leaving.); A balloon is let go with its nozzle open. Which way does the air go, and which way does the balloon go? (back: The air goes backward and the balloon goes forward. Each pushes the other.); A rocket is in empty space with no air. Can it speed up? (back: Yes. It pushes its gas backward, and the gas pushes it forward. It needs nothing else to push on.); A bus brakes suddenly and a ball on the floor rolls forward. True or false: something pushed the ball forward. (back: False, from the road. The ball kept moving and the bus slowed under it. Only from inside the bus does it look like a push.); A rower faces the back of a boat and pulls an oar. What pushes the boat forward? (back: The water pushes the oar forward, because the oar pushes the water backward.); A horse pulls a cart. The cart pulls the horse back just as hard. Why does the cart still move? (back: The two forces act on different things. On the cart, the horse's pull is bigger than the ground's drag.); Which comes first, the push or the push back? Defend your answer. (back: Neither comes first, because they are two forces from one meeting. Or you can say what "at the same instant" means is tricky. Score a point for either answer with a reason.); A squid squirts water out of their body. How does the squid move? (back: The squid pushes water backward and the water pushes the squid forward. It is the same idea as a rocket.)
+- **Printable cards: 20 two-sided cards. The problem is on the front and the answer is on the back:** You push a wall with 50 newtons. How hard does the wall push your hand, and in which direction? (back: 50 newtons, in the opposite direction. The pair is equal and opposite.); A swimmer pushes the water backward. What is the other force of the pair? (back: The water pushes the swimmer forward, with the same size.); Going forward on foot, you press the floor back. What is the pair of that press? (back: The floor pushes your foot forward, with the same size. That push moves you.); A book rests on a table. The Earth pulls the book down and the table pushes it up. Is this a third-law pair? (back: No. Both forces act on the book. The table's push has a pair with the book's push on the table.); The Earth pulls a 60 kilogram person with close to 600 newtons. How hard does the person pull the Earth? (back: Close to 600 newtons, upward. The Earth hardly moves, because its mass is huge.); A 40 kilogram skater and a 60 kilogram skater push each other apart with 60 newtons for one second. How fast does each go? (back: The 40 kilogram skater goes 1.5 metres per second and the 60 kilogram skater goes 1.0 metre per second. Acceleration is 60 ÷ 40 = 1.5 and 60 ÷ 60 = 1.0.); The two skaters above keep going at their speeds for 2 seconds more. How far does each go in those 2 seconds? (back: The lighter one goes 3 metres and the heavier one goes 2 metres. Distance is speed times time.); A mosquito hits a bus. Which feels the bigger force? (back: Both feel the same size of force. The mosquito changes her motion much more, because she has so little mass.); An astronaut of 80 kilograms throws a 1 kilogram wrench away at 5 metres per second. About how fast does she drift the other way? (back: About 0.06 metres per second. 1 × 5 ÷ 80 = 0.0625.); A rocket burns 600 kilograms of fuel each second and throws the gas out at 3,000 metres per second. What is the thrust? (back: 1,800,000 newtons. 600 × 3,000 = 1,800,000.); The same rocket has a mass of 100 tonnes and a weight of close to 981,000 newtons. What is the net force at lift-off? (back: Close to 819,000 newtons upward. 1,800,000 − 981,000 = 819,000, and the rocket lifts off.); The same rocket burns only 300 kilograms of fuel each second. Does it lift off? (back: No. The thrust is 900,000 newtons, which is less than the weight of 981,000 newtons.); A balloon is blown up and its nozzle is tied. It sits on a table and does not move. Why? (back: The air pushes outward on every part of the rubber, and every push is cancelled by one opposite. There is no air leaving.); A balloon is let go with its nozzle open. Which way does the air go, and which way does the balloon go? (back: The air goes backward and the balloon goes forward. Each pushes the other.); A rocket is in empty space with no air. Can it speed up? (back: Yes. It pushes its gas backward, and the gas pushes it forward. It needs nothing else to push on.); A bus brakes suddenly and a ball on the floor rolls forward. True or false: something pushed the ball forward. (back: False, from the road. The ball kept moving and the bus slowed under it. Only from inside the bus does it look like a push.); A rower faces the back of a boat and pulls an oar. What pushes the boat forward? (back: The water pushes the oar forward, because the oar pushes the water backward.); A horse pulls a cart. The cart pulls the horse back just as hard. Why does the cart still move? (back: The two forces act on different things. On the cart, the horse's pull is bigger than the ground's drag.); Which comes first, the push or the push back? Defend your answer. (back: Neither comes first, because they are two forces from one meeting. Or you can say that "at the same instant" is tricky for things far apart. Score a point for either answer with a reason.); A squid squirts water out of their body. How does the squid move? (back: The squid pushes water backward and the water pushes the squid forward. It is the same idea as a rocket.)
 - **Printable score sheet: Score sheet, to copy by hand: one row for each player and 20 boxes in a row for the cards:** Name of each player, then 20 boxes. Tick the box for every card you answered right.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 20 cards. Shuffle them with the problem side up. Rule up a score sheet with a row for each player.  
@@ -321,7 +321,7 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
 - **record:** Fill in the table. Circle the middle value for each test. Write what you thought, what you saw and why. Draw the balloon with arrows for the air and for the balloon.
 - **results table:** Test | Distance travelled, try 1 (centimetres) | Try 2 (centimetres) | Try 3 (centimetres) | Middle value (centimetres)
 - **s1 (6 min) · grown-up needed**  
-  *Parent does:* Tie about 5 metres of thread tight between two heavy chairs at chest height. Slide a straw on to the thread before you tie the second end. Check that nothing is in the way of the thread.  
+  *Parent does:* Tie about 5 metres of thread tight between two heavy chairs at waist height, with a bright paper flag on the thread so everyone can see it. Slide a straw on to the thread before you tie the second end. Check that nothing is in the way of the thread.  
   *Parent says:* Today a balloon will move along a thread. First we make the track.  
   *Child mode:* Tie a thread between two chairs. Put a straw on it. Check the line is clear.
   - Note: Read the safety note first. If the straw sticks, pull the thread tighter or use a thinner thread. Heavy chairs only. Keep the thread clear of faces.
@@ -444,7 +444,7 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
   - Note: The answer is about 8.2 metres per second each second at the very start. It grows as fuel is used up and the mass falls.
   - Think: Where does the gas push, and what does it push on?
 ### a4 · A marble on a tray: the first law from two viewpoints (20 min)
-- **record:** Draw what you saw from above and from the tray's edge. Say what you would say as a passenger on the tray.
+- **record:** Draw what you saw from above and from the tray's edge. Say what you would see as a passenger on the tray.
 - **a4s1 (6 min)**  
   *Parent does:* Put a marble in the middle of a flat tray on a smooth table. Pull the tray forward suddenly. Watch the marble.  
   *Parent says:* Guess first. What will the marble do when the tray moves forward?  
@@ -456,8 +456,8 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
   *Child mode:* Move the tray steadily. Stop it suddenly. Watch the marble.
   - Ask: From above, does anything push the marble forward? What does the first law say? (good: A good answer says nothing pushes it. It keeps moving as it was, and the tray stopped under it.)
 - **a4s3 (7 min)**  
-  *Parent does:* Say what a tiny passenger on the tray would say. Then say what the table would say. Draw both.  
-  *Parent says:* What would a passenger on the tray say? What would a person at the table say?  
+  *Parent does:* Describe what a tiny passenger on the tray would see. Then describe what a person beside the table sees. Draw both.  
+  *Parent says:* What would a passenger on the tray see? What would a person at the table see?  
   *Child mode:* Say the two stories. Draw both.
   - Note: From the tray it looks like a push. From the table, no push is needed.
   - Think: Both stories fit what happens. Which one needs a push?
@@ -571,7 +571,7 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
 5. (order) Put these in order of how much thrust each needs to lift off, from the least to the most:  
    **Answer:** ['A 1 tonne rocket', 'A 5 tonne rocket', 'A 10 tonne rocket', 'A 100 tonne rocket']. *Why:* To lift off, thrust must be bigger than weight, and weight grows with mass.
 6. (match) Match each person or place with its story.  
-   **Answer:** Hyder Ali and Tipu Sultan → Rulers of Mysore whose rocket troops used iron-cased rockets in battle; Thumba → The place where the first Indian rocket was launched in 1963 CE; The fishing families of Thumba → Gave land and a church for the launch station; Chandrayaan-3 → An Indian mission that landed near the Moon's south pole in 2023 CE. *Why:* These are real parts of the story of rockets in India, from war weapons to space exploration.
+   **Answer:** Hyder Ali and Tipu Sultan → Rulers of Mysore whose rocket troops used iron-cased rockets in battle; Thumba → The place where the first Indian rocket was launched in 1963 CE; The bishop and fishing families of Thumba → Gave up land and a church for the launch station; Chandrayaan-3 → An Indian mission that landed near the Moon's south pole in 2023 CE. *Why:* These are real parts of the story of rockets in India, from war weapons to space exploration.
 7. (sort) Sort each by whether it is the partner of "the Earth pulls the person".  
    **Answer:** the person pulling the Earth → The partner; the floor pushing the person up → Not the partner; the person pushing the floor → Not the partner; the Earth pulling the person → Not the partner; the person pulling on the Earth with the same force → The partner. *Why:* The partner of the Earth pulling you is you pulling the Earth, with the same size. The floor's push has its own partner.
 8. (write) Why does a squid shooting water out of their body move the opposite way?  
@@ -634,10 +634,10 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
 
 ## Quiz
 1. (mcq) A puck slides over smooth ice with nobody touching it. Which fits the first law?  
-   Options: It keeps its speed and its straight line / It slows at once because nothing pushes it / It speeds up all by itself  
+   Options: It slows at once because nothing pushes it / It speeds up all by itself / It keeps its speed and its straight line  
    **Answer:** It keeps its speed and its straight line. *Why:* With almost no force acting, a moving thing keeps its speed and direction. Real pucks slow slowly, because there is a little friction.
 2. (mcq) Two carts are pushed with the same net force. One has twice the mass. How does its acceleration compare?  
-   Options: Twice as big / The same / Half as big  
+   Options: Half as big / Twice as big / The same  
    **Answer:** Half as big. *Why:* The second law says acceleration is force divided by mass. Twice the mass gives half the acceleration.
 3. (mcq) A swimmer pushes the water backward with 80 newtons. What is the other force of the pair?  
    Options: The swimmer's weight pulls down with 80 newtons / The water pushes the swimmer forward with 80 newtons / The water pushes the swimmer backward with 80 newtons  
@@ -652,33 +652,33 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
    Options: When they are between two things / When they act on the same thing / Never  
    **Answer:** When they act on the same thing. *Why:* Cancelling needs both forces on one thing. A pair acts on two different things, so each is added with other forces on its own thing.
 7. (mcq) A lamp rests on a table. What is the partner of the table's upward push on the lamp?  
-   Options: The lamp's downward push on the table / The Earth's pull on the lamp / The lamp's weight on the Earth's pull  
+   Options: The Earth's pull on the lamp / The lamp's weight on the Earth's pull / The lamp's downward push on the table  
    **Answer:** The lamp's downward push on the table. *Why:* The table pushes the lamp, so the lamp pushes the table. The Earth's pull on the lamp has its own partner, the lamp's pull on the Earth.
 8. (mcq) A book's weight and the table's push up on it are equal. Why are they not a third-law pair?  
-   Options: They are not equal / They are different units / Both forces act on the book  
+   Options: Both forces act on the book / They are not equal / They are different units  
    **Answer:** Both forces act on the book. *Why:* A pair acts on two different things. Here both forces act on the book, and they cancel there because the book does not move.
 9. (mcq) A 50 kilogram girl and a 75 kilogram boy push apart on a smooth floor. Who ends faster?  
-   Options: The boy, because he is stronger / The girl, because the same push moves less mass faster / Both the same  
+   Options: The boy, because he is heavier / The girl, because the same push moves less mass faster / Both the same  
    **Answer:** The girl, because the same push moves less mass faster. *Why:* The forces are equal. The girl has less mass, so her acceleration is bigger, 1.5 times the boy's.
 10. (mcq) A mosquito hits a bus. Which feels the bigger force?  
-   Options: The bus, because it is heavier / The mosquito, because it is smaller / They feel the same size of force  
+   Options: The bus, because it is heavier / The mosquito, because the mosquito is smaller / They feel the same size of force  
    **Answer:** They feel the same size of force. *Why:* A pair is equal in size. The mosquito changes motion much more because she has so little mass.
 11. (mcq) Why does a balloon with its nozzle open shoot forward?  
    Options: The air is pushed out backward and pushes the balloon forward / The air inside is lighter than the room / The balloon pushes on the air in the room  
    **Answer:** The air is pushed out backward and pushes the balloon forward. *Why:* The balloon pushes the air backward and the air pushes the balloon forward. A tied balloon has no air leaving, so it stays still.
 12. (mcq) How can a rocket speed up in empty space, with nothing to push on?  
-   Options: It pushes on the stars / It pushes its own gas backward, and the gas pushes the rocket / It cannot speed up in space  
+   Options: It pushes on the stars / It cannot speed up in space / It pushes its own gas backward, and the gas pushes the rocket  
    **Answer:** It pushes its own gas backward, and the gas pushes the rocket. *Why:* The rocket carries what it throws out. The pair is between the rocket and its gas, so no air is needed.
 13. (mcq) A ball on a bus floor rolls forward when the bus brakes. What is the honest explanation?  
-   Options: The ball kept moving, and the bus slowed under it / The ball was pushed forward by the brakes / Newton's laws do not apply on buses  
+   Options: The ball was pushed forward by the brakes / The ball kept moving, and the bus slowed under it / Newton's laws do not apply on buses  
    **Answer:** The ball kept moving, and the bus slowed under it. *Why:* From the road no push is needed. From the bus it seems there is a push, so the first law works only from a steady viewpoint.
 14. (mcq) For which would Newton's laws be a poor guide?  
-   Options: A cricket ball in flight / A rocket leaving the Earth / Things moving close to the speed of light  
+   Options: Things moving close to the speed of light / A cricket ball in flight / A rocket leaving the Earth  
    **Answer:** Things moving close to the speed of light. *Why:* Newton's laws work very well for everyday things and for rockets. They fail a little for very high speeds, very small things and very strong gravity.
 
 ## Applications
 - Rowers in snake boats at Alappuzha pull oars through the water. The oars push water backward, and the water pushes the boat forward. Watch a boat race on video or in person and see the water the oars throw back.
-- Rockets from India lift satellites and Moon missions such as Chandrayaan-3, which landed in 2023 CE. In the 1780s CE the rulers of Mysore had rocket troops whose iron-cased rockets were used in battle, and the harm they caused is part of the history. The Indian space programme began at Thumba in 1963 CE, on land and a church given by local fishing families, whom we should thank.
+- Rockets from India lift satellites and Moon missions such as Chandrayaan-3, which landed in 2023 CE. In the 1780s CE the rulers of Mysore had rocket troops whose iron-cased rockets were used in battle, and the harm they caused is part of the history. The Indian space programme began at Thumba in 1963 CE, on land and a church given up by the Bishop of Trivandrum and local fishing families, whom we should thank.
 - Swimmers at the pool push the water backward with their hands and feet. Watch a swimmer and see how the water is pushed back and she moves forward.
 - A squid squirts water out of their body to zip through the sea. A fish moves her tail from side to side in the same way, and pushes water behind her.
 - A garden sprinkler turns as water leaves its arms. Watch one and see that the water goes one way and the arm goes the other.
@@ -712,8 +712,8 @@ Mercy looked at the sand, and at her own bare feet, which were pressing on it, a
 - Why did the astronaut throw her wrench? *She wanted to get a move on.*
 - How do you start a rocket race? *On your marks, get set, thrust!*
 - What did the fisher say to the squid? *You really know how to push off!*
-- Why did the balloon win a medal? *It really went places on a lot of hot air.*
-- Why did the cat sit on the track? *She wanted to see a very short balloon ride.*
+- Why was the balloon race so short? *The balloon ran out of air before the finish line.*
+- Why was the balloon ride so short? *Because the air ran out, and the grown-up had to run to catch it.*
 - How did the teacher test the third law at the school gate? *She gave the gate a push and got a pushback.*
 
 ## Connected maths

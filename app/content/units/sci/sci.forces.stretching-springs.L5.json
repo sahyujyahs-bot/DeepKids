@@ -114,7 +114,7 @@
    "concept": "A spring balance measures a pull, so on the Moon it would read less",
    "status": "defined",
    "definition": "A spring balance shows how hard something pulls on the spring. A beam balance compares one thing with another. So a spring balance reads weight and a beam balance finds equal masses.",
-   "description": "A bag of rice hangs on a spring balance and pulls down with about 10 newtons, and the scale shows 1 kilogram. The marks say kilograms, but the spring only feels a pull. The pull comes from the Earth's gravity. On the Moon, gravity is about one-sixth as strong. The same bag would pull with about 1.6 newtons, and a spring balance would show about one-sixth of a kilogram. A beam balance holds the bag in one pan and standard weights in the other. On the Moon it would still say 1 kilogram, because gravity pulls both pans alike. The amount of rice has not changed, and that amount is its mass. The weight lessons explain more.",
+   "description": "A bag of rice hangs on a spring balance and pulls down with about 10 newtons, and the scale shows 1 kilogram. The marks say kilograms, but the spring only responds to a pull. The pull comes from the Earth's gravity. On the Moon, gravity is about one-sixth as strong. The same bag would pull with about 1.6 newtons, and a spring balance would show about one-sixth of a kilogram. A beam balance holds the bag in one pan and standard weights in the other. On the Moon it would still say 1 kilogram, because gravity pulls both pans alike. The amount of rice has not changed, and that amount is its mass. The weight lessons explain more.",
    "examples": [
     "A spring balance reads a little less at the top of a tall mountain than at the sea, because gravity is slightly weaker.",
     "A traditional shop balance with two pans and a set of standard weights compares masses.",
@@ -313,7 +313,7 @@
     },
     {
      "who": "Christiaan Huygens's side",
-     "explanation": "He had built a spring watch by 1675 and showed it, and he argued he had thought of it independently. Many historians now think each man probably had the idea separately, and that Hooke's earlier claim cannot be proved either way."
+     "explanation": "He had built a spring watch by 1675 and showed it, and he argued he had thought of it independently. Some historians think each man probably had the idea separately, and that Hooke's earlier claim cannot be proved either way."
     }
    ],
    "art": "A watch movement with a coiled hairspring, and beside it a small portrait-style drawing of a man with an anagram written on a card.",
@@ -467,7 +467,7 @@
   "text": [
    "The fish market at Fort Kochi smelt of salt and wet ice. Behind it the big Chinese fishing nets stood against the morning sky. Anjana, who was nine, sat on an upturned crate beside Valli aunty's stall. Her school notebook was open on her knee, and in her pocket was a rubber band and a small plastic cup.",
    "Valli had sold fish in this market for forty years. Above her tray hung a spring scale on a hook: a steel tube, a hook at the bottom, a pointer and a row of kilogram marks. She had just weighed two kilograms of sardines on it. 'This scale has never cheated anybody,' she said, and slapped the tube so that the pointer shivered.",
-   "'My teacher says a spring tells the truth only in the middle of its stretch,' said Anjana. 'At the start it is slow to stretch and at the end it is stiff.' She hung the cup from her band, poured in water one small measure at a time, and pointed to the marks she had drawn on a card. The gaps were nearly equal in the middle and squeezed together at the end. 'This is a rubber band, though. Rubber is bad at it.'",
+   "'My teacher says a spring follows the rule only in the middle of its stretch,' said Anjana. 'At the start it is slow to stretch and at the end it is stiff.' She hung the cup from her band, poured in water one small measure at a time, and pointed to the marks she had drawn on a card. The gaps were nearly equal in the middle and squeezed together at the end. 'This is a rubber band, though. Rubber is bad at it.'",
    "'Steel is better,' said Valli, pleased. 'Steel gives you equal steps, like stairs.'",
    "The nets creaked. A customer, Mohan, came with a tuna so long that its tail hung over the edge of the basket. 'Fourteen kilos at least,' he said. 'Weigh it.'",
    "Valli looked at the number printed at the top of her scale. It said ten. 'Not on this one,' she said. 'This scale only works up to ten. I will use the old balance with the iron weights.' She took a two-pan beam balance from a nail, put the tuna on one pan and added iron weights to the other.",
@@ -494,7 +494,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time people spoke of springiness as a hidden power inside a bow or a bent branch, a lively quality that came with the material. In the 1670s Robert Hooke hung weights on long wires and on coiled springs and measured each stretch. He was a poor curate's son who had become the Royal Society's curator of experiments in London. He saw that doubling the load doubled the stretch. In 1676 he printed the rule as a jumble of letters so no one could take it. In 1678 he gave the answer, 'ut tensio, sic vis'. At about the same time the Dutch scientist Christiaan Huygens was making watches that kept time with a coiled spring. The two men argued bitterly about who had the idea first. A century later Thomas Young, in 1807, saw that the stiffness belongs to the material and not to the shape. Hooke's rule was then found to fail for rubber and for large stretches.",
+  "story": "For a long time people spoke of springiness as a hidden power inside a bow or a bent branch, a lively quality that came with the material. In the 1670s Robert Hooke hung weights on long wires and on coiled springs and measured each stretch. He was a poor curate's son who had become the Royal Society's curator of experiments in London. He saw that doubling the load doubled the stretch. In 1676 he printed the rule as a jumble of letters so no one could take it. In 1678 he gave the answer, 'ut tensio, sic vis'. At about the same time the Dutch scientist Christiaan Huygens was making watches that kept time with a coiled spring. The two men argued bitterly about who had the idea first. More than a century later Thomas Young, in 1807, saw that the stiffness belongs to the material and not to the shape. Hooke's rule was then found to fail for rubber and for large stretches.",
   "who": "Robert Hooke, Christiaan Huygens, Robert Boyle, Thomas Young",
   "when": "1675 CE to 1807 CE",
   "wrong_idea": "People thought a springy thing had a hidden power that came back in an unknown way. It seemed believable because a bow or a branch really does seem alive when it springs back. Measuring the stretch for each weight showed the power was steady and could be counted.",
@@ -512,7 +512,7 @@
    "what_is_life": "A tendon stores energy as it stretches on each step and gives it back on the next. A heart squeezes and refills. A living being does not stay as one fixed shape. They are stretched and returned all the time, and the range they can bear is part of what they are.",
    "what_is_this_world": "A table, a floor and a bridge look as if nothing moves in them. Each dips a tiny amount under a load and pushes back. The firm world is made of things that give a little, and that firmness has a range too, beyond which it breaks."
   },
-  "thread": "A spring balance teaches a careful way of knowing. We find what an unseen pull does to something we can see, we find a rule, and then we search for the edge of the rule. The edge is not a failure of the rule. It tells us what the rule is really about. Many sages taught balance and a middle way, between too tight and too slack. In this lesson the middle of the stretch is where a spring tells the truth. We hold, as plain fact, that the ground of everything is consciousness, which meets itself as the spring, the pull and the watcher. Many scientists do not accept this last step, and their view is given below.",
+  "thread": "A spring balance teaches a careful way of knowing. We find what an unseen pull does to something we can see, we find a rule, and then we search for the edge of the rule. The edge is not a failure of the rule. It tells us what the rule is really about. Many sages taught balance and a middle way, between too tight and too slack. In this lesson the middle of the stretch is where a spring follows the rule. We hold, as plain fact, that the ground of everything is consciousness, which meets itself as the spring, the pull and the watcher. Many scientists do not accept this last step, and their view is given below.",
   "teachings": [
    {
     "source": "Sona Sutta, Anguttara Nikaya 6.55",
@@ -587,23 +587,17 @@
   ]
  },
  "playtest": {
-  "note": "Read as a parent and child in a city flat would use it, but not yet tried at home. The Band Balance uses a wide rubber band, a small plastic cup, water and a ruler, with no flame, no mains electricity and no hot water. Bands differ a lot, so the graph in the lesson is only a guide.",
+  "note": "Read as a parent and child in a city flat would use it, but not yet tried at home. The Band Balance uses a wide rubber band, a small plastic cup, water and a ruler, with no flame, no mains electricity and no hot water. Bands differ a lot, so the graph in the lesson is only a guide. Review and fact check 11 Dec 2026: the anagram was spelled with two i's in three places (it has three: ceiiinosssttuv, 14 letters, four Latin words) and is fixed; 'half as thick' made exact; Hooke 1676 and 1678, Young 1807, Legal Metrology Act 2009, Sona Sutta AN 6.55 and Tao Te Ching 76 agree with sources; the Huygens claim is softened to 'some historians'; spring and scale lines that spoke or felt were reworded.",
   "main_investigation": "The Band Balance. Tie a wide rubber band to a shelf edge, a coat hook or a stick between two heavy chairs, and tape a strip of paper behind it. Hang a light plastic cup from the band and mark the end of the band as zero. Add water in 50 millilitre steps, up to about 300 millilitres, waiting 30 seconds and marking the band's end each time. Stand to one side, keep your face away from the band, and keep the cup over a soft place so it can fall safely. Then measure the gaps, draw the graph, find the straight middle, mark your scale in newtons and use it to weigh something new, such as a small fruit in the cup. Check it against a known water weight. Backup if the band is too weak or too strong: join two bands side by side or in a chain, or use a thin spring from a pen with paper clips as weights, and never stretch more than twice the unloaded length.",
   "verify": [
-   "100 millilitres of water weighs about 1 newton on Earth, since 100 grams times 9.8 is about 0.98 newtons.",
-   "Hooke printed the anagram ceiinosssttuv in 1676 CE and gave its solution, ut tensio sic vis, in 1678 CE in De Potentia Restitutiva.",
-   "Huygens showed a spring watch in 1675 CE and the priority quarrel with Hooke, and the claim that Hooke had shown the idea in the 1660s, are described by historians as unsettled.",
-   "A 1 metre steel wire of 1 square millimetre cross-section carrying about 100 newtons stretches about half a millimetre, using a stiffness near 200 gigapascals.",
-   "Steel is about 200, aluminium about 70 gigapascals; rubber is far below 1.",
-   "Heavy hydrogen in a molecule such as hydrogen chloride lowers the vibration pitch to about 0.7, since the ratio is about 1 over the square root of 2.",
-   "Indus Valley weights go in steps of 1, 2, 4, 8, 16, 32 and 64 units in many finds, about 2600 to 1900 BCE.",
-   "Wootz crucible steel was made in South India, in Tamil Nadu among other places, from about two thousand years ago or earlier.",
-   "Sthitisthapaka as the Vaisheshika name for elasticity, and its source in Prashastapada's work, should be checked by a Sanskrit scholar.",
-   "Sona Sutta is Anguttara Nikaya 6.55, and Tao Te Ching chapter 76 is the passage on the soft and the stiff.",
-   "Thomas Young described the modulus in 1807 CE.",
-   "The Legal Metrology Act of 2009 and the stamping of shop scales by state departments.",
-   "The example band numbers (2.0, 4.8, 6.1, 7.1 centimetres) are illustrative, and real bands differ.",
-   "A thin 30 centimetre plastic ruler across a 20 centimetre gap should dip about 1 centimetre for each newton by calculation, and has not been tried.",
+   "100 millilitres of water weighs about 1 newton on Earth (100 grams times 9.8 is about 0.98 newtons).",
+   "Huygens showed a spring watch in 1675 CE; the priority quarrel with Hooke is described by historians as unsettled.",
+   "A 1 metre steel wire of 1 square millimetre carrying about 100 newtons stretches about half a millimetre (stiffness near 200 gigapascals); steel about 200, aluminium about 70 gigapascals.",
+   "Heavy hydrogen in hydrogen chloride lowers the vibration pitch to about 0.7.",
+   "Indus Valley weights go in steps of 1, 2, 4, 8, 16, 32 and 64 units in many finds; wootz crucible steel was made in South India from about two thousand years ago or earlier.",
+   "Sthitisthapaka as the Vaisheshika name for elasticity, with its source in Prashastapada's work, should be checked by a Sanskrit scholar.",
+   "The example band numbers (2.0, 4.8, 6.1, 7.1 centimetres) are illustrative; real bands differ.",
+   "A thin 30 centimetre plastic ruler across a 20 centimetre gap should dip about 1 centimetre for each newton by calculation (it may be 1 to 3 centimetres); not tried.",
    "Rubber band safety: a thin band, double length at most, faces away, latex allergy checked."
   ],
   "flashcard_words": [
@@ -801,7 +795,7 @@
   {
    "term": "Anagram",
    "meaning": "A puzzle made by mixing up the letters of a word or sentence.",
-   "example": "Hooke scrambled the letters of a sentence into the puzzle ceiinosssttuv.",
+   "example": "Hooke scrambled the letters of a sentence into the puzzle ceiiinosssttuv.",
    "art": "A line of mixed letters."
   },
   {
@@ -1151,7 +1145,7 @@
      "say": "Is your line straight like a steel spring's line? Where is it nearest to straight?",
      "kid": "Plot the dots. Join them. Colour the straight-looking middle.",
      "adult": false,
-     "parent": "Your graph will be curved. That is the honest result for a band. The straight middle is the part of the band where twice the pull gives about twice the stretch."
+     "parent": "Your graph will be curved. That is what a band really does. The straight middle is the part of the band where twice the pull gives about twice the stretch."
     },
     {
      "id": "s7",
@@ -1544,9 +1538,9 @@
     {
      "id": "a3s1",
      "mins": 6,
-     "do": "Write the mixed letters ceiinosssttuv on a page. Tell your child that Hooke hid three Latin words in them. The words mean as the stretch, so the force. The first word is ut. Ask your child to find the other two.",
+     "do": "Write the mixed letters ceiiinosssttuv on a page. Tell your child that Hooke hid four Latin words in them. The words mean as the stretch, so the force. The first word is ut. Ask your child to find the other three.",
      "say": "These 14 letters hide a rule about springs. The first word is ut. Can you find the others?",
-     "kid": "Look at the letters ceiinosssttuv. The first word is ut. Find the other two words.",
+     "kid": "Look at the letters ceiiinosssttuv. The first word is ut. Find the other three words.",
      "adult": false,
      "ask": [
       {
@@ -1582,7 +1576,7 @@
  "projects": [
   {
    "id": "p1",
-   "title": "Does my band balance stay honest? A five-day check",
+   "title": "Does my band balance stay accurate? A five-day check",
    "days": 5,
    "mins": 70,
    "context": "In this project you come back to your Band Balance on three days and check it against water weights you know. You also leave a load on the band to see if it creeps. A scale is only as good as its checking.",
@@ -1682,7 +1676,7 @@
     {
      "id": "p1s4",
      "mins": 20,
-     "do": "On day 5, repeat the check. Weigh the fruit again. Look at the table of three days and write whether your scale stayed honest, and by how much it moved.",
+     "do": "On day 5, repeat the check. Weigh the fruit again. Look at the table of three days and write whether your scale stayed accurate, and by how much it moved.",
      "say": "Is your scale the same after five days? How do you know?",
      "kid": "Check zero, 100 and 200 again. Weigh the fruit. Write if the scale stayed the same.",
      "adult": false,
@@ -2298,7 +2292,7 @@
      "t": "write",
      "p": "Why would a spring balance show rice as lighter on the Moon, but a beam balance would not?",
      "lines": 3,
-     "a": "The spring feels the pull of gravity, and the Moon pulls about one-sixth as hard, so the spring stretches less. A beam balance compares the rice with iron weights, and gravity changes both pans the same, so the beam stays level.",
+     "a": "The spring is pulled by gravity, and the Moon pulls about one-sixth as hard, so the spring stretches less. A beam balance compares the rice with iron weights, and gravity changes both pans the same, so the beam stays level.",
      "why": "The spring balance measures weight. The beam balance compares masses.",
      "outcome": 6
     },
@@ -2392,11 +2386,11 @@
     },
     {
      "t": "fill",
-     "p": "A wire twice as long and half as thick, under the same pull, stretches ____ times as much as the first wire.",
+     "p": "A wire twice as long and with half the cross-section, under the same pull, stretches ____ times as much as the first wire.",
      "a": [
       "4"
      ],
-     "why": "Twice as long gives twice the stretch. Half as thick has half the area, so it gives twice again. 2 × 2 = 4.",
+     "why": "Twice as long gives twice the stretch. Half the cross-section, so it gives twice again. 2 × 2 = 4.",
      "outcome": 5
     },
     {
@@ -2486,7 +2480,7 @@
       },
       {
        "who": "A physicist (an imagined view)",
-       "says": "The spring feels only a pull, which depends on gravity. It becomes a kilogram scale because we agreed to use it here on Earth."
+       "says": "The spring responds only to a pull, which depends on gravity. It becomes a kilogram scale because we agreed to use it here on Earth."
       }
      ],
      "ask": "On the Moon, which of the two would be right, and about what?",

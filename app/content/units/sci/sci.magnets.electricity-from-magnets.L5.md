@@ -111,7 +111,7 @@ In a big generator the coils stay still and the magnet spins. This is easier, be
 ### Three sets of coils, a third of a turn apart, give smooth power, which is why the grid's wires come in threes · *defined*
 **Definition:** Three-phase power uses three coils spaced a third of a turn apart, so that the three pushes peak one after the other.
 
-A single coil makes a push that rises and falls, and at some moments it is zero. If three coils are spaced a third of a turn apart, then as the magnet turns, the three pushes reach their peaks one after another. At any moment, at least one of the three is strong. The total power delivered does not dip, and a motor on the supply turns smoothly. The three wires can share the job of returning the current, so three wires carry as much as six would. This is why high-voltage lines in India, as elsewhere, are strung in threes. A house usually has one of the three, and the wire to the road pole carries all three.
+A single coil makes a push that rises and falls, and at some moments it is zero. If three coils are spaced a third of a turn apart, then as the magnet turns, the three pushes reach their peaks one after another. At any moment, at least one of the three is strong. The total power delivered does not dip, and a motor on the supply turns smoothly. The three wires can share the job of returning the current, so three wires carry as much as six would. This is why high-voltage lines in India, as elsewhere, are strung in threes. A house usually takes one of the three, and the line along the road carries all three.
 - e.g. Look at an electricity pylon in the countryside. Each arm carries a set of three wires.
 - e.g. Large factory motors and water pumps use all three wires, since they turn more smoothly and start better.
 - e.g. Nikola Tesla and others developed practical systems with several phases in the 1880s.
@@ -119,7 +119,7 @@ A single coil makes a push that rises and falls, and at some moments it is zero.
 **Definition:** A large generator changes about 98 of every 100 units of work into electricity. A steam power station changes only about 35 of every 100 units of fuel energy.
 
 India has made roughly three-quarters of its electricity in recent years by burning coal to boil water and turn turbines. Nuclear stations, such as Kudankulam in Tamil Nadu, also boil water. Water falling through a dam, as at Mettur in Tamil Nadu or Idukki in Kerala, turns a different kind of turbine. Wind turbines turn the shaft directly. The generator at the end is much the same in all, and it is very efficient. The loss comes earlier, in the heat engine. A steam plant must throw away a large part of the heat it makes. Heat only turns into work when it flows from hot to cold, and some must pass to the cold side. A hydro plant, with no heat engine, can turn more than 90 of every 100 units of the water's energy into electricity.
-- e.g. Shivanasamudra falls, near Mysuru, had one of the first hydroelectric stations in Asia, in 1902, and sent power about 140 kilometres to the Kolar Gold Fields.
+- e.g. The Shivanasamudra falls are near Mysuru. A power station there opened in 1902, one of the first in Asia. It sent power about 140 kilometres to the Kolar Gold Fields.
 - e.g. At Muppandal in Kanyakumari district, many wind turbines stand in rows where the wind blows hard for months.
 - e.g. A solar panel makes electricity with no shaft or magnet, and its power is changed into the alternating kind by a separate box called an inverter.
 - **Planners who build the grid, such as engineers in India's power utilities:** They count the coal, water and wind units together, and aim to keep the supply steady while the share from wind and sun rises.
@@ -131,10 +131,10 @@ Power is voltage times current. To send the same power at ten times the voltage,
 - e.g. A line that carries 1,000 amperes at 100,000 volts carries the same power at 100 amperes and 1,000,000 volts. The heat lost in the wire falls to a hundredth.
 - e.g. India's longest direct-current line runs between Raigarh in Chhattisgarh and Pugalur in Tamil Nadu. It is about 1,800 kilometres long and carries power from the coal fields to the South.
 - e.g. The humming sound from a pole transformer comes from the iron core shaking slightly 100 times each second.
-### A whole country's generators spin in step as one machine, and every switch you flick is felt in their shafts · *defined*
+### A whole country's generators spin in step as one machine, and every switch you flick shows up in their shafts · *defined*
 **Definition:** In a synchronous grid, all the generators turn in step so that the supply has one frequency. If the demand is greater than the supply, the generators slow down together, and the frequency falls a little.
 
-Since the end of 2013, the whole of India's main grid has run as one synchronous machine. The south is joined to the rest of the country. Every generator on it is locked to the same 50 cycles. Each lamp you turn on draws current, and that current makes a push-back in a generator somewhere. The push-back is shared among all the generators, and each one feels a little more resistance on its shaft. If the demand goes up faster than the fuel and water can be increased, all the shafts slow a little, and the frequency falls below 50. So the push-back you felt in your finger is the same push-back that the grid shows as its frequency.
+Since the end of 2013, the whole of India's main grid has run as one synchronous machine. The south is joined to the rest of the country. Every generator on it is locked to the same 50 cycles. Each lamp you turn on draws current, and that current makes a push-back in a generator somewhere. The push-back is shared among all the generators, and each one meets a little more resistance on its shaft. If the demand goes up faster than the fuel and water can be increased, all the shafts slow a little, and the frequency falls below 50. So the push-back you felt in your finger is the same push-back that the grid shows as its frequency.
 - e.g. On a festival evening, millions of lamps are lit within the same hour. Operators watch the frequency in their control room. They raise the output of stations to hold it close to 50.
 - e.g. The frequency of the supply is a number any control room can read, and it rises a little when supply is greater than demand.
 - e.g. A large sudden loss of a power station makes the frequency fall in an instant, and the whole system must respond within seconds.
@@ -148,17 +148,17 @@ A motor in a fan turns because current flows in its coil in a magnetic field. Bu
 ### Who found induction first? Faraday published it in 1831, but Joseph Henry had seen it too · *debated*
 **Definition:** Michael Faraday in London and Joseph Henry in the United States both saw an induced current around 1830 and 1831. Faraday published first. Credit is shared.
 
-Michael Faraday, the son of a blacksmith, learnt his science as a bookbinder's apprentice by reading the books he bound. One of them was Conversations on Chemistry by Jane Marcet, a teacher and writer, and he later said it started him. In 1831 he showed that a changing field makes a current, and described it in a long paper. Joseph Henry, a teacher at a school for girls in Albany, New York, had done similar experiments with coils in 1830. He saw a current when he opened a circuit, but he did not publish it until Faraday's paper had appeared. Historians say both found the effect independently. Faraday studied it more completely, and Henry understood self-induction, the way a coil resists a change in its own current.
+Michael Faraday, the son of a blacksmith, learnt his science as a bookbinder's apprentice by reading the books he bound. One of them was Conversations on Chemistry by Jane Marcet, who wrote science books for readers of all ages, and he later said it started him. In 1831 he showed that a changing field makes a current, and described it in a long paper. Joseph Henry, a teacher at the Albany Academy in New York, had done similar experiments with coils in 1830. He saw a current when he opened a circuit, but he did not publish it until Faraday's paper had appeared. Historians say both found the effect independently. Faraday studied it more completely, and Henry understood self-induction, the way a coil resists a change in its own current.
 - e.g. The iron ring that Faraday used, with two coils on it, was the first transformer.
 - e.g. On 28 October 1831 Faraday spun a copper disc between the poles of a magnet and made a steady current, the first generator.
 - **Michael Faraday, London, 1831:** He published first and described each way to make a current. He drew the field as lines in space, which led to a new way to think of fields.
 - **Joseph Henry, Albany, New York, 1830 to 1832:** He found induction by himself, and built the strongest electromagnets of his day. He published later, and he is credited for self-induction.
-- **Jane Marcet, writer and teacher, 1769 to 1858:** Her book taught science in plain words, through a talk between a teacher and two girls. Faraday read it as a young apprentice and said it opened chemistry to him.
+- **Jane Marcet, writer of science books, 1769 to 1858:** Her book taught science in plain words, through a talk between a teacher and two girls. Faraday read it as a young apprentice and said it opened chemistry to him.
 ### Before 1905, the same current had two different explanations, and Einstein started his theory from that gap · *defined*
 **Definition:** Whether the magnet moves or the coil moves, the same current flows. Before Einstein, the two cases had two separate explanations.
 
 Hold a coil still and move the magnet towards it. The magnet's moving field makes an electric force in the space around, and that force pushes the charges in the wire. Now hold the magnet still and move the coil. The charges move with the wire through a magnetic field, and a magnetic force pushes them. These are two different explanations for one current, and the current is exactly the same. Albert Einstein opened his 1905 paper on moving bodies by noting this. He thought that nature would not use two different causes for one result. He decided that electric and magnetic fields are two views of one thing, and that which view you see depends on how you move. The idea led to his theory of relativity.
-- e.g. A meter attached to the coil can't say which one moved, as the lesson on magnets and electricity before this one showed.
+- e.g. A meter attached to the coil cannot say whether the magnet moved or the coil moved. It shows the same current.
 - e.g. A passenger in a train carrying a magnet sees a magnetic field only, and a watcher on the platform sees a small electric field as well.
 - **Albert Einstein, 1905:** The two explanations are one, seen from two ways of moving. This is why he starts the paper with it.
 - **Physicists before 1905, such as Hendrik Lorentz:** They kept the two explanations and added rules to make them match. Lorentz's equations were later shown to be part of relativity.
@@ -185,7 +185,7 @@ Everything in this lesson depends on energy being kept. Lenz's law is one way of
 - **Some cosmologists who study the expanding universe:** On the largest scales, the laws may not be the same at every time. Then the keeping of energy may not hold in the simple form we use at home.
 
 ## Mostly agreed
-- A transformer's output voltage follows its turns: twice as many turns on the second coil gives twice the voltage. *How we know:* Every grey box on every pole is built to this rule, and makers check each one with meters before it is installed.
+- A transformer's output voltage follows its turns: twice as many turns on the second coil gives twice the voltage. *How we know:* Pole transformers are built to this rule, and makers test them with meters before they are installed.
 - Electric trains that brake with their motors send power back along the line. *How we know:* Rail operators measure the returned power. It is the same effect as a hand-turned toy motor lighting an LED.
 
 ## How we found out
@@ -203,15 +203,15 @@ Everything in this lesson depends on energy being kept. Lenz's law is one way of
 ## Roots
 You have felt a generator push back on your finger and followed the same push to the wires of a whole country. Now we ask what that tells us about ourselves and the world.
 
-**Deep truth.** When you join the wires of a toy motor and turn the shaft, you feel a push back on your hand. That push is the price of the current you make. In a power station the same push is spread over huge shafts, and every lamp in a country adds a little to it. So the lamp in your room and the turbine far away are part of one connected happening. Nothing is switched on in one place without being felt in another.  
+**Deep truth.** When you join the wires of a toy motor and turn the shaft, you feel a push back on your hand. That push is the price of the current you make. In a power station the same push is spread over huge shafts, and every lamp in a country adds a little to it. So the lamp in your room and the turbine far away are part of one connected happening. Nothing is switched on in one place without an effect in another.  
 *Habit it breaks:* We speak of a switch as a small, private act, and of a power station as a faraway place. The words make the lamp and the turbine look like two separate things.  
 *Evidence:* In the Push-Back Test, the same motor coasted for about the same short time every time its wires were joined. It coasted for much longer when they were apart. The only change was a closed loop that could carry current, and the hand felt it.
 
 - *who am i:* Each time you flick a switch, you push a little on machines you have never seen. You are joined by wires to a river, a coal seam, a wind farm. What you call your own lamp is a small part of a shared effort.
 - *what is life:* A living being also takes from the world and gives back, and each exchange has a cost. A leaf takes light and makes sugar. A body takes food and makes motion. Life is a chain of such exchanges, the way a grid is.
-- *what is this world:* Every change in the world is answered by a push-back, from a coil to a tide to a crowd. The world is a place where nothing moves for free, and where each move is felt by something else.
+- *what is this world:* Every change in the world is answered by a push-back, from a coil to a tide to a crowd. The world is a place where nothing moves for free, and where each move has an effect on something else.
 
-A generator cannot give without a cost to the hand that turns it. A grid cannot light one lamp without some shaft feeling the load. The more the lesson is followed, the less the lamp looks separate from the turbine. This is a plain finding about wires and shafts, and it points somewhere. If every act is felt by something else, then separateness is a way of speaking, and the connection is the fact. One view holds that consciousness is the ground in which the lamp, the shaft and the one who switches all arise. On that view the connection is real at the deepest level. Many scientists do not accept this last step, and their view is given below.
+A generator cannot give without a cost to the hand that turns it. A grid cannot light one lamp without some shaft feeling the load. The more the lesson is followed, the less the lamp looks separate from the turbine. This is a plain finding about wires and shafts, and it points somewhere. If every act has an effect on something else, then separateness is a way of speaking, and the connection is the fact. One view holds that consciousness is the ground in which the lamp, the shaft and the one who switches all arise. On that view the connection is real at the deepest level. Many scientists do not accept this last step, and their view is given below.
 
 - **Tattvartha Sutra 5.21, a Jain text, a line often read as 'living beings help one another':** Jain teachers say that living beings are linked by mutual support, and that none lives for itself alone. (The lesson found that no switch is private, since each one is felt in a shaft far away. The text speaks of living beings, and the lesson speaks of machines. Both point to a world where every one leans on others.)
 - **Tao Te Ching, chapter 42, China:** The text says that the many things carry the dark and embrace the light, and that a balance of the two makes them harmonious. (Lenz's law is a balance. Every push is met by an equal and opposite resistance, and the generator gives out what is put in.)
@@ -220,7 +220,7 @@ A generator cannot give without a cost to the hand that turns it. A grid cannot 
 - Science (debated): Noether's theorem links the keeping of energy to the laws of nature being the same at every time. Whether this holds on the scale of the whole universe is debated.
 - Other view, Engineers and physicists who prefer a plain account: A grid is a set of wires and machines linked by physical laws, and no deeper unity needs to be added. To say 'one happening' is only a way of speaking about the same laws acting everywhere.
 - Practice, Feel the Switch (3 min): Stand beside a light switch. Before you press it, say aloud where the power comes from, as far as you know it. Press it. Say what you think has just happened in a wire, and in a machine somewhere. Press it again to turn the light off, and notice that something far away has just eased a little.
-- Ask: If every switch is felt by a far-off shaft, whose lamp is it?
+- Ask: If every switch changes the load on a far-off shaft, whose lamp is it?
 - Ask: Where does the grid stop and the home begin?
 - Ask: What else in your day is joined to something far away in this way?
 
@@ -286,20 +286,20 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 
 ## Games
 ### g1 · Hold the 50: a team card game about the grid (25 min)
-- **rules:** The marker on the strip is the frequency of the supply in hertz. It starts at 50. Boxes 49, 50 and 51 are the safe zone.; Shuffle the demand cards and the station cards into two face-down piles. Deal 3 station cards to each player. Players may talk but must not show their cards.; Each round, turn over the top demand card and move the marker as it says. A 'down' card means demand is up and the shafts slow, so the frequency falls.; Then, in turn, each player plays exactly one station card from their hand, face up. The marker moves at once as the card says. Put each played card in a discard pile.; After everyone has played, check the marker. If it is outside boxes 49 to 51, take a blackout token. The marker does not go back to 50.; Everyone draws back up to 3 station cards. If the station pile runs out, shuffle the discard pile into a new station pile.; If the marker ever reaches 47 or below, or 53 or above, the grid collapses and the team loses. If the team takes the third blackout token, the team also loses.; If the team plays 8 rounds with fewer than 3 blackouts and no collapse, the team wins. For a harder game, lose at the second blackout.
-- **Printable cards: 16 demand cards:** Festival evening, lamps lit all over town: the marker moves down 3; A huge factory switches on all its machines: the marker moves down 3; Cricket final starts, all televisions on: the marker moves down 2; Hot afternoon, every fan and cooler running: the marker moves down 2; Evening meal, mixers and cookers on: the marker moves down 2; Hot night, air coolers on: the marker moves down 1; School exam week, lights on late: the marker moves down 1; Pumps start in the fields: the marker moves down 1; Cloudy, cool afternoon: the marker moves no move; Cool night, fans slow: the marker moves up 1; Rain begins, fewer pumps: the marker moves up 1; A holiday, offices closed: the marker moves up 1; Late night, most homes asleep: the marker moves up 2; Cool morning, lamps switched off: the marker moves up 2; Big rain, fans off all over town: the marker moves up 2; A large factory shuts down for the day: the marker moves up 3
-- **Printable cards: 22 station cards:** Idukki dam: gates opened wider: the marker moves up 2; Mettur dam: gates opened wider: the marker moves up 2; Kudankulam: extra output: the marker moves up 2; Shivanasamudra: another turbine started: the marker moves up 1; A steam station: more coal fed in: the marker moves up 1; Muppandal: the wind picks up: the marker moves up 1; Kudankulam: small rise in output: the marker moves up 1; A hydro station: one more gate: the marker moves up 1; A steam station: a boiler warms up: the marker moves up 1; A station holds steady: the marker moves no move; A station holds steady: the marker moves no move; A station holds steady: the marker moves no move; A station holds steady: the marker moves no move; Muppandal: the wind drops: the marker moves down 1; A steam station: coal supply slows: the marker moves down 1; A dam: gates partly closed to save water: the marker moves down 1; A solar farm at dusk loses its sun: the marker moves down 1; A station: a turbine is stopped for repair: the marker moves down 1; A station: one boiler trips off: the marker moves down 1; A big station: sudden loss of a unit: the marker moves down 2; A big dam: gates closed after rain: the marker moves down 2; A big plant: the whole unit trips off: the marker moves down 2
-- **Printable sheet: The frequency strip and 3 blackout tokens:** Draw a strip of 7 boxes in a row and write 47, 48, 49, 50, 51, 52, 53 in them. Colour boxes 49, 50 and 51. Put a coin on 50. Make 3 paper tokens and write 'blackout' on each.
+- **rules:** The marker on the strip is the frequency of the supply in hertz. It starts at 50. Boxes 49, 50 and 51 are the safe zone.; Shuffle the demand cards and the station cards into two face-down piles. Deal 3 station cards to each player. Players may talk but must not show their cards.; Each round, turn over the top demand card and move the marker as it says. Nothing is checked until every player has played. A 'down' card means demand is up and the shafts slow, so the frequency falls.; Then, in turn, each player plays exactly one station card from their hand, face up. The marker moves at once as the card says. Put each played card in a discard pile.; After everyone has played, check the marker. If it is outside boxes 49 to 51, take a blackout token. The marker does not go back to 50.; Everyone draws back up to 3 station cards. If the station pile runs out, shuffle the discard pile into a new station pile.; If, at the end of a round, the marker is at 47 or below, or at 53 or above, the grid collapses and the team loses. If the team takes the third blackout token, the team also loses.; If the team plays 8 rounds with fewer than 3 blackouts and no collapse, the team wins. For a harder game, lose at the second blackout.
+- **Printable cards: 16 demand cards:** Festival evening, lamps lit all over town: the marker moves down 3; A huge factory switches on all its machines: the marker moves down 3; Cricket final starts, all televisions on: the marker moves down 2; Hot afternoon, every fan and cooler running: the marker moves down 2; Evening meal, mixers and cookers on: the marker moves down 2; Hot night, air coolers on: the marker moves down 1; School exam week, lights on late: the marker moves down 1; Pumps start in the fields: the marker moves down 1; Cloudy, cool afternoon: the marker stays; Cool night, fans slow: the marker moves up 1; Rain begins, fewer pumps: the marker moves up 1; A holiday, offices closed: the marker moves up 1; Late night, most homes asleep: the marker moves up 2; Cool morning, lamps switched off: the marker moves up 2; Big rain, fans off all over town: the marker moves up 2; A large factory shuts down for the day: the marker moves up 3
+- **Printable cards: 22 station cards:** Idukki dam: gates opened wider: the marker moves up 2; Mettur dam: gates opened wider: the marker moves up 2; Kudankulam: extra output: the marker moves up 2; Shivanasamudra: another turbine started: the marker moves up 1; A steam station: more coal fed in: the marker moves up 1; Muppandal: the wind picks up: the marker moves up 1; Kudankulam: small rise in output: the marker moves up 1; A hydro station: one more gate: the marker moves up 1; A steam station: a boiler warms up: the marker moves up 1; A station holds steady: the marker stays; A station holds steady: the marker stays; A station holds steady: the marker stays; A station holds steady: the marker stays; Muppandal: the wind drops: the marker moves down 1; A steam station: coal supply slows: the marker moves down 1; A dam: gates partly closed to save water: the marker moves down 1; A solar farm at dusk loses its sun: the marker moves down 1; A station: a turbine is stopped for repair: the marker moves down 1; A station: one boiler trips off: the marker moves down 1; A big station: sudden loss of a unit: the marker moves down 2; A big dam: gates closed after rain: the marker moves down 2; A big plant: the whole unit trips off: the marker moves down 2
+- **Printable sheet: The frequency strip and 3 blackout tokens:** Draw a strip of 7 boxes in a row and write 47, 48, 49, 50, 51, 52, 53 in them. Colour boxes 49, 50 and 51. Put a coin on 50. If the marker passes the end of the strip during a round, write its number beside the strip. Make 3 paper tokens and write 'blackout' on each.
 - **g1s1 (5 min)**  
   *Parent does:* Draw the strip, make the tokens and cut out the cards. Read the rules together. Put the coin on 50.  
-  *Parent says:* The marker shows the frequency. When more lamps come on, every generator's shaft feels more push-back and slows a little. What happens to the frequency then?  
+  *Parent says:* The marker shows the frequency. When more lamps come on, every generator's shaft meets more push-back and slows a little. What happens to the frequency then?  
   *Child mode:* Draw the strip. Make the tokens. Cut out the cards. Put the coin on 50.
   - Note: With 4 players the game is easier. With 2 players it is a real challenge. The harder rule makes it hard for all.
 - **g1s2 (18 min)**  
   *Parent does:* Play 8 rounds. Turn over a demand card, move the marker, and then each player plays one station card in turn. Check the marker at the end of each round and take a blackout token if it is outside the safe zone.  
   *Parent says:* Which card should go first, the big one or the small one? What if you play a card that overshoots?  
   *Child mode:* Play 8 rounds. Move the marker after each card. Take a blackout if it is outside the safe zone.
-  - Ask: The marker is on 49 and the next demand card says 'down 2'. What can the team do? (good: Play station cards that move it up, such as 'up 2' and 'up 1'.; The marker would fall to 47, which is a collapse. So the team must play cards that add at least 2, and ideally 3 to reach 50.)
+  - Ask: The marker is on 49 and the next demand card says 'down 2'. What can the team do? (good: Play station cards that move it up, such as 'up 2' and 'up 1'.; If nothing is played, the marker falls to 47. So the team must play cards that add at least 2, and ideally 3, to get back to 50.)
   - Note: Players may say what kinds of card they hold, such as 'I have a big one', without showing it.
 - **g1s3 (2 min)**  
   *Parent does:* Count the blackout tokens. Say whether the team won. Then say what a real operator does that the game cannot show.  
@@ -455,7 +455,7 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 - **your turn:** Design your own way to spin the motor fast. What did you change? What would a real hand-crank torch do differently?
 - **constraints:** Use only things from home and the motor from a battery toy. No battery and no mains wire.; The LED must be joined only to the motor's two wires.; Try each method three times and write how long the LED glows.; Say what is still wrong with your best method.
 - **general:** Pull the thread harder and for a longer length, by winding on more thread.; Use a motor with a bigger shaft and a bigger coil.; Pull the thread through a long path so that the motor keeps spinning, like pulling a string-top.
-- **creative:** Build a big wheel on a pencil and join it to the small shaft with a rubber band, as in a gear. Each turn of the wheel turns the shaft many times.; Make a paper windmill or a water wheel from a bottle and tape. Join it to the shaft, and blow on it or pour water on it from a bowl.; Use the wheel of a bicycle held upside down, with the motor's shaft pressed against the tyre.
+- **creative:** Build a big wheel on a pencil and join it to the small shaft with a rubber band, as in a gear. Each turn of the wheel turns the shaft many times.; Make a paper windmill or a water wheel from a bottle and tape. Join it to the shaft, and blow on it or pour water on it from a bowl.; With a grown-up, use the wheel of a bicycle held upside down, with the motor's shaft pressed against the tyre.
 - **ch1s1 (8 min)**  
   *Parent does:* Try the plain thread pull with the LED touching the two wires. Write how long it glows, if at all.  
   *Parent says:* The LED needs a push of about 2 volts. How fast must the shaft go to make it?  
@@ -481,15 +481,15 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 
 ## Worksheets
 ### Push and push-back (core) (core, 15 questions)
-1. (truefalse) A strong magnet that rests inside a coil makes a steady push in the coil.  
-   **Answer:** False. *Why:* False. The push appears only while the flux through the coil is changing, and a magnet at rest changes nothing.
+1. (truefalse) A strong magnet is taped to the table beside a coil. It makes a steady push in the coil.  
+   **Answer:** False. *Why:* False. The push appears only while the flux through the coil is changing. A magnet that stays put changes nothing.
 2. (fill) A loop gets the most flux when it faces the field squarely, and none when it is ____ to the field.  
    **Answer:** ['edge-on', 'edge on']. *Why:* Rain through a window is the picture: facing the rain lets in the most, and turning the window edge-on lets in none.
 3. (match) Match each word to what it means.  
    **Answer:** flux → how much field passes through a loop; induction → making a push by changing the flux; push-back → the stiffness felt when a generator has a current; load → whatever takes electricity from the generator. *Why:* Each word names one step in the idea: the field through a loop, the change that makes a push, and what it costs.
-4. (mcq) A 20-turn coil gives 2 volts. A 60-turn coil, with the same magnet and motion, gives how many?  
-   Options: 2 volts / 6 volts / 60 volts  
-   **Answer:** 6 volts. *Why:* Every turn adds its own push, so 3 times the turns gives 3 times the push. Choosing 2 forgets the extra turns.
+4. (mcq) A bicycle dynamo lamp glows brighter when you pedal faster. Why?  
+   Options: The flux changes faster, so the push is bigger / The coil gains extra turns / The wire gets longer  
+   **Answer:** The flux changes faster, so the push is bigger. *Why:* A faster change of flux makes a bigger push. The coil does not gain turns, and its wire does not grow.
 5. (count) A magnet pushed in over 1 second gives 0.4 volts. Pushed in over 0.1 second, it gives how many volts?  
    **Answer:** 4. *Why:* A change that is 10 times faster gives a push 10 times bigger. 0.4 × 10 = 4.
 6. (order) Put these in the order they happen when you push a magnet into a coil with its ends joined.  
@@ -497,21 +497,21 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 7. (mcq) You pull the north end of a magnet away from a coil. What pole does the coil's near face become?  
    Options: A north pole / No pole at all / A south pole  
    **Answer:** A south pole. *Why:* The coil tries to stop the magnet leaving, so it attracts the magnet. A south pole attracts a north pole. Choosing north would push the magnet away and help it leave.
-8. (write) Why does a toy motor with its wires joined stop sooner than one with its wires apart?  
-   **Answer:** With the wires joined, the spinning shaft makes a current round the loop. The current makes a field that pushes back on the shaft. With the wires apart, no current can flow, so there is no push-back.. *Why:* Lenz's law says the induced current opposes the motion that makes it.
+8. (write) A magnet pushed into a joined coil meets resistance. Cut the wire so the ends are apart. What changes, and why?  
+   **Answer:** With the ends apart, no current can flow, so there is no push-back and the magnet goes in easily. A closed loop carries the current that pushes back.. *Why:* Lenz's law needs a current to make the opposing field.
 9. (truefalse) A generator can give out more energy than is put into turning it.  
    **Answer:** False. *Why:* False. A generator gives out what is put in, less a little lost as heat. Nobody has ever made more.
-10. (fill) A two-pole generator that turns 50 times each second makes ____ cycles each second.  
-   **Answer:** ['50']. *Why:* One turn of a two-pole magnet makes one full cycle, so 50 turns make 50 cycles.
+10. (fill) A four-pole generator turns 25 times each second. Each turn makes two cycles, so it makes ____ cycles each second.  
+   **Answer:** ['50']. *Why:* Four poles are two pairs, so each turn gives 2 cycles. 25 turns give 50 cycles.
 11. (sort) Sort each case by how hard the crank of a hand-crank torch feels.  
    **Answer:** the lamp is bright and on → Harder to turn; the LED is not joined to the crank → Easier to turn; two lamps are joined at once → Harder to turn; the lamp is off at the switch → Easier to turn. *Why:* A joined lamp takes current, and the current makes the push-back. A lamp that is off or not joined takes none.
-12. (mcq) Which loses less heat in the wire for the same power sent: 10,000 volts or 100,000 volts?  
-   Options: 100,000 volts / 10,000 volts / They lose the same  
-   **Answer:** 100,000 volts. *Why:* The same power at ten times the voltage needs one-tenth of the current, and the heat lost depends on the square of the current.
+12. (mcq) Two lines carry the same power, one at 11,000 volts and one at 400,000. Which loses less heat?  
+   Options: Line X / Line Y / They lose the same  
+   **Answer:** Line Y. *Why:* The higher voltage needs far less current for the same power, and the heat lost depends on the square of the current.
 13. (perspective) Where should a power station be built?  
    **Answer:** Answers vary. A strong answer notes that a city has people who breathe the smoke and little space. Far plants need long lines. Each choice has costs.. *Why:* Both views have costs. A good answer names who is helped and who is affected.
 14. (write) Switching on a lamp at home is felt in a power station far away. Say how.  
-   **Answer:** The lamp takes a current from the grid. Each generator then feels a little more push-back on its shaft, so it must be driven a little harder.. *Why:* The push you feel in a toy motor is the same push in the generators at a larger size.
+   **Answer:** The lamp takes a current from the grid. Each generator then meets a little more push-back on its shaft, so it must be driven a little harder.. *Why:* The push you feel in a toy motor is the same push in the generators at a larger size.
 15. (draw) Draw a toy motor with its wires joined, a hand turning the shaft and an arrow for the push on the hand.  
    **Answer:** A motor, two wires joined into a loop, a hand on the shaft and an arrow pointing against the direction the hand turns.. *Why:* The arrow shows that the current pushes against the turning.
 ### From coils to the grid (stretch) (stretch, 15 questions)
@@ -525,7 +525,7 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 4. (truefalse) A solid sheet of metal can carry induced currents, even though it has no coil.  
    **Answer:** True. *Why:* True. Circles of current, called eddy currents, swirl inside the metal when the field through it changes.
 5. (mcq) A fan blade gets stuck while the fan is on, and the motor gets hot. Why?  
-   Options: The wire gets thinner / The motor makes more back voltage / The motor's back voltage is gone, so the current is large  
+   Options: The motor's back voltage is gone, so the current is large / The motor makes more back voltage / The wire gets thinner  
    **Answer:** The motor's back voltage is gone, so the current is large. *Why:* A spinning motor makes a back voltage that cuts the current. A stuck motor has none, so a large current heats the coil.
 6. (sort) Sort each case by whether the flux through the coil is changing.  
    **Answer:** a magnet is moved towards the coil → Flux changes; a magnet rests in the coil → Flux does not change; the coil is turned in the field → Flux changes; a nearby coil is switched on → Flux changes; both magnet and coil are held still → Flux does not change. *Why:* A push needs a change in flux, from a moving magnet, a turning loop or a nearby coil that is switched.
@@ -536,10 +536,10 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 9. (perspective) Who should be called the discoverer of induction?  
    **Answer:** Answers vary. A strong answer notes that credit can be shared. Publishing first matters in science. Other people, such as Jane Marcet, helped the work along.. *Why:* Both are honest. Historians usually say that both found the effect independently.
 10. (mcq) A friend says a motor joined to a generator can power a lamp for ever. What is the best reply?  
-   Options: Each step loses some heat, so it slows and stops / Yes, but only with big magnets / Yes, if the wires are short  
+   Options: Yes, if the wires are short / Yes, but only with big magnets / Each step loses some heat, so it slows and stops  
    **Answer:** Each step loses some heat, so it slows and stops. *Why:* Wires heat and bearings rub, so each round loses a little. Nobody has made energy from nothing.
 11. (write) Without any numbers, say why the grid's frequency falls when more lamps are switched on.  
-   **Answer:** More lamps draw more current, so each generator feels more push-back and its shaft slows a little. A slower shaft makes fewer cycles each second.. *Why:* The speed of the rotor sets the frequency.
+   **Answer:** More lamps draw more current, so each generator meets more push-back and its shaft slows a little. A slower shaft makes fewer cycles each second.. *Why:* The speed of the rotor sets the frequency.
 12. (match) Match each station to what turns its turbine.  
    **Answer:** Idukki → falling water; Kudankulam → steam from nuclear heat; Muppandal → wind; a coal plant → steam from burnt coal. *Why:* Different things turn the shaft, but each turbine ends at a generator that works in the same way.
 13. (order) Put these lines in order of heat lost in the wire, most first, for the same power.  
@@ -561,7 +561,7 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 5. (fill) The speed of the rotor sets the ____ of the supply.  
    **Answer:** ['frequency']. *Why:* A rotor turning faster makes more cycles each second.
 6. (mcq) A motor draws the most current at which moment?  
-   Options: When it is at full speed / When it starts, because it is still / When it is switched off  
+   Options: When it is at full speed / When it is switched off / When it starts, because it is still  
    **Answer:** When it starts, because it is still. *Why:* A still motor has no back voltage, so the supply drives a large current. At full speed the back voltage cuts the current.
 7. (truefalse) A transformer works on the steady current from a torch cell.  
    **Answer:** False. *Why:* False. A transformer needs a changing current to make a changing field in the core.
@@ -574,14 +574,14 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 11. (count) If the frequency falls from 50 to 49.5 hertz, a two-pole generator turns at what number of turns each minute?  
    **Answer:** 2970. *Why:* 49.5 turns a second × 60 = 2,970 turns a minute.
 12. (write) What does the lamp in your room have in common with a turbine far away?  
-   **Answer:** The lamp's current makes a push-back that is felt in the generator driven by the turbine, so they are linked in one grid.. *Why:* They are one happening at two sizes.
+   **Answer:** The lamp's current makes a push-back that has an effect on the generator driven by the turbine, so they are linked in one grid.. *Why:* They are one happening at two sizes.
 13. (perspective) A factory owner says her huge motor is her own business. A grid operator says it affects everyone. Who is right?  
    **Answer:** Answers vary. A strong answer says that both are partly right: the load is the owner's, but its effect is shared, so rules and warnings help.. *Why:* One switch is a small thing, but everyone's switches add up in one grid.
 14. (draw) Draw three coils spaced round a spinning magnet and mark which is strongest at one moment.  
    **Answer:** A magnet in the middle, three coils a third of a turn apart, with one marked at its peak.. *Why:* The three pushes peak one after another, so at least one is strong at any moment.
-15. (mcq) A hand-crank torch is cranked at a steady pace. The lamp gets brighter. What happens to the push-back?  
-   Options: It stays zero / It gets smaller / It gets larger  
-   **Answer:** It gets larger. *Why:* A brighter lamp takes more current, so the push-back is larger.
+15. (mcq) A hand-crank torch has its lamp switched off, so no current flows. How does the crank feel?  
+   Options: Easier, because there is no push-back / Harder, because the lamp is dark / The same  
+   **Answer:** Easier, because there is no push-back. *Why:* With no current there is no push-back, so the crank turns more easily.
 
 ## Videos
 - **How a generator makes electricity** (to be found, 5 min) id `to find`: To see a magnet spin inside coils and the current appear. *Check:* No id chosen yet. Choose a video from a trusted science channel and preview it for accuracy.
@@ -590,40 +590,40 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 
 ## Quiz
 1. (mcq) A strong magnet is held still inside a coil. What push does the coil make?  
-   Options: None, because the flux is not changing / A big push, because the magnet is strong / A small steady push  
+   Options: A small steady push / A big push, because the magnet is strong / None, because the flux is not changing  
    **Answer:** None, because the flux is not changing. *Why:* A push appears only while the flux changes. A still magnet changes nothing, however strong it is.
 2. (mcq) Which of these does NOT change the flux through a loop?  
-   Options: Turning the loop in the field / Holding both still / Moving the magnet nearer  
+   Options: Holding both still / Turning the loop in the field / Moving the magnet nearer  
    **Answer:** Holding both still. *Why:* Flux changes when the field, the area or the tilt changes. Holding everything still changes none of them.
 3. (mcq) A magnet is pushed into a coil five times faster than before. How does the push change?  
-   Options: It is about the same / It is about five times smaller / It is about five times bigger  
+   Options: It is about the same / It is about five times bigger / It is about five times smaller  
    **Answer:** It is about five times bigger. *Why:* The same change in flux in one-fifth of the time makes a push five times bigger.
 4. (mcq) Coil A has 50 turns and coil B has 200. The same magnet moves the same way. How do their pushes compare?  
-   Options: B gives 4 times the push of A / B gives the same push as A / A gives 4 times the push of B  
+   Options: A gives 4 times the push of B / B gives the same push as A / B gives 4 times the push of A  
    **Answer:** B gives 4 times the push of A. *Why:* Each turn adds its own push, so 4 times the turns gives 4 times the push.
 5. (mcq) The north end of a magnet is pushed towards a coil. What happens to the coil's near face?  
    Options: It becomes a south pole and pulls the magnet in / It becomes a north pole and pushes the magnet away / It has no pole  
    **Answer:** It becomes a north pole and pushes the magnet away. *Why:* By Lenz's law the coil opposes the change. A north pole facing a north pole pushes the magnet back.
 6. (mcq) What would go wrong if an induced current helped the change that made it?  
-   Options: The magnet would stop / The coil would get cold / The magnet would speed up and make still more current, from nothing  
+   Options: The magnet would speed up and make still more current, from nothing / The coil would get cold / The magnet would stop  
    **Answer:** The magnet would speed up and make still more current, from nothing. *Why:* A help would grow and grow with nobody pushing, which would make energy from nothing. This has never been seen.
 7. (mcq) Rina spins a toy motor with its wires joined, and the shaft stops quickly. What stopped it?  
-   Options: A current in the loop makes a field that pushes back / The wires touched the air / The wires made the shaft heavier  
+   Options: The wires made the shaft heavier / The wires touched the air / A current in the loop makes a field that pushes back  
    **Answer:** A current in the loop makes a field that pushes back. *Why:* The spinning shaft makes a current, and the current makes a push-back on the shaft. Nothing touched the shaft.
 8. (mcq) Why does a hand-crank torch feel harder to crank when the lamp is brighter?  
-   Options: The crank gets heavier / The lamp takes more current, so there is more push-back / The air pushes harder  
+   Options: The lamp takes more current, so there is more push-back / The crank gets heavier / The air pushes harder  
    **Answer:** The lamp takes more current, so there is more push-back. *Why:* A bigger load draws more current. More current gives more push-back to work against.
 9. (mcq) A two-pole generator turns 25 times each second. How many cycles each second does it make?  
-   Options: 12 / 50 / 25  
+   Options: 12 / 25 / 50  
    **Answer:** 25. *Why:* A two-pole generator makes one cycle for each turn, so 25 turns make 25 cycles.
 10. (mcq) Why is electricity sent a long way at very high voltage?  
-   Options: For the same power, the current is smaller and far less heat is lost / The wires get lighter / It travels faster  
+   Options: It travels faster / The wires get lighter / For the same power, the current is smaller and far less heat is lost  
    **Answer:** For the same power, the current is smaller and far less heat is lost. *Why:* Power is voltage times current. A higher voltage needs less current, and the heat lost depends on the square of the current.
 11. (mcq) The voltage on a line is raised 10 times for the same power. The heat lost in the wire becomes about what?  
-   Options: 10 times as much / One hundredth / The same  
+   Options: One hundredth / 10 times as much / The same  
    **Answer:** One hundredth. *Why:* The current falls to one-tenth, and the heat depends on the square of the current, which is one hundredth.
 12. (mcq) A million lamps come on at once, and no station raises its output. What happens to the grid's frequency?  
-   Options: It does not change / It rises a little / It falls a little  
+   Options: It does not change / It falls a little / It rises a little  
    **Answer:** It falls a little. *Why:* The extra current makes more push-back on every generator, so all the shafts slow a little.
 
 ## Applications
@@ -649,7 +649,7 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 
 ## Questions to ask kids
 - You joined the wires of a toy motor and it stopped sooner. What did you feel in your fingers, and why do you think it was there?
-- When you switch on a fan, who feels it besides you?
+- When you switch on a fan, what changes in a power station far away?
 - A friend says a generator makes energy. What would you say?
 - Why do you think a bicycle with a dynamo lamp is harder to pedal at night?
 - If the lamps of a whole town come on at once, what do you think happens in the power station?
@@ -663,7 +663,7 @@ Kaveri looked at the white water falling. 'I think I will find out which,' she s
 - Why does a coil with more turns give a bigger push? *Because every turn counts.*
 - What did the grid operator say when the frequency started to fall? *'Time to step up!'*
 - Why did the teacher put the toy motor in the cupboard with its wires joined? *She said it was getting too stiff to move on its own.*
-- What do you call a fan that stops when a hand is held in the way of its blades? *An early-warning system. Never try it with a fan that is switched on.*
+- What did the physics teacher say about the magnet resting inside the coil? *'Nothing changes, so nothing happens.'*
 - How did the child say a hand-crank torch was different from a battery torch? *'With the battery torch you press a button. With this one the button presses you back!'*
 
 ## Connected maths

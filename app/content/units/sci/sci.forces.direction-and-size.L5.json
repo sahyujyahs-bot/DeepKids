@@ -528,28 +528,16 @@
   ]
  },
  "playtest": {
-  "note": "Read as a parent and child in a city flat would use it, but not yet tried at home. The Three Bands test uses three equal thin rubber bands, a small plastic ring or a loop of thread, tape, a ruler and a protractor. It uses no flame, no mains electricity and no hot water. Rubber bands are not perfectly Hooke-like, so the answers are expected to be near the predictions, not exact.",
+  "note": "Read as a parent and child in a city flat would use it, but not yet tried at home. The Three Bands test uses three equal thin rubber bands, a small plastic ring or a loop of thread, tape, a ruler and a protractor. It uses no flame, no mains electricity and no hot water. Rubber bands are not perfectly Hooke-like, so the answers are expected to be near the predictions, not exact. Review and fact check 11 Dec 2026: every number (5-12-13, 3-4-5, angle table, boat 48.6 degrees, washing line pulls 1.74, 1.35, 0.97, 0.71 newtons, all keys) recomputed by program and found right. Du Chatelet 1759 (after her death in 1749), Tartaglia 1537, Galileo 1638, Howrah Bridge 1943 riveted cantilever agree with sources. Experiment title no longer promised 170; triangle size made fit a room; three jokes that gave arrows or vectors a will were reworded; quiz answer positions mixed by hand.",
   "main_investigation": "Three Bands and a Ring. Tape a cross of two lines at a right angle on a floor tile or a big sheet of paper, with a dot at the centre. Tie three equal thin rubber bands to a small plastic ring. Fix the far ends of two bands to the legs of two heavy chairs on the two arms of the cross, and move the chairs until each band is stretched by the same amount, say 6 centimetres more than its relaxed length, marked with a pen. Kneel and hold the third band along the line pointing the other way from the middle of the two, and pull until the ring sits exactly on the dot. Measure how much the third band is stretched. A plain sum predicts 12 centimetres, and the arrow rule predicts about 8.5. Expect between about 8 and 10, because bands are not perfectly springy. Then replace the two chairs' bands with a single band from a chair on the diagonal, stretched by the same amount as the third band, and check the ring stays on its dot. Backup if the ring wobbles: use a bigger ring or a bangle, put the ring on the dot with a pencil mark, and record the middle value of three tries. Safety: use thin bands only, stretch no more than double the relaxed length, kneel to one side with your face away from the bands, and let go slowly.",
   "verify": [
-   "The numbers: 5, 12 and 13 satisfy 25 plus 144 equals 169, and the angle of the 13 arrow from the 12 arrow is about 22.6 degrees, since the tangent is 5 over 12.",
-   "The sum of two equal pulls at angles of 0, 60, 90, 120, 150 and 180 degrees comes to about 2.00, 1.73, 1.41, 1.00, 0.52 and 0 times one pull.",
-   "The forward and sideways shares at 0, 15, 30, 45, 60 and 90 degrees are about 1.00 and 0, 0.97 and 0.26, 0.87 and 0.50, 0.71 and 0.71, 0.50 and 0.87, and 0 and 1.00.",
-   "A boat at 3 kilometres per hour pointed to hold a straight line across a river at 2 kilometres per hour must point at an angle whose sine is two thirds, about 42 degrees.",
-   "A fist held out at arm's length covers about 10 degrees of the sky.",
-   "Baudhayana's Sulba Sutra date, between 800 BCE and 500 BCE, roughly, and its listing of 3, 4, 5 and 5, 12, 13.",
-   "Plimpton 322 is dated about 1800 BCE.",
-   "The Zhoubi Suanjing is dated in the last centuries BCE or earlier.",
-   "Du Châtelet's translation and commentary of the Principia were published in 1759 CE, ten years after she died in 1749 CE.",
-   "Tartaglia's Nova Scientia was published in 1537 CE and argued that the path of a shot has no straight part.",
-   "Vaisheshika lists nine basic substances including dik, direction.",
-   "Mundaka Upanishad 2.2.11 as the source of the lines about all directions.",
-   "Heraclitus fragment 60 about the road up and the road down.",
-   "Howrah Bridge opened in 1943 CE and is a riveted steel cantilever bridge.",
-   "Living root bridges of the Khasi and Jaintia peoples in Meghalaya, and the claim that some are hundreds of years old.",
-   "Mandyam Srinivasan's work on honeybee flight and the use of the sliding ground below them.",
-   "The example band from the Band Balance numbers gives a third-band stretch of about 8.1 centimetres at 6 centimetre chair stretches, computed by program, and real bands will differ.",
-   "Fist about 10 degrees at arm's length, so about five fists for 49 degrees.",
-   "Thin bands must be at least 15 centimetres long flat, and bands may be too short; the lesson gives 10 and 5 as a backup."
+   "Baudhayana's Sulba Sutra date (about 800 to 500 BCE) and its listing of 3, 4, 5 and 5, 12, 13; Plimpton 322 about 1800 BCE; Zhoubi Suanjing last centuries BCE or earlier.",
+   "Vaisheshika lists nine basic substances including dik; Mundaka Upanishad 2.2.11 and Heraclitus fragment 60 are paraphrased.",
+   "Living root bridges of the Khasi and Jaintia peoples: the claim that some are hundreds of years old.",
+   "Mandyam Srinivasan's work on honeybee flight and the sliding ground below them.",
+   "A fist at arm's length covers about 10 degrees, so about five fists for 49 degrees.",
+   "The example band from the Band Balance numbers gives a third-band stretch of about 8 centimetres; real bands differ.",
+   "Thin bands must be at least 15 centimetres long flat; backup of 10 and 5 centimetres is given."
   ],
   "flashcard_words": [
    "scalar",
@@ -853,10 +841,10 @@
    "p": "A 200 newton push goes along a handle slanting down 60 degrees. How much goes forward?",
    "opts": [
     "173 newtons",
-    "100 newtons",
-    "200 newtons"
+    "200 newtons",
+    "100 newtons"
    ],
-   "a": 1,
+   "a": 2,
    "why": "At 60 degrees the forward share is half of the push, so 100 newtons. The other share, close to 173 newtons, presses down into the ground. 200 would be right only for a flat handle.",
    "outcome": 3
   },
@@ -865,10 +853,10 @@
    "p": "For the same push along a handle, which handle angle sends the biggest share forward?",
    "opts": [
     "A handle slanting at 45 degrees",
-    "A handle slanting at 80 degrees",
-    "A flat handle, at 0 degrees"
+    "A flat handle, at 0 degrees",
+    "A handle slanting at 80 degrees"
    ],
-   "a": 2,
+   "a": 1,
    "why": "As the angle grows, the forward share shrinks and the downward share grows. A flat handle sends all of the push forward.",
    "outcome": 3
   },
@@ -889,10 +877,10 @@
    "p": "A ring is pulled 40 newtons east, 40 west, 30 north and 30 south. What happens?",
    "opts": [
     "The ring moves east",
-    "The ring stays still",
-    "The ring moves north"
+    "The ring moves north",
+    "The ring stays still"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The east parts and west parts cancel, and so do the north parts and south parts. The sum is zero.",
    "outcome": 4
   },
@@ -900,11 +888,11 @@
    "t": "mcq",
    "p": "A still lamp hangs from two ropes. Its weight and the two pulls are drawn tip to tail. What shape is it?",
    "opts": [
+    "A closed triangle",
     "An open zigzag",
-    "A straight line",
-    "A closed triangle"
+    "A straight line"
    ],
-   "a": 2,
+   "a": 0,
    "why": "A still thing has a sum of zero, so the arrows come back to the start. That makes a closed triangle for three forces.",
    "outcome": 5
   },
@@ -912,11 +900,11 @@
    "t": "mcq",
    "p": "Three people hold a ring still by pulling three ropes with the same force. What angle is between any two ropes?",
    "opts": [
-    "120 degrees",
     "90 degrees",
+    "120 degrees",
     "60 degrees"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Three equal arrows make a triangle with three equal sides when laid tip to tail, so they point 120 degrees apart. 3 × 120 = 360.",
    "outcome": 5
   },
@@ -925,10 +913,10 @@
    "p": "One person pulls 50 newtons east and another 50 newtons north. Which single pull could replace them both?",
    "opts": [
     "100 newtons to the east",
-    "About 71 newtons to the north-east",
-    "50 newtons to the north-east"
+    "50 newtons to the north-east",
+    "About 71 newtons to the north-east"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The square rule gives 2,500 + 2,500 = 5,000, and the square root is about 71. A single pull of the same effect must be 71 newtons at 45 degrees.",
    "outcome": 6
   },
@@ -936,11 +924,11 @@
    "t": "mcq",
    "p": "Two ropes pull a cart. Which statement is the most honest?",
    "opts": [
-    "We can say two forces, or one force that replaces them",
     "There are exactly two forces and no other way to say it",
+    "We can say two forces, or one force that replaces them",
     "There is exactly one force and the ropes do not matter"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Both ways are true. The two ropes are the real pulls, and the single resultant is the same effect in one arrow. Which one is useful depends on the question we ask.",
    "outcome": 6
   }
@@ -948,7 +936,7 @@
  "experiments": [
   {
    "id": "e1",
-   "title": "Three Bands and a Ring: does 120 newtons east plus 50 north make 170?",
+   "title": "Three Bands and a Ring: do two pulls of 6 and 6 at a right angle make 12?",
    "mins": 45,
    "days": 1,
    "question": "Two equal bands pull a ring at a right angle. A third band pulls the other way and keeps the ring on a dot. How far must the third band stretch, compared with the two? A plain sum says 12 centimetres and the arrow rule says about 8.5.",
@@ -1164,7 +1152,7 @@
     {
      "id": "e2s1",
      "mins": 8,
-     "do": "Cut a triangle from paper with three sides the same length, about 80 centimetres on a side if you can. Put it on the floor and mark a dot in the middle, and mark each corner. The lines from the middle to the corners are 120 degrees apart.",
+     "do": "Cut a triangle from paper with three sides the same length, about 40 centimetres on a side if you can. Put it on the floor and mark a dot in the middle, and mark each corner. The lines from the middle to the corners are 120 degrees apart.",
      "say": "Three ropes are pulled with equal force, and they are 120 degrees apart. Will the ring stay still?",
      "kid": "Make a paper triangle. Mark the middle and the corners.",
      "adult": true,
@@ -1833,7 +1821,7 @@
        "b": "5 kilometres per hour, slanting downstream. 16 + 9 = 25."
       },
       {
-       "f": "The same boat wants to land straight across the river. About how many degrees upstream from straight across must it point?",
+       "f": "The same boat is to land straight across the river. About how many degrees upstream from straight across must it point?",
        "b": "About 48.6 degrees. The upstream share of the boat's speed must be exactly 3, and 3 over 4 is the sine of the angle."
       },
       {
@@ -2527,8 +2515,8 @@
  ],
  "jokes": [
   {
-   "j": "Why did the arrow go to school?",
-   "a": "To get pointed in the right direction."
+   "j": "Why did the teacher draw an arrow on the board?",
+   "a": "To point in the right direction."
   },
   {
    "j": "What do you call a walk that goes round the block and ends at your door?",
@@ -2539,8 +2527,8 @@
    "a": "Because drawing them life-size would not fit in the classroom."
   },
   {
-   "j": "What is a vector's favourite sport?",
-   "a": "Cricket, because it is all about speed and direction."
+   "j": "Which sport is all about vectors?",
+   "a": "Cricket, because every shot has a speed and a direction."
   },
   {
    "j": "Why was the boat captain good at maths?",
@@ -2552,7 +2540,7 @@
   },
   {
    "j": "Why did the bridge builder love triangles?",
-   "a": "They never lean on anyone to stay in shape."
+   "a": "A triangle keeps its shape without any help."
   },
   {
    "j": "How many pulls does it take to move a cart?",
