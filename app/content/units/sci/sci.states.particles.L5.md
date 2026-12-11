@@ -1,7 +1,7 @@
 # Particles in motion: why heating speeds everything up, and how one picture explains melting, evaporating and dissolving
 `sci.states.particles.L5`
 
-**Summary.** A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway. What is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find that everything is made of particles that never stop moving, and that heating makes them move faster. That one idea explains melting, evaporating and dissolving, why idli batter rises slowly in the hills, and why scientists argued for a hundred years about particles nobody could see.
+**Summary.** A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway: what is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find that everything is made of particles that never stop moving, and that heating makes them move faster. That one idea explains melting, evaporating and dissolving, and why idli batter rises slowly in the hills. It also explains why scientists argued for a hundred years about particles nobody could see.
 
 **Intro.** *Fill a tumbler with water and let it stand until it looks perfectly still. Now let one drop of food colour or ink fall in. Do not touch it. Watch for one minute. Who is moving the colour?* No spoon went in, and nobody shook the tumbler. Yet the colour did not stay where it fell. Something inside the still water is moving, and it is too small to see. Today you will find out what it is. Then you will test what heat does to it.
 
@@ -12,7 +12,7 @@
 3. I can use particles to explain melting, evaporating and dissolving, and say how dissolving differs from melting.
 4. I can explain why spreading by particle movement is quick across a cell and very slow across a room.
 5. I can explain why cold slows the work of living beings such as the bacteria and yeasts in idli batter.
-6. I can tell the story of how scientists who doubted particles were answered with evidence, and say what is still not known about what a particle is.
+6. I can tell how scientists who doubted particles were answered with evidence. I can say what is still not known about what a particle is.
 
 ## Terms
 - **Particle**: A piece of matter far too small to see. In this lesson a particle means an atom or a molecule. *e.g.* One drop of water holds more particles than there are grains of sand on every beach in India.
@@ -47,7 +47,7 @@
 - **Ferment**: To change food through the work of living cells such as yeast and bacteria. *e.g.* Idli batter ferments overnight and rises.
 - **Model**: A drawing, a thing or an idea that helps us explain something we cannot see directly. *e.g.* A tray of rice grains can be a model of the particles of a solid.
 - **Paramanu**: The Sanskrit word for the smallest part of a thing, used by thinkers of the Vaisheshika school of India. *e.g.* Kanada taught that every thing is built from paramanus, which cannot be cut any smaller.
-- **Scanning tunnelling microscope**: A tool with a very sharp needle that feels a surface and builds a picture in which single atoms show as bumps. *e.g.* In 1981 it gave the first pictures of single atoms on a metal surface.
+- **Scanning tunnelling microscope**: A tool with a very sharp needle that feels a surface and builds a picture in which single atoms show as bumps. *e.g.* It was invented in 1981 in Switzerland, and pictures of single atoms followed within a few years.
 - **Field**: In physics, something that fills all of space and can have a value at every place, such as a magnetic field. *e.g.* A magnet's field makes iron filings line up even where the magnet does not touch them.
 - **Life**: The thing that separates a living being from a stone. Science has no final definition of life, only working ones, and nobody can yet say exactly where life begins. *e.g.* A seed, a bacterium and a tiger are all alive, and scientists still argue about viruses.
 - **Condensation**: A gas turning back into a liquid, usually when it cools. *e.g.* Water drops form on the outside of a cold steel tumbler because water vapour in the air condenses.
@@ -59,13 +59,13 @@
 ### Everything is made of particles, and the particles never stop moving · *defined*
 **Definition:** All matter is made of particles far too small to see. The particles are always moving, in solids, in liquids and in gases.
 
-A steel tumbler, the water in it and the air above it are all made of particles. The word particle here means an atom or a molecule. A molecule is a group of atoms joined together. In a solid the particles shake on the spot. In a liquid they slide past each other. In a gas they fly about freely. The Class 4 lesson on particles draws these three pictures in full. This lesson asks the next question. If the particles are always moving, what decides how fast they move, and what happens when they speed up?
+A steel tumbler, the water in it and the air above it are all made of particles. The word particle here means an atom or a molecule. A molecule is a group of atoms joined together. In a solid the particles shake on the spot. In a liquid they slide past each other. In a gas they fly about freely. The Class 4 lesson on particles draws these three pictures. This lesson asks the next question. If the particles are always moving, what decides how fast they move, and what happens when they speed up?
 - e.g. A tumbler of water on a table looks still. Inside, every water molecule is knocking against its neighbours all the time.
 - e.g. A steel spoon holds its shape because its particles are held in place. They still shake on the spot, every moment.
 - e.g. One drop of water holds more molecules than there are grains of sand on a long beach, so we never notice one molecule alone.
 - **The Vaisheshika school of India, linked to the teacher Kanada, more than 2,000 years ago:** Matter is built from smallest parts that cannot be cut further. The school called such a part a paramanu. The thinkers reached this by reasoning, without instruments.
 - **Democritus of Abdera in Greece, about 400 BCE:** There are only atoms and empty space. The atoms differ in shape and size, and they are always in motion.
-- **Aristotle in Greece, about 350 BCE:** Matter is smooth all the way down and can be cut for ever. There is no empty space. Most scholars in Europe and West Asia followed him for nearly 2,000 years, because nothing they could see showed any graininess.
+- **Aristotle in Greece, about 350 BCE:** Matter is smooth all the way down and can be cut for ever. There is no empty space. Many scholars in Europe and West Asia followed him for nearly 2,000 years, because nothing they could see showed any graininess.
 ### Brownian motion: a jiggle we can see, caused by particles we cannot · *defined*
 **Definition:** Brownian motion is the endless, jerky movement of tiny specks in a liquid or a gas. The specks are being hit from all sides by moving particles.
 
@@ -80,7 +80,7 @@ The specks that Robert Brown watched in 1827 jiggle harder in warmer water. That
 - e.g. Air at 30 degrees Celsius in Chennai and air at 5 degrees in Shimla are made of the same kinds of molecules. The Chennai molecules are moving faster.
 - e.g. A bicycle tyre left in the afternoon sun feels harder. The air molecules inside hit the tyre wall harder and more often.
 - e.g. Water molecules in a tumbler at room temperature move at about 600 metres each second, though each one travels only a tiny distance before it hits another.
-- **Antoine Lavoisier and most chemists of the late 1700s:** Heat is an invisible fluid called caloric. A hot thing holds more of this fluid. The idea explained a great deal, and it was given up only when experiments on rubbing and on falling weights showed that heat can be made from movement without limit.
+- **Antoine Lavoisier and most chemists of the late 1700s:** Heat is an invisible fluid called caloric. A hot thing holds more of this fluid. The idea explained a great deal. It was given up only when experiments on rubbing and on falling weights showed that heat can be made from movement without limit.
 - **Daniel Bernoulli in 1738, and later James Clerk Maxwell and Ludwig Boltzmann:** A gas is a crowd of tiny flying particles, and its heat is their movement. Bernoulli's idea was ignored for about a hundred years. Maxwell and Boltzmann turned it into exact sums in the 1860s and 1870s.
 ### At one temperature, the particles have many different speeds · *defined*
 **Definition:** The particles of a thing do not all move at one speed. A few are slow, most are near the middle, and a few are very fast. Temperature tells us about the average.
@@ -96,11 +96,11 @@ Now the drop of colour in still water can be explained. The colour is made of pa
 - e.g. A tea bag left in a tumbler of cold water colours the water slowly. In hot water poured by a grown-up, the colour comes out in seconds.
 - e.g. Oxygen passes from the air in your lungs into your blood by diffusion, across a wall thinner than a hair.
 - **Thomas Graham, a Scottish chemist, in 1833:** He measured how fast different gases mix through a plug with fine holes. Light gases mixed faster than heavy ones. This fits the particle picture, because at the same temperature a lighter particle moves faster.
-- **Adolf Fick, a German doctor, in 1855:** He wrote the rule that is still used: a substance moves from where there is more of it to where there is less, and the steeper the difference, the faster it moves. He was studying how salts move in living bodies.
+- **Adolf Fick, a German doctor, in 1855:** He wrote the rule that is still used. A substance moves from where there is more of it to where there is less, and the steeper the difference, the faster it moves. He was studying how salt spreads through water, with living bodies in mind.
 ### Diffusion is quick across tiny distances and very slow across big ones · *defined*
 **Definition:** A particle that diffuses is knocked in a new direction at every collision. So to go twice as far by diffusion takes about four times as long.
 
-A water molecule moves at about 600 metres each second. So why does colour need minutes to cross a tumbler? Each particle is hit before it has gone far, and each hit sends it a new way. The path is a zigzag that keeps doubling back. Across the width of a bacterium, about a thousandth of a millimetre, a small molecule diffuses in less than a thousandth of a second. Across one centimetre of perfectly still water, diffusion alone needs many hours. Across one metre, the sum gives many years. That is why most of the spreading you saw in the tumbler was helped by currents.
+A water molecule moves at about 600 metres each second. So why does colour need minutes to cross a tumbler? Each particle is hit before it has gone far, and each hit sends it a new way. The path is a zigzag that keeps doubling back. Across the width of a bacterium, about a thousandth of a millimetre, a small molecule diffuses in less than a thousandth of a second. Across one centimetre of perfectly still water, diffusion alone needs many hours. Across one metre, the sum gives many years. That is why most of the spreading you saw in the tumbler was helped by currents. One more note on words: here 'time' means what a clock measures, and science has no final definition of time itself.
 - e.g. A bacterium is small enough for food molecules to reach every part of them by diffusion alone.
 - e.g. A large body cannot wait for diffusion. A heart pumps blood so that oxygen travels the long distances quickly, and diffusion does only the last tiny step into each cell.
 - e.g. Some nerve cells in your leg are close to a metre long. Each cell carries needed molecules along tiny tracks inside, because diffusion would take years.
@@ -121,12 +121,12 @@ Ice melts at exactly 0 degrees. Ghee does not behave like that. Ghee is a mixtur
 - e.g. Chocolate, butter and candle wax are mixtures, and each softens before it flows.
 - e.g. Jaggery softens in a humid monsoon kitchen for a different reason. It takes in water from the air.
 - **Physicists who treat glass as a liquid that has been slowed almost to a stop:** On cooling, the particles of a glass-forming liquid move more and more slowly, until they are too slow to rearrange in any time we can wait. Nothing sudden happens. Glass is a liquid that is stuck.
-- **Physicists who look for a true change of state hidden in glass:** They hold that at a low enough temperature there is a real, sharp change into a new kind of solid, and that we have not yet found the right way to see it. In 1995 the physicist Philip Anderson called the nature of glass one of the deepest unsolved problems in the science of solids.
+- **Physicists who look for a true change of state hidden in glass:** They hold that at a low enough temperature there is a real, sharp change into a new kind of solid. They think we have not yet found the right way to see it. In 1995 the physicist Philip Anderson called the nature of glass one of the deepest unsolved problems in the science of solids.
 ### Evaporating with particles: only the fast ones at the surface escape, and heating makes more of them · *defined*
 **Definition:** Evaporation happens when particles at the surface of a liquid move fast enough to break away from their neighbours and fly off as a gas.
 
 Liquid particles hold on to each other. To leave, a particle must be at the surface and must be moving fast enough to break that hold. At any temperature a small share is fast enough, so a wet floor dries even on a cool day. Heating makes the fast share much bigger. Water at 30 degrees Celsius sends out nearly twice as much vapour as water at 20 degrees. So a rise of 10 degrees does far more than its size suggests. The Class 5 lesson on evaporation and condensation tests what else speeds drying, and why the liquid left behind gets cooler.
-- e.g. Clothes on a line in Madurai in May dry in under an hour. The same clothes in Ooty in January can take all day.
+- e.g. Clothes on a line in Madurai in May dry in an hour or two. The same clothes in Ooty in January can take most of a day.
 - e.g. Nail polish remover vanishes from a cotton pad in seconds, because its molecules hold on to each other weakly.
 - e.g. Cooking oil hardly evaporates at room temperature, because its large molecules hold each other strongly.
 ### Sublimation: some solids lose particles straight into the air without melting first · *defined*
@@ -141,7 +141,7 @@ If fast particles can leave a liquid, can they leave a solid? Yes. In some solid
 
 Drop a sugar crystal into water. Water molecules crowd against its surface and knock into it all the time. They are also attracted to the sugar molecules. One by one, sugar molecules are pulled off and surrounded by water molecules. Diffusion and currents then carry them through the tumbler. The crystal seems to vanish, yet every sugar molecule is still there, too small and too spread out to see. In warmer water the molecules hit harder and more often, so the crystal comes apart sooner. Stirring helps for a different reason. It sweeps the sugary water away from the crystal and brings fresh water to it.
 - e.g. Jaggery stirred into hot water for panakam dissolves in a minute. In cold water a lump can sit at the bottom for a long time.
-- e.g. Salt dissolves at nearly the same speed in cold and warm water, and warm water holds only a little more of it. Sugar is far more sensitive to temperature.
+- e.g. Warm water holds only a little more salt than cold water holds. It holds far more sugar, so heat changes how much sugar dissolves much more than how much salt dissolves.
 - e.g. A fizzy drink goes flat sooner when warm. Gas particles dissolved in the drink move faster and escape from the liquid.
 ### Dissolving is not melting · *defined*
 **Definition:** Melting needs only heat and one substance. Dissolving needs two substances, and their particles end up mixed.
@@ -162,23 +162,23 @@ Particles in a solid shake on the spot. Now and then one of them shakes hard eno
 
 Inside a cell, a food molecule must bump into the right enzyme before anything can happen. An enzyme is a large molecule who speeds up one particular change in the cell. Faster movement means more meetings each second. So the bacteria and yeasts in idli batter make gas quickly on a hot night in Chennai and slowly on a cold night in Kodaikanal. There is an upper limit. Above about 45 to 60 degrees, many enzymes shake so hard that they lose their shape and stop working. Birds and mammals, people included, keep their own bodies at a steady temperature, so their inner chemistry runs at one pace in any weather.
 - e.g. A fridge at about 4 degrees Celsius does not kill most bacteria. It slows their chemistry, so food lasts days longer.
-- e.g. In 1920 the astronomer Harlow Shapley timed ants on a mountain in California. The ants ran faster on warmer evenings, so steadily that he could tell the temperature from their speed.
-- e.g. Seeds stored dry at about minus 18 degrees in the seed vault at Chang La in Ladakh can stay alive for many decades, because their chemistry has almost stopped.
+- e.g. In 1920 the astronomer Harlow Shapley timed ants on a mountain in California. The ants ran faster on warmer evenings, and their speed rose with the temperature in a steady pattern, much like the speed of a chemical reaction.
+- e.g. Seeds stored dry in the seed vault at Chang La in Ladakh can stay alive for many years. The vault stays between about minus 4 and minus 20 degrees, and in that cold the chemistry of the seeds has almost stopped.
 - e.g. Curd sets in a few hours in summer and may need a warm corner and a whole night in winter.
 - **Biochemists, since the work of Svante Arrhenius in 1889:** For many of life's reactions, a rise of 10 degrees roughly doubles the speed. This is only a rough guide, and each reaction has its own figure.
-- **Scientists who study the pace of life across species, such as James Gillooly and his colleagues in 2001:** They proposed that body size and temperature together set how fast any living being uses energy, grows and ages. Others answer that living beings adjust their own chemistry to their climate, so the rule is too simple.
+- **Scientists who study the pace of life across species, such as James Gillooly and his colleagues in 2001:** They proposed that body size and temperature together set how fast any living being uses energy and grows. Others answer that living beings adjust their own chemistry to their climate, so the rule is too simple.
 ### An old Indian debate: when a clay pot is baked, does heat change each atom or the whole pot? · *idea*
-**Definition:** Two schools of Indian philosophy disagreed about where the change caused by heat takes place: in the smallest parts of a thing, or in the thing as a whole.
+**Definition:** Two schools of Indian philosophy disagreed about where the change caused by heat takes place. One said it was in the smallest parts of a thing, and the other said it was in the thing as a whole.
 
 A raw clay pot is dark and soft. After baking, the pot is red and hard. What did the heat act on? Thinkers of the Vaisheshika school said that heat reaches the smallest parts. The pot comes apart into its atoms, each atom changes colour, and the atoms join again as a red pot. This view was called pilupaka, the baking of atoms. Thinkers of the Nyaya school disagreed. They said that nobody sees the pot fall apart, and that heat enters through tiny pores and changes the pot as a whole. This view was called pitharapaka, the baking of the pot.
 - e.g. Modern chemistry agrees with the Vaisheshika thinkers that the change happens at the level of atoms. Baking drives water out of the clay and rearranges how its atoms are joined, and iron in the clay joins with oxygen and turns red.
 - e.g. Modern chemistry also agrees with the Nyaya thinkers on one point. The pot never comes apart into loose atoms. The atoms rearrange while the pot keeps its shape.
-- **The Vaisheshika school, in the account given by Prashastapada:** A quality such as colour belongs first to the atoms. So a change of colour must happen in the atoms themselves, even though the breaking apart and rejoining is too quick to see.
+- **The Vaisheshika school, in the account of its commentators:** A quality such as colour belongs first to the atoms. So a change of colour must happen in the atoms themselves, even though the breaking apart and rejoining is too quick to see.
 - **The Nyaya school of logic:** We should not claim an event that nobody can observe when a simpler account will do. The pot stays whole before our eyes, so the whole pot is what is baked.
 ### For about a hundred years, many leading scientists doubted that particles were real · *defined*
 **Definition:** From about 1808 to 1908, atoms explained many measurements, yet nobody had counted or weighed one. Scientists disagreed on whether atoms were real things or only a helpful way of doing sums.
 
-In 1808 the English teacher John Dalton showed that atoms explain why substances join in fixed amounts. Chemists found atoms useful. But useful is not the same as real. The physicist Ernst Mach in Vienna would ask people who spoke of atoms if they had ever seen one. The chemist Wilhelm Ostwald tried to build all of chemistry on energy alone. Against them, Ludwig Boltzmann argued that the behaviour of gases made sense only if particles were real. The doubt ended with Brownian motion. In 1905 Albert Einstein worked out how far a speck should wander if real molecules were hitting it. In 1908 Jean Perrin in Paris measured it, and the numbers matched.
+In 1808 the English teacher John Dalton showed that atoms explain why substances join in fixed amounts. Chemists found atoms useful. But useful is not the same as real. The physicist Ernst Mach in Vienna would ask people who spoke of atoms if they had ever seen one. The chemist Wilhelm Ostwald tried to build all of chemistry on energy alone. Against them, Ludwig Boltzmann argued that the behaviour of gases made sense only if particles were real. The doubt ended with Brownian motion. Albert Einstein's sums of 1905 told how far a speck should wander if real molecules were hitting it. In 1908 Jean Perrin in Paris measured it, and the numbers matched.
 - e.g. Perrin used his measurements to count the molecules in a known amount of gas. Several quite different methods gave nearly the same count.
 - e.g. After Perrin's results, Ostwald wrote that he now accepted atoms. Mach did not change his mind.
 - **Ernst Mach, physicist and philosopher in Vienna:** Science should describe what can be observed and measured. A thing that nobody can observe should not be treated as real merely because the sums come out right.
@@ -222,7 +222,7 @@ The picture of tiny balls works very well for melting, evaporating and dissolvin
   Against: Perrin's measurements of Brownian motion in 1908 let him count molecules, and many other methods gave the same count. Single atoms have been imaged and moved since the 1980s.
 - **Glass is a liquid that is flowing too slowly to notice.** (Many guidebooks and some older textbooks; *debated*)  
   For: The particles in glass are jumbled like those in a liquid, and hot glass has no sharp melting point.  
-  Against: At room temperature, glass is rigid by every test and has not flowed in thousands of years. Roman and older Indian glass beads keep their sharp shapes. Most scientists call glass a solid without order, and they still argue about how best to describe the change from liquid to glass.
+  Against: At room temperature, glass is rigid by every test and has not flowed in thousands of years. Roman glass and glass beads thousands of years old keep their sharp shapes. Most scientists call glass a solid without order, and they still argue about how best to describe the change from liquid to glass.
 - **Particles are small things that have a definite place and speed at every moment.** (Most physicists before the 1920s, and the pictures in this lesson; *debated*)  
   For: The ball picture explains heat, pressure, melting, evaporation, dissolving and diffusion with great accuracy.  
   Against: Experiments on electrons and atoms since the 1920s show wave behaviour that a small ball cannot produce. Physicists disagree on what picture should replace the ball.
@@ -238,7 +238,7 @@ We have been learning that everything is made of particles that never stop movin
 - *what is life:* The bacteria in cold batter and in warm batter did the same work at different paces. Life needs moving molecules, and heat sets how fast they move. A living being is a pattern who keeps going by using that endless movement.
 - *what is this world:* The same restless particles make up the water, the steel tumbler, the air and you. Melting, drying, dissolving and the rising of batter are all the same movement, seen in different places. The world is one moving whole, and we give its parts separate names.
 
-You began with a drop of colour that moved when nothing seemed to move it. The answer was that still water is never still. Its particles, and the particles of everything else, are always in motion, and heat is the name for how energetic that motion is. Your own body is part of the same motion. Consciousness is the ground from which the mover and the watcher both arise, so the child who watches the colour and the water that carries the colour are not two separate kinds of thing. Many scientists do not take that last step, and their view is given below.
+You began with a drop of colour that moved when nothing seemed to move it. The answer was that still water is never still. Its particles, and the particles of everything else, are always in motion, and heat is the name for how energetic that motion is. Your own body is part of the same motion. Consciousness is the ground from which the mover and the watcher both arise. So the child who watches the colour and the water that carries it are not two separate kinds of thing. Many scientists do not take that last step, and their view is given below.
 
 - **Isha Upanishad, verse 1:** The verse speaks of all this, 'whatever moves in this moving world'. The Sanskrit word used for the world, jagat, itself means 'that which moves'. (The sages named the world by its movement. They were speaking of all things changing and passing, and they had no microscope. The lesson's science finds movement in a place they could not look, inside water that seems still.)
 - **Lucretius, On the Nature of Things, Book 2, written in Rome about 55 BCE:** Watch the motes of dust in a sunbeam, he wrote. They dance in every direction. Their dance is a picture of the unseen bodies of matter, which are always moving beneath what we see. (Lucretius guessed that a visible dance could point to an invisible one. He chose the wrong dance, since dust in a sunbeam is mostly moved by currents of air. Brown's specks under the microscope turned out to be the real case of what he imagined.)
@@ -246,7 +246,7 @@ You began with a drop of colour that moved when nothing seemed to move it. The a
 - Science (settled): Every particle of matter above the coldest possible temperature is in motion, and temperature measures the average energy of that motion.
 - Science (settled): Even at the coldest possible temperature, quantum physics says a small motion remains, called zero-point motion. It has been measured in very cold helium, which stays liquid because of it.
 - Other view, Parmenides of Elea, a Greek philosopher of about 475 BCE, and in a different way the Advaita teachers of India: Parmenides argued that what truly is cannot change or move, and that all the motion our senses report is only appearance. Advaita teachers likewise held that the changing world rests on something that does not change. On these views, the endless movement this lesson found is real for the senses and is still not the deepest truth. A physicalist would say something else again: the moving particles are all there is, and a mind is what some arrangements of them do.
-- Practice, The still hand (3 min): Rest one hand on your knee, palm up, and keep it as still as you can. Look at it for five slow breaths. Now remember what is happening inside that hand: every molecule is moving, and blood is flowing. Close your eyes for five more breaths and notice anything you can feel in the hand, such as a pulse or a tingle. Open your eyes. Tell me one thing that was moving while your hand was still.
+- Practice, The still hand (3 min): Rest one hand on your knee, palm up, and keep it as still as you can. Look at it for five slow breaths. Now remember what is happening inside that hand: every molecule is moving, and blood is flowing. Close your eyes for five more breaths. Notice anything you can feel in the hand, such as a pulse or a tingle. Open your eyes. Tell me one thing that was moving while your hand was still.
 - Ask: If nothing is ever at rest inside, what do we mean when we tell someone to sit still?
 - Ask: The colour particles and the water molecules ended up evenly mixed. Where does the water end and the colour begin now?
 - Ask: Your molecules move at the same pace on a hill and on the plains, and the bacteria's do not. Does that make you more separate from the world around you, or only differently joined to it?
@@ -319,7 +319,7 @@ Selvi akka opened her mouth, shut it again, and went to turn the dosas.
 ## Games
 ### g1 · Race Call: a prediction game about moving particles (20 min)
 - **rules:** Place the 12 cards in one pile. Each round, the player on the left of the last reader reads the next card aloud, front only.; Everyone, including the reader, writes the winner and a one-sentence reason on a strip of paper. Do not show anyone.; Reveal the strips together. The reader turns the card over and reads the back.; Score 2 points for the right winner with a reason that uses moving particles. Score 1 point for the right winner alone. On a tricky card, any good reason scores 2.; After 12 cards the game ends. The player with the most points wins. Players who tie are joint winners. With 2, 3 or 4 players each player reads 6, 4 or 3 cards.; Alone: read each card, write your answer, then check the back and score yourself.
-- **Printable cards: 12 race cards:** Race 1. Colour in a tumbler of fridge-cold water, or colour in a tumbler of bath-warm water, both still. Which spreads sooner? (back: Warm. Faster molecules knock the colour about harder and more often. Slow currents help too. 2 points for the winner and a particle reason, 1 point for the winner alone.); Race 2. Sugar in still cold water, or the same sugar in water stirred slowly. Which vanishes sooner? (back: Stirred. Stirring brings fresh water to the sugar. It adds almost no heat. 2 points for the winner and a reason about fresh water or moving water, 1 point for the winner alone.); Race 3. A wet cloth on a line in a cool breeze, or the same cloth in a warm breeze. Which dries sooner? (back: Warm. A larger share of the surface molecules move fast enough to leave. 2 points for the winner and a reason about fast surface molecules, 1 for the winner alone.); Race 4. A camphor tablet in a warm cupboard, or one in a cool cupboard. Which shrinks sooner? (back: Warm. The fastest surface particles fly off more often when everything moves faster. 2 points for the winner and a reason, 1 for the winner alone.); Race 5. A molecule wanders 1 millimetre through jelly, or 2 millimetres. Which takes longer, and about how many times longer? (back: 2 millimetres, about four times as long, because the path zigzags and doubles back. 2 points for the winner and four times, 1 for the winner alone.); Race 6. A bacterium taking in food by diffusion, or a tiger's whole body trying the same. Which can manage? (back: The bacterium. A bacterium is so small that diffusion crosses her in a tiny fraction of a second. A tiger's body is far too big, so blood must carry oxygen. 2 points for the winner and the size reason, 1 for the winner alone.); Race 7. Idli batter on a hot night in Chennai, or on a cold night in Kodaikanal. Which rises sooner? (back: Chennai. The yeast and bacteria work by molecules meeting, and warmer molecules meet more often. 2 points for the winner and a reason about meeting more often, 1 for the winner alone.); Race 8. A drop of colour in jelly, or the same drop in water, both at room temperature. Where does the colour spread faster? (back: Water. The jelly cannot flow, so only slow wandering moves the colour, while water has currents too. 2 points for the winner and a reason about currents, 1 for the winner alone.); Race 9. A tricky one. Warm still water, or cold stirred water, for dissolving sugar. Which wins? (back: Either can win, so both answers score if the reason is good. Warmth makes molecules hit harder. Stirring brings fresh water. Nobody can tell without testing. 2 points for any good reason, 1 for a guess.); Race 10. Ice in room water, or the same ice on a plate in room air. Which melts sooner? (back: Water. Water takes heat from the ice faster than air does, because water molecules are packed much closer and meet more often. 2 points for the winner and a reason, 1 for the winner alone.); Race 11. A hot tawa with the iron particles shaking hard, or a cold one. Whose particles have the higher average energy of movement? (back: The hot tawa. Temperature tells us about the average energy of movement of the particles. 2 points for the winner and the word average, 1 for the winner alone.); Race 12. A tricky one. Is the water in a still tumbler moving or not? (back: Both answers score if the reason is good. To the eye it is still. Its molecules move at hundreds of metres each second. 2 points for any good reason, 1 for a guess.)
+- **Printable cards: 12 race cards:** Race 1. Colour in a tumbler of fridge-cold water, or colour in a tumbler of bath-warm water, both still. Which spreads sooner? (back: Warm. Faster molecules knock the colour about harder and more often. Slow currents help too. 2 points for the winner and a particle reason, 1 point for the winner alone.); Race 2. Sugar in still cold water, or the same sugar in water stirred slowly. Which vanishes sooner? (back: Stirred. Stirring brings fresh water to the sugar. It adds almost no heat. 2 points for the winner and a reason about fresh water or moving water, 1 point for the winner alone.); Race 3. A wet cloth on a line in a cool breeze, or the same cloth in a warm breeze. Which dries sooner? (back: Warm. A larger share of the surface molecules move fast enough to leave. 2 points for the winner and a reason about fast surface molecules, 1 for the winner alone.); Race 4. A camphor tablet in a warm cupboard, or one in a cool cupboard. Which shrinks sooner? (back: Warm. The fastest surface particles fly off more often when everything moves faster. 2 points for the winner and a reason, 1 for the winner alone.); Race 5. A molecule wanders 1 millimetre through jelly, or 2 millimetres. Which takes longer, and about how many times longer? (back: 2 millimetres, about four times as long, because the path zigzags and doubles back. 2 points for the winner and four times, 1 for the winner alone.); Race 6. A bacterium taking in food by diffusion, or a tiger's whole body trying the same. Which can manage? (back: The bacterium. A bacterium is so small that diffusion crosses her in a tiny fraction of a second. A tiger's body is far too big, so blood must carry oxygen. 2 points for the winner and the size reason, 1 for the winner alone.); Race 7. Idli batter on a hot night in Chennai, or on a cold night in Kodaikanal. Which rises sooner? (back: Chennai. The yeast and bacteria work by molecules meeting, and warmer molecules meet more often. 2 points for the winner and a reason about meeting more often, 1 for the winner alone.); Race 8. A drop of colour in jelly, or the same drop in water, both at room temperature. Where does the colour spread faster? (back: Water. The jelly cannot flow, so only slow wandering moves the colour, while water has currents too. 2 points for the winner and a reason about currents, 1 for the winner alone.); Race 9. A tricky one. Warm still water, or cold stirred water, for dissolving sugar. Which wins? (back: Either can win, so both answers score if the reason is good. Heat makes molecules hit harder. Stirring brings fresh water. Nobody can tell without testing. 2 points for any good reason, 1 for a guess.); Race 10. Ice in room water, or the same ice on a plate in room air. Which melts sooner? (back: Water. Water takes heat from the ice faster than air does, because water molecules are packed much closer and meet more often. 2 points for the winner and a reason, 1 for the winner alone.); Race 11. A hot tawa with the iron particles shaking hard, or a cold one. Whose particles have the higher average energy of movement? (back: The hot tawa. Temperature tells us about the average energy of movement of the particles. 2 points for the winner and the word average, 1 for the winner alone.); Race 12. A tricky one. Is the water in a still tumbler moving or not? (back: Both answers score if the reason is good. To the eye it is still. Its molecules move at hundreds of metres each second. 2 points for any good reason, 1 for a guess.)
 - **Printable score sheet: Score sheet, to copy by hand: a row for each of 12 races and a column for each player:** Race 1 to Race 12. Write each player's points after each card.; Total points for each player.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 12 race cards, shuffle them and read one example card together. Show how to write the winner and a reason.  
@@ -342,7 +342,7 @@ Selvi akka opened her mouth, shut it again, and went to turn the dosas.
 - **fair test:** The tumblers, the water up to the marked line, the size of the drop and the place it falls from all stay the same. Only the temperature of the water changes. Nobody stirs or taps the tumblers. The race is run twice with fresh water and the tumblers in a different order on the table, because one race can be a fluke.
 - **safety:** A grown-up pours the bath-warm water. It should feel comfortably warm on the inside of the wrist, never hot. Food colour stains hands and clothes. Pour the water down the sink afterwards.
 - **record:** Fill in the table for both rounds. Then write one sentence each for what you think, what you saw and why.
-- **results table:** Round and tumbler | Looks at 1 minute | Looks at 3 minutes | Looks at 10 minutes | Minutes until evenly coloured (stop at 15)
+- **results table:** Round and tumbler | Looks at 1 minute | Looks at 3 minutes | Looks at 10 minutes | Minutes until evenly coloured (stop at 15; write 'not yet' if it is not even by then)
 - **s1 (8 min) · grown-up needed**  
   *Parent does:* Mark the same line on three clear plastic tumblers, about two thirds full. Fill one with fridge-cold water and one with water that has stood in the room. A grown-up fills the third with bath-warm water. Stand all three on a table in front of white paper.  
   *Parent says:* These three tumblers are the same in every way except one. What is the one thing that is different?  
@@ -365,7 +365,7 @@ Selvi akka opened her mouth, shut it again, and went to turn the dosas.
   *Parent says:* Watch the first minute without speaking. Where does the colour go? Which tumbler spreads fastest?  
   *Child mode:* Drop one drop in each. Start the clock. Look at 1, 3 and 10 minutes.
   - Ask: What do you see in the warm tumbler that the cold one does not show? (good: The colour spreads out wider and faster.; The colour reaches the bottom first.)
-  - Note: Usually the bath-warm tumbler looks evenly coloured within a few minutes, the room one later and the fridge one last. Your times will differ. If all three finish within seconds, the drop fell too hard. Use a smaller drop, held right on the surface.
+  - Note: Usually the colour spreads widest and soonest in the bath-warm tumbler, then in the room one, and last in the fridge one. A tumbler may need 10 minutes or more to look even, and the fridge one may not be even by 15 minutes. Your times will differ. If all three finish within seconds, the drop fell too hard. Use a smaller drop, held right on the surface.
 - **s5 (10 min) · grown-up needed**  
   *Parent does:* Pour away the water and rinse the tumblers. Fill them again with fresh cold, room and bath-warm water, with the tumblers in a different order. Wait 3 minutes and run the race again.  
   *Parent says:* Why are we using fresh water and a different order? What could go wrong if we did not?  
@@ -373,7 +373,7 @@ Selvi akka opened her mouth, shut it again, and went to turn the dosas.
   - Note: Swapping places means a draught or a sunny spot cannot be the reason for the result. A second race shows if the first was a fluke.
 - **s6 (5 min)**  
   *Parent does:* Look at both tables. Did the order stay the same? Then ask what this test cannot tell us.  
-  *Parent says:* Warm won. Nobody stirred. So was it only the water molecules? Look at the colour near the wall of the tumbler. Does it sink in a stream?  
+  *Parent says:* If warm won, remember that nobody stirred. So was it only the water molecules? Look at the colour near the wall of the tumbler. Does it sink in a stream?  
   *Child mode:* Compare the two races. Then think: what can this test not tell us?
   - Ask: What other test could you try to take the currents away? (good: Put the colour into a jelly.; Wait for the water to reach room temperature first and see.; Use a very narrow tube.)
   - Note: The test shows that warmer water mixes sooner. It cannot separate two causes. One is diffusion, the random wandering of particles. The other is slow currents. A warm or cold tumbler differs from the room, so the water near its wall cools or warms and starts to flow. To test diffusion alone you need a place with no currents, such as the jelly in the project.
@@ -455,7 +455,7 @@ Selvi akka opened her mouth, shut it again, and went to turn the dosas.
   *Parent does:* A grown-up makes the jelly with the amount of water on the packet and pours it into two clear cups. Leave both in the fridge for about 6 hours or overnight.  
   *Parent says:* How will we know if the jelly is ready? What do you think will happen when the colour touches it?  
   *Child mode:* A grown-up makes the jelly. Set it in the fridge.
-  - Note: A grown-up must make the jelly, as it uses boiling water. If the jelly has not set after 6 hours, make a fresh batch with a little less water.
+  - Note: A grown-up must make the jelly, as it uses boiling water. If the jelly has not set after 6 hours, make a fresh batch with a little less water. Agar (china grass) stays set in a warm room. Gelatine jelly crystals soften at about 30 degrees. So in a hot flat use agar for the room cup. If the room cup goes soft or runny, start again with agar.
 - **p1s2 (15 min)**  
   *Parent does:* Dip a toothpick in food colour. Push it 5 millimetres into the middle of each jelly and pull it out. Put one cup in the fridge and the other in a cool corner of the room. Cover both.  
   *Parent says:* In which cup will the colour move farther? Why do you think so?  
@@ -637,23 +637,23 @@ Selvi akka opened her mouth, shut it again, and went to turn the dosas.
    Options: Big bodies breathe faster / Diffusion is quick over tiny distances and very slow over big ones / Blood only carries heat / Bacteria need no oxygen or food  
    **Answer:** Diffusion is quick over tiny distances and very slow over big ones. *Why:* Going twice as far by diffusion takes about four times as long, so it works across a cell and fails across a body. Blood carries oxygen the long way and diffusion does the last tiny step.
 12. (truefalse) A fridge keeps food fresh for longer because cold kills most bacteria.  
-   **Answer:** False. *Why:* False. Cold slows the chemistry of bacteria and does not kill most of them. The same bacteria wake up when the food warms.
+   **Answer:** False. *Why:* False. Cold slows the chemistry of bacteria and does not kill most of them. The same bacteria work faster again when the food warms.
 13. (mcq) Which question do scientists still not agree on?  
    Options: What a particle finally is / Whether heating speeds up particles / Whether sugar dissolves in water / Whether atoms are real  
    **Answer:** What a particle finally is. *Why:* Atoms were shown to be real by about 1908, and heat's effect is well measured. What a particle finally is, a ball, a ripple in a field or something else, is still open.
 
 ## Applications
-- Pressure cookers and kitchen stoves are designed around moving particles. Heating makes the water's molecules leave faster, which is why food cooks sooner when it is hotter.
-- A fridge slows the chemistry of the bacteria and moulds in food, so milk, curd and cooked rice last longer. At the other end, a pressure cooker heats food enough to stop most of them.
+- A pressure cooker keeps the steam in, so the water inside gets hotter than 100 degrees Celsius. Its molecules move faster, so the food cooks sooner.
+- A fridge slows the chemistry of the bacteria and moulds in food, so milk, curd and cooked rice last longer. At the other end, a pressure cooker heats food enough to kill most of them.
 - Phone chips are made of silicon. Makers heat the silicon to about 1,000 degrees Celsius and let other atoms diffuse into it, in tiny exact amounts. They plan each step with the rules of diffusion.
 - Makers harden gear teeth by heating the steel in air rich in carbon. Carbon atoms diffuse into the skin of the gear, and the middle stays tough.
 - A dialysis machine cleans the blood of a person whose kidneys do not work well. Waste molecules diffuse through a thin sheet into clean fluid. The sheet is very thin because diffusion is quick only over tiny distances.
-- Seed banks, such as the one at Chang La in Ladakh, store seeds at about minus 18 degrees Celsius. At that temperature the seeds' chemistry slows to a crawl, so they stay alive for many years.
+- Seed banks, such as the one at Chang La in Ladakh, store seeds in natural cold, between about minus 4 and minus 20 degrees Celsius. In that cold the seeds' chemistry slows to a crawl, so they stay alive for many years.
 
 ## Spotted around us
 - Drop a tea bag into a cup of cold water and another into a cup of bath-warm water, poured by a grown-up. Notice how much faster the colour leaves the bag in the warm cup.
 - Look at a pot of idli or dosa batter on a hot day and on a cool day. Notice that bubbles and rising come sooner on the hot day.
-- Watch a wet floor dry after the maid or a family member mops it. Notice that the patch near the sunny window dries first.
+- Watch a wet floor dry after it has been mopped. Notice that the patch near the sunny window dries first.
 - Smell a pot of sambar being cooked from a room away. Notice that the smell comes in waves, and that it comes sooner when a door is open.
 - Stir sugar or jaggery into cold milk and into warm tea. Notice which one disappears sooner and what the spoon does.
 - Open a packet of camphor or naphthalene balls kept with woollen clothes. Notice that the balls are smaller than months ago, and that nothing wet is left in the cupboard.
@@ -673,15 +673,15 @@ Selvi akka opened her mouth, shut it again, and went to turn the dosas.
 - Would you have believed in atoms in 1900, if nobody had shown you one? What would you have asked for?
 
 ## Jokes
-- Why can you never trust an atom? *They make up everything.*
-- What did the warm tumbler say to the cold one? *'Why so slow? The colour and I have been everywhere!'*
-- Why did the idli batter in Kodaikanal refuse to rise on a winter night? *It said, 'It is far too cold to get up.'*
-- Pollen asked a speck of ground glass, 'Why are you jiggling? Are you alive?' *The glass said, 'No. But you should see what the water molecules are doing to me.'*
-- How does a sugar crystal leave a tea party? *One molecule at a time, and nobody sees it go.*
-- What did the camphor ball say when it was asked where it went? *'I left without a puddle.'*
-- Why did the water molecule go to the party in a hurry? *It had somewhere to be, and also it never stops moving.*
+- Why did the average cross the road? *To get to the mean.*
+- Why does idli batter rise sooner in Chennai than in Kodaikanal? *Because in Chennai, the heat is on.*
+- Why is a tumbler of still water like a quiet classroom? *It looks calm from the door, and inside everything is moving about.*
+- What is the difference between melting and dissolving? *A pat of ghee can melt alone in a pan. A spoon of sugar needs a tumbler of water to dissolve in.*
+- How fast does a smell cross a room? *Slower than its molecules fly, because each one is knocked off course again and again.*
+- Why is sublimation the shortest route between two states? *It skips the liquid, so there is no puddle and no queue.*
+- What do you get if you cross idli batter with a hill station? *A very slow breakfast.*
+- How many molecules does it take to make a temperature? *More than one.*
 - Why did the scientist say that diffusion is like walking through a Chennai market? *You go somewhere, but not in a straight line, and it takes four times as long to go twice as far.*
-- What did Mach say when someone showed him a picture of an atom? *'I will believe it when I see it.' (Later, he was shown.)*
 
 ## Connected maths
 - A molecule takes 10 seconds to diffuse 1 millimetre in a jelly. About how long does it need for 2 millimetres, for 3 millimetres and for 10 millimetres? **About 40 seconds, 90 seconds and 1,000 seconds, which is about 17 minutes.**. The time grows with the square of the distance. 2 × 2 = 4, so 4 × 10 = 40. 3 × 3 = 9, so 9 × 10 = 90. 10 × 10 = 100, so 100 × 10 = 1,000 seconds. (queues `math.patterns.number-patterns.L5`)
@@ -697,7 +697,7 @@ Particles on the Move (sci.states.L5): Topic-level song
 - [Clear plastic tumblers, a pack of 6](https://www.amazon.in/s?k=clear+plastic+tumbler+pack) (material): Plastic tumblers let you see colour spread, and are safe with bath-warm water. About ₹50 to ₹100 a pack. Used in e1, e2, p1. Cut the top off a clean clear plastic bottle, with a grown-up's help, or use clear plastic cups from a tea stall.
 - [Food colour or washable ink](https://www.amazon.in/s?k=food+colour+liquid) (material): One drop shows where the water goes. About ₹30 to ₹60 for a small bottle. Used in e1, p1. Strong tea, beetroot juice or turmeric water also show colour, but more slowly.
 - [A plastic dropper](https://www.amazon.in/s?k=plastic+dropper+pack) (tool): Makes every drop the same size. About ₹10 to ₹30. Used in e1. Dip the tip of a toothpick in the colour and touch it to the water surface.
-- [Jelly crystals or china grass (agar)](https://www.amazon.in/s?k=jelly+crystals) (material): A set jelly has no currents, so colour moves by diffusion alone. About ₹30 to ₹60. Used in p1. Gelatine powder or agar from a grocery shop works too.
+- [Jelly crystals or china grass (agar)](https://www.amazon.in/s?k=jelly+crystals) (material): A set jelly has no currents, so colour moves by diffusion alone. Agar stays set in a warm room. About ₹30 to ₹60. Used in p1. Gelatine powder works only in a cool room, because it softens at about 30 degrees. Agar from a grocery shop is the safer choice.
 - [Vanilla essence](https://www.amazon.in/s?k=vanilla+essence) (material): A strong, safe smell for the smell race. About ₹20 to ₹40 for a small bottle. Used in a2. A crushed clove or a cut piece of orange peel works too.
 - [Printing the race cards and the score sheet](https://www.amazon.in/s?k=a4+paper+pack) (printing): The game needs 12 cards and a score sheet. A few pages at a print shop cost about ₹5 to ₹10 a page. Used in g1, ws-core, ws-stretch, ws-challenge. Copy the cards by hand onto 12 pieces of paper.
 
@@ -705,10 +705,10 @@ Particles on the Move (sci.states.L5): Topic-level song
 - What does a particle mean in this lesson? → An atom or a molecule.
 - True or false: particles of a solid never move. → False. They shake on the spot all the time.
 - What does heating do to the speed of particles? → It makes them move faster.
-- A thermometer tells us about the ____ energy of movement of the particles. → Average.
+- Name a state of matter in which the particles slide past each other. → A liquid.
 - Name one thing you can see that shows that particles are moving. → Colour spreading in still water, or a smell crossing a room.
 - What is it called when a solid goes straight to a gas? → Sublimation.
-- Does sugar melt or dissolve in tea? → It dissolves. Melting needs one substance and dissolving needs two.
+- After sugar has dissolved in tea, is the sugar still in the tea? → Yes. Every sugar molecule is still there, spread through the water.
 
 ## Plan
 - Start options: e1, story, big_questions, cards, g1, ch1

@@ -65,7 +65,7 @@
    "description": "Mathematicians give each count of dimensions its own kind of shape. A point has position and no size. A line has only length. A flat shape such as a square has length and width, and no thickness at all. A solid has all three. But look closely at real things. A sheet of paper is about one-tenth of a millimetre thick. A pencil line has width, and under a lens it is a heap of dark grains. Every real thing you can touch is three-dimensional. Points, lines and perfectly flat squares are ideas. They are very useful ideas, and nobody has ever held one.",
    "examples": [
     "A kolam is drawn as lines looping round dots, but the rice flour of each line has a width and a height.",
-    "A soap film is among the thinnest things you can see, and even that is hundreds of atoms thick."
+    "A soap film is among the thinnest things you can see, and even that is many atoms thick."
    ],
    "perspectives": [
     {
@@ -91,7 +91,7 @@
    "description": "Here is a recipe that grows shapes. Take a point and slide it. Its trail is a line. Slide the line sideways, at a right angle to itself, for the same distance. Its trail is a square. Lift the square straight up, at a right angle to both of its directions. Its trail is a cube. Each step copies the old shape, moves the copy in a new direction and joins the old shape to the copy. The new direction must be one the old shape does not have. That is why you cannot make a cube by sliding a square along the table.",
    "examples": [
     "Press a ruler's edge into soft dough and drag it sideways: the line sweeps out a flat patch.",
-    "A stack of square dosai rising on a plate is a square being lifted into a block."
+    "A stack of square sheets of paper rising on a table is a square being lifted into a block."
    ],
    "perspectives": [],
    "one_view": "This is a construction in geometry, and it gives the same result however it is carried out.",
@@ -139,7 +139,7 @@
    "concept": "Alicia Boole Stott saw four-dimensional shapes in her mind and built their slices in cardboard",
    "status": "defined",
    "definition": "A polytope is a shape with flat sides in any number of dimensions. The word was brought into English by Alicia Boole Stott.",
-   "description": "In three dimensions there are exactly five perfectly regular solids, such as the cube. How many are there in four? Alicia Boole Stott, born in Ireland in 1860, worked it out for herself. She had no university training, because universities there did not admit women. As a girl she played with a set of wooden cubes that Charles Howard Hinton had brought to the house. She found that she could picture four-dimensional shapes, and that there are exactly six regular ones. She then cut cardboard models of what each would look like, slice by slice, as it passed through our space. In 1914 the University of Groningen gave her an honorary doctorate.",
+   "description": "In three dimensions there are exactly five perfectly regular solids, such as the cube. How many are there in four? Alicia Boole Stott, born in Ireland in 1860, worked it out for herself. She never went to university. Charles Howard Hinton, who was married to her sister, shared with her a set of small wooden cubes for thinking about higher dimensions. She found that she could picture four-dimensional shapes, and that there are exactly six regular ones. She then cut cardboard models of what each would look like, slice by slice, as it passed through our space. In 1914 the University of Groningen gave her an honorary doctorate.",
    "examples": [
     "The Swiss mathematician Ludwig Schläfli had found the same six shapes in about 1852. Almost nobody read his work in his lifetime, and Stott did not know of it.",
     "Her cardboard models are still kept at the University of Groningen and at Cambridge."
@@ -193,7 +193,7 @@
     },
     {
      "who": "People who are blind and know shapes by touch",
-     "explanation": "A hand wrapped round a cup meets its front, back and inside together. Touch gives the three dimensions of near things directly, with nothing flattened."
+     "explanation": "A hand wrapped round a cup meets its front, back and inside together. Touch meets near things from many sides at once, with no flat picture to start from."
     }
    ],
    "art": "A side view of a head with two eyes, each receiving a slightly different flat picture of a cup, and the two pictures merging into a solid cup in a thought bubble.",
@@ -211,7 +211,7 @@
    "perspectives": [
     {
      "who": "Edwin Abbott Abbott, in Flatland, 1884",
-     "explanation": "The story is also a satire. Flatland's rulers rank everyone by the number of their sides and treat women, drawn as plain lines, as lesser. Abbott was mocking the England of his day. He worked for the education of girls."
+     "explanation": "The story is also a satire. Flatland's rulers rank everyone by the number of their sides and treat women, drawn as plain lines, as lesser. Abbott was mocking the England of his day. He supported the education of girls."
     },
     {
      "who": "Some readers today",
@@ -259,7 +259,7 @@
    "perspectives": [
     {
      "who": "Hermann Minkowski, in a lecture at Cologne in 1908",
-     "explanation": "Space by itself and time by itself are like shadows. Only a union of the two is the same for all observers."
+     "explanation": "Space by itself and time by itself are like shadows. Only a kind of union of the two will keep a reality of its own."
     },
     {
      "who": "Philosophers and physicists who think time is special, such as Lee Smolin",
@@ -304,7 +304,7 @@
    "description": "The fading test only rules out extra dimensions that are large. Look at a clothesline from across the road. It looks like a line, with one dimension. An ant on the clothesline knows better. The ant can walk along the line and also round the rope. The second dimension is there, curled into a tiny circle. In 1919 Theodor Kaluza, and in 1926 Oskar Klein, suggested that space might have a fourth direction curled up like this, far smaller than an atom. In Kaluza's mathematics, gravity in five dimensions looked like gravity and electricity together in four. It was a striking result. No experiment has yet found a curled-up dimension.",
    "examples": [
     "A hosepipe seen from a balcony is a line. Close up, it has a round surface that a beetle can circle.",
-    "Klein estimated the curled-up circle would be about a million million million times smaller than an atom."
+    "Klein estimated that the curled-up circle would be unimaginably smaller than an atom, close to the smallest size that physics talks about."
    ],
    "perspectives": [
     {
@@ -325,7 +325,7 @@
    "definition": "String theory is an unproven idea that the smallest parts of matter are tiny vibrating strings. Its mathematics works only if space has nine or ten dimensions, most of them curled up.",
    "description": "Since the 1980s, many physicists have worked on string theory. It says that particles such as electrons are tiny loops or threads that vibrate. The mathematics is consistent only if space has nine dimensions, or ten in a later version, plus time. We see three, so the other six or seven would have to be curled up very small. The theory can join gravity with the physics of the very small, which no tested theory can. But after about forty years it has not made a prediction that an experiment has confirmed. The great particle machine at CERN in Europe has looked for signs of extra dimensions and found none so far.",
    "examples": [
-    "Ashoke Sen, working at Allahabad in India, is one of the world's leading string theorists and showed how different versions of the theory are connected.",
+    "Ashoke Sen worked for many years at the Harish-Chandra Research Institute in Allahabad, now called Prayagraj. He is one of the world's leading string theorists and showed how different versions of the theory are connected.",
     "The six curled-up dimensions could be folded in an enormous number of ways, and the theory does not say which is ours."
    ],
    "perspectives": [
@@ -501,7 +501,7 @@
    "'Today, the deer,' said Ambika akka. She put the leather deer in Sahil's hands first, as she always did.",
    "Sahil ran his fingers over the puppet. 'Four legs. Antlers. Hundreds of little holes. Someone punched every one.' He turned the deer over. 'And the back is rougher than the front.'",
    "Then Ambika akka pressed the deer flat against the cloth, and on Devika's side a shadow deer appeared, sharp and black, facing left. Light came through the punched holes like stars.",
-   "'Devika,' Ambika akka called. 'The deer has heard something behind. The deer must face right. Tell me how to move the puppet. One rule: the puppet stays flat on the cloth, always.'",
+   "'Devika,' Ambika akka called. 'In today's play the deer must face right. Tell me how to move the puppet. One rule: the puppet stays flat on the cloth, always.'",
    "'Slide to the right,' said Devika. The deer slid right. Still facing left.",
    "'Spin,' said Devika. The deer turned like a wheel. Now the legs were in the air, and the nose still pointed the wrong way round. She tried a half spin, a quarter spin, a slide and a spin together. She got a deer standing on its nose. She got a deer lying on its back. She never got a deer facing right.",
    "'It cannot be done,' she said at last. 'Not if the puppet stays on the cloth.'",
@@ -549,7 +549,7 @@
   },
   "three": {
    "who_am_i": "Each of your eyes takes in a flat picture, and you see a solid world. So you do not only receive the world. You build part of what you see, using two pictures and everything you have learned. Knowing this, you can ask of anything you are sure about: how much of this did I build?",
-   "what_is_life": "A living body is written along a thread of DNA, spread across folded sheets and lived as a solid. Life does not sit in one number of dimensions. A living being is a thread that knows how to become a body.",
+   "what_is_life": "A living body is written along a thread of DNA, spread across folded sheets and lived as a solid. Life does not sit in one number of dimensions. A living being is thread, sheet and solid together.",
    "what_is_this_world": "The space we can measure has three directions, joined to time. The mathematics of shape does not stop there, and nobody knows why space does, or whether space is built from something deeper. The world we can reach may be a part of what there is."
   },
   "thread": "The sliding recipe and the counting rule took you one step past anything you can hold. That step is certain as mathematics and unknown as fact. It shows how to keep two things apart: the limits of our senses and the limits of the world. The shadow, the flat picture in the eye and the square in Flatland all teach the same care. Each is a true but partial meeting with something that has more to it. Consciousness is the ground in which every such meeting happens, in an eye, a hand or an ant's feet, and no single meeting holds the whole. Many scientists do not take this last step, and their view is given below.",
@@ -935,7 +935,7 @@
   {
    "term": "Atom",
    "meaning": "A tiny building block of everything. Atoms are far too small to see.",
-   "example": "A soap film is hundreds of atoms thick.",
+   "example": "A soap film is many atoms thick.",
    "art": "A tiny ball with a haze round it"
   },
   {
@@ -1320,11 +1320,11 @@
     {
      "id": "e1s6",
      "mins": 12,
-     "do": "Build the shadow of the next shape, a cube inside a cube. Make a flat square from 4 balls and 4 sticks of 8 centimetres on the table. Rest your small cube above it. Join its 4 bottom corners to the 4 balls with four 3.5 centimetre sticks pointing outward and downward. Put four more short sticks on the 4 top corners, pointing outward and upward, with a ball on each outer end. Join the top balls with 4 sticks of 8 centimetres. Join each top ball to the ball below it with 4 more sticks of 8 centimetres.",
+     "do": "Build the shadow of the next shape, a cube inside a cube, from the inside out. Your small cube is already built. Push a 3.5 centimetre stick into each of its 8 corners, pointing straight out and away from the middle of the cube. Put a ball on the outer end of each stick. Now join these 8 outer balls with the 12 sticks of 8 centimetres to make the big cube. Rest the model on a folded cloth.",
      "say": "The big cube has 8 corners and the small one has 8. Which sticks join them? How many are there?",
      "kid": "Build a big cube round the small cube. Join each corner of the small cube to the matching corner of the big cube.",
      "adult": false,
-     "parent": "If the model sags, knead more atta into the dough, or work with every stick half as long. Or draw it instead. Draw a cube as two overlapping squares with their corners joined. Draw a second cube shifted to one side, join the 8 matching corners and count the lines. The stick lengths are for dough balls of about 1.5 centimetres. Small errors are fine."
+     "parent": "The 3.5 centimetre sticks run along the diagonals of the big cube, which is why they are short. If the model sags, knead more atta into the dough, or work with every stick half as long. Or draw it instead. Draw a cube as two overlapping squares with their corners joined. Draw a second cube shifted to one side, join the 8 matching corners and count the lines. The stick lengths are for dough balls of about 1.5 centimetres. Small errors are fine."
     },
     {
      "id": "e1s7",
@@ -1854,7 +1854,7 @@
       {
        "q": "How many extra sticks did you need to make the cube feel stiff?",
        "good": [
-        "Answers vary. Many families need about 6.",
+        "Answers vary. Dough joints grip, so some cubes need fewer than 6 and others a few more.",
         "A stick across a face makes triangles, and triangles do not slant."
        ]
       }
@@ -1868,7 +1868,7 @@
      "say": "Which way is stiffest for the fewest things? Which is easiest to make?",
      "kid": "Try string, card corners or a middle ball. Test each three times.",
      "adult": false,
-     "parent": "String works only when it is pulled tight, because string cannot push. Card corners add stiffness to a joint. A middle ball with sticks to the corners uses 8 extra sticks and is stiff against some pushes."
+     "parent": "String works only when it is pulled tight, because string cannot push. Card corners add stiffness to a joint. A middle ball with sticks to the corners uses 8 extra sticks and is stiff against some pushes. Those sticks must be about 5 centimetres long, because the middle of a cube is about 0.87 of an edge from each corner, so a grown-up cuts them."
     },
     {
      "id": "ch1s4",
@@ -2128,15 +2128,15 @@
     },
     {
      "t": "sort",
-     "p": "Sort each thing by whether it can be held.",
+     "p": "Sort each thing by whether it is a real thing or only an idea.",
      "cats": [
-      "Can be held",
+      "A real thing",
       "Only an idea"
      ],
      "items": [
       [
-       "a soap film",
-       "Can be held"
+       "a sheet of paper",
+       "A real thing"
       ],
       [
        "a perfect point",
@@ -2148,11 +2148,11 @@
       ],
       [
        "a steel tumbler",
-       "Can be held"
+       "A real thing"
       ],
       [
        "a line of rice flour in a kolam",
-       "Can be held"
+       "A real thing"
       ]
      ],
      "a": "as given",
@@ -2208,7 +2208,7 @@
      "t": "truefalse",
      "p": "A tesseract has 8 cubes making up its sides.",
      "a": true,
-     "why": "True. It has 8 cubes, as a cube has 6 squares and a square has 4 edges.",
+     "why": "True. It has 8 cubes, as a square has 4 edges and a cube has 6 square faces.",
      "outcome": 3
     },
     {
@@ -2371,10 +2371,10 @@
      "outcome": 4
     },
     {
-     "t": "truefalse",
-     "p": "If light were 8 times weaker at twice the distance, space would have four large dimensions.",
-     "a": true,
-     "why": "True. With four dimensions of space there is more room to spread, so it would be 8 times weaker at twice the distance.",
+     "t": "count",
+     "p": "In three dimensions light is 4 times weaker at twice the distance. How many times weaker is it at three times the distance?",
+     "a": 9,
+     "why": "Light spreads over a sphere, and the sphere's area grows with distance times distance. Three times the distance gives 3 times 3, which is 9.",
      "outcome": 6
     },
     {
@@ -2697,8 +2697,8 @@
    "a": "'It came from nowhere, grew, shrank and vanished, just like my pocket money.'"
   },
   {
-   "j": "Why was the one-eye pencil test so funny?",
-   "a": "Everyone missed the point."
+   "j": "Why did the pencil go to the geometry class?",
+   "a": "To get to the point."
   },
   {
    "j": "What is the best thing to do with a cube of jaggery?",
@@ -2853,7 +2853,7 @@
    "a": "The air has 3 dimensions and the table's top has 2."
   },
   {
-   "q": "Which two eyes' pictures does your brain use to find depth?",
+   "q": "Which pictures does your brain use to find depth?",
    "a": "The slightly different flat pictures from each of your two eyes."
   },
   {

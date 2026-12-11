@@ -48,7 +48,7 @@
 - **Time**: What a clock measures. Science has no final definition of time: we can measure it very exactly, and nobody yet knows what time is at its deepest level. What do you think it is? *e.g.* You can walk back the way you came, and you cannot go back to yesterday.
 - **Space**: The room in which everything is and moves. Science has no final definition of space: we can measure three of its dimensions, and nobody knows what space is made of. *e.g.* A cricket ball flies through space.
 - **Gravity**: The pull between things that have mass, such as the Earth and a stone. Science has no final definition of gravity: we can measure its pull very exactly, and nobody yet knows what gravity is at its deepest level. *e.g.* Gravity pulls a dropped ball to the floor. What do you think it might be?
-- **Atom**: A tiny building block of everything. Atoms are far too small to see. *e.g.* A soap film is hundreds of atoms thick.
+- **Atom**: A tiny building block of everything. Atoms are far too small to see. *e.g.* A soap film is many atoms thick.
 - **Curled-up dimension**: A direction of space that loops back on itself in a tiny circle, far too small to notice. *e.g.* A hosepipe seen from a balcony looks like a line, and a beetle on it can walk round it.
 - **String theory**: An unproven idea that the smallest parts of matter are tiny vibrating strings. It needs space to have more than three dimensions. *e.g.* Many physicists work on it, and others doubt it, because it has not made a confirmed prediction.
 - **Fractal**: A shape that shows new wiggles however closely you look. *e.g.* A coastline, a fern leaf and a cauliflower are like fractals.
@@ -83,7 +83,7 @@ Indian tradition speaks of ten directions: north, south, east, west, the four co
 
 Mathematicians give each count of dimensions its own kind of shape. A point has position and no size. A line has only length. A flat shape such as a square has length and width, and no thickness at all. A solid has all three. But look closely at real things. A sheet of paper is about one-tenth of a millimetre thick. A pencil line has width, and under a lens it is a heap of dark grains. Every real thing you can touch is three-dimensional. Points, lines and perfectly flat squares are ideas. They are very useful ideas, and nobody has ever held one.
 - e.g. A kolam is drawn as lines looping round dots, but the rice flour of each line has a width and a height.
-- e.g. A soap film is among the thinnest things you can see, and even that is hundreds of atoms thick.
+- e.g. A soap film is among the thinnest things you can see, and even that is many atoms thick.
 - **Euclid of Alexandria, in the Elements, book 1, about 300 BCE:** A point is that which has no part. A line is length without breadth. He began geometry from these ideal things and never claimed they can be drawn.
 - **The makers of the Sulba Sutras, such as Baudhayana, about 800 BCE:** They worked geometry out with stretched cords and bricks, to lay out squares and build altars of exact area. Their geometry started from real ropes and real solids.
 - **Plato of Athens, about 380 BCE:** The perfect square that reasoning deals with is more real than any drawn square, because drawn ones are always a little wrong. Many mathematicians today still feel this way, and many others think shapes are tools invented by minds.
@@ -92,7 +92,7 @@ Mathematicians give each count of dimensions its own kind of shape. A point has 
 
 Here is a recipe that grows shapes. Take a point and slide it. Its trail is a line. Slide the line sideways, at a right angle to itself, for the same distance. Its trail is a square. Lift the square straight up, at a right angle to both of its directions. Its trail is a cube. Each step copies the old shape, moves the copy in a new direction and joins the old shape to the copy. The new direction must be one the old shape does not have. That is why you cannot make a cube by sliding a square along the table.
 - e.g. Press a ruler's edge into soft dough and drag it sideways: the line sweeps out a flat patch.
-- e.g. A stack of square dosai rising on a plate is a square being lifted into a block.
+- e.g. A stack of square sheets of paper rising on a table is a square being lifted into a block.
 ### The corners double at every step, and the edges follow a rule too · *defined*
 **Definition:** Each slide doubles the corners. The new number of edges is twice the old edges plus the old corners.
 
@@ -111,7 +111,7 @@ Apply the recipe once more. Copy the cube, move the copy in a new direction and 
 ### Alicia Boole Stott saw four-dimensional shapes in her mind and built their slices in cardboard · *defined*
 **Definition:** A polytope is a shape with flat sides in any number of dimensions. The word was brought into English by Alicia Boole Stott.
 
-In three dimensions there are exactly five perfectly regular solids, such as the cube. How many are there in four? Alicia Boole Stott, born in Ireland in 1860, worked it out for herself. She had no university training, because universities there did not admit women. As a girl she played with a set of wooden cubes that Charles Howard Hinton had brought to the house. She found that she could picture four-dimensional shapes, and that there are exactly six regular ones. She then cut cardboard models of what each would look like, slice by slice, as it passed through our space. In 1914 the University of Groningen gave her an honorary doctorate.
+In three dimensions there are exactly five perfectly regular solids, such as the cube. How many are there in four? Alicia Boole Stott, born in Ireland in 1860, worked it out for herself. She never went to university. Charles Howard Hinton, who was married to her sister, shared with her a set of small wooden cubes for thinking about higher dimensions. She found that she could picture four-dimensional shapes, and that there are exactly six regular ones. She then cut cardboard models of what each would look like, slice by slice, as it passed through our space. In 1914 the University of Groningen gave her an honorary doctorate.
 - e.g. The Swiss mathematician Ludwig Schläfli had found the same six shapes in about 1852. Almost nobody read his work in his lifetime, and Stott did not know of it.
 - e.g. Her cardboard models are still kept at the University of Groningen and at Cambridge.
 ### From circle to sphere: one rule in different numbers of dimensions · *defined*
@@ -133,14 +133,14 @@ We feel that we see a solid world. Yet the light-sensing layer at the back of ea
 - e.g. A photograph or a painting can look deep though it is flat, because artists use the same clues the brain uses: far things are drawn smaller and paler.
 - e.g. Bats and dolphins send out sounds and time the echoes, which gives them the distance to a thing directly.
 - **Vision scientists, since Charles Wheatstone's work in 1838:** Depth is computed by the brain from two flat pictures. Wheatstone showed that two slightly different flat drawings, one for each eye, make a person see a solid.
-- **People who are blind and know shapes by touch:** A hand wrapped round a cup meets its front, back and inside together. Touch gives the three dimensions of near things directly, with nothing flattened.
+- **People who are blind and know shapes by touch:** A hand wrapped round a cup meets its front, back and inside together. Touch meets near things from many sides at once, with no flat picture to start from.
 ### Flatland: what a flat being would make of a ball · *defined*
 **Definition:** Flatland is a story of 1884 by Edwin Abbott Abbott about beings who live in a flat world with only two dimensions and cannot imagine a third.
 
 Edwin Abbott Abbott, a school headmaster in London, wrote a small book called Flatland. Its people are flat shapes who live in a surface, like drawings that can slide but never lift. They have forward and sideways and no up. One night a sphere visits the narrator, who is a square. The sphere passes through Flatland. What does the square see? First a point, where the sphere touches the surface. Then a small circle that grows, then shrinks to a point and vanishes. The square cannot see a sphere. He sees its slices, one after another, spread out in time.
 - e.g. Push a ball slowly down through the surface of a bucket of water. The ring where the water meets the ball starts as a dot, grows, shrinks and vanishes.
 - e.g. A flat being's house could be a closed outline with no gap. From above, the sphere can see everything inside, though no wall is open.
-- **Edwin Abbott Abbott, in Flatland, 1884:** The story is also a satire. Flatland's rulers rank everyone by the number of their sides and treat women, drawn as plain lines, as lesser. Abbott was mocking the England of his day. He worked for the education of girls.
+- **Edwin Abbott Abbott, in Flatland, 1884:** The story is also a satire. Flatland's rulers rank everyone by the number of their sides and treat women, drawn as plain lines, as lesser. Abbott was mocking the England of his day. He supported the education of girls.
 - **Some readers today:** The mockery is easy to miss, and on a quick reading the book seems to agree with the insults. A story meant to attack a prejudice can also repeat it.
 - **Stephen Hawking, in A Brief History of Time, 1988:** A flat animal could hardly exist. A food tube running right through the body would cut a flat animal into two separate halves. Two dimensions may be too few for complicated life.
 ### By the same reasoning, what would a visitor from a fourth dimension look like to us? · *idea*
@@ -157,7 +157,7 @@ Now move the Flatland story up by one. A ball with four dimensions passes throug
 Try to meet a friend. You say which street and which building, which is two numbers. You say which floor, which is a third. Is that enough? No. You must also say when. Everything that happens needs four numbers. In 1908 the mathematician Hermann Minkowski showed that Albert Einstein's physics is clearest when space and time are treated as one four-dimensional whole, called spacetime. Time is not just another direction of space, though. You can walk back the way you came, and you cannot go back to yesterday. So physicists say three dimensions of space and one of time. What time is, science cannot yet say.
 - e.g. A train ticket carries where and when: the station, the platform, the coach and the departure time.
 - e.g. A phone needs signals from at least four navigation satellites to fix its place, because it must solve for four unknown numbers: three of position and one of time.
-- **Hermann Minkowski, in a lecture at Cologne in 1908:** Space by itself and time by itself are like shadows. Only a union of the two is the same for all observers.
+- **Hermann Minkowski, in a lecture at Cologne in 1908:** Space by itself and time by itself are like shadows. Only a kind of union of the two will keep a reality of its own.
 - **Philosophers and physicists who think time is special, such as Lee Smolin:** Time flows and has a direction, and space does not. Treating time as a fourth dimension is good mathematics, and it may hide what is most important about time.
 ### Engineers work in many dimensions every day · *defined*
 **Definition:** In mathematics and engineering, a dimension can be any quantity that varies independently of the others. A system described by six separate numbers is said to have six dimensions.
@@ -176,14 +176,14 @@ Could there be a fourth direction of space that we simply cannot point along? Th
 
 The fading test only rules out extra dimensions that are large. Look at a clothesline from across the road. It looks like a line, with one dimension. An ant on the clothesline knows better. The ant can walk along the line and also round the rope. The second dimension is there, curled into a tiny circle. In 1919 Theodor Kaluza, and in 1926 Oskar Klein, suggested that space might have a fourth direction curled up like this, far smaller than an atom. In Kaluza's mathematics, gravity in five dimensions looked like gravity and electricity together in four. It was a striking result. No experiment has yet found a curled-up dimension.
 - e.g. A hosepipe seen from a balcony is a line. Close up, it has a round surface that a beetle can circle.
-- e.g. Klein estimated the curled-up circle would be about a million million million times smaller than an atom.
+- e.g. Klein estimated that the curled-up circle would be unimaginably smaller than an atom, close to the smallest size that physics talks about.
 - **Theodor Kaluza and Oskar Klein, in 1919 and 1926:** One extra, tiny dimension would let two separate forces be described as one. That neatness suggests the idea is worth taking seriously.
 - **Albert Einstein, who studied the idea on and off for years:** He admired it and delayed its publication for two years while he checked it. In the end he could not make it fit all the facts, and he set it aside.
 ### String theory needs nine or ten dimensions of space, and physicists disagree about it · *debated*
 **Definition:** String theory is an unproven idea that the smallest parts of matter are tiny vibrating strings. Its mathematics works only if space has nine or ten dimensions, most of them curled up.
 
 Since the 1980s, many physicists have worked on string theory. It says that particles such as electrons are tiny loops or threads that vibrate. The mathematics is consistent only if space has nine dimensions, or ten in a later version, plus time. We see three, so the other six or seven would have to be curled up very small. The theory can join gravity with the physics of the very small, which no tested theory can. But after about forty years it has not made a prediction that an experiment has confirmed. The great particle machine at CERN in Europe has looked for signs of extra dimensions and found none so far.
-- e.g. Ashoke Sen, working at Allahabad in India, is one of the world's leading string theorists and showed how different versions of the theory are connected.
+- e.g. Ashoke Sen worked for many years at the Harish-Chandra Research Institute in Allahabad, now called Prayagraj. He is one of the world's leading string theorists and showed how different versions of the theory are connected.
 - e.g. The six curled-up dimensions could be folded in an enormous number of ways, and the theory does not say which is ours.
 - **String theorists such as Edward Witten and Ashoke Sen:** It is the most complete attempt to join gravity and quantum physics, and it has led to new mathematics that has been proved correct. The sizes involved are too small for any present machine, so lack of a test so far is no surprise.
 - **Critics such as Sabine Hossenfelder and Peter Woit:** A theory that fits almost any result predicts nothing. After four decades with no confirmed prediction, extra dimensions remain a guess, however beautiful the mathematics.
@@ -239,7 +239,7 @@ You have grown a point into a cube and predicted the shape that comes next. Now 
 *Evidence:* The cube-inside-a-cube model had 16 dough balls and 32 sticks, as predicted from the cube's 8 corners and 12 edges. Tests of how gravity and light fade give three dimensions of space, and no test has yet explained why.
 
 - *who am i:* Each of your eyes takes in a flat picture, and you see a solid world. So you do not only receive the world. You build part of what you see, using two pictures and everything you have learned. Knowing this, you can ask of anything you are sure about: how much of this did I build?
-- *what is life:* A living body is written along a thread of DNA, spread across folded sheets and lived as a solid. Life does not sit in one number of dimensions. A living being is a thread that knows how to become a body.
+- *what is life:* A living body is written along a thread of DNA, spread across folded sheets and lived as a solid. Life does not sit in one number of dimensions. A living being is thread, sheet and solid together.
 - *what is this world:* The space we can measure has three directions, joined to time. The mathematics of shape does not stop there, and nobody knows why space does, or whether space is built from something deeper. The world we can reach may be a part of what there is.
 
 The sliding recipe and the counting rule took you one step past anything you can hold. That step is certain as mathematics and unknown as fact. It shows how to keep two things apart: the limits of our senses and the limits of the world. The shadow, the flat picture in the eye and the square in Flatland all teach the same care. Each is a true but partial meeting with something that has more to it. Consciousness is the ground in which every such meeting happens, in an eye, a hand or an ant's feet, and no single meeting holds the whole. Many scientists do not take this last step, and their view is given below.
@@ -277,7 +277,7 @@ Sahil ran his fingers over the puppet. 'Four legs. Antlers. Hundreds of little h
 
 Then Ambika akka pressed the deer flat against the cloth, and on Devika's side a shadow deer appeared, sharp and black, facing left. Light came through the punched holes like stars.
 
-'Devika,' Ambika akka called. 'The deer has heard something behind. The deer must face right. Tell me how to move the puppet. One rule: the puppet stays flat on the cloth, always.'
+'Devika,' Ambika akka called. 'In today's play the deer must face right. Tell me how to move the puppet. One rule: the puppet stays flat on the cloth, always.'
 
 'Slide to the right,' said Devika. The deer slid right. Still facing left.
 
@@ -379,10 +379,10 @@ Devika looked at the white cloth, empty now, and then at her two hands.
   - Note: By the rule, 16 corners (twice 8) and 32 edges (twice 12 plus 8). Nobody can slide a cube in a fourth direction in a real room, so the shape cannot be built. Accept honest wrong guesses and let the count show what the rule gives. This shape is called a tesseract.
   - Think: Why can't a person build the tesseract in the room?
 - **e1s6 (12 min)**  
-  *Parent does:* Build the shadow of the next shape, a cube inside a cube. Make a flat square from 4 balls and 4 sticks of 8 centimetres on the table. Rest your small cube above it. Join its 4 bottom corners to the 4 balls with four 3.5 centimetre sticks pointing outward and downward. Put four more short sticks on the 4 top corners, pointing outward and upward, with a ball on each outer end. Join the top balls with 4 sticks of 8 centimetres. Join each top ball to the ball below it with 4 more sticks of 8 centimetres.  
+  *Parent does:* Build the shadow of the next shape, a cube inside a cube, from the inside out. Your small cube is already built. Push a 3.5 centimetre stick into each of its 8 corners, pointing straight out and away from the middle of the cube. Put a ball on the outer end of each stick. Now join these 8 outer balls with the 12 sticks of 8 centimetres to make the big cube. Rest the model on a folded cloth.  
   *Parent says:* The big cube has 8 corners and the small one has 8. Which sticks join them? How many are there?  
   *Child mode:* Build a big cube round the small cube. Join each corner of the small cube to the matching corner of the big cube.
-  - Note: If the model sags, knead more atta into the dough, or work with every stick half as long. Or draw it instead. Draw a cube as two overlapping squares with their corners joined. Draw a second cube shifted to one side, join the 8 matching corners and count the lines. The stick lengths are for dough balls of about 1.5 centimetres. Small errors are fine.
+  - Note: The 3.5 centimetre sticks run along the diagonals of the big cube, which is why they are short. If the model sags, knead more atta into the dough, or work with every stick half as long. Or draw it instead. Draw a cube as two overlapping squares with their corners joined. Draw a second cube shifted to one side, join the 8 matching corners and count the lines. The stick lengths are for dough balls of about 1.5 centimetres. Small errors are fine.
 - **e1s7 (3 min)**  
   *Parent does:* Count all the balls and all the sticks in the model. Write them in the table and compare with your guess. Look for the cubes in the model: the inner cube, the outer cube and the six cube-shaped blocks between them.  
   *Parent says:* Did the counts match your prediction? Can you find eight cubes in the model?  
@@ -519,13 +519,13 @@ Devika looked at the white cloth, empty now, and then at her two hands.
   *Parent does:* Add one stick across a face, corner to corner. Push again. Add more, one at a time. Count how many extra sticks you need before the cube feels stiff. Try the diagonals on different faces.  
   *Parent says:* Which faces need a stick across them? Does a stick across one face make the other faces stiff?  
   *Child mode:* Add a stick across one face and push. Add more until the cube is stiff.
-  - Ask: How many extra sticks did you need to make the cube feel stiff? (good: Answers vary. Many families need about 6.; A stick across a face makes triangles, and triangles do not slant.)
+  - Ask: How many extra sticks did you need to make the cube feel stiff? (good: Answers vary. Dough joints grip, so some cubes need fewer than 6 and others a few more.; A stick across a face makes triangles, and triangles do not slant.)
   - Note: A stick across a face makes two triangles, and a triangle cannot slant. Counting suggests that a cube of pin joints needs at least 6 extra sticks to be fully rigid. The 8 balls have 3 numbers each, which is 24 numbers. Moving the whole cube uses 6 of them. Each stick fixes one number, so 18 sticks are needed in all. Dough joints that grip may help a little. This is an estimate and your tests may show something different.
 - **ch1s3 (10 min)**  
   *Parent does:* Try a different way to stiffen it. Try one of these. Cross string tight from corner to corner on the faces. Or tape a card triangle into each corner. Or put a ball in the middle with sticks out to the corners. Test each one three times and count what you used.  
   *Parent says:* Which way is stiffest for the fewest things? Which is easiest to make?  
   *Child mode:* Try string, card corners or a middle ball. Test each three times.
-  - Note: String works only when it is pulled tight, because string cannot push. Card corners add stiffness to a joint. A middle ball with sticks to the corners uses 8 extra sticks and is stiff against some pushes.
+  - Note: String works only when it is pulled tight, because string cannot push. Card corners add stiffness to a joint. A middle ball with sticks to the corners uses 8 extra sticks and is stiff against some pushes. Those sticks must be about 5 centimetres long, because the middle of a cube is about 0.87 of an edge from each corner, so a grown-up cuts them.
 - **ch1s4 (8 min)**  
   *Parent does:* Draw your best design and write how many extra things you used. Say what you would change to make it stronger and lighter.  
   *Parent says:* What is your best design? What would you change?  
@@ -575,8 +575,8 @@ Devika looked at the white cloth, empty now, and then at her two hands.
 3. (mcq) A five-dimensional cube is made by sliding a tesseract in a fifth direction. How many corners does it have?  
    Options: 20 / 32 / 24  
    **Answer:** 32. *Why:* The corners double each slide: 16 doubled is 32. Adding 4 would give 20.
-4. (sort) Sort each thing by whether it can be held.  
-   **Answer:** a soap film → Can be held; a perfect point → Only an idea; a perfect line → Only an idea; a steel tumbler → Can be held; a line of rice flour in a kolam → Can be held. *Why:* Every real thing has three dimensions. Points and perfect lines have none or one and exist only as ideas.
+4. (sort) Sort each thing by whether it is a real thing or only an idea.  
+   **Answer:** a sheet of paper → A real thing; a perfect point → Only an idea; a perfect line → Only an idea; a steel tumbler → A real thing; a line of rice flour in a kolam → A real thing. *Why:* Every real thing has three dimensions. Points and perfect lines have none or one and exist only as ideas.
 5. (mcq) On many wall maps Greenland looks as big as Africa. What does this show?  
    Options: Greenland is really as big as Africa / Maps never show anything true / Flattening a ball onto paper stretches some places and loses information  
    **Answer:** Flattening a ball onto paper stretches some places and loses information. *Why:* A flat map of a round Earth has to stretch something. Africa is about 14 times larger than Greenland.
@@ -588,7 +588,7 @@ Devika looked at the white cloth, empty now, and then at her two hands.
 8. (write) How could a flat being find out that a third direction exists, without ever going up?  
    **Answer:** She would see slices of a visiting ball appear from nowhere, grow and vanish. She could work out that something moves in a direction she cannot reach.. *Why:* A good answer says that the flat being would see slices appearing and disappearing, and puzzle over them.
 9. (truefalse) A tesseract has 8 cubes making up its sides.  
-   **Answer:** True. *Why:* True. It has 8 cubes, as a cube has 6 squares and a square has 4 edges.
+   **Answer:** True. *Why:* True. It has 8 cubes, as a square has 4 edges and a cube has 6 square faces.
 10. (fill) Each of your eyes receives a ____ picture, and your brain builds the depth.  
    **Answer:** ['flat', 'two-dimensional']. *Why:* The retina is a thin sheet. Depth is built from the differences between the two flat pictures.
 11. (perspective) Is time a fourth dimension?  
@@ -619,8 +619,8 @@ Devika looked at the white cloth, empty now, and then at her two hands.
 7. (mcq) A cube casts a six-sided shadow when it is held in which way?  
    Options: With one face towards the torch / With one edge flat on the wall / With one corner pointing at the torch  
    **Answer:** With one corner pointing at the torch. *Why:* A face-on cube gives a square. A corner-first cube gives a six-sided outline.
-8. (truefalse) If light were 8 times weaker at twice the distance, space would have four large dimensions.  
-   **Answer:** True. *Why:* True. With four dimensions of space there is more room to spread, so it would be 8 times weaker at twice the distance.
+8. (count) In three dimensions light is 4 times weaker at twice the distance. How many times weaker is it at three times the distance?  
+   **Answer:** 9. *Why:* Light spreads over a sphere, and the sphere's area grows with distance times distance. Three times the distance gives 3 times 3, which is 9.
 9. (write) A friend says tests prove there is no fourth dimension of space. What is missing from the claim?  
    **Answer:** The tests rule out large extra dimensions. Very small curled-up ones, smaller than the distances tested, have not been ruled out, and none has been found.. *Why:* A strong answer says what the tests can and cannot show.
 10. (mcq) Tests show gravity fades the three-dimensional way down to 0.05 millimetres. What can they not rule out?  
@@ -711,7 +711,7 @@ Devika looked at the white cloth, empty now, and then at her two hands.
 - A teacher asks, 'How many sides does a circle have?' What does Meena answer? *'Two. An inside and an outside.'*
 - Why can you never find a tesseract at a party? *There is no room for it.*
 - What did the flat visitor say when the ball went through Flatland? *'It came from nowhere, grew, shrank and vanished, just like my pocket money.'*
-- Why was the one-eye pencil test so funny? *Everyone missed the point.*
+- Why did the pencil go to the geometry class? *To get to the point.*
 - What is the best thing to do with a cube of jaggery? *Count its 12 edges before it disappears.*
 - What is flat, has no thickness and is great at hide and seek? *A sheet of paper seen edge-on.*
 
@@ -737,7 +737,7 @@ Tick, Trickle, Turn (sci.space-time.L4): Topic-level song
 - What is a shadow? → A dark picture of a solid, made when light is blocked. It has one dimension fewer than the solid.
 - Can you point in a fourth direction at a right angle to forward, left and up? → No. Nobody can, which is why we say space has three dimensions.
 - Which has more dimensions, a table's top or the room's air? → The air has 3 dimensions and the table's top has 2.
-- Which two eyes' pictures does your brain use to find depth? → The slightly different flat pictures from each of your two eyes.
+- Which pictures does your brain use to find depth? → The slightly different flat pictures from each of your two eyes.
 - What did Alicia Boole Stott build to show four-dimensional shapes? → Cardboard models of their slices.
 
 ## Plan

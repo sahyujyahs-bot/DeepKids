@@ -3,7 +3,7 @@
  "title": "Particles in motion: why heating speeds everything up, and how one picture explains melting, evaporating and dissolving",
  "level": 5,
  "summary": {
-  "text": "A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway. What is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find that everything is made of particles that never stop moving, and that heating makes them move faster. That one idea explains melting, evaporating and dissolving, why idli batter rises slowly in the hills, and why scientists argued for a hundred years about particles nobody could see.",
+  "text": "A drop of food colour falls into a tumbler of water that nobody stirs, and the colour spreads anyway: what is doing the mixing? In this lesson you race a drop of colour through cold, room and warm water. You find that everything is made of particles that never stop moving, and that heating makes them move faster. That one idea explains melting, evaporating and dissolving, and why idli batter rises slowly in the hills. It also explains why scientists argued for a hundred years about particles nobody could see.",
   "art": "Three clear plastic tumblers of still water marked cold, room and warm, each with a cloud of red food colour spreading from one drop, the warm one spread the most."
  },
  "intro": {
@@ -18,14 +18,14 @@
   "I can use particles to explain melting, evaporating and dissolving, and say how dissolving differs from melting.",
   "I can explain why spreading by particle movement is quick across a cell and very slow across a room.",
   "I can explain why cold slows the work of living beings such as the bacteria and yeasts in idli batter.",
-  "I can tell the story of how scientists who doubted particles were answered with evidence, and say what is still not known about what a particle is."
+  "I can tell how scientists who doubted particles were answered with evidence. I can say what is still not known about what a particle is."
  ],
  "explanations": [
   {
    "concept": "Everything is made of particles, and the particles never stop moving",
    "status": "defined",
    "definition": "All matter is made of particles far too small to see. The particles are always moving, in solids, in liquids and in gases.",
-   "description": "A steel tumbler, the water in it and the air above it are all made of particles. The word particle here means an atom or a molecule. A molecule is a group of atoms joined together. In a solid the particles shake on the spot. In a liquid they slide past each other. In a gas they fly about freely. The Class 4 lesson on particles draws these three pictures in full. This lesson asks the next question. If the particles are always moving, what decides how fast they move, and what happens when they speed up?",
+   "description": "A steel tumbler, the water in it and the air above it are all made of particles. The word particle here means an atom or a molecule. A molecule is a group of atoms joined together. In a solid the particles shake on the spot. In a liquid they slide past each other. In a gas they fly about freely. The Class 4 lesson on particles draws these three pictures. This lesson asks the next question. If the particles are always moving, what decides how fast they move, and what happens when they speed up?",
    "examples": [
     "A tumbler of water on a table looks still. Inside, every water molecule is knocking against its neighbours all the time.",
     "A steel spoon holds its shape because its particles are held in place. They still shake on the spot, every moment.",
@@ -42,7 +42,7 @@
     },
     {
      "who": "Aristotle in Greece, about 350 BCE",
-     "explanation": "Matter is smooth all the way down and can be cut for ever. There is no empty space. Most scholars in Europe and West Asia followed him for nearly 2,000 years, because nothing they could see showed any graininess."
+     "explanation": "Matter is smooth all the way down and can be cut for ever. There is no empty space. Many scholars in Europe and West Asia followed him for nearly 2,000 years, because nothing they could see showed any graininess."
     }
    ],
    "art": "A tumbler of water on a table with three zoom circles: shaking dots in the steel, sliding dots in the water, flying dots in the air above.",
@@ -76,7 +76,7 @@
    "perspectives": [
     {
      "who": "Antoine Lavoisier and most chemists of the late 1700s",
-     "explanation": "Heat is an invisible fluid called caloric. A hot thing holds more of this fluid. The idea explained a great deal, and it was given up only when experiments on rubbing and on falling weights showed that heat can be made from movement without limit."
+     "explanation": "Heat is an invisible fluid called caloric. A hot thing holds more of this fluid. The idea explained a great deal. It was given up only when experiments on rubbing and on falling weights showed that heat can be made from movement without limit."
     },
     {
      "who": "Daniel Bernoulli in 1738, and later James Clerk Maxwell and Ludwig Boltzmann",
@@ -117,7 +117,7 @@
     },
     {
      "who": "Adolf Fick, a German doctor, in 1855",
-     "explanation": "He wrote the rule that is still used: a substance moves from where there is more of it to where there is less, and the steeper the difference, the faster it moves. He was studying how salts move in living bodies."
+     "explanation": "He wrote the rule that is still used. A substance moves from where there is more of it to where there is less, and the steeper the difference, the faster it moves. He was studying how salt spreads through water, with living bodies in mind."
     }
    ],
    "art": "Three time-lapse panels of one tumbler: a tight blob of colour, a ragged cloud, then evenly tinted water, with tiny arrows on a few colour particles pointing in random directions.",
@@ -127,7 +127,7 @@
    "concept": "Diffusion is quick across tiny distances and very slow across big ones",
    "status": "defined",
    "definition": "A particle that diffuses is knocked in a new direction at every collision. So to go twice as far by diffusion takes about four times as long.",
-   "description": "A water molecule moves at about 600 metres each second. So why does colour need minutes to cross a tumbler? Each particle is hit before it has gone far, and each hit sends it a new way. The path is a zigzag that keeps doubling back. Across the width of a bacterium, about a thousandth of a millimetre, a small molecule diffuses in less than a thousandth of a second. Across one centimetre of perfectly still water, diffusion alone needs many hours. Across one metre, the sum gives many years. That is why most of the spreading you saw in the tumbler was helped by currents.",
+   "description": "A water molecule moves at about 600 metres each second. So why does colour need minutes to cross a tumbler? Each particle is hit before it has gone far, and each hit sends it a new way. The path is a zigzag that keeps doubling back. Across the width of a bacterium, about a thousandth of a millimetre, a small molecule diffuses in less than a thousandth of a second. Across one centimetre of perfectly still water, diffusion alone needs many hours. Across one metre, the sum gives many years. That is why most of the spreading you saw in the tumbler was helped by currents. One more note on words: here 'time' means what a clock measures, and science has no final definition of time itself.",
    "examples": [
     "A bacterium is small enough for food molecules to reach every part of them by diffusion alone.",
     "A large body cannot wait for diffusion. A heart pumps blood so that oxygen travels the long distances quickly, and diffusion does only the last tiny step into each cell.",
@@ -172,7 +172,7 @@
     },
     {
      "who": "Physicists who look for a true change of state hidden in glass",
-     "explanation": "They hold that at a low enough temperature there is a real, sharp change into a new kind of solid, and that we have not yet found the right way to see it. In 1995 the physicist Philip Anderson called the nature of glass one of the deepest unsolved problems in the science of solids."
+     "explanation": "They hold that at a low enough temperature there is a real, sharp change into a new kind of solid. They think we have not yet found the right way to see it. In 1995 the physicist Philip Anderson called the nature of glass one of the deepest unsolved problems in the science of solids."
     }
    ],
    "art": "Two zoom circles side by side: salt with particles in a neat grid, glass with particles jumbled but touching, and below them a bangle maker's rod of soft glowing glass.",
@@ -184,7 +184,7 @@
    "definition": "Evaporation happens when particles at the surface of a liquid move fast enough to break away from their neighbours and fly off as a gas.",
    "description": "Liquid particles hold on to each other. To leave, a particle must be at the surface and must be moving fast enough to break that hold. At any temperature a small share is fast enough, so a wet floor dries even on a cool day. Heating makes the fast share much bigger. Water at 30 degrees Celsius sends out nearly twice as much vapour as water at 20 degrees. So a rise of 10 degrees does far more than its size suggests. The Class 5 lesson on evaporation and condensation tests what else speeds drying, and why the liquid left behind gets cooler.",
    "examples": [
-    "Clothes on a line in Madurai in May dry in under an hour. The same clothes in Ooty in January can take all day.",
+    "Clothes on a line in Madurai in May dry in an hour or two. The same clothes in Ooty in January can take most of a day.",
     "Nail polish remover vanishes from a cotton pad in seconds, because its molecules hold on to each other weakly.",
     "Cooking oil hardly evaporates at room temperature, because its large molecules hold each other strongly."
    ],
@@ -215,7 +215,7 @@
    "description": "Drop a sugar crystal into water. Water molecules crowd against its surface and knock into it all the time. They are also attracted to the sugar molecules. One by one, sugar molecules are pulled off and surrounded by water molecules. Diffusion and currents then carry them through the tumbler. The crystal seems to vanish, yet every sugar molecule is still there, too small and too spread out to see. In warmer water the molecules hit harder and more often, so the crystal comes apart sooner. Stirring helps for a different reason. It sweeps the sugary water away from the crystal and brings fresh water to it.",
    "examples": [
     "Jaggery stirred into hot water for panakam dissolves in a minute. In cold water a lump can sit at the bottom for a long time.",
-    "Salt dissolves at nearly the same speed in cold and warm water, and warm water holds only a little more of it. Sugar is far more sensitive to temperature.",
+    "Warm water holds only a little more salt than cold water holds. It holds far more sugar, so heat changes how much sugar dissolves much more than how much salt dissolves.",
     "A fizzy drink goes flat sooner when warm. Gas particles dissolved in the drink move faster and escape from the liquid."
    ],
    "perspectives": [],
@@ -260,8 +260,8 @@
    "description": "Inside a cell, a food molecule must bump into the right enzyme before anything can happen. An enzyme is a large molecule who speeds up one particular change in the cell. Faster movement means more meetings each second. So the bacteria and yeasts in idli batter make gas quickly on a hot night in Chennai and slowly on a cold night in Kodaikanal. There is an upper limit. Above about 45 to 60 degrees, many enzymes shake so hard that they lose their shape and stop working. Birds and mammals, people included, keep their own bodies at a steady temperature, so their inner chemistry runs at one pace in any weather.",
    "examples": [
     "A fridge at about 4 degrees Celsius does not kill most bacteria. It slows their chemistry, so food lasts days longer.",
-    "In 1920 the astronomer Harlow Shapley timed ants on a mountain in California. The ants ran faster on warmer evenings, so steadily that he could tell the temperature from their speed.",
-    "Seeds stored dry at about minus 18 degrees in the seed vault at Chang La in Ladakh can stay alive for many decades, because their chemistry has almost stopped.",
+    "In 1920 the astronomer Harlow Shapley timed ants on a mountain in California. The ants ran faster on warmer evenings, and their speed rose with the temperature in a steady pattern, much like the speed of a chemical reaction.",
+    "Seeds stored dry in the seed vault at Chang La in Ladakh can stay alive for many years. The vault stays between about minus 4 and minus 20 degrees, and in that cold the chemistry of the seeds has almost stopped.",
     "Curd sets in a few hours in summer and may need a warm corner and a whole night in winter."
    ],
    "perspectives": [
@@ -271,7 +271,7 @@
     },
     {
      "who": "Scientists who study the pace of life across species, such as James Gillooly and his colleagues in 2001",
-     "explanation": "They proposed that body size and temperature together set how fast any living being uses energy, grows and ages. Others answer that living beings adjust their own chemistry to their climate, so the rule is too simple."
+     "explanation": "They proposed that body size and temperature together set how fast any living being uses energy and grows. Others answer that living beings adjust their own chemistry to their climate, so the rule is too simple."
     }
    ],
    "art": "Two steel vessels of idli batter after one night, one flat with a snowflake sign, one risen to the brim with a sun sign, and a zoom of round yeasts and rod-shaped bacteria giving off bubbles.",
@@ -280,7 +280,7 @@
   {
    "concept": "An old Indian debate: when a clay pot is baked, does heat change each atom or the whole pot?",
    "status": "idea",
-   "definition": "Two schools of Indian philosophy disagreed about where the change caused by heat takes place: in the smallest parts of a thing, or in the thing as a whole.",
+   "definition": "Two schools of Indian philosophy disagreed about where the change caused by heat takes place. One said it was in the smallest parts of a thing, and the other said it was in the thing as a whole.",
    "description": "A raw clay pot is dark and soft. After baking, the pot is red and hard. What did the heat act on? Thinkers of the Vaisheshika school said that heat reaches the smallest parts. The pot comes apart into its atoms, each atom changes colour, and the atoms join again as a red pot. This view was called pilupaka, the baking of atoms. Thinkers of the Nyaya school disagreed. They said that nobody sees the pot fall apart, and that heat enters through tiny pores and changes the pot as a whole. This view was called pitharapaka, the baking of the pot.",
    "examples": [
     "Modern chemistry agrees with the Vaisheshika thinkers that the change happens at the level of atoms. Baking drives water out of the clay and rearranges how its atoms are joined, and iron in the clay joins with oxygen and turns red.",
@@ -288,7 +288,7 @@
    ],
    "perspectives": [
     {
-     "who": "The Vaisheshika school, in the account given by Prashastapada",
+     "who": "The Vaisheshika school, in the account of its commentators",
      "explanation": "A quality such as colour belongs first to the atoms. So a change of colour must happen in the atoms themselves, even though the breaking apart and rejoining is too quick to see."
     },
     {
@@ -303,7 +303,7 @@
    "concept": "For about a hundred years, many leading scientists doubted that particles were real",
    "status": "defined",
    "definition": "From about 1808 to 1908, atoms explained many measurements, yet nobody had counted or weighed one. Scientists disagreed on whether atoms were real things or only a helpful way of doing sums.",
-   "description": "In 1808 the English teacher John Dalton showed that atoms explain why substances join in fixed amounts. Chemists found atoms useful. But useful is not the same as real. The physicist Ernst Mach in Vienna would ask people who spoke of atoms if they had ever seen one. The chemist Wilhelm Ostwald tried to build all of chemistry on energy alone. Against them, Ludwig Boltzmann argued that the behaviour of gases made sense only if particles were real. The doubt ended with Brownian motion. In 1905 Albert Einstein worked out how far a speck should wander if real molecules were hitting it. In 1908 Jean Perrin in Paris measured it, and the numbers matched.",
+   "description": "In 1808 the English teacher John Dalton showed that atoms explain why substances join in fixed amounts. Chemists found atoms useful. But useful is not the same as real. The physicist Ernst Mach in Vienna would ask people who spoke of atoms if they had ever seen one. The chemist Wilhelm Ostwald tried to build all of chemistry on energy alone. Against them, Ludwig Boltzmann argued that the behaviour of gases made sense only if particles were real. The doubt ended with Brownian motion. Albert Einstein's sums of 1905 told how far a speck should wander if real molecules were hitting it. In 1908 Jean Perrin in Paris measured it, and the numbers matched.",
    "examples": [
     "Perrin used his measurements to count the molecules in a known amount of gas. Several quite different methods gave nearly the same count.",
     "After Perrin's results, Ostwald wrote that he now accepted atoms. Mach did not change his mind."
@@ -414,7 +414,7 @@
    "claim": "Glass is a liquid that is flowing too slowly to notice.",
    "who": "Many guidebooks and some older textbooks",
    "for": "The particles in glass are jumbled like those in a liquid, and hot glass has no sharp melting point.",
-   "against": "At room temperature, glass is rigid by every test and has not flowed in thousands of years. Roman and older Indian glass beads keep their sharp shapes. Most scientists call glass a solid without order, and they still argue about how best to describe the change from liquid to glass.",
+   "against": "At room temperature, glass is rigid by every test and has not flowed in thousands of years. Roman glass and glass beads thousands of years old keep their sharp shapes. Most scientists call glass a solid without order, and they still argue about how best to describe the change from liquid to glass.",
    "status": "debated",
    "context": "The everyday claim about sagging windows is wrong, but the science underneath it, what kind of state glass is, has not been settled."
   },
@@ -529,7 +529,7 @@
    "what_is_life": "The bacteria in cold batter and in warm batter did the same work at different paces. Life needs moving molecules, and heat sets how fast they move. A living being is a pattern who keeps going by using that endless movement.",
    "what_is_this_world": "The same restless particles make up the water, the steel tumbler, the air and you. Melting, drying, dissolving and the rising of batter are all the same movement, seen in different places. The world is one moving whole, and we give its parts separate names."
   },
-  "thread": "You began with a drop of colour that moved when nothing seemed to move it. The answer was that still water is never still. Its particles, and the particles of everything else, are always in motion, and heat is the name for how energetic that motion is. Your own body is part of the same motion. Consciousness is the ground from which the mover and the watcher both arise, so the child who watches the colour and the water that carries the colour are not two separate kinds of thing. Many scientists do not take that last step, and their view is given below.",
+  "thread": "You began with a drop of colour that moved when nothing seemed to move it. The answer was that still water is never still. Its particles, and the particles of everything else, are always in motion, and heat is the name for how energetic that motion is. Your own body is part of the same motion. Consciousness is the ground from which the mover and the watcher both arise. So the child who watches the colour and the water that carries it are not two separate kinds of thing. Many scientists do not take that last step, and their view is given below.",
   "teachings": [
    {
     "source": "Isha Upanishad, verse 1",
@@ -564,7 +564,7 @@
   "practice": {
    "title": "The still hand",
    "mins": 3,
-   "say": "Rest one hand on your knee, palm up, and keep it as still as you can. Look at it for five slow breaths. Now remember what is happening inside that hand: every molecule is moving, and blood is flowing. Close your eyes for five more breaths and notice anything you can feel in the hand, such as a pulse or a tingle. Open your eyes. Tell me one thing that was moving while your hand was still.",
+   "say": "Rest one hand on your knee, palm up, and keep it as still as you can. Look at it for five slow breaths. Now remember what is happening inside that hand: every molecule is moving, and blood is flowing. Close your eyes for five more breaths. Notice anything you can feel in the hand, such as a pulse or a tingle. Open your eyes. Tell me one thing that was moving while your hand was still.",
    "kid": "Rest one hand on your knee and keep it still. Watch it for five slow breaths. Now close your eyes for five more breaths. Can you feel anything moving inside your still hand? Say or write one thing you noticed."
   },
   "ask": [
@@ -875,8 +875,8 @@
   {
    "term": "Scanning tunnelling microscope",
    "meaning": "A tool with a very sharp needle that feels a surface and builds a picture in which single atoms show as bumps.",
-   "example": "In 1981 it gave the first pictures of single atoms on a metal surface.",
-   "art": "A simple drawing: In 1981 it gave the first pictures of single atoms on a metal surface."
+   "example": "It was invented in 1981 in Switzerland, and pictures of single atoms followed within a few years.",
+   "art": "A simple drawing: It was invented in 1981 in Switzerland, and pictures of single atoms followed within a few years."
   },
   {
    "term": "Field",
@@ -1057,7 +1057,7 @@
    "t": "truefalse",
    "p": "A fridge keeps food fresh for longer because cold kills most bacteria.",
    "a": false,
-   "why": "False. Cold slows the chemistry of bacteria and does not kill most of them. The same bacteria wake up when the food warms.",
+   "why": "False. Cold slows the chemistry of bacteria and does not kill most of them. The same bacteria work faster again when the food warms.",
    "outcome": 5
   },
   {
@@ -1646,7 +1646,7 @@
     "Looks at 1 minute",
     "Looks at 3 minutes",
     "Looks at 10 minutes",
-    "Minutes until evenly coloured (stop at 15)"
+    "Minutes until evenly coloured (stop at 15; write 'not yet' if it is not even by then)"
    ],
    "materials": [
     {
@@ -1752,7 +1752,7 @@
        ]
       }
      ],
-     "parent": "Usually the bath-warm tumbler looks evenly coloured within a few minutes, the room one later and the fridge one last. Your times will differ. If all three finish within seconds, the drop fell too hard. Use a smaller drop, held right on the surface."
+     "parent": "Usually the colour spreads widest and soonest in the bath-warm tumbler, then in the room one, and last in the fridge one. A tumbler may need 10 minutes or more to look even, and the fridge one may not be even by 15 minutes. Your times will differ. If all three finish within seconds, the drop fell too hard. Use a smaller drop, held right on the surface."
     },
     {
      "id": "s5",
@@ -1767,7 +1767,7 @@
      "id": "s6",
      "mins": 5,
      "do": "Look at both tables. Did the order stay the same? Then ask what this test cannot tell us.",
-     "say": "Warm won. Nobody stirred. So was it only the water molecules? Look at the colour near the wall of the tumbler. Does it sink in a stream?",
+     "say": "If warm won, remember that nobody stirred. So was it only the water molecules? Look at the colour near the wall of the tumbler. Does it sink in a stream?",
      "kid": "Compare the two races. Then think: what can this test not tell us?",
      "adult": false,
      "ask": [
@@ -2090,7 +2090,7 @@
    "context": "In this project colour spreads through set jelly, where no current can carry it. You measure how far it moves in a cold place and in a room, and find out how heat affects diffusion alone.",
    "materials": [
     {
-     "item": "a packet of jelly crystals, or china grass (agar), made by a grown-up",
+     "item": "china grass (agar), or a packet of jelly crystals, made by a grown-up",
      "qty": 1,
      "buy": "b-jelly"
     },
@@ -2162,7 +2162,7 @@
      "say": "How will we know if the jelly is ready? What do you think will happen when the colour touches it?",
      "kid": "A grown-up makes the jelly. Set it in the fridge.",
      "adult": true,
-     "parent": "A grown-up must make the jelly, as it uses boiling water. If the jelly has not set after 6 hours, make a fresh batch with a little less water."
+     "parent": "A grown-up must make the jelly, as it uses boiling water. If the jelly has not set after 6 hours, make a fresh batch with a little less water. Agar (china grass) stays set in a warm room. Gelatine jelly crystals soften at about 30 degrees. So in a hot flat use agar for the room cup. If the room cup goes soft or runny, start again with agar."
     },
     {
      "id": "p1s2",
@@ -2335,7 +2335,7 @@
       },
       {
        "f": "Race 9. A tricky one. Warm still water, or cold stirred water, for dissolving sugar. Which wins?",
-       "b": "Either can win, so both answers score if the reason is good. Warmth makes molecules hit harder. Stirring brings fresh water. Nobody can tell without testing. 2 points for any good reason, 1 for a guess."
+       "b": "Either can win, so both answers score if the reason is good. Heat makes molecules hit harder. Stirring brings fresh water. Nobody can tell without testing. 2 points for any good reason, 1 for a guess."
       },
       {
        "f": "Race 10. Ice in room water, or the same ice on a plate in room air. Which melts sooner?",
@@ -2408,7 +2408,7 @@
    "art": "Two steel pots of batter, one high and frothy and one flat."
   },
   {
-   "text": "Watch a wet floor dry after the maid or a family member mops it. Notice that the patch near the sunny window dries first.",
+   "text": "Watch a wet floor dry after it has been mopped. Notice that the patch near the sunny window dries first.",
    "art": "A tiled floor with a dry patch near a sunny window and a wet patch in the shade."
   },
   {
@@ -2425,12 +2425,12 @@
   }
  ],
  "applications": [
-  "Pressure cookers and kitchen stoves are designed around moving particles. Heating makes the water's molecules leave faster, which is why food cooks sooner when it is hotter.",
-  "A fridge slows the chemistry of the bacteria and moulds in food, so milk, curd and cooked rice last longer. At the other end, a pressure cooker heats food enough to stop most of them.",
+  "A pressure cooker keeps the steam in, so the water inside gets hotter than 100 degrees Celsius. Its molecules move faster, so the food cooks sooner.",
+  "A fridge slows the chemistry of the bacteria and moulds in food, so milk, curd and cooked rice last longer. At the other end, a pressure cooker heats food enough to kill most of them.",
   "Phone chips are made of silicon. Makers heat the silicon to about 1,000 degrees Celsius and let other atoms diffuse into it, in tiny exact amounts. They plan each step with the rules of diffusion.",
   "Makers harden gear teeth by heating the steel in air rich in carbon. Carbon atoms diffuse into the skin of the gear, and the middle stays tough.",
   "A dialysis machine cleans the blood of a person whose kidneys do not work well. Waste molecules diffuse through a thin sheet into clean fluid. The sheet is very thin because diffusion is quick only over tiny distances.",
-  "Seed banks, such as the one at Chang La in Ladakh, store seeds at about minus 18 degrees Celsius. At that temperature the seeds' chemistry slows to a crawl, so they stay alive for many years."
+  "Seed banks, such as the one at Chang La in Ladakh, store seeds in natural cold, between about minus 4 and minus 20 degrees Celsius. In that cold the seeds' chemistry slows to a crawl, so they stay alive for many years."
  ],
  "ask_kids": [
   "A glass of water on the table looks still. What do you think is going on inside it?",
@@ -2442,40 +2442,40 @@
  ],
  "jokes": [
   {
-   "j": "Why can you never trust an atom?",
-   "a": "They make up everything."
+   "j": "Why did the average cross the road?",
+   "a": "To get to the mean."
   },
   {
-   "j": "What did the warm tumbler say to the cold one?",
-   "a": "'Why so slow? The colour and I have been everywhere!'"
+   "j": "Why does idli batter rise sooner in Chennai than in Kodaikanal?",
+   "a": "Because in Chennai, the heat is on."
   },
   {
-   "j": "Why did the idli batter in Kodaikanal refuse to rise on a winter night?",
-   "a": "It said, 'It is far too cold to get up.'"
+   "j": "Why is a tumbler of still water like a quiet classroom?",
+   "a": "It looks calm from the door, and inside everything is moving about."
   },
   {
-   "j": "Pollen asked a speck of ground glass, 'Why are you jiggling? Are you alive?'",
-   "a": "The glass said, 'No. But you should see what the water molecules are doing to me.'"
+   "j": "What is the difference between melting and dissolving?",
+   "a": "A pat of ghee can melt alone in a pan. A spoon of sugar needs a tumbler of water to dissolve in."
   },
   {
-   "j": "How does a sugar crystal leave a tea party?",
-   "a": "One molecule at a time, and nobody sees it go."
+   "j": "How fast does a smell cross a room?",
+   "a": "Slower than its molecules fly, because each one is knocked off course again and again."
   },
   {
-   "j": "What did the camphor ball say when it was asked where it went?",
-   "a": "'I left without a puddle.'"
+   "j": "Why is sublimation the shortest route between two states?",
+   "a": "It skips the liquid, so there is no puddle and no queue."
   },
   {
-   "j": "Why did the water molecule go to the party in a hurry?",
-   "a": "It had somewhere to be, and also it never stops moving."
+   "j": "What do you get if you cross idli batter with a hill station?",
+   "a": "A very slow breakfast."
+  },
+  {
+   "j": "How many molecules does it take to make a temperature?",
+   "a": "More than one."
   },
   {
    "j": "Why did the scientist say that diffusion is like walking through a Chennai market?",
    "a": "You go somewhere, but not in a straight line, and it takes four times as long to go twice as far."
-  },
-  {
-   "j": "What did Mach say when someone showed him a picture of an atom?",
-   "a": "'I will believe it when I see it.' (Later, he was shown.)"
   }
  ],
  "maths": [
@@ -2521,8 +2521,8 @@
    "a": "It makes them move faster."
   },
   {
-   "q": "A thermometer tells us about the ____ energy of movement of the particles.",
-   "a": "Average."
+   "q": "Name a state of matter in which the particles slide past each other.",
+   "a": "A liquid."
   },
   {
    "q": "Name one thing you can see that shows that particles are moving.",
@@ -2533,8 +2533,8 @@
    "a": "Sublimation."
   },
   {
-   "q": "Does sugar melt or dissolve in tea?",
-   "a": "It dissolves. Melting needs one substance and dissolving needs two."
+   "q": "After sugar has dissolved in tea, is the sugar still in the tea?",
+   "a": "Yes. Every sugar molecule is still there, spread through the water."
   }
  ],
  "warm": {
@@ -2677,12 +2677,12 @@
    "id": "b-jelly",
    "item": "Jelly crystals or china grass (agar)",
    "kind": "material",
-   "why": "A set jelly has no currents, so colour moves by diffusion alone. About ₹30 to ₹60.",
+   "why": "A set jelly has no currents, so colour moves by diffusion alone. Agar stays set in a warm room. About ₹30 to ₹60.",
    "url": "https://www.amazon.in/s?k=jelly+crystals",
    "used_in": [
     "p1"
    ],
-   "plan": "Gelatine powder or agar from a grocery shop works too."
+   "plan": "Gelatine powder works only in a cool room, because it softens at about 30 degrees. Agar from a grocery shop is the safer choice."
   },
   {
    "id": "b-vanilla",

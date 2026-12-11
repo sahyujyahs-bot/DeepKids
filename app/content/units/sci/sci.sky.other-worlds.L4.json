@@ -42,11 +42,11 @@
    "description": "Long before telescopes, thinkers asked whether our world is the only one. Early Buddhist texts speak of thousands of world-systems, each with its own sun and moon. In Greece about 300 BCE, Epicurus wrote that there are endless worlds, some like ours and some unlike. Aristotle, a little earlier, had argued the opposite: there can be only one world, with the Earth at its centre. His view was taught in Europe for many centuries. None of them could test the idea. A planet beside a far star was beyond every instrument until about thirty years ago.",
    "examples": [
     "About 1200 CE the scholar Fakhr al-Din al-Razi, writing in Persia, argued that God could make a thousand thousand worlds beyond this one.",
-    "In 1584 Giordano Bruno wrote in Italy that the stars are suns with their own worlds."
+    "In 1584 the Italian thinker Giordano Bruno wrote that the stars are suns with their own worlds."
    ],
    "perspectives": [
     {
-     "who": "The Anguttara Nikaya, an early Buddhist collection, in its teaching on world-systems",
+     "who": "The Anguttara Nikaya, an early Buddhist collection, in discourse 3.80, the Culanika Sutta, on world-systems",
      "explanation": "As far as suns and moons revolve and light up the directions, there are a thousand worlds, with a thousand suns and a thousand moons. Larger world-systems hold thousands of these."
     },
     {
@@ -151,9 +151,9 @@
    "concept": "India finds planets too, from Mount Abu",
    "status": "defined",
    "definition": "PARAS is an instrument at Mount Abu in Rajasthan, built by the Physical Research Laboratory in Ahmedabad, that measures the wobble of stars.",
-   "description": "The wobble method needs an instrument that splits starlight into its colours very finely and stays steady for years. The Physical Research Laboratory in Ahmedabad built one, called PARAS, and fixed it to a telescope at Mount Abu. In 2018 a team led by Abhijit Chakraborty used it to weigh a planet now called K2-236b, about 600 light-years away. The planet is about 27 times as heavy as the Earth and about 6 times as wide. It goes round its star in about 19 and a half days. This made India one of a small number of countries that have measured the mass of an exoplanet with their own instrument.",
+   "description": "The wobble method needs an instrument that splits starlight into its colours very finely and stays steady for years. The Physical Research Laboratory in Ahmedabad built one, called PARAS, and fixed it to a telescope at Mount Abu. In 2018 a team led by Abhijit Chakraborty used it to weigh a planet now called K2-236b, about 600 light-years away. The planet is about 27 times as heavy as the Earth and about 6 times as wide. It goes round its star in about 19 and a half days. This was reported as India's first discovery of a planet round another star with an instrument built in India.",
    "examples": [
-    "In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri. She studied particles from space in the 1930s and 1940s and was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded.",
+    "In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri. She studied particles from space from the 1940s, and her work was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded.",
     "The names Bibha and Santamasa were chosen through a public contest in India."
    ],
    "perspectives": [],
@@ -165,7 +165,7 @@
    "concept": "The first surprise: giant planets right beside their stars",
    "status": "defined",
    "definition": "A hot Jupiter is a gas giant planet that goes round very close to its star, in a few days.",
-   "description": "Before 1995, astronomers expected other planet families to look like ours: small rocky planets near the star, and gas giants far out with years lasting a decade or more. The very first find broke the pattern. The planet of 51 Pegasi is a gas giant with a year of 4.2 days. It is far closer to its star than Mercury is to the Sun. Dozens more like it followed. A gas giant cannot gather so close in, where it is too hot for ice. So most astronomers now think these planets formed far out and then moved inward. Planets do not always stay where they are born.",
+   "description": "Before 1995, astronomers expected other planet families to look like ours: small rocky planets near the star, and gas giants far out with years lasting a decade or more. The very first find broke the pattern. The planet of 51 Pegasi is a gas giant with a year of 4.2 days. It is far closer to its star than Mercury is to the Sun. Dozens more like it followed. A gas giant cannot gather so close in, where it is too hot for ice. So many astronomers now think these planets formed far out and then moved inward. Planets do not always stay where they are born.",
    "examples": [
     "Mercury, our innermost planet, takes 88 days to go round the Sun. Some hot Jupiters take less than one day.",
     "Hot Jupiters were found first because a big, close planet makes the biggest wobble and the deepest dip. They turned out to be uncommon."
@@ -255,7 +255,7 @@
    "definition": "The habitable zone, or Goldilocks zone, is the range of distances from a star within which a planet with air could have liquid water on its surface.",
    "description": "Close to a star a planet gets so much heat that its water boils away. Far from a star its water freezes. In between is a band where water on the surface could stay liquid. The astronomer Su-Shu Huang named it the habitable zone in 1959. Its nickname comes from an English children's tale in which a girl called Goldilocks finds one bowl of porridge too hot, one too cold and one just right. For our Sun, the band starts just inside the Earth's path. Estimates of its outer edge run from about 1.4 to about 1.7 times the Earth's distance. Mars lies at 1.5.",
    "examples": [
-    "Venus is at 0.7 times the Earth's distance, inside the hot edge of the zone.",
+    "Venus is at 0.7 times the Earth's distance, on the hot side, outside the zone.",
     "The Earth is close to the hot edge. By one estimate, moving it 1 part in 100 nearer the Sun would put it outside."
    ],
    "perspectives": [
@@ -278,7 +278,7 @@
    "description": "The zone is not at one fixed distance. It depends on the star. A dim red star gives out little heat, so a planet must huddle close to it to keep water liquid. The star TRAPPIST-1, about 40 light-years away, is barely bigger than Jupiter and gives off less than one-thousandth of the Sun's light. In 2017 Michaël Gillon's team showed it has seven rocky planets. All seven go round closer to their star than Mercury is to the Sun. Three or four lie in its zone, with years of about 6, 9 and 12 Earth days.",
    "examples": [
     "Proxima Centauri's planet has a year of about 11 days and lies in that dim star's zone.",
-    "Round a star twice as bright as the Sun, the zone would start farther out than Mars is from us."
+    "Round a star four times as bright as the Sun, the zone would start about twice as far out as the Earth is, beyond Mars's distance."
    ],
    "perspectives": [],
    "one_view": "That the zone's distance scales with the star's brightness follows directly from how light spreads, and is agreed.",
@@ -372,11 +372,11 @@
    ],
    "perspectives": [
     {
-     "who": "Astronomers who plan telescope time, such as Lisa Kaltenegger",
+     "who": "Astronomers who plan telescope time",
      "explanation": "We can study a far planet only through its air. Life sealed under ice would leave no sign we could read from here. So the surface zone is the practical place to search, though it is not the only place life could be."
     },
     {
-     "who": "Scientists who study icy moons, such as Kevin Hand",
+     "who": "Scientists who study icy moons",
      "explanation": "Oceans under ice may be the most common home for water in the galaxy. If so, most living worlds might lie outside every Goldilocks zone."
     }
    ],
@@ -387,7 +387,7 @@
    "concept": "Reading a far planet's air: the next step, and its first argument",
    "status": "debated",
    "definition": "When a planet crosses its star, a little starlight passes through the planet's air. Each gas removes its own colours from that light, so the missing colours show which gases are there.",
-   "description": "How could we ever know what a far planet's air holds? During a dip, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own set of colours. The James Webb Space Telescope, launched in 2021, is the first that can read this for small planets. In 2023 a team led by Nikku Madhusudhan found methane and carbon dioxide in the air of a planet called K2-18b. Madhusudhan is an astronomer who grew up in India and works at Cambridge. Madhusudhan is an astronomer who grew up in India and works at Cambridge. They also reported a faint hint of a gas that on Earth is made mostly by living beings in the sea. Other teams studied the same data and did not find that hint convincing.",
+   "description": "How could we ever know what a far planet's air holds? During a dip, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own set of colours. The James Webb Space Telescope, launched in 2021, is the first that can read this for small planets. In 2023 a team led by Nikku Madhusudhan found methane and carbon dioxide in the air of a planet called K2-18b. Madhusudhan is an astronomer who grew up in India and works at Cambridge. They also reported a faint hint of a gas that on Earth is made mostly by living beings in the sea. Other teams studied the same data and did not find that hint convincing.",
    "examples": [
     "K2-18b is about 120 light-years away and about 2.6 times as wide as the Earth. It lies in its star's Goldilocks zone.",
     "In 2022 the same telescope made the first clear finding of carbon dioxide in the air of any exoplanet, a hot giant called WASP-39b."
@@ -431,7 +431,7 @@
   },
   {
    "text": "Seen from other stars, the Earth is itself a planet that crosses its sun.",
-   "evidence": "In 2021 Lisa Kaltenegger and Jackie Faherty used star positions from the Gaia spacecraft. They listed about 1,700 stars within about 300 light-years that are lined up to see the Earth cross the Sun. The lining up holds for some time in the last 5,000 years."
+   "evidence": "In 2021 Lisa Kaltenegger and Jackie Faherty used star positions from the Gaia spacecraft. They listed about 1,700 stars within about 325 light-years that are lined up to see the Earth cross the Sun. The lining up holds for some time in the last 5,000 years."
   }
  ],
  "challenging": [
@@ -566,7 +566,7 @@
   "thread": "For a long time people placed the Earth at the centre, and then the Sun. The balance test removes the last fixed centre: even a star circles a point it shares with its planets. The search for living worlds teaches something similar about 'just right'. Fitness for life is not a property a planet owns. It is a relation among a star, a world, the air and the living beings themselves. Consciousness is the ground from which stars, planets and living beings all arise, and none of them stands apart from the rest as its centre. Many scientists do not take this last step, and their view is given below.",
   "teachings": [
    {
-    "source": "Anguttara Nikaya, Book of the Threes, the discourse on world-systems",
+    "source": "Anguttara Nikaya, Book of the Threes, discourse 80 (the Culanika Sutta), on the thousandfold world-system",
     "teaching": "The Buddha tells Ananda that as far as suns and moons revolve and shine, there is a thousandfold world, with a thousand suns and a thousand moons. He adds that there are world-systems thousands of times larger still.",
     "link": "The text does not describe exoplanets and was not based on measurement. It does refuse to treat our own sun and moon as the only ones, which is what the wobble and the dip have now shown by measurement."
    },
@@ -637,7 +637,7 @@
    "A. Wolszczan and D. A. Frail, 'A planetary system around the millisecond pulsar PSR1257+12', Nature, 1992",
    "D. Charbonneau and others, 'Detection of planetary transits across a Sun-like star', Astrophysical Journal Letters, 2000",
    "N. M. Batalha and others, 'Kepler's first rocky planet: Kepler-10b', Astrophysical Journal, 2011",
-   "A. Chakraborty and others, 'Evidence of a sub-Saturn around EPIC 211945201', Astronomical Journal, 2018",
+   "A. Chakraborty and others, the discovery paper on K2-236b (EPIC 211945201b), Astronomical Journal, 2018",
    "International Astronomical Union, NameExoWorlds 2019 results (Bibha and Santamasa)",
    "J. F. Kasting, D. P. Whitmire and R. T. Reynolds, 'Habitable zones around main sequence stars', Icarus, 1993",
    "R. K. Kopparapu and others, 'Habitable zones around main-sequence stars: new estimates', Astrophysical Journal, 2013",
@@ -1222,7 +1222,7 @@
      "say": "Which load makes the bigger circle, the stack or the single coin? How does this look like a star and its planet?",
      "kid": "Hold the ruler by the thread and turn it gently. Which load makes the small circle and which makes the big one?",
      "adult": false,
-     "parent": "Turn gently, because a coin can fly off if spun hard. The stack should make a small circle and the single coin a large one. This is the star's small circle and the planet's big circle round their shared balance point. If the ruler tips, move the thread loop a little towards the stack.",
+     "parent": "Turn gently, because a coin can fly off if spun hard. The stack should make a small circle and the single coin a large one. This is the star's small circle and the planet's big circle round their shared balance point. If the ruler tips, move the thread loop a little towards the stack. Coins taped on top can make the hanging ruler flip over. If it does, turn it so the coins hang underneath and press the tape down firmly.",
      "think": "If you used a bigger stack, would the small circle get bigger or smaller? Why?"
     }
    ],
@@ -1250,7 +1250,7 @@
      "buy": "b-squared-paper"
     },
     {
-     "item": "3 round things of different widths, such as a coin, a bottle cap and a small lid",
+     "item": "3 round things of different widths, such as a small lid of about 4 centimetres, a cup base of about 6 and a katori base of about 8",
      "qty": 1
     },
     {
@@ -1287,7 +1287,7 @@
     {
      "id": "e2s1",
      "mins": 5,
-     "do": "Choose three round things whose widths are quite different. A coin of about 2.5 centimetres, a bottle cap of about 3 and a lid of about 6 would be right. Measure each width across the middle in centimetres and write it in the table. Rest each on squared paper and trace round it with a pencil.",
+     "do": "Choose three round things whose widths are quite different. Good choices are a small lid of about 4 centimetres, a cup base of about 6 and a katori base of about 8. Measure each width across the middle in centimetres and write it in the table. Rest each on squared paper and trace round it with a pencil.",
      "say": "Which of the three do you think covers the most squares? How many times as many as the smallest?",
      "kid": "Measure each round thing across the middle. Trace each one on squared paper.",
      "adult": false,
@@ -1309,7 +1309,7 @@
      "say": "How many whole squares are inside? How many part squares are cut by the line? About how many squares in all?",
      "kid": "Count the whole squares inside each trace. Pair up the part squares. Write the total for each.",
      "adult": false,
-     "parent": "A 2.5 centimetre coin covers about 5 squares, a 6 centimetre lid about 28. Counts may differ by 2 or 3 for the small ones, and that is fine. If the counts are far apart, count again in rows."
+     "parent": "A 4 centimetre lid covers about 12 squares, a 6 centimetre cup base about 28 and an 8 centimetre katori base about 50. Counts may differ by 2 or 3 for the small ones, and that is fine. If the counts are far apart, count again in rows."
     },
     {
      "id": "e2s4",
@@ -1491,7 +1491,7 @@
      "say": "Where are Venus, the Earth and Mars on your Sun line? Which are inside the green band?",
      "kid": "Mark Venus at 0.7, the Earth at 1 and Mars at 1.5 on the Sun's line. Which are in the band?",
      "adult": false,
-     "parent": "Venus is just inside the hot edge. The Earth is inside. Mars sits at the cold edge, which is why estimates differ on whether it is inside."
+     "parent": "Venus, at 0.7, is on the too-hot side, outside the band. The Earth, at 1, sits right at the hot edge. Mars sits at the cold edge, which is why estimates differ on whether it is inside."
     }
    ],
    "schedule": [
@@ -1555,7 +1555,7 @@
        "q": "Which world has nobody who could live there?",
        "good": [
         "World 5, the scorched one.",
-        "It is in a star's warm zone, but no being on the list could live in it."
+        "Nothing on the list can live at 460 degrees Celsius with no water."
        ]
       },
       {
@@ -1984,9 +1984,9 @@
     },
     {
      "t": "write",
-     "p": "A being who is poisoned by oxygen looks at the Earth. Would she call it just right? Why?",
+     "p": "A being lives only in water as hot as 80 degrees Celsius. Would she call the Earth's seas just right? Why?",
      "lines": 3,
-     "a": "No. Oxygen is a poison to her, so the Earth would not be just right. Just right depends on who is asking.",
+     "a": "No. The Earth's seas are far too cool for her, though they suit us. Just right depends on who is asking.",
      "why": "A strong answer says that the word habitable means 'for some beings'.",
      "outcome": 6
     }
@@ -2183,10 +2183,10 @@
     },
     {
      "t": "truefalse",
-     "p": "Every picture of seas and clouds on an exoplanet is an artist's drawing.",
-     "a": true,
-     "why": "True. No telescope has shown the surface of any exoplanet. We can only measure their light.",
-     "outcome": 0
+     "p": "In 2023 the Webb telescope showed that the two inner TRAPPIST-1 planets have thick air.",
+     "a": false,
+     "why": "False. The first heat measurements of those two planets suggest little or no thick air. The planets farther out are not yet measured well enough.",
+     "outcome": 4
     }
    ]
   },
@@ -2407,7 +2407,7 @@
     "Stars are too cold for their planets to be seen"
    ],
    "a": 1,
-   "why": "A planet only reflects a tiny part of its star's light, and the star outshines it by thousands of crores of times. So astronomers watch the star instead.",
+   "why": "A planet only reflects a tiny part of its star's light, and the star outshines it by 100 crore times or more. So astronomers watch the star instead.",
    "outcome": 0
   },
   {
@@ -2436,14 +2436,14 @@
   },
   {
    "t": "mcq",
-   "p": "On the ruler, 4 coins sit 3 centimetres from the pencil to balance 1 coin. How far should the coin be?",
+   "p": "On the ruler, 5 coins sit 4 centimetres from the pencil to balance 1 coin. How far should the coin be?",
    "opts": [
-    "3 centimetres",
-    "7 centimetres",
-    "12 centimetres"
+    "4 centimetres",
+    "9 centimetres",
+    "20 centimetres"
    ],
    "a": 2,
-   "why": "4 times 3 is 12, so the single coin must sit at 12 centimetres. Adding the distances would give 7.",
+   "why": "5 times 4 is 20, so the single coin must sit at 20 centimetres. Adding the distances would give 9.",
    "outcome": 1
   },
   {
@@ -2614,8 +2614,8 @@
    "a": "It is a flat line with one big surprise."
   },
   {
-   "j": "Why do scientists measure the wobble of a star?",
-   "a": "Because stars never give a straight answer."
+   "j": "How do you find a planet you cannot see?",
+   "a": "Look for the dent it leaves in its star, like finding a hidden elephant by the dent in the sofa."
   }
  ],
  "maths": [

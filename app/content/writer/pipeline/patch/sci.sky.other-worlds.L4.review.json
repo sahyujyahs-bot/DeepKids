@@ -1,0 +1,164 @@
+{
+ "unit": "sci.sky.other-worlds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.examples.1",
+   "value": "In 1584 the Italian thinker Giordano Bruno wrote that the stars are suns with their own worlds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.who",
+   "value": "The Anguttara Nikaya, an early Buddhist collection, in discourse 3.80, the Culanika Sutta, on world-systems"
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "The wobble method needs an instrument that splits starlight into its colours very finely and stays steady for years. The Physical Research Laboratory in Ahmedabad built one, called PARAS, and fixed it to a telescope at Mount Abu. In 2018 a team led by Abhijit Chakraborty used it to weigh a planet now called K2-236b, about 600 light-years away. The planet is about 27 times as heavy as the Earth and about 6 times as wide. It goes round its star in about 19 and a half days. This was reported as India's first discovery of a planet round another star with an instrument built in India."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "In 2019 a star about 340 light-years away was named Bibha, after the physicist Bibha Chowdhuri. She studied particles from space from the 1940s, and her work was little credited in her lifetime. Its planet was named Santamasa, a Sanskrit word for clouded."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.description",
+   "value": "Before 1995, astronomers expected other planet families to look like ours: small rocky planets near the star, and gas giants far out with years lasting a decade or more. The very first find broke the pattern. The planet of 51 Pegasi is a gas giant with a year of 4.2 days. It is far closer to its star than Mercury is to the Sun. Dozens more like it followed. A gas giant cannot gather so close in, where it is too hot for ice. So many astronomers now think these planets formed far out and then moved inward. Planets do not always stay where they are born."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples.0",
+   "value": "Venus is at 0.7 times the Earth's distance, on the hot side, outside the zone."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "Round a star four times as bright as the Sun, the zone would start about twice as far out as the Earth is, beyond Mars's distance."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.who",
+   "value": "Astronomers who plan telescope time"
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.who",
+   "value": "Scientists who study icy moons"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "How could we ever know what a far planet's air holds? During a dip, a thin ring of starlight shines through the planet's air on its way to us. Each gas takes out its own set of colours. The James Webb Space Telescope, launched in 2021, is the first that can read this for small planets. In 2023 a team led by Nikku Madhusudhan found methane and carbon dioxide in the air of a planet called K2-18b. Madhusudhan is an astronomer who grew up in India and works at Cambridge. They also reported a faint hint of a gas that on Earth is made mostly by living beings in the sea. Other teams studied the same data and did not find that hint convincing."
+  },
+  {
+   "op": "set",
+   "path": "agreed.2.evidence",
+   "value": "In 2021 Lisa Kaltenegger and Jackie Faherty used star positions from the Gaia spacecraft. They listed about 1,700 stars within about 325 light-years that are lined up to see the Earth cross the Sun. The lining up holds for some time in the last 5,000 years."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Anguttara Nikaya, Book of the Threes, discourse 80 (the Culanika Sutta), on the thousandfold world-system"
+  },
+  {
+   "op": "set",
+   "path": "sources.science.4",
+   "value": "A. Chakraborty and others, the discovery paper on K2-236b (EPIC 211945201b), Astronomical Journal, 2018"
+  },
+  {
+   "op": "set",
+   "path": "quiz.0.why",
+   "value": "A planet only reflects a tiny part of its star's light, and the star outshines it by 100 crore times or more. So astronomers watch the star instead."
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.p",
+   "value": "On the ruler, 5 coins sit 4 centimetres from the pencil to balance 1 coin. How far should the coin be?"
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.opts",
+   "value": [
+    "4 centimetres",
+    "9 centimetres",
+    "20 centimetres"
+   ]
+  },
+  {
+   "op": "set",
+   "path": "quiz.3.why",
+   "value": "5 times 4 is 20, so the single coin must sit at 20 centimetres. Adding the distances would give 9."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.p",
+   "value": "A being who lives only in water as hot as 80 degrees Celsius visits the Earth's seas. Would she call them just right? Why?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.14.a",
+   "value": "No. The Earth's seas are far too cool for her, though they suit us. Just right depends on who is asking."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.p",
+   "value": "In 2023 the Webb telescope showed that the two innermost TRAPPIST-1 planets have thick air like the air of Venus."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.a",
+   "value": false
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.why",
+   "value": "False. The first heat measurements of those two planets suggest little or no thick air. The planets farther out are not yet measured well enough."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.14.outcome",
+   "value": 4
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "How do you find a planet you cannot see?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "Look for the dent it leaves in its star, like finding a hidden elephant by the dent in the sofa."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.1.item",
+   "value": "3 round things of different widths, such as a small lid of about 4 centimetres, a cup base of about 6 and a katori base of about 8"
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Choose three round things whose widths are quite different. A small lid of about 4 centimetres, a cup base of about 6 and a katori base of about 8 would be right. Measure each width across the middle in centimetres and write it in the table. Rest each on squared paper and trace round it with a pencil."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "A 4 centimetre lid covers about 12 squares, a 6 centimetre cup base about 28 and an 8 centimetre katori base about 50. Counts may differ by 2 or 3 for the small ones, and that is fine. If the counts are far apart, count again in rows."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.parent",
+   "value": "Turn gently, because a coin can fly off if spun hard. The stack should make a small circle and the single coin a large one. This is the star's small circle and the planet's big circle round their shared balance point. If the ruler tips, move the thread loop a little towards the stack. Coins taped on top can make the hanging ruler flip over. If it does, turn it so the coins hang underneath and press the tape down firmly."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "Venus, at 0.7, is on the too-hot side, outside the band. The Earth, at 1, sits right at the hot edge. Mars sits at the cold edge, which is why estimates differ on whether it is inside."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.1.ask.0.good.1",
+   "value": "Nothing on the list can live at 460 degrees Celsius with no water."
+  }
+ ]
+}

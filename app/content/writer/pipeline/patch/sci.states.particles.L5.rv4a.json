@@ -1,0 +1,195 @@
+{
+ "unit": "sci.states.particles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.4.perspectives.1.explanation",
+   "value": "He wrote the rule that is still used: a substance moves from where there is more of it to where there is less, and the steeper the difference, the faster it moves. He was studying how salt spreads through water, with living bodies in mind."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.0",
+   "value": "Clothes on a line in Madurai in May dry in an hour or two. The same clothes in Ooty in January can take most of a day."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.1",
+   "value": "Warm water holds only a little more salt than cold water holds. It holds far more sugar, so heat changes how much sugar dissolves much more than how much salt dissolves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.2",
+   "value": "Seeds stored dry in the cold seed vault at Chang La in Ladakh, where it stays between about minus 4 and minus 20 degrees, can stay alive for many years, because their chemistry has almost stopped."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Seed banks, such as the one at Chang La in Ladakh, store seeds in natural cold, between about minus 4 and minus 20 degrees Celsius. In that cold the seeds' chemistry slows to a crawl, so they stay alive for many years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "In 1920 the astronomer Harlow Shapley timed ants on a mountain in California. The ants ran faster on warmer evenings, and their speed rose with the temperature in a steady pattern, much like the speed of a chemical reaction."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.perspectives.1.explanation",
+   "value": "They proposed that body size and temperature together set how fast any living being uses energy and grows. Others answer that living beings adjust their own chemistry to their climate, so the rule is too simple."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.perspectives.0.who",
+   "value": "The Vaisheshika school, in the account of its commentators"
+  },
+  {
+   "op": "set",
+   "path": "terms.32.example",
+   "value": "It was invented in 1981 in Switzerland, and pictures of single atoms followed within a few years."
+  },
+  {
+   "op": "set",
+   "path": "terms.32.art",
+   "value": "A simple drawing: It was invented in 1981 in Switzerland, and pictures of single atoms followed within a few years."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.2.explanation",
+   "value": "Matter is smooth all the way down and can be cut for ever. There is no empty space. Many scholars in Europe and West Asia followed him for nearly 2,000 years, because nothing they could see showed any graininess."
+  },
+  {
+   "op": "set",
+   "path": "challenging.2.against",
+   "value": "At room temperature, glass is rigid by every test and has not flowed in thousands of years. Roman glass and glass beads thousands of years old keep their sharp shapes. Most scientists call glass a solid without order, and they still argue about how best to describe the change from liquid to glass."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "A pressure cooker keeps the steam in, so the water inside gets hotter than 100 degrees Celsius. Its molecules move faster, so the food cooks sooner."
+  },
+  {
+   "op": "set",
+   "path": "applications.1",
+   "value": "A fridge slows the chemistry of the bacteria and moulds in food, so milk, curd and cooked rice last longer. At the other end, a pressure cooker heats food enough to kill most of them."
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "Watch a wet floor dry after it has been mopped. Notice that the patch near the sunny window dries first."
+  },
+  {
+   "op": "set",
+   "path": "quiz.11.why",
+   "value": "False. Cold slows the chemistry of bacteria and does not kill most of them. The same bacteria work faster again when the food warms."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.8.b",
+   "value": "Either can win, so both answers score if the reason is good. Heat makes molecules hit harder. Stirring brings fresh water. Nobody can tell without testing. 2 points for any good reason, 1 for a guess."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "In 1808 the English teacher John Dalton showed that atoms explain why substances join in fixed amounts. Chemists found atoms useful. But useful is not the same as real. The physicist Ernst Mach in Vienna would ask people who spoke of atoms if they had ever seen one. The chemist Wilhelm Ostwald tried to build all of chemistry on energy alone. Against them, Ludwig Boltzmann argued that the behaviour of gases made sense only if particles were real. The doubt ended with Brownian motion. Albert Einstein's sums of 1905 told how far a speck should wander if real molecules were hitting it. In 1908 Jean Perrin in Paris measured it, and the numbers matched."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "A water molecule moves at about 600 metres each second. So why does colour need minutes to cross a tumbler? Each particle is hit before it has gone far, and each hit sends it a new way. The path is a zigzag that keeps doubling back. Across the width of a bacterium, about a thousandth of a millimetre, a small molecule diffuses in less than a thousandth of a second. Across one centimetre of perfectly still water, diffusion alone needs many hours. Across one metre, the sum gives many years. That is why most of the spreading you saw in the tumbler was helped by currents. One more note on words: here 'time' means what a clock measures, and science has no final definition of time itself."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.results_table.4",
+   "value": "Minutes until evenly coloured (stop at 15; write 'not yet' if it is not even by then)"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.parent",
+   "value": "Usually the colour spreads widest and soonest in the bath-warm tumbler, then in the room one, and last in the fridge one. A tumbler may need 10 minutes or more to look even, and the fridge one may not be even by 15 minutes. Your times will differ. If all three finish within seconds, the drop fell too hard. Use a smaller drop, held right on the surface."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.say",
+   "value": "If warm won, remember that nobody stirred. So was it only the water molecules? Look at the colour near the wall of the tumbler. Does it sink in a stream?"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.0.item",
+   "value": "china grass (agar), or a packet of jelly crystals, made by a grown-up"
+  },
+  {
+   "op": "set",
+   "path": "projects.0.flow.0.parent",
+   "value": "A grown-up must make the jelly, as it uses boiling water. If the jelly has not set after 6 hours, make a fresh batch with a little less water. Agar (china grass) stays set in a warm room. Gelatine jelly crystals soften at about 30 degrees, so in a hot flat use agar for the room cup, or keep both cups in the fridge door and the coolest corner. If the room cup goes soft or runny, start again with agar."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.why",
+   "value": "A set jelly has no currents, so colour moves by diffusion alone. Agar stays set in a warm room. About ₹30 to ₹60."
+  },
+  {
+   "op": "set",
+   "path": "buy.3.plan",
+   "value": "Gelatine powder works only in a cool room, because it softens at about 30 degrees. Agar from a grocery shop is the safer choice."
+  },
+  {
+   "op": "set",
+   "path": "jokes",
+   "value": [
+    {
+     "j": "Why did the average cross the road?",
+     "a": "To get to the mean."
+    },
+    {
+     "j": "Why does idli batter rise sooner in Chennai than in Kodaikanal?",
+     "a": "Because in Chennai, the heat is on."
+    },
+    {
+     "j": "Why is a tumbler of still water like a quiet classroom?",
+     "a": "It looks calm from the door, and inside everything is moving about."
+    },
+    {
+     "j": "What is the difference between melting and dissolving?",
+     "a": "A pat of ghee can melt alone in a pan. A spoon of sugar needs a tumbler of water to dissolve in."
+    },
+    {
+     "j": "How fast does a smell cross a room?",
+     "a": "Slower than its molecules fly, because each one is knocked off course again and again."
+    },
+    {
+     "j": "Why is sublimation the shortest route between two states?",
+     "a": "It skips the liquid, so there is no puddle and no queue."
+    },
+    {
+     "j": "What do you get if you cross idli batter with a hill station?",
+     "a": "A very slow breakfast."
+    },
+    {
+     "j": "How many molecules does it take to make a temperature?",
+     "a": "More than one."
+    },
+    {
+     "j": "Why did the scientist say that diffusion is like walking through a Chennai market?",
+     "a": "You go somewhere, but not in a straight line, and it takes four times as long to go twice as far."
+    }
+   ]
+  },
+  {
+   "op": "set",
+   "path": "warmup.3",
+   "value": {
+    "q": "Name a state of matter in which the particles slide past each other.",
+    "a": "A liquid."
+   }
+  },
+  {
+   "op": "set",
+   "path": "warmup.6",
+   "value": {
+    "q": "After sugar has dissolved in tea, is the sugar still in the tea?",
+    "a": "Yes. Every sugar molecule is still there, spread through the water."
+   }
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

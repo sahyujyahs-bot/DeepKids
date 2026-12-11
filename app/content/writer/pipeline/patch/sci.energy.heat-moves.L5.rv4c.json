@@ -1,0 +1,42 @@
+{
+ "unit": "sci.energy.heat-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The Sun is about 15 crore kilometres away. The space between holds so few particles that it is a better vacuum than any pump can make. Conduction needs neighbours to knock. Convection needs a fluid to flow. Neither can cross. Rays can. Sunlight makes the crossing in about 8 minutes and 20 seconds. Above the air, each square metre facing the Sun receives about 1,361 watts. The rays do not heat the space they pass through, because there is almost nothing there to take them in. They become heat only where they are absorbed: on your skin, on a road in Ahmedabad, on a leaf."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "After sunset the ground gets no sunlight, and it goes on radiating. If the sky is clear and the air is dry, a large part of those rays passes straight out to space. The ground, the leaves and the roofs then cool below the temperature of the air around them. That is why dew and frost form on still, clear nights, and on surfaces that face the open sky. A layer of cloud works like a lid for infrared. Engineers now use this loss on purpose. In 2014 Aaswath Raman and his colleagues at Stanford University made a thin coating that stayed cooler than the air in full sunlight. It reflects sunlight and radiates infrared to space."
+  },
+  {
+   "op": "set",
+   "path": "roots.science.1.text",
+   "value": "What a field is, when it carries a wave of light across empty space, has a precise mathematical description. It has no agreed plain meaning. Science also has no final definition of space or of time, though every lesson uses both words."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "The faint glow left over from the early universe has the mix of rays that Planck's formula gives. That fits a body at about 2.7 degrees above the coldest possible temperature."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The light in the Sun that lights up the whole world, the light in the Moon, and the light in fire: know that light to be mine."
+  },
+  {
+   "op": "set",
+   "path": "explanations.12.examples",
+   "value": [
+    "In the tea estates around Munnar in Kerala, frost can form on some clear, still January nights. The air a metre above the grass can be above freezing at the time.",
+    "A car parked in the open is wet with dew in the morning. A car under a tree or a shed is often dry.",
+    "In 2021 Xiulin Ruan's team at Purdue University made a white paint that reflects about 98 per cent of sunlight. It can cool a roof below the air temperature.",
+    "Long ago, ice was made in northern India on clear nights in much the same way. The Class 4 lesson on engines and fridges tells how."
+   ]
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
