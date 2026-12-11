@@ -537,24 +537,15 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Tube Stand Test is described on paper and has not been tried, so results are hedged. A grown-up does all cutting with scissors, and no child uses a sharp tool. Use only paper, cardboard, tape and sticks. There is no hot glue. Keep tape and small parts from children under five. In an emergency call 112.",
+  "note": "Only the deep fields are written here. The Tube Stand Test is described on paper and has not been tried, so results are hedged. A grown-up does all cutting with scissors, and no child uses a sharp tool. Use only paper, cardboard, tape and sticks. There is no hot glue. Keep tape and small parts from children under five. In an emergency call 112. Fact check 11 Dec 2026: about 25 items checked. Mitticool story reworded (newspaper 'poor man's fridge' caption, retellings differ on launch year); Jaipur foot 1968 and BMVSS confirmed by several sources; Benyus now 'popularised' the name. Tube angles recomputed by program with the corrected katori balance point (about 30 cm): 13, 6, 27, 14 degrees; four-feet card corrected to 30 degrees (tube is 25.7 cm tall once feet are cut); rice card corrected to 53 degrees. Gap and tube set-up in a2 and the e2 tray stability fixed.",
   "main_investigation": "The Tube Stand Test. Roll an A4 sheet along its short side into a tube about 6.7 centimetres across, and tape the seam at three places. The paper's grain should run along the tube. Stand the tube on a rough surface such as a cloth-covered board. Place a 100 gram steel katori on top. The tube should wobble and fall with a light nudge. Put the tube on a board and lift one end slowly until it tips. Measure the lift divided by the board length to estimate the tipping angle, which should be about 10 to 13 degrees. Now tape the tube to a card square 15 centimetres across, or have a grown-up cut four slits 4 centimetres up from the bottom and bend them out into feet. The tipping angle should rise to about 20 to 27 degrees. Try tape rings around the tube and test the load again. If the tube slides before it tips, put cloth or rough paper under the base so that it grips. A good backup is a rolled newspaper tube. Works in a city flat in any season.",
   "verify": [
-   "The tipping angle numbers: 3.35 over 15 gives about 13 degrees, 7.5 over 15 gives about 27 degrees, and with a 100 gram katori the balance point is about 30 centimetres, so 3.35 over 30 gives about 6 degrees and 7.5 over 30 gives about 14 degrees, recomputed by program. A heavier card base lowers the balance point and raises the angle.",
-   "The scoring table totals, unweighted and weighted, recomputed by program.",
-   "A4 size of 21 by 29.7 centimetres and the tube width of about 6.7 centimetres.",
-   "Mansukhbhai Prajapati of Gujarat and his clay cooler, and that the 2001 earthquake started his design.",
-   "Jaipur foot details: 1968 CE, Ram Chandra Sharma and Dr P. K. Sethi at the SMS Hospital, Jaipur, and the later fitting of the foot free of charge by Bhagwan Mahaveer Viklang Sahayata Samiti.",
-   "Living root bridges: the species Ficus elastica, the use of bamboo and areca trunks, time to usefulness, and the claim that some bridges are centuries old.",
-   "Mangalyaan dates and cost of about 450 crore rupees, and that Ritu Karidhal and Nandini Harinath were among its operations leaders.",
-   "Chandrayaan-2 on 7 September 2019 CE with project director Muthayya Vanitha, and Chandrayaan-3 on 23 August 2023 CE with project director P. Veeramuthuvel.",
-   "That Henry Petroski wrote To Engineer Is Human in 1985.",
-   "Storm Lothar in December 1999 and what surveys found about shallow roots and wet ground.",
-   "Laurie Baker's move to Kerala in 1970, Brinda Somaya's work after the 2001 Kutch earthquake, and the Radjou and Prabhu book of 2012.",
-   "The curb-cut history in the United States in the 1970s, and the slogan 'nothing about us without us'.",
-   "Galileo's remarks on hollow tubes in Two New Sciences.",
-   "Verses: Chandogya Upanishad 6.12, Bhagavad Gita 15.1 and Tao Te Ching 76.",
-   "That Mising people build chang ghar stilt houses in Assam, and that Pichavaram in Tamil Nadu has mangroves on stilt roots."
+   "Mansukhbhai Prajapati's start of Mitticool and its launch year (sources differ).",
+   "Living root bridges: ages (some said to be centuries old) and time to usefulness.",
+   "Mangalyaan about Rs 450 crore and its women leaders; Chandrayaan-2 and -3 project directors.",
+   "Laurie Baker 1970; Brinda Somaya's work in Kutch; Radjou and Prabhu 2012.",
+   "Verses: Chandogya Upanishad 6.12, Bhagavad Gita 15.1, Tao Te Ching 76.",
+   "Home trial of e1 (lift readings) and e2 (tube loads) is still needed."
   ],
   "flashcard_words": [
    "design cycle",
@@ -1562,7 +1553,7 @@
     "Every other player writes one answer on a slip: harder to topple, easier to topple or about the same. They also write a guess for the tipping angle.",
     "The Reader turns the card over. A right answer scores 1 point. A guess within 5 degrees of the real angle scores 1 bonus point. A wrong answer sends the card to the tricky pile.",
     "The main round is over when the pile is empty. Each player has been Reader the same number of times, because 12 divides evenly. That is 6 turns for 2 players, 4 for 3 players and 3 for 4 players.",
-    "Tricky round: shuffle the tricky pile and play it once more in the same way. This round ends when the pile is empty.",
+    "Tricky round: shuffle the tricky pile and play it once more in the same way. This time a wrong answer sets the card aside for good. The round ends when the pile is empty.",
     "The player with the most points wins. If there is a tie, share the win."
    ],
    "flow": [

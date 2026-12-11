@@ -100,7 +100,7 @@
    "concept": "A pair is one kind of force, and even gravity comes in pairs",
    "status": "defined",
    "definition": "The two forces of a pair are always of the same kind: a pull with a pull, a push of touching with a push of touching. Gravity is no different, so when the Earth pulls you, you pull the Earth equally.",
-   "description": "The Earth pulls a 60 kilogram person with a force of about 600 newtons. By the third law, the person pulls the Earth upward with 600 newtons. The Earth's acceleration from that is 600 divided by its mass, which is about 6 followed by 24 zeros kilograms. The answer is about one ten-thousand-billion-billionth of a metre per second each second, far too small to measure. The Earth and the Moon pull each other with about 2 followed by 20 zeros newtons. Because the Earth is about 81 times heavier than the Moon, both circle a point about 4,670 kilometres from the Earth's centre. The Earth's radius is 6,371 kilometres, so that point is inside the Earth, and the Earth wobbles around it each month.",
+   "description": "The Earth pulls a 60 kilogram person with a force of close to 600 newtons. By the third law, the person pulls the Earth upward with 600 newtons. The Earth's acceleration from that is 600 divided by its mass, which is about 6 followed by 24 zeros kilograms. The answer is about one ten-thousand-billion-billionth of a metre per second each second, far too small to measure. The Earth and the Moon pull each other with about 2 followed by 20 zeros newtons. Because the Earth is about 81 times heavier than the Moon, both circle a point about 4,670 kilometres from the Earth's centre. The Earth's radius is 6,371 kilometres, so that point is inside the Earth, and the Earth wobbles around it each month.",
    "examples": [
     "A falling apple pulls the Earth up by the same force that the Earth pulls the apple down.",
     "The Moon's pull on the Earth is part of what makes the tides.",
@@ -123,9 +123,9 @@
    "concept": "To walk, row or swim, you push something backward, and it pushes you forward",
    "status": "defined",
    "definition": "A walker pushes the ground backward, and the ground pushes the walker forward. A rower pushes water backward, and the water pushes the boat forward. All movement by pushing works this way.",
-   "description": "When you walk, your foot grips the floor and pushes it backward. The floor pushes your foot forward, and that push moves you. On ice, the foot slips, so there is little to push on and little push back. A rower dips an oar and pulls the water towards the stern. The water pushes the oar, and so the boat, the other way. On the Punnamada Lake in Alappuzha, about 100 rowers in a snake boat each pull their paddles through the water at the same moment, and their combined push can drive a boat as long as a house along the lake at a fast walking pace or more. A squid draws water into her body and squirts it out of a funnel, and is pushed the other way. Jellyfish, scallops and dragonfly young do much the same.",
+   "description": "When you walk, your foot grips the floor and pushes it backward. The floor pushes your foot forward, and that push moves you. On ice, the foot slips, so there is little to push on and little push back. A rower dips an oar and pulls the water towards the stern. The water pushes the oar, and so the boat, the other way. On the Punnamada Lake in Alappuzha, close to 100 rowers in a snake boat each pull their paddles through the water at the same moment, and their combined push can drive a boat as long as a house along the lake at a fast walking pace or more. A squid draws water into her body and squirts it out of a funnel, and is pushed the other way. Jellyfish, scallops and dragonfly young do much the same.",
    "examples": [
-    "A fish bends its tail from side to side and pushes water backward and sideways.",
+    "A fish bends her tail from side to side and pushes water backward and sideways.",
     "A swimmer pushing the wall at the end of a length is pushed away by the wall.",
     "A person in a rowing boat who pushes the dock with an oar moves away from it."
    ],
@@ -136,7 +136,8 @@
     }
    ],
    "art": "A snake boat on a lake with paddles in the water and arrows showing water pushed backward and the boat pushed forward, with a squid squirting water behind her in a small corner picture.",
-   "context": "This card shows that every kind of moving by pushing gives a partner push that carries the mover."
+   "context": "This card shows that every kind of moving by pushing gives a partner push that carries the mover.",
+   "one_view": "That walking, rowing and swimming push something backward is measured and agreed."
   },
   {
    "concept": "With nothing to push on, you cannot start moving, unless you throw something away",
@@ -172,7 +173,7 @@
    "concept": "A rocket is pushed by the gas it throws out, and it works best in empty space",
    "status": "defined",
    "definition": "A rocket burns fuel and throws hot gas out of its tail very fast. The push of the rocket on the gas is matched by the push of the gas on the rocket. The thrust is the mass of gas thrown each second multiplied by its speed.",
-   "description": "Suppose a rocket of 100 tonnes burns 600 kilograms of fuel each second and throws the gas out at 3,000 metres per second. The thrust is 600 times 3,000, which is 1,800,000 newtons. The rocket's weight is about 981,000 newtons. The net force is the difference, 819,000 newtons. The second law then gives an acceleration of 819,000 divided by 100,000, about 8 metres per second each second. The giant Saturn V rockets of the Moon missions burned about 13 tonnes each second in the first stage and made about 34 million newtons. A rocket does not push on the air behind it. In fact, a rocket's thrust is a little bigger in empty space, because there is no air pushing back at the nozzle.",
+   "description": "Suppose a rocket of 100 tonnes burns 600 kilograms of fuel each second and throws the gas out at 3,000 metres per second. The thrust is 600 times 3,000, which is 1,800,000 newtons. The rocket's weight is close to 981,000 newtons. The net force is the difference, 819,000 newtons. The second law then gives an acceleration of 819,000 divided by 100,000, about 8 metres per second each second. The giant Saturn V rockets of the Moon missions burned about 13 tonnes each second in the first stage and made about 34 million newtons. A rocket does not push on the air behind it. In fact, a rocket's thrust is a little bigger in empty space, because there is no air pushing back at the nozzle.",
    "examples": [
     "A rocket can change its speed in space by firing its engine, with no air at all.",
     "A fire extinguisher sprayed backward on a smooth floor can push a person on a chair slowly forward.",
@@ -218,7 +219,7 @@
    "concept": "The first law holds only from a steady viewpoint",
    "status": "defined",
    "definition": "Newton's first law is true when you watch from a place that is not speeding up or turning. A viewpoint that is speeding up or turning seems to have forces with no pusher.",
-   "description": "A bus brakes suddenly, and a ball on the floor rolls forward. To the passengers it seems that something pushed the ball. From the road, the explanation is simple. The ball kept moving as it was, and the bus slowed under it. No push was needed. The first law is true from the road, and the road is almost a steady viewpoint. It fails from the braking bus, where it seems that a force acts on the ball. Physicists call a steady viewpoint an inertial one. The first law is also a test for it. If a free ball keeps still or moves in a straight line at steady speed, the viewpoint is steady. On a turning merry-go-round it is not. That is why cyclones over the Bay of Bengal curl anticlockwise: the turning Earth is not a perfectly steady viewpoint.",
+   "description": "A bus brakes suddenly, and a ball on the floor rolls forward. To the passengers it seems that something pushed the ball. From the road, the explanation is simple. The ball kept moving, and the bus slowed under it. No push was needed. The first law is true from the road, and the road is almost a steady viewpoint. It fails from the braking bus, where it seems that a force acts on the ball. Physicists call a steady viewpoint an inertial one. The first law is also a test for it. If a free ball keeps still or moves in a straight line at steady speed, the viewpoint is steady. On a turning merry-go-round it is not. That is why cyclones over the Bay of Bengal curl anticlockwise: the turning Earth is not a perfectly steady viewpoint.",
    "examples": [
     "A passenger who is thrown forward when the bus brakes is just carrying on.",
     "On a merry-go-round, a ball rolled in a straight line seems to curve.",
@@ -471,7 +472,7 @@
   },
   "three": {
    "who_am_i": "Each step you take is a deal with the ground. You push it back a little, and it pushes you forward. You never move alone, because there is always something on the other side of your push. What you call your own movement is shared with the world.",
-   "what_is_life": "A squid squirts water, a seed pod snaps and flings its seeds, and a person walks. Each moves by giving something back to what is around them. A living being does not move alone. She moves in exchange with the water, the ground or the air.",
+   "what_is_life": "A squid squirts water, a seed pod snaps and flings the seeds, and a person walks. Each moves by giving something back to what is around them. A living being does not move alone. She moves in exchange with the water, the ground or the air.",
    "what_is_this_world": "Every push in the world is one half of a pair. There is no one-sided push anywhere. Whatever looks like one thing acting on another is really a single meeting, with two ends. The world moves by meetings."
   },
   "thread": "The third law shows that nothing moves alone. Every motion is paid for by an opposite motion somewhere else, and a push is one event with two sides. This is a plain fact of the lesson, and it points somewhere. The mover and the thing moved are one happening, seen from two ends. Consciousness is the ground that everything arises from, and the pusher and the pushed are that one ground meeting itself. Many scientists do not accept this last step, and their view is given below.",
@@ -559,7 +560,7 @@
    "A mosquito of about 2 milligrams hitting a bus of about 10 tonnes has an acceleration about 5 thousand million times larger.",
    "The Earth's mass is about 6 followed by 24 zeros kilograms, and the acceleration of the Earth from a 600 newton push is about one in ten thousand billion billion metres per second each second.",
    "The Earth and the Moon pull each other with about 2 followed by 20 zeros newtons, and the common point is about 4,670 kilometres from the Earth's centre.",
-   "A snake boat in Alappuzha has about 100 rowers, and women's teams take part in boat races.",
+   "A snake boat in Alappuzha has close to 100 rowers, and women's teams take part in boat races.",
    "An astronaut of 80 kilograms throwing a 1 kilogram wrench at 5 metres per second drifts at about 0.06 metres per second.",
    "A 100 tonne rocket burning 600 kilograms a second at an exhaust speed of 3,000 metres per second gives 1.8 million newtons of thrust and an acceleration of about 8 metres per second each second.",
    "The Saturn V first stage burned about 13 tonnes each second and gave about 34 million newtons.",
@@ -753,7 +754,7 @@
   },
   {
    "term": "Vacuum",
-   "meaning": "A space with no air.",
+   "meaning": "A space with no air. Science has no final definition of space itself, but we use the word for the emptiness between planets.",
    "example": "Space between planets is nearly a vacuum.",
    "art": "An empty box."
   },
@@ -786,6 +787,42 @@
    "meaning": "India's series of Moon missions. Chandrayaan-3 landed near the Moon's south pole in 2023 CE.",
    "example": "Rockets lift Chandrayaan into space.",
    "art": "A rocket on a launch pad."
+  },
+  {
+   "term": "Energy",
+   "meaning": "The ability to make things happen, shown in heat, motion and more. Science has no final definition of energy, only working ones.",
+   "example": "A rocket turns fuel energy into motion.",
+   "art": "A rocket with a flame arrow."
+  },
+  {
+   "term": "Electron",
+   "meaning": "A very tiny particle in an atom.",
+   "example": "Electrons are in every piece of matter.",
+   "art": "A dot circling a ball."
+  },
+  {
+   "term": "Inertia",
+   "meaning": "How strongly a thing keeps its motion. A bigger mass has more inertia.",
+   "example": "A heavy cart is harder to start and to stop.",
+   "art": "A heavy cart and a light cart."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard a force presses on each bit of area.",
+   "example": "Air inside a balloon is at a higher pressure than the room.",
+   "art": "A balloon with arrows pushing out."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A tiny piece of matter.",
+   "example": "A dust speck is made of many particles.",
+   "art": "Dots in a box."
+  },
+  {
+   "term": "Quantum",
+   "meaning": "A word for the rules of very small things, such as atoms, where Newton's laws are not enough.",
+   "example": "The quantum world is where Newton's laws stop working well.",
+   "art": "A tiny atom with a question mark."
   }
  ],
  "quiz": [
@@ -887,7 +924,7 @@
   },
   {
    "t": "mcq",
-   "p": "A 50 kilogram girl and a 75 kilogram boy push each other apart on a smooth floor. Who ends with the bigger speed?",
+   "p": "A 50 kilogram girl and a 75 kilogram boy push apart on a smooth floor. Who ends faster?",
    "opts": [
     "The boy, because he is stronger",
     "The girl, because the same push moves less mass faster",
@@ -937,7 +974,7 @@
    "t": "mcq",
    "p": "A ball on a bus floor rolls forward when the bus brakes. What is the honest explanation?",
    "opts": [
-    "The ball kept moving as it was, and the bus slowed under it",
+    "The ball kept moving, and the bus slowed under it",
     "The ball was pushed forward by the brakes",
     "Newton's laws do not apply on buses"
    ],
@@ -1114,7 +1151,7 @@
      "parent": "A good answer names the third law: the balloon pushes the air backward and the air pushes the balloon forward. The test cannot tell how the balloon would move without a thread."
     }
    ],
-   "safety": "Check first that nobody at home has a latex allergy, and use a non-latex balloon if they do. A burst balloon and small coins are choking risks, so an adult picks up every piece at once and keeps them from children under 8. Keep your face away from the nozzle when you let go, walk round the track and not through it, and never aim a balloon at anyone. The thread must run along a clear line, and the chairs must be heavy."
+   "safety": "Check first that nobody at home has a latex allergy, and use a non-latex balloon if they do. A burst balloon and small coins are choking risks, so an adult picks up every piece at once and keeps them from children under 8. Keep your face away from the nozzle when you let go, walk round the track and not through it, and never aim a balloon at anyone."
   },
   {
    "id": "e2",
@@ -1282,7 +1319,7 @@
     {
      "id": "a1s2",
      "mins": 8,
-     "do": "Try five more: your foot on the floor, your hand on a door, a book resting on a table, a ball bouncing off a wall and a bucket on a rope. For each, write both sentences.",
+     "do": "Try five more. Use your foot on the floor and your hand on a door. Use a book on a table, a ball off a wall and a bucket on a rope. Write both sentences for each.",
      "say": "What are the two things for each one? Write both sentences.",
      "kid": "Try five more. Write both sentences for each.",
      "adult": false,
@@ -1374,7 +1411,7 @@
       {
        "q": "Which way does the water push the tray when you push the water backward?",
        "good": [
-        "A good answer says forward, because the water pushes back on the paddle and so on the tray."
+        "A good answer says forward, because the water pushes back on the paddle, and the paddle is joined to the tray."
        ]
       }
      ],
@@ -1433,24 +1470,24 @@
     {
      "id": "a3s1",
      "mins": 6,
-     "do": "Take a rocket of 100 tonnes. Its weight is about 981,000 newtons. The gas leaves at 3,000 metres per second. The thrust is the mass of gas thrown out each second times its speed. For 600 kilograms each second, the thrust is 1,800,000 newtons.",
-     "say": "What is the thrust if the rocket burns 600 kilograms each second?",
+     "do": "Take a rocket of 100 tonnes. Its weight is close to 981,000 newtons. The gas leaves at 3,000 metres per second. The thrust is the mass of gas thrown out each second times its speed. For 600 kilograms each second, the thrust is 1,800,000 newtons.",
+     "say": "What is the thrust if the rocket uses 600 kilograms each second?",
      "kid": "Work out the thrust for 600 kilograms each second.",
      "adult": false,
-     "parent": "600 × 3,000 = 1,800,000 newtons. The weight is 100,000 kilograms × 9.8, which is about 981,000 newtons."
+     "parent": "600 × 3,000 = 1,800,000 newtons. The weight is 100,000 kilograms × 9.8, which is close to 981,000 newtons."
     },
     {
      "id": "a3s2",
      "mins": 8,
-     "do": "Make a table for burn rates of 300, 400, 500, 600 and 800 kilograms each second. Work out the thrust, take away the weight, and mark each as lifts off or stays.",
-     "say": "Which burn rates lift the rocket? Which do not?",
-     "kid": "Fill in the table for five burn rates. Mark which lift off.",
+     "do": "Make a table for fuel rates of 300, 400, 500, 600 and 800 kilograms each second. Work out the thrust, take away the weight, and mark each as lifts off or stays.",
+     "say": "Which fuel rates lift the rocket? Which do not?",
+     "kid": "Fill in the table for five fuel rates. Mark which lift off.",
      "adult": false,
      "ask": [
       {
        "q": "At what burn rate does the rocket first lift off?",
        "good": [
-        "A good answer says between 300 and 400 kilograms each second, since 300 gives 900,000 newtons, less than the weight, and 400 gives 1,200,000 newtons."
+        "A good answer says between 300 and 400 kilograms each second, because 300 gives 900,000 newtons, less than the weight, and 400 gives 1,200,000 newtons."
        ]
       }
      ],
@@ -1612,7 +1649,7 @@
     {
      "id": "p1s1",
      "mins": 15,
-     "do": "On day 1, find three pairs in your morning, such as your feet on the floor, your hand on a tap and your teeth on a brush. For each, write both sentences.",
+     "do": "On day 1, find three pairs in your morning. Try your feet on the floor, your hand on a tap and your teeth on a brush. Write both sentences for each.",
      "say": "What did you push this morning? What pushed you back?",
      "kid": "Find three pairs. Write both sentences for each.",
      "adult": false,
@@ -1810,7 +1847,7 @@
        "b": "The water pushes the swimmer forward, with the same size."
       },
       {
-       "f": "Your foot pushes the floor backward when you walk. What pair does it have?",
+       "f": "When you walk, your foot pushes the floor backward. What pair does that force have?",
        "b": "The floor pushes your foot forward, with the same size. That push moves you."
       },
       {
@@ -1818,8 +1855,8 @@
        "b": "No. Both forces act on the book. The table's push has a pair with the book's push on the table."
       },
       {
-       "f": "The Earth pulls a 60 kilogram person with about 600 newtons. How hard does the person pull the Earth?",
-       "b": "About 600 newtons, upward. The Earth hardly moves, because its mass is huge."
+       "f": "The Earth pulls a 60 kilogram person with close to 600 newtons. How hard does the person pull the Earth?",
+       "b": "Close to 600 newtons, upward. The Earth hardly moves, because its mass is huge."
       },
       {
        "f": "A 40 kilogram skater and a 60 kilogram skater push each other apart with 60 newtons for one second. How fast does each go?",
@@ -1842,8 +1879,8 @@
        "b": "1,800,000 newtons. 600 × 3,000 = 1,800,000."
       },
       {
-       "f": "The same rocket has a mass of 100 tonnes and a weight of about 981,000 newtons. What is the net force at lift-off?",
-       "b": "About 819,000 newtons upward. 1,800,000 − 981,000 = 819,000, and the rocket lifts off."
+       "f": "The same rocket has a mass of 100 tonnes and a weight of close to 981,000 newtons. What is the net force at lift-off?",
+       "b": "Close to 819,000 newtons upward. 1,800,000 − 981,000 = 819,000, and the rocket lifts off."
       },
       {
        "f": "The same rocket burns only 300 kilograms of fuel each second. Does it lift off?",
@@ -2048,12 +2085,12 @@
     },
     {
      "t": "order",
-     "p": "Put these in order of how much the toy moves, from the least to the most. Each is pushed with the same force:",
+     "p": "Order by how much each moves under the same push, least first:",
      "a": [
-      "A 5 kilogram cart",
-      "A 1 kilogram cart",
       "A 10 kilogram cart",
-      "A 2 kilogram cart"
+      "A 5 kilogram cart",
+      "A 2 kilogram cart",
+      "A 1 kilogram cart"
      ],
      "why": "The same force on a smaller mass gives a bigger change of motion.",
      "outcome": 4
@@ -2068,7 +2105,7 @@
     },
     {
      "t": "write",
-     "p": "A book rests on a table. A girl says the book's weight and the table's push up are a third-law pair because they are equal and opposite. What would you say?",
+     "p": "A girl says a book's weight and the table's push on it are a pair, as they are equal and opposite. Reply?",
      "lines": 3,
      "a": "Both forces act on the book, so they are not a pair. They cancel because the book is still. The table's push has the book's push on the table as its pair.",
      "why": "A strong answer says both act on the book.",
@@ -2076,7 +2113,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a rower and a boat in water. Draw the oar's push on the water and the water's push on the oar. Label both.",
+     "p": "Draw a rower, a boat and an oar. Show the oar's push on the water and the water's push back.",
      "a": "A boat with an oar in the water and two arrows, one backward on the water and one forward on the oar.",
      "why": "The oar pushes the water backward and the water pushes the oar forward.",
      "outcome": 1
@@ -2122,7 +2159,7 @@
     },
     {
      "t": "count",
-     "p": "A 3 kilogram cart and a 6 kilogram cart are pushed apart with the same force. How many times faster is the lighter one?",
+     "p": "Two carts of 3 and 6 kilograms are pushed apart by one force. How many times more does the lighter speed up?",
      "a": "2",
      "why": "The lighter cart has half the mass, so it gets twice the acceleration.",
      "outcome": 4
@@ -2177,7 +2214,7 @@
      "opts": [
       "The Earth pushes the ball backward",
       "The brakes pull the ball backward",
-      "The ball stays as it was, and the bus moved forward under it"
+      "The ball stays put and the bus moves forward under it"
      ],
      "a": 2,
      "why": "The first law holds from the road. From inside, it seems that a force pushes the ball back, but none does.",
@@ -2188,9 +2225,9 @@
      "p": "Put these in order of how much thrust each needs to lift off, from the least to the most:",
      "a": [
       "A 1 tonne rocket",
+      "A 5 tonne rocket",
       "A 10 tonne rocket",
-      "A 100 tonne rocket",
-      "A 5 tonne rocket"
+      "A 100 tonne rocket"
      ],
      "why": "To lift off, thrust must be bigger than weight, and weight grows with mass.",
      "outcome": 5
@@ -2263,7 +2300,7 @@
     },
     {
      "t": "write",
-     "p": "Explain why a mosquito and a bus feel the same size of force when they hit, but only the mosquito changes her motion a lot.",
+     "p": "Why do a mosquito and a bus feel equal forces in a crash, but only the mosquito changes motion a lot?",
      "lines": 3,
      "a": "The two forces are a pair, so they are equal. The second law says acceleration is force divided by mass, and the mosquito has very little mass, so her motion changes far more.",
      "why": "A strong answer uses both the third law and the second law.",
@@ -2278,7 +2315,7 @@
     },
     {
      "t": "perspective",
-     "p": "Before Newton, some people said a thing keeps moving only while something pushes it. Others said it stops only because something stops it. What would you test to choose between them?",
+     "p": "Some said a thing moves only while pushed, others that it stops only when something stops it. What test could decide?",
      "views": [
       {
        "who": "Aristotle, as reported",
@@ -2308,7 +2345,7 @@
     },
     {
      "t": "count",
-     "p": "A 60 kilogram skater pushes a 40 kilogram skater with 80 newtons for one second. How many metres per second does the lighter skater reach?",
+     "p": "A 60 kilogram skater pushes a 40 kilogram skater with 80 newtons for 1 second. How fast is the lighter one?",
      "a": "2",
      "why": "80 ÷ 40 = 2 metres per second each second, and for one second the speed is 2 metres per second.",
      "outcome": 4
@@ -2340,7 +2377,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "A rocket of 100 tonnes has a weight of about 981,000 newtons. Which thrust lets it lift off?",
+     "p": "A rocket of 100 tonnes has a weight of close to 981,000 newtons. Which thrust lets it lift off?",
      "opts": [
       "900,000 newtons",
       "1,200,000 newtons",
@@ -2352,14 +2389,14 @@
     },
     {
      "t": "truefalse",
-     "p": "A big heavy truck and a small car crash head on. The truck pushes the car harder than the car pushes the truck.",
+     "p": "In a crash, a truck pushes a small car harder than the car pushes the truck.",
      "a": false,
      "why": "False. The two forces are a pair and are equal. The car changes motion more, because it has less mass.",
      "outcome": 4
     },
     {
      "t": "fill",
-     "p": "A spring pushes two carts apart with the same force. One cart has 4 times the mass. The lighter cart has ____ times the acceleration.",
+     "p": "A spring pushes two carts apart. One has 4 times the mass. The lighter cart has ____ times the acceleration.",
      "a": [
       "4"
      ],
@@ -2388,12 +2425,12 @@
     },
     {
      "t": "order",
-     "p": "Put these in order of the speed each reaches from a standing start with the same force for one second. They have masses:",
+     "p": "Order by speed after the same push for one second, slowest first. Masses:",
      "a": [
+      "20 kilograms",
       "10 kilograms",
-      "2 kilograms",
       "5 kilograms",
-      "20 kilograms"
+      "2 kilograms"
      ],
      "why": "The same force on a smaller mass gives a bigger speed.",
      "outcome": 4
@@ -2437,7 +2474,7 @@
     },
     {
      "t": "write",
-     "p": "Rockets from Mysore were used as weapons in the 1780s CE. Rockets from Thumba carried instruments. What do these two stories tell us about how people use pushes and push backs?",
+     "p": "Mysore rockets were weapons in the 1780s CE, and Thumba rockets carried instruments. What do the two stories tell us?",
      "lines": 3,
      "a": "The same idea can be used to harm and to explore. People choose how to use knowledge, and we can remember the harm that weapons caused as well as the work of the families and scientists at Thumba.",
      "why": "A strong answer is calm and names both uses.",
@@ -2463,7 +2500,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw the forces on a book on a table. Show which two are equal and cancel, and which one is a pair with the book's push on the table.",
+     "p": "Draw the forces on a book on a table. Show which two cancel, and the partner of the table's push.",
      "a": "A book with a down arrow for weight, an up arrow for the table's push, and a separate arrow on the table for the book's push down.",
      "why": "The two arrows on the book cancel. The table's push on the book pairs with the book's push on the table.",
      "outcome": 3
@@ -2486,7 +2523,7 @@
      "t": "mcq",
      "p": "Which is the best way to say the third law?",
      "opts": [
-      "If A pushes B, then B pushes A, the same size, the opposite way",
+      "A pushes B, and B pushes A equally the other way",
       "A force and its reaction cancel",
       "The bigger thing pushes harder"
      ],
@@ -2616,8 +2653,8 @@
    "why_maths": "The push on the astronaut equals the push on the wrench, so the speeds go in the inverse ratio of the masses."
   },
   {
-   "problem": "The Earth pulls a 60 kilogram person with about 600 newtons. The Earth has a mass of about 6 followed by 24 zeros kilograms. Say, without a full calculation, how much smaller the Earth's acceleration is than the person's.",
-   "answer": "The person has 10 metres per second each second. The Earth has about 100 followed by 24 zeros less than that: roughly one in ten thousand billion billion.",
+   "problem": "The Earth pulls a 60 kilogram person with close to 600 newtons. The Earth has a mass of about 6 followed by 24 zeros kilograms. Say, without a full calculation, how much smaller the Earth's acceleration is than the person's.",
+   "answer": "The person has 10 metres per second each second. The Earth has close to 100 followed by 24 zeros less than that: roughly one in ten thousand billion billion.",
    "explain": "The person's acceleration is 600 ÷ 60 = 10. The Earth's is 600 divided by 6 followed by 24 zeros, which is about 1 followed by 22 zeros in the bottom, so it is tiny.",
    "math_unit": "math.measurement-basics.estimation-and-precision.L5",
    "context": "This problem compares how equal forces move a person and the Earth.",

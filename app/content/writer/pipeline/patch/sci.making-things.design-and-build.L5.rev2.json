@@ -1,0 +1,10 @@
+{
+ "unit": "sci.making-things.design-and-build.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "Tricky round: shuffle the tricky pile and play it once more in the same way. This time a wrong answer sets the card aside for good. The round ends when the pile is empty."
+  }
+ ]
+}

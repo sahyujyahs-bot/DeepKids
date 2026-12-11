@@ -1,0 +1,40 @@
+{
+ "unit": "sci.motion.physics-of-sport.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "Galileo reported in his Two New Sciences of 1638 CE that a ball rolled off a table follows a parabola. His notebooks from about 1608 CE show measurements of balls rolled down a ramp and off a table."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.description",
+   "value": "Grip is one job of a running shoe. Springiness is another. A shoe with thick, springy foam and a carbon plate returns part of the energy of each step. In 2018 CE, a team led by Wouter Hoogkamer found that one such shoe saved runners about 4 percent of the effort needed to run at a steady pace. World Athletics, the sport's ruling body, now limits the sole of road shoes to 40 millimetres. Some people say the shoes are a fair use of better materials. Others say they change the contest. Some researchers, such as Daniel Lieberman, have asked whether going barefoot changes how the foot lands and the stress on the body. Many Indian kabaddi and kho-kho players play barefoot. The evidence is mixed."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.description",
+   "value": "In 1968 CE, Dick Fosbury won the Olympic high jump in Mexico City by going over the bar backwards and head first, curving his back. Coaches had said it was wrong. It worked because his balance point could pass under the bar while his body went over it. The sums came afterwards. Kalaripayattu in Kerala and the akharas of north India passed on ways of moving from teacher to student for many generations. Each tradition holds knowledge about the body that has been tested by use. Physics can now check them, and sometimes explain them. A coach who knows the sums can also suggest a change that a player would not have tried."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "Aristotle, in the 300s BCE, taught that a thrown object travels in a straight line until its push runs out, and then falls straight down. It looked right, because a thrown stone seems to hang and then drop. In the 1500s CE, the gunners' mathematician Niccolo Tartaglia drew the path as a straight line, a curve and a straight drop. He told gunners that 45 degrees gave the greatest range. In 1638 CE, Galileo Galilei argued in Two New Sciences that the two movements, forward and downward, do not disturb each other. So a thrown object follows one smooth curve. He tested it by rolling balls off a table and measuring where they landed. Later, with air in the picture, gunners and sports scientists found that real paths are shorter and steeper at the end than Galileo's curve. For sport, the best angle is found for each thrower by measuring, and the sum gives the reason."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "Suppose the wind lifts the kite with a force of 2 newtons and pushes it along with a force of 1.5 newtons. The kite weighs 0.5 newtons. For the kite to stay still, the string must pull back along the ground with 1.5 newtons. It must also pull down with 1.5 newtons, since 2 minus 0.5 is 1.5. The string is then at 45 degrees. Its pull is about 2.1 newtons, which is about the weight of a large mug. A stronger wind pulls harder, and a flier feels it in the hand. Kite flying is a joy in Gujarat at Uttarayan on Makar Sankranti, and in Delhi on 15 August. Use only plain cotton thread. Never use glass-coated or nylon manja, which cuts birds and people. India's National Green Tribunal banned nylon and synthetic manja in 2017 CE. Fly away from roads, power lines and roof edges."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.description",
+   "value": "Fast bowlers and spin bowlers use different bends. A fast bowler's ball swings in the air because one side of the ball is shiny and smooth. The other side is rough, with a raised seam. A spinner's ball drifts in the air, because the spin pushes the air to one side, as the lesson on spinning balls explained. After the ball hits the pitch, a ball with spin grips the surface and changes direction. That is turn. A ball bowled with no air would still turn but could not swing or drift. The ball weighs between about 156 and 163 grams, and the pitch is 22 yards, about 20 metres, long. A fast ball at 140 kilometres per hour covers it in about half a second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In gilli-danda, a player taps one end of the small pointed stick, the gilli, so that it jumps up. Then she hits it with the long stick, the danda. The gilli then spins end over end as it flies. The ends loop and swing. One point near the middle moves along a smooth curve like a ball's. That point is the balance point. The farther the gilli goes depends on the speed and angle at which it left the danda, just as for a ball. The game is played in lanes and village grounds across India, under names such as gilli-danda in the north, chinni-dandu in Kannada and kuttiyum kolum in Malayalam. In England the same game was called tip-cat."
+  }
+ ]
+}

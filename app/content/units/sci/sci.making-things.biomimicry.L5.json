@@ -575,29 +575,16 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Wobble Test is described on paper and has not been tried, so results are hedged. A grown-up cuts the straws and card with scissors. Straws and small parts must be kept from children under five. In an emergency call 112. Many names of researchers and details of papers are written from memory and are listed for checking.",
+  "note": "Only the deep fields are written here. The Wobble Test is described on paper and has not been tried, so results are hedged. A grown-up cuts the straws and card with scissors. Straws and small parts must be kept from children under five. In an emergency call 112. Many names of researchers and details of papers are written from memory and are listed for checking. Fact check 11 Dec 2026: about 25 items checked; Madagascar cloth corrected (2009 textile, over a million spiders, about four years; cape followed), dragline thickness narrowed to 3 to 5 thousandths of a millimetre, reflex timing softened, tuna removed from the 'wave' items (a tuna mostly swings its tail). Bio-inspired Indian names added only where already confirmed (Nagpal, Srianand not applicable here). Others rest on the sources listed.",
   "main_investigation": "The Wobble Test: three feet or four. Cut a card square about 10 centimetres across, and a second square of the same size. Have a grown-up cut eight pieces of drinking straw to exactly the same length, about 5 centimetres, by laying them side by side and cutting together. Tape four straws as legs under the corners of one square. Tape three straws under a second card, one at each of three points around the edge. Stand both on a flat table, where both should stand. Slide a folded piece of paper, about one millimetre thick, under one leg of each stand and press gently on the top. The four-legged stand should rock between two positions, and the three-legged stand should tilt a little and then stay put without rocking. Repeat on three spots and write down what happens. Try a coin under one leg for a thicker test. If the four-legged stand rocks even on a flat table, trim the longest leg until it does not. Works in any flat in any season.",
   "verify": [
-   "The cube numbers: 1 and 2 centimetre cubes, weight 1 and 8, cross-section 1 and 4, recomputed by program.",
-   "That a wheel can only climb a step lower than about its radius, and the statement that legs can reach over higher obstacles.",
-   "The American cockroach running at about 50 body lengths per second, and the sprinter's figure of about 6 body lengths per second.",
-   "RHex: about 2001, six springy legs and one motor each, and the credit to its teams. Robert Full and the idea of springy legs steadying a run before nerve signals arrive, as shown in Jindrich and Full, 2002.",
-   "Radhika Nagpal as an Indian-American computer scientist at Harvard, the 2014 TERMES and Kilobots papers, and that there were 1,024 Kilobots, each about 3 centimetres wide.",
-   "SoFi: 2018, MIT, Daniela Rus's laboratory, pump in the tail and depth of about 18 metres near coral in the Pacific.",
-   "Liao and colleagues 2003 on trout swimming behind a post.",
-   "The octopus fact of about two thirds of nerve cells being in the arms, and the STIFF-FLOP project.",
-   "That an orb weaver can have up to seven kinds of silk gland, and that Cheryl Hayashi works at the American Museum of Natural History.",
-   "Silk numbers: thickness of 3 to 8 thousandths of a millimetre, strength comparable to steel of the same thickness, steel about six times heavier, stretch of a fifth to a third, and silk absorbing a few times more energy before breaking than Kevlar.",
-   "That Kevlar is spun from concentrated sulphuric acid, and the Vollrath and Knight paper of 2001.",
-   "The 2009 golden cape of Simon Peers and Nicholas Godley: about a million spiders, several years of work, and that the spiders were released.",
-   "Anna Rising's work in Sweden on spun silk protein made in bacteria in 2017, and the companies Spiber and Bolt Threads.",
-   "Silk facts for India: Karnataka as the largest producer of mulberry silk, Kanchipuram weaving, muga as native to Assam, eri made after the moth has left, and the women weavers of Sualkuchi.",
-   "Nacre: about 95 percent chalk and about 3,000 times tougher than plain chalk, and pearl oysters of the Gulf of Mannar.",
-   "Steven Vogel's book of 1998, Janine Benyus's book of 1997, and Tattvartha Sutra chapter 5 (the verse number differs between Jain traditions).",
-   "ATP synthase and the 1997 Nobel Prize, the bacterial flagellar motor speed, and the Moroccan flic-flac spider named after Ingo Rechenberg.",
-   "Francois-Xavier Bon in 1709 and Reaumur's report of 1710, and what Reaumur found about spiders kept together.",
-   "Verses: Mundaka Upanishad 1.1.7, Indra's net with Fazang of the Huayan school, and the date of about the 7th century CE.",
-   "The 2016 cockroach crevice study with Kaushik Jayaram and the robot CRAM, and the claim that the gap is about a quarter of body height."
+   "Radhika Nagpal (Indian-American) and the 2014 TERMES and Kilobots papers; Kaushik Jayaram and CRAM 2016.",
+   "SoFi 2018 depth of about 18 metres; Anna Rising 2017; Cheryl Hayashi's work and AMNH post.",
+   "Silk numbers: strength like steel of the same thickness, six times lighter, stretch a fifth to a third, a few times Kevlar's energy.",
+   "Octopus: about two thirds of nerve cells in the arms; STIFF-FLOP.",
+   "Nacre about 3,000 times tougher than chalk (reported).",
+   "Reaumur 1710 and Bon 1709 details.",
+   "Verses: Mundaka Upanishad 1.1.7, Indra's net, Tattvartha Sutra chapter 5."
   ],
   "flashcard_words": [
    "biomimicry",

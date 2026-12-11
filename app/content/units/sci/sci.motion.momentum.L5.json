@@ -577,24 +577,14 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The meeting-point test has been described on paper and not tried. Results are hedged with 'should' and 'usually'. A smooth hard floor or a laminated table works best. Cars, coins and small parts must be kept from children under five. The cars must meet at low speed, and nobody should stand in their path. All collisions are soft and low-speed: marbles, coins, light balls and cardboard trolleys. Nobody is hit. In an emergency call 112.",
+  "note": "Only the deep fields are written here. The meeting-point test has been described on paper and not tried. Results are hedged with 'should' and 'usually'. A smooth hard floor or a laminated table works best. Cars, coins and small parts must be kept from children under five. The cars must meet at low speed, and nobody should stand in their path. All collisions are soft and low-speed: marbles, coins, light balls and cardboard trolleys. Nobody is hit. In an emergency call 112. Fact check 11 Dec 2026: about 30 items checked against reference pages and by program; Wells 1963 (about 400 days in a Devonian year) confirmed, trolley, bounce, spin and meeting-point sums recomputed and right. Softened: table tennis rebound (three quarters), Poincare line (removed the anachronistic particle claim), antimatter line (Wu 1957 and Cronin-Fitch 1964 named). Not re-checked online: Webb/Srianand figures, Einstein tribute (paraphrased), scripture lines.",
   "main_investigation": "The Meeting Point of Two Cars. Join two small toy cars of the same kind with a loop of rubber band or a hair tie stretched between their fronts. Mark start lines 30 centimetres apart on a smooth floor. Hold both cars at the marks with hands behind them and lift both hands away at the same moment. The cars should rush together and meet near the middle, about 15 centimetres from each start. Repeat three times and average. Then tape four coins to one car so that it weighs about twice as much, checking on a kitchen scale if one is at hand. Predict where they meet, then test. The cars should meet about 20 centimetres from the light car's start and 10 from the heavy car's. If wheels stick or the band is too weak, use two cardboard trolleys with bottle-cap wheels, or use thicker rubber bands and a longer start gap. Works in any city flat and in any season.",
   "verify": [
-   "The 3 kilogram and 1 kilogram trolley numbers and the 2 kilogram and 1 kilogram sticky collision numbers, recomputed by program.",
-   "The Moon's drift of about 3.8 centimetres a year and the lengthening of the day of about 2 thousandths of a second a century.",
-   "That corals from about 400 million years ago show about 400 days in a year (J. W. Wells, 1963), with the uncertainty that later work gives.",
-   "The Descartes 1644, Leibniz 1686, 's Gravesande clay experiments, Du Chatelet 1740 and d'Alembert 1743 dates and details.",
-   "Joule's family brewery at Salford, the 1840s date, and the claim that few scientists took his early work seriously before William Thomson's interest.",
-   "Emmy Noether's dates: doctorate 1907, theorem proved about 1915 and published 1918, dismissal 1933, Bryn Mawr, death 1935, and the line from Einstein's tribute.",
-   "That Hilbert and Klein asked her about energy in general relativity, and that her lectures were announced under Hilbert's name.",
-   "The John Webb quasar result of 1999 to 2001, and the Srianand 2004 result, including the name of the Indian astronomer and the institute IUCAA, Pune.",
-   "Sean Carroll's 2010 essay on energy not being conserved in an expanding universe, and Edward Tryon's 1973 paper.",
-   "Bhaskara II's overbalanced wheel in the Siddhanta Shiromani, about 1150 CE.",
-   "Verse and chapter numbers: the Isha Upanishad peace verse, Tao Te Ching 42, Tattvartha Sutra chapter 5, Bhagavad Gita 2.16, and the Vaisheshika and Prashastapada reading of vega.",
-   "That a Kathak chakkar spins faster with the arms drawn in, and that the factor for a real body is two to three times.",
-   "Pelton wheels used in hill power stations, and Sivakasi as a major fireworks town.",
-   "The Voyager 2 flybys of Jupiter in 1979 and Saturn in 1981.",
-   "The right-angle rule for equal balls, and the closeness of the angle for real marbles."
+   "Webb 1999 to 2001 and Srianand 2004 results, and the size of the claimed change.",
+   "Einstein's tribute to Noether (paraphrased only), and that Hilbert and Klein asked her in 1915 and that her lectures were announced under Hilbert's name.",
+   "Verse and chapter numbers: Isha Upanishad, Tao Te Ching 42, Tattvartha Sutra chapter 5, Bhagavad Gita 2.16, Prashastapada on vega.",
+   "Descartes 1644, Leibniz 1686, 's Gravesande, Du Chatelet 1740, d'Alembert 1743 details; Joule and Rumford details.",
+   "Kathak chakkar spin factor, Pelton wheels, Sivakasi."
   ],
   "flashcard_words": [
    "momentum",
