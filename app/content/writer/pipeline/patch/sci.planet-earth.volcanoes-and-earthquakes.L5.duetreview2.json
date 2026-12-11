@@ -1,0 +1,64 @@
+{
+ "unit": "sci.planet-earth.volcanoes-and-earthquakes.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "The Indian Plate moves north by a few centimetres every year and presses into Asia. At the Himalaya, two huge pieces of continent push on each other. Neither sinks easily, so rock crumples and strain builds on faults. Great quakes came at Kangra in 1905, in Bihar and Nepal in 1934, and in Nepal in 2015. Volcanoes need rock that sinks and melts, or hot rock that rises, so the Himalaya has none. India's one confirmed active volcano is Barren Island in the Andaman Sea, where the Indian Plate slides under its neighbour. Nobody lives there. Old faults inside a plate can slip too, as at Latur in 1993. Marie Tharp's maps of the Atlantic sea floor in the 1950s showed a rift down its middle. They helped scientists accept that plates move."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "A tsunami is a set of long sea waves made when the sea floor moves, most often in a big undersea quake. In deep sea they travel about as fast as a jet plane, around 700 km an hour. On 26 December 2004 a quake of about magnitude 9.1 off Sumatra sent tsunamis across the Indian Ocean. More than 225,000 people died in 14 countries, including on the coasts of Tamil Nadu, Kerala and the Andaman and Nicobar Islands. On Simeulue island in Indonesia, elders told a story from the tsunami of 1907: if the ground shakes hard and the sea pulls back, run to the hills. They call the wave smong. Most islanders reached high ground. The Moken, sea nomads of the Andaman Sea, tell of the laboon, a wave that eats people. Many fled uphill when the sea pulled back."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples",
+   "value": [
+    "Simeulue, 2004: the smong story sent most people to high ground.",
+    "Moken of the Surin Islands, 2004: elders' stories of the laboon told them what a sea pulling back can mean.",
+    "Andaman Islands, 2004: almost all the Onge people survived.",
+    "India today: the Indian Tsunami Early Warning Centre at INCOIS in Hyderabad, set up in 2007, sends warnings to the coasts.",
+    "NDMA advice: if shaking near the coast lasts 20 seconds or more, drop, cover and hold on. Then go at once to higher ground, about 30 metres up or 3 km inland, away from rivers. If the sea pulls back suddenly, leave the beach. Do not wait for a siren."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Most people who die in earthquakes die when buildings fall. At 8:46 on the morning of 26 January 2001, a magnitude 7.7 earthquake struck Kutch in Gujarat. About 20,000 people died. Many fallen buildings had weak stone walls or poor frames. Some round mud houses of Kutch, called bhungas, are said to have stood where newer buildings fell. Engineers praise their low round shape and light roofs, but not every bhunga survived. India's building rules, IS 1893, place every area in a seismic zone from II to V. More than half of India's land is in zones III to V. So engineers design for the shaking each place is likely to get."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples",
+   "value": [
+    "Kutch, 2001: weak stone walls and poor frames fell, while some bhungas stood.",
+    "Latur, 1993: many heavy stone houses with heavy roofs fell, and about 10,000 people died.",
+    "NDMA steps when the ground shakes: drop to your hands and knees, cover your head and neck under a sturdy table, and hold on until it stops. Outside, go to open ground away from buildings and wires. Afterwards, call 112 if anyone needs help.",
+    "A wheelchair user locks the wheels, covers head and neck, and holds on.",
+    "A plan for any family: a meeting place outside, and 112 saved on every phone. Pick a neighbour or friend to check on anyone who needs help to move, such as older people, babies or someone living alone."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.0.do",
+   "value": "List the three most important things people must know. Choose a safe place outside the red valleys of the hazard map. A school on high ground, away from the rivers, is a good choice."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general",
+   "value": [
+    "Start with the most important action.",
+    "Name the safe place clearly, outside the red zone of the hazard map.",
+    "Say what the alert level means in plain words.",
+    "Say when the next update will come.",
+    "Say that 112 can be called if someone needs help.",
+    "Say who will help people who cannot move quickly, such as older people, babies, a person in a wheelchair or someone living alone."
+   ]
+  },
+  {
+   "op": "set",
+   "path": "ask_kids.3",
+   "value": "Make a plan for your own family, whatever your family looks like. Choose a meeting place outside and a neighbour or friend who can help. Save 112 on a phone. Think who needs extra help to move."
+  }
+ ]
+}

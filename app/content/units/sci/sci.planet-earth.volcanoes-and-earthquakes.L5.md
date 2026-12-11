@@ -3,7 +3,7 @@
 
 **Summary.** When wet, loose sand is shaken hard, the water between its grains pushes them apart, and the ground flows like a thick liquid. Soft ground shakes more than rock, and a building shakes most when the ground rocks in time with its own sway. Earthquake records show a steady pattern: many small quakes, few big ones, and aftershocks that fade slowly. Volcanoes give warnings as they wake, such as swarms of small quakes, bulging ground and gas. At Pinatubo in 1991, a clear forecast and simple alert levels saved thousands of lives.
 
-**Intro.** *Stand at the edge of the sea where the waves wash in, and wiggle your feet. Why does the hard sand suddenly turn soft and swallow your heels?* In the last lesson on volcanoes and earthquakes, you learned where they happen and why. This lesson asks a different question. How do people read the ground's warnings, and what makes one building fall while its neighbour stands? You will turn sand into a liquid in a tray. You will make strings swing wildly by shaking in time. You will read a week of real earthquakes, and play a game about when to tell people to leave. You will also learn what to do when the ground shakes, and how people on the coasts of India and the Andaman Sea have kept tsunami warnings alive.
+**Intro.** *Stand at the edge of the sea where the waves wash in, and wiggle your feet. Why does the hard sand suddenly turn soft and swallow your heels?* In the last lesson on volcanoes and earthquakes, you learned where they happen and why. This lesson asks a different question. How do people read the ground's warnings, and what makes one building fall while its neighbour stands? You will turn sand into a liquid in a tray. You will make strings swing wildly by shaking in time. You will read a month of real earthquakes, and play a game about when to tell people to leave. You will also learn what to do when the ground shakes. And you will see how people on India's coasts and the Andaman Sea kept tsunami warnings alive.
 
 ## Learning outcomes
 0. Explain how shaking can make wet, loose sand flow like a liquid.
@@ -70,7 +70,7 @@ After a big earthquake, the ground keeps shaking with smaller quakes called afte
 - e.g. Day 10: far fewer.
 - e.g. Day 100: only a few, but they still come.
 ### India shakes, but has almost no volcanoes · *idea*
-The Indian Plate moves north by a few centimetres every year and presses into Asia. At the Himalaya, two huge pieces of continent push on each other. Neither sinks easily, so rock crumples and strain builds on faults. Great quakes came at Kangra in 1905, in Bihar and Nepal in 1934, and in Nepal in 2015. Volcanoes need rock that sinks and melts, or hot rock that rises, so the Himalaya has none. India's one confirmed active volcano is Barren Island in the Andaman Sea, where the Indian Plate slides under its neighbour. Nobody lives there. Old faults inside a plate can slip too. The Latur quake of 1993 killed about 10,000 people, far from any plate edge. Marie Tharp drew maps of the Atlantic sea floor in the 1950s. They showed a rift down its middle and helped scientists accept that plates move.
+The Indian Plate moves north by a few centimetres every year and presses into Asia. At the Himalaya, two huge pieces of continent push on each other. Neither sinks easily, so rock crumples and strain builds on faults. Great quakes came at Kangra in 1905, in Bihar and Nepal in 1934, and in Nepal in 2015. Volcanoes need rock that sinks and melts, or hot rock that rises, so the Himalaya has none. India's one confirmed active volcano is Barren Island in the Andaman Sea, where the Indian Plate slides under its neighbour. Nobody lives there. Old faults inside a plate can slip too, as at Latur in 1993. Marie Tharp's maps of the Atlantic sea floor in the 1950s showed a rift down its middle. They helped scientists accept that plates move.
 - e.g. Himalaya: two continents pushing, many earthquakes, no volcanoes.
 - e.g. Barren Island: India's only confirmed active volcano, on the Andaman plate edge.
 - e.g. Latur, 1993: a quake in the middle of a plate, far from any edge.
@@ -99,9 +99,10 @@ Before Pinatubo erupted in 1991, many people nearby did not believe the mountain
 - **Chris Newhall and Raymundo Punongbayan:** Clear levels, a hazard map and the Krafft film together made people believe the danger.
 - **The US Geological Survey report on Pinatubo:** Fast action by local leaders, and smaller eruptions that convinced doubters, mattered too, and luck played a part.
 ### A warning can be a story: smong and the Moken · *idea*
-A tsunami is a set of long sea waves made when the sea floor moves, most often in a big undersea quake. In deep sea such waves travel about as fast as a jet plane, around 700 km an hour, then slow and pile up near the shore. On 26 December 2004 a quake of about magnitude 9.1 off Sumatra sent tsunamis across the Indian Ocean. More than 225,000 people died in 14 countries, including people on the coasts of Tamil Nadu, Kerala and the Andaman and Nicobar Islands. On Simeulue island in Indonesia, elders told a story from the tsunami of 1907: if the ground shakes hard and the sea pulls back, run to the hills. They call the wave smong. Most islanders reached high ground. The Moken, sea nomads of the Andaman Sea, tell of the laboon, a wave that eats people. Many saw the sea pull back and fled uphill. Most Onge people of the Andaman Islands also survived.
+A tsunami is a set of long sea waves made when the sea floor moves, most often in a big undersea quake. In deep sea they travel about as fast as a jet plane, around 700 km an hour. On 26 December 2004 a quake of about magnitude 9.1 off Sumatra sent tsunamis across the Indian Ocean. More than 225,000 people died in 14 countries, including on the coasts of Tamil Nadu, Kerala and the Andaman and Nicobar Islands. On Simeulue island in Indonesia, elders told a story from the tsunami of 1907. If the ground shakes hard and the sea pulls back, run to the hills. They call the wave smong. Most islanders reached high ground. The Moken, sea nomads of the Andaman Sea, tell of the laboon, a wave that eats people. Many fled uphill.
 - e.g. Simeulue, 2004: the smong story sent most people to high ground.
 - e.g. Moken of the Surin Islands, 2004: elders' stories of the laboon told them what a sea pulling back can mean.
+- e.g. Andaman Islands, 2004: almost all the Onge people survived.
 - e.g. India today: the Indian Tsunami Early Warning Centre at INCOIS in Hyderabad, set up in 2007, sends warnings to the coasts.
 - e.g. NDMA advice: if shaking near the coast lasts 20 seconds or more, drop, cover and hold on. Then go at once to higher ground, about 30 metres up or 3 km inland, away from rivers. If the sea pulls back suddenly, leave the beach. Do not wait for a siren.
 - **Elders of Simeulue and the Moken:** Stories handed down over generations carry warnings that last longer than any machine.
@@ -114,12 +115,14 @@ From December 2008, many small quakes shook the city of L'Aquila in Italy, and p
 - **Many seismologists around the world:** Scientists cannot predict earthquakes, and putting them on trial makes experts afraid to speak.
 - **Some families in L'Aquila:** The problem was the calming message. Some said they would have slept outside that night without it.
 ### Ready for the shaking: strong buildings and a plan · *idea*
-Most people who die in earthquakes die when buildings fall. At 8:46 on the morning of 26 January 2001, a magnitude 7.7 earthquake struck Kutch in Gujarat. About 20,000 people died. Many fallen buildings had weak stone walls or poor frames. Some round mud houses of Kutch, called bhungas, are said to have stood where newer buildings fell. Engineers praise their low round shape and light roofs, but not every bhunga survived. India's building rules, IS 1893, place every area in a seismic zone from II to V. More than half of India's land is in zones III to V. When the ground shakes, India's NDMA teaches three steps: drop to your hands and knees, cover your head and neck under a sturdy table, and hold on until it stops. Outside, move to open ground away from buildings and wires. Afterwards, call 112 if anyone needs help.
+Most people who die in earthquakes die when buildings fall. At 8:46 on the morning of 26 January 2001, a magnitude 7.7 earthquake struck Kutch in Gujarat. About 20,000 people died. Many fallen buildings had weak stone walls or poor frames. Some round mud houses of Kutch, called bhungas, are said to have stood where newer buildings fell. Engineers praise their low round shape and light roofs, but not every bhunga survived. India's building rules, IS 1893, place every area in a seismic zone from II to V. More than half of India's land is in zones III to V. So engineers design for the shaking each place is likely to get.
 - e.g. Kutch, 2001: weak stone walls and poor frames fell, while some bhungas stood.
 - e.g. Latur, 1993: many heavy stone houses with heavy roofs fell, and about 10,000 people died.
-- e.g. A plan for any family: a meeting place outside, a neighbour or friend who will check on anyone who needs help to move (older people, babies, a person in a wheelchair, someone living alone), and 112 saved on every phone. A wheelchair user locks the wheels, covers head and neck, and holds on.
+- e.g. NDMA steps when the ground shakes: drop to your hands and knees, cover your head and neck under a sturdy table, and hold on until it stops. Outside, go to open ground away from buildings and wires. Afterwards, call 112 if anyone needs help.
+- e.g. A wheelchair user locks the wheels, covers head and neck, and holds on.
+- e.g. A plan for any family: a meeting place outside, and 112 saved on every phone. Pick a neighbour or friend to check on anyone who needs help to move, such as older people, babies or someone living alone.
 - **Many engineers:** Any building, old or new, should be tested against shaking, because a tradition is not proof.
-- **Kutch builders and conservation architects:** Local materials and skills, such as bhungas and the Himalayan kath-kuni houses that lace wood through stone, are said to have stood through quakes and deserve study and care.
+- **Kutch builders and conservation architects:** Local skills, such as bhungas and Himalayan kath-kuni houses that lace wood through stone, are said to have stood through quakes. They deserve study and care.
 
 ## Mostly agreed
 - Loose, wet sand is the ground most likely to liquefy. *How we know:* In Niigata in 1964, damage was worst on loose sand near the river, while the older, firmer sand dunes along the coast had almost no damage.
@@ -397,10 +400,10 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
 - **problem:** A volcano near a village has reached level 3. You must write a warning that the village radio will read out. It must make people get ready to leave, without making them panic.
 - **your turn:** Write your warning and read it aloud to someone. Ask them what they would do after hearing it. If their answer is wrong, rewrite the warning.
 - **constraints:** Keep it to 60 words or fewer.; Say exactly what people should do and where to go.; Say what scientists know and what they do not know.; Do not promise that nothing will happen, and do not say a time for the eruption.
-- **general:** Start with the most important action.; Name the safe place clearly, outside the red zone of the hazard map.; Say what the alert level means in plain words.; Say when the next update will come.; Say that 112 can be called if someone needs help, and who will help people who cannot move quickly, such as older people, babies, a person in a wheelchair or someone living alone.
+- **general:** Start with the most important action.; Name the safe place clearly, outside the red zone of the hazard map.; Say what the alert level means in plain words.; Say when the next update will come.; Say that 112 can be called if someone needs help.; Say who will help people who cannot move quickly, such as older people, babies, a person in a wheelchair or someone living alone.
 - **creative:** Add a short line in a second language spoken near you.; Use a calm, steady voice when you record it.; Draw a simple picture warning for people who cannot read.; Ask someone to listen once and tell you what they would do.
 - **s1 (10 min)**  
-  *Parent does:* List the three most important things people must know. Choose a safe place outside the red valleys of the hazard map, such as a school on high ground away from the rivers.  
+  *Parent does:* List the three most important things people must know. Choose a safe place outside the red valleys of the hazard map. A school on high ground, away from the rivers, is a good choice.  
   *Parent says:* Think about the L'Aquila messages. What went wrong there?  
   *Child mode:* List the three things in order.
 - **s2 (15 min)**  
@@ -591,7 +594,7 @@ On the ninth tap, the bottle leaned over and lay down in the sand, slowly, like 
 - Where near your home is the ground soft or wet? What might happen there in a strong quake?
 - Have you ever ignored a warning because it came too often? What changed your mind?
 - How would you warn your family about a danger without scaring them?
-- Make a plan for your own family, whatever your family looks like: a meeting place outside, a neighbour or friend who can help, the number 112, and who needs extra help to move.
+- Make a plan for your own family, whatever your family looks like. Choose a meeting place outside and a neighbour or friend who can help. Save 112 on a phone. Think who needs extra help to move.
 
 ## Jokes
 - Why did the bridge builder dig deep before building on the beach? *She wanted a firm foundation for her argument.*
