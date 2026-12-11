@@ -1,0 +1,725 @@
+{
+ "id": "sci.animal-behaviour.born-knowing.L5",
+ "title": "Born knowing and learning: where a behaviour comes from, and what getting used to things shows",
+ "level": 5,
+ "summary": {
+  "text": "On a busy Chennai street, a pigeon walks between your feet. In a quiet field, the same kind of bird flies off when you are still far away. Did the street pigeon learn to be calm, or was she born that way? In this lesson you wear a soft band on your wrist and find out how fast your body stops feeling something that stays the same, and what brings the feeling back. Then you meet the experiments that scientists use to pull inborn and learned apart, and you find that 'inborn or learned?' is often the wrong question.",
+  "art": "A pigeon walking calmly between sandals on a busy street, and a pigeon in an empty field lifting off, with a child's wrist wearing a soft cloth band in the corner."
+ },
+ "intro": {
+  "hook": "Think of your own name. Did you know it on the day you were born? No. But on that day you already knew how to cry, how to suck and how to grip a finger. Where did each of these come from?",
+  "text": "Some things a body can do from the start, and some it has to learn. Today you test the learning side on yourself, with a soft band on your wrist that you will slowly stop feeling. Then you follow scientists who ask harder questions. Can a fox be bred to be tame? Can a newborn snake have a taste for slugs that nobody taught her? Can a baby tell us what she can hear, though she cannot speak? You will find that born and learned are not two boxes. They are two sides of one body meeting one world.",
+  "art": "A newborn gripping a finger, a toddler stepping, and a child with a soft cloth band on the wrist, drawn in a row."
+ },
+ "outcomes": [
+  "I can ask four different questions about one behaviour, and say why 'inborn or learned?' answers only one of them.",
+  "I can explain, with the area of a field, why a behaviour cannot be cut into a share from genes and a share from experience.",
+  "I can describe three kinds of evidence that genes shape behaviour: breeding, comparing places, and testing newborns with no experience.",
+  "I can say what habituation is, show it on myself with the Wristband Test, and explain what brings the feeling back.",
+  "I can explain how scientists use getting used to things to ask babies and animals questions they cannot answer in words.",
+  "I can say why wild animals losing their fear of people is risky, and how to watch wild animals safely from a distance."
+ ],
+ "explanations": [
+  {
+   "concept": "One behaviour has four different 'where from?' questions, and 'inborn or learned?' answers only one",
+   "status": "defined",
+   "definition": "Scientists ask four separate questions about any behaviour: what sets it off and how the body does it, how it grows in one life, what it is for, and how the kind came to have it over many generations. 'Inborn' and 'learned' are two answers to the second question only.",
+   "description": "A kitten pounces on a moving string. What sets it off? Her eyes pick up the motion and her muscles do the rest. How did it grow? Play with her brothers and sisters makes the pounce better. What is it for? Many scientists think pouncing is practice for catching prey. How did cats come to pounce? Cats whose ancestors hunted well left more kittens. These four answers do not compete. A behaviour is called innate when it appears without any particular lesson, and learned when it needed experience. The Dutch scientist Niko Tinbergen set out the four questions in 1963 CE, so that scientists would stop talking past each other.",
+   "examples": [
+    "A kitten pouncing at a string: four questions, four different answers, all true together.",
+    "A crow ducking when a stone is thrown: the motion sets it off, an earlier scare may have shaped it, and it helps the crow stay safe.",
+    "A newborn gripping a finger: a reflex runs it, the body builds it before birth, it helps a baby hold on to a carer, and other primate babies grip too."
+   ],
+   "perspectives": [
+    {
+     "who": "Niko Tinbergen, a Dutch scientist who worked in Oxford, in 1963 CE",
+     "explanation": "Any behaviour needs four answers: its cause now, its growth in one life, its use, and its history over generations. A scientist who gives only one answer has not finished."
+    },
+    {
+     "who": "Ernst Mayr, a German-born biologist, in 1961 CE",
+     "explanation": "The four questions fall into two groups. 'How does it work in this body?' is a nearby cause. 'Why did the kind come to have it?' is a long-ago cause. Mixing the two groups causes many arguments."
+    }
+   ],
+   "art": "A kitten pouncing at a string, with four arrows leading to four small pictures: eyes and muscles, siblings playing, a hunting cat, and a line of ancestors.",
+   "context": "This card gives four separate questions that scientists ask about any behaviour, and shows that 'inborn or learned?' is only one of them."
+  },
+  {
+   "concept": "A behaviour cannot be cut into a share from genes and a share from experience",
+   "status": "defined",
+   "definition": "Genes and surroundings work together to build a body that behaves, so the behaviour of one being cannot be split into a genes part and a world part. Scientists can ask a different question: when the members of a group differ, how much of the difference goes with differences in genes?",
+   "description": "The psychologist Donald Hebb is often reported to have answered the question 'how much of a person comes from genes and how much from surroundings?' with another question. How much of a field's area comes from its length, and how much from its width? A field 10 metres long and 6 metres wide has an area of 60 square metres. Make the width zero and the area is zero. Make the length zero and the area is zero too. Neither side owns a share. In the same way, with no genes there is no body to behave, and with no surroundings no body can grow. Song, language and play come out of both together.",
+   "examples": [
+    "A field 10 metres by 6 metres has an area of 60 square metres. Cut the length to 5 and the area is 30. You cannot say which side 'caused' the area.",
+    "Dosa batter rises only with rice, dal, tiny living microbes, a warm spot and time. You cannot say how much of the rise came from the dal.",
+    "A seed and good soil: take away either and no plant comes."
+   ],
+   "perspectives": [
+    {
+     "who": "Donald Hebb, a Canadian psychologist, in the field and area picture",
+     "explanation": "For one being, the question 'what share is genes?' makes no sense, just as 'what share of the area is length?' makes no sense. Both are needed in full."
+    },
+    {
+     "who": "Researchers who study twins and adopted children",
+     "explanation": "They compare how alike relatives are and say that in a group, part of the differences between members goes with differences in genes. They warn that this number belongs to a group at one place and time. It does not say how much of any one person comes from genes."
+    }
+   ],
+   "art": "A rectangle field labelled 10 metres and 6 metres with its area, beside a small pot of dosa batter with rice, dal and a sun marking warmth.",
+   "context": "This card shows why scientists do not give a percentage of a behaviour to genes and a percentage to experience."
+  },
+  {
+   "concept": "Breeding shows that genes help shape behaviour, as in maze-running rats and herding dogs",
+   "status": "defined",
+   "definition": "If animals chosen for a behaviour have young who show more of it, even when the young are raised in the same way, then differences in genes helped shape that behaviour.",
+   "description": "In the 1920s and 1930s CE, the psychologist Robert Tryon at the University of California in Berkeley bred together rats that made few mistakes in a maze. He bred together rats that made many mistakes too. After about 18 generations the two lines had grown far apart. People called them 'maze-bright' and 'maze-dull'. Later tests found a catch. The 'bright' rats were not better at every task, and the two lines also differed in things like how fearful they were. So breeding shows that genes matter, and it shows how a label like 'bright' can hide what really changed.",
+   "examples": [
+    "Puppies of herding breeds often crouch and stare at moving things before any training, because shepherds went on choosing dogs that did this.",
+    "The Chippiparai and the Kombai are old dog breeds from Tamil Nadu, kept for hunting and guarding by people who chose which dogs had puppies.",
+    "Tryon's two lines of rats were raised the same way, yet the lines kept their differences over generations."
+   ],
+   "perspectives": [
+    {
+     "who": "Robert Tryon, in his breeding work from the 1920s CE",
+     "explanation": "Choosing parents by their maze scores split one group of rats into two lines. So differences in genes must be part of what makes rats differ in the maze."
+    },
+    {
+     "who": "Later psychologists who tested Tryon's lines on other tasks",
+     "explanation": "The lines differed in more than maze skill, including fear and hunger. 'Bright' and 'dull' were too simple. Breeding found real differences in behaviour, but not a plain difference in cleverness."
+    }
+   ],
+   "art": "Two lines of rats in separate mazes, with one line taking short routes and the other long routes, and a row of generation numbers between them.",
+   "context": "This card shows that choosing parents by behaviour changes the behaviour of their young, which proves genes play a part."
+  },
+  {
+   "concept": "Breeding foxes for tameness: a whole behaviour shifts in a few generations",
+   "status": "defined",
+   "definition": "In a long experiment, silver foxes chosen only for being unafraid of people produced young who sought people out. So tameness has an inherited part. It is not only learned by getting used to people.",
+   "description": "In 1959 CE the Russian geneticist Dmitri Belyaev began an experiment with silver foxes on a fur farm near Novosibirsk in Siberia. In each generation he and his team chose the pups that were least afraid of a person's hand, and bred those. A second group was bred from the pups most afraid of people. Within about 10 generations, some pups wagged their tails and came to people. After Belyaev died in 1985 CE, Lyudmila Trut led the work for many more years. By about 40 generations, many pups sought out people like friendly dogs. Some also had floppy ears or spotted coats. Researchers reported that pups swapped at birth between the lines kept the behaviour of their birth line.",
+   "examples": [
+    "After about 10 generations of choosing the least fearful pups, some pups wagged tails and came to people.",
+    "Some tame-line pups had floppy ears or patched coats, which nobody had chosen.",
+    "Pups swapped between the tame line and the fearful line at birth are reported to have kept the behaviour of their birth line."
+   ],
+   "perspectives": [
+    {
+     "who": "Dmitri Belyaev and Lyudmila Trut, in Novosibirsk, from 1959 CE",
+     "explanation": "Choosing for one trait, tameness, changed the foxes' behaviour, body and coat together. This suggests that dogs and other tame animals may have changed in the same way."
+    },
+    {
+     "who": "Some biologists who study domesticated animals today",
+     "explanation": "They doubt that tameness always brings the same set of body changes in every species. The foxes show that behaviour can be bred, but they may not show how every animal became tame."
+    }
+   ],
+   "art": "A line of fox faces over many generations, from a wary fox on the left to a tail-wagging fox with a floppy ear on the right.",
+   "context": "This card follows one long breeding experiment in which a whole behaviour, tameness, changed with the generations."
+  },
+  {
+   "concept": "Newborn garter snakes from two places differ in what they will eat",
+   "status": "defined",
+   "definition": "Newborn snakes of one species, who have never eaten anything, can differ from place to place in the prey they accept. This shows an inherited taste, shaped by what was common where their ancestors lived.",
+   "description": "In the 1970s CE and 1980s CE, the American biologist Stevan Arnold tested newborn garter snakes of one species from two parts of California. Along the coast, banana slugs are common. Inland, they are rare. Arnold offered each newborn the smell of a slug and then a slug itself. Coastal newborns flicked their tongues at the smell and ate slugs. Most inland newborns did not. Young born from a coastal parent and an inland parent fell in between. A snake uses her tongue to pick up smells from the air. Nobody taught these newborns what to eat, yet each place had its own taste.",
+   "examples": [
+    "Coastal newborn snakes flicked their tongues at slug scent and ate slugs.",
+    "Most inland newborns of the same species ignored slugs.",
+    "Newborns with one coastal and one inland parent fell in between."
+   ],
+   "perspectives": [],
+   "art": "Two garter snakes, one on a green coast with slugs and one on dry inland ground with none, each with a tongue flicking toward a slug.",
+   "context": "This card shows an inherited taste that differs between two places, measured in newborn snakes who had never eaten.",
+   "one_view": "The test was run on newborns in the same way, and the differences were measured and repeated. The open question, in the last cards, is how genes build such a taste."
+  },
+  {
+   "concept": "Some newborns arrive with a starting guess about the world, and experience changes it",
+   "status": "defined",
+   "definition": "A starting guess is a lean towards some things over others, present before experience. It helps a newborn begin, and it can be changed as she learns.",
+   "description": "In 1995 CE, Martin Giurfa and colleagues tested honeybees who had never visited a flower. These bees went more readily to violet and blue than to other colours. Soon the bees learned which colour paid in nectar, and followed that instead. Giorgio Vallortigara and colleagues in Italy tested chicks one or two days old, who had never seen a hen. They showed the chicks dots of light that moved like a walking hen, and the same dots in a jumble. The chicks went towards the walking-hen pattern. A body can be born with a lean towards useful things, and still be free to change.",
+   "examples": [
+    "A flower-naive honeybee goes more readily to violet and blue, then follows whichever colour pays.",
+    "A chick one or two days old, who never saw a hen, goes towards moving dots that look like a walking hen.",
+    "A newborn calf in a dairy shed goes towards a warm, low shape with a teat, though she has never fed."
+   ],
+   "perspectives": [],
+   "art": "A honeybee approaching a violet flower first, and then a yellow one, beside a chick walking towards a pattern of moving dots.",
+   "context": "This card shows that some beings begin with a lean towards useful things, which experience can change.",
+   "one_view": "These tests were repeated and are agreed. How much of the lean is wired by genes and how much grows in the egg is the question in the card on windows and development."
+  },
+  {
+   "concept": "Are monkeys born afraid of snakes, or ready to learn it fast?",
+   "status": "debated",
+   "definition": "Researchers agree that young monkeys learn fear of snakes fast, by watching others. They argue about whether this is because snakes are special, or because snakes are easy to notice.",
+   "description": "Susan Mineka and Michael Cook, in the 1980s CE, studied young rhesus monkeys raised in a laboratory. These monkeys showed no fear of snakes. Then they watched a wild-raised monkey act afraid of a snake. After this, they were afraid of snakes too. In a later test, the team edited the video so the monkey seemed afraid of a flower. Viewers did not become afraid of flowers. So a lean to learn fear of snakes seemed to exist. Some scientists think evolution prepared monkeys to learn this fast. Others think snakes simply catch the eye faster than other things do.",
+   "examples": [
+    "Lab-raised rhesus monkeys with no fear of snakes learned the fear by watching another monkey's fear.",
+    "The same monkeys did not learn fear of flowers when the video was edited to show fear of flowers.",
+    "Irula communities in Tamil Nadu have long been skilled at finding snakes and know them well, so the fear is not the same for every person."
+   ],
+   "perspectives": [
+    {
+     "who": "Susan Mineka and Michael Cook, from the 1980s CE",
+     "explanation": "Monkeys learn fear of snakes in one lesson but not fear of flowers. This suggests that they are ready to learn some fears more easily than others."
+    },
+    {
+     "who": "Researchers who study attention",
+     "explanation": "Snakes may stand out against leaves, so they are noticed faster. A fear that is learned fast may be a fear of something easy to see, with no special readiness."
+    },
+    {
+     "who": "Irula snake catchers of Tamil Nadu",
+     "explanation": "People who grow up knowing snakes learn what to watch for. They show that a fear of snakes can be shaped by knowledge. Snakes should still be watched from a distance, and a trained rescuer called if one enters a home."
+    }
+   ],
+   "art": "A young monkey watching another monkey recoil from a snake, with a faded flower beside it.",
+   "context": "This card asks whether fear of snakes is inborn or learned, and finds scientists still arguing."
+  },
+  {
+   "concept": "Do newborn babies prefer faces from their first minutes, or only certain patterns?",
+   "status": "debated",
+   "definition": "Newborn babies turn more towards a pattern like a face than towards a jumble. Scientists argue about whether this is a lean towards faces or towards any pattern with more dark spots near the top.",
+   "description": "In 1975 CE, Carolyn Goren and colleagues in California held newborn babies, only minutes old, and moved cards past their eyes. The babies turned their heads and eyes further for a card drawn like a face than for a card with the same marks in a jumble. Mark Johnson and John Morton later suggested that babies are born with a simple 'face spotter'. Francesca Simion and colleagues found that babies also prefer patterns with more marks near the top, even when they are not faces. So the lean may be for a shape that faces happen to have. Within days, babies prefer the face of the person who cares for them.",
+   "examples": [
+    "A newborn turns further to follow a card drawn like a face than a card with the same marks in a jumble.",
+    "Babies also prefer other patterns with more marks near the top, even when they are not faces.",
+    "A few days old, a baby looks longer at the face of the person who cares for her than at a stranger's."
+   ],
+   "perspectives": [
+    {
+     "who": "Mark Johnson and John Morton, in Britain, from 1991 CE",
+     "explanation": "Newborns have a simple built-in face spotter that turns the eyes towards faces. Learning then takes over and teaches the baby which faces matter."
+    },
+    {
+     "who": "Francesca Simion and her team in Italy",
+     "explanation": "The newborn's lean is for patterns with more marks near the top, which includes faces but is not about faces. Faces become special through experience."
+    }
+   ],
+   "art": "A newborn baby looking at a card with a face-like pattern and at a card with the same marks jumbled, with an arrow towards the face card.",
+   "context": "This card follows a debate about what a newborn is born ready to look at."
+  },
+  {
+   "concept": "Learning begins before birth: babies hear the melody of their family's language in the womb",
+   "status": "defined",
+   "definition": "A baby's ears work before birth. What she hears from inside the womb leaves a mark that shows up in her first days.",
+   "description": "In 1980 CE, Anthony DeCasper and William Fifer gave newborn babies, about two days old, a way to choose. Sucking in one pattern played the voice of the woman who had carried them, and sucking in another pattern played a stranger's voice. The babies sucked to hear the voice they knew. In 2009 CE, Birgit Mampe and colleagues recorded the cries of newborns a few days old. The cries of French babies tended to rise in pitch, as French speech often does. The cries of German babies tended to fall, as German often does. So the melody of a language had already shaped the baby. Science cannot say what the baby inside the womb understands.",
+   "examples": [
+    "Two-day-old babies sucked in the pattern that played the voice they had heard before birth.",
+    "French newborns tended to cry with a rising melody, and German newborns with a falling one.",
+    "A baby comes into a world where voices are not strangers, though words are."
+   ],
+   "perspectives": [
+    {
+     "who": "Bhagavata Purana, book 7, chapter 7, a story of Prahlada",
+     "explanation": "A traditional story says the child Prahlada heard teaching from the sage Narada while still in the womb of his mother. The story says that what a child hears before birth leaves a mark."
+    },
+    {
+     "who": "The Mahabharata tradition, the story of Abhimanyu",
+     "explanation": "A well-known tale says Abhimanyu heard how to enter a battle formation while still in the womb. Science has tested simple things such as voices and melodies, and not whole lessons."
+    }
+   ],
+   "art": "A baby inside a womb drawn gently with sound waves reaching her from outside, and a newborn sucking to a voice.",
+   "context": "This card shows that experience starts before birth, so even a newborn is not a blank beginning."
+  },
+  {
+   "concept": "Human babies are born ready to learn language, but not born knowing one",
+   "status": "debated",
+   "definition": "Every human baby can learn a language, though none is born knowing one. Scientists argue about how much of the readiness is built in just for language, and how much comes from general learning and the wish to share.",
+   "description": "Until the late 1970s CE, deaf children in Nicaragua mostly grew up apart, each with a few home signs. Then schools in the capital, Managua, brought hundreds together. The children began to sign with each other. Within a few years they had made a new language, now called Nicaraguan Sign Language. Researchers such as Ann Senghas reported that each new group of young children who joined made the language more regular and richer. So the children brought something to the meeting. The meeting then made it into a language. That fits both a built-in readiness and strong general learning.",
+   "examples": [
+    "Deaf children in Managua made a new sign language after they were brought together at school.",
+    "Younger children who joined later made the language more regular than the first group had.",
+    "Every hearing baby, in Chennai or Cairo, learns the speech around her without lessons."
+   ],
+   "perspectives": [
+    {
+     "who": "Noam Chomsky and linguists who follow him",
+     "explanation": "Human children are born with a built-in readiness for the structure of language. The new language in Nicaragua shows children's minds building it with little help."
+    },
+    {
+     "who": "Michael Tomasello and researchers who study how children share attention",
+     "explanation": "Language grows from general learning and the strong human wish to share attention with others. No special language readiness is needed."
+    }
+   ],
+   "art": "A group of children in a school courtyard signing to each other with their hands, with a younger child joining in.",
+   "context": "This card follows children who made a new language, and the debate about what they were born ready to do."
+  },
+  {
+   "concept": "A window in early life: the brain's wiring for sight needs the eyes to be used",
+   "status": "defined",
+   "definition": "A sensitive period is a stretch of early life when the body is especially ready to be shaped by experience. If the experience is missing then, the wiring may not finish properly.",
+   "description": "A newborn's eyes work, but the brain's wiring for sight is finished by use. In the 1960s CE, David Hubel and Torsten Wiesel studied young cats. If one eye was kept blurred in a short window of early life, the brain cells for that eye did not wire up properly, even when the eye itself was healthy. They shared a Nobel Prize in 1981 CE. In children, a 'lazy eye', called amblyopia, can arise when one eye sends a poor picture early on. Treatment works best in early childhood. Doctors give glasses, or put a patch over the stronger eye so that the weaker one must work. Imprinting in ducklings is another window.",
+   "examples": [
+    "A child with a lazy eye may need glasses or a patch, and treatment is most effective in early childhood.",
+    "A duckling who imprints on the first moving thing she sees does it within a short window.",
+    "A baby bird that hears no song during its window may sing a poor song later."
+   ],
+   "perspectives": [],
+   "art": "A child with a soft patch over one eye looking at a picture book, with a small drawing of the wiring from eye to brain.",
+   "context": "This card shows that a body that is born ready still needs the right experience at the right time.",
+   "one_view": "The findings on sensitive periods have been repeated for many senses. What is argued, in the challenging views, is whether a window ever closes for good."
+  },
+  {
+   "concept": "Getting used to things asks a question the other way round: can a being tell these two things apart?",
+   "status": "defined",
+   "definition": "Habituation is a lasting drop in how strongly a being reacts to something that keeps happening and does no harm. When a new thing arrives and the reaction returns, the being has told the two things apart.",
+   "description": "A baby cannot answer a question in words, but she can stop reacting. In 1971 CE, Peter Eimas and colleagues gave one-month-old and four-month-old babies a dummy linked to a sensor. When a baby sucked harder, the sound 'ba' played. At first the babies sucked fast. As the same sound repeated, the sucking slowed. Then the sound changed to 'pa', and the sucking sped up again. So babies could tell 'ba' from 'pa'. This is a test for any being. Show the same thing again and again until she stops reacting. Show a changed thing. If she reacts again, she can tell them apart.",
+   "examples": [
+    "A baby sucks fast at a new sound, slows down as it repeats, and speeds up when it changes.",
+    "A baby looks longer at a new picture than at one she has seen many times.",
+    "You stop hearing a fan and notice it again when the speed changes."
+   ],
+   "perspectives": [
+    {
+     "who": "Peter Eimas and colleagues, in 1971 CE",
+     "explanation": "Babies a month old could tell speech sounds apart, shown by their sucking speeding up when the sound changed."
+    },
+    {
+     "who": "Scientists who are careful about this method",
+     "explanation": "A change in looking or sucking shows that a baby can tell two things apart. It does not show what they mean to her. They also check that the baby is not just bored or tired."
+    }
+   ],
+   "art": "A baby with a dummy linked to a small box and a line chart showing fast sucking falling slowly, then jumping up when the sound changes.",
+   "context": "This card gives habituation as a tool that lets scientists ask babies and animals what they can tell apart."
+  },
+  {
+   "concept": "How quickly a new thing becomes ordinary differs from one individual to another, and part of it runs in families",
+   "status": "defined",
+   "definition": "Individuals of one kind, raised in the same way, can differ steadily in how they meet new things. Part of this difference is inherited.",
+   "description": "In the Netherlands, researchers led by Piet Drent studied wild great tits, small birds that nest in boxes. They put a new object in the bird's cage and noted how soon the bird went near it. Some birds went near it sooner, and some kept away longer. Each bird stayed much the same over months. Then the team bred from the quick explorers and from the slow explorers. Over a few generations the two lines grew apart. So how a bird meets something new is partly inherited. The speed at which a being treats a new thing as ordinary may be like this too.",
+   "examples": [
+    "One great tit goes to a new object within minutes. Another keeps away for a long time, and each stays that way over months.",
+    "Breeding from quick explorers and from slow explorers pulled the two lines apart in a few generations.",
+    "In a school, one child touches a new instrument at once and another watches first."
+   ],
+   "perspectives": [
+    {
+     "who": "Piet Drent and his colleagues, in the Netherlands",
+     "explanation": "Individual birds differ steadily in how they meet new things, and part of that is inherited. They called these steady differences 'personalities'."
+    },
+    {
+     "who": "Scientists who prefer to avoid the word personality for non-human animals",
+     "explanation": "The word suggests human traits. They write 'consistent individual differences', which describes what is measured and claims nothing about inner life."
+    }
+   ],
+   "art": "Two great tits near a new toy, one close to it and one far away, with a small family tree of lines.",
+   "context": "This card shows that individuals differ in how fast they accept a new thing, and that the difference partly runs in families."
+  },
+  {
+   "concept": "City birds that stay calm near people: got used to it, or born that way?",
+   "status": "debated",
+   "definition": "Many city birds let a person come closer before flying off than country birds of the same kind. This could come from getting used to people in one life, from inherited calm over generations, or from both.",
+   "description": "In many towns and cities across the world, crows, mynahs and pigeons walk between people's feet. In many studies, city birds of one kind have let a person come closer before flying off than country birds of the same kind. Two things could explain this. One bird may get used to people over weeks, because their footsteps never hurt her. Or birds who were calmer may have raised more young in the city, so the calm grew over generations. Some researchers raised young birds from city and country parents in the same way. They found that part of the difference stayed. So habituation and inheritance probably both play a part.",
+   "examples": [
+    "A bird that sees the same harmless footsteps every day may stop flying off at them.",
+    "Birds with calmer parents may raise more young in a busy place, so calm becomes common over generations.",
+    "A hand-raised test, with the same care for city and country young, can separate the two."
+   ],
+   "perspectives": [
+    {
+     "who": "Researchers who stress getting used to it",
+     "explanation": "A bird learns that people do no harm, and the learning happens in each bird's life, as with the fan you stop hearing."
+    },
+    {
+     "who": "Researchers who stress inherited calm",
+     "explanation": "Young birds raised in the same way still differ if their parents came from the city or the country. The calm is partly in the family line."
+    },
+    {
+     "who": "Researchers who think both play a part",
+     "explanation": "Inherited calm gives a head start, and daily experience adds to it. The two work together, as in the field and area picture."
+    }
+   ],
+   "art": "A pigeon between people's feet on a city street on one side and a pigeon lifting off in a quiet field on the other, with two arrows labelled 'learned' and 'inherited'.",
+   "context": "This card asks whether the calm of a city bird is learned in one life or passed on over generations, and finds both are likely."
+  },
+  {
+   "concept": "Getting used to a shape can look like an inborn fear of it",
+   "status": "debated",
+   "definition": "Young birds may respond to a shape in the sky because the shape is new, not because they were born knowing the shape of a hawk. Researchers argue about how much is inborn and how much is getting used to common shapes.",
+   "description": "In 1948 CE Niko Tinbergen moved a cardboard shape over young birds. When it flew one way, it looked like a hawk with a short neck. When it flew the other way, it looked like a goose with a long neck. Chicks seemed to crouch at the hawk and ignore the goose. This was taken as an inborn hawk shape. Then Wolfgang Schleidt and colleagues found that turkey chicks got used to shapes that passed often, whatever the shape. A shape that was rare caused the most alarm. Later tests gave mixed results. So a fear that looks inborn may partly be a fresh thing noticed.",
+   "examples": [
+    "A cardboard shape flying one way looked like a hawk, and the other way like a goose.",
+    "Turkey chicks seemed to get used to shapes that passed over often, and reacted most to shapes that were rare.",
+    "A child who sees a kite flying every day stops looking up, yet looks at once at a shape she has never seen."
+   ],
+   "perspectives": [
+    {
+     "who": "Niko Tinbergen and Konrad Lorenz, from the 1930s CE and 1940s CE",
+     "explanation": "Chicks seem to be born reacting to the shape of a hawk. This is an inborn sign that helps them survive."
+    },
+    {
+     "who": "Wolfgang Schleidt and colleagues, around 1960 CE",
+     "explanation": "Chicks get used to shapes that pass often and are harmless, and alarm is strongest for shapes that are rare. A hawk is rare, so no inborn hawk shape may be needed."
+    },
+    {
+     "who": "Later researchers who repeated the test",
+     "explanation": "Their results were mixed. This was a hard test to repeat, so the question stays open."
+    }
+   ],
+   "art": "A chick looking up at a cardboard shape that is flying one way like a hawk and the other way like a goose.",
+   "context": "This card shows how getting used to common things can look like an inborn fear, and why scientists still argue."
+  },
+  {
+   "concept": "When wild animals get used to people, they can come to harm",
+   "status": "defined",
+   "definition": "A wild animal who loses her fear of people may come close to roads, bags and food. This can hurt her and the people near her.",
+   "description": "Getting used to harmless things is useful, but it can go wrong. People can be a danger to wild animals. In many parts of India, rhesus macaques that are fed from vehicles or by visitors learn to wait beside roads and to snatch bags. A monkey who waits beside a road may be hit by a vehicle. Wildlife officers in many countries ask visitors not to feed wild animals, not to hold out food and not to follow them for a photo. The safest way to watch wild animals is from a distance, quietly, with no food and no touching. Then the animal's behaviour stays her own.",
+   "examples": [
+    "Macaques at roadsides learn that a car window may open and food may come.",
+    "Wild animals that take food from visitors may take it from a child's hand too.",
+    "A bird that you watch from a bench for ten minutes behaves much as she would if you were absent."
+   ],
+   "perspectives": [],
+   "art": "A macaque beside a road looking at a car, with a forest edge behind and a child watching from a distance with binoculars.",
+   "context": "This card shows why watching wild animals from a distance, without feeding or following, protects them and us.",
+   "one_view": "Wildlife officers in many countries give the same advice: do not feed, follow or touch wild animals, and watch from a distance."
+  },
+  {
+   "concept": "We get used to good things too, and scientists debate how far",
+   "status": "debated",
+   "definition": "People often get used to changes, good and bad, so a new thing feels less special over time. Scientists disagree about how far this goes.",
+   "description": "A new phone feels exciting for a few days and then becomes ordinary. This is the same getting-used-to that quieted your wristband. In 1978 CE, the psychologists Philip Brickman, Dan Coates and Ronnie Janoff-Bulman asked whether people who won a lottery were much happier than other people. They reported that the winners were not, a result that made many people think we get used to everything. Later researchers, such as Ed Diener, found that people get used to many changes but not all. Long-lasting noise and the loss of someone dear can stay with people. So getting used to things is real, and it has limits.",
+   "examples": [
+    "A new school bag is exciting on day one and ordinary by week two.",
+    "A constant fridge hum stops being noticed, but a sudden silence is noticed at once.",
+    "Many people get used to a new home within weeks, but the loss of someone loved may not fade the same way."
+   ],
+   "perspectives": [
+    {
+     "who": "Philip Brickman and colleagues, in 1978 CE",
+     "explanation": "People return to a usual level of happiness after big changes, good or bad. They called this a treadmill, because we keep running and stay in the same place."
+    },
+    {
+     "who": "Ed Diener and other researchers, in the 2000s CE",
+     "explanation": "People do get used to many changes, but not completely or for all things. Some changes leave a lasting mark."
+    },
+    {
+     "who": "Yoga Sutras of Patanjali, chapter 2, verse 42",
+     "explanation": "A line read as saying that contentment brings the highest happiness. It suggests that noticing what you already have may be one way to meet the habit of wanting a new thing."
+    }
+   ],
+   "art": "A child hugging a new bag on day one, and the same bag lying on a chair on day fourteen with the child looking elsewhere.",
+   "context": "This card connects the simple getting-used-to that you tested on your wrist to the way people feel about new things."
+  },
+  {
+   "concept": "Old answers to 'where does knowing come from?' from India, Greece and Europe",
+   "status": "debated",
+   "definition": "People have asked for thousands of years whether knowing is already in us or comes from experience. Each tradition gave a different answer, and science today uses parts of several.",
+   "description": "The Greek philosopher Plato, in the Meno, about 380 BCE, told of a boy who seemed to remember geometry nobody had taught him. He thought learning is a kind of remembering. In 1689 CE the English philosopher John Locke argued that a newborn mind is like blank paper that experience writes on. In India, Tirukkural 396, written in Tamil, says that water springs from a sand-well as deep as one digs, and so knowledge flows as much as one learns. Bhagavad Gita 3.33 says that even the wise act according to their own nature. Modern science sits in between. A newborn has a starting guess, and experience builds on it.",
+   "examples": [
+    "Plato thought some knowing is already inside us.",
+    "Locke thought experience writes everything on a blank mind.",
+    "Tirukkural 396 says that learning flows in proportion to the digging, and the Gita says nature shapes how we act."
+   ],
+   "perspectives": [
+    {
+     "who": "Plato, in the Meno, about 380 BCE",
+     "explanation": "Learning is a kind of remembering. Some knowing is in us before we are taught."
+    },
+    {
+     "who": "John Locke, in his Essay of 1689 CE",
+     "explanation": "A newborn mind is blank paper. All knowing comes from experience."
+    },
+    {
+     "who": "Tirukkural 396 and Bhagavad Gita 3.33",
+     "explanation": "The Kural says that the more you dig by learning, the more knowledge flows. The Gita says that every being acts in line with their own nature. Together they point to both: a nature that gives a start, and learning that deepens it."
+    }
+   ],
+   "art": "Three drawings side by side: a boy being questioned by Plato, a blank page with a pen, and a sand-well filling with water as it is dug deeper.",
+   "context": "This card gathers old answers about inborn and learned knowing, and shows that modern science sits between them."
+  },
+  {
+   "concept": "What born knowing feels like to the one who has it is something science cannot yet say",
+   "status": "idea",
+   "definition": "Scientists can measure what a newborn does and what her brain does. Whether and how anything feels from inside, to a newborn calf or a newborn baby, is not settled.",
+   "description": "A newborn calf stands within hours of birth and goes to find milk. A scientist can film her legs and record her brain. What nobody can yet do is say what it is like for the calf. Does she feel that she knows how to stand? Or does the standing simply happen? The Estonian-American scientist Jaak Panksepp argued that basic feelings such as seeking and fear are built into the older parts of every mammal's brain, from birth. Other scientists think we can describe behaviour and brain activity, and should say nothing about feelings we cannot measure. Both agree that nobody knows. We should avoid saying a non-human animal feels as we do, and avoid saying she feels nothing.",
+   "examples": [
+    "A calf stands and finds milk within hours, and what it is like for her is not known.",
+    "A newborn baby cries and grips, and we cannot ask her what it feels like.",
+    "A hatchling turtle crawls to the sea, and we know what she does but not what it is like to be her."
+   ],
+   "perspectives": [
+    {
+     "who": "Jaak Panksepp, a researcher in affective neuroscience",
+     "explanation": "Basic feelings are born in the older parts of the brain in all mammals. They help a newborn begin, with no lesson."
+    },
+    {
+     "who": "Scientists who describe behaviour only",
+     "explanation": "We can measure what a being does and what her brain does. Feelings in beings who cannot tell us are beyond what we can test, so it is safer to say nothing about them."
+    }
+   ],
+   "art": "A calf standing on shaky legs in a shed with a small question mark above her head and a notebook beside her.",
+   "context": "This card says honestly that science cannot yet tell what born knowing is like for the one who has it."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Young animals raised in bare cages grow up with differently built brains from young animals raised in rich surroundings.",
+   "evidence": "In the 1960s CE, Mark Rosenzweig and Marian Diamond at the University of California in Berkeley found that rats living in cages with toys and other rats had a thicker outer layer of the brain than rats living alone in plain cages. Marian Diamond went on to study this for decades."
+  },
+  {
+   "text": "Most behaviours in people and other animals are shaped by many genes, each with a very small effect, and not by a single gene for one behaviour.",
+   "evidence": "Large studies of the DNA of hundreds of thousands of people have found thousands of small differences linked to height, and a similar pattern for many behaviours. No single gene decides a whole behaviour."
+  },
+  {
+   "text": "Hearing is working in a baby before birth, so what she hears before birth can shape what she prefers afterwards.",
+   "evidence": "Studies of unborn babies find that their heart rate changes when a sound plays near the mother, from about the seventh month of pregnancy. The DeCasper and Fifer test showed the effect on newborns."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "A fear learned by a parent can be passed to young through changes that sit on the genes without changing them.",
+   "who": "Brian Dias and Kerry Ressler, in 2014 CE",
+   "for": "They trained male mice to fear the smell of a flower-like chemical, using a mild shock. The mice's young, and their young's young, were more startled by that same smell, though they had never met it.",
+   "against": "Other researchers could not easily repeat such results, and nobody has fully explained how a smell fear could travel through sperm. Most scientists doubt that this is common in mammals, and many doubt it for people.",
+   "status": "minority",
+   "context": "This view says experience can leave marks that pass to young without changing the genes. Most scientists do not yet accept it for people."
+  },
+  {
+   "claim": "A sensitive period closes for good, so nothing can be learned after it.",
+   "who": "A common belief among many teachers and parents, and in older textbooks",
+   "for": "The lazy-eye findings show that early treatment works best, and a duckling's imprinting window does seem to close.",
+   "against": "Researchers such as Dennis Levi and Robert Hess have reported that some adults with a lazy eye improved after careful training. The results are mixed, but they suggest that windows are not always shut for good.",
+   "status": "debated",
+   "context": "A window is a time when the body is most ready to learn, but scientists argue about whether it ever closes completely."
+  },
+  {
+   "claim": "Feeding wild animals is a kind way to make friends with them.",
+   "who": "Many visitors at forest roads and temple towns in India",
+   "for": "A wild animal who eats from a hand looks tame and happy, and feeding feels kind.",
+   "against": "Wildlife officers say that fed animals lose their fear of people, wait beside roads, snatch bags and get hurt. The kind thing is to watch from a distance.",
+   "status": "rejected",
+   "context": "This is a common belief that wildlife officers advise against, because getting used to people can bring wild animals to harm."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A newborn baby cries with the melody of her family's language. Did she learn that melody, or was she born with it?",
+   "kind": "deep",
+   "hint": "Think about when she could first hear, and what 'born' means if hearing begins before birth."
+  },
+  {
+   "q": "If breeding can make a fox tamer, is tameness something about the fox, or about the choices of the people who bred her?",
+   "kind": "deep",
+   "hint": "Ask who did the choosing, and what the foxes themselves were doing while they were chosen."
+  },
+  {
+   "q": "Your wristband is still touching your skin, yet you stopped feeling it. Where did the feeling go?",
+   "kind": "deep",
+   "hint": "Compare what the band does with what your body does about it, and ask what the new spot brought back."
+  },
+  {
+   "q": "A city pigeon walks between your feet. Does it change how we should treat her to know whether her calm is learned or inherited?",
+   "kind": "big",
+   "hint": "Think about whether her safety depends on how she became calm."
+  },
+  {
+   "q": "A bee is born leaning towards violet, and we lean towards other things. Whose starting guess about the world is right?",
+   "kind": "big",
+   "hint": "Ask what each guess is for, and what each one leaves out."
+  },
+  {
+   "q": "Could a being with no starting guess at all learn anything? What would she need before she could begin?",
+   "kind": "deep",
+   "hint": "Try to imagine learning to tell two sounds apart with no sense that a sound is different from silence."
+  },
+  {
+   "q": "If a baby hears her family's language before she is born, where does her life begin: at birth, or before?",
+   "kind": "big",
+   "hint": "Think about which of her first-day abilities already show the marks of the world around her."
+  },
+  {
+   "q": "Getting used to things keeps us calm, but it also stops us noticing. How much of the world might you be missing right now?",
+   "kind": "big",
+   "hint": "Pick something that is touching you at this moment, and ask when you last noticed it."
+  },
+  {
+   "q": "If a monkey can learn fear of a snake in one lesson, and a snake catcher learns to feel calm near snakes, is fear a fact about snakes or a fact about learners?",
+   "kind": "deep",
+   "hint": "Compare what the monkey and the snake catcher each know about the snake."
+  }
+ ],
+ "story": {
+  "title": "The Mynah at the Canteen Gate",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story set on a college campus in Chennai. The people are imagined. The science is real: researchers have found that birds in cities often let people come closer than birds of the same kind in quiet places, and that getting used to people and inherited differences may both play a part. Nobody in the story feeds, chases or touches a wild bird.",
+  "text": [
+   "Ilakkiya was nine, and on Saturdays she went with her aunt to a college in Chennai. Aunt Revathi studied birds. She wore a floppy cloth hat, carried a notebook, and had one rule. 'We watch,' she said. 'We never chase, never feed and never touch.'",
+   "That morning they sat on a bench near the canteen gate. A common mynah walked across the paving, between the feet of students, as if the students were furniture. A crow tugged at a dropped puri. Nobody flinched, not the students and not the birds.",
+   "'They are so calm,' whispered Ilakkiya.",
+   "'Why?' asked Aunt Revathi. She opened her notebook.",
+   "Ilakkiya thought. 'They have got used to people. Like I got used to my school bag straps. At first the straps hurt, and now I do not feel them.' Her aunt wrote: Guess one. Got used to people.",
+   "After a samosa lunch they walked to the far lake, where the paths were empty. They sat on another bench. A mynah of the same kind was on the path. A gardener appeared at the far end, about as far away as a cricket pitch is long. The mynah lifted off at once and was gone over the trees.",
+   "'Same kind of bird,' said Ilakkiya. 'So the canteen ones learned. Easy.'",
+   "'Maybe,' said her aunt. 'Here is a second guess. The canteen birds' mothers and grandmothers may have lived here too. Perhaps the calmer birds raised more young in a busy place, and calm runs in the family.'",
+   "'How would you tell?'",
+   "'Some scientists have raised young birds from city nests and country nests in exactly the same way, with special permission. They found that part of the difference stayed. But I would never take a wild bird from her nest, and I will not do it now. I will have to find a gentler test.'",
+   "Selvi akka, who ran the canteen, came over with two cups of tea. She had heard everything. 'Let me give you a third guess,' she said. 'My shutter makes a big rattle at six o'clock. Every morning the crows are waiting before it is half up. That is not in their blood. That is my shutter.'",
+   "Aunt Revathi laughed and wrote: Guess three. Learned what a sound means.",
+   "Ilakkiya looked at the list. 'So it is three guesses,' she said. 'One, they got used to people. Two, they were born a bit calmer. Three, they learned what sounds mean.' She frowned. 'Which one is true?'",
+   "Aunt Revathi tapped her pen on the page. 'There is a fourth voice, and it belongs to the bird. We do not know what the mynah notices, or what a footstep means to her. We can only look at what she does. If we forget that, we start telling stories about her, and the stories are really about us.'",
+   "Ilakkiya thought of her school bag strap again. 'My strap did not stop touching me,' she said. 'I just stopped feeling it. But when I switched shoulders, I felt it at once.' 'That is the same test,' said her aunt. 'Get used to something, change it a little, and see whether the old reaction comes back. A bird who has learned that footsteps are harmless should still react to a sound she has never heard.'",
+   "'Perhaps all three,' said her aunt. 'Then they are not three guesses. They are one story with three chapters.'",
+   "That afternoon they planned a watching test. They would sit on the canteen bench each morning for two weeks, quiet and still, and write down how near the birds came. If guess one is right, the birds should come a little nearer as the days pass. They would also sit by the lake and see whether the birds there changed. For guess three, they would note which sounds the birds answered, and which they ignored. Not once would they move towards a bird.",
+   "Back on the bench, Ilakkiya watched the mynah by her sandal. The bird tilted her head, picked at something and walked on. 'If I were a bird,' Ilakkiya began, and stopped. 'No. I cannot know what it is like to be her. I only know what she does.'",
+   "Aunt Revathi smiled. 'That,' she said, 'is the first thing a bird scientist learns.'",
+   "The mynah took off over the canteen roof. Ilakkiya wondered which of her three guesses had just flown over her head, and whether it could be separated from the other two at all."
+  ],
+  "epiphany": "A calm mynah is not calm for one reason. She is a body that may have come from calm parents, living where footsteps have always been harmless, hearing a shutter that means breakfast. The question 'born or learned?' does not pick one of these. It asks how they work together.",
+  "ask": [
+   "If you could not touch or move any bird, how else could you find out whether calm runs in a family?",
+   "Which of the three guesses would you test first, and what would you see if you were right?"
+  ],
+  "art": [
+   "A girl and her aunt on a bench near a canteen gate, with a mynah walking between students' feet.",
+   "A quiet lake path with a mynah lifting off as a gardener appears far away.",
+   "A canteen shutter going up and crows waiting on a wall."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time, many people thought that a newborn baby sees and hears only a muddle. In 1890 CE the American psychologist William James wrote that a baby feels the world as 'one great blooming, buzzing confusion'. It was believable, because a baby cannot say what she sees. In the late 1950s CE, Robert Fantz found a way to ask. He lay babies in a small chamber and watched which patterns they looked at longest, by the reflection of the pattern in each baby's eye. Babies looked longer at patterns than at plain shapes, even in their first days. In 1971 CE, Peter Eimas and colleagues used sucking in the same way, and showed that babies a month old could tell speech sounds apart. Scientists later used the same idea of getting used to something, then changing it, to ask animals what they could tell apart. The muddle was not a muddle. Babies had been telling things apart all along, and nobody had asked them in a way they could answer.",
+  "who": "William James, Robert Fantz, and Peter Eimas with colleagues",
+  "when": "1890 CE to 1971 CE",
+  "wrong_idea": "That a newborn baby senses only a muddle of sights and sounds, and can tell nothing apart until she has learned how.",
+  "context": "This card tells how scientists found a way to ask a baby, who cannot speak, what she can tell apart."
+ },
+ "roots": {
+  "context": "You tested how your body stops feeling a band that stays the same, and you followed scientists asking where behaviour comes from. Now we ask what this says about who we are and what the world is.",
+  "deep_truth": {
+   "truth": "In the Wristband Test, the band did not change, but how much you felt it changed. The feeling faded in you, and it came back when the band moved to a new place. What you notice is a meeting between the world and what your body has already learned to expect. A baby, a fox and a pigeon are the same. Each is a body shaped by those who came before, learning from a world that is also changing.",
+   "habit": "We sort behaviour into two boxes, 'inborn' and 'learned', as if each action had to come from one box. The test shows the feeling belonged to neither the band nor you alone, but to the two together.",
+   "evidence": "The same band gave a strong feeling in the first minutes, a weak one by minute eight, and a strong one again at a new spot. The band stayed the same, and your body changed how much it noticed."
+  },
+  "three": {
+   "who_am_i": "You came with a body that began shaped by your ancestors and by the months before birth. Every day since, the world has been adding to you, and you have been changing the world around you. You are not either box. You are the meeting.",
+   "what_is_life": "A bee leans towards violet and a fox pup leans towards a hand. Each starts with a lean and then learns. Life looks like a way of starting with a guess and then listening to the world.",
+   "what_is_this_world": "The world is not a fixed list of things to be sensed. What reaches a being depends on what she has already learned to expect. A world and a body shape each other, and neither stands alone."
+  },
+  "thread": "A band, a fox, a snake and a baby all show the same pattern. A body comes shaped by ancestors, and the world then adds to it. The same body notices different things at different times. When a thing becomes ordinary, the change is in the being, and the world has not moved. The things of the world are joined in such a way that one cannot be described without the other. Consciousness is the ground from which every body and every world arises, and a being and her surroundings are that ground meeting itself. Many scientists would say this last step goes beyond the evidence, and their view is below.",
+  "teachings": [
+   {
+    "source": "Bhagavad Gita 3.33",
+    "teaching": "Even the wise act in line with their own nature, and all beings follow nature. What can holding back do?",
+    "link": "The science of this lesson also finds that beings come with a nature, such as a snake's taste or a bee's lean towards violet. It adds that experience can reshape much of what a being does."
+   },
+   {
+    "source": "Tirukkural 396",
+    "teaching": "As deep as you dig a sand-well, the water springs. As much as you learn, the knowing flows.",
+    "link": "The Kural speaks of learning as digging, with each effort letting more flow. The Wristband Test shows how a body changes with each repeat, and how fresh effort in a new spot brings the feeling back."
+   },
+   {
+    "source": "Nidana Samyutta, Samyutta Nikaya 12, on dependent origination",
+    "teaching": "Things arise from causes and conditions working together, and not from one cause alone.",
+    "link": "The field and area picture says the same of behaviour. No behaviour comes from genes alone or from the world alone, but from both together."
+   }
+  ],
+  "science": [
+   {
+    "text": "Behaviour grows from genes and surroundings working together, and cannot be cut into shares for each.",
+    "status": "settled"
+   },
+   {
+    "text": "Whether the feelings of a newborn animal are built in or grow with experience cannot be tested yet.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Noam Chomsky, Steven Pinker and other scientists who stress what is built in",
+   "view": "Some parts of the mind, such as the structure of language, are built in by evolution and are not made from experience. They say that to treat born and learned as always mixed underrates what is truly inherited."
+  },
+  "practice": {
+   "title": "The Settling Minute",
+   "mins": 3,
+   "say": "Sit still. Notice your feet inside your socks or sandals. Ask yourself whether you have felt them in the last ten minutes. Now take a slow breath and notice them again. Then notice one more thing that has been there all the time, such as the chair under you. Ask yourself where the feeling was when you did not notice it.",
+   "kid": "Sit still. Feel your feet. You did not feel them a minute ago. Take a slow breath and feel them again. Find one more thing that has been there all the time, like the chair under you."
+  },
+  "ask": [
+   "What are you used to that someone else, in another place, would notice at once?",
+   "If your own calm came partly from your ancestors and partly from where you grew up, whose calm is it?",
+   "What would you want to notice again, if you could switch your getting-used-to off for one minute?"
+  ],
+  "art": "A child sitting still on a floor mat, with faint rings spreading out from her feet to the room, the street and a faint sky."
+ },
+ "open_questions": [
+  {
+   "q": "How much of a city bird's calm is learned and how much is inherited?",
+   "why_open": "Raising birds from city and country parents in the same way gives hints. It is hard to do well, and results differ from one kind of bird to another."
+  },
+  {
+   "q": "Do newborn babies prefer faces, or any pattern with more marks near the top?",
+   "why_open": "Two teams ran careful tests and read the results differently. A decisive test would need to separate faces from every other pattern the newborn could prefer."
+  },
+  {
+   "q": "How does experience before birth shape a baby's brain, and what is it like for her?",
+   "why_open": "Scientists can measure that unborn babies hear and that newborns prefer what they heard. Nobody can yet say what a baby inside the womb senses or understands."
+  },
+  {
+   "q": "Can experience leave marks that pass to the next generation without changing the genes?",
+   "why_open": "A few studies in mice say yes. Others could not repeat them. How such marks would travel is not explained."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The existing DeepKids units on this topic were read so that this lesson adds new ideas: born knowing (Class 2 and Class 4), how animals learn (Class 3 and Class 4) and the migration units."
+  ],
+  "science": [
+   "Tinbergen, N. (1963). On aims and methods of ethology. Zeitschrift fur Tierpsychologie, 20.",
+   "Mayr, E. (1961). Cause and effect in biology. Science, 134.",
+   "Tryon, R. C. (1940). Genetic differences in maze-learning ability in rats. Yearbook of the National Society for the Study of Education.",
+   "Trut, L. (1999). Early canid domestication: the farm-fox experiment. American Scientist, 87.",
+   "Arnold, S. J. (1981). Behavioral variation in natural populations. Evolution, 35.",
+   "Giurfa, M., Nunez, J., Chittka, L., Menzel, R. (1995). Colour preferences of flower-naive honeybees. Journal of Comparative Physiology A, 177.",
+   "Vallortigara, G., Regolin, L., Marconato, F. (2005). Visually inexperienced chicks exhibit spontaneous preference for biological motion patterns. PLoS Biology, 3.",
+   "Cook, M., Mineka, S. (1989). Observational conditioning of fear to fear-relevant versus fear-irrelevant stimuli in rhesus monkeys. Journal of Abnormal Psychology, 98.",
+   "Goren, C., Sarty, M., Wu, P. (1975). Visual following and pattern discrimination of face-like stimuli by newborn infants. Pediatrics, 56.",
+   "Johnson, M., Dziurawiec, S., Ellis, H., Morton, J. (1991). Newborns' preferential tracking of face-like stimuli. Cognition, 40.",
+   "Simion, F., Valenza, E., Macchi Cassia, V., Turati, C., Umilta, C. (2002). Newborns' preference for up-down asymmetrical configurations. Developmental Science, 5.",
+   "DeCasper, A., Fifer, W. (1980). Of human bonding: newborns prefer their mothers' voices. Science, 208.",
+   "Mampe, B., Friederici, A., Christophe, A., Wermke, K. (2009). Newborns' cry melody is shaped by their native language. Current Biology, 19.",
+   "Senghas, A., Kita, S., Ozyurek, A. (2004). Children creating core properties of language: evidence from an emerging sign language in Nicaragua. Science, 305.",
+   "Hubel, D., Wiesel, T. (1970). The period of susceptibility to the physiological effects of unilateral eye closure in kittens. Journal of Physiology, 206.",
+   "Eimas, P., Siqueland, E., Jusczyk, P., Vigorito, J. (1971). Speech perception in infants. Science, 171.",
+   "Fantz, R. (1961). The origin of form perception. Scientific American, 204.",
+   "Dingemanse, N., Both, C., Drent, P., van Oers, K., van Noordwijk, A. (2002). Repeatability and heritability of exploratory behaviour in great tits from the wild. Animal Behaviour, 64.",
+   "Schleidt, W., Schleidt, M., Magg, M. (1960). Structure of the releasing mechanism in turkeys' reaction to flying predators. Behaviour, 17.",
+   "Moller, A. (2008). Flight distance of urban birds, predation and selection for urban life. Behavioral Ecology and Sociobiology, 63.",
+   "Brickman, P., Coates, D., Janoff-Bulman, R. (1978). Lottery winners and accident victims: is happiness relative? Journal of Personality and Social Psychology, 36.",
+   "Rosenzweig, M., Bennett, E., Diamond, M. (1972). Brain changes in response to experience. Scientific American, 226.",
+   "Dias, B., Ressler, K. (2014). Parental olfactory experience influences behavior and neural structure in subsequent generations. Nature Neuroscience, 17.",
+   "Plato, Meno, about 380 BCE. Locke, J. (1689). An Essay Concerning Human Understanding. Tirukkural 396. Bhagavad Gita 3.33. Yoga Sutras of Patanjali 2.42. Bhagavata Purana 7.7."
+  ]
+ },
+ "playtest": {
+  "note": "Written for a city flat in any season, with no tools beyond a clock and a soft cloth strip. The Wristband Test is meant to take about 25 minutes in my head: 10 minutes of ratings on one wrist, 3 minutes at a new spot, and time to compare two people. It uses people's own reports, so scores are rough and two people may differ. Nothing is tied tight, and nobody is made to keep a band on if it hurts. All animal tests in the cards are described from published studies. The lesson asks families never to feed, follow, chase or touch wild or stray animals.",
+  "main_investigation": "The Wristband Test: does a body stop feeling a band that stays the same, and what brings the feeling back? Materials: a soft cloth strip or a loose cotton hair band for each person, a clock, paper and a pencil, two volunteers. Steps: tie the strip loosely on the left wrist, loose enough to slide a finger under. Sit and read or draw for 10 minutes. At the end of each minute, without staring at the band, rate how much you feel it, from 0 (not at all) to 3 (strongly). At minute 10, move the band to the other wrist, or to the ankle, and rate once. Then put a bead or a small knot in the band at the old spot and rate again. Do it with a second person. Expected result: the ratings usually fall over the first few minutes and rise again at a new spot or after the band changes, but some people feel nothing different. Backup: if a band stays at 3 the whole time, use a softer cloth. If the band is never felt, use a slightly rougher cloth. Never tie anything tight, and remove it at once if it hurts or leaves a deep mark. Keep bands away from children under 5 who may chew them.",
+  "verify": [
+   "Tryon's breeding of maze-bright and maze-dull rats over about 18 generations, and that later tests found the lines differed in more than maze skill, including fear and hunger.",
+   "Belyaev's farm-fox experiment began in 1959; the dates of the first tame pups after about 10 generations; Belyaev's death in 1985 and Lyudmila Trut leading the work; the report that pups swapped at birth kept the behaviour of their birth line.",
+   "Arnold's garter snake results: coastal newborns accepting banana slugs, inland newborns mostly refusing, crosses in between.",
+   "Giurfa and colleagues 1995: flower-naive honeybees prefer violet and blue; Vallortigara's results on chicks of one or two days and walking-hen dots.",
+   "Cook and Mineka's lab-reared rhesus monkeys and the edited video with flowers; the Irula snake catchers of Tamil Nadu and their long-standing knowledge of snakes.",
+   "Goren and colleagues 1975 on babies minutes old; Johnson and Morton; Simion and colleagues.",
+   "DeCasper and Fifer 1980 (babies about two days old) and Mampe and colleagues 2009 on French and German cries.",
+   "Bhagavata Purana 7.7 on Prahlada and the Abhimanyu story as told in the Mahabharata tradition; Tirukkural 396; Bhagavad Gita 3.33; Yoga Sutras 2.42; Nidana Samyutta of the Samyutta Nikaya; Plato's Meno about 380 BCE.",
+   "Nicaraguan Sign Language: schools in Managua from the late 1970s, and Ann Senghas's findings.",
+   "Hubel and Wiesel's work on young cats in the 1960s, and their Nobel Prize in 1981; amblyopia treatment being best in early childhood.",
+   "Eimas and colleagues 1971 on 'ba' and 'pa' in babies one and four months old; Fantz's looking chamber in the late 1950s; William James's 1890 phrase.",
+   "Great tit lines bred for fast and slow exploring (Drent's group); the Schleidt turkey results and the later mixed repeats.",
+   "Brickman, Coates and Janoff-Bulman 1978 and later findings by Diener and others.",
+   "Rosenzweig and Diamond's rats in rich and plain cages; the Dias and Ressler 2014 mouse study and the doubts about repeating it; Levi and Hess on adults with amblyopia."
+  ],
+  "flashcard_words": [
+   "behaviour",
+   "innate",
+   "learned",
+   "genes",
+   "habituation",
+   "sensitive period",
+   "generation",
+   "inherited",
+   "newborn",
+   "starting guess",
+   "amblyopia",
+   "domestication",
+   "flight distance",
+   "selective breeding",
+   "population",
+   "stimulus"
+  ]
+ }
+}

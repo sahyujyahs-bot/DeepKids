@@ -1,0 +1,693 @@
+{
+ "id": "sci.animal-behaviour.migration.L5",
+ "title": "Migration and navigation: how animals find their way by the Sun, the stars and the Earth's magnetism",
+ "level": 5,
+ "summary": {
+  "text": "A young sea turtle crawls into the sea at night, swims for days and ends up thousands of kilometres from the beach where she hatched. She has no map and no teacher. In this lesson you make a compass from a sewing needle floating on water, and see the Earth turn it with nothing touching it. Then you follow the experiments that showed how birds, insects and turtles read the Sun, the stars, the blue sky and the Earth's magnetism, and why scientists still argue about how a body senses a field. You will find that the Earth's invisible field is in your room right now, passing through you.",
+  "art": "A tiny sea turtle swimming away from a beach under stars, with faint curved lines of the Earth's magnetic field rising from the sea around her."
+ },
+ "intro": {
+  "hook": "Close your eyes and point to where the Sun rises. Now open them and check with a window. How did you know, with no instrument and no map?",
+  "text": "You use many clues without noticing them: where the light fell this morning, the sounds of the street, a remembered turn. Animals that travel across oceans and continents do the same, with clues we have only just learned to find. Some read the Sun, some the stars, some the pattern in the blue sky, and some the Earth's magnetism, which people cannot feel at all. Today you make a simple compass, and then you follow the scientists who put birds under artificial skies and turtles in tanks, to ask how a traveller keeps her course.",
+  "art": "A child with eyes closed pointing towards a window, and a small compass needle floating in a bowl beside her."
+ },
+ "outcomes": [
+  "I can name the clues that migrating animals use to find direction, and say when each one works and when it fails.",
+  "I can explain why a Sun compass needs a clock, and work out how far the Sun seems to move in several hours.",
+  "I can describe how a scientist tested a bird's star compass in a planetarium.",
+  "I can say how the Earth's magnetic field changes with place, and why that could work as a map.",
+  "I can explain what scientists know and do not know about how animals sense the Earth's magnetism.",
+  "I can make a floating-needle compass, test it in my own home, and say what disturbs it.",
+  "I can say why bright lights and radio noise lead travellers astray, and how to watch wild animals without harming them."
+ ],
+ "explanations": [
+  {
+   "concept": "Travelling animals have many compasses, and each is a clue the world gives",
+   "status": "defined",
+   "definition": "A compass is any clue that tells which way you are facing. Animals use the Sun, the stars, the pattern of light in the sky, the Earth's magnetism, smell and landmarks. Each works well in some conditions and fails in others.",
+   "description": "A good traveller needs a direction and a way to hold it. The Sun works by day, but clouds hide it and it moves across the sky. Stars work on clear nights, and they also turn. The Earth's magnetism works by day and night, under cloud, but it is very weak. Smell can work over the sea if the wind and the air are right. Landmarks work only where an animal has been before. No single clue works everywhere and always. So many animals carry several compasses and check one against another. The next cards take them one at a time, in the order scientists found them.",
+   "examples": [
+    "A starling uses the Sun by day. A thrush uses the stars on a clear night. A turtle uses the Earth's magnetism in the open sea.",
+    "A cloudy day hides the Sun and the stars, and the magnetic compass still works.",
+    "A pigeon over a town follows roads and rivers, which only work for a bird who has flown there."
+   ],
+   "perspectives": [],
+   "art": "A bird in the middle with arrows to a Sun, a star, a patch of blue sky, a magnet-like Earth, a smell cloud and a hill.",
+   "context": "This card names the clues animals use to find direction and says why they carry more than one.",
+   "one_view": "The list of clues is agreed by scientists. How the clues are combined, and which one comes first, is argued in later cards."
+  },
+  {
+   "concept": "Starlings use the Sun as a compass",
+   "status": "defined",
+   "definition": "A Sun compass means holding a direction by keeping the Sun at a fixed angle to the line of travel. Scientists test it by moving the Sun's apparent place with mirrors.",
+   "description": "In the early 1950s CE, the German scientist Gustav Kramer studied starlings kept in a round cage with windows. At migration time the caged birds fluttered and hopped towards the side of the cage that pointed in the direction they would have flown. Kramer put mirrors outside the windows so that the Sun seemed to come from a different place, about 90 degrees round. The birds changed their direction by about the same amount. So starlings were using the Sun to find direction. A bird who knows the Sun is in front and to the left, and keeps it there, flies in a steady direction.",
+   "examples": [
+    "Caged starlings hopped towards the side that pointed their way, and turned when mirrors moved the Sun.",
+    "You know which way is east at sunrise, and you can find it again by facing the Sun when it first appears.",
+    "A bird flying with the morning Sun on her left flies roughly south."
+   ],
+   "perspectives": [],
+   "art": "A round cage with windows and mirrors, with a starling hopping towards the side that points where she would fly and a Sun above.",
+   "context": "This card gives the first proof that birds use the Sun to find direction.",
+   "one_view": "Kramer's result has been repeated in many birds and other animals and is agreed. The next card shows what a Sun compass needs to work all day."
+  },
+  {
+   "concept": "The Sun moves across the sky, so a Sun compass needs a clock",
+   "status": "defined",
+   "definition": "The Sun appears to move about 15 degrees each hour on average. A traveller who uses the Sun must allow for this movement with an inner clock.",
+   "description": "The Earth turns once in 24 hours, which is 360 degrees. So the Sun appears to move 360 divided by 24, which is 15 degrees, each hour on average. Suppose a bird flies with the Sun on her left at 8 in the morning. Six hours later the Sun has moved about 90 degrees round. If she kept the same angle to the Sun all day, she would curve round in a great circle. She has to allow for the Sun's movement. In the 1950s CE, Klaus Schmidt-Koenig shifted homing pigeons' inner clocks by six hours with artificial light and dark. The pigeons then set off in a direction wrong by about 90 degrees. Their clocks had been fooled.",
+   "examples": [
+    "The Sun moves about 15 degrees in an hour, about 45 degrees in three hours and about 90 degrees in six hours.",
+    "Pigeons whose inner clocks had been shifted by 6 hours set off about 90 degrees from the right direction.",
+    "Your own shadow stick can show it: its shadow turns round about 15 degrees each hour on a sunny day. Never look at the Sun to check."
+   ],
+   "perspectives": [],
+   "art": "A clock on one side and a Sun moving across a curve of sky on the other, with a pigeon flying off at the wrong angle after her clock was shifted.",
+   "context": "This card shows that using the Sun as a compass needs a sense of time, and gives the number: 15 degrees an hour.",
+   "one_view": "The 15 degrees an hour is an average for the Sun's turning, and the clock result has been repeated in several kinds of bird. Where in a bird's body the clock sits is the next card."
+  },
+  {
+   "concept": "Monarch butterflies keep their Sun compass clock in their antennae",
+   "status": "defined",
+   "definition": "A circadian clock is a body's own timer that runs on a cycle of about a day. Monarch butterflies have one in their antennae, and it is needed for steering by the Sun.",
+   "description": "Each autumn, monarch butterflies in North America fly south to Mexico, a journey of thousands of kilometres. In 2009 CE, Christine Merlin, Rachel Gegear and Steven Reppert found that the clock genes that time a monarch's day were active in her antennae. When the antennae were painted black so that the clock could not be set by daylight, the butterflies lost their direction. So the Sun compass needs two things: eyes to see where the Sun is, and a clock in the antennae to tell what time it is. Honeybees also keep time as they fly, as Martin Lindauer showed in the 1950s CE. Indian naturalists have long recorded flights of butterflies such as Blue Tigers and Common Crows between the Western Ghats and the plains. How these butterflies steer is not well studied.",
+   "examples": [
+    "Monarchs with black-painted antennae lost the right direction.",
+    "A honeybee returning from a flower allows for how far the Sun has moved since she left the hive.",
+    "Blue Tigers and Common Crow butterflies move in large numbers in southern India at certain times of year."
+   ],
+   "perspectives": [
+    {
+     "who": "Steven Reppert, Christine Merlin and Rachel Gegear, in 2009 CE",
+     "explanation": "The clock for the Sun compass is in the antennae, close to where light first arrives, and not only in the brain."
+    },
+    {
+     "who": "Scientists who study insects of India",
+     "explanation": "Large butterfly flights between the Western Ghats and the plains are well recorded, but the clues those butterflies use are not yet known. This is a place where new work is needed."
+    }
+   ],
+   "art": "A monarch butterfly with a small clock drawn on each antenna and a Sun above, and a map arrow pointing south.",
+   "context": "This card shows where an insect keeps the clock for her Sun compass, and notes a gap in what is known about Indian butterflies."
+  },
+  {
+   "concept": "The blue sky holds a hidden pattern of polarised light that insects and birds can read",
+   "status": "defined",
+   "definition": "Light is a wave that wiggles. Polarised light wiggles mostly in one direction. Light from the clear sky is polarised in a pattern across the sky, with the direction set by where the Sun is, even when the Sun is hidden.",
+   "description": "Light straight from the Sun wiggles in every direction. When it bounces off the air in the sky, it comes to us wiggling mostly in one direction, and that direction forms a pattern around the Sun. People cannot see this pattern. Many insects can. Rüdiger Wehner and his team studied desert ants in the Sahara, and showed that the ants use the pattern to keep their course. In 2006 CE, Rachel Muheim, John Phillips and Susanne Åkesson found that migrating songbirds use the pattern at sunrise and sunset to set their magnetic compass. If you have polarised sunglasses, look at the blue sky, and turn them slowly. The brightness changes. Never look at the Sun.",
+   "examples": [
+    "Desert ants in the Sahara steer by the pattern of polarised light in the sky.",
+    "Migrating songbirds use the pattern at sunrise and sunset to check their magnetic compass.",
+    "A pair of polarised sunglasses turned slowly in front of a patch of blue sky changes how bright it looks."
+   ],
+   "perspectives": [],
+   "art": "A blue sky with a Sun and a pattern of short lines curved around it, and an ant below with a tiny sky-facing eye.",
+   "context": "This card shows a compass hidden in the blue sky that people cannot see, and how animals use it.",
+   "one_view": "The pattern of polarised light in the sky is measured with instruments and agreed. How animals read it is the subject of active research."
+  },
+  {
+   "concept": "At night, indigo buntings read the turning of the sky",
+   "status": "defined",
+   "definition": "The Earth's spin makes the night sky seem to turn once in a night around a point above the North Pole. Some migrants learn where the centre of that turning is, and use it as a compass.",
+   "description": "In the 1960s CE, the American biologist Stephen Emlen studied indigo buntings, small birds that migrate at night. He kept them in cages with a funnel shaped floor, and the birds hopped and left ink marks on paper that showed their direction. Under a planetarium sky, the birds hopped towards the way they would fly. In later work, young birds were raised under a planetarium sky that turned around a different star, Betelgeuse. They later headed away from Betelgeuse's direction. So the birds did not know constellations by name. As nestlings, they had watched the sky turn and learned where its centre was.",
+   "examples": [
+    "Indigo buntings in a planetarium hopped towards their migration direction under a normal sky.",
+    "Birds raised under a sky turning about Betelgeuse took their north from Betelgeuse's direction.",
+    "A time-lapse photo of the night sky shows stars as circles around a point in the north."
+   ],
+   "perspectives": [
+    {
+     "who": "Stephen Emlen, in 1967 CE and the 1970s CE",
+     "explanation": "Young birds learn a compass from the sky itself, by watching it turn. They are born ready to learn it, and the sky teaches the rest."
+    }
+   ],
+   "art": "A planetarium dome with stars drawn as circles around a centre point and a small bird in a funnel cage leaving ink marks.",
+   "context": "This card shows how a young bird gets a compass from the night sky, and how scientists tested it in a planetarium."
+  },
+  {
+   "concept": "The Pole Star sits almost at the centre of the turning sky, and its height above the horizon matches your latitude",
+   "status": "defined",
+   "definition": "The Pole Star, also called Dhruva or Polaris, is within about one degree of the point around which the northern sky turns. Its height above the north horizon, in degrees, is about equal to your latitude.",
+   "description": "Stars near the centre of the turning sky make small circles, and the Pole Star hardly seems to move. From Kanyakumari, at latitude about 8 degrees north, the Pole Star is about 8 degrees above the northern horizon. From Chennai, at about 13 degrees north, it is about 13 degrees up. From Delhi, at about 29 degrees north, about 29 degrees up. So a traveller who can measure the Pole Star's height can tell how far north she is. In India the star has long been known as Dhruva, the steady one. In many Hindu weddings the couple is shown it as a sign of steadiness. It cannot be seen from the Southern Hemisphere.",
+   "examples": [
+    "From Chennai the Pole Star sits low in the north, about 13 degrees above the horizon.",
+    "From Delhi it is about 29 degrees up.",
+    "Stars near it make small circles in a night, and stars far from it make big ones."
+   ],
+   "perspectives": [
+    {
+     "who": "Indian tradition of Dhruva, the steady star",
+     "explanation": "The Pole Star is named for being steady in a sky where everything else turns, and it is used as a sign of constancy."
+    },
+    {
+     "who": "Navigators of many cultures",
+     "explanation": "The height of the Pole Star above the horizon gives latitude, and this was used by sailors long before modern instruments."
+    }
+   ],
+   "art": "A night sky with stars drawn as circles around a bright centre labelled Dhruva, and a small hand measuring its height above a horizon.",
+   "context": "This card shows the one star that seems not to move, how its height gives your place, and what it means in India."
+  },
+  {
+   "concept": "Dung beetles steer by the faint band of the Milky Way",
+   "status": "defined",
+   "definition": "A dung beetle rolls her ball of dung in a straight line away from the dung pile, so that other beetles do not steal it. On clear nights without a Moon, she uses the glow of the Milky Way to keep straight.",
+   "description": "In 2013 CE, Marie Dacke and her team at Lund University in Sweden studied dung beetles in South Africa. On a clear night with no Moon, the beetles rolled their balls straight. When the researchers put tiny cardboard caps on the beetles' eyes to hide the sky, the beetles wandered in circles. Then the team took beetles to a planetarium. Under a sky showing only the Milky Way, the beetles rolled straight. Under a sky with only bright single stars, they did not. So they used the pale band of billions of stars, and not single stars. Dung beetles live in India too, and roll balls on paths and roads. Nobody has yet tested what clues those beetles use.",
+   "examples": [
+    "Beetles with cardboard caps on their eyes could not roll straight, and beetles with no caps could.",
+    "In a planetarium, a sky with only the Milky Way was enough for a straight line.",
+    "A dung beetle rolling a ball across a path in an Indian town is dealing with the same problem."
+   ],
+   "perspectives": [
+    {
+     "who": "Marie Dacke and colleagues at Lund University, from 2003 CE and in 2013 CE",
+     "explanation": "Beetles use the bright polarised light of the Moon on moonlit nights, and the Milky Way on moonless nights. A tiny insect with a tiny brain reads the sky."
+    },
+    {
+     "who": "Scientists who study insects of India",
+     "explanation": "Indian dung beetles are many and varied, and their navigation has been little studied. The same tests could be tried on them."
+    }
+   ],
+   "art": "A dung beetle rolling a ball in a straight line under a starry sky with a band of the Milky Way overhead, and a second beetle with a tiny cardboard cap going in circles.",
+   "context": "This card shows a small insect reading the Milky Way, and credits the scientist who found it."
+  },
+  {
+   "concept": "The Earth is a giant magnet whose strength and tilt change from place to place",
+   "status": "defined",
+   "definition": "The Earth has a magnetic field that reaches through the air, the ground and every body. Its strength is about 25 to 65 microtesla. Its tilt into the ground, called inclination, runs from level at the magnetic equator to straight down at the magnetic poles.",
+   "description": "A compass needle lines up with the Earth's field. The field is weak. A fridge magnet's field at its surface is roughly a hundred times stronger. The field is stronger near the poles, about 60 microtesla, and weaker near the equator, about 25 to 35. The field's lines also tilt into the ground. At the magnetic equator they run level. Near a magnetic pole they dive straight down. In between, they tilt at an angle that changes steadily with latitude. So strength and tilt together can say roughly where you are. The magnetic equator passes close to Thiruvananthapuram. India's first rocket was launched in 1963 CE from Thumba, near there, partly for that reason.",
+   "examples": [
+    "A compass needle floating on water turns to line up with the field.",
+    "At Thumba, near Thiruvananthapuram, the field lines run almost level.",
+    "In northern Europe the field lines dive steeply into the ground, and the field is stronger."
+   ],
+   "perspectives": [],
+   "art": "A globe with curved field lines looping from pole to pole, and small arrows showing lines level at the equator and steep near the poles.",
+   "context": "This card gives the plain facts about the Earth's magnetic field and shows how its strength and tilt could tell an animal where she is.",
+   "one_view": "The shape and strength of the Earth's field are measured by instruments all over the world and are agreed. Why the field exists is a question for physicists who study the Earth's core."
+  },
+  {
+   "concept": "European robins can find their direction from the Earth's magnetic field alone",
+   "status": "defined",
+   "definition": "A magnetic compass lets an animal find direction from the Earth's field, with no sight of the sky. Robins read how steeply the field lines tilt, not which end is north.",
+   "description": "In the 1960s CE, Wolfgang Wiltschko and Roswitha Wiltschko, in Frankfurt, put European robins in funnel cages in a closed room. With no sky to see, the birds hopped in the right migration direction. When coils around the cage turned the field, the birds turned too. Then the team reversed only the field's tilt, up or down, and the birds turned round. Reversing the north-south direction alone did nothing. So the robins seemed to read how the lines tilt into the ground. The robins also failed if the field was much stronger or weaker than the local field. This is called an inclination compass, and it works in all weathers.",
+   "examples": [
+    "Robins in a closed room with no sky still hopped in the right migratory direction.",
+    "Turning the coils turned the robins' direction by the same amount.",
+    "Reversing the tilt of the field turned robins round. Reversing only north and south did not."
+   ],
+   "perspectives": [
+    {
+     "who": "Wolfgang and Roswitha Wiltschko, from the 1960s CE",
+     "explanation": "Birds have a compass that reads the tilt of the Earth's field. It works for them in all weather, and they can use it day or night."
+    }
+   ],
+   "art": "A funnel cage inside a ring of coils with a robin hopping towards one side, and a diagram of field lines tilting into the ground.",
+   "context": "This card shows how scientists proved that a bird has a magnetic compass, and what kind of compass it is.",
+   "one_view": "The Wiltschkos' results have been repeated in many labs, with robins and many other birds. How the bird's body senses the field is the subject of the next card."
+  },
+  {
+   "concept": "How does a body sense a magnetic field? Three ideas, and none is settled",
+   "status": "debated",
+   "definition": "Scientists agree that some animals sense the Earth's field. They do not agree on how. The main ideas are a light-sensitive protein in the eye, tiny iron crystals, and electricity made by moving through a field.",
+   "description": "One idea is that a protein called cryptochrome in a bird's eye changes with the field, so that the bird may see a pattern laid over what she sees. In 2014 CE, Svenja Engels, Henrik Mouritsen and colleagues found that weak radio noise from the city confused robins in their lab, until the lab was shielded with aluminium. This fits the idea. A second idea is that tiny crystals of iron in the beak or elsewhere act as a magnet. In 2012 CE, Christian Treiber and colleagues showed that iron-rich cells found in pigeon beaks were immune cells, not sensors. A third idea, for sharks and rays, is that they feel tiny electric currents made as they swim through the field.",
+   "examples": [
+    "Weak radio noise confused robins in a lab until aluminium shielding was put around it.",
+    "Iron-rich cells in pigeon beaks turned out to be immune cells.",
+    "A shark has jelly-filled pores on her head that detect very weak electric fields."
+   ],
+   "perspectives": [
+    {
+     "who": "Klaus Schulten, Peter Hore and Henrik Mouritsen",
+     "explanation": "A chemical reaction in cryptochrome in the eye, which depends on the direction of the field, is the best explanation. It fits the radio noise results and the finding that robins need their eyes to use the compass."
+    },
+    {
+     "who": "Joseph Kirschvink, and the researchers who followed Gerta Fleissner's findings on iron-rich cells",
+     "explanation": "Crystals of the iron mineral magnetite in the body act like a tiny compass needle. Magnetite has been found in many animals, including bacteria that swim along the field."
+    },
+    {
+     "who": "Scientists who study sharks and rays",
+     "explanation": "A swimming shark moves through the field and makes a tiny electric current that her sense organs can detect. This may give her a compass."
+    }
+   ],
+   "art": "Three small drawings of a robin's eye with a light-sensitive protein, a beak with iron crystals and a shark's head with jelly pores.",
+   "context": "This card says honestly that nobody yet knows how an animal's body senses the Earth's field, and gives the three leading ideas."
+  },
+  {
+   "concept": "Sea turtles may read a magnetic map as well as a compass",
+   "status": "defined",
+   "definition": "A map tells where you are, and not only which way to face. If the field's strength and tilt differ from place to place, an animal that senses them could tell where she is.",
+   "description": "Kenneth Lohmann and Catherine Lohmann, at the University of North Carolina, studied loggerhead sea turtle hatchlings. Hatchlings from Florida swim out to the open Atlantic and travel round it. In 2001 CE, the team put hatchlings in a tank with coils and set the field to match different places on the route. At a field like the Atlantic off Portugal, they swam south-west, which would keep them in the safe warm current. At a field off the north of the route, they swam east. So the field of each place seemed to say 'turn this way here'. Lohmann and his team also suggest that adult turtles find the beach where they hatched by remembering its magnetic signature.",
+   "examples": [
+    "Hatchlings in a tank swam in different directions when the field was set to match different places on their route.",
+    "A turtle's trip round the Atlantic follows a ring of ocean currents.",
+    "The field at a beach changes slowly over years, and nesting places shift a little as it does."
+   ],
+   "perspectives": [
+    {
+     "who": "Kenneth Lohmann and Catherine Lohmann, from 2001 CE",
+     "explanation": "Young turtles have a magnetic map that works as a set of signposts, telling them to turn at the right places. Adults may find the home beach by its magnetic signature."
+    },
+    {
+     "who": "Scientists who urge caution",
+     "explanation": "The tank tests show that turtles respond to field changes in a useful way. They do not prove that a turtle holds a whole map or finds her way by one. A sea turtle may use other clues too."
+    }
+   ],
+   "art": "A loggerhead hatchling in a round tank with coils around it, and a map of the Atlantic Ocean with arrows at different places.",
+   "context": "This card shows that a magnetic field can work as a map as well as a compass, and how this was tested."
+  },
+  {
+   "concept": "Smell can be a map over the sea and in the rivers",
+   "status": "defined",
+   "definition": "Some animals smell their way home. Salmon remember the smell of the stream where they hatched. Seabirds and pigeons may use smells carried on the wind.",
+   "description": "In the 1960s CE and 1970s CE, Arthur Hasler and Allan Scholz showed that young coho salmon in the United States remember the smell of the water where they grew up. Young fish were exposed to a harmless chemical, and years later they swam up a stream that had been given the same chemical. In 2013 CE, Anna Gagliardo and colleagues in Italy took Cory's shearwaters, seabirds, 800 kilometres from their nests. Birds whose sense of smell had been blocked mostly failed to come home. Birds with magnets on their heads did well. Hilsa, a fish valued across Bengal and Andhra Pradesh, swim from the sea up rivers like the Ganga and the Godavari to breed. How they find a river is not well known.",
+   "examples": [
+    "Young salmon exposed to a harmless scent later swam up the stream with the same scent.",
+    "Shearwaters with a blocked sense of smell often failed to get home from far out at sea.",
+    "Hilsa swim up rivers from the sea to breed."
+   ],
+   "perspectives": [
+    {
+     "who": "Floriano Papi and the Pisa group, from the 1970s CE",
+     "explanation": "Homing pigeons form a map of smells carried on the wind around their loft, and use it to find direction when released far away."
+    },
+    {
+     "who": "Scientists who did not find this effect in their own pigeon tests",
+     "explanation": "In some places pigeons got home with a blocked sense of smell, which suggests that other clues can do the job. The importance of smell may differ from one bird, and one place, to another."
+    }
+   ],
+   "art": "A salmon swimming up a stream with scent drifting down it, and a shearwater over the sea with faint trails of smell on the wind.",
+   "context": "This card shows that an animal can find her way by smell, and that the strength of the evidence differs from bird to bird."
+  },
+  {
+   "concept": "Pigeons learn the land and follow roads",
+   "status": "defined",
+   "definition": "A landmark map is a picture of the land that an animal learns from flying over it. It works only where she has been.",
+   "description": "Homing pigeons carry tiny GPS tags in some studies. In 2004 CE, a team led by Tim Guilford at Oxford found that pigeons let go in the English countryside often followed roads, and turned at junctions, as if reading a road map. Over time, birds that flew together came to share the same favourite route, even when it was longer than the straight one. So a pigeon at home in a town has a map of the land, learned from many flights. A pigeon who is let go in a place she has never been must use a compass and her other clues first, until she meets something she knows.",
+   "examples": [
+    "GPS tags showed pigeons following a main road and turning at a junction.",
+    "A pigeon let go in a strange place flies in a general direction first and corrects when she sees known land.",
+    "People too learn routes by landmarks: a petrol station, a temple tower, a bridge."
+   ],
+   "perspectives": [],
+   "art": "A pigeon's route drawn on a map of fields and roads, following a main road and turning at a junction.",
+   "context": "This card shows that a learned map of the land is another way animals find their way, and works only in known places.",
+   "one_view": "The GPS evidence that pigeons follow roads is clear and agreed. How a bird builds her map from many flights is still being studied."
+  },
+  {
+   "concept": "When clues disagree, which compass comes first? Scientists argue",
+   "status": "debated",
+   "definition": "A migrant has several compasses. Scientists disagree on whether the magnetic compass is the main one and the others check it, or whether the Sun and stars are the main ones and they set the magnetic compass.",
+   "description": "In 2004 CE, Bill Cochran, Henrik Mouritsen and Martin Wikelski caught thrushes in the United States and exposed them to a turned magnetic field around sunset. The birds were fitted with tiny radio tags and followed from a small plane. The birds that had been exposed to the turned field flew off in a wrong direction on the first night. After a few nights, many corrected themselves. The scientists suggested that the birds reset their magnetic compass each day from the pattern of light at sunrise and sunset. The Wiltschkos' group holds that the magnetic compass is the basic one, and that the Sun and stars teach it. Both agree that birds check one clue against another.",
+   "examples": [
+    "Thrushes exposed to a turned field flew off in the wrong direction on the first night.",
+    "After a few nights, many of them corrected their direction.",
+    "A bird on a cloudy night, with no stars, can use the magnetic compass alone."
+   ],
+   "perspectives": [
+    {
+     "who": "Bill Cochran, Henrik Mouritsen, Martin Wikelski, and Rachel Muheim and colleagues",
+     "explanation": "The sky at sunrise and sunset sets the magnetic compass each day. Birds check the magnet against the sky, as you would reset a watch against a clock."
+    },
+    {
+     "who": "Wolfgang and Roswitha Wiltschko and colleagues",
+     "explanation": "The magnetic compass is the basic one, and the stars and the Sun are set against it, especially in young birds. The magnetic compass is the master."
+    }
+   ],
+   "art": "A thrush with a tiny radio tag, a small plane following above, and two arrows labelled sky and magnet, with a question mark between them.",
+   "context": "This card follows an argument about which compass a bird trusts first when her clues do not agree."
+  },
+  {
+   "concept": "People found their way across oceans without instruments, and Indian sailors rode the monsoon",
+   "status": "defined",
+   "definition": "Before modern instruments, sailors found their way by stars, swells, winds, birds and memory. Their skill was handed from teacher to learner, and often not written down.",
+   "description": "In 1976 CE, the double-hulled canoe Hōkūle‘a sailed from Hawai‘i to Tahiti, about 4,000 kilometres, in about a month. Mau Piailug, a navigator from the island of Satawal in Micronesia, led the voyage with no instrument. He held the star paths in his memory, and later taught Nainoa Thompson, who became a navigator. In the Indian Ocean, sailors for many centuries rode the monsoon winds, which blow one way for half the year and the other way for the rest, to cross between India, Arabia and East Africa. A text called the Yukti Kalpataru, usually dated to about the 11th century CE, describes a fish-shaped magnetic iron floating in oil, used by Indian sailors as a compass.",
+   "examples": [
+    "Mau Piailug navigated Hōkūle‘a from Hawai‘i to Tahiti in 1976 CE, using the stars and the sea alone.",
+    "Sailors crossed the Indian Ocean on the monsoon winds, going one way in one season and returning in another.",
+    "A fish-shaped floating compass described in the Yukti Kalpataru was made of magnetic iron."
+   ],
+   "perspectives": [
+    {
+     "who": "Mau Piailug of Satawal, and Nainoa Thompson",
+     "explanation": "A navigator carries the whole sky, the swells and the winds as a trained sense. A person can be taught to read the world like a bird does, and he taught it openly so that it would not be lost."
+    },
+    {
+     "who": "Historians of Indian navigation, who note that dates for the Yukti Kalpataru vary",
+     "explanation": "Indian sailors had a magnetic fish compass and a deep knowledge of the monsoon. The text's date is debated, and what exactly the fish compass looked like is not certain."
+    }
+   ],
+   "art": "A double-hulled canoe at sea under stars with a navigator at the steering oar, and an old Indian ship with a small fish-shaped iron floating in a bowl of oil.",
+   "context": "This card shows how people learned to find their way by reading the same clues animals use, and credits navigators from the Pacific and India."
+  },
+  {
+   "concept": "Do people have a magnetic sense? One test, and the doubts",
+   "status": "debated",
+   "definition": "Some animals sense the Earth's field. Scientists have tested whether people do too, and results so far are weak and disputed.",
+   "description": "In 2019 CE, Connie Wang, Joseph Kirschvink and colleagues at Caltech in California put volunteers in a dark, shielded chamber. They rotated the magnetic field around the volunteers and recorded their brain waves. The alpha waves, which usually appear when people are resting, dropped sharply for one direction of turn, and not for others. This suggests that the brain responds to field changes, though the volunteers felt nothing. In 2011 CE, a team showed that the human version of cryptochrome could work as a magnetic sensor in fruit flies. Many scientists doubt that people use a magnetic sense. The tests had few volunteers, and nobody has shown that a person can use a field to find direction.",
+   "examples": [
+    "Brain waves changed when the field was turned one way in the dark chamber.",
+    "The volunteers did not feel any change.",
+    "Human cryptochrome made a magnetic response in fruit flies in a 2011 test."
+   ],
+   "perspectives": [
+    {
+     "who": "Connie Wang, Joseph Kirschvink and colleagues",
+     "explanation": "The brain waves suggest that the human brain responds to the field below the level of awareness. Our ancestors may have had a magnetic sense, and a trace remains."
+    },
+    {
+     "who": "Scientists who doubt the result",
+     "explanation": "The sample was small, the effect depended on one direction of turn, and no behaviour was shown. Many earlier claims of a magnetic sense in people could not be repeated."
+    }
+   ],
+   "art": "A volunteer in a shielded chamber wearing a cap of sensors with coils around the room and a trace of brain waves above.",
+   "context": "This card asks if people sense the Earth's field, and finds that the evidence is thin and disputed."
+  },
+  {
+   "concept": "Bright lights, glass and radio noise lead travellers astray",
+   "status": "defined",
+   "definition": "A rule that worked for millions of years can fail in a world that people have changed. Animals that steer by lights, or by weak fields, can be misled by the lights and noise that people make.",
+   "description": "Newly hatched sea turtles crawl towards the brightest horizon, which for most of history was the open sky over the sea. A bright shop sign or street lamp behind the beach can turn them inland. In Tamil Nadu, olive ridley turtles nest on beaches including near Chennai, from about December to March. Volunteers from the Students' Sea Turtle Conservation Network, started in Chennai in about 1988, guard the nests. Migrating birds that fly at night are drawn into lit towers and glass buildings. In New York, a memorial beam of light each September draws thousands of passing birds, and is switched off for short spells when too many gather. Weak radio noise confused robins in the lab, as the last card showed.",
+   "examples": [
+    "A hatchling crawls towards a bright signboard behind the beach, not towards the sea.",
+    "Night-flying birds circle in the beam of a tall light and may collide with glass.",
+    "Switching off lights facing the sea during nesting season helps hatchlings find the water."
+   ],
+   "perspectives": [
+    {
+     "who": "Beach volunteers and conservation groups on the Tamil Nadu coast",
+     "explanation": "Turning off or shielding lights that face the sea during nesting season, and watching only from a distance without flash or touch, protects the hatchlings."
+    },
+    {
+     "who": "Owners of shops and hotels near the coast",
+     "explanation": "Lights make beaches safe and welcome for customers. The answer is lights that point down and away from the sea, and dim, warm-coloured lamps, which turtles find less attractive."
+    }
+   ],
+   "art": "A beach at night with a row of hatchlings crawling towards a bright signboard behind them, and a dark sea with a faint horizon ahead.",
+   "context": "This card shows how our lights and noise can lead travelling animals the wrong way, and what people can do about it."
+  },
+  {
+   "concept": "What it is like to navigate, and how the clues are combined, is not known",
+   "status": "idea",
+   "definition": "Scientists can show which clues an animal uses. They cannot yet say how a brain combines them, or what the animal senses when she senses a magnetic field.",
+   "description": "A bird has a Sun compass, a star compass, a magnetic compass and a map of smells and land. How does her brain put them together? What does a magnetic field look or feel like to her? Henrik Mouritsen has suggested she may see it as a faint pattern laid over what she sees. Others think she may feel it as a pull or a pressure, as through a nerve in the beak. Nobody can ask her. We can say what she does and what her body responds to. We cannot say what it is like to be a robin on a dark night with a field she senses and we do not.",
+   "examples": [
+    "A robin senses a field that no person can feel.",
+    "A dung beetle reads the Milky Way, and what she sees of it is unknown.",
+    "We know what a turtle does at each place in the sea, and not what she senses there."
+   ],
+   "perspectives": [
+    {
+     "who": "Henrik Mouritsen",
+     "explanation": "The magnetic sense in birds may be a pattern that is seen, coming from the eye. If so, it is a new kind of sight."
+    },
+    {
+     "who": "Researchers who study the beak and ear of birds",
+     "explanation": "A magnetic sense may be felt as a pull or a touch, through nerves in the beak, or through the balance organs of the ear. If so, it is more like touch."
+    }
+   ],
+   "art": "A robin on a branch at night with two thought clouds: one a faint glowing pattern over a dark scene and one a gentle tug in her beak.",
+   "context": "This card says clearly where science stops: we know what navigating animals do, and not what it is like for them."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "On cloudy days, homing pigeons with small magnets glued to their heads often fail to find their way home, and on sunny days they do not.",
+   "evidence": "In 1971 CE, William Keeton at Cornell University released pigeons with magnets or with brass bars of the same weight. On sunny days both kinds flew home well. On overcast days, the birds with magnets were lost much more often. This suggests that when the Sun is hidden, pigeons use a magnetic sense."
+  },
+  {
+   "text": "Sharks and rays have jelly-filled pores on their heads that sense very weak electric fields.",
+   "evidence": "Stefano Lorenzini described the pores in 1678 CE. In 1971 CE, Adrianus Kalmijn showed that sharks and rays could find hidden prey by its electric field alone. Whether the same sense helps them find direction in the Earth's field is not settled."
+  },
+  {
+   "text": "Desert ants measure how far they have walked by counting their steps.",
+   "evidence": "In 2006 CE, Matthias Wittlinger, Rüdiger Wehner and Harald Wolf let ants walk to food, then changed the length of their legs by gluing on stilts or cutting off the ends. Ants on stilts overshot the nest on the way home. Ants on stumps stopped short."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Birds sense the Earth's field with iron-rich cells in their beaks.",
+   "who": "Gerta Fleissner and colleagues, in 2003 CE",
+   "for": "They found clusters of iron-rich cells in the upper beak of homing pigeons that looked like magnetic sensors, and a nerve ran nearby.",
+   "against": "In 2012 CE, Christian Treiber and colleagues showed that the iron-rich cells were immune cells and not nerve cells, and not in the right places to sense a field. The beak may still play some part, through a nerve.",
+   "status": "debated",
+   "context": "This idea was widely accepted for years, and later work questioned it. It is here to show that even a well-known finding can be overturned."
+  },
+  {
+   "claim": "People can sense the Earth's magnetic field and use it to find the way.",
+   "who": "Connie Wang and Joseph Kirschvink, in 2019 CE, and earlier claims by others",
+   "for": "Volunteers' brain waves changed when a field was turned in a shielded chamber, with no awareness of the turn.",
+   "against": "The group was small, the effect was seen for only one direction of turn, and earlier claims of a human magnetic sense could not be repeated. No test has shown that a person can use a field to find north.",
+   "status": "minority",
+   "context": "Most scientists do not yet accept that people have a working magnetic sense, and the question is still open."
+  },
+  {
+   "claim": "Migration is only instinct, and migrants learn nothing along the way.",
+   "who": "Older textbooks and many popular accounts",
+   "for": "Young cuckoos and many other birds fly to the right region alone, with no one to follow.",
+   "against": "In 2013 CE, Thomas Mueller and colleagues found that whooping cranes who followed older birds improved their route each year, and that older birds correct a wrong start. Learning and instinct both play a part.",
+   "status": "rejected",
+   "context": "Birds are born with a direction and a distance, and many learn the places and the best route as they go."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A dung beetle steers by a band of faint stars. What does she see when she looks at the sky, and could we ever know?",
+   "kind": "deep",
+   "hint": "Compare what a beetle's eye can pick up with what yours can, and ask whether seeing is the same as sensing."
+  },
+  {
+   "q": "The Sun moves about 15 degrees an hour. A bird that kept the same angle to the Sun all day would fly in a circle. What must she have in her body to do better?",
+   "kind": "deep",
+   "hint": "Think about the pigeons whose clocks were shifted, and what they did wrong."
+  },
+  {
+   "q": "Robins sense a field that you cannot feel. How many things might be in your room that someone else senses and you do not?",
+   "kind": "big",
+   "hint": "Think about the bee seeing a pattern on a flower that you cannot see."
+  },
+  {
+   "q": "A turtle may find her birth beach by its magnetic signature. If the Earth's field slowly drifts, what happens to the beach she remembers?",
+   "kind": "deep",
+   "hint": "Ask whether a memory can stay true when the thing remembered changes slowly."
+  },
+  {
+   "q": "A bird has a Sun compass, a star compass and a magnetic compass, and sometimes they disagree. Which should she trust, and who decides?",
+   "kind": "deep",
+   "hint": "Think about how you decide between a clock and a watch that show different times."
+  },
+  {
+   "q": "A hatchling crawls to the brightest horizon, a rule that worked for millions of years. Is the rule a flaw now, or a good rule in a changed world?",
+   "kind": "big",
+   "hint": "Ask what the rule was for, and whether the change in the world is the animal's doing."
+  },
+  {
+   "q": "Mau Piailug crossed an ocean with no instrument. Does a compass add to a navigator's knowledge, or does it replace some of it?",
+   "kind": "big",
+   "hint": "Think about the difference between knowing where north is and knowing why."
+  },
+  {
+   "q": "Radio noise that no person can hear confused robins in a lab. Who is responsible for noise that people make and cannot sense?",
+   "kind": "big",
+   "hint": "Think about who gains from the noise, and who pays."
+  },
+  {
+   "q": "The Earth's field passes through your body right now and you feel nothing. Is it fair to say you do not sense it?",
+   "kind": "deep",
+   "hint": "Compare what your brain waves might do with what you can say aloud."
+  }
+ ],
+ "story": {
+  "title": "The Signboard on the Beach",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story set on a beach near Chennai. The people and the fisherwoman's words are imagined. The science is real: olive ridley turtles nest on Tamil Nadu beaches in the cool months, hatchlings crawl towards the brightest horizon, and tank tests show that young loggerhead turtles respond to the Earth's magnetic field. In real turtle watches, only trained volunteers go near nests, and visitors stay behind a line with no flash and no touching.",
+  "text": [
+    "It was a February night, and Nila, who was nine, sat on the sand near Neelankarai, behind a rope. Beside her sat Radha akka, who led the turtle watch. 'The rules,' said Radha akka quietly. 'No torch, no flash, no touching, and no stepping over the rope. We watch.'",
+    "About seven weeks earlier, the volunteers had marked a nest of olive ridley turtle eggs. Tonight was the night. Nila could hear the waves, and above them the little scratchy hush of sand moving.",
+    "Then the sand rose in a patch. A small dark head appeared, and another. Within a minute a spill of hatchlings, each no bigger than Nila's palm, was running down the beach on flippers like tiny paddles.",
+    "But three of them turned the wrong way.",
+    "Behind the beach a new shop had put up a glowing signboard. The three hatchlings were heading straight for it. Nila clutched the rope. Radha akka murmured into a phone. A trained volunteer ran to the shop, and a minute later the signboard went dark. The three hatchlings paused, turned and joined the others on their way to the sea.",
+    "'How did they know?' whispered Nila.",
+    "'They did not know,' said Radha akka. 'They have a rule: crawl towards the brightest horizon. For millions of years the brightest horizon was the open sky over the sea. Behind the beach there were trees and dark. The rule worked. Then people put up a signboard.'",
+    "A fisherwoman named Kanniyamma, who had been mending a net a little way off, looked up. 'My mother's brothers used to say the same about the stars,' she said. 'They said you cannot trust one star. You trust the whole sky, and the water under your boat, and your own ears.'",
+    "'Scientists say much the same about turtles,' said Radha akka. 'In America, Kenneth and Catherine Lohmann put young turtles in a tank, with coils around it to change the magnetic field. When the field matched a place on the turtles' old route, they swam in the direction that would keep them on it. We think that once the turtles are out of sight of shore, they steer by the Earth's own magnetism.'",
+    "'The Earth's magnetism,' said Nila. 'The same thing that turns a compass.'",
+    "'The same. It goes through this beach and through you and me. We cannot feel it. They may be able to.' She added, 'Nobody knows what it is like for them. We only know what they do.'",
+    "Out in the dark, the last hatchling reached the water. A wave took her, and she was gone.",
+    "'So two rules,' Nila said slowly. 'A light rule for the first few metres. A magnetic rule for the thousands of kilometres.'",
+    "'And the light rule fails when we change the lights,' said Radha akka. 'The magnetic rule can fail too. Scientists in Germany found that weak radio noise from a city confused robins in their lab until they wrapped the room in metal.'",
+    "'So the world has to be a little quiet for them,' said Nila.",
+    "Kanniyamma tied off the last knot of her net. 'The sea has roads,' she said. 'You have to know how to read them. Some can read them without being taught, and some are taught by watching.'",
+    "Nila looked up. The Pole Star was low over the sea, just above the horizon, as it always was from Chennai. She counted the height with her fist held out at arm's length, as she had once been shown. It was one fist and a little more, which was about right for 13 degrees.",
+    "Years from now, said Radha akka, some of those small ones might come back to nest, perhaps to a beach not far from this one. Scientists think part of how they would find it is by remembering the beach's magnetic signature, as you remember the smell of a kitchen. 'Though that,' she said, 'is still an idea.'",
+    "Nila stayed a long time, looking at the dark water and the faint line where it met the sky. Somewhere beneath it was the sea road that nobody could see, and the small turtles were on it."
+  ],
+  "epiphany": "A traveller does not have one compass. She has a rule for each stretch of the road: a light rule for the first metres, a magnetic rule for the open sea, and perhaps a map of the beach she was born on. Each is a clue the world gives, and each can fail when the world changes.",
+  "ask": [
+   "If you had a Sun compass, a star compass and a magnetic compass that all disagreed, which would you trust, and why?",
+   "What would a hatchling need to be born with for this journey to work, and what could she learn along the way?"
+  ],
+  "art": [
+   "A night beach with a rope line, a girl and a woman sitting behind it and a spill of tiny turtles on the sand.",
+   "A glowing shop signboard behind the beach and three hatchlings turning towards it.",
+   "A low Pole Star over a dark sea, and a girl holding her fist out at arm's length."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a long time most people thought that birds found their way by following leaders and landmarks, and could not steer in the open sea or in the dark. In 1855 CE, the Russian scientist Alexander von Middendorff suggested that birds might sense the Earth's magnetism, but most scientists doubted it, because no one knew of a body part that could do it. In the early 1950s CE, Gustav Kramer showed that starlings use the Sun. In the 1960s CE, Stephen Emlen showed that indigo buntings read the turning night sky in a planetarium. At the same time in Frankfurt, Wolfgang Wiltschko and Roswitha Wiltschko put robins in a closed room with no sky, and the birds still found their direction until the field was turned. In 2013 CE, Marie Dacke showed that dung beetles use the Milky Way. Each finding took away a reason for doubt, and added a new puzzle: how a body senses what it senses.",
+  "who": "Alexander von Middendorff, Gustav Kramer, Stephen Emlen, Wolfgang and Roswitha Wiltschko, Marie Dacke",
+  "when": "1855 CE to 2013 CE",
+  "wrong_idea": "That animals cannot find a direction in the open sea or in the dark, and that a magnetic sense is impossible because nobody had found an organ for it.",
+  "context": "This card tells how scientists found, one clue at a time, how migrants find their way, and how an early idea about magnetism waited more than a hundred years to be tested."
+ },
+ "roots": {
+  "context": "You made a compass from a floating needle and followed how animals read the sky and the Earth's field. Now we ask what this says about who we are and what the world is.",
+  "deep_truth": {
+   "truth": "In the Floating Needle Test, a needle you had stroked with a magnet turned and settled to point north, with nothing touching it. The push came from the whole Earth, which acts like one giant magnet. Its field passes through your room and through your body all day, and you feel none of it. Some animals read the same field, and we read it with a needle. So the Earth is not only the ground under a body. Its reach goes into every body that stands on it.",
+   "habit": "We think of the air around us as empty, and of ourselves as ending at our skin. The needle shows that the room is full of the Earth's field, and that it passes through us.",
+   "evidence": "The needle swung and settled in nearly the same direction three times, and a steel spoon brought near it pulled it away. When the spoon was taken away, it swung back."
+  },
+  "three": {
+   "who_am_i": "You are standing in a field that reaches through your body from the Earth's core. Your body does not feel it, though a robin's may. So what you are aware of is only a small part of what is touching you.",
+   "what_is_life": "A turtle hatchling who has never seen the sea swims the right way, and a beetle the size of a thumb steers by the Milky Way. Life is a way of listening to many clues that are there to be found.",
+   "what_is_this_world": "The Sun, the stars, the sky's light and the Earth's field are all one world that animals have learned to read in many ways. The world gives more clues than any one body senses."
+  },
+  "thread": "A needle turns, a robin turns and a turtle turns, each answering a field that comes from the whole Earth. The Sun, the stars, the glow of the sky and the field are all ways the world holds itself together and tells its parts where they are. Each animal reads some of it and misses the rest. The things of the world are joined in such a way that no one can be fully described without the others. Consciousness is the ground from which the Earth, the sky and every traveller arise, and a traveller reading the sky is that ground meeting itself. Many scientists would say this last step goes beyond the evidence, and their view is below.",
+  "teachings": [
+   {
+    "source": "Isha Upanishad, verse 1",
+    "teaching": "All this, whatever moves in the world, is pervaded by the One.",
+    "link": "The verse speaks of oneness in the world and not of magnetism. The Earth's field also pervades every room and every body at once. The parallel is a parallel and not a proof."
+   },
+   {
+    "source": "Bhagavata Purana, book 4, chapters 8 to 12, the story of Dhruva",
+    "teaching": "The child Dhruva, after long steadiness of purpose, is given a place in the sky as the steady star that all other stars turn around.",
+    "link": "The story names the Pole Star for being steady where everything else turns. The lesson's science shows the same star used by travellers, and the sky turning around it."
+   },
+   {
+    "source": "Tao Te Ching, chapter 25",
+    "teaching": "People follow the Earth. The Earth follows Heaven. Heaven follows the Tao. The Tao follows what is so of itself.",
+    "link": "Animals follow the Earth's field, the Earth follows the turning of the sky, and the sky follows the laws of motion. Each follows the next, in a chain with no first link."
+   }
+  ],
+  "science": [
+   {
+    "text": "The Earth has a magnetic field that passes through every body, and many animals use it to find direction.",
+    "status": "settled"
+   },
+   {
+    "text": "How an animal's body senses the field is not known. The main ideas are a light-sensitive protein in the eye, iron crystals and electric currents.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Charvaka thinkers, who held that only what the senses perceive is a sure source of knowledge",
+   "view": "A force that nobody can sense is not something to trust until it shows itself. Science partly agrees. We trust the Earth's field because a needle and a robin show it, and anyone can test it, and not because a book says so."
+  },
+  "practice": {
+   "title": "Finding North Without a Needle",
+   "mins": 3,
+   "say": "Stand still and close your eyes. Point to where you think the Sun rises. Open your eyes and look at where you pointed. Now take three slow breaths and think about all the clues around you: the light at the window, the sounds of the street, the ground under your feet. Then think of the Earth's field passing through you, which you cannot feel. Say aloud that you are somewhere in a field with no edge.",
+   "kid": "Close your eyes and point to where the Sun rises. Open them and look. Take three slow breaths. Feel the floor. Think of the Earth's field passing through you, which you cannot feel."
+  },
+  "ask": [
+   "What clues do you use every day to know where you are, without knowing you use them?",
+   "If a field you could not feel guided a bird, what else might be guiding you?",
+   "What would you want to ask a turtle, if she could tell you what she senses?"
+  ],
+  "art": "A child standing on a floor with faint curved lines rising from the ground through her body and out into the sky, and a small compass needle on the table beside her."
+ },
+ "open_questions": [
+  {
+   "q": "How does an animal's body sense the Earth's magnetic field?",
+   "why_open": "Three main ideas exist, and each has evidence for and against. No one has yet shown directly how a magnetic field turns into a signal in a nerve."
+  },
+  {
+   "q": "How do animals combine the Sun, the stars, the sky's light, the field and smell into one decision?",
+   "why_open": "Tests show that birds check one clue against another, but not how the brain does it, or which clue is master."
+  },
+  {
+   "q": "Do adult sea turtles find their birth beach by its magnetic signature?",
+   "why_open": "A study in 2015 found that nesting changed as the field drifted, which fits the idea. Proof would need tests that move turtles, and these are very hard to do."
+  },
+  {
+   "q": "What clues do dung beetles, butterflies and birds of India use to steer?",
+   "why_open": "Most of the clever tests have been done in Europe, North America and southern Africa. Few have been done on the many Indian insects and birds that travel."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "The existing DeepKids units on this topic were read so that this lesson adds new ideas: migration (Class 3 and Class 4), how animals learn, and born knowing."
+  ],
+  "science": [
+   "Kramer, G. (1952). Experiments on bird orientation. Ibis, 94.",
+   "Schmidt-Koenig, K. (1958). Experimentelle Einflussnahme auf die 24-Stunden-Periodik bei Brieftauben. Zeitschrift fur Tierpsychologie, 15.",
+   "Merlin, C., Gegear, R., Reppert, S. (2009). Antennal circadian clocks coordinate sun compass orientation in migratory monarch butterflies. Science, 325.",
+   "Wehner, R. (1976). Polarized-light navigation by insects. Scientific American, 235.",
+   "Muheim, R., Phillips, J., Akesson, S. (2006). Polarized light cues underlie compass calibration in migratory songbirds. Science, 313.",
+   "Emlen, S. T. (1967). Migratory orientation in the indigo bunting. The Auk, 84.",
+   "Emlen, S. T. (1970). Celestial rotation: its importance in the development of migratory orientation. Science, 170.",
+   "Dacke, M., Baird, E., Byrne, M., Scholtz, C., Warrant, E. (2013). Dung beetles use the Milky Way for orientation. Current Biology, 23.",
+   "Wiltschko, W., Wiltschko, R. (1972). Magnetic compass of European robins. Science, 176.",
+   "Engels, S. et al. (2014). Anthropogenic electromagnetic noise disrupts magnetic compass orientation in a migratory bird. Nature, 509.",
+   "Treiber, C. et al. (2012). Clusters of iron-rich cells in the upper beak of pigeons are macrophages not magnetosensitive neurons. Nature, 484.",
+   "Fleissner, G. et al. (2003). Ultrastructural analysis of a putative magnetoreceptor in the beak of homing pigeons. Journal of Comparative Neurology, 458.",
+   "Lohmann, K. J., Lohmann, C. M. F., Ehrhart, L. M., Bagley, D. A., Swing, T. (2004). Geomagnetic map used in sea-turtle navigation. Nature, 428.",
+   "Lohmann, K. J., Cain, S. D., Dodge, S. A., Lohmann, C. M. F. (2001). Regional magnetic fields as navigational markers for sea turtles. Science, 294.",
+   "Brothers, J. R., Lohmann, K. J. (2015). Evidence for geomagnetic imprinting and magnetic navigation in the natal homing of sea turtles. Current Biology, 25.",
+   "Hasler, A. D., Scholz, A. T. (1983). Olfactory Imprinting and Homing in Salmon. Springer.",
+   "Gagliardo, A. et al. (2013). Oceanic navigation in Cory's shearwaters: evidence for a crucial role of olfactory cues for homing after displacement. Journal of Experimental Biology, 216.",
+   "Lipp, H.-P. et al. (2004). Pigeon homing along highways and exits. Current Biology, 14.",
+   "Cochran, W. W., Mouritsen, H., Wikelski, M. (2004). Migrating songbirds recalibrate their magnetic compass daily from twilight cues. Science, 304.",
+   "Wang, C. X. et al. (2019). Transduction of the geomagnetic field as evidenced from alpha-band activity in the human brain. eNeuro, 6.",
+   "Keeton, W. T. (1971). Magnets interfere with pigeon homing. Proceedings of the National Academy of Sciences, 68.",
+   "Kalmijn, A. J. (1971). The electric sense of sharks and rays. Journal of Experimental Biology, 55.",
+   "Wittlinger, M., Wehner, R., Wolf, H. (2006). The ant odometer: stepping on stilts and stumps. Science, 312.",
+   "Mueller, T., O'Hara, R. B., Converse, S. J., Urbanek, R. P., Fagan, W. F. (2013). Social learning of migratory performance. Science, 341.",
+   "von Middendorff, A. T. (1855). Die Isepiptesen Russlands.",
+   "Isha Upanishad 1. Bhagavata Purana 4.8 to 4.12. Tao Te Ching 25."
+  ]
+ },
+ "playtest": {
+  "note": "Written for a city flat in any season. The Floating Needle Compass needs a sewing needle, a magnet, a plastic bowl, a small piece of foam or cork and some water. In my head it takes about 30 minutes: 5 minutes to magnetise the needle, 5 minutes to float it and wait, and about 20 minutes for three trials, a disturbance test and a comparison. Steel in a flat, such as steel cupboards, concrete reinforcing bars, and fans, can pull the needle off true north, so results will vary. A sewing needle is sharp, so a grown-up handles it. All animal tests in the cards are described from published studies. The lesson asks families to watch wild animals from a distance, with no flash, no touching and no following.",
+  "main_investigation": "The Floating Needle Compass: can the Earth turn a needle with nothing touching it, and what disturbs it? Materials: a sewing needle, a fridge magnet or bar magnet, a plastic bowl about 15 cm across, a 2 centimetre square of thin foam or a thin slice of cork, water, a marker pen, paper and a pencil. Steps: a grown-up strokes the needle from the eye end to the point 50 times, always in the same direction, with one end of the magnet, lifting the magnet well away at the end of each stroke. Fill the bowl with water and place it on a table away from steel cupboards, fans, speakers and phones, by a window if you can. Float the foam on the water and lay the needle on top. Wait up to 30 seconds. The needle should swing and settle to point roughly north to south. Mark the end that points north with a dot of marker. Turn the foam round by hand, let it settle, and see whether it comes back to the same direction. Do this 3 times, and draw each result as an arrow on paper. Then bring a steel spoon, then the magnet, near the bowl without touching it, and see what the needle does. Check your direction against a phone compass or against where the Sun rises. Expected result: the needle usually settles within about 20 degrees of north in the same direction each time, but steel in the room can change it. Backup: if the needle will not settle in a steady direction, stroke it 100 times, use a stronger magnet or move the bowl to a balcony or a room with less steel. If it sinks, place a very small piece of foam under it. Never use small strong magnets, which are dangerous if swallowed. Keep the needle away from children under 5.",
+  "verify": [
+   "Kramer's starling cages in the early 1950s and the mirror shift of about 90 degrees; Schmidt-Koenig's clock-shifted pigeons and the roughly 90 degree error.",
+   "Merlin, Gegear and Reppert's 2009 monarch findings about antennal clocks; Lindauer's work on bees and the Sun.",
+   "Wehner's work on desert ants and polarised light; Muheim, Phillips and Akesson 2006 on songbirds and polarised light at sunrise and sunset.",
+   "Emlen's indigo bunting experiments in 1967 and 1970 and the Betelgeuse planetarium test.",
+   "The Pole Star offset of about one degree, and its height matching latitude; the Pole Star heights for Kanyakumari, Chennai and Delhi.",
+   "Dacke and colleagues' 2013 dung beetle results (South Africa, moonless nights, cardboard caps, planetarium).",
+   "The strength of the Earth's field (about 25 to 65 microtesla), the claim that a fridge magnet is roughly a hundred times stronger, and the fact that the magnetic equator passes near Thiruvananthapuram and Thumba, where India's first rocket was launched in 1963.",
+   "The Wiltschkos' 1960s and 1972 robin results and the reading of the field's tilt.",
+   "Engels and colleagues 2014 on radio noise and robins; Treiber and colleagues 2012 on iron-rich cells; the roles of Schulten, Hore, Mouritsen and Kirschvink.",
+   "Lohmann and Lohmann's loggerhead tank experiments of 2001 and 2004, and the 2015 imprinting study.",
+   "Hasler and Scholz on salmon; Gagliardo's 2013 shearwater results (800 kilometres, sense of smell blocked); the statement about hilsa in the Ganga and Godavari.",
+   "Lipp and colleagues 2004 on pigeons following roads.",
+   "Cochran, Mouritsen and Wikelski 2004 on thrushes; the Wiltschko group's view that the magnetic compass is the main one.",
+   "Hokule'a's 1976 voyage and Mau Piailug of Satawal teaching Nainoa Thompson; the Yukti Kalpataru's date and its description of a fish-shaped magnetic iron.",
+   "Wang, Kirschvink and colleagues 2019; the 2011 human cryptochrome result in fruit flies.",
+   "The claim about blue Tigers and Common Crow butterflies moving between the Western Ghats and the plains; the claim that Indian dung beetles have not been tested for navigation clues.",
+   "Olive ridley nesting near Chennai from about December to March, and the start of the Students' Sea Turtle Conservation Network in about 1988; the New York Tribute in Light and how it is handled.",
+   "Keeton 1971; Kalmijn 1971 and Lorenzini 1678; Wittlinger, Wehner and Wolf 2006; Mueller and colleagues 2013 on whooping cranes; von Middendorff 1855.",
+   "Bhagavata Purana 4.8 to 4.12, Isha Upanishad 1, Tao Te Ching 25, and the Charvaka position on perception."
+  ],
+  "flashcard_words": [
+   "compass",
+   "navigation",
+   "magnetic field",
+   "inclination",
+   "polarised light",
+   "circadian clock",
+   "latitude",
+   "Pole Star",
+   "planetarium",
+   "cryptochrome",
+   "magnetite",
+   "hatchling",
+   "landmark",
+   "olive ridley",
+   "migration",
+   "degree"
+  ]
+ }
+}

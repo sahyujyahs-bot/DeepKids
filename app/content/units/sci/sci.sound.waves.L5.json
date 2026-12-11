@@ -1,0 +1,570 @@
+{
+ "id": "sci.sound.waves.L5",
+ "title": "Waves: how wavelength, frequency and speed fit together for sound, light and water",
+ "level": 5,
+ "summary": {
+  "text": "A note from a harmonium, a ripple on a pond and a ray of sunlight look nothing alike. Yet one short sum joins the speed, the beat and the length of every one of them. In this lesson you use a kitchen-roll tube to catch the wavelength of a note and work out the speed of sound. You compare how sound, light and water waves choose their speed, bend round corners and meet new materials. Then you ask what a wave really is, since light, electrons and even traffic jams seem to behave like one.",
+  "art": "A girl slapping the end of a cardboard tube against her palm, with a sound wave drawn along the tube, a ripple on a bowl of water beside it and a sunbeam through a window behind."
+ },
+ "intro": {
+  "hook": "A ripple spreads on a pond. A note leaves a harmonium. A sunbeam crosses a room. One is water, one is air, and one needs no material at all. Could the same short sum describe all three?",
+  "text": "Today you meet that sum. It joins how often a wave comes, how long it is, and how fast it goes. You will use it to catch the wavelength of a note and work out the speed of sound. Then you will check that it works for water and light. Last, you will find where the three kinds of wave behave very differently, and ask what a wave is.",
+  "art": "A pond ripple, a harmonium with a wavy line leaving it, and a sunbeam, joined by a single glowing line of three words: how often, how long, how fast."
+ },
+ "outcomes": [
+  "I can use speed = frequency times wavelength to find any one of the three when I know the other two.",
+  "I can measure the speed of sound with a tube, a note and a ruler, and say why my answer is close but not exact.",
+  "I can say what sets the speed of a sound wave, a water wave and a light wave, and why they differ.",
+  "I can explain what stays the same and what changes when a wave passes from one material into another.",
+  "I can explain why we hear round a corner but cannot see round it, and why a microwave oven door keeps radio waves in while letting light out.",
+  "I can say why a wave cannot show detail much smaller than its own wavelength, and give an example."
+ ],
+ "explanations": [
+  {
+   "concept": "Three numbers describe a steady wave: how often, how long and how fast",
+   "status": "defined",
+   "definition": "A steady wave has a frequency, a wavelength and a speed. Speed equals frequency times wavelength.",
+   "description": "The frequency is how many crests pass you each second, counted in hertz. The wavelength is the distance from one crest to the next, in metres. The speed is how far a crest travels each second. Picture crests passing a post. If 440 crests pass each second, and each crest is 0.78 metres behind the one in front, then the first crest in the line moves 440 times 0.78 metres in one second. That is about 343 metres each second, which is the speed of sound in air. So speed equals frequency times wavelength. The Class 4 lesson on waves gave this rule. Here we use it on three very different waves.",
+   "examples": [
+    "A harmonium reed shakes 440 times each second and makes a note called A. Its sound waves in air are 0.78 metres long.",
+    "A water wave in a bucket has crests 10 centimetres apart. If 3 crests reach the edge each second, the wave travels at 0.3 metres each second.",
+    "If you shake a rope end twice each second and the crests are 1.5 metres apart, the wave runs along the rope at 3 metres each second."
+   ],
+   "perspectives": [],
+   "one_view": "That speed equals frequency times wavelength is a measured fact about every steady wave. Different waves differ in what sets each of the three numbers, which is the work of the later cards.",
+   "art": "A line of crests passing a post, with labels for how many pass each second, the gap between crests and the distance a crest travels in one second.",
+   "context": "This card gives the one rule that joins the three numbers of any steady wave."
+  },
+  {
+   "concept": "Any one of the three numbers follows from the other two",
+   "status": "defined",
+   "definition": "Frequency equals speed divided by wavelength. Wavelength equals speed divided by frequency. Speed equals frequency times wavelength.",
+   "description": "A low note from a drum has a frequency of 100 hertz. In air, sound goes 343 metres each second, so each wave is 343 divided by 100, or 3.4 metres long. An FM radio station sends 100 million waves each second. Radio waves go at about 300 million metres each second, so each is 3 metres long. A swell at sea has crests 60 metres apart, and one crest passes every 6 seconds. So the swell's speed is 60 divided by 6, which is 10 metres each second, or 36 kilometres an hour. Orange light has waves 600 nanometres long. A nanometre is a millionth of a millimetre. Its frequency is 300 million divided by 0.0000006, about 500 million million hertz.",
+   "examples": [
+    "A bass note of 100 hertz has a wave 3.4 metres long, longer than a door and taller than a room.",
+    "A swell with crests 60 metres apart and one crest every 6 seconds moves at 10 metres each second.",
+    "Orange light of 600 nanometres has a frequency of about 500 million million hertz."
+   ],
+   "perspectives": [],
+   "one_view": "These are three forms of one measured rule. They hold for every steady wave, from sound to light.",
+   "art": "A triangle with speed on top and frequency and wavelength at the base, and four small pictures of a drum, a radio, a sea swell and orange light.",
+   "context": "This card shows that knowing two of the three numbers is enough to find the third, for sound, radio, water and light."
+  },
+  {
+   "concept": "A tube open at both ends rings with a wave about twice as long as the tube",
+   "status": "defined",
+   "definition": "A tube with both ends open rings at the note whose wavelength is about twice the tube's length, plus a little for the open ends.",
+   "description": "How do you measure the wavelength of a sound? One way is to let a tube do it. Hold a kitchen-roll tube and slap one end gently against your palm. The air inside rings with a note. The air rings with one wave that is twice as long as the tube, plus a little extra at the ends. The extra at the ends is about 0.6 times the tube's width. A tube 30 centimetres long and 4.5 centimetres wide gives a wave about 2 times 0.327, or 0.65 metres long. Divide 343 by 0.65. The note should be about 520 hertz, near the note C on a keyboard.",
+   "examples": [
+    "A tube 20 centimetres long should ring at about 750 hertz. A tube 40 centimetres long should ring at about 400.",
+    "Pan pipes and a bansuri use this same fact. A longer tube gives a longer wave and a lower note.",
+    "A steel pipe hit on the ground in a street rings with a long, low note. A short pipe gives a high ring."
+   ],
+   "perspectives": [],
+   "one_view": "That an open tube rings at about twice its own length is measured and agreed. The small extra at the ends is a known correction.",
+   "art": "A hand slapping the end of a cardboard tube, with a single long wave drawn inside and its length marked as twice the tube.",
+   "context": "This card shows how a plain tube catches a wavelength, so the speed of sound can be found."
+  },
+  {
+   "concept": "In air every pitch travels at the same speed, so a higher note has a shorter wave",
+   "status": "defined",
+   "definition": "In air at a given temperature, sound travels at the same speed whatever its pitch. So wavelength equals 343 divided by the frequency.",
+   "description": "Because speed is the same, each doubling of the frequency halves the wavelength. A note of 100 hertz has a wave 3.4 metres long. A note of 200 has one 1.7 metres long. At 1,000 hertz, the wave is 34 centimetres. At 5,000 hertz it is 6.9 centimetres. At 20,000 hertz, near the top of what people can hear, it is 1.7 centimetres, about the width of a fingertip. So the lowest sounds we hear have waves as long as a bus, and the highest have waves as short as a finger. This matters when sound meets doors, walls and ears. It is why the size of an object matters differently for deep and high notes.",
+   "examples": [
+    "A deep voice at 100 hertz has waves 3.4 metres long. A child's voice at 400 hertz has waves 86 centimetres long.",
+    "The sound from a dog whistle at 20,000 hertz has waves about as wide as a fingertip.",
+    "A bus horn at 400 hertz has a wave a little shorter than the width of a bed."
+   ],
+   "perspectives": [],
+   "one_view": "That every pitch travels at the same speed in air is measured to a high accuracy. The small exceptions, at very high pitch or in damp air, are too small for a family to notice.",
+   "art": "A ladder of five waves of shrinking length, from a long bass wave to a tiny wave at 20,000 hertz, each marked with its pitch and length.",
+   "context": "This card turns pitch into length, so that we can compare sound with the size of the things it meets."
+  },
+  {
+   "concept": "The ear hears about ten doublings of pitch, and the eye sees less than one doubling of light",
+   "status": "defined",
+   "definition": "People hear sound from about 20 to 20,000 hertz, a factor of 1,000. They see light from about 400 to 700 nanometres of wavelength, a factor of less than 2.",
+   "description": "From 20 to 20,000 hertz is a factor of 1,000, which is about ten doublings of pitch. Musicians call each doubling an octave, so people hear about ten octaves. Visible light runs from wavelengths of about 700 nanometres, which is red, to about 400, which is violet. The ratio of 700 to 400 is only 1.75, so the eye sees less than a single octave of light. Other living beings sense different slices. Bees see ultraviolet light, with waves shorter than violet. Elephants make calls below 20 hertz that people cannot hear. So what a body can sense is only a window in the full range of waves.",
+   "examples": [
+    "A bee sees ultraviolet patterns on flowers that look plain to a person.",
+    "An elephant calls at a frequency below 20 hertz, which people hear only as a faint thump if at all.",
+    "A snake's pits sense infrared light, with waves longer than red."
+   ],
+   "perspectives": [],
+   "one_view": "The ranges of hearing and sight are measured and agreed. What it is like for another animal to sense a wave we cannot is not known.",
+   "art": "Two bars side by side, a long one for hearing marked in octaves and a short one for sight, with small bee, elephant and snake pictures marking windows beyond them.",
+   "context": "This card compares the slices of sound and light that people can sense."
+  },
+  {
+   "concept": "When a wave enters a new material, its frequency stays and its wavelength changes",
+   "status": "defined",
+   "definition": "A wave's frequency is set by its source and does not change at a border. Its speed and wavelength are set by the new material.",
+   "description": "A 440-hertz note leaves a speaker in air and meets the surface of a pool. In air its wave is 0.78 metres long. In water, sound goes about 1,480 metres each second. The same 440 crests every second must be spaced 1,480 divided by 440, or 3.4 metres apart. Why does the frequency keep its value? Because crests cannot pile up or vanish at the border. If 440 crests arrive each second, 440 must leave each second. So the beat is kept, and the speed and wavelength are reset by the new material. Whatever the source sets stays, and whatever the place sets changes. Most of the sound bounces back from the water, as the Class 4 lesson showed.",
+   "examples": [
+    "A 440-hertz note has a wave of 0.78 metres in air, and 3.4 metres in water.",
+    "A swimmer who hums under water makes the same pitch for a listener under water as for one at the pool's edge, though the wave is more than four times longer.",
+    "A note from a string telephone's string sounds at the same pitch as the voice that made it, though its wave in the string is a different length."
+   ],
+   "perspectives": [],
+   "one_view": "That frequency is kept across a border while speed and wavelength change is measured and follows from counting crests. No scientific school disputes it.",
+   "art": "A wave with crests 0.78 metres apart on the left, meeting a border, and on the right a longer wave of 3.4 metres with the same number of crests passing each second.",
+   "context": "This card shows which of the three numbers a wave keeps when it enters a new material."
+  },
+  {
+   "concept": "Light does the same: in glass it slows, its wavelength shrinks and its colour stays",
+   "status": "defined",
+   "definition": "Light slows down in glass to about two-thirds of its speed in air. Its frequency stays the same, so its colour stays the same, and its wavelength gets shorter.",
+   "description": "Red light of wavelength 700 nanometres has a frequency of about 430 million million hertz. When it enters glass, it slows to about two-thirds of its speed. Its wavelength shortens to about 470 nanometres, which is 700 divided by 1.5. The frequency stays the same, so the colour does not change. This is why a red torch shone through a glass of water gives a red beam, not a blue one. The slowing is also the reason light bends at a border, and so why a lens works. The Class 4 lesson on how we see showed what lenses do.",
+   "examples": [
+    "A red laser pen or torch seen through a glass block is still red, though its waves are shorter inside.",
+    "A spoon in a glass of water looks bent at the water's surface, because light slows and bends there.",
+    "Glass, water and clear plastic slow light to about 70 percent, 75 percent and 66 percent of its speed in air."
+   ],
+   "perspectives": [],
+   "one_view": "That light keeps its frequency and changes its speed in glass is measured. The old argument over whether light speeds up or slows down in glass is told in how we found out.",
+   "art": "A beam of red light entering a glass block, with its crests drawn closer together inside the glass and the same number of crests leaving each second.",
+   "context": "This card shows that light behaves in a new material the way sound does."
+  },
+  {
+   "concept": "We hear round a corner but cannot see round it, because a wave spreads when it passes a gap about as wide as itself",
+   "status": "defined",
+   "definition": "Diffraction is the spreading of a wave behind an edge or a gap. A wave spreads a lot when its wavelength is about the size of the gap or bigger, and hardly at all when it is much smaller.",
+   "description": "A doorway is about 1 metre wide. A deep voice at 100 hertz has waves 3.4 metres long, longer than the door, so it spreads into the next room. A high note at 2,000 hertz has waves 17 centimetres long, so it spreads less. Light has waves about half a micrometre long, and a micrometre is a thousandth of a millimetre. The doorway is two million times wider. Light hardly spreads, and makes sharp shadows. That is why you hear a friend in the next room and cannot see them. Reflections off walls help sound too, but spreading is a main reason.",
+   "examples": [
+    "Behind a pillar in a temple hall, a drum's deep boom still reaches you. A high cymbal tick should be fainter.",
+    "FM radio waves, about 3 metres long, bend round hills better than waves of 5G phone signals, about 9 centimetres long.",
+    "Sea waves 60 metres long wrap round a headland. Short ripples do not."
+   ],
+   "perspectives": [
+    {
+     "who": "Christiaan Huygens in 1678 CE",
+     "explanation": "Every point on a wave acts as a new source of small waves. Where the wave meets an edge, the points near the edge send waves into the shadow. Huygens published this idea in 1690 CE."
+    },
+    {
+     "who": "Augustin Fresnel and Simeon Poisson in 1819 CE",
+     "explanation": "Poisson used Fresnel's wave sums to predict that light should make a bright spot in the middle of the shadow of a round disc. He thought this was absurd. Dominique Arago tried it, and the spot was there."
+    }
+   ],
+   "art": "A drawing of a doorway with a long deep-voice wave spreading out wide behind it, a shorter wave spreading less, and a very short light wave going straight through.",
+   "context": "This card explains why waves of different lengths behave differently at gaps and corners."
+  },
+  {
+   "concept": "A microwave oven door keeps radio waves in and lets light out, because a hole much smaller than a wave stops it",
+   "status": "defined",
+   "definition": "A wave cannot get through a hole that is much smaller than its wavelength, but it can get through one that is much bigger.",
+   "description": "A microwave oven cooks with radio waves of 2,450 million hertz. Their wavelength is about 12 centimetres. The door has a metal mesh with holes about 2 millimetres wide, which is about 60 times smaller than the wave. The waves cannot get through, and stay inside the oven. Light has a wavelength of about half a micrometre, and the holes are about 4,000 times wider than that. So light passes through easily, and you can see your food. The same idea explains why a phone may lose signal in a lift. Its metal walls make a box with no holes big enough for the waves. A damaged oven door should be repaired by a technician.",
+   "examples": [
+    "The mesh in the window of a microwave oven door stops 12-centimetre waves and passes light.",
+    "A phone wrapped fully in kitchen foil should lose its network signal, because the foil closes every gap.",
+    "Old satellite dishes made of wire mesh work, because the holes are much smaller than the radio wave."
+   ],
+   "perspectives": [],
+   "one_view": "That a mesh stops waves longer than its holes and passes shorter ones is measured and used in design every day.",
+   "art": "An oven door with a close-up of its mesh, a long radio wave stopped at the holes and a thin light wave passing straight through.",
+   "context": "This card applies the size of a wave to a kitchen object most families have."
+  },
+  {
+   "concept": "A wave cannot show detail much smaller than its own wavelength",
+   "status": "defined",
+   "definition": "A wave is spread out over its own length, so it cannot make a clear image of a thing much smaller than that length.",
+   "description": "A bat calling at 50,000 hertz sends waves of 343 divided by 50,000, or 6.9 millimetres. That is small enough to bounce clearly off an insect a few millimetres wide. A hospital ultrasound scan uses waves of about 3 million hertz. In the body, sound goes about 1,540 metres each second, so the wave is about 0.5 millimetres long. That is why a scan shows a baby's fingers but not the smallest parts of a cell. Visible light, at half a micrometre, cannot show an atom, which is about 0.1 nanometres wide. The wave is 5,000 times too long. To see finer detail we need a shorter wave.",
+   "examples": [
+    "A bat's call of 50,000 hertz has a wave of 6.9 millimetres.",
+    "An ultrasound scan of 3 million hertz has a wave of about 0.5 millimetres in the body.",
+    "A light microscope can show detail down to about 200 nanometres, and no further."
+   ],
+   "perspectives": [],
+   "one_view": "That detail is limited by wavelength is measured and agreed. How best to get around it, for example with electron microscopes, is a matter of design.",
+   "art": "Three waves of different lengths each landing on the same small round object, with the longest wave passing over it blurry and the shortest wave making a clear outline.",
+   "context": "This card connects wavelength to what a wave can show us."
+  },
+  {
+   "concept": "Water waves have no one speed: in shallow water the depth sets it, and in deep water the length sets it",
+   "status": "defined",
+   "definition": "A water wave much longer than the water is deep goes faster in deeper water. In very deep water, longer waves go faster than shorter ones.",
+   "description": "Sound in air has one speed for every note. Water waves are different. When a wave is very long compared with the water's depth, its speed grows with depth. A wave in 1 metre of water goes about 3 metres each second. In 10 metres it goes about 10. In 100 metres, about 31. In 4,000 metres, about 200 metres each second, which is 700 kilometres an hour. Notice the pattern: 100 times deeper makes it 10 times faster. In very deep water, depth no longer matters, but length does. A swell with crests 60 metres apart goes about 10 metres each second. One with crests 150 metres apart goes about 15.",
+   "examples": [
+    "A tsunami crossing the open Bay of Bengal, 4,000 metres deep, goes at about 200 metres each second, nearly as fast as a jet. The waves of 26 December 2004 reached the Tamil Nadu coast a few hours after the earthquake.",
+    "No ripple on water goes slower than about 23 centimetres each second, which is why small ripples cross a puddle at a slow walking pace.",
+    "In 1904 the engineer Hertha Ayrton became the first woman to read her own research paper to the Royal Society in London. It was about the ripples that water makes in sand."
+   ],
+   "perspectives": [
+    {
+     "who": "Hertha Ayrton, engineer and physicist in London in the 1900s",
+     "explanation": "She studied how ripple-marks form in sand under moving water, and showed that little whirls of water behind each ripple build the pattern. She did this with a long tank and careful drawings."
+    },
+    {
+     "who": "Walter Munk and colleagues at the Scripps Institution of Oceanography, California, in the 1960s",
+     "explanation": "They recorded swell at stations from New Zealand to Alaska and showed that long waves from distant storms arrive before short ones."
+    }
+   ],
+   "art": "A sea cross-section with a tsunami wave over deep water, shown with a fast arrow, and the same wave over a shallow shore, shown with a slow arrow, and depths marked on the side.",
+   "context": "This card shows that water waves choose their speed in a different way from sound."
+  },
+  {
+   "concept": "Waves from a far storm arrive sorted by length, with the long ones first",
+   "status": "defined",
+   "definition": "In deep water long waves travel faster than short ones. So a storm far away sends long swells ahead and short ones later.",
+   "description": "A swell with 16 seconds between crests has crests about 400 metres apart. Its crests travel at about 25 metres each second, which is 90 kilometres an hour. The energy of the swell travels at half that, about 45 kilometres an hour. A swell with 10 seconds between crests has crests about 156 metres apart, and its energy travels at about 28 kilometres an hour. From a storm 6,000 kilometres away, the 16-second swell takes about 5 and a half days, and the 10-second swell about 9 days. So the sea 'sorts' the news. Along the Kerala coast a sudden flooding by the sea, known as kallakkadal, can come on a calm, sunny day. Researchers link it to swell from storms far away in the southern Indian Ocean.",
+   "examples": [
+    "A beach in Kerala can have big, slow waves on a day with no wind, because the swell was made by a storm thousands of kilometres away.",
+    "The Indian National Centre for Ocean Information Services in Hyderabad sends swell warnings to fishing villages and ports.",
+    "Surfers and fisherwomen on the same coast learn that the waves with the longest gaps come first and the shorter ones come later."
+   ],
+   "perspectives": [],
+   "one_view": "That long waves outrun short ones in deep water is measured and used in sea forecasts. What exactly causes each kallakkadal event is still studied, but remote swell is widely accepted as its cause.",
+   "art": "A map of the Indian Ocean with a storm in the far south, two lines of swell crossing to a beach in Kerala, a long one arriving first and a shorter one behind.",
+   "context": "This card shows an everyday result of the fact that deep-water waves travel at different speeds."
+  },
+  {
+   "concept": "Light waves shake sideways, so they can be filtered. Sound waves in air push forward and back, so they cannot",
+   "status": "defined",
+   "definition": "Polarisation means choosing which direction a wave shakes. It can be done to light but not to sound in air.",
+   "description": "Wiggle a rope up and down, and the wave runs along the rope while each bit of rope moves up and down, across the wave's path. Light waves are like that too, but what shakes is electric and magnetic pushes. They can shake up and down, side to side, or at any angle. A slotted filter, like the lens of Polaroid sunglasses, lets through only one direction of shake. Sound in air is different. The air moves forward and back along the sound's path, so there is no sideways direction to filter. Two pairs of Polaroid sunglasses turned at 90 degrees block almost all the light. They also cut glare off water and roads, because glare shakes mostly one way.",
+   "examples": [
+    "Look at a phone screen through polarised sunglasses and turn your head. The screen goes dark at one angle, because the screen sends out light that shakes one way.",
+    "A rope threaded through a picket fence passes a wave that shakes up and down, and stops one that shakes sideways.",
+    "Sunglasses with Polaroid lenses help fishermen see through glare on the water into the shallows."
+   ],
+   "perspectives": [
+    {
+     "who": "Etienne-Louis Malus, a French army engineer, in 1808 CE",
+     "explanation": "Malus looked at the sunset reflected in the windows of a palace through a crystal, and noticed that the glare faded as he turned it. He named the effect polarisation."
+    },
+    {
+     "who": "Jagadish Chandra Bose, working in Kolkata in the 1890s CE",
+     "explanation": "Bose made radio waves of about 5 millimetres and showed that they could be polarised too. This was a strong hint that radio waves and light are the same kind of wave."
+    }
+   ],
+   "art": "A rope passing through a narrow vertical slot, with a wave that shakes up and down passing and one that shakes sideways blocked, and beside it a pair of sunglasses.",
+   "context": "This card shows a real difference between light waves and sound waves, from the way each one shakes."
+  },
+  {
+   "concept": "Light acts as a wave in some tests and as a packet in others, and physicists agree on the sums but not on the picture",
+   "status": "debated",
+   "definition": "Light spreads, bends round edges and cancels like a wave, and it also arrives in lumps called photons. Physicists agree on the sums that predict each test, and disagree about what light is between tests.",
+   "description": "Light bends round edges and makes bright and dark bands, like a wave. But when light falls on some metals, it knocks out electrons one at a time, as if it came in packets. Einstein explained this in 1905. The packets are called photons. So the same light looks like a wave in one test and like a stream of packets in another. Physicists agree on the sums that predict every result. They do not agree on one picture. In physics an 'observer' means any measuring device, not a mind. Nothing here shows that awareness plays a part.",
+   "examples": [
+    "A dim beam of light sent through two slits makes a pattern of bright and dark bands, one spot at a time, as each packet lands.",
+    "A solar cell works because each packet of light gives its energy to one electron.",
+    "A camera sensor can count single packets of light in very dim scenes."
+   ],
+   "perspectives": [
+    {
+     "who": "Albert Einstein in 1905",
+     "explanation": "Light comes in packets of energy. The packet's energy depends on the light's frequency. This explained why blue light knocks electrons out of metal while very bright red light may not."
+    },
+    {
+     "who": "Satyendra Nath Bose, in Dhaka in 1924",
+     "explanation": "Bose worked out the law for the light of a hot glow by counting packets of light as identical. He sent his paper to Einstein, who translated it and helped it to be published. Light packets are one of the families of particles named bosons, after him."
+    },
+    {
+     "who": "Niels Bohr and the Copenhagen school",
+     "explanation": "Asking what light is between tests has no answer. Each kind of test shows one side of light, and the sums say which side to expect."
+    },
+    {
+     "who": "David Bohm, in 1952",
+     "explanation": "Light and electrons may be real particles guided by a real wave, so that nothing is left unexplained. His sums give the same results as the usual ones."
+    }
+   ],
+   "art": "A beam of light reaching a screen as scattered dots that slowly build up bands of light and dark, with a wave drawn faintly behind.",
+   "context": "This card shows that wave and particle are two pictures of light that scientists still argue about."
+  },
+  {
+   "concept": "Even an electron has a wavelength, and a cricket ball has one too small to ever notice",
+   "status": "defined",
+   "definition": "In 1924 Louis de Broglie suggested that anything that moves has a wavelength, equal to a fixed number divided by its mass times its speed. Electrons were shown to behave this way in 1927.",
+   "description": "An electron speeded up by 100,000 volts has a wavelength of about 0.004 nanometres, thousands of times shorter than light's. That is why electron microscopes show details far smaller than light microscopes can. A cricket ball of 160 grams moving at 40 metres each second has a wavelength of about one part in 10 to the power 34 of a metre, which is a decimal point, then 33 zeros, then a 1. No instrument could ever notice it. So the bigger and heavier a thing, the shorter its wave, and the less the wave matters to what it does. Here, as before, 'observer' means a measuring device and not a mind.",
+   "examples": [
+    "Electron microscopes at research centres such as the Indian Institute of Science in Bengaluru show details of a few nanometres.",
+    "A single electron fired at two slits builds up bands of dots, one dot at a time, in a pattern that needs a wave.",
+    "A grain of dust, a ball and a person all have wavelengths far too small to find."
+   ],
+   "perspectives": [
+    {
+     "who": "Louis de Broglie, in 1924 and later",
+     "explanation": "An electron is a real particle that is guided by a real wave. The wave decides where the particle goes."
+    },
+    {
+     "who": "Max Born, in 1926",
+     "explanation": "The wave tells you the chance of finding the electron in each place. It is a wave of chance, not a wave of stuff."
+    }
+   ],
+   "art": "A beam of electrons passing through a crystal and making rings on a screen, with a cricket ball beside it flying straight with a tiny wave drawn on it.",
+   "context": "This card shows that even moving matter has a wavelength, and says why we notice it only for the very small."
+  },
+  {
+   "concept": "Is a traffic jam a wave? There is no single answer, and the word 'wave' has no agreed limit",
+   "status": "idea",
+   "definition": "A wave is a pattern that moves through something. Science has no one agreed definition of exactly what counts as one.",
+   "description": "In heavy traffic on a long road, a stop-and-go ripple can travel backwards along the line of cars at about 15 to 20 kilometres an hour, though every car moves forward. A stadium wave, where people stand and sit in turn, goes round the ground though nobody leaves their seat. Engineers describe traffic with sums borrowed from wave theory, and use them to plan roads. But a sound wave pushes back like a spring, and a traffic jam does not. So is it a wave? Scientists use the word when a pattern moves. What moves is the pattern, and the thing it passes through stays where it was.",
+   "examples": [
+    "On a busy road in Bengaluru, a car at the back brakes, and the brake lights run backward through the line like a ripple.",
+    "A group of researchers in Japan in 2008 had 22 cars drive round a circular track. A jam grew out of nothing and travelled backwards round the circle.",
+    "Dominoes falling in a line carry a pattern, which is a click running down the row, while each domino only falls once."
+   ],
+   "perspectives": [
+    {
+     "who": "Michael Lighthill and Gerald Whitham, in 1955",
+     "explanation": "They showed that traffic on a long road can be described with the sums of waves. A jam is a place where cars are packed close, and it moves through the line of traffic."
+    },
+    {
+     "who": "Physicists who reserve the word 'wave' for patterns that obey a wave equation",
+     "explanation": "A true wave has a pull-back, like a spring, that makes it bounce and pass through other waves. Traffic has no such pull, so it is better called a flow pattern."
+    }
+   ],
+   "art": "A line of cars on a road with brake lights moving backwards as a red ripple, and a wavy line above showing the pattern against the road.",
+   "context": "This card asks where the word wave stops, using something every Indian city knows."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "Radio waves, microwaves and light are the same kind of wave, and radio waves can be bent, reflected and polarised like light.",
+   "evidence": "In Karlsruhe between 1886 and 1888, Heinrich Hertz made radio waves, and showed that they reflect from metal, bend and can be polarised. In Kolkata in 1895, Jagadish Chandra Bose showed that very short radio waves behave like light."
+  },
+  {
+   "text": "Single electrons make bands like a wave, one dot at a time.",
+   "evidence": "In 1989, a team led by Akira Tonomura at Hitachi in Japan fired electrons one by one at a thin wire. Dot by dot, they built up a pattern of bright and dark bands on a screen."
+  },
+  {
+   "text": "Long ocean waves outrun short ones, so swell from a distant storm arrives sorted by length.",
+   "evidence": "In the 1960s Walter Munk, Frank Snodgrass and colleagues recorded swell at stations across the Pacific, from New Zealand to Alaska. They found that long waves from far storms arrived first and short ones later."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Light is only a wave.",
+   "who": "Most physicists of the 1800s CE, after Thomas Young and Augustin Fresnel",
+   "for": "Light makes bands in a double slit, spreads round edges, and can be polarised. All of these need a wave.",
+   "against": "In 1905 Einstein showed that light also hands over its energy in packets, which a pure wave cannot do. So a pure wave picture was not enough.",
+   "status": "rejected",
+   "context": "Young and Fresnel were right about waves. They were not right that waves are the whole story."
+  },
+  {
+   "claim": "The wave of an electron is a real wave in space, like a ripple in a tank.",
+   "who": "Erwin Schrodinger, in 1926",
+   "for": "The wave has a clear shape that changes in time, and it makes bands in a double slit. Schrodinger hoped that an electron might be a smooth smear of wave.",
+   "against": "Max Born showed that the wave gives the chance of finding the electron. For many electrons the wave also lives in a space with more dimensions than a tank has.",
+   "status": "debated",
+   "context": "Physicists agree on the sums. They still argue about what the wave of an electron is."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A ripple, a radio wave and a note obey the same sum. Is that because they are alike, or because the sum is a very general way of describing any repeating pattern?",
+   "kind": "deep",
+   "hint": "Think about what a ripple, a note and a radio wave have in common, and what they do not."
+  },
+  {
+   "q": "When a wave changes material, its frequency stays and its speed and wavelength change. What does the wave carry from its source that a new material cannot change?",
+   "kind": "deep",
+   "hint": "Think about crests arriving at a border and leaving it, and whether any could be lost."
+  },
+  {
+   "q": "You can hear a friend round a corner but not see them. Is it that sound goes round corners and light does not, or that both do and only the size of the wave matters?",
+   "kind": "deep",
+   "hint": "Compare the size of each wave with the size of the doorway."
+  },
+  {
+   "q": "People hear about ten doublings of sound and see less than one doubling of light. Are there waves all around us that no living being senses? How would anyone know?",
+   "kind": "big",
+   "hint": "Think of what a radio is, and how people learned that radio waves were there."
+  },
+  {
+   "q": "A traffic jam, a stadium wave and a sound wave all move a pattern while the stuff stays behind. What is a pattern, if no thing carries it?",
+   "kind": "deep",
+   "hint": "Ask what you would have to follow to say that the pattern has moved."
+  },
+  {
+   "q": "If even an electron has a wavelength, and so does a cricket ball, is every thing in the world a wave that is too short for us to see?",
+   "kind": "big",
+   "hint": "Think about when a wavelength matters to what a thing does, and when it does not."
+  },
+  {
+   "q": "Light acts like a wave in one test and like a packet in another. Is it both, or neither, or something we have no word for?",
+   "kind": "deep",
+   "hint": "Ask whether it is a fault in light or a fault in our words."
+  },
+  {
+   "q": "A swell reaches a Kerala beach from a storm 6,000 kilometres away. In what sense is the storm 'here'?",
+   "kind": "big",
+   "hint": "Think about what has travelled across the sea, and what has stayed behind."
+  }
+ ],
+ "story": {
+  "title": "Sixteen Seconds at Vizhinjam",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story set on the beach at Vizhinjam in Kerala. Thresiamma, Nandana and Sameer are imagined. The science is real: long ocean swells from a far storm can arrive on a calm day, their gaps of time stay the same as the water gets shallower, and the long waves outrun the short ones. Kallakkadal is a real name used on the Kerala coast. How the sea feels to a swell is not known.",
+  "text": [
+   "It was a still April morning at Vizhinjam, with no wind at all, and the sea had gone the colour of a polished steel plate. Nandana, who was ten, sat on an upturned boat with her friend Sameer, who was nine. They were watching Thresiamma, who had fished from this beach for forty years, drag her boat higher up the sand.",
+   "'Why are you moving the boat?' asked Sameer. 'The sea is flat. There is not a ripple.'",
+   "Thresiamma did not answer. She pointed. Far out, a long, low hump of water rolled in, and then another, so smooth and slow that they were easy to miss. Then the hump reached the shallows. It rose, steepened and fell on the sand with a heavy thump, and the foam ran far up the beach.",
+   "'There is no wind to make that,' said Nandana.",
+   "'There was wind,' said Thresiamma. 'Only not here.' She took out an old wristwatch. 'Count with me. Start when a big one lands.'",
+   "They counted. The next big wave landed after sixteen seconds. And the next. Sixteen again.",
+   "'Sixteen seconds is a slow sea,' said Thresiamma. 'A storm close by sends short, tight waves, one every six or seven seconds. A slow sea like this comes from a long way off. The old fishermen call it kallakkadal, the thief sea, because it can arrive on a clear day and steal the shore.'",
+   "Nandana had a pencil, and she was already writing on her palm. 'Our book says that when the gap is sixteen seconds, the crests are about four hundred metres apart. Four hundred divided by sixteen is twenty-five. Twenty-five metres every second!'",
+   "'That is the crest,' said Thresiamma. 'The sea's push, the part that carries the storm's strength, goes at half that. About twelve metres a second.'",
+   "'Forty-five kilometres an hour,' said Nandana, doing the sum. 'If a storm is six thousand kilometres away, that is six thousand divided by forty-five. About a hundred and thirty hours. Five and a half days.' She looked up. 'Five and a half days ago, a storm was blowing at the cold edge of the Indian Ocean, and nobody on this beach felt a breath of it.'",
+   "'And the short waves?' asked Sameer. 'The tight ones?'",
+   "'Slower,' said Thresiamma. 'They come behind, three or four days later. The long ones always arrive first. It is as if the sea sorted its news by size.'",
+   "Nandana watched the next wave rise, curl and fall. 'Sixteen seconds here,' she said slowly. 'And sixteen seconds out there, where the storm made it?'",
+   "'The same sixteen,' said Thresiamma. 'Out in the deep, the waves are long and fast. In the shallows they get short and steep and slow. But the beat does not change. If a ship far out had a watch, it would say sixteen too.'",
+   "Sameer frowned. 'How do you know all this? You have never studied the sums.'",
+   "'My hands have counted this sea for forty years,' said Thresiamma. 'They gave the same answer as your pencil.' Her phone buzzed in her pocket. A warning had come from the ocean centre in Hyderabad, twenty minutes after she had moved the boat. She smiled. 'The phone is a good friend. But the sea told me first.'",
+   "Nandana looked again at the shining water. It no longer looked flat. Under its bright skin, long slow beats were coming in, each carrying the count of a storm that no one on the beach had seen. 'Sixteen,' she whispered, and began to count the next."
+  ],
+  "epiphany": "A wave keeps the beat of the place where it began, though the water it crosses changes its length and its speed.",
+  "ask": [
+   "The beat stayed at sixteen seconds across thousands of kilometres. What else do you know that keeps its count while everything around it changes?",
+   "If the sea can carry news of a storm for days, what other news is arriving at your window that you have not yet learned to read?"
+  ],
+  "art": [
+   "A beach at Vizhinjam on a calm morning with boats pulled high, a woman with a watch and two children on an upturned boat.",
+   "A long low swell rolling in over a flat bright sea and steepening in the shallows.",
+   "A map of the Indian Ocean with a far storm in the south and a long line of swell arriving at the Kerala coast."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For a hundred years after Isaac Newton's Opticks of 1704, many scientists thought light was a stream of tiny particles. It fitted what everyone saw. Light goes straight and makes sharp shadows. Christiaan Huygens had argued for waves in 1690, but few listened. Then in 1801 Thomas Young let light from one small hole fall on two narrow slits close together. A wave from each slit should add up and cancel in places, and the screen showed bands of light and dark. Tiny particles would not do that. Augustin Fresnel's mathematics backed Young in 1818. The argument ended in 1850, when Leon Foucault timed light in air and in water. The particle idea said that light goes faster in water. Foucault found it goes slower, as waves do. Waves had won, until Einstein's packets of 1905 brought the particle back in a new form.",
+  "who": "Isaac Newton, Christiaan Huygens, Thomas Young, Augustin Fresnel, Leon Foucault, Albert Einstein",
+  "when": "1690 to 1905",
+  "wrong_idea": "That light is a stream of tiny particles that speeds up when it enters glass or water."
+ },
+ "roots": {
+  "context": "You have caught the wavelength of a note in a tube and compared sound, light and water. Now we ask what a wave tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Tube Slap test, a long tube gave a low note and a short tube a high note. The tube set the beat. For every tube, the note times the wavelength came to about 340 metres each second, which is the air's number. The wavelength was whatever was left when the air's speed was shared among the beats. So no wave number belongs to the wave alone. The source gives one, the place gives another, and the third follows from the two.",
+   "habit": "We speak of 'the wavelength of a note' as if it hung on the note like a label. The test shows the same note has a different wavelength in air, in water and on a warm day.",
+   "evidence": "Tubes of about 20, 30 and 40 centimetres rang at about 750, 520 and 400 hertz. In each, the note times the wavelength came to nearly the same speed."
+  },
+  "three": {
+   "who_am_i": "Your voice has a beat set by your throat and a length set by the air around you. In water or on a hot day the same hum would stretch to a different length. You are a source, and the world you stand in decides how far each of your notes stretches.",
+   "what_is_life": "Living beings keep their own beats: a heart, a cricket's chirp, a leaf's slow opening to the morning. The beat belongs to the being, and how far it reaches belongs to the world they live in. A whale's call can cross an ocean, and a cricket's reaches one field.",
+   "what_is_this_world": "A wave leaves its source with a beat and keeps it through every change of place. The world changes the speed and the length, and cannot change the beat. So a storm's swell, a far star's light and a note in this room each arrive carrying their source's count."
+  },
+  "thread": "Every card in this lesson has made the same point from a new side. A wave has three numbers. One belongs to where it began, one belongs to where it travels, and one is what remains when the two meet. The same rule fits sound in a tube, a swell on the sea and the light of a lamp. That is a plain fact about waves, and it points somewhere. What is made at the source and what is made by the world are not as separate as they look. Consciousness is the ground from which the source, the wave and the listener arise. Many scientists accept the physics and not this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Chandogya Upanishad 6.10",
+    "teaching": "The rivers flow from the mountains to the sea and become the sea. In the sea they do not know which river they were.",
+    "link": "A wave runs on, and keeps its beat, but its length and speed are given by the water it crosses. The lesson gives a small, exact picture of the teaching: a source sets one thing, and the ocean around it sets the rest."
+   },
+   {
+    "source": "Rig Veda 10.190",
+    "teaching": "The hymn says that from heat and order came the night, and then the ocean of waves, and from the ocean came the year.",
+    "link": "In the hymn, time is born out of the ocean's waves. In the lesson, a period is the time between two crests, and every clock counts beats of some kind."
+   },
+   {
+    "source": "Tao Te Ching, chapter 78",
+    "teaching": "Nothing in the world is softer than water, yet nothing is better at wearing down what is hard.",
+    "link": "A swell of water carries a storm's strength across an ocean without any single drop making the trip. Softness and strength sit together in a wave."
+   }
+  ],
+  "science": [
+   {
+    "text": "When a wave enters a new material, its frequency stays and its speed and wavelength change. This holds for sound, light and water.",
+    "status": "settled"
+   },
+   {
+    "text": "Light and electrons show both wave and packet behaviour. Physicists agree on the sums and not on a single picture of what they are between tests.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, held by most neuroscientists",
+   "view": "The beat of a wave and the sum it obeys are about matter and fields. Awareness is what brains do, and the idea of a ground of consciousness adds nothing that can be tested."
+  },
+  "practice": {
+   "title": "One hum, many rooms",
+   "mins": 3,
+   "say": "Hum one steady note. Feel the buzz in your chest, where the beat is made. Then listen as the note fills the room. Cup your ears and hum again. The note is the same, but each place gives it a different feel. Ask: what stayed the same, and what did the place change?",
+   "kid": "Hum one note. Feel it in your chest. Listen to it fill the room. Hum into a bucket or a pot. Is it the same note? What changed?"
+  },
+  "ask": [
+   "If the beat comes from the source and the length from the world, which one is 'the wave'?",
+   "A far storm sends its beat to your beach. What does your beach send back?",
+   "Which of the things you do keeps its beat when the place around you changes?"
+  ],
+  "art": "A child humming into a steel pot, with rings of the same beat spreading into the room around, each ring a different length."
+ },
+ "open_questions": [
+  {
+   "q": "What is a wave in the end?",
+   "why_open": "Scientists use the word for sound, light, water, electrons and traffic, but there is no single agreed definition that covers all of them. The usual working meaning is a pattern that moves through something, and the edges of it are argued."
+  },
+  {
+   "q": "Is the wave of an electron a real thing in space, or a way of working out chances?",
+   "why_open": "The sums for electron waves give correct answers in every test. Physicists have argued since 1926 about what the wave is, and several readings fit every result so far."
+  },
+  {
+   "q": "Is there a shortest possible wave?",
+   "why_open": "Some theories suggest space may have a smallest length, near 0.00000000000000000000000000000000001 metres. Nobody has measured anything near it, and no accepted theory has settled it."
+  },
+  {
+   "q": "Why do such different things as sound, water, light and electrons obey the same sums?",
+   "why_open": "One answer is that any small disturbance in a smooth medium follows the same wave equation. Whether this is a deep fact about nature or a feature of how we describe it is still discussed."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "H. Hertz, Electric Waves (Untersuchungen ueber die Ausbreitung der elektrischen Kraft), collected papers of 1886 to 1889",
+   "J. C. Bose, on the polarisation of electric rays by double-refracting crystals, 1895 to 1897; Collected Physical Papers, 1927",
+   "T. Young, 'On the theory of light and colours', Philosophical Transactions of the Royal Society 92, 1802",
+   "L. Foucault, comparison of the speed of light in air and in water, Comptes Rendus 30, 1850",
+   "A. Einstein, 'On a heuristic point of view concerning the production and transformation of light', Annalen der Physik 17, 1905",
+   "S. N. Bose, 'Plancks Gesetz und Lichtquantenhypothese', Zeitschrift fuer Physik 26, 1924",
+   "L. de Broglie, Recherches sur la theorie des quanta, doctoral thesis, 1924",
+   "C. Davisson and L. H. Germer, Physical Review 30, 1927; G. P. Thomson and A. Reid, Nature 119, 1927",
+   "A. Tonomura and colleagues, 'Demonstration of single-electron buildup of an interference pattern', American Journal of Physics 57, 1989",
+   "M. J. Lighthill and G. B. Whitham, 'On kinematic waves II: a theory of traffic flow on long crowded roads', Proceedings of the Royal Society A 229, 1955",
+   "Y. Sugiyama and colleagues, 'Traffic jams without bottlenecks', New Journal of Physics 10, 2008",
+   "F. E. Snodgrass, W. H. Munk and colleagues, 'Propagation of ocean swell across the Pacific', Philosophical Transactions of the Royal Society A 259, 1966",
+   "H. Ayrton, 'The origin and growth of ripple-mark', Proceedings of the Royal Society A 84, 1910",
+   "Indian National Centre for Ocean Information Services, swell surge alerts",
+   "Chandogya Upanishad 6.10, Rig Veda 10.190 and Tao Te Ching chapter 78"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation is the Tube Slap. It needs three kitchen-roll style tubes of different lengths, for example about 20, 30 and 40 centimetres (a foil roll and paper-towel rolls, cut to length by a grown-up if needed), a ruler or tape, and a phone with a free tuner app to read the frequency in hertz. Backup if there is no app: match the note to a keyboard app or a harmonium and use the table of note frequencies (A 440, C above A 523). For each tube, measure the length L and the inside width d in metres. Hold the tube loosely and slap one open end against an open palm. Do it 5 times and take the middle reading. Work out the wavelength as 2 times (L plus 0.6 times d). Then speed = frequency times wavelength. Expected for a tube of 30 centimetres and 4.5 centimetres wide: about 520 hertz and a wavelength of about 0.65 metres. The speed should come out between about 320 and 365 metres each second, depending on the room's temperature and on how well the tuner reads a short pop. Tubes of 20, 30 and 40 centimetres should give notes near 750, 520 and 400 hertz. The tubes must be stiff, straight and open at both ends. Warm the air in a tube by breathing gently through it for a minute, and the note should rise a little. No loud sounds near anyone's ears. The slap is gentle. A damaged microwave oven door should never be tested or picked at by a child. The deep truth depends on the speed coming out nearly the same for all tubes.",
+  "main_investigation": "The Tube Slap: catch the wavelength of a note from the length of a kitchen-roll tube, read the pitch on a phone, and work out the speed of sound.",
+  "verify": [
+   "The end correction of about 0.6 times the width for a tube open at both ends, and the 0.3 times the width at each end.",
+   "Speed of sound in water about 1,480 metres each second at room temperature. Speed in soft body tissue about 1,540.",
+   "Speed of light in glass about two-thirds of its speed in air, and in water about three-quarters. The wavelength of red light 700 nanometres is 470 in glass.",
+   "The microwave oven frequency of 2,450 million hertz and its wavelength of about 12 centimetres. The mesh holes of about 2 millimetres.",
+   "Radio waves of 5G phone signals at about 3.5 gigahertz have waves of about 9 centimetres.",
+   "Shallow-water wave speed of about 3.1 times the square root of the depth in metres. Deep-water speed of the swell of 60 and 150 metres: about 10 and 15 metres each second.",
+   "The slowest water ripple speed of about 23 centimetres each second.",
+   "The 2004 tsunami reached the Tamil Nadu coast in a few hours. Open-ocean speed about 700 kilometres an hour.",
+   "Swell of 16 seconds: crests about 400 metres apart, speed about 25 metres each second, energy at half that. Swell of 10 seconds: crests about 156 metres apart.",
+   "That kallakkadal is linked to far swell from the southern Indian Ocean, and the INCOIS swell surge alerts.",
+   "Walter Munk and colleagues, swell across the Pacific, 1960s. Hertha Ayrton read her own paper to the Royal Society in 1904, the first woman to do so.",
+   "Etienne-Louis Malus 1808. J. C. Bose and short radio waves of about 5 millimetres in the 1890s. Huygens 1678 and 1690. Fresnel, Poisson and Arago in 1819.",
+   "Foucault 1850 on the speed of light in water. Young 1801 and 1802. Newton's Opticks 1704.",
+   "Einstein 1905, S. N. Bose 1924 and Einstein's help, de Broglie 1924, Davisson and Germer 1927, Born 1926, Bohm 1952, Schrodinger 1926.",
+   "Electron wavelength of about 0.004 nanometres at 100,000 volts. A cricket ball of 160 grams at 40 metres each second has a wavelength of about 1 in 10 to the 34 metres.",
+   "Tonomura 1989 at Hitachi. Lighthill and Whitham 1955. The Japanese ring-road experiment of 2008, with 22 cars.",
+   "Chandogya Upanishad 6.10, Rig Veda 10.190 and Tao Te Ching chapter 78: check wording and numbering.",
+   "Visible light from about 400 to 700 nanometres and hearing from 20 to 20,000 hertz."
+  ],
+  "flashcard_words": [
+   "wavelength",
+   "frequency",
+   "hertz",
+   "crest",
+   "nanometre",
+   "micrometre",
+   "swell",
+   "diffraction",
+   "polarisation",
+   "photon",
+   "ultrasound",
+   "electron",
+   "octave",
+   "tsunami"
+  ]
+ }
+}

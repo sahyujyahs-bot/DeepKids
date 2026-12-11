@@ -1,0 +1,597 @@
+{
+ "id": "sci.sound.sound-moves.L5",
+ "title": "Sound travels: how long it takes, what an echo can measure, and why space is silent",
+ "level": 5,
+ "summary": {
+  "text": "You see a far-off firework burst, and the bang comes later. Why does a sound arrive late, and what can that delay tell us? In this lesson you time a clap against its echo from a distant wall and work out the speed of sound for yourself. You learn what changes that speed, how echoes measure distance, and why the space between the stars is silent. Then you meet the places in space where sound does exist.",
+  "art": "A girl on a terrace at dusk counting on her fingers while a firework opens over a lake far away and a wall behind her sends back a faint echo."
+ },
+ "intro": {
+  "hook": "Watch a worker hammering on a roof far across a field. You see the hammer land, and a moment later the knock reaches your ear. Did the knock leave late, or did it travel slowly?",
+  "text": "Light crosses the field almost at once, so you see the hammer at the moment it lands. Sound is much slower. In air it covers about 343 metres each second. Over 100 metres that adds up to a gap of about a third of a second, which you can notice. Today you will measure that speed yourself, use echoes to measure distance, and ask why sound, which crosses air so easily, cannot cross the space between the stars.",
+  "art": "A far-off worker raising a hammer on a roof, with a girl in the foreground cupping her ear and watching."
+ },
+ "outcomes": [
+  "I can work out how far away a storm is from the gap between the flash and the bang.",
+  "I can explain why a clap makes an echo, and work out the delay for a wall at a given distance.",
+  "I can measure the speed of sound with a wall, a clap and a stopwatch, and say why my answer is a little different each time.",
+  "I can say what changes the speed of sound in air, and what does not.",
+  "I can explain why sound cannot cross empty space, using the idea of particles that must bump into each other.",
+  "I can name places in space where sound does exist, and say why recordings called 'sounds of space' are data turned into sound."
+ ],
+ "explanations": [
+  {
+   "concept": "Sound takes time to arrive, so you see something before you hear it",
+   "status": "defined",
+   "definition": "In air at room temperature, sound travels about 343 metres each second. Light covers the same distance in a tiny fraction of that time.",
+   "description": "Watch a worker hammering on a roof 100 metres away. You see the hammer land first. The knock reaches your ear about 0.3 seconds later, because 100 metres divided by 343 metres each second is about 0.29 seconds. That gap is long enough to notice. The farther away the worker, the longer the gap. Sound is not slow in everyday terms. In one second it crosses about 17 cricket pitches laid end to end. But light is far faster, so at everyday distances you see an event the moment it happens and hear it afterwards. This gap is a first clue that sound is something that has to travel.",
+   "examples": [
+    "At a cricket ground, sit at the far boundary. You see the bat meet the ball, and the crack arrives a moment later. At 100 metres the gap is about 0.3 seconds.",
+    "A drum across a river seems to sound a little after the stick comes down.",
+    "Fireworks over a lake: the burst blooms in silence, and the bang follows. For a burst 1 kilometre away, the bang comes about 3 seconds later."
+   ],
+   "perspectives": [],
+   "one_view": "The delay between seeing and hearing is measured and agreed. Older ideas about what carries a sound come in the last card of this lesson.",
+   "art": "A far-off roof with a worker's hammer coming down, a short dotted line for light reaching a child at once, and a long wavy line for sound arriving later.",
+   "context": "This card shows that sound takes time to travel, and gives its speed in air."
+  },
+  {
+   "concept": "Counting the gap between a flash and its bang gives the distance of a storm",
+   "status": "defined",
+   "definition": "Distance equals speed times time. For sound in air, every 3 seconds of delay means about 1 kilometre.",
+   "description": "Lightning is a good timer. Its flash reaches you almost at once, because light covers 1 kilometre in about 3 millionths of a second. The thunder takes its time. Count the seconds from the flash to the bang, then multiply by 343 metres each second. A count of 3 seconds is about 1 kilometre. A count of 9 seconds means a storm about 3 kilometres away. If the count gets shorter flash after flash, the storm is coming closer. Use this only for one clear flash, so that you know which bang belongs to which flash.",
+   "examples": [
+    "A gap of 6 seconds gives 6 times 343, which is 2,058 metres. The storm is about 2 kilometres away.",
+    "In the monsoon at Kochi, a storm 5 kilometres out over the sea sends its thunder about 15 seconds after the flash.",
+    "A storm 10 kilometres away takes about 29 seconds. Thunder is usually heard only from storms within roughly that distance."
+   ],
+   "perspectives": [],
+   "one_view": "Timing a flash against its bang is a plain sum from a measured speed, and nobody disputes it.",
+   "art": "A dark sky over the sea with a fork of lightning, a child on a beach counting on fingers, and a number line marking 3, 6 and 9 seconds against 1, 2 and 3 kilometres.",
+   "context": "This card turns the delay between a flash and a bang into a distance."
+  },
+  {
+   "concept": "Far-off players cannot keep time by listening, because the beat reaches them late",
+   "status": "defined",
+   "definition": "A sound that has travelled 100 metres is about 0.3 seconds old when it arrives. That is longer than the gap between quick drum beats.",
+   "description": "Spread a drum group over a ground 100 metres across. A beat from the far end arrives about 0.3 seconds late. A quick drum pattern may have beats only 0.2 seconds apart. So each player hears the far players one beat behind. If everyone slowed down to wait for the others, the whole group would drag. So large processions and marching bands keep time with a signal that everyone sees at once, such as a leader's raised hand or a flag, because light arrives at once. A recording engineer who places two microphones 10 metres apart must slide one track by about 29 thousandths of a second so that the claps line up.",
+   "examples": [
+    "A choir spread across a big hall sings with its eyes on the leader, and not only with its ears on the other singers.",
+    "In an orchestra, a drummer 15 metres behind the violins is about 0.04 seconds behind in sound, so a back-row player plays a little early to sound together.",
+    "Two phones playing the same song from opposite ends of a long field drift out of step for anyone walking between them."
+   ],
+   "perspectives": [],
+   "one_view": "That a delay of 0.3 seconds matters to a drum group is plain arithmetic. How each group solves it differs from place to place and is a matter of habit and training.",
+   "art": "A long ground with a band spread out, a leader at the middle raising a hand, and small arrows of light reaching everyone at once while thin wavy lines of sound reach far players late.",
+   "context": "This card shows why a late sound matters to people who must play or sing together."
+  },
+  {
+   "concept": "An echo is a sound that comes back, and its delay is twice the distance divided by the speed",
+   "status": "defined",
+   "definition": "An echo is sound that bounces off something large and hard and returns. Its delay is 2 times the distance, divided by the speed of sound.",
+   "description": "Clap, facing a large wall. The sound goes to the wall and comes back, so it travels twice the distance. For a wall 34 metres away, the trip is 68 metres, and 68 divided by 343 is about 0.2 seconds. For a wall 170 metres away the delay is about 1 second. A hillside across a valley 1 kilometre wide sends your call back after about 5.8 seconds. The wall makes no new sound. It turns the sound around, and what you hear is your own clap, arriving late. The Class 4 lesson on how sound travels showed that most sound bounces back at a hard border.",
+   "examples": [
+    "A wall 17 metres away gives a delay of 0.1 seconds. At 34 metres it is 0.2 seconds. At 60 metres it is 0.35 seconds. At 170 metres it is 1 second.",
+    "A tall school building along one side of an empty playground often gives a clear echo.",
+    "A call across a valley 1 kilometre wide, such as a valley in the Nilgiri hills, should come back almost 6 seconds later."
+   ],
+   "perspectives": [],
+   "one_view": "That an echo is returned sound, with a delay set by the round-trip distance, is measured and agreed.",
+   "art": "A girl clapping with two wooden spoons at arm's length, a wall in the distance, and a pair of arrows showing the sound going out and coming back.",
+   "context": "This card says what an echo is and gives the sum for its delay."
+  },
+  {
+   "concept": "To measure a fast speed, use a long track and repeat the timing",
+   "status": "defined",
+   "definition": "A speed measured over a short time is spoiled by the timer's own delay. A long track and many repeats make that delay small.",
+   "description": "Why not time a clap across a room? Sound crosses 10 metres in 0.03 seconds. A person pressing a stopwatch is late by about 0.2 seconds, which is seven times more than the thing being timed. So a short track hides the answer inside the mistake. The cure is a long track and repeating. Stand 60 metres from a big wall and clap. Then clap again the moment you hear the echo, and again, in a steady beat. Count 20 claps while a helper times them. Each clap-and-echo takes about 0.35 seconds, so 20 take about 7 seconds. A mistake of 0.2 seconds is now small beside 7 seconds.",
+   "examples": [
+    "Twenty claps took 7.0 seconds with the wall at 60 metres. Each took 0.35 seconds. The sound went 120 metres in 0.35 seconds, which is about 343 metres each second.",
+    "At 90 metres, 20 claps should take about 10.5 seconds. Predict that before you test it.",
+    "Three tries gave 330, 351 and 340 metres each second, an average of 340. Tries that differ a little are normal, and they show how big the mistake is.",
+    "A steady wind along your line helps the clap one way and slows it the other, so it hardly changes the total time."
+   ],
+   "perspectives": [],
+   "one_view": "Long tracks and repeated timing are standard in measurement. Different groups choose different tricks, but the reason is the same.",
+   "art": "A girl and a friend with a phone stopwatch standing 60 metres from a tall wall, with a tape or a string of 60 steps marked on the ground.",
+   "context": "This card shows how to measure the speed of sound at home, and why one quick try is not enough."
+  },
+  {
+   "concept": "In air, only the temperature changes the speed of sound",
+   "status": "defined",
+   "definition": "Sound goes about 331 metres each second in air at 0 degrees Celsius, and about 0.6 metres each second faster for every degree of heat added.",
+   "description": "So sound goes about 343 metres each second at 20 degrees and 355 at 40 degrees. It does not depend on how loud the sound is, or how high the note is. A shout and a whisper keep pace, and a high whistle keeps pace with a low drum. If they did not, a band heard from far away would arrive as a smear. Sound also goes the same speed on a mountain as at the sea, if the air is at the same temperature. Higher up, the air is colder, so sound is slower. The Class 4 lesson showed how this bends sound across a cool lake at night.",
+   "examples": [
+    "A hot afternoon in Chennai at 38 degrees gives about 354 metres each second. A cold morning in Shimla at 2 degrees gives about 332.",
+    "At the height where jets fly, the air is about 55 degrees below zero, and sound goes at about 295 metres each second.",
+    "A flute goes a little sharp as it warms in the player's hands and breath, because sound travels faster in the warmer air inside."
+   ],
+   "perspectives": [],
+   "one_view": "The effect of temperature on the speed of sound in air is measured and agreed. The reason for it is on the next card.",
+   "art": "A thermometer scale from 0 to 40 degrees beside three sound-wave arrows of slightly different lengths, labelled 331, 343 and 355.",
+   "context": "This card says what changes the speed of sound in air, and what does not."
+  },
+  {
+   "concept": "Sound is a little slower than the air's own particles, and warm air hands it on sooner",
+   "status": "defined",
+   "definition": "Sound is a push passed from one air particle to the next. The push goes a little slower than the particles themselves move.",
+   "description": "Air is made of particles far too small to see, always moving. At room temperature they zip about at around 450 to 500 metres each second, in every direction. Sound is slower, at 343. A sound is a push handed on when one particle bumps the next. Each bump sends the push off in a random direction, so only part of every move carries it forward. In warmer air the particles move faster, bump sooner, and hand the push on sooner. From 0 to 40 degrees Celsius the particles speed up by about 7 percent, and the speed of sound goes from 331 to 355, also about 7 percent.",
+   "examples": [
+    "Picture a long line of people on a crowded platform. A shove at one end passes along as each person stumbles into the next. No person moves far, but the shove travels the whole line.",
+    "In helium, the particles are lighter and quicker at the same temperature, so sound goes much faster than in air."
+   ],
+   "perspectives": [],
+   "one_view": "The link between the speed of sound and the speed of air particles is worked out from first principles and measured. The history of the sums, from Newton to Laplace, is in the Class 4 lesson.",
+   "art": "Air particles drawn as small dots with arrows in all directions, and one bold chain of bumps carrying a push left to right more slowly than the dots themselves move.",
+   "context": "This card explains why the temperature of the air sets the speed of sound."
+  },
+  {
+   "concept": "In a small room echoes arrive so close together that they blur into reverberation",
+   "status": "defined",
+   "definition": "Reverberation is the many echoes from all the walls blending into a lingering after-sound. The ear cannot separate echoes that are less than about a tenth of a second apart.",
+   "description": "In a bathroom the walls are about 2 metres away. An echo from one comes back in 0.012 seconds, which is 12 thousandths of a second. The ear cannot separate a clap from an echo that close, so the two blend. The same happens from every wall, the floor and the ceiling, and they pile up into a lingering blur. A clap in a living room fades in about half a second. In a big stone hall it can last 5 seconds or more. Textbooks say you need a wall 17 metres away to hear a separate echo, because 17 metres gives a delay of 0.1 seconds. That is a rule of thumb, since the limit changes with the sound and the listener.",
+   "examples": [
+    "An empty new flat rings when you clap. With sofas and curtains in, the same clap dies at once, because soft things soak sound up.",
+    "Singing in a bathroom sounds rich because the close echoes join each note to the next.",
+    "In the 1890s Wallace Sabine at Harvard University timed how long sound lingered in lecture rooms, using an organ pipe and a stopwatch. He found it depends on the room's size and on how much its surfaces soak up. Boston Symphony Hall, opened in 1900, was the first big hall designed with his sums."
+   ],
+   "perspectives": [],
+   "one_view": "That close echoes blur into reverberation is measured and agreed. Where exactly the ear stops hearing a separate echo depends on the sound and the listener.",
+   "art": "A small tiled bathroom with many thin arrows bouncing off every wall, and beside it a large stone hall with the same arrows spread out and taking much longer to die away.",
+   "context": "This card explains why a small room has no clear echo but a lingering blur of sound."
+  },
+  {
+   "concept": "A row of equal steps turns a clap into a chirp",
+   "status": "defined",
+   "definition": "Echoes from the steps of a staircase arrive one after another at equal gaps, and a regular series of pushes is heard as a note.",
+   "description": "Stand in front of a wide staircase of stone steps and clap once. The clap comes back as a short chirp. The sound bounces off each step in turn. Each step is farther than the last by the depth of one step, and the echo travels that extra distance twice, there and back. If each step is 25 centimetres deep, each echo trails the one before by 0.5 metres of travel, which is about 0.0015 seconds. So about 690 echoes arrive each second, and the ear hears a note near 700 hertz. Hertz means pushes each second. A regular series of pushes is heard as a pitch, as with the teeth of a comb drawn across a card.",
+   "examples": [
+    "Two flat walls 5 metres apart make a clap flutter. Echoes pass between the walls every 0.03 seconds, so about 34 echoes arrive each second, as a fast buzz.",
+    "At the Mayan pyramid of Chichen Itza in Mexico, a clap at the foot of the main stairway is reported to come back as a bird-like chirp.",
+    "A wide flight of steps at a temple tank or a river ghat should do the same. Try it on a quiet day, standing at the bottom."
+   ],
+   "perspectives": [
+    {
+     "who": "Acoustics researchers who studied the stairway of El Castillo at Chichen Itza, such as Nico Declercq and colleagues in 2004",
+     "explanation": "They worked out that the echoes from the steps should make a chirp with a pitch set by the step depth. That matches the sound people report."
+    },
+    {
+     "who": "Archaeologists who study the Maya builders",
+     "explanation": "They point out that no record shows the builders meant the chirp. A staircase of equal steps would make it by accident. The physics is agreed, and whether it was planned is not."
+    }
+   ],
+   "art": "A girl at the foot of a wide stone staircase with a clap sending thin lines up to each step and a series of tiny arrows returning in a stripe.",
+   "context": "This card shows that the pattern of an echo can have a pitch, because many echoes can arrive in a steady row."
+  },
+  {
+   "concept": "A car's reversing sensor works by timing an echo of ultrasound",
+   "status": "defined",
+   "definition": "Ultrasound is sound too high for people to hear. A sensor sends out a short burst, times the echo, multiplies by the speed of sound and halves the answer.",
+   "description": "A car's reversing sensor sends out a very short burst of ultrasound, at around 40,000 vibrations each second. It listens for the echo from the wall or pole behind. The computer times the gap, multiplies by the speed of sound, and halves it, since the sound went out and back. At 1 metre the gap is 2 divided by 343, about 0.0058 seconds. At 30 centimetres it is about 0.0017 seconds. The beeps come faster as the gap shrinks. A careful design also corrects for the air's temperature, because 10 degrees of change shifts the speed by about 6 metres each second. The same sum measures the sea's depth, as the Class 4 lesson showed.",
+   "examples": [
+    "At 1 metre the echo takes about 0.0058 seconds. At 30 centimetres it takes about 0.0017 seconds.",
+    "Left uncorrected, a 10-degree change in the air would make the distance wrong by about 2 percent, which is 2 centimetres at 1 metre.",
+    "A parking sensor cannot see a thin wire or a cloth hanging in the way, because very little sound bounces back from those."
+   ],
+   "perspectives": [],
+   "one_view": "Ranging by echo is a plain use of a measured speed. Designers choose different pitches and corrections, but the sum is the same.",
+   "art": "The back of a small car with a pulse arrow going out to a wall and returning, and a display showing a distance in centimetres.",
+   "context": "This card uses the echo sum in a machine that many families have seen."
+  },
+  {
+   "concept": "Cave swiftlets and some blind people find their way by listening to echoes",
+   "status": "defined",
+   "definition": "Echolocation is finding where things are by sending out sound and listening to what comes back.",
+   "description": "Some birds use echoes. Cave swiftlets are small, fast birds that nest in dark caves. They give short clicks that we can hear, and find their way by the echoes. The Indian swiftlet nests in caves of the Western Ghats. People can learn this too. Some people who are blind click their tongue and listen for the echo, and so tell where walls, poles and parked vehicles are. In 2011 researchers such as Lore Thaler scanned the brains of two expert clickers. The part of the brain that handles sight became active when they listened to echoes. So echo listening is a skill that any ears can learn with practice.",
+   "examples": [
+    "A person clicks once at a doorway and hears the sound change as the door opens or closes.",
+    "A swiftlet's clicks echo back differently from a cave wall at 2 metres and a wall at 5 metres.",
+    "A walker who clicks along a lane can tell a hedge from a gap, because a hedge returns a soft echo and a gap returns none."
+   ],
+   "perspectives": [
+    {
+     "who": "Lore Thaler and colleagues at Durham University, England, in 2011",
+     "explanation": "Their brain scans of expert clickers showed the visual part of the brain at work on echoes. It suggests that the brain uses whatever part is free to work out where things are."
+    },
+    {
+     "who": "Daniel Kish, who lost his sight as a baby and teaches clicking to other people who are blind",
+     "explanation": "He teaches that a short, sharp click gives the best echo, and that listening for the change in the click is a skill that can be practised like any other."
+    }
+   ],
+   "art": "A cave with small birds flying and a ripple of sound from one bird bouncing off the rock, and beside it a person clicking beside a wall.",
+   "context": "This card shows that living beings also work out distance from the gap before an echo."
+  },
+  {
+   "concept": "Between the stars there is about one particle in a sugar cube of space, too few to pass a push on",
+   "status": "defined",
+   "definition": "Sound is a push handed on by particles that bump into each other. Where particles are too far apart to bump, sound cannot travel.",
+   "description": "Sound needs particles close enough to bump again and again. In your room, a space the size of a sugar cube, one centimetre each way, holds about 25 million million million air particles. Each one bumps into another about 7,000 million times each second. Between the stars, the same space holds about 1 particle. Such a particle may travel many times the distance from the Earth to the Sun before it meets another. No push can be handed on. So a bell, a shout or an explosion in that space makes no sound that can cross to a listener.",
+   "examples": [
+    "The Moon holds only a trace of gas, about a hundred million million times thinner than air.",
+    "A bell rung inside the International Space Station is heard, because the station is filled with air.",
+    "If you could build a speaker the size of a city between two stars, no sound from it would reach another star."
+   ],
+   "perspectives": [],
+   "one_view": "That sound needs matter close enough to pass a push on is measured and agreed. Waves that do not rely on bumping, such as light, are a different matter.",
+   "art": "Two squares of equal size, one packed with thousands of dots for air and one with a single dot for deep space.",
+   "context": "This card says why sound cannot cross the emptiness between the stars."
+  },
+  {
+   "concept": "As air thins with height, high notes stop first, so sound has no sharp edge",
+   "status": "defined",
+   "definition": "A sound wave cannot form if its waves are shorter than the gap between one particle bump and the next. High notes have the shortest waves, so they fade out first as the air thins.",
+   "description": "Air thins out gradually as you go up. At sea level an air particle travels only about 70 nanometres between bumps. A nanometre is a millionth of a millimetre. At 100 kilometres up it travels about 10 centimetres. A high whistle of 3,400 vibrations each second has waves 10 centimetres long in sea-level air, so at that height it can hardly form. Low notes have longer waves and can go on a little higher. There is no wall where sound stops. It just grows weaker, with fewer notes getting through. The 100-kilometre line often called the start of space is a line people agreed on, and it is not a wall of silence.",
+   "examples": [
+    "A thin whistle fades before a deep drum does when the air thins, in the same way that a high-pitched sound fades faster over a long walk through fog.",
+    "A high-flying jet's engine roar is mostly low notes by the time it reaches the ground."
+   ],
+   "perspectives": [
+    {
+     "who": "The Federation Aeronautique Internationale, which keeps records for flight",
+     "explanation": "It counts the edge of space as 100 kilometres above sea level, a line named after the engineer Theodore von Karman. It is a convenient round number."
+    },
+    {
+     "who": "United States agencies such as NASA and the armed forces",
+     "explanation": "They have awarded astronaut wings to people who flew above about 80 kilometres, which is 50 miles. Air still thins smoothly across both lines, so neither marks a physical wall."
+    }
+   ],
+   "art": "A tall bar from sea level up to 100 kilometres with air particles drawn thick at the bottom and almost absent at the top, with a high note's short wave failing at the thin end.",
+   "context": "This card says where sound begins to fail as the air thins, and why there is no sharp edge."
+  },
+  {
+   "concept": "Radio is not sound, so astronauts talk by radio, and sound still works inside their spacecraft",
+   "status": "defined",
+   "definition": "Radio waves are waves of electric and magnetic pushes that need no matter to cross. They are in the same family as light, and they are not sound.",
+   "description": "A spacesuit has a microphone that turns the voice into a radio signal. A speaker in the other helmet turns it back into sound. The signal crosses space as a radio wave, at the speed of light. Inside a spacecraft the air is like the air in your room, so crew speak and hear each other as you do. Two astronauts with helmets touching can talk, because sound goes through solid helmets. So 'no sound in space' means no sound across the empty gap. Sound goes on wherever matter touches matter. The Class 4 lesson on invisible light shows the radio family.",
+   "examples": [
+    "A message from the control room at Bengaluru to a spacecraft near the Moon travels at the speed of light. It takes about 1.3 seconds each way.",
+    "A robot arm on a spacecraft can be heard grinding by a crew member who rests a hand on the wall.",
+    "On Earth, a phone call crosses the air as radio waves and glass fibre as light, and turns back into sound only inside the speaker."
+   ],
+   "perspectives": [],
+   "one_view": "That radio crosses empty space and sound does not is measured and agreed, and every space mission depends on it.",
+   "art": "Two astronauts in suits far apart with a dotted radio wave between them, and nearby two astronauts with helmets touching.",
+   "context": "This card shows how astronauts talk in a place where sound cannot cross."
+  },
+  {
+   "concept": "The 'sounds of space' recordings are data that people have turned into sound",
+   "status": "defined",
+   "definition": "Sonification means changing measured numbers into loudness or pitch so that they can be heard. It is a choice by people, and not a recording of sound that travelled.",
+   "description": "Space agencies publish recordings that seem to be the sound of a black hole or of the planet Saturn. These are real measurements, such as radio waves, magnetic readings or light. People have then turned the numbers into sound. A computer maps each number to a loudness or a pitch, and a person chooses the map. A different choice would give a different sound. Sonification lets people notice patterns with their ears, and lets scientists who are blind and sighted share the same data. It is true to the data. But no ear in space could have heard it, because nothing measured was sound travelling to an ear.",
+   "examples": [
+    "In 2021 researchers led by Stella Koch Ocker reported that the instruments on Voyager 1, then in interstellar space, had measured a faint, steady hum in the thin gas around it. The hum was electric waves in that gas, which people turned into sound.",
+    "Researchers such as Wanda Diaz-Merced, a blind astronomer, have used sonification to find patterns in telescope data that were hard to see in a graph.",
+    "A picture of a galaxy can be turned into a tune by playing each part of the image from left to right, with bright spots as higher notes."
+   ],
+   "perspectives": [],
+   "one_view": "That these recordings are data turned into sound is stated openly by the agencies that publish them. How best to choose the mapping is up to the scientist.",
+   "art": "A telescope image of a galaxy with a row of musical notes rising over it, and a computer between the two.",
+   "context": "This card says what the recordings called sounds of space really are."
+  },
+  {
+   "concept": "Sound does exist in space where there is enough gas: the Sun rings and a galaxy cluster hums",
+   "status": "defined",
+   "definition": "Sound waves travel wherever a gas is thick enough to pass a push on, even in space. They have been found inside the Sun and in the hot gas between galaxies.",
+   "description": "The Sun is a ball of gas, thick enough to carry sound. Sound waves bounce around inside it, and the whole surface rises and falls a little about every 5 minutes, like a ringing bell. Astronomers measure this ringing and use it to study the Sun's inside, as a doctor uses sound to study the inside of a body. In 2003, astronomers using the Chandra X-ray telescope found ripples in the hot gas around a group of galaxies called the Perseus cluster. They are sound waves. Each wave takes millions of years to pass, so the pitch is about 57 octaves below the notes of a piano. An octave is a doubling of pitch, from sa to upper sa. No ear could hear it.",
+   "examples": [
+    "A network of telescopes called GONG watches the Sun without a break. One of its stations is at the Udaipur Solar Observatory in Rajasthan.",
+    "The Sun's ringing shows that its inside turns at different speeds at different depths.",
+    "A doctor presses an ultrasound probe on a body and learns what is inside from echoes. Astronomers do the same with the Sun, using its own ringing."
+   ],
+   "perspectives": [],
+   "one_view": "The Sun's ringing is measured and agreed. The ripples in the Perseus cluster's gas are agreed to be pressure waves, although what made them is still studied.",
+   "art": "A Sun with a gentle swelling shown in two pale outlines, and beside it a far galaxy cluster surrounded by faint ripples.",
+   "context": "This card shows that sound does exist in space inside thick gas."
+  },
+  {
+   "concept": "The young universe rang like a bell at more than half the speed of light",
+   "status": "defined",
+   "definition": "For about the first 380,000 years, the universe was filled with a hot, glowing gas. Pushes passed through it as sound waves, at about 58 out of every 100 of light's speed.",
+   "description": "In its first 380,000 years the universe was packed with a hot gas that glowed. Pushes passed through that gas as sound waves, at a speed about 58 percent of light's. Then the gas cooled, and the waves stopped where they were. We can still see their pattern in the oldest light we can detect, and in how galaxies are spread across the sky. Galaxies are slightly more likely to be about 500 million light-years apart, the distance that the earliest sound waves had managed to travel. A light-year is the distance light travels in a year, about 9.5 million million kilometres. Measuring this gap helps astronomers work out how the universe has grown.",
+   "examples": [
+    "The pattern is found in surveys of hundreds of thousands of galaxies, such as the Sloan Digital Sky Survey, reported in 2005.",
+    "In 1964, two engineers in America, Arno Penzias and Robert Wilson, found a steady hiss in a radio antenna that they could not get rid of. It was the oldest light, and a first clue to the hot young universe."
+   ],
+   "perspectives": [],
+   "one_view": "That sound waves crossed the early universe and left a measurable pattern is agreed by cosmologists. What happened before that time is a separate open question.",
+   "art": "A glowing early-universe cloud with ripples spreading out from many points, and beside it a map of galaxies with a faint preferred spacing marked.",
+   "context": "This card shows an earlier, larger case of sound in space, and how it left a ruler in the sky."
+  },
+  {
+   "concept": "Old Indian thinkers asked what carries sound, and their answers differ from physics",
+   "status": "debated",
+   "definition": "Several Indian schools asked what sound is and what carries it. Their answers differ from each other, and from the answer that modern physics gives.",
+   "description": "The Vaisheshika school said that sound is the mark of akasha, the all-pervading space that holds everything. The Nyaya school agreed that sound belongs to akasha, and added that a sound is made at one moment and ends. The Mimamsa school held that sound, especially the sounds of words, is already there and is only revealed by the speaker. Their question was what must be true for sound to exist. Modern physics answers that sound is the motion of matter, and fades when matter is taken away. Scholars today read 'akasha' in different ways, so physics and these schools may not be answering the same question.",
+   "examples": [
+    "The jar test of Robert Boyle in 1660 CE rings a bell in a jar and pumps out the air. The sound fades while the bell can still be seen shaking.",
+    "A recording of a temple bell is not the bell, and yet the pattern is heard again. The Mimamsa view asks what exactly comes again.",
+    "Sound in the Perseus cluster and in the Sun is carried by matter. So physics finds sound in places where there is matter, and nowhere else."
+   ],
+   "perspectives": [
+    {
+     "who": "Vaisheshika school, whose founding text, the Vaisheshika Sutra, is credited to Kanada",
+     "explanation": "Sound is the distinguishing mark of akasha. Akasha is everywhere, so sound is not bound to air. Read as a theory of physical sound, this was not borne out by the jar test."
+    },
+    {
+     "who": "Mimamsa teachers such as Kumarila Bhatta, in the first millennium CE",
+     "explanation": "Sound, especially the sound of words, is eternal. A speaker does not make it. The speaker only reveals it, as a lamp reveals a pot in a dark room."
+    },
+    {
+     "who": "Modern physicists, following Robert Boyle's jar test of 1660 CE",
+     "explanation": "Sound is the back-and-forth motion of matter passing from part to part. Where there is no matter to move, there is no sound."
+    }
+   ],
+   "art": "A bell in a glass jar with a hand pumping out the air, with a small sketch of an old Indian manuscript at the side.",
+   "context": "This card shows how old Indian schools asked what sound is, and how their answers compare with what physics later found."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "The inside of the Sun turns at different speeds at different depths.",
+   "evidence": "Astronomers measured the ringing of the Sun using the Global Oscillation Network Group (GONG), which has a station at Udaipur in India, and the SOHO spacecraft, launched in 1995. How the ringing waves bend and speed up shows how the gas inside is moving, layer by layer."
+  },
+  {
+   "text": "Galaxies are slightly more likely to sit about 500 million light-years apart, because sound waves crossed the young universe.",
+   "evidence": "In 2005 a team led by Daniel Eisenstein found the preferred spacing in a survey of luminous red galaxies, and another team using the 2dF survey found it at about the same time."
+  },
+  {
+   "text": "Even between the stars there is a faint steady hum of electric waves in the thin gas.",
+   "evidence": "In 2021 researchers including Stella Koch Ocker reported that the plasma wave instrument on Voyager 1 detected a persistent narrow signal in interstellar space, which they turned into sound."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "There is no sound at all in space.",
+   "who": "School textbooks and film posters across many countries",
+   "for": "The space between the stars holds about one particle in a sugar cube of space. Astronauts talk by radio, since sound cannot cross the gaps.",
+   "against": "Sound waves exist in the thick gas inside the Sun, in the hot gas of galaxy clusters, and they crossed the young universe. 'No sound in space' is true only for the empty gaps.",
+   "status": "rejected",
+   "context": "The saying is a good rule for the gaps, but it is wrong as a rule for everything in space."
+  },
+  {
+   "claim": "Sound is the mark of akasha, so it does not need air.",
+   "who": "The Vaisheshika school, in texts such as the Vaisheshika Sutra with the commentary of Prashastapada",
+   "for": "Sound is heard in every direction, with no touching needed. The school took this to show that sound belongs to an all-pervading space.",
+   "against": "When the air is pumped out of a jar, the sound of a bell fades while the bell is still shaking. So the sound depends on matter, and not on a space that stays when matter is removed.",
+   "status": "rejected",
+   "context": "As a theory of physical sound, the claim was not borne out. Scholars still discuss what akasha meant in its own system."
+  },
+  {
+   "claim": "Sound waves from a giant black hole heat the gas of a galaxy cluster.",
+   "who": "Researchers led by Andrew Fabian at the University of Cambridge, from 2003",
+   "for": "The ripples in the Perseus cluster are sound waves. As they die away, they pass their energy to the gas, which could stop it from cooling too fast.",
+   "against": "Other ways of heating, such as shocks and bubbles blown by the black hole, can give as much energy. Some studies find that the ripples alone carry too little.",
+   "status": "debated",
+   "context": "Astronomers agree that the ripples are sound. They disagree on how much the sound matters to the cluster's heat."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "A clap and its echo are two sounds, yet the wall made no sound of its own. So where did the second sound come from, and is it the same sound or a new one?",
+   "kind": "deep",
+   "hint": "Think about what leaves the clap, what the wall does to it, and what you would have to mean by 'the same'."
+  },
+  {
+   "q": "The thunder you hear left the cloud many seconds ago. So when you hear it, are you hearing something that is happening, or something that has already happened?",
+   "kind": "deep",
+   "hint": "Compare the flash with the bang, and ask which one is nearer to 'now'."
+  },
+  {
+   "q": "Sound crosses air at 343 metres each second, but no single air particle travels that far. So what is it that is moving?",
+   "kind": "deep",
+   "hint": "Follow one particle for a second, and then follow the push."
+  },
+  {
+   "q": "Light crosses empty space and sound cannot. Does this make light more real than sound, or are they only different kinds of wave?",
+   "kind": "big",
+   "hint": "Ask what each one needs in order to exist."
+  },
+  {
+   "q": "Between the stars there is about one particle in a sugar cube of space. At what thickness of gas would you say a sound begins?",
+   "kind": "deep",
+   "hint": "Think of a crowd getting thinner and thinner. When does a push stop being passed on?"
+  },
+  {
+   "q": "Scientists turn radio data from space into sounds. Are they hearing space, or hearing their own choices?",
+   "kind": "big",
+   "hint": "Ask who picked the notes, and what would change if someone else had picked them."
+  },
+  {
+   "q": "The oldest sound waves in the universe left a pattern that we can still read. What else might be written in things we have not yet learned to listen to?",
+   "kind": "big",
+   "hint": "Think of a stubborn hiss in an antenna that turned out to be the oldest light."
+  },
+  {
+   "q": "Each single reading of a clap-and-echo timing is off by about 0.2 seconds, yet 20 together can give the speed of sound within about a tenth. Where did the mistake go?",
+   "kind": "deep",
+   "hint": "Count how many mistakes are in the total time, and compare that with how many claps there are."
+  },
+  {
+   "q": "Old Indian thinkers said that sound belongs to akasha, which is everywhere. Modern physics says sound belongs to matter. Could both be saying something true?",
+   "kind": "big",
+   "hint": "Ask what each one means by 'sound' and what each one means by 'everywhere'."
+  }
+ ],
+ "story": {
+  "title": "The Storm Below Kodaikanal",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "A made-up story set at the Kodaikanal Solar Observatory in Tamil Nadu, which is real and was founded in 1899 CE. Ilakkiya, Aziz and Dr. Revathi are imagined. The science is real: sound crosses air at about 343 metres each second, a valley wall returns an echo, and the surface of the Sun rises and falls about every five minutes because sound waves ring inside it. What the Sun's ringing could be like to any listener is not known.",
+  "text": [
+   "By five o'clock the mist had climbed the hill from the valley, and the old white dome of the Kodaikanal Solar Observatory looked as if it were floating. Ilakkiya, who was nine, sat on the low wall with her friend Aziz, who was also nine. The rest of the school science club were inside, waiting their turn at the telescope.",
+   "Far below, over the plains, the clouds lit up from the inside. Ilakkiya began to count under her breath. She had learned the trick from a book. At nineteen, a low mutter climbed the hill and reached them.",
+   "'Nineteen what?' asked Aziz.",
+   "'Seconds. Sound goes 343 metres each second, so nineteen seconds is nineteen times 343.' She wrote the sum on the wall with her finger. 'About 6,500 metres. The storm is six and a half kilometres away.'",
+   "'But I can see it,' said Aziz. 'It looks so close.'",
+   "'You see it as it is,' said a voice behind them. Dr. Revathi had come out with a tripod over her shoulder, wiping her glasses on her sleeve. She worked with the observatory's old photographs of the Sun. 'Light from six and a half kilometres takes about twenty-two millionths of a second. You see the storm almost exactly as it is. But you hear it as it was nineteen seconds ago. Your eyes and your ears are living in two different times.'",
+   "Aziz thought about that. Then he cupped his hands and called across the valley to the far ridge, which was a dark shape in the mist. 'Hello!' Nothing. Ilakkiya counted. Three. Four. Five. At almost six seconds a thin little 'hello' came back from the ridge.",
+   "'Your own voice,' said Dr. Revathi. 'The ridge made no sound. It only turned yours around. Six seconds there and back is about two kilometres of travel, so that ridge is a kilometre away.' She smiled. 'People say a mountain talks back. It does not. It sends your own sound home, a little old.'",
+   "Ilakkiya was frowning. 'Dr. Revathi, the poster inside says the Sun rings like a bell. But the poster next to it says space is silent. Which one is wrong?'",
+   "'Neither.' Dr. Revathi sat on the wall between them. 'Sound needs particles that bump into each other. Between here and the Sun there is almost nothing, about one particle in a space the size of a sugar cube. In your classroom the same space holds twenty-five million million million. So no sound from the Sun can reach us. But inside the Sun the gas is thick. Pushes pass through it from one part to the next, the way thunder passes through air. They go round and round, and the whole surface of the Sun rises and falls, like the skin of a drum, about once every five minutes.'",
+   "'Five minutes between notes,' said Aziz. 'That is a very slow bell.'",
+   "'A very slow, very low note, far below anything an ear can hear,' she said. 'We cannot hear it, but we can see it. Our instruments measure a tiny shift in the colour of the Sun's surface as it moves up and down. Astronomers read those shifts the way a doctor listens to a heartbeat. They have learned how the Sun is built inside, without going anywhere near it.'",
+   "Ilakkiya was quiet for a while. 'So it is not that there is no sound in space. It is that sound needs something to be inside of.'",
+   "'Yes,' said Dr. Revathi. 'And wherever there is gas thick enough, even between galaxies, there is sound, and someone has found a way to see it.'",
+   "Far below, the clouds lit up again. This time Ilakkiya counted only fourteen. 'It is coming closer,' she said.",
+   "Aziz nodded. 'But it was coming closer nineteen seconds ago, when we heard the first one. We are always late.'",
+   "'Always,' said Dr. Revathi. 'The thunder, your own voice from the ridge, the light of the Sun, which is a little over eight minutes old when it reaches this wall. Each one is news. The farther the news has come, the older it is.' She picked up her tripod. 'Come inside before the rain. The telescope will not wait.'",
+   "At the door Ilakkiya looked back once more at the ridge. Somewhere out there her own 'hello' was still travelling, thinner and thinner, into the mist. She said it again, very softly, and counted. One. Two. Three. Four. Five. Six."
+  ],
+  "epiphany": "Hearing is always late. The farther a sound has come, the older it is, and what we call 'now' is only the moment when all the news arrives.",
+  "ask": [
+   "The light of the Sun is a little over eight minutes old when it reaches you. In what sense is the Sun 'there' tonight?",
+   "Where else have you waited for news that was already old when it came?"
+  ],
+  "art": [
+   "A white observatory dome in mist, with two children on a wall and a woman beside them with a tripod.",
+   "A far ridge in cloud with a thin ripple of sound crossing the valley and returning.",
+   "A Sun with soft outlines showing it swelling and shrinking, with a small telescope beside it."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "For centuries the Sun was thought to be a steady, quiet glow. In 1960 at Caltech in California, Robert Leighton and his colleagues measured the movement of the Sun's surface by the tiny shifts in its colour. They found patches rising and falling about every five minutes. At first people thought this was just boiling in the outer gas. In 1970 Roger Ulrich, and in 1971 Christopher Leibacher and Robert Stein, argued that these were sound waves trapped inside the Sun, ringing the whole ball like a bell. Then in 1975 Franz-Ludwig Deubner measured the pattern of the waves across the Sun and found it matched what the sound-wave idea predicted. The belief that the Sun was silent and steady gave way, because the instruments kept showing it ringing. Astronomers now use that ringing to study the Sun from the inside.",
+  "who": "Robert Leighton, Roger Ulrich, Christopher Leibacher, Robert Stein, Franz-Ludwig Deubner",
+  "when": "1960 to 1975",
+  "wrong_idea": "That the Sun's surface only boils at random, and that nothing like a sound wave rings inside it."
+ },
+ "roots": {
+  "context": "We have timed a clap against its echo and followed sound as far as the gas of the Sun. Now we ask what the lateness of sound tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "In the Clap-Echo Beat, the clap came back from the wall 0.35 seconds after it was made. What you heard was the clap as it had been, and the clap itself was over. A wall twice as far gave a report twice as old. This is true of every sound you hear: a drum across a field, thunder, a friend's call. Each reaches you after the event, and the later it arrives, the farther it came.",
+   "habit": "We treat what we hear as happening now. The word 'now' is borrowed from the moment the sound arrives. The test shows that the moment of arriving and the moment of happening are different, by a gap that grows with distance.",
+   "evidence": "At 60 metres the clap and its echo were about 0.35 seconds apart. At 90 metres the gap was about 0.52 seconds. The gap grew in step with the distance."
+  },
+  "three": {
+   "who_am_i": "Your ears put you in the middle of a ring of reports, each from a different distance and so a different age. The crow beside you is fresh, and the thunder is nearly twenty seconds old. What you call 'now' is a mix of times. You are the place where all the delays meet.",
+   "what_is_life": "Every living being acts on news that has already travelled. A swiftlet waits a few thousandths of a second for an echo. A fisherwoman waits seconds for thunder. A forest waits years for rain. To be alive is to act on old news and guess what has happened since.",
+   "what_is_this_world": "The world is not one instant seen all at once. Light, sound and every other message take time. What we call the present is the edge where all the arriving messages meet, and nobody stands in a place that sees it all together."
+  },
+  "thread": "Every result in this lesson has had the same shape. The flash came before the bang, the clap came before its echo, and the Sun's light is eight minutes old on arrival. Whatever we sense has already happened, and the gap depends on how far it has come. That is a plain fact about waves and speeds. It also loosens the picture of a listener standing in one clear moment, with the world laid out around them. Consciousness is the ground from which the sound, the delay and the hearing all arise. Many scientists accept the physics and not this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "Taittiriya Upanishad 2.1",
+    "teaching": "The text describes the world coming forth in order from the Self: first akasha, then air, then fire, water and earth.",
+    "link": "Sound belongs near the start of this list, in the old view. The lesson finds that sound needs air, or some other matter, to be passed along. Both orders say that sound is not the first thing, and that something must be there to carry it."
+   },
+   {
+    "source": "Kena Upanishad 1.2",
+    "teaching": "The text speaks of that which is 'the ear of the ear', the hearing behind the hearing.",
+    "link": "The lesson follows a sound from a clap to an eardrum. The Kena asks about the one that hears, which no instrument reaches. Science can time everything between the clap and the ear, and the question of who hears remains."
+   },
+   {
+    "source": "Tao Te Ching, chapter 41",
+    "teaching": "The text says that the greatest sound is hard to hear.",
+    "link": "The ringing of the Sun and the hum of a galaxy cluster are too low for any ear. They are real, and they are only found by looking. Some of the greatest sounds in the world are ones we cannot hear."
+   }
+  ],
+  "science": [
+   {
+    "text": "Sound waves exist inside the Sun, in the hot gas between galaxies, and in the early universe. Sound needs matter, and matter is found in many places.",
+    "status": "settled"
+   },
+   {
+    "text": "What hearing is like for a swiftlet or for a person who is blind and uses clicks is not known to anyone else. Science can follow the sound to the brain and cannot yet say why there is an experience of it.",
+    "status": "open"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalism, held by most neuroscientists",
+   "view": "Awareness is something that brains do. The delay between a clap and its echo is a delay in matter, and the idea of a ground of consciousness adds nothing that can be tested."
+  },
+  "practice": {
+   "title": "Hear the past",
+   "mins": 3,
+   "say": "Sit still and close your eyes for one minute. Listen for the nearest sound and the farthest sound you can find. Guess how far away each one is. A sound 34 metres away is about a tenth of a second old. A sound 340 metres away is about a second old. Open your eyes and say which sounds are oldest.",
+   "kid": "Close your eyes and listen for one minute. Find the nearest sound and the farthest sound. Guess how old each one is. A sound 34 metres away is a tenth of a second old. One 340 metres away is a second old."
+  },
+  "ask": [
+   "If every sound you hear is already past, what is the sound of 'right now'?",
+   "A bat waits a few thousandths of a second for its echo, and you wait six seconds for a mountain. Is one of you closer to the world than the other?",
+   "If space is silent, and the Sun still rings, what does 'silent' mean?"
+  ],
+  "art": "A child sitting on a rooftop with eyes closed and rings of sound of different ages arriving from near and far, the oldest the faintest."
+ },
+ "open_questions": [
+  {
+   "q": "How thin does a gas have to be before sound cannot travel in it?",
+   "why_open": "There is no single sharp limit. How far a sound can go depends on its pitch, the gas and the size of the space. Scientists use different rules in different settings, and nobody has set a single agreed line."
+  },
+  {
+   "q": "Do the Sun's deepest, lowest waves exist, and what do they say about its core?",
+   "why_open": "In 2017 a team led by Eric Fossat reported finding very slow waves from the Sun's core. Other researchers have not yet confirmed it, and the matter is still argued."
+  },
+  {
+   "q": "What was the universe like before the sound waves began?",
+   "why_open": "The pattern of sound waves tells us about the time since about 380,000 years after the start. What happened before is guessed from theory and has not been measured. Scientists such as those who study cosmic inflation suggest answers, and none is confirmed."
+  },
+  {
+   "q": "What is it like to be a swiftlet, a bat or a person who clicks, listening to echoes?",
+   "why_open": "Scientists can measure the sound, the ear and the brain. Why any of it is accompanied by an experience, and what that experience is like, has no accepted explanation."
+  }
+ ],
+ "sources": {
+  "founder": [],
+  "science": [
+   "A. C. Fabian and colleagues, 'A deep Chandra observation of the Perseus cluster: shocks and ripples', Monthly Notices of the Royal Astronomical Society, 2003; NASA Chandra release of 9 September 2003",
+   "R. B. Leighton, R. W. Noyes and G. W. Simon, 'Velocity fields in the solar atmosphere I', Astrophysical Journal 135, 1962",
+   "R. K. Ulrich, 'The five-minute oscillations on the solar surface', Astrophysical Journal 162, 1970",
+   "C. A. Leibacher and R. F. Stein, 'A new description of the solar five-minute oscillation', Astrophysical Letters 7, 1971",
+   "F.-L. Deubner, 'Observations of low wavenumber nonradial eigenmodes of the Sun', Astronomy and Astrophysics 44, 1975",
+   "S. K. Ocker and colleagues, 'Persistent plasma waves in interstellar space detected by Voyager 1', Nature Astronomy 5, 2021",
+   "D. J. Eisenstein and colleagues, 'Detection of the baryon acoustic peak in the large-scale correlation function of SDSS luminous red galaxies', Astrophysical Journal 633, 2005",
+   "L. J. Thaler, S. R. Arnott and M. A. Goodale, 'Neural correlates of natural human echolocation in early and late blind echolocation experts', PLoS ONE 6, 2011",
+   "N. Declercq and colleagues, 'A theoretical study of special acoustic effects caused by the staircase of the El Castillo pyramid at Chichen Itza in Mexico', Journal of the Acoustical Society of America 116, 2004",
+   "W. C. Sabine, Collected Papers on Acoustics, 1922",
+   "Vaisheshika Sutra with the commentary of Prashastapada, on sound as the mark of akasha",
+   "Robert Boyle, New Experiments Physico-Mechanicall, Touching the Spring of the Air, 1660",
+   "Fédération Aéronautique Internationale, on the 100-kilometre line for the edge of space",
+   "Standard atmosphere tables (ISO 2533), for temperature and the speed of sound at height"
+  ]
+ },
+ "playtest": {
+  "note": "Deep fields only. The main investigation is the Clap-Echo Beat. It needs a big, hard, flat wall at least 40 metres away (60 to 100 metres is best), such as the long side of a building across a compound, a school or temple boundary wall, or a stadium stand. The wall must face the clapper with open ground between. Two wooden spoons or two flat wooden blocks, held at arm's length and clapped together, give a sharp click that carries without being loud near the ears. A phone stopwatch with a helper, a tape or a phone map to measure the distance (or count steps after finding the length of one step against a tape), and a pencil. Clap once and listen for the echo. Then clap again exactly as the echo returns, and keep a steady beat. The helper counts 20 claps and times them. Work out the time for one clap and its echo, then speed = 2 times the distance divided by that time. Do three tries and average. Expected: for a wall at 60 metres, 20 claps take about 7.0 seconds, and the speed comes out between about 320 and 365 metres each second. Then predict the time for 20 claps at another distance, such as 90 metres, and test the prediction. Backup if no wall is far enough: stand as far as you can, count every second clap-echo as one beat (clap on every second echo), or use a school ground at the weekend. A steady wind along the line changes the result very little. Traffic noise can hide the echo, so choose a quiet hour. A grown-up should stay near if the ground is by a road. Never clap or bang pots close to anyone's ears. The roots deep truth depends on the delay growing with distance.",
+  "main_investigation": "The Clap-Echo Beat: measure the speed of sound from the time of 20 claps, each made as the last echo returns, with a wall 60 metres away.",
+  "verify": [
+   "Speed of sound in air: about 331 metres each second at 0 degrees Celsius, rising about 0.6 for each degree, so about 343 at 20 degrees.",
+   "About 295 metres each second at jet height, where the air is about 55 degrees below zero.",
+   "Mean speed of air particles at room temperature, about 450 to 500 metres each second.",
+   "Light covers 1 kilometre in about 3 millionths of a second.",
+   "That thunder is usually heard only from within about 10 to 15 kilometres.",
+   "The echo from a staircase, with a 25-centimetre step, gives about 690 echoes each second. Whether the Chichen Itza chirp was intended is debated, and the report of the chirp itself should be checked.",
+   "Wallace Sabine at Harvard in the 1890s, organ pipe and stopwatch, and that Boston Symphony Hall opened in 1900 as the first hall designed with his sums.",
+   "Car reversing sensors work at about 40,000 vibrations each second.",
+   "The Indian swiftlet nests in caves of the Western Ghats and uses audible echolocation clicks.",
+   "Lore Thaler and colleagues, 2011: two expert echolocators, visual brain areas active on echoes. Daniel Kish lost his sight as a baby.",
+   "About 25 million million million air particles in a cubic centimetre at room conditions, and about 7,000 million bumps per particle each second. About 1 particle per cubic centimetre between the stars.",
+   "The Moon's gas is about a hundred million million times thinner than air.",
+   "Air at 100 kilometres: a particle travels about 10 centimetres between bumps. The 100-kilometre line of the Federation Aeronautique Internationale, and the 80-kilometre (50 mile) US line.",
+   "Astronauts with helmets touching can hear each other directly.",
+   "The Moon is about 1.3 seconds away by radio, and ISRO's network is in Bengaluru.",
+   "Stella Koch Ocker and colleagues, 2021: a faint hum in interstellar plasma measured by Voyager 1, turned into sound. Wanda Diaz-Merced is a blind astronomer who uses sonification.",
+   "The Sun's surface oscillates about every 5 minutes. GONG has a station at Udaipur.",
+   "Perseus cluster: sound waves in hot gas found with Chandra in 2003, a pitch about 57 octaves below the piano's range, each wave millions of years long.",
+   "Early universe: sound speed about 58 percent of the speed of light, about 380,000 years, galaxies slightly more likely about 500 million light-years apart. Penzias and Wilson found the hiss in 1964.",
+   "The Vaisheshika, Nyaya and Mimamsa positions on sound, as stated. Kumarila Bhatta's date is only approximate.",
+   "Taittiriya Upanishad 2.1, Kena Upanishad 1.2, Tao Te Ching chapter 41: check wording and numbering.",
+   "Leighton 1960, Ulrich 1970, Leibacher and Stein 1971, Deubner 1975: dates and attributions.",
+   "Fossat and colleagues' 2017 report of core waves, and that others have not confirmed it.",
+   "Andrew Fabian's heating idea and what the studies on it say."
+  ],
+  "flashcard_words": [
+   "echo",
+   "reverberation",
+   "ultrasound",
+   "echolocation",
+   "particle",
+   "medium",
+   "hertz",
+   "nanometre",
+   "octave",
+   "sonification",
+   "plasma",
+   "light-year",
+   "cluster of galaxies",
+   "akasha"
+  ]
+ }
+}
