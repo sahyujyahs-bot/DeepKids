@@ -3,7 +3,7 @@
  "title": "The periodic table as a map: rows, columns, families, and the gaps Mendeleev left",
  "level": 5,
  "summary": {
-  "text": "In 1869 Dmitri Mendeleev left empty boxes in his table of the elements, and wrote down what the missing ones would be like. Years later, three new elements were found with almost exactly those properties. How could a table know about things nobody had seen? In this lesson you read the periodic table as a map, with rows and columns, families that behave alike, and a column of gases that hardly react with anything. You also see why the rows are 2, 8, 8, 18, 18, 32 and 32 long, who else nearly found the table first, and where scientists still disagree about how to draw it.",
+  "text": "In 1869 Dmitri Mendeleev left empty boxes in his table of the elements, and wrote down what the missing ones would be like. Years later, three new elements were found with almost exactly those properties. How could a table know about things nobody had seen? In this lesson you read the periodic table as a map, with rows, columns and families that behave alike. You also see why the rows are 2, 8, 8, 18, 18, 32 and 32 long, and where scientists still disagree about how to draw it.",
   "art": "A big periodic table drawn on a classroom board, with three empty boxes outlined in red chalk and three small samples of metal placed beside the gaps."
  },
  "intro": {
@@ -24,7 +24,7 @@
    "concept": "List the elements in order and similar ones turn up again at regular steps",
    "status": "defined",
    "definition": "When elements are listed in order, similar ones turn up again at regular steps. This repeating is called periodicity.",
-   "description": "Write the first 20 elements in a row, in the order of the number of protons in each atom: hydrogen, helium, lithium, beryllium, boron, carbon, nitrogen, oxygen, fluorine, neon, sodium, magnesium, aluminium, silicon, phosphorus, sulphur, chlorine, argon, potassium, calcium. Lithium is a soft, shiny metal that reacts hard with water. Eight steps later, sodium does the same. Eight steps after that, potassium does it too, and harder. Fluorine and chlorine are both pale poisonous gases that attack metals. Neon and argon are gases that do almost nothing. So something about each element returns, again and again. Mendeleev made his table in 1869 by weight. The order by weight is almost the same, with a few swaps that you meet in card 10.",
+   "description": "Write the first 20 elements in a row, in the order of the number of protons in each atom. The list is: hydrogen, helium, lithium, beryllium, boron, carbon, nitrogen, oxygen, fluorine, neon, sodium, magnesium, aluminium, silicon, phosphorus, sulphur, chlorine, argon, potassium, calcium. Lithium is a soft, shiny metal that reacts hard with water. Eight steps later, sodium does the same. Eight steps after that, potassium does it too, and harder. Fluorine and chlorine are both pale poisonous gases that attack metals. Neon and argon are gases that do almost nothing. So something about each element returns, again and again. Mendeleev made his table in 1869 by weight. The order by weight is almost the same, with a few swaps that you meet in a later card.",
    "examples": [
     "From lithium to sodium is eight steps, and from sodium to potassium is eight more. All three are soft enough to cut with a knife, and all three are kept under oil.",
     "From fluorine to chlorine is eight steps. Both are pale gases that attack metals, and both are poisonous.",
@@ -116,9 +116,9 @@
    "definition": "Group 18 holds helium, neon, argon, krypton, xenon and radon. Their outer shells are full, so they hardly take part in reactions.",
    "description": "Argon makes up about 1 part in 100 of the air we breathe, yet nobody noticed it until 1894. Lord Rayleigh in England weighed nitrogen taken from air and found it slightly heavier than nitrogen made from chemicals. He and William Ramsay traced the difference to a new gas that did not react with anything. They named it argon, from a Greek word meaning lazy. Mendeleev's table had no place for it. Ramsay saw that it fitted a whole new column, and went on to find neon, krypton and xenon by 1898. Mendeleev himself at first doubted that argon was an element. He wondered if it was a heavy form of nitrogen.",
    "examples": [
-    "Helium was found in the Sun before it was found on Earth. During the total solar eclipse of 18 August 1868, the French astronomer Pierre Janssen, standing in Guntur in what is now Andhra Pradesh, saw a bright yellow line at the Sun's edge that no known element made. Norman Lockyer in England saw it too. It was named after Helios, the Sun, and was found on Earth in 1895.",
+    "Helium was found in the Sun before it was found on Earth. On 18 August 1868 there was a total solar eclipse. The French astronomer Pierre Janssen, standing in Guntur in what is now Andhra Pradesh, saw a bright yellow line at the Sun's edge that no known element made. Norman Lockyer in England saw it too. It was named after Helios, the Sun, and was found on Earth in 1895.",
     "Neon makes red-orange signs, argon fills many bulbs, and liquid helium, at −269 °C, cools the magnets in hospital scanners.",
-    "Helium is the only element found in the Sun before it was found on Earth."
+    "Radon, the heaviest of these gases, is radioactive and seeps out of some rocks. Some countries measure it in homes."
    ],
    "perspectives": [
     {
@@ -357,12 +357,12 @@
   {
    "concept": "The word 'element' has meant different things: five great elements, four roots, simple substances, and now a kind of atom",
    "status": "debated",
-   "definition": "People have used the word element for the basic materials of the world, for substances that cannot be broken down, and now for a kind of atom defined by its number of protons. Chemists and philosophers still discuss which meaning is the right one.",
+   "definition": "People have used the word element in three ways. It meant the basic materials of the world. Then it meant substances that cannot be broken down. Now it means a kind of atom with a fixed number of protons. Chemists and philosophers still discuss which meaning is the right one.",
    "description": "Indian thinkers of the Samkhya and Vaisheshika schools named five great elements, earth, water, fire, air and space. Empedocles in Sicily, about 450 BCE, spoke of four roots. Chinese thinkers named five phases, wood, fire, earth, metal and water. In 1661 Robert Boyle suggested that an element is a substance that cannot be split into simpler ones. In 1789 Antoine Lavoisier listed 33, including light and heat, which are not substances at all. Today an element is a kind of atom with a fixed number of protons. But even now, 'carbon' can mean a piece of coal or a kind of atom. Friedrich Paneth in the 1930s noticed this double use.",
    "examples": [
     "A diamond and a pencil lead are both carbon, as a substance, though they look nothing alike.",
     "Lavoisier's list of 1789 had 33 'simple substances', including light, heat and some compounds that he could not yet break down.",
-    "The Taittiriya Upanishad (2.1.1) says that from the Self came space, from space air, from air fire, from fire water, from water earth, from earth plants, from plants food, and from food the person."
+    "In a compound such as salt, there is no lump of sodium and no lump of chlorine. Yet we say that salt holds the elements sodium and chlorine, which is the second use of the word."
    ],
    "perspectives": [
     {
@@ -476,7 +476,7 @@
    "Nithya, who sat at the back, put up her hand. 'Miss, why did nobody just find it?'",
    "'Because it hides,' said Preethi miss. 'Let me tell you about the woman who found it.'",
    "In 1929, a nineteen-year-old named Marguerite Perey walked into Marie Curie's laboratory in Paris. She had no university degree. Her father had died, and there was no money for more study. She had trained at a technical school, and Marie Curie took her on as a laboratory assistant. She washed glass, she weighed, and she learned. Marie Curie died in 1934, and Marguerite stayed.",
-   "In 1939, when she was thirty, she was cleaning a sample of actinium, a radioactive element. Actinium gives out one kind of ray. But she found a second, weaker kind that would not go away. Each time she cleaned the sample, the strange rays stayed behind in a small part that she could separate.",
+   "In 1939, when she was twenty-nine, she was cleaning a sample of actinium, a radioactive element. Actinium gives out one kind of ray. But she found a second, weaker kind that would not go away. Each time she cleaned the sample, the strange rays stayed behind in a small part that she could separate.",
    "'Then she added a caesium salt,' said Preethi miss. 'The strange rays came out with the caesium. Not with barium. Not with lanthanum. Only with caesium. What does that tell you?'",
    "'That it is in the same column,' said Nithya slowly. 'That it behaves like caesium.'",
    "'Exactly. She was using the table. Chemistry says that things in a column behave alike, so a thing that follows caesium must be a cousin of caesium.'",
@@ -518,7 +518,7 @@
    "what_is_life": "Life uses neighbours on the map to do chemistry in water. Carbon makes chains, nitrogen and oxygen share electrons, sodium and potassium carry signals, iron carries oxygen, calcium builds bone, and zinc and magnesium help enzymes. A living being is a pattern of the map's families working together. Science has no agreed definition of life.",
    "what_is_this_world": "A map of 118 places explains the colours, metals, gases and salts of the whole world. When people found the map, they learned that the world is so orderly that its gaps can be read. The order was in the world before anyone drew it."
   },
-  "thread": "The table shows that there are only a few kinds of building piece, and that their habits repeat in a pattern. A gap in the pattern told people what to look for, and they found it. This is a small, checkable picture of an old idea, that the world is not a heap of separate things, but one order in which each part is described by the others around it. Each element is known by its neighbours, as sodium is by lithium and potassium, chlorine and magnesium.",
+  "thread": "The table shows that there are only a few kinds of building piece, and that their habits repeat in a pattern. A gap in the pattern told people what to look for, and they found it. This is a small, checkable picture of an old idea. The world is not a heap of separate things but one order, in which each part is described by the others around it. Each element is known by its neighbours, as sodium is by lithium and potassium, chlorine and magnesium.",
   "teachings": [
    {
     "source": "Chandogya Upanishad 6.2.1 to 6.2.2",

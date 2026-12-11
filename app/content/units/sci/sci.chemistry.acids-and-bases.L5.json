@@ -3,12 +3,12 @@
  "title": "Acids and bases: strong and weak acids, buffers that keep blood steady, and what acids really are",
  "level": 5,
  "summary": {
-  "text": "Vinegar is an acid, and so is the liquid in a car battery, yet you can pour one on a salad and must never touch the other. What makes one acid gentle and another fierce? In this lesson you see that 'strong' and 'weak' tell how willingly an acid hands over its hydrogen, which is a different question from how much acid there is. You find out how a weak acid and its partner can hold a liquid steady, using baking soda, lemon juice and cabbage water, and how your blood does the same trick with breath and kidneys. You also meet three different answers to the question 'What is an acid?' and see why chemists keep all three.",
+  "text": "Vinegar is an acid, and so is the liquid in a car battery, yet you can pour one on a salad and must never touch the other. What makes one acid gentle and another fierce? In this lesson you see that 'strong' and 'weak' tell how willingly an acid hands over its hydrogen, which is a different question from how much acid there is. You find out how a weak acid and its partner can hold a liquid steady, using baking soda, lemon juice and cabbage water. Then you see how your blood does the same trick with breath and kidneys, and why chemists keep three answers to the question 'What is an acid?'",
   "art": "A glass of cabbage water in three colours side by side, a lemon, a spoon of baking soda, and a drawn pair of lungs and kidneys linked to a drop of blood."
  },
  "intro": {
   "hook": "Lemon juice, vinegar and the liquid in a car battery are all acids. You can squeeze the first on rice and put the second on a salad. You must never touch the third. What makes an acid gentle or fierce? And how does your blood, which gets acid from every muscle all day, stay within a hair's breadth of the same pH?",
-  "text": "Acids and bases are about giving and taking tiny charged particles. In this lesson you learn what is really handed over, why some acids hand it over eagerly and others hardly at all, and how a pair of partners can hold a liquid steady. With cabbage water, lemon juice and baking soda, you count drops and watch a steady colour break. Then you see how your own body does the same job all day.",
+  "text": "Acids and bases are about giving and taking tiny charged particles. In this lesson you learn what is really handed over. You see why some acids hand it over eagerly and others hardly at all. You also learn how a pair of partners can hold a liquid steady. With cabbage water, lemon juice and baking soda, you count drops and watch a steady colour break. Then you see how your own body does the same job all day.",
   "art": "A child with a spoon of baking soda over a glass of purple cabbage water, a lemon cut in half, and a dropper made from a straw."
  },
  "outcomes": [
@@ -335,7 +335,7 @@
    "concept": "The strongest acids ever made are in no kitchen, and the record for 'strongest' keeps being broken",
    "status": "defined",
    "definition": "A superacid is an acid stronger than 100 percent sulphuric acid. It gives protons to molecules that no ordinary acid can touch.",
-   "description": "In the 1960s George Olah, a Hungarian-born chemist working in the USA, found that a mix of two strong substances gave an acid so strong that a candle left in it from a party dissolved. He called it magic acid. He used superacids to hold carbon compounds in shapes that last only a split second in water, and won the 1994 Nobel Prize in Chemistry. Fluoroantimonic acid, one of the strongest known, is more than a million million times stronger than 100 percent sulphuric acid. To measure such acids, Louis Hammett made a scale in 1932 that goes far below pH 0. These acids are made and kept only by trained chemists in special containers. No home or school test is safe.",
+   "description": "In the 1960s George Olah, a Hungarian-born chemist working in the USA, mixed two strong substances. The mix was an acid so strong that a candle left in it from a party dissolved. He called it magic acid. He used superacids to hold carbon compounds in shapes that last only a split second in water, and won the 1994 Nobel Prize in Chemistry. Fluoroantimonic acid, one of the strongest known, is more than a million million times stronger than 100 percent sulphuric acid. To measure such acids, Louis Hammett made a scale in 1932 that goes far below pH 0. These acids are made and kept only by trained chemists in special containers. No home or school test is safe.",
    "examples": [
     "Concentrated sulphuric acid is the old measuring stick, and superacids are far past it.",
     "Superacids help make fuels and medicines in industry, always in sealed equipment and with trained staff.",
@@ -511,7 +511,7 @@
     "status": "settled"
    },
    {
-    "text": "Some biologists describe all living beings as steady states far from balance, kept going by flows of energy and matter, an idea put forward by Erwin Schrödinger in 1944 and developed by Ilya Prigogine.",
+    "text": "Some biologists describe all living beings as steady states far from balance, kept going by flows of energy and matter. Erwin Schrödinger put the idea forward in 1944, and Ilya Prigogine developed it.",
     "status": "idea"
    }
   ],
@@ -535,7 +535,7 @@
  "open_questions": [
   {
    "q": "How exactly does a proton move through water?",
-   "why_open": "The relay picture is agreed, but whether the proton sits mostly on one water molecule or is shared between two, and how the flickering between shapes works, is still studied with lasers and computers."
+   "why_open": "The relay picture is agreed. Whether the proton sits mostly on one water molecule or is shared between two is still studied with lasers and computers."
   },
   {
    "q": "What is the pH inside a single living cell, and how finely can it be mapped?",

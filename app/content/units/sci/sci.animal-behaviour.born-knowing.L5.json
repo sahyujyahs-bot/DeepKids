@@ -700,7 +700,10 @@
    "Eimas and colleagues 1971 on 'ba' and 'pa' in babies one and four months old; Fantz's looking chamber in the late 1950s; William James's 1890 phrase.",
    "Great tit lines bred for fast and slow exploring (Drent's group); the Schleidt turkey results and the later mixed repeats.",
    "Brickman, Coates and Janoff-Bulman 1978 and later findings by Diener and others.",
-   "Rosenzweig and Diamond's rats in rich and plain cages; the Dias and Ressler 2014 mouse study and the doubts about repeating it; Levi and Hess on adults with amblyopia."
+   "Rosenzweig and Diamond's rats in rich and plain cages; the Dias and Ressler 2014 mouse study and the doubts about repeating it; Levi and Hess on adults with amblyopia.",
+   "Added with the routine parts: the game cards say hatchling sea turtles usually crawl towards the brightest horizon, young spiders build a web of their kind's pattern without a teacher, and a newborn's rooting reflex helps her find milk. Check each before printing.",
+   "Added: guide dog schools breeding for calm temperament; forest officers asking visitors not to feed wild monkeys; doctors treating amblyopia with glasses or a patch; people getting used to cooking smells. Quiz answers rest on the logic of the tests, not on these facts.",
+   "Added: the Wristband Test and the Repeat-and-Change Test are untested on real families. Check that ratings fall within ten minutes for most people, that the knot or the new spot brings the feeling back, and that the control rise is small."
   ],
   "flashcard_words": [
    "behaviour",
@@ -1633,7 +1636,7 @@
     "Add a rule board: 'Watch. No food. No chasing. No touching.'"
    ],
    "your_turn": "Draw your own watching post. Check that every seat is at least 5 centimetres from the tree on your model. Write one reason a bird might behave differently if people sat closer.",
-   "context": "This is a design challenge about watching wild animals safely. Getting used to people can help a bird stay calm, but it can also bring her too close to harm. A good watching post keeps the bird's behaviour her own.",
+   "context": "This is a design challenge about watching wild animals safely. Getting used to people can help a bird stay calm. It can also bring her too close to harm. A good watching post keeps the bird's behaviour her own.",
    "setup": [
     {
      "caption": "1. The problem: a tree with birds, six children and a rule about distance.",
@@ -2329,7 +2332,7 @@
   },
   {
    "t": "mcq",
-   "p": "Tadpoles tested on hatching day, before eating, meet the scent of mosquito larvae. Those from a larva-rich pond react more. What is the best reading?",
+   "p": "Tadpoles tested on hatching day meet larva scent. Those from a larva-rich pond react more. What is the best reading?",
    "opts": [
     "They learned the scent from eating larvae",
     "All tadpoles must react the same",
@@ -2345,7 +2348,7 @@
    "p": "Dev stops hearing a new clock's tick. When the tick speeds up, he notices at once. What does this show?",
    "opts": [
     "His ears are damaged",
-    "He got used to it, and can tell the new tick",
+    "He got used to it and notices the change",
     "Clocks cannot be heard after three days",
     "He is not paying attention to anything"
    ],

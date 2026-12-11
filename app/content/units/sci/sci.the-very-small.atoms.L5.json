@@ -116,7 +116,7 @@
    "examples": [
     "A hair is about 0.05 to 0.1 millimetre thick. To measure one, wrap it ten times round a pencil, and divide the width by ten.",
     "A pencil dot is about 0.3 millimetre across, so a proton in an 8 metre hall is smaller than the dot of a pencil.",
-    "In a school playground 40 metres long, the same proton would be about half a millimetre across, as big as the point of a sharp pencil."
+    "In a school playground 40 metres long, the same proton would be about 0.4 millimetre across, a little thinner than the point of a sharp pencil."
    ],
    "perspectives": [],
    "one_view": "The ratio comes from measured sizes. Whether the rest of the atom should be called 'empty' is argued in the next card.",
@@ -215,7 +215,7 @@
    "examples": [
     "Four hydrogen atoms weigh 4.0313 mass units. One helium atom weighs 4.0026. The difference is 0.0287, which is about 0.7 percent.",
     "To pull a helium nucleus completely apart takes the same energy that was given out when it formed, about 28 million electron-volts.",
-    "The missing mass of a carbon atom is bigger in total than helium's, but smaller in proportion to its mass."
+    "In proportion, a carbon-12 nucleus is missing a little more than helium: about 0.82 percent, against 0.75 percent."
    ],
    "perspectives": [
     {
@@ -259,9 +259,9 @@
    "definition": "A proton is two up quarks and one down quark. A neutron is one up quark and two down quarks. An up quark carries two-thirds of a step of positive charge. A down quark carries one-third of a step of negative charge.",
    "description": "Add the charges. A proton, up, up, down, is two-thirds plus two-thirds minus one-third. That is three-thirds, which is one whole step. A neutron, up, down, down, is two-thirds minus one-third minus one-third. That is nothing. So the fall of a neutron into a proton is one of its two down quarks changing into an up quark. The extra charge leaves as an electron, with a neutrino. The force that does this is the weak force, the same one that lets the Sun turn hydrogen into helium. The count of protons has gone up by one, so the element changes. The lesson on the particle zoo says more about quarks and why they are never found alone.",
    "examples": [
-    "A helium nucleus holds 6 up quarks and 6 down quarks, since each of its two protons has 2 ups and 1 down, and each of its two neutrons has 1 up and 2 downs.",
+    "A helium nucleus holds 6 up quarks and 6 down quarks. Each of its two protons has 2 ups and 1 down. Each of its two neutrons has 1 up and 2 downs.",
     "A carbon-12 nucleus holds 18 up quarks and 18 down quarks.",
-    "In a bead model, a proton is a red bead strung from two small ups and one small down, and a neutron is a white bead strung from one up and two downs."
+    "In a bead model, a proton is a red bead strung from two small ups and one small down. A neutron is a white bead strung from one up and two downs."
    ],
    "perspectives": [
     {
@@ -368,7 +368,7 @@
  "agreed": [
   {
    "text": "A hydrogen atom can send out a radio wave 21 centimetres long, and radio telescopes map galaxies with it.",
-   "evidence": "In 1944 H. C. van de Hulst, a Dutch student, predicted that the electron and proton of hydrogen, which are both tiny magnets, would give out a radio wave when the electron's magnet flips from one direction to the other. In 1951 Harold Ewen and Edward Purcell at Harvard caught it, and teams in the Netherlands and Australia did so within weeks. Any one atom flips only about once in 10 million years, but there are so many atoms that the glow is strong. India's Giant Metrewave Radio Telescope near Pune is built to detect it."
+   "evidence": "In 1944 H. C. van de Hulst, a Dutch student, made a prediction. The electron and proton of hydrogen are both tiny magnets. He said that a hydrogen atom would give out a radio wave when the electron's magnet flips from one direction to the other. In 1951 Harold Ewen and Edward Purcell at Harvard caught it, and teams in the Netherlands and Australia did so within weeks. Any one atom flips only about once in 10 million years, but there are so many atoms that the glow is strong. India's Giant Metrewave Radio Telescope near Pune is built to detect it."
   },
   {
    "text": "Every atom has exactly as many electrons as protons, and the two charges cancel to better than one part in a billion billion.",
@@ -456,7 +456,7 @@
   "text": [
    "Rukmini's bead stall stood in the shade of the east tower of the Meenakshi temple in Madurai. Before the shop opened each morning, she drew a kolam on the step. Kayal, who was ten and threaded beads there after school, watched her put down fifteen white dots, each a hand apart, and join them with one long line of flour.",
    "'Fifteen dots,' said Kayal. 'And the whole pattern is in the lines.'",
-   "'The lines are what people see,' said Rukmini. 'The dots are what hold the lines in place.' She went inside and set out three steel bowls of seed beads, red, white and black, each bead about the size of a rice grain.",
+   "'The lines are what people see,' said Rukmini. 'The dots are what hold the lines in place.' She went inside and set out three steel bowls of seed beads. They were red, white and black, and each bead was about the size of a rice grain.",
    "'Everything in this shop comes from these three bowls,' she said. 'A wedding necklace, a baby's wrist-string, a festival garland. I only change how many of each, and how they sit.'",
    "That afternoon, a woman sat down on the bench. Hamida was a retired physics teacher, and she had come for a string for her niece. She watched Kayal counting. 'Do you know what you have there? A model of an atom. Red for protons, white for neutrons, black for electrons.' She picked up the bowls. 'Carbon is six red, six white, six black. Oxygen is eight of each.'",
    "'My gold beads,' said Rukmini, 'have something golden in them.'",
