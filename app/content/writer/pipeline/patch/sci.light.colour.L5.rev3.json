@@ -1,0 +1,29 @@
+{
+ "unit": "sci.light.colour.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The bottle test really shows blue from the side and orange along the length with an ordinary phone torch and Indian packet milk, and how many drops per litre work best.",
+    "Tyndall 1869, Rayleigh 1871 and 1899, Einstein 1910: dates from standard histories, not re-checked online. Raman's work on the colours of bird feathers in the 1930s in Bengaluru. Kingfisher, peacock and blue eye structures.",
+    "Dates given for Young, Helmholtz and Hering, and Jameson and Hurvich 1957. Dogs two kinds of cone, whales, dolphins and seals one, goldfish four. Blue tit ultraviolet caps (1998).",
+    "Thoen 2014: mantis shrimps told colours apart at about 25 nanometres difference and not at 12 (from the paper's supplementary table). That mantis shrimps live on reefs around India. Bluebottle butterfly with about fifteen kinds of sensor, and that the kind is common in South India.",
+    "Kelber 2002 hawkmoths, Roth and Kelber 2004 geckos, and that frogs and toads have two kinds of rod. The line about Indian house geckos is worded as a likeness only.",
+    "Colour vision deficiency: about 1 in 12 men and 1 in 200 women. Dalton 1794.",
+    "Winawer 2007, Berlin and Kay 1969, Roberson and Davidoff with Himba speakers. Oceansat since 1999 and INCOIS fishing advisories.",
+    "Arago 1809 on polarised skylight. Purkinje's observation. Mars: yellowish-brown day sky and blue near the setting Sun.",
+    "Chandogya Upanishad 6.4, Shvetashvatara Upanishad 4.1, Democritus fragment 125 and Tao Te Ching 12 (all marked as paraphrase). The description of the Nyaya and Vaisheshika view of colour.",
+    "Story: indigo cloth leaving the vat yellowish green and turning blue in air. Sunset in Kurnool about 12 minutes after Machilipatnam (by the longitude sum).",
+    "Routine parts, e1: the Long Path Test is set with a phone torch under a standing 1 litre bottle, viewing from the side and from above. Check that 8 drops in 1 litre give a pale blue beam and a yellow to orange lamp, and 16 or 32 drops if not, and the 8 centimetre depth against the full depth. A warm yellow torch may show only a faint blue beam: use a phone torch.",
+    "Routine parts, a2: red squares look dark before blue and white ones as the light fades after sunset. Try it in a room that does not face the setting Sun.",
+    "Routine parts, a3 and the challenge sheet: the idea that mantis shrimps may recognise colours from a stored list and not compare small differences is from the 2014 paper. Check the wording."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: about 35 claims were checked. Fine: Rayleigh's ratios (by program), the sunset path of nearly 40 times, al-Kindi's account (Adamson and Spies), Stoddard 2020 hummingbird set-up in Colorado, Jordan 2010 (1 of 24 carriers), Raman's 1921 voyage and Nicol prism, the Current Science and Kurnool sums. Corrected: Raman sailed home from England to India (not the other way), Rayleigh's sea remark was a note of 1910, the mantis shrimp threshold, the quiz answer positions (they cycled B, C, A and are now mixed). Softened: Saussure's cyanometer (about 50 shades, 1780s), Tyndall and other dates marked as standard, the roots 'evidence' lines (written as should). Removed: none."
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "unit": "sci.light.refraction.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Water Lens Rule Test: real focus distances for common Indian water bottles and jars. The ray trace and ball-lens sum give a paraxial focus at half the width and nearer for wide beams, so 'a third to a half' is a fair range. Check with three smooth real bottles.",
+    "A water drop on a plastic sheet really shows newspaper photo dots, and the small drop magnifies more. A drop on a 5 millimetre hole should give about 5 to 10 times. Two magnifiers should make a usable but blurry telescope.",
+    "Dioptre proposed by Ferdinand Monoyer in 1872. Eye: about 60 dioptres in all, cornea about 40. Focusing range: about 12 to 14 dioptres at ten, 3 to 4 at about 45, hardly any by about 60.",
+    "Short sight: Rose 2008 (wording now 'also among children who did a lot of reading'), the Guangzhou trial reported in 2015 with 40 minutes outdoors, and that numbers are rising in Indian cities. Taiwan was checked: Tian-Tian 120 from 2010 and the later fall in poor eyesight in primary schools.",
+    "Sushruta Samhita's cataract operation as described. Harold Ridley 1949. Aravind founded 1976 in Madurai with 11 beds. Aurolab from 1992. A typical replacement lens of about +20 dioptres.",
+    "Gislen 2003 and the later training study: twice as sharp, pupil narrowing, about a month of practice. How seals and penguins see in air and water.",
+    "Leeuwenhoek: lenses up to about 270 times, the 1670s. Foldscope 2014, about 140 times, its cost, and its use in Indian schools and colleges. Abbe 1873 and the limit of about 200 nanometres. The 2014 Nobel Prize.",
+    "Newton's mirror telescope 1668. Chester Moor Hall and John Dollond. Widest telescope lens about 1 metre. Devasthal 3.6 metres and Vainu Bappu 2.3 metres. Galileo 1610.",
+    "Fermat 1662. Foucault 1850. Oettler's 2013 ant study. Feynman's account of least time.",
+    "Novaya Zemlya, January 1597, the Sun seen about two weeks early. Fata Morgana. The Sanskrit words mriga-trishna and gandharva-nagara. The Nyaya and Advaita accounts of the mirage as worded here. No verse is cited.",
+    "Schuergers 2016: cell size about 3 thousandths of a millimetre, the focused spot, and movement away from the spot. Leaf surface cells acting as lenses.",
+    "Lynnerup 2008. Clarkson and Levi-Setti 1975. The Nimrud lens: date, focus of about 12 centimetres, the British Museum. Hockney and Falco 2001. Galen, Ibn al-Haytham, Platter 1583, Kepler 1604, Scheiner about 1619.",
+    "Chandogya Upanishad 6.12 and Zhuangzi chapter 17 (marked as paraphrase). Blake's 'Auguries of Innocence', about 1803.",
+    "Story: rice flour under a paper microscope looks angular (the grains are small, so check what a Foldscope really shows). A standard plastic lens after cataract surgery gives clear far sight and needs reading spectacles for near."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: about 45 claims were checked. Fine: ball-lens and ray-trace focus of a water bottle, power and magnification sums, game cards, Abbe, trilobite lenses, Taiwan's Tian-Tian 120 (Ophthalmology 2020). Corrected: the lifeguard total is 58.7 seconds and the quickest entry about 78 metres; in the story a nine-year-old with minus 2 spectacles can still see grains up close, and a child's eye has a range of sharp distances, not one; quiz answer positions were a rigid cycle and are now mixed. Softened: the Taiwan line, the Rose 2008 wording, the bacterium 'oldest camera eye' and 'first magnifier' lines, roots evidence (written as should). A line saying nobody is to blame for short sight was added. Removed: none."
+  }
+ ]
+}

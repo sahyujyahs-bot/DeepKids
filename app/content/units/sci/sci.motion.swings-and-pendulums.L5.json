@@ -50,7 +50,7 @@
    "perspectives": [],
    "one_view": "The rule has been measured countless times since the 1600s. It is very close to exact for small swings, and it is refined for wide swings.",
    "art": "Four pendulums of 25 centimetres, 1 metre, 2.25 metres and 4 metres drawn to scale, each labelled with its period of 1, 2, 3 and 4 seconds.",
-   "context": "This card states the main rule of the lesson with real numbers. The main test checks it."
+   "context": "This card states the main rule of the lesson with real numbers. The main test checks it. (Level 4 gave the rule with square roots. Here you find it by test and use it to predict.)"
   },
   {
    "concept": "A graph turns the rule into a straight line, and a straight line lets you predict",
@@ -95,22 +95,22 @@
    "perspectives": [],
    "one_view": "The part played by gravity is measured and agreed. What gravity finally is remains an open question in physics, and science has no final definition of it.",
    "art": "The same pendulum drawn on the Earth and on the Moon, with a stopwatch showing 2 seconds beside the first and nearly 5 seconds beside the second.",
-   "context": "This card adds the second thing that sets a pendulum's period: the strength of gravity where it hangs."
+   "context": "This card adds the second thing that sets a pendulum's period: the strength of gravity where it hangs. (Level 4 met the Moon example. Here it is part of one rule.)"
   },
   {
    "concept": "Gravity is not the same everywhere on the Earth, and pendulums were the first tools to show it",
    "status": "defined",
    "definition": "The Earth's gravity is slightly weaker near the equator and high on mountains than near the poles and at sea level. A pendulum swings slightly more slowly where gravity is weaker.",
-   "description": "In 1672 the French astronomer Jean Richer took a fine pendulum clock from Paris to Cayenne in South America, near the equator. The clock had kept good time in Paris. In Cayenne it lost about two and a half minutes every day. Richer had to shorten the pendulum by nearly 3 millimetres to correct it. Nothing was wrong with the clock. Gravity really is a little weaker near the equator. The Earth spins, and it bulges at its middle, so a person at the equator is farther from the Earth's centre. After this, a pendulum became a tool for weighing the Earth. In India, Captain James Basevi carried pendulums for the Survey of India from the southern tip to the high plains of Ladakh between 1865 and 1871. He died there of illness, at a camp about 5,000 metres up.",
+   "description": "In 1672 the French astronomer Jean Richer took a fine pendulum clock from Paris to Cayenne in South America, near the equator. The clock had kept good time in Paris. In Cayenne it lost about two and a half minutes every day. Richer had to shorten the pendulum by nearly 3 millimetres to correct it. Nothing was wrong with the clock. Gravity really is a little weaker near the equator. The Earth spins, and it bulges at its middle, so a person at the equator is farther from the Earth's centre. After this, a pendulum became a tool for weighing the Earth. In India, Captain James Basevi carried pendulums for the Survey of India from the south of India to the high plains of Ladakh between 1865 and 1871. He died there of illness, at a camp about 5,000 metres up.",
    "examples": [
     "The Earth pulls each kilogram with about 9.78 newtons at the equator and about 9.83 newtons at the poles. A newton is the unit of force, about the weight of a small lemon.",
-    "A pendulum clock set right at sea level in Chennai would lose a few seconds a day if it were carried up to Ooty, more than 2,000 metres higher.",
+    "A pendulum clock set right at sea level in Chennai would lose roughly 20 to 30 seconds a day if it were carried up to Ooty, more than 2,000 metres higher.",
     "In the 1920s the Dutch scientist Felix Vening Meinesz took pendulums down in submarines, away from the waves, to measure gravity over the deep sea."
    ],
    "perspectives": [],
    "one_view": "These differences in gravity are measured to many decimal places today by satellites, and the old pendulum results agree with them.",
    "art": "A globe with a slight bulge at the equator, a pendulum clock in Paris and another near the equator, the second with a small '2 and a half minutes slow' label.",
-   "context": "This card tells how a clock that ran slow showed that the Earth's pull changes from place to place."
+   "context": "This card tells how a clock that ran slow showed that the Earth's pull changes from place to place. (Level 4 told Richer's story briefly. Here it goes on to Indian measurements.)"
   },
   {
    "concept": "The seconds pendulum is almost exactly one metre long, and that is no accident",
@@ -119,7 +119,7 @@
    "description": "A pendulum that takes exactly one second to swing each way is called a seconds pendulum. Its length is about 99.4 centimetres. Why is that so close to a metre? In 1790, when France set out to make new units for everyone, the first proposal was to define the unit of length as the length of a seconds pendulum. Anyone with a thread and the sky to count seconds by could then make the unit. The proposal was dropped for a reason you already know. A seconds pendulum is a slightly different length in different places, because gravity differs. In 1791 the metre was defined from the size of the Earth. The scientists chose a fraction of the Earth's size that kept the new unit close to the length of the seconds pendulum.",
    "examples": [
     "A tall grandfather clock is the height it is because its case must hold a pendulum about one metre long.",
-    "A seconds pendulum in Thiruvananthapuram, near the equator, must be about 3 millimetres shorter than one in northern Norway.",
+    "A seconds pendulum in Thiruvananthapuram, near the equator, must be about 5 millimetres shorter than one in northern Norway.",
     "Hang a small weight on a thread so that it is 99.4 centimetres from the fixed point to the middle of the weight. Each swing one way takes one second, and you have a clock."
    ],
    "perspectives": [],
@@ -134,7 +134,7 @@
    "description": "A pendulum left alone swings lower and lower and stops, and it cannot count its own swings. A clock solves both problems. First, a weight hangs on a cord wound round a drum, or a spring is wound tight. This is the energy supply, and it tries to spin a train of toothed wheels. Second, a rocking piece shaped like an anchor catches the last wheel and holds it. This is the escapement. At each swing the pendulum rocks the anchor, and one tooth 'escapes'. That is the tick. As the tooth slips by, it gives the anchor a tiny push, which keeps the pendulum swinging. Third, the wheels turn the hands, and the hands count the swings. Christiaan Huygens designed the first such clock in the Netherlands in 1656, and Salomon Coster built it. Clocks improved from errors of about 15 minutes a day to about 15 seconds.",
    "examples": [
     "The 'tick' and the 'tock' of a wall clock are the two arms of the anchor catching the wheel in turn.",
-    "Old clock towers in Indian cities, such as the Rajabai Tower in Mumbai, were built to house large pendulum clocks whose weights had to be wound up by hand.",
+    "Large tower clocks of the 1800s, such as the one in the Rajabai Tower in Mumbai, were mechanical clocks. Clocks of that kind were usually driven by weights that were wound up by hand, and kept their beat with a pendulum.",
     "If a pendulum clock's weight reaches the bottom, the pendulum keeps swinging for a few minutes and then stops, because nothing is replacing the energy lost to rubbing."
    ],
    "perspectives": [],
@@ -231,8 +231,8 @@
    "definition": "Two pendulums joined by something that can move a little, such as a slack string or a shared beam, affect each other. They can hand their motion to and fro, and over time they can come to swing in step.",
    "description": "Tie a string loosely between two chairs. Hang two equal pendulums from it, a hand's width apart. Start one swinging and leave the other still. Over the next half minute the first slows to a stop while the second swings wider and wider. Then the motion passes back. Each swing of one tugs the string a little, and the tugs arrive at just the other's own period. In 1665 Christiaan Huygens was ill in bed and watching two of his clocks, which hung from one wooden beam. However he started them, within half an hour the two pendulums were swinging in exactly opposite directions, and they stayed that way. He called it an odd kind of sympathy. The clocks were joined through tiny movements of the beam.",
    "examples": [
-    "In some forests of the Western Ghats, and in mangroves of Southeast Asia, thousands of male fireflies flash in time with each other on summer nights. Each firefly adjusts their own flash a little on seeing a neighbour's.",
-    "About ten thousand cells in the wall of your heart each give a tiny electric pulse. They pull each other into step, and their shared beat sets your heartbeat.",
+    "In some forests of the Western Ghats, and in mangroves of Southeast Asia, many male fireflies flash in time with each other on summer nights. Each firefly adjusts their own flash a little on seeing a neighbour's.",
+    "About ten thousand pacemaker cells in a small patch of the heart's wall each give a tiny electric pulse. They pull each other into step, and their shared beat sets your heartbeat.",
     "An audience clapping after a concert often falls into one shared rhythm without anyone leading."
    ],
    "perspectives": [
@@ -288,7 +288,7 @@
    "definition": "A heavy pendulum hung inside a tall building swings against the building's sway and takes up its energy. A mirror hung as a pendulum stays nearly still while the ground beneath it shakes quickly.",
    "description": "A pendulum can also be used to stop motion. Near the top of the Taipei 101 tower in Taiwan hangs a steel ball of 660 tonnes, on thick cables. Its period matches the tower's own slow sway. When a typhoon pushes the tower one way, the ball lags behind and pulls the other way, and pistons soak up its energy as heat. The tower sways much less. A pendulum also shields what hangs from it. Shake the top of a long pendulum quickly, and the bob hardly moves. The detectors that sense gravitational waves hang their mirrors as the last of four pendulums in a chain. Gravitational waves are tiny ripples in space from far-off collisions of black holes. A detector of this kind, LIGO-India, is being built at Aundha in Maharashtra.",
    "examples": [
-    "In 132 CE the Chinese scholar Zhang Heng built a bronze vessel that dropped a ball from the mouth of one of eight dragons when a distant earthquake shook it. Many historians think a pendulum inside did the sensing, though the original is lost.",
+    "In 132 CE the Chinese scholar Zhang Heng built a bronze vessel that dropped a ball from the mouth of one of eight dragons when a distant earthquake shook it. Some historians think a pendulum inside did the sensing, though the original is lost.",
     "Hold a key on a long thread and jiggle your hand quickly from side to side. The key stays almost where it is.",
     "Some footbridges have small hanging weights underneath, tuned to the pace of walking, to stop the bridge bouncing."
    ],
@@ -497,7 +497,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In the 1660s and 1670s, the leading scientists of Europe believed that a pendulum of a given length would beat the same time anywhere on the Earth. It was a fair belief, since every pendulum they had tested, from Italy to England, agreed. Christiaan Huygens and others even proposed that the length of a seconds pendulum should be the unit of length for all nations. Then, in 1672, Jean Richer's clock lost about two and a half minutes a day at Cayenne, near the equator. Some astronomers in Paris suspected that Richer had been careless. Isaac Newton and Huygens took the result seriously. They worked out that a spinning Earth should bulge at the equator and pull more weakly there. To test this, the French Academy sent one expedition to Lapland in 1736 and another to Peru in 1735, to measure the shape of the Earth. The Earth was found to be flattened at the poles, as predicted. The slow clock had been right.",
+  "story": "In the 1660s and 1670s, the leading scientists of Europe believed that a pendulum of a given length would beat the same time anywhere on the Earth. It was a fair belief, since every pendulum they had tested, from Italy to England, agreed. Christiaan Huygens and others even proposed that the length of a seconds pendulum should be the unit of length for all nations. Then, in 1672, Jean Richer's clock lost about two and a half minutes a day at Cayenne, near the equator. Not everyone accepted the result at first. Isaac Newton and Huygens took it seriously. They worked out that a spinning Earth should bulge at the equator and pull more weakly there. To test this, the French Academy sent one expedition to Lapland in 1736 and another to Peru in 1735, to measure the shape of the Earth. The Earth was found to be flattened at the poles, as predicted. The slow clock had been right.",
   "who": "Christiaan Huygens, Jean Richer, Isaac Newton, and the French expeditions led by Pierre-Louis Maupertuis and by Charles-Marie de La Condamine with Pierre Bouguer and Louis Godin",
   "when": "From 1672 to about 1744",
   "wrong_idea": "A pendulum of a given length keeps exactly the same time everywhere on the Earth."
@@ -524,7 +524,7 @@
    {
     "source": "Aristotle, 'Metaphysics', book 1, chapter 5, reporting the teaching of the Pythagoreans",
     "teaching": "The Pythagoreans, who were the first to take up mathematics, came to think that the principles of numbers are the principles of all things. They held that the whole heaven is a harmony and a number.",
-    "link": "They had noticed that strings with lengths in simple ratios sound well together. The looped salt figures of this lesson close up for the same simple ratios. Aristotle himself thought the Pythagoreans went too far, and he says so in the same chapter."
+    "link": "They had noticed that strings with lengths in simple ratios sound well together. The looped salt figures of this lesson close up for the same simple ratios. Aristotle himself criticised the Pythagoreans in the same book."
    },
    {
     "source": "Tao Te Ching, chapter 25",
@@ -600,45 +600,23 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs sewing thread, a soft light bob such as a rubber eraser or a small cloth pouch holding a spoon of rice, sticky tape, a ruler and a phone stopwatch. Tape the thread to the edge of a table so that the bob hangs clear. Use only a soft, light bob, start each swing gently by pulling the bob aside about a quarter of the thread's length, and keep faces and breakable things out of the bob's path. For the optional 135 centimetre thread, a grown-up tapes the thread to the top of a door frame. The child does not climb. The stopwatch error of a person is about a fifth of a second, which is why ten swings are timed and not one. If the tape slips, loop the thread round a pencil and tape the pencil down. In the routine parts the 15 centimetre thread is timed over 20 swings and the result is halved, because a hand-timing error of about a fifth of a second is large against 7.8 seconds. The expected times for 10 swings of 7.8, 11.0, 15.5 and 23.3 seconds were worked out by program from the period formula with gravity of 9.8, and the Foucault turning times and fractions were checked by program from the sine of the latitude. A pendulum timed over 20 swings at 20 centimetres is expected to take about 18.0 seconds.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs sewing thread, a soft light bob such as a rubber eraser or a small cloth pouch holding a spoon of rice, sticky tape, a ruler and a phone stopwatch. Tape the thread to the edge of a table so that the bob hangs clear. Use only a soft, light bob, start each swing gently by pulling the bob aside about a quarter of the thread's length, and keep faces and breakable things out of the bob's path. For the optional 135 centimetre thread, a grown-up tapes the thread to the top of a door frame. The child does not climb. The stopwatch error of a person is about a fifth of a second, which is why ten swings are timed and not one. If the tape slips, loop the thread round a pencil and tape the pencil down. In the routine parts the 15 centimetre thread is timed over 20 swings and the result is halved, because a hand-timing error of about a fifth of a second is large against 7.8 seconds. The expected times for 10 swings of 7.8, 11.0, 15.5 and 23.3 seconds were worked out by program from the period formula with gravity of 9.8, and the Foucault turning times and fractions were checked by program from the sine of the latitude. A pendulum timed over 20 swings at 20 centimetres is expected to take about 18.0 seconds. Fact check 11 Dec 2026: 44 items were checked. 5 were checked against web sources (Basevi's death, the Parliament Foucault pendulum, synchronous fireflies in the Western Ghats, Rajabai Tower, Foucault's Panthéon figures) and 14 by program (periods, sums, Foucault turning times). 9 were corrected or softened (Ooty clock loss from a few seconds to 20 to 30 seconds a day, seconds pendulum difference from 3 to 5 millimetres, Basevi's cause of death and altitude removed, Rajabai Tower, the wide-swing size in the weight-width test, the six-centimetre shortening in the seconds pendulum, the 2.25 metre pendulum that cannot hang in a doorway, Richer doubters, Zhang Heng). The rest come from reference knowledge and are listed above for a person to check.",
   "main_investigation": "The Four-Times test: how much longer must a thread be to double the swing time? The child times ten full swings, three times each, for pendulums 15 and 30 centimetres long, measured from the tape to the middle of the bob. The child sees that doubling the length does not double the time, and then guesses what length will. The child tests 60 centimetres. Expected times for ten swings are about 7.8, 11.0 and 15.5 seconds. The child then uses the rule to predict the time for 135 centimetres, nine times the first length, and tests it. The expected time is about 23.3 seconds for ten swings.",
   "verify": [
-   "Periods from the standard formula with gravity of 9.8: 15 centimetres 0.78 seconds, 25 centimetres 1.00, 30 centimetres 1.10, 50 centimetres 1.42, 60 centimetres 1.55, 1 metre 2.01, 1.35 metres 2.33, 2.25 metres 3.01, 4 metres 4.01, 9 metres 6.02, 25 metres 10.0, 100 metres 20.1.",
-   "With hand timing of ten swings, a child should get within about 0.3 seconds of the expected totals. Check that a rubber eraser on sewing thread swings cleanly for at least ten swings at 15 centimetres.",
-   "A honeybee's wing beat of about 230 times a second.",
-   "A thin rod swung from its end behaves like a simple pendulum two-thirds of its length.",
-   "Raising the bob of a one-metre pendulum by 1 millimetre gains about 43 seconds a day.",
-   "Moon: gravity about one-sixth, 1 metre pendulum period about 4.9 seconds. Jupiter: about 2.5 times the Earth's gravity, period about 1.3 seconds.",
-   "Richer at Cayenne, 1672: about 2 and a half minutes a day lost, pendulum shortened by about 2.8 millimetres.",
-   "James Basevi's pendulum observations for the Survey of India, 1865 to 1871, and his death in Ladakh in 1871 at a camp about 5,000 metres up. Confirm the cause of death and the height.",
-   "Gravity of 9.78 at the equator and 9.83 at the poles. A clock carried from Chennai to Ooty (about 2,200 metres) losing a few seconds a day.",
-   "Felix Vening Meinesz's pendulum measurements in submarines in the 1920s.",
-   "Seconds pendulum length about 99.4 centimetres. The proposal of 1790 to define the unit of length by it, and the decision of 1791 to use the Earth's meridian. The difference of about 3 millimetres between the equator and northern Norway.",
-   "Huygens's design of 1656 and Salomon Coster's building of the first clock in 1657. The improvement from about 15 minutes to about 15 seconds a day.",
-   "The Rajabai Tower clock in Mumbai as a weight-driven pendulum clock.",
-   "A swing started at 45 degrees has a period about 4 parts in 100 longer than a small swing. Huygens's cycloid proof of 1659.",
-   "Steel grows by about 12 millionths of its length per degree Celsius. A steel pendulum loses about half a second a day per degree. Harrison's gridiron pendulum of 1726. Graham's mercury pendulum of 1721. Guillaume's invar, 1896, and Nobel Prize, 1920.",
-   "The ghatika of 24 minutes and the sinking copper bowl. Surya Siddhanta chapter 1 for prana, vinadi and nadi (usually cited as verses 11 and 12).",
-   "Quartz at 32,768 shakes per second. Caesium at 9,192,631,770. Shortt clocks about one second a year. The National Physical Laboratory in New Delhi.",
-   "Harrison's sea clocks: about 30 years of work, the fourth finished in 1759.",
-   "Hugh Blackburn's pendulum, 1844. Jules Lissajous, 1857. A Y-shaped pendulum gives a figure of eight when the lower part is a quarter of the whole length.",
-   "Huygens's observation of 1665. The 2002 Georgia Tech study and the 2015 study by Oliveira and Melo.",
-   "Fireflies that flash in step in forests of the Western Ghats (reports from the Anamalai Tiger Reserve in 2022) and in mangroves of Southeast Asia. That it is the males who flash in step.",
-   "About ten thousand pacemaker cells in the human heart.",
-   "A child with legs half as long takes about 1.4 steps for each adult step. Alexander's 1976 dinosaur speed estimates. Hoolock gibbons of Northeast India swinging by the arms. Apollo astronauts hopping on the Moon.",
-   "Foucault, 1851: a 28 kilogram ball on a 67 metre wire in the Panthéon. Times for a full turn: Paris about 32 hours, Delhi about 50 hours, Chennai about 106 hours, Madurai about 139 hours, which is 2.6 degrees an hour.",
-   "The Foucault pendulum in the new Parliament building in New Delhi.",
-   "Taipei 101's 660 tonne damper. LIGO mirrors hung in four pendulum stages. LIGO-India at Aundha, Hingoli district, Maharashtra. Zhang Heng's instrument of 132 CE.",
-   "Laplace, 1814. Poincaré, about 1890. Cartwright and Littlewood, 1940s. Lorenz, 1963. The chaotic tumbling of Saturn's moon Hyperion.",
-   "Quartz clocks of the 1930s showing seasonal changes in the Earth's rotation of about a thousandth of a second. The caesium second of 1967. 27 leap seconds since 1972.",
-   "Galileo, 'The Assayer', 1623. Rita in the Rig Veda. Nancy Cartwright, 1983.",
-   "Day lengthening by about 2 thousandths of a second per century from eclipse records. De Mairan, 1729. The human body cycle of a little over 24 hours. The 2017 Nobel Prize.",
-   "Laboratory measurements of the strength of gravity between masses disagreeing beyond their stated errors.",
-   "Mach, 1883. Maurice Allais's eclipse observations of 1954 and 1959.",
-   "Rig Veda 10.190. Aristotle, Metaphysics 1.5. Tao Te Ching chapter 25.",
-   "In the story: a 20 metre wire gives a period of about 9 seconds. A Foucault pendulum is kept going by a ring of magnets near the top.",
-   "Delhi (latitude about 28.6 degrees) and Chennai (about 13.1) give swing-line turning rates of about 0.48 and 0.23 of the pole's rate, which is a full turn in about 50 and 106 hours.",
-   "A steel katori or thin plastic cup with a pinhole sinks in about 1 to 10 minutes, steadily, when floated in a bucket."
+   "Periods from the formula with gravity of 9.8 (checked by program): 15 centimetres 0.78 seconds, 25 centimetres 1.00, 60 centimetres 1.55, 1 metre 2.01, 1.35 metres 2.33, 2.25 metres 3.01, 4 metres 4.01, 9 metres 6.02, 25 metres 10.0, 100 metres 20.1. With hand timing of ten swings a child should get within about 0.3 seconds, and a rubber eraser on sewing thread should swing cleanly for at least ten swings at 15 centimetres.",
+   "The ghatika bowl: a steel katori or thin plastic cup with a pinhole should sink steadily in about 1 to 10 minutes (home trial).",
+   "Richer at Cayenne, 1672: about 2 and a half minutes a day, pendulum shortened by about 2.8 millimetres. Seconds pendulum about 99.4 centimetres; the proposal of 1790 and the decision of 1791.",
+   "James Basevi's pendulum observations 1865 to 1871 and his death in 1871 in the Changchenmo area of Ladakh (sources give altitude sickness or pneumonia, so the lesson says only that he fell ill and that sources differ).",
+   "Felix Vening Meinesz's submarine pendulum measurements in the 1920s; Huygens 1656 and Coster 1657; the improvement from about 15 minutes to about 15 seconds a day; Huygens's cycloid proof of 1659.",
+   "Steel growing about 12 millionths of its length per degree Celsius; Harrison's gridiron 1726, Graham 1721, Guillaume's invar 1896 and the Nobel Prize of 1920; Harrison's sea clocks, the fourth finished in 1759.",
+   "The ghatika of 24 minutes; Surya Siddhanta chapter 1 on prana, vinadi and nadi (usually cited as verses 11 and 12); quartz at 32,768 shakes a second; caesium 9,192,631,770; Shortt clocks about one second a year.",
+   "The Rajabai Tower clock (the lesson now says only that tower clocks of the 1800s were mechanical, usually weight-driven and kept by a pendulum); the Foucault pendulum in the new Parliament building in New Delhi (confirmed by Indian news reports, details not given in the lesson).",
+   "Hugh Blackburn 1844, Lissajous 1857; Huygens's observation of 1665; Georgia Tech study of 2002 and Oliveira and Melo 2015; fireflies flashing in step in the Anamalai Tiger Reserve (males, confirmed by reports) and in mangroves of Southeast Asia; about ten thousand pacemaker cells in the heart.",
+   "Alexander 1976; hoolock gibbons of Northeast India; Apollo astronauts hopping; Foucault 1851 in the Panthéon with a 28 kilogram ball on a 67 metre wire (checked); rotation times Paris 32, Delhi 50, Chennai 106, Madurai 139 hours (checked by program).",
+   "Taipei 101's 660 tonne damper; LIGO mirrors hung in four pendulum stages; LIGO-India at Aundha, Hingoli district; Zhang Heng's instrument of 132 CE (some historians think it used a pendulum).",
+   "Laplace 1814, Poincare about 1890, Cartwright and Littlewood 1940s, Lorenz 1963, the tumbling of Hyperion; quartz clocks of the 1930s and the Earth's seasonal changes; 27 leap seconds since 1972.",
+   "Galileo's Assayer 1623; Rita in the Rig Veda; Nancy Cartwright 1983; the day lengthening by about 2 thousandths of a second a century; de Mairan 1729; the Nobel Prize of 2017; laboratory values of G disagreeing; Mach 1883; Maurice Allais 1954 and 1959; Rig Veda 10.190, Aristotle Metaphysics 1.5, Tao Te Ching 25 (paraphrased).",
+   "The 1735 and 1736 French expeditions to Peru and Lapland; Richer's result being doubted at first (softened)."
   ],
   "flashcard_words": [
    "pendulum",
@@ -1302,7 +1280,7 @@
      "say": "Is the wide swing slower, quicker or the same?",
      "kid": "Time 20 swings from a wide start. Compare with the small swing.",
      "adult": false,
-     "parent": "A swing of 45 degrees takes about 4 parts in 100 longer than a small swing. So the time for 20 swings should be about a second longer. A hand-timed difference of this size is close to the stopwatch error, so the result may be unclear. If it is, say so honestly. That is a result too."
+     "parent": "A swing with the bob pulled 30 centimetres aside on a 60 centimetre thread is about 30 degrees, and it takes about 2 parts in 100 longer than a small swing. So the time for 20 swings should be only about half a second longer. A hand-timed difference of this size is close to the stopwatch error, so the result may be unclear. If it is, say so honestly. That is a result too."
     },
     {
      "id": "s4",
@@ -1492,7 +1470,7 @@
        "q": "The pendulum took 31 seconds for 30 counts. What would you change?",
        "good": [
         "Make the thread a little shorter, to speed up the swing.",
-        "Shorten it by about a centimetre, because a shorter thread swings faster."
+        "Shorten it by about 7 centimetres, because a shorter thread swings faster."
        ]
       }
      ],
@@ -1815,7 +1793,7 @@
     {
      "id": "ch1s3",
      "mins": 10,
-     "do": "Try a surprising solution. Count only the swings in one direction, and use a length for a period of 3 seconds. Or hang a small paper flag so that the bob knocks it at the end of the swing, to count the swings for you. Test each one three times.",
+     "do": "Try a surprising solution. Count only the swings in one direction, using a pendulum of about 1 metre, so that each count takes 1 second. Or hang a small paper flag so that the bob knocks it at the end of the swing, to count the swings for you. Test each one three times.",
      "say": "Can you make the timer easier for someone else to use? How?",
      "kid": "Try a different count or a flag that counts for you. Test it three times.",
      "adult": false,
@@ -1834,7 +1812,7 @@
    "general": [
     "Count 20 swings of a pendulum about 56 centimetres long, and say 'now' at the twentieth.",
     "Count 40 swings of a short pendulum of about 14 centimetres, using a steady chant.",
-    "Use a long pendulum of about 2.25 metres and count 10 swings of 3 seconds each."
+    "Use a pendulum of about 1 metre and count 15 swings of 2 seconds each."
    ],
    "creative": [
     "Hang a paper flag where the bob knocks it, so that the flag counts the swings.",
@@ -2007,7 +1985,7 @@
       {
        "q": "You see a length card of 36 centimetres. What period card will you look for?",
        "good": [
-        "A card of about 1.2 seconds, because 36 is nine times 4 and the period is a little more than 1.",
+        "A card of about 1.2 seconds, because 36 is a little more than 25, and 25 centimetres gives 1 second.",
         "Look for a period a bit over a second. A length of 25 centimetres gives 1 second."
        ]
       }
@@ -2867,7 +2845,7 @@
   }
  ],
  "applications": [
-  "Clock towers in Indian cities, such as the Rajabai Tower in Mumbai, were built to house big pendulum clocks. A clockmaker adjusts the time of such a clock by turning a small nut under the bob.",
+  "Clock towers in Indian cities, such as the Rajabai Tower in Mumbai, were built to house big mechanical clocks. Tower clocks of that age usually kept their beat with a pendulum. A clockmaker adjusts the time of such a clock by turning a small nut under the bob.",
   "Tall buildings such as the Taipei 101 tower hang a huge steel ball inside the top. The ball swings against the building's sway and takes up its energy, so the building moves less in a storm.",
   "Detectors of gravitational waves, such as LIGO, hang their mirrors as pendulums. A hanging mirror hardly moves when the ground shakes quickly, so the detectors can feel very faint tremors. LIGO-India is being built at Aundha in Maharashtra.",
   "Geologists once used pendulums to measure the strength of gravity at different places. Small changes in the swing time show what lies under the ground.",

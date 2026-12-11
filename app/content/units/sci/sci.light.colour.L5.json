@@ -277,7 +277,7 @@
    "concept": "More kinds of sensor does not simply mean more colours: the mantis shrimp",
    "status": "debated",
    "definition": "Mantis shrimps have twelve or more kinds of colour sensor, yet in tests they tell similar colours apart less well than people do.",
-   "description": "Mantis shrimps are sea animals who live on coral reefs, including reefs around India. Their eyes carry twelve or more kinds of colour sensor. People guessed they must see a world of colour far richer than ours. In 2014 Hanne Thoen and her team in Australia tested this. They trained mantis shrimps to go to one colour for food, then offered a slightly different colour beside it. People can tell colours apart when their wavelengths differ by a few nanometres. The mantis shrimps needed a difference of about 12 to 25. So how are they using all those sensors? Scientists do not agree.",
+   "description": "Mantis shrimps are sea animals who live on coral reefs, including reefs around India. Their eyes carry twelve or more kinds of colour sensor. People guessed they must see a world of colour far richer than ours. In 2014 Hanne Thoen and her team in Australia tested this. They trained mantis shrimps to go to one colour for food, then offered a slightly different colour beside it. People can tell colours apart when their wavelengths differ by a few nanometres. The mantis shrimps could not tell colours apart when they differed by 12 nanometres, and managed it only at about 25. So how are they using all those sensors? Scientists do not agree.",
    "examples": [
     "A bluebottle butterfly, common in South India, has been found to have about fifteen kinds of light sensor in the eye."
    ],
@@ -634,32 +634,22 @@
   ]
  },
  "playtest": {
-  "note": "Written on paper only, not yet tried by a family. Earlier colour lessons already teach that the sky is blue and sunsets red, that light and paint mix differently, afterimages, filters and the three cones. This lesson goes underneath those and should not repeat their activities. If an earlier lesson already uses milk in water, keep this one as the measured version: counted drops and two path lengths. Nobody looks at the Sun, also not at sunset. The sky is studied on paper, walls and away from the Sun. Use a plastic bottle, not glass. Pour the milky water on a plant or down the sink afterwards. The section on colour vision deficiency is written kindly and factually. Later parts must not build a joke, a quiz item or a spotting game on a person's eyes.",
+  "note": "Written on paper only, not yet tried by a family. Earlier colour lessons already teach that the sky is blue and sunsets red, that light and paint mix differently, afterimages, filters and the three cones. This lesson goes underneath those and should not repeat their activities. If an earlier lesson already uses milk in water, keep this one as the measured version: counted drops and two path lengths. Nobody looks at the Sun, also not at sunset. The sky is studied on paper, walls and away from the Sun. Use a plastic bottle, not glass. Pour the milky water on a plant or down the sink afterwards. The section on colour vision deficiency is written kindly and factually. Later parts must not build a joke, a quiz item or a spotting game on a person's eyes. Fact check 11 Dec 2026: about 35 claims were checked. Fine: Rayleigh's ratios (by program), the sunset path of nearly 40 times, al-Kindi's account (Adamson and Spies), Stoddard 2020 hummingbird set-up in Colorado, Jordan 2010 (1 of 24 carriers), Raman's 1921 voyage and Nicol prism, the Current Science and Kurnool sums. Corrected: Raman sailed home from England to India (not the other way), Rayleigh's sea remark was a note of 1910, the mantis shrimp threshold, the quiz answer positions (they cycled B, C, A and are now mixed). Softened: Saussure's cyanometer (about 50 shades, 1780s), Tyndall and other dates marked as standard, the roots 'evidence' lines (written as should). Removed: none.",
   "main_investigation": "The Long Path Test. In a dark room, fill a clear, smooth-sided 1 litre plastic bottle with water and stand a small white torch against its base, shining up through the length of the bottle. The child predicts what colour the beam will look from the side, and what colour the torch will look when seen through the water. Add milk one drop at a time, shaking gently, and record both colours after 1, 2, 4 and 8 drops. Then compare two path lengths with the same water: look at the torch through the bottle's width (about 8 centimetres) and through its full length (about 25 centimetres). The child does not know beforehand which path gives the more orange lamp. Expected: a pale blue-white beam from the side, and a lamp that looks yellow to orange, more so along the long path. With too much milk everything turns white, which is the cloud case. Backup if no colour shows: the room is not dark enough or there is too much milk. Start again with fresh water and half a drop of milk on a spoon tip. A torch with a warm yellow light shows less blue. A phone torch usually works well.",
   "verify": [
    "The bottle test really shows blue from the side and orange along the length with an ordinary phone torch and Indian packet milk, and how many drops per litre work best.",
-   "Rayleigh's ratio: 400 against 700 nanometres gives about 9 times, 450 against 650 about 4 times.",
-   "Path through the air at sunset nearly 40 times the path at noon.",
-   "Al-Kindi's account of the blue of the sky (9th century CE).",
-   "Tyndall 1869, Rayleigh 1871 and 1899, Einstein 1910, Mie 1908.",
-   "Rayleigh's 1910 remark that the sea's blue is the reflected sky. Raman's 1921 voyage, his use of a prism to cut reflection, and the 1921 and 1922 papers. K. S. Krishnan's part in 1928.",
-   "Raman's work on the colours of bird feathers in the 1930s, in Bengaluru.",
-   "Kingfisher blue from a spongy feather structure. Peacock colours from ordered rods of dark pigment. Blue human eyes from scattering.",
-   "Dorothea Jameson and Leo Hurvich 1957. Dates given for Young, Helmholtz and Hering.",
-   "Dogs two kinds of cone. Whales, dolphins and seals one. Goldfish four. Blue tit ultraviolet caps (1998).",
-   "Stoddard 2020: the feeder and lamp design, and that it was done in Colorado.",
-   "Thoen 2014: mantis shrimps need about 15 to 25 nanometres. That mantis shrimps live on reefs around India. Bluebottle butterfly with about fifteen kinds of sensor, and that the kind is common in South India.",
+   "Tyndall 1869, Rayleigh 1871 and 1899, Einstein 1910: dates from standard histories, not re-checked online. Raman's work on the colours of bird feathers in the 1930s in Bengaluru. Kingfisher, peacock and blue eye structures.",
+   "Dates given for Young, Helmholtz and Hering, and Jameson and Hurvich 1957. Dogs two kinds of cone, whales, dolphins and seals one, goldfish four. Blue tit ultraviolet caps (1998).",
+   "Thoen 2014: mantis shrimps told colours apart at about 25 nanometres difference and not at 12 (from the paper's supplementary table). That mantis shrimps live on reefs around India. Bluebottle butterfly with about fifteen kinds of sensor, and that the kind is common in South India.",
    "Kelber 2002 hawkmoths, Roth and Kelber 2004 geckos, and that frogs and toads have two kinds of rod. The line about Indian house geckos is worded as a likeness only.",
-   "Colour vision deficiency: about 1 in 12 men and 1 in 200 women, and figures for India. Jordan 2010: 24 women tested, one passed.",
-   "Winawer 2007, Berlin and Kay 1969, Roberson and Davidoff with Himba speakers.",
-   "Oceansat since 1999 and INCOIS fishing advisories.",
-   "Arago 1809 on polarised skylight. Saussure's cyanometer of 1789 with 52 shades. Purkinje's observation.",
-   "Chandogya Upanishad 6.4 on the three colours. Shvetashvatara Upanishad 4.1 (paraphrased). Democritus fragment 125. Tao Te Ching 12. The description of the Nyaya and Vaisheshika view of colour.",
-   "Mars: yellowish-brown day sky and blue near the setting Sun.",
-   "Story: indigo cloth leaving the vat yellowish green and turning blue in air. Sunset in Kurnool about ten to twelve minutes after Machilipatnam. That the blue scattered from a sunset beam lights sky some hundreds of kilometres to the west.",
-   "Routine parts, e1: the Long Path Test is set with a phone torch under a standing 1 litre bottle, viewing from the side and from above. Check that 8 drops in 1 litre give a pale blue beam and a yellow to orange lamp, and 16 or 32 drops if not, and the 8 centimetre depth against the full depth.",
+   "Colour vision deficiency: about 1 in 12 men and 1 in 200 women. Dalton 1794.",
+   "Winawer 2007, Berlin and Kay 1969, Roberson and Davidoff with Himba speakers. Oceansat since 1999 and INCOIS fishing advisories.",
+   "Arago 1809 on polarised skylight. Purkinje's observation. Mars: yellowish-brown day sky and blue near the setting Sun.",
+   "Chandogya Upanishad 6.4, Shvetashvatara Upanishad 4.1, Democritus fragment 125 and Tao Te Ching 12 (all marked as paraphrase). The description of the Nyaya and Vaisheshika view of colour.",
+   "Story: indigo cloth leaving the vat yellowish green and turning blue in air. Sunset in Kurnool about 12 minutes after Machilipatnam (by the longitude sum).",
+   "Routine parts, e1: the Long Path Test is set with a phone torch under a standing 1 litre bottle, viewing from the side and from above. Check that 8 drops in 1 litre give a pale blue beam and a yellow to orange lamp, and 16 or 32 drops if not, and the 8 centimetre depth against the full depth. A warm yellow torch may show only a faint blue beam: use a phone torch.",
    "Routine parts, a2: red squares look dark before blue and white ones as the light fades after sunset. Try it in a room that does not face the setting Sun.",
-   "Routine parts, a3 and the challenge sheet: the idea that mantis shrimps may recognise colours from the pattern of their signals and not compare small differences is from the 2014 paper. Check the wording."
+   "Routine parts, a3 and the challenge sheet: the idea that mantis shrimps may recognise colours from a stored list and not compare small differences is from the 2014 paper. Check the wording."
   ],
   "flashcard_words": [
    "pigment",

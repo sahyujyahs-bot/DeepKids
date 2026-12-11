@@ -1,0 +1,27 @@
+{
+ "unit": "sci.light.shadows.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Surya Siddhanta chapter 3: a 12 angula gnomon and latitude from the equinox noon shadow are in the translation. The Ujjain figure of about 5 angulas comes from the sum, not from the text.",
+    "Zhoubi Suanjing: 8 chi gnomon and the rule of 1 cun per 1,000 li. Yi Xing and Nangong Yue's survey, about 724 CE: only secondary reports were seen, and the exact figures were not checked.",
+    "Samrat Yantra, Jaipur: about 27 metres is the usual figure for the whole instrument (one site gives 22.6 metres for the gnomon). The shadow speed of about 1 millimetre a second came from one secondary source. The scale reading to about 2 seconds, the five observatories and the years 1724 to 1735 were not checked against a primary source.",
+    "Indian Standard Time from 1906, and that Kolkata and Mumbai kept local times for years afterwards. The government's stated reasons for one time (the card says 'in replies given in Parliament'): not checked.",
+    "Galileo's lunar mountain estimate of several kilometres. Chandrayaan-1 water ice (2018 paper). Spirit and Opportunity sundials, and the Mars day. The 2022 leap-second vote. These are standard but were not re-checked online.",
+    "Von Frisch and Wenner. Atamian 2016: the claim that sunflowers turned round in pots grew less well.",
+    "Aitareya Brahmana 3.44 (marked as paraphrase), Zhuangzi chapter 2 and Heraclitus fragment 6: wording and places.",
+    "Konark wheels: that no old record describes them as sundials.",
+    "Routine parts: the four Draw It First set-ups should give predicted shadows of 30, 45, 20 and 25 centimetres, and a small torch should land within about 2 centimetres of them. Try it with a phone torch and a pocket torch.",
+    "Routine parts, project p1: the paper equatorial dial (pencil leaning by the latitude, plate at a right angle, afternoon lines to the left when facing south from the north side, top face used from late March to late September, shadow faint near the two equal-day days). Check with a real sunny day and a compass before families use it.",
+    "Routine parts, challenge ch1: a flat chajja of 9 to 32 centimetres for a 100 centimetre window gives full shade at 85 degrees and at least three quarters of the window lit at 38 degrees (checked by program). Check the torch test with a card model."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Fact check 11 Dec 2026: about 40 claims were checked by program, by hand or against sources. Fine: Aryabhatiya Ganita verse 15 (lamp, gnomon and shadow rule, checked in the English translation), Ibn al-Shatir 1371 (polar-axis dial at the Umayyad Mosque), the 2018 Current Science paper by Lakhi Sharma and others at NPL, equation of time, noon-Sun sums, shadow tables, chajja geometry, longitude offsets, game cards. Corrected: the story (a Jaipur dial at Chennai runs only a few minutes fast near the equal-day days and about 15 to 25 minutes fast in June afternoons, not an hour slow), Dibrugarh and Dwarka differ by about an hour and three quarters (not nearly two hours), the shadow-table question in activity a1, the backup torch distance. Softened: Samrat Yantra figures, the Yi Xing result (it broke the old rule, and fits a curved Earth), the thread trick at Jantar Mantar, the MarsDial wording, Atamian credit. Removed: no claim removed outright."
+  }
+ ]
+}

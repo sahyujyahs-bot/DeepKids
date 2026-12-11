@@ -105,9 +105,9 @@ The retina is the layer of light-sensing cells at the back of the eye. In a shor
 ### Why are more children becoming short-sighted? Scientists are still working it out · *debated*
 **Definition:** Short sight has become much more common among children in many countries within a few decades. Daylight, close work and inheritance all seem to play a part, and scientists disagree about how much each matters.
 
-In several cities of East Asia, most young people finishing school are now short-sighted. Two generations ago few were. Numbers are rising in Indian cities too. Genes cannot change that fast, so something in how children live must matter. In 2008 the Australian researcher Kathryn Rose and her team reported that children who spent more hours outdoors were less likely to become short-sighted, whatever their amount of reading. In a trial reported in 2015 in Guangzhou, China, some schools added a 40 minute outdoor class each day. After three years, fewer of those children had become short-sighted. Why daylight helps is not settled. Spectacles correct short sight fully, and wearing them does no harm.
+In several cities of East Asia, most young people finishing school are now short-sighted. Two generations ago few were. Numbers are rising in Indian cities too. Genes cannot change that fast, so something in how children live must matter. In 2008 the Australian researcher Kathryn Rose and her team reported that children who spent more hours outdoors were less likely to be short-sighted, also among those who did a lot of close reading. In a trial reported in 2015 in Guangzhou, China, some schools added a 40 minute outdoor class each day. After three years, fewer of those children had become short-sighted. Why daylight helps is not settled. Spectacles correct short sight fully, and wearing them does no harm. Nobody is to blame for short sight.
 - e.g. Light outdoors on a cloudy day is still many times brighter than light in a well-lit room.
-- e.g. Some schools in Taiwan now send every child outside at break time, and the rise in short sight there has slowed.
+- e.g. Since 2010 Taiwan has encouraged its schools to take children outdoors for about two hours a day. Afterwards the share of primary school children with poor eyesight stopped rising and fell for a few years, though it stayed high.
 - **Kathryn Rose, Ian Morgan and other researchers who study children's eyes in Australia and East Asia:** Bright daylight is the main protection. The leading idea is that bright light makes the retina release a chemical signal that slows the eyeball's lengthening. Tests on chicks and monkeys support this, and the outdoor school trials fit.
 - **Researchers who stress close work:** Long hours of reading and screens held near the face push the growing eye to lengthen. Children who do more close work are more often short-sighted in many studies, though the link is weaker than the link with time outdoors.
 - **Researchers who study inheritance:** Children of short-sighted parents are more likely to be short-sighted, and many genes with small effects have been found. Genes may set how strongly an eye responds to the way a child lives.
@@ -177,10 +177,10 @@ The Sanskrit word for a mirage is mriga-trishna, 'the deer's thirst'. It comes f
 ### A single bacterium can be a lens · *defined*
 **Definition:** The round, clear body of some light-using bacteria gathers light to a bright spot on the far side of the cell. The bacterium uses that spot to sense where the light is coming from.
 
-Lenses are older than eyes. Synechocystis are round, blue-green bacteria who live in fresh water and make food from light. Each one is about 3 thousandths of a millimetre across. In 2016 Nils Schuergers, Conrad Mullineaux, Annegret Wilde and their team showed that the whole cell works as a ball lens. Light coming from one side is gathered into a bright spot just inside the opposite wall. The bacterium senses the spot and moves away from it, which carries them towards the light. So a being of one cell gathers light with their own body and acts on what they sense. What this is like for the bacterium, nobody can say.
+A lens does not need an eye. Synechocystis are round, blue-green bacteria who live in fresh water and make food from light. Each one is about 3 thousandths of a millimetre across. In 2016 Nils Schuergers, Conrad Mullineaux, Annegret Wilde and their team showed that the whole cell works as a ball lens. Light coming from one side is gathered into a bright spot just inside the opposite wall. The bacterium senses the spot and moves away from it, which carries them towards the light. So a being of one cell gathers light with their own body and acts on what they sense. What this is like for the bacterium, nobody can say.
 - e.g. Many leaves have a clear, bulging top layer of cells. These act as small lenses that gather light onto the green layers below.
-- e.g. A dewdrop on a leaf is a ball lens too. It was probably the first magnifier any person looked through.
-- **The team that made the discovery:** The cell is the smallest and oldest kind of camera eye known. It forms a rough picture of its surroundings on its own inner wall.
+- e.g. A dewdrop on a leaf is a ball lens too. It may have been one of the first magnifiers any person looked through.
+- **The team that made the discovery:** The cell may be the smallest lens-based way of sensing the direction of light that is known. Light from different directions lands on different parts of its inner wall.
 - **Other biologists:** Calling it an eye goes too far, since nothing shows that the bacterium uses a picture. It needs only to tell the bright side from the dark side. Both groups agree on what the cell does.
 
 ## Mostly agreed
@@ -206,9 +206,9 @@ Lenses are older than eyes. Synechocystis are round, blue-green bacteria who liv
 ## Roots
 You have found the rule of the curve and followed lenses down to the limits of seeing. Now we ask what the edge of sight tells us about ourselves and the world.
 
-**Deep truth.** In the Water Lens test, a small drop of water showed the ink dots that a printed photograph is made of. The dots were on the paper before the drop. The drop added nothing to the paper. It spread the paper's light over more of the light-sensing cells in your eye. So 'too small to see' is a fact about an eye and its lens. Each stronger lens has shown detail, and living beings, that were present before anyone could look.  
+**Deep truth.** In the Water Lens test, a small drop of water should show the ink dots that a printed photograph is made of. The dots were on the paper before the drop. The drop added nothing to the paper. It spread the paper's light over more of the light-sensing cells in your eye. So 'too small to see' is a fact about an eye and its lens. Each stronger lens has shown detail, and living beings, that were present before anyone could look.  
 *Habit it breaks:* We treat what we can see as the whole of what is there, and call the rest 'nothing' or 'empty'. The edge of our sight feels like the edge of the world. The drop moves that edge with one bead of water.  
-*Evidence:* Seen through a small water drop, the smooth grey of a newspaper photograph became separate ink dots. A smaller, rounder drop showed them larger than a wide, flat drop did.
+*Evidence:* Seen through a small water drop, the smooth grey of a newspaper photograph should break into separate ink dots. A smaller, rounder drop should show them larger than a wide, flat drop does.
 
 - *who am i:* Your lens was laid down before you were born and has been with you every day since. Your clear world runs from about a hand's width to the horizon, and from about a hair's width upward. Knowing where your own seeing stops is part of knowing yourself.
 - *what is life:* A single bacterium gathers light with their round body. A fish, a Moken child and a grandmother with a plastic lens each bend light in a way that fits how they live. Life took up lenses long before people ground glass, and most of the living world is smaller than our eyes can show.
@@ -253,7 +253,7 @@ Then she bent to lay the first dot, and stopped. She held the pinch of flour ove
 
 'The far things are sharp as a new blade. But my own hand is a blur. The doctor said this would be so. The new lens is hard. It cannot swell for near things as a young lens does.' She felt in her blouse for a pair of reading spectacles and put them on. 'Now. Now I have my hand back. And I have lost the crow.'
 
-Poongodi took off her own spectacles and crouched by the wet ground. The far end of the lane melted into soft colours. But the ground in front of her was perfectly clear, clearer than it ever was with the spectacles on. She could see each grain of flour in paati's dots, and the tiny dark gaps between the grains.
+Poongodi took off her own spectacles and crouched by the wet ground. The far end of the lane melted into soft colours. But the ground in front of her was perfectly clear. She could see each grain of flour in paati's dots, and the tiny dark gaps between the grains.
 
 'Paati, without my glasses I am the opposite of you. I can see the grains. I cannot see Selvi aunty's roof at all.'
 
@@ -267,7 +267,7 @@ Akila, a college student from the corner house, stopped her cycle to admire it. 
 
 Poongodi gasped. The white dust was a heap of clear stones, each with flat faces and sharp corners, like sugar crystals but smaller than anything she had ever seen.
 
-'Starch grains from the rice,' said Akila. 'Every dot of that kolam is thousands of them.'
+'Grains of rice flour, mostly starch,' said Akila. 'Every dot of that kolam is thousands of them.'
 
 'So that is what the kolam really is,' said Poongodi.
 
@@ -281,13 +281,13 @@ Poongodi looked at the ground. A line of small black ants had found the far peta
 
 Poongodi put her spectacles back on. The grains vanished into smooth white lines, and Selvi aunty's roof came back, tile by tile. Paati took her reading spectacles off, and the crow came back for her.
 
-'Every eye has one distance where things are sharp,' said Poongodi slowly. 'Mine is near. Paati's is far. Akila akka's paper one is nearer than near. A lens does not give you more world. It only moves your sharp place.'
+'Every eye has a stretch of distances where things are sharp,' said Poongodi slowly. 'Mine is near. Paati's is far. Akila akka's paper one is nearer than near. A lens does not give you more world. It only moves your sharp place.'
 
 'Then who sees the whole kolam?' asked Akila.
 
 Nobody answered. The ants went on with their work, and the Sun came up over the transformer, and the three of them stood round the lotus, each seeing a different one.
 
-**For the parent:** Every eye and every lens has one distance at which the world is sharp. A lens moves that sharp place nearer or farther, and no single eye holds every distance at once.
+**For the parent:** Every eye and every lens has a stretch of distances at which the world is sharp. A lens moves that stretch nearer or farther, and no single eye holds every distance at once.
 
 - Ask: Paati asked which is the kolam, the lotus or the stones. What would you answer?
 - Ask: Poongodi said a lens only moves your sharp place. Do you agree, or does a lens give you something more?
@@ -414,7 +414,7 @@ Nobody answered. The ants went on with their work, and the Sun came up over the 
   *Parent says:* For each entry point, find how long the run takes and how long the swim takes. Then add them. Which total is smallest?  
   *Child mode:* Work out the run time and the swim time for each entry point. Add them.
   - Ask: Which entry point gave the shortest time? (good: About 80 metres along, close to the swimmer's side.; The point where the swim is shortest, not the straight line.)
-  - Note: The totals are about 58.8, 46.6, 35.8, 26.1, 22.1, 20.9 and 25.2 seconds. The straight line enters at 60 metres and takes about 26.1 seconds. The quickest path enters at about 77 metres and takes about 20.7 seconds.
+  - Note: The totals are about 58.7, 46.6, 35.8, 26.1, 22.1, 20.9 and 25.2 seconds. The straight line enters at 60 metres and takes about 26.1 seconds. The quickest path enters at about 78 metres and takes about 20.7 seconds.
 - **a3s3 (5 min)**  
   *Parent does:* Look at the totals. Say what the lifeguard does differently from the straight line. Say why light might do the same when it goes from air into water.  
   *Parent says:* Light is faster in air than in water. What do you think its quickest path looks like?  
@@ -457,7 +457,7 @@ Nobody answered. The ants went on with their work, and the Sun came up over the 
 - **your turn:** Make your own telescope design and give it a name. What did you change? How does a wider front lens help, even when magnification stays the same?
 - **constraints:** Never point the telescope at the Sun. Look only at indoor or shaded things, such as a sign across a hall.; Measure the focal length of each magnifier before you build.; Find the magnification of your telescope by comparing what you see with and without it.; Write down what you changed to improve the picture.
 - **general:** Use the longer focal length lens at the front and the shorter at the eyepiece, spaced about the sum of their focal lengths apart.; Measure the magnification by comparing the number of bricks that fit in the picture.; Add a ring of card with a small hole over the front lens to sharpen the picture, though it makes it dimmer.
-- **creative:** Make a longer telescope with the same lenses, and compare the sharpness.; Make a telescope with a round water bottle as a front lens and a magnifier as an eyepiece.; Add a third lens to turn the picture the right way up.
+- **creative:** Make a longer telescope with the same lenses, and compare the sharpness.; Make a telescope with a round water bottle as a front lens and a magnifier as an eyepiece, indoors only, and empty the bottle afterwards.; Add a third lens to turn the picture the right way up.
 - **ch1s1 (10 min)**  
   *Parent does:* Use the method from the magnifier activity, with a far lamp or a bright room feature indoors. Find the focal length of each magnifier. Write them on the magnifiers with a marker or tape. Do not use the Sun. The magnifier with the longer focal length will be the front lens, and the one with the shorter focal length the eyepiece.  
   *Parent says:* A telescope has a long front lens and a short eyepiece. Which of your two magnifiers should go at the front? Why?  
@@ -593,46 +593,46 @@ Nobody answered. The ants went on with their work, and the Sun came up over the 
 
 ## Quiz
 1. (mcq) A narrow bottle and a wide one are lit by a far torch. Which brings the light to a line nearer?  
-   Options: The wide bottle / The narrow bottle / Both at the same distance  
+   Options: The wide bottle / Both at the same distance / The narrow bottle  
    **Answer:** The narrow bottle. *Why:* A more sharply curved lens bends light more, so its focus is nearer. A wide bottle curves more gently, and its line forms farther back.
 2. (mcq) What does focal length mean?  
-   Options: The width of the lens / How bright the focused light is / The distance from a lens to where it gathers far light  
+   Options: The distance from a lens to where it gathers far light / The width of the lens / How bright the focused light is  
    **Answer:** The distance from a lens to where it gathers far light. *Why:* The focal length is a distance from the lens to its focus. A short focal length means a strong lens.
 3. (mcq) A lens has a focal length of 25 centimetres. What is its power?  
-   Options: +4 dioptres / +25 dioptres / +0.25 dioptres  
+   Options: +25 dioptres / +4 dioptres / +0.25 dioptres  
    **Answer:** +4 dioptres. *Why:* Power is 1 divided by the focal length in metres. 25 centimetres is 0.25 metres, and 1 ÷ 0.25 = 4.
 4. (mcq) A +2 lens is held against a +1 lens. What do they act like together?  
-   Options: A +2 lens / A +3 lens / A +1 lens  
+   Options: A +3 lens / A +2 lens / A +1 lens  
    **Answer:** A +3 lens. *Why:* The powers of lenses that touch add together, so 2 + 1 = 3.
 5. (mcq) Why does a magnifier make a thing look bigger?  
    Options: It makes the thing really larger / It makes the light brighter / It lets you hold the thing close and still see it sharply  
    **Answer:** It lets you hold the thing close and still see it sharply. *Why:* A thing looks bigger when it is nearer, but an eye cannot focus very close alone. The magnifier does the extra bending, so the thing can be held near.
 6. (mcq) Why can a ten-year-old usually focus on something closer than a grown-up of forty can?  
-   Options: The young lens is softer and can bulge more / A child's cornea does more of the bending / A child's eye is bigger  
+   Options: A child's cornea does more of the bending / The young lens is softer and can bulge more / A child's eye is bigger  
    **Answer:** The young lens is softer and can bulge more. *Why:* The lens stiffens through life, so the nearest point of clear sight moves away. The cornea's power does not change in this way.
 7. (mcq) Which part of the eye does most of the bending of light?  
-   Options: The lens inside the eye / The clear front window, the cornea / The pupil  
+   Options: The lens inside the eye / The pupil / The clear front window, the cornea  
    **Answer:** The clear front window, the cornea. *Why:* The cornea does about two thirds of the eye's bending. The lens does the rest and adjusts its focus. The pupil is only an opening.
 8. (mcq) Why does everything look blurred when you open your eyes under water?  
-   Options: Water makes the lens stiff / Water is too dark to see in / Water bends light nearly as much as the cornea, so the cornea loses its power  
+   Options: Water bends light nearly as much as the cornea, so the cornea loses its power / Water makes the lens stiff / Water is too dark to see in  
    **Answer:** Water bends light nearly as much as the cornea, so the cornea loses its power. *Why:* The cornea bends light where air meets it. Under water there is little difference, so little bending is left.
 9. (mcq) A prescription reads -2.00. What does it tell us about the lens?  
-   Options: It is a spreading lens of power 2 dioptres / It is a gathering lens of power 2 dioptres / It is a lens with a focal length of 2 metres  
+   Options: It is a gathering lens of power 2 dioptres / It is a spreading lens of power 2 dioptres / It is a lens with a focal length of 2 metres  
    **Answer:** It is a spreading lens of power 2 dioptres. *Why:* A minus sign means the lens spreads light. The number is its power in dioptres, so the focal length is 0.5 metres.
 10. (mcq) Which of these lenses spreads light?  
-   Options: One that bulges in the middle / One that is thinner in the middle than at its edges / One with flat sides  
+   Options: One that is thinner in the middle than at its edges / One that bulges in the middle / One with flat sides  
    **Answer:** One that is thinner in the middle than at its edges. *Why:* A lens that is thinner in the middle than at its edges spreads light out and has a minus power. One with flat sides has no power.
 11. (mcq) Which glass bead magnifies more?  
    Options: The larger bead / Both the same / The smaller bead, because it curves more sharply  
    **Answer:** The smaller bead, because it curves more sharply. *Why:* A smaller ball of glass curves more sharply, so its focal length is shorter and its magnification greater.
 12. (mcq) Why can a light microscope not show a virus smaller than about 200 nanometres?  
-   Options: Light is a wave and blurs two very close points into one / More magnification would fix it / Viruses let light pass straight through  
+   Options: More magnification would fix it / Light is a wave and blurs two very close points into one / Viruses let light pass straight through  
    **Answer:** Light is a wave and blurs two very close points into one. *Why:* Light spreads when it passes any opening, so a lens turns each point into a small blur. Magnifying further only makes a bigger blur.
 13. (mcq) Two telescopes both magnify 40 times. One has a front lens 70 millimetres wide and the other 35. Which shows fainter stars?  
-   Options: The 35 millimetre one / The 70 millimetre one, which gathers four times the light / Neither, since the magnification is the same  
+   Options: The 70 millimetre one, which gathers four times the light / The 35 millimetre one / Neither, since the magnification is the same  
    **Answer:** The 70 millimetre one, which gathers four times the light. *Why:* Light gathered goes with the area of the lens. Twice as wide gives four times the area, so the wider lens shows fainter stars.
 14. (mcq) Why do scientists think genes alone cannot explain the quick rise in short sight among children?  
-   Options: Short sight cannot be inherited at all / Genes only matter for adults / Genes change too slowly to explain a rise within a few decades  
+   Options: Short sight cannot be inherited at all / Genes change too slowly to explain a rise within a few decades / Genes only matter for adults  
    **Answer:** Genes change too slowly to explain a rise within a few decades. *Why:* A rise within a generation or two points to something in how children live as well. Scientists still debate how much each cause matters.
 
 ## Applications
@@ -665,14 +665,14 @@ Nobody answered. The ants went on with their work, and the Sun came up over the 
 - Why do you think the biggest telescopes are mirrors?
 
 ## Jokes
-- Why did the magnifying glass get promoted? *It was always making a big deal of small things.*
+- How do you make a small problem big enough to solve? *Put a lens on it.*
 - I looked at a newspaper photo through a drop of water. *It was nothing but dots. So that is how the news is made!*
-- Why is a telescope good at family weddings? *It brings the distant relatives close.*
-- Why did the water bottle top the optics test? *Its focal length was just right.*
+- Why is a telescope good for a school sports day? *It brings the far end of the field close.*
+- What did the physicist say about the water bottle? *'Fill it and it is a lens. Empty it and it is for recycling.'*
 - How do you measure the strength of a lens? *In dioptres. And a joke? In groans.*
 - What has a curve, a power and a focus, but no opinion? *A lens.*
 - A lifeguard was asked why she did not run in a straight line to the swimmer. *She said, 'The shortest path is not always the quickest.'*
-- Why do two magnifiers make a good team? *Their powers add up.*
+- Why are two touching lenses stronger than one? *Their powers add up.*
 - How is a mirage like a phone filter? *Both show you something that is not exactly there.*
 
 ## Connected maths

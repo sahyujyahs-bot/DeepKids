@@ -43,9 +43,9 @@
 - **Square centimetre**: A square that is 1 centimetre long on each side, used to measure small areas. *e.g.* A postage stamp covers about 6 square centimetres.
 - **Barometer**: An instrument that measures air pressure. *e.g.* A barometer shows a lower pressure on a high mountain than at the sea.
 - **Strain**: The squeezing, stretching or bending inside a thing that is held by forces. *e.g.* A bent ruler has strain inside it, though the forces on it balance.
-- **Turgor pressure**: The push of water inside a plant cell against its wall. *e.g.* Turgor pressure keeps a spinach leaf stiff.
+- **Turgor pressure**: The push of water inside a plant cell against the cell wall. *e.g.* Turgor pressure keeps a spinach leaf stiff.
 - **Cell wall**: The firm outer layer of a plant cell, outside the thin skin of the cell. *e.g.* The cell wall of a leaf cell is stretched by water pushing from inside.
-- **Wilt**: To droop, when a plant loses water and its cells are no longer firm. *e.g.* A plant left without water wilts by afternoon.
+- **Wilt**: To droop, when a plant loses water and the cells are no longer firm. *e.g.* A plant left without water wilts by afternoon.
 - **Sway**: To lean a little one way and then the other. *e.g.* When you stand with your eyes shut, you sway by about a centimetre.
 - **Sensor**: A part of a body or machine that responds to a push, light or heat. *e.g.* Sensors in your ankles detect the lean of your body.
 - **Crust**: The thin outer layer of rock of the Earth, on which we live. *e.g.* The crust under the Himalaya is about 70 kilometres thick.
@@ -174,7 +174,7 @@ A crisp leaf of spinach holds itself out flat. Each cell of the leaf is full of 
 ### Mountains float: the Himalaya are held up by a balance deep in the Earth · *defined*
 **Definition:** Isostasy is the balance in which the Earth's outer crust floats on the hotter, denser rock below, so that high mountains have deep roots.
 
-What holds up the Himalaya? In the 1850s surveyors of the Great Trigonometrical Survey of India hung plumb lines near the mountains. A plumb line is a weight on a string, used to mark 'straight down'. The huge mass of the mountains should have pulled the weight a little towards them. It did so, but by only about a third as much as expected. In 1855 John Henry Pratt, a clergyman in Calcutta, and George Airy, an astronomer in England, each offered an explanation. Airy said the mountains have deep roots of light rock, like an iceberg that is mostly under water. Pratt said the rock under mountains is less dense. Later studies of earthquake waves found that the crust under the Himalaya is about 70 kilometres thick, twice the usual. The mountains are held up by a balance, as a boat is.
+What holds up the Himalaya? In the 1850s surveyors of the Great Trigonometrical Survey of India hung plumb lines near the mountains. A plumb line is a weight on a string, used to mark 'straight down'. The huge mass of the mountains should have pulled the weight a little towards them. It did so, but by far less than expected, about a third as much or less. In 1855 John Henry Pratt, a clergyman in Calcutta, and George Airy, an astronomer in England, each offered an explanation. Airy said the mountains have deep roots of light rock, like an iceberg that is mostly under water. Pratt said the rock under mountains is less dense. Later studies of earthquake waves found that the crust under the Himalaya is about 70 kilometres thick, twice the usual. The mountains are held up by a balance, as a boat is.
 - e.g. An iceberg floats with about nine-tenths of its ice below the water. A mountain range has a root of crust reaching far below it in a similar way.
 - e.g. As rain and rivers wear a mountain down, the root below slowly rises, as a boat rises when cargo is taken off.
 - **George Airy, in 1855:** All crust has about the same density. Higher mountains simply have deeper roots, as a thicker block of wood floats both higher and deeper than a thin one.

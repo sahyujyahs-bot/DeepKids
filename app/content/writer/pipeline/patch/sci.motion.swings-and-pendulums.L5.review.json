@@ -1,0 +1,100 @@
+{
+ "unit": "sci.motion.swings-and-pendulums.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In 1672 the French astronomer Jean Richer took a fine pendulum clock from Paris to Cayenne in South America, near the equator. The clock had kept good time in Paris. In Cayenne it lost about two and a half minutes every day. Richer had to shorten the pendulum by nearly 3 millimetres to correct it. Nothing was wrong with the clock. Gravity really is a little weaker near the equator. The Earth spins, and it bulges at its middle, so a person at the equator is farther from the Earth's centre. After this, a pendulum became a tool for weighing the Earth. In India, Captain James Basevi carried pendulums for the Survey of India from the southern tip to the high plains of Ladakh between 1865 and 1871. He fell ill at a high camp in Ladakh and died there in 1871. Sources differ on the cause."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.description",
+   "value": "In 1672 the French astronomer Jean Richer took a fine pendulum clock from Paris to Cayenne in South America, near the equator. The clock had kept good time in Paris. In Cayenne it lost about two and a half minutes every day. Richer had to shorten the pendulum by nearly 3 millimetres to correct it. Nothing was wrong with the clock. Gravity really is a little weaker near the equator. The Earth spins, and it bulges at its middle, so a person at the equator is farther from the Earth's centre. After this, a pendulum became a tool for weighing the Earth. In India, Captain James Basevi carried pendulums for the Survey of India from the south of India to the high plains of Ladakh between 1865 and 1871. He died there of illness, at a camp about 5,000 metres up."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.examples.1",
+   "value": "A pendulum clock set right at sea level in Chennai would lose roughly 20 to 30 seconds a day if it were carried up to Ooty, more than 2,000 metres higher."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.1",
+   "value": "A seconds pendulum in Thiruvananthapuram, near the equator, must be about 5 millimetres shorter than one in northern Norway."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.1",
+   "value": "Large tower clocks of the 1800s, such as the one in the Rajabai Tower in Mumbai, were mechanical clocks. Clocks of that kind were usually driven by weights that were wound up by hand, and kept their beat with a pendulum."
+  },
+  {
+   "op": "set",
+   "path": "applications.0",
+   "value": "Clock towers in Indian cities, such as the Rajabai Tower in Mumbai, were built to house big mechanical clocks. Tower clocks of that age usually kept their beat with a pendulum. A clockmaker adjusts the time of such a clock by turning a small nut under the bob."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.0",
+   "value": "In some forests of the Western Ghats, and in mangroves of Southeast Asia, many male fireflies flash in time with each other on summer nights. Each firefly adjusts their own flash a little on seeing a neighbour's."
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.examples.1",
+   "value": "About ten thousand pacemaker cells in a small patch of the heart's wall each give a tiny electric pulse. They pull each other into step, and their shared beat sets your heartbeat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "In 132 CE the Chinese scholar Zhang Heng built a bronze vessel that dropped a ball from the mouth of one of eight dragons when a distant earthquake shook it. Some historians think a pendulum inside did the sensing, though the original is lost."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In the 1660s and 1670s, the leading scientists of Europe believed that a pendulum of a given length would beat the same time anywhere on the Earth. It was a fair belief, since every pendulum they had tested, from Italy to England, agreed. Christiaan Huygens and others even proposed that the length of a seconds pendulum should be the unit of length for all nations. Then, in 1672, Jean Richer's clock lost about two and a half minutes a day at Cayenne, near the equator. Not everyone accepted the result at first. Isaac Newton and Huygens took it seriously. They worked out that a spinning Earth should bulge at the equator and pull more weakly there. To test this, the French Academy sent one expedition to Lapland in 1736 and another to Peru in 1735, to measure the shape of the Earth. The Earth was found to be flattened at the poles, as predicted. The slow clock had been right."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "A swing with the bob pulled 30 centimetres aside on a 60 centimetre thread is about 30 degrees, and it takes about 2 parts in 100 longer than a small swing. So the time for 20 swings should be only about half a second longer. A hand-timed difference of this size is close to the stopwatch error, so the result may be unclear. If it is, say so honestly. That is a result too."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.1.ask.0.good.1",
+   "value": "Shorten it by about 6 centimetres, because a shorter thread swings faster."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.general.2",
+   "value": "Use a pendulum of about 1 metre and count 15 swings of 2 seconds each."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try a surprising solution. Count only the swings in one direction, using a pendulum of about 1 metre, so that each count takes 1 second. Or hang a small paper flag so that the bob knocks it at the end of the swing, to count the swings for you. Test each one three times."
+  },
+  {
+   "op": "set",
+   "path": "games.0.flow.1.ask.0.good.0",
+   "value": "A card of about 1.2 seconds, because 36 is a little more than 25, and 25 centimetres gives 1 second."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "They had noticed that strings with lengths in simple ratios sound well together. The looped salt figures of this lesson close up for the same simple ratios. Aristotle himself criticised the Pythagoreans in the same book."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.context",
+   "value": "This card states the main rule of the lesson with real numbers. The main test checks it. (Level 4 gave the rule with square roots. Here you find it by test and use it to predict.)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.4.context",
+   "value": "This card adds the second thing that sets a pendulum's period: the strength of gravity where it hangs. (Level 4 met the Moon example. Here it is part of one rule.)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.context",
+   "value": "This card tells how a clock that ran slow showed that the Earth's pull changes from place to place. (Level 4 told Richer's story briefly. Here it goes on to Indian measurements.)"
+  }
+ ]
+}

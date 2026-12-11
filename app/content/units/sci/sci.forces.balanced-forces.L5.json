@@ -268,14 +268,14 @@
      "explanation": "They have found that standing still on two legs is one of the hardest tasks to build. It needs constant sensing and correcting. They call this active balance, and they call the stillness of a brick passive balance."
     }
    ],
-   "art": "A firm plant cell with arrows pushing out on its wall and the wall's arrows pulling in, beside a child standing with eyes shut and a small wobbly line showing sway above the head.",
+   "art": "A firm plant cell with arrows pushing out on the cell wall and arrows pulling in, beside a child standing with eyes shut and a small wobbly line showing sway above the head.",
    "context": "This card finds balanced forces in living beings: the pressure that keeps a leaf firm, and the constant small corrections that keep a body upright."
   },
   {
    "concept": "Mountains float: the Himalaya are held up by a balance deep in the Earth",
    "status": "defined",
    "definition": "Isostasy is the balance in which the Earth's outer crust floats on the hotter, denser rock below, so that high mountains have deep roots.",
-   "description": "What holds up the Himalaya? In the 1850s surveyors of the Great Trigonometrical Survey of India hung plumb lines near the mountains. A plumb line is a weight on a string, used to mark 'straight down'. The huge mass of the mountains should have pulled the weight a little towards them. It did so, but by only about a third as much as expected. In 1855 John Henry Pratt, a clergyman in Calcutta, and George Airy, an astronomer in England, each offered an explanation. Airy said the mountains have deep roots of light rock, like an iceberg that is mostly under water. Pratt said the rock under mountains is less dense. Later studies of earthquake waves found that the crust under the Himalaya is about 70 kilometres thick, twice the usual. The mountains are held up by a balance, as a boat is.",
+   "description": "What holds up the Himalaya? In the 1850s surveyors of the Great Trigonometrical Survey of India hung plumb lines near the mountains. A plumb line is a weight on a string, used to mark 'straight down'. The huge mass of the mountains should have pulled the weight a little towards them. It did so, but by far less than expected, about a third as much or less. In 1855 John Henry Pratt, a clergyman in Calcutta, and George Airy, an astronomer in England, each offered an explanation. Airy said the mountains have deep roots of light rock, like an iceberg that is mostly under water. Pratt said the rock under mountains is less dense. Later studies of earthquake waves found that the crust under the Himalaya is about 70 kilometres thick, twice the usual. The mountains are held up by a balance, as a boat is.",
    "examples": [
     "An iceberg floats with about nine-tenths of its ice below the water. A mountain range has a root of crust reaching far below it in a similar way.",
     "As rain and rivers wear a mountain down, the root below slowly rises, as a boat rises when cargo is taken off."
@@ -593,37 +593,20 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation uses a 30 centimetre ruler, two rubber bands from the same packet, thread, a clothes hanger or a broom handle laid across two chair backs, a second ruler for measuring, and a small cloth pouch holding about ten coins or two spoons of rice. Hang everything low, about a hand-width above a folded towel, so that nothing can fall far. Keep the pouch light and tie the knots twice. Rubber bands are not perfect springs, so expect the pattern clearly and the sums only roughly. If the two bands are unequal, swap them and repeat. The backup, if no rubber bands are at hand, is two hair ties or two strips cut from one old balloon. The pouch weight can be checked on a kitchen scale. Without a scale, nine ten-rupee coins are expected to weigh about 70 grams, which has not been checked against the coin in use. The worked example of band stretch uses an assumed stiffness and is not a measured result.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation uses a 30 centimetre ruler, two rubber bands from the same packet, thread, a clothes hanger or a broom handle laid across two chair backs, a second ruler for measuring, and a small cloth pouch holding about ten coins or two spoons of rice. Hang everything low, about a hand-width above a folded towel, so that nothing can fall far. Keep the pouch light and tie the knots twice. Rubber bands are not perfect springs, so expect the pattern clearly and the sums only roughly. If the two bands are unequal, swap them and repeat. The backup, if no rubber bands are at hand, is two hair ties or two strips cut from one old balloon. The pouch weight can be checked on a kitchen scale. Without a scale, nine ten-rupee coins are expected to weigh about 70 grams, which has not been checked against the coin in use. The worked example of band stretch uses an assumed stiffness and is not a measured result. Fact check 11 Dec 2026: 31 items were checked. 1 was checked against web sources (Pratt's 1855 plumb-line figures) and 9 by arithmetic and program. 7 were corrected or softened (Hooke's rule as a puzzle of letters, Navier as one of the first methods, the plumb-line survey years and 'a third', turgor pressure, flamingo 'hours', sway size, the tree that 'knows' in the story). 3 'it' wordings for plant cells were changed. The rest come from reference knowledge and are listed above for a person to check.",
   "main_investigation": "The Sharing Bands test: when a ruler hangs still from two rubber bands, how do the bands share a load as the load is moved? The child hangs the ruler from two equal bands near its ends, hangs the pouch at the middle and measures each band's length. The child then guesses what will happen to each band when the pouch is moved to the quarter mark and to one end, and measures three times at each place. Expected: the band nearer the pouch gets longer, the other gets shorter, and the two lengths added together stay about the same.",
   "verify": [
-   "With ordinary thin rubber bands and a pouch of about 60 to 70 grams, the change in band length between the middle and the end positions should be big enough to measure, a centimetre or more. Try it with two kinds of band and adjust the weight of the pouch if needed.",
-   "The sum of the two band lengths should stay the same within a few millimetres if the bands are alike and not stretched close to their limit.",
-   "A4 paper has an area of about 624 square centimetres. Air pressure at sea level is about 10.1 newtons per square centimetre. The lesson says about 6,200 newtons on one face.",
-   "Otto von Guericke's half-balls: the public demonstrations were in 1654 and 1657. The lesson says 'in the 1650s' and 'two teams of horses'.",
-   "Torricelli's barometer: 1643 or 1644. The lesson says 'in the 1640s'.",
-   "Turgor pressure in leaf cells is commonly about 4 to 8 times the pressure of the air, and a car tyre is pumped to about 2 times. The lesson says 'several times the pressure in a car tyre'.",
-   "A standing person with eyes shut sways by about a centimetre.",
-   "Flamingos stand on one leg with very little muscle effort (study by Young-Hui Chang and Lena Ting, 2017).",
-   "The touch-me-not folds by moving water out of cells at the base of each leaflet.",
-   "Plumb-line result near the Himalaya: observed deflection about a third of the expected value (5.2 against 15.9 seconds of arc at Kaliana). Pratt and Airy both published in 1855. Crust under the Himalaya about 70 kilometres thick.",
-   "Gol Gumbaz, Vijayapura: finished in 1656, inner diameter of the dome about 38 metres.",
-   "Hooke's rule of the hanging chain and the arch, 1675. Gaudí's hanging model for the church of the Colònia Güell.",
-   "Kenneth Snelson's sculpture of 1948 and Buckminster Fuller's naming of tensegrity. Kurilpa Bridge, Brisbane, 2009.",
-   "Navier's method for structures with more supports than the balance rules can solve, 1826.",
-   "Johann Bernoulli, 1717. Jean d'Alembert, 1743. Varignon, 1687.",
-   "Sophie Germain's prize of the Paris Academy of Sciences, 1816, and the Academy not admitting women as members at the time.",
-   "David Brewster and coloured bands in strained glass, about 1815 to 1816. A bent clear plastic ruler seen through polarising sunglasses in front of a phone or laptop screen shows coloured bands.",
-   "Water pressure at 1 kilometre depth is about 100 times air pressure, about 1,000 newtons per square centimetre.",
-   "Cavendish, 1798, and John Michell's design of the apparatus. The force between the balls was less than a millionth of a newton.",
-   "Air pressure halves about every 5.5 kilometres, and is about a third of sea-level pressure on the summit of Everest.",
-   "Aditya-L1 reached its orbit round L1 on 6 January 2024, about 15 lakh kilometres from the Earth. Project director Nigar Shaji.",
-   "Einstein's static universe, 1917. Lemaître, 1927. Hubble, 1929. Eddington, 1930. Dark energy found in 1998.",
-   "Samkhya Karika verses 12 and 13 for the three tendencies and the lamp. Date of the Karika: about the 4th or 5th century CE. The definition of nature unshown as the balance of the three is usually cited from Samkhya Sutra 1.61, a later text. The lesson says only 'a later Samkhya text'.",
-   "Tao Te Ching chapter 42. Tirukkural kural 118.",
-   "The story's details of living root bridges: roots guided through hollowed areca trunks, bridges lasting many generations, and 'Kong' as a respectful Khasi word for a woman. The claim that a pulled root grows thicker is stated in the story by a character and marked as little studied in the note.",
-   "The India Meteorological Department's use of the Coriolis force in explaining cyclone spin.",
-   "Nine ten-rupee coins weigh about 70 grams.",
-   "Two rubber bands from one packet stretch by about the same amount for the same load, and the pouch of 60 to 70 grams gives a change of a centimetre or more between the middle and the end positions."
+   "A home trial of the Sharing Bands test: with ordinary thin rubber bands and a 60 to 70 gram pouch, the extra stretch should be a centimetre or more and the two band lengths should add to about the same in every row (check with two kinds of band). Nine ten-rupee coins should weigh about 70 grams (check your coins).",
+   "The pencil-tray card-on-cup activity: the card should stay on a plastic tumbler filled to the brim (a wet rim helps).",
+   "The Himalaya plumb-line figures: Pratt's 1855 paper gives 15.885 and 5.236 seconds of arc for the difference between Kaliana and Kalianpur; another source gives 27.8 for the calculated value at one station, so the lesson says only 'far less than expected'. The crust under the Himalaya about 70 kilometres thick.",
+   "Guericke's public demonstrations in 1654 and 1657; Torricelli's barometer in 1643 or 1644; Navier 1826; Bernoulli 1717; d'Alembert 1743; Varignon 1687; Hooke 1675 (first published as a puzzle of letters).",
+   "Gol Gumbaz finished in 1656 with an inner dome diameter of about 38 metres; Kurilpa Bridge opened in 2009; Snelson 1948 and Fuller's name tensegrity (from reference knowledge).",
+   "Sophie Germain's prize of 1816; David Brewster and strained glass about 1815 to 1816; a bent clear plastic ruler seen through polarising sunglasses in front of a screen shows coloured bands (depends on the ruler).",
+   "Cavendish 1798 and Michell; Einstein 1917, Lemaitre 1927, Hubble 1929, Eddington 1930, dark energy 1998; Aditya-L1 reaching its orbit on 6 January 2024 and Nigar Shaji as project director (from reference knowledge).",
+   "Samkhya Karika verses 12 and 13 and the date about the 4th to 5th century CE; Tao Te Ching chapter 42; Tirukkural 118 (wording paraphrased).",
+   "The living root bridge details in the story (areca trunks as guides, bridges lasting many generations, 'Kong' as a respectful Khasi word); how much a root thickens when pulled is little studied.",
+   "Turgor pressure in leaf cells compared with a car tyre; flamingos standing with little muscle effort (Chang and Ting 2017); the India Meteorological Department's use of the Coriolis force; a standing person with eyes shut swaying by a centimetre or two.",
+   "Water pressure of about 1,000 newtons per square centimetre at 1 kilometre depth; air pressure halving about every 5.5 kilometres and a third at the top of Everest."
   ],
   "flashcard_words": [
    "force",
@@ -835,7 +818,7 @@
   },
   {
    "term": "Turgor pressure",
-   "meaning": "The push of water inside a plant cell against its wall.",
+   "meaning": "The push of water inside a plant cell against the cell wall.",
    "example": "Turgor pressure keeps a spinach leaf stiff.",
    "art": "A plant cell full of water, with arrows pushing out on the wall round the cell."
   },
@@ -847,7 +830,7 @@
   },
   {
    "term": "Wilt",
-   "meaning": "To droop, when a plant loses water and its cells are no longer firm.",
+   "meaning": "To droop, when a plant loses water and the cells are no longer firm.",
    "example": "A plant left without water wilts by afternoon.",
    "art": "A drooping plant beside a firm one."
   },
