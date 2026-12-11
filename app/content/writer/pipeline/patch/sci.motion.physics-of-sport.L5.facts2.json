@@ -1,0 +1,23 @@
+{
+ "unit": "sci.motion.physics-of-sport.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.2.description",
+   "value": "A ball released from a hand 2 metres above the ground at 12 metres per second has the best angle of about 42 degrees. The extra height gives the ball more time to travel before it lands, and a flatter throw uses that time well. Real bodies lower the angle more. A thrower can push harder at a low angle than at a steep angle, because the arm and the legs are better placed for a low push. So javelin throwers usually release at about 30 to 40 degrees, and shot-putters at about 35 to 40 degrees. In kicking sports, a long goal kick in football or a long hit in hockey also tends to leave at a lower angle than 45 degrees. In India, Annu Rani of Uttar Pradesh won the javelin gold at the Asian Games held in Hangzhou in 2023 CE with a throw of 62.92 metres. Neeraj Chopra's throws have passed 89 metres."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Spin rates of 20 to 30 turns each second; typical release angles for javelin and shot put (not searched).",
+    "Verses: Yoga Sutra 2.46, Bhagavad Gita 6.16 to 6.17 (needs a reader of the text)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 12 confirmed (Neeraj over 89 m, Anju 6.70 m, Sreeshankar 8.08 m, Goswami 255 wickets, Chandrasekhar, Sarfraz, Mehta 2005, Hoogkamer 4 percent and 40 mm, ICC 15 degrees, women's kabaddi golds, Mary Kom, Jhajharia, Usha, Satwik 565 km/h, Kho Kho 2025, NGT 2017), 1 corrected (Asian Games were held in 2023, distance 62.92 m), 0 softened, 2 left."
+  }
+ ]
+}

@@ -223,7 +223,7 @@ People did not wait for physics to ask what lasts. The Roman poet Lucretius, wri
 ## Challenging perspectives
 - **The laws of nature, and constants such as the strength of electric force, may have changed a tiny amount over billions of years.** (John Webb and colleagues, from 1999 CE. Tested in 2004 CE by a team that included the Indian astronomer Raghunathan Srianand of IUCAA, Pune; *minority*)  
   For: Webb's team reported a tiny difference in the pattern of light from distant quasars. They read it as a change in the strength of electric force of a few parts in a million.  
-  Against: Srianand and colleagues, using other telescopes, found no change. Many physicists think the first result came from the way the light was measured.
+  Against: Srianand and colleagues, using other telescopes, found no change within the size of their errors. Many physicists think the first result came from the way the light was measured.
 - **The total energy of the whole universe may add up to exactly zero, because the pull of gravity counts as negative energy.** (Edward Tryon, 1973, and later cosmologists; *debated*)  
   For: The movement and mass of everything are positive energy. Gravity's pull is negative. If the two add to zero, the universe needs no energy to begin with.  
   Against: The previous card shows that the total energy of the whole universe is not well defined. So adding to zero may not be a question that can be asked.

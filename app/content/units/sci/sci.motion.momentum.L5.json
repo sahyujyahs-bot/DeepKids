@@ -378,7 +378,7 @@
    "claim": "The laws of nature, and constants such as the strength of electric force, may have changed a tiny amount over billions of years.",
    "who": "John Webb and colleagues, from 1999 CE. Tested in 2004 CE by a team that included the Indian astronomer Raghunathan Srianand of IUCAA, Pune",
    "for": "Webb's team reported a tiny difference in the pattern of light from distant quasars. They read it as a change in the strength of electric force of a few parts in a million.",
-   "against": "Srianand and colleagues, using other telescopes, found no change. Many physicists think the first result came from the way the light was measured.",
+   "against": "Srianand and colleagues, using other telescopes, found no change within the size of their errors. Many physicists think the first result came from the way the light was measured.",
    "status": "minority",
    "context": "This claim, if true, would break a sameness in time. It is here because the ledgers depend on sameness, and even that is tested."
   },
@@ -577,14 +577,12 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The meeting-point test has been described on paper and not tried. Results are hedged with 'should' and 'usually'. A smooth hard floor or a laminated table works best. Cars, coins and small parts must be kept from children under five. The cars must meet at low speed, and nobody should stand in their path. All collisions are soft and low-speed: marbles, coins, light balls and cardboard trolleys. Nobody is hit. In an emergency call 112. Fact check 11 Dec 2026: about 30 items checked against reference pages and by program; Wells 1963 (about 400 days in a Devonian year) confirmed, trolley, bounce, spin and meeting-point sums recomputed and right. Softened: table tennis rebound (three quarters), Poincare line (removed the anachronistic particle claim), antimatter line (Wu 1957 and Cronin-Fitch 1964 named). Not re-checked online: Webb/Srianand figures, Einstein tribute (paraphrased), scripture lines.",
+  "note": "Only the deep fields are written here. The meeting-point test has been described on paper and not tried. Results are hedged with 'should' and 'usually'. A smooth hard floor or a laminated table works best. Cars, coins and small parts must be kept from children under five. The cars must meet at low speed, and nobody should stand in their path. All collisions are soft and low-speed: marbles, coins, light balls and cardboard trolleys. Nobody is hit. In an emergency call 112. Fact check 11 Dec 2026: about 30 items checked against reference pages and by program; Wells 1963 (about 400 days in a Devonian year) confirmed, trolley, bounce, spin and meeting-point sums recomputed and right. Softened: table tennis rebound (three quarters), Poincare line (removed the anachronistic particle claim), antimatter line (Wu 1957 and Cronin-Fitch 1964 named). Not re-checked online: Webb/Srianand figures, Einstein tribute (paraphrased), scripture lines. Second fact check (11 Dec 2026): 7 confirmed (Noether 1907, 1915 invitation, lectures under Hilbert's name, 1918, 1933, 1935; Webb and Srianand sizes; Moon 3.8 cm a year; day length; Bhaskara II 1150), 0 corrected, 1 softened (Srianand wording), 3 left.",
   "main_investigation": "The Meeting Point of Two Cars. Join two small toy cars of the same kind with a loop of rubber band or a hair tie stretched between their fronts. Mark start lines 30 centimetres apart on a smooth floor. Hold both cars at the marks with hands behind them and lift both hands away at the same moment. The cars should rush together and meet near the middle, about 15 centimetres from each start. Repeat three times and average. Then tape four coins to one car so that it weighs about twice as much, checking on a kitchen scale if one is at hand. Predict where they meet, then test. The cars should meet about 20 centimetres from the light car's start and 10 from the heavy car's. If wheels stick or the band is too weak, use two cardboard trolleys with bottle-cap wheels, or use thicker rubber bands and a longer start gap. Works in any city flat and in any season.",
   "verify": [
-   "Webb 1999 to 2001 and Srianand 2004 results, and the size of the claimed change.",
-   "Einstein's tribute to Noether (paraphrased only), and that Hilbert and Klein asked her in 1915 and that her lectures were announced under Hilbert's name.",
-   "Verse and chapter numbers: Isha Upanishad, Tao Te Ching 42, Tattvartha Sutra chapter 5, Bhagavad Gita 2.16, Prashastapada on vega.",
-   "Descartes 1644, Leibniz 1686, 's Gravesande, Du Chatelet 1740, d'Alembert 1743 details; Joule and Rumford details.",
-   "Kathak chakkar spin factor, Pelton wheels, Sivakasi."
+   "Verse and chapter numbers: Isha Upanishad, Tao Te Ching 42, Tattvartha Sutra chapter 5, Bhagavad Gita 2.16, Prashastapada on vega (needs a reader of the text).",
+   "Descartes 1644, Leibniz 1686, 's Gravesande, Du Chatelet 1740, d'Alembert 1743 details; Joule and Rumford details (dates from memory, not re-checked online).",
+   "Kathak chakkar spin factor (two to three times), Pelton wheels, Sivakasi (not searched)."
   ],
   "flashcard_words": [
    "momentum",

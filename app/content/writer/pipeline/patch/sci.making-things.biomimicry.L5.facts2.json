@@ -1,0 +1,34 @@
+{
+ "unit": "sci.making-things.biomimicry.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "A pearl oyster, such as those of the Gulf of Mannar near Thoothukudi in Tamil Nadu, lines her shell with nacre. The nacre is made of tiny flat tablets of chalk, laid like bricks, with a stretchy protein between them like mortar. A crack that starts in one brick is stopped when it meets the soft layer. In some tests the work needed to break nacre has been reported to be up to about 3,000 times that of plain chalk, and other tests give a smaller gain. The oyster builds it from the sea water, at the temperature of the sea. No kiln is used. Bone and wood also have layered designs. People make bricks and ceramics at very high temperature. The materials that grow in living things are made from common ingredients, using the chemistry of water."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "In 1709 CE, a magistrate in Montpellier, France, named Francois-Xavier Bon, made stockings and gloves from spider silk. He sent them to the Academy of Sciences in Paris. He had the same hope that many people have had since: that spiders could be farmed for silk, as silkworms are. The Academy asked a naturalist, Rene-Antoine Ferchault de Reaumur, to report on it. In about 1710 CE he found that the silk was fine and strong. But spiders kept together fought and ate each other, and each spider gave very little silk. He judged that farming spiders would never pay. For about three hundred years, nobody found a way round this. The idea that spiders could be farmed was believable, because silkworms had been farmed for thousands of years and a spider's thread is so much stronger. The first real way round came when scientists in the 1990s CE began to put silk genes into other living cells."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "1709 and about 1710 CE, and the 1990s CE onward"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Nacre figure: 3,000 times is from older tests (Currey, Jackson); newer methods give a smaller gain, so text says up to about.",
+    "Reaumur's report of about 1710 was not found in the pages read; Bon 1709 confirmed.",
+    "Verses: Mundaka Upanishad 1.1.7, Indra's net, Tattvartha Sutra chapter 5 (needs a reader of the text)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 5 confirmed (Nagpal, Kilobots and TERMES 2014; Jayaram 2016; SoFi 2018; Rising 2017; Hayashi at AMNH; silk, octopus two thirds, Madagascar 2009, Bon 1709), 0 corrected, 2 softened (nacre, Reaumur date), 3 left."
+  }
+ ]
+}

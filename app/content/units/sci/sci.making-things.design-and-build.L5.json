@@ -305,7 +305,7 @@
    "concept": "What counts as good design is debated: local materials, quick fixes and long-lasting simplicity each have supporters",
    "status": "debated",
    "definition": "People disagree about what makes a design good. Some value local materials and low cost. Some value clever quick fixes. Some value simple things that last.",
-   "description": "Laurie Baker was an architect born in England who made his home in Kerala from 1970. He built low-cost houses from local brick and tile. He used patterns such as holes in brick walls to let air and light in. He held that a good building uses what is nearby and fits its place. Others praise jugaad, the Indian habit of quick, inventive fixes using what is at hand. Critics say that a fix with no testing can be unsafe. The German designer Dieter Rams argued that good design is long-lasting and as simple as possible. These views do not fully agree, and each has a point.",
+   "description": "Laurie Baker was an architect born in England who made his home in Kerala from about 1970. He built low-cost houses from local brick and tile. He used patterns such as holes in brick walls to let air and light in. He held that a good building uses what is nearby and fits its place. Others praise jugaad, the Indian habit of quick, inventive fixes using what is at hand. Critics say that a fix with no testing can be unsafe. The German designer Dieter Rams argued that good design is long-lasting and as simple as possible. These views do not fully agree, and each has a point.",
    "examples": [
     "A house built with local brick and a wide roof that keeps rooms cool without a fan.",
     "A cycle rickshaw mended with a spoon and wire so that it works for another day.",
@@ -314,7 +314,7 @@
    ],
    "perspectives": [
     {
-     "who": "Laurie Baker, architect in Kerala, from 1970",
+     "who": "Laurie Baker, architect in Kerala, from about 1970",
      "explanation": "Use what is near you, build for the climate and the people, and keep the cost low. A building that fits its place needs less to keep it comfortable."
     },
     {
@@ -537,14 +537,10 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Tube Stand Test is described on paper and has not been tried, so results are hedged. A grown-up does all cutting with scissors, and no child uses a sharp tool. Use only paper, cardboard, tape and sticks. There is no hot glue. Keep tape and small parts from children under five. In an emergency call 112. Fact check 11 Dec 2026: about 25 items checked. Mitticool story reworded (newspaper 'poor man's fridge' caption, retellings differ on launch year); Jaipur foot 1968 and BMVSS confirmed by several sources; Benyus now 'popularised' the name. Tube angles recomputed by program with the corrected katori balance point (about 30 cm): 13, 6, 27, 14 degrees; four-feet card corrected to 30 degrees (tube is 25.7 cm tall once feet are cut); rice card corrected to 53 degrees. Gap and tube set-up in a2 and the e2 tray stability fixed.",
+  "note": "Only the deep fields are written here. The Tube Stand Test is described on paper and has not been tried, so results are hedged. A grown-up does all cutting with scissors, and no child uses a sharp tool. Use only paper, cardboard, tape and sticks. There is no hot glue. Keep tape and small parts from children under five. In an emergency call 112. Fact check 11 Dec 2026: about 25 items checked. Mitticool story reworded (newspaper 'poor man's fridge' caption, retellings differ on launch year); Jaipur foot 1968 and BMVSS confirmed by several sources; Benyus now 'popularised' the name. Tube angles recomputed by program with the corrected katori balance point (about 30 cm): 13, 6, 27, 14 degrees; four-feet card corrected to 30 degrees (tube is 25.7 cm tall once feet are cut); rice card corrected to 53 degrees. Gap and tube set-up in a2 and the e2 tray stability fixed. Second fact check (11 Dec 2026): 4 confirmed (Mitticool 2001 earthquake and hedged launch year; root bridges up to 15 years and about 200 to centuries old; Mangalyaan about 450 crore, Vanitha, Veeramuthuvel; Radjou and Prabhu 2012 and Kutch rebuilding by Brinda Somaya), 1 softened (Laurie Baker 'from about 1970', sources say 1969 or 1970), 2 left.",
   "main_investigation": "The Tube Stand Test. Roll an A4 sheet along its short side into a tube about 6.7 centimetres across, and tape the seam at three places. The paper's grain should run along the tube. Stand the tube on a rough surface such as a cloth-covered board. Place a 100 gram steel katori on top. The tube should wobble and fall with a light nudge. Put the tube on a board and lift one end slowly until it tips. Measure the lift divided by the board length to estimate the tipping angle, which should be about 10 to 13 degrees. Now tape the tube to a card square 15 centimetres across, or have a grown-up cut four slits 4 centimetres up from the bottom and bend them out into feet. The tipping angle should rise to about 20 to 27 degrees. Try tape rings around the tube and test the load again. If the tube slides before it tips, put cloth or rough paper under the base so that it grips. A good backup is a rolled newspaper tube. Works in a city flat in any season.",
   "verify": [
-   "Mansukhbhai Prajapati's start of Mitticool and its launch year (sources differ).",
-   "Living root bridges: ages (some said to be centuries old) and time to usefulness.",
-   "Mangalyaan about Rs 450 crore and its women leaders; Chandrayaan-2 and -3 project directors.",
-   "Laurie Baker 1970; Brinda Somaya's work in Kutch; Radjou and Prabhu 2012.",
-   "Verses: Chandogya Upanishad 6.12, Bhagavad Gita 15.1, Tao Te Ching 76.",
+   "Verses: Chandogya Upanishad 6.12, Bhagavad Gita 15.1, Tao Te Ching 76 (needs a reader of the text).",
    "Home trial of e1 (lift readings) and e2 (tube loads) is still needed."
   ],
   "flashcard_words": [

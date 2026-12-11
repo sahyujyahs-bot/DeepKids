@@ -281,7 +281,7 @@
    "concept": "Living things build strong materials at room temperature from common ingredients, and mother-of-pearl shows how",
    "status": "defined",
    "definition": "Nacre, or mother-of-pearl, is the shiny lining of some shells. It is about 95 percent chalk. It is much tougher than chalk alone, because the chalk is laid in thin layers separated by a thin film of protein.",
-   "description": "A pearl oyster, such as those of the Gulf of Mannar near Thoothukudi in Tamil Nadu, lines her shell with nacre. The nacre is made of tiny flat tablets of chalk, laid like bricks, with a stretchy protein between them like mortar. A crack that starts in one brick is stopped when it meets the soft layer. The work needed to break nacre is reported to be about 3,000 times that of plain chalk. The oyster builds it from the sea water, at the temperature of the sea. No kiln is used. Bone and wood also have layered designs. People make bricks and ceramics at very high temperature. The materials that grow in living things are made from common ingredients, using the chemistry of water.",
+   "description": "A pearl oyster, such as those of the Gulf of Mannar near Thoothukudi in Tamil Nadu, lines her shell with nacre. The nacre is made of tiny flat tablets of chalk, laid like bricks, with a stretchy protein between them like mortar. A crack that starts in one brick is stopped when it meets the soft layer. In some tests the work needed to break nacre has been reported to be up to about 3,000 times that of plain chalk, and other tests give a smaller gain. The oyster builds it from the sea water, at the temperature of the sea. No kiln is used. Bone and wood also have layered designs. People make bricks and ceramics at very high temperature. The materials that grow in living things are made from common ingredients, using the chemistry of water.",
    "examples": [
     "A pearl, made of layer on layer of nacre around a grain.",
     "A snail shell with layers of different crystals.",
@@ -472,9 +472,9 @@
   ]
  },
  "how_we_found_out": {
-  "story": "In 1709 CE, a magistrate in Montpellier, France, named Francois-Xavier Bon, made stockings and gloves from spider silk. He sent them to the Academy of Sciences in Paris. He had the same hope that many people have had since: that spiders could be farmed for silk, as silkworms are. The Academy asked a naturalist, Rene-Antoine Ferchault de Reaumur, to report on it. In 1710 CE he found that the silk was fine and strong. But spiders kept together fought and ate each other, and each spider gave very little silk. He judged that farming spiders would never pay. For about three hundred years, nobody found a way round this. The idea that spiders could be farmed was believable, because silkworms had been farmed for thousands of years and a spider's thread is so much stronger. The first real way round came when scientists in the 1990s CE began to put silk genes into other living cells.",
+  "story": "In 1709 CE, a magistrate in Montpellier, France, named Francois-Xavier Bon, made stockings and gloves from spider silk. He sent them to the Academy of Sciences in Paris. He had the same hope that many people have had since: that spiders could be farmed for silk, as silkworms are. The Academy asked a naturalist, Rene-Antoine Ferchault de Reaumur, to report on it. In about 1710 CE he found that the silk was fine and strong. But spiders kept together fought and ate each other, and each spider gave very little silk. He judged that farming spiders would never pay. For about three hundred years, nobody found a way round this. The idea that spiders could be farmed was believable, because silkworms had been farmed for thousands of years and a spider's thread is so much stronger. The first real way round came when scientists in the 1990s CE began to put silk genes into other living cells.",
   "who": "Francois-Xavier Bon and Rene-Antoine de Reaumur, with many later scientists",
-  "when": "1709 and 1710 CE, and the 1990s CE onward",
+  "when": "1709 and about 1710 CE, and the 1990s CE onward",
   "wrong_idea": "Spiders can be farmed for silk in the way silkworms are. It was believable because both make thread, and it was shown wrong when the spiders kept together fought and gave too little."
  },
  "roots": {
@@ -575,16 +575,12 @@
   ]
  },
  "playtest": {
-  "note": "Only the deep fields are written here. The Wobble Test is described on paper and has not been tried, so results are hedged. A grown-up cuts the straws and card with scissors. Straws and small parts must be kept from children under five. In an emergency call 112. Many names of researchers and details of papers are written from memory and are listed for checking. Fact check 11 Dec 2026: about 25 items checked; Madagascar cloth corrected (2009 textile, over a million spiders, about four years; cape followed), dragline thickness narrowed to 3 to 5 thousandths of a millimetre, reflex timing softened, tuna removed from the 'wave' items (a tuna mostly swings its tail). Bio-inspired Indian names added only where already confirmed (Nagpal, Srianand not applicable here). Others rest on the sources listed.",
+  "note": "Only the deep fields are written here. The Wobble Test is described on paper and has not been tried, so results are hedged. A grown-up cuts the straws and card with scissors. Straws and small parts must be kept from children under five. In an emergency call 112. Many names of researchers and details of papers are written from memory and are listed for checking. Fact check 11 Dec 2026: about 25 items checked; Madagascar cloth corrected (2009 textile, over a million spiders, about four years; cape followed), dragline thickness narrowed to 3 to 5 thousandths of a millimetre, reflex timing softened, tuna removed from the 'wave' items (a tuna mostly swings its tail). Bio-inspired Indian names added only where already confirmed (Nagpal, Srianand not applicable here). Others rest on the sources listed. Second fact check (11 Dec 2026): 5 confirmed (Nagpal, Kilobots and TERMES 2014; Jayaram 2016; SoFi 2018; Rising 2017; Hayashi at AMNH; silk, octopus two thirds, Madagascar 2009, Bon 1709), 0 corrected, 2 softened (nacre, Reaumur date), 3 left.",
   "main_investigation": "The Wobble Test: three feet or four. Cut a card square about 10 centimetres across, and a second square of the same size. Have a grown-up cut eight pieces of drinking straw to exactly the same length, about 5 centimetres, by laying them side by side and cutting together. Tape four straws as legs under the corners of one square. Tape three straws under a second card, one at each of three points around the edge. Stand both on a flat table, where both should stand. Slide a folded piece of paper, about one millimetre thick, under one leg of each stand and press gently on the top. The four-legged stand should rock between two positions, and the three-legged stand should tilt a little and then stay put without rocking. Repeat on three spots and write down what happens. Try a coin under one leg for a thicker test. If the four-legged stand rocks even on a flat table, trim the longest leg until it does not. Works in any flat in any season.",
   "verify": [
-   "Radhika Nagpal (Indian-American) and the 2014 TERMES and Kilobots papers; Kaushik Jayaram and CRAM 2016.",
-   "SoFi 2018 depth of about 18 metres; Anna Rising 2017; Cheryl Hayashi's work and AMNH post.",
-   "Silk numbers: strength like steel of the same thickness, six times lighter, stretch a fifth to a third, a few times Kevlar's energy.",
-   "Octopus: about two thirds of nerve cells in the arms; STIFF-FLOP.",
-   "Nacre about 3,000 times tougher than chalk (reported).",
-   "Reaumur 1710 and Bon 1709 details.",
-   "Verses: Mundaka Upanishad 1.1.7, Indra's net, Tattvartha Sutra chapter 5."
+   "Nacre figure: 3,000 times is from older tests (Currey, Jackson); newer methods give a smaller gain, so text says up to about.",
+   "Reaumur's report of about 1710 was not found in the pages read; Bon 1709 confirmed.",
+   "Verses: Mundaka Upanishad 1.1.7, Indra's net, Tattvartha Sutra chapter 5 (needs a reader of the text)."
   ],
   "flashcard_words": [
    "biomimicry",

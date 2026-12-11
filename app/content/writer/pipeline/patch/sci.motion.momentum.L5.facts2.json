@@ -1,0 +1,24 @@
+{
+ "unit": "sci.motion.momentum.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Srianand and colleagues, using other telescopes, found no change within the size of their errors. Many physicists think the first result came from the way the light was measured."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Verse and chapter numbers: Isha Upanishad, Tao Te Ching 42, Tattvartha Sutra chapter 5, Bhagavad Gita 2.16, Prashastapada on vega (needs a reader of the text).",
+    "Descartes 1644, Leibniz 1686, 's Gravesande, Du Chatelet 1740, d'Alembert 1743 details; Joule and Rumford details (dates from memory, not re-checked online).",
+    "Kathak chakkar spin factor (two to three times), Pelton wheels, Sivakasi (not searched)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 7 confirmed (Noether 1907, 1915 invitation, lectures under Hilbert's name, 1918, 1933, 1935; Webb and Srianand sizes; Moon 3.8 cm a year; day length; Bhaskara II 1150), 0 corrected, 1 softened (Srianand wording), 3 left."
+  }
+ ]
+}

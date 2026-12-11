@@ -129,7 +129,7 @@
    "examples": [
     "Push a syringe to the 5-millilitre mark in one second and hold it. The push you need eases a little over the next few seconds, as the gas gives its extra heat to the walls.",
     "A bicycle pump barrel feels warm after many strokes.",
-    "Newton worked out the speed of sound in 1687 by assuming the squeezes in a sound wave keep the temperature steady. His answer, about 298 metres each second, was about 13 per cent too low."
+    "Newton worked out the speed of sound in 1687 by assuming the squeezes in a sound wave keep the temperature steady. His answer, about 298 metres each second, was more than 10 per cent too low."
    ],
    "perspectives": [
     {
@@ -305,7 +305,7 @@
     },
     {
      "who": "Isaac Newton and Pierre-Simon Laplace",
-     "explanation": "Newton calculated sound's speed by treating the squeezes as slow, and got a number about 13 per cent too low. Laplace said the squeezes are too quick for heat to escape, and his number agreed with measurement."
+     "explanation": "Newton calculated sound's speed by treating the squeezes as slow, and got a number more than 10 per cent too low. Laplace said the squeezes are too quick for heat to escape, and his number agreed with measurement."
     }
    ],
    "art": "A line of dots with bands of crowded and thin dots moving along it from a drum, and a small pressure graph rising and falling beside it.",
@@ -334,7 +334,7 @@
    "concept": "For over a hundred years, many scientists doubted that a gas is flying particles at all",
    "status": "defined",
    "definition": "Today the flying-particle picture of a gas is accepted, because it explains the gas rules and many measurements. It took about 170 years from Bernoulli's first writing to the proof.",
-   "description": "Bernoulli wrote down the flying-particle picture in 1738, yet very few people took it up. Many scientists thought that heat was a fluid that flowed in and out of things, and that gases were made of something smooth. In 1845 John James Waterston sent a paper on particles to the Royal Society in London. A referee dismissed it as nonsense and it was not printed. It was found again in 1891 by Lord Rayleigh and published in 1892, years after Waterston's death. James Clerk Maxwell in 1860 worked out how fast the particles move, and Ludwig Boltzmann carried the idea on. Proof of the particles came in 1905 and 1908.",
+   "description": "Bernoulli wrote down the flying-particle picture in 1738, yet very few people took it up. Many scientists thought that heat was a fluid that flowed in and out of things, and that gases were made of something smooth. In 1845 John James Waterston sent a paper on particles to the Royal Society in London. A referee dismissed it as nonsense and it was not printed. It was found again some years later by Lord Rayleigh and published in 1892, years after Waterston's death. James Clerk Maxwell in 1860 worked out how fast the particles move, and Ludwig Boltzmann carried the idea on. Proof of the particles came in 1905 and 1908.",
    "examples": [
     "In 1866, Maxwell, helped by his wife Katherine, measured how air slows swinging discs. Their result matched the particle picture, and was surprising: the slowing did not depend on how much air was there.",
     "In 1905 Albert Einstein worked out how tiny grains in water should jiggle if water is made of moving particles. In 1908 Jean Perrin measured the jiggle and it matched.",
@@ -351,7 +351,7 @@
     },
     {
      "who": "John James Waterston, a Scottish engineer who worked in India, then at Bombay (now Mumbai)",
-     "explanation": "Waterston worked as a naval instructor in the East India Company's service in Bombay, and later sent his 1845 paper to the Royal Society. The Royal Society kept the manuscript, and it was found 46 years later."
+     "explanation": "Waterston worked as a naval instructor in the East India Company's service in Bombay, and later sent his 1845 paper to the Royal Society. The Royal Society kept the manuscript, and it was found some years after his death."
     }
    ],
    "art": "A timeline from 1738 to 1908 with four small pictures: Bernoulli's page, Waterston's rejected paper, Maxwell and Katherine's spinning disc, and Perrin's dancing grains.",
@@ -638,15 +638,15 @@
   ]
  },
  "playtest": {
-  "note": "Every explanation and every number was reasoned through on paper. Pressure and volume sums were checked by calculation. No home test has been run by a family yet. A syringe must be a plain needle-free one from a chemist, and the clay seal can leak, so the steps need to say what to do when the plunger drifts back. A parent must keep needles away from the child. Do not squeeze a sealed syringe hard enough for the clay to pop out. Do not seal a bottle and warm it above the heat of a hand. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed.",
+  "note": "Every explanation and every number was reasoned through on paper. Pressure and volume sums were checked by calculation. No home test has been run by a family yet. A syringe must be a plain needle-free one from a chemist, and the clay seal can leak, so the steps need to say what to do when the plunger drifts back. A parent must keep needles away from the child. Do not squeeze a sealed syringe hard enough for the clay to pop out. Do not seal a bottle and warm it above the heat of a hand. Review and fact check 11 Dec 2026: answer keys rechecked by hand and by program, quiz positions respread by hand, numbers recomputed; claims that could not be confirmed were softened or removed. Second fact check (11 Dec 2026): 8 confirmed, 1 corrected, 2 softened, 6 left.",
   "main_investigation": "Squeeze and Scale: a 10-millilitre needle-free syringe is sealed at the tip with soft clay and pressed, plunger down, on a kitchen or bathroom scale. At the 10, 8, 6, 5 and 4 millilitre marks the push is read from the scale. Pressure times volume should stay near the same number. At 5 millilitres the push should read about 1.8 kilograms, because it is the extra push over the outside air. A plunger with a lot of rubbing, a clay leak or a syringe tip with dead space may give readings 10 to 20 per cent off. If no scale is at home, press the sealed syringe on a small plank over a hand and compare the push at 10, 5 and 2.5 millilitres by feel.",
   "verify": [
    "Home trial of Squeeze and Scale: the 1.8 kilogram reading at 5 millilitres and the 0.45, 1.2 and 2.7 readings at 8, 6 and 4 millilitres, which depend on the real plunger area.",
    "The Straw Slide numbers (slide of about 3 to 15 centimetres in 60 seconds) and whether the drop can be placed near the clay by squeezing and letting go.",
-   "Waterston's career dates and the claim that his paper was found by Rayleigh in 1891; Katherine Maxwell's part in the 1866 experiments.",
-   "Wording of Brihadaranyaka Upanishad 3.7, Majjhima Nikaya 28 and Tao Te Ching 5, and Prashastapada's date, against good translations.",
-   "That India's weather department sends instrument balloons every day, and that Indian Railways passenger trains use the air-pressure brake pipe described.",
-   "The Linus details (English Jesuit at Liege) and the wording of the Henry Power and Richard Townley claim."
+   "Waterston's exact year of finding: sources say Rayleigh found the paper some years after Waterston's death (1883) and it was printed in 1892; the year 1891 was not confirmed, so the text no longer gives it.",
+   "Wording of Brihadaranyaka Upanishad 3.7, Majjhima Nikaya 28 and Tao Te Ching 5, against good translations: needs a reader of the text.",
+   "That India's weather department sends instrument balloons every day (usual account: twice a day from many stations) and the exact brake-pipe pressures on Indian Railways coaches (about 5 kg per square cm in the pipe is the usual figure).",
+   "Linus's phrase 'English Jesuit at Liege' is from Wikipedia (born about 1595, taught at Liege, died 1675); the 'thread' (funiculus) detail was not confirmed in the source read."
   ],
   "flashcard_words": [
    "pressure",
