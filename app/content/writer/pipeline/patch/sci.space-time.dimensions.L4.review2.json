@@ -1,0 +1,20 @@
+{
+ "unit": "sci.space-time.dimensions.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.a",
+   "value": "9"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.7.p",
+   "value": "Light is 4 times weaker at twice the distance. How many times weaker is it at three times the distance?"
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Build the shadow of the next shape, a cube inside a cube, from the inside out. Your small cube is already built. Push a 3.5 centimetre stick into each of its 8 corners. Point each one straight out, away from the middle. Put a ball on the outer end of each stick. Now join these 8 outer balls with the 12 sticks of 8 centimetres to make the big cube. Rest the model on a folded cloth."
+  }
+ ]
+}

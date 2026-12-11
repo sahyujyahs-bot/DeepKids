@@ -1,9 +1,9 @@
 # Expanding with heat: how a thermometer turns growth into a number, and why water breaks the rule
 `sci.states.expanding-when-hot.L5`
 
-**Summary.** Mix a mug of ice-cold water with a mug of warm water, and the mixture is halfway between them in temperature. So should the liquid in a thermometer stand halfway between its cold mark and its warm mark? In this lesson you build a water thermometer in a steel bottle and test exactly that. You find out how people turned the swelling of a liquid into degrees, why different liquids give different answers, and why water is the worst liquid of all for the job. Then you follow water down to freezing, where it swells when almost everything else shrinks.
+**Summary.** Mix a mug of ice-cold water with a mug of warm water, and the mixture is halfway between them in temperature. So should the liquid in a thermometer stand halfway between its cold mark and its warm mark? In this lesson you build a water thermometer in a steel bottle and test exactly that. You find out how people turned the swelling of a liquid into degrees, and why different liquids give different answers. You also find out why water is the worst liquid of all for the job. Then you follow water down to freezing, where it swells when almost everything else shrinks.
 
-**Intro.** *Touch a steel tumbler of tap water and say how hot the water is. Use a number if you can. Now ask someone else to do the same. Did you both say the same thing?* Your hand can tell hotter from colder. Your hand cannot give a number that another hand will agree with. A thermometer can. But a thermometer does not feel heat. A thermometer only shows a liquid getting a little bigger. Today you will find out how a little swelling was turned into degrees, and what people had to decide along the way.
+**Intro.** *Touch a steel tumbler of tap water and say how hot the water is. Use a number if you can. Now ask someone else to do the same. Did you both say the same thing?* Your hand can tell hotter from colder. Your hand cannot give a number that another hand will agree with. A thermometer can. But a thermometer has no skin to feel with. A thermometer only shows a liquid getting a little bigger. Today you will find out how a little swelling was turned into degrees, and what people had to decide along the way.
 
 ## Learning outcomes
 0. I can explain how a liquid thermometer makes a tiny expansion big enough to see.
@@ -76,7 +76,7 @@ Before anyone thought of degrees, people built devices that only showed a change
 ### Sealing a liquid in glass made a thermometer that ignores the weather, and then every maker had a different scale · *defined*
 **Definition:** A sealed liquid-in-glass thermometer is closed to the outside air, so its level depends on temperature alone.
 
-The water level of a thermoscope moved with the weather as well as with heat. That fault was cured in Florence about 1654. Glassblowers working for Ferdinand II de' Medici filled a bulb and tube with coloured spirit of wine, which is alcohol, and melted the top of the tube shut. Now the outside air could not push on the liquid. Only heat could move it. These thermometers were beautiful and were sent across Europe. But each maker put the marks wherever they liked. One had 50 marks, another 100, another 300. A reading in Florence could not be compared with a reading in Paris. People had an instrument. They did not yet have a shared way to put numbers on it.
+The water level of a thermoscope moved with the weather as well as with heat. That fault was cured in Florence about 1654. Glassblowers working for Ferdinand II de' Medici filled a bulb and tube with coloured spirit of wine, which is alcohol. They melted the top of the tube shut. Now the outside air could not push on the liquid. Only heat could move it. These thermometers were beautiful and were sent across Europe. But each maker put the marks wherever they liked. One had 50 marks, another 100, another 300. A reading in Florence could not be compared with a reading in Paris. People had an instrument. They did not yet have a shared way to put numbers on it.
 - e.g. By the early 1700s, dozens of different thermometer scales were in use in Europe.
 - e.g. Two weather watchers could each write '20 degrees' on the same day and mean quite different things.
 ### A temperature scale needs fixed points that anyone can reproduce, and steps between them · *defined*
@@ -97,25 +97,23 @@ Dividing the tube into 100 equal lengths hides an assumption. It assumes that th
 ### Water fails the halfway test badly: it grows little when cold and much more when warm · *defined*
 **Definition:** Water does not expand evenly. Between 0 and 20 degrees Celsius it grows by about 0.16 per cent. Between 20 and 40 degrees it grows by about 0.6 per cent, nearly four times as much.
 
-Equal amounts of cold and warm water, mixed, are halfway between the two in temperature. That gives a test for a thermometer filled with water. Mark the level in ice-cold water. Mark it again in warm water. Then mix equal amounts of the two and stand the thermometer in the mixture. If water grew evenly, the level would stand halfway between the marks. It should not. It should stand far below halfway, nearer a fifth of the way up. Cold water hardly expands at all for each degree. Warm water expands much more. So a water thermometer with evenly spaced marks would call a mild 20 degrees something like 5 to 10. Nothing is wrong with the mixing. The liquid in the tube is a poor judge.
+Equal amounts of cold and warm water, mixed, are halfway between the two in temperature. That gives a test for a thermometer filled with water. Mark the level in ice-cold water. Mark it again in warm water. Then mix equal amounts of the two and stand the thermometer in the mixture. If water grew evenly, the level would stand halfway between the marks. It should not. It should stand far below halfway, somewhere between a tenth and a quarter of the way up. A steel bottle grows a little too, which pulls the level lower still. Cold water hardly expands at all for each degree. Warm water expands much more. So a water thermometer with evenly spaced marks would call a mild 20 degrees something like 4 to 9. Nothing is wrong with the mixing. The liquid in the tube is a poor judge.
 - e.g. From 0 to 20 degrees Celsius, one litre of water gains about 1.6 millilitres. From 20 to 40 degrees it gains about 6.
 - e.g. A mercury thermometer in the same mixture would stand very close to halfway.
-- e.g. The same uneven growth makes the sea rise faster for each degree of warming in the tropics than near the poles.
+- e.g. Because warm water grows more for each degree, a degree of warming makes a tropical sea swell more than a polar sea, other things being equal.
 ### Below 4 degrees, water goes backwards, so a water thermometer would give one reading for two different temperatures · *defined*
 **Definition:** Water is smallest at about 4 degrees Celsius. Cooled below that, it expands again. So the same volume of water can belong to two different temperatures.
 
-Follow the curve for water down towards freezing and something stranger appears. From 40 degrees down to 4, water shrinks as it cools, as most liquids do. From 4 degrees down to 0, water grows again. The Class 4 lesson on expanding with heat shows this turn. Think what it does to a water thermometer. The level would be the same at 2 degrees as at 6 degrees. Seeing that level, you could not tell which temperature you had. Here is the leading explanation. Cold liquid water holds loose, open clusters of molecules, joined rather as they are in ice. Cooling makes more of these roomy clusters, while it also pulls the molecules closer. Below 4 degrees the clusters win.
-- e.g. At the bottom of a deep lake in Kashmir in winter, the water is at about 4 degrees Celsius, because water at that temperature is the heaviest and sinks.
+Follow the curve for water down towards freezing and something stranger appears. From 40 degrees down to 4, water shrinks as it cools, as most liquids do. From 4 degrees down to 0, water grows again. The Class 4 lesson on expanding with heat shows this turn. Think what it does to a water thermometer. The level would be the same at 2 degrees as at 6 degrees. Seeing that level, you could not tell which temperature you had. The Class 5 lesson on the properties of water explains why, with the open, ice-like clusters of molecules in cold water.
+- e.g. At the bottom of a deep freshwater lake in winter, the water is at about 4 degrees Celsius. Water at that temperature is the heaviest, so it sinks.
 - e.g. A thermometer liquid must change in one direction only across the whole range it is used for. Water does not, near freezing.
-- e.g. The Class 5 lesson on the properties of water explains the six-sided rings of ice that these clusters resemble.
-- **Most scientists who study water:** Two things happen at once as water cools: molecules slow and draw together, and more of them join into open, ice-like groups. The balance tips at 4 degrees.
-- **Scientists who propose that cold water is a blend of two kinds of liquid:** They hold that water has a roomy form and a dense form that keep changing into each other, and that this explains the turn at 4 degrees and several other oddities. Experiments on very cold water since 2017 give some support, and the matter is not settled.
+- **Most scientists who study water:** As water cools, molecules slow and draw together, and more of them join into open, ice-like groups. The balance tips at 4 degrees. A bolder idea, that cold water is two liquids, is met under the challenging views.
 ### Why mercury and alcohol were chosen, and what each cannot do · *defined*
 **Definition:** A good thermometer liquid expands evenly, stays liquid over the range needed, is easy to see and does not cling to the glass.
 
-So which liquid should go in the tube? Makers settled on two. Mercury is a metal that is liquid at room temperature. Mercury expands very evenly, is easy to see, does not wet the glass and conducts heat quickly, so it settles fast. But mercury freezes at about minus 39 degrees Celsius, and it is poisonous. Alcohol stays liquid down to about minus 114 degrees, so it serves in the coldest places. But alcohol boils at about 78 degrees, expands less evenly, is colourless until dyed, and wets the glass, so drops can be left behind in the tube. No liquid is good at everything. Each thermometer is a choice made for one range and one use.
-- e.g. In Dras in Ladakh, where winter nights can fall below minus 30 degrees Celsius, weather stations cannot rely on mercury, which would be close to freezing solid.
-- e.g. A sweet maker testing sugar syrup at 115 degrees cannot use an alcohol thermometer, which would burst.
+So which liquid should go in the tube? Makers settled on two. Mercury is a metal that is liquid at room temperature. Mercury expands very evenly, is easy to see, does not wet the glass and conducts heat quickly, so it settles fast. But mercury freezes at about minus 39 degrees Celsius, and it is poisonous. Alcohol stays liquid down to about minus 114 degrees, so it serves in the coldest places. But alcohol boils at about 78 degrees and expands less evenly. It is colourless until dyed, and it wets the glass, so drops can be left behind in the tube. No liquid is good at everything. Each thermometer is a choice made for one range and one use.
+- e.g. In Dras in Ladakh, winter nights can fall below minus 30 degrees Celsius. Weather stations there cannot rely on mercury, which would be close to freezing solid.
+- e.g. A sweet maker testing sugar syrup at 115 degrees cannot use an alcohol thermometer, which is not made for that heat.
 - e.g. Some modern glass thermometers hold a silvery mixture of the metals gallium, indium and tin, which is liquid at room temperature and far safer than mercury.
 ### Gases became the referee, and then temperature was defined without any material at all · *defined*
 **Definition:** All gases at low pressure expand by nearly the same share for each degree. A gas thermometer was therefore taken as the standard. The kelvin scale, proposed in 1848, defines temperature from the laws of heat and not from any one substance.
@@ -133,7 +131,7 @@ Thermometer makers faced a circle. They wanted to know if mercury expands evenly
 - **Percy Bridgman, a physicist, in The Logic of Modern Physics (1927):** A scientific idea means nothing more than the steps used to measure it. Temperature is what the agreed procedure with the agreed thermometer gives. On this view there is no circle, because there is no hidden true temperature to worry about.
 - **Physicists in the tradition of Ludwig Boltzmann:** Temperature is a real feature of the world: it tells us about the average energy of movement of particles. Thermometers are attempts to find it, and they can be more right or less right about it.
 ### Since 2019 the kelvin has been defined by a fixed number, and no longer by water · *defined*
-**Definition:** The kelvin is now defined by giving an exact value to the Boltzmann constant, the number that links the temperature of a thing to the average energy of movement of its particles.
+**Definition:** The kelvin is now defined by giving an exact value to the Boltzmann constant. This is the number that links the temperature of a thing to the average energy of movement of its particles.
 
 For most of the last century, the whole temperature scale hung on one special state of water. At exactly one temperature and pressure, ice, liquid water and water vapour can all exist together. From 1954 that temperature was given the value 273.16 kelvin by agreement. But water from different places differs very slightly, because some of its atoms are heavier. So on 20 May 2019 the world's measurement laboratories changed the definition. They fixed the value of the Boltzmann constant. Now temperature is defined through the energy of particles, and no sample of any substance is needed. Nothing changed in any kitchen or clinic that day.
 - e.g. The CSIR National Physical Laboratory in New Delhi keeps India's measurement standards and checks the thermometers that other laboratories use.
@@ -141,8 +139,8 @@ For most of the last century, the whole temperature scale hung on one special st
 ### A kink in the tube lets a thermometer remember the highest temperature it reached · *defined*
 **Definition:** A glass clinical thermometer has a narrow pinch in the tube just above the bulb. Expanding liquid is forced up through the pinch and cannot fall back by itself.
 
-A scale was one problem. Reading the thing was another. A thermometer taken out of a patient's mouth starts to cool at once, and the level falls before anyone can read it. In the 1860s makers solved this with a pinch in the glass. The expanding liquid pushes through the pinch. When the bulb cools and the liquid shrinks, the thread breaks at the pinch, and the top part stays where it was. The reading waits until someone shakes it down. In 1780 the English scientist James Six had solved a similar problem for weather. His U-shaped thermometer pushes two tiny markers, one up each arm, and leaves them at the highest and lowest temperatures of the day.
-- e.g. Weather offices across India report a maximum and a minimum temperature for each day. For more than a century these came from thermometers of Six's kind.
+A scale was one problem. Reading the thing was another. A thermometer taken out of a patient's mouth starts to cool at once, and the level falls before anyone can read it. In the mid 1800s makers solved this with a pinch in the glass. The expanding liquid pushes through the pinch. When the bulb cools and the liquid shrinks, the thread breaks at the pinch, and the top part stays where it was. The reading waits until someone shakes it down. In 1780 the English scientist James Six had solved a similar problem for weather. His U-shaped thermometer pushes two tiny markers, one up each arm, and leaves them at the highest and lowest temperatures of the day.
+- e.g. Weather offices across India report a maximum and a minimum temperature for each day. For many decades these came from thermometers that remember the highest and the lowest reading.
 - e.g. The quick flick of the wrist that a nurse gives a glass thermometer sends the liquid back through the pinch.
 ### Many thermometers today do not use expansion at all · *defined*
 **Definition:** Anything that changes in a steady, repeatable way with temperature can be made into a thermometer. Modern ones use electrical resistance, tiny voltages or infrared rays.
@@ -154,13 +152,13 @@ Expansion was the first change that people learned to read. It is no longer the 
 ### A shared scale let people compare places and centuries · *defined*
 **Definition:** Once thermometers everywhere agreed, readings from different places and years could be put side by side.
 
-A number that everyone shares does something a hand never could. It can be written down and compared a century later. At the Madras Observatory, founded in 1792, astronomers kept daily weather readings from the 1790s onward. That gives Chennai one of the longest temperature records anywhere in the tropics. The India Meteorological Department, set up in 1875, gathered such readings from across the country. Scientists today join records like these from thousands of stations. They find that the Earth's surface has warmed by a little over 1 degree Celsius since the late 1800s. Nobody could know this from memory or from the feeling of the weather. Careful people had to write down a small number every day.
+A number that everyone shares does something a hand never could. It can be written down and compared a century later. At the Madras Observatory, founded in 1792, astronomers kept weather readings from about the 1790s onward. That gives Chennai one of the longer temperature records in India. The India Meteorological Department, set up in 1875, gathered such readings from across the country. Scientists today join records like these from thousands of stations. They find that the Earth's surface has warmed by a little over 1 degree Celsius since the late 1800s. Nobody could know this from memory or from the feeling of the weather. Careful people had to write down a small number every day.
 - e.g. Old records must be handled with care. A thermometer moved from a rooftop to a shaded box, or a town that grew into a city around it, changes the readings.
 - e.g. Ships' logbooks, in which sailors noted the temperature of sea water hauled up in buckets, are now used to trace how the oceans have warmed.
 ### Is normal body temperature 37 degrees? The famous number is being questioned · *debated*
 **Definition:** The figure of 37 degrees Celsius for a healthy human body comes from measurements made in Germany in the 1850s and 1860s. Recent large studies find a lower average, and scientists disagree about why.
 
-Here is a number that almost everyone knows. In 1868 the German doctor Carl Wunderlich published the results of about a million readings from 25,000 patients. He gave 37 degrees Celsius as the normal temperature. In 2020 a team at Stanford University led by Julie Parsonnet compared records from American soldiers of the 1860s with modern health records. They found that the average had fallen, decade by decade, to about 36.6 degrees. Did human bodies cool? Or were the old thermometers at fault? One of Wunderlich's own thermometers, tested in a museum, read too high. A body also has no single temperature. The mouth, the armpit, the ear and the forehead differ, and all of them rise through the day.
+Here is a number that almost everyone knows. In 1868 the German doctor Carl Wunderlich published the results of about a million readings from 25,000 patients. He gave 37 degrees Celsius as the normal temperature. In 2020 a team at Stanford University led by Julie Parsonnet compared records from American soldiers of the 1860s with modern health records. They found that the average had fallen, decade by decade, to about 36.6 degrees. Did human bodies cool? Or were the old thermometers at fault? A thermometer of Wunderlich's kind, tested in a museum, read too high. A body also has no single temperature. The mouth, the armpit, the ear and the forehead differ, and all of them rise through the day.
 - e.g. A healthy person is usually coolest in the early morning and warmest in the late afternoon, by about half a degree.
 - e.g. A reading taken in the armpit is usually a little lower than one taken in the mouth.
 - **Julie Parsonnet and her colleagues, in 2020:** The fall is real. People today have fewer long-lasting infections, so their bodies spend less energy on fighting germs and produce less heat.
@@ -193,7 +191,7 @@ You might expect that science can say exactly what temperature is. For a tumbler
 - Water can be heated well above 100 degrees Celsius without boiling, if it is very clean, still and free of dissolved air. *How we know:* Jean-André De Luc showed this in the 1770s by driving the air out of water and heating it slowly in a smooth flask. Modern laboratories repeat it. This is why the upper fixed point was set by the steam above boiling water, and why a cup of water heated in a microwave oven can suddenly erupt. A grown-up should handle such cups.
 - The glass of a thermometer expands too, and for a moment the level goes the wrong way. *How we know:* When a liquid thermometer is plunged into hot water, the glass bulb heats first and grows, so the level dips briefly before it climbs. Makers measured this in the 1800s and found that glass also takes months to settle after it is made, which shifts the zero mark. Fine thermometers were aged for a year before being marked.
 - The deep sea is close to 4 degrees Celsius or colder almost everywhere, even under the hot tropics. *How we know:* Sailors on the British ship Challenger lowered thermometers on long lines across the oceans from 1872 to 1876 and found cold water at depth everywhere. Thousands of drifting robot floats now confirm it daily. Sea water, being salty, has no turn at 4 degrees, and its coldest water is its heaviest.
-- A child's temperature can be read well enough for home care from the forehead, though not as exactly as in the mouth. *How we know:* Hospital studies comparing infrared forehead readings with readings taken inside the body find that forehead readings scatter more and are affected by sweat and by coming in from the cold or the heat. They are still useful for a quick check. A grown-up who is worried about a fever should ask a doctor, and in an emergency in India call 112.
+- A child's temperature can be read well enough for home care from the forehead, though not as exactly as in the mouth. *How we know:* Hospital studies compared infrared forehead readings with readings taken inside the body. Forehead readings scatter more. Sweat, and coming in from the cold or the heat, also affect them. They are still useful for a quick check. A grown-up who is worried about a fever should ask a doctor, and in an emergency in India call 112.
 
 ## How we found out
 **Daniel Fahrenheit, Jean-André De Luc, Henry Cavendish and the Royal Society committee, 1724 to 1777.** Makers of the first scales believed that water always boils at one temperature. It fitted what they saw: a pot on a fire bubbles and gets no hotter. So boiling water seemed a perfect upper mark. Then careful people looked closer. In 1724 Daniel Fahrenheit noticed that the boiling mark shifted with the weather, moving as the barometer moved. The pressure of the air was changing the boiling point. In the 1770s Jean-André De Luc, a watchmaker's son from Geneva, shook the dissolved air out of water for weeks and then heated it gently. It stayed liquid far above the usual boiling mark and then boiled with a bang. The depth of the water, the shape of the pot and even its material changed the reading. In 1777 the Royal Society in London asked a committee of seven, led by Henry Cavendish and including De Luc, to sort this out. They found that the steam just above boiling water holds a much steadier temperature than the water itself. They told makers to hold the thermometer in the steam, in a covered pot, when the barometer stood at an agreed height. The fixed point had to be made fixed, by agreement and by care.  
@@ -210,15 +208,15 @@ You might expect that science can say exactly what temperature is. For a tumbler
   For: Three large sets of records across 150 years show a steady fall, and the fall appears even within recent decades when thermometers were alike.  
   Against: Old readings were taken in different parts of the body with instruments that may have read high. The proposed cause, fewer infections, does not fit the fall seen among Tsimane people in Bolivia.
 - **Very cold liquid water is two different liquids mixed together.** (Peter Poole, Francesco Sciortino, Ulrich Essmann and Eugene Stanley in 1992, and many researchers since; *debated*)  
-  For: It would explain the turn at 4 degrees and other oddities with one idea. Experiments with X-ray flashes on tiny, very cold drops, reported from 2017, show signs of two forms.  
-  Against: Water that cold freezes within a fraction of a second, so the measurements are extremely hard, and some scientists read them differently.
+  For: It would explain the turn at 4 degrees and other oddities with one idea.  
+  Against: Water that cold freezes within a fraction of a second, so the measurements are extremely hard, and some scientists read them differently. The Class 5 lesson on the properties of water tells more.
 
 ## Roots
 We have been learning how the swelling of a liquid was turned into degrees, and where water refuses to fit. Now we ask what that tells us about ourselves and the world.
 
 **Deep truth.** In the Halfway Test, the mixture was halfway between cold and warm. The water in the straw should stand far below halfway. Mercury in the same mixture would stand near the middle. So the even steps on a thermometer do not come from heat alone. People chose a substance, and chose to call its growth even.  
 *Habit it breaks:* We treat '20 degrees' as a plain fact that a thermometer reads off the world, as we would count mangoes in a basket. We forget that a degree was built from fixed points that people picked and a liquid that people picked.  
-*Evidence:* A water thermometer marked in ice-cold water and in warm water should put a half-and-half mixture about a fifth of the way up, not halfway. A different liquid gives a different place for the same mixture.
+*Evidence:* A water thermometer is marked in ice-cold water and in warm water. A half-and-half mixture should stand somewhere between a tenth and a quarter of the way up, not halfway. A different liquid gives a different place for the same mixture.
 
 - *who am i:* You sense hot and cold directly, and your sense is rough and personal. A thermometer gives a number that strangers can share, and it gets that number by watching something else change. You hold both ways of knowing. Neither one is the heat itself.
 - *what is life:* A living body has no single temperature. The mouth, the skin and the liver differ, and all of them shift through the day. A fish in the Antarctic sea and a seed in a frozen field each meet the cold in their own way. Life cannot be summed up by one number, though numbers help us care for it.
@@ -228,7 +226,7 @@ You began by finding that two hands cannot agree on a number for one tumbler of 
 
 - **Tao Te Ching, chapter 1:** The way that can be spoken of is not the constant way. The name that can be named is not the constant name. (Laozi separates a thing from the name we give it. The lesson separates the hotness of a thing from the number on a scale. The number is extremely useful, and it was made by people from choices that could have been different.)
 - **Kena Upanishad, first part, verses 4 to 8:** That which speech cannot express, but by which speech is expressed. That which the eye does not see, but by which the eye sees. Know that to be the real, and not what people point to here. (The verses say that the ground of knowing cannot itself be made into one more object that is known. The lesson's science found something of the same shape on a small scale. Every check of a thermometer needed another thermometer, and there was no outside place to stand.)
-- **Percy Bridgman, The Logic of Modern Physics (1927), chapter 1:** We mean by any concept nothing more than a set of operations. The concept, he wrote, is the same as the set of operations by which it is measured. (Bridgman was a physicist who won a Nobel Prize for measuring things under great pressure. He drew a strict lesson from measurement: do not speak of what lies behind the method. The sages above drew the opposite lesson. The child can weigh both.)
+- **Percy Bridgman, in chapter 1 of his book of 1927:** We mean by any concept nothing more than a set of operations. The concept, he wrote, is the same as the set of operations by which it is measured. (Bridgman was a physicist who won a Nobel Prize for measuring things under great pressure. He drew a strict lesson from measurement: do not speak of what lies behind the method. The sages above drew the opposite lesson. The child can weigh both.)
 - Science (settled): Temperature is defined for large numbers of particles together, and a single particle has none.
 - Science (debated): Whether the ideas of physics describe a world that exists apart from all measuring, or only the results of measurements, is argued among physicists and philosophers.
 - Other view, Scientific realists, including most working physicists: The scale is a human choice, as the name 'Tuesday' is. What the scale measures is not. Particles had their energies of movement billions of years before anyone made a thermometer, and they would have them if no one were here. On this view, the lesson shows only that our tools were clumsy at first. It shows nothing about the knower being part of the known.
@@ -250,7 +248,7 @@ You began by finding that two hands cannot agree on a number for one tumbler of 
 ## Story: Three Numbers for One Fever
 *A made-up story set at a small health centre in Wayanad, Kerala. The people are imagined. What is real: a glass thermometer, a digital stick thermometer and an infrared forehead thermometer work in the three different ways described, readings from the mouth, armpit and forehead usually differ a little, and body temperature rises through the day. The story is not medical advice.*
 
-Thenmozhi was ten, and she had carried her little cousin Mani's bag all the way up the hill to the health centre. Mani was five. He had been hot and cross since the night before. Their grandmother walked beside them with one hand on the back of his neck.
+Thenmozhi was ten, and she had carried her little cousin Mani's bag all the way up the hill to the health centre. Mani was seven. He had been hot and cross since the night before. Their grandmother walked beside them with one hand on the back of his neck.
 
 'Burning,' said Paati, to nobody in particular. 'More than last night. Less than at dawn.'
 
@@ -329,7 +327,7 @@ Sister Shaila opened Mani's book and wrote the number down. Then she looked at i
 ### e1 · The Halfway Test: make a water thermometer and find the halfway mark (58 min)
 - **question:** Equal amounts of ice-cold and warm water make a mixture halfway in temperature. In a water thermometer made from a steel bottle, does the level in the mixture stand halfway between the cold mark and the warm mark?
 - **predict:** Guess where the mix mark will be, halfway or somewhere else. Draw your guess on the paper strip and say why you think so.
-- **fair test:** The same bottle, straw and clay stay in place for all three marks. Each bath is big enough that the bottle hardly changes its temperature, and each wait is the same length. The mixture is made from the same cold and warm water as the marks. The test is run a second time with a fresh mixture, with the bottle moved in from the warm side. The bottle shifts the mixture's temperature a little.
+- **fair test:** The same bottle, straw and clay stay in place for all three marks. Each bath is big enough that the bottle changes its temperature by only a few degrees, and each wait is the same length. The warm bath cools a little when the cold bottle goes in, so the warm mark is the level in the bath as it then is. The mixture is made from the same cold and warm water as the marks. The test is run a second time with a fresh mixture, this time with the bottle moved in from the ice bath. The bottle shifts a mixture's temperature by a few degrees. It shifts it up when it comes from the warm side and down when it comes from the cold side, so the average of the two is fairer.
 - **safety:** A grown-up pours the bath-warm water. It should feel comfortably warm on the wrist, never hot. Never use a glass bottle. Dry the floor if water spills.
 - **record:** Fill in the table. Work out the per cent of the whole climb for the mix mark. Then write one sentence each for what you think, what you saw and why.
 - **results table:** Mark | Level above the clay (millimetres) | Climb from the cold mark (millimetres) | Per cent of the whole climb
@@ -337,7 +335,7 @@ Sister Shaila opened Mani's book and wrote the number down. Then she looked at i
   *Parent does:* Add a drop of colour to cold water and fill the steel bottle to the brim. Roll the clay into a ball and push the straw through it. Dry the rim of the bottle. Press the plug into the mouth so that the straw goes into the water and a little water rises up it. Press the clay all round with no gaps.  
   *Parent says:* Why must there be no air under the clay and no gaps? What would happen if a little air were trapped?  
   *Child mode:* Fill the bottle to the brim. Press in the clay and the straw. Seal it.
-  - Note: The seal is the main risk. Dry the rim, press firmly and let the level rise 3 to 5 centimetres up the straw. Tape a ruler beside the straw. A thinner straw gives a bigger climb, and a bigger bottle too.
+  - Note: The seal is the main risk. Dry the rim, press firmly and let the level rise 3 to 5 centimetres up the straw. Tape a ruler beside the straw. A thinner straw gives a bigger climb, and a bigger bottle too. Use an ordinary thin clear straw, not a wide smoothie straw. If you cannot get a steel bottle, do not use soft plastic, because it would hide the effect. Do the Three Bowls instead.
 - **s2 (3 min)**  
   *Parent does:* Stand the bottle on the table for two minutes. Watch the level. It should stay still. If it creeps down or water shows on the clay, press the clay again or remake the plug.  
   *Parent says:* Is the level still? Is there any water on the clay?  
@@ -359,18 +357,18 @@ Sister Shaila opened Mani's book and wrote the number down. Then she looked at i
   *Parent says:* Why might the level dip first, before it climbs?  
   *Child mode:* Move the bottle into the warm bucket. Mark the level 'warm'.
   - Ask: Why does the level dip for a moment? (good: The steel grows first, so there is more room for the water.; The bottle expands before the water does.)
-  - Note: The steel gets warm and grows first, so the space for the water gets bigger. Then the water warms and grows more. If the level reaches the top of the straw, pour a little off with the dropper and note it. Several centimetres of climb is normal.
+  - Note: The steel gets warm and grows first, so the space for the water gets bigger. Then the water warms and grows more. If the level reaches the top of the straw, pour a little off with the dropper and note it. About 5 to 10 centimetres of climb is normal for a 400 millilitre bottle and an ordinary thin straw.
 - **s6 (12 min) · grown-up needed**  
-  *Parent does:* A grown-up mixes four mugs of the ice-cold water, with no ice, and four mugs of the warm water. Do this in a clean bucket. Move the bottle in for 10 minutes. Mark the level 'mix'.  
+  *Parent does:* A grown-up mixes six mugs of the ice-cold water, with no ice, and six mugs of the warm water. The mixture must be deep enough to cover the bottle up to its shoulder. Do this in the clean third pot. Move the bottle in for 10 minutes. Mark the level 'mix'.  
   *Parent says:* Where is the mix mark? Is it near halfway, or somewhere else?  
   *Child mode:* Mix equal mugs of cold and warm water. Put the bottle in. Mark 'mix'.
-  - Note: Usually the mix mark stands far below halfway, about a fifth to a quarter of the way up from the cold mark. Your numbers will differ with your bottle and straw. Make the mix from the water that is in the other two buckets.
+  - Note: Usually the mix mark stands far below halfway, somewhere between a tenth and a quarter of the way up from the cold mark. A mixture that is only 2 degrees too warm or too cool moves the result a good deal, so do not worry if your number differs. Anything well below halfway shows the point. Make the mix from the water that is in the other two pots.
 - **s7 (6 min)**  
   *Parent does:* Work out the rise to the warm mark and to the mix mark, and the per cent. Then ask what this test cannot tell us.  
   *Parent says:* The mixture was halfway in temperature. The level was not halfway. Which of the two deserves to be called halfway?  
   *Child mode:* Work out the per cent. What can this test not tell us?
   - Ask: Why would a water thermometer be a poor one to buy? (good: Equal steps on its tube are not equal steps of temperature.; It goes backwards near freezing.)
-  - Note: The test shows that water does not grow evenly. It cannot tell us how much a mercury thermometer would differ, since we did not test one. Mixing assumes water needs the same heat for each degree, which is close and not exact. A second mix from the warm side gives a check of your first.
+  - Note: The test shows that water does not grow evenly. It cannot tell us how much a mercury thermometer would differ, since we did not test one. Mixing assumes water needs the same heat for each degree, which is close and not exact. A second mix from the cold side, with fresh water, checks your first. The mixture is only about halfway in temperature, to within a few degrees, since the bottle shifts it.
   - Check: What does the Halfway Test show? → **Water grows unevenly with temperature**
 ### e2 · The Three Bowls: can your hand be a thermometer? (16 min)
 - **question:** One hand rests in cold water and one in warm water. Both go into the same middle bowl. Does the middle bowl feel the same to each hand?
@@ -619,8 +617,8 @@ Sister Shaila opened Mani's book and wrote the number down. Then she looked at i
 
 ## Applications
 - A doctor or a nurse uses a clinical thermometer to find a fever. The pinch in the tube holds the highest reading so that it can be read after the thermometer leaves the body.
-- Weather offices in India record each day's highest and lowest temperatures. For a century they used thermometers with a small bead that was pushed along by the liquid.
-- Vaccine fridges keep a thermometer that shows the lowest and the highest temperature reached, so that health workers know the vaccines never froze or grew too warm.
+- Weather offices in India record each day's highest and lowest temperatures. For many decades they used thermometers with a small marker that was pushed along by the liquid.
+- Vaccine fridges keep a thermometer that shows the lowest and the highest temperature reached. Health workers then know the vaccines never froze or grew too warm.
 - A sweet maker who tests sugar syrup needs a thermometer that can read well above the boiling point of water, which an alcohol thermometer cannot do.
 - Plumbers and builders in cold countries must stop water pipes from freezing, since water grows as it freezes and splits the pipe.
 - Good thermometers are checked against a more exact one, such as a gas thermometer, in a laboratory. That keeps the numbers on shops' and hospitals' thermometers in step.
@@ -640,23 +638,23 @@ Sister Shaila opened Mani's book and wrote the number down. Then she looked at i
 - **How can any measurement be shown to be correct when there is nothing more exact to compare it with?** This is a question in the philosophy of science. Some say measurement improves in rounds with no final floor, some say a measured idea is only its method, and some say the world fixes the answer. The discussion is not settled.
 
 ## Questions to ask kids
-- Why do you think a thermometer's tube is so narrow?
+- Why do you think the liquid in a room thermometer is dyed red?
 - If you were making a new temperature scale, which two fixed points would you choose, and why?
-- How would you check a thermometer if you had no better one?
+- What would you want to know about a number before you trusted it?
 - Why do you think your hand cannot be trusted as a thermometer?
 - What would happen to a lake if water shrank as it froze?
 - Is a normal body temperature one number, or a range? How would you find out?
 
 ## Jokes
-- Why was the water thermometer so confused near freezing? *It could not make up its mind whether to go up or down.*
-- What did the mercury say to the alcohol thermometer? *'We agree at the ends. In the middle, you are always a little low.'*
-- Why did Fahrenheit and Celsius never get along? *One wanted melting ice to be 32, and the other wanted it to be 0.*
 - Why is a thermometer like a graduate? *Both have lots of degrees.*
-- What did the bottle say when it was frozen to the brim? *'I am about to crack up.'*
-- What did the straw say to the bottle? *'I am only rising to the occasion.'*
-- Why did the kelvin scale start at the coldest possible place? *It wanted a clean start with no minus signs.*
-- Why did the ice cube float? *It took up more room than the water it came from, and it never apologised.*
-- Two thermometers were arguing about who was right. *The nurse said, 'You can both lie down for a minute. I will take a reading.'*
+- Why is a water thermometer no good near freezing? *One reading can mean two temperatures, like a book with two endings.*
+- Why did the level in the straw rise to the occasion? *Because the water in the bottle was getting warmer.*
+- Where do Celsius and Fahrenheit finally agree? *At minus 40, which is far too cold to stay and argue.*
+- Why does the kelvin scale have no minus numbers? *It starts at the coldest possible temperature, so there is nowhere lower to go.*
+- How can you tell that ice is lighter than water without a scale? *It floats, and it does not even need a lifejacket.*
+- Why did the scientist take her temperature three times a day? *To find out how normal 'normal' is.*
+- Why is a mercury thermometer a poor choice in a Ladakh winter? *The mercury would be as frozen as the weather.*
+- Why do thermometer makers use melting ice? *It is a fixed point: it stays at 0 degrees however many times they check.*
 
 ## Connected maths
 - A thermometer's liquid grows by 0.1 cubic centimetres when heated by 20 degrees. The inside of its tube has an area of 0.01 square centimetres. How far does the liquid climb in all, and how far for each degree? **10 centimetres in all, and 0.5 centimetres for each degree.**. Length climbed = volume ÷ area = 0.1 ÷ 0.01 = 10 centimetres. For one degree: 10 ÷ 20 = 0.5 centimetres. A tube with half the area would double the climb. (queues `math.fractions.decimals-and-percentages.L5`)
@@ -681,7 +679,7 @@ Particles on the Move (sci.states.L5): Topic-level song
 - Name the two fixed points of the Celsius scale. → Melting ice and boiling water.
 - True or false: all liquids grow evenly as they warm. → False. Each has its own pattern, and water is very uneven.
 - Which expands when it freezes, oil or water? → Water.
-- Name a thermometer that has no liquid. → A digital thermometer, or a forehead thermometer.
+- What is the bead at the tip of a digital thermometer called? → A thermistor. Electricity passes through it more easily as it gets hotter.
 - What is the kelvin scale? → A temperature scale that starts at the coldest possible temperature.
 - What does a pinch in a clinical thermometer do? → It holds the highest reading so that you can read it later.
 

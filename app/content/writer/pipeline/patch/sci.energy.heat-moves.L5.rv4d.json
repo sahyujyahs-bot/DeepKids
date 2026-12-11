@@ -1,0 +1,17 @@
+{
+ "unit": "sci.energy.heat-moves.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "An ice cube sits in the air of a room, and a second ice cube sits in water at the same temperature as that air. Which melts first, and why should there be any difference at all? In this lesson you race ice cubes in air, in still water and in stirred water, to learn why the path of heat matters. You follow conduction, convection and radiation as they work together, and learn how each can be slowed. Then you trace the Sun's heat across 15 crore kilometres of almost empty space."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.teaching",
+   "value": "The light in the Sun that lights up the whole world, the light in the Moon, the light in fire: know that light to be mine."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

@@ -379,7 +379,7 @@ Devika looked at the white cloth, empty now, and then at her two hands.
   - Note: By the rule, 16 corners (twice 8) and 32 edges (twice 12 plus 8). Nobody can slide a cube in a fourth direction in a real room, so the shape cannot be built. Accept honest wrong guesses and let the count show what the rule gives. This shape is called a tesseract.
   - Think: Why can't a person build the tesseract in the room?
 - **e1s6 (12 min)**  
-  *Parent does:* Build the shadow of the next shape, a cube inside a cube, from the inside out. Your small cube is already built. Push a 3.5 centimetre stick into each of its 8 corners, pointing straight out and away from the middle of the cube. Put a ball on the outer end of each stick. Now join these 8 outer balls with the 12 sticks of 8 centimetres to make the big cube. Rest the model on a folded cloth.  
+  *Parent does:* Build the shadow of the next shape, a cube inside a cube, from the inside out. Your small cube is already built. Push a 3.5 centimetre stick into each of its 8 corners. Point each one straight out, away from the middle. Put a ball on the outer end of each stick. Now join these 8 outer balls with the 12 sticks of 8 centimetres to make the big cube. Rest the model on a folded cloth.  
   *Parent says:* The big cube has 8 corners and the small one has 8. Which sticks join them? How many are there?  
   *Child mode:* Build a big cube round the small cube. Join each corner of the small cube to the matching corner of the big cube.
   - Note: The 3.5 centimetre sticks run along the diagonals of the big cube, which is why they are short. If the model sags, knead more atta into the dough, or work with every stick half as long. Or draw it instead. Draw a cube as two overlapping squares with their corners joined. Draw a second cube shifted to one side, join the 8 matching corners and count the lines. The stick lengths are for dough balls of about 1.5 centimetres. Small errors are fine.
@@ -619,7 +619,7 @@ Devika looked at the white cloth, empty now, and then at her two hands.
 7. (mcq) A cube casts a six-sided shadow when it is held in which way?  
    Options: With one face towards the torch / With one edge flat on the wall / With one corner pointing at the torch  
    **Answer:** With one corner pointing at the torch. *Why:* A face-on cube gives a square. A corner-first cube gives a six-sided outline.
-8. (count) In three dimensions light is 4 times weaker at twice the distance. How many times weaker is it at three times the distance?  
+8. (count) Light is 4 times weaker at twice the distance. How many times weaker is it at three times the distance?  
    **Answer:** 9. *Why:* Light spreads over a sphere, and the sphere's area grows with distance times distance. Three times the distance gives 3 times 3, which is 9.
 9. (write) A friend says tests prove there is no fourth dimension of space. What is missing from the claim?  
    **Answer:** The tests rule out large extra dimensions. Very small curled-up ones, smaller than the distances tested, have not been ruled out, and none has been found.. *Why:* A strong answer says what the tests can and cannot show.

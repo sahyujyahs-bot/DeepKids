@@ -1320,7 +1320,7 @@
     {
      "id": "e1s6",
      "mins": 12,
-     "do": "Build the shadow of the next shape, a cube inside a cube, from the inside out. Your small cube is already built. Push a 3.5 centimetre stick into each of its 8 corners, pointing straight out and away from the middle of the cube. Put a ball on the outer end of each stick. Now join these 8 outer balls with the 12 sticks of 8 centimetres to make the big cube. Rest the model on a folded cloth.",
+     "do": "Build the shadow of the next shape, a cube inside a cube, from the inside out. Your small cube is already built. Push a 3.5 centimetre stick into each of its 8 corners. Point each one straight out, away from the middle. Put a ball on the outer end of each stick. Now join these 8 outer balls with the 12 sticks of 8 centimetres to make the big cube. Rest the model on a folded cloth.",
      "say": "The big cube has 8 corners and the small one has 8. Which sticks join them? How many are there?",
      "kid": "Build a big cube round the small cube. Join each corner of the small cube to the matching corner of the big cube.",
      "adult": false,
@@ -2372,8 +2372,8 @@
     },
     {
      "t": "count",
-     "p": "In three dimensions light is 4 times weaker at twice the distance. How many times weaker is it at three times the distance?",
-     "a": 9,
+     "p": "Light is 4 times weaker at twice the distance. How many times weaker is it at three times the distance?",
+     "a": "9",
      "why": "Light spreads over a sphere, and the sphere's area grows with distance times distance. Three times the distance gives 3 times 3, which is 9.",
      "outcome": 6
     },
