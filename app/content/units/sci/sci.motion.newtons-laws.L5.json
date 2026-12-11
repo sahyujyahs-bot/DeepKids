@@ -597,5 +597,363 @@
    "comet",
    "orbit"
   ]
- }
+ },
+ "terms": [
+  {
+   "term": "Force",
+   "meaning": "A push or a pull.",
+   "example": "A hand pushing a wall.",
+   "art": "A hand pushing a wall with an arrow."
+  },
+  {
+   "term": "Newton",
+   "meaning": "The unit for measuring a force. One newton is about the weight of a 100 gram tomato.",
+   "example": "A hand pushing with 50 newtons.",
+   "art": "A tomato in a hand."
+  },
+  {
+   "term": "Force pair",
+   "meaning": "Two forces that two things put on each other when they touch. A pushes B, and B pushes A, with the same size and opposite directions.",
+   "example": "A hand pushes the wall, and the wall pushes the hand.",
+   "art": "A hand and a wall with two arrows."
+  },
+  {
+   "term": "Third law",
+   "meaning": "The rule that if A pushes B, then B pushes A just as hard in the opposite direction.",
+   "example": "A swimmer pushes the water back, and the water pushes the swimmer forward.",
+   "art": "Two arrows between a swimmer and the water."
+  },
+  {
+   "term": "First law",
+   "meaning": "The rule that a thing at rest stays at rest, and a moving thing keeps moving in a straight line at the same speed, until a net force acts.",
+   "example": "A puck on smooth ice keeps sliding.",
+   "art": "A puck sliding on ice."
+  },
+  {
+   "term": "Second law",
+   "meaning": "The rule that the change in motion is bigger for a bigger net force and smaller for a bigger mass.",
+   "example": "A light cart speeds up more than a heavy cart under the same push.",
+   "art": "A light and a heavy cart with equal arrows."
+  },
+  {
+   "term": "Net force",
+   "meaning": "What is left when all the forces on one thing are added, taking direction into account.",
+   "example": "Two pulls of 5 newtons in opposite directions give a net force of zero.",
+   "art": "A box with two arrows pulling opposite ways."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter is in something.",
+   "example": "A 40 kilogram girl has less mass than a 60 kilogram man.",
+   "art": "Two skaters of different size."
+  },
+  {
+   "term": "Acceleration",
+   "meaning": "How quickly the speed or direction of something changes.",
+   "example": "A car going from 0 to 10 metres per second in 5 seconds has an acceleration of 2 metres per second each second.",
+   "art": "A car with speed marks each second."
+  },
+  {
+   "term": "Weight",
+   "meaning": "The pull of gravity on something.",
+   "example": "A 1 kilogram bag weighs about 10 newtons on Earth.",
+   "art": "A bag with a down arrow."
+  },
+  {
+   "term": "Gravity",
+   "meaning": "The pull between the Earth and everything on it. Science can say what gravity does but has no final answer on what it is.",
+   "example": "A mango falls because the Earth pulls it.",
+   "art": "A mango falling."
+  },
+  {
+   "term": "Support force",
+   "meaning": "The push up from a table or the ground on a thing that rests on it.",
+   "example": "A table pushes up on a book.",
+   "art": "A book on a table with an up arrow."
+  },
+  {
+   "term": "Friction",
+   "meaning": "The drag between two surfaces that touch and slide or try to slide.",
+   "example": "Your chappal grips the floor because of friction.",
+   "art": "A foot on the floor with arrows."
+  },
+  {
+   "term": "Thrust",
+   "meaning": "The push that moves a rocket or a plane forward, made by throwing something backward.",
+   "example": "A rocket's thrust comes from its hot gas thrown backward.",
+   "art": "A rocket with a thrust arrow up."
+  },
+  {
+   "term": "Exhaust",
+   "meaning": "The gas that a rocket or an engine throws out.",
+   "example": "The exhaust of a rocket goes down and the rocket goes up.",
+   "art": "A rocket with a stream of gas below it."
+  },
+  {
+   "term": "Rocket",
+   "meaning": "A machine that moves by throwing gas out backward. It does not need air to push on.",
+   "example": "A rocket carries its fuel and burns it.",
+   "art": "A rocket in space."
+  },
+  {
+   "term": "Recoil",
+   "meaning": "The backward push you feel when something is thrown or fired forward.",
+   "example": "A person who throws a heavy ball while on skates rolls backward.",
+   "art": "A skater throwing a ball."
+  },
+  {
+   "term": "Viewpoint",
+   "meaning": "The place and motion you look from. Passengers in a bus and people on the road see the same ball differently.",
+   "example": "A ball on a bus floor seems pushed to a passenger.",
+   "art": "A bus and a road observer."
+  },
+  {
+   "term": "Momentum",
+   "meaning": "The amount of motion something has, found by multiplying its mass and its speed.",
+   "example": "A bus has far more momentum than a bicycle at the same speed.",
+   "art": "A bus and a bicycle with arrows."
+  },
+  {
+   "term": "Orbit",
+   "meaning": "The curved path of one thing around another, such as a moon around a planet.",
+   "example": "The Moon is in orbit around the Earth.",
+   "art": "The Moon circling the Earth."
+  },
+  {
+   "term": "Comet",
+   "meaning": "A ball of ice and rock that travels round the Sun on a long path.",
+   "example": "A comet has a long tail of gas when near the Sun.",
+   "art": "A comet with a tail."
+  },
+  {
+   "term": "Squid",
+   "meaning": "A sea animal who moves by squirting water out and being pushed the other way.",
+   "example": "A squid shoots water out of her body and zips backward.",
+   "art": "A squid and a jet of water."
+  },
+  {
+   "term": "Streamer",
+   "meaning": "A thin strip of tissue paper that shows which way air moves.",
+   "example": "A tissue streamer blows backward behind the balloon's nozzle.",
+   "art": "A tissue strip near a nozzle."
+  },
+  {
+   "term": "Nozzle",
+   "meaning": "The narrow opening that air or gas goes out of.",
+   "example": "The nozzle of a balloon is where you tie the knot.",
+   "art": "A balloon with the nozzle marked."
+  },
+  {
+   "term": "Peg",
+   "meaning": "A clothes peg, used here to hold a balloon nozzle shut.",
+   "example": "A peg holds the balloon so it does not move.",
+   "art": "A peg on a nozzle."
+  },
+  {
+   "term": "Vacuum",
+   "meaning": "A space with no air.",
+   "example": "Space between planets is nearly a vacuum.",
+   "art": "An empty box."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "A thing that travels round a planet.",
+   "example": "A satellite carries a clock that runs slightly differently from clocks on the ground.",
+   "art": "A satellite near the Earth."
+  },
+  {
+   "term": "Relativity",
+   "meaning": "Einstein's ideas that clocks and lengths depend on how fast you move and on gravity.",
+   "example": "Relativity matters for satellite clocks.",
+   "art": "A clock on the ground and on a satellite."
+  },
+  {
+   "term": "Impetus",
+   "meaning": "An old idea that a moving thing carries a push inside it that slowly wears out.",
+   "example": "Some thinkers before Newton used the idea of impetus.",
+   "art": "A ball with a glow inside."
+  },
+  {
+   "term": "Thruster",
+   "meaning": "A small rocket engine used to move a spacecraft a little.",
+   "example": "An astronaut's backpack has small thrusters.",
+   "art": "A spacecraft with small jets."
+  },
+  {
+   "term": "Chandrayaan",
+   "meaning": "India's series of Moon missions. Chandrayaan-3 landed near the Moon's south pole in 2023 CE.",
+   "example": "Rockets lift Chandrayaan into space.",
+   "art": "A rocket on a launch pad."
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "A puck slides over smooth ice with nobody touching it. Which fits the first law?",
+   "opts": [
+    "It keeps its speed and its straight line",
+    "It slows at once because nothing pushes it",
+    "It speeds up all by itself"
+   ],
+   "a": 0,
+   "why": "With almost no force acting, a moving thing keeps its speed and direction. Real pucks slow slowly, because there is a little friction.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Two carts are pushed with the same net force. One has twice the mass. How does its acceleration compare?",
+   "opts": [
+    "Twice as big",
+    "The same",
+    "Half as big"
+   ],
+   "a": 2,
+   "why": "The second law says acceleration is force divided by mass. Twice the mass gives half the acceleration.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A swimmer pushes the water backward with 80 newtons. What is the other force of the pair?",
+   "opts": [
+    "The swimmer's weight pulls down with 80 newtons",
+    "The water pushes the swimmer forward with 80 newtons",
+    "The water pushes the swimmer backward with 80 newtons"
+   ],
+   "a": 1,
+   "why": "A pair is two forces between the same two things. The water pushes back on the swimmer in the opposite direction with the same size.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Which sentence names a pair correctly?",
+   "opts": [
+    "The bat pushes the ball. The ball pushes the bat.",
+    "The bat pushes the ball. The Earth pulls the ball.",
+    "The ball pushes the bat. The bat pushes the floor."
+   ],
+   "a": 0,
+   "why": "Both sentences use the same two things, swapped over. In the other sentences, one of the things changes.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A horse pulls a cart and the cart pulls the horse equally. Why does the cart still move?",
+   "opts": [
+    "The horse pulls harder than the cart",
+    "The cart is not really pulling back",
+    "The two forces act on different things, so they do not cancel"
+   ],
+   "a": 2,
+   "why": "To know if a thing moves, add the forces on that thing. The horse's pull on the cart is bigger than the ground's drag on it.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "When do two equal and opposite forces cancel each other?",
+   "opts": [
+    "When they are between two things",
+    "When they act on the same thing",
+    "Never"
+   ],
+   "a": 1,
+   "why": "Cancelling needs both forces on one thing. A pair acts on two different things, so each is added with other forces on its own thing.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A lamp rests on a table. What is the partner of the table's upward push on the lamp?",
+   "opts": [
+    "The lamp's downward push on the table",
+    "The Earth's pull on the lamp",
+    "The lamp's weight on the Earth's pull"
+   ],
+   "a": 0,
+   "why": "The table pushes the lamp, so the lamp pushes the table. The Earth's pull on the lamp has its own partner, the lamp's pull on the Earth.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A book's weight and the table's push up on it are equal. Why are they not a third-law pair?",
+   "opts": [
+    "They are not equal",
+    "They are different units",
+    "Both forces act on the book"
+   ],
+   "a": 2,
+   "why": "A pair acts on two different things. Here both forces act on the book, and they cancel there because the book does not move.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A 50 kilogram girl and a 75 kilogram boy push each other apart on a smooth floor. Who ends with the bigger speed?",
+   "opts": [
+    "The boy, because he is stronger",
+    "The girl, because the same push moves less mass faster",
+    "Both the same"
+   ],
+   "a": 1,
+   "why": "The forces are equal. The girl has less mass, so her acceleration is bigger, 1.5 times the boy's.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "A mosquito hits a bus. Which feels the bigger force?",
+   "opts": [
+    "The bus, because it is heavier",
+    "The mosquito, because it is smaller",
+    "They feel the same size of force"
+   ],
+   "a": 2,
+   "why": "A pair is equal in size. The mosquito changes motion much more because she has so little mass.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why does a balloon with its nozzle open shoot forward?",
+   "opts": [
+    "The air is pushed out backward and pushes the balloon forward",
+    "The air inside is lighter than the room",
+    "The balloon pushes on the air in the room"
+   ],
+   "a": 0,
+   "why": "The balloon pushes the air backward and the air pushes the balloon forward. A tied balloon has no air leaving, so it stays still.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "How can a rocket speed up in empty space, with nothing to push on?",
+   "opts": [
+    "It pushes on the stars",
+    "It pushes its own gas backward, and the gas pushes the rocket",
+    "It cannot speed up in space"
+   ],
+   "a": 1,
+   "why": "The rocket carries what it throws out. The pair is between the rocket and its gas, so no air is needed.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "A ball on a bus floor rolls forward when the bus brakes. What is the honest explanation?",
+   "opts": [
+    "The ball kept moving as it was, and the bus slowed under it",
+    "The ball was pushed forward by the brakes",
+    "Newton's laws do not apply on buses"
+   ],
+   "a": 0,
+   "why": "From the road no push is needed. From the bus it seems there is a push, so the first law works only from a steady viewpoint.",
+   "outcome": 6
+  },
+  {
+   "t": "mcq",
+   "p": "For which would Newton's laws be a poor guide?",
+   "opts": [
+    "A cricket ball in flight",
+    "A rocket leaving the Earth",
+    "Things moving close to the speed of light"
+   ],
+   "a": 2,
+   "why": "Newton's laws work very well for everyday things and for rockets. They fail a little for very high speeds, very small things and very strong gravity.",
+   "outcome": 6
+  }
+ ]
 }

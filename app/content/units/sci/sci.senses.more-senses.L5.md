@@ -3,15 +3,15 @@
 
 **Summary.** A shark can find a flatfish buried in sand by the faint electric field of the flatfish's own muscles. A sea turtle may cross an ocean using the Earth's magnetic field. Which senses do we lack, and what do the senses we have do together? In this lesson you test how your own brain joins sound and shape into one picture. You also meet electric fish, bees, birds, turtles and snakes, and ask what science can and cannot say about their inner lives.
 
-**Intro.** *Look at two shapes. One is spiky like a star, and one is round like a cloud. One is called 'kiki' and the other is called 'bouba'. Which is which?* Nearly everyone gives the same answer, yet both words are made up and mean nothing. Your senses are not as separate as they feel. Today you test this on your family and friends. Then you go beyond what you can sense, to fish that feel electricity, birds that may feel the Earth's magnetism and snakes that sense heat from a rat. You will ask how any brain turns many signals into one world, and what science cannot say about it.
+**Intro.** *Look at two shapes. One is spiky like a star, and one is round like a cloud. One is called 'kiki' and the other is called 'bouba'. Which is which?* Nearly everyone gives the same answer, yet both words are made up and mean nothing. Your senses are not as separate as they feel. Today you test this on your family and friends. Then you go beyond what you can sense. You meet fish that feel electricity, birds that may feel the Earth's magnetism and snakes that sense heat from a rat. You will ask how any brain turns many signals into one world, and what science cannot say about it.
 
 ## Learning outcomes
-0. I can explain what a sense is, a living sensor that turns one kind of change into a nerve signal, and why different animals have different senses.
+0. I can explain what a sense is: a living sensor that turns one kind of change into a nerve signal. I can say why different animals have different senses.
 1. I can describe how sharks, electric fish, platypuses and bumblebees sense electric fields, and say where those fields come from.
 2. I can describe evidence that some animals sense the Earth's magnetic field, and say what scientists do not yet know about how.
 3. I can describe how some beetles and snakes sense heat, and how a snake's brain joins heat and sight.
-4. I can explain with examples how a brain joins signals from several senses into one picture, including the ventriloquist effect, the McGurk effect and the sound and shape match.
-5. I can say what science can measure about another animal's senses and what it cannot yet say.
+4. I can explain with examples how a brain joins signals from several senses into one picture. My examples include the puppet voice, the McGurk effect and the sound and shape match.
+5. I can say what science can measure about another animal's senses and what science cannot yet say.
 6. I can name something people have built to sense what our bodies cannot.
 
 ## Terms
@@ -35,7 +35,7 @@
 - **Echo**: A sound that bounces back from something solid. *e.g.* Clap in a big empty hall and you hear your clap again a moment later.
 - **Lateral line**: A row of hair-like sensors along the side of a fish that feel moving water. *e.g.* A fish can sense another fish swimming close by through her lateral line.
 - **Hatchling**: A baby animal that has just come out of an egg. *e.g.* Olive ridley hatchlings, each about as long as a matchbox, crawl from the sand to the sea.
-- **Umwelt**: A German word for the world as one kind of animal senses it. It is the world shaped by that animal's senses. *e.g.* A tick, a bee and a person share one place but each lives in a different umwelt.
+- **Umwelt**: A German word for the world as one kind of animal experiences it through her senses. *e.g.* A tick, a bee and a person share one place but each lives in a different umwelt.
 - **Reliable**: Steady and exact enough to trust. *e.g.* A clear ruler is a reliable way to measure length, and a bent ruler is not.
 - **Sensory substitution**: Giving the brain a signal from one sense by way of another, such as turning a picture into pokes on the skin. *e.g.* A person who clicks with the tongue uses echoes to tell a wall from a doorway.
 - **McGurk effect**: Hearing a sound different from the one played, because the lips you see move in another way. *e.g.* With a video of lips saying 'ga' and a sound 'ba', most people hear 'da'.
@@ -53,18 +53,18 @@
 - **Experience**: What it is like, for the one who has it, to sense or feel something. *e.g.* The taste of a mango is an experience that you cannot fully describe to someone who has never tasted one.
 
 ## Explanations
-### A sense is a living sensor that turns one kind of change into a nerve signal, and each animal has the senses their way of life needs · *defined*
-**Definition:** A sensor is a cell or part of a body that responds to one kind of change, such as light, a push, a chemical or heat, and sends a signal along a nerve.
+### A sense is a living sensor that turns one kind of change into a nerve signal, and each animal has the senses her life needs · *defined*
+**Definition:** A sensor is a cell or part of a body that responds to one kind of change. The change may be light, a push, a chemical or heat. The sensor sends a signal along a nerve.
 
-A sensor works like a gate. One particular kind of change, such as light, a push on a hair or a chemical, opens a gate in a cell. The opening makes a tiny electric signal, and the signal travels along a nerve to the brain. Different sensors have different gates. The gates in your eye open to light, those in your ear to moving air, and those in your nose to chemicals. Sight, hearing, smell, taste and touch are only some of what a body senses. Animals who live in muddy water, in dark caves or in open skies have sensors that ours do not, because their lives ask different questions of the world.
+A sensor works like a gate. One particular kind of change, such as light, a push on a hair or a chemical, opens a gate in a cell. The opening makes a tiny electric signal, and the signal travels along a nerve to the brain. Different sensors have different gates. The gates in your eye open to light, those in your ear to moving air, and those in your nose to chemicals. Sight, hearing, smell, taste and touch are only some of what a body senses. Animals who live in muddy water, in dark caves or in open skies have sensors that ours do not. Their lives ask different questions of the world.
 - e.g. A mosquito's feelers sense the carbon dioxide in your breath.
 - e.g. A dog's nose has many times more smell sensors than yours.
 - e.g. A fish has a row of hair-like sensors along her sides that feel water moving, called the lateral line.
 - e.g. Your inner ear has hair-like sensors that bend when you tilt your head.
 - **Jakob von Uexkull, a biologist from Estonia, in 1934:** He said that each kind of animal lives in a world shaped by the senses that animal has. He called this world an umwelt. A tick, a bee and a person share one place and live in three different worlds.
-- **Tolkappiyam, an ancient Tamil grammar, in its part on how living beings are grouped:** This old text groups living beings by how many senses they have, from one up to six, with touch first and the mind last. It is an old and careful list, and modern biology finds many more.
+- **Tolkappiyam, an ancient Tamil grammar, in its part on how living beings are grouped:** As commonly read, this old text groups living beings by how many senses they have, from one to six. Touch comes first and the mind last. It is an old and careful list, and modern biology finds many more.
 ### The world holds signals that people cannot sense, and other animals have sensors for them · *defined*
-**Definition:** A field is a region of space where a push can be felt on certain things, such as an electric charge or a magnet, even when nothing seems to be there.
+**Definition:** A field is a region of space where a push can be felt on certain things, such as an electric charge or a magnet. Nothing seems to be there, yet the push is real.
 
 Light, sound and smell are not the only things that carry news about the world. Every living body gives off a tiny electric field, because muscles and nerves work by moving charged particles. The Earth acts as a giant, weak magnet and has a magnetic field that reaches all across its surface. Warm bodies give off heat that also travels as infrared light, a kind of light that our eyes cannot see. People have no known sensor for electric or magnetic fields. We feel heat on our skin, but we do not sense infrared from far away. Other animals have sensors for each of these, and we learn about the signals only with instruments.
 - e.g. A compass needle turns to north because the Earth is a weak magnet.
@@ -74,7 +74,7 @@ Light, sound and smell are not the only things that carry news about the world. 
 ### Sharks and rays sense the faint electric fields of living bodies · *defined*
 **Definition:** Electroreception is the sense of electric fields.
 
-A flatfish buried in sand leaks a very weak electric field into the water as her muscles and gills work. Sharks and rays have jelly-filled pores on their snouts, called ampullae of Lorenzini, after Stefano Lorenzini who described them in 1678. Their use was found in the 1960s and 1970s by Sven Dijkgraaf and Adrianus Kalmijn. Kalmijn hid flatfish under sand and watched dogfish sharks. The sharks found the hidden fish. They also attacked buried electrodes that gave off a similar field, and they ignored fish hidden beneath a screen that blocked the field. Sharks can sense a field about as faint as a small 1.5 volt cell with its two ends a thousand kilometres apart.
+A flatfish buried in sand leaks a very weak electric field into the water as her muscles and gills work. Sharks and rays have jelly-filled pores on their snouts, called ampullae of Lorenzini, after Stefano Lorenzini who described them in 1678. Their use was found in the 1960s and 1970s by Sven Dijkgraaf and Adrianus Kalmijn. Kalmijn hid flatfish under sand and watched dogfish sharks. The sharks found the hidden fish. They also attacked buried electrodes that gave off a similar field, and they ignored fish hidden beneath a screen that blocked the field. Measurements suggest that some sharks can sense a field as faint as a few billionths of a volt across one centimetre of seawater.
 - e.g. Rays and sharks caught off the coasts of Kerala, Tamil Nadu and Gujarat have these pores as small dark dots on the snout.
 - e.g. A hammerhead shark has a broad head that carries many pores spread wide, which may help in sensing the direction of a field.
 - e.g. The platypus, a mammal of Australia, senses fields with her bill. Henning Scheich and colleagues showed this in 1986.
@@ -90,7 +90,7 @@ Some fish in muddy rivers make a weak electric field with a special organ, and s
 ### Electric fields in the air are sensed by bumblebees and by spiders · *idea*
 **Definition:** Static electricity is an electric charge that builds up on a surface, such as the crackle when you pull off a woollen sweater.
 
-Air near the ground carries a natural electric field, and it is strong in fine weather. Flowers carry a small electric charge, and bees build up charge as they fly. In 2013, Dominic Clarke, Daniel Robert and colleagues in Bristol showed that bumblebees can sense the fields of flowers and learn to tell patterns apart. The hairs on a bee's body bend in a field, like your hair standing up near a charged comb. They also found that a flower's field changes after a bee has visited. In 2018, Erica Morley and Daniel Robert showed that spiders lift off on silk threads, called ballooning, in response to the field in the air, even with no wind.
+Air near the ground carries a natural electric field, and it is strong in fine weather. Flowers carry a small electric charge, and bees build up charge as they fly. In 2013, Dominic Clarke, Daniel Robert and colleagues in Bristol showed that bumblebees can sense the fields of flowers and learn to tell patterns apart. The hairs on a bee's body bend in a field, like your hair standing up near a charged comb. They also found that a flower's field changes after a bee has visited. In 2018, Erica Morley and Daniel Robert showed something about spiders. They lift off on silk threads, called ballooning, in response to the field in the air, even with no wind.
 - e.g. A balloon rubbed on your hair and then held near a tiny strip of paper makes the strip move. That is the same push that bends a bee's hair.
 - e.g. A spider can release a thread and be carried up in a fine, still morning, when the field is strong.
 - e.g. A bumblebee learned in the lab to prefer one pattern of field on artificial flowers, as a reward was linked to it.
@@ -99,14 +99,14 @@ Air near the ground carries a natural electric field, and it is strong in fine w
 ### Many animals have a magnetic compass sense, and the best evidence comes from birds · *defined*
 **Definition:** Magnetoreception is the sense of the Earth's magnetic field.
 
-The Earth acts like a giant weak magnet. A compass needle swings to follow its field lines, which run towards the north and tilt down into the ground. In the 1960s, the German scientists Wolfgang Wiltschko and Roswitha Wiltschko studied European robins about to migrate. They kept the robins in funnel-shaped cages inside rooms. At migration time the robins hopped towards the direction of their journey. When the scientists turned the magnetic field, the robins turned too. The Wiltschkos found that the robin's compass works by the tilt of the field lines, which points towards a pole or the equator, and not by which end is north. In 1965, Friedrich Merkel and Wolfgang Wiltschko had reported the first of these tests.
+The Earth acts like a giant weak magnet. A compass needle swings to follow its field lines, which run towards the north and tilt down into the ground. In the 1960s, the German scientists Wolfgang Wiltschko and Roswitha Wiltschko studied European robins about to migrate. They kept the robins in funnel-shaped cages inside rooms. At migration time the robins hopped towards the direction of their journey. When the scientists turned the magnetic field, the robins turned too. The Wiltschkos found that the robin's compass works by the tilt of the field lines. The tilt points towards a pole or the equator. It does not work by which end is north. In 1965, Friedrich Merkel and Wolfgang Wiltschko had reported the first of these tests.
 - e.g. A robin flying south for the winter keeps her course through the night with no stars in sight.
 - e.g. In tests, many migrating birds lose their direction when the magnetic field around them is disturbed.
 - e.g. Mole-rats, salmon and many other animals have also been shown to turn when a magnetic field is turned.
 ### Sea turtles can use the magnetic field to tell where they are, and nobody knows how olive ridleys find the beaches of Odisha · *idea*
 **Definition:** A compass sense tells an animal which way to head. A map sense tells her where she is.
 
-Kenneth Lohmann and his team in North Carolina tested young loggerhead turtles in a tank of water. They changed the magnetic field around the tank to match fields found at different places in the ocean. The turtles swam in different directions, as if they were in different places. This suggests that turtles use the field as a rough map as well as a compass. Olive ridley turtles come in tens of thousands each year to nest on beaches in Odisha such as Rushikulya, and in smaller numbers along the Chennai coast. How they find their beach is not known. A magnetic map is one guess. The smell of the sea and the shape of the coast are other guesses.
+Kenneth Lohmann and his team in North Carolina tested young loggerhead turtles in a tank of water. They changed the magnetic field around the tank to match fields found at different places in the ocean. The turtles swam in different directions, as if they were in different places. This suggests that turtles use the field as a rough map as well as a compass. Olive ridley turtles come in tens of thousands each year to nest on beaches in Odisha such as Rushikulya. Smaller numbers nest along the Chennai coast. How they find their beach is not known. A magnetic map is one guess. The smell of the sea and the shape of the coast are other guesses.
 - e.g. A loggerhead hatchling in the tank swam one way when the field matched the coast of one place, and another way for a different place.
 - e.g. Olive ridley females come back to nest after many years in the open sea, and nobody has followed one the whole way.
 - e.g. Salmon return to the stream where they hatched, and may use smell near the end and the Earth's field on the way.
@@ -129,7 +129,7 @@ In 2008, Sabine Begall, Hynek Burda and colleagues looked at satellite pictures 
 - e.g. Because wind and sun and the lie of the land also change how cattle stand, studies must take them into account.
 - e.g. A claim is often dropped only after many labs have tried and failed to repeat it.
 - **Sabine Begall, Hynek Burda and colleagues, in Germany and the Czech Republic:** They argue that many mammals may share a weak magnetic alignment, and that it is hard to see without large samples.
-- **Jaroslav Hert and colleagues, who looked again in 2011:** They found no pattern in other pictures, and they argued that the first result may have come from the way the pictures were chosen or the way the animals were sampled.
+- **Jaroslav Hert and colleagues, who looked again in 2011:** They found no pattern in other pictures. They argued that the first result may have come from the way the pictures were chosen or the animals were sampled.
 ### Whether people can sense magnetism is not settled · *debated*
 **Definition:** Brain waves are small, rhythmic changes in electric activity that sensors on the scalp can record.
 
@@ -142,14 +142,14 @@ In 2019, Connie Wang, Joseph Kirschvink and colleagues sat people in a dark, shi
 ### Fire beetles sense the infrared light of a forest fire from a long way off · *defined*
 **Definition:** Infrared light is a kind of light that our eyes cannot see, and warm things give it off.
 
-Jewel beetles of the kind named Melanophila fly towards forest fires and lay their eggs in burnt wood, where the trees have lost their defences and few other animals compete. On each side of the body, behind the middle legs, the beetle has small pits with many tiny sensors that respond to infrared light from fire. Helmut Schmitz and Horst Bleckmann in Germany studied them from the 1990s and found that these beetles can detect a large fire from a long way away. Pit vipers and pythons sense heat from a warm animal with pits near the mouth, as the Class 4 lesson on balance explains. Here the sense is a way to find a place to lay eggs.
+Jewel beetles of the kind named Melanophila fly towards forest fires. They lay their eggs in burnt wood, where the trees have lost their defences and few other animals compete. On each side of the body, behind the middle legs, the beetle has small pits with many tiny sensors that respond to infrared light from fire. Helmut Schmitz and Horst Bleckmann in Germany studied them from the 1990s. They found that these beetles can detect a large fire from a long way away. Pit vipers and pythons sense heat from a warm animal with pits near the mouth, as the Class 4 lesson on balance explains. Here the sense is a way to find a place to lay eggs.
 - e.g. A jewel beetle can arrive at a fresh fire within hours.
 - e.g. Some ticks and bugs sense the heat of a warm body from a short distance.
 - e.g. Many snakes sense warm prey through pits near the mouth.
 ### What it is like for another animal to sense a field is not known, and science has no way to measure it yet · *debated*
-**Definition:** An animal's experience, if she has one, is what it is like to be that animal. Science can measure signals and behaviour. It cannot measure experience directly.
+**Definition:** An animal's experience, if she has one, is what being that animal is like. Science can measure signals and behaviour. Science cannot measure experience directly.
 
-Researchers can show that a shark's nerve cells respond to a field the size of a speck of dust, and that the shark swims to a buried electrode. These are findings. What a shark experiences, whether it is like seeing, hearing or something we have no word for, is not known. In 1974, the philosopher Thomas Nagel asked 'What is it like to be a bat?' He made a point. Even if we knew every fact about a bat's sonar, we might still not know what it is like. Some scientists think experience is likely in all animals with brains. Some think it may reach further. Others think we cannot tell. Any picture that we draw of a turtle's magnetic sense is ours.
+Researchers can show that a shark's nerve cells respond to a very faint field, and that the shark swims to a buried electrode. These are findings. What a shark experiences is not known. It may be like seeing, like hearing, or like something we have no word for. In 1974, the philosopher Thomas Nagel asked 'What is it like to be a bat?' He made a point. Even if we knew every fact about a bat's sonar, we might still not know what the sonar is like for the bat. Some scientists think experience is likely in all animals with brains. Some think it may reach further. Others think we cannot tell. Any picture that we draw of a turtle's magnetic sense is ours.
 - e.g. A thermal camera shows heat as colours. A pit viper's brain gets the same kind of heat news, but we cannot tell whether it feels like colour, like touch or like neither.
 - e.g. A blind person who clicks to find a doorway can tell us how it works. She cannot show us a bat's experience.
 - e.g. Mosquitoes, bees and bats all respond to signals we cannot sense, and all of them show it in what they do.
@@ -157,7 +157,7 @@ Researchers can show that a shark's nerve cells respond to a field the size of a
 - **The Cambridge Declaration on Consciousness, signed in 2012 by a group of brain scientists:** It said that many non-human animals have the brain parts that give rise to conscious states. It left the question of exactly which animals open.
 - **Philosophers who say we may never know:** They argue that no instrument can measure what it is like for someone else. They say that we infer it from behaviour and from similar bodies, and that this has limits.
 ### All nerve signals look alike, so a brain tells the senses apart by which nerve brings the signal and where it ends · *defined*
-**Definition:** Sensory substitution is giving a signal from one sense to the brain by way of another, such as turning a camera's picture into pokes on the skin.
+**Definition:** Sensory substitution is giving the brain a signal by way of another sense. An example is turning a camera's picture into pokes on the skin.
 
 A nerve signal from the eye and a nerve signal from the ear look the same: a quick pulse of electricity. The brain tells them apart by which nerve brings them and where they end. In the 1960s, Paul Bach-y-Rita built a chair with a grid of small pins pressed on the back. A camera turned a picture into pokes on the skin. After practice, blind people using it reported sensing objects out in front of them, not on their backs. Some blind people learn to click with the tongue and listen to the echoes. In 2011, Lore Thaler and colleagues found that two expert clickers used the part of the brain normally used for sight. So the brain's areas can be used for jobs other than the ones they usually do.
 - e.g. The tongue-click sound comes back from a wall, and a clicker can tell a wall from an open doorway from the echo.
@@ -187,19 +187,19 @@ In 1976, Harry McGurk and John MacDonald showed people a video of a face saying 
 In 1929, Wolfgang Kohler showed people two shapes, one spiky and one rounded, and asked which was called 'takete' and which 'maluma'. Most picked the spiky shape for 'takete'. In 2001, V. S. Ramachandran and Edward Hubbard tried the made-up words 'kiki' and 'bouba' on students in the USA and on Tamil speakers in India. About 95 in every 100 gave the same answer: kiki is the spiky shape. Toddlers and even babies a few months old seem to prefer the matching pair. A 2022 study across about 25 languages found the match in most of them, though weaker in some. The words mean nothing, so the match does not come from their meaning.
 - e.g. Saying 'kiki' makes your mouth form a sharp, narrow shape, and saying 'bouba' makes it round.
 - e.g. People often call a small, bright, high-pitched sound 'sharp' and a deep, low sound 'round' or 'heavy'.
-- e.g. About a few people in every hundred have synaesthesia, where a letter or a number always seems to come with a colour.
+- e.g. A few people in every hundred have synaesthesia, where a letter or a number always seems to come with a colour.
 - **V. S. Ramachandran, a neuroscientist born in Tamil Nadu, and Edward Hubbard:** They suggested that the match comes from links in the brain between the areas for hearing, vision and the movements of the mouth. They saw it as a clue to how language began.
 - **Researchers who stress experience:** They say that the way mouths move and the shape of the words we know may shape the match. They point out that it is weaker in some languages.
 - **Researchers who study babies:** They report that babies a few months old show the match, which suggests that it is there before language is learned. Not all studies agree on how early.
 ### Animals with very different senses join them into one picture too: a rattlesnake's brain cells mix heat and sight · *defined*
 **Definition:** A bimodal cell is a nerve cell that responds to signals from two different senses.
 
-Pit vipers see light with their eyes and sense heat with their pits. In 1981, Eric Newman and Peter Hartline recorded from nerve cells in a rattlesnake's midbrain. Many cells answered to both heat and light. A cell that responded only weakly to a faint light, or to a warm object alone, fired strongly when both came from the same direction. This is a way of joining two signals into one stronger one. A similar plan is found in a cat's midbrain, studied by Barry Stein and colleagues, where one cell can respond to a flash, a sound and a touch from the same spot. So joining senses is not just a human trick.
+Pit vipers see light with their eyes and sense heat with their pits. In 1981, Eric Newman and Peter Hartline recorded from nerve cells in a rattlesnake's midbrain. Many cells answered to both heat and light. A cell that responded only weakly to a faint light, or to a warm object alone, fired strongly when both came from the same direction. This is a way of joining two signals into one stronger one. A similar plan is found in a cat's midbrain, studied by Barry Stein and colleagues. There, one cell can respond to a flash, a sound and a touch from the same spot. So joining senses is not just a human trick.
 - e.g. A rattlesnake striking at a mouse in the dark uses both her heat pits and her eyes.
 - e.g. A cat turns her head to a sound and a flash together faster than to either alone.
 - e.g. A bat joins the echo of her own call with what she sees at dusk.
 ### How separate signals become one scene, and one 'me', is not known: the binding problem · *debated*
-**Definition:** The binding problem is the puzzle of how colour, shape, sound and place, which are handled in different parts of the brain, are felt as one thing.
+**Definition:** The binding problem is a puzzle. Colour, shape, sound and place are handled in different parts of the brain, yet they are felt as one thing.
 
 In the brain, colour is handled in one place, movement in another, and the sound of a voice in a third. Yet you hear a friend call and see them wave as one event, not as four. In the 1980s, Anne Treisman studied how attention may glue features into objects. She found that people mix up features, such as the colour of one thing and the shape of another, when their attention is full. Some scientists think signals join by firing at the same rhythm. Others think there is no single place or moment where everything joins. The philosopher Daniel Dennett argued against a 'theatre in the brain' where an inner viewer sits.
 - e.g. When a friend waves to you across a crowded station, you see one friend, not a colour and a shape and a movement.
@@ -212,19 +212,19 @@ In the brain, colour is handled in one place, movement in another, and the sound
 **Definition:** A sensor made by people is a device that responds to one kind of change and turns it into something people can see, hear or read.
 
 A compass, a thermal camera, a metal detector and a Geiger counter each sense something that we cannot. Your phone has a tiny magnetic sensor, and that is how it shows north. Thermal cameras show infrared and are used at night in wildlife reserves and to find heat leaks in buildings. Engineers copy electric fish. A team led by Malcolm MacIver at Northwestern University built a robot knifefish that senses in murky water by an electric field, like the real fish. These tools extend our senses, but we do not feel the signal. We read it as a number, a sound or a picture. So even a tool for sensing fields has to be turned into something one of our own senses can take in.
-- e.g. A matsya yantra, a floating iron fish in oil that points north, is described in some old Indian texts on shipbuilding. Historians disagree about its date.
+- e.g. Sailors in many seas have used a compass for centuries to hold a course far from land.
 - e.g. A metal detector at a school gate responds to metal with a beep.
 - e.g. A thermal camera used in forests at night can show a tiger's warm body from a distance.
 - **Engineers who copy animals, such as Malcolm MacIver:** They study how electric fish sense and then build robots that move in dark water without sight.
-- **Historians of science who study the matsya yantra:** Some say the old Indian texts describe an early compass for sailors. Others say the date is uncertain, and that the device may have been used in other ways. They agree that the question is open.
+- **Scientists who point out the limits of instruments:** An instrument measures one kind of signal very well. But someone has to choose where to point it and how to read the result. A tool extends our senses and does not replace careful thinking.
 
 ## Mostly agreed
-- Rocks record the direction of the Earth's magnetic field when they form, and the field has reversed its direction many times. *How we know:* When lava cools, tiny magnetic grains in it line up with the field and stay that way. Mapping the sea floor in the 1950s and 1960s showed stripes of rock on either side of mid-ocean ridges, with the direction flipping from stripe to stripe. Fred Vine and Drummond Matthews explained these stripes in 1963. The last full reversal was about 780,000 years ago.
+- Rocks record the direction of the Earth's magnetic field when they form, and the field has reversed its direction many times. *How we know:* When lava cools, tiny magnetic grains in it line up with the field and stay that way. Mapping the sea floor in the 1950s and 1960s showed stripes of rock on either side of mid-ocean ridges. The direction flipped from stripe to stripe. Fred Vine and Drummond Matthews explained these stripes in 1963. The last full reversal was nearly eight hundred thousand years ago.
 - Hatchling sea turtles head for the brightest horizon, which is why lights near a beach can lead them astray. *How we know:* In tests from the 1960s onwards, such as those of Nicholas Mrosovsky, hatchlings on beaches turned towards lamps placed inland. In many places, volunteers ask nearby homes and shops to switch off outside lights in the hatching season.
-- A few people in every hundred have synaesthesia, in which one sense also brings another, such as seeing a colour with a letter. *How we know:* Julia Simner and colleagues tested over a thousand people in Scotland in 2006 and found that about 4 in every 100 had some form of it. The figure depends on how it is counted, and the same person's matches stay the same when tested again after months.
+- A few people in every hundred have synaesthesia, in which one sense also brings another, such as seeing a colour with a letter. *How we know:* In 2006, Julia Simner and colleagues tested over a thousand people in Scotland. About 4 in every 100 had some form of it. The figure depends on how it is counted, and the same person's matches stay the same when tested again after months.
 
 ## How we found out
-**Stefano Lorenzini, Hans Lissmann, Sven Dijkgraaf, Adrianus Kalmijn, 1678 CE to 1971 CE.** In 1678, the Italian Stefano Lorenzini described jelly-filled pores on the snouts of sharks and rays. For almost three centuries, nobody knew what they were for. Guesses were that they sensed heat, salt or pressure. People knew that electric eels and torpedo rays could shock, so they believed that electricity in animals was a weapon and nothing more. In the 1950s, Hans Lissmann in Cambridge noticed that an African fish, Gymnarchus, swam backwards as well as forwards and avoided glass rods in the dark. He found she makes weak electric pulses and senses changes in them. In 1960, Sven Dijkgraaf and Adrianus Kalmijn in the Netherlands showed that dogfish sharks respond to very weak fields. In 1971, Kalmijn hid flatfish under sand, and the sharks found them by the electric field of the fish alone, and attacked buried electrodes that made a similar field.  
+**Stefano Lorenzini, Hans Lissmann, Sven Dijkgraaf, Adrianus Kalmijn, 1678 CE to 1971 CE.** In 1678, the Italian Stefano Lorenzini described jelly-filled pores on the snouts of sharks and rays. For almost three centuries, nobody knew what they were for. Guesses were that they sensed heat, salt or pressure. People knew that electric eels and torpedo rays could shock, so they believed that electricity in animals was a weapon and nothing more. In the 1950s, Hans Lissmann in Cambridge noticed that an African fish, Gymnarchus, swam backwards as well as forwards and avoided glass rods in the dark. He found she makes weak electric pulses and senses changes in them. In the early 1960s, Sven Dijkgraaf and Adrianus Kalmijn in the Netherlands showed that dogfish sharks respond to very weak fields. In 1971, Kalmijn hid flatfish under sand. The sharks found them by the electric field of the fish alone, and attacked buried electrodes that made a similar field.  
 *What people believed before:* That electricity in animals was only a weapon for shocking prey, and that the pores on a shark's snout sensed heat, salt or pressure.
 
 ## Challenging perspectives
@@ -246,11 +246,11 @@ We have been learning about senses we lack, and how a brain joins the senses we 
 - *what is life:* Every living being senses the changes that matter for their life. A shark senses the faint field of a hidden fish, a bee the field of a flower, and a turtle perhaps the field of the Earth. Sensing the world is part of what living beings do, from a bacterium to a whale.
 - *what is this world:* The world holds fields, heat and light that no one sense can show. Each being gets a slice. Your picture is real and partial, as theirs are. The world is more than any one picture of it.
 
-Every being we met has gates that open to some changes and not to others, and builds a world from what comes through. Consciousness is the ground from which every such picture arises, and the shark's picture, the bee's picture and yours are that one ground looking through different gates. Many scientists do not accept this last step, because signals and behaviour can be measured but experience cannot. Their view is given below.
+Every being we met has gates that open to some changes and not to others, and builds a world from what comes through. Consciousness is the ground from which every such picture arises. The shark's picture, the bee's picture and yours are that one ground looking through different gates. Many scientists do not accept this last step, because signals and behaviour can be measured but experience cannot. Their view is given below.
 
 - **Katha Upanishad 2.1.1:** The self-born one made the openings of the senses face outward, so people look outward and not within. A wise person, wishing to know what does not die, turned the eyes inward. (The lesson shows signals arriving through the gates and a brain joining them. The sage points to a different kind of looking, at whoever is receiving the signals. Science does not yet have a way to look at that.)
-- **Sabba Sutta, a discourse in the Samyutta Nikaya, an early Buddhist collection:** The Buddha is recorded as teaching that everything a person can know comes through six doors: the eye, the ear, the nose, the tongue, the body and the mind. (In the lesson, we found sensors and signals and a brain that builds one picture from them. The discourse counts the mind as a door too. The question that remains is who or what receives the signals, and science cannot yet say.)
-- **Tolkappiyam, an ancient Tamil grammar, the part on living beings, of uncertain date and often placed in the early centuries CE or earlier:** The text groups living beings by the number of senses, from one up to six, naming touch first and the mind last. (The lesson found far more kinds of sensor than six, and some that people lack. The old Tamil list still holds the main point: every living being has some way of sensing the world.)
+- **Sabba Sutta, a discourse in the Samyutta Nikaya, an early Buddhist collection:** The Buddha is recorded as naming 'the all' as six doors. They are the eye, the ear, the nose, the tongue, the body and the mind, each with what it meets. (In the lesson, we found sensors and signals and a brain that builds one picture from them. The discourse counts the mind as a door too. The question that remains is who or what receives the signals, and science cannot yet say.)
+- **Tolkappiyam, an ancient Tamil grammar, the part on living beings, of uncertain date and often placed in the early centuries CE or earlier:** As commonly read, the text groups living beings by the number of senses, from one up to six, naming touch first and the mind last. (The lesson found far more kinds of sensor than six, and some that people lack. The old Tamil list still holds the main point: every living being has some way of sensing the world.)
 - Science (settled): A brain builds one picture from many signals, and weighs each by how reliable it is.
 - Science (open): Whether the electric or magnetic senses of other animals have any inner feel, and what it is like, is not known.
 - Other view, Daniel Dennett, and many neuroscientists: The feeling of one picture and one 'me' is built by the brain, and there is nothing extra behind it. There is no seer apart from the seeing, and no need for a ground of everything to explain it.
@@ -260,7 +260,7 @@ Every being we met has gates that open to some changes and not to others, and bu
 - Ask: Is the picture you have the world, or only your part of it?
 
 ## Deep and big questions
-- *deep:* A shark senses an electric field that no person can feel. Is that field part of the world for her but not for us, or part of the world for everyone? (hint: Think about how we know the field is there, and what it means to say something is in the world if only some beings can sense it.)
+- *deep:* A shark senses an electric field that no person can feel. Is that field part of the world for her but not for us, or part of the world for everyone? (hint: Think about how we know the field is there. What does it mean to say something is in the world if only some beings can sense it?)
 - *deep:* A bumblebee senses the electric field of a flower, and a child picking the flower does not. Do they live in the same world? (hint: Think about what the two share, such as the flower, and what each gets that the other does not.)
 - *deep:* Could anyone find out what a turtle's magnetic sense is like? What would you need to know first? (hint: Think about what a turtle's nerves and actions can show, and what they cannot.)
 - *deep:* All nerve signals look alike. So why does a flash seem like light and a click seem like sound? (hint: Think about where each nerve begins and ends, and what happens when a person's brain is given a signal by a different route.)
@@ -268,10 +268,10 @@ Every being we met has gates that open to some changes and not to others, and bu
 - *deep:* The made-up word 'kiki' fits a spiky shape for nearly everyone. Where could that match have come from, if the word means nothing? (hint: Think about what a mouth does when it says kiki, and what you would test to find out whether the match is learned or built in.)
 - *big:* Should we trust a thermal camera or a magnetic sensor more than our own senses? When, and why? (hint: Think about what each can do that we cannot, and about who builds and reads the instrument.)
 - *big:* If a person wore a belt that buzzes towards north for years, would they gain a new sense? (hint: Think about what makes something a sense and not a tool, and what would change if a person no longer noticed the buzz.)
-- *big:* Some scientists wonder whether every living being has some inner experience. How might anyone ever test that? (hint: Think about what we use to tell that another person has experience, and whether those clues could be used for a shark, a bee or a plant.)
+- *big:* Some scientists wonder whether every living being has some inner experience. How might anyone ever test that? (hint: Think about what we use to tell that another person has experience. Could those clues be used for a shark, a bee or a plant?)
 
 ## Story: Zainab Aunty's Clicks
-*A made-up story set on the Chennai coast. Mithra, Zainab Aunty and Selvi are imagined. What is real: olive ridley turtles nest on Chennai beaches in the cooler months and volunteers watch over the nests, hatchlings head for the brightest horizon and are confused by lights, some blind people click their tongues and use the echoes, and no one yet knows how adult turtles find their beach. What it is like to be a turtle is not known to anyone.*
+*A made-up story set on the Chennai coast. Mithra, Zainab Aunty and Selvi are imagined. What is real is this: olive ridley turtles nest on Chennai beaches in the cooler months and volunteers watch over the nests, hatchlings head for the brightest horizon and are confused by lights, some blind people click their tongues and use the echoes, and no one yet knows how adult turtles find their beach. What it is like to be a turtle is not known to anyone.*
 
 It was a February night on the beach at Neelankarai, and the only lights were the red lamps of the turtle walk. Mithra, who was nine, held the elbow of her neighbour Zainab Aunty, a retired physics teacher of seventy. Zainab Aunty had not seen since she was born. She walked with a cane in one hand and made small clicks with her tongue.
 
@@ -324,8 +324,8 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 
 ## Games
 ### g1 · Whose Gate? A matching game of animals and the signals they sense (20 min)
-- **rules:** Lay all 24 cards face down in rows. On your turn, turn over two cards and show them to everyone.; If the two cards go together, you have a pair. Say in one sentence why. Keep the pair and take another turn.; If the two cards do not match, turn them back over in the same places. The next player goes.; If other players think your pair is wrong, they may say so. Then talk it over using what you know, and keep the pair only if most players agree. A pair that is taken away goes back face down.; The game ends when every pair is taken. The player with the most pairs wins. If players have the same number, they share the win.; With 2 players, each pair is worth 1 point. With 3 or 4 players, the game is the same. There is no limit to the turns, but turned-back cards must go back in the same place.; After the game, choose one pair and tell the others one thing about that animal's senses that is still not known.
-- **Printable cards: 24 cards (12 pairs of an animal and her signal):** A dogfish shark: pores on the snout; A faint electric field from a fish hidden in sand; A knifefish in muddy water; How a rock bends the electric field that she makes herself; A bumblebee: hairs on the body; The electric field around a flower; A spider about to balloon on a silk thread; The electric field in the morning air; A migrating robin; The tilt of the Earth's magnetic field; A loggerhead turtle hatchling in a tank; A magnetic field matching a place in the ocean; A jewel beetle: pits behind the middle legs; Infrared light from a forest fire; A pit viper: pits near the mouth; Heat from a warm mouse in the dark; A bat in flight; Echoes of her own clicks; A mosquito: sensors on the feelers; Carbon dioxide in your breath; A fish: the lateral line along the side; Water moving past her body; A platypus: sensors in the bill; Weak electric fields from small animals in water
+- **rules:** Lay all 24 cards face down in rows. On your turn, turn over two cards and show them to everyone.; If the two cards go together, you have a pair. Say in one sentence why. Keep the pair and take another turn.; If the two cards do not match, turn them back over in the same places. The next player goes.; If other players think your pair is wrong, they may say so. Talk it over using what you know and the card text. Keep the pair only if most players agree, and with two players only if both agree. A pair that is taken away goes back face down.; The game ends when every pair is taken. The player with the most pairs wins. If players have the same number, they share the win.; With 2 players, each pair is worth 1 point. With 3 or 4 players, the game is the same. There is no limit to the turns, but turned-back cards must go back in the same place.; After the game, choose one pair and tell the others one thing about that animal's senses that is still not known.
+- **Printable cards: 24 cards (12 pairs of an animal and her signal):** A dogfish shark: pores on the snout; A faint electric field from a fish hidden in sand; A knifefish in muddy water; How a rock bends the electric field that she makes herself; A bumblebee: hairs on the body; The electric field around a flower; A spider about to balloon on a silk thread; The electric field in the morning air; A migrating robin; The tilt of the Earth's magnetic field; A loggerhead turtle hatchling in a tank; A magnetic field matching a place in the ocean; A jewel beetle: pits behind the middle legs; Infrared light from a forest fire; A pit viper: pits near the mouth; Heat from a warm mouse in the dark; A bat in flight; Echoes of her own clicks; A mosquito: sensors on the feelers; Carbon dioxide in your breath; A fish: the lateral line along the side; Water moving past her body; A platypus: sensors in the bill; Weak electric fields from a shrimp in the mud
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 24 cards and shuffle them. Lay them face down in 4 rows of 6. Read the rules together.  
   *Parent says:* Each animal has a sensor that picks up one kind of signal. We will match each animal to her signal. What is a sensor?  
@@ -381,7 +381,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
   - Note: The result is usually that most people give kiki to the spiky shape, but the numbers differ. Scientists have not fully explained why. Do not tell the child it is 'because the brain is built that way', since that is a guess.
   - Think: Do you think the senses are separate rooms, or are they joined?
 ### e2 · Where is north? An eyes-shut guess, then a compass (15 min)
-- **question:** If you close your eyes and point to north, how close will you be, and how does the answer compare with a bird that can sense the Earth's magnetic field?
+- **question:** If you close your eyes and point to north, how close will you be? How does this compare with a bird that can sense the Earth's magnetic field?
 - **predict:** Before you point, guess. Will most people point close to north, a bit off, or a long way off? Say why you think so.
 - **fair test:** Each person points three times with their eyes shut, after turning round on the spot, so that no one can remember the last direction. A compass held away from any magnet, steel table, speaker or phone gives the answer each time. Each person uses the same spot and the same compass.
 - **record:** Write each error as a number of compass points (north is 0, east and west are 2, south is 4). Circle the middle of the three tries. Write one sentence about what the results say about a human sense of north.
@@ -432,7 +432,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
   *Parent says:* What do you think will happen when the comb comes near? Why?  
   *Child mode:* Rub the comb. Hold it above the paper. Move it down slowly.
   - Ask: What do you think the comb will do to the paper? (good: It will pull it up, because rubbing makes it charged.; Nothing will happen, because nothing touches the paper.)
-  - Note: This works best on a dry day. If nothing happens after 20 strokes, the air may be humid. Dry the comb with a cloth, rub it again on a dry woollen cloth or nylon cloth, or try in the morning in a room with a fan. A balloon rubbed on dry hair also works. If it will not work, draw the picture and talk about the idea.
+  - Note: This works best on a dry day. If nothing happens after 20 strokes, the air may be humid. Dry the comb with a cloth and rub it again on a dry woollen or nylon cloth. Or try in the morning in a room with a fan. A balloon rubbed on dry hair also works. If it will not work, draw the picture and talk about the idea.
 - **a2s2 (8 min)**  
   *Parent does:* Try the tissue paper strip. Hold the charged comb near a hanging strip, and note how it bends. Try the comb at different distances and note when the strip moves.  
   *Parent says:* How far away is the comb when the strip starts to move? Is the push stronger when the comb is closer?  
@@ -535,9 +535,9 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 6. (order) Put these in the order they happen when a snake aims at a mouse in the dark.  
    **Answer:** ['The warm mouse gives off infrared light', "The snake's pits respond to it", 'Nerve signals travel to the brain', 'Brain cells join the heat and sight signals']. *Why:* The signal starts outside, a sensor responds, a nerve carries it and the brain joins it with other signals.
 7. (write) Why might an animal in muddy water have sensors that a bird of open sky does not?  
-   **Answer:** Different lives ask different questions of the world. In muddy water, sight is poor, so a sense such as an electric field helps. A bird in open sky has clear light but may need a compass.. *Why:* An animal has the senses that its way of life needs.
+   **Answer:** Different lives ask different questions of the world. In muddy water, sight is poor, so a sense such as an electric field helps. A bird in open sky has clear light but may need a compass.. *Why:* Each kind of animal has the senses that her way of life needs.
 8. (draw) Draw a sensor as a gate. Show a change, the gate opening, the nerve signal and the brain.  
-   **Answer:** A gate in a cell with an arrow for light, heat or a push, an opening, a pulse along a nerve and a brain at the end.. *Why:* A sensor responds to one kind of change, makes a nerve signal and the brain receives it.
+   **Answer:** A gate in a cell with an arrow for light, heat or a push. Then an opening, a pulse along a nerve and a brain at the end.. *Why:* A sensor responds to one kind of change, makes a nerve signal and the brain receives it.
 9. (perspective) Can we ever know what a shark's electric sense is like?  
    **Answer:** Answers vary. A strong answer says that science can measure signals and behaviour but not experience directly, and gives a reason.. *Why:* Scientists and philosophers disagree. No view is marked right here.
 10. (mcq) A compass sense tells an animal which way to head. What does a map sense add?  
@@ -604,7 +604,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 6. (write) In your own words, explain why knowing every fact about a bat's sonar might still leave something out.  
    **Answer:** Facts about the signals and the nerve cells do not tell what the sensing is like for the bat. Experience is not measured by facts about signals.. *Why:* This is the point made by Thomas Nagel in 1974, and science has no way yet to measure experience.
 7. (draw) Design a tool that turns a signal we cannot sense into one we can. Draw it. Say which sense reads it.  
-   **Answer:** A drawing of a sensor, a link and a readout such as a light, a sound or a screen, with a label for the sense used to read it.. *Why:* Every tool for a signal we cannot sense has to turn it into something we can see, hear or touch.
+   **Answer:** A drawing of a sensor, a link and a readout, such as a light, a sound or a screen. A label names the sense used to read it.. *Why:* Every tool for a signal we cannot sense has to turn it into something we can see, hear or touch.
 8. (perspective) Is there one place in the brain where everything joins into one picture?  
    **Answer:** Answers vary. A strong answer says that nobody has settled this and names a test.. *Why:* This is the binding problem, and scientists still argue about it.
 9. (order) Put these in the order in which a brain builds one picture of a friend waving.  
@@ -612,7 +612,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 10. (mcq) Why might a beetle that lays eggs in burnt wood gain from sensing fires?  
    Options: Fire cooks the eggs / Burnt wood tastes sweet / Burnt trees have lost their defences and few others compete there / Fires help beetles see  
    **Answer:** Burnt trees have lost their defences and few others compete there. *Why:* The beetle's young find food and few competitors in burnt wood. A sensor for fires leads her there.
-11. (mcq) Each kind of weakly electric fish has its own pitch of pulses. What could this help neighbours do?  
+11. (mcq) Each kind of weakly electric fish has a pitch of pulses of their own. What could this help neighbours do?  
    Options: Sense who is near / Make the water warmer / Stun each other / Hear music  
    **Answer:** Sense who is near. *Why:* The pitch lets neighbours sense others of their kind. It is a signal in the water, not a voice in the human sense.
 12. (truefalse) If science cannot measure what a magnetic sense is like for a turtle, she has no such sense.  
@@ -672,11 +672,11 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
    **Answer:** The tool turns a signal we cannot sense into one we can. *Why:* A tool turns a signal into a number, a sound or a picture that one of our own senses can read.
 
 ## Applications
-- Wildlife workers on beaches such as Neelankarai in Chennai and Rushikulya in Odisha ask nearby shops to switch off or shield their lamps during hatching, because hatchlings head for the brightest horizon.
-- Airports and ports use radar, which reads the echo of a radio wave to find an aircraft, in the same way that a bat reads the echo of a click.
+- Wildlife workers on beaches such as Neelankarai in Chennai and Rushikulya in Odisha ask nearby shops to switch off or shield their lamps during hatching. Hatchlings head for the brightest horizon.
+- Airports and ports use radar, which reads the echo of a radio wave to find an aircraft. A bat reads the echo of a click in a similar way.
 - Fishers and boat crews use a compass and, today, the compass in a phone, which senses the Earth's field as the robin may.
 - Wildlife teams in forests use thermal cameras to find animals at night without disturbing them.
-- Some blind people click with their tongues and use the echoes to move through streets, which is a way of using echolocation as people have built it.
+- Some blind people click with their tongues and use the echoes to move through streets. This is a way of using echolocation.
 - Cinemas place speakers at the sides yet voices seem to come from the actors, because the brain joins sound with sight.
 
 ## Spotted around us
@@ -689,7 +689,7 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 
 ## Open questions
 - **How do animals sense the Earth's magnetic field?** Two main guesses, tiny iron crystals and a light-sensitive molecule in the eye, are each supported by some findings and challenged by others. Nobody has yet found the sensor for certain.
-- **Do people have any magnetic sense?** One 2019 study found brain waves that changed with a turning field, but the result has not been repeated, and nobody has shown that a person can use it.
+- **Do people have any magnetic sense?** One 2019 study found brain waves that changed with a turning field. The result has not been repeated, and nobody has shown that a person can use it.
 - **How does the brain join separate signals into one picture?** Some scientists think attention or a shared rhythm binds the parts, and others think nothing needs to bind them. Nobody has settled it.
 - **What is it like for another animal to sense a field or heat?** Science can measure signals and what animals do, and has no way yet to measure experience in another being.
 
@@ -702,17 +702,17 @@ The red lamps burned low as the tide came in. The volunteers stood quietly for a
 - If a brain builds one picture from many senses, who is looking at the picture?
 
 ## Jokes
-- Why did the shark win every game of hide and seek? *Every fish she looked for was giving off an electric field, and she could sense it.*
+- Why can a flatfish buried in sand still be found by a shark? *Sand hides her from eyes, but not from her faint electric field.*
 - Who did the talking in the sock puppet show? *The helper behind the book, and nobody noticed because the sock's mouth moved.*
-- Why is a bat a terrible gossip? *Everything she says comes straight back at her.*
-- Why do pit vipers make good detectives? *They are always on the trail of someone who is hot.*
+- How is a bat's click like a boomerang? *Both come back to the one who sent them.*
+- Why does a pit viper never need a torch? *Her pits can tell a warm mouse from a cool stone in the dark.*
 - What do you call a film that is dubbed by your own brain? *A one-person show.*
-- What is a bee's favourite kind of flower? *One with a charged personality.*
+- What do a bumblebee's body hairs and your hair near a charged comb have in common? *Both bend towards the charge, and neither needs a touch.*
 - What is 'bouba' when it is at home? *Round about the house.*
-- Why did the robin pass her geography test? *She always knew which way was north, or she wanted to look it up.*
+- Why does a migrating robin not need a phone compass? *She may carry a magnetic one in her body, though nobody has found it yet.*
 
 ## Connected maths
-- If people pick at random, the chance that a person gives 'kiki' to the spiky shape is 1 in 2, like a coin toss. In 10 people, 9 give 'kiki' to the spiky shape. Of the 1,024 ways that 10 coin tosses can fall, 11 give 9 or more heads. How likely is it to get 9 or more by luck alone? **11 out of 1,024, which is about 1 in 93. So it is unlikely to be luck.**. Ten coin tosses can fall in 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 = 1,024 ways. Nine or more heads can happen in 10 + 1 = 11 ways. 11 ÷ 1,024 is about 0.011, or about 1 in 93. A result that would happen by luck about 1 time in 93 is a good reason to look for a cause. (queues `math.number-sense.place-value.L5`)
+- If people pick at random, the chance that a person gives 'kiki' to the spiky shape is 1 in 2, like a coin toss. In 10 people, 9 give 'kiki' to the spiky shape. Of the 1,024 ways that 10 coin tosses can fall, 11 give 9 or more heads. How likely is it to get 9 or more by luck alone? **11 out of 1,024, which is about 1 in 93. So it is unlikely to be luck.**. Ten coin tosses can fall in 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 × 2 ways. That is 1,024 ways. Nine or more heads can happen in 10 + 1 = 11 ways. 11 ÷ 1,024 is about 0.011, or about 1 in 93. A result that would happen by luck about 1 time in 93 is a good reason to look for a cause. (queues `math.number-sense.place-value.L5`)
 - A bat clicks and the echo comes back from a wall 17 metres away. Sound travels about 340 metres each second. How long is it between the click and the echo? What if the wall is 3.4 metres away? **0.1 seconds for the wall 17 metres away, and 0.02 seconds for the wall 3.4 metres away.**. The sound goes to the wall and back, which is 17 + 17 = 34 metres. 34 ÷ 340 = 0.1 seconds. For 3.4 metres, the sound travels 6.8 metres. 6.8 ÷ 340 = 0.02 seconds. A nearer wall brings back a faster echo, and that is how a clicker judges distance. (queues `math.number-sense.place-value.L5`)
 
 ## Song

@@ -1,0 +1,10 @@
+{
+ "unit": "sci.body.growing-old.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Elephant herds led by an older matriarch tend to do better in droughts. In the Amboseli test, herds with older matriarchs also recognised more calls."
+  }
+ ]
+}

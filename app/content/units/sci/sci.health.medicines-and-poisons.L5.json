@@ -25,7 +25,7 @@
    "concept": "A new medicine is found by testing many substances against one question, and most of them fail",
    "status": "defined",
    "definition": "Screening is testing a large number of substances to see which ones do something useful against one question.",
-   "description": "To find a medicine, scientists first choose a question, such as 'what stops this germ from growing?' They test thousands of substances against it, often on living cells in tiny dishes. A few do something useful. These are tested again and again, first on cells, then on animals, and at last on people, step by step, with doctors watching closely. At each step, most substances drop out, because they do nothing or they harm. Of the medicines that reach tests in people, only about one in ten is finally approved. The whole path often takes ten years or more. In India, the Central Drugs Standard Control Organisation checks the tests before a medicine can be sold.",
+   "description": "To find a medicine, scientists first choose a question, such as 'what stops this germ from growing?' They test thousands of substances against it. Often they use living cells in tiny dishes. A few do something useful. These are tested again and again, first on cells, then on animals, and at last on people, step by step, with doctors watching closely. At each step, most substances drop out, because they do nothing or they harm. Of the medicines that reach tests in people, only about one in ten is finally approved. The whole path often takes ten years or more. In India, the Central Drugs Standard Control Organisation checks the tests before a medicine can be sold.",
    "examples": [
     "A plastic plate with 96 tiny wells lets a scientist test 96 substances in one go.",
     "Most substances tried in a laboratory never become a medicine, and that is part of how the useful ones are found.",
@@ -61,7 +61,7 @@
     },
     {
      "who": "Chemists and doctors",
-     "explanation": "They say that a substance's origin tells you nothing about its safety. A substance is judged by what it does in a body and how much reaches it, whether it came from a leaf or a laboratory."
+     "explanation": "They say that a substance's origin tells you nothing about its safety. A substance is judged by what it does in a body and how much reaches it, whether the substance came from a leaf or a laboratory."
     }
    ],
    "art": "Two shelves, one with a cobra, a wild mushroom and a bunch of leaves and one with a tablet, a bottle of clean water and a plastic spoon, each with a small question mark.",
@@ -71,7 +71,7 @@
    "concept": "Many medicines began with the knowledge of healers, and people argue about who owns that knowledge",
    "status": "debated",
    "definition": "A patent is a legal right that lets a person or company stop others from making or selling an invention for a number of years.",
-   "description": "In 1997, India's Council of Scientific and Industrial Research challenged a United States patent on the healing use of turmeric, and the patent was cancelled because the use was already known in India for a long time. In 2005, a European patent on a neem-based product was cancelled after challenges by Indian and other groups. In 2001, India began a digital library of traditional knowledge so that patent offices could check old uses. In Kerala, scientists at a botanic garden learned from the Kani people of the Agasthyamalai hills about a plant called arogyapacha, which the Kani eat. In the 1990s a product was developed from it, and the garden agreed to share part of the money with a trust of the Kani community.",
+   "description": "In 1997, India's Council of Scientific and Industrial Research challenged a United States patent on the healing use of turmeric. The patent was cancelled because the use had been known in India for a long time. In 2005, a European patent on a neem-based product was cancelled after challenges by Indian and other groups. In 2001, India began a digital library of traditional knowledge so that patent offices could check old uses. In Kerala, scientists at a botanic garden learned from the Kani people of the Agasthyamalai hills about a plant called arogyapacha, which the Kani eat. In the 1990s a product was developed from it. The garden agreed to share part of the licence money with a trust of the Kani community. People still discuss whether this sharing was fair enough.",
    "examples": [
     "The Kani people shared what they knew about arogyapacha, and the institute shared part of the licence money with a Kani trust.",
     "India's Traditional Knowledge Digital Library lists many old Ayurvedic, Siddha and Unani recipes in several languages.",
@@ -80,7 +80,7 @@
    "perspectives": [
     {
      "who": "Communities who hold the knowledge, such as the Kani people",
-     "explanation": "They say that knowledge held for generations belongs to the community, and that if others profit, the community should share in the gain and have a say."
+     "explanation": "They say that knowledge held for generations belongs to the community. If others profit, the community should share in the gain and have a say."
     },
     {
      "who": "Scientists and companies who test and develop medicines",
@@ -95,10 +95,10 @@
    "context": "This card shows that a medicine can begin in a community's knowledge, and that the fair way to share it is argued."
   },
   {
-   "concept": "Many antibiotics come from soil microbes, who make them as weapons against rivals",
+   "concept": "Many antibiotics come from soil microbes, who make them against rivals",
    "status": "defined",
    "definition": "An antibiotic is a substance made by one microbe, or a copy of it made by people, that stops bacteria from growing or kills them.",
-   "description": "Soil holds trillions of microbes, and they compete for food. Many of them make chemicals that harm their rivals. In 1928, Alexander Fleming noticed that a mould on a dish had cleared the bacteria around it. In the 1940s, Howard Florey, Ernst Chain and Norman Heatley turned this into a medicine. In the 1940s, Dorothy Hodgkin used X-rays to work out the shape of the penicillin molecule. Selman Waksman's team in New Jersey searched soil on purpose. In 1943, his student Albert Schatz found streptomycin, the first medicine that worked against tuberculosis. Waksman alone received the 1952 Nobel Prize. After a court case, Schatz was legally recognised as a co-discoverer.",
+   "description": "Soil holds trillions of microbes, and they compete for food. Many of them make chemicals that harm their rivals. In 1928, Alexander Fleming noticed that a mould on a dish had cleared the bacteria around the mould. In the 1940s, Howard Florey, Ernst Chain and Norman Heatley turned this into a medicine. In the 1940s, Dorothy Hodgkin used X-rays to work out the shape of the penicillin molecule. Selman Waksman's team in New Jersey searched soil on purpose. In 1943, his student Albert Schatz found streptomycin, the first medicine that worked against tuberculosis. Waksman alone received the 1952 Nobel Prize. After a court case, Schatz was legally recognised as a co-discoverer.",
    "examples": [
     "Penicillin comes from a mould, and streptomycin from a soil bacterium of a kind named Streptomyces.",
     "The smell of fresh rain on dry soil comes partly from a chemical made by Streptomyces bacteria.",
@@ -136,10 +136,10 @@
    "concept": "Resistance is already there before the medicine arrives, as Esther Lederberg's velvet test showed",
    "status": "defined",
    "definition": "Replica plating is a way of copying the pattern of colonies from one dish to another, using a piece of sterile velvet as a stamp.",
-   "description": "Does a medicine cause resistance, or does it find resistance that is already there? In 1952, Esther Lederberg and Joshua Lederberg answered this with replica plating. They grew bacteria on a dish and pressed a piece of sterile velvet on top. They then stamped the velvet onto new dishes that held an antibiotic. Colonies grew in the same places on each new dish. Then they went back to the first dish, which had never touched the medicine, and found that the colonies in those places were the ones who resisted. So resistant bacteria existed before the medicine. The medicine only picked them out. Esther Lederberg's part is often left out of the story, and she did not share the Nobel Prize that went to Joshua Lederberg in 1958.",
+   "description": "Does a medicine cause resistance, or does it find resistance that is already there? In 1952, Esther Lederberg and Joshua Lederberg answered this with replica plating. They grew bacteria on a dish and pressed a piece of sterile velvet on top. They then stamped the velvet onto new dishes that held an antibiotic. Colonies grew in the same places on each new dish. Then they went back to the first dish, which had never touched the medicine. The colonies in those places were the ones who resisted. So resistant bacteria existed before the medicine. The medicine only picked them out. Esther Lederberg's part is often left out of the story, and she did not share the Nobel Prize that went to Joshua Lederberg in 1958.",
    "examples": [
     "A stamp pad copies one shape onto many sheets of paper, as velvet copied one pattern onto many dishes.",
-    "In 1943, Salvador Luria and Max Delbruck reached the same view from counting, by showing that mutations occur by chance and not in response to a medicine.",
+    "In 1943, Salvador Luria and Max Delbruck reached the same view by counting. They showed that mutations occur by chance and not in response to a medicine.",
     "The result tells doctors that using a medicine on a large number of germs is a kind of selecting."
    ],
    "perspectives": [
@@ -158,8 +158,8 @@
   {
    "concept": "Bacteria can pass resistance to each other, even across kinds",
    "status": "defined",
-   "definition": "A plasmid is a small ring of genes that a bacterium can pass to a neighbour, separate from the main set of genes that is passed to young.",
-   "description": "Bacteria do not only pass changes down to their young. They can also hand a small ring of genes, a plasmid, to a neighbour, even of another kind. A plasmid may carry a gene for resisting an antibiotic. In the late 1950s, Japanese researchers found a gut bacterium that resisted several medicines at once, and passed this to others on contact. Resistance genes also pass through water, soil and the gut of people and animals. In 2008 and 2009, researchers described a gene, named NDM-1 after New Delhi, in a patient who had been treated in New Delhi. The gene has since been found in many countries, and the name has been disputed, because the problem is shared across the world.",
+   "definition": "A plasmid is a small ring of genes that a bacterium can pass to a neighbour. It is separate from the main set of genes that is passed to young.",
+   "description": "Bacteria do not only pass changes down to their young. They can also hand a small ring of genes, a plasmid, to a neighbour, even of another kind. A plasmid may carry a gene for resisting an antibiotic. In the late 1950s, Japanese researchers found a gut bacterium that resisted several medicines at once, and passed this to others on contact. Resistance genes also pass through water, soil and the gut of people and other animals. In 2008 and 2009, researchers described a gene, named NDM-1 after New Delhi, in a patient who had been treated in New Delhi. The gene has since been found in many countries, and the name has been disputed, because the problem is shared across the world.",
    "examples": [
     "A resistance gene can pass from a harmless bacterium in the gut to a harmful one that arrives later.",
     "Resistant bacteria have been found in rivers and sewage in many countries, including near drug factories.",
@@ -205,7 +205,7 @@
    "concept": "The search for new antibiotics goes on: in soil, in computers, and in viruses that eat bacteria",
    "status": "idea",
    "definition": "A bacteriophage is a virus that infects only bacteria.",
-   "description": "Few new kinds of antibiotics have reached patients in recent decades. In 2015, a team led by Kim Lewis and Slava Epstein announced teixobactin, found by growing soil bacteria in a small chamber buried in the soil, which let bacteria grow that no one had managed to grow in dishes. In 2020, a team led by Jonathan Stokes, Regina Barzilay and James Collins used a computer program to search many millions of molecules, and picked one, called halicin, which killed many bacteria in dishes and in mice. Bacteriophages were used to treat infections in Georgia and Russia for decades, after Felix d'Herelle described them in 1917. They are being tested again in several countries. None of these paths is certain.",
+   "description": "Few new kinds of antibiotics have reached patients in recent decades. In 2015, a team led by Kim Lewis and Slava Epstein announced teixobactin. They found it by growing soil bacteria in a small chamber buried in the soil. This let bacteria grow that no one had managed to grow in dishes. In 2020, a team led by Jonathan Stokes, Regina Barzilay and James Collins used a computer program to search many millions of molecules. It picked one, called halicin, which killed many bacteria in dishes and in mice. Bacteriophages were used to treat infections in Georgia and Russia for decades, after Felix d'Herelle described them in 1917. They are being tested again in several countries. None of these paths is certain.",
    "examples": [
     "Teixobactin was found by letting soil bacteria grow in their own home, instead of a dish.",
     "Halicin was an old molecule, first tried for another purpose, that a computer program picked as likely to harm bacteria.",
@@ -228,7 +228,7 @@
    "concept": "Venom is a mixture of many protein tools, each fitted to one job",
    "status": "defined",
    "definition": "Venom is a mixture of substances that an animal injects, by a bite or a sting, to catch food or to defend herself.",
-   "description": "A snake's venom holds dozens of different proteins. Some act on nerves and stop the signals that reach muscles. Some act on blood and stop it clotting, or make it clot too much. Some break down tissue. Each protein fits a particular gate, or part of the body, like a key in a lock. In 1963, Chen-Yuan Lee and colleagues in Taiwan used a protein from the venom of the banded krait, a relative of India's common krait, to mark and then find the receptor, a gate on muscle cells where a nerve's message arrives. Later, Jean-Pierre Changeux and Ricardo Miledi used the same tool to pull this gate out of cells. Venom, which is dangerous, was also a way to learn how nerves pass messages to muscles.",
+   "description": "A snake's venom holds dozens of different proteins. Some act on nerves and stop the signals that reach muscles. Some act on blood and stop it clotting, or make it clot too much. Some break down tissue. Each protein fits a particular gate, or part of the body, like a key in a lock. In 1963, Chen-Yuan Lee and colleagues in Taiwan used a protein from the venom of the banded krait, a relative of India's common krait. It marked a receptor, a gate on muscle cells where a nerve's message arrives. This helped them find the receptor. Later, Jean-Pierre Changeux and Ricardo Miledi used the same tool to pull this gate out of cells. Venom, which is dangerous, was also a way to learn how nerves pass messages to muscles.",
    "examples": [
     "A cobra's venom is mostly one kind of protein that blocks the receptors on muscles, and so the muscles cannot receive the nerve's message.",
     "A Russell's viper's venom acts mostly on the blood, making it clot and then fail to clot.",
@@ -243,7 +243,7 @@
    "concept": "Venom evolved many times, and some animals resist it",
    "status": "defined",
    "definition": "Evolution is the change in a kind of living being over many generations, as some variations survive and spread.",
-   "description": "Venom has arisen separately in snakes, scorpions, spiders, jellyfish, cone snails, bees and even a mammal, the platypus, whose males have a venom spur on the hind leg. A venom may be made to catch food or to defend. Some animals have changed to resist venom. Mongooses, including kinds found in India, have changes in the receptors on their muscles, so that a cobra's nerve venom hardly binds them. In 1992, Barchan and colleagues showed this in the receptor of a mongoose. Even so, a mongoose can be bitten and killed, because speed and skill matter too. Opossums, hedgehogs and honey badgers resist venom in other ways. Fights between a cobra and a mongoose are not a show for people, since both animals can be harmed and no one should be near.",
+   "description": "Venom has arisen separately in snakes, scorpions, spiders, jellyfish, cone snails and bees. It has even arisen in a mammal, the platypus, whose males have a venom spur on the hind leg. A venom may be made to catch food or to defend. Some animals have changed to resist venom. Mongooses, including kinds found in India, have changes in the receptors on their muscles, so that a cobra's nerve venom hardly binds them. In 1992, Barchan and colleagues showed this in the receptor of a mongoose. Even so, a mongoose can be bitten and killed, because speed and skill matter too. Opossums, hedgehogs and honey badgers resist venom in other ways. Fights between a cobra and a mongoose are not a show for people, since both animals can be harmed and no one should be near.",
    "examples": [
     "A cone snail harpoons fish with a venom that stops them moving, and some cone snail venoms act on human nerves too.",
     "Honey badgers, hedgehogs and opossums are reported to resist some snake venoms in various ways, and researchers are still working out how.",
@@ -256,7 +256,7 @@
     },
     {
      "who": "Conservation biologists",
-     "explanation": "They note that many venomous animals and their habitats are threatened, and that when an animal vanishes, her venom is lost before it has been studied."
+     "explanation": "They note that many venomous animals and their habitats are threatened, and that when an animal vanishes, her venom is lost before anyone has studied it."
     }
    ],
    "art": "A tree of life with branches for snake, spider, scorpion, cone snail, jellyfish and platypus, each marked with a small drop of venom, and a mongoose at the side with a gate on her muscle cell drawn differently.",
@@ -289,7 +289,7 @@
    "concept": "Snakebite is a large health problem in India, and venom differs between places, so antivenom is still being improved",
    "status": "defined",
    "definition": "Antivenom is a medicine made to counter snake venom, given in a hospital.",
-   "description": "India has about 300 kinds of snakes, and most are harmless to people. A few cause most of the serious bites. The antivenom sold in India works against the venom of four of them, the spectacled cobra, the common krait, Russell's viper and the saw-scaled viper. It does not cover every snake, such as the hump-nosed pit viper of the Western Ghats. Venom can also differ from place to place within one kind of snake. Researchers such as Kartik Sunagar at the Indian Institute of Science in Bengaluru have found that Russell's viper venom varies across India, so antivenom made from snakes of one region may work less well in another. In 2024, India released a national plan to cut snakebite deaths by half by 2030.",
+   "description": "India has about 300 kinds of snakes, and most are harmless to people. A few cause most of the serious bites. The antivenom sold in India works against the venom of four of them, the spectacled cobra, the common krait, Russell's viper and the saw-scaled viper. It does not cover every snake, such as the hump-nosed pit viper of the Western Ghats. Venom can also differ from place to place within one kind of snake. Researchers such as Kartik Sunagar at the Indian Institute of Science in Bengaluru have found that Russell's viper venom varies across India. So antivenom made from snakes of one region may work less well in another. In 2024, India released a national plan with a goal of cutting snakebite deaths by half by 2030.",
    "examples": [
     "The Irula Snake Catchers' Cooperative in Tamil Nadu supplies venom for antivenom, as told in the Class 4 lesson.",
     "A hump-nosed pit viper bite needs different treatment from the four main snakes, and hospitals in the south learn to tell them apart.",
@@ -315,7 +315,7 @@
    "description": "A plant cannot run from a caterpillar, so many plants make bitter or poisonous substances. The aak plant, also called erukku or madar, has milky sap with substances that harm the heart muscle of many animals. The plain tiger butterfly lays her eggs on aak. The caterpillars eat the leaves and keep the poison in their bodies, and birds learn to leave them alone. Chilli plants make capsaicin, which burns the mouths of mammals. Birds do not sense it, and they spread the seeds. In 2001, Joshua Tewksbury and Gary Nabhan found that wild chilli seeds that passed through birds sprouted well. Aak sap can hurt the eyes, so children do not touch it.",
    "examples": [
     "Neem trees make bitter substances that put off many insects, and neem is used in some insect sprays.",
-    "Nicotine, made by the tobacco plant, protects its leaves from insects, and in people it is a harmful drug.",
+    "Nicotine, made by the tobacco plant, protects her leaves from insects, and in people it is a harmful drug.",
     "Oleander, which is planted along many Indian roads, is poisonous, and its leaves are never eaten."
    ],
    "perspectives": [
@@ -335,7 +335,7 @@
    "concept": "Some foods hold poisons that old recipes remove",
    "status": "defined",
    "definition": "A cyanide-forming substance is a chemical that releases cyanide, a fast poison, when it breaks apart.",
-   "description": "Cassava, the root called kappa in Kerala and tapioca in Tamil Nadu, holds a chemical in its cells that releases cyanide when the cells are broken, as when the root is cut, grated or chewed. Peeling, grating, soaking and cooking let the poison out, and people in many countries have passed the method down for generations. Where the method was shortened, for example in a hungry year, people have been harmed. Raw red kidney beans, called rajma, hold a protein that upsets the gut unless the beans are soaked and boiled well, which is why recipes boil them for a long time. A child does not cook these alone, and does not taste raw ones.",
+   "description": "Cassava, the root called kappa in Kerala and tapioca in Tamil Nadu, holds a chemical in her cells. The chemical releases cyanide when the cells are broken, as when the root is cut, grated or chewed. Peeling, grating, soaking and cooking let the poison out, and people in many countries have passed the method down for generations. Where the method was shortened, for example in a hungry year, people have been harmed. Raw red kidney beans, called rajma, hold a protein that upsets the gut unless the beans are soaked and boiled well. That is why recipes boil them for a long time. A child does not cook these alone, and does not taste raw ones.",
    "examples": [
     "Kappa in Kerala is peeled, boiled and drained, and the first water is poured away.",
     "A bitter kind of cassava holds more poison than a sweet kind, and needs more preparation.",
@@ -350,7 +350,7 @@
    "concept": "Some poisons build up as they move along a food chain, and DDT shows how, and why people still argue about it",
    "status": "debated",
    "definition": "A food chain is who eats whom, such as plants, insects, fish and birds. Biomagnification is the build-up of a poison at each step of the chain.",
-   "description": "Picture a pond sprayed against insects. Tiny water animals take up a little of a chemical that does not break down. Small fish eat many of them, and each fish carries the total of everything she ate. Larger fish and fish-eating birds carry the most. In the 1950s, DDT was sprayed widely for insects. In 1962, Rachel Carson, an American biologist, wrote Silent Spring, which showed that DDT thinned the eggshells of eagles and other birds so that the eggs cracked. Many countries banned DDT on farms in the 1970s. But DDT also saved lives by killing the mosquitoes that carry malaria. India has used it for indoor spraying against malaria and kala-azar, and some use continues under rules.",
+   "description": "Picture a pond sprayed against insects. Tiny water animals take up a little of a chemical that does not break down. Small fish eat many of them, and each fish carries the total of everything she ate. Larger fish and fish-eating birds carry the most. In the 1950s, DDT was sprayed widely for insects. In 1962, Rachel Carson, an American biologist, wrote Silent Spring. It argued that DDT thinned the eggshells of eagles and other birds so that the eggs cracked. Many countries banned DDT on farms in the 1970s. But DDT also saved lives by killing the mosquitoes that carry malaria. India has used it for indoor spraying against malaria and kala-azar. For kala-azar it switched to another spray in 2015, because sandflies had become resistant. Rules on what is sprayed change, so ask a health worker what is used now.",
    "examples": [
     "A little poison in water, a larger amount in small fish and the most in a fish-eating bird at the top.",
     "In the 1970s, birds such as peregrine falcons and bald eagles began to recover in the USA after the ban.",
@@ -377,7 +377,7 @@
    "concept": "A medicine given to cattle poisoned India's vultures",
    "status": "defined",
    "definition": "A carrion eater is an animal who eats the bodies of animals that have died.",
-   "description": "In the 1990s, vultures across India began to die in huge numbers, and by the early 2000s more than nine in every ten were gone. Their loss was counted by researchers such as Vibhu Prakash of the Bombay Natural History Society. The cause turned out to be diclofenac, a medicine vets gave to cattle for pain. Vultures that fed on the bodies of treated cattle died of kidney failure. India banned the cattle form of diclofenac in 2006. A safer pain medicine for cattle, meloxicam, is now used, and vultures are being bred in centres such as the Jatayu Conservation Breeding Centre at Pinjore in Haryana. A medicine that is safe for cattle was a poison for a bird far down the chain. The detective story of how the cause was found is told in the story of how we found out.",
+   "description": "In the 1990s, vultures across India began to die in huge numbers, and by the early 2000s more than nine in every ten were gone. Their loss was counted by researchers such as Vibhu Prakash of the Bombay Natural History Society. The cause turned out to be diclofenac, a medicine vets gave to cattle for pain. Vultures that fed on the bodies of treated cattle died of kidney failure. India banned the cattle form of diclofenac in 2006. A safer pain medicine for cattle, meloxicam, is now used. Vultures are being bred in centres such as the Jatayu Conservation Breeding Centre at Pinjore in Haryana. A medicine that is safe for cattle was a poison for a bird far down the chain.",
    "examples": [
     "Vultures can strip a carcass in hours, and so help to keep villages clean.",
     "Where vultures are missing, more bodies are left for rats and dogs to feed on, and people ask what this means for disease.",
@@ -390,7 +390,7 @@
     },
     {
      "who": "Conservation biologists such as Vibhu Prakash",
-     "explanation": "They argue that the loss shows how a medicine can reach far beyond the animal it was meant for, and that vets should check a medicine's effects on other beings before it is sold."
+     "explanation": "They argue that the loss shows how a medicine can reach far beyond the animal a medicine was meant for. Vets should check a medicine's effects on other beings before it is sold."
     }
    ],
    "art": "A cow in a field, a vulture eating from a carcass and, in a third frame, an empty tree where vultures once sat, with a small diagram of the medicine passing along each step.",
@@ -400,7 +400,7 @@
    "concept": "A poison can come from the ground: arsenic in well water in Bengal",
    "status": "defined",
    "definition": "Groundwater is water held in the rock and soil under the ground, which wells and hand pumps draw up.",
-   "description": "In the 1970s and 1980s, tube wells were dug across Bengal to give people water free of the germs found in river water. In 1983, Dipankar Chakraborti and colleagues at Jadavpur University in Kolkata found that water from some wells held arsenic, a poison that occurs naturally in the mud and sand which rivers brought down from the Himalayas. Arsenic has no colour, smell or taste, so nobody could tell. Years of drinking it harm the skin and other parts of the body. Today, wells are tested and marked, in Bangladesh with red or green paint. People use deeper wells, rainwater and filters. The wells were dug to help. A good aim can still bring a harm that no one foresaw.",
+   "description": "In the 1970s and 1980s, tube wells were dug across Bengal to give people water free of the germs found in river water. In 1983, Dipankar Chakraborti and colleagues at Jadavpur University in Kolkata found arsenic in water from some wells. Arsenic is a poison that occurs naturally in the mud and sand which rivers brought down from the Himalayas. Arsenic has no colour, smell or taste, so nobody could tell. Years of drinking it harm the skin and other parts of the body. Today, wells are tested and marked, in Bangladesh with red or green paint. People use deeper wells, rainwater and filters. The wells were dug to help. A good aim can still bring a harm that no one foresaw.",
    "examples": [
     "A test kit or a laboratory can tell whether well water holds arsenic, and tasting cannot.",
     "In Bangladesh, a red-painted tube well is unsafe for drinking, and a green one is safe.",
@@ -436,7 +436,7 @@
     },
     {
      "who": "Sunita Narain and the Centre for Science and Environment in Delhi",
-     "explanation": "They have argued that air pollution is a public problem that needs public action, such as cleaner fuel and vehicles and better public transport, and not only personal protection."
+     "explanation": "They have argued that air pollution is a public problem. It needs public action, such as cleaner fuel and vehicles and better public transport, and not only personal protection."
     }
    ],
    "art": "A hair strand beside a tiny dot labelled PM2.5 thirty times thinner, a smoky kitchen with a mother and child seen from outside, and a clean gas stove with an open window.",
@@ -446,7 +446,7 @@
    "concept": "When a poison escapes: the Bhopal gas leak of 1984, and the people who kept asking for justice",
    "status": "defined",
    "definition": "An industrial disaster is a harmful event that comes from the running of a factory, such as a leak of a dangerous gas.",
-   "description": "On the night of 2 to 3 December 1984, a gas called methyl isocyanate leaked from a pesticide factory in Bhopal, in Madhya Pradesh. It spread over sleeping neighbourhoods. Thousands of people died within days, and many more were harmed for the rest of their lives. Investigations found that safety systems in the plant were not working as they should. Survivors such as Rashida Bi and Champa Devi Shukla led a long campaign for medical care, compensation and a clean-up, and they won the Goldman Environmental Prize in 2004. Factory safety rules and environmental laws in India changed after Bhopal. Many survivors and their children are still waiting for full justice.",
+   "description": "On the night of 2 to 3 December 1984, a gas called methyl isocyanate leaked from a pesticide factory in Bhopal, in Madhya Pradesh. It spread over sleeping neighbourhoods. Thousands of people died within days, and many more were harmed for the rest of their lives. Investigations found that safety systems in the plant were not working as they should. Survivors such as Rashida Bi and Champa Devi Shukla led a long campaign for medical care, compensation and a clean-up. They won the Goldman Environmental Prize in 2004. Factory safety rules and environmental laws in India changed after Bhopal. Many survivors and their children are still waiting for full justice.",
    "examples": [
     "Many Bhopal survivors' groups still run clinics and ask for clean drinking water near the old factory.",
     "After Bhopal, India passed the Environment (Protection) Act in 1986.",
@@ -455,11 +455,11 @@
    "perspectives": [
     {
      "who": "Rashida Bi, Champa Devi Shukla and other survivors' groups",
-     "explanation": "They say that the harm was a failure of safety and care, that it was preventable, and that the people harmed should be fully cared for and the site cleaned."
+     "explanation": "They say the harm was a failure of safety and care, and that it could have been prevented. They say the people harmed should be fully cared for and the site cleaned."
     },
     {
      "who": "Union Carbide, the company, in the years after",
-     "explanation": "The company said the leak was caused by a person who put water into a tank on purpose. Investigators and many experts did not accept this, and found that safety systems had failed. The dispute continues in some accounts."
+     "explanation": "The company said that the leak began when water entered a tank through a deliberate act. Indian investigators and many other experts did not accept this and pointed to failed safety systems and poor upkeep. This is a disputed claim, and the two accounts differ."
     }
    ],
    "art": "A dim night street with a tall factory chimney in the distance and a crowd of people moving away, drawn simply and gently, with a woman holding a banner in a later frame.",
@@ -468,7 +468,7 @@
   {
    "concept": "Who decides what is safe? Experts and communities disagree",
    "status": "debated",
-   "definition": "A safety limit is a number, set by a group of experts, for the most of a substance that is allowed in something such as drinking water or air.",
+   "definition": "A safety limit is a number set by a group of experts. It gives the most of a substance that is allowed in something such as drinking water or air.",
    "description": "A safety limit comes from tests on cells, animals and people, and from a judgement about how much risk to accept. The judgement is not only science. Experts differ. For lead, a poison once added to petrol and paint, the scientist Clair Patterson showed in the 1960s that it was spreading everywhere. India phased out leaded petrol by 2000. Some argue that we should act at the first sign of harm, even if proof is thin, called the precautionary principle. Others say acting early on weak evidence costs money, jobs and sometimes health. Different countries set different limits for the same substance. Children, who are small and still growing, are often protected with tighter limits.",
    "examples": [
     "The World Health Organization sets a guideline for lead and arsenic in drinking water, and each country decides its own limit.",
@@ -486,7 +486,7 @@
     },
     {
      "who": "Communities who live near factories and mines",
-     "explanation": "They say that the people who breathe the air and drink the water should have a voice in what is called safe, and not only experts far away."
+     "explanation": "They say people who breathe the air and drink the water should have a voice in what is called safe. Experts far away should not decide alone."
     }
    ],
    "art": "A balance with 'act now' on one side and 'wait for proof' on the other, and a small group of villagers, a scientist and an official standing around it.",
@@ -496,7 +496,7 @@
    "concept": "In an emergency, call 112, take the container to a doctor, and trust no home remedy",
    "status": "defined",
    "definition": "A poisons helpline is a service staffed by trained doctors who can advise on poisoning at any hour.",
-   "description": "If someone may have swallowed a medicine, a cleaning liquid or a plant, breathed a gas or been bitten by a snake, tell a grown-up straight away, even if you fear being scolded. Call 112, the number for any emergency in India. India also has a national poisons helpline run from AIIMS in Delhi, on 1800 116 117, free of charge. Go to the nearest hospital, and take the container or a photo of it. Do not try to make the person vomit. Do not give salt water, milk, ghee or anything else to eat or drink, unless a doctor says so. For a snakebite, keep the person calm and still, and go to hospital at once. Do not cut, suck or tie the bite, and do not use herbs or stones. Medicines are given only by doctors.",
+   "description": "Someone may have swallowed a medicine, a cleaning liquid or a plant, breathed a gas or been bitten by a snake. Tell a grown-up straight away, even if you fear being scolded. Call 112, the number for any emergency in India. India also has a national poisons helpline run from AIIMS in Delhi, on 1800 116 117, free of charge. Go to the nearest hospital, and take the container or a photo of it. Do not try to make the person vomit. Do not give salt water, milk, ghee or anything else to eat or drink, unless a doctor says so. For a snakebite, keep the person calm and still, and go to hospital at once. Do not cut, suck or tie the bite, and do not put on a tight band, herbs or stones. Do not try to catch the snake. Medicines are given only by doctors.",
    "examples": [
     "A bottle of cleaning liquid is kept on a high shelf with its lid closed, and a grown-up keeps 112 and the helpline on the phone.",
     "A person who has swallowed a tablet by mistake may look well for hours, and still needs a doctor at once.",
@@ -565,7 +565,7 @@
    "hint": "Think about who does the picking and who decides how often the picking happens."
   },
   {
-   "q": "Who should own knowledge about a plant that a community has used for generations: the community, the scientist who tested it, the company that sells it, or everyone?",
+   "q": "A community has used a plant for generations. Who should own that knowledge: the community, the scientist who tested it, the company that sells it, or everyone?",
    "kind": "big",
    "hint": "Think about who did which part of the work, who bears the risk and who needs the medicine."
   },
@@ -632,7 +632,7 @@
    "Which foods in your own kitchen need the right preparation to be safe, and who taught the cook?"
   ],
   "art": [
-   "A tea shop at the edge of backwaters with a pot of steaming cassava, a woman with a ladle, a girl on the step and a visitor with a notebook.",
+   "A tea shop at the edge of backwaters. A pot of cassava steams, a woman holds a ladle, a girl sits on the step and a visitor holds a notebook.",
    "A notebook page with two small boxes joined by an arrow to a chemical symbol, and a pot with water being poured away.",
    "A plate with white kappa and red fish curry on a banana leaf, with steam rising."
   ]
@@ -648,19 +648,19 @@
   "deep_truth": {
    "truth": "In the Leaf Screen, one leaf water usually slowed the seeds more than another, and the plain tap water was a chemical too. Every leaf was natural. Looking at a leaf told you nothing about which water would slow a seed. Only the test showed it. So 'natural' and 'chemical' do not sort things into safe and harmful. Each substance has to be tested against the question you ask.",
    "habit": "We sort things into 'natural' and 'chemical', and treat the first as safe and the second as harmful. The test shows that a natural leaf can slow a seed, and that nothing about a leaf's look says what it will do.",
-   "evidence": "In the Leaf Screen, you set 10 green gram seeds on each of four damp cloths, one watered with plain water and three with water in which different leaves had soaked overnight. After three days, you counted sprouts and measured the longest root. Usually at least one leaf water gave fewer or shorter roots than plain water. If all four looked alike, that is a result too. It may mean the leaf waters were too weak to matter to a seed."
+   "evidence": "In the Leaf Screen, you set 10 green gram seeds on each of four damp cloths. One cloth gets plain water. Three get water in which different leaves soaked overnight. After three days, you counted sprouts and measured the longest root. Usually at least one leaf water gave fewer or shorter roots than plain water. If all four looked alike, that is a result too. It may mean the leaf waters were too weak to matter to a seed."
   },
   "three": {
    "who_am_i": "Your body is a place where substances meet living cells all day: food, air, water and sometimes medicines. What you are made of is also what you take in, and that line is crossed every minute.",
    "what_is_life": "Living beings make chemicals to feed, defend and heal themselves. Plants make poisons, soil microbes make antibiotics, and snakes make venom. Every being uses such chemicals, and every being can be harmed by them.",
    "what_is_this_world": "Nothing in the world is a poison or a medicine in itself. A substance becomes one when it meets a body. The same river carries what feeds a field and what harms a fish, and what is poured in at one place arrives at another."
   },
-  "thread": "A poison does not stay where it is put. It moves through water, air and food chains, so harm can reach vultures, fish and people far from the source. A medicine moves too, through a body, a river and a farm. So nothing is separate from what it touches. Consciousness is the ground from which every living being arises, and the person who takes a medicine, the germ who resists it and the vulture who eats from a field are that one ground in different forms. Many scientists do not accept this last step, and their view is given below.",
+  "thread": "A poison does not stay where it is put. It moves through water, air and food chains, so harm can reach vultures, fish and people far from the source. A medicine moves too, through a body, a river and a farm. So nothing is separate from what it touches. Consciousness is the ground from which every living being arises. The person who takes a medicine, the germ who resists it and the vulture who eats from a field are that one ground in different forms. Many scientists do not accept this last step, and their view is given below.",
   "teachings": [
    {
     "source": "The story of Jivaka and his teacher at Taxila, told in the Pali Vinaya, Mahavagga",
-    "teaching": "Jivaka, who became the Buddha's physician, was sent by his teacher to look around Taxila for any plant that was of no medical use. After a week he came back and said that he had found none.",
-    "link": "The story says that a plant becomes a medicine in the right use. The lesson adds that finding the right use takes testing, and that a leaf that slows a seed may be useful in one question and harmful in another."
+    "teaching": "In the story, Jivaka, who became the Buddha's physician, was sent by his teacher to look around Taxila for any plant that was of no medical use. After a week he came back and said that he had found none. The story is a tradition and is not tested history.",
+    "link": "The story says that a plant becomes a medicine in the right use. The lesson adds that finding the right use takes testing. A leaf that slows a seed may be useful for one question and harmful for another."
    },
    {
     "source": "Acaranga Sutra 1.4.1, a Jain scripture",
@@ -744,34 +744,26 @@
   ]
  },
  "playtest": {
-  "note": "Written as a deep part only. There is no dosing, no 'try this' on a person or animal, and no tasting or smelling of unknown things. Only seeds are used as the test living being. Emergency lines name 112 and the national poisons helpline, and say that no home remedy replaces a doctor. The Class 4 lesson's cards on antibiotics, venom and the Irula cooperative are pointed to and not repeated. Names of real researchers are given only where I am fairly sure, and are listed to verify.",
-  "main_investigation": "The Leaf Screen. Materials: whole green gram (moong) seeds, not split dal, about 40. Three kinds of fresh leaves that a grown-up helps you name and that are safe to touch, such as neem, mint, curry leaf, tulsi or eucalyptus. Four cups of about 250 millilitres, four plates, four pieces of clean cloth or kitchen paper, a marker, a spoon, a ruler, a second plate to cover each. Day 0, evening: in each of three cups, crush about 10 leaves with the back of a spoon and add about 150 millilitres of water. Label each cup with its leaf and 'not for drinking'. Fill the fourth cup with the same amount of plain water. Leave all four overnight, about 12 hours. Day 1, morning: strain each leaf water through a clean cloth into its cup. Lay a cloth in each plate and wet it with 3 tablespoons from its own cup. Place 10 seeds on each cloth, spread apart. Cover each plate with a second plate and keep them all in the same dim place. Before you start, write a guess: which cup will give the fewest and shortest sprouts, and why. Day 2: look, and add one tablespoon from the same cup to any cloth that is drying. Day 3: count the seeds with a root showing and measure the longest root in each plate with the ruler. In cool weather, count again on Day 4 or Day 5. Nothing is tasted or smelled closely. Wash hands after crushing leaves. Keep the cups away from small children and pets. Backup: if fewer than 7 of the 10 plain-water seeds have sprouted by Day 5, the seeds are old, so start again with a new packet. If all four plates look alike, that is a result. Try more leaves, about 20 in the cup, or a different leaf, and test again. When done, pour the leaf waters on soil or down the sink and put the seeds in the compost or the bin.",
+  "note": "Written as a deep part only. There is no dosing, no 'try this' on a person or animal, and no tasting or smelling of unknown things. Only seeds are used as the test living being. Emergency lines name 112 and the national poisons helpline, and say that no home remedy replaces a doctor. The Class 4 lesson's cards on antibiotics, venom and the Irula cooperative are pointed to and not repeated. Names of real researchers are given only where I am fairly sure, and are listed to verify. Fact check 8 Dec 2026: 26 items checked. Safety review: 112 first, helpline 1800 116 117, snakebite lines (no cutting, sucking, tying, tight band, herbs, stones; do not catch the snake), no dosing or tasting kept. The Leaf Screen now lists only neem, tulsi, curry leaf and mint, with 'not for drinking' (eucalyptus removed). The bean model and the warning-label bottle were made safe and workable (spare dark beans added, no-medicine step done on paper, bottle must only have held water). Corrected or softened: DDT in India (kala-azar spray switched in 2015 per a WHO India page; rules change); the Bhopal company claim is worded as a disputed claim; Kani sharing noted as still discussed; the Jivaka story marked as tradition. Other items are from memory and still need a person's check.",
+  "main_investigation": "The Leaf Screen. Materials: whole green gram (moong) seeds, not split dal, about 40. Three kinds of fresh leaves that a grown-up helps you name and that are safe to touch, such as neem, mint, curry leaf or tulsi. Four cups of about 250 millilitres, four plates, four pieces of clean cloth or kitchen paper, a marker, a spoon, a ruler, a second plate to cover each. Day 0, evening: in each of three cups, crush about 10 leaves with the back of a spoon and add about 150 millilitres of water. Label each cup with its leaf and 'not for drinking'. Fill the fourth cup with the same amount of plain water. Leave all four overnight, about 12 hours. Day 1, morning: strain each leaf water through a clean cloth into its cup. Lay a cloth in each plate and wet it with 3 tablespoons from its own cup. Place 10 seeds on each cloth, spread apart. Cover each plate with a second plate and keep them all in the same dim place. Before you start, write a guess: which cup will give the fewest and shortest sprouts, and why. Day 2: look, and add one tablespoon from the same cup to any cloth that is drying. Day 3: count the seeds with a root showing and measure the longest root in each plate with the ruler. In cool weather, count again on Day 4 or Day 5. Nothing is tasted or smelled closely. Wash hands after crushing leaves. Keep the cups away from small children and pets. Backup: if fewer than 7 of the 10 plain-water seeds have sprouted by Day 5, the seeds are old, so start again with a new packet. If all four plates look alike, that is a result. Try more leaves, about 20 in the cup, or a different leaf, and test again. When done, pour the leaf waters on soil or down the sink and put the seeds in the compost or the bin.",
   "verify": [
-   "About one in ten medicines that reach tests in people is approved, and the path often takes ten years or more (commonly cited figures).",
-   "CDSCO as the regulator that checks tests before a medicine is sold in India.",
-   "CSIR challenge to the turmeric patent in 1997; the neem patent case of 2005; India's Traditional Knowledge Digital Library from 2001.",
-   "Arogyapacha and the Kani community: the botanic garden (TBGRI), the 1990s product, and the sharing of money with a Kani trust; the effects of the product are not described as proven.",
-   "Fleming 1928; Florey, Chain and Heatley in the 1940s; Dorothy Hodgkin and the structure of penicillin; Waksman, Schatz and streptomycin in 1943; the 1950 court settlement; the 1952 Nobel Prize.",
-   "Doubling time of about 20 minutes and the sums: 2 to the power 9 is 512, and 2 to the power 24 is about 16.7 million.",
-   "Lederberg and Lederberg 1952 replica plating; Esther Lederberg's lambda phage; the Nobel Prize of 1958; Luria and Delbruck 1943.",
-   "Japanese researchers of the late 1950s on transferable drug resistance; NDM-1, named in 2009 after New Delhi; the Indian government's objection of 2010; WHO's 2015 guidance on naming diseases.",
-   "KARSAP in Kerala, 2018, as the first state action plan.",
-   "Teixobactin 2015 (Lewis, Epstein); halicin 2020 (Stokes, Barzilay, Collins); d'Herelle 1917; phage use in Georgia.",
-   "Lee and colleagues 1963 and krait bungarotoxin, and its use by Changeux and Miledi to find the receptor.",
-   "Mongoose receptor change (Barchan 1992), the species studied, and whether Indian mongooses share it.",
-   "Ziconotide approved 2004; exenatide approved 2005 and John Eng 1992; Russell's viper venom used in a blood clotting test.",
-   "The four snakes covered by Indian antivenom; the hump-nosed pit viper not covered; Sunagar's work on venom variation; the 2024 national action plan with a goal of halving deaths by 2030.",
-   "Aak (Calotropis) and the plain tiger butterfly; Tewksbury and Nabhan 2001; oleander as a roadside plant.",
-   "Cassava cyanide chemistry and the recipes; raw kidney beans and soaking and boiling; harm where methods were shortened in hungry years.",
-   "Carson 1962; DDT and eggshell thinning; India's use of DDT for malaria and kala-azar spraying and whether it continues.",
-   "Vulture losses of more than nine in ten; Vibhu Prakash; Oaks and colleagues 2003 and 2004; India's 2006 ban; meloxicam; the Jatayu Conservation Breeding Centre at Pinjore.",
-   "Chakraborti and colleagues 1983 arsenic in Bengal; red and green wells in Bangladesh.",
-   "A hair is about 70 micrometres thick; PM2.5; WHO guideline; Ujjwala scheme 2016.",
-   "Bhopal night of 2 to 3 December 1984; methyl isocyanate; Rashida Bi and Champa Devi Shukla and the 2004 Goldman Prize; Environment (Protection) Act 1986; the sabotage claim by the company.",
-   "Clair Patterson 1960s; India phased out leaded petrol by 2000.",
-   "The national poisons helpline number 1800 116 117 (checked on the AIIMS National Poisons Information Centre page on 11 December 2026, free of charge, open at any hour; check again before publishing) and that 112 is the national emergency number.",
-   "Larsson 2007 on drug factory waste near Hyderabad; WHO figure of more than 8 million tobacco deaths a year; infant botulism described in 1976 and the advice on honey.",
-   "The story of Jivaka and Taxila in the Pali Vinaya, the Acaranga Sutra 1.4.1 wording, and Isha Upanishad verse 1."
+   "About one in ten medicines in tests on people approved; ten years or more.",
+   "CDSCO; CSIR turmeric patent 1997; neem patent 2005; TKDL 2001.",
+   "Arogyapacha, the botanic garden (TBGRI), the 1990s product and the share paid to a Kani trust; the effects of the product are not described as proven.",
+   "Fleming 1928; Florey, Chain, Heatley; Hodgkin; Waksman and Schatz, the 1950 court settlement, 1952 Nobel Prize.",
+   "Lederberg 1952 replica plating; lambda phage; 1958 Nobel Prize; Luria and Delbruck 1943; Japanese transferable resistance in the late 1950s.",
+   "NDM-1 naming and the 2010 objection by India; WHO 2015 naming guidance; KARSAP 2018.",
+   "Teixobactin 2015; halicin 2020; d Herelle 1917; phage use in Georgia.",
+   "Lee 1963 and Changeux and Miledi; Barchan 1992 mongoose receptor; ziconotide 2004; exenatide 2005 (John Eng 1992).",
+   "Four snakes covered by Indian antivenom; hump-nosed pit viper not covered; Sunagar on venom variation; 2024 national plan to halve deaths by 2030.",
+   "Aak and plain tiger; Tewksbury and Nabhan 2001; oleander; cassava and rajma preparation.",
+   "Carson 1962; DDT in India today (the 2015 kala-azar switch is from a WHO India page; check what malaria programmes use now).",
+   "Vultures: more than nine in ten lost; Prakash; Oaks 2003 and 2004; 2006 ban; meloxicam; Jatayu centre.",
+   "Chakraborti 1983; red and green wells in Bangladesh; PM2.5 and hair width; WHO guideline; Ujjwala 2016.",
+   "Bhopal: 2 to 3 December 1984, methyl isocyanate, Rashida Bi and Champa Devi Shukla, Goldman Prize 2004, Environment (Protection) Act 1986; how the company claim and the investigators' view are worded.",
+   "Clair Patterson 1960s; India leaded petrol ended by 2000; Larsson 2007; WHO tobacco figure; infant botulism 1976.",
+   "Helpline 1800 116 117 (AIIMS National Poisons Information Centre): re-check before publishing; 112 national emergency number.",
+   "Jivaka and Taxila in the Pali Vinaya; Acaranga Sutra 1.4.1 wording; Isha Upanishad verse 1."
   ],
   "flashcard_words": [
    "medicine",
@@ -1062,7 +1054,7 @@
       },
       {
        "f": "A person is bitten by a snake. What is the first thing to do? a) Cut the bite and suck out the venom. b) Tie a tight cloth above the bite. c) Keep the person still and calm, and get to hospital quickly.",
-       "b": "Answer c. Cutting, sucking and tying do harm and do not remove venom. The right step is to keep the person still and go to hospital."
+       "b": "Answer c. Cutting, sucking, tying and herbs do harm and do not remove venom. The right step is to keep the person still and calm and go to hospital quickly."
       },
       {
        "f": "A hospital wants fewer resistant germs. Which helps most? a) Handwashing and clean wards, so fewer infections start. b) More antibiotics for everyone. c) Putting all the patients in one room.",
@@ -1227,7 +1219,7 @@
      "buy": "at home"
     }
    ],
-   "safety": "Leaf waters are never drunk, touched to the mouth, tried on a person or animal, or smelled closely. Label every cup 'not for drinking'. Keep the cups away from small children and pets. Wash your hands after crushing leaves. Use only leaves that a grown-up names and knows, and never plants you cannot name.",
+   "safety": "Leaf waters are never drunk, touched to the mouth, tried on a person or animal, or smelled closely. Label every cup 'not for drinking'. Keep the cups away from small children and pets. Wash your hands after crushing leaves. Use only leaves that a grown-up names and knows, such as neem, tulsi, curry leaf or mint, and never plants you cannot name. If your skin itches after touching a leaf, wash it and tell a grown-up.",
    "schedule": [
     {
      "day": 0,
@@ -1260,7 +1252,7 @@
    "setup": [
     {
      "art": "Three cups with crushed leaves in water and labels beside a fourth cup of plain water.",
-     "caption": "1. Crush about 10 leaves of one kind in a cup with the back of a spoon, add water and label the cup with the leaf and 'not for drinking'. Do the same for the other two leaves."
+     "caption": "1. Crush about 10 leaves of one kind in a cup with the back of a spoon. Add water and label the cup with the leaf and 'not for drinking'. Do the same for the other two leaves."
     },
     {
      "art": "Four plates with wet cloths, each beside its own labelled cup.",
@@ -1379,8 +1371,8 @@
      "buy": "at home"
     },
     {
-     "item": "a dark bean such as rajma",
-     "qty": 1,
+     "item": "dark beans such as rajma, for the resistant germ and its copies (never eaten raw)",
+     "qty": 64,
      "buy": "at home"
     },
     {
@@ -1394,7 +1386,7 @@
      "buy": "at home"
     }
    ],
-   "safety": "Keep beans away from children under 5, who may put them in the mouth.",
+   "safety": "Keep beans away from children under 5, who may put them in the mouth. The beans are counters only. Do not eat them raw, because raw rajma upsets the gut.",
    "schedule": [
     {
      "day": 1,
@@ -1443,12 +1435,12 @@
        ]
       }
      ],
-     "parent": "Doubling goes 1, 2, 4, 8, 16, 32, 64. After 7 copies there are 64 dark beans. Stop when there are a hundred or so."
+     "parent": "Doubling goes 1, 2, 4, 8, 16, 32, 64. After 6 doublings there are 64 dark beans. Stop when there are a hundred or so."
     },
     {
      "id": "a1s3",
      "mins": 7,
-     "do": "Try again with no medicine. Mix 99 light and 1 dark bean and just copy, doubling each colour until full. Compare the two bowls.",
+     "do": "Try again with no medicine, on paper. Write 99 light and 1 dark. Double both: 198 and 2. Double again: 396 and 4. Compare the share of dark beans with the first bowl.",
      "say": "Without the medicine, how many dark beans are there compared with light ones? What does the medicine change?",
      "kid": "Try again with no medicine. Compare the two bowls.",
      "adult": false,
@@ -1461,7 +1453,7 @@
        ]
       }
      ],
-     "parent": "Without the medicine, the dark beans stay about 1 in a hundred. With the medicine, they take over the bowl."
+     "parent": "Without the medicine, the dark beans stay about 1 in a hundred, so no beans are needed for this step. With the medicine, they take over the bowl."
     },
     {
      "id": "a1s4",
@@ -1703,7 +1695,7 @@
      "what": "Draw the journey of one medicine from its first discovery to the shelf, using what you learned."
     }
    ],
-   "record": "A one-page drawing of the journey of one medicine, such as penicillin or aspirin, with four steps and a note about what the label on the box says.",
+   "record": "A one-page drawing of the journey of one medicine, such as penicillin or aspirin. Show four steps and add a note about what the label on the box says.",
    "setup": [
     {
      "art": "A notebook page with four questions in a child's handwriting.",
@@ -1774,16 +1766,16 @@
    "title": "A warning label that anyone can read: design and test it",
    "mins": 35,
    "context": "This is a design problem. A warning on a cleaning bottle must be understood by anyone who sees it, whatever their age or language. You design a label for an empty, washed bottle, test it on five people and improve it.",
-   "problem": "Design a warning label for an empty, washed plastic bottle that stands for a cleaning liquid. Most people should understand 'do not drink, keep away from children' from 2 metres in 3 seconds.",
+   "problem": "Design a warning label for a clean plastic bottle that stands for a cleaning liquid. Most people should understand 'do not drink, keep away from children' from 2 metres in 3 seconds.",
    "constraints": [
-    "Use an empty plastic bottle that has been washed well. Put nothing in it.",
+    "Use a plastic bottle that only ever held water. Put nothing else in it.",
     "The label must be readable from 2 metres in 3 seconds.",
     "It must work for a person who does not read English, and for a young child who cannot read.",
     "Test it on at least 5 people, one at a time, without telling them what it means."
    ],
    "materials": [
     {
-     "item": "an empty, washed plastic bottle with a lid",
+     "item": "a clean plastic bottle with a lid that only ever held water",
      "qty": 1,
      "buy": "at home"
     },
@@ -1845,7 +1837,7 @@
        ]
       }
      ],
-     "parent": "Do not tell the people the meaning before they answer. Do not use a bottle that has held a real cleaning liquid unless it was washed very well and kept empty. Keep it away from small children."
+     "parent": "Do not tell the people the meaning before they answer. Never use a bottle that has held a real cleaning liquid or medicine, even if washed. Keep the bottle out of the hands of small children."
     },
     {
      "id": "ch1s2",
@@ -1962,16 +1954,16 @@
    "a": "Because most of the others did nothing, and that is a good thing to find out."
   },
   {
-   "j": "What is a vulture's best subject at school?",
-   "a": "Clean-up science, because she tidies the whole class."
+   "j": "Why do vultures not need a dustbin?",
+   "a": "They are the clean-up crew, so nothing is left to put in it."
   },
   {
    "j": "Why did the girl bring a ruler to the leaf experiment?",
    "a": "She wanted to measure the roots, not just guess."
   },
   {
-   "j": "Why did the seed go to the dentist after the experiment?",
-   "a": "She needed a root canal."
+   "j": "Why did the leaf test need four plates and not one?",
+   "a": "One plate shows a result, and four plates show a comparison."
   },
   {
    "j": "What is the best way to share leftover tablets?",
@@ -1986,8 +1978,8 @@
    "a": "Both turn leftovers into a clean start."
   },
   {
-   "j": "Why was the cassava such a good chemistry student?",
-   "a": "She knew when to let go of the first water."
+   "j": "Why is the first water of boiled kappa poured away?",
+   "a": "Because that water carries the cyanide away with it."
   }
  ],
  "maths": [
@@ -2031,7 +2023,7 @@
    "art": "A roadside oleander bush with pink flowers and a child standing back."
   },
   {
-   "text": "In a kitchen where kappa, rajma or other pulses are cooked, notice that the first water of cassava is poured away and that beans are soaked and boiled well. Notice that these steps are careful, old recipes.",
+   "text": "In a kitchen where kappa or rajma is cooked, notice two things. The first water of cassava is poured away, and beans are soaked and boiled well. These are careful, old recipes.",
    "art": "A pot of cassava boiling with a cook pouring away the first water."
   }
  ],
@@ -2057,8 +2049,8 @@
    "a": "112."
   },
   {
-   "q": "True or false: honey is safe for every baby.",
-   "a": "False. Honey is not safe for a baby under one year old."
+   "q": "What is a resistant germ?",
+   "a": "A germ that a medicine can no longer kill or stop."
   },
   {
    "q": "What does an antibiotic act on, bacteria or viruses?",
@@ -2164,7 +2156,7 @@
    "title": "Medicines, poisons and resistance (core)",
    "tier": "core",
    "mins": 25,
-   "context": "This sheet checks that you know how medicines are tested, why natural does not mean safe, how germs become resistant and what to do in an emergency.",
+   "context": "This sheet checks four things. How are medicines tested? Why does natural not mean safe? How do germs become resistant? What do you do in an emergency?",
    "items": [
     {
      "t": "mcq",
@@ -2525,9 +2517,9 @@
     },
     {
      "t": "truefalse",
-     "p": "A snakebite is best treated by tying the leg tightly.",
+     "p": "A snakebite that looks small can be treated at home with herbs or a stone placed on it.",
      "a": false,
-     "why": "False. Do not cut, suck or tie. Keep the person calm and still and go to hospital at once.",
+     "why": "False. Herbs and stones do not remove venom, and venom can act later. Keep the person calm and still and go to hospital at once.",
      "outcome": 6
     },
     {

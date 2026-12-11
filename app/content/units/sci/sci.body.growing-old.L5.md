@@ -1,9 +1,9 @@
 # Growing old: why bodies age, the animals that live longest, and caring for elders
 `sci.body.growing-old.L5`
 
-**Summary.** A mouse is old at two, a person at eighty, and a bowhead whale may live past two hundred. What sets the clock? In this lesson you test whether a seed can age while it rests, then follow damage and repair inside a body and nature's reasons for ageing. You meet tortoises, whales, a naked mole-rat and trees, and ask what elders know that nobody else does. You end with how a family and a neighbourhood can care for older people well.
+**Summary.** A mouse is old at two, a person at eighty, and a bowhead whale may live past two hundred. What sets the clock? In this lesson you test whether a seed can age while she rests, then follow damage and repair inside a body and nature's reasons for ageing. You meet tortoises, whales, a naked mole-rat and trees, and ask what elders know that nobody else does. You end with how a family and a neighbourhood can care for older people well.
 
-**Intro.** *Take a dry seed from the back of the cupboard and one from a fresh packet. They look the same. Are they the same?* Both seeds are alive and waiting. One has waited much longer. Today you ask what time does to a living being. Why is a mouse old at two years, a person at eighty and a giant tortoise at one hundred and fifty? You will sprout the old seeds beside the fresh ones, follow the damage and repair going on inside every body, and meet beings who live very long. You will also ask what older people know, and how to care for them well.
+**Intro.** *Take a dry seed from the back of the cupboard and one from a fresh packet. They look the same. Are they the same?* Both seeds are alive and waiting. One has waited much longer. Today you ask what time does to a living being. Why is a mouse old at two years, a person at eighty and a giant tortoise at one hundred and fifty? You will sprout the old seeds beside the fresh ones. You will follow the damage and repair going on inside every body, and meet beings who live very long. You will also ask what older people know, and how to care for them well.
 
 ## Learning outcomes
 0. I can say what ageing is, a slow loss of the body's power to repair itself, and say that scientists have no single agreed definition.
@@ -36,7 +36,7 @@
 - **Gene**: A short stretch of DNA that carries one instruction. *e.g.* TP53 is a gene that helps damaged cells to self-destruct.
 - **Rule of thumb**: A pattern that is often true but has exceptions. *e.g.* Bigger mammals usually live longer, but bats and people break the pattern.
 - **Verified age**: An age confirmed by records made at the time, such as a hatching date or a tag. *e.g.* A tortoise with a tag put on at hatching has a verified age.
-- **Growth ring**: The layer of wood a tree adds under its bark each year. *e.g.* Count the rings on a cut log to find the tree's age in years.
+- **Growth ring**: The layer of wood a tree adds under her bark each year. *e.g.* Count the rings on a cut log to find the tree's age in years.
 - **Heartwood**: The dark, dead middle of a tree trunk, which holds the tree up. *e.g.* Teak heartwood lasts a hundred years in a door or a boat.
 - **Matriarch**: The older female who leads a family group. *e.g.* An older elephant matriarch leads her herd to water in a dry year.
 - **Colony**: A group of the same kind of animal who live together and share the work. *e.g.* Naked mole-rats live in underground colonies with one breeding queen.
@@ -56,17 +56,17 @@
 A scraped knee at age nine usually heals in a few days. At age ninety the same scrape may take weeks. The hurt is the same size. What differs is how quickly and how fully the body repairs it. That change in repair, spread over many years, is what most biologists mean by ageing. The word 'old' is harder. A mouse is old at two years, a person at eighty, and a seed may wait for decades. Scientists measure age by years lived, by how well the body works, or by chemical signs in the cells, and the three do not always agree. There is no final definition. The tests in this lesson help you see why.
 - e.g. Two people of seventy can differ a great deal. One walks up a hill every morning, and the other finds stairs hard. Years lived is not the whole story.
 - e.g. A seed kept in a tin for ten years has lived ten years and has not grown a day.
-- e.g. A teak tree is sixty years old, yet the only living part of the trunk is a thin layer just under the bark.
+- e.g. A teak tree is sixty years old, yet most of the growing, living part of the trunk is a thin layer just under the bark.
 - **Doctors who care for older people, called geriatricians:** They look at what a person can do, such as walking, thinking clearly and managing their own day, more than at the birthday count. A fit person of eighty may be 'younger' in this sense than an unwell person of sixty.
 - **Biologists who study ageing in laboratories:** They define ageing as the loss of working power, or the rise in the chance of dying, as years pass. This lets them compare mice, worms and flies with one measuring stick, even though it leaves out much of what a long life means.
-### Every cell is damaged many times a day, and repair crews mend nearly all of it · *defined*
+### Every cell is damaged many times a day, and repair molecules mend nearly all of it · *defined*
 **Definition:** Damage is a change that stops a part of a cell working properly. Repair is the cell fixing that part, or clearing it away.
 
 Chemicals from food, sunlight, heat and the cell's own work harm its parts all day long. The long molecule called DNA, which holds the cell's instructions, is damaged many thousands of times each day in a single cell. Repair molecules find the damage and fix it, and almost every hit is mended within hours. A tiny share is missed. One missed hit does very little. But a body has trillions of cells, and missed hits stay and pile up across the years. Young bodies mend quickly. Older bodies mend a little less well. So ageing is not one sudden event. It is a long, slow balance between damage coming in and repair going out.
 - e.g. Skin cells are damaged by sunlight even on a cloudy day, and repair molecules mend the damage each night.
 - e.g. The lining of your gut meets food chemicals all day, so the lining is replaced every few days.
 - e.g. A cut on a finger closes in a few days because repair works fast in skin.
-- **Tomas Lindahl, Paul Modrich and Aziz Sancar, who shared the 2015 Nobel Prize in Chemistry:** Lindahl showed from the 1970s that DNA falls apart faster than the cell's instructions could survive, so repair must be going on all the time. Sancar found how cells repair damage from sunlight. Modrich found how cells fix copying mistakes.
+- **Tomas Lindahl, Paul Modrich and Aziz Sancar, who shared the 2015 Nobel Prize in Chemistry:** Lindahl showed from the 1970s that DNA is damaged all the time by ordinary chemistry, so repair must be going on all the time. Sancar found how cells repair damage from sunlight. Modrich found how cells fix copying mistakes.
 ### Some parts of a body are replaced all the time and some are kept for life, so parts age at different speeds · *defined*
 **Definition:** Renewal means that old cells are replaced by new ones, made when other cells divide.
 
@@ -84,7 +84,7 @@ A cell can stop dividing when it is badly damaged or has divided many times. Thi
 - e.g. In a young body, stopped cells in a wound are cleared quickly. In an older body, clearing is slower.
 - e.g. Sunlight on skin makes some cells stop dividing, which protects them from going wrong.
 - **Judith Campisi, a cell biologist in California:** She showed that stopped cells are a trade-off. They block cells from growing wildly when young, and they harm tissue slowly when many gather later. The same cells protect early and cost later.
-- **Researchers who ask whether clearing them will work in people:** Mice live in clean cages and for only two or three years. Medicines that clear stopped cells are now being tested in small trials in people. Nobody yet knows if they are safe and worth it.
+- **Researchers who ask whether clearing them will work in people:** Mice in a laboratory live in clean cages and for only two or three years. Medicines that clear stopped cells are now being tested in small trials in people. Nobody yet knows if they are safe and worth it.
 ### Cells recycle their own worn parts, and the recycling can slow with time · *defined*
 **Definition:** Autophagy, from Greek words meaning 'self' and 'eating', is the way a cell breaks down its own worn parts and reuses the pieces.
 
@@ -97,7 +97,7 @@ A cell makes thousands of molecules and parts, and they wear out. Left alone, wo
 ### Cells also die on purpose, and this planned death helps a body stay well · *defined*
 **Definition:** Apoptosis is a tidy, planned way for a cell to die, when signals tell the cell to do so.
 
-Not every cell death is damage. Before you were born, your fingers were joined like a paddle, and cells in the gaps died on purpose to free each finger. A tadpole's tail disappears the same way as the tadpole becomes a frog. In a grown person, tens of billions of cells die on purpose each day and are replaced. The planned death keeps tissues tidy. It also removes cells that are badly damaged before they can cause trouble. Sydney Brenner, Robert Horvitz and John Sulston, who shared the 2002 Nobel Prize, showed in a tiny worm that exactly 131 cells die in the same places every time the worm grows. So dying cells are part of how a living body is built and kept.
+Not every cell death is damage. Before you were born, your fingers were joined like a paddle, and cells in the gaps died on purpose to free each finger. A tadpole's tail disappears the same way as the tadpole becomes a frog. In a grown person, tens of billions of cells die on purpose each day and are replaced. The planned death keeps tissues tidy. It also removes cells that are badly damaged before they can cause trouble. Sydney Brenner, Robert Horvitz and John Sulston shared the 2002 Nobel Prize. They showed that in a tiny worm, exactly 131 cells die in the same places as each worm grows. So dying cells are part of how a living body is built and kept.
 - e.g. A tadpole's tail is taken in by the body as the legs grow.
 - e.g. The cells in the gap between two growing fingers die so that each finger stands free.
 - e.g. A skin cell badly harmed by sunlight can die by this route, and the skin peels.
@@ -106,14 +106,14 @@ Not every cell death is damage. Before you were born, your fingers were joined l
 ### Nature tests a body weakly on what happens late in life, so harm that arrives late can stay in a kind · *idea*
 **Definition:** Natural selection is the process by which kinds of living beings who leave more young become more common over many generations. It tests a trait by whether it helps a being survive and have young.
 
-Picture a wild mouse. Hunger, cold, cats and owls take most mice before their first birthday, and very few reach age three. Now imagine a harmful change that only shows itself at age three. Almost no mouse reaches age three, so almost none ever feel it, and selection almost never removes it. The change passes down. A change that shows itself at age one is tested far more, and gets removed. In 1952, the biologist Peter Medawar pointed this out. So harm that arrives late in life is weeded out weakly, and over many generations such harm can pile up. Ageing needs no plan. It is what is left over when selection looks away.
+Picture a wild mouse. Hunger, cold, cats and owls take most mice before their first birthday, and very few reach age three. Now imagine a harmful change that only shows itself at age three. Almost no mouse reaches age three, so almost none ever feel it, and selection almost never removes it. The change passes down. A change that shows itself at age one is tested far more, and gets removed. In 1952, the biologist Peter Medawar pointed this out. So harm that arrives late in life is weeded out weakly, and over many generations such harm can pile up. Ageing needs no plan. It is what is left over when selection acts only weakly on late life.
 - e.g. Mice kept safe in cages often live to two or three years, while in the wild most are gone within one year.
-- e.g. A harmful change that appears at age one in a mouse is quickly lost from the kind, while one that appears at age three is rarely noticed by selection.
-- e.g. In people, a harmful change that shows only after the age of eighty can pass on easily, because the people who carry it have usually already had children and grandchildren.
+- e.g. A harmful change that appears at age one in a mouse is quickly lost from the kind. One that appears at age three is rarely noticed by selection.
+- e.g. In people, a harmful change that shows only after the age of eighty can pass on easily. The people who carry it have usually already had children by then.
 ### Energy spent on repair and energy spent on young cannot both be spent twice, so many kinds trade one for the other · *debated*
 **Definition:** A trade-off means that getting more of one good thing costs some of another.
 
-A body has a limited supply of energy. It can spend it on growing, on having young, or on repairing itself. In 1977, the biologist Tom Kirkwood suggested that a being living in a dangerous place does better by spending more on young now, and less on careful repair. In the 1980s, Michael Rose bred fruit flies who were allowed to have young only late in life. After many generations the flies lived much longer. Linda Partridge showed that male fruit flies who mated more lived shorter lives. But the idea does not fit everything. Queen honey bees lay thousands of eggs and live for years, while worker bees live for weeks.
+A body has a limited supply of energy. It can spend it on growing, on having young, or on repairing itself. In 1977, the biologist Tom Kirkwood suggested something. A being in a dangerous place does better by spending more on young now, and less on careful repair. In the 1980s, Michael Rose bred fruit flies who were allowed to have young only late in life. After many generations the flies lived much longer. Linda Partridge showed that male fruit flies who mated more lived shorter lives. But the idea does not fit everything. Queen honey bees lay thousands of eggs and live for years, while worker bees live for weeks.
 - e.g. A queen honey bee lives for a few years and lays eggs all the time, while a worker lives weeks to a few months.
 - e.g. Fruit flies bred to have young late in life lived longer, but they had fewer young early.
 - e.g. In people, studies of large records find that women who had many children did not always live shorter lives, so the picture is mixed.
@@ -123,24 +123,24 @@ A body has a limited supply of energy. It can spend it on growing, on having you
 ### A test: opossums on an island without hunters aged more slowly than opossums on the mainland · *idea*
 **Definition:** A prediction of an idea is something that should be seen if the idea is true. A test checks whether it is.
 
-The ideas of the last two cards make a prediction. Beings who live in a safe place should be selected for slower ageing, because more of them reach old age. In 1993, the biologist Steven Austad tested this on Sapelo Island in the USA. Opossums there had none of the usual hunters. He compared them with opossums on the mainland. The island opossums lived noticeably longer and showed signs of ageing later, such as stiffening of a tendon in the tail. This fits the prediction. It is one island and one kind of animal, so it supports the idea and does not prove it.
+The ideas of the last two cards make a prediction. Beings who live in a safe place should be selected for slower ageing, because more of them reach old age. In 1993, the biologist Steven Austad tested this on Sapelo Island in the USA. Opossums there had none of the usual hunters. He compared them with opossums on the mainland. The island opossums lived noticeably longer and showed signs of ageing later, such as stiffening of a tendon in the tail. This fits the prediction. This was one island and one kind of animal, so the study supports the idea and does not prove it.
 - e.g. Birds and bats can fly away from hunters, and they usually outlive ground-living mammals of the same size.
-- e.g. Tortoises with armour, porcupines with spines and animals in burrows tend to live longer than similar animals in the open.
+- e.g. Tortoises with armour, porcupines with spines and animals in burrows tend to live longer than similar animals in the open. A giant tortoise can pass 150 years.
 - e.g. Not all tests agree. A 2004 study of guppies in Trinidad did not fit the prediction well, so scientists are still arguing.
-- **Researchers who read the island study as support:** Safer lives mean selection looks harder at old age, so ageing slows. They add other examples from birds, bats and tortoises.
+- **Researchers who read the island study as support:** Safer lives mean selection acts more strongly on old age, so ageing slows. They add other examples from birds, bats and tortoises.
 - **Researchers who point to the limits:** The island also differed in food and in other ways. A single island cannot show that safety alone caused the slower ageing. They want more tests in other places.
 ### Lifespans run from hours to thousands of years · *defined*
 **Definition:** A lifespan is how long a living being lives. The maximum lifespan of a kind is the longest age anyone has recorded.
 
-The adults of some mayflies live only a few hours or days. A fruit fly lives about two months in a laboratory, and a mouse two to three years. A dog lives about ten to fifteen years, an Asian elephant 60 or more, and a person up to about 120 at the very most. Giant tortoises can pass 150, and bowhead whales may pass 200. The Greenland shark, met in the Class 3 lesson on growing old, was measured at more than 270. A bristlecone pine tree in California is more than 4,800 years old. The range from a day to thousands of years is huge, and it makes us ask what sets the clock.
+The adults of some mayflies live only a few hours or days. A fruit fly lives about two months in a laboratory, and a mouse two to three years. A dog lives about ten to fifteen years, an Asian elephant 60 or more, and a person up to about 122 years at the very most. Giant tortoises can pass 150, and bowhead whales may pass 200. The Greenland shark, met in the Class 3 lesson on growing old, was measured at more than 270. A bristlecone pine tree in California is more than 4,800 years old. The range from a day to thousands of years is huge, and it makes us ask what sets the clock.
 - e.g. A mayfly adult may live just a day while her young spent a year or more in the water.
 - e.g. A dog lives ten to fifteen years, yet a person can live to ninety or more.
 - e.g. The tallest teak trees of Kerala live for well over a hundred years.
 ### Bigger bodies usually live longer, but birds, bats and people break the rule · *idea*
 **Definition:** A rule of thumb is a pattern that is often true but has exceptions.
 
-Across mammals, bigger animals have slower hearts and usually live longer. A mouse's heart beats about 600 times a minute and the mouse lives about 2 years. An elephant's heart beats about 30 times a minute and the elephant lives about 60 years. Multiply, and each gets roughly a billion heartbeats. This is called the rate of living idea. But people have about 70 beats a minute and live about 80 years, which comes to about 3 billion. Birds and bats beat the rule more. A small bat can outlive a dog many times its size. So size and speed of living are only part of the answer.
-- e.g. A mouse: about 600 beats a minute, about 2 years, about 600 million beats in a lifetime.
+Across mammals, bigger animals have slower hearts and usually live longer. A mouse's heart beats close to 600 times a minute, and the mouse lives about 2 years. An elephant's heart beats close to 30 times a minute, and the elephant lives about 60 years. Multiply, and each gets roughly a billion heartbeats. This is called the rate of living idea. But people have about 70 beats a minute and live about 80 years, which comes to about 3 billion. Birds and bats beat the rule more. A small bat can outlive a dog that is many times bigger than she is. So size and speed of living are only part of the answer.
+- e.g. A mouse: close to 600 beats a minute, about 2 years, around 600 million beats in a lifetime.
 - e.g. An elephant: about 30 beats a minute, about 60 years, about 900 million beats.
 - e.g. A person: about 70 beats a minute, about 80 years, about 3 billion beats.
 - **Max Rubner, a German scientist, in 1908:** He noticed that the energy used per gram of body over a lifetime was similar across several mammals. This was the first form of the rate of living idea.
@@ -148,29 +148,29 @@ Across mammals, bigger animals have slower hearts and usually live longer. A mou
 ### Giant tortoises can live more than a century, and big claims about age need records · *defined*
 **Definition:** An age is verified when records made at the time, such as a hatching date or a tag, show it. Without records it is only an estimate.
 
-Giant tortoises are among the longest-lived land animals. Jonathan, a Seychelles giant tortoise living on the island of Saint Helena in the South Atlantic, is thought to have hatched about 1832, which would make him nearly 200 years old. Tortoises grow slowly, and armour keeps most hunters away. Scientists cannot read a tortoise's age reliably from rings on the shell, because the shell wears. So they look for records. In India, a famous tortoise named Adwaita lived in the Alipore Zoo in Kolkata and died in 2006. The zoo said he was about 250 years old. No records from his early life exist, so scientists treat the claim as unproven.
+Giant tortoises are among the longest-lived land animals. Jonathan is a Seychelles giant tortoise who lives on the island of Saint Helena in the South Atlantic. He is thought to have hatched about 1832, which would make him nearly 200 years old. Tortoises grow slowly, and armour keeps most hunters away. Scientists cannot read a tortoise's age reliably from rings on the shell, because the shell wears. So they look for records. In India, a famous tortoise named Adwaita lived in the Alipore Zoo in Kolkata and died in 2006. The zoo said he was about 250 years old. No records from his early life are known, so many scientists treat the claim as unproven. Views differ, and the next card gives both.
 - e.g. Jonathan is believed to have been fully grown when he arrived on Saint Helena in 1882, which is why his hatching is placed about 1832.
 - e.g. Adwaita was said to have once belonged to Robert Clive, who died in 1774. Nobody has found records that prove this.
 - e.g. Many zoos now keep tags, photographs and weights for every tortoise, so that future ages can be checked.
-- **The Alipore Zoo, Kolkata, in the 2000s:** The zoo's keepers believed Adwaita was about 250 years old, from stories passed down and from his size. They treated him with great care.
+- **The Alipore Zoo, Kolkata, in the 2000s:** The zoo's keepers believed Adwaita was about 250 years old, from stories about where he came from. They treated him with great care.
 - **Scientists who check age claims:** They say a claim of 250 years needs a record made at the time. They say it is better to say 'a very old tortoise, age unknown' than to give a number nobody can check.
 ### Bowhead whales may live more than two hundred years, and scientists read their age from chemistry, ear plugs and old harpoon points · *defined*
-**Definition:** Aspartic acid racemisation is a slow, steady change in a protein building block in the eye lens, which scientists count to estimate the age of a whale.
+**Definition:** Aspartic acid racemisation is a slow, steady change in a protein building block in the eye lens. Scientists measure it to estimate the age of a whale.
 
-A bowhead whale lives in the cold Arctic seas and can be 18 metres long. A whale cannot be tagged for a hundred years, so scientists use clues. One clue is a chemical change in the eye lens that builds up at a steady rate. In 1999, John Craig George and colleagues used it and estimated that one bowhead was 211 years old. Another clue is layers in the wax ear plug, which may be counted like the rings of a tree. A third clue is old harpoon points found inside whales. Some were made in the 1800s. The Iñupiat whalers of Alaska had long said that some whales lived longer than any person.
-- e.g. A stone-and-iron harpoon tip of an old kind was found inside a bowhead whale caught in the 2000s, which suggests the whale was more than a century old.
-- e.g. Baleen whales have a wax plug in the ear, with a layer for each period of feeding and fasting.
-- e.g. The Indian Ocean is home to blue and Bryde's whales, and whale studies off the Kerala and Gujarat coasts are still young, so their lifespans are not yet well known.
+A bowhead whale lives in the cold Arctic seas and can be 18 metres long. A whale cannot be tagged for a hundred years, so scientists use clues. One clue is a chemical change in the eye lens that builds up at a steady rate. In 1999, John Craig George and colleagues used it and estimated that one bowhead was 211 years old. Another clue is layers in the wax ear plug, which may be counted a little like the rings of a tree. A third clue is old harpoon points found inside whales. Some were made in the 1800s. The Iñupiat whalers of Alaska had long said that some whales lived longer than any person.
+- e.g. An old kind of harpoon point was found inside a bowhead whale caught in the 2000s. This suggests the whale was more than a century old.
+- e.g. Baleen whales have a wax plug in the ear, with layers that scientists read as marking feeding and fasting seasons.
+- e.g. Blue and Bryde's whales live in the Indian Ocean. Studies of whales off India's coasts are still young, so their lifespans are not yet well known.
 - **Iñupiat whalers of northern Alaska:** Elders told researchers that the whales seemed to live longer than people. Their records and stories were taken seriously by the scientists who studied the whales.
 - **John Craig George and other whale biologists:** They combined the eye-lens chemistry, harpoon points and body size to estimate ages, and note that each method has a margin of error.
 ### Big, long-lived bodies should have more faulty cell growth, yet they do not, and nobody has fully explained why · *idea*
-**Definition:** Peto's paradox is the puzzle that animals with many more cells, who also live long, do not get more of the cell growth that has gone wrong.
+**Definition:** Peto's paradox is a puzzle. Animals with many more cells, who also live long, do not get more of the cell growth that has gone wrong.
 
-A cell can go wrong when it divides, and then it may keep dividing without stopping. A whale has about a thousand times more cells than a person and lives as long or longer. If each cell had the same small chance of going wrong, whales should have it far more often, and they do not. The puzzle was pointed out by Richard Peto in 1977. Researchers have found some clues. In 2015, teams led by Joshua Schiffman and Vincent Lynch found that African elephants have about twenty copies of a gene called TP53, whose job includes making damaged cells self-destruct. People have two. Research on bowhead whales suggests better repair of DNA as well, and the work goes on.
+A cell can go wrong when it divides, and then it may keep dividing without stopping. A whale has about a thousand times more cells than a person and lives as long or longer. If each cell had the same small chance of going wrong, whales should have it far more often, and they do not. The puzzle was pointed out by Richard Peto in 1977. Researchers have found some clues. In 2015 and 2016, teams led by Joshua Schiffman and Vincent Lynch found that African elephants have about twenty copies of a gene called TP53. Its job includes making damaged cells self-destruct. People have two. Research on bowhead whales suggests better repair of DNA as well, and the work goes on.
 - e.g. A person has two copies of the TP53 gene and an elephant has about twenty.
 - e.g. A bowhead whale's body is about a thousand times heavier than yours, yet whales are not known to be plagued by this problem.
 - e.g. Naked mole-rats, who are small, also seem very well protected.
-- **Joshua Schiffman and Vincent Lynch, in 2015:** More copies of a protective gene may let elephants remove damaged cells more strongly. Their findings were published in the same year.
+- **Joshua Schiffman and Vincent Lynch, and their teams:** More copies of a protective gene may let elephants remove damaged cells more strongly. Their papers appeared in 2015 and 2016.
 - **Vera Gorbunova and Andrei Seluanov, who study long-lived animals:** Different long-lived animals may have found different answers. Whales may use better DNA repair, and mole-rats seem to use other protections. There may be no single secret.
 ### Naked mole-rats and some bats live far longer than their size predicts, and scientists argue about whether they age at all · *debated*
 **Definition:** A rise in the chance of dying with age is what most scientists use to say that a kind ages. If the chance stays flat, the kind may age very little.
@@ -182,9 +182,9 @@ A naked mole-rat is about as long as your finger. They live in underground colon
 - **Rochelle Buffenstein and colleagues:** They argue that naked mole-rats seem to dodge the usual pattern of ageing, and that studying how could teach us a lot.
 - **Scientists who doubt it:** They point out that no animal escapes death, that laboratory records can mislead, and that the numbers of very old naked mole-rats are small. They want longer records from more colonies.
 ### Plants age in their own ways, because they keep adding new growth while old parts fall away · *defined*
-**Definition:** A plant grows by adding new parts at its tips and under its bark, so a plant can be very old while its living parts are young.
+**Definition:** Plants grow by adding new parts at their tips and under the bark. So a tree can be very old while her living parts are young.
 
-A person's body has one heart and one brain, which cannot be replaced. A tree is built differently. It adds new growth at the tips of its branches and in a thin layer under its bark. Old leaves fall, old branches die and the tree goes on. A banyan can do even more. It sends down prop roots, which thicken into new trunks. The Great Banyan in the Acharya Jagadish Chandra Bose Indian Botanic Garden at Howrah, West Bengal, is over 200 years old and has many such trunks. The oldest tree with a known planting date is probably the Sri Maha Bodhi in Anuradhapura, Sri Lanka. Old chronicles say it grew from a cutting that Sanghamitta brought in 288 BCE.
+A person's body has one heart and one brain, which cannot be replaced. A tree is built differently. It adds new growth at the tips of its branches and in a thin layer under its bark. Old leaves fall, old branches die and the tree goes on. A banyan can do even more. It sends down prop roots, which thicken into new trunks. The Great Banyan in the Acharya Jagadish Chandra Bose Indian Botanic Garden at Howrah, West Bengal, is over 200 years old and has many such trunks. The oldest tree with a recorded planting date is probably the Sri Maha Bodhi in Anuradhapura, Sri Lanka. Old chronicles say it grew from a cutting that Sanghamitta brought in 288 BCE.
 - e.g. A bristlecone pine in California has lived more than 4,800 years.
 - e.g. A banyan spreads across a large area by new trunks formed from prop roots.
 - e.g. A rice plant lives only about four or five months, and then dies after making seed. So not every plant is long-lived.
@@ -194,7 +194,7 @@ A person's body has one heart and one brain, which cannot be replaced. A tree is
 **Definition:** Processing speed is how fast the brain handles new information. Knowledge is what a person has learned and kept.
 
 Large studies follow the same people for decades. The Seattle Longitudinal Study, begun by K. Warner Schaie in 1956, tested thousands of adults at intervals. On average, speed in solving new puzzles starts to slow in middle age. But vocabulary and general knowledge keep rising into the sixties and seventies. Laura Carstensen at Stanford found that older adults tend to put more weight on what matters most to them, and on closeness. Many surveys find that older adults report feeling calmer than younger adults. These are averages. Each person differs, and many people stay sharp, learn new skills and start new work in later life.
-- e.g. A fisherwoman who has worked the same coast for fifty years can read the sky and the sea in a way that a young person has not yet learned.
+- e.g. A fisherwoman who has worked the same coast for fifty years can read the sky and the sea. A young person has not yet learned to do this.
 - e.g. A teacher who has retired from school often knows a whole village's families and stories better than any new arrival.
 - e.g. A grown-up who has told the same story many times often tells it better than any new teller.
 - **Laura Carstensen, a psychologist who studies ageing:** Older people who see that time is shorter often turn towards things and people that matter most. She argues this is a strength.
@@ -202,16 +202,16 @@ Large studies follow the same people for decades. The Seattle Longitudinal Study
 ### Older individuals teach and lead in other animals too, and in people · *defined*
 **Definition:** A matriarch is the older female who leads a family group. A repository of knowledge is a place where useful knowledge is kept.
 
-In 2001, a team led by Karen McComb played recorded calls of other elephant families to herds in Amboseli, Kenya. Herds led by older matriarchs recognised the calls of more other families, and reacted better to calls of strangers. Asian elephant herds in the forests of Kerala and Tamil Nadu are also led by an older female. A Laysan albatross called Wisdom, ringed at Midway Atoll in 1956, was still raising chicks at the age of at least 70. In people, elders carry stories that save lives. After the 1907 earthquake and sea wave on Simeulue island in Indonesia, elders kept telling a story of the wave, and in 2004 most islanders ran to high ground at once.
+In 2001, a team led by Karen McComb played recorded calls of other elephant families to herds in Amboseli, Kenya. Herds led by older matriarchs recognised the calls of more other families, and reacted better to calls of strangers. Asian elephant herds in the forests of Kerala and Tamil Nadu are also led by an older female. A Laysan albatross called Wisdom, ringed at Midway Atoll in 1956, was still raising chicks at the age of at least 70. In people, elders carry stories that save lives. After the 1907 earthquake and sea wave on Simeulue island in Indonesia, elders kept telling a story of the wave. In 2004 most islanders ran to high ground at once.
 - e.g. Orca grandmothers lead their families to salmon in poor years, as told in the Class 3 lesson on growing old.
-- e.g. Elephant herds led by an older matriarch tend to do better in droughts.
+- e.g. Elephant herds led by an older matriarch tend to do better in droughts. In the Amboseli test, herds with older matriarchs also recognised more calls.
 - e.g. Many Indian farmers and fisherfolk learn the signs of rain and tide from an older neighbour.
 - **Karen McComb and colleagues, studying elephants in Kenya:** Their experiments suggest that older matriarchs hold knowledge about who is who, which helps a whole herd. They say this knowledge is lost if the matriarch dies.
-- **The people of Simeulue island, Indonesia:** They tell that a story of a sea wave, passed down from the 1907 wave, led most of the islanders to run uphill in 2004, when the sea drew back. Researchers who visited recorded the story and its songs.
+- **The people of Simeulue island, Indonesia:** They say that a story of a sea wave, passed down from 1907, led most islanders to run uphill in 2004 when the sea drew back. Researchers who visited recorded the story and its songs.
 ### Ageism treats people as less able only because they are old, and some studies link beliefs about ageing to how people age · *debated*
 **Definition:** Ageism is judging or treating people unfairly because of their age.
 
-A 2021 report by the World Health Organization estimated that about one in two people in the world hold ageist views of older people. Ageism hides in small things. It is in 'too old to learn' and in 'don't bother him'. Becca Levy at Yale found that people who held positive views of ageing in middle age lived on average 7.5 years longer than people with negative views. This study followed 660 adults in the USA from 1975. It does not prove that beliefs cause longer life, because healthier people may also think more kindly about ageing. Other studies find that older people who hear negative words about age do worse on tests soon after. Scientists still argue about how large the effect is.
+A 2021 report by the World Health Organization estimated that about one in two people in the world hold ageist views of older people. Ageism hides in small things. It is in 'too old to learn' and in 'don't bother him'. Becca Levy at Yale studied people aged 50 and over. Those with more positive views of ageing lived on average 7.5 years longer than those with less positive views. This study followed 660 adults in Ohio, USA, from 1975, and counted the years afterwards. It does not prove that beliefs cause longer life, because healthier people may also think more kindly about ageing. Other studies find that older people who hear negative words about age do worse on tests soon after. Scientists still argue about how large the effect is.
 - e.g. Many Indian languages have loving words that children use for any older person, such as Paati, Thatha, Ammachi and Ajji.
 - e.g. A worker who is told he is 'too old for the new machine' is not given a chance to learn.
 - e.g. A 94-year-old who is asked for her opinion at a family decision feels she still matters.
@@ -223,7 +223,7 @@ A 2021 report by the World Health Organization estimated that about one in two p
 Older people stay stronger and steadier when they keep moving, in ways their doctor agrees with. A clear floor, a light on the way to the toilet, glasses and hearing aids that fit, and a seat in the bathroom all help. So do company and a role in the home. Speak clearly, face the person, and give them time to answer. Do not do for them what they can still do. Ask for their help and their stories. Women do most of the caring in many homes, often without pay, so sharing the work among everyone is part of good care. In an emergency, call 112. If an older person falls, tell a grown-up straight away and do not try to lift them yourself.
 - e.g. In Kerala, a larger share of people are over 60 than in most states, and many neighbourhoods run clubs and visits for elders.
 - e.g. Some older people live alone because their families have moved for work. A neighbour who calls in for a chat and a cup of tea can matter a great deal.
-- e.g. India has a law, the Maintenance and Welfare of Parents and Senior Citizens Act of 2007, which states that adult children and relatives must support older parents who cannot support themselves.
+- e.g. India has a law from 2007 on the care of parents and senior citizens. It says adult children, and in some cases relatives, must support older people who cannot support themselves.
 - **Confucius, in the Analects, book 2, about 500 BCE:** He said that to give parents food is not enough, because we feed dogs and horses too. Without respect, he asked, what is the difference? Care means kindness and respect together.
 - **Indian traditions of seva, or selfless service:** Care for elders is seen as a duty and a gift. Some thinkers add that a society is judged by how it treats the people who can give it least back.
 - **People who live in care homes and those who support them:** Some elders choose a care home because it gives them skilled help and company. Others feel cut off. The best care follows what each person wants.
@@ -233,14 +233,14 @@ Older people stay stronger and steadier when they keep moving, in ways their doc
 Researchers want to know whether the pace of ageing can be changed. In mice, a medicine called rapamycin, first found in soil from Easter Island, has extended lifespan in careful studies. In monkeys, two big studies of eating a lot less food gave different answers. One in Wisconsin in 2009 found longer lives. One in the USA's National Institute on Aging in 2012 found no extra years. The foods and the control groups differed. Many scientists say the aim should be healthspan, not lifespan. Children are growing and need full meals, so this is research on adults, done by doctors. Pills and creams sold as anti-ageing mostly have no good evidence.
 - e.g. In the Wisconsin monkey study of 2009, monkeys fed less lived longer. In the 2012 national study, they did not.
 - e.g. In 1993, Cynthia Kenyon changed one gene in tiny worms and the worms lived about twice as long, as told in the Class 3 lesson.
-- e.g. A famous Indian system, Ayurveda, describes a branch called rasayana that aims at health in later life. Many of its remedies have not yet been tested by fair trials.
+- e.g. A famous Indian system, Ayurveda, describes a branch called rasayana that aims at health in later life. Many of its remedies have not yet been tested in fair trials.
 - **Researchers on healthspan, who study ageing as a whole:** They argue that if the body's basic ageing is slowed, many illnesses of later life may come later. They say it is better to aim at more good years than at more years.
 - **Doctors who treat each illness one at a time:** They say that proven treatments for each illness, plus movement, food, sleep and company, already add good years. They doubt that treating ageing itself is ready.
 - **Thinkers who ask who benefits:** If a treatment worked, who would be able to pay for it, and what would a society of very long lives need? They say these questions should be asked now.
 
 ## Mostly agreed
-- People in their nineties get clearly stronger when they train their muscles. *How we know:* In 1990, Maria Fiatarone and colleagues in Boston trained ten very frail nursing-home residents aged 86 to 96 on a leg-strength exercise for eight weeks. Their muscle strength rose a great deal, and several went from needing a walking frame to walking with a stick. Later and larger studies have found the same.
-- Inside one kind of animal, bigger bodies often live shorter lives. *How we know:* Records of many dog breeds show that large breeds, such as Great Danes, live on average about eight to ten years, and small breeds, such as many terriers, live twelve to fifteen. This runs opposite to the rule that bigger kinds of animals live longer, and it is why scientists no longer treat size alone as the answer.
+- People in their nineties get clearly stronger when they train their muscles. *How we know:* In 1990, Maria Fiatarone and colleagues in Boston trained ten very frail nursing-home residents aged 86 to 96 on a leg-strength exercise for eight weeks. Their muscle strength rose a great deal and their walking speed improved. Later and larger studies have found the same kind of gain.
+- Inside one kind of animal, bigger bodies often live shorter lives. *How we know:* Records of many dog breeds show that large breeds, such as Great Danes, live on average about eight to ten years. Small breeds, such as many terriers, live twelve to fifteen. This runs opposite to the rule that bigger kinds of animals live longer, and it is why scientists no longer treat size alone as the answer.
 - The growth rings of teak trees record the rain of past years. *How we know:* Researchers at the Indian Institute of Tropical Meteorology in Pune have measured teak rings from forests in Kerala and other states. Wider rings match wetter monsoon years and thin rings match dry ones. The match against rain records of the last century lets them read the monsoons of earlier centuries.
 
 ## How we found out
@@ -249,29 +249,29 @@ Researchers want to know whether the pace of ageing can be changed. In mice, a m
 
 ## Challenging perspectives
 - **Ageing is a built-in programme, like a clock that nature set to remove old bodies.** (Vladimir Skulachev, a Russian biochemist, and a few other biologists, who built on August Weismann's old idea; *minority*)  
-  For: Members of one kind often die at similar ages, and a few single genes can shift the pace of ageing a great deal in worms and mice.  
+  For: Members of one kind often die at similar ages. A few single genes can also shift the pace of ageing a great deal in worms and mice.  
   Against: Natural selection acts on whether a being leaves young, so it cannot easily design a plan to remove the old. In the wild, most animals die from other causes long before old age.
 - **Ageing should itself be treated as a disease.** (Some researchers who study long life, against many doctors who care for older people; *debated*)  
-  For: Almost all the illnesses of later life become more common as the years pass, so treating ageing itself might help more than treating one illness at a time.  
+  For: Almost all the illnesses of later life become more common as the years pass. So treating ageing itself might help more than treating one illness at a time.  
   Against: Ageing happens to everyone, and calling it a disease may make every elder feel ill. Nobody yet has a proven way to treat it.
 - **A person cannot live beyond about 115 years.** (Jan Vijg and colleagues in 2016, and other scientists who disagree; *debated*)  
   For: The age of the oldest people at death rose until the 1990s and then stopped rising, which suggests a limit.  
-  Against: Other researchers say that the same data can mean a limit that is not fixed, and that the number of very old people is small, so any estimate is uncertain.
+  Against: Other researchers say the same data can mean a limit that is not fixed. The number of very old people is also small, so any estimate is uncertain.
 
 ## Roots
 We have been learning why bodies age, and how long different beings live. Now we ask what this tells us about ourselves and the world.
 
-**Deep truth.** Seeds kept in a tin for years sprouted fewer and slower than fresh seeds of the same kind. The old seeds had not run, grown or worked. They had only waited, and time still changed them. So ageing is not only the cost of using a body. The old seeds that did sprout grew into green shoots, so a being can be older and still fully alive.  
-*Habit it breaks:* We say 'old' as if it meant 'nearly used up'. The old seeds show that years change a living being whether or not she is busy, and also that an older being can start a whole new life.  
-*Evidence:* In the Old Seed Test, 20 seeds from a tin that had sat for years and 20 fresh seeds were set on damp cloth side by side. After three days, the old ones usually showed fewer sprouts and shorter roots. If your old seeds sprouted just as well, that is a result too. It means they had not yet aged enough to show it.
+**Deep truth.** Seeds kept in a tin for years often sprout fewer and slower than fresh seeds of the same kind. The old seeds had not run, grown or worked. They had only waited, and time still changed them. So ageing is not only the cost of using a body. The old seeds that did sprout grew into green shoots, so a being can be older and still fully alive.  
+*Habit it breaks:* We say 'old' as if it meant 'nearly used up'. The old seeds suggest that years can change a living being whether or not she is busy. They also show that an older being can start a whole new life.  
+*Evidence:* In the Old Seed Test, you set 20 old seeds and 20 fresh seeds on damp cloth side by side. After three days, the old ones may show fewer sprouts and shorter roots. If your old seeds sprouted just as well, that is a result too. It means they had not yet aged enough to show it.
 
 - *who am i:* You are made of cells of many ages. Some were made last week, and some have been with you since before you were born. So you are a mix of the new and the old, and you are always both.
-- *what is life:* A life is damage and repair going on together, as long as the repair can keep up. Ageing is what we see when the balance shifts slowly, and living beings across the world, from yeast to whales, show many ways of keeping that balance.
+- *what is life:* A life is damage and repair going on together, as long as the repair can keep up. Ageing is what we see when the balance shifts slowly. Living beings across the world, from yeast to whales, show many ways of keeping that balance.
 - *what is this world:* Nothing stays as it is. Seeds, trees, elephants and people all change through time, and what the old leave behind, in wood, in stories and in children, holds the new.
 
 A body is always being rebuilt, and the old parts of a tree hold up the new ones. In the same way, what older people know holds up what younger people learn. Every living being we met, from the seed to the whale, is a process and not a fixed thing. Consciousness is the ground from which every such process arises, and the young and the old are that one ground in different stages. Many scientists do not accept this last step, and their view is given below.
 
-- **Bhagavad Gita 2.22:** As a person puts on new clothes and gives up the old ones, so the one who lives in the body takes new bodies and gives up the worn ones. (The Gita speaks of the one who lives in the body and passes through changes. The lesson's science shows the body being changed, cell by cell and layer by layer, while its work goes on.)
+- **Bhagavad Gita 2.22:** A person puts on new clothes and gives up the old ones. In the same way, the one who lives in the body takes new bodies and gives up the worn ones. (The Gita speaks of the one who lives in the body and passes through changes. The lesson's science shows the body being changed, cell by cell and layer by layer, while its work goes on.)
 - **Dhammapada, the chapter on old age, chapter 11:** The Buddha taught that even a king's fine chariot wears out, and the body too grows old. But what is good and true in a person does not grow old in the same way. (The old teak log is worn at the middle, and still holds the tree up. What an elder knows can outlast the body that gathered it.)
 - **Analects 2.4, by the followers of Confucius, China, about 500 BCE:** Confucius described his own life in stages: learning at fifteen, finding his footing at thirty, and by seventy following his heart without going wrong. (The lesson found that knowledge often keeps rising into the sixties and seventies. The Analects describe ageing as a stage of growth, not only of loss.)
 - Science (idea): Ageing is not one process but many, such as damage, stopped cells and slowing clean-up, and each part of a body has its own clock.
@@ -283,7 +283,7 @@ A body is always being rebuilt, and the old parts of a tree hold up the new ones
 - Ask: What could an elder give you that no young person can?
 
 ## Deep and big questions
-- *deep:* A dry seed can wait for years and then sprout. Is a seed in a packet young, old, or neither? (hint: Think about what you mean by age: the years since the seed formed, or how much of its working power is left.)
+- *deep:* A dry seed can wait for years and then sprout. Is a seed in a packet young, old, or neither? (hint: Think about what you mean by age: the years since the seed formed, or how much working power she has left.)
 - *big:* Cells in the gaps between your fingers died on purpose before you were born. Is death the opposite of life, or something life uses? (hint: Think of a hand made by taking material away, and what the body would be like if no cell ever died.)
 - *deep:* If nature tests the late years of life only weakly, does anything in nature look after elders? Think about elephant herds, albatross parents and human families. (hint: Ask what an old being can give that a young one cannot, and who gains from it.)
 - *deep:* Do other animals notice that they are growing older? What could we watch or measure to find out? (hint: Think about what an animal might do differently when slower, and what that would and would not show about inner experience.)
@@ -294,7 +294,7 @@ A body is always being rebuilt, and the old parts of a tree hold up the new ones
 - *deep:* People who think kindly about ageing live longer in some studies. Do thoughts change bodies, do healthy people think kindly about ageing, or is it something else? (hint: Think about how you could test each idea and what each would predict.)
 
 ## Story: The Log That Kept Count
-*A made-up story set in Nilambur, Kerala, a town known for its teak. Anju, Rashid and Kamakshi Muthassi are imagined. What is real: a tree adds a ring each year, wide rings follow good rains, only a thin layer under the bark is alive, and the dark heartwood in the middle is dead and holds the tree up.*
+*A made-up story set in Nilambur, Kerala, a town known for its teak. Anju, Rashid and Kamakshi Muthassi are imagined. What is real: a tree adds a ring each year, wide rings follow good rains, the living growth is a thin layer under the bark, and the dark heartwood in the middle is dead and holds the tree up.*
 
 A storm had brought down a teak tree at the edge of Nilambur, and by morning Kamakshi Muthassi's yard smelled of sawdust and wet earth. Anju, who was nine, stood beside her friend Rashid, who was ten. The log lay across two trestles. Its cut end was as wide as a dining table.
 
@@ -308,21 +308,21 @@ Rashid leaned in and counted too, touching each ring with one finger. He also go
 
 Rashid frowned at the middle of the log, where the wood was dark and dry. 'That part is dead,' he said. 'Old wood is only old. We should chop it for the stove.'
 
-Muthassi did not argue. She tapped a thin pale band just under the bark. 'Press your nail here.' Anju pressed. The wood was damp. 'This is the only living part,' said Muthassi. 'Under the bark there is a layer of cells so thin you could miss it. Each year they build one new ring on the outside, and they leave the old rings where they are.'
+Muthassi did not argue. She tapped a thin pale band just under the bark. 'Press your nail here.' Anju pressed. The wood was damp. 'This is the living edge,' said Muthassi. 'Under the bark there is a layer of cells so thin you could miss it. Each year they build one new ring on the outside, and they leave the old rings where they are.'
 
 'And the dark middle?' asked Anju.
 
-'Heartwood. Its cells died long ago. The tree filled it with a bitter stuff that keeps beetles and rot away. That is why teak lasts a hundred years in a door or a boat. The middle was a living layer once. Now it holds the whole tree up against the wind.'
+'Heartwood. Its cells died long ago. The tree filled that wood with a bitter stuff that keeps beetles and rot away. That is why teak lasts a hundred years in a door or a boat. The middle was a living layer once. Now it holds the whole tree up against the wind.'
 
 Rashid said nothing for a while. 'So the dead part is the strongest part.'
 
-'The oldest part,' said Muthassi. 'The young layer feeds the tree, and the old layer holds it up. Neither could do the other one's job.'
+'The oldest part,' said Muthassi. 'The young layer feeds the tree, and the old layer holds her up. Neither could do the other one's job.'
 
 Anju ran her finger along the rings again. Some were wide, and one was as thin as a thread. 'Why are they different?'
 
 'Wide when the rains were good. Thin when they failed. Count back from the bark. This thin one is the year the river dried to a trickle, and I remember carrying water up from the well.'
 
-'So the log remembers the weather,' said Anju.
+'So the log keeps a record of the weather,' said Anju.
 
 'It keeps every year and never throws one away. I am not quite like that. A tree is stacked, and a person is rebuilt. My body has thrown away most of its old cells and made new ones many times since I was a girl. But what I know does sit in layers. The year I first held a chisel. The year of the big flood. When you ask me, I hand you one layer.'
 
@@ -330,7 +330,7 @@ Rashid looked at his own hands. 'My uncle says old people are slow.'
 
 'We are,' Muthassi laughed. 'My hands are slower than yours, and I need that lamp to see. But ask me where this log will crack as it dries, and I will tell you before you finish asking. Slow in one thing and quick in another.'
 
-She handed Anju a pencil. 'Mark the rings you counted, so that the school carpenters' club can see them. A tree is one thin living edge, held up by everything it has already been.'
+She handed Anju a pencil. 'Mark the rings you counted, so that the school carpenters' club can see them. A tree is one thin living edge, held up by everything she has already been.'
 
 In the end, Rashid, who had wanted the old wood for the stove, asked whether he could keep a slice of the heartwood for the school table. Muthassi sawed it for him herself.
 
@@ -338,7 +338,7 @@ On the way home, Anju held her hand against the afternoon light. 'Muthassi, are 
 
 The old woman thought for a moment. 'I think both,' she said. 'The edge keeps growing as long as there is rain. This morning I learned that Rashid can be quiet.'
 
-**For the parent:** A tree keeps its age as layers, with the oldest in the middle holding up the newest at the edge. A person is rebuilt more than stacked, yet what an elder knows sits in layers too, and a young layer cannot do the work of the old one.
+**For the parent:** A tree keeps her age as layers, with the oldest in the middle holding up the newest at the edge. A person is rebuilt more than stacked. Yet what an elder knows sits in layers too, and a young layer cannot do the work of the old one.
 
 - Ask: Which part of you is the thin living edge, still being added to today?
 - Ask: Who around you is like the heartwood, someone whose long years hold others up without being seen?
@@ -346,7 +346,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 ## Games
 ### g1 · The Lifespan Line: a card game about how long beings live (25 min)
 - **rules:** Each card shows a living being on the front and how long she or he lives on the back. Keep the backs hidden until a card is placed.; With 2, 3 or 4 players, deal 3 cards to each player. Turn the top card of the pile over to start the line. Keep the rest face down as the draw pile.; On your turn, pick one card from your hand and read the front aloud. Say where it goes in the line, from the shortest life on the left to the longest life on the right.; Turn over the cards on each side of the spot you chose, then turn over your own card. If your card fits between them, it stays in the line with the back showing.; If your card does not fit, take it out and put it in the tricky pile. Then draw one card from the draw pile, if any are left. If the pile is empty, you draw nothing.; The game ends as soon as one player has no cards left in hand. That player wins. If nobody has emptied a hand after every card is played or set aside, the player with the most cards in the line wins.; A tie is shared. Play again and swap who starts.; At the end, turn the tricky pile over and talk it through. Which lives surprised you? A longer life is not a better life. It only means more years.
-- **Printable cards: 16 lifespan cards:** A mayfly, as an adult (back: About 1 day. Her young live for a year or more in the water, but the adult lives only a short time.); A fruit fly in a laboratory (back: About 2 months.); A rice plant (back: About 4 to 5 months. She grows, makes seed and then dies.); A mouse (back: About 2 years.); A dog (back: About 10 to 15 years.); A naked mole-rat (back: More than 30 years. Scientists are still arguing about whether they age at all.); Brandt's bat (back: 41 years has been recorded. He weighs only a few grams.); An Asian elephant (back: 60 years or more.); Wisdom, a Laysan albatross (back: At least 70 years. She was ringed in 1956 and was still raising a chick.); A person (back: About 80 years in a long life. The longest known life is about 120.); A teak tree in Kerala (back: Well over 100 years.); A giant tortoise (back: More than 150 years.); A bowhead whale (back: More than 200 years, say scientists, who read the age from chemistry and old harpoon points.); A Greenland shark (back: More than 270 years, measured by scientists.); The Sri Maha Bodhi tree in Sri Lanka (back: More than 2,300 years. Old chronicles say she was planted in 288 BCE.); A bristlecone pine in California (back: More than 4,800 years.)
+- **Printable cards: 16 lifespan cards:** A mayfly, as an adult (back: About 1 day. Her young live for a year or more in the water, but the adult lives only a short time.); A fruit fly in a laboratory (back: About 2 months.); A rice plant (back: About 4 to 5 months. She grows, makes seed and then dies.); A mouse (back: About 2 years.); A dog (back: About 10 to 15 years.); A naked mole-rat (back: More than 30 years. Scientists are still arguing about whether they age at all.); Brandt's bat (back: 41 years has been recorded. He weighs only a few grams.); An Asian elephant (back: 60 years or more.); Wisdom, a Laysan albatross (back: At least 70 years. She was ringed in 1956 and was still raising a chick.); A person (back: About 80 years in a long life. For this game use 80. The longest known human life was about 122 years.); A teak tree in Kerala (back: Well over 100 years.); A giant tortoise (back: More than 150 years.); A bowhead whale (back: More than 200 years, say scientists, who read the age from chemistry and old harpoon points.); A Greenland shark (back: More than 270 years, measured by scientists.); The Sri Maha Bodhi tree in Sri Lanka (back: More than 2,300 years. Old chronicles say she was planted in 288 BCE.); A bristlecone pine in California (back: More than 4,800 years.)
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 16 cards and shuffle them. Deal 3 cards to each player and turn one card over to start the line. Read the rules together.  
   *Parent says:* We will place beings in a line by how long they live. What do you think the longest life in the line will be?  
@@ -371,7 +371,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 - **question:** Seeds kept in a tin for years look the same as fresh seeds. Do they sprout in the same way?
 - **predict:** Before you start, guess. Which plate will have more sprouts, and which will have longer roots, the old seeds or the fresh ones? Say why you think so. If you think they will sprout alike, say that too.
 - **fair test:** Only the age of the seeds changes. Both plates have 20 whole moong seeds, the same cloth, the same 3 tablespoons of water, the same plate and cover, and the same dim place. Use whole moong, not split dal, because split dal cannot sprout.
-- **record:** Fill in the table for each plate on Day 2 and Day 4. Draw one seed from each plate with its root. Write one sentence that starts 'I think … because I saw …'. If both plates sprouted alike, write that down as your result.
+- **record:** Fill in the table for each plate on Day 2 and Day 4. Draw one seed from each plate, showing her root. Write one sentence that starts 'I think … because I saw …'. If both plates sprouted alike, write that down as your result.
 - **results table:** Plate | Day 2: seeds with a tiny root (out of 20) | Day 4: seeds with a root (out of 20) | Day 4: longest root in millimetres | Seeds sprouted out of 100 (Day 4 count times 5)
 - **schedule:** day 1: Count out 20 old and 20 fresh seeds. Wet the cloths. Lay the seeds on the cloths, cover the plates and write a guess. (20 min); day 2: Look at the plates. Add 1 tablespoon of water to any cloth that is drying. Count tiny roots. (5 min); day 3: Look again. Add water if the cloth is drying. Write what you see. (5 min); day 4: Count the seeds with a root on each plate and measure the longest root. Then talk about what the test can and cannot tell. In cool weather, look again on Day 5 or Day 6. (15 min)
 - **s1 (7 min)**  
@@ -417,9 +417,9 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 ## Activities
 ### a1 · Damage and repair with beans: why small misses pile up (25 min)
 - **safety:** Keep beans away from children under 5, who may put them in the mouth.
-- **record:** Write the leftover damage after each set of 20 rounds, in a small table with three rows: repair up to 5, repair up to 4, repair up to 3. Draw the three piles.
+- **record:** Write the leftover damage after each set of 20 rounds in a small table. Use three rows: repair up to 5, repair up to 4, repair up to 3. Draw the three piles.
 - **a1s1 (5 min)**  
-  *Parent does:* Set the repair limit at 5. Each round, roll the die and put that many beans on the damage plate. Then take away up to 5 beans and put them in the mended bowl. Play 20 rounds.  
+  *Parent does:* Set the repair limit at 5. Each round, roll the die and put that many beans on the damage plate. Then take away up to 5 beans and put them in the mended bowl. At the end of each round, tip the mended beans back into the heap so you never run out. Play 20 rounds.  
   *Parent says:* Each round the body gets hurt a little and repairs most of it. A 6 leaves one bean behind. What do you think the pile will look like after 20 rounds?  
   *Child mode:* Roll. Add beans. Take away up to 5. Play 20 rounds.
   - Note: This is a model. A real cell has thousands of kinds of damage and repair. Write the guess first.
@@ -432,7 +432,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
   *Parent does:* Set the repair limit at 3 and play 20 rounds again. Count the leftover beans. Compare all three piles.  
   *Parent says:* Repair dropped by only one bean each time. What happened to the pile?  
   *Child mode:* Repair up to 3 now. Play 20 rounds. Compare three piles.
-  - Note: On average the leftovers are about 3, 10 and 20 beans. One run can differ, so try a second set if you like.
+  - Note: On average the leftover pile is close to 0 or 1 bean with a limit of 5. It is about 2 with a limit of 4, and about 12 with a limit of 3. One run can differ, so try a second set.
 - **a1s4 (5 min)**  
   *Parent does:* Talk about what the model shows and what it leaves out. Real bodies also mend in other ways, and cells can be replaced.  
   *Parent says:* What does the model show about how ageing builds up slowly? What does the model leave out?  
@@ -506,7 +506,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 
 ## Challenges
 ### ch1 · A lid helper for any hand: open a tight jar for someone with a weak grip (35 min)
-- **problem:** Find a way to help a hand with a weak grip open a tightly closed jar, using only things found at home, with no sharp edges and no heating.
+- **problem:** Find a way to help a hand with a weak grip open a tightly closed jar. Use only things found at home, with no sharp edges and no heating.
 - **safety:** A grown-up closes the jar and chooses it. Do not use glass jars that are chipped or cracked. Use plastic jars where possible.
 - **your turn:** Make your own helper from things at home and test it on the jar. Rate it from 1 to 5 and say who would find it useful.
 - **constraints:** Use only things from home. No knives, no hot water and no pliers.; The helper must work on a jar with a screw lid about 7 centimetres across.; It must be safe and easy to use with one hand and without a lot of strength.; A grown-up checks the jar is only a little tight, not stuck.
@@ -555,7 +555,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 8. (draw) Draw a balance with damage on one side and repair on the other. Show how it tips slowly over many years.  
    **Answer:** A balance with two pans. Repair is slightly higher over time and damage lower, or damage pans slowly sinking over many years, with labels.. *Why:* Ageing is a slow shift in the balance between damage and repair, not one event.
 9. (perspective) Two ways to decide how old a being is.  
-   **Answer:** Answers vary. A strong answer says that years are easy to measure but a body's working may differ for two beings of the same age, so they can disagree.. *Why:* There is no single agreed definition of old. Each view measures something real.
+   **Answer:** Answers vary. A strong answer says that years are easy to measure. A body's working may differ for two beings of the same age, so the two views can disagree.. *Why:* There is no single agreed definition of old. Each view measures something real.
 10. (mcq) A tadpole's tail slowly goes as her legs grow. Which process is this like?  
    Options: Damage from sunlight / A cell that stops dividing and stays / Planned cell death, where cells die on purpose / A cell making more cells  
    **Answer:** Planned cell death, where cells die on purpose. *Why:* The tail cells die on purpose when signals tell them to. That is apoptosis, a tidy part of how a body is built.
@@ -571,9 +571,9 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
    Options: Ask her whether she would like help / Do it for her at once / Tell her she is too slow / Take away her tools  
    **Answer:** Ask her whether she would like help. *Why:* Good care leaves the person in charge of what she can do. Asking respects her. Doing it at once takes away her choice.
 ### Why bodies age and how long beings live (stretch) (stretch, 15 questions)
-1. (mcq) In a river where hunters take most fish in their first year, which kind of fish does natural selection favour?  
-   Options: Fish who have young early / Fish who save energy for a very long life / Fish who never have young / Fish who repair themselves perfectly  
-   **Answer:** Fish who have young early. *Why:* Few fish live long, so early young are the only ones tested. Careful repair for old age would rarely be used, so it is not favoured.
+1. (mcq) On a safe island with no hunters, more animals reach old age. What should happen to harm that shows late?  
+   Options: It is weeded out more strongly / It is weeded out less / It becomes harmless at once / It becomes more common  
+   **Answer:** It is weeded out more strongly. *Why:* With no hunters, more animals reach old age, so harm that shows late is tested more often and removed more. Where few live long, such harm is rarely tested.
 2. (mcq) A queen honey bee lays eggs for years while workers live weeks. Why does this fit the trade-off idea only partly?  
    Options: Queens never lay eggs / More eggs does not always mean a shorter life / Workers are older than queens / Trade-offs only apply to humans  
    **Answer:** More eggs does not always mean a shorter life. *Why:* The trade-off idea says energy spent on young costs repair. The queen lays thousands of eggs and lives long, so the picture has exceptions.
@@ -589,10 +589,10 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
    **Answer:** ['Sunlight harms DNA in a skin cell', 'Repair molecules mend most of the harm', 'A few hits are missed and stay', 'Missed hits build up over many years']. *Why:* Damage comes in, repair mends nearly all of it, and the few missed hits slowly pile up. That is how ageing builds.
 8. (write) Mice in the wild rarely live to three years. Explain, using this fact, why ageing does not need a plan.  
    **Answer:** Few wild mice live to old age, so harm that shows late is rarely tested by natural selection and can stay in the kind. So ageing is what is left over, with no plan needed.. *Why:* The weak testing of late-life harm explains ageing without a purpose.
-9. (write) A tortoise's owner says she is 300 years old, with no early records. What should a scientist do? What record would help?  
-   **Answer:** Treat it as unproven until records or tests support it. A hatching record, a tag, photographs over many years or a written account from the time would help.. *Why:* A claim of age needs a record made at the time. Without it, it is only an estimate.
+9. (write) Two old tortoise shells: one has a hatching record, the other only a shopkeeper's story. Which age can be trusted more, and why?  
+   **Answer:** The one with records made at the time can be trusted more. The shopkeeper's story is only an estimate until a record or test supports it.. *Why:* A claim of age needs a record made at the time. Without one, it is only an estimate.
 10. (draw) Draw the end of a log with one very dry year and one very wet year. Label the rings.  
-   **Answer:** A log end with rings, one ring very thin, labelled dry year, and one very wide, labelled wet year, with the bark and the thin living layer marked.. *Why:* A wide ring follows good rain and a thin ring follows poor rain.
+   **Answer:** A log end with rings. One ring is very thin and labelled dry year, and one is very wide and labelled wet year. The bark and the thin living layer are marked.. *Why:* A wide ring follows good rain and a thin ring follows poor rain.
 11. (perspective) Should medicine aim at more years of life or more good years?  
    **Answer:** Answers vary. A strong answer weighs good years against years alone, and may name older people themselves as missing.. *Why:* Scientists disagree about the aim. No view is marked right here.
 12. (mcq) A teak log from a dry region has mostly thin rings. What is the best guess about her years?  
@@ -624,7 +624,7 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 8. (perspective) What does a neighbourhood owe the people who have lived in it longest?  
    **Answer:** Answers vary. A strong answer names company, a voice and safety, and notes that older people themselves must be asked.. *Why:* No single answer is right. The reasons matter more than the choice.
 9. (order) Put these in the order of the reasoning.  
-   **Answer:** ['Most wild animals die before old age', 'Selection rarely tests harm that arrives late', 'Late harm can stay in a kind', 'Ageing is what is left when selection looks away']. *Why:* Each step follows from the one before. The chain explains ageing with no plan.
+   **Answer:** ['Most wild animals die before old age', 'Selection rarely tests harm that arrives late', 'Late harm can stay in a kind', 'Ageing is what is left when selection acts only weakly on late life']. *Why:* Each step follows from the one before. The chain explains ageing with no plan.
 10. (mcq) A nerve cell cannot divide. Why does recycling matter more for her than for a skin cell?  
    Options: She never wears out / She is replaced every week / She cannot divide to dilute what builds up / She makes no proteins  
    **Answer:** She cannot divide to dilute what builds up. *Why:* A dividing cell shares worn parts between two cells. A nerve cell keeps all hers, so recycling is her main way to stay tidy.
@@ -718,18 +718,18 @@ The old woman thought for a moment. 'I think both,' she said. 'The edge keeps gr
 - What would happen to the forest if all trees lived only five years? Who would be missing?
 
 ## Jokes
-- Why is a tree so good at keeping a diary? *She writes a new ring every year and never loses count.*
-- Why did the mayfly skip the long film? *She only had a day, and the trailers were already too long.*
-- A boy told his neighbour she was too old to learn the new game on the phone. What happened next? *She won three rounds before he had finished his sentence.*
-- Why was the naked mole-rat so good at hide-and-seek? *She lived underground and had thirty years of practice.*
-- Why did the banyan grow so many trunks? *One was never enough to hold all her stories.*
-- How does a teak tree remember her birthdays? *Every ring is a candle she never has to blow out.*
-- Why did the seed stay in the packet for years? *She was waiting for the rain, and she did not need a watch.*
-- What did the tortoise say to the hare after a hundred and fifty years of practice? *Nothing, because she was still on her way to say it.*
+- Why is reading tree rings like reading a diary? *Each year gets one page, and the wet years get the widest pages.*
+- How long is the calendar of an adult mayfly? *One page, and sometimes you tear it off the same day.*
+- A neighbour who is eighty was handed a new phone game. What happened next? *She won three rounds before the child had finished explaining the rules.*
+- Why would a naked mole-rat make a poor sundial? *She lives underground, where there is no sun to make a shadow.*
+- Why do visitors call one banyan tree a forest? *With so many trunks, one tree looks like a whole wood.*
+- Why does a teak tree never need a birthday cake? *Her rings already count the years.*
+- Why does a dry seed in a tin not need a watch? *She starts when the rain comes, not when the clock says so.*
+- A tortoise and a hare both cross a finish line. Which of them is older? *Usually the tortoise, by about a hundred and forty years.*
 - Why do elders make the best librarians? *They are full of stories, and nobody has to whisper to ask for one.*
 
 ## Connected maths
-- Find how many heartbeats each animal has in a lifetime. A mouse beats about 600 times a minute and lives about 2 years. An Asian elephant beats about 30 times a minute and lives about 60 years. A person beats about 70 times a minute and lives about 80 years. One year has 525,600 minutes. **The mouse has about 630 million beats, the elephant about 946 million and the person about 2.9 billion. The mouse and elephant are within one and a half times of each other, but the person has about three times as many.**. Mouse: 600 × 525,600 × 2 = 630,720,000. Elephant: 30 × 525,600 × 60 = 946,080,000. Person: 70 × 525,600 × 80 = 2,943,360,000. The mouse and the elephant land close together even though their lives differ by 30 times. That is the rate of living idea. The person is a big exception. (queues `math.number-sense.place-value.L5`)
+- Find how many heartbeats each animal has in a lifetime. A mouse's heart beats close to 600 times a minute and lives about 2 years. An Asian elephant beats about 30 times a minute and lives about 60 years. A person beats about 70 times a minute and lives about 80 years. One year has 525,600 minutes. **The mouse has about 630 million beats, the elephant about 946 million and the person about 2.9 billion. The mouse and elephant are within one and a half times of each other, but the person has about three times as many.**. Mouse: 600 × 525,600 × 2 = 630,720,000. Elephant: 30 × 525,600 × 60 = 946,080,000. Person: 70 × 525,600 × 80 = 2,943,360,000. The mouse and the elephant land close together even though their lives differ by 30 times. That is the rate of living idea. The person is a big exception. (queues `math.number-sense.place-value.L5`)
 
 ## Song
 This Body Is a Universe (sci.body.L5): Topic-level song

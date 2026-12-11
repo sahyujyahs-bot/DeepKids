@@ -1,0 +1,45 @@
+{
+ "unit": "sci.body.growing-old.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "summary.text",
+   "value": "A mouse is old at two, a person at eighty, and a bowhead whale may live past two hundred. What sets the clock? In this lesson you test whether a seed can age while she rests, then follow damage and repair inside a body and nature's reasons for ageing. You meet tortoises, whales, a naked mole-rat and trees, and ask what elders know that nobody else does. You end with how a family and a neighbourhood can care for older people well."
+  },
+  {
+   "op": "set",
+   "path": "big_questions.0.hint",
+   "value": "Think about what you mean by age: the years since the seed formed, or how much working power she has left."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.record",
+   "value": "Fill in the table for each plate on Day 2 and Day 4. Draw one seed from each plate, showing her root. Write one sentence that starts 'I think … because I saw …'. If both plates sprouted alike, write that down as your result."
+  },
+  {
+   "op": "set",
+   "path": "terms.21.meaning",
+   "value": "The layer of wood a tree adds under her bark each year."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.2.parent",
+   "value": "On average the leftover pile is close to 0 or 1 bean with a limit of 5. It is about 2 with a limit of 4, and about 12 with a limit of 3. One run can differ, so try a second set."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "A 2021 report by the World Health Organization estimated that about one in two people in the world hold ageist views of older people. Ageism hides in small things. It is in 'too old to learn' and in 'don't bother him'. Becca Levy at Yale studied people aged 50 and over. Those with more positive views of ageing lived on average 7.5 years longer than those with less positive views. This study followed 660 adults in Ohio, USA, from 1975, and counted the years afterwards. It does not prove that beliefs cause longer life, because healthier people may also think more kindly about ageing. Other studies find that older people who hear negative words about age do worse on tests soon after. Scientists still argue about how large the effect is."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.0.p",
+   "value": "On a safe island with no hunters, more animals reach old age. What should happen to harm that shows late?"
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.examples.2",
+   "value": "India has a law from 2007 on the care of parents and senior citizens. It says adult children, and in some cases relatives, must support older people who cannot support themselves."
+  }
+ ]
+}

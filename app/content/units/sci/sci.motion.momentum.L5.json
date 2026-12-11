@@ -3,7 +3,7 @@
  "title": "Momentum and things that are conserved: the ledgers nature keeps",
  "level": 5,
  "summary": {
-  "text": "Two toy cars joined by a stretched rubber band start perfectly still. Let go, and both rush towards each other and meet. Where do they meet, and why is it never at the same spot when one car is heavier? In this lesson you keep a ledger of motion and a ledger of energy through sticky, bouncy and glancing collisions, and then ask why nature's totals stay the same at all. The answer, found by the mathematician Emmy Noether, is about sameness: the same rules on any day, in any place and facing any way.",
+  "text": "Two toy cars joined by a stretched rubber band start perfectly still. Let go, and both rush towards each other and meet. Where do they meet, and why is it never at the same spot when one car is heavier? In this lesson you keep ledgers of motion and energy through sticky, bouncy and glancing collisions, then ask why the totals stay the same. The answer, found by the mathematician Emmy Noether, is about sameness: the same rules on any day, in any place and facing any way.",
   "art": "Two toy cars joined by a stretched rubber band on a smooth floor, with chalk marks showing where each started and one X where they met."
  },
  "intro": {
@@ -12,7 +12,7 @@
   "art": "A child on the floor with two toy cars, a stretched rubber band, a ruler and a notebook with two columns headed Before and After."
  },
  "outcomes": [
-  "I can keep a momentum ledger for a collision, counting one direction as plus and the other as minus, and use it to find a missing speed.",
+  "I can keep a momentum ledger for a collision, counting one direction as plus and the other as minus. I can use it to find a missing speed.",
   "I can work out how much movement energy a collision turns into heat and sound.",
   "I can predict who moves faster after a bounce when the two things have different masses.",
   "I can say where two things that pull apart from rest will meet, and why the heavier one travels less.",
@@ -51,7 +51,7 @@
    "perspectives": [],
    "one_view": "The ledger rule is measured and agreed. Cars, wagons and particles all keep it.",
    "art": "Two trolleys drawn before and after a sticky collision, each labelled with its mass, its speed and its momentum, with a small ledger table underneath.",
-   "context": "This card turns the idea of an account into a method: add up momentum before, add it up after, and use the equality to find what you do not know."
+   "context": "This card turns an account into a method. Add up the momentum before and after, and use the match to find what you do not know."
   },
   {
    "concept": "The energy ledger: in the same collision, some movement energy turns into heat and sound",
@@ -62,7 +62,7 @@
     "Clap two lumps of wet clay together. They stick, and the clay gets a little warm.",
     "Two railway wagons coupling in a yard make a loud clank. That sound carries away some of the movement energy.",
     "When a car crumples in a crash, a large share of its movement energy goes into bending metal.",
-    "A person at rest gives off about 100 joules of heat each second, which is about the heat of a bright old bulb."
+    "A person at rest gives off roughly a hundred joules of heat each second, which is about the heat of a bright old bulb."
    ],
    "perspectives": [],
    "one_view": "The numbers are exact and agreed. What energy is, underneath, is discussed in a later card.",
@@ -75,7 +75,7 @@
    "definition": "The bounciness number of a collision is the speed at which two things move apart, divided by the speed at which they came together. It runs from 0, where they stick, to 1, where the bounce is perfect.",
    "description": "Collisions come in a full range. Wet clay sticks, so its bounciness number is 0. A steel ball on a steel plate is close to 1. Most things are in between. You can find the number for a ball. Drop it from 100 centimetres and see how high it comes back. Suppose it reaches 60 centimetres. Speed grows with the square root of the height, so the bounciness number is the square root of 0.6, which is about 0.77. Real bounces always lose a little movement energy to heat and sound, so the number is below 1. Because the number is known, you can predict what happens in a collision of two things with different masses.",
    "examples": [
-    "A table tennis ball dropped onto a hard table comes back to about four fifths of the drop height, though the exact number depends on the ball and the table.",
+    "A table tennis ball dropped onto a hard table comes back to about three quarters of the drop height. The exact number depends on the ball and the table.",
     "A cricket ball on a hard pitch bounces back to a lower height than a tennis ball does, so its number is lower.",
     "A carrom coin hitting the wooden side of the board bounces off with most of its speed.",
     "A ball of dough dropped on the floor does not bounce at all."
@@ -120,7 +120,7 @@
   {
    "concept": "Equal things that meet with a glancing bounce leave at a right angle",
    "status": "defined",
-   "definition": "If one ball strikes an equal ball at rest, with a perfect bounce and no spin, and does not hit it head on, the two balls leave along paths at a right angle to each other.",
+   "definition": "Take a ball that strikes an equal ball at rest. Say the bounce is perfect, there is no spin, and the hit is not head on. Then the two balls leave along paths at a right angle to each other.",
    "description": "Place one marble still on a smooth table. Roll another marble of the same size so that it clips the side of the first. After the hit, the two marbles fly off along paths that make a right angle. This is the rule in pool and snooker for two equal balls. It also follows from the two ledgers. Momentum is an arrow, and the two arrows after the hit add up to the arrow before. Movement energy is kept too. Those two facts together mean the arrows form a right-angled triangle. Real marbles and coins spin and lose a little energy, so the angle is close to a right angle, not exactly one.",
    "examples": [
     "Two equal coins on a smooth tile, with one coin flicked at the side of the other.",
@@ -169,7 +169,7 @@
    "concept": "Spin has its own ledger, so a dancer who draws in the arms spins faster",
    "status": "defined",
    "definition": "Angular momentum is the amount of turning in a thing. It grows with the mass, with how far the mass is from the middle, and with how fast it turns. With no outside twist, the total stays the same.",
-   "description": "Picture two 1 kilogram weights held at 0.8 metres from the middle of a turning stool, going round once each second. Pull the weights in to 0.4 metres. The distance is half. The turning amount depends on the distance multiplied by itself, so it needs four times the spin to stay the same. The weights now go round four times each second. A real body has a core that does not move in, so the spin grows by two to three times instead of four. This is why a Kathak dancer who spins in a chakkar turns faster with arms drawn in, why a diver tucks, and why a figure skater pulls the arms to the chest.",
+   "description": "Picture two 1 kilogram weights held at 0.8 metres from the middle of a turning stool, going round once each second. Pull the weights in to 0.4 metres. The distance is half. The turning amount depends on the distance multiplied by itself, so it needs four times the spin to stay the same. The weights now go round four times each second. A real body has a core that does not move in, so the spin grows by two to three times instead of four. This is why a Kathak dancer turns faster in a chakkar with the arms drawn in. It is also why a diver tucks and why a figure skater pulls the arms to the chest.",
    "examples": [
     "A Kathak dancer spinning in chakkars slows when the arms open and speeds up when they close.",
     "A diver somersaults faster in a tight tuck than in a stretched shape.",
@@ -200,7 +200,7 @@
   {
    "concept": "Energy is the number that stays put as things change, and nobody knows what it is",
    "status": "idea",
-   "definition": "Physicists calculate a number called energy that does not change when things change, and it works. What energy is, underneath, has no agreed answer.",
+   "definition": "Physicists calculate a number called energy that does not change when things change, and it works. A 2 kilogram trolley at 3 metres per second, for example, holds 9 joules of it. What energy is, underneath, has no agreed answer.",
    "description": "The physicist Richard Feynman, in his Lectures on Physics, told of a child with 28 blocks. Each evening the grown-up counts 28. One day there are 27. The grown-up looks, and finds one under a rug. Another day the count is 29 because a friend left a block. Once a block is missing, and a box in the room is locked, so she weighs the box to find it. Counting energy is like this. We know many pockets: movement, height, springs, heat, sound, light, and the chemical energy in food. Each pocket has its own formula. The total never changes. Feynman wrote that in physics today we have no knowledge of what energy is. It is a number that works.",
    "examples": [
     "A spring pulled back and let go: the energy in the spring becomes the movement of a toy car.",
@@ -215,7 +215,7 @@
     },
     {
      "who": "Henri Poincare, in Science and Hypothesis, 1902",
-     "explanation": "If a total ever failed, scientists would invent a new pocket to rescue the law, as they did for a missing particle. So the law is partly a rule about how we keep the books, and partly a discovery."
+     "explanation": "If a total ever failed, scientists could invent a new pocket to rescue the law. So the law is partly a rule about how we keep the books, and partly a discovery. Later physics did find such a pocket. In 1930 CE Wolfgang Pauli proposed a tiny new particle to save energy in some decays, and it was found in 1956 CE."
     },
     {
      "who": "Emmy Noether, 1918",
@@ -228,8 +228,8 @@
   {
    "concept": "Joule showed that falling weights make heat, and that heat is the biggest pocket for lost movement",
    "status": "defined",
-   "definition": "Heat is energy in the jiggling of the tiny parts of a thing. The mechanical equivalent of heat is the number of joules that make a given amount of warming, about 4.2 joules for each gram of water warmed by one degree Celsius.",
-   "description": "In the 1840s James Prescott Joule, the son of a brewer in Salford near Manchester, hung weights from strings that turned a paddle in a tub of water. As the weights fell, the water warmed. The rise was tiny, a small fraction of a degree, so Joule built thermometers that could read a hundredth of a degree. He found a fixed link: about 4.2 joules warm one gram of water by one degree. Take a cup of water of 200 grams. To warm it by one degree you need about 840 joules. A 1 kilogram stone would have to fall about 85 metres to give that. So heat is a pocket that holds a lot of energy and shows little warming.",
+   "definition": "Heat is energy in the jiggling of the tiny parts of a thing. The mechanical equivalent of heat is the number of joules that make a given amount of warming. For water it is about 4.2 joules for each gram warmed by one degree Celsius.",
+   "description": "In the 1840s CE James Prescott Joule hung weights from strings that turned a paddle in a tub of water. He was the son of a brewer in Salford, near Manchester. As the weights fell, the water warmed. The rise was tiny, a small fraction of a degree, so Joule built thermometers that could read a hundredth of a degree. He found a fixed link: about 4.2 joules warm one gram of water by one degree. Take a cup of water of 200 grams. To warm it by one degree you need 840 joules, near enough. A 1 kilogram stone would have to fall about 85 metres to give that. So heat is a pocket that holds a lot of energy and shows little warming.",
    "examples": [
     "Rub your palms together fast, and they warm. The movement of the rubbing became heat.",
     "A bicycle brake gets warm after a long slope, because the movement energy of cycle and rider went into the brake.",
@@ -243,7 +243,8 @@
     }
    ],
    "art": "A tub of water with a paddle on a string, two weights hanging on pulleys, and a thermometer reading a tiny rise.",
-   "context": "This card shows the heat pocket in numbers, and why a loss of movement energy is a gain of heat."
+   "context": "This card shows the heat pocket in numbers, and why a loss of movement energy is a gain of heat.",
+   "one_view": "Joule's measured number is accepted and repeated in school labs everywhere. The one voice here is the history of how it was first received."
   },
   {
    "concept": "For a hundred years, thinkers argued over which number nature keeps: mass times speed, or mass times speed times speed",
@@ -277,7 +278,7 @@
    "concept": "Sameness is a tested claim: a kolam looks the same when turned, and the laws of nature look the same in every place and time",
    "status": "defined",
    "definition": "A sameness, also called a symmetry, is a change that leaves something looking or working the same. A kolam is the same after a quarter turn. The laws of nature seem the same in every place, at every time, and facing every way.",
-   "description": "Draw a kolam of dots and loops. Turn the page a quarter turn and the kolam looks the same. It also looks the same in a mirror. That is a sameness of the picture. Physicists claim a sameness in the laws too. Do a test here, then do it a metre away, tomorrow, or facing another way. The result should be the same. This is a claim we can test. Light from quasars that left billions of years ago shows atoms making the same patterns of colour as in a lab today, so the rules were the same then as now. Not every sameness has survived testing, as the next cards show.",
+   "description": "Draw a kolam of dots and loops. Turn the page a quarter turn and the kolam looks the same. It also looks the same in a mirror. That is a sameness of the picture. Physicists claim a sameness in the laws too. Do a test here, then do it a metre away, tomorrow, or facing another way. The result should be the same. This is a claim we can test. Light from quasars left them billions of years ago. It shows atoms making the same patterns of colour as in a lab today, so the rules were the same then as now. Not every sameness has survived testing, as the next cards show.",
    "examples": [
     "A rangoli with four-fold turning looks the same after each quarter turn.",
     "A pendulum clock keeps the same beat in Chennai and in Shimla, apart from small differences in gravity.",
@@ -292,7 +293,7 @@
   {
    "concept": "Each sameness pairs with one ledger: place with momentum, time with energy, direction with spin",
    "status": "defined",
-   "definition": "Noether's theorem says that every smooth sameness in the laws of nature gives a conserved quantity. Sameness from place to place gives momentum, sameness through time gives energy, and sameness of direction gives angular momentum.",
+   "definition": "Noether's theorem says that every smooth sameness in the laws of nature gives a conserved quantity. Sameness from place to place gives momentum. Sameness through time gives energy. Sameness of direction gives angular momentum.",
    "description": "Throw a ball. Its sideways speed stays almost steady, while its up-and-down speed keeps changing. Why the difference? Sideways, one place is like any other, so sideways momentum is kept. Up and down, the Earth is below and not above, so one place is not like another, and vertical momentum is not kept. The Earth pulls down. This is the first pair. The second pair is time: the laws are the same today as tomorrow, so energy is kept. The third pair is direction: the laws do not care which way you face, so angular momentum is kept. Each ledger exists because of a sameness. Where there is no sameness, there is no ledger. Emmy Noether's idea was first met in the Class 4 lesson on momentum, and here it pairs each sameness with a ledger.",
    "examples": [
     "A puck sliding on smooth ice in a straight line keeps its sideways speed, because the ice looks the same at every point.",
@@ -369,14 +370,14 @@
   },
   {
    "text": "A spacecraft can gain speed by swinging past a planet, and the planet loses a tiny, unmeasurable amount.",
-   "evidence": "Voyager 2 used a flyby of Jupiter in 1979 and of Saturn in 1981 to speed up and change direction on its way to the outer planets. The ledger shows the planet's orbit changing by a very small amount."
+   "evidence": "Voyager 2 flew past Jupiter in 1979 CE and Saturn in 1981 CE. Each flyby sped up the spacecraft and changed its direction on the way to the outer planets. The ledger shows the planet's orbit changing by a very small amount."
   }
  ],
  "challenging": [
   {
    "claim": "The laws of nature, and constants such as the strength of electric force, may have changed a tiny amount over billions of years.",
-   "who": "John Webb and colleagues, reported from 1999, and a team that included the Indian astronomer Raghunathan Srianand of IUCAA, Pune, who tested the claim with other data in 2004",
-   "for": "Webb's team reported a tiny difference in the pattern of light from distant quasars, which they read as a change in the strength of electric force of about one part in 100,000.",
+   "who": "John Webb and colleagues, from 1999 CE. Tested in 2004 CE by a team that included the Indian astronomer Raghunathan Srianand of IUCAA, Pune",
+   "for": "Webb's team reported a tiny difference in the pattern of light from distant quasars. They read it as a change in the strength of electric force of a few parts in a million.",
    "against": "Srianand and colleagues, using other telescopes, found no change. Many physicists think the first result came from the way the light was measured.",
    "status": "minority",
    "context": "This claim, if true, would break a sameness in time. It is here because the ledgers depend on sameness, and even that is tested."
@@ -385,14 +386,14 @@
    "claim": "The total energy of the whole universe may add up to exactly zero, because the pull of gravity counts as negative energy.",
    "who": "Edward Tryon, 1973, and later cosmologists",
    "for": "The movement and mass of everything are positive energy. Gravity's pull is negative. If the two add to zero, the universe needs no energy to begin with.",
-   "against": "As the previous card shows, the total energy of the whole universe is not well defined, so adding to zero may not be a question that can be asked.",
+   "against": "The previous card shows that the total energy of the whole universe is not well defined. So adding to zero may not be a question that can be asked.",
    "status": "debated",
    "context": "This is an idea about the biggest ledger of all, and physicists still argue about whether it means anything."
   },
   {
    "claim": "A wheel with weights or liquid on its rim, set so that one side is always hanging farther out, will turn for ever.",
    "who": "Bhaskara II in India, about 1150 CE, and many inventors afterwards",
-   "for": "On the side where the weights hang farther from the middle, each weight seems to pull the wheel down harder, so the wheel should keep going round.",
+   "for": "On the side where the weights hang farther from the middle, each weight seems to pull the wheel down harder. So the wheel should keep going round.",
    "against": "Each time a weight moves out, another moves in, and the push of the whole rim balances. The energy ledger rules out a wheel that gives out energy without taking any in.",
    "status": "rejected",
    "context": "This is the oldest known design for a perpetual motion machine, and the ledger explains why every one has failed."
@@ -477,7 +478,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For a long time, physicists treated each conservation law as a separate fact, found by experiment. Momentum came from studying collisions in the 1600s CE. Energy was pieced together through the 1800s. No one asked why they were true. In 1915 CE, in Gottingen, Germany, David Hilbert and Felix Klein were stuck on a problem in Einstein's new theory of gravity: it did not seem to keep energy in the usual way. They asked Emmy Noether, a mathematician. She had earned her doctorate in 1907 CE and was working without pay, and lecture courses she gave were announced under Hilbert's name. In 1918 CE she published a theorem. Every smooth sameness in the laws gives a conserved quantity, and each conserved quantity comes from a sameness. It explained momentum, energy and spin together, and it showed why Einstein's gravity did not give the usual energy. In 1933 CE, under Nazi laws against Jewish people, she lost her post. She moved to the United States, taught at Bryn Mawr College, and died in 1935 CE, aged 53. Einstein wrote of her as a creative mathematical genius.",
+  "story": "For a long time, physicists treated each conservation law as a separate fact, found by experiment. Momentum came from studying collisions in the 1600s CE. Energy was pieced together through the 1800s. No one asked why they were true. In 1915 CE, in Gottingen, Germany, David Hilbert and Felix Klein were stuck on a problem in Einstein's new theory of gravity. It did not seem to keep energy in the usual way. They asked Emmy Noether, a mathematician. She had earned her doctorate in 1907 CE and was working without pay, and lecture courses she gave were announced under Hilbert's name. In 1918 CE she published a theorem. Every smooth sameness in the laws gives a conserved quantity, and each conserved quantity comes from a sameness. It explained momentum, energy and spin together, and it showed why Einstein's gravity did not give the usual energy. In 1933 CE, under Nazi laws against Jewish people, she lost her post. She moved to the United States, taught at Bryn Mawr College, and died in 1935 CE, aged 53. Einstein wrote of her as a creative mathematical genius.",
   "who": "Emmy Noether, David Hilbert, Felix Klein, Albert Einstein",
   "when": "1915 to 1918 CE, with her story ending in 1935 CE",
   "wrong_idea": "Each conservation law was a separate fact that had to be found one at a time by experiment, and energy was kept exactly in every theory."
@@ -554,7 +555,7 @@
   },
   {
    "q": "Why is there more matter than antimatter in the universe, when the ledgers seem to allow equal amounts?",
-   "why_open": "Experiments show that matter and antimatter are not exactly alike, as the parity result of Chien-Shiung Wu hinted. Nobody has yet explained the size of the difference that left us a world made of matter."
+   "why_open": "Experiments show that matter and antimatter are not exactly alike. Chien-Shiung Wu's parity experiment of 1957 CE and the kaon result of Cronin and Fitch in 1964 CE pointed the way. Nobody has yet explained the size of the difference that left us a world made of matter."
   }
  ],
  "sources": {
@@ -630,7 +631,7 @@
   {
    "term": "Velocity",
    "meaning": "A speed together with its direction.",
-   "example": "A cart going 2 metres per second to the right and a cart going 2 metres per second to the left have the same speed and different velocities.",
+   "example": "A cart going 2 metres per second to the right and a cart going 2 metres per second to the left have the same speed. Their velocities differ.",
    "art": "A simple labelled drawing for this word: A cart going 2 metres per second to the right and a cart going 2 metres per second to the left have the same s"
   },
   {
@@ -726,7 +727,7 @@
   {
    "term": "Orbit",
    "meaning": "The path of one thing round another that pulls it, such as the Moon round the Earth.",
-   "example": "The Moon takes about a month to go once round the Earth in her orbit.",
+   "example": "The Moon takes about a month to go once round the Earth in its orbit.",
    "art": "A simple labelled drawing for this word: The Moon takes about a month to go once round the Earth in her orbit."
   },
   {
@@ -923,7 +924,7 @@
      "say": "Two cars, one band, and a 30 centimetre gap. Before we start: where will they meet?",
      "kid": "Tape two lines 30 centimetres apart. Join the cars with the band and put each front at a line.",
      "adult": false,
-     "parent": "Use two cars of the same kind. If a wheel rubs or the band is too weak to move them, use thicker bands, a gap of 40 centimetres, or make two cardboard trolleys with bottle-cap wheels on straw axles. Keep the coins and caps away from children under 5."
+     "parent": "Use two cars of the same kind. If a wheel rubs or the band is too weak to move them, use thicker bands or a gap of 40 centimetres. You can also make two cardboard trolleys with bottle-cap wheels on straw axles. Keep the coins and caps away from children under 5."
     },
     {
      "id": "s2",
@@ -981,7 +982,7 @@
     {
      "id": "s6",
      "mins": 4,
-     "do": "Ask your child to write or say what they think, what they saw and why. Then talk about what this test cannot tell: whether the cars would also meet where predicted on a rough floor, with a weaker band, or on another day.",
+     "do": "Ask your child to write or say what they think, what they saw and why. Then talk about what this test cannot tell. Would the cars meet where predicted on a rough floor, with a weaker band, or on another day?",
      "say": "What did the cars teach us? Which car went farther, and why?",
      "kid": "Write: what I think, what I saw, and why. Then say what else you would test.",
      "adult": false,
@@ -1466,7 +1467,7 @@
    "title": "A bumper for a passenger: stop a car without throwing off its load",
    "mins": 35,
    "context": "This is a design problem. A toy car rolls down a ramp into a wall of books, and a small passenger rides on its roof. You build a front for the car that stops it gently, so the passenger stays on.",
-   "problem": "Make a toy car with a bumper so that a small passenger on its roof stays on when the car rolls down a ramp and stops against a book. There is more than one good answer.",
+   "problem": "Make a toy car with a bumper. A small passenger on its roof should stay on when the car rolls down a ramp and stops against a book. There is more than one good answer.",
    "constraints": [
     "Use only things you can find at home. The bumper must be fixed to the car and must not use sharp parts.",
     "The passenger is a small eraser or a clay lump, and it just rests on the roof. It must not be taped or stuck down.",
@@ -1658,8 +1659,8 @@
     "The Reader takes the top card, reads the front aloud and keeps the back hidden. The Keeper writes an answer with the working on a slip of paper.",
     "The Reader turns the card over. A right answer scores 1 point and the Keeper keeps the card. A wrong answer sends the card to the tricky pile and scores 0.",
     "Energy bonus: on a sticking or bouncing card, the Keeper may say before the turn-over whether movement energy was kept or lost. A right call scores 1 extra point.",
-    "The main round is over when the pile is empty. Every player has had the same number of turns, because 12 cards divide evenly: 6 turns each for 2 players, 4 for 3 players and 3 for 4 players.",
-    "Tricky round: shuffle the tricky pile and play it once more in the same way. The Keeper of each tricky card scores 1 point for a right answer. This round ends when the tricky pile is empty.",
+    "The main round is over when the pile is empty. Every player has had the same number of turns, because 12 cards divide evenly. That is 6 turns each for 2 players, 4 for 3 players and 3 for 4 players.",
+    "Tricky round: shuffle the tricky pile and play it once more in the same way. The Keeper of each tricky card scores 1 point for a right answer. A wrong answer in this round is simply set aside, and the card is not played again. This round ends when the tricky pile is empty.",
     "The player with the most points wins. If players are tied, they share the win, because a ledger game is about getting the totals right."
    ],
    "flow": [
@@ -1792,7 +1793,7 @@
    "outcome": 3,
    "opts": [
     "In the middle",
-    "Three times as far from the light car's start",
+    "Nearer the heavy car's start, with the light car going three times as far",
     "Nearer the light car's start"
    ],
    "a": 1
@@ -2031,7 +2032,7 @@
     {
      "t": "draw",
      "p": "Draw the test with the left car twice as heavy. Mark the start lines, the band and where they meet.",
-     "a": "Two start lines 30 centimetres apart, a band between two cars, and an X about 10 centimetres from the heavy left car's line and 20 from the right car's line.",
+     "a": "Two start lines 30 centimetres apart and a band between two cars. An X about 10 centimetres from the heavy left car's line and 20 from the right car's.",
      "why": "The X is nearer the heavy car, because it travels the shorter distance.",
      "outcome": 3
     },
@@ -2127,7 +2128,7 @@
     },
     {
      "t": "count",
-     "p": "Suppose the Moon moved 4 centimetres further away each year. After 1,000 years, how many metres further away would she be?",
+     "p": "Suppose the Moon moved 4 centimetres further away each year. After 1,000 years, how many metres further away would it be?",
      "a": "40",
      "why": "4 × 1,000 = 4,000 centimetres, which is 40 metres.",
      "outcome": 4
@@ -2180,7 +2181,7 @@
     {
      "t": "mcq",
      "p": "A ball dropped from four times the height reaches twice the speed. Which number grows fourfold?",
-     "why": "Doubling the speed doubles mass times speed, but it quadruples mass times speed times speed. The quarter of this is the movement energy that Leibniz counted.",
+     "why": "Doubling the speed doubles mass times speed, but it quadruples mass times speed times speed. Half of this is the movement energy that Leibniz counted.",
      "outcome": 5,
      "opts": [
       "Mass times speed times speed",
@@ -2475,7 +2476,7 @@
   },
   {
    "j": "What is a tired parent's version of the conservation of energy?",
-   "a": "Energy is never lost. It just moves to the children."
+   "a": "Energy is never lost. After a long day it has simply moved to the pocket marked 'tea'."
   },
   {
    "j": "What kind of account does a rubber band keep?",

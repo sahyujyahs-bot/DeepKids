@@ -3,7 +3,7 @@
  "title": "Living light: three kinds of glow, from a jellyfish's green protein to the sea that shines from space",
  "level": 5,
  "summary": {
-  "text": "A yellow highlighter glows under a blue light, a sticker on the ceiling keeps glowing after the lamp is off, and a jellyfish makes light with no lamp at all. These are three different kinds of glow, and they look alike. In this lesson you tell them apart with one test in a dim room. Then you follow the green glow of a jellyfish into laboratories, and the glow of the sea into photographs taken from space.",
+  "text": "A yellow highlighter glows under a blue light, a sticker on the ceiling keeps glowing after the lamp is off. A jellyfish makes light with no lamp at all. These are three different kinds of glow, and they look alike. In this lesson you tell them apart with one test in a dim room. Then you follow the green glow of a jellyfish into laboratories, and the glow of the sea into photographs taken from space.",
   "art": "A highlighter pen, a glow star on a ceiling and a glowing jellyfish side by side, each with a small label for how it glows."
  },
  "intro": {
@@ -58,7 +58,7 @@
    "description": "In the 1960s, Osamu Shimomura, a Japanese chemist working in the United States, studied a jellyfish that glows at the rim of its bell. He and his team collected jellyfish in very large numbers from a dock in Washington State. They found a protein that makes blue light when calcium is present, and named it aequorin. They also found a second protein that glows green, which they named GFP. In the living jellyfish, the blue light made by the first protein feeds the second, and the second gives out green. So one jellyfish uses both kinds of glow in turn: first made by chemistry, then shifted by fluorescence. Out of the jellyfish and in a dish, GFP does not glow green unless blue or ultraviolet light is shone on it.",
    "examples": [
     "Calcium is the key that sets aequorin glowing, and calcium moves in and out of living cells when they are stirred or touched.",
-    "GFP is a barrel-shaped protein, with the part that glows tucked inside the middle of the barrel, made by three of the protein's own building blocks joining up with the help of oxygen.",
+    "GFP is a barrel-shaped protein. The part that glows sits inside the barrel. Three of the protein's own building blocks join up there, with the help of oxygen.",
     "Shimomura had not planned to find a tool for biology. He wanted to know how the jellyfish glowed."
    ],
    "perspectives": [
@@ -77,31 +77,31 @@
   {
    "concept": "The green protein became a lamp biologists can add to any gene, and its story includes a person who was left out",
    "status": "defined",
-   "definition": "A gene is a stretch of DNA that carries instructions to make a protein. If the gene for GFP is joined to another gene, the cell makes a glowing version of the second protein, and the glow shows where it is.",
-   "description": "In 1992, Douglas Prasher worked out the gene for GFP. His grant then ran out, and he could not continue. He generously sent his sample to two other researchers. Martin Chalfie, in 1994, put the gene into the cells of a tiny worm, and the worm's touch cells glowed green. Roger Tsien worked out how the glow forms, and made versions in many other colours. With such tags, scientists can watch a protein move in a living cell, or a nerve grow in a living fish, without harming them. The 2008 Nobel Prize in Chemistry went to Shimomura, Chalfie and Tsien. Prasher was not included. For some years he drove a courtesy shuttle bus for a car dealer. The three winners invited him to the ceremony, and later he went back to science.",
+   "definition": "A gene is a stretch of DNA that carries instructions to make a protein. If the gene for GFP is joined to another gene, the cell makes a glowing version of the second protein. The glow shows where that protein is.",
+   "description": "In 1992, Douglas Prasher worked out the gene for GFP. His grant then ran out, and he could not continue. He generously sent his sample to two other researchers. Martin Chalfie, in 1994, put the gene into the cells of a tiny worm, and the worm's touch cells glowed green. Roger Tsien worked out how the glow forms, and made versions in many other colours. With such tags, scientists can watch a protein move in a living cell, or a nerve grow in a living fish, without harming them. Three scientists shared the Nobel Prize in Chemistry in 2008. Prasher was not included. For some years he drove a courtesy shuttle bus for a car dealer. The three winners invited him to the ceremony, and later he went back to science.",
    "examples": [
     "A cancer researcher can tag one protein with GFP and watch it move into the middle of a cell, in a living dish.",
     "A zebrafish with a glowing blood vessel lets scientists watch a heart form under the microscope.",
-    "Tsien's group made glowing proteins in cyan, yellow and red, so that several things can be watched at once, and a red one was later found in a coral."
+    "Tsien's group made glowing proteins in cyan, yellow and red. So that several things can be watched at once, and a red one was later found in a coral."
    ],
    "perspectives": [
     {
      "who": "The Nobel Committee, 2008",
-     "explanation": "A Nobel Prize can be shared by three people at most, and the committee honoured the discovery of the protein, the first use as a tag and the making of new colours."
+     "explanation": "A Nobel Prize can be shared by three people at most. The committee honoured the discovery of the protein, the first use as a tag and the making of new colours."
     },
     {
      "who": "Scientists who say Prasher's part was left out",
      "explanation": "He worked out the gene and gave it away, and without it the others could not have done their experiments. They say that a prize that cannot hold four people leaves out someone who mattered."
     }
    ],
-   "art": "A worm with its touch cells glowing green under a microscope, and a row of cells in cyan, green, yellow and red.",
+   "art": "A worm whose touch cells glow green green under a microscope, and a row of cells in cyan, green, yellow and red.",
    "context": "This card shows how a jellyfish's glow became a tool for seeing inside living cells, and who is sometimes left out of the story."
   },
   {
    "concept": "People have made glowing fish and plants, and whether that is a good use of the knowledge is argued",
    "status": "debated",
    "definition": "Genetic engineering means changing the DNA of a living being on purpose. Glowing pets and plants made this way have been sold, and some people question whether they should be.",
-   "description": "In 2003, a small fish called a zebrafish, with a gene for a glowing protein, went on sale in the United States as a pet. It is allowed in some countries and not in others. A team from Russia and several other countries found that a fungus that glows makes its light from a chemical, caffeic acid, which plants also make. So in 2020 they put the fungus's genes into tobacco plants, and the plants glowed faintly, all the time. By 2024, a petunia that glows was reported on sale in the United States. Supporters say these are harmless, and fund research. Others ask whether a living being should be changed just for decoration, and what happens if the plant or fish escapes. The same technique is also used for medicines, and the debate is about uses.",
+   "description": "In 2003, a small fish called a zebrafish, with a gene for a glowing protein, went on sale in the United States as a pet. It is allowed in some countries and not in others. A team from Russia and several other countries found that a fungus that glows makes their light from a chemical, caffeic acid, which plants also make. So in 2020 they put the fungus's genes into tobacco plants, and the plants glowed faintly, all the time. By 2024, a petunia that glows was reported on sale in the United States. Supporters say these are harmless, and fund research. Others ask whether a living being should be changed just for decoration, and what happens if the plant or fish escapes. The same technique is also used for medicines, and the debate is about uses.",
    "examples": [
     "A glowing zebrafish and a glowing petunia glow all the time and do not need a lamp. Their light is the weak light of bioluminescence, or of a fluorescent protein.",
     "A fungus's glow comes from a few steps of chemistry, and the discovery that the steps can work in a plant surprised many researchers."
@@ -128,7 +128,7 @@
    "concept": "You meet fluorescence every day in highlighters, white clothes and some banknotes",
    "status": "defined",
    "definition": "Optical brighteners are molecules added to detergents and paper that take in invisible ultraviolet light and give out blue light, so that white things look whiter.",
-   "description": "Cotton goes slightly yellow as it ages. A hundred years ago, families in India and elsewhere added a small drop of blue, called neel, to the last rinse to make whites look whiter, because a little blue cancels a little yellow. Modern washing powders do this in a cleverer way. They leave on the cloth a substance that takes in ultraviolet light in the sunlight and gives out blue light. The cloth then sends back more blue light than it receives, so it looks brighter than plain white. A highlighter does the same trick, so that it seems to glow even in daylight. Many white papers also contain brighteners. This is fluorescence, hidden in plain sight.",
+   "description": "Cotton goes slightly yellow as it ages. A hundred years ago, families in India and elsewhere added a small drop of blue, called neel, to the last rinse. A little blue cancels a little yellow, so whites looked whiter. Modern washing powders do this in a cleverer way. They leave on the cloth a substance that takes in ultraviolet light in the sunlight and gives out blue light. The cloth then sends back more blue light than it receives, so it looks brighter than plain white. A highlighter does the same trick, so that it seems to glow even in daylight. Many white papers also contain brighteners. This is fluorescence, hidden in plain sight.",
    "examples": [
     "A new white shirt in sunlight can look almost bluish white, beside an old cotton cloth that looks cream.",
     "A highlighted line on a page looks brighter than the paper, even in daylight, because the ink adds its own glow to the light it reflects.",
@@ -143,7 +143,7 @@
    "concept": "A leaf also glows very faintly red, and satellites use that glow to see how busy the plants are",
    "status": "defined",
    "definition": "Chlorophyll, the green substance in leaves, gives back a small part of the light it takes in as faint red and far-red light. This is called chlorophyll fluorescence.",
-   "description": "A leaf takes in sunlight and uses most of the energy to make sugar. A little, perhaps one or two parts in a hundred of what it takes in, is given back out as a faint red glow. We cannot see it in daylight, because the sunlight is so much brighter. When a leaf is hard at work, the glow changes in a way that is linked to how busy the leaf is. Plant scientists use small instruments to read this glow from single leaves. Since about 2014, instruments on satellites have also read it across whole forests and fields, and show where plants are growing well and where they are short of water. The link between the glow and the amount of sugar made is complicated, and scientists are still working out how to read it exactly.",
+   "description": "A leaf takes in sunlight and uses most of the energy to make sugar. A little, perhaps one or two parts in a hundred of what it takes in, is given back out as a faint red glow. We cannot see it in daylight, because the sunlight is so much brighter. When a leaf is hard at work, the glow changes in a way that is linked to how busy the leaf is. Plant scientists use small instruments to read this glow from single leaves. Since about 2014, instruments on satellites have also read it across whole forests and fields. Show where plants are growing well and where they are short of water. The link between the glow and the amount of sugar made is complicated, and scientists are still working out how to read it exactly.",
    "examples": [
     "In a dim room, a leaf lit by a blue light gives out a faint red glow that a camera with a red filter can catch.",
     "Satellite maps of the glow over India show the green wave of the monsoon and the fall in the glow in a dry season.",
@@ -158,10 +158,10 @@
    "concept": "Scorpions, flying squirrels, corals and sharks fluoresce, and nobody sees it without special light",
    "status": "defined",
    "definition": "Biofluorescence is fluorescence in a living being. The animal takes in blue or ultraviolet light from the environment and gives out light of a longer wavelength.",
-   "description": "Under an ultraviolet lamp, a scorpion glows blue-green, because the hard outer layer of its body fluoresces. Several kinds of flying squirrels glow pink, and in 2020, researchers found that the platypus glows blue-green. Many corals glow in green, orange and red, and some of their fluorescent proteins are used as tags in laboratories. In the deep sea, where the only light is blue, researchers such as John Sparks and David Gruber found that more than a hundred kinds of fish glow green or red when lit by blue light. Some sharks do this. Their skin takes in the blue light and gives out green. We see these glows only when a researcher lights them with the right light. Whether the animals themselves see them is a separate question.",
+   "description": "Under an ultraviolet lamp, a scorpion glows blue-green, because the hard outer layer of its body fluoresces. Several kinds of flying squirrels glow pink, and in 2020, researchers found that the platypus glows blue-green. Many corals glow in green, orange and red, and some of their fluorescent proteins are used as tags in laboratories. In the deep sea, the only light is blue. Researchers such as John Sparks and David Gruber found that more than a hundred kinds of fish glow green or red when lit by blue light. Some sharks do this. Their skin takes in the blue light and gives out green. We see these glows only when a researcher lights them with the right light. Whether the animals themselves see them is a separate question.",
    "examples": [
     "A scorpion's glow under ultraviolet light is used by researchers to find scorpions at night. Please never look for them without a trained adult.",
-    "The sunlight at a depth of 30 metres in the sea is mostly blue, and a fish with green fluorescent skin stands out from its surroundings there.",
+    "The sunlight at a depth of 30 metres in the sea is mostly blue. A fish with green fluorescent skin stands out from its surroundings there.",
     "Several parrots, such as budgerigars, have feathers that fluoresce yellow under ultraviolet light."
    ],
    "perspectives": [],
@@ -173,7 +173,7 @@
    "concept": "Is an animal's fluorescence a signal, or just a side effect? Researchers disagree",
    "status": "debated",
    "definition": "A trait is a signal if it gives information to someone who sees it, and an evolved use is shown when animals respond to it. For most fluorescent animals this has not been shown.",
-   "description": "A budgerigar's yellow patches glow under ultraviolet light, and in a study in 2002, researchers led by Kathryn Arnold found that when the glow was blocked by a sunscreen, the birds' choices of mates changed. That points to a signal. For a scorpion, one idea is that the glow helps the animal sense light at night. Another is that it is a side effect of a hard shell, with no use at all. For the green sharks in the deep sea, some researchers think the green glow helps the sharks see each other against the blue, because their eyes seem to be tuned to that colour. Others say it is also possible that the glow does nothing. Testing the idea needs an experiment, and few have been done. It is easy to guess a use, and harder to show one.",
+   "description": "A budgerigar's yellow patches glow under ultraviolet light. In a study in 2002, researchers led by Kathryn Arnold found that when the glow was blocked by a sunscreen, the birds' choices of mates changed. That points to a signal. For a scorpion, one idea is that the glow helps the animal sense light at night. Another is that it is a side effect of a hard shell, with no use at all. For the green sharks in the deep sea, some researchers think the green glow helps the sharks see each other against the blue. Their eyes seem to be tuned to that colour. Others say it is also possible that the glow does nothing. Testing the idea needs an experiment, and few have been done. It is easy to guess a use, and harder to show one.",
    "examples": [
     "A tooth or a fingernail can glow under ultraviolet light, and this is not a signal. It simply happens.",
     "A trait that helps may begin by accident, and later be used."
@@ -185,7 +185,7 @@
     },
     {
      "who": "John Sparks, David Gruber and their colleagues, who studied fish",
-     "explanation": "They found that some fish have eyes that are most sensitive to the colour of their own glow, and that the glow is brightest in the places where they would be seen. They say this fits a use for the glow, and call for more tests."
+     "explanation": "They found that some fish have eyes that are most sensitive to the colour of their own glow. That the glow is brightest in the places where they would be seen. They say this fits a use for the glow, and call for more tests."
     },
     {
      "who": "Researchers who are careful about guessing uses",
@@ -202,12 +202,12 @@
    "definition": "In the sea, many glowing beings make light when they are touched or attacked. Researchers have tested several uses, including a call for a bigger hunter and a flash that confuses a predator.",
    "description": "When a tiny glowing plankton is brushed, it flashes. A hunting fish that eats copepods can see the flash. In experiments, researchers found that a copepod lit up by flashing plankton was eaten more often, and they call this the burglar alarm idea. The flash seems to make the hunter easier to see. The animal of the plankton is not calling for help. The idea is that a hunter that is itself hunted by bigger animals is a worse choice for them. Some squid let go of the glowing tip of an arm, which keeps shining and twitching while the squid swims away. The vampire squid ejects a cloud of glowing mucus instead of ink. In the dark deep sea, ink would not be seen, but light can confuse an attacker.",
    "examples": [
-    "When you swing your hand through glowing sea water at night, the flashes are from plankton that are touched and make light, and they are not meant for you.",
+    "When you swing your hand through glowing sea water at night, the flashes come from plankton that are touched. They are not meant for you.",
     "A glowing mucus cloud can hang in the water for several seconds, while the squid has already moved away.",
     "Some shrimp spit out a glowing liquid at an attacker, as a startling flash."
    ],
    "perspectives": [],
-   "art": "A copepod lit by flashing plankton with a larger fish approaching, a squid with a glowing arm tip breaking off, and a vampire squid in a cloud of glowing mucus.",
+   "art": "A copepod lit by flashing plankton with a larger fish approaching, a squid with a glowing arm tip breaking off. A vampire squid in a cloud of glowing mucus.",
    "context": "This card gives new uses of glow in the sea that were tested by experiment.",
    "one_view": "The burglar alarm idea and the detaching arm are supported by experiments and observations, though each has been tested in a few species only."
   },
@@ -215,13 +215,13 @@
    "concept": "A deep-sea dragonfish makes red light that most animals cannot see, and may use chlorophyll to see it",
    "status": "idea",
    "definition": "Most deep-sea light is blue, and most deep-sea animals cannot see red. A few dragonfish make red light and have eyes that can see it, giving them a private lamp.",
-   "description": "In the deep sea, red light from the surface cannot get through, so animals have lost the ability to see it. Some dragonfish have a glowing organ under the eye that gives out far-red light. A study in 1998 by Ron Douglas and colleagues suggested that these fish have a pigment in their eyes made from a chlorophyll-like substance, which makes them sensitive to red. Chlorophyll comes from the plants of the surface, and the fish probably get it from the small animals they eat, which eat algae. If this is right, a fish at the bottom of the sea sees a private world by a light made from the green of a leaf far above. The idea has been tested only on a few specimens, and researchers still discuss how the system works.",
+   "description": "In the deep sea, red light from the surface cannot get through, so animals have lost the ability to see it. Some dragonfish have a glowing organ under the eye that gives out far-red light. A study in 1998 by Ron Douglas and colleagues suggested a new idea about these fish. They have a pigment in their eyes, made from a chlorophyll-like substance, that makes them sensitive to red. Chlorophyll comes from the plants of the surface, and the fish probably get the pigment from the small animals they eat, which eat algae. If this is right, a fish at the bottom of the sea sees a private world. The light is made from the green of a leaf far above. The idea has been tested only on a few specimens, and researchers still discuss how the system works.",
    "examples": [
     "The red lamp is like a torch that only the fish can see. An animal nearby that sees only blue does not notice it.",
     "Chlorophyll, that makes plants green, is also in the food chain of the deep sea, since the food falls from above."
    ],
    "perspectives": [],
-   "art": "A dragonfish deep in dark blue water with a red beam from under the eye, lighting a small shrimp that cannot see red, and a faint line of food falling from a green surface.",
+   "art": "A dragonfish deep in dark blue water with a red beam from under the eye, lighting a small shrimp that cannot see red. A faint line of food falling from a green surface.",
    "context": "This card gives an example of how fluorescence and chemical light link plants and fish through food.",
    "one_view": "Both the red lamp and the eye pigment have been measured. The detailed way the fish gets and uses the chlorophyll-like substance is still being studied."
   },
@@ -229,7 +229,7 @@
    "concept": "Glowing fungi may be lighting the forest floor for insects, which then carry the spores",
    "status": "idea",
    "definition": "Some fungi glow green in the dark forest. Researchers have tested whether the glow draws in insects, and the first experiments say it does.",
-   "description": "In a forest in Brazil, a fungus that glows green grows on dead palm stems. In 2015, researchers led by Cassius Stevani made models of the fungus out of clear plastic, with a green light inside, and put them in the forest with models that did not glow. The glowing models caught more insects on sticky traps than the dark ones. That suggests that a fungus may use light to draw insects to the spot, which carry away the spores that the fungus uses to spread. The glow also follows a daily rhythm, brighter at night, as if the fungus makes more when the insects are active. Not all glowing fungi have been tested. In India, glowing mushrooms have been reported in forests in the Western Ghats and the Northeast during the monsoon, and researchers are still studying them.",
+   "description": "In a forest in Brazil, a fungus that glows green grows on dead palm stems. In 2015, researchers led by Cassius Stevani made models of the fungus out of clear plastic, with a green light inside. They put them in the forest with models that did not glow. The glowing models caught more insects on sticky traps than the dark ones. That suggests that a fungus may use light to draw insects to the spot, which carry away the spores that the fungus uses to spread. Not all glowing fungi have been tested. In India, researchers have reported a glowing mushroom from the forests of Meghalaya in the Northeast, and glowing fungi from the Konkan coast of Maharashtra. Studies are still few.",
    "examples": [
     "A bright fungus under dead wood, called foxfire in old English, was noticed by people for centuries, and was said to light the way of travellers.",
     "A forest at night can be a very dark place, so even a faint glow could be seen from a distance by a small insect."
@@ -241,7 +241,7 @@
     },
     {
      "who": "Researchers who think there may be other reasons",
-     "explanation": "The same glow may be a by-product of chemistry that clears away harmful forms of oxygen. Both may be true, and more fungi need to be tested."
+     "explanation": "The same glow may be a by-product of chemistry that clears away harmful forms of oxygen. Both may be true, and other fungi need to be tested."
     }
    ],
    "art": "A dark forest floor with a patch of glowing green fungus on a dead log, and small insects flying towards it.",
@@ -251,10 +251,10 @@
   {
    "concept": "Milky seas: glowing patches the size of countries, seen from space, and nobody knows exactly what makes them",
    "status": "idea",
-   "definition": "A milky sea is a rare event in which the surface of the sea shines with an even, white or blue-green glow, over thousands of square kilometres, for several nights.",
-   "description": "For hundreds of years, sailors have written about nights when the whole sea turned white and glowed evenly to the horizon, as if it were covered in snow. Most reports come from the north-west Indian Ocean, including the Arabian Sea, and from waters near Indonesia. For a long time, no scientist saw one. In 2021, Steven Miller and colleagues found one in satellite pictures taken at night, in 2019, south of Java. It covered about 100,000 square kilometres, an area larger than Kerala twice over, and it lasted for several weeks. A ship's sample from a milky sea in 1985 held glowing bacteria on tiny algae. Researchers think that the bacteria shine when they are crowded together, but nobody has watched the start of one from above and below at the same time.",
+   "definition": "A milky sea is a rare event. The surface of the sea shines with an even white or blue-green glow for several nights, over thousands of square kilometres.",
+   "description": "For hundreds of years, sailors have written about nights when the whole sea turned white. It glowed evenly to the horizon, as if it were covered in snow. Most reports come from the north-west Indian Ocean, including the Arabian Sea, and from waters near Indonesia. For a long time, no scientist saw one. In 2021, Steven Miller and colleagues found one in satellite pictures taken at night, in 2019, south of Java. It covered close to 100,000 square kilometres, an area larger than Kerala twice over, and it lasted for several weeks. A ship's sample from a milky sea in 1985 held glowing bacteria on tiny algae. Researchers think that the bacteria shine when they are crowded together. But nobody has watched the start of one from above and below at the same time.",
    "examples": [
-    "A sailor's note from the Arabian Sea in the 1800s might read that the sea shone with a pale light, like a field of snow, from one horizon to the other.",
+    "A sailor's note from the Arabian Sea in the 1800s might say that the sea shone with a pale light like snow.",
     "A ship that happens to enter a milky sea is a lucky event for scientists, since the sea cannot be forecast."
    ],
    "perspectives": [
@@ -267,26 +267,26 @@
      "explanation": "They say the bacteria may glow when they are crowded, as the lesson before this described. They want a sample from the middle of a milky sea, which has been taken only once."
     }
    ],
-   "art": "A satellite view at night of a pale patch of ocean south of Java, and a ship's deck at night on a sea that glows evenly to the horizon.",
+   "art": "A satellite view at night of a pale patch of ocean south of Java. A ship's deck at night on a sea that glows evenly to the horizon.",
    "context": "This card shows how far living light can reach, and that its cause is not yet fully known.",
    "one_view": ""
   },
   {
    "concept": "The chemistry of glow may have started as a way to clear away harmful oxygen, and the light came as a side effect",
    "status": "idea",
-   "definition": "Some researchers think the first chemical glows were not meant to give light, but to remove a harmful form of oxygen, and that the light was a by-product that later found uses.",
-   "description": "Oxygen is useful, and also harmful. In a cell, it can form very reactive forms that damage proteins and DNA. The chemicals that glow, such as luciferin and coelenterazine, react with oxygen very easily. In 1998, researchers led by Jean-François Rees suggested that they first helped by catching reactive oxygen, as a kind of sponge, and that light was given out as a spare. Light would later be used for signals, lures and alarms. The idea fits the fact that glowing began many times, in the sea first, after oxygen had risen in the air. But it has not been tested for most of the cases, and in some beings the chemistry looks too complex to be a simple sponge. Nobody can go back to watch.",
+   "definition": "Some researchers think the first chemical glows were not meant to give light. But to remove a harmful form of oxygen, and that the light was a by-product that later found uses.",
+   "description": "Oxygen is useful, and also harmful. In a cell, it can form very reactive forms that damage proteins and DNA. The chemicals that glow, such as luciferin and coelenterazine, react with oxygen very easily. Some researchers have suggested that they first helped by catching reactive oxygen, as a kind of sponge, and that light was given out as a spare. Light would later be used for signals, lures and alarms. The idea fits the fact that glowing began many times, in the sea first, after oxygen had risen in the air. But it has not been tested for most of the cases, and in some beings the chemistry looks too complex to be a simple sponge. Nobody can go back to watch.",
    "examples": [
     "An apple turns brown when its inside meets oxygen. Chemistry with oxygen is common, and some of it gives out light.",
     "Many fish and squid take in their glowing chemical from their food, and also use it for protection against oxygen."
    ],
    "perspectives": [
     {
-     "who": "Jean-François Rees and colleagues, in the 1990s",
+     "who": "Researchers who study luciferin as an antioxidant",
      "explanation": "The chemicals of glow may have had a job in protecting cells from harmful oxygen before they were used for light."
     },
     {
-     "who": "Researchers who study the evolution of light-making enzymes",
+     "who": "Researchers who study how light-making enzymes arose",
      "explanation": "Some enzymes look as if they were shaped by selection for making light, since they are very efficient. Both may be true: a chemical first used as a sponge, later shaped to give light."
     }
    ],
@@ -298,7 +298,7 @@
    "concept": "Old reports of living light: Aristotle, a poor student and a navigator's flash in the water",
    "status": "idea",
    "definition": "People noticed living light long before they knew its chemistry, and different cultures made different use of it.",
-   "description": "In On the Soul, book 2, chapter 7, Aristotle noted that some things are seen only in the dark, and gave rotten wood, fungus and the heads and scales of fish as examples. In China, a story tells of Che Yin, a poor student of the 4th century CE, who studied by the light of fireflies kept in a thin bag, because he could not afford lamp oil. We tell the story, but we do not copy it, since fireflies are living beings and are never to be collected. In the Pacific, some navigators spoke of te lapa, flashes of light in the deep water, which they used as a sign of land. Whether and how it works is not settled. In many fishing communities on India's coast, people use the glow of the sea to tell where shoals of fish are moving.",
+   "description": "In On the Soul, book 2, chapter 7, Aristotle noted that some things are seen only in the dark. Gave rotten wood, fungus and the heads and scales of fish as examples. In China, a story tells of Che Yin, a poor student of the 4th century CE. He could not afford lamp oil, so he is said to have studied by the light of fireflies kept in a thin bag. We tell the story, but we do not copy it, since fireflies are living beings and are never to be collected. In the Pacific, some navigators spoke of te lapa, flashes of light in the deep water, which they used as a sign of land. Whether and how it works is not settled.",
    "examples": [
     "The old English word foxfire named the pale light of rotting wood.",
     "A sailor seeing glowing water under a ship's bow knew that something, wind or a fish, was stirring the water."
@@ -313,11 +313,11 @@
      "explanation": "They describe lines of light under the water that are said to point to land. Researchers have not been able to say how this is made, and some doubt that it is a single thing."
     },
     {
-     "who": "Fisher families on India's coasts",
-     "explanation": "Many say that a glow in the water at night marks fish on the move, and use it to cast nets. Marine scientists say that in many places this may be true, because fish stir the plankton."
+     "who": "Some fishing families on India's coasts, in local accounts",
+     "explanation": "Some say that a glow in the water at night marks fish on the move, and use that to cast nets. Marine scientists say that in many places this may be true, because fish stir the plankton."
     }
    ],
-   "art": "Four drawings: a glowing log in a forest at night, a student with a book beside a bag of lights, a navigator watching flashes in dark water, and a boat with a net near a glowing patch.",
+   "art": "Four drawings: a glowing log in a forest at night, a student with a book beside a bag of lights, a navigator watching flashes in dark water. A boat with a net near a glowing patch.",
    "context": "This card gathers what people observed and believed about living light before modern science, so the lesson is not a single story.",
    "one_view": ""
   },
@@ -347,10 +347,10 @@
    "concept": "To watch living light without harming it, keep lights off, keep your hands and nets away, and stay on the path",
    "status": "defined",
    "definition": "Living beings that glow are easily disturbed by light, noise and touch. Watching them well means giving them room and darkness.",
-   "description": "A firefly flashes a pattern, and another firefly answers. A torch, a phone screen or a street lamp can confuse the pattern, so that the fireflies cannot find each other. Many places where fireflies were once common now have far fewer, because of lost habitat and bright light at night. So the best way to watch is from a path, with torches and phones switched off, after your eyes have had some time to get used to the dark. On a beach at night, you can see sea sparkle by walking in the shallows, with a grown-up, away from lamps. Do not scoop up the water or collect the plankton or jellyfish, which are living beings that cannot live in a jar. Mushrooms in a forest are best left in place, since a mushroom is only part of a fungus, and the rest is under the ground. A photograph is a good souvenir.",
+   "description": "A firefly flashes a pattern, and another firefly answers. A torch, a phone screen or a street lamp can confuse the pattern, so that the fireflies cannot find each other. Many places where fireflies were once common now have far fewer, because of lost habitat and bright light at night. So the best way to watch is from a path, with torches and phones switched off. Give your eyes time to get used to the dark. On a beach at night, you can see sea sparkle by walking in the shallows, with a grown-up, away from lamps. Do not scoop up the water or collect the plankton or jellyfish, which are living beings that cannot live in a jar. Leave mushrooms in place, since a mushroom is only part of a fungus.",
    "examples": [
     "A red cloth over a torch is less disturbing than a white light, to many night animals, and a grown-up can keep one for walking safely.",
-    "Local firefly festivals in some Indian villages, such as in Maharashtra and the Western Ghats, now ask visitors to switch off lights and not to touch the trees."
+    "Many places that now have far fewer fireflies have lost them to habitat loss and bright light at night."
    ],
    "perspectives": [],
    "art": "A group of people on a dark path watching a tree full of flashing fireflies from a distance, with their torches switched off.",
@@ -360,12 +360,12 @@
  ],
  "agreed": [
   {
-   "text": "The same green glow can come from three different causes: borrowed light returned at once, borrowed light stored and let out slowly, or light made by living chemistry.",
-   "evidence": "In the Three Kinds of Glow investigation, a highlighter should stop glowing the moment the blue light is off, a glow sticker should go on glowing and slowly fade, and a living being's light needs no lamp at all. The lamp-off test tells them apart."
+   "text": "Brightening powder in washing soap and paper works by turning invisible light into blue.",
+   "evidence": "Makers add it on purpose, and a shirt washed with it looks bluer in sunlight than an old cloth."
   },
   {
-   "text": "A jellyfish makes a blue chemical light, and a second protein, GFP, changes it to green, which biologists use to see inside living cells.",
-   "evidence": "Shimomura's team found both proteins in the 1960s. Chalfie put the gene into worm cells in 1994, and the Nobel Prize in Chemistry in 2008 went to Shimomura, Chalfie and Tsien."
+   "text": "A glow stick or paint that stores light needs charging first, and a firefly does not.",
+   "evidence": "Anyone can check this at home with a glow star and a lamp. Charge the star under a lamp and it glows afterwards. A firefly needs no lamp at all."
   }
  ],
  "challenging": [
@@ -401,14 +401,14 @@
    "hint": "Think about what you did in the dim room, and what the test changed."
   },
   {
-   "q": "A fluorescent animal glows only when someone lights it with the right light, and many may never be lit in the wild. Is a glow nobody sees still a glow?",
+   "q": "A fluorescent animal glows only when someone lights her or him with the right light, and many may never be lit in the wild. Is a glow nobody sees still a glow?",
    "kind": "deep",
    "hint": "Think about what a glow is made of, and whether it needs someone to look."
   },
   {
    "q": "A drivers' shuttle bus, a lab and a jellyfish all had a part in a Nobel Prize, which has room for only three. Who should a discovery belong to, and how would you share a prize among four?",
    "kind": "big",
-   "hint": "Think about who found the thing, who made it useful, who gave it away, and whether a prize should be shared by the work done or by a number."
+   "hint": "Think about who found the thing, who made it useful, who gave it away. Whether a prize should be shared by the work done or by a number."
   },
   {
    "q": "A fish at the bottom of the sea may see by a light made from the green of a far-off leaf. What does that say about how separate the sea and the land really are?",
@@ -431,7 +431,7 @@
    "hint": "Think about an experiment in which only the glow changes, and the rest stays the same."
   },
   {
-   "q": "Living light began many times, perhaps as a way to clear away oxygen, and later became signals and lures. Can something that began by accident become a purpose, or was the purpose always there?",
+   "q": "Living light began many times, perhaps to clear away oxygen. Later it became signals and lures. Can something that began by accident become a purpose, or was the purpose always there?",
    "kind": "deep",
    "hint": "Think about a thing that was first made for one job and then used for another, such as a hand used for climbing and for writing."
   }
@@ -440,7 +440,7 @@
   "title": "Three Glows at Kovalam",
   "mins": 8,
   "read_aloud": true,
-  "note": "A made-up story set on the beach at Kovalam, near Thiruvananthapuram. The people are imagined. What is real: a yellow highlighter glows green under blue light, a glow sticker keeps shining after the lamp is off, and jellyfish and plankton make light. Fisher families in many places say a glow in the water shows where fish are moving. What a plankton senses when it is stirred is not known.",
+  "note": "A made-up story set on the beach at Kovalam, near Thiruvananthapuram. The people are imagined. What is real: a yellow highlighter glows green under blue light, a glow sticker keeps shining after the lamp is off, and jellyfish and plankton make light. Some fishing families say a glow in the water shows where fish are moving. What a plankton senses when it is stirred is not known.",
   "text": [
    "The power went out all over the beach at Kovalam, and for a moment everyone laughed in the dark. Sunita, who was nine, held her aunt's sleeve. Her aunt Revathi was a marine biologist, and she had a bag with her. 'Good,' said Revathi. 'Now we can do the experiment.'",
    "They sat on a rock above the wet sand. The sky was full of stars, and the waves came in, one after the other, and each one broke with a faint white edge, like chalk.",
@@ -456,7 +456,7 @@
    "A fisherman, who had come to check his boat, heard them. He was an old man with a towel round his neck. 'Madam, when the sea shines like this, the fish are moving,' he said. 'My father said so, and his father. We cast the net where the shine is thickest.'",
    "'That may be true,' said Revathi. 'The fish stir the water, and the plankton flash. A little bit of science, and a lot of knowing the sea.' She smiled. 'But I wonder what the plankton feel when they flash. We do not know that. They are living beings, and I would like to find out.'",
    "'Do the plankton flash for us?' said Sunita.",
-   "'Not for us,' said Revathi. 'Some researchers think the flash helps a small animal that is being eaten, because it makes the hunter easier to see for something bigger. But I should say that this is an idea, and the experiments are still going on.'",
+   "'Not for us,' said Revathi. 'Some researchers think the flash helps a small animal that is being eaten, because the flash makes the hunter easier to see for something bigger. But I should say that this is an idea, and the experiments are still going on.'",
    "'So there are three glows,' said Sunita, 'and I cannot tell them apart by looking.'",
    "'Exactly. The colour does not tell you. The test does. Switch off the supply and see what happens.' Revathi sat on the sand. 'The green protein in a jellyfish started this way. A man named Shimomura wanted to know why a jellyfish glowed. He did not know that it would let scientists see inside a living cell. And a man named Prasher gave away the gene that made it possible, and then had to drive a bus for a living.'",
    "'That is not fair,' said Sunita.",
@@ -476,7 +476,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "For centuries, people saw things glow and did not know why. In 1668 CE, Robert Boyle showed that glowing wood needs air, and so the glow is a kind of slow burning. In 1852 CE, George Gabriel Stokes showed that fluorescent things give out light of a longer wavelength than the light that lights them, and gave the glow its name. In the 1960s CE, Osamu Shimomura worked out the two glowing proteins of a jellyfish. In 1992, Douglas Prasher found the gene for the green one. In 1994, Martin Chalfie made worm cells glow with it, and Roger Tsien explained how it works and made it in many colours. The 2008 Nobel Prize went to Shimomura, Chalfie and Tsien. Since then, researchers have found a way fungi make light, and satellites have caught a milky sea. Each step came from asking why something glows.",
+  "story": "For centuries, people saw things glow and did not know why. In 1668 CE, Robert Boyle showed that glowing wood needs air, and so the glow is a kind of slow burning. In 1852 CE, George Gabriel Stokes showed that fluorescent things give out light of a longer wavelength than the light that lights them. He gave the glow its name. In the 1960s CE, Osamu Shimomura worked out the two glowing proteins of a jellyfish. In 1992, Douglas Prasher found the gene for the green one. In 1994, Martin Chalfie put the gene in worm cells and they glowed, and Roger Tsien explained how it works and made it in many colours. The 2008 Nobel Prize went to Shimomura, Chalfie and Tsien. Since then, researchers have found a way fungi make light, and satellites have caught a milky sea. Each step came from asking why something glows.",
   "who": "Robert Boyle, George Gabriel Stokes, Osamu Shimomura, Douglas Prasher, Martin Chalfie, Roger Tsien",
   "when": "1668 CE to 2021 CE",
   "wrong_idea": "That every glow is the same kind of thing, and that anything which shines in the dark must be making light of its own."
@@ -490,7 +490,7 @@
   },
   "three": {
    "who_am_i": "Everything you do is fed from outside. Your body runs on food, which is stored light from the Sun, and on air and water. If you ask what you are by switching off what feeds you, you find that you are a meeting between a body and the world.",
-   "what_is_life": "Life makes light in its own way, and also borrows it, as a leaf does when it takes in sunlight and gives a little back as red glow. Life is a skill of turning one kind of energy into another, and some of that comes out as light.",
+   "what_is_life": "Life makes light in its own way. Also borrows it, as a leaf does when it takes in sunlight and gives a little back as red glow. Life is a skill of turning one kind of energy into another, and some of that comes out as light.",
    "what_is_this_world": "From the Sun to a leaf to a fish at the bottom of the sea, light is passed along and changed into other forms. The world is made of exchanges, where one thing is fed by another."
   },
   "thread": "The test for a glow is to take away what feeds it. A glow that stops was borrowed light, one that fades was stored, and one that continues was made by living chemistry. The same is true of almost anything. What it is shows in what happens when its supply is cut. This is a plain finding about glows, and it points somewhere. If a being is known by what feeds her, then she is a meeting of many things, and not a lone one. One view holds that consciousness is the ground in which the glow, the supply and the looker all arise. On that view, the supply and the glow are one awareness showing as many. Many scientists do not accept this last step, and their view is given below.",
@@ -507,7 +507,7 @@
    },
    {
     "source": "Suhrawardi, Hikmat al-Ishraq (The Philosophy of Illumination), written in Persia about 1186 CE, paraphrased",
-    "teaching": "Suhrawardi taught that all things are lights of different strengths, each lit by a brighter light, and that the whole chain leads back to a first light that is lit by nothing.",
+    "teaching": "Suhrawardi taught that all things are lights of different strengths, each lit by a brighter light. That the whole chain leads back to a first light that is lit by nothing.",
     "link": "The lesson found a chain of lights, from a lamp to a highlighter, from the Sun to a leaf to a deep-sea fish. The text asks whether the chain has an end."
    }
   ],
@@ -528,8 +528,8 @@
   "practice": {
    "title": "Switch Off the Supply",
    "mins": 3,
-   "say": "Sit in a dim room. Look at the glow star, if you have one. Then shut your eyes and take three slow breaths. Think of the last meal you ate and the sunlight in it. Open your eyes, and say out loud one thing in the room that is shining by borrowed light, and one thing that is shining by its own.",
-   "kid": "Sit in a dim room and look at a glow star. Shut your eyes and take three slow breaths. Think about the sunlight in your last meal. Open your eyes and say which things are shining by borrowed light and which by their own."
+   "say": "Sit in a dim room. Look at the glow star, if you have one. Then shut your eyes and take three slow breaths. Think of the last meal you ate and the sunlight in it. Open your eyes, and say out loud one thing in the room that is shining by borrowed light. One thing that is shining by its own.",
+   "kid": "Sit in a dim room and look at a glow star. Shut your eyes and take three slow breaths. Think about the sunlight in your last meal. Look and say which things shine by borrowed light and which by their own."
   },
   "ask": [
    "If you could switch off what feeds you, what would you find that you are?",
@@ -570,7 +570,7 @@
    "Oliveira and others, 'Circadian control sheds light on fungal bioluminescence', Current Biology, 2015",
    "Kotlobay and others, 'Genetically encodable bioluminescent system from fungi', PNAS, 2018",
    "Miller and others, satellite observation of a milky sea south of Java, PNAS, 2021",
-   "Rees and others, 'Evidence for a role of luciferin as an antioxidant', 1998 and later reviews",
+   "Reviews of luciferin as an antioxidant (title and authors to be checked before publishing)",
    "Haddock, Moline and Case, 'Bioluminescence in the sea', Annual Review of Marine Science, 2010",
    "Radium Girls accounts: Kate Moore, 'The Radium Girls', 2016, and United States court records of 1927 and 1928",
    "Central Marine Fisheries Research Institute, Kochi, pages on plankton and sea sparkle"
@@ -589,18 +589,2090 @@
    "Scorpions, flying squirrels (2019 study), platypus (2020 study), corals, sharks and more than a hundred fluorescent fish species; budgerigar study of 2002",
    "Burglar alarm experiments with copepods; detaching glowing arm tips of squid; the vampire squid's glowing mucus; glowing shrimp spit",
    "Dragonfish red light and the 1998 study of chlorophyll-derived pigment in the eye",
-   "Fungal glow experiment in Brazil in 2015 and its details; glowing mushrooms reported in the Western Ghats and Northeast India: check the claim and soften or remove",
+   "Fungal glow experiment in Brazil in 2015 and its details; glowing fungi in Meghalaya and the Konkan: confirmed by news and journal reports, to be re-checked",
    "Milky sea south of Java in 2019 reported in 2021 and its area of about 100,000 square kilometres compared with Kerala; the sample of 1985 with glowing bacteria",
-   "Rees and colleagues 1998 on luciferin as an antioxidant: check the lead author and date",
-   "Aristotle, On the Soul, book 2, chapter 7; Che Yin story of the 4th century CE; te lapa in the Pacific; the claim that fisher families on India's coast use the glow",
+   "Luciferin as an antioxidant: a published review is still to be named",
+   "Aristotle, On the Soul, book 2, chapter 7; Che Yin story of the 4th century CE; te lapa in the Pacific; fishing families' use of the glow, now softened to 'some say'",
    "Bologna stone about 1602 and Vincenzo Casciarolo; the radium dial painters of the 1920s, Grace Fryer and the 1928 settlement",
-   "Firefly festivals in Maharashtra and the Western Ghats: check that the claim of festivals asking visitors to switch off lights is accurate, or remove",
+   "Firefly festivals: the claim was removed because it could not be confirmed",
    "Boyle 1668 on glowing wood and air; Stokes 1852 and the naming of fluorescence",
    "Brihadaranyaka Upanishad 4.3, Dhammapada 387 and Suhrawardi's Hikmat al-Ishraq: given as paraphrase, with no quoted wording"
   ],
   "flashcard_words": [
-   "fluorescence", "phosphorescence", "bioluminescence", "wavelength", "protein", "gene", "green fluorescent protein", "aequorin", "plankton", "copepod",
-   "chlorophyll", "optical brightener", "biofluorescence", "milky sea", "luciferin", "radium", "genetic engineering", "burglar alarm idea"
+   "fluorescence",
+   "phosphorescence",
+   "bioluminescence",
+   "wavelength",
+   "protein",
+   "gene",
+   "green fluorescent protein",
+   "aequorin",
+   "plankton",
+   "copepod",
+   "chlorophyll",
+   "optical brightener",
+   "biofluorescence",
+   "milky sea",
+   "luciferin",
+   "radium",
+   "genetic engineering",
+   "burglar alarm idea"
+  ]
+ },
+ "terms": [
+  {
+   "term": "Fluorescence",
+   "meaning": "Light given out by a substance while it is being lit by light of a shorter wavelength. It stops almost at once when the lighting stops.",
+   "example": "A yellow highlighter glows yellow-green under blue light and goes dark the moment the blue light is off.",
+   "art": "A simple drawing for: A yellow highlighter glows yellow-green under blue light and goes dark the moment the blue light is off."
+  },
+  {
+   "term": "Phosphorescence",
+   "meaning": "A glow that is stored and let out slowly, so it keeps shining for seconds to hours after the lamp goes off.",
+   "example": "A glow star on a ceiling shines for a long time after the room light is switched off.",
+   "art": "A simple drawing for: A glow star on a ceiling shines for a long time after the room light is switched off."
+  },
+  {
+   "term": "Bioluminescence",
+   "meaning": "Light made by a chemical reaction inside a living being, with no lamp needed.",
+   "example": "A firefly flashes in complete darkness and has never been lit by a lamp.",
+   "art": "A simple drawing for: A firefly flashes in complete darkness and has never been lit by a lamp."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from one crest of a light wave to the next. It sets the colour.",
+   "example": "Blue light has a shorter wavelength than green light, and green is shorter than red.",
+   "art": "A simple drawing for: Blue light has a shorter wavelength than green light, and green is shorter than red."
+  },
+  {
+   "term": "Energy",
+   "meaning": "What lets things move, heat up, glow or change. Science has no final definition of energy, only working rules for counting it.",
+   "example": "The blue light that feeds a highlighter carries more energy than the green glow it gives out.",
+   "art": "A simple drawing for: The blue light that feeds a highlighter carries more energy than the green glow it gives out."
+  },
+  {
+   "term": "Molecule",
+   "meaning": "A group of atoms joined together, too small to see.",
+   "example": "Ink on a highlighter is made of molecules that take in blue light.",
+   "art": "A simple drawing for: Ink on a highlighter is made of molecules that take in blue light."
+  },
+  {
+   "term": "Protein",
+   "meaning": "A long molecule, made by living cells, that does a job such as carrying a signal or making a glow.",
+   "example": "Green fluorescent protein is a protein that glows green.",
+   "art": "A simple drawing for: Green fluorescent protein is a protein that glows green."
+  },
+  {
+   "term": "Gene",
+   "meaning": "A stretch of DNA that holds the instructions for one protein.",
+   "example": "The gene for green fluorescent protein can be joined to another gene.",
+   "art": "A simple drawing for: The gene for green fluorescent protein can be joined to another gene."
+  },
+  {
+   "term": "DNA",
+   "meaning": "The long molecule in cells that carries the instructions for building the body, written in genes.",
+   "example": "A cell reads its DNA to make proteins.",
+   "art": "A simple drawing for: A cell reads its DNA to make proteins."
+  },
+  {
+   "term": "Green fluorescent protein",
+   "meaning": "A protein from a jellyfish that gives out green light when blue light falls on it. It is often called GFP.",
+   "example": "Biologists add GFP to cells so they can see where a protein goes.",
+   "art": "A simple drawing for: Biologists add GFP to cells so they can see where a protein goes."
+  },
+  {
+   "term": "Aequorin",
+   "meaning": "A protein in a jellyfish that gives out blue light when calcium is present.",
+   "example": "The blue light of aequorin feeds the green glow of GFP in the jellyfish.",
+   "art": "A simple drawing for: The blue light of aequorin feeds the green glow of GFP in the jellyfish."
+  },
+  {
+   "term": "Luciferin",
+   "meaning": "The name for the chemicals in living beings that give out light when they react with oxygen.",
+   "example": "Fireflies and many sea animals use luciferin to make light.",
+   "art": "A simple drawing for: Fireflies and many sea animals use luciferin to make light."
+  },
+  {
+   "term": "Calcium",
+   "meaning": "A mineral that cells use as a switch for many jobs.",
+   "example": "Calcium turns on the blue light of aequorin.",
+   "art": "A simple drawing for: Calcium turns on the blue light of aequorin."
+  },
+  {
+   "term": "Oxygen",
+   "meaning": "A gas in the air that living beings use, and that is needed for most glowing chemistry.",
+   "example": "A firefly's flash needs oxygen.",
+   "art": "A simple drawing for: A firefly's flash needs oxygen."
+  },
+  {
+   "term": "Plankton",
+   "meaning": "Tiny living beings that drift in water, so small that many cannot be seen one by one.",
+   "example": "Sea sparkle at night is made by plankton that flash when the water moves.",
+   "art": "A simple drawing for: Sea sparkle at night is made by plankton that flash when the water moves."
+  },
+  {
+   "term": "Copepod",
+   "meaning": "A tiny animal, about as long as a grain of rice or less, that lives in water and is food for many fish.",
+   "example": "Copepods eat plankton and are eaten by small fish.",
+   "art": "A simple drawing for: Copepods eat plankton and are eaten by small fish."
+  },
+  {
+   "term": "Chlorophyll",
+   "meaning": "The green substance in leaves that takes in sunlight for making sugar.",
+   "example": "A leaf gives back a little of the light it takes in as a faint red glow, from chlorophyll.",
+   "art": "A simple drawing for: A leaf gives back a little of the light it takes in as a faint red glow, from chlorophyll."
+  },
+  {
+   "term": "Optical brightener",
+   "meaning": "A substance added to washing powders and paper that takes in invisible light and gives out blue, so that white looks whiter.",
+   "example": "A newly washed white shirt can look bluish in sunlight because of brighteners.",
+   "art": "A simple drawing for: A newly washed white shirt can look bluish in sunlight because of brighteners."
+  },
+  {
+   "term": "Ultraviolet",
+   "meaning": "Light a little shorter than violet, which our eyes cannot see.",
+   "example": "Sunlight has ultraviolet in it, and brighteners use it.",
+   "art": "A simple drawing for: Sunlight has ultraviolet in it, and brighteners use it."
+  },
+  {
+   "term": "Biofluorescence",
+   "meaning": "Fluorescence in a living being, such as a scorpion's shell or a coral.",
+   "example": "Some corals give out green light when lit with blue light.",
+   "art": "A simple drawing for: Some corals give out green light when lit with blue light."
+  },
+  {
+   "term": "Milky sea",
+   "meaning": "A rare event in which the sea surface shines evenly for nights over thousands of square kilometres.",
+   "example": "A milky sea was seen from space in 2019 south of Java.",
+   "art": "A simple drawing for: A milky sea was seen from space in 2019 south of Java."
+  },
+  {
+   "term": "Radium",
+   "meaning": "A radioactive element that was once used in glowing paint, and that harmed the people who handled it.",
+   "example": "Old watch dials with radium paint glowed for years, and are no longer made.",
+   "art": "A simple drawing for: Old watch dials with radium paint glowed for years, and are no longer made."
+  },
+  {
+   "term": "Genetic engineering",
+   "meaning": "Changing the DNA of a living being on purpose.",
+   "example": "Putting a glowing gene into a fish is genetic engineering.",
+   "art": "A simple drawing for: Putting a glowing gene into a fish is genetic engineering."
+  },
+  {
+   "term": "Burglar alarm idea",
+   "meaning": "A researchers' name for the finding that a flash from touched plankton may make a hunting animal easier for bigger hunters to see.",
+   "example": "The name is only a picture, since plankton do not plan anything.",
+   "art": "A simple drawing for: The name is only a picture, since plankton do not plan anything."
+  },
+  {
+   "term": "Antioxidant",
+   "meaning": "A chemical that removes harmful forms of oxygen before they damage a cell.",
+   "example": "One idea is that glow chemicals first worked as antioxidants.",
+   "art": "A simple drawing for: One idea is that glow chemicals first worked as antioxidants."
+  },
+  {
+   "term": "Predator",
+   "meaning": "An animal that hunts and eats other animals.",
+   "example": "A fish that eats copepods is a predator.",
+   "art": "A simple drawing for: A fish that eats copepods is a predator."
+  },
+  {
+   "term": "Fungus",
+   "meaning": "A living being, neither plant nor animal, that grows from threads under the ground and wood. A mushroom is only the part that rises up.",
+   "example": "A glowing mushroom is part of a fungus that lives in rotting wood.",
+   "art": "A simple drawing for: A glowing mushroom is part of a fungus that lives in rotting wood."
+  },
+  {
+   "term": "Spore",
+   "meaning": "A tiny speck that a fungus sends out so that new fungi can grow elsewhere.",
+   "example": "Insects may carry spores from a glowing fungus.",
+   "art": "A simple drawing for: Insects may carry spores from a glowing fungus."
+  },
+  {
+   "term": "Evolution",
+   "meaning": "The slow change in the kinds of living beings over many generations.",
+   "example": "Over very long times, glowing chemistry arose many times in the sea.",
+   "art": "A simple drawing for: Over very long times, glowing chemistry arose many times in the sea."
+  },
+  {
+   "term": "Photon",
+   "meaning": "A tiny packet of light.",
+   "example": "A very faint glow is made of a small number of photons each second.",
+   "art": "A simple drawing for: A very faint glow is made of a small number of photons each second."
+  },
+  {
+   "term": "Atom",
+   "meaning": "A tiny building block of matter, far too small to see.",
+   "example": "A molecule of ink is a group of atoms.",
+   "art": "A simple drawing for: A molecule of ink is a group of atoms."
+  },
+  {
+   "term": "Satellite",
+   "meaning": "A machine that circles the Earth in space.",
+   "example": "A satellite can read the faint red glow of leaves across a forest.",
+   "art": "A simple drawing for: A satellite can read the faint red glow of leaves across a forest."
+  },
+  {
+   "term": "Signal",
+   "meaning": "Something an animal does that gives information to another.",
+   "example": "A firefly's flash pattern is a signal.",
+   "art": "A simple drawing for: A firefly's flash pattern is a signal."
+  },
+  {
+   "term": "Mucus",
+   "meaning": "A slippery fluid made by many animals.",
+   "example": "A vampire squid sends out a cloud of glowing mucus.",
+   "art": "A simple drawing for: A vampire squid sends out a cloud of glowing mucus."
+  },
+  {
+   "term": "Particle",
+   "meaning": "A very small bit of matter, such as an atom or a smaller thing.",
+   "example": "A particle of radium gives out harmful rays.",
+   "art": "A simple drawing for: A particle of radium gives out harmful rays."
+  },
+  {
+   "term": "Habitat",
+   "meaning": "The place where a living being lives and finds what she or he needs.",
+   "example": "Many places where fireflies once lived are now brightly lit at night.",
+   "art": "A simple drawing for: Many places where fireflies once lived are now brightly lit at night."
+  },
+  {
+   "term": "Bacterium",
+   "meaning": "A very small living being made of one cell.",
+   "example": "Glowing bacteria on tiny algae may make a milky sea.",
+   "art": "A simple drawing for: Glowing bacteria on tiny algae may make a milky sea."
+  },
+  {
+   "term": "Mass",
+   "meaning": "How much matter something has.",
+   "example": "A brick has more mass than a sponge of the same size.",
+   "art": "A simple drawing for: A brick has more mass than a sponge of the same size."
+  }
+ ],
+ "games": [
+  {
+   "id": "g1",
+   "title": "Glow Detective: a question game about kinds of glow",
+   "mins": 25,
+   "players": "2 to 4 players. A parent and a child are enough.",
+   "context": "In this game one player holds a secret glow card and the others find out which one it is by asking yes-or-no questions. You find that the lamp-off test tells the kinds of glow apart.",
+   "setup": [
+    {
+     "art": "Eighteen cards face down in a pile, each with the name of a glow on the front and clues on the back.",
+     "caption": "1. Cut out the 18 cards. Each has a name on the front and the answers on the back."
+    },
+    {
+     "art": "A list of six questions on a sheet beside a score sheet.",
+     "caption": "2. Copy the six questions and a score sheet for each player."
+    }
+   ],
+   "printables": [
+    {
+     "kind": "cards",
+     "title": "18 glow cards",
+     "items": [
+      {
+       "f": "A yellow highlighter line",
+       "b": "Alive: no. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: no. Kind: fluorescence."
+      },
+      {
+       "f": "White paper with a brightener in sunlight",
+       "b": "Alive: no. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: no. Kind: fluorescence."
+      },
+      {
+       "f": "The stripe on a safety jacket at dusk",
+       "b": "Alive: no. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: no. Kind: fluorescence."
+      },
+      {
+       "f": "A coral lit by blue light",
+       "b": "Alive: yes. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: yes. Kind: biofluorescence."
+      },
+      {
+       "f": "A leaf's faint red glow",
+       "b": "Alive: yes. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: no. Kind: chlorophyll fluorescence."
+      },
+      {
+       "f": "Green fluorescent protein in a dish under blue light",
+       "b": "Alive: no. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: no. Kind: fluorescence."
+      },
+      {
+       "f": "A shark's skin lit by blue light in the deep sea",
+       "b": "Alive: yes. When a lamp goes off: stops at once. Needs a lamp to start: yes. Lives in the sea: yes. Kind: biofluorescence."
+      },
+      {
+       "f": "A glow star on a ceiling",
+       "b": "Alive: no. When a lamp goes off: keeps glowing and fades over hours. Needs a lamp to start: yes. Lives in the sea: no. Kind: phosphorescence."
+      },
+      {
+       "f": "The Bologna stone",
+       "b": "Alive: no. When a lamp goes off: keeps glowing and fades slowly. Needs a lamp to start: yes. Lives in the sea: no. Kind: phosphorescence."
+      },
+      {
+       "f": "Glow paint on a stair edge",
+       "b": "Alive: no. When a lamp goes off: keeps glowing and fades over hours. Needs a lamp to start: yes. Lives in the sea: no. Kind: phosphorescence."
+      },
+      {
+       "f": "A modern glow-in-the-dark watch dial",
+       "b": "Alive: no. When a lamp goes off: keeps glowing and fades over hours. Needs a lamp to start: yes. Lives in the sea: no. Kind: phosphorescence."
+      },
+      {
+       "f": "A firefly's flash",
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: no. Kind: bioluminescence."
+      },
+      {
+       "f": "A glowing mushroom in a forest",
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: no. Kind: bioluminescence."
+      },
+      {
+       "f": "Sea sparkle from plankton",
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence."
+      },
+      {
+       "f": "A crystal jellyfish's blue light",
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence."
+      },
+      {
+       "f": "A vampire squid's glowing cloud",
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence."
+      },
+      {
+       "f": "A dragonfish's red lamp",
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence."
+      },
+      {
+       "f": "A milky sea seen from space",
+       "b": "Alive: yes. When a lamp goes off: needs no lamp, and carries on in the dark. Needs a lamp to start: no. Lives in the sea: yes. Kind: bioluminescence."
+      }
+     ]
+    },
+    {
+     "kind": "sheet",
+     "title": "The six questions",
+     "items": [
+      "Write these six questions on a sheet: 1. Is it alive? 2. Does it stop glowing at once when the lamp goes off? 3. Does it keep glowing after the lamp goes off and fade slowly? 4. Does it glow in complete darkness without ever being lit? 5. Does it live in the sea? 6. Does it need a lamp to start?"
+     ]
+    }
+   ],
+   "rules": [
+    "Shuffle the 18 cards face down. The player whose turn it is to be the holder takes the top card and reads the back, keeping the front hidden from the others.",
+    "The other players take turns to ask the holder one of the six questions. The holder answers truthfully with the clues on the back. Each question counts as one question asked.",
+    "On their turn a player may guess the name instead of asking. A wrong guess counts as one question.",
+    "The first player to guess correctly scores 6 points minus the number of questions asked, and at least 1 point.",
+    "If nobody has guessed after 6 questions, the holder reads the front. The holder scores 2 points.",
+    "Then the next player becomes the holder with a new card. The game ends when every player has been the holder twice.",
+    "The player with the most points wins. If players tie, they share the win. With 2 players, the other player does all the guessing."
+   ],
+   "flow": [
+    {
+     "id": "g1s1",
+     "mins": 5,
+     "do": "Cut out the 18 cards and write the six questions on a sheet. Shuffle the cards and put them in a pile, face down.",
+     "say": "Each glow belongs to one of three kinds. Which questions do you think will tell the kinds apart fastest?",
+     "kid": "Cut out the cards. Write the six questions. Shuffle the cards.",
+     "adult": false,
+     "parent": "The holder must answer from the back of the card and must never show it."
+    },
+    {
+     "id": "g1s2",
+     "mins": 17,
+     "do": "Play. The holder reads the back of a card. The others ask questions or guess. Keep a note of the points.",
+     "say": "Which question is the best one to ask first? Why?",
+     "kid": "Play the game. Ask the six questions. Keep the points.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which question splits the cards into two big groups?",
+       "good": [
+        "Is it alive? or Does it need a lamp to start?"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "g1s3",
+     "mins": 3,
+     "do": "Add the points. Say which question helped most.",
+     "say": "Did the lamp-off question tell you the kind of glow?",
+     "kid": "Add the points. Say which question helped most.",
+     "adult": false,
+     "think": "Is there a glow that two questions cannot tell apart?"
+    }
+   ]
+  }
+ ],
+ "experiments": [
+  {
+   "id": "e1",
+   "title": "Three Kinds of Glow: which glows need a lamp?",
+   "mins": 40,
+   "days": 1,
+   "question": "Under blue, green and red phone light, which of three things glow, and which keep glowing when the light goes off?",
+   "predict": "Guess before you look. Which of the three will glow under blue light? Under red light? Which will keep glowing after the screen goes dark? Say why you think so.",
+   "fair_test": "The same three things are lit in the same dim room. The same phone is held at full brightness 5 centimetres above the page for 5 seconds. Only the colour of the screen changes. The sticker is kept in a dark drawer for an hour first, so that it starts with no stored light. Each colour is tried three times.",
+   "results_table": [
+    "Screen colour",
+    "Highlighter: glow colour and brightness",
+    "Crayon: glow?",
+    "Sticker: glow?",
+    "Seconds each keeps glowing after the screen is away"
+   ],
+   "materials": [
+    {
+     "item": "a yellow highlighter",
+     "qty": 1,
+     "buy": "b-highlighter"
+    },
+    {
+     "item": "a yellow crayon or poster-paint line for comparison",
+     "qty": 1,
+     "buy": "b-highlighter"
+    },
+    {
+     "item": "a glow-in-the-dark sticker or star",
+     "qty": 1,
+     "buy": "b-glow"
+    },
+    {
+     "item": "a white sheet of paper",
+     "qty": 1
+    },
+    {
+     "item": "a phone, with plain blue, green and red pictures that fill the whole screen at full brightness",
+     "qty": 1
+    },
+    {
+     "item": "a dim room or a cupboard with the door shut",
+     "qty": 1
+    },
+    {
+     "item": "a watch with seconds, or a phone timer (use a second phone)",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and the table",
+     "qty": 1
+    }
+   ],
+   "safety": "Use only a phone screen, or a small torch with a blue cover. No ultraviolet lamp and no laser. Never look at the Sun. Keep glow stickers away from small children, who may put them in their mouths.",
+   "record": "Fill in the table. Circle the colour of screen that gave the strongest glow on the highlighter. Then write what you think, what you saw and why, and where a firefly would fit.",
+   "context": "In this investigation you light a highlighter, a crayon and a glow sticker with three colours of phone light in a dim room. You find that you can tell three kinds of glow apart by what happens when the light is switched off.",
+   "setup": [
+    {
+     "art": "A white page with a yellow highlighter line, a yellow crayon line and a glow sticker side by side in a dim room.",
+     "caption": "1. Draw a highlighter line and a crayon line on white paper and put the sticker beside them."
+    },
+    {
+     "art": "A phone with a plain blue screen held a hand-width above the page, and the highlighter line glowing yellow-green.",
+     "caption": "2. Hold the blue screen 5 centimetres above the page for 5 seconds."
+    },
+    {
+     "art": "The phone taken away and a child counting seconds while the sticker still shines faintly.",
+     "caption": "3. Take the phone away and count the seconds each glow lasts."
+    }
+   ],
+   "flow": [
+    {
+     "id": "s1",
+     "mins": 7,
+     "do": "Keep the glow sticker in a dark drawer for at least an hour before you start. Work in a dim room, such as a cupboard or a room with the curtains closed. Draw one line with the yellow highlighter on white paper. Draw one line with the yellow crayon. Stick the glow sticker on the same page. Open a plain blue picture on a phone and turn the brightness to full.",
+     "say": "A phone screen is a light we can control. Today we change its colour and see what glows. Why do you think the crayon is there?",
+     "kid": "Draw the two lines on the paper. Put the sticker beside them. Open a plain blue picture on the phone at full brightness.",
+     "adult": false,
+     "parent": "Use a plain picture that fills the screen, or paint the whole screen in a drawing app. If the room is not dark enough, use a cupboard with the door shut and give the eyes five minutes to adjust. A yellow highlighter is the most reliable colour."
+    },
+    {
+     "id": "s2",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason before any lighting. Write both on the page.",
+     "say": "Which will glow under blue light? Which will keep glowing after the light goes? Why?",
+     "kid": "Guess which things will glow under blue light. Write your guess and your reason.",
+     "adult": false,
+     "parent": "Do not say who is right. The paper will answer."
+    },
+    {
+     "id": "s3",
+     "mins": 10,
+     "do": "Hold the blue screen 5 centimetres above the page for 5 seconds, with the screen facing down. Look at the three things. Then take the phone away and count the seconds that each glow keeps going. Write what you see. Do it 3 times.",
+     "say": "Which glow stops at once, and which carries on? What colour is the highlighter's glow?",
+     "kid": "Hold the blue screen over the page for 5 seconds. Look. Take it away and count the seconds each glow lasts.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which glow stops the moment the screen is taken away?",
+       "good": [
+        "The highlighter line."
+       ]
+      },
+      {
+       "q": "Which glow carries on after the screen is gone?",
+       "good": [
+        "The glow sticker, which fades slowly."
+       ]
+      }
+     ],
+     "parent": "Expect the highlighter to glow yellow-green under blue and to stop at once. The crayon should not glow. The sticker should glow after the blue light and fade over several minutes. If the sticker shows nothing, charge it for a minute under a bright room lamp. Your results may differ."
+    },
+    {
+     "id": "s4",
+     "mins": 8,
+     "do": "Do the same with the green screen, 3 times, and then with the red screen, 3 times. Write the glow colour and how bright it is each time, and the seconds each glow lasts.",
+     "say": "What do you think green light will do to the highlighter? And red?",
+     "kid": "Do the same with green light and then with red light. Write what you see.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Under which colour does the highlighter glow most? Under which does it not glow?",
+       "good": [
+        "Most under blue, a little under green, and not at all under red."
+       ]
+      }
+     ],
+     "parent": "Under green the highlighter glows weakly, and under red it should not glow. The sticker may glow a little after blue and green, and hardly after red. A glow that is hard to see in a bright room is easier in a cupboard."
+    },
+    {
+     "id": "s5",
+     "mins": 8,
+     "do": "Sort the three glows by the lamp-off test. Which stops at once, which fades slowly and which needs no lamp at all? Say where a firefly would fit, and where the crayon would fit.",
+     "say": "A firefly in a dark room, with no lamp near, still flashes. Which kind is that?",
+     "kid": "Sort the three by what happens when the lamp goes off. Say where a firefly fits.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Where does a firefly fit?",
+       "good": [
+        "Bioluminescence, since her glow needs no lamp at all."
+       ]
+      }
+     ],
+     "parent": "Never collect a firefly for this. The crayon does not glow and is only a comparison. The three kinds are fluorescence, phosphorescence and bioluminescence."
+    },
+    {
+     "id": "s6",
+     "mins": 4,
+     "do": "Say why red light could not make the highlighter glow blue. Use the idea that the glow always has a longer wavelength than the light that feeds it.",
+     "say": "Blue light has more energy than green, and green has more than red. Can red light feed a blue glow?",
+     "kid": "Say why blue light can make green, but red light cannot make blue.",
+     "adult": false,
+     "think": "If the colour of a glow does not tell you which kind it is, what does?"
+    }
+   ]
+  },
+  {
+   "id": "e2",
+   "title": "Which colour charges a glow star best?",
+   "mins": 30,
+   "days": 1,
+   "question": "Does a glow sticker glow brighter after blue, green or red light, when each is shone for the same time?",
+   "predict": "Guess before you charge them. Which colour will charge the stickers best, and which worst? Say why you think so.",
+   "fair_test": "Three identical stickers from the same pack are kept in a dark drawer for an hour first. Each is lit by one colour, from the same phone at full brightness, 2 centimetres away, for 60 seconds. Then all three are looked at together in the dark, side by side. The only thing that changes is the colour.",
+   "results_table": [
+    "Screen colour",
+    "Brightness after 10 seconds (0 to 5)",
+    "Brightness after 2 minutes (0 to 5)",
+    "Brightness after 10 minutes (0 to 5)"
+   ],
+   "materials": [
+    {
+     "item": "three identical glow stickers or stars",
+     "qty": 3,
+     "buy": "b-glow"
+    },
+    {
+     "item": "a phone with plain blue, green and red pictures at full brightness",
+     "qty": 1
+    },
+    {
+     "item": "a dim room or a cupboard",
+     "qty": 1
+    },
+    {
+     "item": "a watch or a second phone for timing",
+     "qty": 1
+    },
+    {
+     "item": "a dark drawer or an envelope that keeps out light",
+     "qty": 1
+    }
+   ],
+   "safety": "Keep glow stickers away from small children. No ultraviolet lamp.",
+   "record": "Fill in the table with a brightness from 0 (dark) to 5 (brightest) for each sticker. Then write what you think, what you saw and why.",
+   "context": "In this test you charge three identical glow stickers with three colours of light. You find which colour stores the most light, and what that says about the energy of each colour.",
+   "setup": [
+    {
+     "art": "Three stickers in a row on a card, each with a coloured phone screen held over it.",
+     "caption": "1. Stick three stickers in a row on a card. Light each with a different colour."
+    },
+    {
+     "art": "Three stickers glowing at different brightness on a dark card.",
+     "caption": "2. Put the card in the dark and compare the glows side by side."
+    }
+   ],
+   "flow": [
+    {
+     "id": "e2s1",
+     "mins": 6,
+     "do": "Keep three stickers from the same pack in a dark drawer for an hour. Stick them in a row on a card, with a gap of 5 centimetres between them. Label them B, G and R in pencil on the card.",
+     "say": "The stickers are alike. What do you think will make them different?",
+     "kid": "Stick three stickers on a card. Label them B, G and R.",
+     "adult": false,
+     "parent": "If the stickers are of different brands, use stickers cut from one pack. Use the same phone for all three."
+    },
+    {
+     "id": "e2s2",
+     "mins": 3,
+     "do": "Ask for the prediction and the reason. Write both down.",
+     "say": "Which colour will store the most light? Why?",
+     "kid": "Guess which colour charges best. Write your guess and your reason.",
+     "adult": false,
+     "parent": "Do not say who is right."
+    },
+    {
+     "id": "e2s3",
+     "mins": 10,
+     "do": "In a dim room, hold the blue screen 2 centimetres over sticker B for 60 seconds. Then hold the green screen over G for 60 seconds, and the red screen over R for 60 seconds. Keep the other two stickers covered with a book while you do each one. Move the card into a cupboard with the door shut.",
+     "say": "Which sticker do you think will shine most?",
+     "kid": "Light each sticker with its own colour for 60 seconds. Keep the others covered.",
+     "adult": false,
+     "parent": "Keep the timings equal. Do the three one after the other, and then look at all three at once."
+    },
+    {
+     "id": "e2s4",
+     "mins": 8,
+     "do": "Look at the three stickers together after 10 seconds, after 2 minutes and after 10 minutes. Give each a brightness from 0 to 5 each time. Write it in the table.",
+     "say": "Which is the brightest now? Is the order the same after 10 minutes?",
+     "kid": "Look at the three stickers at three times. Give each a brightness from 0 to 5.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which colour charged the sticker best?",
+       "good": [
+        "Blue, which has the most energy of the three."
+       ]
+      },
+      {
+       "q": "Which charged it least?",
+       "good": [
+        "Red, which has the least energy."
+       ]
+      }
+     ],
+     "parent": "Blue is usually best, green weaker and red weakest. If all three look alike, repeat with 2 minutes of lighting. Backup: use a torch with blue cellophane over the lens in a cupboard."
+    },
+    {
+     "id": "e2s5",
+     "mins": 3,
+     "do": "Say what the results tell us about the energy of the three colours.",
+     "say": "What would happen with violet light?",
+     "kid": "Say what the order of brightness tells you.",
+     "adult": false,
+     "think": "Blue and violet are used to charge glow paints. Why might they work better than red?"
+    }
+   ]
+  }
+ ],
+ "activities": [
+  {
+   "id": "a1",
+   "title": "The energy staircase: why red cannot make blue",
+   "mins": 20,
+   "days": 1,
+   "context": "This activity uses a ball and some books as a stair. It shows why a glow always has a longer wavelength than the light that feeds it. It is a model, and not the real thing.",
+   "materials": [
+    {
+     "item": "4 or 5 books of the same thickness",
+     "qty": 1
+    },
+    {
+     "item": "a small ball or a marble",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and paper",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 20,
+     "what": "Build a stair of books, roll a ball down it, and say why it cannot roll up by itself."
+    }
+   ],
+   "record": "Draw the stair with the colours violet, blue, green, yellow and red on the steps. Draw an arrow for the glow. Write one sentence on which way the glow can go.",
+   "setup": [
+    {
+     "art": "A stair of five books in a row, each one a step lower than the last, with a ball at the top.",
+     "caption": "1. Stack the books like a stair, with the highest step on the left."
+    },
+    {
+     "art": "Colour names written on slips of paper on each step from violet at the top to red at the bottom.",
+     "caption": "2. Write violet, blue, green, yellow and red on slips and put them on the steps."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a1s1",
+     "mins": 10,
+     "do": "Stack 5 books to make a stair of 5 steps, highest on the left. Write violet on the top step, then blue, green, yellow and red. Put a ball on the blue step and let it roll to the green step. Say where the lost height went.",
+     "say": "The ball started high, and ended lower. Some of its height turned into movement and warmth. Which colour of light has the most energy?",
+     "kid": "Make a stair with five steps. Put the ball on blue. Let it roll down to green.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Can the ball roll from red up to blue by itself?",
+       "good": [
+        "No, since it would need to gain height, and nothing is giving it energy."
+       ]
+      }
+     ],
+     "parent": "The stair is only a model. Some energy is lost as heat when a molecule gives out its glow, so the glow has less energy and a longer wavelength."
+    },
+    {
+     "id": "a1s2",
+     "mins": 10,
+     "do": "Try each pair. Can a violet step feed a green glow? Can green feed blue? Can red feed any glow? Write 'yes' or 'no' beside each pair.",
+     "say": "Which pairs work and which do not?",
+     "kid": "Try each pair of steps. Write yes or no.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which colours can feed a green glow?",
+       "good": [
+        "Violet and blue, which are above green. Yellow and red cannot."
+       ]
+      }
+     ],
+     "think": "Does this rule hold for the glow of a firefly?"
+    }
+   ]
+  },
+  {
+   "id": "a2",
+   "title": "Quiet night watch: watch living light without disturbing it",
+   "mins": 25,
+   "days": 1,
+   "context": "This activity plans a respectful look at living light near you, such as fireflies in the monsoon or sea sparkle on a beach, with a grown-up. If there is none near you, you make a plan and a drawing of what you would see.",
+   "materials": [
+    {
+     "item": "a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a red cloth or red cellophane to cover a torch",
+     "qty": 1
+    },
+    {
+     "item": "paper and a pencil",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 25,
+     "what": "Plan where and when to watch. If a safe, near place has living light, go with a grown-up and watch from the path. Draw what you saw."
+    }
+   ],
+   "record": "Write the place and the time, and how many minutes your eyes took to get used to the dark. Draw what you saw. Write one thing you did to keep from disturbing the beings.",
+   "setup": [
+    {
+     "art": "A child and a grown-up sitting on a path at dusk with the torch covered in red cloth, watching small lights in the bushes.",
+     "caption": "1. Sit on a path with all lights off and wait for your eyes to adjust."
+    },
+    {
+     "art": "A drawing page with a sky, a bush and little flash marks in a row.",
+     "caption": "2. Draw what you see and write the time."
+    }
+   ],
+   "flow": [
+    {
+     "id": "a2s1",
+     "mins": 8,
+     "do": "With a grown-up, choose a place to watch. You must be able to sit on a path or a verandah. You must not need to walk on grass or into the water. Fireflies show in the monsoon in many parts of India, and some beaches have sea sparkle. Ask what the grown-up knows about the place. Cover a torch with red cloth for walking safely.",
+     "say": "What do you think a firefly does when a torch is shone at her? Why should we keep lights off?",
+     "kid": "Choose a safe place with a grown-up. Cover a torch with red cloth.",
+     "adult": true,
+     "parent": "Go only to a place that you know is safe, with a grown-up. Never go into the water at night, and stay away from the edge of a road. If there is no living light near you, go to the second step and draw a plan."
+    },
+    {
+     "id": "a2s2",
+     "mins": 12,
+     "do": "Sit still for 10 minutes with all lights off, including phones. Let your eyes get used to the dark. Watch from the path. Do not touch, catch or follow any being. Count the flashes for one minute and write the number.",
+     "say": "How many minutes did your eyes need? What do you notice about the pattern of the flashes?",
+     "kid": "Sit still with lights off for 10 minutes. Count flashes for one minute.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why do we watch from a path and not collect fireflies?",
+       "good": [
+        "A firefly is a living being who cannot live in a jar, and a torch or a net disturbs her."
+       ]
+      }
+     ],
+     "parent": "Never collect fireflies, jellyfish, plankton or fungi. A photograph is a good souvenir, but a flash from a phone disturbs them, so use no flash."
+    },
+    {
+     "id": "a2s3",
+     "mins": 5,
+     "do": "Draw what you saw. Write one thing you did to keep from disturbing the beings.",
+     "say": "What would you change next time?",
+     "kid": "Draw what you saw. Write one thing that you did to keep the beings undisturbed.",
+     "adult": false,
+     "think": "Who else lives in the place where you watched, and what might your visit change for them?"
+    }
+   ]
+  }
+ ],
+ "projects": [
+  {
+   "id": "p1",
+   "title": "Research poster: one glowing being, what we know and what we do not",
+   "days": 4,
+   "mins": 60,
+   "context": "In this project you choose one glowing living being and make a poster. It says what kind of glow she or he has, how we know, and what nobody knows yet.",
+   "materials": [
+    {
+     "item": "a book or a library visit, or a grown-up's phone for searching, with a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a large sheet of paper and coloured pencils",
+     "qty": 1
+    },
+    {
+     "item": "a pencil and a ruler",
+     "qty": 1
+    }
+   ],
+   "schedule": [
+    {
+     "day": 1,
+     "mins": 15,
+     "what": "Choose one glowing being: a firefly, a jellyfish, a glowing mushroom, a deep-sea dragonfish or sea plankton."
+    },
+    {
+     "day": 2,
+     "mins": 20,
+     "what": "Find out what kind of glow she or he has, who found out, and what is still not known."
+    },
+    {
+     "day": 3,
+     "mins": 15,
+     "what": "Draw the poster with a picture and short sentences."
+    },
+    {
+     "day": 4,
+     "mins": 10,
+     "what": "Show the poster to someone and ask them to tell you one question it makes them ask."
+    }
+   ],
+   "record": "A poster with the name of the being and the kind of glow. Add one thing we know, one thing nobody knows and one way to watch her or him without harm.",
+   "setup": [
+    {
+     "art": "A large sheet with a picture of a jellyfish in the middle and four labelled boxes around it.",
+     "caption": "1. Draw the being in the middle and four boxes: name, kind of glow, what we know, what nobody knows."
+    },
+    {
+     "art": "A child showing the poster to a grown-up who points to the box of questions.",
+     "caption": "2. Show the poster to someone and listen to their question."
+    }
+   ],
+   "flow": [
+    {
+     "id": "p1s1",
+     "mins": 15,
+     "do": "Choose one glowing being from the list. Write her or his name. Say which kind of glow you think it is, and why.",
+     "say": "Which one do you want to know more about? Why?",
+     "kid": "Choose one glowing being. Write the name and your guess about the kind of glow.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Which kind of glow does a firefly have?",
+       "good": [
+        "Bioluminescence, made in her body with no lamp."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p1s2",
+     "mins": 20,
+     "do": "With a grown-up, find three things in a book or on a trusted website. Find what kind of glow the being has, who found out, and one thing nobody knows yet. Write each in a short sentence in your own words.",
+     "say": "What would you ask a scientist about this being?",
+     "kid": "Find three facts: the kind of glow, who found out, and one thing nobody knows.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can you tell the kind of glow?",
+       "good": [
+        "By the lamp-off test."
+       ]
+      }
+     ],
+     "parent": "Good starting places are a science museum's website or a children's encyclopedia. Check that the page says what is known and what is not."
+    },
+    {
+     "id": "p1s3",
+     "mins": 15,
+     "do": "Draw the poster. Put the being in the middle and write four short boxes around: name, kind of glow, what we know, what nobody knows. Add one way to watch without harm.",
+     "say": "What is the most important thing to show?",
+     "kid": "Draw the poster with four boxes. Add one way to watch without harm.",
+     "adult": false,
+     "parent": "Living beings are he, she or they, never 'it', and nothing has human feelings or speech."
+    },
+    {
+     "id": "p1s4",
+     "mins": 10,
+     "do": "Show the poster to someone at home. Ask them what question it makes them ask. Write the question on the poster.",
+     "say": "What question did they ask? Is it an open question?",
+     "kid": "Show the poster. Write down the question they ask.",
+     "adult": false,
+     "think": "What would you need to do to answer their question?"
+    }
+   ]
+  }
+ ],
+ "challenges": [
+  {
+   "id": "ch1",
+   "title": "A dark box for daytime glow tests",
+   "mins": 30,
+   "context": "This is an engineering problem. A room is not always dark enough to see a faint glow. You build a light-tight box from things at home so that the Three Kinds of Glow test works in the daytime.",
+   "problem": "Build a box from things at home. A highlighter line and a glow sticker must be lit by a phone screen inside it. They must look as clear in a bright room as they do in a cupboard. There is more than one good answer.",
+   "constraints": [
+    "Use only things from home, with a grown-up for any cutting.",
+    "The box must have a window to look in and a way to put the phone in and out.",
+    "Judge by looking at the highlighter line under a blue screen, and give each design a score from 0 to 3 for how clear the glow looks.",
+    "Say what is still wrong with your best box."
+   ],
+   "materials": [
+    {
+     "item": "a shoebox or a carton with a lid",
+     "qty": 1,
+     "buy": "b-box"
+    },
+    {
+     "item": "black paper or a dark cloth",
+     "qty": 1,
+     "buy": "b-box"
+    },
+    {
+     "item": "paper tape",
+     "qty": 1
+    },
+    {
+     "item": "a yellow highlighter and white paper",
+     "qty": 1,
+     "buy": "b-highlighter"
+    },
+    {
+     "item": "a phone with a blue picture",
+     "qty": 1
+    },
+    {
+     "item": "scissors, used by a grown-up",
+     "qty": 1
+    }
+   ],
+   "setup": [
+    {
+     "art": "A shoebox with a peephole at one end and a slot at the other, lined with black paper inside.",
+     "caption": "1. Line the box with black paper and cut a peephole and a slot for the phone."
+    },
+    {
+     "art": "A child looking through the peephole while a phone lights a highlighter line inside the box.",
+     "caption": "2. Look through the peephole while the phone lights the line."
+    }
+   ],
+   "flow": [
+    {
+     "id": "ch1s1",
+     "mins": 8,
+     "do": "Test the plain shoebox first. Put a highlighter line and a glow sticker inside. Light them with the blue screen. Score the glow from 0 to 3 in a bright room.",
+     "say": "Where might the box leak light? How would you find out?",
+     "kid": "Test the plain box. Score the glow from 0 to 3.",
+     "adult": false,
+     "parent": "A grown-up cuts the peephole and the slot, because scissors are sharp."
+    },
+    {
+     "id": "ch1s2",
+     "mins": 8,
+     "do": "Try the usual fixes. Line the box with black paper, cover gaps with tape, and put a dark cloth over your head and the box. Score again after each fix.",
+     "say": "Which fix helps most?",
+     "kid": "Line the box with black paper. Tape the gaps. Score each time.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "Why is black paper better than white inside the box?",
+       "good": [
+        "White paper reflects stray light into the glow, and black paper takes it in."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s3",
+     "mins": 10,
+     "do": "Try a surprising fix. Make a hood from a dark cloth. Or use two boxes, one inside the other. Or look through a rolled black card tube. Score again.",
+     "say": "What would a real laboratory do to stop all light getting in?",
+     "kid": "Try a hood, a double box or a black card tube. Score each.",
+     "adult": false,
+     "ask": [
+      {
+       "q": "How can you check that no light leaks in?",
+       "good": [
+        "Look inside for bright lines at the edges where light leaks in."
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ch1s4",
+     "mins": 4,
+     "do": "Choose the best box. Say what is still wrong with it.",
+     "say": "Is any box perfectly dark?",
+     "kid": "Choose the best box. Say what is wrong with it.",
+     "adult": false,
+     "think": "How dark does a place need to be to see a firefly's flash?"
+    }
+   ],
+   "general": [
+    "Line a shoebox with black paper and tape every gap.",
+    "Use a rolled black card tube to look through, so that side light cannot get in.",
+    "Cover the box and your head with a dark cloth."
+   ],
+   "creative": [
+    "Put one box inside another with a bent path for the light, as in a camera, so that no straight line lets light in.",
+    "Use a cupboard with the door shut, and the box inside it, for a double dark.",
+    "Use the box lid as a screen, and put the highlighter on a black card, so there is less reflected light."
+   ],
+   "your_turn": "Design your own way to make a dark place for a faint glow. What did you change to make it darker? How would you check?"
+  }
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Three kinds of glow (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can tell fluorescence, phosphorescence and bioluminescence apart, and why a glow has a longer wavelength.",
+   "items": [
+    {
+     "t": "truefalse",
+     "p": "The colour of a glow tells you which kind of glow it is.",
+     "a": false,
+     "why": "False. The same green can come from fluorescence, phosphorescence or bioluminescence. The lamp-off test tells them apart.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "A glow stops the moment the lamp is switched off. Which kind is it?",
+     "opts": [
+      "Phosphorescence",
+      "Fluorescence",
+      "Bioluminescence"
+     ],
+     "a": 1,
+     "why": "Fluorescence stops almost at once, because it only returns light that is being fed to it.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A glow that needs no lamp at all, because a living being makes it, is called ____.",
+     "a": [
+      "bioluminescence",
+      "bio-luminescence"
+     ],
+     "why": "Bioluminescence is made by chemistry inside a living being.",
+     "outcome": 1
+    },
+    {
+     "t": "sort",
+     "p": "Sort each glow by the lamp-off test.",
+     "cats": [
+      "Stops at once",
+      "Fades slowly",
+      "Needs no lamp"
+     ],
+     "items": [
+      [
+       "a yellow highlighter under blue light",
+       "Stops at once"
+      ],
+      [
+       "a glow star on a ceiling",
+       "Fades slowly"
+      ],
+      [
+       "a firefly's flash",
+       "Needs no lamp"
+      ],
+      [
+       "a glowing mushroom",
+       "Needs no lamp"
+      ],
+      [
+       "a safety jacket stripe in dusk light",
+       "Stops at once"
+      ]
+     ],
+     "a": "as given",
+     "why": "Fluorescence stops at once, phosphorescence stores light and fades, and bioluminescence needs no lamp.",
+     "outcome": 1
+    },
+    {
+     "t": "mcq",
+     "p": "Blue light falls on a highlighter. Which colour could its glow be?",
+     "opts": [
+      "Violet",
+      "Blue-violet",
+      "Green"
+     ],
+     "a": 2,
+     "why": "The glow has less energy than the light that feeds it, so a longer wavelength. Green is longer than blue.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "Red light can make a blue glow.",
+     "a": false,
+     "why": "False. A glow always has less energy than the light that fed it, and red light has less energy than blue.",
+     "outcome": 0
+    },
+    {
+     "t": "write",
+     "p": "Why is the glow a longer wavelength than the light that fed it?",
+     "lines": 3,
+     "a": "Some of the energy is lost as heat before the light is given out. So the glow has less energy, and less energy means a longer wavelength.",
+     "why": "Energy is lost on the way, and cannot be gained.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "In the jellyfish, what turns the blue light to green?",
+     "opts": [
+      "A protein called GFP",
+      "The jellyfish's eye",
+      "Sunlight"
+     ],
+     "a": 0,
+     "why": "Aequorin makes blue light with calcium, and GFP takes it in and gives out green.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why was the green protein so useful to biologists?",
+     "lines": 3,
+     "a": "Its gene can be joined to the gene of another protein. The cell then makes a glowing version and shows where it goes, without harm.",
+     "why": "It lets people watch things inside living cells.",
+     "outcome": 2
+    },
+    {
+     "t": "match",
+     "p": "Match each being to its kind of glow.",
+     "pairs": [
+      [
+       "firefly",
+       "bioluminescence"
+      ],
+      [
+       "glow star",
+       "phosphorescence"
+      ],
+      [
+       "highlighter",
+       "fluorescence"
+      ],
+      [
+       "sea plankton",
+       "bioluminescence"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each belongs to a kind by the lamp-off test.",
+     "outcome": 3
+    },
+    {
+     "t": "order",
+     "p": "Put these in order from the shortest wavelength to the longest.",
+     "a": [
+      "Blue",
+      "Green",
+      "Yellow",
+      "Red"
+     ],
+     "why": "Blue is shortest and red is longest. This is why blue light can feed a green glow.",
+     "outcome": 0
+    },
+    {
+     "t": "perspective",
+     "p": "Should people make pets or plants that glow, for decoration?",
+     "views": [
+      {
+       "who": "A researcher who supports it (an imagined view)",
+       "says": "It is harmless fun and pays for research, and the same methods help medicine."
+      },
+      {
+       "who": "A person who opposes it (an imagined view)",
+       "says": "A living being should not be changed just for decoration, and a glowing fish or plant could escape."
+      }
+     ],
+     "ask": "What would you want to know before deciding?",
+     "a": "Answers vary. A strong answer asks about the effect on the living being, the risk of escape and who decides, and may separate the decoration from medicine.",
+     "why": "Both views have real reasons. The debate is about uses and not about the knowledge itself.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "To watch living light without harm, what is best?",
+     "opts": [
+      "Scoop some in a jar",
+      "Watch from a path with lights off",
+      "Shine a torch at them"
+     ],
+     "a": 1,
+     "why": "Light, touch and nets disturb them, and they cannot live in a jar.",
+     "outcome": 6
+    },
+    {
+     "t": "draw",
+     "p": "Draw the three kinds of glow with an arrow showing what each needs.",
+     "a": "Three pictures, such as a highlighter with a lamp, a glow star after a lamp and a firefly with no lamp.",
+     "why": "Each kind has a different link to a light that feeds it.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "Say one reason a fish or a plant might glow. Say whether the reason is well tested.",
+     "lines": 3,
+     "a": "For example, the fungus that attracts insects, which has had a test with models. A glow as a signal in fish is not yet well tested.",
+     "why": "A good answer separates what has been tested from guesses.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Who glows, and why? (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to separate what has been tested from what is still a guess, and to use the three kinds on new cases.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A scientist sees a green glow in the dark that has never been lit by a lamp. What kind is it?",
+     "opts": [
+      "Fluorescence",
+      "Bioluminescence",
+      "Phosphorescence"
+     ],
+     "a": 1,
+     "why": "A glow with no lamp at all must be made by chemistry in a living being.",
+     "outcome": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A white shirt that looks bluish in sunlight may be using fluorescence.",
+     "a": true,
+     "why": "True. Brighteners take in invisible ultraviolet light from the sunlight and give out blue.",
+     "outcome": 3
+    },
+    {
+     "t": "fill",
+     "p": "Fluorescence in a living being, such as a coral, is called ____.",
+     "a": [
+      "biofluorescence",
+      "bio-fluorescence"
+     ],
+     "why": "Bio means life. Biofluorescence is fluorescence in a living being.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "A researcher blocks a bird's glow under ultraviolet, and the birds then choose mates differently. What does this suggest?",
+     "opts": [
+      "Birds hate ultraviolet",
+      "The glow is a mistake",
+      "The glow may be a signal"
+     ],
+     "a": 2,
+     "why": "If animals respond when the glow changes, it points to a signal. More tests would be needed.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why is a glow harder to prove as a signal than to find?",
+     "lines": 3,
+     "a": "To show a signal, you must change the glow and see that other animals respond. Finding the glow only needs a lamp.",
+     "why": "Showing a use needs an experiment.",
+     "outcome": 4
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into 'Tested by an experiment' or 'Still a guess'.",
+     "cats": [
+      "Tested",
+      "Still a guess"
+     ],
+     "items": [
+      [
+       "plankton flashes can make a hunter easier to see",
+       "Tested"
+      ],
+      [
+       "fungus glow draws insects",
+       "Tested"
+      ],
+      [
+       "glow began as a way to clear away harmful oxygen",
+       "Still a guess"
+      ],
+      [
+       "a scorpion's glow is a signal",
+       "Still a guess"
+      ],
+      [
+       "the green shark's glow helps other sharks see",
+       "Still a guess"
+      ]
+     ],
+     "a": "as given",
+     "why": "Experiments have been done for some. For others nobody has yet tested the idea.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "What does the 'burglar alarm' name for glowing plankton mean?",
+     "opts": [
+      "A name for a flash that may draw bigger hunters",
+      "Plankton plan to call for help",
+      "Plankton feel afraid"
+     ],
+     "a": 0,
+     "why": "The plankton do not plan or feel anything the name suggests. It is only a picture for what the flash may do.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "A leaf gives out a faint red glow, and satellites can read it.",
+     "a": true,
+     "why": "True. Chlorophyll gives back a little of the light as a faint red glow, and satellites use it to see how busy plants are.",
+     "outcome": 3
+    },
+    {
+     "t": "write",
+     "p": "Why must we never collect fireflies, jellyfish or fungi to watch them?",
+     "lines": 3,
+     "a": "They are living beings who are harmed by capture or touch, and many glowing places have far fewer beings now. A photograph or a watch from a path is enough.",
+     "why": "Watching well means leaving them alone.",
+     "outcome": 6
+    },
+    {
+     "t": "perspective",
+     "p": "Is a glowing mushroom's light for attracting insects?",
+     "views": [
+      {
+       "who": "A researcher who says yes (an imagined view)",
+       "says": "Glowing models caught more insects than dark ones, so the glow may bring insects to carry spores."
+      },
+      {
+       "who": "A researcher who says it is not proved for every fungus (an imagined view)",
+       "says": "Only a few fungi have been tested, so the glow may do other things, or nothing."
+      }
+     ],
+     "ask": "What else would you want to test?",
+     "a": "Answers vary. A strong answer notes that one test does not cover all fungi and suggests testing other kinds and checking whether spores really spread.",
+     "why": "Both views are honest. The first is based on a test, and the second is careful about how far it reaches.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each person to what they did.",
+     "pairs": [
+      [
+       "Osamu Shimomura",
+       "studied the jellyfish and found the green protein"
+      ],
+      [
+       "Douglas Prasher",
+       "worked out the gene for the green protein"
+      ],
+      [
+       "Martin Chalfie",
+       "put the gene into worm cells"
+      ],
+      [
+       "Roger Tsien",
+       "made glowing proteins in many colours"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each added a step. Prasher's step was needed, though he did not share the Nobel Prize.",
+     "outcome": 2
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of the GFP story in order.",
+     "a": [
+      "A jellyfish glows green",
+      "Shimomura finds a green protein",
+      "Prasher finds the gene",
+      "Chalfie makes worm cells glow"
+     ],
+     "why": "The jellyfish came first, and then the protein, the gene and the first use in another living being.",
+     "outcome": 2
+    },
+    {
+     "t": "truefalse",
+     "p": "Glow stickers today contain radium.",
+     "a": false,
+     "why": "False. Modern stickers use a safe mineral that stores light. Radium paint was used long ago and harmed the people who worked with it.",
+     "outcome": 3
+    },
+    {
+     "t": "draw",
+     "p": "Draw a firefly in the dark with a sentence saying why a torch might disturb her.",
+     "a": "A firefly with a flash and a person with a torch far away, with a note that light can confuse flash patterns.",
+     "why": "Light at night can confuse the flashes of fireflies.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Which test would show that a fungus's glow draws insects?",
+     "opts": [
+      "Count the mushrooms",
+      "Compare insects at glowing and dark models",
+      "Smell them"
+     ],
+     "a": 1,
+     "why": "A fair test changes only the glow, and counts what comes to each.",
+     "outcome": 4
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Glow and the questions it raises (challenge)",
+   "tier": "challenge",
+   "mins": 35,
+   "context": "This sheet asks you to work out sizes and to weigh questions of credit and care.",
+   "items": [
+    {
+     "t": "count",
+     "p": "Energy goes with 1 over wavelength. Blue of 450 feeds green of 520. What percent of the energy is kept?",
+     "a": "87",
+     "why": "450 ÷ 520 = 0.865, so about 87 percent is kept. The rest is lost as heat.",
+     "outcome": 0
+    },
+    {
+     "t": "count",
+     "p": "A leaf absorbs 800 units of light and gives back 2 percent as red glow. How many units is that?",
+     "a": "16",
+     "why": "2 percent of 800 is 800 ÷ 100 × 2 = 16.",
+     "outcome": 3
+    },
+    {
+     "t": "count",
+     "p": "A milky sea covers 100,000 square kilometres and Kerala 39,000. How many times Kerala is the sea (one decimal)?",
+     "a": "2.6",
+     "why": "100,000 ÷ 39,000 = 2.56, so about 2.6 times.",
+     "outcome": 4
+    },
+    {
+     "t": "write",
+     "p": "Why is it hard to show that an animal's glow is a signal?",
+     "lines": 3,
+     "a": "You must change the glow and see whether other animals respond, and for most animals nobody has done this. A glow might be a side effect, as the glow of a tooth is.",
+     "why": "A use is shown by experiment and not by guessing.",
+     "outcome": 4
+    },
+    {
+     "t": "perspective",
+     "p": "Should Douglas Prasher have shared the 2008 Nobel Prize?",
+     "views": [
+      {
+       "who": "A historian who says yes (an imagined view)",
+       "says": "His work on the gene was needed, and without it the others could not have gone on."
+      },
+      {
+       "who": "A historian who says the rules limit it to three (an imagined view)",
+       "says": "The prize cannot be shared by more than three people, and the committee chose three."
+      }
+     ],
+     "ask": "What do you think, and how might science credit more people?",
+     "a": "Answers vary. A strong answer notes that the three-person rule leaves some people out and suggests ways to credit more people, such as naming them in the talks.",
+     "why": "Both views point to a real limit. The question is how credit should be shared.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "The fungus glow experiment used glowing and dark plastic models. Why were dark models included?",
+     "opts": [
+      "To save plastic",
+      "To show that the glow, and not the model, drew the insects",
+      "To give the insects a choice of colour"
+     ],
+     "a": 1,
+     "why": "A fair test changes one thing. The dark model has everything but the glow.",
+     "outcome": 4
+    },
+    {
+     "t": "truefalse",
+     "p": "If a glow stops at once and also needs a lamp, it must be bioluminescence.",
+     "a": false,
+     "why": "False. Bioluminescence needs no lamp. A glow that stops at once under a lamp is fluorescence.",
+     "outcome": 1
+    },
+    {
+     "t": "write",
+     "p": "A glow fades slowly over ten minutes after the light is off. Which kind is it, and what is happening inside?",
+     "lines": 3,
+     "a": "It is phosphorescence. The material stored the light and lets it out slowly, since its molecules fall back to their low energy only slowly.",
+     "why": "Stored light means a slow fade.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "The glow of the deep-sea dragonfish may use a chlorophyll-like ____ in the eye to see red light.",
+     "a": [
+      "pigment",
+      "substance"
+     ],
+     "why": "The idea is that the fish eye has a pigment made from a chlorophyll-like substance that makes it sensitive to red.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "A fisherman says a glow in the water means fish. What is the best scientific reply?",
+     "opts": [
+      "It is certainly right",
+      "It is certainly wrong",
+      "An idea to test by counting fish"
+     ],
+     "a": 2,
+     "why": "Local knowledge is a good starting point for a test. We do not call it wrong or right before checking.",
+     "outcome": 5
+    },
+    {
+     "t": "match",
+     "p": "Match each place to the glow story that is told there.",
+     "pairs": [
+      [
+       "the deep sea",
+       "a dragonfish with a red lamp"
+      ],
+      [
+       "south of Java",
+       "a milky sea seen from space in 2019"
+      ],
+      [
+       "Bologna",
+       "a stone that glowed after sunlight"
+      ],
+      [
+       "Washington State dock",
+       "jellyfish that gave us the green protein"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each is a real place where a kind of glow was found or watched.",
+     "outcome": 3
+    },
+    {
+     "t": "sort",
+     "p": "Sort each into 'Likely to harm' or 'Not likely to harm' a glowing being.",
+     "cats": [
+      "Likely to harm",
+      "Not likely to harm"
+     ],
+     "items": [
+      [
+       "shining a torch at fireflies",
+       "Likely to harm"
+      ],
+      [
+       "watching from a path with lights off",
+       "Not likely to harm"
+      ],
+      [
+       "scooping sea sparkle into a jar",
+       "Likely to harm"
+      ],
+      [
+       "taking a photograph with no flash",
+       "Not likely to harm"
+      ],
+      [
+       "picking a glowing mushroom",
+       "Likely to harm"
+      ]
+     ],
+     "a": "as given",
+     "why": "Light, touch and collecting harm them. A quiet watch does not.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "Why does it matter that the burglar alarm idea is only a name?",
+     "lines": 3,
+     "a": "Plankton do not plan or call anybody. The name is a picture for a flash that may make a hunter easier to see, and we must not give them human feelings.",
+     "why": "Names should not give living beings feelings they may not have.",
+     "outcome": 4
+    },
+    {
+     "t": "draw",
+     "p": "Draw a stair of colours to show which colours of light can feed a green glow.",
+     "a": "A stair from violet at the top to red at the bottom, with arrows from violet and blue down to green and none from red.",
+     "why": "Only colours with more energy than green can feed a green glow.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why did researchers say a milky sea was hard to study?",
+     "opts": [
+      "It cannot be forecast, so a ship needs luck",
+      "It is made of milk",
+      "It is too small to see"
+     ],
+     "a": 0,
+     "why": "A milky sea comes and goes without warning, and it covers an area, so ships and satellites catch it by chance.",
+     "outcome": 4
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Blue light shines on a yellow highlighter and a green glow appears. Which is NOT possible with this ink?",
+   "opts": [
+    "Red light making a blue glow",
+    "Blue light making a green glow",
+    "Green light making a weak glow"
+   ],
+   "a": 0,
+   "why": "A glow has less energy than the light that feeds it. Red has less energy than blue, so it cannot make a blue glow.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why is the glow of a highlighter a longer wavelength than the blue light that feeds it?",
+   "opts": [
+    "The ink makes new energy",
+    "Some energy is lost as heat first",
+    "The paper adds energy"
+   ],
+   "a": 1,
+   "why": "Less energy means a longer wavelength, and some of the energy is lost before the light is given out.",
+   "outcome": 0
+  },
+  {
+   "t": "mcq",
+   "p": "A glow star shines for an hour after the room light goes off. What kind is it?",
+   "opts": [
+    "Bioluminescence",
+    "Fluorescence",
+    "Phosphorescence"
+   ],
+   "a": 2,
+   "why": "A glow that stores light and fades slowly is phosphorescence.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A green glow stops the instant you switch the lamp off. What kind is it?",
+   "opts": [
+    "Fluorescence",
+    "Phosphorescence",
+    "Bioluminescence"
+   ],
+   "a": 0,
+   "why": "The instant stop shows that the light was only being returned while the lamp fed it.",
+   "outcome": 1
+  },
+  {
+   "t": "mcq",
+   "p": "In the jellyfish, what does GFP do?",
+   "opts": [
+    "It makes the blue light",
+    "It takes in the blue light made by aequorin and gives out green",
+    "It stings fish"
+   ],
+   "a": 1,
+   "why": "Aequorin, with calcium, makes blue light. GFP shifts it to green.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why did GFP become so useful in biology?",
+   "opts": [
+    "It kills germs",
+    "It makes cells bigger",
+    "Its gene can be joined to another gene, so the cell shows where that protein goes"
+   ],
+   "a": 2,
+   "why": "The glowing tag lets scientists watch proteins and nerves in living cells.",
+   "outcome": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A mushroom glows in a dark forest and has never been lit by a lamp. What kind of glow is it?",
+   "opts": [
+    "Bioluminescence",
+    "Fluorescence",
+    "Phosphorescence"
+   ],
+   "a": 0,
+   "why": "A glow that needs no lamp is made by chemistry in a living being.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "Which of these has a fluorescent glow?",
+   "opts": [
+    "A firefly",
+    "A coral lit by blue light",
+    "A glow star"
+   ],
+   "a": 1,
+   "why": "A coral takes in blue light and gives out green or red. A firefly makes her own light, and a glow star stores light.",
+   "outcome": 3
+  },
+  {
+   "t": "mcq",
+   "p": "A researcher says a fish's green glow is a signal. What evidence would best support this?",
+   "opts": [
+    "Fish live in the sea",
+    "The glow is green",
+    "Fish change their behaviour when the glow is changed"
+   ],
+   "a": 2,
+   "why": "A signal is shown when others respond to it. The colour of the glow alone does not show it.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Why do researchers say that, for most fluorescent animals, a use for the glow has not been shown?",
+   "opts": [
+    "Few experiments have tested it",
+    "Nobody has seen the glow",
+    "The glow is too bright"
+   ],
+   "a": 0,
+   "why": "Finding a glow needs only a lamp. Showing a use needs a test.",
+   "outcome": 4
+  },
+  {
+   "t": "mcq",
+   "p": "Some people object to selling glowing pets and plants. What is one reason they give?",
+   "opts": [
+    "The glow is too dim",
+    "A changed living being could escape and spread",
+    "The pets cost less"
+   ],
+   "a": 1,
+   "why": "The debate is about the uses of the knowledge, and about the living beings that are changed.",
+   "outcome": 5
+  },
+  {
+   "t": "mcq",
+   "p": "What is the best way to watch fireflies?",
+   "opts": [
+    "With a net",
+    "With a torch and a jar",
+    "From a path, with lights off"
+   ],
+   "a": 2,
+   "why": "Light and capture disturb them. A quiet watch lets them find each other.",
+   "outcome": 6
+  }
+ ],
+ "applications": [
+  "Biologists add GFP to a gene to watch where a protein goes inside living cells. Some of the colours used came from corals and from Roger Tsien's work.",
+  "Optical brighteners in washing powders and paper take in invisible ultraviolet light and give out blue, so that white things look whiter. Families once added neel, a blue rinse, for a similar effect.",
+  "Satellites read the faint red glow of leaves across fields and forests, and show where plants are growing well and where they are short of water.",
+  "Glow stickers and glow paints on stair edges and exit signs store light and fade slowly. They help people to see for a while when a light goes off.",
+  "Researchers use the lamp-off test to tell the three kinds of glow apart, in a laboratory or in the field.",
+  "Groups that watch over beaches, such as the Students' Sea Turtle Conservation Network in Chennai, ask visitors to keep lights off at night. This keeps the beings on the beach undisturbed."
+ ],
+ "spotted": [
+  {
+   "text": "Look at a yellow highlighter line on a page in sunlight. Notice that it looks brighter than the paper, because the ink adds its own glow to the light it reflects.",
+   "art": "A page with a highlighted line that looks bright beside the white paper."
+  },
+  {
+   "text": "Look at a safety jacket or a sign at dusk. Notice the bright stripes that seem to glow even without a lamp.",
+   "art": "A person wearing a jacket with bright stripes at dusk."
+  },
+  {
+   "text": "Look at a new white shirt beside an old cotton cloth in sunlight. Notice that the shirt looks bluish white and the old cloth looks cream.",
+   "art": "A white shirt and an old cloth side by side in sunlight."
+  },
+  {
+   "text": "Look at a glow star on a ceiling after the light goes off. Notice that it glows for a long time and slowly fades.",
+   "art": "A ceiling with glow stars in a dark room."
+  },
+  {
+   "text": "On a monsoon evening, look at a hedge from a path, with lights off. If you see small flashing lights, notice the pattern and do not touch them.",
+   "art": "A dark hedge at dusk with small points of light."
+  }
+ ],
+ "ask_kids": [
+  "A green glow can come from three different things. How could you tell which one it is?",
+  "Why can blue light feed a green glow but red light cannot feed a blue one?",
+  "If the DNA of a fish is changed to make her glow, who should decide whether she can be sold?",
+  "Why should we watch fireflies from a path and not collect them?",
+  "What would you like to find out about one glowing being that nobody knows yet?",
+  "How might a scientist test whether a fungus's glow draws insects?",
+  "When a researcher gives a flash a name like 'burglar alarm', what should we remember?"
+ ],
+ "jokes": [
+  {
+   "j": "Why did the student take her highlighter into the dark cupboard?",
+   "a": "She wanted to see her notes in a new light."
+  },
+  {
+   "j": "Why did the scientist stick a glow star on her textbook?",
+   "a": "So that the lessons would stay bright after the lamp went off."
+  },
+  {
+   "j": "How do you test a glow?",
+   "a": "Switch off the lamp and see who is left in the dark."
+  },
+  {
+   "j": "Why did the biologist add a GFP tag to her notes?",
+   "a": "She wanted to follow her ideas wherever they went."
+  },
+  {
+   "j": "A researcher said, 'Show me a lamp that needs no switch.' What did her friend point to?",
+   "a": "A firefly, who needs no switch at all."
+  },
+  {
+   "j": "Why did the girl put a red cloth over her torch on the beach?",
+   "a": "She did not want to make a glowing scene."
+  },
+  {
+   "j": "Red light did not make the highlighter glow. What did the teacher say?",
+   "a": "'That is a red flag!'"
+  },
+  {
+   "j": "What do you call a scientist who studies glowing seas?",
+   "a": "Someone with a very bright career."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Energy goes with 1 divided by the wavelength. Blue light of 450 nanometres feeds a green glow of 520. What fraction of the energy is kept, and what percent is lost?",
+   "answer": "About 87 percent is kept, and about 13 percent is lost.",
+   "explain": "450 ÷ 520 = 0.865. So 86.5 percent is kept and 13.5 percent is lost as heat.",
+   "math_unit": "math.fractions.percentages.L5",
+   "how": "e1",
+   "context": "This problem puts numbers on why a glow always has a longer wavelength than its feed.",
+   "why_maths": "A ratio of wavelengths shows how much energy is lost."
+  },
+  {
+   "problem": "A milky sea covered 100,000 square kilometres, and Kerala is about 39,000 square kilometres. How many times larger is the sea than Kerala?",
+   "answer": "About 2.6 times.",
+   "explain": "100,000 ÷ 39,000 = 2.56, which is about 2.6.",
+   "math_unit": "math.division.decimal-answers.L5",
+   "how": "e2",
+   "context": "This problem compares the size of a milky sea with a place you know.",
+   "why_maths": "Dividing one area by another shows how many times larger it is."
+  },
+  {
+   "problem": "A leaf absorbs 800 units of light and gives back 1 to 2 parts in every 100 as a red glow. How many units is the glow?",
+   "answer": "Between 8 and 16 units.",
+   "explain": "1 percent of 800 is 8, and 2 percent of 800 is 16.",
+   "math_unit": "math.fractions.percentages.L5",
+   "how": "a1",
+   "context": "This problem works out how faint a leaf's glow is.",
+   "why_maths": "Percentages show why the glow is too faint to see in daylight."
+  },
+  {
+   "problem": "Suppose a glow star halves its brightness every 10 minutes. What fraction of its first brightness is left after 40 minutes?",
+   "answer": "One sixteenth.",
+   "explain": "40 minutes is 4 halvings. A half of a half of a half of a half is 1/16.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e2",
+   "context": "This problem models the fade of a glow star, with a number chosen for the sum.",
+   "why_maths": "Halving again and again shows how a slow fade adds up."
+  },
+  {
+   "problem": "Suppose a firefly's flash lasts 0.2 seconds, and a fluorescent glow lasts a billionth of a second after the lamp goes off. How many times longer is the flash?",
+   "answer": "200 million times.",
+   "explain": "A billionth is 0.000000001. 0.2 ÷ 0.000000001 = 200,000,000.",
+   "math_unit": "math.number-sense.powers-and-roots.L5",
+   "how": "e1",
+   "context": "This problem compares a firefly's flash with the stop of a fluorescent glow.",
+   "why_maths": "Powers of ten show how different these two times are."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.light.L5",
+  "title": "Follow the Light",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How the glowing jellyfish protein changed biology",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see Shimomura's jellyfish and the green protein in cells.",
+   "check": "No id chosen yet. Choose a video that credits Prasher as well as the three prize winners, and preview it."
+  },
+  {
+   "title": "Bioluminescence in the deep sea",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see living light in the deep sea.",
+   "check": "No id chosen yet. Choose one that does not give the beings human feelings, and preview it."
+  },
+  {
+   "title": "Fluorescence and phosphorescence compared",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the lamp-off test.",
+   "check": "No id chosen yet. A parent should preview it for accuracy."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-highlighter",
+   "item": "A yellow highlighter and a yellow crayon",
+   "kind": "material",
+   "why": "For the Three Kinds of Glow test and the dark box. About ₹20 to ₹40 for a highlighter.",
+   "url": "https://www.amazon.in/s?k=yellow+highlighter+pen",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "Any yellow highlighter from a school bag. A pink or orange one may give a weaker glow."
+  },
+  {
+   "id": "b-glow",
+   "item": "Glow-in-the-dark stickers or stars, a pack",
+   "kind": "material",
+   "why": "For the glow tests. About ₹50 to ₹150 for a pack. Keep them from small children.",
+   "url": "https://www.amazon.in/s?k=glow+in+the+dark+stars+stickers",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "A glow-in-the-dark stair strip or a toy that glows. Use the same pack for all three tests."
+  },
+  {
+   "id": "b-cello",
+   "item": "Blue cellophane or a blue plastic folder",
+   "kind": "material",
+   "why": "Backup for the phone screen: cover a torch with it in a cupboard. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=blue+cellophane+sheet",
+   "used_in": [
+    "e1",
+    "e2"
+   ],
+   "plan": "A blue sweet wrapper, doubled."
+  },
+  {
+   "id": "b-box",
+   "item": "A shoebox and black paper",
+   "kind": "material",
+   "why": "For the dark box challenge. About ₹20 for black paper.",
+   "url": "https://www.amazon.in/s?k=black+chart+paper",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "A carton lined with a dark cloth."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing for the game cards",
+   "kind": "printing",
+   "why": "One copy of the 18 glow cards and the question sheet. About ₹10 to ₹20 per page at a print shop.",
+   "url": "https://www.amazon.in/s?k=printer+paper+a4",
+   "used_in": [
+    "g1"
+   ],
+   "plan": "Cut 18 pieces of paper and write the cards by hand."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "Name the three kinds of glow.",
+   "a": "Fluorescence, phosphorescence and bioluminescence."
+  },
+  {
+   "q": "What is the lamp-off test?",
+   "a": "Switch off the lamp and see if the glow stops at once, fades slowly or carries on."
+  },
+  {
+   "q": "Which has a longer wavelength, blue or green?",
+   "a": "Green."
+  },
+  {
+   "q": "What does GFP stand for?",
+   "a": "Green fluorescent protein."
+  },
+  {
+   "q": "Do fireflies need a lamp to glow?",
+   "a": "No. They make their own light."
+  },
+  {
+   "q": "What should you never do when watching fireflies?",
+   "a": "Collect them, or shine a torch at them."
+  }
+ ],
+ "cards_mins": 15,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "e2",
+   "a1",
+   "g1",
+   "story",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a2",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
   ]
  }
 }
