@@ -1,0 +1,45 @@
+# Handover: write the next 20 science units (batch 19), review them, and push to live
+
+You are the coordinator for the DeepKids founder (homeschool app, children 6 to 10, India). She is not a programmer: short, plain replies. Commit trailers as your session tells you. A stop hook asks you to commit and push when there are changes: do so (if a push is rejected: `git fetch origin claude/homeschooling-app-india-83y794`, `git merge --no-edit FETCH_HEAD`, push again). No pull requests. Push only to `claude/homeschooling-app-india-83y794` (a push to this branch is what deploys the app: see CLAUDE.md).
+
+## Approval (do not ask again, do not wait)
+On 11 Dec 2026 the founder wrote, going to sleep: "Please start a new chat and go for the next 20 writing please. Make sure to read all the writer rules including proper teaching flow etc etc. Complete with videos and images please. Get the chat going. And push to live when all review fact check everything is done. No need to wait for me. I'm going to sleep now. The other chat can also take this as my go ahead. Prudent with tokens." So: write all 20, review, fact check, draw, find videos, build, push to live, with no questions. She asked for prudent use of tokens and said Fable is running low: **never use Fable and never use Opus**. Models: Sonnet for deep parts, routine parts, review plus first fact check, second fact check, and drawings; Haiku for videos. If a helper launch is refused, retry once with a shorter prompt, then stop and say why in your final report.
+
+## First
+1. `git fetch origin claude/homeschooling-app-india-83y794`, `git merge --no-edit FETCH_HEAD`. `ln -sfn /home/user/deepkids /home/user/DeepKids` (apply_patch2.py needs it).
+2. Read CLAUDE.md, `app/content/writer/pipeline/v2/FOUNDER_RULES.txt`, `E3_mistakes.md`, `LESSONS_BATCH19.txt` (all lessons, read it fully), `app/content/WRITER_BRIEF.md` (the writer rules, including teaching flow: each card builds on the one before, no random jumps, no dumping). Prompts for the steps are in `FABLE_DEEP_V2.txt` (deep parts; Sonnet does it now), `SONNET_ROUTINE_V2.txt`, `REVIEW_V2.txt`, `FACTCHECK_V2.txt`, `FACTCHECK_PASS2.txt`, `HAIKU_VIDEOS_V2.txt`, `app/content/writer/pipeline/DRAW_PROMPT.txt`.
+
+## The 20 units (all Class 5; packets already made and pushed: `app/content/writer/pipeline/batch/batch19{A..E}_packet.md`, board file `batch19_board.json`)
+- A (sound): `sci.sound.sound-moves.L5`, `sci.sound.waves.L5`, `sci.sound.music.L5`, `sci.sound.adding-waves.L5`
+- B (sky): `sci.sky.stars-and-galaxies.L5`, `sci.sky.the-sun.L5`, `sci.sky.exploring-space.L5`, `sci.sky.birth-of-solar-system.L5`
+- C (weather and Earth): `sci.weather.forecasting.L5`, `sci.weather.monsoon-and-oceans.L5`, `sci.planet-earth.structure-of-earth.L5`, `sci.planet-earth.landforms.L5`
+- D (animal behaviour): `sci.animal-behaviour.born-knowing.L5`, `sci.animal-behaviour.animal-learning.L5`, `sci.animal-behaviour.migration.L5`, `sci.animal-behaviour.foraging-and-survival.L5`
+- E (very small and chemistry): `sci.the-very-small.atoms.L5`, `sci.the-very-small.molecules.L5`, `sci.chemistry.elements.L5`, `sci.chemistry.acids-and-bases.L5`
+
+Before each unit check there is no `app/content/units/sci/<id>.json` (other chats also write units; `git log origin/claude/homeschooling-app-india-83y794 --oneline | grep -i <topic>`). If one exists, swap it for another missing Class 5 subtopic (compare `subtopic_levels` in `app/content/curriculum/sci.json` with the files in `app/content/units/sci/`). The Class 5 sound units sit above older sound units (L3/L4): point in one line, never repeat. Sun units: never look at the Sun, no solar viewing instructions beyond "never look at it", shadows only. Acids and bases: kitchen things only (lemon, vinegar, baking soda, tea, turmeric, red cabbage cold-brewed by a grown-up), no strong acids or bases, no tasting experiments, no mixing cleaners, no heating. Atoms and molecules: paper and bead models only, no chemicals beyond the kitchen. Migration and animal learning: no handling, feeding or following wild animals; watch only from a distance; no anthropomorphism; non-human animals are he, she or they.
+
+## Steps (what worked in batches 17 and 18)
+1. **Deep parts**: five Sonnet helpers in parallel, one per packet: "Read .../v2/FABLE_DEEP_V2.txt and follow it exactly with PACKET_PATH = ...batch19X_packet.md (you are doing it as Sonnet). Also read E3_mistakes.md, FOUNDER_RULES.txt, LESSONS_BATCH19.txt, CLAUDE.md, WRITER_BRIEF.md. Depth, clarity, a clean teaching flow: this matters more than speed. Extra for this group: ... (safety lines for the topic). Report files written, main investigation per unit, every risk flagged." Each writes 4 deep-only files (they can print "(0 min)" from validate_unit.py; that is normal). Stories should be about 700 words; two units came out short or long before.
+2. **Routine parts**: as each deep helper finishes, one Sonnet helper per group: "Read SONNET_ROUTINE_V2.txt and follow it for the four units ... Board file batch19_board.json. Also FOUNDER_RULES, E3, LESSONS_BATCH19, CLAUDE.md. Read each file once. First lengthen or trim stories to about 700 words. Main investigations (named steps kept; recompute all numbers by program): ... Risks: ..." Pass on every risk the deep helper reported. Tell them to run `validate_unit.py` until OK and to fix deep-field complaints too. `apply_patch2.py` restores a file when the checker is not OK, so write routine parts first, then patch.
+3. **Review + first fact check**: one Sonnet helper per group (same four units): "Review and first-fact-check ... do v2/REVIEW_V2.txt then v2/FACTCHECK_V2.txt, specific claims first (WebFetch/PubMed/reference pages first; web search is limited). READ EVERY STEP of every experiment, activity, game, project, challenge, buy and plan; check ALL answer keys by hand AND by program; recompute every number; simulate all games; challenge materials as {item,qty,buy} dicts; SAFETY AUDIT first; fix remaining deep-part complaints; founder's rules ..." with the group's special risks.
+4. **Drawings**: Sonnet helpers, at most 3 diagrams per unit, up to 8 units per helper (`app/build/art_slots.py -v --unit <id>`, `app/build/add_drawing.py`; `setup.<exp>.<step>` keys for experiment set-up cards; own SVG code; no faces on non-human beings or things; leave slots empty that need people or animals; check numbers against the unit's CURRENT text).
+5. **Videos**: ONE Haiku helper for all 20 (`HAIKU_VIDEOS_V2.txt`), table to `app/content/video_veto_list21.md` (lists up to 20 exist: check). Grep lists 18 to 20 so no video repeats. Judge by title and description; blanks are better than poor matches.
+6. **Second fact check**: Sonnet (not Fable), `FACTCHECK_PASS2.txt`, three helpers of 6 to 8 units, about 100 searches each; read reference pages first; note that `apply_patch2.py` needs the `/home/user/DeepKids` link.
+7. **Register and build**: add the 20 ids to `app/content/new_units.json` (sorted list under "ids"). Check no `materials` lists are mixed (all {item,qty,buy} dicts) and `python3 app/build/validate_unit.py` prints OK for all 20. Build: `python3 app/build/combined/build.py`, `python3 app/build/build_app.py`, `python3 web/build_web.py`, then `git checkout web/public/config.js` and `rm -f app/content/media/*.dl`. Commit `app` and `web` (the built `app/units/*.json` and `web/public` are tracked; `app/index.html` and `app/build/data.json` are not). Lint cannot run (no lockfile): say so. Push (this is the live deploy; the founder has approved it).
+8. **Final report** to the founder in short plain words: the units, what review and fact checks corrected (the ones that mattered), images, videos, what needs a person, what to read first on app.deepkids.in/#new-units, tokens (no figure unless you have one).
+
+## Working rules
+- Commit and push after each step (the stop hook asks); other chats merge into the same branch, so fetch and merge before pushing.
+- Other chats' builds can pick up your in-progress units; finish routine parts quickly after the deep parts.
+- Helpers must not git commit or push; you do.
+- Do not rewrite git history. Never overwrite a written unit.
+- If a helper reports a safety-critical problem (a step a child could be hurt by, a false claim about medicine or safety), fix it before building.
+
+## Open items for the founder (remind her in the final report)
+1. Video veto lists 15 to 21 (and older ones): nobody has watched the videos.
+2. Home trials of the main experiments in batches 17 to 19.
+3. Scripture and old-text wordings that need a reader of the text.
+4. Diagram slots that show people or animals are still empty.
+5. Older: the "warmth" versus "heat" sweep; 19 older units without a verify list; some Class 5 cards in batch 18 partly repeat Class 4.
+6. When Maths or History opens: ask her how the Unschooling Today board should work with several subjects.
+7. About 70 Class 5 units remain after this batch (`subtopic_levels` in `app/content/curriculum/sci.json` against `app/content/units/sci/`).
