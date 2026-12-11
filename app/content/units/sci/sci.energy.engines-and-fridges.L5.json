@@ -813,6 +813,42 @@
       "meaning": "What makes things move, change or heat up. Science has no final definition of it, only ways of measuring it and rules about how it changes form.",
       "example": "A hot gas holds energy that a piston can turn into movement.",
       "art": "A labelled drawing that shows this scene: A hot gas holds energy that a piston can turn into movement."
+    },
+    {
+      "term": "Quantum",
+      "meaning": "The word for the very small pieces and rules of the tiny world of atoms, where things behave differently from everyday objects.",
+      "example": "A single atom held in a trap is studied with quantum rules.",
+      "art": "A labelled drawing that shows this scene: A single atom held in a trap is studied with quantum rules."
+    },
+    {
+      "term": "Electromagnetic wave",
+      "meaning": "A wave of electric and magnetic pushes that travels through space. Light, radio waves and heat radiation are all kinds.",
+      "example": "The Sun's warmth reaches Earth by electromagnetic waves.",
+      "art": "A labelled drawing that shows this scene: The Sun's warmth reaches Earth by electromagnetic waves."
+    },
+    {
+      "term": "Evaporation",
+      "meaning": "Water turning into vapour at its surface, without boiling.",
+      "example": "A wet cloth on a line dries as its water evaporates into the air.",
+      "art": "A labelled drawing that shows this scene: A wet cloth on a line dries as its water evaporates into the air."
+    },
+    {
+      "term": "Mass",
+      "meaning": "How much matter something holds. We measure it in kilograms.",
+      "example": "A coin has a mass of about 5 grams.",
+      "art": "A labelled drawing that shows this scene: A coin has a mass of about 5 grams."
+    },
+    {
+      "term": "Molecule",
+      "meaning": "A tiny group of atoms joined together.",
+      "example": "A water molecule is one oxygen atom joined to two hydrogen atoms.",
+      "art": "A labelled drawing that shows this scene: A water molecule is one oxygen atom joined to two hydrogen atoms."
+    },
+    {
+      "term": "Time",
+      "meaning": "What clocks measure. Science has no final definition of it, only ways of measuring it, and nobody is sure whether time is basic or comes from something deeper.",
+      "example": "An engine's round of 1 minute and a round of 5 minutes are two different lengths of time.",
+      "art": "A labelled drawing that shows this scene: An engine's round of 1 minute and a round of 5 minutes are two different lengths of time."
     }
   ],
   "experiments": [
@@ -904,7 +940,7 @@
           "mins": 7,
           "do": "Round 1: stand the bottle in the ice water, with the water at its shoulder, for 1 minute. Hold it down. The balloon should sag or be pulled in. Lift it out and set it on the table. Lay the card on the balloon's top, with the coin on the card. Hold the ruler upright beside the card, and read its level. After 2 minutes, read the level again. The difference is the lift in millimetres. Write it. Let the bottle sit for 3 minutes before the next round.",
           "say": "The ice water cools the air in the bottle for 1 minute. Then the room warms it again. How far do you think the card will rise?",
-          "kid": "Put the bottle in the ice water for 1 minute. Lift it out, set the card and coin on, and read how far it rises in 2 minutes.",
+          "kid": "Put the bottle in the ice water for 1 minute. Lift it out. Set the card and coin on. Read how far it rises in 2 minutes.",
           "adult": false,
           "ask": [
             {
@@ -938,7 +974,7 @@
         {
           "id": "s4",
           "mins": 11,
-          "do": "Round 3: leave the bottle in the ice water for 5 minutes, hold it down, then read the level at the start and after 2 minutes. Write the lift. Then do the second tries for the 3 and 5 minute rounds, as time allows, or on another day.",
+          "do": "Round 3: leave the bottle in the ice water for 5 minutes and hold it down. Then read the level at the start and after 2 minutes. Write the lift. Then do the second tries for the 3 and 5 minute rounds, as time allows, or on another day.",
           "say": "Five minutes in the ice is a long time. Will the lift be much bigger than for 3 minutes?",
           "kid": "Put the bottle in the ice water for 5 minutes. Read how far the card rises.",
           "adult": false,
@@ -955,7 +991,7 @@
         {
           "id": "s5",
           "mins": 3,
-          "do": "Work out the whole round, which is the minutes in the ice plus 2 minutes of warming, and the lift for each minute, which is the middle lift divided by the whole round. Which wait gives the biggest lift in a round? Which gives the most lift in each minute?",
+          "do": "Work out the whole round. It is the minutes in the ice plus 2 minutes of warming. Then work out the lift for each minute. It is the middle lift divided by the whole round. Which wait gives the biggest lift in a round? Which gives the most lift in each minute?",
           "say": "A long wait gives more in each round. What does it cost in each minute?",
           "kid": "Work out the lift for each minute. Circle the best round and the best minute.",
           "adult": false,
@@ -968,7 +1004,7 @@
               ]
             }
           ],
-          "parent": "A model of air that cools with a time constant of 1 minute predicts the lift for 1, 3 and 5 minutes as 63, 95 and 99 out of 100, and the lift for each minute as about 0.21, 0.19 and 0.14 of the full lift. The short round has the best rate."
+          "parent": "A simple model says the air closes about 63 per cent of its gap in the first minute, 95 per cent by 3 minutes and 99 per cent by 5. So the lift for each minute is about 0.21, 0.19 and 0.14 of the full lift. The short round has the best rate."
         },
         {
           "id": "s6",
@@ -997,7 +1033,7 @@
       ],
       "materials": [
         {
-          "item": "the bottle, balloon, card and coin from The Ice-Water Engine",
+          "item": "the same bottle, balloon, card and coin kit",
           "qty": 1
         },
         {
@@ -1320,10 +1356,10 @@
       "title": "Find the Best Round Time: how long should the bottle stay in the ice?",
       "days": 3,
       "mins": 70,
-      "context": "In this project you run the Ice-Water Engine with more waiting times, draw a graph of the lift for each round and for each minute, and find the round that gives the most lift in an hour.",
+      "context": "In this project you run the Ice-Water Engine with more waiting times. You draw a graph of the lift for each round and for each minute. Then you find the round that gives the most lift in an hour.",
       "materials": [
         {
-          "item": "the bottle, balloon, card, coin and ruler from The Ice-Water Engine",
+          "item": "the engine kit from the experiment: bottle, balloon, card, coin and ruler",
           "qty": 1
         },
         {
@@ -1440,7 +1476,7 @@
       ],
       "materials": [
         {
-          "item": "the bottle, balloon, card and coin from The Ice-Water Engine",
+          "item": "the same bottle, balloon, card and coin kit",
           "qty": 1
         },
         {
@@ -1552,7 +1588,7 @@
       "title": "Gap Duel: a card game about the best share of heat",
       "mins": 25,
       "players": "2 to 4 players. A parent and a child are enough.",
-      "context": "This is a card game in which players read a card that gives two engines or two coolers, and the others guess which one has the bigger best share or the better best score, or whether they tie.",
+      "context": "This is a card game about two engines or two coolers on each card. The reader reads a card. The others guess which one is better, or whether they tie.",
       "setup": [
         {
           "art": "Twenty-four duel cards cut out and shuffled into one pile face down, with strips of paper and pencils beside them.",

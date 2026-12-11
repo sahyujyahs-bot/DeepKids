@@ -575,7 +575,9 @@
    "Chandrasekhar's limit of about 1.4 Suns, worked out in 1930 CE and opposed by Eddington in 1935 CE, and his Nobel Prize of 1983 CE.",
    "The Mohist Canon and Vaisheshika vega are read by some historians as early signs of the first law, and this reading is debated.",
    "Isha Upanishad verse 1 and Tao Te Ching chapter 40 as the sources of the teachings.",
-   "The extra balloon test of the sealed balloon not moving should be checked by a person who has done it."
+   "The extra balloon test of the sealed balloon not moving should be checked by a person who has done it.",
+   "The two-car band test is calculated and not tried: a band between two toy cars, the light car moving about three-quarters of the gap for a car three times heavier.",
+   "The example numbers of balloon track distances are made up for the maths problem."
   ],
   "flashcard_words": [
    "force pair",
@@ -2220,31 +2222,31 @@
     },
     {
      "t": "sort",
-     "p": "Sort each by whether it is a push of a pair with a weight.",
+     "p": "Sort each by whether it is the partner of \"the Earth pulls the person\".",
      "cats": [
-      "Partner of the Earth pulling a person",
-      "Not that partner"
+      "The partner",
+      "Not the partner"
      ],
      "items": [
       [
        "the person pulling the Earth",
-       "Partner of the Earth pulling a person"
+       "The partner"
       ],
       [
        "the floor pushing the person up",
-       "Not that partner"
+       "Not the partner"
       ],
       [
        "the person pushing the floor",
-       "Not that partner"
+       "Not the partner"
       ],
       [
        "the Earth pulling the person",
-       "Not that partner"
+       "Not the partner"
       ],
       [
        "the person pulling on the Earth with the same force",
-       "Partner of the Earth pulling a person"
+       "The partner"
       ]
      ],
      "a": "as given",
@@ -2502,5 +2504,339 @@
     }
    ]
   }
- ]
+ ],
+ "applications": [
+  "Rowers in snake boats at Alappuzha pull oars through the water. The oars push water backward, and the water pushes the boat forward. Watch a boat race on video or in person and see the water the oars throw back.",
+  "Rockets from India lift satellites and Moon missions such as Chandrayaan-3, which landed in 2023 CE. In the 1780s CE the rulers of Mysore had rocket troops whose iron-cased rockets were used in battle, and the harm they caused is part of the history. The Indian space programme began at Thumba in 1963 CE, on land and a church given by local fishing families, whom we should thank.",
+  "Swimmers at the pool push the water backward with their hands and feet. Watch a swimmer and see how the water is pushed back and she moves forward.",
+  "A squid squirts water out of their body to zip through the sea. A fish moves her tail from side to side in the same way, and pushes water behind her.",
+  "A garden sprinkler turns as water leaves its arms. Watch one and see that the water goes one way and the arm goes the other.",
+  "A gun or a cricket bowler's arm shows recoil: when you throw a heavy ball while standing on a smooth floor in socks, you slide back. Try it gently with a soft ball."
+ ],
+ "spotted": [
+  {
+   "text": "Watch a boat race or a swimmer. Notice the water thrown backward and the boat or swimmer going forward.",
+   "art": "A snake boat with oars and water thrown backward."
+  },
+  {
+   "text": "At a fair, watch a person blow up a balloon and let it go. Notice which way the air goes and which way the balloon goes.",
+   "art": "A balloon zipping away with a stream of air behind."
+  },
+  {
+   "text": "Push a wall gently with your hand. Notice that you feel a push back on your palm.",
+   "art": "A hand on a wall with two arrows."
+  },
+  {
+   "text": "Watch a crow take off from a wall. Notice that she pushes the wall or the air down and is pushed up.",
+   "art": "A crow leaving a wall with arrows."
+  },
+  {
+   "text": "Stand on a skateboard or a rolling chair with a grown-up beside you and push a wall. Notice that you roll backward.",
+   "art": "A child on a rolling chair pushing a wall."
+  },
+  {
+   "text": "Look at a rocket launch on video. Notice the gas thrown down and the rocket going up.",
+   "art": "A rocket lifting off with a column of gas below."
+  }
+ ],
+ "ask_kids": [
+  "When you kick a football, does the ball kick you back? How do you know?",
+  "If you stand on a rolling chair and push a wall, which way do you go? Why?",
+  "If a rocket has no air to push on in space, what does it push on?",
+  "Why does a heavy truck feel the same force as a small car when they bump, but the car changes more?",
+  "If a story says a chariot flew with no engine, what would you look for to test it?",
+  "Is there a push with no push back?"
+ ],
+ "jokes": [
+  {
+   "j": "Why was the skater so good at physics?",
+   "a": "She knew every push has a push back, like falling down and getting up."
+  },
+  {
+   "j": "Why do rowers face the back of the boat?",
+   "a": "So they can see where they have been, while they push the water behind them."
+  },
+  {
+   "j": "Why did the astronaut throw her wrench?",
+   "a": "She wanted to get a move on."
+  },
+  {
+   "j": "How do you start a rocket race?",
+   "a": "On your marks, get set, thrust!"
+  },
+  {
+   "j": "What did the fisher say to the squid?",
+   "a": "You really know how to push off!"
+  },
+  {
+   "j": "Why did the balloon win a medal?",
+   "a": "It really went places on a lot of hot air."
+  },
+  {
+   "j": "Why did the cat sit on the track?",
+   "a": "She wanted to see a very short balloon ride."
+  },
+  {
+   "j": "How did the teacher test the third law at the school gate?",
+   "a": "She gave the gate a push and got a pushback."
+  }
+ ],
+ "maths": [
+  {
+   "problem": "A 40 kilogram skater and a 60 kilogram skater push apart with 60 newtons for 1 second. Find each acceleration, each speed after 1 second and the ratio of the speeds.",
+   "answer": "1.5 and 1.0 metres per second each second, so speeds of 1.5 and 1.0 metres per second. The ratio is 3 to 2, the inverse of the ratio of masses 2 to 3.",
+   "explain": "Acceleration is force divided by mass. 60 ÷ 40 = 1.5 and 60 ÷ 60 = 1.0. The ratio 1.5 to 1.0 is 3 to 2.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "context": "This problem uses the numbers of two skaters pushing apart.",
+   "why_maths": "A ratio of speeds is the inverse of the ratio of masses, which is the second law at work."
+  },
+  {
+   "problem": "In the two-car test, 30 centimetres apart, one car is 3 times heavier than the other. Find how far each car moves before they meet.",
+   "answer": "The light car moves 22.5 centimetres and the heavy car 7.5 centimetres.",
+   "explain": "The distances are in the inverse ratio of the masses, 3 to 1. 30 ÷ 4 = 7.5 and 3 × 7.5 = 22.5.",
+   "math_unit": "math.fractions.ratio-and-proportion.L5",
+   "how": "e2",
+   "context": "This problem divides a gap in the inverse ratio of masses.",
+   "why_maths": "Sharing a total in a ratio is the maths of how equal forces move unequal masses."
+  },
+  {
+   "problem": "A rocket of 100,000 kilograms throws out gas at 3,000 metres per second. Make a table of thrust for burn rates of 300, 400, 500, 600 and 800 kilograms each second. Find which lift off, taking weight as 981,000 newtons.",
+   "answer": "Thrusts 900,000, 1,200,000, 1,500,000, 1,800,000 and 2,400,000 newtons. All but 300 lift off.",
+   "explain": "Thrust is the burn rate times 3,000. Compare each with 981,000.",
+   "math_unit": "math.algebra.graphs-of-rules.L5",
+   "context": "This problem makes a table and a graph of thrust against burn rate.",
+   "why_maths": "The thrust grows in a straight line with the burn rate, and the weight line shows where lift-off starts."
+  },
+  {
+   "problem": "An astronaut of 80 kilograms throws a 1 kilogram wrench at 5 metres per second. Another astronaut of 60 kilograms throws the same wrench at the same speed. Find how fast each drifts back.",
+   "answer": "About 0.0625 and about 0.083 metres per second.",
+   "explain": "1 × 5 ÷ 80 = 0.0625 and 1 × 5 ÷ 60 = 0.0833.",
+   "math_unit": "math.fractions.decimal-operations.L5",
+   "context": "This problem finds how an astronaut drifts when throwing a wrench.",
+   "why_maths": "The push on the astronaut equals the push on the wrench, so the speeds go in the inverse ratio of the masses."
+  },
+  {
+   "problem": "The Earth pulls a 60 kilogram person with about 600 newtons. The Earth has a mass of about 6 followed by 24 zeros kilograms. Say, without a full calculation, how much smaller the Earth's acceleration is than the person's.",
+   "answer": "The person has 10 metres per second each second. The Earth has about 100 followed by 24 zeros less than that: roughly one in ten thousand billion billion.",
+   "explain": "The person's acceleration is 600 ÷ 60 = 10. The Earth's is 600 divided by 6 followed by 24 zeros, which is about 1 followed by 22 zeros in the bottom, so it is tiny.",
+   "math_unit": "math.measurement-basics.estimation-and-precision.L5",
+   "context": "This problem compares how equal forces move a person and the Earth.",
+   "why_maths": "Dividing the same number by a huge mass gives a tiny number, which is why we never see the Earth move."
+  },
+  {
+   "problem": "A balloon track gives distances 140, 155 and 150 centimetres for a bigger balloon and 90, 100 and 95 centimetres for a loaded one. Find the middle value of each set and how many times farther the bigger balloon goes.",
+   "answer": "150 centimetres and 95 centimetres. The bigger balloon goes about 1.6 times farther.",
+   "explain": "The middle values are 150 and 95, and 150 ÷ 95 is about 1.58.",
+   "math_unit": "math.data.averages.L5",
+   "how": "e1",
+   "context": "This problem uses example numbers of the Balloon Track.",
+   "why_maths": "The middle value is the fairest way to use three tries of a test."
+  }
+ ],
+ "song": {
+  "topic_level": "sci.motion.L5",
+  "title": "Back and Forth",
+  "note": "Topic-level song"
+ },
+ "links": [
+  {
+   "title": "PhET Forces and Motion: Basics",
+   "url": "https://phet.colorado.edu/en/simulations/forces-and-motion-basics",
+   "kind": "simulation",
+   "why": "A free online simulation. Push and pull and see how forces add and change motion."
+  },
+  {
+   "title": "NASA Newton's Laws of Motion",
+   "url": "https://www.grc.nasa.gov/www/k-12/airplane/newton.html",
+   "kind": "reference",
+   "why": "A free page on the three laws with simple pictures."
+  }
+ ],
+ "videos": [
+  {
+   "title": "Newton's third law with balloons",
+   "channel": "to be found",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a balloon on a track and the air going backward.",
+   "check": "Find a video that shows an open and a closed balloon."
+  },
+  {
+   "title": "How rockets work in space",
+   "channel": "to be found",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see that a rocket pushes on its own gas and needs no air.",
+   "check": "Find a video that states a rocket works in a vacuum."
+  },
+  {
+   "title": "India's first rocket launch at Thumba",
+   "channel": "to be found",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see the story of the first launch from the fishing village.",
+   "check": "Find an accurate video, and check that it credits the fishing families."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-balloons",
+   "item": "Round latex balloons of the same kind, a pack, and non-latex ones if needed",
+   "kind": "tool",
+   "why": "For the Balloon Track and the challenge. Buy the same kind so the tests are fair.",
+   "url": "https://www.amazon.in/s?k=balloons+pack",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "About ₹40 for a pack. Instead, use party balloons of one colour from a stationery shop."
+  },
+  {
+   "id": "b-thread",
+   "item": "Smooth thread or thin fishing line, 10 metres",
+   "kind": "tool",
+   "why": "For the track. Smooth thread makes the straw slide better.",
+   "url": "https://www.amazon.in/s?k=nylon+thread",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "About ₹30. Instead, use thin cotton thread rubbed with a little wax."
+  },
+  {
+   "id": "b-straws",
+   "item": "Drinking straws, a pack",
+   "kind": "tool",
+   "why": "To slide on the thread.",
+   "url": "https://www.amazon.in/s?k=drinking+straws",
+   "used_in": [
+    "e1",
+    "ch1"
+   ],
+   "plan": "About ₹20. Instead, use a thin paper tube."
+  },
+  {
+   "id": "b-tape",
+   "item": "Paper tape",
+   "kind": "tool",
+   "why": "To fix the balloon to the straw.",
+   "url": "https://www.amazon.in/s?k=masking+tape",
+   "used_in": [
+    "e1",
+    "e2",
+    "ch1"
+   ],
+   "plan": "About ₹40. Instead, use a strip of cloth tape."
+  },
+  {
+   "id": "b-bands",
+   "item": "Thin rubber bands, a pack",
+   "kind": "tool",
+   "why": "For the two-car test.",
+   "url": "https://www.amazon.in/s?k=rubber+bands+thin",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "About ₹30. Instead, use thin bands from vegetable bunches."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the 20 game cards and the worksheets",
+   "kind": "service",
+   "why": "To print the game and the worksheets.",
+   "url": "https://www.amazon.in/s?k=a4+paper+75+gsm",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "About ₹2 for each page at a print shop. Instead, copy the cards by hand."
+  }
+ ],
+ "warmup": [
+  {
+   "q": "If you push a wall with 40 newtons, how hard does the wall push back?",
+   "a": "40 newtons."
+  },
+  {
+   "q": "Does a rocket need air to push on?",
+   "a": "No. It pushes on its own gas."
+  },
+  {
+   "q": "Which has more acceleration under the same force, a light cart or a heavy cart?",
+   "a": "The light cart."
+  },
+  {
+   "q": "Do the two forces of a pair cancel each other?",
+   "a": "No, because they act on different things."
+  },
+  {
+   "q": "What does the streamer behind a balloon show?",
+   "a": "The air goes backward."
+  },
+  {
+   "q": "What is the second law?",
+   "a": "Acceleration is force divided by mass."
+  },
+  {
+   "q": "Is the weight of a book and the table's push a pair?",
+   "a": "No. Both act on the book."
+  },
+  {
+   "q": "What does a rower push backward?",
+   "a": "Water."
+  }
+ ],
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a1",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "a3",
+   "a4",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
 }
