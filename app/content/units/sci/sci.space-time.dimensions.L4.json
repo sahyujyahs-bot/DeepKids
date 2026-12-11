@@ -1773,10 +1773,10 @@
     "Test each design three times."
    ],
    "materials": [
-    [
-     "12 sticks of 6 centimetres, and 10 extra sticks",
-     "b-sticks"
-    ],
+    {
+     "item": "12 sticks of 6 centimetres, and 10 extra sticks",
+     "buy": "b-sticks"
+    },
     "stiff dough balls",
     "string, thread, cards and tape",
     "a ruler"

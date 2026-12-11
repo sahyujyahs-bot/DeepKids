@@ -1,0 +1,36 @@
+{
+ "unit": "sci.community.festivals.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.0.examples.1",
+   "value": "Losar, the Tibetan and Ladakhi new year, begins at a new moon in winter."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.description",
+   "value": "A festival's sharing can go wider than people, and so can its harm. When fireworks go off, radar in the Netherlands shows thousands of birds leaving their night roosts in fright within minutes. Judy Shamoun-Baranes and her colleagues recorded this in 2011. The smoke also raises the fine dust in city air for days. During the kite festival of Uttarayan, kite strings coated with powdered glass cut the wings of birds, and volunteers in Ahmedabad rescue thousands each year. In 2017 India's green tribunal banned kite string made of nylon and other man-made thread. Idols made of plaster of Paris do not break down in water as clay does, so many towns now use clay idols and special tanks. In each case the festival stayed, and one material was changed."
+  },
+  {
+   "op": "set",
+   "path": "sources.science.11",
+   "value": "National Green Tribunal of India, order on nylon and synthetic kite string, 2017"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Two Calendars Test: are 11 mm gaps easy to see and measure with newspaper strips?",
+    "The 2017 tribunal order: reports differ on whether glass-coated cotton string is also banned (the text now names only nylon and man-made thread)",
+    "Day lengths for Chennai, Srinagar and Kochi are calculated from latitude, not read from a table"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 9 confirmed, 0 corrected, 2 softened, 3 left. Losar is now 'in winter' (Ladakh keeps it in December, Tibet in February or March); the kite string ban is now stated as nylon and man-made thread only. Quran 10:5, Rig Veda 1.25.8 and Purananuru 192 match standard translations. Sources: Wikipedia pages, agency and news reports, and standard translations read online; the research papers themselves were not opened."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

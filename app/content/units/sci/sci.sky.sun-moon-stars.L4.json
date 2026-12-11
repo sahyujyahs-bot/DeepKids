@@ -1797,11 +1797,11 @@
    "materials": [
     "paper and a pencil",
     "a calculator or the sheets from the Moon count (optional)",
-    [
-     "squared paper",
-     1,
-     "b-graph-paper"
-    ]
+    {
+     "item": "squared paper",
+     "qty": 1,
+     "buy": "b-graph-paper"
+    }
    ],
    "setup": [
     {

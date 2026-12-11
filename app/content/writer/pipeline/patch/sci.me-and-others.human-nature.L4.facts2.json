@@ -1,0 +1,30 @@
+{
+ "unit": "sci.me-and-others.human-nature.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For a long time, European scholars held that only humans have culture. Other animals, they said, act by instinct, which is behaviour an animal is born with. It fitted what people saw from a distance: every sparrow builds a sparrow's nest. In the late 1940s a group of young Japanese scientists led by Kinji Imanishi began watching wild macaques on Koshima island. They did something new. They learned to know each monkey by face and gave each a name. In 1952 Imanishi wrote that if monkeys learn habits from one another, they have culture. The next year his colleagues saw the young female Imo wash a sweet potato. They recorded, monkey by monkey and year by year, who copied her. The habit ran along lines of friendship and family. Youngsters and females took it up first, and the oldest males never did. Later Imo also began throwing sandy wheat into the sea, so that the sand sank and the grains floated. Western scientists were slow to accept the reports. In 1960 Jane Goodall, at Gombe in Tanzania, saw a chimpanzee she called David Greybeard strip a twig and fish for termites. Over the next forty years, long studies at seven chimpanzee sites were compared, and in 1999 the list of 39 local customs was published. After that, 'animal culture' became an ordinary phrase in science."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "Late 1940s to 1999"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Koshima: sources give 1947 or 1948 for the start of the monkey study (now 'the late 1940s')",
+    "The Extra Tap Test and the Sharing Game are small models that have not been tried by a person"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 12 confirmed, 0 corrected, 1 softened, 2 left. The start of the Koshima study is now 'the late 1940s'; the seven stones names match the reference list. Sources: Wikipedia pages, agency and news reports, and standard translations read online; the research papers themselves were not opened."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}

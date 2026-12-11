@@ -190,7 +190,7 @@ With causes of so many kinds, what is the tie between a cause and its effect? In
 - e.g. Curd comes from milk and never from water. Is the curd 'in' the milk?
 - e.g. A physicist today might say the atoms are the same and only the arrangement is new. Is an arrangement a thing?
 - **The Samkhya school, in Ishvarakrishna's Samkhya Karika, verse 9:** Nothing comes from what is not. The effect exists in the cause in an unshown form, and 'causing' is bringing it into view.
-- **The Nyaya and Vaisheshika schools:** The effect is new. A cause is whatever always comes before the effect and cannot be left out. Kanada's Vaisheshika Sutra (1.2.1) says that where there is no cause, there is no effect.
+- **The Nyaya and Vaisheshika schools:** The effect is new. A cause is whatever always comes before the effect and cannot be left out. Kanada's Vaisheshika Sutra says that where there is no cause, there is no effect.
 - **Nagarjuna, a Buddhist philosopher of about the 2nd century CE:** Both views fail when pressed. If the effect is already there, nothing is produced. If the effect is wholly new, anything could come from anything. Cause and effect depend on each other and neither stands alone.
 ### Do we ever see a cause, or only one thing following another? · *debated*
 **Definition:** Some thinkers hold that 'cause' names a real tie in the world. Others hold that we only ever observe patterns, and the tie is added by our minds.

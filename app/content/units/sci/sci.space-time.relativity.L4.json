@@ -1750,16 +1750,16 @@
    ],
    "materials": [
     "the paper map and the card compass from the Find the Phone test",
-    [
-     "a ruler",
-     1,
-     "b-ruler"
-    ],
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
     "coloured pencils",
-    [
-     "a strip of thin card with holes at 12, 13, 14, 15, 16 and 17 centimetres",
-     1
-    ]
+    {
+     "item": "a strip of thin card with holes at 12, 13, 14, 15, 16 and 17 centimetres",
+     "qty": 1
+    }
    ],
    "setup": [
     {

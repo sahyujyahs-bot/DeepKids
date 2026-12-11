@@ -58,7 +58,7 @@
 
 Look at when festivals fall, and a pattern appears. Pongal in Tamil Nadu, Lohri in Punjab and Magh Bihu in Assam all come in mid-January, when the days have begun to grow longer. Buddha Purnima, Holi and Guru Nanak's birthday each fall on a full moon. Eid begins when a thin new Moon is first seen. Onam, Nuakhai in Odisha and Wangala in Meghalaya follow a harvest. Easter and Nowruz, the Iranian new year, come near the day in March when day and night are equal. So a great many festivals are fixed by what the Sun, the Moon or the crops are doing. To set the date, someone has to keep track of the sky.
 - e.g. Karthigai Deepam in Tamil Nadu falls on a full moon in November or December.
-- e.g. Losar, the Tibetan and Ladakhi new year, begins at a new moon in late winter.
+- e.g. Losar, the Tibetan and Ladakhi new year, begins at a new moon in winter.
 - e.g. Hornbill Festival in Nagaland is set by the ordinary calendar, on 1 to 10 December, and is not tied to the sky.
 ### The sky gives three rhythms: the day, the Moon's month and the Sun's year · *defined*
 **Definition:** A day is one turn of the Earth. A lunar month is one full round of the Moon's shapes, about 29 and a half days. A year is one trip of the Earth round the Sun, about 365 and a quarter days.
@@ -173,7 +173,7 @@ A festival shares more than food. People sing together, drum together, walk in s
 ### A festival is shared with everyone it touches, including birds, rivers and the air · *defined*
 **Definition:** Festival customs can harm non-human animals, water and air. Communities and engineers have found ways to keep the festival and reduce the harm.
 
-A festival's sharing can go wider than people, and so can its harm. When fireworks go off, radar in the Netherlands shows thousands of birds leaving their night roosts in fright within minutes. Judy Shamoun-Baranes and her colleagues recorded this in 2011. The smoke also raises the fine dust in city air for days. During the kite festival of Uttarayan, kite strings coated with powdered glass cut the wings of birds, and volunteers in Ahmedabad rescue thousands each year. India's green tribunal banned such string in 2017. Idols made of plaster of Paris do not break down in water as clay does, so many towns now use clay idols and special tanks. In each case the festival stayed, and one material was changed.
+A festival's sharing can go wider than people, and so can its harm. When fireworks go off, radar in the Netherlands shows thousands of birds leaving their night roosts in fright within minutes. Judy Shamoun-Baranes and her colleagues recorded this in 2011. The smoke also raises the fine dust in city air for days. During the kite festival of Uttarayan, kite strings coated with powdered glass cut the wings of birds, and volunteers in Ahmedabad rescue thousands each year. In 2017 India's green tribunal banned kite string made of nylon and other man-made thread. Idols made of plaster of Paris do not break down in water as clay does, so many towns now use clay idols and special tanks. In each case the festival stayed, and one material was changed.
 - e.g. A clay idol with seeds inside can be dissolved in a pot at home, and the seeds grow.
 - e.g. Dogs and cats can hear far higher and fainter sounds than people can. A loud bang that is fun for a person may be terrifying for a dog.
 - **People who say festival customs should be left alone:** A festival lasts a few days, and traffic and factories pollute all year. Singling out festivals puts the blame on ordinary families' joy.
@@ -757,7 +757,7 @@ The Hands Behind the Plate (sci.community.L4): Topic-level song
 - Bronwyn Tarr, Jacques Launay, Emma Cohen and Robin Dunbar, 'Synchrony and exertion during dance independently raise pain threshold and encourage social bonding', Biology Letters, 2015
 - Émile Durkheim, The Elementary Forms of Religious Life, 1912
 - Judy Shamoun-Baranes and others, 'Birds flee en mass from New Year's Eve fireworks', Behavioral Ecology, 2011
-- National Green Tribunal of India, order on glass-coated and nylon kite string, 2017
+- National Green Tribunal of India, order on nylon and synthetic kite string, 2017
 - Dirk Helbing, Anders Johansson and Habib Al-Abideen, 'Dynamics of crowd disasters', Physical Review E, 2007
 - G. Keith Still, Introduction to Crowd Science, 2014
 - Rahul Mehrotra and Felipe Vera (editors), Kumbh Mela: Mapping the Ephemeral Megacity, 2015

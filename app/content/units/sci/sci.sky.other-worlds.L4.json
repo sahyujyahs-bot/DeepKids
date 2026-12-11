@@ -1682,11 +1682,11 @@
    "materials": [
     "paper and card",
     "a pencil and coloured pencils",
-    [
-     "a ruler",
-     1,
-     "b-ruler"
-    ],
+    {
+     "item": "a ruler",
+     "qty": 1,
+     "buy": "b-ruler"
+    },
     "tape and scissors, for a grown-up or older child to cut"
    ],
    "setup": [

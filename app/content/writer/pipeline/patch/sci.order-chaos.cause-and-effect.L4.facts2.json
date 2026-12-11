@@ -1,0 +1,26 @@
+{
+ "unit": "sci.order-chaos.cause-and-effect.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.1.explanation",
+   "value": "The effect is new. A cause is whatever always comes before the effect and cannot be left out. Kanada's Vaisheshika Sutra says that where there is no cause, there is no effect."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Home trial of the Two Rubber Bands Test: do two ordinary same-size bands stretch equally enough for a child's ruler to show it, and is the swap check clear? Also the balloon rocket on a 3 to 4 metre string.",
+    "Vaisheshika Sutra on 'no cause, no effect' (usually cited as 1.2.1; the number is now left out) and the Tattvartha Sutra on karma as fine matter: need a reader of the text",
+    "Manamadurai potters grinding old pots into grit: true of potters in general, not checked for this town"
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 7 confirmed, 0 corrected, 1 softened, 3 left. The verse number for the Vaisheshika Sutra was removed because no translation could be opened; the other texts (Brihadaranyaka 4.4.5, Anguttara Nikaya 6.63, Samkhya Karika 9, Gita 2.47) match standard translations. Sources: Wikipedia pages, agency and news reports, and standard translations read online; the research papers themselves were not opened."
+  }
+ ],
+ "dropped": [],
+ "leftover": []
+}
