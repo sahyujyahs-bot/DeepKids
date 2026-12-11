@@ -35,7 +35,7 @@
    "perspectives": [],
    "one_view": "The rule is how speed is defined, so there is nothing in it to dispute.",
    "art": "Three small panels: a train with distance and time giving speed, a cyclist with speed and time giving distance, and a walker with distance and speed giving time.",
-   "context": "This card sets out the one rule the whole lesson uses, in its three forms."
+   "context": "This card sets out the one rule the whole lesson uses, in its three forms. (Level 4 met speed as distance in a time. Here it becomes a tool for prediction.)"
   },
   {
    "concept": "Two units for speed: metres per second and kilometres per hour",
@@ -73,7 +73,7 @@
    "perspectives": [],
    "one_view": "This follows directly from the definition of average speed.",
    "art": "A hill with a girl cycling down in a short time bar and pushing her cycle up in a time bar three times as long, with the sum 12 kilometres divided by 2 hours.",
-   "context": "This card shows a common mistake with average speed and the reason behind the correct answer."
+   "context": "This card shows a common mistake with average speed and the reason behind the correct answer. (Level 4 introduced average speed with a trip. Here the weighting is made exact.)"
   },
   {
    "concept": "A speed lets you say where a thing will be, before it gets there",
@@ -126,7 +126,7 @@
    "definition": "When a thing moves through water or air that is itself moving, its speed over the ground is its own speed through the water or air, plus or minus the speed of the flow.",
    "description": "A ferry's engine can drive it through still water at 12 kilometres per hour. Put it on a river that flows at 4. Going downstream, the river carries the ferry along, so it passes the bank at 16 kilometres per hour. Going upstream, the river carries it back, and it passes the bank at only 8. The engine works just as hard both ways. Now take a trip 16 kilometres down and 16 back. Down takes 1 hour. Back takes 2 hours. That is 3 hours in all. On a still lake the same 32 kilometres would take 2 hours and 40 minutes. The current does not even out. The ferry spends longer in the slow half, as the cyclist on the hill did.",
    "examples": [
-    "Aircraft flying east from Delhi to Kolkata often ride a fast high wind and arrive sooner than on the trip back west.",
+    "In winter, aircraft flying east from Delhi to Kolkata can ride a fast high wind and arrive sooner than on the trip back west.",
     "A person walking forward at 4 kilometres per hour on an airport walkway that moves at 3 passes the wall at 7.",
     "A fish holding their place below a bridge swims upstream at exactly the speed of the water, so the fish's speed past the bank is zero."
    ],
@@ -169,7 +169,7 @@
    "concept": "The fastest animals in air, on land and in water, and what the word 'fastest' leaves out",
    "status": "defined",
    "definition": "The highest measured speeds of animals are a peregrine falcon's dive at more than 300 kilometres per hour, and a cheetah's sprint at about 100 kilometres per hour. A record always depends on how, and over what distance, the speed was measured.",
-   "description": "The fastest animal known is a bird. A peregrine falcon folds their wings and dives on prey at more than 300 kilometres per hour. The shaheen, who nests on cliffs in India, is a kind of peregrine. But a dive is a fall with steering. In level flight, powered by wing beats alone, the fastest bird reliably measured is the common swift, at about 111 kilometres per hour. On land, a cheetah can reach about 100 kilometres per hour, for a few hundred metres. So 'fastest' needs more words. Fastest by diving or by the animal's own power? Fastest for five seconds or for five hours? A pronghorn of North America is slower than a cheetah at top speed, and can keep up about 65 kilometres per hour for several kilometres.",
+   "description": "The fastest animal known is a bird. A peregrine falcon folds their wings and dives on prey at more than 300 kilometres per hour. The shaheen, who nests on cliffs in India, is a kind of peregrine. But a dive is a fall with steering. In level flight, powered by wing beats alone, the fastest bird reliably measured is the common swift, at about 111 kilometres per hour. On land, a cheetah can reach about 100 kilometres per hour, for a few hundred metres. So 'fastest' needs more words. Fastest by diving or by the animal's own power? Fastest for five seconds or for five hours? A pronghorn of North America is slower than a cheetah at top speed, and can keep up about 55 kilometres per hour for several kilometres.",
    "examples": [
     "A blackbuck on the grasslands of Velavadar in Gujarat or Point Calimere in Tamil Nadu can run at about 80 kilometres per hour.",
     "In 2022 a young bar-tailed godwit flew about 13,500 kilometres from Alaska to Tasmania without landing, in about 11 days. The bird's average speed was about 50 kilometres per hour, day and night.",
@@ -178,7 +178,7 @@
    "perspectives": [
     {
      "who": "Alan Wilson and his team, who fitted tracking collars to wild cheetahs in Botswana in 2013",
-     "explanation": "The collars recorded 367 hunts. The top speed was 93 kilometres per hour, but most hunts were run at about half of that. The cheetahs caught prey by speeding up, braking and turning harder than any other land animal measured. Top speed alone did not explain their hunting."
+     "explanation": "The collars recorded 367 hunts. The top speed was 93 kilometres per hour, but most hunts were run at about half of that. The cheetahs caught prey by speeding up, braking and turning harder than the land animals measured before. Top speed alone did not explain their hunting."
     },
     {
      "who": "Biologists who compare animals by body lengths per second",
@@ -186,7 +186,7 @@
     }
    ],
    "art": "A peregrine falcon in a steep dive, a swift in level flight and a cheetah at full stretch, each with its speed and a small label saying 'dive', 'level flight' or 'sprint'.",
-   "context": "This card gives the best-measured top speeds of animals and shows why 'fastest' always needs fine print."
+   "context": "This card gives the best-measured top speeds of animals and shows why 'fastest' always needs fine print. (Level 4 gave a first ladder of animal speeds. Here the question is how they were measured.)"
   },
   {
    "concept": "How fast is a sailfish? A famous record that newer measurements doubt",
@@ -217,7 +217,7 @@
    "description": "Longer legs take longer strides, so a bigger animal should be faster. Up to a point this is true. A mouse is slower than a hare, and a hare is slower than a cheetah. Then the pattern turns. An elephant, far bigger than a cheetah, reaches only about 25 kilometres per hour. In 2017 Myriam Hirt and her colleagues in Germany gathered the top speeds of 474 kinds of animal, from flies to whales. The fastest were always of medium size. Their explanation is about time. A big body takes longer to get up to speed. The muscles' store of quick fuel lasts only some seconds. A very large animal runs out of quick fuel before reaching the speed their legs could give. Other scientists think this is only part of the answer.",
    "examples": [
     "A cheetah of about 50 kilograms outruns a lion of about 190 kilograms and an elephant of about 4,000.",
-    "Among swimmers, marlins and tunas of medium size are faster than the far larger blue whale.",
+    "Among whales, the medium-sized killer whale is reported to swim faster than the far larger blue whale.",
     "The pattern was used to estimate that a Tyrannosaurus could not have run as fast as films show."
    ],
    "perspectives": [
@@ -273,7 +273,7 @@
    "perspectives": [],
    "one_view": "These are measured records, and new ones will replace them.",
    "art": "A ladder of machines from a train and a jet to a rocket and a small probe near the Sun, each rung marked with its speed in kilometres per hour.",
-   "context": "This card lists the fastest machines and names what limits each kind."
+   "context": "This card lists the fastest machines and names what limits each kind. (Level 4 had a ladder of speeds. Here the question is what holds each machine back.)"
   },
   {
    "concept": "Going twice as fast through air costs much more than twice as much",
@@ -333,7 +333,7 @@
    "perspectives": [
     {
      "who": "Mandyam Srinivasan and colleagues, in the journal 'Science', 2000",
-     "explanation": "Bees who flew about 6 metres through a narrow patterned tunnel danced as if they had flown nearly 200 metres in the open. A bee's sense of distance and speed is built from the flow of the scene across the eyes."
+     "explanation": "Bees who flew about 6 metres through a narrow patterned tunnel danced as if they had flown many times farther than 6 metres in the open. A bee's sense of distance and speed is built from the flow of the scene across the eyes."
     },
     {
      "who": "Scientists who study the sense of balance",
@@ -347,7 +347,7 @@
    "concept": "Older ways of thinking about speed: Aryabhata's planets, Sayana's note and Oresme's pictures",
    "status": "defined",
    "definition": "Long before clocks could time short intervals, scholars in India and Europe reasoned about speed by comparing distances with times, and by drawing how speed changes.",
-   "description": "How did people think about speed before stopwatches? In 499 CE the astronomer Aryabhata, in the part of his Aryabhatiya on the reckoning of time, made a bold guess. He supposed that all the planets cover the same distance each day. The far ones take longer to go round, he said, only because their circles are bigger. The guess was wrong, yet it treated speed as distance in a time, and it could be checked. About 850 years later, in France, Nicole Oresme drew what may be the first graphs of motion. He drew time along a line and stood a bar on it for the speed at each moment. The area of his figure gave the distance covered.",
+   "description": "How did people think about speed before stopwatches? In 499 CE the astronomer Aryabhata, in the part of his Aryabhatiya on the reckoning of time, made a bold guess. Scholars usually read him as saying that all the planets cover the same distance each day. The far ones take longer to go round, he said, only because their circles are bigger. The guess was wrong, yet it treated speed as distance in a time, and it could be checked. About 850 years later, in France, Nicole Oresme drew what may be the first graphs of motion. He drew time along a line and stood a bar on it for the speed at each moment. The area of his figure gave the distance covered.",
    "examples": [
     "We now know that the far planets are also slower. Saturn moves along its path at about a third of the Earth's speed.",
     "A drawing of speed against time, like Oresme's, is still how engineers show the run of a train between two stations."
@@ -493,7 +493,7 @@
    "'Is it?' said Shantha chechi. 'Look at the foam round it.'",
    "The coconut sat in the same patch of foam, with the same three leaves beside it, all the way down. The coconut was not passing the water at all. The water was doing the carrying.",
    "Then Ammu saw the fish. In the clear shallows below the jetty steps, a dozen small silver fish hung in a row with their noses upstream. Their tails beat without stopping. Each fish stayed above the same stone.",
-   "'They are swimming as hard as they can,' she said, 'and they are staying at home. The coconut is doing nothing and going to the sea.'",
+   "'They are swimming as hard as they can,' she said, 'and they are staying above the same stones. The coconut is doing nothing and going to the sea.'",
    "'So who is moving?' asked Shantha chechi.",
    "'The coconut,' said Febin.",
    "'The fish,' said Ammu. 'No. Wait.' She frowned. 'If I ask the bank, the coconut is moving and the fish are still. If I ask the water, the fish are moving and the coconut is still. And we are like the fish.'",
@@ -533,7 +533,7 @@
   },
   "three": {
    "who_am_i": "You predict all day without sums. You reach to where a thrown ball will be. You cross a road by judging where a scooter will be in three seconds. You are a being who lives a little ahead of the present, using patterns learnt in the past.",
-   "what_is_life": "A dragonfly steers to the point where a mosquito will be. A sunflower bud turns east before the Sun has risen. Living beings of every kind act on what is about to happen. Knowing speeds shows you that anticipating is something all life does, each being in their own way.",
+   "what_is_life": "A dragonfly steers to the point where a mosquito will be. A young sunflower turns east before the Sun has risen. Many living beings act on what is about to happen. Knowing speeds shows you that anticipating is something all life does, each being in their own way.",
    "what_is_this_world": "The world keeps its patterns well enough for a timetable, a ferry crossing and a Moon landing to work. Nobody knows why it does. Each time a prediction comes true, you are meeting that steadiness directly, on your own floor."
   },
   "thread": "A speed joins a past that was measured to a future that is expected. The join works because movers keep their pace, and because you can hold a pattern in mind and apply it. So in every prediction, the steadiness of the world and the attention of a living being fit together. Consciousness is the ground of both. The pattern in the river and the knowing in the pilot are one ground showing itself in two ways. Many philosophers and scientists do not accept this step, and one of their views is given below.",
@@ -1141,7 +1141,7 @@
        ]
       }
      ],
-     "parent": "Two people walking at a natural, steady pace over 5 metres should repeat their own time to within about a tenth of a second or two. If the times vary a lot, walk a little more slowly and try again."
+     "parent": "Two people walking at a natural, steady pace over 5 metres should repeat their own time to within about half a second. If the times vary a lot, walk a little more slowly and try again."
     },
     {
      "id": "s3",
@@ -1860,7 +1860,7 @@
        "b": "about 0.000000002 metres per second, which is two billionths of a metre each second. The slowest card."
       },
       {
-       "f": "A bamboo shoot growing in the monsoon: 90 centimetres per day",
+       "f": "A fast-growing bamboo shoot: 90 centimetres per day",
        "b": "about 0.0000104 metres per second."
       },
       {
@@ -1896,8 +1896,8 @@
        "b": "about 13.9 metres per second."
       },
       {
-       "f": "A pronghorn running for kilometres: 65 kilometres per hour",
-       "b": "about 18.1 metres per second."
+       "f": "A pronghorn running for kilometres: 55 kilometres per hour",
+       "b": "about 15.3 metres per second."
       },
       {
        "f": "A blackbuck: 80 kilometres per hour",
@@ -2358,7 +2358,7 @@
     },
     {
      "t": "fill",
-     "p": "The same two people meet after ____ seconds.",
+     "p": "Two people 9 metres apart walk towards each other at 1 and 2 metres per second. They meet after ____ seconds.",
      "a": [
       "3"
      ],

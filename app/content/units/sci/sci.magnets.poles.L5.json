@@ -1526,11 +1526,26 @@
     "Keep the tool an arm's length from phones, cards and hearing aids."
    ],
    "materials": [
-    "a bar magnet or a ferrite magnet",
-    "a plastic drinking straw, a pencil, string, a plastic tube or a stiff cardboard tube",
-    "about 20 steel staples and a tin or a bowl",
-    "a shoe box lid with a gap made by two books standing apart",
-    "tape, paper and a pencil"
+    {
+     "item": "a bar magnet or a ferrite magnet",
+     "qty": 1
+    },
+    {
+     "item": "a plastic drinking straw, a pencil, string, a plastic tube or a stiff cardboard tube",
+     "qty": 1
+    },
+    {
+     "item": "about 20 steel staples and a tin or a bowl",
+     "qty": 1
+    },
+    {
+     "item": "a shoe box lid with a gap made by two books standing apart",
+     "qty": 1
+    },
+    {
+     "item": "tape, paper and a pencil",
+     "qty": 1
+    }
    ],
    "setup": [
     {

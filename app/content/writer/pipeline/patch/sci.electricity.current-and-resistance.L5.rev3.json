@@ -1,0 +1,10 @@
+{
+ "unit": "sci.electricity.current-and-resistance.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.15.perspectives.1.explanation",
+   "value": "The electricity came from the two different metals, and the frog's leg only showed the electricity that the metals made. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all."
+  }
+ ]
+}

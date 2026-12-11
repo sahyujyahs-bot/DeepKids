@@ -1,0 +1,33 @@
+{
+ "unit": "sci.light.shadows.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "stiff card, scissors for the grown-up, tape and a ruler",
+     "qty": 1
+    },
+    {
+     "item": "a small torch",
+     "buy": "b-torch",
+     "qty": 1
+    },
+    {
+     "item": "a protractor",
+     "buy": "b-geometry",
+     "qty": 1
+    },
+    {
+     "item": "a tray or a thick book to stand the wall on",
+     "qty": 1
+    },
+    {
+     "item": "paper for the drawing and a pencil",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}

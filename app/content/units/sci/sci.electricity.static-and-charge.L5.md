@@ -73,7 +73,7 @@ Stick two strips of tape on top of each other and pull them apart. Call them the
 - e.g. Your finger attracts both tapes. That shows your finger is neutral, not that it has a third kind of charge.
 - **Charles Du Fay, a French scientist, in 1733:** Du Fay rubbed glass, amber, silk and many other things. He found that they fell into two groups, and he said there are two electricities. He named them after glass and after resin, the sticky sap of trees.
 - **Benjamin Franklin in America, about 1747:** Franklin said there is only one electric fluid. A thing with too much of it is 'plus' and a thing with too little is 'minus'. His names stayed. Today we know there really are two kinds of charged particle, so Du Fay and Franklin were each partly right.
-### Unlike charges attract, like charges repel, and each of the two feels the same size of force · *defined*
+### Unlike charges attract, like charges repel, and the force on each of the two is the same size · *defined*
 **Definition:** Two charges of the same kind repel each other, and two of different kinds attract. The force on one is always equal to the force on the other, and it acts along the straight line between them.
 
 Hang a top tape and bring a bottom tape near. The hanging tape swings towards the one in your hand. But the tape in your hand is pulled too, just as hard. You do not notice, because your fingers hold it still. Hang both, and both swing. It is the same with repelling. Two top tapes hung side by side both lean outwards by the same amount. A big charge and a small charge still act on each other with equal force. The force is never something one charge does to the other. It is something the two do to each other.
@@ -95,13 +95,13 @@ Double the charge on one tape, and the force doubles. Double the charge on both,
 - e.g. If two charges 1 centimetre apart push with a force of 36, then at 2 centimetres the force is 9, at 3 centimetres it is 4, and at 6 centimetres it is 1.
 - e.g. Gravity follows the same shape of rule with distance. But gravity only attracts, and electric force can attract or repel.
 - e.g. Between one proton and one electron, the electric pull is more than a billion billion billion billion times stronger than the pull of their gravity.
-### The electric field: a charge changes the space around it, and other charges answer the space where they are · *defined*
+### The electric field: a charge changes the space around it, and other charges respond to the field where they are · *defined*
 **Definition:** An electric field is the region around a charge in which another charge feels a force. The field is strong near the charge and weaker farther away.
 
 The tape bent towards your arm before anything touched it. Scientists explain this with a field. A charge changes the space all around it. A second charge, placed anywhere in that space, feels a force from the field at the spot where it sits. We draw the field with arrows that point the way a small positive charge would be pushed. The arrows point away from positive charge and towards negative charge. Where the arrows are crowded, the field is strong. The field is there even when no second charge is present to show it. You stand in one all day. In fine weather the air near the ground holds a field of about 100 volts for each metre of height.
 - e.g. Move a charged comb slowly towards a hanging tape. The tape starts to lean at about a hand's width, where the comb's field is already strong enough to move it.
 - e.g. Fine dust gathers on the blades of a ceiling fan. The blades may pick up a little charge from the moving air, and that helps the dust cling.
-- e.g. When a charge is suddenly moved, a faraway charge does not feel the change at once. The change travels outwards through the field at the speed of light.
+- e.g. When a charge is suddenly moved, a faraway charge is not affected by the change at once. The change travels outwards through the field at the speed of light.
 - **Charles-Augustin de Coulomb and most scientists of the 1700s:** One charge acts on another straight across empty space, with nothing in between. The rule for the force is all there is to say. This is called action at a distance.
 - **Michael Faraday in London, from the 1830s:** The space between is not empty of action. It is filled with lines of force, and the force is handed on from place to place. James Clerk Maxwell turned this picture into mathematics in the 1860s, and it predicted radio waves.
 ### A charged thing held near a metal object rearranges the charge inside the metal without touching it · *defined*
@@ -139,7 +139,7 @@ For a long time people listed many electricities. There was the kind from rubbin
 - e.g. The crackle when you pull off a synthetic shirt in a dry room is a row of tiny currents jumping through the air.
 - e.g. Lightning is a very large spark. Charge that sat in the cloud flows to the ground or to another cloud for a moment.
 - e.g. The signal that travels along a nerve cell in your arm is also moving charge, carried by charged atoms called ions.
-- **Many scientists before 1833, among them followers of Luigi Galvani in Bologna:** Galvani saw a dead frog's leg twitch when metals touched it, and held that living bodies have an electricity of their own, different from the kind made by rubbing. It was a fair guess, because the sources looked so unlike each other.
+- **Many scientists before 1833, among them followers of Luigi Galvani in Bologna:** Galvani saw a dead frog's leg twitch when two metals touched the leg, and held that living bodies have an electricity of their own, different from the kind made by rubbing. It was a fair guess, because the sources looked so unlike each other.
 - **Michael Faraday, in his paper on the identity of electricities, 1833:** Every effect of one kind can be got from the others if the push and the amount are matched. So there is one electricity. Later work showed that a frog's nerves do make electricity, and that this electricity is the ordinary kind.
 ### A charge that is shaken sends a wave through the field, and that wave is radio or light · *defined*
 **Definition:** When a charge moves back and forth, the change in its field spreads outwards as an electromagnetic wave. Radio waves, microwaves and light are all waves of this kind.
@@ -256,7 +256,7 @@ Electricity was first met as amber's odd habit, then as a jar's shock, then as l
 
 ## Deep and big questions
 - *deep:* A neutral thing attracts both tapes, and so would a thing with a third kind of charge that attracted everything. How sure can we be that there is no third kind? (hint: Think about what a new kind of charge would have to do to another object of its own kind.)
-- *deep:* The field around a comb is there even when no tape is near to show it. Is a field a real thing, or a useful way of doing sums? (hint: Ask what happens in the gap during the short time after a charge moves and before a faraway charge feels the change.)
+- *deep:* The field around a comb is there even when no tape is near to show it. Is a field a real thing, or a useful way of doing sums? (hint: Ask what happens in the gap during the short time after a charge moves and before a faraway charge is affected by the change.)
 - *deep:* Your finger never truly touches the table, because electrons repel across a tiny gap. So what do we mean when we say two things touch? (hint: Compare the gap between a comb and a tape with the gap between a finger and a table. Is the difference one of kind or of size?)
 - *big:* A story about Tesla has been repeated millions of times. Does being repeated make a claim more likely to be true? (hint: Think about how many of the people repeating it had a way to check it.)
 - *big:* Tesla was right about the motor and probably wrong about the tower. How should we treat the ideas of a person who has been both right and wrong? (hint: Ask whether an idea should be judged by who said it or by how it stands up to a test.)

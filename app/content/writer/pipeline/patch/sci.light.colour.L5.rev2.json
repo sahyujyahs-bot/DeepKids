@@ -1,0 +1,53 @@
+{
+ "unit": "sci.light.colour.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.2.who",
+   "value": "Chandogya Upanishad 6.4, an Indian text from before about 500 BCE (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.source",
+   "value": "Shvetashvatara Upanishad 4.1 (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.source",
+   "value": "Democritus of Abdera, fragment 125 in the Diels-Kranz numbering, about 400 BCE (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.2.source",
+   "value": "Tao Te Ching, chapter 12 (paraphrased)"
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify.17",
+   "value": "Chandogya Upanishad 6.4 on the three colours. Shvetashvatara Upanishad 4.1 (paraphrased). Democritus fragment 125. Tao Te Ching 12. The description of the Nyaya and Vaisheshika view of colour."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "white paper and a pencil",
+     "qty": 1
+    },
+    {
+     "item": "coloured markers: red, green, blue and black",
+     "buy": "b-markers",
+     "qty": 1
+    },
+    {
+     "item": "a phone with a camera and a greyscale or black and white setting, or a photocopier",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}

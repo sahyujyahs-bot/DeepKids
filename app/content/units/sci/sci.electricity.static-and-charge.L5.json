@@ -60,7 +60,7 @@
    "art": "Four hanging tape strips marked T, T, B and B: the two T strips bend apart, and a T and a B strip bend together."
   },
   {
-   "concept": "Unlike charges attract, like charges repel, and each of the two feels the same size of force",
+   "concept": "Unlike charges attract, like charges repel, and the force on each of the two is the same size",
    "status": "defined",
    "context": "This card gives the rule of attraction and repulsion and adds a part that is easy to miss: the force always acts on both things.",
    "definition": "Two charges of the same kind repel each other, and two of different kinds attract. The force on one is always equal to the force on the other, and it acts along the straight line between them.",
@@ -109,7 +109,7 @@
    "art": "Two charged balls shown at 1, 2 and 3 centimetres apart, with force arrows of length 36, 9 and 4."
   },
   {
-   "concept": "The electric field: a charge changes the space around it, and other charges answer the space where they are",
+   "concept": "The electric field: a charge changes the space around it, and other charges respond to the field where they are",
    "status": "defined",
    "context": "This card answers the question from the start of the lesson: what reaches across the gap between two charged things?",
    "definition": "An electric field is the region around a charge in which another charge feels a force. The field is strong near the charge and weaker farther away.",
@@ -117,7 +117,7 @@
    "examples": [
     "Move a charged comb slowly towards a hanging tape. The tape starts to lean at about a hand's width, where the comb's field is already strong enough to move it.",
     "Fine dust gathers on the blades of a ceiling fan. The blades may pick up a little charge from the moving air, and that helps the dust cling.",
-    "When a charge is suddenly moved, a faraway charge does not feel the change at once. The change travels outwards through the field at the speed of light."
+    "When a charge is suddenly moved, a faraway charge is not affected by the change at once. The change travels outwards through the field at the speed of light."
    ],
    "perspectives": [
     {
@@ -205,7 +205,7 @@
    "perspectives": [
     {
      "who": "Many scientists before 1833, among them followers of Luigi Galvani in Bologna",
-     "explanation": "Galvani saw a dead frog's leg twitch when metals touched it, and held that living bodies have an electricity of their own, different from the kind made by rubbing. It was a fair guess, because the sources looked so unlike each other."
+     "explanation": "Galvani saw a dead frog's leg twitch when two metals touched the leg, and held that living bodies have an electricity of their own, different from the kind made by rubbing. It was a fair guess, because the sources looked so unlike each other."
     },
     {
      "who": "Michael Faraday, in his paper on the identity of electricities, 1833",
@@ -432,7 +432,7 @@
   {
    "q": "The field around a comb is there even when no tape is near to show it. Is a field a real thing, or a useful way of doing sums?",
    "kind": "deep",
-   "hint": "Ask what happens in the gap during the short time after a charge moves and before a faraway charge feels the change."
+   "hint": "Ask what happens in the gap during the short time after a charge moves and before a faraway charge is affected by the change."
   },
   {
    "q": "Your finger never truly touches the table, because electrons repel across a tiny gap. So what do we mean when we say two things touch?",
@@ -1645,18 +1645,32 @@
     "Say how you know that the movement is caused by the comb and not by a breath of air."
    ],
    "materials": [
-    "a strip of sticky tape, thread and a pencil",
+    {
+     "item": "a strip of sticky tape, thread and a pencil",
+     "qty": 1
+    },
     {
      "item": "kitchen foil, a few small pieces",
+     "qty": 1,
      "buy": "b-foil"
     },
-    "a steel tumbler or a glass jar to use as a wind shield",
+    {
+     "item": "a steel tumbler or a glass jar to use as a wind shield",
+     "qty": 1
+    },
     {
      "item": "a plastic comb",
+     "qty": 1,
      "buy": "b-comb"
     },
-    "something woollen to rub with",
-    "a ruler, paper and a pencil"
+    {
+     "item": "something woollen to rub with",
+     "qty": 1
+    },
+    {
+     "item": "a ruler, paper and a pencil",
+     "qty": 1
+    }
    ],
    "setup": [
     {

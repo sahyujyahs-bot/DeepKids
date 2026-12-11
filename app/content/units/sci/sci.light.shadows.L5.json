@@ -1623,17 +1623,28 @@
     "Write down the length you chose and why."
    ],
    "materials": [
-    "stiff card, scissors for the grown-up, tape and a ruler",
+    {
+     "item": "stiff card, scissors for the grown-up, tape and a ruler",
+     "qty": 1
+    },
     {
      "item": "a small torch",
-     "buy": "b-torch"
+     "buy": "b-torch",
+     "qty": 1
     },
     {
      "item": "a protractor",
-     "buy": "b-geometry"
+     "buy": "b-geometry",
+     "qty": 1
     },
-    "a tray or a thick book to stand the wall on",
-    "paper for the drawing and a pencil"
+    {
+     "item": "a tray or a thick book to stand the wall on",
+     "qty": 1
+    },
+    {
+     "item": "paper for the drawing and a pencil",
+     "qty": 1
+    }
    ],
    "setup": [
     {

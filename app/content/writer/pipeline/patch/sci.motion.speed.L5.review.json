@@ -1,0 +1,90 @@
+{
+ "unit": "sci.motion.speed.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "The fastest animal known is a bird. A peregrine falcon folds their wings and dives on prey at more than 300 kilometres per hour. The shaheen, who nests on cliffs in India, is a kind of peregrine. But a dive is a fall with steering. In level flight, powered by wing beats alone, the fastest bird reliably measured is the common swift, at about 111 kilometres per hour. On land, a cheetah can reach about 100 kilometres per hour, for a few hundred metres. So 'fastest' needs more words. Fastest by diving or by the animal's own power? Fastest for five seconds or for five hours? A pronghorn of North America is slower than a cheetah at top speed, and can keep up about 55 kilometres per hour for several kilometres."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.10.f",
+   "value": "A pronghorn running for kilometres: 55 kilometres per hour"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.10.b",
+   "value": "about 15.3 metres per second."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "The collars recorded 367 hunts. The top speed was 93 kilometres per hour, but most hunts were run at about half of that. The cheetahs caught prey by speeding up, braking and turning harder than the land animals measured before. Top speed alone did not explain their hunting."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "Among whales, the medium-sized killer whale is reported to swim faster than the far larger blue whale."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "Bees who flew about 6 metres through a narrow patterned tunnel danced as if they had flown many times farther than 6 metres in the open. A bee's sense of distance and speed is built from the flow of the scene across the eyes."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "How did people think about speed before stopwatches? In 499 CE the astronomer Aryabhata, in the part of his Aryabhatiya on the reckoning of time, made a bold guess. Scholars usually read him as saying that all the planets cover the same distance each day. The far ones take longer to go round, he said, only because their circles are bigger. The guess was wrong, yet it treated speed as distance in a time, and it could be checked. About 850 years later, in France, Nicole Oresme drew what may be the first graphs of motion. He drew time along a line and stood a bar on it for the speed at each moment. The area of his figure gave the distance covered."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.parent",
+   "value": "Two people walking at a natural, steady pace over 5 metres should repeat their own time to within about half a second. If the times vary a lot, walk a little more slowly and try again."
+  },
+  {
+   "op": "set",
+   "path": "roots.three.what_is_life",
+   "value": "A dragonfly steers to the point where a mosquito will be. A young sunflower turns east before the Sun has risen. Many living beings act on what is about to happen. Knowing speeds shows you that anticipating is something all life does, each being in their own way."
+  },
+  {
+   "op": "set",
+   "path": "story.text.13",
+   "value": "'They are swimming as hard as they can,' she said, 'and they are staying above the same stones. The coconut is doing nothing and going to the sea.'"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.1.f",
+   "value": "A fast-growing bamboo shoot: 90 centimetres per day"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.13.p",
+   "value": "Two people 9 metres apart walk towards each other at 1 and 2 metres per second. They meet after ____ seconds."
+  },
+  {
+   "op": "set",
+   "path": "explanations.6.examples.0",
+   "value": "In winter, aircraft flying east from Delhi to Kolkata can ride a fast high wind and arrive sooner than on the trip back west."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.context",
+   "value": "This card sets out the one rule the whole lesson uses, in its three forms. (Level 4 met speed as distance in a time. Here it becomes a tool for prediction.)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.context",
+   "value": "This card shows a common mistake with average speed and the reason behind the correct answer. (Level 4 introduced average speed with a trip. Here the weighting is made exact.)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.context",
+   "value": "This card gives the best-measured top speeds of animals and shows why 'fastest' always needs fine print. (Level 4 gave a first ladder of animal speeds. Here the question is how they were measured.)"
+  },
+  {
+   "op": "set",
+   "path": "explanations.13.context",
+   "value": "This card lists the fastest machines and names what limits each kind. (Level 4 had a ladder of speeds. Here the question is what holds each machine back.)"
+  }
+ ]
+}

@@ -57,7 +57,7 @@
      "explanation": "Cyan, magenta and yellow give the widest range of colours from three inks, because each removes just one of the three light colours."
     },
     {
-     "who": "Chandogya Upanishad 6.4, an Indian text from before about 500 BCE",
+     "who": "Chandogya Upanishad 6.4, an Indian text from before about 500 BCE (paraphrased)",
      "explanation": "The teacher Uddalaka tells his son that in fire, the Sun, the Moon and lightning one can find three colours: the red of heat, the white of water and the black of earth. This is an idea about what things are made of, and not about ink or eyes. It shares with modern colour science only the thought that a few colours lie under the many."
     }
    ],
@@ -549,17 +549,17 @@
   "thread": "Colour looks like the surest fact about a thing: the sky is blue, the rose is red. This lesson's science shows that each colour is a share of a larger light, and that someone else is always holding the rest. Your blue sky and another town's red evening are two parts of one beam. A bird and a child hold two parts of what a flower sends out. Consciousness is the ground in which the light, the air and every seer arise, and colour is what happens where they meet. Many scientists would stop at saying that colour is a response of eyes and brains, and their view is given below.",
   "teachings": [
    {
-    "source": "Shvetashvatara Upanishad 4.1",
+    "source": "Shvetashvatara Upanishad 4.1 (paraphrased)",
     "teaching": "The One, who is without colour, makes many colours through many kinds of power, for a purpose that is hidden. The verse asks that this One give us clear understanding.",
     "link": "The sage speaks of the source of all things. The lesson gives a small picture with the same shape: white sunlight, which shows no colour of its own, becomes the blue of the sky and the red of evening when the air divides it."
    },
    {
-    "source": "Democritus of Abdera, fragment 125 in the Diels-Kranz numbering, about 400 BCE",
+    "source": "Democritus of Abdera, fragment 125 in the Diels-Kranz numbering, about 400 BCE (paraphrased)",
     "teaching": "By custom there is colour, by custom sweet, by custom bitter. In truth there are atoms and empty space. In the same fragment the senses answer back: poor mind, you take your evidence from us and then try to overthrow us?",
     "link": "The Greek thinker held that colour is not in things. The senses' reply is a fair warning. Everything this lesson found out about scattering was found by looking at colours."
    },
    {
-    "source": "Tao Te Ching, chapter 12",
+    "source": "Tao Te Ching, chapter 12 (paraphrased)",
     "teaching": "The five colours blind the eye. The five notes deafen the ear.",
     "link": "The Chinese text warns that fixed names can stop a person from seeing. The lesson found that languages cut the colours in different places, and that a bird sees mixes for which we have no names at all."
    }
@@ -654,7 +654,7 @@
    "Winawer 2007, Berlin and Kay 1969, Roberson and Davidoff with Himba speakers.",
    "Oceansat since 1999 and INCOIS fishing advisories.",
    "Arago 1809 on polarised skylight. Saussure's cyanometer of 1789 with 52 shades. Purkinje's observation.",
-   "Chandogya Upanishad 6.4 on the three colours. Shvetashvatara Upanishad 4.1. Democritus fragment 125. Tao Te Ching 12. The description of the Nyaya and Vaisheshika view of colour.",
+   "Chandogya Upanishad 6.4 on the three colours. Shvetashvatara Upanishad 4.1 (paraphrased). Democritus fragment 125. Tao Te Ching 12. The description of the Nyaya and Vaisheshika view of colour.",
    "Mars: yellowish-brown day sky and blue near the setting Sun.",
    "Story: indigo cloth leaving the vat yellowish green and turning blue in air. Sunset in Kurnool about ten to twelve minutes after Machilipatnam. That the blue scattered from a sunset beam lights sky some hundreds of kilometres to the west.",
    "Routine parts, e1: the Long Path Test is set with a phone torch under a standing 1 litre bottle, viewing from the side and from above. Check that 8 drops in 1 litre give a pale blue beam and a yellow to orange lamp, and 16 or 32 drops if not, and the 8 centimetre depth against the full depth.",
@@ -1649,13 +1649,23 @@
     "Write down what you changed after the test."
    ],
    "materials": [
-    "white paper and a pencil",
+    {
+     "item": "white paper and a pencil",
+     "qty": 1
+    },
     {
      "item": "coloured markers: red, green, blue and black",
-     "buy": "b-markers"
+     "buy": "b-markers",
+     "qty": 1
     },
-    "a phone with a camera and a greyscale or black and white setting, or a photocopier",
-    "a ruler"
+    {
+     "item": "a phone with a camera and a greyscale or black and white setting, or a photocopier",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    }
    ],
    "setup": [
     {

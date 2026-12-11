@@ -174,7 +174,7 @@ A nerve cell keeps a difference of about 0.07 volts between their inside and the
 - e.g. A touch-me-not plant folds their leaves after a voltage signal travels along the stem.
 - e.g. The heart's beat is set by a wave of current that spreads through the heart muscle about once a second.
 - **Luigi Galvani of Bologna, who worked with his wife Lucia Galeazzi Galvani, in the 1780s:** A dead frog's leg twitched when two metals touched the nerve. The Galvanis concluded that non-human animals and people carry an electricity of their own inside their nerves and muscles.
-- **Alessandro Volta of Pavia, in the 1790s:** The electricity came from the two different metals, and the frog's leg only showed that it was there. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all.
+- **Alessandro Volta of Pavia, in the 1790s:** The electricity came from the two different metals, and the frog's leg only showed the electricity that the metals made. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all.
 - **Scientists who study nerves today:** Both were right. Two metals do make a voltage, as Volta said. And living cells do make their own voltages and currents, as the Galvanis said.
 ### Superconductors have no resistance at all when very cold, and nobody knows if one can work at room temperature · *debated*
 **Definition:** A superconductor is a material whose electrical resistance drops to exactly zero below a certain temperature. A current started in a ring of it keeps flowing with no cell.

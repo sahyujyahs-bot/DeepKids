@@ -280,7 +280,7 @@
     },
     {
      "who": "Alessandro Volta of Pavia, in the 1790s",
-     "explanation": "The electricity came from the two different metals, and the frog's leg only showed that it was there. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all."
+     "explanation": "The electricity came from the two different metals, and the frog's leg only showed the electricity that the metals made. To prove it, Volta stacked discs of two metals with wet card between and made the first battery, in 1800, with no frog at all."
     },
     {
      "who": "Scientists who study nerves today",
@@ -1594,17 +1594,23 @@
    "materials": [
     {
      "item": "two or three AA cells with holders",
+     "qty": 1,
      "buy": "b-aa-holder"
     },
     {
      "item": "three matching torch bulbs with holders, 3.8 volts if you can get them",
+     "qty": 1,
      "buy": "b-bulbs"
     },
     {
      "item": "wires with clips",
+     "qty": 1,
      "buy": "b-clip-leads"
     },
-    "paper and a pencil to draw each plan before building it"
+    {
+     "item": "paper and a pencil to draw each plan before building it",
+     "qty": 1
+    }
    ],
    "setup": [
     {

@@ -103,7 +103,7 @@ Rub a balloon on dry hair and it lifts bits of paper without touching them. That
 
 Maxwell died before anyone had made his waves on purpose. In 1887 and 1888 Heinrich Hertz in Germany made them with electric sparks. His waves were about as long as a room. In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that made waves only about 5 millimetres long. With waves that short he could do the tests of a light laboratory on a table top. He reflected them from metal sheets. He bent them through prisms made of sulphur. He showed that a book could sort them by the direction in which they shake, as some crystals sort light. So these waves and light were the same kind of thing.
 - e.g. In a public showing in Kolkata in 1895, Bose's waves passed through walls and set off a bell in another room.
-- e.g. Bose chose not to patent most of his inventions. A detector he designed was close to the one used when the first radio signal crossed the Atlantic Ocean in 1901.
+- e.g. Bose chose not to patent most of his inventions. Some historians hold that a detector of the kind he described in 1899 was used when the first radio signal crossed the Atlantic Ocean in 1901. Who first invented it is still argued.
 - e.g. An earlier lesson on invisible light tells more about Bose's radio work.
 ### Light waves cross empty space, and nobody can say what a field is made of · *idea*
 **Definition:** Sound needs air and ripples need water. Light needs no material. Physics describes a field by what it does, and has no agreed account of what a field is.
@@ -137,7 +137,7 @@ In 1905 Albert Einstein proposed that light's energy travels in packets. One pac
 ### A torch sends out about a billion billion photons each second, and your eye can catch a few · *defined*
 **Definition:** Each photon of visible light carries a very small energy, so ordinary lamps give out enormous numbers of them, and light seems smooth.
 
-A small torch gives out roughly a billion billion photons every second. With so many, the light looks like a smooth flow, just as a sack of rice pours like a liquid. To see the grains you need very dim light. In 1942 Selig Hecht, Simon Shlaer and Maurice Pirenne in New York sat people in complete darkness for half an hour and showed them very faint flashes. A person could notice a flash when only about 5 to 9 photons were caught by the light-sensing cells of the eye. Later work showed that a single cell responds to a single photon. A camera sensor in very dim light also records separate dots.
+A small torch gives out roughly a billion billion photons every second. With so many, the light looks like a smooth flow, just as a sack of rice pours like a liquid. To see the grains you need very dim light. In 1942 Selig Hecht, Simon Shlaer and Maurice Pirenne in New York sat people in complete darkness for half an hour and showed them very faint flashes. A person could notice a flash when only about 5 to 14 photons were caught, each by a different light-sensing cell of the eye. Later work showed that a single cell responds to a single photon. A camera sensor in very dim light also records separate dots.
 - e.g. A night-sky photo taken with a phone looks grainy partly because so few photons reached each tiny square of the sensor.
 - e.g. A frog's or a toad's eye cells also answer to single photons. The first measurement of one cell catching one photon was made on a toad's eye cell in 1979.
 ### Satyendra Nath Bose showed that photons of one kind cannot be told apart · *defined*
@@ -212,9 +212,9 @@ An engineer who designs a phone tower thinks of waves: their length, how they be
 ## Roots
 You have seen light make a pattern that only a wave could make, and learned that the same light arrives in single packets. Now we ask what it means that light fits neither picture, and what that says about us and the world.
 
-**Deep truth.** In the Cloth and Torch Test, light passed the gaps in the cloth and made bright spots where a straight path could not reach. That is what waves do. Yet your eye caught that same light one photon at a time, each in a single molecule. 'Wave' is a picture we took from water, and 'particle' is a picture we took from pebbles. Light fits each picture in part and neither in full, and nobody yet knows what light is.  
+**Deep truth.** In the Cloth and Torch Test, light should pass the gaps in the cloth and make bright spots where a straight path could not reach. That is what waves do. Yet your eye caught that same light one photon at a time, each in a single molecule. 'Wave' is a picture we took from water, and 'particle' is a picture we took from pebbles. Light fits each picture in part and neither in full, and nobody yet knows what light is.  
 *Habit it breaks:* We expect that a thing must be either one kind or the other: either spread out or in one place, either a wave or a particle. That either-or comes from things the size of our hands. Light does not keep to it.  
-*Evidence:* The cross of extra spots seen through the cloth lies in directions that straight-line particles cannot reach. The eye that saw those spots works by single photons changing single molecules.
+*Evidence:* The cross of extra spots that the cloth should show lies in directions that straight-line particles cannot reach. The eye that saw those spots works by single photons changing single molecules.
 
 - *who am i:* Every sight you have ever had began with single photons, each changing one molecule in your eye. The atoms of your body make wave bands too when tested. You are made of the same puzzle that you are looking at.
 - *what is life:* A leaf, a pond bacterium and your eye all take in light one packet at a time and turn it into food or signal. Life on Earth runs on catching photons. Living beings have been working with light's grain-like side for billions of years, long before anyone named it.
@@ -222,9 +222,9 @@ You have seen light make a pattern that only a wave could make, and learned that
 
 For three hundred years people asked whether light is a wave or a particle, and the experiments kept answering yes to both. The trouble was in the question. It assumed the world must fit one of two pictures that we had made from ponds and pebbles. Light, and matter too, turned out to be one thing that shows a spread-out side or a single-place side depending on how it is met. Consciousness is the ground from which light, matter and every measurer arise, and the split into two pictures is ours. The experiments do not prove this. In physics an observer is any detector, and most physicists read the results without any appeal to consciousness. Their view is given below.
 
-- **Rig Veda 10.129, the Hymn of Creation, verses 6 and 7:** Who really knows, and who can say here, where this world came from? The one who looks over it from the highest place may know. Or perhaps even that one does not know. (One of the oldest Indian hymns ends with an honest 'perhaps nobody knows'. The lesson ends its account of light in the same spirit: the behaviour is known exactly, and what light is has not been found.)
-- **Nagarjuna, Mulamadhyamakakarika, chapter 24, verses 8 to 10, about the 2nd century CE:** Nagarjuna, a Buddhist philosopher of South India, says the teaching rests on two truths: the truth of everyday use, and the truth of how things finally are. The second cannot be taught without relying on the first. ('Wave' and 'particle' are truths of everyday use. Each lets engineers build real machines. The lesson found that neither is the final account of light, and that we still cannot speak of light without them.)
-- **Tao Te Ching, chapter 2:** Being and non-being give rise to each other. Long and short shape each other. Before and after follow each other. (The Chinese text says that opposites depend on each other. Niels Bohr, who called wave and particle a matched pair, chose the Chinese yin and yang sign for his coat of arms in 1947, with a Latin motto meaning 'opposites complete each other'. He meant a likeness, and not a proof.)
+- **Rig Veda 10.129, the Hymn of Creation, verses 6 and 7 (paraphrased):** Who really knows, and who can say here, where this world came from? The one who looks over it from the highest place may know. Or perhaps even that one does not know. (One of the oldest Indian hymns ends with an honest 'perhaps nobody knows'. The lesson ends its account of light in the same spirit: the behaviour is known exactly, and what light is has not been found.)
+- **Nagarjuna, Mulamadhyamakakarika, chapter 24, verses 8 to 10, about the 2nd century CE (paraphrased):** Nagarjuna, a Buddhist philosopher of South India, says the teaching rests on two truths: the truth of everyday use, and the truth of how things finally are. The second cannot be taught without relying on the first. ('Wave' and 'particle' are truths of everyday use. Each lets engineers build real machines. The lesson found that neither is the final account of light, and that we still cannot speak of light without them.)
+- **Tao Te Ching, chapter 2 (paraphrased):** Being and non-being give rise to each other. Long and short shape each other. Before and after follow each other. (The Chinese text says that opposites depend on each other. Niels Bohr, who called wave and particle a matched pair, chose the Chinese yin and yang sign for his coat of arms in 1947, with a Latin motto meaning 'opposites complete each other'. He meant a likeness, and not a proof.)
 - Science (settled): Light, electrons, atoms and large molecules all show wave bands and arrive as single units.
 - Science (open): What light or matter is between one measurement and the next has several competing accounts, and no experiment has yet decided among them.
 - Other view, Many working physicists, in a view sometimes summed up by David Mermin's phrase 'shut up and calculate': The sums predict every result, and that is all a science needs to do. Asking what light 'really is' adds nothing that can be tested. Quantum physics says nothing about consciousness, and old texts that speak of light or of not knowing were written about other matters.
@@ -238,7 +238,7 @@ For three hundred years people asked whether light is a wave or a particle, and 
 - *deep:* Physics can predict everything light does and cannot say what light is. Is knowing what a thing does the same as knowing what it is? (hint: Try the question on something familiar first, such as a friend or the number seven.)
 - *deep:* 'Wave' and 'particle' are ideas we got from water and from pebbles. Why should the smallest things in the world fit ideas made from things the size of our hands? (hint: Think about how a being the size of an atom might have built different ideas.)
 - *big:* Newton was so respected that few people questioned his particles for a hundred years. How can a great scientist's fame slow science down? (hint: Think about who gets listened to in a classroom or a family, and why.)
-- *big:* Poisson meant his bright spot as a joke against the wave theory, and it became the proof. What does that say about how to treat an idea you think is wrong? (hint: Notice what Poisson did with the idea before he laughed at it.)
+- *big:* Poisson meant his bright spot as an objection to the wave theory, and it became the proof. What does that say about how to treat an idea you think is wrong? (hint: Notice what Poisson did with the idea before he laughed at it.)
 - *deep:* If no message can travel faster than light, is there any such thing as 'right now' on Mars? (hint: Think about how you would find out what is happening there at this instant.)
 - *big:* Your eye and a neem leaf both begin with one photon changing one molecule. Does that make seeing and feeding two forms of one act? (hint: Compare what the eye does with the photon's energy and what the leaf does.)
 - *big:* S. N. Bose's paper was turned down by a journal and then praised by Einstein. How should we decide whose ideas deserve a hearing? (hint: Think about what the first readers may have missed, and what Bose did next.)
@@ -275,7 +275,7 @@ Ten thousand. Now anyone could see it: bright upright bands with dark bands betw
 
 'Nobody. Each photon came alone. When it left the lamp, the one before it had already landed.'
 
-Rehan frowned. 'Then how does each dot know to stay out of the dark bands? It cannot see where the others went.'
+Rehan frowned. 'Then how do the dots end up outside the dark bands? Nothing can tell a dot where the others went.'
 
 'It does not need the others,' said Mahasweta-di. 'If light is a wave, a wave goes through both slits and makes exactly these bands. So each photon behaves as if a wave had gone through both slits before it. And then it lands in one place only, like a grain.'
 
@@ -293,7 +293,7 @@ Titir was looking at her own white fingertip. 'My alpona is not in any one dot,'
 
 Mahasweta-di did not answer at once. From the flat below came the sound of Shobha-mashi's evening tabla class, the same sixteen beats going round and round.
 
-'Listen,' said Mahasweta-di. 'Is that taal a thing, or a pattern? Each stroke is one stroke. You can count them. But the taal is not in any stroke. Some of the people I work with say the photon is like the stroke, and the wave is like the taal, and only the stroke is real. Some say only the wave is real. Some say both. And one man I know says we are asking the question in the wrong language, as if we asked whether a taal is heavy or light.'
+'Listen,' said Mahasweta-di. 'Is that taal a thing, or a pattern? Each stroke is one stroke. You can count them. But the taal is not in any stroke. Some of the people I work with say the photon is like the stroke, and the wave is like the taal, and only the stroke is real. Some say only the wave is real. Some say both. And one of my colleagues says we are asking the question in the wrong language, as if we asked whether a taal is heavy or light.'
 
 'What do you say?' asked Titir.
 
@@ -303,7 +303,7 @@ Mahasweta-di did not answer at once. From the flat below came the sound of Shobh
 
 Mahasweta-di laughed. 'It makes me come to work.'
 
-Titir went back down to the landing. The paste had begun to dry on her finger. She looked at the half-made stem, and set down the next dot, and wondered what it would be like to be the dot.
+Titir went back down to the landing. The paste had begun to dry on her finger. She looked at the half-made stem, and set down the next dot, and wondered where, exactly, the pattern was kept.
 
 **For the parent:** Each photon lands as one dot, and the wave shows only in where thousands of dots gather. The pattern is in no single arrival, and no arrival falls outside the pattern.
 
@@ -398,7 +398,7 @@ Titir went back down to the landing. The paste had begun to dry on her finger. S
   *Child mode:* Drop two marbles at once. Watch the rings meet. Draw the calm lines.
   - Ask: Did the two sets of ripples stop each other? (good: No. They passed through each other and carried on.; They crossed and went on as before.)
   - Ask: Where was the water calm? (good: On lines between the two marbles, where a crest met a trough.; In places where the two sets cancelled.)
-  - Note: Calm lines may be faint. Tilt your head and look at the reflections of a window or a lamp in the water to see them better. If no calm lines show, try a deeper layer or marbles closer together. Say what this model cannot tell us. Ripples are water waves, and the model only shows how waves add. It does not show what light is.
+  - Note: Calm lines may be faint. Tilt your head and look at the reflections of a window or a lamp in the water to see them better. If no calm lines show, try a deeper layer or marbles closer together. Marbles are a choking risk for children under 5, so count them before and after, or use two smooth pebbles. Say what this model cannot tell us. Ripples are water waves, and the model only shows how waves add. It does not show what light is.
   - Think: If light is a wave, what would calm lines be, for light?
 ### a2 · Round the corner: why a voice bends round a wall and a torch beam does not (20 min)
 - **record:** Make a table with three columns: voice, ball and torch beam. For each, write whether it reached the helper round the corner and whether it had a sharp edge.
@@ -602,9 +602,9 @@ Titir went back down to the landing. The paste had begun to dry on her finger. S
    Options: In 4 years / At once / In 4 days  
    **Answer:** In 4 years. *Why:* Light from the star takes 4 years to reach us, so the last light would still be on its way. News of the vanishing cannot travel faster than light.
 13. (truefalse) In the one-photon test, two photons cancel each other to make the dark bands.  
-   **Answer:** False. *Why:* False. Only one photon is in the equipment at a time, so none can cancel another. The bands still build up, and nobody has a settled answer why.
-14. (count) A violet photon carries nearly twice the energy of a red one. About how many red photons' worth do 3 violet photons carry?  
-   **Answer:** 6. *Why:* Twice as much each, so about 3 × 2 = 6 red photons' worth.
+   **Answer:** False. *Why:* False. Only one photon is in the equipment at a time, so none can cancel another. The bands still build up. The sums predict them exactly, and what travels is still disputed.
+14. (count) A violet photon carries nearly twice the energy of a red one. Suppose it were exactly twice. How many red photons' worth would 3 violet photons carry?  
+   **Answer:** 6. *Why:* Twice as much each, so 3 × 2 = 6 red photons' worth. (With the true figure, nearly twice, the answer is a little under 6.)
 15. (write) In 1951 Einstein wrote that fifty years had not shown him what light quanta are. Is 'we do not know' a weakness or a strength? Why?  
    **Answer:** Answers vary. One view is that it is a strength, because it shows where the questions are and stops us from claiming more than we know. Another is that it is a weakness only if science stops trying to find out.. *Why:* A strong answer takes a side and gives a reason.
 
@@ -615,46 +615,46 @@ Titir went back down to the landing. The paste had begun to dry on her finger. S
 
 ## Quiz
 1. (mcq) Marbles and ripples both go through a doorway. What is different just beyond the doorway?  
-   Options: Both spread out the same amount / Ripples spread out, marbles go on straight / Marbles spread out more than ripples  
+   Options: Both spread out the same amount / Marbles spread out more than ripples / Ripples spread out, marbles go on straight  
    **Answer:** Ripples spread out, marbles go on straight. *Why:* Waves spread out as they pass an edge or a gap. Marbles carry on in a straight line. This is one way to tell the two pictures apart.
 2. (mcq) Which result would a stream of tiny particles, moving straight, lead you to expect for light?  
-   Options: Dark bands where two beams meet / Light bending round a wall / A sharp-edged shadow  
+   Options: A sharp-edged shadow / Dark bands where two beams meet / Light bending round a wall  
    **Answer:** A sharp-edged shadow. *Why:* Particles moving in straight lines leave sharp shadows. Dark bands and bending round corners are what waves do.
 3. (mcq) Two narrow openings side by side make bright and dark bands on a screen. Why does this point to waves?  
-   Options: Waves can cancel where a crest meets a trough / Grains of light pile up in the dark bands / Two streams of grains make the same bands  
+   Options: Grains of light pile up in the dark bands / Waves can cancel where a crest meets a trough / Two streams of grains make the same bands  
    **Answer:** Waves can cancel where a crest meets a trough. *Why:* Particles from two openings would make two bright lines. Waves add and cancel, so some places get no light at all.
 4. (mcq) Light's waves are about two thousand to the millimetre. What does that tell us about shadows?  
-   Options: Light cannot bend round anything / Light bends only round very small things, so shadows look sharp / Light bends round large things easily  
+   Options: Light bends only round very small things, so shadows look sharp / Light cannot bend round anything / Light bends round large things easily  
    **Answer:** Light bends only round very small things, so shadows look sharp. *Why:* A wave bends noticeably only round things about as small as its wavelength. Light's waves are tiny, so the bending is tiny.
 5. (mcq) What did Maxwell find when he worked out the speed of a wave of electric and magnetic fields?  
    Options: It was twice the speed of light / It changed with the colour of the wave / It matched the speed that people had measured for light  
    **Answer:** It matched the speed that people had measured for light. *Why:* His speed came from numbers measured with coils and magnets, with no light involved. It matched light's speed, so he concluded that light is this wave.
 6. (mcq) What keeps a wave of electric and magnetic fields going in empty space?  
-   Options: A changing electric field makes a magnetic one, and the reverse / A thin invisible material carries it / The Sun keeps pushing it  
+   Options: A thin invisible material carries it / A changing electric field makes a magnetic one, and the reverse / The Sun keeps pushing it  
    **Answer:** A changing electric field makes a magnetic one, and the reverse. *Why:* The two fields feed each other as they travel. Experiments found no thin material that carries it.
 7. (mcq) A spaceship needs ever greater energy to go faster. Why can it never reach light's speed?  
-   Options: Light is too bright to catch / It would need endless energy / Space is too crowded  
+   Options: Light is too bright to catch / Space is too crowded / It would need endless energy  
    **Answer:** It would need endless energy. *Why:* The nearer a thing with mass gets to light's speed, the more energy it needs. At light's speed it would need endless energy.
 8. (mcq) A message is sent from the Earth to Mars. Which is true?  
-   Options: A strong enough signal arrives at once / A radio message travels faster than light / It cannot arrive sooner than light would  
+   Options: It cannot arrive sooner than light would / A strong enough signal arrives at once / A radio message travels faster than light  
    **Answer:** It cannot arrive sooner than light would. *Why:* Radio waves are light of a longer wavelength, so they travel at light's speed in empty space. No message goes faster.
 9. (mcq) Dim violet light frees electrons from a metal but bright red light does not. What does this suggest?  
-   Options: Each packet needs enough energy, and colour sets the size of a packet / Red light is weaker only because it is far away / Brightness alone decides if electrons are freed  
+   Options: Red light is weaker only because it is far away / Each packet needs enough energy, and colour sets the size of a packet / Brightness alone decides if electrons are freed  
    **Answer:** Each packet needs enough energy, and colour sets the size of a packet. *Why:* A wave picture says brighter light should free more. The results fit light coming in packets whose energy depends on colour.
 10. (mcq) In the photoelectric test, making violet light brighter changes what?  
-   Options: The speed of every electron / The number of electrons knocked out / The colour of the light  
+   Options: The number of electrons knocked out / The speed of every electron / The colour of the light  
    **Answer:** The number of electrons knocked out. *Why:* More photons per second means more electrons are freed. Each photon still carries the same energy, so each electron comes out no faster.
 11. (mcq) Light goes through two slits one photon at a time. What appears after thousands of photons?  
    Options: Two plain bright patches / A smooth, even glow / Dots that pile up into bright and dark bands  
    **Answer:** Dots that pile up into bright and dark bands. *Why:* Each photon lands as one dot. Together the dots make the same bands that Young saw, with dark gaps between them.
 12. (mcq) In the one-photon test, why cannot two photons cancelling explain the dark bands?  
-   Options: Only one photon is in the equipment at a time / Photons carry no energy to cancel / The screen makes the dark bands  
+   Options: Photons carry no energy to cancel / Only one photon is in the equipment at a time / The screen makes the dark bands  
    **Answer:** Only one photon is in the equipment at a time. *Why:* No two photons are ever present together, so none can cancel another. The bands still appear, which is the puzzle.
 13. (mcq) Two physicists agree on every measurement of light but picture a photon differently between lamp and detector. What does that show?  
-   Options: One of them must have made a mistake / The sums are settled, but what they mean is still debated / They have not read the experiments  
+   Options: The sums are settled, but what they mean is still debated / One of them must have made a mistake / They have not read the experiments  
    **Answer:** The sums are settled, but what they mean is still debated. *Why:* Different pictures can give the same predictions. Physics predicts what light does exactly, and it has no agreed answer yet to what light is.
 14. (mcq) In a two-slit test, which of these counts as an observer in physics?  
-   Options: Only a person looking at the screen / Only a trained physicist / A detector that records the path, even if nobody reads it  
+   Options: Only a person looking at the screen / A detector that records the path, even if nobody reads it / Only a trained physicist  
    **Answer:** A detector that records the path, even if nobody reads it. *Why:* In physics an observer is anything that measures. A recorded path is enough to remove the bands, so a mind is not required.
 
 ## Applications
@@ -692,10 +692,10 @@ Titir went back down to the landing. The paste had begun to dry on her finger. S
 - My teacher says light is a wave and also a particle. I said, 'Make up your mind.' *She said, 'Physicists have been trying since 1704.'*
 - Which is the physicist's favourite band? *The one with bright and dark bands.*
 - How many ping-pong balls does it take to knock a mango off a tree? *It depends on how hard you throw each one, not how many.*
-- I told my cousin that a torch gives out a billion billion photons every second. *She asked, 'Who pays the bill?' I said, 'Only the battery.'*
+- I told a friend that a torch gives out a billion billion photons every second. *She asked, 'Who pays the bill?' I said, 'Only the battery.'*
 - What do you get if you drop rice flour one pinch at a time into a pattern? *An alpona, eventually.*
-- Why did the cloth pass the physics test? *It knew how to make a pattern.*
-- My grandfather asked me how fast light is. *I said, 'Faster than the news in our colony.'*
+- What did the physics teacher say about the net curtain? *'It has plenty of gaps, and every gap helps to make a pattern.'*
+- A neighbour asked me how fast light is. *I said, 'Faster than the news in our colony.'*
 
 ## Connected maths
 - Green light has about 2,000 waves in 1 millimetre. How long is one wave, in millimetres and in nanometres? A nanometre is one millionth of a millimetre. **0.0005 millimetres, which is 500 nanometres.**. One wave is 1 ÷ 2,000 = 0.0005 millimetres. One millimetre is 1,000,000 nanometres, so 0.0005 × 1,000,000 = 500 nanometres. (queues `math.length.standard-units-length.L5`)

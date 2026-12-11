@@ -141,7 +141,7 @@
    "description": "Maxwell died before anyone had made his waves on purpose. In 1887 and 1888 Heinrich Hertz in Germany made them with electric sparks. His waves were about as long as a room. In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that made waves only about 5 millimetres long. With waves that short he could do the tests of a light laboratory on a table top. He reflected them from metal sheets. He bent them through prisms made of sulphur. He showed that a book could sort them by the direction in which they shake, as some crystals sort light. So these waves and light were the same kind of thing.",
    "examples": [
     "In a public showing in Kolkata in 1895, Bose's waves passed through walls and set off a bell in another room.",
-    "Bose chose not to patent most of his inventions. A detector he designed was close to the one used when the first radio signal crossed the Atlantic Ocean in 1901.",
+    "Bose chose not to patent most of his inventions. Some historians hold that a detector of the kind he described in 1899 was used when the first radio signal crossed the Atlantic Ocean in 1901. Who first invented it is still argued.",
     "An earlier lesson on invisible light tells more about Bose's radio work."
    ],
    "perspectives": [],
@@ -226,7 +226,7 @@
    "concept": "A torch sends out about a billion billion photons each second, and your eye can catch a few",
    "status": "defined",
    "definition": "Each photon of visible light carries a very small energy, so ordinary lamps give out enormous numbers of them, and light seems smooth.",
-   "description": "A small torch gives out roughly a billion billion photons every second. With so many, the light looks like a smooth flow, just as a sack of rice pours like a liquid. To see the grains you need very dim light. In 1942 Selig Hecht, Simon Shlaer and Maurice Pirenne in New York sat people in complete darkness for half an hour and showed them very faint flashes. A person could notice a flash when only about 5 to 9 photons were caught by the light-sensing cells of the eye. Later work showed that a single cell responds to a single photon. A camera sensor in very dim light also records separate dots.",
+   "description": "A small torch gives out roughly a billion billion photons every second. With so many, the light looks like a smooth flow, just as a sack of rice pours like a liquid. To see the grains you need very dim light. In 1942 Selig Hecht, Simon Shlaer and Maurice Pirenne in New York sat people in complete darkness for half an hour and showed them very faint flashes. A person could notice a flash when only about 5 to 14 photons were caught, each by a different light-sensing cell of the eye. Later work showed that a single cell responds to a single photon. A camera sensor in very dim light also records separate dots.",
    "examples": [
     "A night-sky photo taken with a phone looks grainy partly because so few photons reached each tiny square of the sensor.",
     "A frog's or a toad's eye cells also answer to single photons. The first measurement of one cell catching one photon was made on a toad's eye cell in 1979."
@@ -420,7 +420,7 @@
    "hint": "Think about who gets listened to in a classroom or a family, and why."
   },
   {
-   "q": "Poisson meant his bright spot as a joke against the wave theory, and it became the proof. What does that say about how to treat an idea you think is wrong?",
+   "q": "Poisson meant his bright spot as an objection to the wave theory, and it became the proof. What does that say about how to treat an idea you think is wrong?",
    "kind": "big",
    "hint": "Notice what Poisson did with the idea before he laughed at it."
   },
@@ -465,7 +465,7 @@
    "Ten thousand. Now anyone could see it: bright upright bands with dark bands between, as neat as the bars of a window.",
    "'Who drew the lines?' asked Titir.",
    "'Nobody. Each photon came alone. When it left the lamp, the one before it had already landed.'",
-   "Rehan frowned. 'Then how does each dot know to stay out of the dark bands? It cannot see where the others went.'",
+   "Rehan frowned. 'Then how do the dots end up outside the dark bands? Nothing can tell a dot where the others went.'",
    "'It does not need the others,' said Mahasweta-di. 'If light is a wave, a wave goes through both slits and makes exactly these bands. So each photon behaves as if a wave had gone through both slits before it. And then it lands in one place only, like a grain.'",
    "'So which is it?' said Rehan. 'A wave or a grain? It has to be one.'",
    "'Why does it have to?'",
@@ -474,12 +474,12 @@
    "'Because the pattern is in your head,' said Rehan. 'You know where the next dot goes.'",
    "'Yes. So where is the pattern for the photons? There is no head.'",
    "Mahasweta-di did not answer at once. From the flat below came the sound of Shobha-mashi's evening tabla class, the same sixteen beats going round and round.",
-   "'Listen,' said Mahasweta-di. 'Is that taal a thing, or a pattern? Each stroke is one stroke. You can count them. But the taal is not in any stroke. Some of the people I work with say the photon is like the stroke, and the wave is like the taal, and only the stroke is real. Some say only the wave is real. Some say both. And one man I know says we are asking the question in the wrong language, as if we asked whether a taal is heavy or light.'",
+   "'Listen,' said Mahasweta-di. 'Is that taal a thing, or a pattern? Each stroke is one stroke. You can count them. But the taal is not in any stroke. Some of the people I work with say the photon is like the stroke, and the wave is like the taal, and only the stroke is real. Some say only the wave is real. Some say both. And one of my colleagues says we are asking the question in the wrong language, as if we asked whether a taal is heavy or light.'",
    "'What do you say?' asked Titir.",
    "'I say I can tell you where the next ten thousand dots will fall, to the width of a hair. And I cannot tell you what is travelling from the lamp to the screen. I have worked on it for eleven years.'",
    "'Does that not make you cross?' said Rehan.",
    "Mahasweta-di laughed. 'It makes me come to work.'",
-   "Titir went back down to the landing. The paste had begun to dry on her finger. She looked at the half-made stem, and set down the next dot, and wondered what it would be like to be the dot."
+   "Titir went back down to the landing. The paste had begun to dry on her finger. She looked at the half-made stem, and set down the next dot, and wondered where, exactly, the pattern was kept."
   ],
   "epiphany": "Each photon lands as one dot, and the wave shows only in where thousands of dots gather. The pattern is in no single arrival, and no arrival falls outside the pattern.",
   "ask": [
@@ -502,9 +502,9 @@
  "roots": {
   "context": "You have seen light make a pattern that only a wave could make, and learned that the same light arrives in single packets. Now we ask what it means that light fits neither picture, and what that says about us and the world.",
   "deep_truth": {
-   "truth": "In the Cloth and Torch Test, light passed the gaps in the cloth and made bright spots where a straight path could not reach. That is what waves do. Yet your eye caught that same light one photon at a time, each in a single molecule. 'Wave' is a picture we took from water, and 'particle' is a picture we took from pebbles. Light fits each picture in part and neither in full, and nobody yet knows what light is.",
+   "truth": "In the Cloth and Torch Test, light should pass the gaps in the cloth and make bright spots where a straight path could not reach. That is what waves do. Yet your eye caught that same light one photon at a time, each in a single molecule. 'Wave' is a picture we took from water, and 'particle' is a picture we took from pebbles. Light fits each picture in part and neither in full, and nobody yet knows what light is.",
    "habit": "We expect that a thing must be either one kind or the other: either spread out or in one place, either a wave or a particle. That either-or comes from things the size of our hands. Light does not keep to it.",
-   "evidence": "The cross of extra spots seen through the cloth lies in directions that straight-line particles cannot reach. The eye that saw those spots works by single photons changing single molecules."
+   "evidence": "The cross of extra spots that the cloth should show lies in directions that straight-line particles cannot reach. The eye that saw those spots works by single photons changing single molecules."
   },
   "three": {
    "who_am_i": "Every sight you have ever had began with single photons, each changing one molecule in your eye. The atoms of your body make wave bands too when tested. You are made of the same puzzle that you are looking at.",
@@ -514,17 +514,17 @@
   "thread": "For three hundred years people asked whether light is a wave or a particle, and the experiments kept answering yes to both. The trouble was in the question. It assumed the world must fit one of two pictures that we had made from ponds and pebbles. Light, and matter too, turned out to be one thing that shows a spread-out side or a single-place side depending on how it is met. Consciousness is the ground from which light, matter and every measurer arise, and the split into two pictures is ours. The experiments do not prove this. In physics an observer is any detector, and most physicists read the results without any appeal to consciousness. Their view is given below.",
   "teachings": [
    {
-    "source": "Rig Veda 10.129, the Hymn of Creation, verses 6 and 7",
+    "source": "Rig Veda 10.129, the Hymn of Creation, verses 6 and 7 (paraphrased)",
     "teaching": "Who really knows, and who can say here, where this world came from? The one who looks over it from the highest place may know. Or perhaps even that one does not know.",
     "link": "One of the oldest Indian hymns ends with an honest 'perhaps nobody knows'. The lesson ends its account of light in the same spirit: the behaviour is known exactly, and what light is has not been found."
    },
    {
-    "source": "Nagarjuna, Mulamadhyamakakarika, chapter 24, verses 8 to 10, about the 2nd century CE",
+    "source": "Nagarjuna, Mulamadhyamakakarika, chapter 24, verses 8 to 10, about the 2nd century CE (paraphrased)",
     "teaching": "Nagarjuna, a Buddhist philosopher of South India, says the teaching rests on two truths: the truth of everyday use, and the truth of how things finally are. The second cannot be taught without relying on the first.",
     "link": "'Wave' and 'particle' are truths of everyday use. Each lets engineers build real machines. The lesson found that neither is the final account of light, and that we still cannot speak of light without them."
    },
    {
-    "source": "Tao Te Ching, chapter 2",
+    "source": "Tao Te Ching, chapter 2 (paraphrased)",
     "teaching": "Being and non-being give rise to each other. Long and short shape each other. Before and after follow each other.",
     "link": "The Chinese text says that opposites depend on each other. Niels Bohr, who called wave and particle a matched pair, chose the Chinese yin and yang sign for his coat of arms in 1947, with a Latin motto meaning 'opposites complete each other'. He meant a likeness, and not a proof."
    }
@@ -1330,7 +1330,7 @@
        ]
       }
      ],
-     "parent": "Calm lines may be faint. Tilt your head and look at the reflections of a window or a lamp in the water to see them better. If no calm lines show, try a deeper layer or marbles closer together. Say what this model cannot tell us. Ripples are water waves, and the model only shows how waves add. It does not show what light is.",
+     "parent": "Calm lines may be faint. Tilt your head and look at the reflections of a window or a lamp in the water to see them better. If no calm lines show, try a deeper layer or marbles closer together. Marbles are a choking risk for children under 5, so count them before and after, or use two smooth pebbles. Say what this model cannot tell us. Ripples are water waves, and the model only shows how waves add. It does not show what light is.",
      "think": "If light is a wave, what would calm lines be, for light?"
     }
    ]
@@ -1677,18 +1677,35 @@
     "Test at least three different set-ups and write down what you changed."
    ],
    "materials": [
-    "an old CD or DVD",
+    {
+     "item": "an old CD or DVD",
+     "qty": 1
+    },
     {
      "item": "a small battery torch or a phone torch",
-     "buy": "b-torch"
+     "buy": "b-torch",
+     "qty": 1
     },
-    "a piece of dark card about 10 centimetres square, with a slit 1 to 2 millimetres wide cut by a grown-up",
-    "a ruler",
-    "tape",
-    "a white wall in a room that you can make dark",
+    {
+     "item": "a piece of dark card about 10 centimetres square, with a slit 1 to 2 millimetres wide cut by a grown-up",
+     "qty": 1
+    },
+    {
+     "item": "a ruler",
+     "qty": 1
+    },
+    {
+     "item": "tape",
+     "qty": 1
+    },
+    {
+     "item": "a white wall in a room that you can make dark",
+     "qty": 1
+    },
     {
      "item": "a blank CD or DVD, if you have no old one",
-     "buy": "b-cd"
+     "buy": "b-cd",
+     "qty": 1
     }
    ],
    "setup": [
@@ -2271,14 +2288,14 @@
      "t": "truefalse",
      "p": "In the one-photon test, two photons cancel each other to make the dark bands.",
      "a": false,
-     "why": "False. Only one photon is in the equipment at a time, so none can cancel another. The bands still build up, and nobody has a settled answer why.",
+     "why": "False. Only one photon is in the equipment at a time, so none can cancel another. The bands still build up. The sums predict them exactly, and what travels is still disputed.",
      "outcome": 5
     },
     {
      "t": "count",
-     "p": "A violet photon carries nearly twice the energy of a red one. About how many red photons' worth do 3 violet photons carry?",
+     "p": "A violet photon carries nearly twice the energy of a red one. Suppose it were exactly twice. How many red photons' worth would 3 violet photons carry?",
      "a": "6",
-     "why": "Twice as much each, so about 3 × 2 = 6 red photons' worth.",
+     "why": "Twice as much each, so 3 × 2 = 6 red photons' worth. (With the true figure, nearly twice, the answer is a little under 6.)",
      "outcome": 4
     },
     {
@@ -2298,10 +2315,10 @@
    "p": "Marbles and ripples both go through a doorway. What is different just beyond the doorway?",
    "opts": [
     "Both spread out the same amount",
-    "Ripples spread out, marbles go on straight",
-    "Marbles spread out more than ripples"
+    "Marbles spread out more than ripples",
+    "Ripples spread out, marbles go on straight"
    ],
-   "a": 1,
+   "a": 2,
    "why": "Waves spread out as they pass an edge or a gap. Marbles carry on in a straight line. This is one way to tell the two pictures apart.",
    "outcome": 0
   },
@@ -2309,11 +2326,11 @@
    "t": "mcq",
    "p": "Which result would a stream of tiny particles, moving straight, lead you to expect for light?",
    "opts": [
+    "A sharp-edged shadow",
     "Dark bands where two beams meet",
-    "Light bending round a wall",
-    "A sharp-edged shadow"
+    "Light bending round a wall"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Particles moving in straight lines leave sharp shadows. Dark bands and bending round corners are what waves do.",
    "outcome": 0
   },
@@ -2321,11 +2338,11 @@
    "t": "mcq",
    "p": "Two narrow openings side by side make bright and dark bands on a screen. Why does this point to waves?",
    "opts": [
-    "Waves can cancel where a crest meets a trough",
     "Grains of light pile up in the dark bands",
+    "Waves can cancel where a crest meets a trough",
     "Two streams of grains make the same bands"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Particles from two openings would make two bright lines. Waves add and cancel, so some places get no light at all.",
    "outcome": 1
   },
@@ -2333,11 +2350,11 @@
    "t": "mcq",
    "p": "Light's waves are about two thousand to the millimetre. What does that tell us about shadows?",
    "opts": [
-    "Light cannot bend round anything",
     "Light bends only round very small things, so shadows look sharp",
+    "Light cannot bend round anything",
     "Light bends round large things easily"
    ],
-   "a": 1,
+   "a": 0,
    "why": "A wave bends noticeably only round things about as small as its wavelength. Light's waves are tiny, so the bending is tiny.",
    "outcome": 1
   },
@@ -2357,11 +2374,11 @@
    "t": "mcq",
    "p": "What keeps a wave of electric and magnetic fields going in empty space?",
    "opts": [
-    "A changing electric field makes a magnetic one, and the reverse",
     "A thin invisible material carries it",
+    "A changing electric field makes a magnetic one, and the reverse",
     "The Sun keeps pushing it"
    ],
-   "a": 0,
+   "a": 1,
    "why": "The two fields feed each other as they travel. Experiments found no thin material that carries it.",
    "outcome": 2
   },
@@ -2370,10 +2387,10 @@
    "p": "A spaceship needs ever greater energy to go faster. Why can it never reach light's speed?",
    "opts": [
     "Light is too bright to catch",
-    "It would need endless energy",
-    "Space is too crowded"
+    "Space is too crowded",
+    "It would need endless energy"
    ],
-   "a": 1,
+   "a": 2,
    "why": "The nearer a thing with mass gets to light's speed, the more energy it needs. At light's speed it would need endless energy.",
    "outcome": 3
   },
@@ -2381,11 +2398,11 @@
    "t": "mcq",
    "p": "A message is sent from the Earth to Mars. Which is true?",
    "opts": [
+    "It cannot arrive sooner than light would",
     "A strong enough signal arrives at once",
-    "A radio message travels faster than light",
-    "It cannot arrive sooner than light would"
+    "A radio message travels faster than light"
    ],
-   "a": 2,
+   "a": 0,
    "why": "Radio waves are light of a longer wavelength, so they travel at light's speed in empty space. No message goes faster.",
    "outcome": 3
   },
@@ -2393,11 +2410,11 @@
    "t": "mcq",
    "p": "Dim violet light frees electrons from a metal but bright red light does not. What does this suggest?",
    "opts": [
-    "Each packet needs enough energy, and colour sets the size of a packet",
     "Red light is weaker only because it is far away",
+    "Each packet needs enough energy, and colour sets the size of a packet",
     "Brightness alone decides if electrons are freed"
    ],
-   "a": 0,
+   "a": 1,
    "why": "A wave picture says brighter light should free more. The results fit light coming in packets whose energy depends on colour.",
    "outcome": 4
   },
@@ -2405,11 +2422,11 @@
    "t": "mcq",
    "p": "In the photoelectric test, making violet light brighter changes what?",
    "opts": [
-    "The speed of every electron",
     "The number of electrons knocked out",
+    "The speed of every electron",
     "The colour of the light"
    ],
-   "a": 1,
+   "a": 0,
    "why": "More photons per second means more electrons are freed. Each photon still carries the same energy, so each electron comes out no faster.",
    "outcome": 4
   },
@@ -2429,11 +2446,11 @@
    "t": "mcq",
    "p": "In the one-photon test, why cannot two photons cancelling explain the dark bands?",
    "opts": [
-    "Only one photon is in the equipment at a time",
     "Photons carry no energy to cancel",
+    "Only one photon is in the equipment at a time",
     "The screen makes the dark bands"
    ],
-   "a": 0,
+   "a": 1,
    "why": "No two photons are ever present together, so none can cancel another. The bands still appear, which is the puzzle.",
    "outcome": 5
   },
@@ -2441,11 +2458,11 @@
    "t": "mcq",
    "p": "Two physicists agree on every measurement of light but picture a photon differently between lamp and detector. What does that show?",
    "opts": [
-    "One of them must have made a mistake",
     "The sums are settled, but what they mean is still debated",
+    "One of them must have made a mistake",
     "They have not read the experiments"
    ],
-   "a": 1,
+   "a": 0,
    "why": "Different pictures can give the same predictions. Physics predicts what light does exactly, and it has no agreed answer yet to what light is.",
    "outcome": 6
   },
@@ -2454,10 +2471,10 @@
    "p": "In a two-slit test, which of these counts as an observer in physics?",
    "opts": [
     "Only a person looking at the screen",
-    "Only a trained physicist",
-    "A detector that records the path, even if nobody reads it"
+    "A detector that records the path, even if nobody reads it",
+    "Only a trained physicist"
    ],
-   "a": 2,
+   "a": 1,
    "why": "In physics an observer is anything that measures. A recorded path is enough to remove the bands, so a mind is not required.",
    "outcome": 7
   }
@@ -2558,7 +2575,7 @@
    "a": "It depends on how hard you throw each one, not how many."
   },
   {
-   "j": "I told my cousin that a torch gives out a billion billion photons every second.",
+   "j": "I told a friend that a torch gives out a billion billion photons every second.",
    "a": "She asked, 'Who pays the bill?' I said, 'Only the battery.'"
   },
   {
@@ -2566,11 +2583,11 @@
    "a": "An alpona, eventually."
   },
   {
-   "j": "Why did the cloth pass the physics test?",
-   "a": "It knew how to make a pattern."
+   "j": "What did the physics teacher say about the net curtain?",
+   "a": "'It has plenty of gaps, and every gap helps to make a pattern.'"
   },
   {
-   "j": "My grandfather asked me how fast light is.",
+   "j": "A neighbour asked me how fast light is.",
    "a": "I said, 'Faster than the news in our colony.'"
   }
  ],

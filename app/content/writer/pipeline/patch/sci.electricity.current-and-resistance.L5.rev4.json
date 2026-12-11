@@ -1,0 +1,30 @@
+{
+ "unit": "sci.electricity.current-and-resistance.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "two or three AA cells with holders",
+     "qty": 1,
+     "buy": "b-aa-holder"
+    },
+    {
+     "item": "three matching torch bulbs with holders, 3.8 volts if you can get them",
+     "qty": 1,
+     "buy": "b-bulbs"
+    },
+    {
+     "item": "wires with clips",
+     "qty": 1,
+     "buy": "b-clip-leads"
+    },
+    {
+     "item": "paper and a pencil to draw each plan before building it",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "unit": "sci.magnets.poles.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenges.0.materials",
+   "value": [
+    {
+     "item": "a bar magnet or a ferrite magnet",
+     "qty": 1
+    },
+    {
+     "item": "a plastic drinking straw, a pencil, string, a plastic tube or a stiff cardboard tube",
+     "qty": 1
+    },
+    {
+     "item": "about 20 steel staples and a tin or a bowl",
+     "qty": 1
+    },
+    {
+     "item": "a shoe box lid with a gap made by two books standing apart",
+     "qty": 1
+    },
+    {
+     "item": "tape, paper and a pencil",
+     "qty": 1
+    }
+   ]
+  }
+ ]
+}
