@@ -1,7 +1,7 @@
 # Energy transfers: counting how much is passed on, how much is wasted, and why none is ever lost
 `sci.energy.transfers.L5`
 
-**Summary.** A marble rolls down a slope and hits a row of still marbles, and one marble leaves the far end. Did that marble get all the energy, most of it, or only some? In this lesson you measure the share of energy that gets through a chain, link by link, and find where the rest went. You learn to give that share a number called efficiency, and to draw it. You follow it through a power line, a cooking stove, a bicycle and a forest. Then you ask why the total of energy never changes, and who decides which part of it is called waste.
+**Summary.** A marble rolls down a slope and hits a row of still marbles, and one marble leaves the far end: did it get all the energy, most of it, or only some? In this lesson you measure the share of energy that gets through a chain, link by link, and find where the rest went. You learn to give that share a number called efficiency, and to draw it. You follow it through a power line, a cooking stove, a bicycle and a forest. Then you ask why the total of energy never changes, and who decides which part of it is called waste.
 
 **Intro.** *Rub your palms together hard for ten seconds. Now hold them against your cheeks. Where did that heat come from? And where will it be one minute from now?* Your arms moved, and the movement became heat in your palms. In a minute the heat will have gone into your cheeks and the air. No energy was made, and none will be destroyed. But some of it went where you wanted, and some did not. Today you will learn to count both parts.
 

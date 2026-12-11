@@ -3,7 +3,7 @@
  "title": "Expanding with heat: how a thermometer turns growth into a number, and why water breaks the rule",
  "level": 5,
  "summary": {
-  "text": "Mix a mug of ice-cold water with a mug of warm water, and the mixture is halfway between them in temperature. So should the liquid in a thermometer stand halfway between its cold mark and its warm mark? In this lesson you build a water thermometer in a steel bottle and test exactly that. You find out how people turned the swelling of a liquid into degrees, and why different liquids give different answers. You also find out why water is the worst liquid of all for the job. Then you follow water down to freezing, where it swells when almost everything else shrinks.",
+  "text": "Mix a mug of ice-cold water with a mug of warm water, and the mixture is halfway between them in temperature. So should the liquid in a thermometer stand halfway between its cold mark and its warm mark? In this lesson you build a water thermometer in a steel bottle and test exactly that. You find out how people turned the swelling of a liquid into degrees, why different liquids give different answers, and why water is the worst of all. Then you follow water down to freezing, where it swells when almost everything else shrinks.",
   "art": "A plain steel bottle with a clear straw sealed into its mouth, standing in a bowl of water, with three marks on the straw labelled cold, mix and warm, the mix mark much nearer the cold mark."
  },
  "intro": {
@@ -114,11 +114,12 @@
    "concept": "Water fails the halfway test badly: it grows little when cold and much more when warm",
    "status": "defined",
    "definition": "Water does not expand evenly. Between 0 and 20 degrees Celsius it grows by about 0.16 per cent. Between 20 and 40 degrees it grows by about 0.6 per cent, nearly four times as much.",
-   "description": "Equal amounts of cold and warm water, mixed, are halfway between the two in temperature. That gives a test for a thermometer filled with water. Mark the level in ice-cold water. Mark it again in warm water. Then mix equal amounts of the two and stand the thermometer in the mixture. If water grew evenly, the level would stand halfway between the marks. It should not. It should stand far below halfway, somewhere between a tenth and a quarter of the way up. A steel bottle grows a little too, which pulls the level lower still. Cold water hardly expands at all for each degree. Warm water expands much more. So a water thermometer with evenly spaced marks would call a mild 20 degrees something like 4 to 9. Nothing is wrong with the mixing. The liquid in the tube is a poor judge.",
+   "description": "Equal amounts of cold and warm water, mixed, are halfway between the two in temperature. That gives a test for a thermometer filled with water. Mark the level in ice-cold water. Mark it again in warm water. Then mix equal amounts of the two and stand the thermometer in the mixture. If water grew evenly, the level would stand halfway between the marks. It should not. It should stand far below halfway, somewhere between a tenth and a quarter of the way up. Cold water hardly expands at all for each degree. Warm water expands much more. So a water thermometer with evenly spaced marks would call a mild 20 degrees something like 4 to 9. Nothing is wrong with the mixing. The liquid in the tube is a poor judge.",
    "examples": [
     "From 0 to 20 degrees Celsius, one litre of water gains about 1.6 millilitres. From 20 to 40 degrees it gains about 6.",
     "A mercury thermometer in the same mixture would stand very close to halfway.",
-    "Because warm water grows more for each degree, a degree of warming makes a tropical sea swell more than a polar sea, other things being equal."
+    "Because warm water grows more for each degree, a degree of warming makes a tropical sea swell more than a polar sea, other things being equal.",
+    "A steel bottle grows a little too, which pulls the level in the straw lower still. In a steel bottle the mix mark is nearer a tenth than a quarter of the way up."
    ],
    "perspectives": [],
    "one_view": "These are measured volumes of water, repeated to high accuracy for more than a century.",
@@ -141,7 +142,8 @@
     }
    ],
    "art": "A straw thermometer drawn three times at 2, 4 and 6 degrees, the level lowest at 4 and equal at 2 and 6, with a question mark over the two equal ones.",
-   "context": "This card shows the worst fault of water as a thermometer liquid: near freezing, it gives the same reading for two temperatures."
+   "context": "This card shows the worst fault of water as a thermometer liquid: near freezing, it gives the same reading for two temperatures.",
+   "one_view": "Scientists agree that water is smallest at about 4 degrees and grows again as it cools towards freezing. The reason for the turn is explained in the lesson on the properties of water, and one bold idea about it is met under the challenging views."
   },
   {
    "concept": "Why mercury and alcohol were chosen, and what each cannot do",
