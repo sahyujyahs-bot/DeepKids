@@ -945,6 +945,24 @@
    "meaning": "A piece of material in which one unbroken lattice runs from end to end.",
    "example": "A phone chip is cut from one single crystal of silicon.",
    "art": "One long smooth crystal with its rows of atoms running straight through."
+  },
+  {
+   "term": "Circuit",
+   "meaning": "A closed path around which electricity flows, such as the wires inside a torch.",
+   "example": "A torch works when a circuit joins the cell, the switch and the bulb.",
+   "art": "A torch with a loop of wire drawn between a cell and a bulb."
+  },
+  {
+   "term": "Pressure",
+   "meaning": "How hard something pushes on each bit of surface it touches.",
+   "example": "Squeezing a crystal of quartz puts pressure on it.",
+   "art": "A hand pressing on a crystal with small arrows."
+  },
+  {
+   "term": "Radiation",
+   "meaning": "Energy that travels through space as waves or tiny particles, such as light, X-rays and the heat from a fire.",
+   "example": "X-rays are a kind of radiation that passes through soft parts of the body.",
+   "art": "A lamp with wavy lines spreading out."
   }
  ],
  "experiments": [

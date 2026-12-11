@@ -947,6 +947,30 @@
    "meaning": "A food material made of long chains of sugar, found in rice, wheat and potato.",
    "example": "A potato is full of starch.",
    "art": "A potato and a chain of sugar units."
+  },
+  {
+   "term": "Nutrient",
+   "meaning": "A part of food that the body uses to grow, mend itself and get energy.",
+   "example": "Dal gives the body the nutrient protein.",
+   "art": "A plate of food with labels for protein and vitamins."
+  },
+  {
+   "term": "Mineral",
+   "meaning": "A simple substance, such as salt, iron or calcium, that the body needs in small amounts.",
+   "example": "Salt and calcium are minerals found in food.",
+   "art": "A salt pinch and a glass of milk, labelled minerals."
+  },
+  {
+   "term": "Vibration",
+   "meaning": "A quick shaking to and fro.",
+   "example": "Water molecules in food vibrate in a microwave oven.",
+   "art": "A bell with small lines showing its shaking."
+  },
+  {
+   "term": "Wavelength",
+   "meaning": "The distance from the top of one wave to the top of the next.",
+   "example": "Microwaves have a longer wavelength than visible light.",
+   "art": "A wave drawn with a double arrow from one crest to the next."
   }
  ],
  "experiments": [
@@ -955,7 +979,7 @@
    "title": "The Keeping Test: which chapati piece moulds first?",
    "mins": 42,
    "days": 7,
-   "question": "Five pieces of the same chapati are treated in five ways and sealed in clear bags: plain and damp, salted, soured, dried, and damp in the fridge. Which one grows mould first?",
+   "question": "Five pieces of one chapati are treated in five ways and sealed in clear bags. Which one grows mould first?",
    "predict": "Before you start, put the five pieces in the order you think they will grow mould, first to last. Say why you think so.",
    "fair_test": "All five pieces come from the same chapati and are about the same size. Pieces 1, 2, 3 and 4 sit together in the same shaded, warm place and piece 5 goes in the fridge. The bags are sealed and never opened. Only the treatment changes. Each piece has the same teaspoon of liquid, except the dried piece. If you have enough bags, make a second set, because one try can be a fluke.",
    "results_table": [
@@ -1010,7 +1034,7 @@
     }
    ],
    "safety": "Mould spores can set off asthma and allergies. Never open a bag, sniff it or taste what is inside. On the last day, all five bags go unopened into the dustbin, and everyone washes their hands. A grown-up handles the bags if the child has asthma or an allergy. Keep the bags out of reach of pets and younger children.",
-   "backup": "If piece 1 shows no mould by day 7, which can happen in a cool, dry winter or with bread that has a preservative, keep the bags in the warmest room and look until day 10. If piece 1 never moulds, that is a result to discuss. Read the label of the bread for preservatives. If piece 4 does not snap dry within a day in humid weather, seal it on day 2 and count its days from then.",
+   "backup": "If piece 1 shows no mould by day 7, keep the bags in the warmest room and look until day 10. This can happen in a cool, dry winter or with bread that has a preservative. If piece 1 never moulds, that is a result to discuss. Read the bread's label for preservatives. If piece 4 does not snap dry within a day in humid weather, seal it on day 2 and count its days from then.",
    "record": "Write the first day you see any fuzz or a coloured spot on each piece, or write 'none' for a piece that stays clear. Then write one sentence each for what I think, what I saw, and why.",
    "context": "In this experiment you give five pieces of the same chapati five different treatments, seal them in bags and watch them for a week. You find out which treatment keeps mould away the longest, and why.",
    "schedule": [
@@ -1090,11 +1114,11 @@
     {
      "id": "s2",
      "mins": 10,
-     "do": "Piece 1 goes in bag 1 with 1 teaspoon of plain water sprinkled on. Piece 2 goes in bag 2 with 1 teaspoon of salt water. Piece 3 goes in bag 3 with 1 teaspoon of vinegar or lemon juice. Piece 4 is laid on a plate under a fan or in the Sun until it snaps when bent, which can take a few hours and up to a day in the monsoon, and is then sealed dry in bag 4. Piece 5 goes in bag 5 with 1 teaspoon of plain water. Press out most of the air and seal each bag.",
+     "do": "Piece 1 goes in bag 1 with 1 teaspoon of plain water sprinkled on. Piece 2 goes in bag 2 with 1 teaspoon of salt water. Piece 3 goes in bag 3 with 1 teaspoon of vinegar or lemon juice. Piece 4 is laid on a plate under a fan or in the Sun until it snaps when bent. This can take a few hours, or up to a day in the monsoon. Then it is sealed dry in bag 4. Piece 5 goes in bag 5 with 1 teaspoon of plain water. Press out most of the air and seal each bag.",
      "say": "Each piece gets a different treatment. Which treatment do you think takes away what mould needs?",
      "kid": "Add the treatments to the pieces. Seal the bags. Press out the air.",
      "adult": false,
-     "parent": "Do not open a bag again after sealing. If piece 4 is still bendy by evening, leave it overnight under the fan and seal it the next morning, then write that date on its bag."
+     "parent": "Do not open a bag again after sealing. If piece 4 is still bendy by evening, leave it overnight under the fan. Seal it next morning and write that date on its bag."
     },
     {
      "id": "s3",
@@ -1112,7 +1136,7 @@
      "say": "Tell me exactly what you see. Is there any fuzz or any coloured spot? Which piece looks different today?",
      "kid": "Look at the bags once a day. Do not open them. Write what you see.",
      "adult": false,
-     "parent": "Expected: piece 1 should grow mould first, in about 2 to 5 days in hot, damp weather and up to 7 to 10 days in a cool, dry winter. Pieces 2, 3, 4 and 5 should stay clear much longer. Do these checks only through the plastic. Never open, sniff or taste.",
+     "parent": "Expected: piece 1 should grow mould first. That takes about 2 to 5 days in hot, damp weather and up to 7 to 10 days in a cool, dry winter. Pieces 2, 3, 4 and 5 should stay clear much longer. Check only through the plastic. Never open, sniff or taste.",
      "ask": [
       {
        "q": "Which piece grew mould first?",
@@ -1147,7 +1171,7 @@
    "title": "The Nose-Pinch Test: how much of taste is smell?",
    "mins": 25,
    "days": 1,
-   "question": "With the nose pinched, can a taster tell grated apple, grated potato and a pinch of jeera in curd apart as well as with the nose open?",
+   "question": "Can a taster with a pinched nose tell grated apple, grated potato and jeera in curd apart, as well as with the nose open?",
    "predict": "Guess how well a taster can tell the three foods apart with the nose pinched compared with the nose open. Say why you think so.",
    "fair_test": "The same three foods, in the same small amounts, are given in a hidden order by a partner. The taster keeps eyes closed. Each food is tried three times with the nose pinched and three times with the nose open, in a mixed order. Only the nose changes.",
    "results_table": [
@@ -1192,7 +1216,7 @@
     }
    ],
    "safety": "Use only foods that the family already eats, and ask about allergies first. A grown-up grates or mashes the foods. Spit out if you do not like a taste. Rinse the mouth between tries. Wash hands.",
-   "backup": "If you cannot use curd or jeera, use a pinch of grated ginger on a spoonful of mashed banana. If the child guesses all right even with a pinched nose, which can happen because texture helps, use the same foods mashed to the same texture, and say so in the results.",
+   "backup": "If you cannot use curd or jeera, use a pinch of grated ginger on a spoonful of mashed banana. The child may guess right even with a pinched nose, because texture helps. If so, mash the foods to the same texture and say so in the results.",
    "record": "Count how many of the nine guesses were right with the nose pinched and how many were right with the nose open. Then write one sentence each for what I think, what I saw, and why.",
    "context": "In this experiment you taste foods with the nose pinched and then with the nose open. You find out how much of what we call taste comes from smell.",
    "setup": [
@@ -1213,7 +1237,7 @@
     {
      "id": "s1",
      "mins": 5,
-     "do": "Ask about allergies. A grown-up grates the apple, mashes the potato and mixes a pinch of jeera into the curd, and puts each in a small bowl with its own spoon. Cover the bowls. The partner decides a secret mixed order of the nine tries.",
+     "do": "Ask about allergies. A grown-up grates the apple, mashes the potato and mixes a pinch of jeera into the curd. Each goes in a small bowl with its own spoon. Cover the bowls. The partner decides a secret mixed order of the nine tries.",
      "say": "We will try three foods with our eyes shut. How will you tell which one is which?",
      "kid": "A grown-up prepares three foods. The partner decides a secret order.",
      "adult": true,
@@ -1274,7 +1298,7 @@
    "title": "Hurdle Hop: a card game about keeping food",
    "mins": 25,
    "players": "2 to 4 players. A parent and a child are enough.",
-   "context": "In this game players take turns reading a card about a food and the others guess how it is kept: by taking away water, by making it sour, by helpful microbes, or by cold or heat. Each right guess moves a paper marker one step along a path.",
+   "context": "Players take turns reading a card about a food. The others guess how it is kept: by taking away water, by making it sour, by helpful microbes, or by cold or heat. Each right guess moves a paper marker one step.",
    "setup": [
     {
      "art": "A paper path of five squares labelled Start, 1, 2, 3, 4 and Pantry, with a paper marker for each player on Start.",
@@ -1633,7 +1657,7 @@
      "say": "Which jar separates first? How long does each take?",
      "kid": "Shake both jars. Time how long each takes to separate.",
      "adult": false,
-     "parent": "Expected: jar A should separate within about a minute or two, and jar B should stay cloudy much longer, because the proteins in curd coat the droplets.",
+     "parent": "Expected: jar A should separate within about a minute or two. Jar B should stay cloudy much longer, because the proteins in curd coat the droplets.",
      "ask": [
       {
        "q": "Which jar stayed mixed longer?",
@@ -1855,7 +1879,7 @@
    "id": "ch1",
    "title": "Build a sun-dryer: which design dries leaves fastest?",
    "mins": 40,
-   "context": "This is a design problem. You build a small dryer from a box and compare it with an open plate to see which takes the water out of mint or curry leaves fastest.",
+   "context": "This is a design problem. You build a box dryer and compare it with an open plate. Which one dries mint or curry leaves fastest?",
    "problem": "Dry a handful of fresh mint or curry leaves as quickly as you can without any heat other than the Sun or room air. Compare at least three designs, and write which dried the leaves fastest and how you know. There is more than one good answer.",
    "constraints": [
     "No flame, no mains electricity and no heating by a child.",
@@ -1925,7 +1949,7 @@
     {
      "id": "ch1s2",
      "mins": 12,
-     "do": "Build the three designs. Plate 1: open, in the shade. Plate 2: open, in a sunny place. Plate 3: inside a box lined with black paper, covered with clear plastic with a small air gap at one end, in the same sunny place. Write the start time.",
+     "do": "Build the three designs. Plate 1: open, in the shade. Plate 2: open, in a sunny place. Plate 3: inside a box lined with black paper, in the same sunny place. Cover the box with clear plastic and leave a small air gap at one end. Write the start time.",
      "say": "Why might a black box with a clear lid get warmer and dry the leaves faster? Why does it need an air gap?",
      "kid": "Set the plates out. Build a box with a clear lid and a gap. Write the time.",
      "adult": false,
@@ -2029,7 +2053,7 @@
    "opts": [
     "The tongue stops working in a cold",
     "Food has less flavour in a cold",
-    "Smell is a large part of flavour and the nose cannot send it"
+    "Smell is much of flavour, and a blocked nose cannot sense it"
    ],
    "a": 2,
    "why": "Smell molecules reach the nose from the back of the mouth. When the nose is blocked, most of the flavour is lost, while the tongue still senses sweet, sour, salty, bitter and umami.",
@@ -2135,7 +2159,7 @@
    "t": "mcq",
    "p": "Which is a fair argument against added preservatives?",
    "opts": [
-    "Some people prefer foods without them, and a few may react to some",
+    "Some people prefer none, and a few may react to some",
     "They make food go off faster",
     "They are made only of poison"
    ],
@@ -2294,7 +2318,7 @@
     {
      "t": "draw",
      "p": "Draw a mouth with the tongue, the nose and a chilli. Draw arrows for taste, smell and the heat sensor.",
-     "a": "A mouth with arrows from the tongue marked taste, from the back of the mouth to the nose marked smell, and one marked heat sensor near the chilli.",
+     "a": "A mouth with three arrows. One goes from the tongue and is marked taste. One goes from the back of the mouth to the nose and is marked smell. One is marked heat sensor.",
      "why": "Taste, smell and the heat sensor are three different signals.",
      "outcome": 3
     },
@@ -2375,7 +2399,7 @@
      "p": "A dosa tawa gets far hotter than boiling water in a pot. Why?",
      "opts": [
       "The tawa is made of better metal",
-      "Water cannot get hotter than its boiling point, because extra heat makes steam",
+      "Water cannot pass its boiling point: extra heat makes steam",
       "The pot is thicker"
      ],
      "a": 1,
@@ -2402,7 +2426,7 @@
     },
     {
      "t": "mcq",
-     "p": "Food spoils in 4 days at 24 degrees. Chemical changes go half as fast for each 10 degrees colder. About how long at 14 degrees?",
+     "p": "Food spoils in 4 days at 24 degrees. Each 10 degrees colder halves the speed. How long at 14 degrees?",
      "opts": [
       "About 8 days",
       "About 40 days",
@@ -2608,7 +2632,7 @@
      "opts": [
       "Mould is always poisonous and yeast never is",
       "They are the same microbes",
-      "Helpful microbes are invited in first, so there is no room for harmful ones"
+      "Helpful ones come first, leaving no room for harmful ones"
      ],
      "a": 2,
      "why": "In fermented food, helpful microbes fill the food and make acid. Mould on a chapati arrived uninvited and grows on food that has nothing to stop it.",
@@ -2616,7 +2640,7 @@
     },
     {
      "t": "count",
-     "p": "Chemical changes go about half as fast for each 10 degrees colder. How fast are they at 10 degrees compared with 30 degrees?",
+     "p": "Each 10 degrees colder halves the speed of chemical changes. How fast are they at 10 degrees, compared with 30 degrees?",
      "a": "1/4 as fast",
      "why": "Two drops of 10 degrees halve the speed twice, so they run at 1/2 × 1/2 = 1/4 of the speed.",
      "outcome": 5
@@ -2694,7 +2718,7 @@
     },
     {
      "t": "write",
-     "p": "Some families, such as many Jain families, avoid fermented foods and food kept overnight. Others value them. Write one respectful sentence about each view.",
+     "p": "Many Jain families avoid fermented foods and food kept overnight. Other families value them. Write one respectful sentence about each view.",
      "lines": 3,
      "a": "Many Jain families avoid such foods because they hold countless tiny living beings, and they follow non-harm. Other families value fermented foods for their flavour and nourishment. Both views are about how people live with microbes.",
      "why": "A strong answer states each view fairly, without saying that one is right.",
@@ -2742,7 +2766,7 @@
   }
  ],
  "applications": [
-  "Fishing families on the coasts dry and salt fish in the Sun so that it keeps for months without ice or power.",
+  "Fishing families on the coasts dry and salt their catch in the Sun. Dried salted fish keeps for months without ice or power.",
   "A cook who adds a spoon of curd to lukewarm milk uses helpful microbes to turn it into curd, which keeps longer than milk.",
   "A dairy heats milk at 72 degrees Celsius for 15 seconds and cools it. This pasteurising kills most harmful microbes, and packet milk keeps longer.",
   "Canning factories seal food in tins and heat them. The heat kills microbes and the seal keeps new ones out, as Nicolas Appert showed in 1810.",
@@ -2838,7 +2862,7 @@
  "buy": [
   {
    "id": "b-bags",
-   "item": "Small clear zip bags, 20 or more, or small clear lidded boxes",
+   "item": "Clear zip bags or clear boxes with lids",
    "kind": "material",
    "why": "For the Keeping Test, so mould can be seen without opening. About Rs 30 to 60 for a packet of zip bags.",
    "url": "https://www.amazon.in/s?k=small+zip+lock+bags",
@@ -2868,6 +2892,53 @@
     "g1"
    ],
    "plan": "Write the cards by hand on 24 pieces of paper cut to the same size."
+  },
+  {
+   "id": "b-vinegar",
+   "item": "Vinegar or lemons",
+   "kind": "material",
+   "why": "For the soured chapati piece and the lemon tests. Vinegar costs about Rs 20 to 40 a bottle, and lemons cost a few rupees each.",
+   "url": "https://www.amazon.in/s?k=white+vinegar",
+   "used_in": [
+    "e1"
+   ],
+   "plan": "Use lemon juice, or tamarind water."
+  },
+  {
+   "id": "b-jars",
+   "item": "Two small clear jars with lids, from a shop",
+   "kind": "material",
+   "why": "For the oil, water and curd shake in the emulsion activity. Costs about Rs 20 to 60, or reuse jam or pickle jars.",
+   "url": "https://www.amazon.in/s?k=small+glass+jars+with+lids",
+   "used_in": [
+    "a2",
+    "a1"
+   ],
+   "plan": "Use clean, dry plastic bottles with lids, cut down to fit."
+  },
+  {
+   "id": "b-black-paper",
+   "item": "Black chart paper or a black plastic bag",
+   "kind": "material",
+   "why": "To line the sun-dryer so that it takes in the Sun's heat. About Rs 10 to 20 for a sheet.",
+   "url": "any stationery shop",
+   "used_in": [
+    "ch1"
+   ],
+   "plan": "Use a black bin liner cut open."
+  },
+  {
+   "id": "b-mint",
+   "item": "Fresh mint, curry leaves and plain curd with live cultures",
+   "kind": "food",
+   "why": "For the mint test, the sun-dryer and the curd clock. A bunch of mint costs about Rs 10 and a cup of curd about Rs 15 at a grocery shop.",
+   "url": "any vegetable shop",
+   "used_in": [
+    "a3",
+    "ch1",
+    "p1"
+   ],
+   "plan": "Use any fresh leaf, and a spoon of curd from a neighbour."
   }
  ],
  "warmup": [
@@ -2906,9 +2977,9 @@
   ],
   "quiz": [
    [
-    "Boiling water stays at about 100 degrees however high the flame is.",
+    "A pot of boiling water cannot get hotter than its boiling point.",
     true,
-    "Extra heat turns more water into steam."
+    "The extra heat becomes steam."
    ],
    [
     "The Maillard reaction needs sugars and amino acids.",
@@ -2941,9 +3012,9 @@
     "It only slows them."
    ],
    [
-    "Mould spores in a bag are safe to sniff.",
+    "A bag of old chapati is safe to open and sniff.",
     false,
-    "Spores can set off asthma and allergies."
+    "Spores in the air can set off asthma and allergies."
    ],
    [
     "Sourness helps to keep food.",

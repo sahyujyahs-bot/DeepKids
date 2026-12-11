@@ -53,6 +53,9 @@
 - **Mineral**: A solid, usually a crystal, that forms naturally in rocks or in the bodies of living beings. *e.g.* Bone is about two-thirds a calcium mineral by dry weight.
 - **Quasicrystal**: A solid whose atoms are in an ordered pattern that never exactly repeats. *e.g.* Dan Shechtman found one in 1982 when he saw sharp spots in rings of ten.
 - **Single crystal**: A piece of material in which one unbroken lattice runs from end to end. *e.g.* A phone chip is cut from one single crystal of silicon.
+- **Circuit**: A closed path around which electricity flows, such as the wires inside a torch. *e.g.* A torch works when a circuit joins the cell, the switch and the bulb.
+- **Pressure**: How hard something pushes on each bit of surface it touches. *e.g.* Squeezing a crystal of quartz puts pressure on it.
+- **Radiation**: Energy that travels through space as waves or tiny particles, such as light, X-rays and the heat from a fire. *e.g.* X-rays are a kind of radiation that passes through soft parts of the body.
 
 ## Explanations
 ### A crystal is a solid whose atoms sit in a pattern that repeats in every direction · *defined*

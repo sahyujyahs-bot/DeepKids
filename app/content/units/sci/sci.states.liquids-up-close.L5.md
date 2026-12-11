@@ -51,6 +51,9 @@
 - **Mantle**: The thick layer of hot rock between the Earth's crust and its core. *e.g.* Over millions of years the mantle flows by a few centimetres a year.
 - **Lattice**: The regular arrangement of atoms in a crystal. *e.g.* Ice is a lattice of water molecules.
 - **Froth**: A heap of many small bubbles packed together. *e.g.* Soap froth in a bowl shows films meeting in threes.
+- **Reflection**: Light bouncing off a surface. *e.g.* A soap bubble shows colours because light reflects from both faces of its skin.
+- **Electron**: A tiny particle that is part of every atom and carries a small electric charge. *e.g.* Electrons in a water molecule help to hold its atoms together.
+- **Density**: How much matter is packed into a given space. Something dense is heavy for its size. *e.g.* Oil floats on water because it is less dense than water.
 
 ## Explanations
 ### A liquid keeps its surface as small as it can, because surface particles have fewer neighbours · *defined*

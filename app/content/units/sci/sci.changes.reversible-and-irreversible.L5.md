@@ -59,6 +59,8 @@
 - **Thermoplastic**: A plastic that softens when heated and hardens again when cooled, so it can be reshaped. *e.g.* A plastic bottle is a thermoplastic that can be melted and moulded again.
 - **Thermoset**: A plastic that sets for good when heated and cannot be softened again. *e.g.* A bakelite switch is a thermoset.
 - **Recycle**: To turn used material into new material so that it can be used again. *e.g.* Used aluminium cans are melted and made into new ones.
+- **Mass**: How much matter something holds. Something with more mass is heavier. *e.g.* A rusted nail has more mass than the iron nail it came from, because oxygen has joined it.
+- **Gravity**: The pull between things that have mass. On Earth it pulls everything down. *e.g.* Gravity pulls a dropped tumbler to the floor.
 
 ## Explanations
 ### Every change raises two separate questions: is the material the same, and can we get back? · *defined*
