@@ -129,7 +129,7 @@ Hang a chain of five links from a hook. The whole chain is still, so each link i
 **Definition:** A chain hanging freely takes a curve in which every part is in tension only. The same curve turned upside down gives an arch in which every part is in compression only.
 
 Hold a necklace by its two ends and let it hang. It takes a smooth curve by itself. A chain cannot push and cannot resist bending, so it settles into the one shape in which every link is only pulled. Now picture that curve frozen and turned upside down. Every pull becomes a push. The result is an arch in which every stone is only squeezed. Stone and brick are very strong when squeezed and weak when pulled, so this shape lets them span wide gaps. Robert Hooke stated this rule in 1675, at first hidden in a puzzle of letters. The architect Antoni Gaudí planned a church near Barcelona by hanging strings loaded with small bags, and then reading the model upside down.
-- e.g. The dome of the Gol Gumbaz in Vijayapura, Karnataka, finished in 1656, is about 38 metres across inside and has no pillars under it.
+- e.g. The dome of the Gol Gumbaz in Vijayapura, Karnataka, built by 1656, is about 38 metres across inside and has no pillars under it.
 - e.g. The cables of the Bandra-Worli Sea Link in Mumbai work in tension, and the towers they hang from work in compression.
 - e.g. A clothesline sags into a curve. It cannot be pulled perfectly straight, however tight you tie it, because a straight line could not hold up its own weight.
 ### Tensegrity: sticks that float in a net of pulls · *defined*

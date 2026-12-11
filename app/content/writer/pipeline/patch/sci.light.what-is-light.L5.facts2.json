@@ -1,0 +1,26 @@
+{
+ "unit": "sci.light.what-is-light.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Cloth and Torch Test really shows a clear cross of spots with common Indian cloths and a phone torch behind a pinhole at 3 to 5 metres, and which cloths work best.",
+    "Vaisheshika view of light as tejas made of smallest pieces, and later writers' rays as fast-moving streams (no verse given); Ibn al-Haytham's and Aristotle's views as described: needs a reader of the text.",
+    "J. C. Bose: sulphur prisms and the book used as a polariser are standard accounts but were not on the page fetched (the 5 millimetre waves, the Kolkata Town Hall showing of 1895 and his attitude to patents were confirmed).",
+    "Einstein's 1951 letter to Besso, Feynman's 1964 remark, Lamb 1995, Wigner's later change of mind, Millikan's expectation, G. I. Taylor's exposure of about three months, Aspect's team 1986, Kimble, Dagenais and Mandel 1977: standard, not found on the pages fetched.",
+    "Sayana's figure of 2,202 yojanas in half a nimesha, Subhash Kak's 1998 paper and the criticisms: not on the page fetched; needs a reader of the text.",
+    "About 8 to 10 photons for each oxygen molecule in photosynthesis: textbook figure, not fetched.",
+    "Rig Veda 10.129 verses 6 and 7 (checked against a translation), Mulamadhyamakakarika 24.8 to 24.10 and Tao Te Ching 2 (marked as paraphrase): needs a reader of the text.",
+    "Routine parts, e1: check the Cloth and Torch Test with real cloths and a pinhole torch at 3 to 5 metres. Check how many spots show along one arm and which cloths give a wider pattern.",
+    "Routine parts, p1: photos of a torch-lit page at 25, 50, 100 and 200 centimetres should get grainier with distance in a phone's normal mode. Check on two phones.",
+    "Routine parts, ch1: a thin beam skimming across a CD should throw a band of colours on a wall in a dark room. Check with a CD and a DVD, and the widths."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 33 confirmed, 0 corrected, 0 softened, 10 left."
+  }
+ ]
+}

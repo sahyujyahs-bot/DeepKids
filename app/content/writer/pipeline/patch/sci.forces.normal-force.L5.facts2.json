@@ -1,0 +1,27 @@
+{
+ "unit": "sci.forces.normal-force.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "roots.teachings.1.teaching",
+   "value": "The Buddha says: when this is, that is. From the arising of this, that arises. Buddhists read this as saying that nothing comes to be by itself alone."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "A home trial of the Tilting Scale test: a digital kitchen scale tilted to about 14.5, 30 and 48.6 degrees should read about 97, 87 and 66 parts in 100 of its flat reading (arithmetic checked by program; check on two scales, because some load cells behave badly when tilted), and the packet should stay put on a non-slip mat.",
+    "The tipping-box activity: a 6 by 12 centimetre box should start to tip at about 27 degrees, a raised end of about 18 centimetres on a 40 centimetre tray, and lower with coins on top (worked out on paper only).",
+    "The Indian accessibility guideline of a ramp slope of no more than 1 in 12: the usual figure of the Harmonised Guidelines and the National Building Code, but the page was not fetched in the second check.",
+    "The pressure figures (a nine-year-old's soles about 200 square centimetres, toes of one foot about 20, an Asian elephant's foot about 1,250 square centimetres): rough estimates, worded as 'about'. The sums were re-run by program; no measured source was found.",
+    "John Clement 1982 and Janet Braam 1990: the citations are standard but the papers were not fetched. Astronauts exercising about 2 hours a day: NASA's usual figure, page not fetched.",
+    "Brihadaranyaka Upanishad 3.8 and Aristotle's Categories: paraphrases, needs a reader of the text (3.6, Udana 1.1 and Marcus Aurelius 7.9 were checked against translations)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 27 confirmed, 1 corrected, 0 softened, 6 left."
+  }
+ ]
+}

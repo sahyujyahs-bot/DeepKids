@@ -1,0 +1,30 @@
+{
+ "unit": "sci.light.shadows.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Critics point out that no old record is known to say that the Konark wheels were used to tell time, and a wheel carved on a wall is not set along the Earth's axis. A building can line up with the Sun without being a clock."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Surya Siddhanta chapter 3: the shadows of about 5 angulas near Ujjain, under 3 near Chennai and about 6 and a half near Delhi come from the sum (12 times the tangent of the latitude, re-run by program), not from the text.",
+    "Yi Xing and Nangong Yue's survey, about 724 CE: only secondary reports were seen. The lesson gives no figures from it. The Zhoubi Suanjing's 8 chi gnomon and 1 cun per 1,000 li were not on the page fetched.",
+    "The government's stated reasons for one time (the card says 'in replies given in Parliament'): not checked against a reply.",
+    "Konark wheels: now worded 'no old record is known'. One reference page says the wheels are sundials, without a source. Needs a historian's source.",
+    "Adrian Wenner's objection to von Frisch; Atamian 2016 on sunflowers turned round in pots: not fetched.",
+    "Aitareya Brahmana 3.44 was checked against the Haug translation as quoted; Zhuangzi chapter 2 and Heraclitus fragment 6: needs a reader of the text.",
+    "Routine parts: the four Draw It First set-ups should give predicted shadows of 30, 45, 20 and 25 centimetres, and a small torch should land within about 2 centimetres of them. Try it with a phone torch and a pocket torch.",
+    "Routine parts, project p1: the paper equatorial dial (pencil leaning by the latitude, plate at a right angle, afternoon lines to the left when facing south from the north side, top face used from late March to late September, shadow faint near the two equal-day days). Check with a real sunny day and a compass before families use it.",
+    "Routine parts, challenge ch1: a flat chajja of 9 to 32 centimetres for a 100 centimetre window gives full shade at 85 degrees and at least three quarters of the window lit at 38 degrees (checked by program). Check the torch test with a card model."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 14 confirmed, 0 corrected, 1 softened, 9 left."
+  }
+ ]
+}

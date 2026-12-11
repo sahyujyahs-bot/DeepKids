@@ -1,0 +1,22 @@
+{
+ "unit": "sci.motion.swings-and-pendulums.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Periods from the formula with gravity of 9.8 (checked by program). With hand timing of ten swings a child should get within about 0.3 seconds, and a rubber eraser on sewing thread should swing cleanly for at least ten swings at 15 centimetres (home trial).",
+    "The ghatika bowl: a steel katori or thin plastic cup with a pinhole should sink steadily in about 1 to 10 minutes (home trial).",
+    "James Basevi: one reference page gives altitude sickness as the cause of death; the lesson says only that he fell ill and that sources differ.",
+    "Surya Siddhanta chapter 1 on prana, vinadi and nadi; Rita in the Rig Veda; Rig Veda 10.190, Aristotle Metaphysics 1.5 and Tao Te Ching 25: paraphrases, needs a reader of the text.",
+    "Georgia Tech study of 2002 and Oliveira and Melo 2015; fireflies flashing in step in the Anamalai Tiger Reserve; about ten thousand pacemaker cells in the heart; Alexander 1976; hoolock gibbons; laboratory values of G disagreeing; the day lengthening by about 2 thousandths of a second a century: standard, not found on the pages fetched in the second check.",
+    "The Foucault pendulum in the new Parliament building in New Delhi (news reports only)."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Second fact check (11 Dec 2026): 41 confirmed, 0 corrected, 0 softened, 6 left."
+  }
+ ]
+}

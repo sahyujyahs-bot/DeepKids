@@ -46,7 +46,7 @@
 - **Fermat's principle**: The idea that light follows the path that takes the least time. *e.g.* A lifeguard who runs farther along sand and swims less reaches a swimmer sooner than one who goes straight.
 - **Mirage**: A picture made by bent light that looks like something else, such as shimmering water on a hot road. *e.g.* On a hot day, a road may look wet in the distance because of a mirage.
 - **Horizon**: The far line where the ground or sea seems to meet the sky. *e.g.* A ship seems to sink below the horizon as it sails away.
-- **Starch grain**: A tiny grain of stored food found in rice, wheat and potatoes. *e.g.* A paper microscope shows the angular starch grains in rice flour.
+- **Starch grain**: A tiny grain of stored food found in rice, wheat and potatoes. *e.g.* Rice flour is mostly starch grains. Under a strong microscope the starch grains of rice have an angular outline.
 - **Electron**: A very tiny particle with an electric charge. Electron microscopes use beams of electrons to see tiny things. *e.g.* An electron microscope can show single viruses.
 - **Gravity**: The pull that things with mass have on each other. Scientists measure it very well and have no final answer to why mass pulls on mass. *e.g.* A dropped pencil falls because the Earth's gravity pulls it down.
 - **Quantum**: A very small, fixed amount. Quantum physics is the physics of the very small, and it predicts what light and atoms will do in terms of chances. *e.g.* Light comes in tiny quanta called photons, which is part of quantum physics.
@@ -436,8 +436,8 @@ Nobody answered. The ants went on with their work, and the Sun came up over the 
   *Parent does:* Look through the drop at rice flour, a few grains of salt, a hair and a small printed word. Hold the thing close to the drop and move the viewer until the picture is clear. Draw what you see for each.  
   *Parent says:* What do you notice about each thing that you could not see before?  
   *Child mode:* Look at each thing. Draw it.
-  - Ask: What did you see in the rice flour or the salt? (good: Angular grains, not round ones.; Each grain had flat sides and corners.)
-  - Note: Salt grains look like tiny cubes. Rice flour grains look angular. A hair looks like a thick rod with a rough edge.
+  - Ask: What did you see in the rice flour or the salt? (good: The salt grains had flat sides and corners.; The rice flour was rough bits of different sizes.)
+  - Note: Salt grains usually look like tiny cubes. Rice flour usually looks like rough bits of different sizes. A hair looks like a thick rod with a rough edge.
 - **p1s3 (15 min)**  
   *Parent does:* Lay the ruler under the viewer. Look at the millimetre marks through the drop. Measure how wide one millimetre looks, against a second ruler held beside the viewer. Divide the apparent width by the real width to get the magnification.  
   *Parent says:* If one millimetre looks like 10 millimetres through the drop, how many times does it magnify?  

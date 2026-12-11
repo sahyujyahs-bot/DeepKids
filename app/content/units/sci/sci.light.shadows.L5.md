@@ -192,7 +192,7 @@ For most of history a day ran from one Sun's noon to the next, and a sundial was
   Against: The government holds that one time avoids confusion and railway accidents at a time border. Some researchers suggest moving the whole country's clock forward by half an hour instead.
 - **Ancient monuments were built as exact sundials and calendars.** (Many guides and writers, about the wheels of the Sun Temple at Konark in Odisha, and about Stonehenge in England; *debated*)  
   For: The Konark wheels have spokes and beads that divide a circle, and a finger held at the hub throws a shadow across them. Stonehenge lines up with sunrise on the longest day.  
-  Against: Historians point out that no old record says the Konark wheels were used to tell time, and a wheel carved on a wall is not set along the Earth's axis. A building can line up with the Sun without being a clock.
+  Against: Critics point out that no old record is known to say that the Konark wheels were used to tell time, and a wheel carved on a wall is not set along the Earth's axis. A building can line up with the Sun without being a clock.
 - **The leap second should be dropped, and clocks should stop following the Earth's turning.** (Many timekeeping laboratories and computer engineers. The world's body for weights and measures voted in 2022 to stop adding leap seconds by 2035; *accepted*)  
   For: Extra seconds added at odd times have crashed computer systems. Atomic time is far steadier than the Earth.  
   Against: Some astronomers answer that clock noon would then drift slowly away from the Sun's noon, and the oldest meaning of a day would be lost.

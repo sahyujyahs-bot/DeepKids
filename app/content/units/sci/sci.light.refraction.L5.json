@@ -564,23 +564,16 @@
   ]
  },
  "playtest": {
-  "note": "Written on paper only, not yet tried by a family. Use a battery torch or phone torch and plastic bottles, never glass. Never look at the Sun through any lens, bottle or drop, and do not leave a lens or a round bottle of water in direct sunlight, because it can gather the light into a hot spot. Empty the bottles when the test is done. Earlier refraction lessons already teach why light bends, the rule of the bend, the broken pencil, hot-road mirages, the Sun seen after sunset, short and long sight in drawings, two-lens telescopes and microscopes, archerfish and gravity's bending of light. This lesson points to them in a line and adds the numbers, the limits and the living lens. The card on short sight is written without blame or fear, and later parts must keep it so. No quiz item, joke or game should aim at a person who wears spectacles. Fact check 11 Dec 2026: about 45 claims were checked. Fine: ball-lens and ray-trace focus of a water bottle, power and magnification sums, game cards, Abbe, trilobite lenses, Taiwan's Tian-Tian 120 (Ophthalmology 2020). Corrected: the lifeguard total is 58.7 seconds and the quickest entry about 78 metres; in the story a nine-year-old with minus 2 spectacles can still see grains up close, and a child's eye has a range of sharp distances, not one; quiz answer positions were a rigid cycle and are now mixed. Softened: the Taiwan line, the Rose 2008 wording, the bacterium 'oldest camera eye' and 'first magnifier' lines, roots evidence (written as should). A line saying nobody is to blame for short sight was added. Removed: none.",
+  "note": "Written on paper only, not yet tried by a family. Use a battery torch or phone torch and plastic bottles, never glass. Never look at the Sun through any lens, bottle or drop, and do not leave a lens or a round bottle of water in direct sunlight, because it can gather the light into a hot spot. Empty the bottles when the test is done. Earlier refraction lessons already teach why light bends, the rule of the bend, the broken pencil, hot-road mirages, the Sun seen after sunset, short and long sight in drawings, two-lens telescopes and microscopes, archerfish and gravity's bending of light. This lesson points to them in a line and adds the numbers, the limits and the living lens. The card on short sight is written without blame or fear, and later parts must keep it so. No quiz item, joke or game should aim at a person who wears spectacles. Fact check 11 Dec 2026: about 45 claims were checked. Fine: ball-lens and ray-trace focus of a water bottle, power and magnification sums, game cards, Abbe, trilobite lenses, Taiwan's Tian-Tian 120 (Ophthalmology 2020). Corrected: the lifeguard total is 58.7 seconds and the quickest entry about 78 metres; in the story a nine-year-old with minus 2 spectacles can still see grains up close, and a child's eye has a range of sharp distances, not one; quiz answer positions were a rigid cycle and are now mixed. Softened: the Taiwan line, the Rose 2008 wording, the bacterium 'oldest camera eye' and 'first magnifier' lines, roots evidence (written as should). A line saying nobody is to blame for short sight was added. Removed: none. Second fact check (11 Dec 2026): 36 confirmed, 0 corrected, 3 softened, 7 left.",
   "main_investigation": "The Water Lens Rule Test. In a dim room, stand a torch 3 metres or more away at table height. Fill three clear, smooth, round plastic bottles or jars of different widths with water, for example about 6, 8 and 10 centimetres wide. The child measures each width and predicts which will bring the light to a line nearest to itself. For each bottle, the child holds a white card just behind it and moves the card slowly back until the bright upright line is thinnest, then measures from the bottle's surface to the card. Three tries for each bottle. The child then looks for a pattern between width and distance, and uses it to predict the distance for a fourth container before testing it. The child does not know beforehand whether a fatter bottle focuses nearer or farther. Expected: the line forms at roughly a third to a half of the bottle's width behind it, nearer for the narrow bottle. Second part: put a large and a small drop of water on a clear plastic sheet held about a centimetre above a newspaper photograph and compare how big the ink dots look. The smaller, rounder drop magnifies more. Backup if the line is too fuzzy to judge: stick two strips of dark tape on the bottle, leaving a clear gap about 2 centimetres wide facing the torch, so that only the middle of the lens is used.",
   "verify": [
    "The Water Lens Rule Test: real focus distances for common Indian water bottles and jars. The ray trace and ball-lens sum give a paraxial focus at half the width and nearer for wide beams, so 'a third to a half' is a fair range. Check with three smooth real bottles.",
    "A water drop on a plastic sheet really shows newspaper photo dots, and the small drop magnifies more. A drop on a 5 millimetre hole should give about 5 to 10 times. Two magnifiers should make a usable but blurry telescope.",
-   "Dioptre proposed by Ferdinand Monoyer in 1872. Eye: about 60 dioptres in all, cornea about 40. Focusing range: about 12 to 14 dioptres at ten, 3 to 4 at about 45, hardly any by about 60.",
-   "Short sight: Rose 2008 (wording now 'also among children who did a lot of reading'), the Guangzhou trial reported in 2015 with 40 minutes outdoors, and that numbers are rising in Indian cities. Taiwan was checked: Tian-Tian 120 from 2010 and the later fall in poor eyesight in primary schools.",
-   "Sushruta Samhita's cataract operation as described. Harold Ridley 1949. Aravind founded 1976 in Madurai with 11 beds. Aurolab from 1992. A typical replacement lens of about +20 dioptres.",
-   "Gislen 2003 and the later training study: twice as sharp, pupil narrowing, about a month of practice. How seals and penguins see in air and water.",
-   "Leeuwenhoek: lenses up to about 270 times, the 1670s. Foldscope 2014, about 140 times, its cost, and its use in Indian schools and colleges. Abbe 1873 and the limit of about 200 nanometres. The 2014 Nobel Prize.",
-   "Newton's mirror telescope 1668. Chester Moor Hall and John Dollond. Widest telescope lens about 1 metre. Devasthal 3.6 metres and Vainu Bappu 2.3 metres. Galileo 1610.",
-   "Fermat 1662. Foucault 1850. Oettler's 2013 ant study. Feynman's account of least time.",
-   "Novaya Zemlya, January 1597, the Sun seen about two weeks early. Fata Morgana. The Sanskrit words mriga-trishna and gandharva-nagara. The Nyaya and Advaita accounts of the mirage as worded here. No verse is cited.",
-   "Schuergers 2016: cell size about 3 thousandths of a millimetre, the focused spot, and movement away from the spot. Leaf surface cells acting as lenses.",
-   "Lynnerup 2008. Clarkson and Levi-Setti 1975. The Nimrud lens: date, focus of about 12 centimetres, the British Museum. Hockney and Falco 2001. Galen, Ibn al-Haytham, Platter 1583, Kepler 1604, Scheiner about 1619.",
-   "Chandogya Upanishad 6.12 and Zhuangzi chapter 17 (marked as paraphrase). Blake's 'Auguries of Innocence', about 1803.",
-   "Story: rice flour under a paper microscope looks angular (the grains are small, so check what a Foldscope really shows). A standard plastic lens after cataract surgery gives clear far sight and needs reading spectacles for near."
+   "What rice flour looks like under a water drop and under a Foldscope: single rice starch grains are only a few thousandths of a millimetre across, so the lesson now says only that the flour looks like rough bits and that starch grains look angular under a strong microscope. The drawing notes still show angular grains. Check with a real Foldscope.",
+   "Eye: about 60 dioptres in all, cornea about 40; focusing range by age: textbook figures, not on the pages fetched.",
+   "Rose 2008 and the Guangzhou trial of 2015 (40 minutes outdoors); Gislen's training study (about a month of practice); how seals and penguins see in air and water; Oettler 2013; Schuergers 2016 (cell size, focused spot, movement away from the spot); Lynnerup 2008; Clarkson and Levi-Setti 1975; Foucault 1850: citations standard, papers not fetched.",
+   "Sushruta Samhita's cataract operation as described; the Sanskrit words mriga-trishna and gandharva-nagara; the Nyaya and Advaita accounts of the mirage; Chandogya Upanishad 6.12 and Zhuangzi chapter 17 (marked as paraphrase): needs a reader of the text.",
+   "A standard plastic lens after cataract surgery gives clear far sight and needs reading spectacles for near (usual, but depends on the lens chosen)."
   ],
   "flashcard_words": [
    "refraction",
@@ -800,7 +793,7 @@
   {
    "term": "Starch grain",
    "meaning": "A tiny grain of stored food found in rice, wheat and potatoes.",
-   "example": "A paper microscope shows the angular starch grains in rice flour.",
+   "example": "Rice flour is mostly starch grains. Under a strong microscope the starch grains of rice have an angular outline.",
    "art": "A pinch of rice flour with magnified grains beside it."
   },
   {
@@ -1509,12 +1502,12 @@
       {
        "q": "What did you see in the rice flour or the salt?",
        "good": [
-        "Angular grains, not round ones.",
-        "Each grain had flat sides and corners."
+        "The salt grains had flat sides and corners.",
+        "The rice flour was rough bits of different sizes."
        ]
       }
      ],
-     "parent": "Salt grains look like tiny cubes. Rice flour grains look angular. A hair looks like a thick rod with a rough edge."
+     "parent": "Salt grains usually look like tiny cubes. Rice flour usually looks like rough bits of different sizes. A hair looks like a thick rod with a rough edge."
     },
     {
      "id": "p1s3",
