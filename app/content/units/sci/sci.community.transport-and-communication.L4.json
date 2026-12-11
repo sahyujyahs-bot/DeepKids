@@ -444,7 +444,7 @@
    "hint": "Compare what a person in a walking city could reach in a day with what you can reach."
   },
   {
-   "q": "Gandhi asked if faster is the same as better. Think of one thing in your own week that is better slow.",
+   "q": "Gandhi asked if faster is the same as better. What is one thing in your own week that is better slow?",
    "kind": "big",
    "hint": "Think about meals, journeys, letters and learning, and ask what would be lost at ten times the speed."
   },
@@ -967,6 +967,18 @@
    "meaning": "A greenhouse gas is a gas, such as carbon dioxide, that traps heat in the air round the Earth.",
    "example": "Burning petrol puts carbon dioxide into the air.",
    "art": "A clear drawing that shows this: burning petrol puts carbon dioxide into the air."
+  },
+  {
+   "term": "mineral",
+   "meaning": "A mineral is a hard, solid material found in rock, with its own regular make-up.",
+   "example": "Salt, quartz and the ores of metals are minerals.",
+   "art": "A clear drawing that shows this: crystals of salt and quartz in a piece of rock."
+  },
+  {
+   "term": "magnetism",
+   "meaning": "Magnetism is the pull that a magnet has on iron, and the push or pull between magnets. Science can describe how it acts and has no final answer to why it exists.",
+   "example": "A compass needle turns because of the magnetism of the Earth.",
+   "art": "A clear drawing that shows this: a compass needle turning to point north."
   }
  ],
  "experiments": [
@@ -975,8 +987,8 @@
    "title": "The Runner and the Knock Test: which way of sending a message is quicker?",
    "mins": 40,
    "days": 1,
-   "context": "In this experiment you send messages of 2, 6 and 20 letters in two ways, by a runner walking a chit round a loop and by a knock code, and you time them. You find out that the quicker way depends on how long the message is.",
-   "question": "A runner takes the same time to carry a message of any length. A knock code takes longer for each letter. For a message of 2 letters, of 6 letters and of 20 letters, which way gets the whole message to the receiver first, and which has more mistakes?",
+   "context": "In this experiment you send messages of 2, 6 and 20 letters in two ways. A runner walks a chit round a loop, or you use a knock code. You time both and find that the quicker way depends on the length.",
+   "question": "A runner takes the same time for any length of message. A knock code takes longer for each letter. For messages of 2, 6 and 20 letters, which way is quicker, and which has more mistakes?",
    "predict": "Before you start, guess for each length, 2, 6 and 20 letters, which way will be quicker and which will have more mistakes. Say why you think so.",
    "fair_test": "Each message is sent three times each way. The same two people send and receive. The clock starts at 'go' and stops when the receiver has written the whole message. The same loop is walked each time, and the knocks always use the same pace. Only the way of sending and the length of the message change. Wrong letters are counted.",
    "results_table": [
@@ -1133,7 +1145,7 @@
     },
     {
      "id": "e1s7",
-     "mins": 4,
+     "mins": 6,
      "do": "Look at the table. Find the middle time for each length and each way. Draw a line graph if you can, with the letters across and the seconds up, one line for each way. Say at about how many letters the two lines cross. Write what the test cannot tell us.",
      "say": "Where do the two lines cross? What does that tell us about 'fast'?",
      "kid": "Fill in the middle times. Find where the ways cross.",
@@ -1149,7 +1161,7 @@
    "mins": 25,
    "days": 1,
    "context": "In this experiment you pull a bag of rice or dal across a table in three ways and measure how much a rubber band stretches. The stretch shows how hard you have to pull.",
-   "question": "Does it take less pull to move a load on round pencils than to drag it along a table, and does the surface it is dragged on matter?",
+   "question": "Does a load need less pull on round pencils than dragged on a table? Does the surface matter?",
    "predict": "Before you pull, guess in which of the three ways the rubber band will stretch most and in which least. Say why you think so.",
    "fair_test": "The same bag, the same rubber band and the same table are used each time. Only what is under the bag changes. You pull slowly and steadily, at about 10 centimetres each second, three times each. A partner reads the stretched length each time.",
    "results_table": [
@@ -1272,7 +1284,7 @@
    "title": "Sort the post by PIN code",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you sort made-up letters by their six-digit PIN codes in three steps, to see how an address lets a network pass a message on.",
+   "context": "In this activity you sort made-up letters by PIN code in three steps. You see how an address lets a network pass a message on.",
    "materials": [
     {
      "item": "12 paper slips, each with a made-up six-digit number",
@@ -1340,7 +1352,7 @@
     {
      "id": "a1s3",
      "mins": 5,
-     "do": "Write how many different six-digit numbers there could be, if the first digit is 1 to 9 and each other digit is 0 to 9. Say whether that is enough for a country.",
+     "do": "Work out how many six-digit numbers there could be. The first digit is 1 to 9 and each other digit is 0 to 9. Say whether that is enough for a country.",
      "say": "If a number is long, can it name many places? Why does a network need addresses at all?",
      "kid": "Work out how many PINs there could be.",
      "adult": false,
@@ -1354,7 +1366,7 @@
    "title": "A torch code across the room",
    "mins": 20,
    "days": 1,
-   "context": "In this activity you send a short word across a dark room with a torch, using short and long flashes, and find out what a code and a clear path are.",
+   "context": "In this activity you send a short word across a dark room with a torch, using short and long flashes. You find out what a code and a clear path are.",
    "materials": [
     {
      "item": "a small torch",
@@ -1440,7 +1452,7 @@
    "title": "Catch the ruler: how fast is your own message system?",
    "mins": 15,
    "days": 1,
-   "context": "In this activity you drop a ruler and catch it, and use the distance it falls to work out how long your nerves and muscles take to answer.",
+   "context": "In this activity you drop and catch a ruler. The distance it falls shows how long your nerves and muscles take to answer.",
    "materials": [
     {
      "item": "a 30 centimetre ruler",
@@ -1487,7 +1499,7 @@
     {
      "id": "a3s2",
      "mins": 10,
-     "do": "Do five catches each. Use the table to turn each distance into a time: 10 centimetres is about 0.14 seconds, 15 centimetres about 0.17 seconds, 20 centimetres about 0.20 seconds, 25 centimetres about 0.23 seconds and 30 centimetres about 0.25 seconds. Find the middle value for each person. Compare the two people.",
+     "do": "Do five catches each. Use this table to turn each distance into a time. 10 centimetres is about 0.14 seconds. 15 centimetres is about 0.17 seconds. 20 centimetres is about 0.20 seconds. 25 centimetres is about 0.23 seconds. 30 centimetres is about 0.25 seconds. Find the middle value for each person.",
      "say": "Is your signal faster or slower than the foot post's runner? What are your nerves doing?",
      "kid": "Catch five times. Find the middle distance. Use the table.",
      "adult": false,
@@ -1512,7 +1524,7 @@
    "title": "One thing, one journey: how did a packet from your home travel here?",
    "days": 3,
    "mins": 60,
-   "context": "In this project you pick one packed thing in your home and trace its journey on a map, over three days, and the message trail that sent it on its way.",
+   "context": "In this project you pick one packed thing from home and trace its journey on a map over three days. You also trace the messages that sent it.",
    "materials": [
     {
      "item": "one packed thing from the home, such as a packet of tea, spices, soap or rice",
@@ -1572,7 +1584,7 @@
     {
      "id": "p1s2",
      "mins": 25,
-     "do": "Find the distance on the map, by a measured line or a phone map. Use the speeds: walking 30 kilometres in a day, a bullock cart about the same, a goods train about 40 kilometres in an hour, an aeroplane about 800 kilometres in an hour. Divide the distance by each speed. Write the times.",
+     "do": "Find the distance on the map, by a measured line or a phone map. Use these speeds. Walking covers 30 kilometres in a day, and a bullock cart about the same. A goods train covers about 40 kilometres in an hour. An aeroplane covers about 800 kilometres in an hour. Divide the distance by each speed and write the times.",
      "say": "Which way would have been quickest? Which would have carried the most?",
      "kid": "Find the distance. Work out the times.",
      "adult": false,
@@ -1581,7 +1593,7 @@
       {
        "q": "Which way gives the shortest time, and which carries the most for the energy?",
        "good": [
-        "The aeroplane is quickest, but the goods train carries far more for each unit of energy.",
+        "The aeroplane is quickest, but the goods train carries far more for the energy it uses.",
         "Speed and load are different things."
        ]
       }
@@ -1605,7 +1617,7 @@
    "id": "ch1",
    "title": "A faster code: send 12 letters across a room more quickly than the knock code",
    "mins": 35,
-   "context": "This is a design problem. The 5 by 5 knock code is slow, so you invent a code with sound or light that sends a 12-letter message more quickly, with no mistakes.",
+   "context": "This is a design problem. The 5 by 5 knock code is slow. You invent a code with sound or light that sends a 12-letter message more quickly, with no mistakes.",
    "problem": "Invent a code that sends a 12-letter message across a room faster than the 5 by 5 knock code, with no wrong letters. There is more than one good answer.",
    "constraints": [
     "Use only knocks, taps on different things, whistles, hums or a torch. No talking and no writing while sending.",
@@ -1643,7 +1655,7 @@
     {
      "id": "ch1s2",
      "mins": 10,
-     "do": "Try the usual fixes. Give the most common letters, such as E, T and A, short signals. Use only one knock or two knocks for them. Use a faster tempo. Try a code in which each letter is a single sound out of a set of 5 or 6, such as a tap on a steel plate, a tumbler, a spoon on the table or a table knock. Time each fix three times.",
+     "do": "Try the usual fixes. Give the most common letters, such as E, T and A, short signals. Use only one knock or two knocks for them. Use a faster tempo. Try a code in which each letter is one sound out of 5 or 6. Use a tap on a steel plate, a tumbler, a spoon or the table. Time each fix three times.",
      "say": "Which fix saves the most time? Which makes more mistakes?",
      "kid": "Try short signals for common letters. Try different sounds. Time each fix.",
      "adult": false,
@@ -1769,8 +1781,8 @@
        "b": "Good choices: a runner with a chit. For a long message, one run is quicker than a slow code."
       },
       {
-       "f": "Take spices across the Arabian Sea in June.",
-       "b": "Good choices: a sailing ship with the south-west monsoon wind. The wind blows towards India in those months, so a ship returning needs the other wind."
+       "f": "Bring a cargo of cloth from Arabia to the Kerala coast in July.",
+       "b": "Good choices: a sailing ship with the south-west monsoon wind. From about June to September that wind blows towards India, and the ship goes home with the other wind in winter."
       },
       {
        "f": "Cross the open ocean in a canoe with no instruments.",
@@ -1798,7 +1810,7 @@
       },
       {
        "f": "Carry a 1 tonne load for a farmer from a field to a store 5 kilometres away.",
-       "b": "Good choices: a bullock cart. A pair of bullocks pulls about one tonne at walking pace."
+       "b": "Good choices: a bullock cart. A cart can take about a tonne at a steady walk."
       },
       {
        "f": "Tell all the ships in a harbour to stay in port tonight.",
@@ -1891,5 +1903,1029 @@
     }
    ]
   }
- ]
+ ],
+ "worksheets": [
+  {
+   "id": "ws-core",
+   "title": "Things, messages and journeys (core)",
+   "tier": "core",
+   "mins": 25,
+   "context": "This sheet checks that you can tell a thing from a message, say why water and rails carry loads cheaply and compare journeys.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "Which of these can be copied onto a wire, a lamp flash or a sheet of paper?",
+     "why": "A message is a pattern, and a pattern can be copied onto anything. A sack or a cart is a thing and must be carried itself.",
+     "outcome": 0,
+     "opts": [
+      "A sack of rice.",
+      "The words 'the rice has been sent'.",
+      "A bullock cart."
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A horse can pull about the same load in a cart on a road as in a barge on a canal.",
+     "a": false,
+     "why": "False. A horse can pull about thirty times as much in a barge, because the water holds the load up and resists little at low speed.",
+     "outcome": 1
+    },
+    {
+     "t": "fill",
+     "p": "A train covers 600 kilometres at an average of 60 kilometres an hour. It takes ____ hours.",
+     "a": [
+      "10"
+     ],
+     "why": "Time is distance divided by speed. 600 ÷ 60 = 10 hours.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each one by whether it moves a thing or a message.",
+     "cats": [
+      "Moves a thing",
+      "Moves a message"
+     ],
+     "items": [
+      [
+       "a bus carrying people",
+       "Moves a thing"
+      ],
+      [
+       "a radio news bulletin",
+       "Moves a message"
+      ],
+      [
+       "a goods train",
+       "Moves a thing"
+      ],
+      [
+       "a knock code",
+       "Moves a message"
+      ],
+      [
+       "a boat of coconuts",
+       "Moves a thing"
+      ]
+     ],
+     "a": "as given",
+     "why": "A bus, a train and a boat must carry people or goods all the way. A bulletin and a code carry a pattern.",
+     "outcome": 0
+    },
+    {
+     "t": "match",
+     "p": "Match each way of signalling to what carries the message.",
+     "pairs": [
+      [
+       "Chappe tower",
+       "wooden arms set in positions"
+      ],
+      [
+       "telegraph",
+       "pulses of electric current in a wire"
+      ],
+      [
+       "radio",
+       "waves through the air"
+      ],
+      [
+       "Yoruba talking drum",
+       "a tune of high and low sounds"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each way uses a different carrier for its pattern. The pattern is the message, and the carrier is the means.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these journeys from Chennai to Delhi in order, slowest first.",
+     "a": [
+      "On foot",
+      "Relays of horses",
+      "An express train of the 1930s",
+      "A fast train today",
+      "An aeroplane"
+     ],
+     "why": "Walking takes about 73 days. Relays of horses take about two weeks, a 1930s train about two days, a fast train today about 28 hours and an aeroplane under 3 hours.",
+     "outcome": 2
+    },
+    {
+     "t": "write",
+     "p": "Why can a message be copied onto many carriers but a sack of rice cannot?",
+     "lines": 3,
+     "a": "A message is a pattern, and a pattern is the same whether it is written, spoken or flashed. A sack of rice is a thing, and every grain must be carried itself.",
+     "why": "A strong answer says a message is a pattern and a sack is a thing. It may add that a letter is both.",
+     "outcome": 0
+    },
+    {
+     "t": "mcq",
+     "p": "Why did the great old cities stand on rivers and coasts?",
+     "why": "A boat's weight is held by the water, so a horse can pull far more on a barge than on a road.",
+     "outcome": 1,
+     "opts": [
+      "Water carries heavy loads cheaply.",
+      "Water is cleaner than roads.",
+      "Roads had not been invented."
+     ],
+     "a": 0
+    },
+    {
+     "t": "draw",
+     "p": "Draw how a letter with a PIN code is sorted in three steps, from the first digit to the post office.",
+     "a": "Three boxes inside each other. A big box for the zone, given by the first digit. A smaller box for the district, given by the next two. A small box for the post office, given by the last three.",
+     "why": "The PIN code narrows from a big area to a small place. At each step a sorter reads only one part.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "A new highway cuts a journey from 4 hours to 2. Is that a gain?",
+     "views": [
+      {
+       "who": "A trader (an imagined view)",
+       "says": "Yes. The goods get to market sooner and fresher, and time is saved."
+      },
+      {
+       "who": "A resident near the road (an imagined view)",
+       "says": "Not wholly. More traffic comes, with noise and smoke, and people may simply travel further and spend the same hour each day."
+      }
+     ],
+     "ask": "Which gain or cost would matter most to you, and who pays the cost?",
+     "a": "Answers vary. A strong answer names a real gain and a real cost, and notices that people often use a faster road to travel further and not to save time.",
+     "why": "Both views describe real effects of faster transport, so neither is marked right.",
+     "outcome": 7
+    },
+    {
+     "t": "truefalse",
+     "p": "A car with one person in it uses about as much energy for each passenger as a full bus.",
+     "a": false,
+     "why": "False. A full bus shares its energy among many passengers, and a car with one person carries all of it for that one. The car uses about ten times as much for each passenger.",
+     "outcome": 3
+    },
+    {
+     "t": "mcq",
+     "p": "Why was the telegraph a lasting break from the foot post?",
+     "why": "The telegraph separated the message from the messenger, so the message no longer needed anyone to carry it.",
+     "outcome": 4,
+     "opts": [
+      "It was cheaper than a stamp.",
+      "It made runners faster.",
+      "A message could go day or night without a messenger."
+     ],
+     "a": 2
+    },
+    {
+     "t": "count",
+     "p": "At double the speed, air pushes back about 4 times as hard. How many times as hard at three times the speed?",
+     "a": "9",
+     "why": "The push grows as the speed times itself. 3 × 3 = 9, as 2 × 2 = 4.",
+     "outcome": 3
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A drum, a flag, a fire, a bullock cart.",
+     "a": "The bullock cart. It carries things. The other three are signals that carry a message.",
+     "why": "A drum, a flag and a fire are signals. A cart is transport.",
+     "outcome": 4
+    },
+    {
+     "t": "mcq",
+     "p": "Why can a sorter in a post office read only part of the PIN at each step?",
+     "why": "Each part narrows the area. The first digit names a zone, the next two a district, and the last three the post office.",
+     "outcome": 5,
+     "opts": [
+      "The digits go from a big area down to a small place.",
+      "The digits are in a random order.",
+      "Only the last digit matters."
+     ],
+     "a": 0
+    }
+   ]
+  },
+  {
+   "id": "ws-stretch",
+   "title": "Delay, rate and networks (stretch)",
+   "tier": "stretch",
+   "mins": 30,
+   "context": "This sheet asks you to use delay, rate, addresses and relays on new cases and to weigh gains and costs.",
+   "items": [
+    {
+     "t": "mcq",
+     "p": "A pigeon with a memory card once beat an internet line over 80 kilometres in a race. Why can that happen?",
+     "why": "Delay is the wait before the first part arrives. Rate is how much arrives each second. A huge load sent at a low rate takes long, so a carrier can win.",
+     "outcome": 6,
+     "opts": [
+      "The pigeon flies faster than light.",
+      "A huge load sent at a low rate takes long.",
+      "The cable had no delay."
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "A message that begins to arrive first must always finish first.",
+     "a": false,
+     "why": "False. A knock code starts at once but is slow, so for a long message a runner who arrives later can finish first.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "A telegraph sends a message as pulses of electric ____ along a wire.",
+     "a": [
+      "current"
+     ],
+     "why": "A key switches the current on and off, and a pattern of pulses spells letters.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each tool or skill of the sea to what it gave sailors.",
+     "pairs": [
+      [
+       "a sail",
+       "power from the wind"
+      ],
+      [
+       "the monsoon",
+       "one wind for going and another for returning"
+      ],
+      [
+       "a kamal",
+       "a measure of the height of a star"
+      ],
+      [
+       "a compass",
+       "direction under cloud"
+      ]
+     ],
+     "a": "as given",
+     "why": "Each helped sailors to move or to find their way. The monsoon made a timetable out of the seasons.",
+     "outcome": 2
+    },
+    {
+     "t": "sort",
+     "p": "Sort each statement into a gain or a cost of electric buses.",
+     "cats": [
+      "A gain",
+      "A cost"
+     ],
+     "items": [
+      [
+       "nothing comes out of the exhaust in the street",
+       "A gain"
+      ],
+      [
+       "the electricity may come from burning coal",
+       "A cost"
+      ],
+      [
+       "the battery needs mined metals",
+       "A cost"
+      ],
+      [
+       "the street is quieter",
+       "A gain"
+      ],
+      [
+       "cleaner air where people breathe",
+       "A gain"
+      ]
+     ],
+     "a": "as given",
+     "why": "Electric buses clean the street and may move the harm elsewhere. People still argue how clean they are overall.",
+     "outcome": 7
+    },
+    {
+     "t": "order",
+     "p": "Put these steps of sending a photo over the internet in order.",
+     "a": [
+      "The photo is cut into packets",
+      "Each packet gets the address",
+      "Routers pass each packet along",
+      "The packets are joined up at the end"
+     ],
+     "why": "The photo is cut up first, and then each piece is labelled so that routers can pass it on. It is put together at the end.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why does a fast aeroplane use more energy for each kilometre than a slow ship of the same weight?",
+     "why": "At double the speed the air's push is about four times as great, so fast vehicles waste more energy pushing the air aside.",
+     "outcome": 3,
+     "opts": [
+      "The air pushes back harder at higher speed.",
+      "Planes weigh more than ships.",
+      "Ships have no air resistance."
+     ],
+     "a": 0
+    },
+    {
+     "t": "write",
+     "p": "A runner and a knock code race with a message of 4 letters. Predict who wins, and give a reason.",
+     "lines": 3,
+     "a": "The knock code is likely to win. A 4-letter message takes it about 20 seconds. The runner must walk the whole loop whatever the length, so it depends on the loop.",
+     "why": "A strong answer links the result to the delay and the rate, and says it depends on the loop and the pace.",
+     "outcome": 6
+    },
+    {
+     "t": "write",
+     "p": "How did the monsoon work like a timetable for sailors?",
+     "lines": 3,
+     "a": "From about June to September the wind blew towards India. From about November to February it blew back. So ships could go one way and return the other way.",
+     "why": "A strong answer names the two seasons and the two directions.",
+     "outcome": 2
+    },
+    {
+     "t": "draw",
+     "p": "Draw a small network of six places, with relays between them. Show how one message from one place reaches another.",
+     "a": "Six dots joined by lines. A path through two or three relay dots, with an address label on the message.",
+     "why": "A network has many links, and a message is passed on at each relay until it reaches the address.",
+     "outcome": 5
+    },
+    {
+     "t": "perspective",
+     "p": "Are electric buses clean?",
+     "views": [
+      {
+       "who": "An air-quality scientist (an imagined view)",
+       "says": "Yes in the street. A bus that gives off nothing makes the air much better where people breathe."
+      },
+      {
+       "who": "A power-system engineer (an imagined view)",
+       "says": "Not wholly. Much of the electricity is still made by burning coal, so the smoke is made somewhere else, and the battery needs mined metals."
+      }
+     ],
+     "ask": "What would you want to know before you decide? What might make buses cleaner over time?",
+     "a": "Answers vary. A strong answer notes that cleanliness depends on where the electricity comes from, and that the street and the power station are different places.",
+     "why": "Both views are true as far as they go. The answer depends on how the electricity is made, which is still argued over.",
+     "outcome": 7
+    },
+    {
+     "t": "count",
+     "p": "A walker covers 30 kilometres a day. About how many days does a walk of 2,200 kilometres take?",
+     "a": "73",
+     "why": "2,200 ÷ 30 is about 73.3, so about 73 days.",
+     "outcome": 2
+    },
+    {
+     "t": "odd",
+     "p": "Which is the odd one out, and why? A letter, a parcel, a sack of rice, a radio programme.",
+     "a": "The radio programme. It is a pattern with nothing to carry. The other three are things that must be carried.",
+     "why": "A letter, a parcel and a sack are things. A radio programme is a pattern sent as waves.",
+     "outcome": 0
+    },
+    {
+     "t": "truefalse",
+     "p": "A router reads the address on a packet and passes the packet along.",
+     "a": true,
+     "why": "True. Routers read the address and pass each packet on, and the pieces are joined at the end.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "What did the engine and the rail add to travel?",
+     "why": "An engine gave power from fuel and a rail gave steel on steel. Together they made travel faster and carried more.",
+     "outcome": 2,
+     "opts": [
+      "A way to send messages.",
+      "Free food for the horses.",
+      "Tireless power, and a smooth path with little resistance."
+     ],
+     "a": 2
+    }
+   ]
+  },
+  {
+   "id": "ws-challenge",
+   "title": "Faulty reasoning and open questions (challenge)",
+   "tier": "challenge",
+   "mins": 30,
+   "context": "This sheet asks you to spot faulty reasoning, to work out a crossing point and to meet questions that nobody has settled.",
+   "items": [
+    {
+     "t": "count",
+     "p": "A knock code takes 4 seconds a letter. A runner takes 36 seconds for any message. At how many letters do they tie?",
+     "a": "9",
+     "why": "The code takes 4 × the number of letters. It equals 36 when the number is 36 ÷ 4 = 9.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "The 'one hour a day' idea says that faster travel does not save time. What would count as evidence against it?",
+     "why": "The idea says that people spend the same time and go further. Evidence against it would be a lasting fall in daily travel time. A single case is not enough.",
+     "outcome": 7,
+     "opts": [
+      "A city where the metro is crowded.",
+      "Cities where travel time fell for many years.",
+      "A person who walks to work."
+     ],
+     "a": 1
+    },
+    {
+     "t": "truefalse",
+     "p": "Radio waves cannot pass through walls.",
+     "a": false,
+     "why": "False. Radio waves can pass through walls, and Bose showed this in Calcutta in 1895 CE.",
+     "outcome": 4
+    },
+    {
+     "t": "order",
+     "p": "Put these in order, earliest first.",
+     "a": [
+      "The foot post with runners",
+      "Chappe's towers in France",
+      "The electric telegraph",
+      "Radio"
+     ],
+     "why": "The foot post was described about 1333 CE. Chappe's towers came in the 1790s, the telegraph in the 1830s and 1840s, and radio about 1895 and 1901.",
+     "outcome": 4
+    },
+    {
+     "t": "match",
+     "p": "Match each part of the internet or post to its job.",
+     "pairs": [
+      [
+       "first digit of a PIN code",
+       "names a big zone"
+      ],
+      [
+       "next two digits",
+       "name a sorting district"
+      ],
+      [
+       "last three digits",
+       "name the post office"
+      ],
+      [
+       "a packet",
+       "a small piece of a message with an address"
+      ]
+     ],
+     "a": "as given",
+     "why": "The PIN narrows from big to small. A packet carries a piece of a message and the address it is going to.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "A horse can pull one tonne in a cart and thirty in a barge. What is the best reason?",
+     "why": "On land the load must be held up and pulled over bumps. On water it floats, and at low speed the water resists little.",
+     "outcome": 1,
+     "opts": [
+      "Water holds the load up, so only the push is paid for.",
+      "Barges are lighter than carts.",
+      "Horses are stronger near rivers."
+     ],
+     "a": 0
+    },
+    {
+     "t": "write",
+     "p": "When might sending disks by lorry be quicker than sending the same data down a cable?",
+     "lines": 3,
+     "a": "When the data is huge and the cable's rate is low, the lorry's single trip can be quicker. The lorry has a long delay and a very high rate.",
+     "why": "A strong answer names both delay and rate, and says the lorry has a long delay and a very high rate.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "A bus is half empty. What happens to the energy for each passenger?",
+     "why": "The bus uses about the same energy whether full or not, so each passenger bears more when there are fewer.",
+     "outcome": 3,
+     "opts": [
+      "It goes down.",
+      "It stays the same.",
+      "It goes up, because fewer people share the same trip."
+     ],
+     "a": 2
+    },
+    {
+     "t": "perspective",
+     "p": "Does a call across the world make the other person near?",
+     "views": [
+      {
+       "who": "A person who calls often (an imagined view)",
+       "says": "Yes. We share news in a second, and that is a kind of nearness."
+      },
+      {
+       "who": "A person who misses meals together (an imagined view)",
+       "says": "Not wholly. We cannot share a meal, a hug or a day, so some nearness needs a body in the same place."
+      }
+     ],
+     "ask": "What does nearness need, and which ways of being near can a signal carry?",
+     "a": "Answers vary. A strong answer says that signals carry patterns such as words and faces, and that some nearness depends on the person being present, which no signal carries.",
+     "why": "Neither view is marked right. It depends on what we mean by near.",
+     "outcome": 7
+    },
+    {
+     "t": "write",
+     "p": "Write one question about transport or messages that nobody can answer yet. Say how someone could start to find out.",
+     "lines": 3,
+     "a": "Answers vary. For example: does faster travel ever give people free time? Or: how long will today's messages last? A good answer names a real open question and one way to begin.",
+     "why": "A good question has no agreed answer yet. A strong answer also names a way to start.",
+     "outcome": 7
+    },
+    {
+     "t": "draw",
+     "p": "In the 5 by 5 grid, N is in row 3, column 3. Draw the knocks for N.",
+     "a": "Three knocks, a pause, then three knocks, because N is in row 3 and column 3.",
+     "why": "N is the third letter in the third row, which gives 3 knocks and 3 knocks.",
+     "outcome": 6
+    },
+    {
+     "t": "fill",
+     "p": "The time before the first part of a message arrives is called the ____.",
+     "a": [
+      "delay"
+     ],
+     "why": "Delay is the wait before the first part arrives. Rate is how much arrives each second.",
+     "outcome": 6
+    },
+    {
+     "t": "mcq",
+     "p": "Why did Bose's radio waves that rang a bell through walls matter for communication?",
+     "why": "A wire has to be laid, and a ship cannot trail one. Radio waves spread through the air and pass through walls.",
+     "outcome": 4,
+     "opts": [
+      "A message could go with no wire, even through walls.",
+      "They made bells louder.",
+      "They showed that walls are thin."
+     ],
+     "a": 0
+    },
+    {
+     "t": "odd",
+     "p": "Which does not need an address? A packet, a letter, a drum beat for a whole village, a parcel.",
+     "a": "The drum beat for a whole village, because everyone hears it, and it is not sent to one place.",
+     "why": "A packet, a letter and a parcel are sent to one place. A drum sounds to all who can hear.",
+     "outcome": 5
+    },
+    {
+     "t": "mcq",
+     "p": "Why did India change its railway lines to one gauge?",
+     "why": "A standard gauge lets journeys join up. Where two gauges met, everything had to be unloaded and loaded again.",
+     "outcome": 1,
+     "opts": [
+      "Narrow lines are not safe.",
+      "One gauge makes trains faster.",
+      "Trains cannot cross to another gauge, so loads were unloaded."
+     ],
+     "a": 2
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  {
+   "t": "mcq",
+   "p": "Which of these is communication and not transport?",
+   "why": "A flash carries a pattern with nothing moved. A lorry and a porter move things.",
+   "outcome": 0,
+   "opts": [
+    "A message flashed by a lamp.",
+    "A lorry of onions.",
+    "A porter carrying a trunk."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why is a letter both transport and communication?",
+   "why": "The paper is a thing that has to travel. The words are a message that the receiver can read.",
+   "outcome": 0,
+   "opts": [
+    "Letters are always posted.",
+    "Letters are made of paper only.",
+    "The paper is carried, and the words are a pattern."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "Why can a horse pull much more on a canal than on a road?",
+   "why": "A floating load needs no lifting or rolling over bumps. At low speed water resists little.",
+   "outcome": 1,
+   "opts": [
+    "The canal is flat and the road is not.",
+    "Water holds the load up, so only the push is paid for.",
+    "Horses are faster on water."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "Why do steel wheels on steel rails roll so easily?",
+   "why": "A soft tyre on a road sinks in and flexes. A hard wheel on a hard rail rolls with several times less resistance.",
+   "outcome": 1,
+   "opts": [
+    "Steel is slippery like ice.",
+    "Rails are always oiled.",
+    "Hard wheel and hard rail hardly sink in, so little resistance."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A journey that took 73 days on foot now takes under 3 hours by air. What is the main reason?",
+   "why": "Walking, horses, steam, electricity and jet engines each added power, and rails and air gave smoother paths.",
+   "outcome": 2,
+   "opts": [
+    "People learned to walk faster.",
+    "Each age added a new source of power or a smoother path.",
+    "The distance became shorter."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "A cyclist doubles her speed. What happens to the air's push against her?",
+   "why": "Air resistance grows as the speed multiplied by itself, so double speed gives about 2 × 2 = 4 times the push.",
+   "outcome": 3,
+   "opts": [
+    "It becomes about four times as great.",
+    "It doubles.",
+    "It stays the same."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "What could a telegraph do that a runner could not?",
+   "why": "A pulse of current at one end shows up at the other almost at once, in any weather.",
+   "outcome": 4,
+   "opts": [
+    "Carry heavy loads.",
+    "Send a message day or night, with no messenger to carry it.",
+    "Cross the sea in a boat."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "How are radio waves different from a telegraph?",
+   "why": "Radio waves spread through air and pass through walls. A telegraph needs a wire laid from place to place.",
+   "outcome": 4,
+   "opts": [
+    "Radio sends the message with no wire at all.",
+    "Radio is slower than a runner.",
+    "Radio needs a cable on the sea floor."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Why does the internet need addresses?",
+   "why": "Many senders and many receivers share the links, so each packet carries an address that routers read.",
+   "outcome": 5,
+   "opts": [
+    "So that every packet is the same size.",
+    "So that photos get smaller.",
+    "So that each packet can be passed on to the right place."
+   ],
+   "a": 2
+  },
+  {
+   "t": "mcq",
+   "p": "A knock code takes 6 seconds a letter. A runner takes 30 seconds for any message. Which is quicker for 3 letters?",
+   "why": "3 × 6 = 18 seconds for the code, which is less than 30 for the runner. For 12 letters the code would take 72 seconds and the runner would win.",
+   "outcome": 6,
+   "opts": [
+    "The runner, at 30 seconds.",
+    "The knock code, at 18 seconds.",
+    "They take the same."
+   ],
+   "a": 1
+  },
+  {
+   "t": "mcq",
+   "p": "What are the two meanings of 'fast' for a message?",
+   "why": "Delay is the wait before the start. Rate is the amount that arrives each second. Both decide how long the whole message takes.",
+   "outcome": 6,
+   "opts": [
+    "How soon it starts to arrive and how much arrives each second.",
+    "How loud it is and how long it lasts.",
+    "How far it goes and how bright it is."
+   ],
+   "a": 0
+  },
+  {
+   "t": "mcq",
+   "p": "Which question is still argued over?",
+   "why": "Researchers still disagree about the one-hour idea. The other two have settled answers.",
+   "outcome": 7,
+   "opts": [
+    "Whether a steel wheel rolls better than a tyre.",
+    "Whether the telegraph used electricity.",
+    "Whether faster travel gives free time or a bigger world."
+   ],
+   "a": 2
+  }
+ ],
+ "maths": [
+  {
+   "problem": "Chennai to Delhi is about 2,200 kilometres. A fast train averages 80 kilometres an hour, and an aeroplane flies at 800 kilometres an hour. How long does each take? How many times faster is the aeroplane?",
+   "answer": "Train 27.5 hours, aeroplane 2.75 hours. The aeroplane is 10 times as fast.",
+   "explain": "Time is distance divided by speed. Train: 2,200 ÷ 80 = 27.5 hours. Aeroplane: 2,200 ÷ 800 = 2.75 hours. The speeds compare as 800 ÷ 80 = 10.",
+   "math_unit": "math.time.speed.L4",
+   "context": "This problem works out the time for one journey by two ways of travelling.",
+   "why_maths": "Time is distance divided by average speed. This sum tells planners how long a journey will take."
+  },
+  {
+   "problem": "A knock code takes 5 seconds for each letter. A runner needs 40 seconds, whatever the length. Find the length at which they tie. Which wins for 3 letters? For 12 letters?",
+   "answer": "They tie at 8 letters. The knock code wins at 3 letters, with 15 seconds against 40. The runner wins at 12 letters, with 40 seconds against 60.",
+   "explain": "The code takes 5 × the number of letters. 5 × 8 = 40, so 8 letters ties. 5 × 3 = 15, which is less than 40. 5 × 12 = 60, which is more than 40.",
+   "math_unit": "math.algebra.balance-and-missing-numbers.L4",
+   "how": "e1",
+   "context": "This problem finds the tie point of the Runner and the Knock Test from its numbers.",
+   "why_maths": "A tie point is where two rates of growth meet. It shows that 'fastest' depends on how long the message is."
+  },
+  {
+   "problem": "At 10 kilometres an hour, the air's push on a cyclist is 1 unit. At 20 kilometres an hour it is 4 units. At 30 it is 9 units. How many units at 40 kilometres an hour, and at 50?",
+   "answer": "16 units and 25 units.",
+   "explain": "The pattern 1, 4, 9 is 1 × 1, 2 × 2, 3 × 3. The next numbers are 4 × 4 = 16 and 5 × 5 = 25. The push grows as the speed times itself.",
+   "math_unit": "math.number-sense.powers-and-roots.L4",
+   "context": "This problem uses the pattern of air resistance at different speeds.",
+   "why_maths": "The air's push grows faster than the speed. This is why going fast costs so much more energy."
+  },
+  {
+   "problem": "A PIN code has six digits. The first digit can be 1 to 9, and each of the other five can be 0 to 9. How many different PIN codes are there?",
+   "answer": "9,00,000, which is nine lakh.",
+   "explain": "The first digit has 9 choices and each of the other five has 10. 9 × 10 × 10 × 10 × 10 × 10 = 9,00,000.",
+   "math_unit": "math.logic.counting-ways.L4",
+   "how": "a1",
+   "context": "This problem counts how many different PIN codes a six-digit address can make.",
+   "why_maths": "Counting choices at each place tells us how many different addresses a system can name."
+  }
+ ],
+ "jokes": [
+  {
+   "j": "What did the knock code say to the runner?",
+   "a": "'For short messages I am your man. For long ones I will wait for you at the finish.'"
+  },
+  {
+   "j": "Why was the pigeon late with the message?",
+   "a": "She had wings but no Wi-Fi."
+  },
+  {
+   "j": "What did the PIN code say to the letter?",
+   "a": "'Do not worry. I know where you are going, just one digit at a time.'"
+  },
+  {
+   "j": "Why was the barge so calm in the traffic jam?",
+   "a": "It was on a canal, with no queue and no horn."
+  },
+  {
+   "j": "Why do goods trains never get lost?",
+   "a": "They always stay on track."
+  },
+  {
+   "j": "What did the radio say to the wall?",
+   "a": "'Excuse me, I am just passing through.'"
+  },
+  {
+   "j": "Why did the satellite never get tired of its job?",
+   "a": "It was always in orbit, and it kept going round to see everyone."
+  },
+  {
+   "j": "Why did the telegraph key go on holiday?",
+   "a": "It was tired of being tapped."
+  },
+  {
+   "j": "What did the router say to the packet?",
+   "a": "'I only read the address. What you hold is none of my business.'"
+  }
+ ],
+ "warmup": [
+  {
+   "q": "What is the difference between transport and communication?",
+   "a": "Transport carries things. Communication passes a message, which is a pattern."
+  },
+  {
+   "q": "Which can pull more, a horse with a cart or a horse with a barge?",
+   "a": "A horse with a barge, about thirty times as much, since water holds the load up."
+  },
+  {
+   "q": "What did the telegraph send along a wire?",
+   "a": "Pulses of electric current that spelled out letters."
+  },
+  {
+   "q": "What does a router do with a packet?",
+   "a": "It reads the address and passes the packet along."
+  },
+  {
+   "q": "What are the two meanings of 'fast' for a message?",
+   "a": "How soon it starts to arrive, and how much arrives each second."
+  },
+  {
+   "q": "Why does a car with one person use so much energy for each passenger?",
+   "a": "The engine moves the whole car for just one person."
+  },
+  {
+   "q": "What does the first digit of a PIN code tell you?",
+   "a": "It names one of nine big zones of the country."
+  },
+  {
+   "q": "Why can no message go faster than light?",
+   "a": "Radio waves and light travel at about 3 lakh kilometres each second, and nothing is known to be faster."
+  }
+ ],
+ "spotted": [
+  {
+   "text": "At a railway station, look at the two rails and the wheels of a train. Notice that steel wheels rest on the narrow top of the rail, and that two parallel rails always stay the same distance apart.",
+   "art": "A train wheel on a rail seen from the side with the gap between two rails marked."
+  },
+  {
+   "text": "Near a canal, a river or a harbour, look for a barge or a boat with a sail or a motor. Notice how big the load is and how slowly the boat moves.",
+   "art": "A barge loaded with sacks moving slowly along a canal."
+  },
+  {
+   "text": "Look at the PIN code on a letter or a parcel. Notice the six digits, and say which part names the zone and which names the post office.",
+   "art": "A parcel with a six-digit PIN code underlined in three parts."
+  },
+  {
+   "text": "Look at a mobile phone tower on a rooftop or a hill. Notice the aerials, which send and catch radio waves.",
+   "art": "A mobile phone tower on a rooftop with three aerials."
+  },
+  {
+   "text": "At a fair or a festival, listen to a big drum such as a chenda, a nagara or a dhol. Notice how far the sound carries and how a drummer plays patterns that others recognise.",
+   "art": "A drummer playing a large drum while people listen from afar."
+  },
+  {
+   "text": "Watch a courier or a delivery person who brings a parcel. Notice the order of the stops, and how a phone tells them where to go.",
+   "art": "A delivery person with a phone map standing at a door."
+  }
+ ],
+ "applications": [
+  "The Indian railways carry many millions of people and many tonnes of goods each day, using the steel wheel on the steel rail that rolls with very little resistance.",
+  "Ships carry more than four-fifths of the goods traded between countries, in containers that fit ships, trains and lorries alike.",
+  "A mobile phone is a small radio sender and receiver that passes each call to the nearest tower, and the tower passes it on through the network.",
+  "The post uses PIN codes, which narrow a letter from a big zone to a post office, so that sorters read only one part at each step.",
+  "India's own navigation satellites, called NavIC, send timed signals so that a phone or a boat can work out where it is.",
+  "Doctors test how fast a nerve signal runs along an arm to find where a nerve is hurt, and the speed of a signal tells them if it is working."
+ ],
+ "ask_kids": [
+  "If you needed to send a very short message across a room, which way would you choose? What about a very long one?",
+  "What things do you know that can only be carried, and what things can be copied?",
+  "Think of a time you waited for a message. Was it the delay or the rate that made it slow?",
+  "What would you want to carry on a barge, and what would you not?",
+  "Why might a place on a river grow into a city?",
+  "If everyone travels about an hour a day, what do you think faster transport should be used for?",
+  "Which message that you sent this week did the most work? How far did it go?",
+  "What would you use if you had to send a message across a valley without electricity?"
+ ],
+ "song": {
+  "topic_level": "sci.community.L4",
+  "title": "The Hands Behind the Plate",
+  "note": "Topic-level song"
+ },
+ "links": [],
+ "videos": [
+  {
+   "title": "How the telegraph worked",
+   "channel": "A science teaching channel",
+   "mins": 5,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a telegraph key and a wire carry pulses that spell out letters.",
+   "check": "Search the title and preview it first. It should show the code of short and long pulses."
+  },
+  {
+   "title": "How packets carry a message across the internet",
+   "channel": "A science teaching channel",
+   "mins": 6,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see a photo cut into packets, each with an address, and joined at the end.",
+   "check": "Search the title and preview it first. It should show routers passing packets along."
+  },
+  {
+   "title": "How a canal lock lifts a boat",
+   "channel": "A science teaching channel",
+   "mins": 4,
+   "youtube": "",
+   "status": "find-id",
+   "why": "To see why a barge carries heavy loads and how boats climb between levels of water.",
+   "check": "Search the title and preview it first. It should show a lock filling with water."
+  }
+ ],
+ "buy": [
+  {
+   "id": "b-paper",
+   "item": "Paper, pencils and a notebook for grids and chits",
+   "kind": "material",
+   "why": "For the grids, the chits and the record sheets. A pack of plain paper costs about ₹50.",
+   "url": "https://www.amazon.in/s?k=a4+paper+75+gsm",
+   "used_in": [
+    "e1",
+    "a1"
+   ],
+   "plan": "Use the back of used paper, old school sheets or newspaper margins."
+  },
+  {
+   "id": "b-rubber",
+   "item": "Thin rubber bands",
+   "kind": "material",
+   "why": "For the drag-or-roll test. A bag of thin bands costs about ₹20 to ₹40.",
+   "url": "https://www.amazon.in/s?k=rubber+bands+thin",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use a thin hair band, or a strip cut from a balloon with a grown-up's help."
+  },
+  {
+   "id": "b-ruler",
+   "item": "A 30 centimetre ruler",
+   "kind": "tool",
+   "why": "For reading the stretch and for the ruler catch. About ₹10 to ₹30.",
+   "url": "https://www.amazon.in/s?k=30+cm+ruler",
+   "used_in": [
+    "e2",
+    "a3"
+   ],
+   "plan": "Mark a strip of card at every centimetre by holding it against a ruler."
+  },
+  {
+   "id": "b-torch",
+   "item": "A small torch",
+   "kind": "tool",
+   "why": "For the torch code. About ₹100 to ₹300.",
+   "url": "https://www.amazon.in/s?k=led+torch+small+hand",
+   "used_in": [
+    "a2"
+   ],
+   "plan": "Use a phone torch, or flash a lamp or a steel plate in the sun with a grown-up's help."
+  },
+  {
+   "id": "b-pencils",
+   "item": "5 round pencils of the same size",
+   "kind": "material",
+   "why": "For the roller in the drag-or-roll test. About ₹5 each.",
+   "url": "https://www.amazon.in/s?k=round+pencils",
+   "used_in": [
+    "e2"
+   ],
+   "plan": "Use five round steel spoons, straws or rolled paper tubes of the same size."
+  },
+  {
+   "id": "b-print",
+   "item": "Printing the game cards and worksheets",
+   "kind": "printing",
+   "why": "The card game needs 24 two-sided cards and one carrier sheet, and the worksheets need printing. About ₹3 to ₹10 a page at a print shop.",
+   "url": "https://www.amazon.in/s?k=a4+paper+75+gsm",
+   "used_in": [
+    "g1",
+    "ws-core",
+    "ws-stretch",
+    "ws-challenge"
+   ],
+   "plan": "Copy the job cards by hand onto 24 scraps of paper, with the job on one side and the answer on the other."
+  }
+ ],
+ "cards_mins": 20,
+ "plan": {
+  "start_options": [
+   "e1",
+   "story",
+   "big_questions",
+   "cards",
+   "g1",
+   "ch1"
+  ],
+  "default_order": [
+   "intro",
+   "e1",
+   "summary",
+   "terms",
+   "explanations",
+   "story",
+   "e2",
+   "a3",
+   "g1",
+   "how_we_found_out",
+   "agreed",
+   "challenging",
+   "a1",
+   "ch1",
+   "big_questions",
+   "open_questions",
+   "roots",
+   "quiz",
+   "a2",
+   "p1",
+   "ws-core",
+   "ws-stretch",
+   "ws-challenge"
+  ],
+  "core": [
+   "e1",
+   "e2",
+   "g1"
+  ],
+  "spine": [
+   "intro",
+   "e1",
+   "explanations",
+   "roots",
+   "quiz"
+  ]
+ }
 }

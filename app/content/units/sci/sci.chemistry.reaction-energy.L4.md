@@ -370,7 +370,7 @@ She wondered where his heat would be in a year. Then she wondered where the heat
   *Parent says:* Why do we wash hands even though we only touched the outside of the tumblers?  
   *Child mode:* Pour the liquids into the sink. Wash your hands.
   - Note: Do not keep the liquids or use them for anything. If the washing powder touched anyone's skin, wash it off with water.
-### e2 · The rusting test: what does iron need to rust? (20 min, 5 days)
+### e2 · The rusting test: what does iron need to rust? (40 min, 5 days)
 - **question:** Does an iron nail rust in dry air, in damp air, in salty damp air, and under a layer of oil? Which rusts first?
 - **predict:** Before you set up the nails, guess which nail will rust first and which will not rust at all. Say why you think so.
 - **fair test:** All four nails are the same kind and the same size, in the same kind of dish, in the same room. Only the nail's surroundings change. Each is looked at at the same time of day, and a photograph or a drawing is made each time.

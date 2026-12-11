@@ -100,14 +100,14 @@
    "concept": "Action and reaction: when you push something, that thing pushes you back just as hard",
    "status": "defined",
    "definition": "When one thing pushes or pulls a second thing, the second pushes or pulls the first with a force of the same size in the opposite direction. This is Newton's third law of motion.",
-   "description": "Since every force is between two things, what does each of the two feel? Isaac Newton gave the answer in 1687. If you push a wall with 50 newtons, the wall pushes you with 50 newtons, the other way. Not a little less. Exactly the same. He called the two pushes 'action' and 'reaction'. Lean on a wall and you can feel the wall pressing into your palm. Two rubber bands linked together show the rule well. Pull one end, with the other end on a door handle, and both bands stretch by the same amount. The handle pulls back as hard as you pull. This is true for every force ever measured.",
+   "description": "Since every force is between two things, what does each of the two feel? Isaac Newton gave the answer in 1687. If you push a wall with 50 newtons, the wall pushes you with 50 newtons, the other way. Not a little less. Exactly the same. He called the two pushes 'action' and 'reaction'. Lean on a wall and you can feel the wall pressing into your palm. Two rubber bands linked together show the rule well. Pull one end, with the other end on a door handle, and both bands stretch by the same amount. The handle pulls back as hard as you pull. This has held in every careful test of pushes, pulls and attractions so far.",
    "examples": [
     "A book of 1 kilogram presses down on a table with 10 newtons. The table presses up on the book with 10 newtons.",
     "Hit a table with your fist. The table hits your fist equally hard, which is why your hand hurts.",
     "The Earth pulls a falling mango down. The mango pulls the Earth up with the same force."
    ],
    "perspectives": [],
-   "one_view": "Newton's third law has been tested for more than 300 years, from colliding marbles to planets, and no exception has been found for forces between two bodies.",
+   "one_view": "Newton's third law has been tested for more than 300 years, from colliding marbles to planets, and no exception has been found for everyday pushes and pulls and for gravity.",
    "art": "A child pushing a wall with a 50 newton arrow from hand to wall, and an equal 50 newton arrow from wall to hand.",
    "context": "This card states the rule of action and reaction with numbers."
   },
@@ -144,7 +144,7 @@
    "concept": "Rockets and squid move by pushing something backward",
    "status": "defined",
    "definition": "A rocket throws hot gas backward at great speed, and the gas pushes the rocket forward. A rocket needs nothing outside to push against.",
-   "description": "Throwing a heavy bag makes a skater roll back. A rocket does this without stopping. It burns fuel and throws the hot gas out of the back at several kilometres each second. The rocket pushes the gas backward, and the gas pushes the rocket forward. No air is needed, so a rocket works in empty space. In 1920 an American newspaper mocked the rocket builder Robert Goddard, saying a rocket would have nothing to push against in space. In 1969, as people flew to the Moon, the paper printed a correction. India's LVM3 rocket, about 640 tonnes at lift-off, sent Chandrayaan-3 towards the Moon on 14 July 2023. Ritu Karidhal Srivastava had been mission director of Chandrayaan-2, four years earlier.",
+   "description": "Throwing a heavy bag makes a skater roll back. A rocket does this without stopping. It burns fuel and throws the hot gas out of the back at several kilometres each second. The rocket pushes the gas backward, and the gas pushes the rocket forward. No air is needed, so a rocket works in empty space. In 1920 an American newspaper criticised the rocket builder Robert Goddard, saying a rocket could not work in space, because it would have nothing to push against. The newspaper was wrong. In 1969, as people flew to the Moon, the paper printed a correction. India's LVM3 rocket, about 640 tonnes at lift-off, sent Chandrayaan-3 towards the Moon on 14 July 2023. Ritu Karidhal Srivastava had been mission director of Chandrayaan-2, four years earlier.",
    "examples": [
     "A squid draws water into their body and squirts it out through a narrow tube. The water goes one way and the squid shoots the other way.",
     "Let go of a blown-up balloon without tying it. Air rushes out of the neck and the balloon flies the opposite way.",
@@ -196,9 +196,9 @@
    "concept": "A cause can travel far before its effect shows: the vultures of India",
    "status": "defined",
    "definition": "In a web of living beings, a small change in one place can pass through many links and show up as a large effect somewhere unexpected.",
-   "description": "Loops and chains can be very long. In the 1990s India's vultures began dying in huge numbers. Within about fifteen years, more than 95 in every 100 were gone. Vibhu Prakash of the Bombay Natural History Society had been counting them and raised the alarm. Nobody knew the cause until 2004. Then a team led by Lindsay Oaks traced it to diclofenac, a painkiller given to cattle. Vultures who ate the bodies of treated cattle died of kidney failure. The chain went on. With few vultures left, dead cattle lay in the open. Dogs who fed on them grew in number, and more people were bitten and caught rabies. India banned the cattle drug in 2006. A kindness to a cow had reached, link by link, to a child bitten by a dog.",
+   "description": "Loops and chains can be very long. In the 1990s India's vultures began dying in huge numbers. Within about fifteen years, more than 95 in every 100 were gone. Vibhu Prakash of the Bombay Natural History Society had been counting them and raised the alarm. Nobody knew the cause until 2004. Then a team led by Lindsay Oaks traced it to diclofenac, a painkiller given to cattle. Vultures who ate the bodies of treated cattle died of kidney failure. India banned the cattle drug in 2006. A study in 2024 argued that the chain went further. With few vultures left, dead cattle lay in the open, dogs who fed on them grew in number, and more people were bitten and caught rabies. Not every scientist accepts the last links. If they are right, a kindness to a cow reached, link by link, to a child bitten by a dog.",
    "examples": [
-    "Diclofenac in a cow, then a dead vulture, then uneaten carcasses, then more dogs, then more dog bites, then more rabies in people.",
+    "Diclofenac in a cow, then a dead vulture, then uneaten carcasses, then more dogs, then more dog bites, then, as one study argues, more rabies in people.",
     "Vulture breeding centres such as the one at Pinjore in Haryana now raise chicks to release."
    ],
    "perspectives": [],
@@ -210,7 +210,7 @@
    "concept": "Engineers trace causes backwards by asking 'why?' again and again",
    "status": "defined",
    "definition": "Root cause analysis is a way of solving a problem by tracing the chain of causes backwards until you reach one you can change.",
-   "description": "The vulture puzzle was solved by tracing a long chain backwards. Engineers do this on purpose. One method came from Sakichi Toyoda, who built looms in Japan about a hundred years ago. When something fails, ask 'why?' and then ask 'why?' of each answer, about five times. A water tank on a terrace overflows. Why? The pump did not switch off. Why? The float switch stuck. Why? It was coated in scale. Why? Nobody cleaned it for two years. Why? Nobody had the job of cleaning it. Mopping the terrace treats the last effect. Giving someone the job treats the first cause. After every plane or train accident, investigators work this way.",
+   "description": "The vulture puzzle was solved by tracing a long chain backwards. Engineers do this on purpose. One method is credited to Sakichi Toyoda, who built looms in Japan about a hundred years ago. When something fails, ask 'why?' and then ask 'why?' of each answer, about five times. A water tank on a terrace overflows. Why? The pump did not switch off. Why? The float switch stuck. Why? It was coated in scale. Why? Nobody cleaned it for two years. Why? Nobody had the job of cleaning it. Mopping the terrace treats the last effect. Giving someone the job treats the first cause. After plane and train accidents, investigators often work this way.",
    "examples": [
     "A doctor does not stop at 'the child has a fever'. She asks what is causing the fever.",
     "A cycle tyre goes flat every week. Pumping it treats the effect. Finding the thorn stuck in the tyre treats the cause."
@@ -246,7 +246,7 @@
    "concept": "Choice: when you decide, you become one of the causes",
    "status": "idea",
    "definition": "A choice is a decision made by a living being between things they could do. A choice is a cause, because the world goes differently depending on it.",
-   "description": "Besides traceable causes and chance, there is a third thing in the world's chains: choosing. A ball lies on the floor. You can kick it or leave it. If you kick, the window may break. Your choice has become a cause. Choosing is not only human. A crow picks which twig to carry. A bacterium swims on towards sugar or tumbles and tries a new direction. A plant's root grows towards the damp side of a pot. Living beings sense, weigh and decide. Many scientists call the simpler cases automatic responses. But your choice also has causes behind it: hunger, memories, what you were taught, what you ate this morning. So is a choice a new beginning, or one more link in the chain?",
+   "description": "Besides traceable causes and chance, there is a third thing in the world's chains: choosing. A ball lies on the floor. You can kick it or leave it. If you kick, the window may break. Your choice has become a cause. Choosing is not only human. A crow picks which twig to carry. A bacterium swims on towards sugar or tumbles and tries a new direction. A plant's root grows towards the damp side of a pot. Living beings sense and respond, and many seem to choose between things they could do. Many scientists call the simpler cases automatic responses. But your choice also has causes behind it: hunger, memories, what you were taught, what you ate this morning. So is a choice a new beginning, or one more link in the chain?",
    "examples": [
     "You are angry and choose not to shout. The chain that anger usually starts does not run.",
     "In 2007 Björn Brembs and his colleagues found that a fruit fly held in a plain white space still turned left and right in patterns. The turns were neither steady nor like tossed coins."
@@ -316,7 +316,7 @@
    "concept": "The same word, read in different ways, and why karma must never be used to blame",
    "status": "debated",
    "definition": "Karma can be read as a statement about habits in this life, or as a claim about justice across many lives. The first can be studied. The second cannot be tested.",
-   "description": "People who use the word karma mean two rather different things. One reading stays inside a single life. Each kind act makes the next kind act easier, and each lie makes the next lie easier. What you do, you become. Studies of habit agree with this much. The other reading says the universe keeps accounts across lives, so that each being's luck is earned. No test can check this, because any result can be explained by a life nobody remembers. This second reading has been used to do harm. B. R. Ambedkar wrote that it was used to tell people born into hardship that they deserved it. A child's illness has causes that can be found: a germ, a gene, an accident, chance. It is never a punishment.",
+   "description": "People who use the word karma mean two rather different things. One reading stays inside a single life. Each kind act makes the next kind act easier, and each lie makes the next lie easier. What you do, you become. Studies of habit agree with this much. The other reading says the universe keeps accounts across lives, so that each being's luck is earned. No test can check this, because any result can be explained by a life nobody remembers. This second reading has been used to do harm. B. R. Ambedkar wrote that it was used to tell people born into hardship that they deserved it. A child's illness has causes that can be found: a germ, a gene, an accident, chance. Nobody should tell a sick child that it is a punishment.",
    "examples": [
     "In the 1960s the psychologist Melvin Lerner found that people who watched someone suffer for no reason often began to think badly of that person. People want the world to be fair so much that they invent a reason.",
     "Saying 'she must have done something to deserve it' about a person who is ill or poor is this mistake."
@@ -340,7 +340,7 @@
    "definition": "Newton's third law is about two forces, equal in size, at the same instant, on two different objects. Karma is about a being's actions and what later comes to that same being.",
    "description": "People often say 'Every action has an equal and opposite reaction, so science has proved karma.' Set the two side by side. Newton's rule is about forces, measured in newtons. Karma is about deeds and intentions, which have no unit. In Newton's rule both forces exist at the same instant. In karma the result comes later, perhaps much later. Newton's reaction acts on the other object. Karma's result is said to return to the doer. And Newton's rule holds for a stone as much as for a person, with no question of good or bad. The English word 'action' is doing two different jobs. The two ideas share a shape, that nothing done is one-sided. That is a likeness, and it is not a proof.",
    "examples": [
-    "A boy pushes his friend. Newton's rule says the friend's body pushed the boy's hand back at that instant. It says nothing about whether the boy will be pushed tomorrow.",
+    "A girl pushes her friend. Newton's rule says the friend's body pushed the girl's hand back at that instant. It says nothing about whether the girl will be pushed tomorrow.",
     "A phrase can sound scientific because it borrows a law's words. Check if it borrows the law's meaning too."
    ],
    "perspectives": [],
@@ -500,7 +500,7 @@
    "Thenmozhi, who was ten and lived next door, had come running. She looked at the pieces and at the shelf, which was hanging by one corner. 'Wait,' she said. 'Tell me exactly what happened.'",
    "'I threw the ball at the wall. It hit the shelf. The shelf tipped, and the pot fell.'",
    "'The ball hit the shelf,' said Thenmozhi, 'and the shelf hit the ball. That is why the ball came back to you. Both got pushed.' She took a pencil from behind her ear and wrote on the back of a calendar page: 1. Anbu's throw.",
-   "Zeenath aunty came in from across the lane. She mended furniture for half the town. She took one look at the shelf and groaned. 'That bracket has been loose since Pongal. Kamala amma asked me twice. A good bracket would have laughed at a rubber ball. Write me down.'",
+   "Zeenath aunty came in from across the lane. She mended furniture for half the town. She took one look at the shelf and groaned. 'That bracket has been loose since Pongal. Kamala amma asked me twice. A good bracket would not have budged for a rubber ball. Write me down.'",
    "Thenmozhi wrote: 2. Loose bracket.",
    "Kamala paati came slowly from the back with a cloth for the water. She was not angry. 'I put the pot at the very edge,' she said. 'The middle was full of pickle jars. Write that.' She wiped the floor. 'And child, do not look so stricken. Everything that is made has its day. It was this pot's time. And what a person throws comes back to them. That is karma.'",
    "Thenmozhi stopped writing. 'Paati, the pot did nothing bad.'",
@@ -819,7 +819,7 @@
   },
   {
    "term": "Rabies",
-   "meaning": "Rabies is a disease caused by a virus. A bite from an animal who carries the virus can pass the virus on, and vaccines protect against it.",
+   "meaning": "Rabies is a disease caused by a virus. A bite from an animal who carries the virus can pass the virus on, and vaccines protect against it. After a bite, wash the wound well with soap and running water.",
    "example": "A person bitten by a dog should go to a doctor at once.",
    "art": "A health worker holding a vaccine and a small dog sitting calmly nearby."
   },
@@ -832,7 +832,7 @@
   {
    "term": "Atom",
    "meaning": "An atom is an extremely small piece of matter. Everything around you is made of atoms.",
-   "example": "A drop of water holds more atoms than there are drops in all the seas.",
+   "example": "A single drop of water holds more than a million million million atoms.",
    "art": "A tiny ball with an even tinier centre."
   },
   {
@@ -1071,7 +1071,7 @@
      "buy": "b-balloons"
     },
     {
-     "item": "3 metres of plain thread or thin string, not coated",
+     "item": "4 metres of plain thread or thin string, not coated",
      "qty": 1
     },
     {
@@ -1116,7 +1116,7 @@
     {
      "id": "e2s1",
      "mins": 5,
-     "do": "Thread the straw onto the string. Tie the string between two chairs about three metres apart, pulled tight. Slide the straw to one end.",
+     "do": "Thread the straw onto the string. Tie the string between two chairs about three metres apart, pulled tight, with a grown-up or a heavy bag on each chair so that the chairs do not slide. Slide the straw to one end.",
      "say": "Make a track with a string and a straw.",
      "kid": "Thread the straw on the string. Tie it between two chairs.",
      "adult": false,
@@ -1125,7 +1125,7 @@
     {
      "id": "e2s2",
      "mins": 10,
-     "do": "Blow up the balloon to the small size. Pinch the neck with the peg and tape the balloon to the straw, with the neck pointing back. Take off the peg and let go. Measure how far the balloon travels. Do three runs, then repeat with the medium size and the big size.",
+     "do": "Blow up the balloon to the small size. Pinch the neck with the peg and tape the balloon to the straw, with the neck pointing back. Take off the peg and let go. Measure how far the balloon travels. If it reaches the end of the string, write 'to the end'. Do three runs, then repeat with the medium size and the big size.",
      "say": "Blow up a small balloon. Let it go. Measure how far it runs. Do it again with a bigger one.",
      "kid": "Blow up a balloon. Peg it. Let go. Measure the run.",
      "adult": false,
@@ -1230,20 +1230,20 @@
        "b": "A cause of: The idli batter rose overnight. Without it, nothing would make the batter rise."
       },
       {
-       "f": "The night was warm enough for them to be busy.",
-       "b": "A cause of: The idli batter rose overnight. Without it, they would have worked far more slowly."
+       "f": "The night was warm enough for them to grow and make gas quickly.",
+       "b": "A cause of: The idli batter rose overnight. Without it, they would have grown and made gas far more slowly."
       },
       {
        "f": "The batter was left to rest for many hours.",
-       "b": "A cause of: The idli batter rose overnight. Without it, they would not have had time to make enough gas."
+       "b": "A cause of: The idli batter rose overnight. Without it, there would not have been enough time to make enough gas."
       },
       {
        "f": "Heavy rain soaked the ground.",
        "b": "A cause of: The school cricket match was cancelled. Without it, the ground would have been dry enough to play."
       },
       {
-       "f": "The ground had no drain.",
-       "b": "A cause of: The school cricket match was cancelled. Without it, the water would have run away."
+       "f": "The ground drained badly.",
+       "b": "A cause of: The school cricket match was cancelled. With good drainage, the water would have run away."
       },
       {
        "f": "The umpires judged it unsafe to play.",
@@ -1282,7 +1282,7 @@
        "b": "Not a cause. A bicycle tyre went flat would have happened all the same."
       },
       {
-       "f": "The vessel was made of steel.",
+       "f": "The vessel had a blue handle.",
        "b": "Not a cause. The idli batter rose overnight would have happened all the same."
       },
       {
@@ -1848,10 +1848,10 @@
   "ISRO rockets at Sriharikota work by action and reaction. The engines throw hot gas down and the gas pushes the rocket up. Women engineers have helped to lead missions that rely on this.",
   "A swimmer pushes the water backward, and the water pushes the swimmer forward. Watch a swimmer or a boat's oars, and notice the water swirling behind.",
   "A squid or an octopus swims by squirting water out and being pushed the other way. This is a rocket in a living body.",
-  "India's vulture story shows how a chain of causes can run far. When a cattle painkiller poisoned vultures, dogs and rabies cases rose, and the ban in 2006 broke the chain.",
-  "Engineers ask why five times when a pump, a bridge or a lift fails, to find a cause they can mend. The method began in a factory that built looms in Japan.",
+  "India's vulture story shows how a chain of causes can run far. When a cattle painkiller poisoned vultures, one study argues that dogs and rabies cases rose too. The ban in 2006 cut the first link.",
+  "Engineers ask why five times when a pump, a bridge or a lift fails, to find a cause they can mend. The method is credited to a Japanese maker of looms.",
   "A thermostat in a fridge or a cooker is a steady feedback loop: the cooling stops when the fridge is cold enough, and starts when it is warm.",
-  "Doctors and public health workers trace the causes of an illness by asking which changes would stop it, as in a fair test. This is how people found that dirty water caused cholera."
+  "Doctors and public health workers trace the causes of an illness by asking which changes would stop it, as in a fair test. This is how the doctor John Snow traced a cholera outbreak in London in 1854 to one water pump."
  ],
  "ask_kids": [
   "Think of something that went wrong today. How many causes can you find? Which one could you change?",
@@ -1865,32 +1865,32 @@
  ],
  "jokes": [
   {
-   "j": "What did the door handle say to the rubber band?",
-   "a": "Stop pulling my leg. I am pulling yours exactly as hard."
+   "j": "Two friends pull a rope in a tug of war and nobody moves. What does the physics teacher say?",
+   "a": "Equal and opposite. Now call it a draw and go for chai."
   },
   {
-   "j": "I asked the wall why it pushed me back so hard. What did it say?",
-   "a": "You started it. I said, we both started it at the same moment."
+   "j": "Why is a wall a fair judge?",
+   "a": "It gives back exactly as much as it gets."
   },
   {
    "j": "A boy says every time he eats a mango, his friend gets angry. What does the teacher say?",
    "a": "Cause and effect. He eats his friend's mango."
   },
   {
-   "j": "How do you make a rubber band very sad?",
-   "a": "Ask it to stretch the truth."
+   "j": "What did the science teacher say about a story that grew bigger every time it was told?",
+   "a": "A runaway loop. It stretches the truth every time."
   },
   {
-   "j": "Why was the rubber band late for school?",
-   "a": "It was stretched for time."
+   "j": "How many whys does an engineer ask before lunch?",
+   "a": "About five. Then she asks what is for lunch."
   },
   {
-   "j": "What did the feedback loop say?",
-   "a": "Hear me out. Hear me out. Hear me out."
+   "j": "What do you call a microphone squeal, explained?",
+   "a": "A feedback loop with the volume turned up."
   },
   {
-   "j": "I told my balloon a secret. What happened?",
-   "a": "It let it all out in one go and flew round the room telling everyone."
+   "j": "Why did the untied balloon zoom round the room?",
+   "a": "Action and reaction. The air went one way, so the balloon went the other."
   },
   {
    "j": "Why did the rocket scientist push the wall for an hour?",
@@ -1898,7 +1898,7 @@
   },
   {
    "j": "What do you call a cause that nobody can find?",
-   "a": "A very good hider."
+   "a": "Still a cause. Only very well hidden."
   }
  ],
  "maths": [
@@ -1911,7 +1911,7 @@
    "why_maths": "The stretch is the length minus the resting length. A pull is read from the stretch, so the sum is how a rubber band becomes a measurer."
   },
   {
-   "problem": "A force of 16 newtons pushes a 2 kilogram trolley and a 8 kilogram trolley, one at a time. The lighter one speeds up 4 times as much. How do the masses show that?",
+   "problem": "A force of 16 newtons pushes a 2 kilogram trolley and an 8 kilogram trolley, one at a time. The lighter one speeds up 4 times as much. How do the masses show that?",
    "answer": "8 ÷ 2 = 4. The mass is 4 times smaller, so the speeding up is 4 times bigger.",
    "explain": "The same force changes motion more for a smaller mass. The 8 kilogram trolley has 4 times the mass of the 2 kilogram trolley, so it speeds up 4 times less.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
@@ -2005,13 +2005,13 @@
    "used_in": [
     "e2"
    ],
-   "plan": "Use a plastic bag held shut by a clothes peg, but ask a grown-up first."
+   "plan": "Skip the balloon rocket. The Two Rubber Bands Test already shows the idea."
   },
   {
    "id": "b-thread",
    "item": "A reel of plain cotton thread or thin string",
    "kind": "material",
-   "why": "For the balloon track, 3 metres. About Rs 10 to Rs 30. Do not use coated or sharp thread.",
+   "why": "For the balloon track, 4 metres. About Rs 10 to Rs 30. Do not use coated or sharp thread.",
    "url": "https://www.amazon.in/s?k=cotton+thread+reel",
    "used_in": [
     "e2"
@@ -2247,7 +2247,7 @@
    "items": [
     {
      "t": "sort",
-     "p": "In the story A thorn pierces a tyre, and the tyre goes flat, sort each part.",
+     "p": "A thorn pierces a tyre, and the tyre goes flat. Sort each part.",
      "cats": [
       "Cause",
       "Effect"
@@ -2380,11 +2380,11 @@
     },
     {
      "t": "mcq",
-     "p": "A coin lands heads. Why do we call that chance?",
+     "p": "A raindrop runs down a window and lands on one spot. Why do we call the spot chance?",
      "opts": [
-      "The causes are too many and too fine to follow",
-      "Heads has no cause at all",
-      "The coin was lucky"
+      "Nobody can follow all the causes that steered the drop",
+      "The drop had no cause at all",
+      "The window was lucky"
      ],
      "a": 0,
      "why": "The thumb, the spin and the air all act as causes. We say chance when they are too tangled to trace.",
@@ -3023,7 +3023,7 @@
   },
   {
    "t": "mcq",
-   "p": "Someone says, they deserved what happened. Which is a good question to ask?",
+   "p": "Someone says, they deserved what happened. Which is a useful question for finding the causes?",
    "opts": [
     "Why not agree, since bad things happen to bad people?",
     "Why ask? It is rude to question",

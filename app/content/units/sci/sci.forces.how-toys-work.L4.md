@@ -332,7 +332,7 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
   - Note: No card has a single 'right' rule in every case. A strong game ends with an argument that two rules both fit. That is part of the idea of the lesson.
 
 ## Experiments
-### e1 · The Bottle Race: what is inside? (35 min)
+### e1 · The Bottle Race: what is inside? (40 min)
 - **question:** Three bottles look the same from outside. One is full of water, one is packed tight with sand, salt or atta, and one is empty. Which should reach the bottom of a slope first, and does the heavier one win?
 - **predict:** Before the first race, guess the order in which the three bottles will reach the bottom. Say why you think so. Write your guess down and do not change it.
 - **fair test:** The bottles, the caps, the board, the slope and the starting line all stay the same. The bottles are let go together and never pushed. Only what is inside changes. Each pair is raced three times with the lanes swapped each time, because one race can be a fluke.

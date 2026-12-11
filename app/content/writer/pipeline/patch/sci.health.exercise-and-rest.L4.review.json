@@ -1,0 +1,225 @@
+{
+ "unit": "sci.health.exercise-and-rest.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.3.examples.1",
+   "value": "In 1999 Christopher Cole and other doctors in Cleveland, in the United States, reported on about 2,400 adults who were having a heart test. Over the next six years, more of those whose pulse fell slowly in the first minute after exercise died than of those whose pulse fell fast. It is a result for a group, and it cannot tell any one person what will happen."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.perspectives.1.explanation",
+   "value": "In these traditions the healer feels more than the count. She notes how strong, how deep and how even the pulse is, with three fingers on the wrist. How far two healers read the same thing from one pulse is still an open question for research. Modern doctors also note the rhythm and strength of a pulse, but in fewer words."
+  },
+  {
+   "op": "set",
+   "path": "explanations.5.perspectives.1.explanation",
+   "value": "They gathered earlier summaries of many trials and found the proof of a benefit for thinking weaker than often claimed. They say exercise is worth doing for the body anyway, and the claim about thinking needs better trials."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.description",
+   "value": "If an hour of movement helps, what about the other hours? In 1953 Jerry Morris, a doctor in London, compared the two workers on double-decker buses. Drivers sat all day. Conductors climbed hundreds of stairs a day. The conductors had clearly fewer heart attacks. Since then, long sitting has been linked with illness in many studies. But the cause is argued. Perhaps sitting itself does harm. Perhaps sitters simply move less. The way of resting may matter too. People who rest by squatting or sitting on the floor keep their leg muscles lightly at work."
+  },
+  {
+   "op": "set",
+   "path": "explanations.8.examples.2",
+   "value": "Sheetal Devi, an archer from Jammu and Kashmir, was born without arms. She holds the bow with her leg, pulls the string with her shoulder and lets go with her jaw. With her team-mate Rakesh Kumar she won the bronze medal in the mixed team compound event at the Paris Paralympic Games in 2024."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.description",
+   "value": "People are animals, so it is fair to ask if other animals also move for no outside reason. Young goats leap and puppies chase, and biologists call this play. In 2014 Johanna Meijer and Yuri Robbers, in the Netherlands, tried a test. They placed a running wheel outdoors, in a garden and in sand dunes, and filmed it over a long time. Wild mice came and ran on the wheel, again and again. Many still came when there was no food nearby. Rats, shrews and frogs used the wheel as well. Why they run is not known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.0",
+   "value": "The wild mice ran in bouts about as long as mice in a laboratory cage do, and no one gave them food or any other prize for it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.0.explanation",
+   "value": "She suggests that running on a wheel is a behaviour the animals choose, and not only a result of living in a cage."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.who",
+   "value": "Researchers who study animal behaviour, in general"
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.perspectives.1.explanation",
+   "value": "A wheel is a new and strange object, so the mice may have been exploring it. What a mouse senses while running is not known."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.description",
+   "value": "Running, mouse or child, has to be paid for. The fuel comes from food. The body breaks food down, and blood carries the fuel to every cell. Scientists count this fuel as energy, in units called kilocalories. Energy is a number that physicists can calculate and track very exactly. What energy finally is, science cannot yet say. A child of about nine uses roughly 2,000 kilocalories a day, a little more or less for each child. Most of this is spent just staying alive: keeping the body's heat, pumping blood and running the brain. Food also gives protein and minerals, the material from which muscle and bone are rebuilt."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.examples.0",
+   "value": "In 2014 Christopher Kuzawa's team worked out that a child's brain, at about five years old, uses about two thirds of the energy that the resting body spends."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.description",
+   "value": "After the game and the water, you lie on the mat and do nothing. The muscles refill. What does the brain do? In 2001 Marcus Raichle, in the United States, measured brains at rest. He found that a resting brain uses nearly as much energy as a brain working on a hard sum. Some areas even become more active when a person stops a task and lets the mind wander. Scientists later called these areas the default mode network. So there are different kinds of rest. The muscles can rest while the mind is busy, and attention can rest while the body walks."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.0",
+   "value": "In 2011 Cheri Mah, at Stanford University, asked eleven basketball players to sleep for about ten hours a night for several weeks. They sprinted faster, and their shooting got better by about 9 percent."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Sweat is almost all water with a little salt. Measurements by researchers find only tiny traces of pollutants in sweat, small beside what the body clears in other ways. The liver and kidneys clear wastes. Sweat is for cooling."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, doctors treated a weak heart with rest. It fitted what they saw: a sick person felt worse on walking and better in bed. Many also feared that hard exercise strained the heart. In London in 1949, the doctor Jerry Morris began collecting the records of about 31,000 transport workers. He compared the two kinds of worker on double-decker buses. The drivers sat for most of a shift. The conductors climbed about 500 to 750 stairs a day. In 1953 he reported that conductors had roughly half as many deadly heart attacks as drivers. Postmen who walked their rounds did better than clerks at desks in the same way. Many doctors doubted him. Perhaps fitter men chose to be conductors. Morris tested that doubt himself. He checked the waist sizes of the uniforms first given to both groups, and found that the drivers had been a little larger from the start. So the question stayed open. In the 1960s and 1970s Ralph Paffenbarger followed dock workers and then about 17,000 former students in the United States for years. The more active people again had less heart disease, whatever their build. Today people recovering from heart illness are given exercise, with a doctor's guidance, where once they were given bed rest."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, doctors treated a weak heart with rest. It fitted what they saw: a sick person felt worse on walking and better in bed. Many also feared that hard exercise strained the heart. In London in 1949, the doctor Jerry Morris began collecting the records of about 31,000 transport workers. He compared the two kinds of worker on double-decker buses. The drivers sat for most of a shift. The conductors climbed about 500 to 750 stairs a day. In 1953 he reported that conductors had clearly fewer heart attacks than drivers, and fewer deadly ones. Postmen who walked their rounds did better than clerks at desks in the same way. Many doctors doubted him. Perhaps fitter men chose to be conductors. Morris tested that doubt himself. He checked the waist sizes of the uniforms first given to both groups, and found that the drivers had been a little larger from the start. So the question stayed open. In the 1960s and 1970s Ralph Paffenbarger followed dock workers and then about 17,000 former students in the United States for years. The more active people again had less heart disease, whatever their build. Today people recovering from heart illness are given exercise, with a doctor's guidance, where once they were given bed rest."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For most of history, doctors treated a weak heart with rest. It fitted what they saw: a sick person felt worse on walking and better in bed. Many also feared that hard exercise strained the heart. In London in 1949, the doctor Jerry Morris began collecting the records of about 31,000 transport workers. He compared the two kinds of worker on double-decker buses. The drivers sat for most of a shift. The conductors climbed about 500 to 750 stairs a day. In 1953 he reported that conductors had clearly fewer heart attacks than drivers, and fewer deadly ones. Postmen who walked their rounds did better than clerks at desks in the same way. Many doctors doubted him. Perhaps fitter men chose to be conductors. Morris tested that doubt himself. He checked the waist sizes of the uniforms first given to both groups, and found that the drivers had been a little larger from the start. So the question stayed open. In the 1970s and 1980s Ralph Paffenbarger followed dock workers and then about 17,000 former students in the United States for years. The more active people again had less heart disease, whatever their build. Today people recovering from heart illness are given exercise, with a doctor's guidance, where once they were given bed rest."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.when",
+   "value": "1949 to the 1980s"
+  },
+  {
+   "op": "set",
+   "path": "story.text.3",
+   "value": "Asha gurukkal, their teacher, had been oiling a long cane staff by the door. She put it down. 'Irfan, enough. Both of you sit. Two fingers here, very gently, on one side only.' She touched the side of her own neck. 'Find the knock.'"
+  },
+  {
+   "op": "set",
+   "path": "story.epiphany",
+   "value": "A heart never stops, and a heart rests after every beat. Both are true, because the rest is inside the work. When the heart hurries, the rest shrinks first, and a trained heart usually has longer rests."
+  },
+  {
+   "op": "set",
+   "path": "story.text.22",
+   "value": "Nila thought about her wobbling leg. She had put her foot down, and she had called that failing. But her heart rested between beats, ninety times a minute."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.23.f",
+   "value": "Swinging a leg slowly, with a rest after each swing"
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.0.items.23.b",
+   "value": "Level 4 out of 6. Steady, slow movement raises the pulse a little. Pulse levels are usual guides and vary between people."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.fair_test",
+   "value": "Two tissue squares are the same size, are wet with the same number of drops from the same spoon, and lie on two plates of the same kind, about a metre apart, in the same room. Only one thing differs: one is fanned with a card and one is left still. If time allows, the test is repeated once or twice more with new squares, because one try can be a fluke."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.materials.1",
+   "value": {
+    "item": "2 steel plates or trays of the same kind",
+    "qty": 2
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.setup.0.caption",
+   "value": "1. Lay one tissue square on each of two plates, and put the plates about a metre apart."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.setup.0.art",
+   "value": "Two steel plates a metre apart, each with one tissue square."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.0.do",
+   "value": "Lay one tissue square on each plate, with the plates about a metre apart. Drip exactly 10 drops of room-temperature water on each, using the same spoon, in the middle. Start the timer."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.do",
+   "value": "Fan the left square gently with the card for 1 minute, 20 centimetres above it, using slow strokes, and do the same again at 5 and 10 minutes. Between fannings leave both squares alone. Do not touch either square."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "At 5, 10 and 15 minutes look at both squares. Write wet, damp or dry. Press nothing. If you have time, do the whole test once or twice more with new squares."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.parent",
+   "value": "If both squares are still wet at 15 minutes, compare how dark they look and write 'darker' and 'lighter'. A fanned square usually dries first, but a very humid day can hide the difference."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.1.parent",
+   "value": "Fan the same way each time, and keep the card's breeze away from the still square. On a very humid day both squares may stay wet for a long time, so look at the colour and darkness and compare them, and do not wait for dry."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.creative.0",
+   "value": "Line a cardboard box with an old cloth and use it as a sound box with a lid of cloth on top."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try surprising fixes. Make a tent from a bedsheet over two chairs. Lean cardboard boxes in a ring. Build a fort of books and pillows with a cloth roof. Test sound and light for each. Light test: in a dim room, put a torch inside the closed corner and see how much leaks."
+  },
+  {
+   "op": "set",
+   "path": "projects.0.materials.2.item",
+   "value": "coloured pencils in green, yellow, orange, red and dark red (or any six colours, one for each band)"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.0",
+   "value": {
+    "t": "mcq",
+    "p": "Meena counts 29 taps in 30 seconds. What is her pulse in beats per minute?",
+    "opts": [
+     "29",
+     "87",
+     "58"
+    ],
+    "a": 2,
+    "why": "Double the count, because a minute is two lots of 30 seconds. 29 × 2 = 58. If you chose 29, you counted only half a minute.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.p",
+   "value": "A pulse reads 160, then 130, 112 and 104 at minutes 0, 1, 2 and 3. When does it fall most?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.0.items.9.why",
+   "value": "It drops by 30 in the first minute, 18 in the next and 8 in the next. Recovery is steep at first and flatter later."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.12",
+   "value": {
+    "t": "truefalse",
+    "p": "A pulse number alone can tell you whether a person is healthy.",
+    "a": false,
+    "why": "False. Health has more than one definition, and pulse leaves out safety, friends, rest and how a person lives. A person with a body that works differently can be strong and well.",
+    "outcome": 0
+   }
+  }
+ ]
+}

@@ -71,7 +71,7 @@ Your heart is a hollow muscle about the size of your fist. Each time the heart s
 - e.g. The pulse can also be felt at the side of the neck, beside the windpipe, where a larger artery passes.
 - e.g. Use your fingers and never your thumb. The thumb has a small pulse of its own, which mixes up the count.
 - **Ibn al-Nafis of Damascus and Cairo, about 1242 CE, and William Harvey of England, in 1628:** Ibn al-Nafis wrote that blood goes from the right side of the heart through the lungs to the left side. Harvey later showed by measurements that blood goes round the whole body in a loop and comes back to the heart. Before them, most doctors held that blood was made fresh in the liver and used up.
-- **Vaidyas who practise nadi pariksha in Ayurveda, and doctors of traditional Chinese medicine:** In these traditions the healer feels more than the count. She notes how strong, how deep and how even the pulse is, with three fingers on the wrist. Modern tests have not found that two healers reliably read the same thing from one pulse. Modern doctors also note the rhythm and strength of a pulse, but in fewer words.
+- **Vaidyas who practise nadi pariksha in Ayurveda, and doctors of traditional Chinese medicine:** In these traditions the healer feels more than the count. She notes how strong, how deep and how even the pulse is, with three fingers on the wrist. How far two healers read the same thing from one pulse is still an open question for research. Modern doctors also note the rhythm and strength of a pulse, but in fewer words.
 ### A resting pulse is a number that differs between people, between ages and between animals · *defined*
 **Definition:** The resting pulse is the number of heartbeats in one minute when the body has been still and calm for a few minutes.
 
@@ -92,7 +92,7 @@ A working muscle uses oxygen and fuel many times faster than a resting one. Bloo
 
 Sit down after hard play and your legs are still at once. Your heart is not. The muscles still have fuel stores to refill. The body also has extra heat to move to the skin. Both jobs need blood, so the heart stays fast and then slows as the jobs finish. The pulse usually drops a lot in the first minute and less in each minute after that. In people who are active often, the pulse usually comes down faster. One slow comeback tells you little, though. A hot room, a cold, excitement or a short night can each slow it.
 - e.g. A pulse of 150 straight after jumping might read about 120 one minute later, 105 after two minutes and 95 after five.
-- e.g. In 1999 Christopher Cole and other doctors in Cleveland, in the United States, reported on about 2,400 adults. Those whose pulse fell slowly in the first minute after exercise had more heart trouble in later years.
+- e.g. In 1999 Christopher Cole and other doctors in Cleveland, in the United States, reported on about 2,400 adults who were having a heart test. Over the next six years, more of those whose pulse fell slowly in the first minute after exercise died than of those whose pulse fell fast. It is a result for a group, and it cannot tell any one person what will happen.
 - e.g. You keep breathing hard for a while after a race for the same reason: the body is still using extra oxygen.
 ### A body changes where it is used: heart, muscles and bones grow stronger under load · *defined*
 **Definition:** Training is the slow change in a body part that is used often and a little harder than usual. The part rebuilds itself to match the load.
@@ -110,7 +110,7 @@ If use changes muscle and bone, does movement change the brain as well? During e
 - e.g. Many children say they can sit and read more easily after running about. That is a report worth testing, and it is not yet proof.
 - e.g. You could test yourself: do the same kind of puzzle after ten minutes of sitting on one day and after ten minutes of skipping on the next.
 - **Charles Hillman and his team, University of Illinois, 2009:** Children's brain waves and test scores were a little better after one brisk walk. They argue that schools which cut play time to add study time may lose more than they gain.
-- **Luis Ciria and colleagues in Spain, in a review of many trials, 2023:** They re-checked 24 earlier summaries covering more than a hundred trials. The benefit for thinking shrank when small and poorly controlled studies were set aside. They say exercise is worth doing for the body anyway, and the claim about thinking needs better trials.
+- **Luis Ciria and colleagues in Spain, in a review of many trials, 2023:** They gathered earlier summaries of many trials and found the proof of a benefit for thinking weaker than often claimed. They say exercise is worth doing for the body anyway, and the claim about thinking needs better trials.
 ### How much movement? The world's health body suggests an hour a day for children, and most do not get it · *defined*
 **Definition:** The World Health Organization advises that people aged 5 to 17 average at least 60 minutes a day of activity that makes them breathe harder, with bone and muscle strengthening on at least 3 days a week.
 
@@ -121,7 +121,7 @@ The benefits for heart, muscle and bone are firm, so health bodies give advice o
 ### Is long sitting harmful in itself? A bus study began the question, and it is still argued · *debated*
 **Definition:** People who sit for most of the day have more heart disease on average. Scientists disagree on whether the sitting itself causes harm or only the lack of movement.
 
-If an hour of movement helps, what about the other hours? In 1953 Jerry Morris, a doctor in London, compared the two workers on double-decker buses. Drivers sat all day. Conductors climbed the stairs hundreds of times a day. The conductors had clearly fewer heart attacks. Since then, long sitting has been linked with illness in many studies. But the cause is argued. Perhaps sitting itself does harm. Perhaps sitters simply move less. The way of resting may matter too. People who rest by squatting or sitting on the floor keep their leg muscles lightly at work.
+If an hour of movement helps, what about the other hours? In 1953 Jerry Morris, a doctor in London, compared the two workers on double-decker buses. Drivers sat all day. Conductors climbed hundreds of stairs a day. The conductors had clearly fewer heart attacks. Since then, long sitting has been linked with illness in many studies. But the cause is argued. Perhaps sitting itself does harm. Perhaps sitters simply move less. The way of resting may matter too. People who rest by squatting or sitting on the floor keep their leg muscles lightly at work.
 - e.g. Sitting cross-legged on the floor to eat, and squatting to wash clothes or draw a kolam, both use the leg and back muscles more than a chair does.
 - e.g. In 2020 David Raichlen's team measured the Hadza people of Tanzania, who live by hunting and gathering. The Hadza rest for about nine to ten hours a day, as much as office workers do, but mostly by squatting and kneeling.
 - **James Levine, a doctor at the Mayo Clinic in the United States:** He argues that chairs are the problem. Hours in a chair switch off the large leg muscles, and that harms the body even in a person who exercises. He made the saying 'sitting is the new smoking' popular.
@@ -132,20 +132,20 @@ If an hour of movement helps, what about the other hours? In 1953 Jerry Morris, 
 The bus conductors were not playing a sport. They were climbing stairs at work. Exercise means any movement that makes muscles, heart and lungs work harder than at rest. Carrying a pot of water counts. So do dancing, cycling to a friend's house and sweeping a courtyard. India has many old arts of movement, and each trains the body differently. Bodies differ too. A person who uses a wheelchair trains the arms, shoulders and heart. What matters to the body is that it works, and not which game is being played.
 - e.g. Kalaripayattu from Kerala and silambam from Tamil Nadu train balance, speed and bending. Mallakhamb from Maharashtra is done on a wooden pole or a rope. Thang-ta comes from Manipur.
 - e.g. Kabaddi and kho-kho need no equipment at all, only a patch of ground and a line.
-- e.g. Sheetal Devi, an archer from Jammu and Kashmir, was born without arms. She draws the bow with her foot and shoulder, and she won a bronze medal at the Paris Paralympic Games in 2024.
+- e.g. Sheetal Devi, an archer from Jammu and Kashmir, was born without arms. She holds the bow with her leg, pulls the string with her shoulder and lets go with her jaw. With her team-mate Rakesh Kumar she won the bronze medal in the mixed team compound event at the Paris Paralympic Games in 2024.
 ### Do other animals exercise? Wild mice ran on a wheel that nobody made them use · *idea*
 **Definition:** Many non-human animals move when they do not need to for food or escape. Scientists have only hypotheses about why.
 
-People are animals, so it is fair to ask if other animals also move for no outside reason. Young goats leap and puppies chase, and biologists call this play. In 2014 Johanna Meijer and Yuri Robbers, in the Netherlands, tried a test. They placed a running wheel outdoors, in a garden and in sand dunes, and filmed it for three years. Wild mice came and ran on the wheel, again and again. Many still came when there was no food nearby. Rats, shrews and frogs used the wheel as well. Why they run is not known.
-- e.g. Some of the wild mice ran for as long as mice in a laboratory cage do, and some for up to 18 minutes at a stretch.
+People are animals, so it is fair to ask if other animals also move for no outside reason. Young goats leap and puppies chase, and biologists call this play. In 2014 Johanna Meijer and Yuri Robbers, in the Netherlands, tried a test. They placed a running wheel outdoors, in a garden and in sand dunes, and filmed it over a long time. Wild mice came and ran on the wheel, again and again. Many still came when there was no food nearby. Rats, shrews and frogs used the wheel as well. Why they run is not known.
+- e.g. The wild mice ran in bouts about as long as mice in a laboratory cage do, and no one gave them food or any other prize for it.
 - e.g. A lion rests or sleeps for most of the day and hunts in short bursts. A pattern of long rest and brief hard effort suits a lion's body and way of finding food.
-- **Johanna Meijer, Leiden University:** Running seems to be rewarding in itself for a mouse, as it is for many people. So wheel running in a cage is a natural behaviour, and need not be a sign of distress.
-- **Other researchers of animal behaviour who commented on the study:** A wheel is a new and strange object. The mice may have been exploring, or the turning may have caught them in a loop. What a mouse experiences while running cannot yet be measured.
+- **Johanna Meijer, Leiden University:** She suggests that running on a wheel is a behaviour the animals choose, and not only a result of living in a cage.
+- **Researchers who study animal behaviour, in general:** A wheel is a new and strange object, so the mice may have been exploring it. What a mouse senses while running is not known.
 ### Movement and repair run on food, and most of a child's fuel is spent while sitting still · *debated*
 **Definition:** The body gets its fuel and its building material from food. Scientists count the fuel as energy, in kilocalories. They agree on how the fuel is spent at rest and argue about how much extra a very active life uses.
 
-Running, mouse or child, has to be paid for. The fuel comes from food. The body breaks food down, and blood carries the fuel to every cell. Scientists count this fuel as energy, in units called kilocalories. Energy is a number that physicists can calculate and track very exactly. What energy finally is, science cannot yet say. A child of about nine uses roughly 1,700 to 2,000 kilocalories a day. Most of this is spent just staying alive: keeping the body's heat, pumping blood and running the brain. Food also gives protein and minerals, the material from which muscle and bone are rebuilt.
-- e.g. In 2014 Christopher Kuzawa's team worked out that a child's brain, at about five years old, uses close to half of the energy the resting body spends.
+Running, mouse or child, has to be paid for. The fuel comes from food. The body breaks food down, and blood carries the fuel to every cell. Scientists count this fuel as energy, in units called kilocalories. Energy is a number that physicists can calculate and track very exactly. What energy finally is, science cannot yet say. A child of about nine uses roughly 2,000 kilocalories a day, a little more or less for each child. Most of this is spent just staying alive: keeping the body's heat, pumping blood and running the brain. Food also gives protein and minerals, the material from which muscle and bone are rebuilt.
+- e.g. In 2014 Christopher Kuzawa's team worked out that a child's brain, at about five years old, uses about two thirds of the energy that the resting body spends.
 - e.g. A meal of rice, sambar, a vegetable and curd gives fuel from the rice, protein from the dal and curd, and minerals from the vegetables.
 - **The usual view in nutrition textbooks:** Energy use adds up. The more a person moves, the more energy the body spends that day, step by step.
 - **Herman Pontzer and colleagues, from their study of the Hadza people, 2012:** The Hadza walk many kilometres a day. Yet for their body size they spent about the same energy each day as city office workers. Pontzer argues that a very active body saves energy on other tasks, so the daily total stays in a narrow range. Other scientists question how far this holds.
@@ -176,7 +176,7 @@ Food is fuel, and burning fuel gives heat. When a muscle works, about three quar
 ### Rest while awake is not an idle state: the resting brain stays almost as busy as the working brain · *defined*
 **Definition:** Wakeful rest is a state of being awake with no task. The brain's energy use hardly drops, and a set of brain areas called the default mode network becomes more active.
 
-After the game and the water, you lie on the mat and do nothing. The muscles refill. What does the brain do? In 2001 Marcus Raichle, in the United States, measured brains at rest. He found that a resting brain uses nearly as much energy as a brain working on a hard sum. Some areas even become more active when a person stops a task and lets the mind wander. He named them the default mode network. So there are different kinds of rest. The muscles can rest while the mind is busy, and attention can rest while the body walks.
+After the game and the water, you lie on the mat and do nothing. The muscles refill. What does the brain do? In 2001 Marcus Raichle, in the United States, measured brains at rest. He found that a resting brain uses nearly as much energy as a brain working on a hard sum. Some areas even become more active when a person stops a task and lets the mind wander. Scientists later called these areas the default mode network. So there are different kinds of rest. The muscles can rest while the mind is busy, and attention can rest while the body walks.
 - e.g. Lying still in shavasana at the end of yoga is rest for the muscles while you stay awake.
 - e.g. Looking out of a window at a tree for five minutes rests your attention after a page of sums, though your eyes and brain are still at work.
 - e.g. Ideas often arrive while bathing or walking, when no task is holding your attention.
@@ -186,7 +186,7 @@ After the game and the water, you lie on the mat and do nothing. The muscles ref
 **Definition:** Sleep is a daily state in which the body is still and responds less to the world. Much of the body's growth and repair work is done during sleep.
 
 Wakeful rest cannot replace sleep. In deep sleep the body releases most of its growth hormone, the messenger that tells bones and muscles to build. So the rebuilding that exercise sets off is largely done at night. Sleep doctors in the United States reviewed the studies in 2016. They advise 9 to 12 hours of sleep in every 24 for children aged 6 to 12. Sleep also changes how well a body moves the next day. Exercise, food and sleep are three parts of one cycle: use, refuel, rebuild.
-- e.g. In 2011 Cheri Mah, at Stanford University, asked eleven basketball players to sleep for about ten hours a night for some weeks. They sprinted faster, and their shooting improved by about 9 hits in every 100 throws.
+- e.g. In 2011 Cheri Mah, at Stanford University, asked eleven basketball players to sleep for about ten hours a night for several weeks. They sprinted faster, and their shooting got better by about 9 percent.
 - e.g. A child who goes to bed at 9 at night and wakes at 6:30 in the morning has slept for nine and a half hours.
 ### A body at hard play pulls in several times more air, so the air around you matters · *defined*
 **Definition:** Air quality is a measure of how much dust, smoke and harmful gas the air holds. India reports it as the Air Quality Index, a number from 0 to 500 in six colour bands.
@@ -228,7 +228,7 @@ Pulse, steps, hours of sleep and air quality are all numbers. Do good numbers ad
 - The heart beats without any order from the brain. *How we know:* A small patch of cells in the wall of the heart starts each beat by themselves. Arthur Keith and Martin Flack described this patch in 1907. Nerves from the brain only speed the patch up or slow it down. A heart moved into another person in a transplant beats with its nerves cut.
 
 ## How we found out
-**Jerry Morris, Ralph Paffenbarger, 1949 to the 1970s.** For most of history, doctors treated a weak heart with rest. It fitted what they saw: a sick person felt worse on walking and better in bed. Many also feared that hard exercise strained the heart. In London in 1949, the doctor Jerry Morris began collecting the records of about 31,000 transport workers. He compared the two kinds of worker on double-decker buses. The drivers sat for nine tenths of a shift. The conductors climbed about 500 to 750 stairs a day. In 1953 he reported that conductors had roughly half as many deadly heart attacks as drivers. Postmen who walked their rounds did better than clerks at desks in the same way. Many doctors doubted him. Perhaps fitter men chose to be conductors. Morris tested that doubt himself. He checked the waist sizes of the uniforms first given to both groups, and found that the drivers had been a little larger from the start. So the question stayed open. In the 1960s and 1970s Ralph Paffenbarger followed dock workers and then about 17,000 former students in the United States for years. The more active people again had less heart disease, whatever their build. Today people recovering from heart illness are given exercise, with a doctor's guidance, where once they were given bed rest.  
+**Jerry Morris, Ralph Paffenbarger, 1949 to the 1980s.** For most of history, doctors treated a weak heart with rest. It fitted what they saw: a sick person felt worse on walking and better in bed. Many also feared that hard exercise strained the heart. In London in 1949, the doctor Jerry Morris began collecting the records of about 31,000 transport workers. He compared the two kinds of worker on double-decker buses. The drivers sat for most of a shift. The conductors climbed about 500 to 750 stairs a day. In 1953 he reported that conductors had clearly fewer heart attacks than drivers, and fewer deadly ones. Postmen who walked their rounds did better than clerks at desks in the same way. Many doctors doubted him. Perhaps fitter men chose to be conductors. Morris tested that doubt himself. He checked the waist sizes of the uniforms first given to both groups, and found that the drivers had been a little larger from the start. So the question stayed open. In the 1970s and 1980s Ralph Paffenbarger followed dock workers and then about 17,000 former students in the United States for years. The more active people again had less heart disease, whatever their build. Today people recovering from heart illness are given exercise, with a doctor's guidance, where once they were given bed rest.  
 *What people believed before:* People believed that exercise strains and wears out the heart, and that rest protects it. It was believable because sick people do feel worse when they exert themselves. Comparing thousands of active and seated workers over years showed the opposite pattern.
 
 ## Challenging perspectives
@@ -237,7 +237,7 @@ Pulse, steps, hours of sleep and air quality are all numbers. Do good numbers ad
   Against: In 2002 Rob Herbert and Michael Gabriel in Australia reviewed the trials and found that stretching before exercise made little or no difference to injuries or to soreness. A gentle warm-up of easy movement has better support.
 - **Sweating cleans poisons out of the body.** (Advertisements for saunas, 'detox' wraps and hot yoga classes; *rejected*)  
   For: Tiny traces of some metals and other chemicals can be measured in sweat.  
-  Against: Sweat is almost all water with a little salt. In 2018 Pascal Imbeault and colleagues in Canada calculated that the amount of pollutants lost in a day's heavy sweating is far below one hundredth of what a person takes in from food. The liver and kidneys clear wastes. Sweat is for cooling.
+  Against: Sweat is almost all water with a little salt. Measurements by researchers find only tiny traces of pollutants in sweat, small beside what the body clears in other ways. The liver and kidneys clear wastes. Sweat is for cooling.
 - **Children should not do strength training, because it harms growing bones.** (Many parents and some doctors, especially before the 1990s; *rejected*)  
   For: The growing ends of children's bones are softer than adult bone, and injuries were reported when children lifted heavy weights without teaching or care.  
   Against: Reviews by Avery Faigenbaum and by children's doctors' associations found no evidence that supervised strength training slows growth. Climbing, hanging, push-ups and light weights with good teaching build bone and muscle, and injuries are rare.
@@ -248,7 +248,7 @@ Pulse, steps, hours of sleep and air quality are all numbers. Do good numbers ad
 ## Roots
 You have counted your pulse in five states and seen what food, rest and surroundings do to a body. Now we ask what a pulse tells us about ourselves and the world.
 
-**Deep truth.** In the Pulse Comeback Test your heart gave one number lying down, another standing and a much higher one after jumping. You did not choose any of these numbers. Each time, your heart answered what your legs, your blood and the room were asking for. So your pulse is a report on your whole body and the place around you, counted at one wrist. Nobody has a pulse that belongs to the heart alone.  
+**Deep truth.** In the Pulse Comeback Test your heart gave one number lying down, another standing and a much higher one after jumping. You did not choose any of these numbers. Each time, the number followed what your legs, your blood and the room needed. So your pulse is a report on your whole body and the place around you, counted at one wrist. Nobody has a pulse that belongs to the heart alone.  
 *Habit it breaks:* We say 'my heart rate' and 'my health' as if each were a private thing kept inside one organ or one skin. That way of speaking hides how much of the number is set from outside the heart: by the muscles, the posture, the heat, the air and the last meal.  
 *Evidence:* The same heart, within one half hour, usually gave five different counts: lowest lying down, a little higher sitting and standing, highest after two minutes of star jumps, and falling minute by minute in recovery. Only the demands on the heart had changed.
 
@@ -288,7 +288,7 @@ The rain had stopped, and the red earth floor of the kalari smelt of oil and wet
 
 Nila's face went hot. She had stopped. Her leg had started to wobble, and she had put her foot down.
 
-Asha gurukkal, their teacher, had been oiling a long cane staff by the door. She put it down. 'Irfan, enough. Both of you sit. Two fingers here.' She touched the side of her own neck. 'Find the knock.'
+Asha gurukkal, their teacher, had been oiling a long cane staff by the door. She put it down. 'Irfan, enough. Both of you sit. Two fingers here, very gently, on one side only.' She touched the side of her own neck. 'Find the knock.'
 
 Nila found it at once. It was fast and strong, like someone running up stairs.
 
@@ -326,7 +326,7 @@ Nila listened. Knock-knock-knock-knock. She searched for the gap. It was still t
 
 'Thirty years of training,' said Asha gurukkal, 'and what I have to show for it is a longer gap.'
 
-Nila thought about her wobbling leg. She had put her foot down, and she had called that failing. But her heart put its foot down ninety times a minute.
+Nila thought about her wobbling leg. She had put her foot down, and she had called that failing. But her heart rested between beats, ninety times a minute.
 
 She stood and took the first stance again. This time, at the top of each swing, she let her leg come all the way down. She let it be still for one breath before the next swing. Thirty. Forty. Fifty. Her leg did not wobble.
 
@@ -334,7 +334,7 @@ Irfan watched her. Then, without a word, he began again too, with a pause in eve
 
 Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap. Knock, gap. She could not decide something. Was the gap a stop between two beats? Or was the gap half of what a beat is?
 
-**For the parent:** A heart never stops, and a heart rests after every beat. Both are true, because the rest is inside the work. When the heart hurries, the rest shrinks first, and a trained heart is one that has earned longer rests.
+**For the parent:** A heart never stops, and a heart rests after every beat. Both are true, because the rest is inside the work. When the heart hurries, the rest shrinks first, and a trained heart usually has longer rests.
 
 - Ask: Is the gap between two heartbeats a pause in the beating, or a part of the beat?
 - Ask: Kunjipennu's field looked idle for a season. What might have been going on in the soil?
@@ -343,7 +343,7 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
 ## Games
 ### g1 · The Pulse Line: a card game of 24 activities in order of heart work (25 min)
 - **rules:** Shuffle the 24 cards and put them face down as the draw pile. Turn the top card face up in the middle. This is the start of the line. Read its level on the back, then turn it face up again so only the front shows.; The line runs left to right. Cards on the left have a lower usual pulse and cards on the right have a higher usual pulse.; On your turn, draw the top card and read only the front. Say where it goes in the line, and say a reason out loud, such as 'It goes to the right because the leg muscles work harder.'; Turn the card over and read its level. If the card sits between neighbours with levels that are lower or equal on its left and higher or equal on its right, it fits. A card with the same level as a neighbour fits on either side.; If the card fits, keep it in the line and take 1 point. If it does not fit, put it in the tricky pile, where it stays for the rest of the game, and take no point.; If the group thinks a back is wrong for a person or day, they may talk about it. The levels are usual guides and a child's body is not wrong when it differs.; The game ends when the draw pile has fewer cards than players. Cards left over are set aside. Each player has had the same number of turns.; The player with the most points wins. If there is a tie, the tied players share the win and read out the tricky pile together, giving reasons for each card.; Play 2 players for about 11 cards each, 3 players for 7 cards each or 4 players for 5 cards each.
-- **Printable cards: 24 activity cards, front and back:** Asleep in bed (back: Level 1 out of 6. The body is still and the heart does little work. Pulse levels are usual guides and vary between people.); Lying awake on a mat, completely still (back: Level 2 out of 6. No muscles are working, so the pulse is low. Pulse levels are usual guides and vary between people.); Lying on the floor and reading a book (back: Level 2 out of 6. Lying still needs very little blood for the muscles. Pulse levels are usual guides and vary between people.); Sitting on a chair and drawing (back: Level 3 out of 6. A little more work than lying, since muscles hold you upright. Pulse levels are usual guides and vary between people.); Standing in a queue at a shop (back: Level 3 out of 6. Standing needs the heart to push blood up from the legs a little. Pulse levels are usual guides and vary between people.); Sitting in a bus (back: Level 3 out of 6. Sitting quietly is near the resting level. Pulse levels are usual guides and vary between people.); Walking slowly to a friend's house (back: Level 4 out of 6. Leg muscles work gently, so the pulse is a little higher. Pulse levels are usual guides and vary between people.); Sweeping the floor at an easy pace (back: Level 4 out of 6. Arms and legs work a little, and the pulse rises a little. Pulse levels are usual guides and vary between people.); Sitting down 5 minutes after star jumps (back: Level 4 out of 6. The pulse has fallen a long way but has not come all the way down. Pulse levels are usual guides and vary between people.); Dancing to a song at an easy pace (back: Level 4 out of 6. Many muscles work gently, and the pulse is raised. Pulse levels are usual guides and vary between people.); Sitting down 2 minutes after star jumps (back: Level 5 out of 6. The pulse is still well above resting while the body clears up. Pulse levels are usual guides and vary between people.); Sitting down 1 minute after star jumps (back: Level 5 out of 6. The pulse falls most in the first minute, but is still high. Pulse levels are usual guides and vary between people.); Climbing a flight of stairs at a brisk pace (back: Level 5 out of 6. Big leg muscles work against your weight. Pulse levels are usual guides and vary between people.); Skipping with a rope in a lane (back: Level 5 out of 6. Skipping is vigorous activity for most children. Pulse levels are usual guides and vary between people.); Playing kho-kho with friends (back: Level 5 out of 6. Running and turning make the heart work hard. Pulse levels are usual guides and vary between people.); Pedalling a cycle up a gentle slope (back: Level 5 out of 6. Leg muscles work hard against the slope. Pulse levels are usual guides and vary between people.); Walking 10 minutes to school at a brisk pace (back: Level 4 out of 6. Brisk walking is moderate activity. Pulse levels are usual guides and vary between people.); Standing still after a short walk, 1 minute later (back: Level 3 out of 6. The pulse has come back to near standing level. Pulse levels are usual guides and vary between people.); Running to catch a bus (back: Level 6 out of 6. Fast running is the hardest work on this list for the heart. Pulse levels are usual guides and vary between people.); The last second of a 2-minute star jump session (back: Level 6 out of 6. The pulse is at its highest right as the jumping stops. Pulse levels are usual guides and vary between people.); Chasing a friend in a game of tag (back: Level 6 out of 6. Sprinting and dodging makes the heart work very hard. Pulse levels are usual guides and vary between people.); Doing 20 fast star jumps (back: Level 6 out of 6. A big, quick effort raises the pulse quickly. Pulse levels are usual guides and vary between people.); Carrying a bucket of water up two floors (back: Level 5 out of 6. Carrying a load up stairs makes legs and heart work hard. Pulse levels are usual guides and vary between people.); Swinging a leg in a kalari stance with a pause each swing (back: Level 4 out of 6. Steady, controlled work raises the pulse a little. Pulse levels are usual guides and vary between people.)
+- **Printable cards: 24 activity cards, front and back:** Asleep in bed (back: Level 1 out of 6. The body is still and the heart does little work. Pulse levels are usual guides and vary between people.); Lying awake on a mat, completely still (back: Level 2 out of 6. No muscles are working, so the pulse is low. Pulse levels are usual guides and vary between people.); Lying on the floor and reading a book (back: Level 2 out of 6. Lying still needs very little blood for the muscles. Pulse levels are usual guides and vary between people.); Sitting on a chair and drawing (back: Level 3 out of 6. A little more work than lying, since muscles hold you upright. Pulse levels are usual guides and vary between people.); Standing in a queue at a shop (back: Level 3 out of 6. Standing needs the heart to push blood up from the legs a little. Pulse levels are usual guides and vary between people.); Sitting in a bus (back: Level 3 out of 6. Sitting quietly is near the resting level. Pulse levels are usual guides and vary between people.); Walking slowly to a friend's house (back: Level 4 out of 6. Leg muscles work gently, so the pulse is a little higher. Pulse levels are usual guides and vary between people.); Sweeping the floor at an easy pace (back: Level 4 out of 6. Arms and legs work a little, and the pulse rises a little. Pulse levels are usual guides and vary between people.); Sitting down 5 minutes after star jumps (back: Level 4 out of 6. The pulse has fallen a long way but has not come all the way down. Pulse levels are usual guides and vary between people.); Dancing to a song at an easy pace (back: Level 4 out of 6. Many muscles work gently, and the pulse is raised. Pulse levels are usual guides and vary between people.); Sitting down 2 minutes after star jumps (back: Level 5 out of 6. The pulse is still well above resting while the body clears up. Pulse levels are usual guides and vary between people.); Sitting down 1 minute after star jumps (back: Level 5 out of 6. The pulse falls most in the first minute, but is still high. Pulse levels are usual guides and vary between people.); Climbing a flight of stairs at a brisk pace (back: Level 5 out of 6. Big leg muscles work against your weight. Pulse levels are usual guides and vary between people.); Skipping with a rope in a lane (back: Level 5 out of 6. Skipping is vigorous activity for most children. Pulse levels are usual guides and vary between people.); Playing kho-kho with friends (back: Level 5 out of 6. Running and turning make the heart work hard. Pulse levels are usual guides and vary between people.); Pedalling a cycle up a gentle slope (back: Level 5 out of 6. Leg muscles work hard against the slope. Pulse levels are usual guides and vary between people.); Walking 10 minutes to school at a brisk pace (back: Level 4 out of 6. Brisk walking is moderate activity. Pulse levels are usual guides and vary between people.); Standing still after a short walk, 1 minute later (back: Level 3 out of 6. The pulse has come back to near standing level. Pulse levels are usual guides and vary between people.); Running to catch a bus (back: Level 6 out of 6. Fast running is the hardest work on this list for the heart. Pulse levels are usual guides and vary between people.); The last second of a 2-minute star jump session (back: Level 6 out of 6. The pulse is at its highest right as the jumping stops. Pulse levels are usual guides and vary between people.); Chasing a friend in a game of tag (back: Level 6 out of 6. Sprinting and dodging makes the heart work very hard. Pulse levels are usual guides and vary between people.); Doing 20 fast star jumps (back: Level 6 out of 6. A big, quick effort raises the pulse quickly. Pulse levels are usual guides and vary between people.); Carrying a bucket of water up two floors (back: Level 5 out of 6. Carrying a load up stairs makes legs and heart work hard. Pulse levels are usual guides and vary between people.); Swinging a leg slowly, with a rest after each swing (back: Level 4 out of 6. Steady, slow movement raises the pulse a little. Pulse levels are usual guides and vary between people.)
 - **Printable score sheet: Score sheet, to copy by hand: a row for each player with a column of tally marks and a total:** Player name, tally marks for cards that fit, and the total.; Tricky pile: write one card each player placed wrongly and the reason it was wrong.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 24 cards from the printed sheet. Shuffle them and make the draw pile. Turn up the top card to start the line.  
@@ -412,25 +412,25 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
 ### e2 · Does a breeze dry a wet patch faster? Testing how sweat cools (25 min)
 - **question:** When sweat dries, it takes heat away. Does moving air make a wet patch dry faster? Does the wet patch feel cooler?
 - **predict:** Guess which wet tissue patch will look drier after 10 minutes: the one in still air or the one that you fan. Say why you think so.
-- **fair test:** Two tissue squares are the same size, are wet with the same number of drops from the same spoon, and lie on the same plate in the same room. Only one thing differs: one is fanned with a card and one is left still. The test is repeated three times, because one try can be a fluke.
+- **fair test:** The two tissue squares are the same size. Each gets the same number of drops from the same spoon. They lie on two plates of the same kind, about a metre apart, in the same room. Only one thing differs: one is fanned with a card and one is left still. If time allows, the test is repeated once or twice more with new squares, because one try can be a fluke.
 - **record:** At 5, 10 and 15 minutes write wet, damp or dry for each patch. Then say which dried first. Write what you think, what you saw and why.
 - **results table:** Check time | Fanned patch: how wet (wet, damp or dry) | Still patch: how wet (wet, damp or dry)
 - **s1 (4 min)**  
-  *Parent does:* Lay the two tissue squares on the plate. Drip exactly 10 drops of room-temperature water on each, using the same spoon, in the middle. Start the timer.  
+  *Parent does:* Lay one tissue square on each plate, with the plates about a metre apart. Drip exactly 10 drops of room-temperature water on each, using the same spoon, in the middle. Start the timer.  
   *Parent says:* Why do we use the same number of drops on both?  
   *Child mode:* Wet both squares with 10 drops each. Start the timer.
   - Ask: Why use the same number of drops? (good: So the amount of water is the same, and only the fanning differs.; It keeps the test fair.)
   - Note: Use tap water at room temperature. A drop from a spoon is about the same size each time. Do not use hot water.
 - **s2 (6 min)**  
-  *Parent does:* Fan the left square gently with the card for 1 minute, 20 centimetres above it, using slow strokes. Then stop and leave both squares. Do not touch either square.  
+  *Parent does:* Fan the left square gently with the card for 1 minute. Hold the card 20 centimetres above it and use slow strokes. Fan again for 1 minute at 5 minutes and at 10 minutes. At other times leave both squares alone. Do not touch either square.  
   *Parent says:* Which square do you think will dry first? Why?  
   *Child mode:* Fan one square for 1 minute with a card. Leave the other still.
-  - Note: Fan the same way each time. On a very humid day both squares may stay wet for a long time, so look at the colour and darkness and compare them, and do not wait for dry.
+  - Note: Fan the same way each time, and keep the card's breeze away from the still square. On a very humid day both squares may stay wet for a long time, so look at the colour and darkness and compare them, and do not wait for dry.
 - **s3 (6 min)**  
-  *Parent does:* At 5, 10 and 15 minutes look at both squares. Write wet, damp or dry. Press nothing. Do the whole test again two more times with new squares.  
+  *Parent does:* At 5, 10 and 15 minutes look at both squares. Write wet, damp or dry. Press nothing. If you have time, do the whole test once or twice more with new squares.  
   *Parent says:* What do you see now? Which patch is lighter in colour?  
   *Child mode:* Look at 5, 10 and 15 minutes. Write wet, damp or dry for each.
-  - Note: If both squares are still wet at 15 minutes, compare how dark they look and write 'darker' and 'lighter'. A fanned square dries first in nearly every home.
+  - Note: If both squares are still wet at 15 minutes, compare how dark they look and write 'darker' and 'lighter'. A fanned square usually dries first, but a very humid day can hide the difference.
 - **s4 (5 min)**  
   *Parent does:* Wet the back of one hand with a teaspoon of water. Wave the other hand's card over it. Notice the cool feeling. Then dry both hands.  
   *Parent says:* Why does the wet hand feel cooler when you wave the card?  
@@ -509,7 +509,7 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
 - **your turn:** Design your own rest corner from things at home. What made the sound fade at a shorter distance? Is a place ever perfectly quiet, and would you want it to be?
 - **constraints:** Use only things found at home, such as cloth, pillows, cardboard boxes, bedsheets and books.; Nothing may use electricity or flame, and nothing may block a door, a window that opens or the way out.; Test your corner with the same steady sound and the same light at least three times.; The corner must be safe: nothing can fall on a person who lies or sits inside.
 - **general:** Put a thick folded blanket or pillows around the sound, since soft and thick things absorb sound.; Use a cloth over a frame to make a dim tent, since cloth stops light.; Close gaps at the edges, since sound and light slip through small gaps.
-- **creative:** Line a cardboard box with an old cloth and use it as a sound box with a hole for a wire.; Make a tent from a bedsheet, a clip and two chairs, with a soft floor of folded cloth.; Move to a better place in the flat, such as a corner away from the road, and test that instead.
+- **creative:** Line a cardboard box with an old cloth and use it as a sound box with a lid of cloth on top.; Make a tent from a bedsheet, a clip and two chairs, with a soft floor of folded cloth.; Move to a better place in the flat, such as a corner away from the road, and test that instead.
 - **ch1s1 (8 min)**  
   *Parent does:* Put a phone playing a steady beep, or a ticking kitchen timer, on the floor. Walk away from it until you just cannot hear it. Mark that spot with a pencil on paper tape. Do this three times and use the middle distance.  
   *Parent says:* How far away can you hear it? Do you get the same distance three times?  
@@ -521,7 +521,7 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
   *Child mode:* Try cloth, a box and pillows. Mark the distance for each.
   - Ask: Which material gave the shortest distance? (good: The soft and thick ones, such as pillows and folded blankets.; A box lined with cloth did best.)
 - **ch1s3 (12 min)**  
-  *Parent does:* Try surprising fixes. Make a tent from a bedsheet over two chairs. Lean cardboard boxes in a ring. Build a fort of books and pillows with a cloth roof. Test sound and light for each. Light test: put a torch inside the closed corner and see how much leaks.  
+  *Parent does:* Try surprising fixes. Make a tent from a bedsheet over two chairs. Lean cardboard boxes in a ring. Build a fort of books and pillows with a cloth roof. Test sound and light for each. Light test: in a dim room, put a torch inside the closed corner and see how much leaks.  
   *Parent says:* What happens if a wall is soft, thick or has gaps? What about the floor?  
   *Child mode:* Build a corner in a new way. Test sound and light.
   - Note: Gaps matter a lot: a small gap lets light and sound out. Never cover a window that must stay open and never block a door.
@@ -533,9 +533,9 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
 
 ## Worksheets
 ### Pulse, heart and comeback (core) (core, 15 questions)
-1. (mcq) Asha counts 36 taps in 30 seconds. What is her pulse in beats per minute?  
-   Options: 18 / 36 / 72  
-   **Answer:** 72. *Why:* Double the count, because a minute is two lots of 30 seconds. 36 × 2 = 72. If you chose 36, you counted only half a minute.
+1. (mcq) Meena counts 29 taps in 30 seconds. What is her pulse in beats per minute?  
+   Options: 29 / 87 / 58  
+   **Answer:** 58. *Why:* Double the count, because a minute is two lots of 30 seconds. 29 × 2 = 58. If you chose 29, you counted only half a minute.
 2. (fill) Ravi counts 41 taps in 30 seconds. His pulse is ____ beats per minute.  
    **Answer:** ['82']. *Why:* 41 × 2 = 82. A 30-second count is doubled to give beats in one minute.
 3. (truefalse) The pulse is a wave of pressure that runs along an artery each time the heart squeezes.  
@@ -553,9 +553,9 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
    **Answer:** False. *Why:* False. The pulse stays high for a few minutes, because the muscles are still refilling fuel and the body is moving extra heat to the skin.
 9. (match) Match each word to what it means.  
    **Answer:** heart → a muscle that squeezes blood out; artery → a tube that carries blood away from the heart; pulse → the wave felt at the wrist; oxygen → a gas the muscles use with fuel. *Why:* Each word is one part of the story: the heart squeezes, the artery carries, the pulse is felt and the oxygen is used.
-10. (mcq) A pulse reads 150, then 120, 105 and 98 at minutes 0, 1, 2 and 3. When does it fall most?  
+10. (mcq) A pulse reads 160, then 130, 112 and 104 at minutes 0, 1, 2 and 3. When does it fall most?  
    Options: In the third minute / In the first minute / It falls the same each minute  
-   **Answer:** In the first minute. *Why:* It drops by 30 in the first minute, 15 in the next and 7 in the next. Recovery is steep at first and flatter later.
+   **Answer:** In the first minute. *Why:* It drops by 30 in the first minute, 18 in the next and 8 in the next. Recovery is steep at first and flatter later.
 11. (draw) Draw a line graph of a pulse coming back down after jumping. Label the bottom and the side.  
    **Answer:** Minutes along the bottom (0 to 5), beats per minute up the side, a line that falls steeply at first and then flattens.. *Why:* The shape of the comeback is steep, then gentle, and a labelled graph shows what the numbers are.
 12. (perspective) Two ways to use a comeback number.  
@@ -628,8 +628,8 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
 12. (mcq) Why does poor air matter more during hard play than while sitting?  
    Options: Sitting stops breathing / The body breathes in several times more air / Hard play makes air dirtier  
    **Answer:** The body breathes in several times more air. *Why:* A hard-playing child breathes in many times more air than a child at rest, so what is in the air matters more.
-13. (truefalse) A person who uses a wheelchair cannot be healthy.  
-   **Answer:** False. *Why:* False. Health has several definitions, and a person who uses a wheelchair can be strong, active and well.
+13. (truefalse) A pulse number alone can tell you whether a person is healthy.  
+   **Answer:** False. *Why:* False. Health has more than one definition, and pulse leaves out safety, friends, rest and how a person lives. A person with a body that works differently can be strong and well.
 14. (mcq) The 1948 definition of health from the World Health Organization went beyond 'no disease'. What did it add?  
    Options: Only a longer life / Only a strong heart / Mental and social well-being  
    **Answer:** Mental and social well-being. *Why:* It said health is physical, mental and social well-being and not only the absence of disease. Critics say 'complete' is too strict. There is no final definition.
@@ -713,15 +713,15 @@ Walking home through the wet lane, Nila kept two fingers on her neck. Knock, gap
 - If you asked three people what 'healthy' means, would they say the same? Why or why not?
 
 ## Jokes
-- Why did the heart go to school? *To learn how to count the beat.*
-- What did the pulse say after the star jumps? *'Give me five minutes. I am still catching up with my legs.'*
-- Why did the pulse refuse to be graphed? *It said it had too many ups and downs to fit on one line.*
-- What does a muscle say before a race? *'Please send oxygen and fuel. I will bring the squeeze.'*
-- Why did the drop of sweat miss the party? *It kept evaporating before the games began.*
+- What is the one drum you carry everywhere? *Your heart. Two fingers on the wrist are all you need to hear the beat.*
+- Why does a pulse graph after star jumps look like a slide? *It falls fast at the start and slowly at the end, like a slide that flattens out.*
+- Why is a pulse graph never perfectly smooth? *Fingers count whole taps, so the line has small bumps, like a lane with a few potholes.*
+- What is a working muscle's shopping list? *Oxygen and fuel, delivered by blood, which is the fastest delivery in the body.*
+- Why does a drop of sweat that dries do more than one that drips? *The drip takes no heat with it. Only the drop that evaporates carries heat away.*
 - Why is a kalari floor made of soft earth? *So that when someone falls, only the floor gets a little dusty.*
-- Why is fullness always the last to arrive at dinner? *It takes the slow bus from the stomach to the brain.*
-- What did the bone say to the muscle after the climb? *'We make a good team. You pull and I hold the pose.'*
-- What does the brain do on a lazy Sunday? *It tells everyone it is resting, and then quietly runs the whole show.*
+- Why does fullness seem to arrive late at dinner? *The signals travel from the stomach to the brain like a slow bus, and the plate is empty before the bus arrives.*
+- Why are climbing and sleep a good pair for bones? *Climbing gives the bone a load, and sleep gives the body time to rebuild.*
+- Why is a lazy Sunday not lazy for the brain? *The resting brain still uses almost as much energy as a working one.*
 
 ## Connected maths
 - Asha counts her pulse in 30 seconds: 36 lying, 38 sitting, 42 standing, and 76 straight after jumping. Write each in beats a minute. Is the number after jumping more than double the lying number? **72, 76, 84 and 152 beats a minute. Yes, 152 is more than double 72 (which is 144).**. Double each count: 36 × 2 = 72, 38 × 2 = 76, 42 × 2 = 84, 76 × 2 = 152. Double 72 is 144, and 152 is more than 144, so the pulse after jumping is a little over twice the lying pulse. (queues `math.fractions.ratio-and-proportion.L4`)
