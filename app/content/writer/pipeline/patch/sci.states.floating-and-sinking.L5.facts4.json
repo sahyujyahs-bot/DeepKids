@@ -1,0 +1,28 @@
+{
+ "unit": "sci.states.floating-and-sinking.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.16.examples.0",
+   "value": "During the last ice age, Scandinavia was pressed down by ice kilometres thick. The ice melted about 10,000 years ago, and the land there is still rising, by up to about 1 centimetre a year."
+  },
+  {
+   "op": "set",
+   "path": "challenging.3.claim",
+   "value": "The large brick basin at Lothal in Gujarat, more than 4,000 years old, was a dock for ships."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: densities of teak, coconut oil, milk and honey, and ebony sinking; swim bladders and the oil-rich liver of sharks; weather balloons above 20 km; the parisal at Hogenakkal; crust about 35 to 40 km under most of India and about 70 km under the Himalaya; the Sun about 1.4; the Higgs field giving about 1% of ordinary mass; old eggs floating because the air cell grows; thermal expansion as a large share of sea-level rise.",
+    "Zhuangzi chapter 6, the line about fish forgetting one another in rivers and lakes: needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 5 confirmed in full and 6 in part, 1 corrected (Scandinavia rises by up to about 1 centimetre a year, not 9 millimetres), 1 softened (Lothal is 'more than 4,000 years old', since sources give 2400 or 2300 BCE), 2 left."
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "unit": "sci.forces.direction-and-size.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Rig Veda, the last hymn of book 10, second verse, as paraphrased: needs a reader of the text. (Book 10 has 191 hymns, so hymn 191 is the last; the Tao Te Ching chapter on the wheel is confirmed against Legge's translation.)",
+    "Shore net hauling at Poovar with two ropes (the story's numbers are imagined): not found on the page opened; needs a person who knows the beach.",
+    "A football kick of more than 1,000 newtons, and a doorbell press of about 1 newton, as rough figures: not opened in the third pass."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 3 confirmed (Asian elephant males average about 4,000 kilograms; Grassmann 1844, Gibbs 1881 and Tait; European distrust of negative numbers into the 1700s) and 1 in part, 0 corrected, 0 softened, 3 left."
+  }
+ ]
+}

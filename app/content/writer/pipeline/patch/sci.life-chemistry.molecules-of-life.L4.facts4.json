@@ -1,0 +1,23 @@
+{
+ "unit": "sci.life-chemistry.molecules-of-life.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.1.description",
+   "value": "A kitchen holds hundreds of foods. Taken apart, nearly all of them are water plus three families of molecules. Carbohydrates are the sugars and the starch. Fats are the oils, ghee and butter. Proteins are the third family, and dal, egg and milk are rich in them. What makes foods differ is the share of each. In every 100 grams of raw rice there are about 78 grams of starch, about 7 grams of protein and less than 1 gram of fat. In every 100 grams of groundnuts there are about 40 grams of fat, about 24 grams of protein and much less carbohydrate. Cow's milk is about 87 parts water in every 100. Your own body is about 60 parts water, about 16 parts protein and about 16 parts fat."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Starch in ordinary white paper: one source says starch is used to coat better papers and that plain paper is often treated with other chemicals. The unit already says 'often' and 'some'. Test the family's paper with iodine in a home trial.",
+    "Schoenheimer and Rittenberg: the share of marked nitrogen kept in the body (three searches found the experiment but not the figure; the unit says 'a large share')."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 1 confirmed (Prout 1827), 1 corrected (groundnut is now about 40 g fat and about 24 g protein in 100 g, from the Indian Food Composition Tables 2017, which give 39.63 and 23.65), 0 softened, 2 left."
+  }
+ ]
+}

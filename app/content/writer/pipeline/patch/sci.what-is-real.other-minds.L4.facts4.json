@@ -1,0 +1,17 @@
+{
+ "unit": "sci.what-is-real.other-minds.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "The Tolkappiyam Marapiyal list: grass and trees, snails, ants and crabs are confirmed from two published translations. The fourth pair is read as bees by some translators and dragonflies by others, and the five-sense examples were not found. Needs a reader of the text."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 2 confirmed (the 2022 bumblebee study by Samadi Galpayage Dona and Lars Chittka's team; Buddhist views on plants), 0 corrected, 0 softened, 1 left."
+  }
+ ]
+}

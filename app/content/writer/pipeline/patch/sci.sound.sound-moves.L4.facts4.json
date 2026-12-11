@@ -1,0 +1,31 @@
+{
+ "unit": "sci.sound.sound-moves.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "explanations.12.description",
+   "value": "Damping in wood is one case of something that happens to every sound. Where does a shout go once it has faded? The orderly back-and-forth of the particles becomes a slightly faster jumble of the same particles. That jumbled motion is heat. The amount is extremely small. An ordinary speaking voice puts out roughly a hundred-thousandth of a watt or less, many thousands of times less than a small LED bulb. Some materials turn sound to heat quickly. Curtains, mattresses, carpets and clothes are full of fibres and trapped air, where the moving air rubs and loses its orderly motion. This is why an empty room echoes and rings, and the same room with furniture sounds soft."
+  },
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: speed of sound in wood along the grain about 3,000 to 4,000 m/s, and in carbon dioxide about 270 m/s. (Steel about 5,900, helium 965 to 1,007, lead 1,260 to 2,160 and diamond 12,000 m/s are confirmed.)",
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: steel more than a million times harder to squash than air. (About 6,500 times denser is confirmed from the two densities.)",
+    "The year 1816 for Laplace's correction was not on the pages opened. (Newton's 979 feet per second, about 15 percent low, is confirmed.)",
+    "The power of a speaking voice: reference tables differ (from about a millionth to a hundred-thousandth of a watt), so the card now says roughly a hundred-thousandth of a watt or less.",
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: about one part in a thousand of sound energy passes from air into water.",
+    "Not opened in the third pass (11 Dec 2026), nothing known to be wrong: jackwood for the mridangam and spruce for violin tops. (Jackwood for the veena is confirmed.)",
+    "Aristotle, On the Soul, book 2, chapter 8, and the chapter number in Vitruvius: needs a reader of the text. (Vitruvius's wave comparison in book 5 is confirmed.)",
+    "George Berkeley 1710 and the Nyaya view of sound as a quality grasped by the ear: needs a reader of the text. (The Acoustical Society's two definitions are confirmed.)",
+    "Ship noise in the ocean far louder than a century ago: one page searched, which gave no figure.",
+    "Boyle and Hooke 1660 and Kircher 1650: not found on the pages opened (Hooke, Kircher); the wording was softened in the first pass."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 21 confirmed, 0 corrected, 1 softened (the power of a voice), 10 left, 6 of them confirmed in part."
+  }
+ ]
+}

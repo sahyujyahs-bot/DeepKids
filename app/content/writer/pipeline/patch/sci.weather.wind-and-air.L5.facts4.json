@@ -1,0 +1,22 @@
+{
+ "unit": "sci.weather.wind-and-air.L5",
+ "ops": [
+  {
+   "op": "set",
+   "path": "playtest.verify",
+   "value": [
+    "Edavappathi and Thulavarsham as month names for the monsoon arrivals in Kerala (one lookup and one search found nothing).",
+    "Tamil wind names: thendral, vaadai, kondal and kodai are confirmed for south, north, east and west by one general source and by the Sangam poem Nedunalvaadai; their use across Sangam poetry needs a reader of Tamil.",
+    "Chola voyages; dhow trade today (not looked up; the Muziris pepper trade and Roman coin hoards are confirmed).",
+    "Chennai sea breeze timing and temperature drop; Kozhikode and Visakhapatnam flags; frost pooling at Munnar (not looked up).",
+    "The flight-time difference Delhi to Tokyo, and sea breeze and jet stream speeds (not looked up). The monsoon jet at 50 to 100 km per hour fits sources that give more than 15 metres per second and more than 35 knots.",
+    "For a play-test, not a web search: Home-scale results of e1 (blue within a minute, creeping in 3 to 8 minutes), the balloon size in e2, and a4 cooling numbers depend on the family's box, room and materials."
+   ]
+  },
+  {
+   "op": "append_text",
+   "path": "playtest.note",
+   "text": " Third fact check 11 Dec 2026: 3 confirmed (Anderson 2009; Hadley, Ferrel and Coriolis; Narasimha and Neptune), 0 corrected, 0 softened, 6 left, 3 of them confirmed in part."
+  }
+ ]
+}
