@@ -1,0 +1,25 @@
+{
+ "unit": "sci.sky.sun-moon-stars.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "worksheets.2.items.9.a",
+   "value": "Tides show that the Moon's gravity pulls on the sea, which is measured at every port. They do not show that the Moon decides a person's future. The Moon's pull on a baby is far too small to feel, because the Moon tugs the baby and the floor alike."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.p",
+   "value": "A calendar adds an extra month every year. About how far ahead of the seasons is it after 3 years?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.7.a",
+   "value": "About 55 days ahead. Thirteen Moon months are about 384 days, about 19 days more than the year, so the error grows by about 19 days a year. An extra month should wait until the gap is near a month."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.for",
+   "value": "In a sleep laboratory with no windows, volunteers slept about 20 minutes less near full Moon. In 2021, wrist trackers showed later bedtimes before full Moon. This was in three Toba-Qom communities with different amounts of electric light, and among students in a city."
+  }
+ ]
+}

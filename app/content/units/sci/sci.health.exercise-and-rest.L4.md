@@ -56,7 +56,7 @@
 - **Sensor**: A part of a machine that measures something, such as light, heat or pressure. *e.g.* A fitness band has a sensor that shines green light into the wrist.
 - **Health**: A word for a body and mind doing well. People have defined it in different ways, and no definition is final. *e.g.* A person who uses a wheelchair can be strong, active and healthy.
 - **Well-being**: How well a person's life is going in body, mind and friendships, as that person sees it. *e.g.* Playing with friends in a safe place adds to well-being, whatever the numbers say.
-- **Kalaripayattu**: An old martial art of Kerala that trains balance, speed and strength. It is practised on a sunken earth floor called a kalari. *e.g.* Children in Kerala learn leg swings and stances in the kalari before they learn weapons.
+- **Kalaripayattu**: An old martial art of Kerala that trains balance, speed and strength. It is practised on a sunken earth floor called a kalari. *e.g.* Training usually begins with body exercises such as leg swings and stances, and weapons come later.
 - **Conductor**: On a double-decker bus, the worker who sells tickets and climbs the stairs many times a day. *e.g.* In the bus study, the conductors climbed hundreds of stairs a day while the drivers sat.
 - **Molecule**: A tiny group of atoms joined together, far too small to see. Water and ghrelin are made of molecules. *e.g.* A drop of sweat holds a huge number of water molecules.
 - **Mass**: How much matter a thing is made of, which is not the same as its size or its weight on a scale. *e.g.* A big balloon has more size than a small stone and much less mass.

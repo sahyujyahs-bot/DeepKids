@@ -92,7 +92,7 @@ A person's body began when an egg cell and a sperm cell joined. Each brought one
 
 A laboratory measures the pair of counts at about 20 chosen places and writes the pairs in a row. That list is a DNA profile. People also call it a DNA fingerprint. A profile is about 40 numbers. Compare that with a genome's 300 crore letters. The chosen places lie in stretches that are not used to build any part of the body. So a profile says nothing about a person's face, height, health or character. It works like the number on a bus ticket. It tells one ticket from another and tells you nothing about the passenger.
 - e.g. A piece of a profile might read: place 1: 8, 11. Place 2: 14, 15. Place 3: 9, 9. Place 4: 29, 31.
-- e.g. Laboratories around the world use nearly the same set of places, so a profile made in Hyderabad can be compared with one made in London.
+- e.g. Laboratories around the world use sets of places that largely overlap, so profiles made in Hyderabad and in London can be compared at the places they share.
 - e.g. A profile also includes one test that tells whether the cells carry two X chromosomes or an X and a Y.
 ### Common numbers become a one-of-a-kind list, because the chances multiply · *defined*
 **Definition:** When several things are independent, the chance of all of them happening together is found by multiplying their separate chances. Independent means that one does not affect another.
@@ -107,7 +107,7 @@ Each pair of counts is common. So how can the whole list single out one person? 
 A profile starts with cells: from the inside of a cheek, a drop of blood, a hair root or the rim of a cup. The laboratory breaks the cells open and collects the DNA. There is far too little to measure. So the chosen places are copied by a method called PCR. Each round of heating and cooling doubles the number of copies. Thirty rounds turn one piece into about 100 crore. Then the copies are pulled through a thin tube of gel by an electric pull. Short pieces slip through faster than long ones. The arrival time gives the length, and the length gives the repeat count.
 - e.g. Kary Mullis, in California, invented PCR in 1983. The method depends on a copying enzyme taken from bacteria who live in hot springs. Thomas Brock and Hudson Freeze found those bacteria in Yellowstone in the 1960s.
 - e.g. Double a number 30 times: 1, 2, 4, 8, and so on. The answer is 107 crore.
-- e.g. Modern tests can get a full profile from a few dozen cells.
+- e.g. Modern tests can get a profile from very few cells.
 ### DNA shows who is biologically related, because half of each profile comes from each biological parent · *defined*
 **Definition:** A biological parent is one of the two people whose egg cell or sperm cell began a child. At every place in a profile, one of the child's two numbers matches a number of each biological parent.
 
@@ -119,7 +119,7 @@ Your two numbers at each place came from two people. One number came with the eg
 **Definition:** Forensic science is science used to help find out what happened in a crime or accident. In forensic DNA work, a profile from a trace left at a place is compared with a profile from a person.
 
 The same comparison can be made between a person and a trace. Skin cells, saliva or blood left at a place give a profile. If a person's profile differs from the trace at even one place, the trace is not theirs. In 1986 police near Leicester, in England, were investigating two very serious crimes. A young man of 17 had confessed to one of them. Alec Jeffreys, who had invented DNA fingerprinting two years before, tested the traces. The same person had done both crimes, and the young man was not that person. He was set free. The guilty man was found the next year.
-- e.g. To find the guilty man, police asked about 5,000 men in nearby villages to give blood for testing. He had persuaded a friend to give blood in his place, and was caught when the friend talked about it.
+- e.g. To find the guilty man, police asked about 5,000 men in nearby villages to give blood for testing. He had persuaded a man he worked with to give blood in his place, and was caught when that man talked about it.
 - e.g. In the United States, a group called the Innocence Project, begun in 1992 by the lawyers Barry Scheck and Peter Neufeld, re-tests old evidence. DNA has freed more than 375 people there who were in prison for crimes they did not do.
 - e.g. A profile from a trace that matches nobody known is kept on record, in case a match turns up years later.
 ### A match shows whose cells were there. It does not show how, when or why they got there · *defined*
@@ -134,7 +134,7 @@ A match feels like the end of the story, and it is only one fact. DNA does not s
 ### India built its own DNA fingerprinting within a few years, starting in Hyderabad · *defined*
 **Definition:** A DNA probe is a short piece of DNA that sticks to matching stretches in a sample and shows where they are. India's first fingerprinting method used a probe developed in India.
 
-Such tests need laboratories that courts can trust. In India the work began with Lalji Singh. As a young scientist he had studied the sex chromosomes of snakes. In the banded krait, a snake of eastern India, he found a stretch of repeated DNA. Similar repeats turned out to be scattered through human DNA. At the Centre for Cellular and Molecular Biology in Hyderabad, he used this to build an Indian fingerprinting test, soon after Jeffreys built his. Around 1989 to 1991, Indian courts first accepted DNA evidence, in a dispute over who a child's father was. A national laboratory, the Centre for DNA Fingerprinting and Diagnostics, opened in Hyderabad in the 1990s.
+Such tests need laboratories that courts can trust. In India the work began with Lalji Singh. As a young scientist he had studied the sex chromosomes of snakes. In the banded krait, a snake of eastern India, he found a stretch of repeated DNA. Similar repeats turned out to be scattered through human DNA. At the Centre for Cellular and Molecular Biology in Hyderabad, he used this to build an Indian fingerprinting test, soon after Jeffreys built his. Between 1988 and 1991, courts in Kerala first heard and accepted DNA evidence, in a dispute over who a child's father was. A national laboratory, the Centre for DNA Fingerprinting and Diagnostics, was set up in Hyderabad in the 1990s.
 - e.g. State forensic laboratories across India now make DNA profiles for courts.
 - e.g. The Hyderabad centre has also used DNA tests to check whether rice sold as basmati is pure basmati.
 ### Two special pieces of DNA trace a single line of ancestors far back in time · *defined*
@@ -157,13 +157,13 @@ Every living being has DNA, so every living being leaves traces. A tiger leaves 
 A profile reads about 20 places. Reading all 300 crore letters is a far bigger job. Sequencing machines read only short pieces, a few hundred letters at a time. Computers then fit the overlapping pieces together like a jigsaw. The Human Genome Project began in 1990 with laboratories in six countries. It announced a finished genome in 2003, after 13 years and about 300 crore dollars. Some stretches were too repetitive to piece together and were left as gaps. They were filled in only in 2022. Today a machine can read a person's genome in about a day, for a few hundred dollars. Knowing the letters is still far from knowing what they all do.
 - e.g. Frederick Sanger, in Britain, invented the first widely used method of reading DNA in 1977.
 - e.g. The fully complete human genome of 2022 came from a team co-led by Karen Miga and Adam Phillippy.
-- e.g. India's GenomeIndia project finished reading the genomes of 10,000 people from many communities across the country in 2024.
+- e.g. India's GenomeIndia project finished reading the genomes of about 10,000 people from many communities across the country in 2024, and shared the data with researchers in January 2025.
 ### DNA can be read from people and other beings who died thousands of years ago · *defined*
 **Definition:** Ancient DNA is DNA recovered from the remains of beings who died long ago. The DNA is broken into short, damaged pieces and mixed with the DNA of microbes.
 
 If a genome can be read from a few cells, can a genome be read from the dead? DNA breaks down after death, fastest in heat and damp. In cold, dry places some survives. The Swedish scientist Svante Pääbo spent decades learning to recover it. In 2010 his team published the genome of Neanderthals, a kind of human who died out about 40,000 years ago. Comparing genomes showed something nobody had proved before. Most living people carry a little Neanderthal DNA, about 1 to 2 letters in every 100. Our ancestors and Neanderthals had children together. Pääbo received a Nobel prize in 2022.
 - e.g. In 2010 DNA from one finger bone found in a Siberian cave revealed a third kind of human, the Denisovans, who had been unknown until then.
-- e.g. In 2019 scientists read DNA from a woman buried about 4,500 years ago at Rakhigarhi in Haryana, a city of the Harappan civilisation. Most people in South Asia today carry ancestry from people like her.
+- e.g. In 2019 scientists read DNA from a woman buried about 4,500 years ago at Rakhigarhi in Haryana, a city of the Harappan civilisation. Many people in South Asia today carry some of their ancestry from people like her.
 - e.g. The oldest DNA read so far comes from frozen soil in Greenland. It is about 20 lakh years old.
 - **Geneticists such as David Reich and Svante Pääbo:** Ancient genomes are direct evidence of who lived where and who had children with whom. They have shown that every population alive today is a mixture of earlier ones, and that no group has stayed 'pure' or stayed in one place.
 - **Archaeologists and many Indigenous communities:** A genome says nothing about what language people spoke, what they believed or what they called themselves. A few skeletons cannot stand for a whole people. The remains are someone's ancestors, and their living descendants should decide whether those ancestors' DNA is read.
@@ -191,16 +191,16 @@ Because relatives share DNA, a genome is never about one person only. In 2018, p
 - e.g. India's parliament was given a bill in 2019 to set up DNA data banks and rules for them. After years of argument about safeguards, the bill was withdrawn in 2023.
 - e.g. A DNA sample holds the whole genome, far more than the 20 places of a profile. So what happens to the stored sample matters as much as what happens to the numbers.
 - **Police forces and many families of crime victims:** Databases solve old cases and stop offenders sooner. A larger database clears more innocent people as well. Some, such as the British judge Stephen Sedley in 2007, have argued that it would be fairest to include everyone, so that no group is singled out.
-- **Privacy researchers such as Yaniv Erlich, and legal scholars in India such as Usha Ramanathan:** DNA reveals relatives who never agreed, and can reveal health and ancestry. Databases tend to hold more people from poorer and more heavily policed communities, so mistakes fall on them first. Once taken, a genome cannot be changed like a password.
-- **Alec Jeffreys, the inventor of DNA fingerprinting:** He has said that keeping the DNA of people convicted of serious crimes is right. He has also said that keeping the DNA of innocent people is unjust, and that stored samples should be destroyed once the profile is made.
+- **Privacy researchers such as Yaniv Erlich, and legal scholars in India:** DNA reveals relatives who never agreed, and can reveal health and ancestry. Databases tend to hold more people from poorer and more heavily policed communities, so mistakes fall on them first. Once taken, a genome cannot be changed like a password.
+- **Alec Jeffreys, the inventor of DNA fingerprinting:** He has said that keeping the DNA of people convicted of serious crimes is right. He has also said that keeping the DNA of people who were never found guilty is unjust.
 
 ## Mostly agreed
 - Identical twins do not have perfectly identical DNA. *How we know:* In 2021 Hakon Jonsson, Kari Stefansson and colleagues in Iceland read the whole genomes of 381 pairs of identical twins. On average a pair differed by about 5 early copying changes, which arose in the first few cell divisions after the embryo split. A standard 20-place profile cannot see these, but whole-genome reading can.
 - Living beings shed DNA into water, soil and air, and this loose DNA can be collected and read. *How we know:* Since 2008, teams such as Pierre Taberlet's in France have filtered pond and river water and found the DNA of frogs and fish living there. In 2021 and 2022, groups in Britain and Denmark pulled air through filters at zoos and identified dozens of the animals kept nearby.
-- Before DNA, the fingerprint system used by police around the world was worked out in Kolkata. *How we know:* In the 1890s two officers of the Bengal police, Azizul Haque and Hem Chandra Bose, devised the method of sorting fingerprints into classes so that one print could be found among lakhs. Their chief, Edward Henry, took the system to London in 1901, and it carried his name. The British government later formally recognised the work of Haque and Bose.
+- Before DNA, the fingerprint system used by police around the world was worked out in Kolkata. *How we know:* In the 1890s two officers of the Bengal police, Azizul Haque and Hem Chandra Bose, devised the method of sorting fingerprints into classes so that one print could be found among lakhs. Their chief, Edward Henry, took the system to London in 1901, and it carried his name. Both men were honoured by the Bengal government, but it is Henry's name that stayed on the system.
 
 ## How we found out
-**Karl Landsteiner, Alec Jeffreys, Vicky Wilson, 1901 to 1986.** Before 1984, blood could narrow a search but could not name a person. Blood groups, found by Karl Landsteiner in 1901, sort everyone into a few types. A test could show that a child and an adult were not related, or that a stain did not come from a suspect. It could never show that they did match, because crores of people share each type. Most scientists assumed that DNA, being so alike in everyone, would be no better. Alec Jeffreys, at the University of Leicester, was not looking for a way to identify people. He was studying how a gene changes over time, and noticed short stretches that repeated a different number of times in different people. He made a piece of DNA that would stick to many such stretches at once. On Monday 10 September 1984 he developed an X-ray film of the result. It showed DNA from his technician, Vicky Wilson, from her mother and father, and from several other animals. Each person had a different ladder of dark bands, and every band of Vicky Wilson's could be found in one parent or the other. Jeffreys has said that he saw at once what it could be used for. Within a year the method had settled its first family case. Two years after that, it settled its first criminal one.  
+**Karl Landsteiner, Alec Jeffreys, Vicky Wilson, 1901 to 1986.** Before 1984, blood could narrow a search but could not name a person. Blood groups, found by Karl Landsteiner in 1901, sort everyone into a few types. A test could show that a child and an adult were not related, or that a stain did not come from a suspect. It could never show that they did match, because crores of people share each type. Most scientists assumed that DNA, being so alike in everyone, would be no better. Alec Jeffreys, at the University of Leicester, was not looking for a way to identify people. He was studying how a gene changes over time, and noticed short stretches that repeated a different number of times in different people. He made a piece of DNA that would stick to many such stretches at once. On Monday 10 September 1984 he developed an X-ray film of the result. It showed DNA from his technician, Vicky Wilson, and from her mother and father. Each person had a different ladder of dark bands, and every band of Vicky Wilson's could be found in one parent or the other. Jeffreys has said that he saw at once what it could be used for. Within a year the method had settled its first family case. Soon after that, it settled its first criminal one.  
 *What people believed before:* People believed that human DNA was too alike from person to person to tell individuals apart, and that only fingerprints could single someone out. It was believable because the differences lie in a tiny share of the genome that nobody had a way to see.
 
 ## Challenging perspectives
@@ -254,7 +254,7 @@ A DNA profile looks like the strongest proof that each person is separate from e
 ## Story: The Tigress with the Torn Ear
 *A made-up story set at the edge of the Sathyamangalam Tiger Reserve in Tamil Nadu. All the people and the animals in it are imagined. What is real: each tiger's stripe pattern is different, and camera traps use stripes to tell tigers apart. DNA from droppings can identify a single tiger and tell a female from a male. DNA from saliva left in bite wounds can tell which species, and sometimes which individual, attacked livestock. India stopped counting tigers by paw prints after 2005, because the counts proved unreliable, though skilled trackers read a great deal from prints.*
 
-The calf was dead by the cattle shed when Kani's aunt went out at dawn. By the time the Sun was over the hill, half the village stood around the shed, and everyone already knew who had done it.
+The calf was dead by the cattle shed when a neighbour went out at dawn. By the time the Sun was over the hill, half the village stood around the shed, and everyone already knew who had done it.
 
 'The tigress with the torn ear,' said the tea-shop owner. 'Selvi saw her at the stream two evenings ago. Fifty steps from here.'
 
@@ -374,12 +374,12 @@ So who had the right to read it? And what would they do once they had?
 ### a1 · Stutter strips: sorting DNA pieces by length (20 min)
 - **record:** A drawing of the strips sorted from shortest to longest with the repeat count written beside each. A drawing of the bands.
 - **a1s1 (8 min)**  
-  *Parent does:* Cut four paper strips. On each strip, write the word GATA in boxes 2 centimetres long. Make one strip with 6 boxes, one with 8, one with 11 and one with 13.  
+  *Parent does:* Cut four paper strips. On each strip, write the word GATA in boxes 1.5 centimetres long. Make one strip with 6 boxes, one with 8, one with 11 and one with 13.  
   *Parent says:* What do you think will happen to the length as the repeats increase?  
   *Child mode:* Make four strips with 6, 8, 11 and 13 boxes of GATA.
   - Note: Scissors are for a grown-up if the child is under 8.
 - **a1s2 (6 min)**  
-  *Parent does:* Mix the strips. Put them in order from shortest to longest. Write the number of repeats beside each. Now ask a person to look away, and then take away one strip and hand the others back. Can they tell which repeat count is missing?  
+  *Parent does:* Mix the strips. Put them in order from shortest to longest. Write the number of repeats beside each. Then cover the numbers and ask a person to put the strips in order by length alone. Can they tell which strip has the most repeats?  
   *Parent says:* How can you tell the count from the length alone?  
   *Child mode:* Put the strips in order. Write the repeat count beside each.
   - Ask: How does a laboratory find the repeat count without counting letters? (good: It measures the length of the piece. A longer piece has more repeats.; It sorts the pieces by length, and shorter ones move farther in the jelly.)
@@ -514,8 +514,8 @@ So who had the right to read it? And what would they do once they had?
 1. (mcq) PCR starts with 1 copy and doubles each round. How many copies after 5 rounds?  
    Options: 10 / 25 / 32  
    **Answer:** 32. *Why:* 1 doubles to 2, then 4, 8, 16, and 32 after five rounds. Each round doubles the last number, and does not add the same amount.
-2. (fill) A stretch of DNA is copied by doubling 10 times. About ____ copies result.  
-   **Answer:** ['1,024']. *Why:* Doubling 10 times gives 2 × 2 × ... ten times, which is 1,024.
+2. (fill) A stretch of DNA is copied by doubling 8 times. About ____ copies result.  
+   **Answer:** ['256']. *Why:* Doubling 8 times gives 2 × 2 × ... eight times, which is 256.
 3. (mcq) How does a child get mitochondrial DNA?  
    Options: Through the egg cell from the mother / From the father's sperm cell / Half from each parent  
    **Answer:** Through the egg cell from the mother. *Why:* Mitochondrial DNA is a small ring passed on through the egg cell, so it follows the mother's line.
@@ -576,8 +576,8 @@ So who had the right to read it? And what would they do once they had?
    **Answer:** How often is it wrong, and how was it tested?. *Why:* Eye and hair colour can be predicted from DNA quite well. A face is much harder, so the evidence and the error rate matter.
 13. (write) A friend uploads her genome to a website. Why might her cousins care?  
    **Answer:** Her genome shares DNA with her cousins, so it tells things about them too. They did not choose to share it.. *Why:* A strong answer says that relatives share DNA, so one person's choice affects others.
-14. (odd) Which holds no cells: a hair root, saliva on a cup, a paw print in mud, or tiger droppings?  
-   **Answer:** A paw print in mud. *Why:* A hair root, saliva and droppings contain cells. A paw print is a shape in mud, and holds no DNA by itself.
+14. (odd) Which does not carry cells: a hair root, saliva in a bite, tiger droppings, or a photo of a paw print?  
+   **Answer:** A photo of a paw print. *Why:* A hair root, saliva and droppings carry cells and so DNA. A photo shows only a shape.
 15. (mcq) Why do laboratories use about 20 places and not the whole genome?  
    Options: The whole genome is the same in everyone / About 20 places are enough and far quicker and cheaper / Places change every year  
    **Answer:** About 20 places are enough and far quicker and cheaper. *Why:* About 20 places are enough to tell strangers apart. Reading a whole genome is far more work.
@@ -656,19 +656,19 @@ So who had the right to read it? And what would they do once they had?
 - If you could read the DNA of a tree outside your window, what would you like to find out?
 
 ## Jokes
-- What did the letter A say to the letter T? *'We make a good pair. Everyone says we were made for each other.'*
-- Why is a repeat in DNA never embarrassed? *It just keeps on going: GATA, GATA, GATA.*
-- Why did the crowd of 36 shrink so fast? *Every place was a very strict doorkeeper, and each one said, 'Only your number comes in.'*
+- Why do the letters A and T always turn up together in DNA? *Because A pairs with T on the ladder, and G pairs with C.*
+- Why is a repeat in DNA easy to count? *It keeps going the same way: GATA, GATA, GATA.*
+- Why did the crowd of 36 shrink so fast? *At every place only the people with your number stayed, and that was about one in six.*
 - Why did the fingerprint go to school? *To make a good impression.*
 - Why can a tiger never hide from a DNA laboratory? *Her droppings always give her away.*
 - How many rounds does PCR need to fill a stadium? *About thirty. After that it is standing room only.*
 - Why did the scientist take a swab to the party? *She wanted to find out who left the cake crumbs. The answer was everyone.*
-- Why is the human genome such a long book? *The author never found the delete key.*
-- What did the chromosome say to the spool? *'Thanks for winding me up, but please do not tie me in knots.'*
+- Why is the human genome such a long book? *Three thousand million letters is a lot of reading, even for a computer.*
+- Why does a chromosome look like a tangled thread? *Because a very long DNA thread has to fit inside one tiny cell.*
 
 ## Connected maths
 - In the Shrinking Crowd Test, each place is one roll of a six-sided die, and a profile has 4 places. How many different profiles are possible? Out of 36 made-up people, how many would you expect to match all four of your numbers? **1,296 different profiles. About 36 ÷ 1,296, which is 1 in 36, so usually none.**. 6 × 6 × 6 × 6 = 1,296. Each made-up person has a 1 in 1,296 chance of matching all four. For 36 people the chance is 36 in 1,296, which is 1 in 36, so a full match happens only once in about 36 tries. (queues `math.multiplication.multi-digit.L4`)
-- Suppose each place in a profile is shared by 1 person in 10, and a profile has 10 places. How many different profiles does this make? The world has about 800 crore people. What does this say about a stranger matching? **10 × 10 × ... ten times is 1,000 crore different profiles. That is more than 800 crore people, so it is likely that nobody else matches.**. 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000,000, which is 1,000 crore. With 800 crore people, the chance that one more person matches is about 0.8, if the numbers are independent. Real profiles use about 20 places, so the chance is far smaller. (queues `math.fractions.ratio-and-proportion.L4`)
+- Suppose each place in a profile is shared by 1 person in 10, and a profile has 10 places. How many different profiles does this make? The world has about 800 crore people. What does this say about a stranger matching? **10 × 10 × ... ten times is 1,000 crore different profiles. That is more than 800 crore people, so a stranger could well match. Real profiles use more places.**. 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000,000, which is 1,000 crore. With 800 crore people, about 0.8 of a person would be expected to match by chance, if the numbers are independent. So 10 places would not be enough. Real profiles use about 20 places, so the chance is far smaller. (queues `math.fractions.ratio-and-proportion.L4`)
 - PCR doubles the copies in each round. Starting from 1 copy, how many copies are there after 10 rounds? After 20 rounds, about how many lakh? After 30 rounds, about how many crore? **1,024 after 10 rounds. About 10 lakh after 20 rounds. About 107 crore after 30 rounds.**. After 10 rounds, 2 × 2 × ... ten times is 1,024. After 20 rounds, 1,024 × 1,024 is about 10,48,576, which is about 10 lakh. After 30 rounds, 1,024 × 1,024 × 1,024 is about 107 crore. (queues `math.multiplication.multi-digit.L4`)
 
 ## Song

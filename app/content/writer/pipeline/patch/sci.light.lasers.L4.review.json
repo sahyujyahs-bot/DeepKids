@@ -1,0 +1,165 @@
+{
+ "unit": "sci.light.lasers.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "Why is a torch no good at lighting a far wall?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "Its light spreads itself too thin."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "What do you call a talk about lasers that stays on one colour, in step and in one direction?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "Short and to the point."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "What do you get when a crest meets a trough of the same size?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "Calm. They cancel each other out."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why does a soap bubble keep changing colour?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "Its skin keeps getting thinner, and the colours follow the thickness."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "Which band is a good model of laser light?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "A marching band. Everyone is in step."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "Why does the barcode never get lost in a crowd of packets?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "It always stands out in stripes."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "How far can a torch beam go?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "A long way, but not all in one piece."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why is an old CD so good at making rainbows?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "It has a lot of tracks to its name."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "Why did the torch go red in the face?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "Someone put a red sweet wrapper over it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.0",
+   "value": "A lighthouse uses a large curved lens to gather its lamp's light into a beam that ships can see from tens of kilometres away. Even that beam is very wide by then."
+  },
+  {
+   "op": "set",
+   "path": "explanations.7.examples.0",
+   "value": "A laser is never more than a way of changing other energy into orderly light. Many lasers turn less than half of the energy they are given into the beam, and the rest becomes heat."
+  },
+  {
+   "op": "set",
+   "path": "explanations.14.examples.1",
+   "value": "Patricia Bath, an eye surgeon in the United States, invented a laser tool for removing cataracts, the clouding of the lens of the eye. Her patent of 1988 is widely described as the first of its kind for a Black woman doctor in that country."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.description",
+   "value": "A laser can be made stronger by pumping it harder. There is a second way, which is to deliver the light in a shorter time. The energy of the swing of your hands in one clap, pressed into a millionth of a millionth of a second, is for that instant stronger than a power station. Very short flashes can drill and cut without heating the material around the cut. In factories, lasers cut steel sheet for cars and mark dates on bottles. In offices, a laser printer uses a beam to draw each page on a drum, and black powder sticks where the beam has drawn."
+  },
+  {
+   "op": "set",
+   "path": "explanations.20.perspectives.2.explanation",
+   "value": "Its thinkers counted light and fire as tejas, one of the basic elements, and held that every element is made of tiny atoms. Some modern writers read this as an early particle view of light. It was reasoning and not experiment, and what the old texts say exactly is still argued over."
+  },
+  {
+   "op": "set",
+   "path": "applications.5",
+   "value": "Scientists in India are preparing to build a gravitational wave detector, called LIGO-India, in Hingoli district of Maharashtra. It will use laser beams to sense very tiny ripples in space."
+  },
+  {
+   "op": "set",
+   "path": "agreed.0.evidence",
+   "value": "On 14 September 2015, two detectors in the United States, each with laser beams running along two arms 4 kilometres long, recorded the same tiny change within a hundredth of a second of each other. The arms had changed length by far less than the width of an atom. A third detector of this kind, LIGO-India, is planned for Hingoli district, Maharashtra."
+  },
+  {
+   "op": "set",
+   "path": "story.text.10",
+   "value": "'Pits,' said Nadira teacher. 'I asked the man who repairs players. Each pit is half a thousandth of a millimetre wide. About three thousand of them, side by side, would fit across one Braille dot.'"
+  },
+  {
+   "op": "set",
+   "path": "story.text.14",
+   "value": "'Would a torch do?' asked Nadira teacher. 'You have told me what torchlight does. It spreads. It would land on thousands of pits at once.'"
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the Spreading Spot Test, a tube made the torch's patch smaller and a wrapper made it one colour. Each time, the patch also grew dimmer, because the tube and the wrapper only took light away. A laser pointer gives out far less light than your torch. Its light can still read a disc, because every wave has the same length, the same direction and the same step. So what a laser changes is how the light is arranged, and the amount of light matters much less."
+  },
+  {
+   "op": "set",
+   "path": "activities.1.flow.0.parent",
+   "value": "The track of tiny pits is a few times wider than the waves of light. It spreads each colour in its own direction. If you have no disc, look at a streetlight through fine cloth, or at a soap film. They show colours for a similar reason."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.4.do",
+   "value": "Roll a sheet of paper into a tube about 4 centimetres wide and 20 centimetres long. Colour the inside black with a marker, or line it with black paper. Tape the tube round the head of the torch so that all the light must pass along it. For a phone, hold the tube upright over the small torch light and tape it to the phone. Measure the patch at the 1 metre mark, three times. Then do the same with a tube 40 centimetres long, made from two sheets."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.5.do",
+   "value": "Judge the brightness. Stand 1 metre from the wall. With the bare torch, look at the centre of the patch. Then do the same with the 40 centimetre tube. Ask a second person to judge separately. Write 'brighter', 'same' or 'dimmer' for each. Backup if it is hard to judge by eye. In a dim room, lay the torch face up on a table and cover it with one sheet of plain paper at a time. Look from above, and add sheets until you cannot see a glow through the stack. Count the sheets. Do the same with the tube on the torch."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.flow.2.do",
+   "value": "Try something surprising. Hold a magnifying glass or a clear bottle of water between the torch and the wall. Move it until the patch is as small as it will go. Try a tube and a lens together. Or ask a grown-up to make a tiny hole in a piece of foil, and put it over the torch. Measure the best result at 3 metres."
+  }
+ ]
+}

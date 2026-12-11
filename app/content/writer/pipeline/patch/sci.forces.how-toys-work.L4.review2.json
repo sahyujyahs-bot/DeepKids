@@ -1,0 +1,25 @@
+{
+ "unit": "sci.forces.how-toys-work.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "activities.1.flow.2.parent",
+   "value": "The slanted flaps turn the falling air into a spin, and the spin slows the fall. This is the same slanted-flap idea as a pinwheel. Seeds of the maple, mahogany and sal trees spin down in a similar way."
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "Tapputi, a perfume maker in Babylon about 3,200 years ago, is named on a clay tablet that records the steps of making perfume."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, most scholars who followed the Greek thinker Aristotle held that a heavier thing always gets down faster than a lighter one. It fitted daily life: a stone beats a feather. About 1604 in Padua, Galileo Galilei rolled bronze balls down a long grooved board and timed them with a water clock. Heavy and light balls of the same size kept nearly the same pace. Weight alone did not decide the race. In 1648 Raffaello Magiotti, who had learned from Galileo's circle, described the little diver that sinks when its vessel is pressed. He used it to show that water resists squeezing while air gives way. The toy was later named after René Descartes, who had no known part in it. In the 1720s Willem 's Gravesande dropped balls into clay. In 1740 Émilie du Châtelet explained and defended his finding that the energy of motion grows with the square of the speed. In the 1750s Leonhard Euler worked out the mathematics of spinning bodies. His sums explain why a hollow roller loses to a solid one, which Galileo's rule alone could not."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "A ball and a tumbler start with 14 units each. The ball puts 10 into going down, the tumbler 7. How many more does the ball put in?"
+  }
+ ]
+}

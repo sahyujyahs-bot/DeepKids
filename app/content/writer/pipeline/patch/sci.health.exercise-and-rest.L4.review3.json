@@ -1,0 +1,10 @@
+{
+ "unit": "sci.health.exercise-and-rest.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "terms.41.example",
+   "value": "Training usually begins with body exercises such as leg swings and stances, and weapons come later."
+  }
+ ]
+}

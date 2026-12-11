@@ -59,7 +59,7 @@
 A lorry engine does hundreds of things at once. A spinning top does one. That is why people who study how things work often begin with something small and plain. The way to question a toy is to change one thing only. Roll a ball down a board. Then raise the board by one book and roll the same ball again. If the ball is faster, the height did it, because nothing else changed. If you had also swapped the ball, you could not tell which change mattered. A test where only one thing changes is called a fair test. Try each test three times, because one try can be a fluke.
 - e.g. To find out if a longer string makes a top spin longer, use the same top, the same floor and the same person, and change only the string.
 - e.g. A cook who changes the salt and the tamarind in the same pot of rasam cannot tell which change improved the taste.
-- e.g. Tapputi, a perfume maker in Babylon about 3,200 years ago, is one of the first people known by name to have tested recipes step by step and written the steps down.
+- e.g. Tapputi, a perfume maker in Babylon about 3,200 years ago, is named on a clay tablet that records the steps of making perfume.
 - **Laboratory scientists since the 1600s:** Change one thing at a time and measure. This way of working gave us most of what we know about forces and motion.
 - **Craftspeople, such as the toy turners of Channapatna in Karnataka:** A turner learns the rules through the hands, over years of making tops that either spin well or do not. The rule is known and used, though it may never be written as a sentence. Many historians of science now count this as real knowledge too.
 ### The button spinner: a twisted string stores your pull and gives it back as spin · *defined*
@@ -74,8 +74,8 @@ Thread a loop of string through two holes of a big button. Swing the button roun
 Once you know the button spinner's rule, you can find it in other toys. A pull-back car has a coiled metal spring inside. Dragging the car backwards winds the spring, and letting go unwinds it into the wheels. A folded paper frog jumps because your finger squashes a paper fold, which springs back. A yo-yo stores energy by being lifted, and again in its spin at the bottom of the string. The toys look nothing alike, yet one sentence describes them all. None of them gives back more than you put in. Each time, a little energy leaves as heat where parts rub. That rubbing is called friction.
 - e.g. A wind-up toy that runs for 20 seconds was wound by your fingers for about 5 seconds. It gives the energy back more slowly than you put it in.
 - e.g. A bow stores a slow pull of the arm and gives it to the arrow in a fraction of a second.
-- e.g. A clockwork radio, designed by Trevor Baylis in 1991, plays for about half an hour on one minute of winding.
-- **Bhaskara II, in the Siddhanta Shiromani, about 1150 CE:** The astronomer from the Deccan described a wheel whose curved spokes were half filled with mercury. He expected the shifting mercury to keep the wheel turning by itself for ever. Many inventors in India, the Arab world and Europe tried such wheels for the next 700 years.
+- e.g. A clockwork radio, first built by Trevor Baylis by 1991, ran for about 14 minutes on a two-minute winding.
+- **Bhaskara II, in the Siddhanta Shiromani, about 1150 CE:** The astronomer from the Deccan described a wheel whose curved spokes were half filled with mercury. He expected the shifting mercury to keep the wheel turning by itself for ever. Many inventors in India, the Arab world and Europe tried such wheels for centuries.
 - **Physicists since the 1840s:** Careful measurement shows that energy is never made from nothing. A wheel can only give back what was put in, less the part that friction turns into heat. No wheel of this kind has ever kept turning.
 ### Turning uses up energy, so a rolling thing moves forward more slowly than a sliding one · *defined*
 **Definition:** A thing that rolls is doing two things at once: moving forward and turning. The energy it has must be shared between the two.
@@ -131,7 +131,7 @@ A paper pinwheel turns when you blow on it. Each blade is slanted. The moving ai
 Spinning is one way a toy stays up. Balance is another. Lay a ruler across one finger. It tips unless the finger is under the middle. Stick a lump of dough on one end and try again. The balance point has moved towards the dough. Every thing, of any shape, has one such point. The Earth pulls on every grain of the thing, and all those small pulls add up to one pull at this point. For some shapes the point lies in empty space. The centre of gravity of a bangle is in the middle of the hole.
 - e.g. To find the centre of gravity of a cardboard shape, hang it from a pin at one corner with a weighted thread, and draw along the thread. Do it again from another corner. The lines cross at the point.
 - e.g. A person carrying a heavy bag in one hand leans the other way, which keeps the centre of gravity of body and bag over the feet.
-- **Archimedes of Syracuse, about 250 BCE:** He was the first person known to have written proofs about the centre of gravity of flat shapes, in his work 'On the Equilibrium of Planes'.
+- **Archimedes of Syracuse, about 250 BCE:** He was one of the first people known to have written proofs about the centre of gravity of flat shapes, in his work 'On the Equilibrium of Planes'.
 - **Astronomers:** The Earth and the Moon turn together about their shared balance point, which lies inside the Earth, about 4,700 kilometres from its centre. So the idea works for two bodies that do not even touch.
 ### A low centre of gravity makes a toy stand back up · *defined*
 **Definition:** A thing is stable if a small push raises its centre of gravity, because it then falls back to where it was. A thing is unstable if a small push lowers its centre of gravity.
@@ -164,7 +164,7 @@ Steel is nearly eight times as dense as water, so by the density rule a steel ne
 The needle shows that size matters. So how far can a toy be trusted? The diver's rule held for a submarine 70 metres long. The egg's rule held for a planet. But a toy boat makes waves that look wrong beside a real ship's, and a needle floats where a girder sinks. Engineers have learned which rules keep their form and which do not. Before a ship is built, a model a few metres long is towed through a long tank of water, and the pull is measured. The engineers then use known sums to work out what the full-sized ship will need. The model answers the question only because they know how the rule changes with size.
 - e.g. William Froude in England worked out in the 1860s how to turn the measurements from a model ship into figures for a full-sized one.
 - e.g. The Indian Institute of Technology Madras in Chennai has large wave tanks in which models of ships and harbours are tested.
-- e.g. An ant can fall from a rooftop unhurt and a horse cannot, as the biologist J. B. S. Haldane pointed out in 1926. Weight grows faster than surface as a body gets bigger.
+- e.g. A mouse can fall down a deep mine shaft and walk away, but a horse cannot, as the biologist J. B. S. Haldane pointed out in 1926. Weight grows faster than surface as a body gets bigger.
 - **Galileo Galilei, in 'Two New Sciences', 1638:** He argued that a giant with a person's shape could not stand, because bones grow weaker for their load as size goes up. He was among the first to say plainly that size changes how things work.
 - **Ship and aircraft engineers today:** Models are trusted when the important numbers are matched between model and full size. When those numbers cannot all be matched at once, the engineers run computer models as well and compare.
 ### Toy makers are engineers · *defined*
@@ -172,15 +172,15 @@ The needle shows that size matters. So how far can a toy be trusted? The diver's
 
 Each rule in this lesson has been used by toy makers for a very long time. In Channapatna in Karnataka, turners shape tops from the pale wood of the aale tree on a turning machine called a lathe. The turner keeps the weight low and even, and sets the tip exactly on the axis, or the top wobbles. In Thanjavur in Tamil Nadu, doll makers build the round-based dolls that stand back up. In Kondapalli in Andhra Pradesh, makers carve light softwood figures. Small clay carts with wheels were made in the cities of the Indus valley about 4,500 years ago. A good toy is a rule that someone understood well enough to build.
 - e.g. Arvind Gupta, an engineer who studied at the Indian Institute of Technology Kanpur, has spent decades showing how to make working science toys from matchsticks, old slippers, straws and bottles.
-- e.g. Sudarshan Khanna of the National Institute of Design in Ahmedabad recorded hundreds of folk toys made by street sellers across India, and the science in each.
-- e.g. Many of the turners and painters of Channapatna toys today are women who work in groups they run themselves.
+- e.g. Sudarshan Khanna of the National Institute of Design in Ahmedabad recorded many folk toys made by street sellers across India, and the science in each.
+- e.g. Many women work as artisans in Channapatna today, some of them in groups they run themselves.
 ### Other animals handle and test objects too, and scientists argue about what to call it · *debated*
 **Definition:** Play is doing something again and again for no reward that an observer can see. Whether an action by another animal counts as play is judged by rules that scientists have agreed on, and some cases are still argued over.
 
 People are animals, and we are not the only animals who test objects. In 2022 Samadi Galpayage and her team in London gave bumblebees small wooden balls. The bees rolled the balls again and again, though no food came of it. Younger bees rolled more than older ones. In 1999 Jennifer Mather and Roland Anderson watched octopuses in an aquarium. Some of them pushed a floating bottle away with a jet of water and waited for the tank's flow to bring the bottle back, many times over. Crows have been filmed sliding down snowy roofs on lids. What each animal experiences while doing this is not known.
 - e.g. Dolphins blow rings of air under water and then swim through or bite the rings.
-- e.g. Young Asian elephants in Kerala and Assam have been seen sliding down mud banks, climbing back and sliding again.
-- **Gordon Burghardt, in 'The Genesis of Animal Play', 2005:** He set out five tests for play, such as being repeated, being started by the animal freely, and happening when the animal is fed and safe. By these tests, play is found in mammals, birds, some reptiles, fishes, octopuses and insects.
+- e.g. Young Asian elephants in Kerala and Assam have been reported sliding down mud banks, climbing back and sliding again.
+- **Gordon Burghardt, in 'The Genesis of Animal Play', 2005:** He set out five tests for play, such as being repeated, being started by the animal freely, and happening when the animal is fed and safe. By these tests, play has been claimed in mammals and birds, and for some reptiles, fishes, octopuses and insects.
 - **More cautious researchers of animal behaviour:** They ask for more evidence before using the word. A bee rolling a ball might be practising a movement used in feeding, or searching for food by a fixed routine. The action is agreed. The name and the reason are not.
 ### Why do a few rules cover so many things? Nobody knows · *idea*
 **Definition:** The same few rules describe a toy, a fish and a planet. Science uses this fact every day and has no agreed explanation for it.
@@ -188,7 +188,7 @@ People are animals, and we are not the only animals who test objects. In 2022 Sa
 Count the rules in this lesson: stored energy, the sharing of energy with spin, the steady axis, the slanted blade, the centre of gravity, density. Six rules explained more than twenty toys, and also submarines, wind farms and a planet's core. Nature might have been otherwise, with a separate rule for each thing. Then a diver in a bottle would tell us nothing about the sea. Scientists do not agree on why the world is so orderly. This is a question you are free to think about, because nobody has the final answer.
 - e.g. The sum that gives the speed of a rolling bottle also gives the speed of a rolling moon rock, with only the strength of gravity changed.
 - e.g. A child who has only ever played with tops can predict how a spinning coin will fall.
-- **Eugene Wigner, a physicist, in an essay of 1960:** He called it an unreasonable gift that simple mathematics fits nature so well, and said we neither understand it nor deserve it.
+- **Eugene Wigner, a physicist, in an essay of 1960:** He called it a wonderful gift that mathematics fits nature so well, and said we neither understand it nor deserve it.
 - **Philosophers who follow Immanuel Kant, and some scientists who study the brain:** The order may come partly from us. A mind can only notice what repeats, so it finds rules and overlooks whatever has none. People also see patterns that are not there, such as faces in clouds.
 - **The Samkhya school of Indian philosophy, in the Samkhya Karika of Ishvarakrishna:** All the many things of the world unfold from one root nature, called prakriti. If everything has one source, shared rules are what one would expect. This is a teaching and has not been tested by experiment.
 
@@ -199,16 +199,16 @@ Count the rules in this lesson: stored energy, the sharing of energy with spin, 
 - The energy of a moving thing goes up with the square of its speed, so doubling the speed needs four times the energy. *How we know:* Willem 's Gravesande in the Netherlands dropped brass balls into soft clay in the 1720s. A ball going twice as fast made a dent four times as deep. Émilie du Châtelet explained and defended this result in her physics book of 1740.
 
 ## How we found out
-**Galileo Galilei, Raffaello Magiotti, Émilie du Châtelet, Leonhard Euler, About 1604 to the 1750s.** For about two thousand years, most scholars who followed the Greek thinker Aristotle held that a heavier thing always gets down faster than a lighter one. It fitted daily life: a stone beats a feather. About 1604 in Padua, Galileo Galilei rolled bronze balls down a long grooved board and timed them with a water clock. Balls of different weights kept pace with each other. Weight alone did not decide the race. In 1648 Raffaello Magiotti, who had learned from Galileo's circle, described the little diver that sinks when its vessel is pressed. He used it to show that water resists squeezing while air gives way. The toy was later named after René Descartes, who had no known part in it. In 1740 Émilie du Châtelet showed from experiments with balls dropped into clay that the energy of motion grows with the square of the speed. In the 1750s Leonhard Euler worked out the mathematics of spinning bodies. His sums explain why a hollow roller loses to a solid one, which Galileo's rule alone could not.  
+**Galileo Galilei, Raffaello Magiotti, Émilie du Châtelet, Leonhard Euler, About 1604 to the 1750s.** For about two thousand years, most scholars who followed the Greek thinker Aristotle held that a heavier thing always gets down faster than a lighter one. It fitted daily life: a stone beats a feather. About 1604 in Padua, Galileo Galilei rolled bronze balls down a long grooved board and timed them with a water clock. Heavy and light balls of the same size kept nearly the same pace. Weight alone did not decide the race. In 1648 Raffaello Magiotti, who had learned from Galileo's circle, described the little diver that sinks when its vessel is pressed. He used it to show that water resists squeezing while air gives way. The toy was later named after René Descartes, who had no known part in it. In the 1720s Willem 's Gravesande dropped balls into clay. In 1740 Émilie du Châtelet explained and defended his finding that the energy of motion grows with the square of the speed. In the 1750s Leonhard Euler worked out the mathematics of spinning bodies. His sums explain why a hollow roller loses to a solid one, which Galileo's rule alone could not.  
 *What people believed before:* A heavier thing always gets down faster. It was believable because stones do beat feathers and leaves. Rolling and dropping tests showed that weight alone does not decide it: air, shape and where the weight sits do.
 
 ## Challenging perspectives
 - **A wheel can be built that turns for ever by itself.** (Bhaskara II about 1150 CE, and many inventors in India, the Arab world and Europe until the 1800s; *rejected*)  
   For: Shifting weights on one side of a wheel do pull harder for a moment, and a well-made wheel can turn for a long time on one push.  
-  Against: Every such wheel that was built stopped. Measurements since the 1840s show that energy is never made from nothing, and friction always turns some of it into heat. Patent offices in several countries no longer examine such machines without a working model.
+  Against: Every such wheel that was built stopped. Measurements since the 1840s show that energy is never made from nothing, and friction always turns some of it into heat. Some patent offices, such as the one in the United States, ask for a working model before they will consider such a machine.
 - **Play exists because it trains young animals for adult life.** (Karl Groos, in 'The Play of Animals', 1896, and many biologists since; *debated*)  
   For: Young animals play most, and play fighting and chasing look like the hunting and fighting of adults. Rats kept from playing when young handle later social meetings badly.  
-  Against: Lynda Sharpe followed wild meerkats for years in the Kalahari in the early 2000s. Those who had played more did not fight better or get on better with others later. Play costs energy and can be risky, so many scientists think its benefits are still unproved.
+  Against: Lynda Sharpe studied wild meerkats in the Kalahari, in papers published in the early 2000s. Those who had played more did not fight better or get on better with others later. Play costs energy and can be risky, so many scientists think its benefits are still unproved.
 - **Toys with batteries, lights and sounds teach a young child less than plain toys do.** (Anna Sosa in a study of 2016, and other researchers of child development; *debated*)  
   For: In her study, parents and babies used fewer words and took fewer turns in talk while playing with electronic toys than with blocks or books.  
   Against: The study was small and looked at babies and talk only. Other researchers point out that some electronic kits let older children build and test their own machines, which plain toys cannot do.
@@ -216,9 +216,9 @@ Count the rules in this lesson: stored energy, the sharing of energy with spin, 
 ## Roots
 You have raced bottles, spun eggs and sunk a diver, and found a few rules that run them all. Now we ask what those rules tell us about ourselves and the world.
 
-**Deep truth.** In the bottle race, the two bottles looked the same from outside. The heavier sand bottle lost, because the sand had to turn and the water did not. So the way each bottle moved told you what was inside. Scientists learned that Mercury is partly liquid inside in the same way. The inside of a thing shows in everything that thing does.  
+**Deep truth.** In the bottle race, the two bottles looked the same from outside. The heavier sand bottle should lose, because the sand had to turn and the water did not. So the way each bottle moved told you what was inside. Scientists learned that Mercury is partly liquid inside in the same way. The inside of a thing shows in everything that thing does.  
 *Habit it breaks:* We speak of the 'inside' and the 'outside' of a thing as two separate places, and we think the inside stays hidden until the thing is opened. That makes us believe some things can be known only by breaking them. The race shows that what is inside is already acting in every movement.  
-*Evidence:* The water bottle should reach the bottom of the slope first, three times out of three, though the sand bottle is heavier. A raw egg, stopped for a moment and let go, starts to turn again because the liquid inside never stopped.
+*Evidence:* The water bottle should reach the bottom of the slope first, though the sand bottle is heavier. A raw egg, stopped for a moment and let go, starts to turn again because the liquid inside never stopped.
 
 - *who am i:* Nobody can open you to see what you are like. People learn it from how you move, speak and act, as you learned the bottle's filling from its roll. You learn about yourself in the same way, by watching what you do when you are pushed or tilted.
 - *what is life:* A fish adjusts a bag of gas, a maple seed spins, a bumblebee rolls a ball. Living beings use the same rules of density, spin and balance as toys do. Life did not get a separate rule book. Living bodies are part of the same working world as bottles and tops.
@@ -226,8 +226,8 @@ You have raced bottles, spun eggs and sunk a diver, and found a few rules that r
 
 A toy seems small and apart from serious things. Yet the diver's rule lifts submarines, and the egg's rule reads the core of a planet. Nothing marks where 'toy' ends and 'world' begins, because the rules pass straight through. You, too, balance over your feet by the rule that rights a Thanjavur doll. Consciousness is the ground that every thing and every rule arises from, and a child finding a rule in a toy is the world coming to know its own ways. Many scientists do not take that last step, and their view is given below.
 
-- **Brahma Sutra 2.1.33:** The making of the world is like play, as we see play in ordinary life. It is done for no gain and out of no need. (The sutra is about the source of the world, not about tops. The lesson offers a small meeting point: the rules that run the planets were first met by people at play, in toys made for no purpose but delight.)
-- **Heraclitus of Ephesus, fragment 52 in the Diels-Kranz numbering, about 500 BCE:** Time is a child at play, moving the pieces of a game. The kingdom belongs to the child. (Heraclitus pictures the order of the world as a game with rules that a child can follow. In this lesson a child's game with bottles and eggs did turn out to follow the rules that order a planet.)
+- **Brahma Sutra 2.1.33:** The making of the world is like play, as we see play in ordinary life. It is done for no gain and out of no need. (The sutra is about the source of the world, not about tops. The lesson offers a small meeting point: a toy is made for delight, and yet it carries rules that also run planets.)
+- **Heraclitus of Ephesus, fragment 52 in the Diels-Kranz numbering, about 500 BCE:** Time is a child at play, moving the pieces of a game. The kingdom belongs to the child. (Heraclitus pictures the course of time as a child's game. In this lesson a game with bottles and eggs follows rules that also work in a planet.)
 - **Chandogya Upanishad 6.1.4:** By knowing one lump of clay, everything made of clay is known. The different pots are different names and shapes, and the clay is what is real in them. (The teacher is speaking of the one ground of all things. The lesson's science has the same shape on a small scale: by knowing one diver well, you knew the fish, the raisin and the submarine.)
 - Science (settled): The same laws of motion hold on Earth, on the Moon and on every planet and star so far measured.
 - Science (open): Why nature follows a small number of rules that can be written in mathematics is not explained by any accepted theory.
@@ -286,7 +286,7 @@ Rathnamma picked up the walking top. She did not spin it. She rested its tip on 
 
 Kabir looked from one to the other. 'So who found it? Ishani did it with spinning. You did it with hanging.'
 
-'We both asked the top to move,' said Ishani slowly, 'and the top told us. Aunty's way and my way are the same rule. The weight is not even, so the top cannot behave as if it is.'
+'We both asked the top to move,' said Ishani slowly, 'and the top showed us. Aunty's way and my way are the same rule. The weight is not even, so the top cannot behave as if it is.'
 
 'The same rule,' Rathnamma agreed. 'You have it in a sentence, and I have it in my fingers. But tell me this. Your book says the weight must be low. Why?'
 
@@ -310,9 +310,9 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
 
 ## Games
 ### g1 · Toy Rule Sets: a card game of six rules (25 min)
-- **rules:** Lay the 6 rule cards in a row, face up. Shuffle the 24 toy cards. Deal 5 to each player, or 4 each if four are playing. Put the rest face down as the draw pile.; On your turn, take the top card of the draw pile or the top card of the discard pile. Then do one of two things. Either lay down a set of 3 cards from your hand that fit the same rule, or throw one card face up on the discard pile.; When you lay a set, say the rule aloud and say why each card fits. Everyone else may question a card. If nobody can agree that a card fits, take the card back and discard one card instead.; Some cards fit two rules, such as the yo-yo. A card can go in either set if you can defend it. A card that you defend as fitting a rule other than the one it was drawn for earns 1 bonus point.; After you lay a set, draw cards from the pile until you hold your full hand again. If the pile is empty, you hold fewer.; Each set earns 1 point. The first player to lay 2 sets wins. If the draw pile runs out first, every player gets one more turn, and the player with the most points wins.; If two players have the same points, the one with fewer cards in hand wins. If this is still a tie, the players share the win.; The discard pile is never shuffled back in. The game always ends.; Playing alone: deal yourself 5 cards and play the same turns. Try to lay 2 sets before the draw pile runs out.
+- **rules:** Lay the 6 rule cards in a row, face up. Shuffle the 24 toy cards. Deal 5 to each player, or 4 each if four are playing. Put the rest face down as the draw pile.; On your turn, take the top card of the draw pile. Then do one of two things. Either lay down a set of 3 cards from your hand that fit the same rule, or throw one card face up on the discard pile.; When you lay a set, say the rule aloud and say why each card fits. Everyone else may question a card. If nobody can agree that a card fits, take the card back and discard one card instead.; Some cards fit two rules, such as the yo-yo. A card can go in either set if you can defend it. When you lay a set and can say why one of its cards also fits a second rule, you earn 1 bonus point.; After you lay a set, draw cards from the pile until you hold your full hand again. If the pile is empty, you hold fewer.; Each set earns 1 point. The first player to lay 2 sets wins. If the draw pile runs out first, every player gets one more turn, played without drawing, and the player with the most points wins.; If two players have the same points, the one with fewer cards in hand wins. If this is still a tie, the players share the win.; The discard pile is never shuffled back in. The game always ends.; Playing alone: deal yourself 5 cards and play the same turns. Try to lay 2 sets before the draw pile runs out.
 - **Printable cards: 6 rule cards (laid face up):** Rule 1. Stored energy. A stretched, twisted, squashed or lifted thing holds energy and gives it back as movement.; Rule 2. Turning takes energy. A rolling thing shares its energy between going forward and turning, so what is inside matters.; Rule 3. Spin holds a direction. A fast-spinning thing keeps its axis pointing the same way.; Rule 4. Slanted blades turn moving air or water into a spin, and a spin into a push.; Rule 5. Weight kept low lets a thing rock back upright.; Rule 6. Density decides if a thing floats or sinks. Changing the amount of gas changes the density.
-- **Printable cards: 24 toy cards:** Pull-back car. You drag it back and let go.; Paper frog. You press its fold and slide your finger away.; Clockwork radio. One minute of winding plays music for a long time.; Bow and arrow. A slow pull is given to the arrow in a flash.; Yo-yo falling on its string.; An empty steel tumbler rolling down a tray.; A water-filled bottle racing a bottle packed with sand.; A racing cycle with very light wheel rims.; A flat plastic lid thrown with a flick of the wrist.; A cricket ball bowled with spin, with its seam steady.; A space telescope pointing at one star for hours.; A coin rolling fast and upright.; A paper pinwheel in a breeze.; A ceiling fan on its slowest setting.; A ship's propeller.; A wind turbine at Muppandal.; A Thanjavur round-based doll.; A lorry stacked high with hay on a bend.; A balancing bird toy resting on its beak.; A tightrope walker with a long drooping pole.; A fish adjusting her swim bladder.; A submarine filling its tanks.; A raisin dancing in fizzy water.; A person floating in a pool and breathing in.
+- **Printable cards: 24 toy cards:** Pull-back car. You drag it back and let go.; Paper frog. You press its fold and slide your finger away.; Clockwork radio. A short winding plays music for many minutes.; Bow and arrow. A slow pull is given to the arrow in a flash.; Yo-yo falling on its string.; An empty steel tumbler rolling down a tray.; A water-filled bottle racing a bottle packed with sand.; A racing cycle with very light wheel rims.; A flat plastic lid thrown with a flick of the wrist.; A cricket ball bowled with spin, with its seam steady.; A space telescope pointing at one star for hours.; A coin rolling fast and upright.; A paper pinwheel in a breeze.; A ceiling fan on its slowest setting.; A ship's propeller.; A wind turbine at Muppandal.; A Thanjavur round-based doll.; A lorry stacked high with hay on a bend.; A balancing bird toy resting on its beak.; A tightrope walker with a long drooping pole.; A fish adjusting her swim bladder.; A submarine filling its tanks.; A raisin dancing in fizzy water.; A person floating in a pool and breathing in.
 - **Printable score sheet: Score sheet to copy by hand: one row for each player and four columns:** Player name.; Sets laid down.; Bonus points for a card defended in a second set.; Total.
 - **g1s1 (5 min)**  
   *Parent does:* Cut out the 6 rule cards and the 24 toy cards, or copy them by hand onto scraps of paper. Lay the rule cards in a row, face up. Shuffle the toy cards and deal 5 each.  
@@ -359,7 +359,7 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
   *Parent does:* Race W against S. Put both on the start line side by side, with their sides touching the ruler laid across their backs. Lift the ruler away and let go without any push. Watch which one reaches the finish line first. Tick the winner. Swap lanes and race again. Do three races. Then do the same for S against E, and then for W against E.  
   *Parent says:* Hold your breath. Which one do you think wins this time? Watch the finish line, not the starts.  
   *Child mode:* Race each pair three times. Swap the lanes each time. Tick the winner each time.
-  - Ask: Did the heavier bottle win? (good: Not always. The water bottle should beat the sand bottle even though sand is heavier.; It depends on what is inside, not only on how heavy the bottle is.)
+  - Ask: Did the heavier bottle win? (good: Not always. The water bottle should usually beat the sand bottle even though sand is heavier.; It depends on what is inside, not only on how heavy the bottle is.)
   - Note: Some races may be close or a tie. If so, note it as a tie and carry on. If two bottles keep tying, go to the backup in the last step.
 - **e1s5 (4 min)**  
   *Parent does:* Pour half of the filling out of bottle S, so that it is only half full, and cap it. Let it go down the slope alone, three times. Watch how it moves. It usually rolls very slowly or stops part way.  
@@ -400,7 +400,7 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
   *Child mode:* Ask a grown-up to make three holes in your shape. Mark your guess for the balance point.
   - Note: The holes need a grown-up because a pencil point or a compass is sharp. Keep the holes near the edge, so that the lines drawn later cross inside the shape.
 - **e2s3 (7 min)**  
-  *Parent does:* Tie a button or key on the thread. Hang the shape from the skewer through one hole and hold the skewer level. Hang the thread from the same skewer next to the card so that the weight hangs freely. Let everything stop swinging. Lay the ruler along the thread on the card, and draw a line from the hole along the thread.  
+  *Parent does:* Tie a button or key on the thread. Hang the shape from the skewer through one hole and rest the skewer level across two stacks of books. Hang the thread from the same skewer next to the card so that the weight hangs freely. Let everything stop swinging. Lay the ruler along the thread on the card, and draw a line from the hole along the thread.  
   *Parent says:* The thread always hangs straight down. Why do you think it does that?  
   *Child mode:* Hang the shape. Let it stop swinging. Draw a line along the thread.
   - Note: Gravity pulls the thread straight down. When the shape hangs still, its balance point is somewhere directly below the hole. So the line drawn along the thread must pass through the balance point.
@@ -451,7 +451,7 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
   *Parent does:* Drop the helicopter from the same height three times and time each fall from release to floor. Then fold the flaps the opposite ways and watch which way it spins. Last, drop a flat paper strip of the same size and compare.  
   *Parent says:* What does the flap do to the air? What does the air do to the flap?  
   *Child mode:* Time three drops. Swap the flaps and drop again. Then drop a flat strip.
-  - Note: The slanted flaps turn the falling air into a spin, and the spin slows the fall. This is the same slanted-flap idea as a pinwheel. Seeds of the maple, mahogany and rubber trees spin down in a similar way.
+  - Note: The slanted flaps turn the falling air into a spin, and the spin slows the fall. This is the same slanted-flap idea as a pinwheel. Seeds of the maple, mahogany and sal trees spin down in a similar way.
   - Think: A maple seed spins as it falls. What might that do for the tree?
 ### a3 · Sort your toys by rule (15 min)
 - **record:** Draw six boxes with a rule at the top of each and put the toy names in them. Circle any toy that fits two rules.
@@ -469,7 +469,7 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
   *Parent does:* Find one toy at home that does not fit any of the six rules, or fits none well. Say what you think its rule might be.  
   *Parent says:* Is there a toy that does not fit? Is there a seventh rule?  
   *Child mode:* Find a toy that does not fit. Make up a rule for it.
-  - Note: A floating diver toy has its own full test in the floating and sinking lesson. A magnet toy or a light-up toy will not fit these six rules, and that is a good place to stop and ask a new question.
+  - Note: A pen-cap diver fits the sixth rule. A magnet toy or a light-up toy will not fit these six rules, and that is a good place to stop and ask a new question.
   - Think: Do you think more rules will turn out to be needed, or fewer?
 
 ## Projects
@@ -581,7 +581,7 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
    **Answer:** No. The density rule works for things large enough to break the water's skin. A very light needle is held up by surface tension, so another rule takes over. Every rule has a range in which it works.. *Why:* A strong answer names surface tension and says that the density rule has an edge, which is a kind of finding, not a failure.
 9. (write) Two unmarked eggs, one boiled and one raw. How can you tell which is which without cracking either?  
    **Answer:** Spin each one on a flat surface. The boiled egg is solid and spins steadily. The raw egg has a liquid inside and wobbles and slows. Stop each for a moment and let go. The raw one starts turning again.. *Why:* The liquid inside the raw egg does not stop when the shell stops. A strong answer names the liquid inside and links it to the restart.
-10. (draw) Draw a doll that stands back up. Mark its centre of gravity and show where that point goes when she tilts.  
+10. (draw) Draw a doll that stands back up. Mark its centre of gravity and show where that point goes when it tilts.  
    **Answer:** A doll with a rounded base and a dot for the centre of gravity low inside the base. A second drawing of the tilted doll shows the dot higher than before, with an arrow pulling it back down.. *Why:* A tilt lifts the centre of gravity, and gravity then pulls the doll upright.
 11. (perspective) Is a model ship in a tank a fair test for a full-sized ship?  
    **Answer:** Answers vary. A strong answer says models are useful if engineers know which rules keep their form when size changes. It also says to check the model against a real ship when possible.. *Why:* Both views are held by engineers. Models are used because they work, and they are checked because some rules change with size.
@@ -620,8 +620,8 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
    **Answer:** Answers vary. For example: why does a spinning plate stop so suddenly? Or why do a few rules explain so many different things? A good answer is a real question and names one test or one observation.. *Why:* A good question is one that nobody has an agreed answer to. A strong answer also names a way to begin.
 11. (draw) Draw how you would find the centre of gravity of an oddly shaped card with a pin, a thread and a weight.  
    **Answer:** A card hung from a pin through one hole. A thread with a weight hangs from the same pin. A line is drawn along the thread. Then a second hole gives a second line, and a dot marks where the lines cross.. *Why:* The thread always hangs straight down, so the balance point must lie on the thread's line. Two lines cross at that point.
-12. (count) A ball and a tumbler start with 10 units each. The ball puts 9 into going down and the tumbler 5. How many more does the ball put in?  
-   **Answer:** 4. *Why:* The ball spends 9 on going down and the tumbler spends 5, and 9 − 5 = 4. So the ball has more energy left for going forward and wins.
+12. (count) A ball and a tumbler start with 14 units each. The ball puts 10 into going down, the tumbler 7. How many more does the ball put in?  
+   **Answer:** 3. *Why:* The ball spends 10 on going down and the tumbler spends 7, and 10 − 7 = 3. So the ball has more energy left for going forward and wins.
 13. (mcq) A shark has no swim bladder. How does a shark stay up in the water?  
    Options: With an oily liver that is less dense than water, and by swimming. / She floats with a bag of air in her belly. / She stays still and the water holds her.  
    **Answer:** With an oily liver that is less dense than water, and by swimming.. *Why:* The oil in the liver is less dense than water, which helps a shark rise. She also swims, so that her fins push her up.
@@ -685,7 +685,7 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
 ## Spotted around us
 - Watch a ceiling fan switch on and slowly switch off. Notice that each blade is tilted the same way. Notice too that the fan keeps turning for a few seconds after the switch is off.
 - Look at a rolling coin or a cycle wheel being pushed along. Notice that it stays upright while it is fast and wobbles over as it slows.
-- Visit a toy shop, a fair or a Dussehra display with round-based dolls such as the Thanjavur dolls. Press the head of one and notice how she rocks and then stands upright.
+- Visit a toy shop, a fair or a Dussehra display with round-based dolls such as the Thanjavur dolls. Press the head of one and notice how it rocks and then stands upright.
 - In a kitchen, spin a steel tumbler or a lid on its edge on the counter. Notice how the rattle gets faster and higher just before it stops.
 - On a bus or an autorickshaw, notice how you lean on a sharp bend. Notice that heavy bags are put on the floor, not on the roof rack, to keep the vehicle steady.
 - At the market, watch a fruit seller's stack of oranges or a vegetable seller's pans balance on a hanging scale. Notice where the string is tied and why the pans hang level.
@@ -707,20 +707,20 @@ On the bus home, Kabir held one top in each fist. Ishani watched the road. Was t
 - Which rule from this lesson would you test next, and how?
 
 ## Jokes
-- Why did the spinning top get a gold medal? *It turned out to be the best at going round in circles.*
-- What did the raw egg say to the boiled egg at the spinning race? *'You are so solid. I am just going with the flow.'*
-- Why was the bottle of sand so sure it would win the race? *It was packed with confidence. The water bottle just slipped past.*
-- Why did the doll with the round base never fall over? *She was always looking for the lowest point of view.*
-- What did the pinwheel say to the breeze? *'Thanks for the turn. I will be back in a spin.'*
-- What is a paper frog's favourite kind of music? *Anything with a good fold and a big jump.*
-- Why did the submarine have such a good appetite? *It kept filling its tanks and then it sank into a good meal.*
-- Why did the pencil standing on its point never keep a secret? *It always fell for the first little push.*
-- What did the yo-yo say after a very long day? *'I am so wound up, and I just need to let go and come back down.'*
+- Why did the toy maker say her tops were the best in town? *Because they always turned out well.*
+- How can you tell a raw egg from a boiled one at a spinning contest? *Spin it, stop it for a moment and let go. The raw one is the one that sets off again, because the liquid inside never stopped.*
+- Why did the girl lose the bottle race with a bottle packed full of sand? *She forgot that heavy is not the same as fast.*
+- Why is a Thanjavur doll never down for long? *Its centre of gravity is so low that every tilt lifts it, and it rocks back up.*
+- How can you tell which way the wind is blowing without a flag? *Put up a pinwheel and watch it spin the news.*
+- Why is a paper frog a good teacher? *It shows that you only get out what you fold in.*
+- Why is a submarine crew never short of ideas for diving? *They fill the tanks, and the idea sinks in.*
+- Why is a pencil standing on its point so easy to trick? *It falls for the first little push.*
+- What did the child say after a very long day with the yo-yo? *'I am so wound up. I just need to let go and come back down.'*
 
 ## Connected maths
 - A 500 millilitre bottle full of water has a mass of 500 grams. The same bottle packed with sand has a mass of 800 grams. Find the mass of 1 millilitre of each. Then say which is denser and by how many times. **Water: 1 gram for each millilitre. Sand: 1.6 grams for each millilitre. The sand is 1.6 times as dense.**. Water: 500 ÷ 500 = 1 gram. Sand: 800 ÷ 500 = 1.6 grams. Compare 1.6 ÷ 1 = 1.6. This is density: mass divided by volume. (queues `math.fractions.ratio-and-proportion.L4`)
 - The energy of a moving toy goes up with the square of its speed. A toy at 1 metre per second has 3 units. How many units has it at 2 metres per second, at 3 metres per second and at 5 metres per second? What pattern do you notice? **12 units, 27 units and 75 units. Each time, multiply 3 by the speed times itself.**. At 2: 3 × 2 × 2 = 12. At 3: 3 × 3 × 3 = 27. At 5: 3 × 5 × 5 = 75. The energy grows much faster than the speed. (queues `math.algebra.input-output.L4`)
-- Two rolling things each start with 12 units of energy. The ball spends 5 out of every 6 units on going forward. The hollow tumbler spends 1 out of every 2. How many units does each spend on going forward? How many more units does the ball spend? **Ball 10 units, tumbler 6 units. The ball spends 4 more.**. Ball: 12 ÷ 6 × 5 = 2 × 5 = 10. Tumbler: 12 ÷ 2 = 6. The difference is 10 − 6 = 4. (queues `math.fractions.fractions-of-a-whole.L4`)
+- Two rolling things each start with 14 units of energy. The solid ball spends 5 out of every 7 units on going forward. The hollow tumbler spends 1 out of every 2. How many units does each spend on going forward? How many more units does the ball spend? **Ball 10 units, tumbler 7 units. The ball spends 3 more.**. Ball: 14 ÷ 7 × 5 = 2 × 5 = 10. Tumbler: 14 ÷ 2 = 7. The difference is 10 − 7 = 3. (queues `math.fractions.fractions-of-a-whole.L4`)
 
 ## Song
 Grip and Glide (sci.forces.L4): Topic-level song

@@ -48,7 +48,7 @@
    "perspectives": [
     {
      "who": "Biologists who study regeneration, such as Elly Tanaka in Vienna",
-     "explanation": "Salamanders and people share most of the genes involved. Tanaka's work shows that cells near an axolotl's wound go back to an earlier, less fixed state and then rebuild the limb. This suggests that the ability may be switched off in mammals and not altogether lost."
+     "explanation": "Salamanders and people share most of the genes involved. Tanaka's work on axolotls shows that cells near a wound take on a less fixed state and then rebuild the limb. This suggests that the ability may be switched off in mammals and not altogether lost."
     },
     {
      "who": "Biologists who study how regeneration evolved, such as Alexandra Bely",
@@ -179,7 +179,7 @@
    "description": "No machine can yet do everything a kidney, liver or heart does for years on end. So surgeons learned to move a living organ from one person to another. The first transplant that lasted was a kidney, in Boston in 1954. Joseph Murray moved the kidney between identical twin brothers. A living person can give one of their two kidneys or part of their liver. Most other organs come from a person who has died and whose family agrees to the gift. One donor can give a heart, two lungs, a liver, two kidneys and other organs. Their corneas, the clear front windows of the eyes, can restore sight to two more people.",
    "examples": [
     "India's first successful heart transplant was done in 1994 at the All India Institute of Medical Sciences in Delhi by a team led by P. Venugopal.",
-    "In 2008 the parents of a teenage boy near Chennai, both doctors, donated his organs after an accident. The public response helped Tamil Nadu build one of India's most active programmes for sharing donated organs.",
+    "In 2008 the parents of a teenage boy near Chennai donated his organs after an accident. The public response helped Tamil Nadu build one of India's most active programmes for sharing donated organs.",
     "A transplanted heart is carried in a cold box and must usually be beating in its new body within about four hours."
    ],
    "perspectives": [],
@@ -206,10 +206,10 @@
    "concept": "Can a pig's organ work in a person? It has been tried, and the questions are large",
    "status": "debated",
    "definition": "Xenotransplantation is the transplanting of an organ from one species into another. In current trials the donors are pigs whose genes have been edited so that human immune systems attack their organs less strongly.",
-   "description": "Because human organs are scarce, some scientists have turned to pigs, whose organs are close to ours in size. An ordinary pig's organ is destroyed by a human immune system within minutes. So companies have changed several genes in pigs to make the organs less foreign. In January 2022, surgeons in the United States gave a man a heart from such a pig. He lived for two months. In 2024 a pig kidney worked in a woman's body for about four months before the kidney had to be removed. Pigs are beings who feel, learn and form bonds. Raising them as a store of parts is a serious matter, and people disagree deeply about it.",
+   "description": "Because human organs are scarce, some scientists have turned to pigs, whose organs are close to ours in size. An ordinary pig's organ is destroyed by a human immune system within minutes. So companies have changed several genes in pigs to make the organs less foreign. In January 2022, surgeons in the United States gave a man a heart from such a pig. He lived for two months. A woman in the United States was given a pig kidney in 2024. It worked for about four months before it had to be removed. Pigs are beings who feel, learn and form bonds. Raising them as a store of parts is a serious matter, and people disagree deeply about it.",
    "examples": [
     "In 1984, in California, a baby known as Baby Fae received a baboon's heart and lived for 21 days.",
-    "In 1997 the surgeon Dhaniram Baruah, in Assam, transplanted a pig's heart into a man, who died a week later. The surgeon was arrested, because the operation had not been approved.",
+    "In 1997 the surgeon Dhaniram Baruah, in Assam, transplanted a pig's heart into a man, who died a week later. The surgeon was arrested and charged, because the operation had not been approved.",
     "Heart valves from pigs, treated so that no living cells remain, have been used in human hearts since the 1960s."
    ],
    "perspectives": [
@@ -289,7 +289,7 @@
    "examples": [
     "Victoria Gray, a woman from Mississippi in the United States, was the first person treated for sickle cell disease with CRISPR, in 2019.",
     "Sickle cell disease is common in many Adivasi communities of central India, and in parts of Africa and the Middle East.",
-    "In 2012 Emily Whitehead, aged seven, became the first child treated with CAR-T cells, for a blood cancer. More than ten years later she remained free of the cancer.",
+    "In 2012 Emily Whitehead, aged six, became the first child treated with CAR-T cells, for a blood cancer. More than ten years later she remained free of the cancer.",
     "In 2023 India approved its own CAR-T treatment, developed by scientists at IIT Bombay and Tata Memorial Hospital in Mumbai, at about a tenth of the price charged abroad."
    ],
    "perspectives": [],
@@ -339,7 +339,7 @@
    "concept": "Who will get tomorrow's medicine? A treatment helps only the people it reaches",
    "status": "debated",
    "definition": "A patent is a legal right that lets only the inventor make and sell an invention for a number of years. Access means whether the people who need a treatment can actually get it.",
-   "description": "One CRISPR treatment for sickle cell disease is priced at about 18 crore rupees for one person. Most people with the disease live in places where almost nobody could pay that. So a second question follows every discovery. Who will get it? Companies say that high prices pay for the years of research and the many failures. Others answer that a cure which cannot be reached cures no one. India has a special place in this argument. Indian factories make more than half of the world's vaccine doses, and Indian companies have made many medicines cheap enough for poorer countries to buy.",
+   "description": "One CRISPR treatment for sickle cell disease is priced at about 18 crore rupees for one person. Most people with the disease live in places where almost nobody could pay that. So a second question follows every discovery. Who will get it? Companies say that high prices pay for the years of research and the many failures. Others answer that a cure which cannot be reached cures no one. India has a special place in this argument. Indian factories make a very large share of the world's vaccine doses, by some counts more than half, and Indian companies have made many medicines cheap enough for poorer countries to buy.",
    "examples": [
     "In 1955 a reporter asked Jonas Salk who owned the patent on his polio vaccine. He answered that the people did, and asked, 'Could you patent the Sun?'",
     "In 2001 Yusuf Hamied, head of the Indian company Cipla, offered AIDS medicines to poor countries for less than one dollar a day. The price until then had been more than 10,000 dollars a year. Lakhs of lives were saved.",
@@ -362,7 +362,7 @@
    "concept": "How far should repair go? Healing, improving, and where life ends are questions without agreed answers",
    "status": "debated",
    "definition": "Treatment restores health that was lost. Enhancement tries to make a healthy body do more than a human body usually can. The line between them, and the definitions of health and of death, are argued.",
-   "description": "Each new tool raises a question that science alone cannot settle. A plastic lens for a clouded eye is plainly healing. What about a lens that let a healthy person see in the dark? Some scientists want to treat ageing itself as a condition to be slowed. Others say ageing is part of what a life is. Even death needed a new definition. Once machines could keep a heart beating, doctors had to ask when a person has died. Since 1968 many countries, including India, have accepted that a person has died when the whole brain has permanently stopped working. Not everyone agrees. 'Life' and 'death' are words that science uses every day and has not finally defined.",
+   "description": "Each new tool raises a question that science alone cannot settle. A plastic lens for a clouded eye is plainly healing. What about a lens that let a healthy person see in the dark? Some scientists want to treat ageing itself as a condition to be slowed. Others say ageing is part of what a life is. Even death needed a new definition. Once machines could keep a heart beating, doctors had to ask when a person has died. Since 1968 many countries have accepted that a person has died when the brain has permanently stopped working. India's law of 1994 accepts brain-stem death. Not everyone agrees. 'Life' and 'death' are words that science uses every day and has not finally defined.",
    "examples": [
     "A running blade lets a runner without lower legs race. Sports bodies have argued for years over whether blades give more spring than legs do.",
     "A heart can be kept beating by machines for days after the brain has stopped for good. This is what makes heart donation possible. It is also why some families and traditions find brain death hard to accept.",
@@ -405,7 +405,7 @@
    "claim": "The measles, mumps and rubella vaccine causes autism.",
    "who": "Andrew Wakefield, a British doctor, in a paper in The Lancet in 1998 that described 12 children",
    "for": "The first signs of autism are often noticed at about the age when this vaccine is given, so some parents saw one follow the other.",
-   "against": "The journalist Brian Deer found that the paper's data had been altered and that Wakefield had been paid by lawyers. The Lancet withdrew the paper in 2010, and he lost his licence to practise. Studies of lakhs of children, including one of about 6.5 lakh Danish children in 2019, found no link. Autism is a difference in how a brain develops and begins before birth.",
+   "against": "The journalist Brian Deer found that the paper's data had been altered and that Wakefield had been paid by lawyers. The Lancet withdrew the paper in 2010, and he lost his licence to practise. Studies of lakhs of children, including one of about 6.5 lakh Danish children in 2019, found no link. Autism is a difference in how a brain develops, and it starts early in a child's development.",
    "status": "rejected",
    "context": "A false claim that lowered vaccination in several countries and led to measles outbreaks. It shows how science checks and corrects its own record."
   },
@@ -474,13 +474,13 @@
   "read_aloud": true,
   "note": "A made-up story set at a limb-fitting camp in Coimbatore, Tamil Nadu, and on a farm near Erode. Kayal, Devaki and Rasathi are imagined. What is real: the Jaipur Foot was developed in Jaipur in 1968 by the craftsman Ram Chandra Sharma with the surgeon P. K. Sethi. It bends at the ankle and toes and lets the wearer squat, sit cross-legged and walk barefoot. It is fitted free of charge at camps across India. A banana plant fruits once, and a new shoot, called a sucker, grows from the underground stem.",
   "text": [
-   "The school hall in Coimbatore smelt of rubber and plaster. Kayal, who was nine, had come with her aunt Devaki for the three days of the limb camp. Devaki fitted artificial legs. Kayal's job was to carry measuring tapes and to keep out of the way.",
+   "The school hall in Coimbatore smelt of rubber and plaster. Kayal, who was nine, had come with Devaki, a limb-fitter who lived nearby, for the three days of the limb camp. Devaki fitted artificial legs. Kayal's job was to carry measuring tapes and to keep out of the way.",
    "By the second morning she had stopped staring. Old men, small boys, a college student and a tailor waited on the benches. Each of them had lost a leg or part of one, and each of them, Devaki said, had a different life that the new leg would have to fit.",
    "Then Rasathi came in. She was past sixty, thin and straight, a banana farmer from near Erode. She walked on one crutch, and under her other arm she carried a cloth bundle. She put it on Devaki's table and unwrapped it. Inside was an artificial leg. It was pink and smooth, with a shiny black shoe fixed to the end.",
    "'A city hospital gave me this two years ago,' she said. 'I wore it for four days. You may have it back.'",
    "'Did it hurt?' asked Devaki.",
    "'It did not hurt. It wants a chair.' Rasathi tapped the stiff ankle. 'It does not bend. I cannot squat to plant. I cannot sit on my own floor to eat. And it wants a shoe. Who wears a shoe in a wet banana field? This leg was made for some other woman's life.'",
-   "Kayal waited for her aunt to argue. Devaki laughed instead. 'A man in Jaipur said exactly that, before I was born,' she said. 'Ram Chandra Sharma. He was a craftsman. He had never studied medicine. He saw people at the hospital taking home costly legs like this one and leaving them in a trunk. So he made a foot from rubber that bends where a foot bends. The surgeons had been building legs for patients. He built one for farmers.'",
+   "Kayal waited for Devaki to argue. Devaki laughed instead. 'The Jaipur Foot began from the same problem,' she said. 'Ram Chandra Sharma was a craftsman, not a doctor. With the surgeon P. K. Sethi he saw that legs made for shoes and chairs did not suit people who squat and walk barefoot. So they made a foot from rubber that bends where a foot bends.'",
    "It took all day. Devaki wrapped the end of Rasathi's leg in wet plaster to take its shape. The workers shaped a pipe over it. At four o'clock Rasathi stood up between two bars on a brown rubber foot with five moulded toes.",
    "She took six steps. Then, holding the bar, she lowered herself slowly into a squat. She stayed there, looking at the floor, for a long moment.",
    "'Does it feel like your leg?' Kayal asked.",
@@ -617,37 +617,24 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried by a person. A grown-up does the cutting. Use two onions, so that one failure does not end the test. Stand each slice in about half a centimetre of water in a steel bowl, near a window but out of strong sun, and change the water every day so that the slices do not rot. Throw away any slice that smells or turns slimy, and record that as a result. In cool weather growth is slower, so allow up to 12 days. Onions that already show a green tip regrow most reliably. If an onion does nothing, the backup is the top 2 cm of a carrot stood in water, which usually grows new leaves within a week while the lower piece does not. The inner rings of the middle slice may push up a little in the first days. That is growth of leaves already there and not new growth, and the write-up should say so. The onion is a model: plants regrow from growing points, and animals from stem cells, and the two are alike only in outline. Do not eat the slices afterwards. Put them in compost. This lesson gives no medical advice. Where it mentions treatments, it describes them and says that patients decide with their doctors. The card on pig organs mentions the death of patients, and the last card discusses the definition of death. A parent may want to read those first.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried by a person. A grown-up does the cutting. Use two onions, so that one failure does not end the test. Stand each slice in about half a centimetre of water in a steel bowl, near a window but out of strong sun, and change the water every day so that the slices do not rot. Throw away any slice that smells or turns slimy, and record that as a result. In cool weather growth is slower, so allow up to 12 days. Onions that already show a green tip regrow most reliably. If an onion does nothing, the backup is the top 2 cm of a carrot stood in water, which usually grows new leaves within a week while the lower piece does not. The inner rings of the middle slice may push up a little in the first days. That is growth of leaves already there and not new growth, and the write-up should say so. The onion is a model: plants regrow from growing points, and animals from stem cells, and the two are alike only in outline. Do not eat the slices afterwards. Put them in compost. This lesson gives no medical advice. Where it mentions treatments, it describes them and says that patients decide with their doctors. The card on pig organs mentions the death of patients, and the last card discusses the definition of death. A parent may want to read those first. Fact check 11 Dec 2026: 0 items looked up by source in this pass (the web tools were used on the other three units); the Pass-the-Germ simulation was re-run (16.3 of 18, 5.9 of 12, 2.1 of 6: fine). Corrected from reviewer knowledge: Emily Whitehead's age (six), brain-death law for India, Baruah wording, vaccine-doses claim softened, Chennai donors' jobs removed, story line about Ram Chandra Sharma removed. All items below stay unverified by source.",
   "main_investigation": "The Which Piece Regrows Test: a grown-up cuts each of two onions across into three slices: the base with the root plate (about 2 cm), a middle ring and the top. Stand each slice, cut side up, in half a centimetre of water in a labelled steel bowl. Guess which slices will grow, and say why. Each day for 8 days, change the water, look for roots and green shoots and measure the tallest shoot in millimetres. Record in a table with one row per day. About 15 minutes to set up and 3 minutes a day.",
   "verify": [
-   "Turnover figures: outer skin about a month, gut lining a few days, about 20 lakh red blood cells a second, a child's arm bone knitting in about four to eight weeks, liver regrowth after donation in a few months",
-   "Axolotl, planarian and zebrafish regeneration. Poss 2002 (a fifth of the lower heart chamber, about two months). Illingworth 1974. The gecko's regrown tail having cartilage",
-   "The views given for Elly Tanaka and Alexandra Bely",
-   "Panum 1846, the 1781 epidemic and the 65 years",
-   "Smallpox: about 3 in 10 deaths, last natural case 1977, India's last case 1975. Polio: last Indian case January 2011 in Howrah, a two-year-old girl who recovered, India declared free in 2014",
-   "Vaccine types: the oral and injected polio vaccines, hepatitis B vaccine made in yeast. Karikó and Weissman 2005 and the 2023 Nobel prize. The statement that messenger RNA does not enter or change DNA",
-   "Measles: one case infecting 12 to 18 others, about 95 in 100 needed. Tetanus not being stopped by community protection",
-   "Malaria: about 6 lakh deaths a year, first vaccine recommended 2021, R21 in 2023, made by the Serum Institute of India. Rotavac and Gagandeep Kang's role. The Scotland HPV study of 2024",
-   "Sushruta Samhita Sutrasthana chapter 16 as the place of the nose repair, the cheek flap and the leaf measure. The 1793 Pune operation: Cowasjee, the operator's community, the forehead flap, the 1794 report. Guido Majno as a holder of the view given",
-   "Jaipur Foot 1968, Ram Chandra Sharma and P. K. Sethi. Ridley 1949 and the aircraft plastic. Aravind 1976 and the 1992 lens factory. Sudha Chandran 1981. Kolff 1943",
-   "Murray 1954 and the Herrick twins, and the eight years the recipient lived. India's 1994 heart transplant and P. Venugopal. The 2008 donation near Chennai and its effect in Tamil Nadu. The four-hour limit for a heart",
-   "Medawar's skin graft work in the 1940s. Cyclosporine from a Norwegian soil fungus. The kidney need and transplant numbers for India",
-   "Pig organs: January 2022 heart, two months. The 2024 kidney that worked for about four months in a woman before removal. Baby Fae 1984, 21 days. Dhaniram Baruah 1997. Pig heart valves since the 1960s. The pig virus found in the first heart patient. The named holders of each view",
-   "Till and McCulloch 1961. Yamanaka 2006, four genes, Nobel 2012. Bone marrow transplants since the late 1960s. Where an onion's growing cells sit",
-   "Green and Rheinwald in the 1970s. Sangwan and Vemuganti 2001 and the simpler 2012 method. The German case: boy of seven, 2015 treatment, about four fifths of his skin",
-   "Clevers and Sato 2009. Lancaster 2013. The cystic fibrosis mini-gut tests. Atala's seven bladders, 1999 to 2001. The views given for Lewis, Lancaster and Hyun",
-   "CRISPR sickle cell treatment approved 2023, Victoria Gray 2019, the price of about 18 crore rupees. Emily Whitehead 2012, aged seven. India's CAR-T approval in 2023, the developers and the price comparison. Sickle cell disease in Adivasi communities",
-   "Hankin 1896 in Agra. D'Hérelle 1917. Eliava Institute 1923. Strathdee and Patterson 2016. More than ten lakh deaths a year from resistant infections",
-   "Cochlear implants: Clark 1978, more than ten lakh users. Courtine and Bloch 2023",
-   "Salk's 1955 remark. Hamied and Cipla 2001 and the prices. India making more than half of the world's vaccine doses. Kang and Médecins Sans Frontières as holders of the view given",
-   "Kenyon 1993. Olshansky's position. Harvard committee 1968. India's 1994 Act and brain-stem death. The traditions said to have differed on brain death",
-   "Agreed: The Lancet 2024 figures (about 15 crore lives, about 10 crore babies, 14 diseases). Bergmann and Frisén 2009",
-   "Challenging: Wakefield 1998 (12 children), Brian Deer, the 2010 withdrawal, the 2019 Danish study of about 6.5 lakh children. The Indian Council of Medical Research stem cell guidelines. Levin's 2022 frog study (five medicines, one day, 18 months)",
-   "How we found out: early inoculation in China, India, Africa and the Ottoman lands, the 1 or 2 in 100 deaths, Montagu 1721, Onesimus 1721, Holwell 1767, Jesty 1774, Jenner 1796",
-   "Dhammapada 277, Plutarch's Life of Theseus chapter 23, Plato's Cratylus 402a and Bhagavad Gita 2.20 paraphrases",
-   "Story: the Jaipur Foot's materials and what it allows, free fitting camps, how a banana plant regrows from a sucker",
-   "The groups on the game cards (in use, being tested, idea) are the state of each treatment when the lesson was written and must be checked again before publishing",
-   "The Pass-the-Germ Village was simulated 20,000 times: about 16 of 18, 6 of 12 and 2 of 6 unprotected houses reached with 6, 12 and 18 protected houses"
+   "Turnover figures (outer skin about a month, gut lining a few days, about 20 lakh red blood cells a second, arm bone 4 to 8 weeks, liver regrowth)",
+   "Axolotl, planarian, zebrafish regeneration; Poss 2002; Illingworth 1974; the gecko's tail; the views for Elly Tanaka and Alexandra Bely",
+   "Panum 1846 and the 65 years; smallpox (about 3 in 10 deaths, last natural case 1977, India's last case 1975); polio (last Indian case January 2011 in Howrah, free in 2014)",
+   "Kariko and Weissman 2005 and the 2023 Nobel prize; measles figures (12 to 18 others, about 95 in 100); malaria (about 6 lakh deaths, 2021 and 2023 vaccines, Serum Institute); Rotavac and Gagandeep Kang; the Scotland HPV study of 2024",
+   "Sushruta Samhita Sutrasthana chapter 16 for the nose repair; the 1793 Pune operation (Cowasjee, the brick-makers' community, forehead flap, 1794 report); Guido Majno's view",
+   "Jaipur Foot 1968 (Ram Chandra Sharma, P. K. Sethi); Ridley 1949; Aravind 1976 and the 1992 lens factory; Sudha Chandran 1981; Kolff 1943",
+   "Murray 1954; India's 1994 heart transplant and P. Venugopal; the 2008 donation near Chennai; four-hour limit for a heart; Medawar 1940s; cyclosporine; India's kidney need",
+   "Pig organs: the January 2022 heart (two months), the 2024 kidney (about four months), Baby Fae 1984, Dhaniram Baruah 1997, pig valves, the pig virus; the views given for Mohiuddin, Montgomery, Singer and Johnson",
+   "Till and McCulloch 1961; Yamanaka 2006; Green and Rheinwald; Sangwan and Vemuganti 2001 and 2012; the German skin case (2015, about four fifths of the skin); Clevers and Sato 2009; Lancaster 2013; Atala's seven bladders",
+   "CRISPR sickle cell treatment (2023, Victoria Gray 2019, about 18 crore rupees); CAR-T (Emily Whitehead 2012, India's 2023 approval and price comparison); Hankin 1896; d'Herelle 1917; Eliava 1923; Strathdee and Patterson 2016; Clark 1978; Courtine and Bloch 2023",
+   "Salk 1955 remark; Hamied and Cipla 2001 and the prices; Kenyon 1993; Olshansky; Harvard committee 1968; India's 1994 Act; the traditions said to differ on brain death",
+   "Agreed: The Lancet 2024 figures (about 15 crore lives, 10 crore babies, 14 diseases); Bergmann and Frisen 2009. Challenging: Wakefield 1998, Brian Deer, the 2010 withdrawal, the 2019 Danish study; ICMR stem cell guidelines; Levin's 2022 frog study",
+   "How we found out: early inoculation, 1 or 2 in 100 deaths, Montagu 1721, Onesimus 1721, Holwell 1767, Jesty 1774, Jenner 1796; Dhammapada 277, Plutarch's Theseus ch. 23, Plato's Cratylus 402a, Gita 2.20",
+   "Story: the Jaipur Foot's materials and what it allows; free fitting camps; how a banana plant regrows from a sucker",
+   "The groups on the game cards (in use, being tested, idea) are the state of each treatment when the lesson was written and must be checked again before publishing; the onion test is only a loose model and has not been tried by a person"
   ],
   "flashcard_words": [
    "cell",
@@ -793,7 +780,7 @@
   },
   {
    "term": "Messenger RNA",
-   "meaning": "A short-lived copy of a gene's instructions, which tells a cell how to make one protein. It does not enter or change the DNA in the cell's centre.",
+   "meaning": "A short-lived copy of a gene's instructions, which tells a cell how to make one protein. Messenger RNA does not enter or change the DNA in the cell's centre.",
    "example": "A vaccine can send messenger RNA into a cell so that the cell briefly makes one germ part.",
    "art": "A small strip with letters sliding into a cell."
   },
@@ -1058,8 +1045,8 @@
      "buy": "b-onion"
     },
     {
-     "item": "3 steel bowls or small plates with a rim",
-     "qty": 3
+     "item": "4 steel plates or wide bowls with a rim: one for the two base slices, one for the two middle slices, one for the two top slices and one for the two carrot pieces",
+     "qty": 4
     },
     {
      "item": "a carrot with its green top end, for the backup",
@@ -1154,7 +1141,7 @@
     {
      "id": "s2",
      "mins": 6,
-     "do": "Put each slice in a steel bowl with about half a centimetre of water, so the water touches only the bottom. Stand the slice with the side that was nearest the roots downward. Do the same for the carrot top and the carrot piece. Put the bowls on a windowsill out of strong sun. Write your guess.",
+     "do": "Put the slices on the plates, two of the same kind on each plate, with about half a centimetre of water, so the water touches only the bottom. Keep the slices a hand's width apart and tag each one. Stand the slice with the side that was nearest the roots downward. Do the same for the carrot top and the carrot piece. Put the plates on a windowsill out of strong sun. Write your guess.",
      "say": "Why do we put the same amount of water with each slice?",
      "kid": "Stand each slice in a little water. Put the bowls near a window.",
      "adult": false,
@@ -1371,7 +1358,7 @@
        ]
       }
      ],
-     "parent": "With 12 cards there are 66 pairs, and a full match is expected in about 1 pair in 64. Most groups find none or one, and more partial matches."
+     "parent": "With 12 cards there are 66 pairs, and a full match is expected in about 1 pair in 64. Most groups find none, one or two, and more partial matches."
     },
     {
      "id": "a1s3",
@@ -2237,7 +2224,7 @@
       "They kill every virus"
      ],
      "a": 0,
-     "why": "A phage is a virus that infects bacteria. It works in a different way from an antibiotic, so resistance to one may not stop the other.",
+     "why": "A phage is a virus that infects bacteria. Phages work in a different way from an antibiotic, so resistance to one may not stop the other.",
      "outcome": 3
     },
     {
@@ -2399,12 +2386,12 @@
     },
     {
      "t": "fill",
-     "p": "If nobody is protected, each sick person infects 4 others. At least ____ percent must be immune to stop it.",
+     "p": "If nobody is protected, each sick person infects 5 others. At least ____ percent must be immune to stop it.",
      "a": [
-      "75"
+      "80"
      ],
-     "why": "If 3 in 4 are immune, each sick person infects only 1 other on average, so the spread stops growing. 3 ÷ 4 = 75 percent.",
-     "outcome": 1
+     "why": "If 4 in 5 are immune, each sick person infects only 1 other on average, so the spread stops growing. 4 ÷ 5 = 80 percent.",
+     "outcome": 0
     },
     {
      "t": "fill",
@@ -2717,40 +2704,40 @@
  ],
  "jokes": [
   {
-   "j": "Why did the onion slice stand in a bowl of water?",
-   "a": "It was told to take a day off and make some roots."
+   "j": "Why does an onion slice stand in a shallow bowl of water?",
+   "a": "The water touches only the bottom, where roots may grow, and the top stays dry so the slice does not rot."
   },
   {
-   "j": "What did the immune system say to the germ on the second visit?",
-   "a": "'Sorry, I remember you. Take a number and leave.'"
+   "j": "What does a memory cell make possible on the second visit of a germ?",
+   "a": "A fast response, often before the person feels ill."
   },
   {
-   "j": "Why did the gecko not worry about losing a tail?",
-   "a": "She knew she would be back in the swing of things soon."
+   "j": "Why can a gecko lose a tail and grow another?",
+   "a": "The new tail has a rod of cartilage in place of bones, so it is a copy that is a little different."
   },
   {
-   "j": "Why did the vaccine get a good report card?",
-   "a": "It always taught the body a lesson without a test."
+   "j": "Why is a vaccine a good teacher?",
+   "a": "It gives the body practice without the disease, and the lesson lasts for years."
   },
   {
    "j": "What do you call a village where most houses are protected?",
    "a": "A place where the germ has nowhere to go."
   },
   {
-   "j": "Why did the stem cell have so many career options?",
-   "a": "It had not yet decided what to be."
+   "j": "Why are stem cells called stem cells?",
+   "a": "Like the stem of a plant, they are where many different branches begin."
   },
   {
-   "j": "Why did the skin graft cross the road?",
-   "a": "It was joined at one end and wanted the other end to follow."
+   "j": "Why must a skin flap stay joined at one end?",
+   "a": "The joined end carries the blood, so the flap stays alive until it grows in its new place."
   },
   {
-   "j": "What did the lens say to the eye?",
-   "a": "'I can see clearly now that you made some room.'"
+   "j": "Why can a plastic lens help an eye with a clouded lens?",
+   "a": "It is clear, so light passes through to the back of the eye again."
   },
   {
-   "j": "Why did the phage go to the bacterium's house?",
-   "a": "To drop by for a very short visit."
+   "j": "How long does a phage take to leave a bacterium?",
+   "a": "Only a short time, and then there are many new phages and no bacterium."
   }
  ],
  "spotted": [

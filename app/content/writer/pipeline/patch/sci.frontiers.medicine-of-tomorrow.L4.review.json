@@ -1,0 +1,165 @@
+{
+ "unit": "sci.frontiers.medicine-of-tomorrow.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "experiments.0.materials.1",
+   "value": {
+    "item": "4 steel plates or wide bowls with a rim: one for the two base slices, one for the two middle slices, one for the two top slices and one for the two carrot pieces",
+    "qty": 4
+   }
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Put the slices on the plates, two of the same kind on each plate, with about half a centimetre of water, so the water touches only the bottom. Keep the slices a hand's width apart and tag each one. Stand the slice with the side that was nearest the roots downward. Do the same for the carrot top and the carrot piece. Put the bowls on a windowsill out of strong sun. Write your guess."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.1.do",
+   "value": "Put the slices on the plates, two of the same kind on each plate, with about half a centimetre of water, so the water touches only the bottom. Keep the slices a hand's width apart and tag each one. Stand the slice with the side that was nearest the roots downward. Do the same for the carrot top and the carrot piece. Put the plates on a windowsill out of strong sun. Write your guess."
+  },
+  {
+   "op": "set",
+   "path": "activities.0.flow.1.parent",
+   "value": "With 12 cards there are 66 pairs, and a full match is expected in about 1 pair in 64. Most groups find none, one or two, and more partial matches."
+  },
+  {
+   "op": "set",
+   "path": "explanations.1.perspectives.0.explanation",
+   "value": "Salamanders and people share most of the genes involved. Tanaka's work on axolotls shows that cells near a wound take on a less fixed state and then rebuild the limb. This suggests that the ability may be switched off in mammals and not altogether lost."
+  },
+  {
+   "op": "set",
+   "path": "explanations.9.examples.1",
+   "value": "In 2008 the parents of a teenage boy near Chennai donated his organs after an accident. The public response helped Tamil Nadu build one of India's most active programmes for sharing donated organs."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.description",
+   "value": "Because human organs are scarce, some scientists have turned to pigs, whose organs are close to ours in size. An ordinary pig's organ is destroyed by a human immune system within minutes. So companies have changed several genes in pigs to make the organs less foreign. In January 2022, surgeons in the United States gave a man a heart from such a pig. He lived for two months. A woman in the United States was given a pig kidney in 2024. It worked for about four months before it had to be removed. Pigs are beings who feel, learn and form bonds. Raising them as a store of parts is a serious matter, and people disagree deeply about it."
+  },
+  {
+   "op": "set",
+   "path": "explanations.11.examples.1",
+   "value": "In 1997 the surgeon Dhaniram Baruah, in Assam, transplanted a pig's heart into a man, who died a week later. The surgeon was arrested and charged, because the operation had not been approved."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "In 2012 Emily Whitehead, aged six, became the first child treated with CAR-T cells, for a blood cancer. More than ten years later she remained free of the cancer."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.description",
+   "value": "One CRISPR treatment for sickle cell disease is priced at about 18 crore rupees for one person. Most people with the disease live in places where almost nobody could pay that. So a second question follows every discovery. Who will get it? Companies say that high prices pay for the years of research and the many failures. Others answer that a cure which cannot be reached cures no one. India has a special place in this argument. Indian factories make a very large share of the world's vaccine doses, by some counts more than half, and Indian companies have made many medicines cheap enough for poorer countries to buy."
+  },
+  {
+   "op": "set",
+   "path": "explanations.19.description",
+   "value": "Each new tool raises a question that science alone cannot settle. A plastic lens for a clouded eye is plainly healing. What about a lens that let a healthy person see in the dark? Some scientists want to treat ageing itself as a condition to be slowed. Others say ageing is part of what a life is. Even death needed a new definition. Once machines could keep a heart beating, doctors had to ask when a person has died. Since 1968 many countries have accepted that a person has died when the brain has permanently stopped working. India's law of 1994 accepts brain-stem death. Not everyone agrees. 'Life' and 'death' are words that science uses every day and has not finally defined."
+  },
+  {
+   "op": "set",
+   "path": "terms.14.meaning",
+   "value": "A short-lived copy of a gene's instructions, which tells a cell how to make one protein. Messenger RNA does not enter or change the DNA in the cell's centre."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.5.why",
+   "value": "A phage is a virus that infects bacteria. Phages work in a different way from an antibiotic, so resistance to one may not stop the other."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "The journalist Brian Deer found that the paper's data had been altered and that Wakefield had been paid by lawyers. The Lancet withdrew the paper in 2010, and he lost his licence to practise. Studies of lakhs of children, including one of about 6.5 lakh Danish children in 2019, found no link. Autism is a difference in how a brain develops, and it starts early in a child's development."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.5",
+   "value": {
+    "t": "fill",
+    "p": "If nobody is protected, each sick person infects 5 others. At least ____ percent must be immune to stop it.",
+    "a": [
+     "80"
+    ],
+    "why": "If 4 in 5 are immune, each sick person infects only 1 other on average, so the spread stops growing. 4 ÷ 5 = 80 percent.",
+    "outcome": 0
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.0",
+   "value": {
+    "j": "Why does an onion slice stand in a shallow bowl of water?",
+    "a": "The water touches only the bottom, where roots may grow, and the top stays dry so the slice does not rot."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.1",
+   "value": {
+    "j": "What does a memory cell make possible on the second visit of a germ?",
+    "a": "A fast response, often before the person feels ill."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.2",
+   "value": {
+    "j": "Why can a gecko lose a tail and grow another?",
+    "a": "The new tail has a rod of cartilage in place of bones, so it is a copy that is a little different."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.3",
+   "value": {
+    "j": "Why is a vaccine a good teacher?",
+    "a": "It gives the body practice without the disease, and the lesson lasts for years."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.5",
+   "value": {
+    "j": "Why are stem cells called stem cells?",
+    "a": "Like the stem of a plant, they are where many different branches begin."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.6",
+   "value": {
+    "j": "Why must a skin flap stay joined at one end?",
+    "a": "The joined end carries the blood, so the flap stays alive until it grows in its new place."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.7",
+   "value": {
+    "j": "Why can a plastic lens help an eye with a clouded lens?",
+    "a": "It is clear, so light passes through to the back of the eye again."
+   }
+  },
+  {
+   "op": "set",
+   "path": "jokes.8",
+   "value": {
+    "j": "How long does a phage take to leave a bacterium?",
+    "a": "Only a short time, and then there are many new phages and no bacterium."
+   }
+  },
+  {
+   "op": "set",
+   "path": "story.text.0",
+   "value": "The school hall in Coimbatore smelt of rubber and plaster. Kayal, who was nine, had come with Devaki, a limb-fitter who lived nearby, for the three days of the limb camp. Devaki fitted artificial legs. Kayal's job was to carry measuring tapes and to keep out of the way."
+  },
+  {
+   "op": "set",
+   "path": "story.text.6",
+   "value": "Kayal waited for Devaki to argue. Devaki laughed instead. 'The Jaipur Foot began from the same problem,' she said. 'Ram Chandra Sharma was a craftsman, not a doctor. With the surgeon P. K. Sethi he saw that legs made for shoes and chairs did not suit people who squat and walk barefoot. So they made a foot from rubber that bends where a foot bends.'"
+  }
+ ]
+}

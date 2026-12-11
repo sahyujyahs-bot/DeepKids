@@ -86,10 +86,10 @@ A festival is not kept once and then forgotten. It comes back. People know when,
 Why do so many festivals come at fixed times of the year? Food plants grow by the seasons. A farmer sows seeds, waits for months and then cuts the ripe crop. This cutting is called the harvest. After a harvest there is new grain and a little rest. So people gather then to give thanks and to eat. The same harvest time has different festivals in different parts of India. Each region gives its own name and its own ways to the day.
 - e.g. In the middle of January the rice is in. Tamil Nadu keeps Pongal, Karnataka and Andhra Pradesh keep Sankranti, Punjab keeps Lohri, and Assam keeps Magh Bihu.
 - e.g. In the middle of April, Punjab keeps Baisakhi when the wheat is ripe. Kerala keeps Vishu, Tamil Nadu keeps Puthandu, and Assam keeps Bohag Bihu.
-- e.g. Navroz is a new year day kept at the start of spring, about 21 March, by Parsi families and by many people across Iran and Central Asia.
+- e.g. Navroz is a new year day kept about 21 March, at the start of spring, by many people across Iran and Central Asia and by some Parsi families. Many Parsi families in India keep a new year day in August instead.
 - e.g. In Jharkhand, many Adivasi communities keep Sarhul in spring, when the sal trees come into flower.
 - e.g. In Telangana and Andhra Pradesh, Ugadi starts the new year in March or April, when the neem trees flower and the first raw mangoes come.
-- **Farming families:** For them a harvest festival is thanks for the crop. Many also thank the Sun, the rain, the soil and the cattle who pulled the plough.
+- **Farming families of Tamil Nadu and Punjab:** For them a harvest festival is thanks for the crop. Many also thank the Sun, the rain, the soil and the cattle who pulled the plough.
 - **Families in cities who have never farmed:** They keep the same days, though they buy their rice in a shop. The festival carries the memory of the fields into the city.
 ### Some festivals remember a person, an event or a teaching · *defined*
 **Definition:** To remember is to bring something from the past back to mind. Many festivals are kept so that a people does not forget a person, an event or a teaching.
@@ -114,7 +114,7 @@ Festivals of harvest and festivals of memory look alike in one way. Many of them
 - e.g. On Buddha Purnima, lamps are lit at Bodh Gaya in Bihar, the place of the Buddha's awakening, and at monasteries in Sikkim and Ladakh.
 - e.g. During Dasara, the palace at Mysuru is lit with nearly one lakh bulbs.
 - e.g. On the night before Eid, markets in many towns are strung with lights and stay open late.
-- **Many faiths that use lamps:** For many people a festival lamp stands for knowing, for good, or for hope. That meaning is given by people, and it differs from faith to faith.
+- **Hindu, Buddhist, Jain and Sikh teachers, for whom lamps matter:** For many people a festival lamp stands for knowing, for good, or for hope. That meaning is given by people, and it differs from faith to faith.
 - **Scientists who study light:** They describe what a lamp does. It sends light out all round, and anyone in its path can see by it. They do not say what the light stands for.
 ### Many festivals put colours and patterns on floors, walls and people · *defined*
 **Definition:** A pattern is a shape or a line that repeats in a regular way. Festival colours come from flowers, rice flour, turmeric and coloured powders.
@@ -160,7 +160,7 @@ Lights, colours, food and music are all put out for others. So the fifth thing f
 - e.g. On Mattu Pongal in Tamil Nadu, cattle are bathed, their horns are painted and they are fed sweet pongal.
 - e.g. On the day called Kanu, many women in Tamil Nadu lay out small balls of coloured rice on leaves for crows and other birds.
 - **The Sikh holy book, the Guru Granth Sahib:** This book praises Mata Khivi, who ran the langar in the 1500s and served rich food to all who came. She is one of the few women named in the book.
-- **People who give in secret:** Many teachers of different faiths have said that the best gift is one the receiver cannot trace. A gift given to be seen and praised, they say, is partly for the giver.
+- **Islamic and Christian teachers on giving in secret:** Many teachers of different faiths have said that the best gift is one the receiver cannot trace. A gift given to be seen and praised, they say, is partly for the giver.
 ### Some shared things get smaller for each person, and some do not · *defined*
 **Definition:** To share is to let others have or use a thing along with you. Food that is shared is divided. Light, sound and a pattern that are shared are not divided.
 
@@ -169,8 +169,8 @@ Giving sounds as if it always leaves the giver with less. Test it. Put 16 pieces
 - e.g. One pookalam can be seen by 5 people or by 50, and no petal is used up by the looking.
 - e.g. A story told to a whole class is still a whole story for each child.
 - e.g. A kolam design that you teach to a friend is still in your own hands and head.
-- **Paul Samuelson, an economist in the United States, in a paper of 1954:** He sorted goods into two kinds. With one kind, such as bread, what one person uses is gone for the next person. With the other kind, such as a lighthouse beam, one person's use leaves no less for anyone else.
-- **Elinor Ostrom, who studied shared things in many countries and won a Nobel Prize in 2009:** She showed that many shared things sit between the two kinds. A song is not used up, but the room to stand and hear it can run out. So a crowded festival ground still needs rules that people agree on.
+- **Paul Samuelson, an economist in the United States, in a paper of 1954:** He sorted goods into two kinds. With one kind, such as bread, what one person uses is gone for the next person. With the other kind, one person's use leaves no less for anyone else. Teachers often use a lighthouse beam as an example.
+- **Elinor Ostrom, who studied shared things in many countries and won a Nobel Prize in 2009:** She studied shared things such as forests, fish and water for fields. Many of them can be used up if too many people take from them, and communities can agree on rules to share them. A song is not used up, but the room to stand and hear it can run out. So a crowded festival ground still needs rules that people agree on.
 ### Why do people everywhere keep festivals? There are several ideas, and no final answer · *idea*
 **Definition:** Festivals are found among peoples all over the world. Scientists have several ideas about why, and none of them is proved.
 
@@ -179,7 +179,7 @@ Most of a festival is made of things that stay whole when shared. That may be pa
 - e.g. A class that says a poem together finds that the voices fall into one beat without anyone giving an order.
 - **Émile Durkheim, in 1912:** Doing the same things side by side lifts people out of their separate lives. A people keeps festivals to feel that it is one people.
 - **Robin Dunbar and his team at the University of Oxford:** Singing, dancing and laughing together make the body release its own pain-easing chemicals, called endorphins. In the team's tests, people could bear more pain after moving in time together. Dunbar thinks this is how very large groups hold together.
-- **People of many faiths:** A festival is kept because it is right to thank and to remember. Asking what use a festival has, they say, misses what a festival is.
+- **Hindu, Muslim, Christian and Sikh teachers:** A festival is kept because it is right to thank and to remember. Asking what use a festival has, they say, misses what a festival is.
 - **Jane Goodall, who watched chimpanzees at Gombe in Tanzania from 1960:** She saw chimpanzees sway, stamp and drag branches beside a waterfall and in heavy rain, and then sit and watch the water. She asked if they sense something like wonder. Nobody knows what the chimpanzees sense at these times.
 ### Caring for everyone at a festival: safe lights, and quiet for those who need it · *defined*
 **Definition:** To care at a festival is to make sure that your joy does not hurt another person or another animal.
@@ -195,11 +195,11 @@ Whatever the reason for festivals, a festival is shared by everyone nearby, incl
 ### Caring for the place: a festival ends when the place is clean again · *defined*
 **Definition:** Litter is anything dropped and left where it does not belong. Some litter rots back into soil, and some does not.
 
-Sound fades by morning. What a festival drops on the ground does not. Flowers, leaf plates and leftover food rot. This means that tiny living beings in the soil, such as fungi and bacteria, break them down as they feed. Within some weeks they turn into dark, crumbly compost, which feeds plants. Plastic plates, foam cups and shiny glitter do not rot in this way. They stay in the soil and the water for many years. So a festival that uses leaves, steel and cloth leaves little behind.
+Sound fades by morning. What a festival drops on the ground does not. Flowers, leaf plates and leftover food rot. This means that tiny living beings in the soil, such as fungi and bacteria, break them down as they feed. Within some weeks or months, depending on the weather, they turn into dark, crumbly compost, which feeds plants. Plastic plates, foam cups and shiny glitter do not rot in this way. They stay in the soil and the water for many years. So a festival that uses leaves, steel and cloth leaves little behind.
 - e.g. A sadya eaten from a banana leaf leaves no plate to throw away. The leaf can go into a compost pit, or a cow may eat the leaf.
 - e.g. Flowers from a pookalam or a Bathukamma can be put into a pot of soil to rot.
 - e.g. A steel tumbler carried from home is used a thousand times. A paper cup is used once.
-- e.g. In Kerala, a state office called the Suchitwa Mission asks big festivals to follow a 'green protocol': steel plates and tumblers, and no throwaway plastic.
+- e.g. In Kerala, the state government, helped by an office called the Suchitwa Mission, asks big events and festivals to follow a 'green protocol': steel plates and tumblers, and no throwaway plastic.
 ### No festival is better than another, and you cannot tell by looking which ones a family keeps · *defined*
 **Definition:** No measurement ranks one festival above another. Which festivals a family keeps can be known only by asking them.
 
@@ -214,10 +214,10 @@ Every festival in this lesson has the same five things: light, colour, food, mus
 ## Mostly agreed
 - Firecrackers at night send sleeping birds up into the sky in very large numbers. *How we know:* Judy Shamoun-Baranes and her team used weather radar in the Netherlands on New Year's Eve, and published the result in 2011. Just after midnight, when the fireworks began, the radar showed thousands of birds rising from lakes and wetlands and staying in the air for about 45 minutes.
 - When people sing together, their heartbeats speed up and slow down together. *How we know:* In 2013 Björn Vickhoff and his team in Sweden measured the heartbeats of choir singers. When the singers sang slow, long lines together, they breathed at the same moments, and their heartbeats rose and fell in step.
-- The air holds much more fine smoke dust on the night and morning after many firecrackers are burst. *How we know:* Pollution control boards in Indian cities measure fine dust in the air every hour. On nights when a great many firecrackers are burst, their machines record levels several times higher than on the nights before.
+- The air holds much more fine smoke dust on the night and morning after many firecrackers are burst. *How we know:* Pollution control boards in Indian cities measure fine dust in the air every hour. On nights when a great many firecrackers are burst, their machines record much higher levels than on the nights before.
 
 ## How we found out
-**Émile Durkheim, Scott Wiltermuth, Chip Heath, Ivana Konvalinka, Dimitris Xygalatas, 1912 to 2011.** For a long time, many thinkers held that festivals were only for fun, or only a break from work. It was easy to believe, because a festival looks like play. In 1912 Émile Durkheim, in France, proposed something else. He had read reports of the great gatherings of Aboriginal peoples in Australia. He wrote that when people sing and move together, they feel joined into one body. He could not test this. Nearly a hundred years later, scientists could. In 2009 Scott Wiltermuth and Chip Heath, in the United States, had small groups walk in step or sing together. In a game played afterwards, those groups helped each other more. In 2011 Ivana Konvalinka and her team put heartbeat belts on people at a yearly festival in the village of San Pedro Manrique in Spain. There, trained grown-ups cross a bed of hot coals while the village watches. The heartbeats of the walkers and of their watching relatives rose and fell together. The heartbeats of visiting strangers did not. So some of what a festival does can be measured in the body. Why it happens is still open.  
+**Émile Durkheim, Scott Wiltermuth, Chip Heath, Björn Vickhoff, 1912 to 2013.** For a long time, many thinkers held that festivals were only for fun, or only a break from work. It was easy to believe, because a festival looks like play. In 1912 Émile Durkheim, in France, proposed something else. He had read reports of the great gatherings of Aboriginal peoples in Australia. He wrote that when people sing and move together, they feel joined into one body. He could not test this. Nearly a hundred years later, scientists could. In 2009 Scott Wiltermuth and Chip Heath, in the United States, had small groups walk in step or sing together. In a game played afterwards, those groups helped each other more. In 2013 Björn Vickhoff and his team in Sweden put heart monitors on choir singers, and found that singing together slowed and matched their hearts. So some of what a festival does can be measured in the body. Why it happens is still open.  
 *What people believed before:* People once held that a festival was only fun or only rest from work, and did nothing to the people who took part. This fitted what anyone could see, since a festival looks like play. Measurements of helping and of heartbeats showed that gathering and moving together change how people act towards each other, and even how their hearts beat.
 
 ## Challenging perspectives
@@ -245,7 +245,7 @@ You have looked at what festivals share, and you have tested what happens to foo
 The puffed rice had to be divided, and the light did not. That is a plain fact about food and light. It points somewhere. The line we draw round 'mine' is firm for a laddu and fades for a song. The more a festival is made of light, sound and pattern, the less sense it makes to ask whose festival it is. Consciousness is the ground from which every being arises. So the people on the terrace, the ants at the kolam and the light they all see by are that one ground meeting itself. Many scientists do not accept this last step, and their view is given below.
 
 - **Tirukkural, verse 322:** Tiruvalluvar, the Tamil poet, says that to share your food and to protect the many kinds of living beings is the first of all the good ways that the wise have listed. (The verse puts sharing food and caring for other living beings into one line. The lesson found the same pair at festivals: people eat together, and at Pongal the cattle and the crows are fed too.)
-- **Purananuru, poem 192, by Kaniyan Pungundranar, written in Tamil about 2,000 years ago:** The poem opens: every town is our town, and everyone is our kin. (The poet does not rank towns or peoples. The lesson found no measure that ranks festivals, and found that the lights and songs of one festival reach every neighbour without being divided.)
+- **A Sikh teaching: kirat karo, vand chhako, naam japo:** Earn your living by honest work, share what you have with others, and keep the Name of God in mind. (The middle part, vand chhako, means to share. The langar puts it into practice every day. It is sharing of the kind that leaves the giver with less, like the pori in the test.)
 - **The Quran, chapter 76, verses 8 and 9:** Good people give food, though they love it themselves, to the poor, the orphan and the prisoner. They say: we feed you for the sake of God alone, and we want no reward from you and no thanks. (These verses speak of the kind of sharing that does leave the giver with less. In the test, the puffed rice was of this kind. The verses say that giving it anyway, and asking nothing back, is what makes it giving.)
 - Science (settled): A lamp sends its light out in every direction. A new watcher catches light that would have gone past anyway, so one more watcher takes nothing from the others.
 - Science (debated): People who sing or move in time together may feel closer afterwards and help each other more. How strong this is, and how the body brings it about, is still being tested.
@@ -466,7 +466,7 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
   *Parent says:* We will see what happens to a peel and a piece of plastic in soil. Guess first. In one week, what will each one look like? Why do you think so?  
   *Child mode:* Press a peel and a piece of plastic against the side of the tub. Cover them with soil. Draw them. Guess what will happen to each one.
   - Ask: What do you think will happen to the peel? What will happen to the plastic? Why? (good: The peel will get soft and brown, like old food.; The plastic will stay the same.; I don't know. Let's look.)
-  - Note: Keep the tub warm and out of the Sun. In a cold winter, put it on top of a fridge or near a warm cupboard. Do not open the lid. A fuzz may grow, and it is not good to breathe in the fuzz. Never taste anything from the tub.
+  - Note: Keep the tub warm and out of the Sun. In a cold winter, put it on top of a fridge or near a warm cupboard. Do not open the lid. A fuzz may grow, and it is not good to breathe in the fuzz. Never taste anything from the tub. If anyone at home has asthma or a mould allergy, skip this project.
   - Wait: Leave it for 2 days.
 - **s2 (3 min)**  
   *Parent does:* Look at the tub through its side. Do not open it. Draw what you see.  
@@ -685,7 +685,7 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 
 ## Open questions
 - **Why does moving and singing in time make people act more kindly to their group?** Tests show the effect in small groups. Robin Dunbar's team thinks the body's own pain-easing chemicals do it. Others think people simply pay more attention to each other. Nobody has yet shown which is right, or how long the effect lasts.
-- **Do any other animals have gatherings that are like festivals?** Chimpanzees have been seen to sway and stamp beside waterfalls, and many animals gather in great numbers at set times of year. Scientists can record what the animals do. They have no way yet to find out what the animals sense while they do it.
+- **Do any other animals have gatherings that are like festivals?** Jane Goodall reported chimpanzees swaying and stamping beside waterfalls, and many animals gather in great numbers at set times of year. Scientists can record what the animals do. They have no way yet to find out what the animals sense while they do it.
 - **When and where did people keep the first festival?** At Göbekli Tepe in Turkey, archaeologists have found great stone rings about 11,000 years old, with signs that many people feasted there. Songs, dances and flower patterns leave nothing in the ground. So festivals may be far older than anything that has been dug up.
 - **How loud is too loud for the birds, dogs and other animals who live beside people?** Radar shows birds flying up when fireworks start, and veterinarians report frightened dogs. How much lasting harm one loud night does to each kind of animal has been measured for only a few kinds.
 
@@ -698,14 +698,14 @@ Thenmozhi had the four spare halves on her plate. She held one out to him. Then 
 - What colours could you make from flowers, turmeric and rice flour?
 
 ## Jokes
-- Why did the kolam never get lost? *It always came back to the dot!*
-- What is a cat's favourite festival snack? *Meow-rukku!*
+- Why is a kolam a good drawing for beginners? *Because you can always join the dots!*
+- Why is a murukku good at maths? *Break it in two and you get halves!*
 - What do you get if you share one laddu with a friend? *Two halves, and one very sticky friend!*
-- Why did the banana leaf do so well at school? *It was good at leaf-rning!*
-- How does a crow say 'Happy Onam'? *Caw-ngratulations on the sadya!*
+- Why is a banana leaf the best plate for the ground? *It leaves no litter. It just turns into soil!*
+- Why does a sadya take so long to eat? *Because the leaf has more than twenty little stops!*
 - Why is a song like a good friend? *You can give it away and still keep it!*
-- What did the torch say to the paper star? *'I will light you up from the inside!'*
-- Why was the puffed rice so cheerful at the feast? *It was always popular!*
+- Why is a torch inside a paper star safer than a lamp? *It lights the star from inside, with no flame!*
+- Why is puffed rice always ready for maths class? *It comes in perfect little counters!*
 - Why did the drummer bring a ladder to the festival? *To reach the high beats!*
 
 ## Connected maths
@@ -743,7 +743,6 @@ Look Left, Look Right, Look Left (sci.community.L1): Topic-level song
 - DeepKids principles: no age-gating, truthful, many views, plain writing, living beings are never 'it', never assume a family shape or a faith at home, no festival placed above another, oneness-rooted roots.
 - Émile Durkheim, The Elementary Forms of Religious Life, 1912.
 - Scott Wiltermuth and Chip Heath, 'Synchrony and cooperation', Psychological Science, 2009. Scott Wiltermuth, 'Synchrony and destructive obedience', Social Influence, 2012.
-- Ivana Konvalinka, Dimitris Xygalatas and others, 'Synchronized arousal between performers and related spectators in a fire-walking ritual', Proceedings of the National Academy of Sciences, 2011.
 - Björn Vickhoff and others, 'Music structure determines heart rate variability of singers', Frontiers in Psychology, 2013.
 - Judy Shamoun-Baranes and others, 'Birds flee en mass from New Year's Eve fireworks', Behavioral Ecology, 2011.
 - Paul Samuelson, 'The pure theory of public expenditure', Review of Economics and Statistics, 1954. Elinor Ostrom, Governing the Commons, 1990.
@@ -752,4 +751,4 @@ Look Left, Look Right, Look Left (sci.community.L1): Topic-level song
 - Jane Goodall, Reason for Hope, 1999, on the waterfall displays of chimpanzees at Gombe.
 - Government of India, Noise Pollution (Regulation and Control) Rules, 2000. Supreme Court of India, Arjun Gopal and others versus Union of India, order of 23 October 2018.
 - Eric Hobsbawm and Terence Ranger (editors), The Invention of Tradition, 1983.
-- Tirukkural 322. Purananuru 192. The Quran 76:8-9. Constitution of India, Article 25. Guru Granth Sahib, Ramkali ki Var of Satta and Balwand, on Mata Khivi.
+- Tirukkural 322. The Sikh teaching of vand chhako. The Quran 76:8-9. Constitution of India, Article 25. Guru Granth Sahib, Ramkali ki Var of Satta and Balwand, on Mata Khivi.

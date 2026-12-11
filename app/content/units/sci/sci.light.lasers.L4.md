@@ -66,7 +66,7 @@
 **Definition:** A beam is light going mostly one way. The light from a torch leaves in slightly different directions, so the beam gets wider the further it goes.
 
 Shine a torch at a wall from one metre away. You see a bright patch, perhaps 20 centimetres wide. Step back to two metres, and the patch is about twice as wide and much dimmer. The torch is giving out the same light as before. That light is now spread over four times the area, so each part of the wall gets a quarter as much. At the far end of a playground the patch is too faint to see. A torch cannot light a small spot far away, however strong it is. Is there a kind of light that does not spread like this?
-- e.g. A lighthouse uses a large curved lens to gather its lamp's light into a beam that ships can see from about 40 kilometres away. Even that beam is hundreds of metres wide by then.
+- e.g. A lighthouse uses a large curved lens to gather its lamp's light into a beam that ships can see from tens of kilometres away. Even that beam is very wide by then.
 - e.g. A small laser makes a spot that is only about 1 or 2 centimetres wide after crossing 10 metres.
 ### Light is a wave, and the length of the wave is its colour · *defined*
 **Definition:** Light travels as a wave. The distance from one crest of the wave to the next is called the wavelength. Our eyes see different wavelengths as different colours.
@@ -111,7 +111,7 @@ An excited atom does not have to drop at its own moment. In 1917 Albert Einstein
 **Definition:** Pumping means feeding energy into the atoms of a laser so that most of them are excited at the same time.
 
 There is a difficulty. An atom on the low step does the opposite of copying. It absorbs the passing wave and is lifted up. Left alone, nearly all atoms sit on the low step. So in ordinary matter, light loses more waves than it gains. To make the gains win, more than half of the atoms must be excited at once. That takes a steady supply of energy from outside, and this is called pumping. The first laser was pumped by a bright flash lamp. The tiny lasers in disc players and scanners are pumped by an electric current. Stop the pumping, and the laser stops at once.
-- e.g. A laser is never more than a way of changing other energy into orderly light. Most lasers turn less than half of the energy they are given into the beam, and the rest becomes heat.
+- e.g. A laser is never more than a way of changing other energy into orderly light. Many lasers turn less than half of the energy they are given into the beam, and the rest becomes heat.
 - e.g. Large cutting lasers need cooling water to carry that heat away.
 ### Two mirrors turn the copying into a beam · *defined*
 **Definition:** A laser is a pumped material between two facing mirrors. Light that runs straight between the mirrors is copied again and again, and a part of it leaves through one mirror as the beam.
@@ -154,11 +154,11 @@ The second use needs light that is in step. A compact disc has a spiral track ab
 
 The third use needs both the single colour and the tiny spot. Different parts of the body absorb different wavelengths. A surgeon chooses a wavelength that the target absorbs and the parts around it let through. To treat the retina, laser light is shone through the clear front of the eye, which is not harmed. It makes tiny burns that seal leaking blood vessels in people with diabetes. To correct eyesight, an ultraviolet laser removes thin layers from the cornea, the clear window at the front of the eye, and changes its curve. A laser also closes small blood vessels as it cuts, so there is less bleeding.
 - e.g. In 1981 Rangaswamy Srinivasan, who was born in Madras and studied there, found with Samuel Blum and James Wynne that an ultraviolet laser removes living tissue cleanly without burning what lies beside it. Sight-correcting surgery grew from that finding.
-- e.g. Patricia Bath, an eye surgeon in the United States, invented a laser tool for removing cataracts, the clouding of the lens of the eye. Her patent of 1988 was the first medical patent given to a Black woman doctor in that country.
+- e.g. Patricia Bath, an eye surgeon in the United States, invented a laser tool for removing cataracts, the clouding of the lens of the eye. Her patent of 1988 is widely described as the first of its kind for a Black woman doctor in that country.
 ### Squeezing laser light into a very short flash makes it strong enough to cut steel · *defined*
 **Definition:** Power is how fast energy is delivered. The same energy delivered in a shorter time is a higher power.
 
-A laser can be made stronger by pumping it harder. There is a second way, which is to deliver the light in a shorter time. The energy of one clap of the hands, pressed into a millionth of a millionth of a second, is for that instant stronger than a power station. Very short flashes can drill and cut without heating the material around the cut. In factories, lasers cut steel sheet for cars and mark dates on bottles. In offices, a laser printer uses a beam to draw each page on a drum, and black powder sticks where the beam has drawn.
+A laser can be made stronger by pumping it harder. There is a second way, which is to deliver the light in a shorter time. The energy of the swing of your hands in one clap, pressed into a millionth of a millionth of a second, is for that instant stronger than a power station. Very short flashes can drill and cut without heating the material around the cut. In factories, lasers cut steel sheet for cars and mark dates on bottles. In offices, a laser printer uses a beam to draw each page on a drum, and black powder sticks where the beam has drawn.
 - e.g. In 1985 Donna Strickland, then a student in the United States, and her teacher Gérard Mourou found how to make very short, very strong flashes without destroying the laser. They stretched each flash out, made it stronger, and then squeezed it short again. They shared the Nobel Prize in Physics in 2018.
 - e.g. Strickland was the third woman to win that prize, after Marie Curie in 1903 and Maria Goeppert Mayer in 1963.
 ### A laser can also cool atoms, and hold a living cell · *defined*
@@ -199,10 +199,10 @@ This lesson has spoken of light as waves. But an atom gives out light in one who
 - e.g. In physics, 'measuring' means meeting any detector, such as a sensor. It does not mean being looked at by a mind.
 - **Niels Bohr and the Copenhagen school, from 1927:** Wave and particle are two pictures that we need for two kinds of test. Neither is the whole truth, and we should not ask what light is apart from a test.
 - **Louis de Broglie in 1927 and David Bohm in 1952:** There are real particles, and each is guided by a real wave. This gives the same predictions and is held by a minority of physicists.
-- **The Vaisheshika school of Indian philosophy:** Its thinkers treated light as a form of tejas, one of the basic substances, made of very small parts that move very fast. This was reasoning and not experiment, and it is one of the old particle views of light.
+- **The Vaisheshika school of Indian philosophy:** Its thinkers counted light and fire as tejas, one of the basic elements, and held that every element is made of tiny atoms. Some modern writers read this as an early particle view of light. It was reasoning and not experiment, and what the old texts say exactly is still argued over.
 
 ## Mostly agreed
-- Laser beams have detected ripples in space itself, caused by black holes that collided far away. *How we know:* On 14 September 2015, two detectors in the United States, each with laser beams running along two arms 4 kilometres long, recorded the same tiny change within a hundredth of a second of each other. The arms had changed length by far less than the width of an atom. A third detector of this kind is being built in Hingoli district, Maharashtra.
+- Laser beams have detected ripples in space itself, caused by black holes that collided far away. *How we know:* On 14 September 2015, two detectors in the United States, each with laser beams running along two arms 4 kilometres long, recorded the same tiny change within a hundredth of a second of each other. The arms had changed length by far less than the width of an atom. A third detector of this kind, LIGO-India, is planned for Hingoli district, Maharashtra.
 - A hologram is a picture that records the full shape of light waves from an object, and it needs coherent light to make. *How we know:* Dennis Gabor worked out the idea in 1947, before lasers existed, and could make only poor ones. Once lasers arrived, Emmett Leith and Juris Upatnieks in the United States and Yuri Denisyuk in Russia made clear three-dimensional holograms in the early 1960s. The shiny security stickers on bank cards and medicine packs are a simple kind.
 - A single living cell can be made to give out laser light. *How we know:* In 2011 Malte Gather and Seok-Hyun Yun placed one living cell, which had been given the means to make a green glowing protein, between two tiny mirrors. Pumped with flashes of blue light, the cell gave out green laser light and stayed alive.
 
@@ -224,7 +224,7 @@ This lesson has spoken of light as waves. But an atom gives out light in one who
 ## Roots
 You have learned how a laser puts light waves in step. Now we ask what light in step tells us about ourselves and the world.
 
-**Deep truth.** In the Spreading Spot Test, a tube made the torch's patch smaller and a wrapper made it one colour. Each time, the patch also grew dimmer, because the tube and the wrapper only took light away. A laser gives out far less light than your torch. Its light can still read a disc, because every wave has the same length, the same direction and the same step. So what a laser changes is how the light is arranged, and the amount of light matters much less.  
+**Deep truth.** In the Spreading Spot Test, a tube made the torch's patch smaller and a wrapper made it one colour. Each time, the patch also grew dimmer, because the tube and the wrapper only took light away. A laser pointer gives out far less light than your torch. Its light can still read a disc, because every wave has the same length, the same direction and the same step. So what a laser changes is how the light is arranged, and the amount of light matters much less.  
 *Habit it breaks:* We rank things by how much there is: a stronger lamp, a bigger crowd, a louder sound. We treat 'more' as the same as 'more able'. The laser shows that what a thing can do depends on how its parts are arranged with each other.  
 *Evidence:* The torch patch should get dimmer with each tube and each wrapper, and still spread. A laser pointer gives out about a hundred times less light than a phone torch, and its spot stays small across a room.
 
@@ -278,7 +278,7 @@ Devika slid one fingertip along the line. This time she felt them. Two dots, the
 
 Sameer was turning the disc in the light. 'So the disc has dots too. Only smaller.'
 
-'Pits,' said Nadira teacher. 'I asked the man who repairs players. Each pit is half a thousandth of a millimetre wide. Two thousand of them, side by side, in the width of one Braille dot.'
+'Pits,' said Nadira teacher. 'I asked the man who repairs players. Each pit is half a thousandth of a millimetre wide. About three thousand of them, side by side, would fit across one Braille dot.'
 
 'Then what finger is fine enough to read them?' asked Devika.
 
@@ -286,7 +286,7 @@ Sameer was turning the disc in the light. 'So the disc has dots too. Only smalle
 
 'Light,' said Sameer. 'There is a little lamp in the player.'
 
-'Would a torch do?' asked Nadira teacher. 'You have told me what torchlight does. It spreads. It would land on ten thousand pits at once.'
+'Would a torch do?' asked Nadira teacher. 'You have told me what torchlight does. It spreads. It would land on thousands of pits at once.'
 
 'Like my palm,' said Devika.
 
@@ -373,13 +373,13 @@ Devika put her fingertip back on the page and moved it slowly along the line. Tw
   - Ask: The patch gets twice as wide. How many times bigger is its area? (good: Four times, because width counts twice, once across and once up.; About four times. So the same light is spread over four times the wall.)
   - Note: The patch should about double in width when the distance doubles. Its area is then about four times as big, so each part of the wall gets about a quarter as much light.
 - **e1s5 (8 min)**  
-  *Parent does:* Roll a sheet of paper into a tube about 4 centimetres wide and 20 centimetres long. Colour the inside black with a marker, or line it with black paper. Tape the tube round the head of the torch so that all the light must pass along it. Measure the patch at the 1 metre mark, three times. Then do the same with a tube 40 centimetres long, made from two sheets.  
+  *Parent does:* Roll a sheet of paper into a tube about 4 centimetres wide and 20 centimetres long. Colour the inside black with a marker, or line it with black paper. Tape the tube round the head of the torch so that all the light must pass along it. For a phone, hold the tube upright over the small torch light and tape it to the phone. Measure the patch at the 1 metre mark, three times. Then do the same with a tube 40 centimetres long, made from two sheets.  
   *Parent says:* Why do we colour the inside black? What do you think the tube does to the width of the patch?  
   *Child mode:* Make the tubes. Measure the patch at 1 metre with each, three times.
   - Ask: What happens to the size and the sharpness of the patch with the longer tube? (good: It gets smaller and its edge looks sharper.; The tube stops light that goes sideways, so only the straight light reaches the wall.)
   - Note: Black inside stops the light bouncing along the walls of the tube. A longer tube should give a smaller patch with a sharper edge. Mind that the tube is long enough that you can't see the torch bulb from the side.
 - **e1s6 (4 min)**  
-  *Parent does:* Judge the brightness. Stand 1 metre from the wall. With the bare torch, look at the centre of the patch. Then do the same with the 40 centimetre tube. Ask a second person to judge separately. Write 'brighter', 'same' or 'dimmer' for each. Backup if it is hard to judge by eye. In a dark room, press the torch lens flat against a stack of plain paper sheets on a table. Add sheets one at a time until you cannot see a glow through the stack from above. Count the sheets. Do the same with the end of the tube.  
+  *Parent does:* Judge the brightness. Stand 1 metre from the wall. With the bare torch, look at the centre of the patch. Then do the same with the 40 centimetre tube. Ask a second person to judge separately. Write 'brighter', 'same' or 'dimmer' for each. Backup if it is hard to judge by eye. In a dim room, lay the torch face up on a table and cover it with one sheet of plain paper at a time. Look from above, and add sheets until you cannot see a glow through the stack. Count the sheets. Do the same with the tube on the torch.  
   *Parent says:* Is the patch from the tube brighter, the same or dimmer than from the bare torch? How could you make sure it is a fair judgement?  
   *Child mode:* Look at the patch with and without the tube. Write brighter, same or dimmer.
   - Note: Expect 'same' or 'dimmer' for the centre of the patch and less light in total. The tube cannot make more light than the torch gives. If the paper-sheet test is used, count the same way for each. The tube should let fewer sheets be seen through.
@@ -445,7 +445,7 @@ Devika put her fingertip back on the page and moved it slowly along the line. Tw
   *Parent does:* In a dim room, hold an old disc with its shiny side towards the torch. Shine the torch on it from about 30 centimetres and look at the wall and at the disc. Tilt the disc slowly until bands of rainbow colours appear. Never look straight at the torch, and do not open or use a disc player.  
   *Parent says:* The disc is silver. Where do the colours come from?  
   *Child mode:* Shine the torch on the disc. Tilt it until you see colours.
-  - Note: The track of tiny pits is only a little wider than the waves of light. It spreads each colour in its own direction. If you have no disc, look at a streetlight through fine cloth, or at a soap film. They show colours for a similar reason.
+  - Note: The track of tiny pits is a few times wider than the waves of light. It spreads each colour in its own direction. If you have no disc, look at a streetlight through fine cloth, or at a soap film. They show colours for a similar reason.
 - **a2s2 (7 min)**  
   *Parent does:* Draw the colours in order. Which colour is nearest the torch's line of light? Which is farthest? Try a coloured wrapper over the torch and see which colours remain.  
   *Parent says:* What happens to the rainbow if the torch has a red wrapper?  
@@ -522,7 +522,7 @@ Devika put her fingertip back on the page and moved it slowly along the line. Tw
   - Ask: Which change made the patch smallest, and what did it cost? (good: A long tube and a small hole make it smaller, and cost light, so the patch is dimmer.; The narrower the opening, the less light gets through.)
   - Note: A grown-up makes the hole in the card, because a pencil point or scissors are sharp.
 - **ch1s3 (12 min)**  
-  *Parent does:* Try something surprising. Hold a magnifying glass or a clear bottle of water between the torch and the wall. Move it until the patch is as small as it will go. Try a tube and a lens together. Or cover the lens with foil that has a tiny hole. Measure the best result at 3 metres.  
+  *Parent does:* Try something surprising. Hold a magnifying glass or a clear bottle of water between the torch and the wall. Move it until the patch is as small as it will go. Try a tube and a lens together. Or ask a grown-up to make a tiny hole in a piece of foil, and put it over the torch. Measure the best result at 3 metres.  
   *Parent says:* A lens can gather light into a smaller spot. Can it make a spot as small as a laser makes?  
   *Child mode:* Try a lens. Move it until the spot is smallest. Measure it.
   - Note: Do not rank one answer as the true one. Do not use a magnifying glass in the Sun, because it can start a fire and hurt eyes.
@@ -689,7 +689,7 @@ Devika put her fingertip back on the page and moved it slowly along the line. Tw
 - Factories use strong lasers to cut steel sheet and to mark dates on bottles. Laser printers in offices draw pages with a laser beam.
 - Aircraft with lidar map forests, farms and cities by timing lakhs of laser flashes each second. The same method found the hidden remains of Maya cities in Guatemala.
 - Observatories use lasers to measure the distance to the Moon with mirrors that astronauts and landers left there.
-- Scientists in India are building a gravitational wave detector, called LIGO-India, in Hingoli district of Maharashtra. It will use laser beams to sense very tiny ripples in space.
+- Scientists in India are preparing to build a gravitational wave detector, called LIGO-India, in Hingoli district of Maharashtra. It will use laser beams to sense very tiny ripples in space.
 
 ## Spotted around us
 - On a dusty or misty evening, shine a torch across a room and look at its beam in the air. Notice that the beam gets wider as it goes, and that the far end of the beam is much fainter.
@@ -716,15 +716,15 @@ Devika put her fingertip back on the page and moved it slowly along the line. Tw
 - What question about light would you most like to have answered?
 
 ## Jokes
-- Why was the torch beam so tired at the end of the playground? *It had spread itself too thin.*
-- What did the laser say when it was asked to give a talk? *'I will keep it short and to the point.'*
-- What did the crest say to the trough? *'You always bring me down.' And the trough said, 'Together we are pretty calm.'*
-- Why did the soap bubble keep changing colour? *It could not make up its thickness.*
-- What is a laser's favourite kind of band? *A marching band. Everyone is in step.*
+- Why is a torch no good at lighting a far wall? *Its light spreads itself too thin.*
+- What do you call a talk about lasers that stays on one colour, in step and in one direction? *Short and to the point.*
+- What do you get when a crest meets a trough of the same size? *Calm. They cancel each other out.*
+- Why does a soap bubble keep changing colour? *Its skin keeps getting thinner, and the colours follow the thickness.*
+- Which band is a good model of laser light? *A marching band. Everyone is in step.*
 - Why does the barcode never get lost in a crowd of packets? *It always stands out in stripes.*
-- How does a torch beam answer if you ask how far it can go? *'A long way, but not all in one piece.'*
-- Why did the CD hide its pits from the sun? *It did not want anyone to see its rainbow side.*
-- What did the red wrapper say to the torch? *'I will take all of your other colours. I just want to see you in a red mood.'*
+- How far can a torch beam go? *A long way, but not all in one piece.*
+- Why is an old CD so good at making rainbows? *It has a lot of tracks to its name.*
+- Why did the torch go red in the face? *Someone put a red sweet wrapper over it.*
 
 ## Connected maths
 - A torch patch is 20 centimetres wide at 1 metre. How wide should it be at 2 metres, and at 4 metres? Compare the areas at 1 and 4 metres, and say what fraction of the light each bit of wall gets at 4 metres. **40 centimetres and 80 centimetres. The area is 16 times as big. Each bit gets about a sixteenth of the light.**. Width doubles each time the distance doubles: 20, 40, 80. The patch is roughly a circle, so its area grows with width × width. 4 × 4 = 16. The same light over 16 times the area gives 1 ÷ 16 of the light to each bit. (queues `math.multiplication.scaling.L4`)

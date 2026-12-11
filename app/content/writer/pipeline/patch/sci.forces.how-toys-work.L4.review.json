@@ -1,0 +1,265 @@
+{
+ "unit": "sci.forces.how-toys-work.L4",
+ "ops": [
+  {
+   "op": "set",
+   "path": "jokes.0.j",
+   "value": "Why did the toy maker say her tops were the best in town?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.0.a",
+   "value": "Because they always turned out well."
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.j",
+   "value": "How can you tell a raw egg from a boiled one at a spinning contest?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.1.a",
+   "value": "Spin it, stop it for a moment and let go. The raw one is the one that sets off again, because the liquid inside never stopped."
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.j",
+   "value": "Why did the girl lose the bottle race with a bottle packed full of sand?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.2.a",
+   "value": "She forgot that heavy is not the same as fast."
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.j",
+   "value": "Why is a Thanjavur doll never down for long?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.3.a",
+   "value": "Its centre of gravity is so low that every tilt lifts it, and it rocks back up."
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.j",
+   "value": "How can you tell which way the wind is blowing without a flag?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.4.a",
+   "value": "Put up a pinwheel and watch it spin the news."
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.j",
+   "value": "Why is a paper frog a good teacher?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.5.a",
+   "value": "It shows that you only get out what you fold in."
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.j",
+   "value": "Why is a submarine crew never short of ideas for diving?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.6.a",
+   "value": "They fill the tanks, and the idea sinks in."
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.j",
+   "value": "Why is a pencil standing on its point so easy to trick?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.7.a",
+   "value": "It falls for the first little push."
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.j",
+   "value": "What did the child say after a very long day with the yo-yo?"
+  },
+  {
+   "op": "set",
+   "path": "jokes.8.a",
+   "value": "'I am so wound up. I just need to let go and come back down.'"
+  },
+  {
+   "op": "set",
+   "path": "explanations.0.examples.2",
+   "value": "Tapputi, a perfume maker in Babylon about 3,200 years ago, is one of the first people known by name to have named in a clay tablet that records the steps of making perfume."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.examples.2",
+   "value": "A clockwork radio, first built by Trevor Baylis by 1991, ran for about 14 minutes on a two-minute winding."
+  },
+  {
+   "op": "set",
+   "path": "explanations.2.perspectives.0.explanation",
+   "value": "The astronomer from the Deccan described a wheel whose curved spokes were half filled with mercury. He expected the shifting mercury to keep the wheel turning by itself for ever. Many inventors in India, the Arab world and Europe tried such wheels for centuries."
+  },
+  {
+   "op": "set",
+   "path": "explanations.10.perspectives.0.explanation",
+   "value": "He was one of the first people known to have written proofs about the centre of gravity of flat shapes, in his work 'On the Equilibrium of Planes'."
+  },
+  {
+   "op": "set",
+   "path": "explanations.15.examples.2",
+   "value": "A mouse can fall down a deep mine shaft and walk away, but a horse cannot, as the biologist J. B. S. Haldane pointed out in 1926. Weight grows faster than surface as a body gets bigger."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.1",
+   "value": "Sudarshan Khanna of the National Institute of Design in Ahmedabad recorded many folk toys made by street sellers across India, and the science in each."
+  },
+  {
+   "op": "set",
+   "path": "explanations.16.examples.2",
+   "value": "Many women work as artisans in Channapatna today, some of them in groups they run themselves."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.examples.1",
+   "value": "Young Asian elephants in Kerala and Assam have been reported sliding down mud banks, climbing back and sliding again."
+  },
+  {
+   "op": "set",
+   "path": "explanations.17.perspectives.0.explanation",
+   "value": "He set out five tests for play, such as being repeated, being started by the animal freely, and happening when the animal is fed and safe. By these tests, play has been claimed in mammals and birds, and for some reptiles, fishes, octopuses and insects."
+  },
+  {
+   "op": "set",
+   "path": "explanations.18.perspectives.0.explanation",
+   "value": "He called it a wonderful gift that mathematics fits nature so well, and said we neither understand it nor deserve it."
+  },
+  {
+   "op": "set",
+   "path": "challenging.0.against",
+   "value": "Every such wheel that was built stopped. Measurements since the 1840s show that energy is never made from nothing, and friction always turns some of it into heat. Some patent offices, such as the one in the United States, ask for a working model before they will consider such a machine."
+  },
+  {
+   "op": "set",
+   "path": "challenging.1.against",
+   "value": "Lynda Sharpe studied wild meerkats in the Kalahari, in papers published in the early 2000s. Those who had played more did not fight better or get on better with others later. Play costs energy and can be risky, so many scientists think its benefits are still unproved."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.truth",
+   "value": "In the bottle race, the two bottles looked the same from outside. The heavier sand bottle should lose, because the sand had to turn and the water did not. So the way each bottle moved told you what was inside. Scientists learned that Mercury is partly liquid inside in the same way. The inside of a thing shows in everything that thing does."
+  },
+  {
+   "op": "set",
+   "path": "roots.deep_truth.evidence",
+   "value": "The water bottle should reach the bottom of the slope first, though the sand bottle is heavier. A raw egg, stopped for a moment and let go, starts to turn again because the liquid inside never stopped."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.0.link",
+   "value": "The sutra is about the source of the world, not about tops. The lesson offers a small meeting point: a toy is made for delight, and yet it carries rules that also run planets."
+  },
+  {
+   "op": "set",
+   "path": "roots.teachings.1.link",
+   "value": "Heraclitus pictures the course of time as a child's game. In this lesson a game with bottles and eggs follows rules that also work in a planet."
+  },
+  {
+   "op": "set",
+   "path": "how_we_found_out.story",
+   "value": "For about two thousand years, most scholars who followed the Greek thinker Aristotle held that a heavier thing always gets down faster than a lighter one. It fitted daily life: a stone beats a feather. About 1604 in Padua, Galileo Galilei rolled bronze balls down a long grooved board and timed them with a water clock. Heavy and light balls of the same size kept nearly the same pace. Weight alone did not decide the race. In 1648 Raffaello Magiotti, who had learned from Galileo's circle, described the little diver that sinks when its vessel is pressed. He used it to show that water resists squeezing while air gives way. The toy was later named after René Descartes, who had no known part in it. In the 1720s Willem 's Gravesande dropped balls into clay, and in 1740 Émilie du Châtelet explained and defended the finding that the energy of motion grows with the square of the speed. In the 1750s Leonhard Euler worked out the mathematics of spinning bodies. His sums explain why a hollow roller loses to a solid one, which Galileo's rule alone could not."
+  },
+  {
+   "op": "set",
+   "path": "story.text.18",
+   "value": "'We both asked the top to move,' said Ishani slowly, 'and the top showed us. Aunty's way and my way are the same rule. The weight is not even, so the top cannot behave as if it is.'"
+  },
+  {
+   "op": "set",
+   "path": "spotted.2.text",
+   "value": "Visit a toy shop, a fair or a Dussehra display with round-based dolls such as the Thanjavur dolls. Press the head of one and notice how it rocks and then stands upright."
+  },
+  {
+   "op": "set",
+   "path": "activities.2.flow.2.parent",
+   "value": "A pen-cap diver fits the sixth rule. A magnet toy or a light-up toy will not fit these six rules, and that is a good place to stop and ask a new question."
+  },
+  {
+   "op": "set",
+   "path": "challenges.0.context",
+   "value": "This is a design problem about slanted blades and falling air. You build a paper spinner and test how long it takes to fall."
+  },
+  {
+   "op": "set",
+   "path": "games.0.printables.1.items.2",
+   "value": "Clockwork radio. A short winding plays music for many minutes."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.1",
+   "value": "On your turn, take the top card of the draw pile. Then do one of two things. Either lay down a set of 3 cards from your hand that fit the same rule, or throw one card face up on the discard pile."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.3",
+   "value": "Some cards fit two rules, such as the yo-yo. A card can go in either set if you can defend it. When you lay a set and can say why one of its cards also fits a second rule, you earn 1 bonus point."
+  },
+  {
+   "op": "set",
+   "path": "games.0.rules.5",
+   "value": "Each set earns 1 point. The first player to lay 2 sets wins. If the draw pile runs out first, every player gets one more turn, played without drawing, and the player with the most points wins."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.problem",
+   "value": "Two rolling things each start with 14 units of energy. The solid ball spends 5 out of every 7 units on going forward. The hollow tumbler spends 1 out of every 2. How many units does each spend on going forward? How many more units does the ball spend?"
+  },
+  {
+   "op": "set",
+   "path": "maths.2.answer",
+   "value": "Ball 10 units, tumbler 7 units. The ball spends 3 more."
+  },
+  {
+   "op": "set",
+   "path": "maths.2.explain",
+   "value": "Ball: 14 ÷ 7 × 5 = 2 × 5 = 10. Tumbler: 14 ÷ 2 = 7. The difference is 10 − 7 = 3."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.p",
+   "value": "A ball and a tumbler start with 14 units each. The ball puts 10 into going down and the tumbler 7. How many more does the ball put in?"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.a",
+   "value": "3"
+  },
+  {
+   "op": "set",
+   "path": "worksheets.2.items.11.why",
+   "value": "The ball spends 10 on going down and the tumbler spends 7, and 10 − 7 = 3. So the ball has more energy left for going forward and wins."
+  },
+  {
+   "op": "set",
+   "path": "worksheets.1.items.9.p",
+   "value": "Draw a doll that stands back up. Mark its centre of gravity and show where that point goes when it tilts."
+  },
+  {
+   "op": "set",
+   "path": "experiments.1.flow.2.do",
+   "value": "Tie a button or key on the thread. Hang the shape from the skewer through one hole and rest the skewer level across two stacks of books. Hang the thread from the same skewer next to the card so that the weight hangs freely. Let everything stop swinging. Lay the ruler along the thread on the card, and draw a line from the hole along the thread."
+  },
+  {
+   "op": "set",
+   "path": "experiments.0.flow.3.ask.0.good.0",
+   "value": "Not always. The water bottle should usually beat the sand bottle even though sand is heavier."
+  }
+ ]
+}

@@ -28,7 +28,7 @@
 - **Vaccine**: A preparation that shows the immune system a harmless form or part of a germ, so the body builds memory without first having the disease. *e.g.* Polio drops given to babies are a vaccine.
 - **Smallpox**: A dangerous disease caused by a virus. Vaccines ended it, and the last natural case was in the 1970s. *e.g.* Smallpox is the first disease that people ended on Earth.
 - **Protein**: A building material made by cells, found in food such as dal, eggs and milk. *e.g.* Part of a germ's surface can be a protein that a vaccine shows to the body.
-- **Messenger RNA**: A short-lived copy of a gene's instructions, which tells a cell how to make one protein. It does not enter or change the DNA in the cell's centre. *e.g.* A vaccine can send messenger RNA into a cell so that the cell briefly makes one germ part.
+- **Messenger RNA**: A short-lived copy of a gene's instructions, which tells a cell how to make one protein. Messenger RNA does not enter or change the DNA in the cell's centre. *e.g.* A vaccine can send messenger RNA into a cell so that the cell briefly makes one germ part.
 - **DNA**: A long molecule inside cells that carries the instructions a body is built from. *e.g.* The instructions for a protein are written in DNA.
 - **Herd immunity**: The protection of people who are not immune, which comes when enough of the people around them are immune, so that a germ cannot find a path from one to another. *e.g.* A baby too young for a vaccine is safer when the people around the baby are protected.
 - **Parasite**: A living being who lives on or in another living being and takes food from them. *e.g.* The parasite that causes malaria lives inside red blood cells.
@@ -84,7 +84,7 @@ A scar is a patch, and regeneration is a full rebuild. Some animals do far more 
 - e.g. Cynthia Illingworth, a doctor in Sheffield, England, reported in 1974 that young children's cut fingertips regrew well when the wound was simply kept clean and covered.
 - e.g. In 2002 Kenneth Poss showed that a zebrafish regrows heart muscle within about two months after a fifth of the lower heart is removed.
 - e.g. A house gecko's new tail has a rod of cartilage inside where the old tail had bones. So even this regrowth is not a perfect copy.
-- **Biologists who study regeneration, such as Elly Tanaka in Vienna:** Salamanders and people share most of the genes involved. Tanaka's work shows that cells near an axolotl's wound go back to an earlier, less fixed state and then rebuild the limb. This suggests that the ability may be switched off in mammals and not altogether lost.
+- **Biologists who study regeneration, such as Elly Tanaka in Vienna:** Salamanders and people share most of the genes involved. Tanaka's work on axolotls shows that cells near a wound take on a less fixed state and then rebuild the limb. This suggests that the ability may be switched off in mammals and not altogether lost.
 - **Biologists who study how regeneration evolved, such as Alexandra Bely:** Regrowing a limb takes weeks of food and safety. For a warm-blooded animal who must eat often, sealing a wound fast with a scar may have been the safer course. On this view, mammals gave up regrowth in exchange for speed.
 ### The body's defence system remembers every germ it has beaten · *defined*
 **Definition:** The immune system is the body's defence against germs. Immune memory is the store of long-lived cells that recognise a germ the body has met before and respond faster the second time.
@@ -143,7 +143,7 @@ Where the body's own tissue cannot rebuild a part, people make one. The cloudy l
 
 No machine can yet do everything a kidney, liver or heart does for years on end. So surgeons learned to move a living organ from one person to another. The first transplant that lasted was a kidney, in Boston in 1954. Joseph Murray moved the kidney between identical twin brothers. A living person can give one of their two kidneys or part of their liver. Most other organs come from a person who has died and whose family agrees to the gift. One donor can give a heart, two lungs, a liver, two kidneys and other organs. Their corneas, the clear front windows of the eyes, can restore sight to two more people.
 - e.g. India's first successful heart transplant was done in 1994 at the All India Institute of Medical Sciences in Delhi by a team led by P. Venugopal.
-- e.g. In 2008 the parents of a teenage boy near Chennai, both doctors, donated his organs after an accident. The public response helped Tamil Nadu build one of India's most active programmes for sharing donated organs.
+- e.g. In 2008 the parents of a teenage boy near Chennai donated his organs after an accident. The public response helped Tamil Nadu build one of India's most active programmes for sharing donated organs.
 - e.g. A transplanted heart is carried in a cold box and must usually be beating in its new body within about four hours.
 ### The immune system attacks a new organ, and there are far fewer organs than people who need one · *defined*
 **Definition:** Rejection is the attack of a person's immune system on a transplanted organ, which the immune cells recognise as coming from another body.
@@ -155,9 +155,9 @@ The first lasting transplant was between identical twins for a reason. Nearly ev
 ### Can a pig's organ work in a person? It has been tried, and the questions are large · *debated*
 **Definition:** Xenotransplantation is the transplanting of an organ from one species into another. In current trials the donors are pigs whose genes have been edited so that human immune systems attack their organs less strongly.
 
-Because human organs are scarce, some scientists have turned to pigs, whose organs are close to ours in size. An ordinary pig's organ is destroyed by a human immune system within minutes. So companies have changed several genes in pigs to make the organs less foreign. In January 2022, surgeons in the United States gave a man a heart from such a pig. He lived for two months. In 2024 a pig kidney worked in a woman's body for about four months before the kidney had to be removed. Pigs are beings who feel, learn and form bonds. Raising them as a store of parts is a serious matter, and people disagree deeply about it.
+Because human organs are scarce, some scientists have turned to pigs, whose organs are close to ours in size. An ordinary pig's organ is destroyed by a human immune system within minutes. So companies have changed several genes in pigs to make the organs less foreign. In January 2022, surgeons in the United States gave a man a heart from such a pig. He lived for two months. A woman in the United States was given a pig kidney in 2024. It worked for about four months before it had to be removed. Pigs are beings who feel, learn and form bonds. Raising them as a store of parts is a serious matter, and people disagree deeply about it.
 - e.g. In 1984, in California, a baby known as Baby Fae received a baboon's heart and lived for 21 days.
-- e.g. In 1997 the surgeon Dhaniram Baruah, in Assam, transplanted a pig's heart into a man, who died a week later. The surgeon was arrested, because the operation had not been approved.
+- e.g. In 1997 the surgeon Dhaniram Baruah, in Assam, transplanted a pig's heart into a man, who died a week later. The surgeon was arrested and charged, because the operation had not been approved.
 - e.g. Heart valves from pigs, treated so that no living cells remain, have been used in human hearts since the 1960s.
 - **Transplant surgeons such as Muhammad Mohiuddin and Robert Montgomery:** Thousands of people die each year waiting for an organ. If pig organs can be made to last, nobody need die waiting. The first patients were very ill and had no other choice, and each case taught doctors how to do better.
 - **Philosophers of animal ethics such as Peter Singer and L. Syd Johnson:** A pig is aware, feels pain and wants to live. These pigs are kept indoors in sterile rooms for their whole lives and killed for their organs. They ask why efforts are not first put into more human donation, into preventing organ failure and into grown or built organs that harm no one.
@@ -190,7 +190,7 @@ Skin and the eye's surface are thin sheets. A kidney or heart is thick, with man
 A further road is to repair the cells a person already has. Some diseases come from one faulty gene. In sickle cell disease, a change in one gene makes red blood cells stiff and curved, which blocks small blood vessels and causes great pain. In a treatment approved in 2023, doctors take out a person's blood stem cells, edit one gene with the tool called CRISPR and return the cells. The person's body then makes working red blood cells. In another treatment, immune cells called T cells are taken out and given a gene that lets them find a certain kind of cancer cell. Both treatments are very costly, and both are hard on the patient.
 - e.g. Victoria Gray, a woman from Mississippi in the United States, was the first person treated for sickle cell disease with CRISPR, in 2019.
 - e.g. Sickle cell disease is common in many Adivasi communities of central India, and in parts of Africa and the Middle East.
-- e.g. In 2012 Emily Whitehead, aged seven, became the first child treated with CAR-T cells, for a blood cancer. More than ten years later she remained free of the cancer.
+- e.g. In 2012 Emily Whitehead, aged six, became the first child treated with CAR-T cells, for a blood cancer. More than ten years later she remained free of the cancer.
 - e.g. In 2023 India approved its own CAR-T treatment, developed by scientists at IIT Bombay and Tata Memorial Hospital in Mumbai, at about a tenth of the price charged abroad.
 ### Viruses who hunt bacteria may help where antibiotics have stopped working · *debated*
 **Definition:** A bacteriophage, or phage, is a virus who infects and destroys bacteria. Phage therapy is the use of phages to treat a bacterial infection. Antibiotic resistance is the ability of bacteria to survive a medicine that once killed them.
@@ -211,7 +211,7 @@ Nerves carry their signals as tiny electrical pulses. A machine can make such pu
 ### Who will get tomorrow's medicine? A treatment helps only the people it reaches · *debated*
 **Definition:** A patent is a legal right that lets only the inventor make and sell an invention for a number of years. Access means whether the people who need a treatment can actually get it.
 
-One CRISPR treatment for sickle cell disease is priced at about 18 crore rupees for one person. Most people with the disease live in places where almost nobody could pay that. So a second question follows every discovery. Who will get it? Companies say that high prices pay for the years of research and the many failures. Others answer that a cure which cannot be reached cures no one. India has a special place in this argument. Indian factories make more than half of the world's vaccine doses, and Indian companies have made many medicines cheap enough for poorer countries to buy.
+One CRISPR treatment for sickle cell disease is priced at about 18 crore rupees for one person. Most people with the disease live in places where almost nobody could pay that. So a second question follows every discovery. Who will get it? Companies say that high prices pay for the years of research and the many failures. Others answer that a cure which cannot be reached cures no one. India has a special place in this argument. Indian factories make a very large share of the world's vaccine doses, by some counts more than half, and Indian companies have made many medicines cheap enough for poorer countries to buy.
 - e.g. In 1955 a reporter asked Jonas Salk who owned the patent on his polio vaccine. He answered that the people did, and asked, 'Could you patent the Sun?'
 - e.g. In 2001 Yusuf Hamied, head of the Indian company Cipla, offered AIDS medicines to poor countries for less than one dollar a day. The price until then had been more than 10,000 dollars a year. Lakhs of lives were saved.
 - e.g. The Jaipur Foot is fitted free of charge, and the simpler eye-surface operation from Hyderabad was published for any surgeon to use.
@@ -220,7 +220,7 @@ One CRISPR treatment for sickle cell disease is priced at about 18 crore rupees 
 ### How far should repair go? Healing, improving, and where life ends are questions without agreed answers · *debated*
 **Definition:** Treatment restores health that was lost. Enhancement tries to make a healthy body do more than a human body usually can. The line between them, and the definitions of health and of death, are argued.
 
-Each new tool raises a question that science alone cannot settle. A plastic lens for a clouded eye is plainly healing. What about a lens that let a healthy person see in the dark? Some scientists want to treat ageing itself as a condition to be slowed. Others say ageing is part of what a life is. Even death needed a new definition. Once machines could keep a heart beating, doctors had to ask when a person has died. Since 1968 many countries, including India, have accepted that a person has died when the whole brain has permanently stopped working. Not everyone agrees. 'Life' and 'death' are words that science uses every day and has not finally defined.
+Each new tool raises a question that science alone cannot settle. A plastic lens for a clouded eye is plainly healing. What about a lens that let a healthy person see in the dark? Some scientists want to treat ageing itself as a condition to be slowed. Others say ageing is part of what a life is. Even death needed a new definition. Once machines could keep a heart beating, doctors had to ask when a person has died. Since 1968 many countries have accepted that a person has died when the brain has permanently stopped working. India's law of 1994 accepts brain-stem death. Not everyone agrees. 'Life' and 'death' are words that science uses every day and has not finally defined.
 - e.g. A running blade lets a runner without lower legs race. Sports bodies have argued for years over whether blades give more spring than legs do.
 - e.g. A heart can be kept beating by machines for days after the brain has stopped for good. This is what makes heart donation possible. It is also why some families and traditions find brain death hard to accept.
 - e.g. Spectacles, vaccines and hearing aids were each once seen by some people as unnatural.
@@ -240,7 +240,7 @@ Each new tool raises a question that science alone cannot settle. A plastic lens
 ## Challenging perspectives
 - **The measles, mumps and rubella vaccine causes autism.** (Andrew Wakefield, a British doctor, in a paper in The Lancet in 1998 that described 12 children; *rejected*)  
   For: The first signs of autism are often noticed at about the age when this vaccine is given, so some parents saw one follow the other.  
-  Against: The journalist Brian Deer found that the paper's data had been altered and that Wakefield had been paid by lawyers. The Lancet withdrew the paper in 2010, and he lost his licence to practise. Studies of lakhs of children, including one of about 6.5 lakh Danish children in 2019, found no link. Autism is a difference in how a brain develops and begins before birth.
+  Against: The journalist Brian Deer found that the paper's data had been altered and that Wakefield had been paid by lawyers. The Lancet withdrew the paper in 2010, and he lost his licence to practise. Studies of lakhs of children, including one of about 6.5 lakh Danish children in 2019, found no link. Autism is a difference in how a brain develops, and it starts early in a child's development.
 - **Stem cell injections can already cure many conditions, from joint pain to paralysis.** (Private clinics in many countries, including India, that sell stem cell treatments directly to patients; *rejected*)  
   For: Stem cells do repair tissue in the body, and a few stem cell treatments, such as bone marrow transplants, truly work.  
   Against: For most conditions there are no trials showing benefit, and patients have been harmed. The Indian Council of Medical Research's guidelines say that, apart from transplants of blood-forming stem cells for certain blood conditions, stem cell treatment is still experimental and should be given only inside approved trials.
@@ -285,7 +285,7 @@ Medicine of every kind rests on one fact. A body is not a finished object. It is
 ## Story: The Foot That Was Forgotten
 *A made-up story set at a limb-fitting camp in Coimbatore, Tamil Nadu, and on a farm near Erode. Kayal, Devaki and Rasathi are imagined. What is real: the Jaipur Foot was developed in Jaipur in 1968 by the craftsman Ram Chandra Sharma with the surgeon P. K. Sethi. It bends at the ankle and toes and lets the wearer squat, sit cross-legged and walk barefoot. It is fitted free of charge at camps across India. A banana plant fruits once, and a new shoot, called a sucker, grows from the underground stem.*
 
-The school hall in Coimbatore smelt of rubber and plaster. Kayal, who was nine, had come with her aunt Devaki for the three days of the limb camp. Devaki fitted artificial legs. Kayal's job was to carry measuring tapes and to keep out of the way.
+The school hall in Coimbatore smelt of rubber and plaster. Kayal, who was nine, had come with Devaki, a limb-fitter who lived nearby, for the three days of the limb camp. Devaki fitted artificial legs. Kayal's job was to carry measuring tapes and to keep out of the way.
 
 By the second morning she had stopped staring. Old men, small boys, a college student and a tailor waited on the benches. Each of them had lost a leg or part of one, and each of them, Devaki said, had a different life that the new leg would have to fit.
 
@@ -297,7 +297,7 @@ Then Rasathi came in. She was past sixty, thin and straight, a banana farmer fro
 
 'It did not hurt. It wants a chair.' Rasathi tapped the stiff ankle. 'It does not bend. I cannot squat to plant. I cannot sit on my own floor to eat. And it wants a shoe. Who wears a shoe in a wet banana field? This leg was made for some other woman's life.'
 
-Kayal waited for her aunt to argue. Devaki laughed instead. 'A man in Jaipur said exactly that, before I was born,' she said. 'Ram Chandra Sharma. He was a craftsman. He had never studied medicine. He saw people at the hospital taking home costly legs like this one and leaving them in a trunk. So he made a foot from rubber that bends where a foot bends. The surgeons had been building legs for patients. He built one for farmers.'
+Kayal waited for Devaki to argue. Devaki laughed instead. 'The Jaipur Foot began from the same problem,' she said. 'Ram Chandra Sharma was a craftsman, not a doctor. With the surgeon P. K. Sethi he saw that legs made for shoes and chairs did not suit people who squat and walk barefoot. So they made a foot from rubber that bends where a foot bends.'
 
 It took all day. Devaki wrapped the end of Rasathi's leg in wet plaster to take its shape. The workers shaped a pipe over it. At four o'clock Rasathi stood up between two bars on a brown rubber foot with five moulded toes.
 
@@ -366,7 +366,7 @@ If forgetting a foot was what made it yours, she thought, then what exactly was 
   *Child mode:* Ask a grown-up to cut the onions and the carrot. Label each piece.
   - Note: Onions that already show a green tip regrow most reliably. The carrot is the backup if the onions do nothing.
 - **s2 (6 min)**  
-  *Parent does:* Put each slice in a steel bowl with about half a centimetre of water, so the water touches only the bottom. Stand the slice with the side that was nearest the roots downward. Do the same for the carrot top and the carrot piece. Put the bowls on a windowsill out of strong sun. Write your guess.  
+  *Parent does:* Put the slices on the plates, two of the same kind on each plate, with about half a centimetre of water, so the water touches only the bottom. Keep the slices a hand's width apart and tag each one. Stand the slice with the side that was nearest the roots downward. Do the same for the carrot top and the carrot piece. Put the plates on a windowsill out of strong sun. Write your guess.  
   *Parent says:* Why do we put the same amount of water with each slice?  
   *Child mode:* Stand each slice in a little water. Put the bowls near a window.
   - Note: Half a centimetre of water is enough. Too much water makes the slice rot. Keep the bowls out of hot, strong sun.
@@ -434,7 +434,7 @@ If forgetting a foot was what made it yours, she thought, then what exactly was 
   *Parent says:* How many pairs match in all 3? How many in 2? How many in 1?  
   *Child mode:* Find the pairs that match. Count them.
   - Ask: Why are pairs that match in all three dots rare? (good: Each dot has 4 colours, and 4 × 4 × 4 = 64 different cards are possible.; A full match needs the same colour three times.)
-  - Note: With 12 cards there are 66 pairs, and a full match is expected in about 1 pair in 64. Most groups find none or one, and more partial matches.
+  - Note: With 12 cards there are 66 pairs, and a full match is expected in about 1 pair in 64. Most groups find none, one or two, and more partial matches.
 - **a1s3 (4 min)**  
   *Parent does:* Say what this means for a person who needs a new kidney. A donor with all markers the same is rare, except for an identical twin. So medicines are used to hold back the immune system.  
   *Parent says:* If full matches are rare, what can doctors do?  
@@ -580,7 +580,7 @@ If forgetting a foot was what made it yours, she thought, then what exactly was 
    **Answer:** A kidney is thick, with many kinds of cell in exact patterns and fine blood vessels reaching every cell. Skin is a thin sheet that needs only a few kinds of cell.. *Why:* A strong answer mentions thickness, many cell types, exact arrangement and blood supply.
 6. (mcq) Why might phages help when antibiotics no longer work?  
    Options: They infect and destroy bacteria in a different way / They are a kind of antibiotic / They kill every virus  
-   **Answer:** They infect and destroy bacteria in a different way. *Why:* A phage is a virus that infects bacteria. It works in a different way from an antibiotic, so resistance to one may not stop the other.
+   **Answer:** They infect and destroy bacteria in a different way. *Why:* A phage is a virus that infects bacteria. Phages work in a different way from an antibiotic, so resistance to one may not stop the other.
 7. (truefalse) In CAR-T therapy, a person's own immune cells are taken out, given a new gene and put back.  
    **Answer:** True. *Why:* True. The new gene helps the immune cells find cancer cells.
 8. (order) Put the steps of CAR-T therapy in order.  
@@ -614,8 +614,8 @@ If forgetting a foot was what made it yours, she thought, then what exactly was 
    **Answer:** Answers vary. A strong answer might include lower prices for poorer countries, shared patents or public funding of research.. *Why:* Both sides have a point. The world has not agreed, and different countries decide differently.
 5. (truefalse) A treatment that has been approved helps every person who needs it.  
    **Answer:** False. *Why:* False. Cost, distance and rules decide who actually gets a treatment. This question is called access.
-6. (fill) If nobody is protected, each sick person infects 4 others. At least ____ percent must be immune to stop it.  
-   **Answer:** ['75']. *Why:* If 3 in 4 are immune, each sick person infects only 1 other on average, so the spread stops growing. 3 ÷ 4 = 75 percent.
+6. (fill) If nobody is protected, each sick person infects 5 others. At least ____ percent must be immune to stop it.  
+   **Answer:** ['80']. *Why:* If 4 in 5 are immune, each sick person infects only 1 other on average, so the spread stops growing. 4 ÷ 5 = 80 percent.
 7. (fill) The line between treatment and ____ is argued.  
    **Answer:** ['enhancement']. *Why:* Treatment restores health that was lost. Enhancement tries to make a healthy body do more than usual.
 8. (sort) Sort each into treatment or enhancement.  
@@ -718,15 +718,15 @@ If forgetting a foot was what made it yours, she thought, then what exactly was 
 - If a living body is rebuilt all the time, what stays the same?
 
 ## Jokes
-- Why did the onion slice stand in a bowl of water? *It was told to take a day off and make some roots.*
-- What did the immune system say to the germ on the second visit? *'Sorry, I remember you. Take a number and leave.'*
-- Why did the gecko not worry about losing a tail? *She knew she would be back in the swing of things soon.*
-- Why did the vaccine get a good report card? *It always taught the body a lesson without a test.*
+- Why does an onion slice stand in a shallow bowl of water? *The water touches only the bottom, where roots may grow, and the top stays dry so the slice does not rot.*
+- What does a memory cell make possible on the second visit of a germ? *A fast response, often before the person feels ill.*
+- Why can a gecko lose a tail and grow another? *The new tail has a rod of cartilage in place of bones, so it is a copy that is a little different.*
+- Why is a vaccine a good teacher? *It gives the body practice without the disease, and the lesson lasts for years.*
 - What do you call a village where most houses are protected? *A place where the germ has nowhere to go.*
-- Why did the stem cell have so many career options? *It had not yet decided what to be.*
-- Why did the skin graft cross the road? *It was joined at one end and wanted the other end to follow.*
-- What did the lens say to the eye? *'I can see clearly now that you made some room.'*
-- Why did the phage go to the bacterium's house? *To drop by for a very short visit.*
+- Why are stem cells called stem cells? *Like the stem of a plant, they are where many different branches begin.*
+- Why must a skin flap stay joined at one end? *The joined end carries the blood, so the flap stays alive until it grows in its new place.*
+- Why can a plastic lens help an eye with a clouded lens? *It is clear, so light passes through to the back of the eye again.*
+- How long does a phage take to leave a bacterium? *Only a short time, and then there are many new phages and no bacterium.*
 
 ## Connected maths
 - In the Which Piece Regrows Test, a base slice has a longest root of 12 millimetres on day 4 and 35 millimetres on day 8. How much did the root grow, and how much a day on average between day 4 and day 8? **It grew 23 millimetres, which is about 5.75 millimetres a day.**. 35 − 12 = 23 millimetres. The time is 8 − 4 = 4 days. 23 ÷ 4 = 5.75 millimetres a day. (queues `math.fractions.ratio-and-proportion.L4`)

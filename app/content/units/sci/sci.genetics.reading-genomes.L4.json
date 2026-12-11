@@ -85,7 +85,7 @@
    "description": "A laboratory measures the pair of counts at about 20 chosen places and writes the pairs in a row. That list is a DNA profile. People also call it a DNA fingerprint. A profile is about 40 numbers. Compare that with a genome's 300 crore letters. The chosen places lie in stretches that are not used to build any part of the body. So a profile says nothing about a person's face, height, health or character. It works like the number on a bus ticket. It tells one ticket from another and tells you nothing about the passenger.",
    "examples": [
     "A piece of a profile might read: place 1: 8, 11. Place 2: 14, 15. Place 3: 9, 9. Place 4: 29, 31.",
-    "Laboratories around the world use nearly the same set of places, so a profile made in Hyderabad can be compared with one made in London.",
+    "Laboratories around the world use sets of places that largely overlap, so profiles made in Hyderabad and in London can be compared at the places they share.",
     "A profile also includes one test that tells whether the cells carry two X chromosomes or an X and a Y."
    ],
    "perspectives": [],
@@ -116,7 +116,7 @@
    "examples": [
     "Kary Mullis, in California, invented PCR in 1983. The method depends on a copying enzyme taken from bacteria who live in hot springs. Thomas Brock and Hudson Freeze found those bacteria in Yellowstone in the 1960s.",
     "Double a number 30 times: 1, 2, 4, 8, and so on. The answer is 107 crore.",
-    "Modern tests can get a full profile from a few dozen cells."
+    "Modern tests can get a profile from very few cells."
    ],
    "perspectives": [],
    "one_view": "These are standard laboratory methods, used the same way in thousands of laboratories.",
@@ -144,7 +144,7 @@
    "definition": "Forensic science is science used to help find out what happened in a crime or accident. In forensic DNA work, a profile from a trace left at a place is compared with a profile from a person.",
    "description": "The same comparison can be made between a person and a trace. Skin cells, saliva or blood left at a place give a profile. If a person's profile differs from the trace at even one place, the trace is not theirs. In 1986 police near Leicester, in England, were investigating two very serious crimes. A young man of 17 had confessed to one of them. Alec Jeffreys, who had invented DNA fingerprinting two years before, tested the traces. The same person had done both crimes, and the young man was not that person. He was set free. The guilty man was found the next year.",
    "examples": [
-    "To find the guilty man, police asked about 5,000 men in nearby villages to give blood for testing. He had persuaded a friend to give blood in his place, and was caught when the friend talked about it.",
+    "To find the guilty man, police asked about 5,000 men in nearby villages to give blood for testing. He had persuaded a man he worked with to give blood in his place, and was caught when that man talked about it.",
     "In the United States, a group called the Innocence Project, begun in 1992 by the lawyers Barry Scheck and Peter Neufeld, re-tests old evidence. DNA has freed more than 375 people there who were in prison for crimes they did not do.",
     "A profile from a trace that matches nobody known is kept on record, in case a match turns up years later."
    ],
@@ -180,7 +180,7 @@
    "concept": "India built its own DNA fingerprinting within a few years, starting in Hyderabad",
    "status": "defined",
    "definition": "A DNA probe is a short piece of DNA that sticks to matching stretches in a sample and shows where they are. India's first fingerprinting method used a probe developed in India.",
-   "description": "Such tests need laboratories that courts can trust. In India the work began with Lalji Singh. As a young scientist he had studied the sex chromosomes of snakes. In the banded krait, a snake of eastern India, he found a stretch of repeated DNA. Similar repeats turned out to be scattered through human DNA. At the Centre for Cellular and Molecular Biology in Hyderabad, he used this to build an Indian fingerprinting test, soon after Jeffreys built his. Around 1989 to 1991, Indian courts first accepted DNA evidence, in a dispute over who a child's father was. A national laboratory, the Centre for DNA Fingerprinting and Diagnostics, opened in Hyderabad in the 1990s.",
+   "description": "Such tests need laboratories that courts can trust. In India the work began with Lalji Singh. As a young scientist he had studied the sex chromosomes of snakes. In the banded krait, a snake of eastern India, he found a stretch of repeated DNA. Similar repeats turned out to be scattered through human DNA. At the Centre for Cellular and Molecular Biology in Hyderabad, he used this to build an Indian fingerprinting test, soon after Jeffreys built his. Between 1988 and 1991, courts in Kerala first heard and accepted DNA evidence, in a dispute over who a child's father was. A national laboratory, the Centre for DNA Fingerprinting and Diagnostics, was set up in Hyderabad in the 1990s.",
    "examples": [
     "State forensic laboratories across India now make DNA profiles for courts.",
     "The Hyderabad centre has also used DNA tests to check whether rice sold as basmati is pure basmati."
@@ -228,7 +228,7 @@
    "examples": [
     "Frederick Sanger, in Britain, invented the first widely used method of reading DNA in 1977.",
     "The fully complete human genome of 2022 came from a team co-led by Karen Miga and Adam Phillippy.",
-    "India's GenomeIndia project finished reading the genomes of 10,000 people from many communities across the country in 2024."
+    "India's GenomeIndia project finished reading the genomes of about 10,000 people from many communities across the country in 2024, and shared the data with researchers in January 2025."
    ],
    "perspectives": [],
    "one_view": "The dates and costs are on record. What 'finished' meant in 2003 is explained in the card.",
@@ -242,7 +242,7 @@
    "description": "If a genome can be read from a few cells, can a genome be read from the dead? DNA breaks down after death, fastest in heat and damp. In cold, dry places some survives. The Swedish scientist Svante Pääbo spent decades learning to recover it. In 2010 his team published the genome of Neanderthals, a kind of human who died out about 40,000 years ago. Comparing genomes showed something nobody had proved before. Most living people carry a little Neanderthal DNA, about 1 to 2 letters in every 100. Our ancestors and Neanderthals had children together. Pääbo received a Nobel prize in 2022.",
    "examples": [
     "In 2010 DNA from one finger bone found in a Siberian cave revealed a third kind of human, the Denisovans, who had been unknown until then.",
-    "In 2019 scientists read DNA from a woman buried about 4,500 years ago at Rakhigarhi in Haryana, a city of the Harappan civilisation. Most people in South Asia today carry ancestry from people like her.",
+    "In 2019 scientists read DNA from a woman buried about 4,500 years ago at Rakhigarhi in Haryana, a city of the Harappan civilisation. Many people in South Asia today carry some of their ancestry from people like her.",
     "The oldest DNA read so far comes from frozen soil in Greenland. It is about 20 lakh years old."
    ],
    "perspectives": [
@@ -312,12 +312,12 @@
      "explanation": "Databases solve old cases and stop offenders sooner. A larger database clears more innocent people as well. Some, such as the British judge Stephen Sedley in 2007, have argued that it would be fairest to include everyone, so that no group is singled out."
     },
     {
-     "who": "Privacy researchers such as Yaniv Erlich, and legal scholars in India such as Usha Ramanathan",
+     "who": "Privacy researchers such as Yaniv Erlich, and legal scholars in India",
      "explanation": "DNA reveals relatives who never agreed, and can reveal health and ancestry. Databases tend to hold more people from poorer and more heavily policed communities, so mistakes fall on them first. Once taken, a genome cannot be changed like a password."
     },
     {
      "who": "Alec Jeffreys, the inventor of DNA fingerprinting",
-     "explanation": "He has said that keeping the DNA of people convicted of serious crimes is right. He has also said that keeping the DNA of innocent people is unjust, and that stored samples should be destroyed once the profile is made."
+     "explanation": "He has said that keeping the DNA of people convicted of serious crimes is right. He has also said that keeping the DNA of people who were never found guilty is unjust."
     }
    ],
    "art": "A large cabinet of small labelled drawers, with a family tree drawn across the front of the drawers so that pulling one drawer tugs on the others.",
@@ -335,7 +335,7 @@
   },
   {
    "text": "Before DNA, the fingerprint system used by police around the world was worked out in Kolkata.",
-   "evidence": "In the 1890s two officers of the Bengal police, Azizul Haque and Hem Chandra Bose, devised the method of sorting fingerprints into classes so that one print could be found among lakhs. Their chief, Edward Henry, took the system to London in 1901, and it carried his name. The British government later formally recognised the work of Haque and Bose."
+   "evidence": "In the 1890s two officers of the Bengal police, Azizul Haque and Hem Chandra Bose, devised the method of sorting fingerprints into classes so that one print could be found among lakhs. Their chief, Edward Henry, took the system to London in 1901, and it carried his name. Both men were honoured by the Bengal government, but it is Henry's name that stayed on the system."
   }
  ],
  "challenging": [
@@ -420,7 +420,7 @@
   "read_aloud": true,
   "note": "A made-up story set at the edge of the Sathyamangalam Tiger Reserve in Tamil Nadu. All the people and the animals in it are imagined. What is real: each tiger's stripe pattern is different, and camera traps use stripes to tell tigers apart. DNA from droppings can identify a single tiger and tell a female from a male. DNA from saliva left in bite wounds can tell which species, and sometimes which individual, attacked livestock. India stopped counting tigers by paw prints after 2005, because the counts proved unreliable, though skilled trackers read a great deal from prints.",
   "text": [
-   "The calf was dead by the cattle shed when Kani's aunt went out at dawn. By the time the Sun was over the hill, half the village stood around the shed, and everyone already knew who had done it.",
+   "The calf was dead by the cattle shed when a neighbour went out at dawn. By the time the Sun was over the hill, half the village stood around the shed, and everyone already knew who had done it.",
    "'The tigress with the torn ear,' said the tea-shop owner. 'Selvi saw her at the stream two evenings ago. Fifty steps from here.'",
    "Kani, who was nine, had seen the tigress too, once, from the school jeep. A long gold shape crossing the road, in no hurry, one ear notched like a bitten leaf. She had thought about her for weeks.",
    "'She must be caught and sent away,' the tea-shop owner said, and people nodded.",
@@ -457,7 +457,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "Before 1984, blood could narrow a search but could not name a person. Blood groups, found by Karl Landsteiner in 1901, sort everyone into a few types. A test could show that a child and an adult were not related, or that a stain did not come from a suspect. It could never show that they did match, because crores of people share each type. Most scientists assumed that DNA, being so alike in everyone, would be no better. Alec Jeffreys, at the University of Leicester, was not looking for a way to identify people. He was studying how a gene changes over time, and noticed short stretches that repeated a different number of times in different people. He made a piece of DNA that would stick to many such stretches at once. On Monday 10 September 1984 he developed an X-ray film of the result. It showed DNA from his technician, Vicky Wilson, from her mother and father, and from several other animals. Each person had a different ladder of dark bands, and every band of Vicky Wilson's could be found in one parent or the other. Jeffreys has said that he saw at once what it could be used for. Within a year the method had settled its first family case. Two years after that, it settled its first criminal one.",
+  "story": "Before 1984, blood could narrow a search but could not name a person. Blood groups, found by Karl Landsteiner in 1901, sort everyone into a few types. A test could show that a child and an adult were not related, or that a stain did not come from a suspect. It could never show that they did match, because crores of people share each type. Most scientists assumed that DNA, being so alike in everyone, would be no better. Alec Jeffreys, at the University of Leicester, was not looking for a way to identify people. He was studying how a gene changes over time, and noticed short stretches that repeated a different number of times in different people. He made a piece of DNA that would stick to many such stretches at once. On Monday 10 September 1984 he developed an X-ray film of the result. It showed DNA from his technician, Vicky Wilson, and from her mother and father. Each person had a different ladder of dark bands, and every band of Vicky Wilson's could be found in one parent or the other. Jeffreys has said that he saw at once what it could be used for. Within a year the method had settled its first family case. Soon after that, it settled its first criminal one.",
   "who": "Karl Landsteiner, Alec Jeffreys, Vicky Wilson",
   "when": "1901 to 1986",
   "wrong_idea": "People believed that human DNA was too alike from person to person to tell individuals apart, and that only fingerprints could single someone out. It was believable because the differences lie in a tiny share of the genome that nobody had a way to see."
@@ -562,36 +562,23 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried by a person. It is a model with a die and paper and does not use anyone's real DNA. The steps must say so, and must never ask a child to compare real family members or ask about the child's own parentage. A real profile has two numbers at each place and about ten possible counts. The model uses one roll of a six-sided die at each place, which keeps the sums easy. If no die is at home, six numbered paper chits drawn from a cup work the same way. Because the result depends on chance, a family may now and then get a made-up person who matches all four places. The write-up must treat that as a result to explain (it is expected about once in 36 tries of the whole test). This lesson mentions serious crimes without detail, the disappeared of Argentina, and wrongful imprisonment. A parent may want to read the cards on relatives and on crime first. No card gives medical advice. The card on newborn genome reading in 'challenging' says only that families decide with their doctors.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried by a person. It is a model with a die and paper and does not use anyone's real DNA. The steps must say so, and must never ask a child to compare real family members or ask about the child's own parentage. A real profile has two numbers at each place and about ten possible counts. The model uses one roll of a six-sided die at each place, which keeps the sums easy. If no die is at home, six numbered paper chits drawn from a cup work the same way. Because the result depends on chance, a family may now and then get a made-up person who matches all four places. The write-up must treat that as a result to explain (it is expected about once in 36 tries of the whole test). This lesson mentions serious crimes without detail, the disappeared of Argentina, and wrongful imprisonment. A parent may want to read the cards on relatives and on crime first. No card gives medical advice. The card on newborn genome reading in 'challenging' says only that families decide with their doctors. Fact check 11 Dec 2026: 6 items looked up by source: Lalji Singh and the first court case (corrected to 1988 and 1991 in Kerala), CDFD (set up in 1990s, fine), GenomeIndia (corrected: sequencing done 2024, data shared January 2025), the DNA bill (introduced July 2019, withdrawn July 2023: fine). Softened or removed: Usha Ramanathan named view, Jeffreys' sample-destruction view, Rakhigarhi ancestry sentence, 'friend' in the Leicestershire case, animals on the first DNA film, British government recognition of Haque and Bose. The rest stay unverified by source. Also fixed: a maths answer (10 places do not make a stranger match unlikely), fingerprint strip size, jokes, story relation words.",
   "main_investigation": "The Shrinking Crowd Test: roll a die four times and write the four numbers as the 'trace' profile (four places). Draw a table for 36 made-up people. For each person, roll for place 1. If the number differs from the trace, cross the person out. If the number matches, roll for place 2, and so on. Before starting, guess how many of the 36 will still match after one place, after two and after all four. Count the survivors at each stage and compare with the sums 36 ÷ 6 and 36 ÷ 36. About 30 minutes. Run the whole test twice, because one run can be a fluke.",
   "verify": [
-   "Genome sizes: human about 300 crore letters in one set, rice about 40 crore, E. coli about 46 lakh",
-   "About 1 in 1,000 letters differing between two people (some counts give 40 to 50 lakh differing places against a reference genome), and the chimpanzee comparison",
-   "The GATA repeat on chromosome 7 (marker D7S820) ranging from about 6 to 15 repeats",
-   "Standard profiles using about 20 places (the United States core set went from 13 to 20 in 2017), the sex test included, and how many places Indian laboratories use",
-   "PCR: Kary Mullis 1983, Brock and Freeze and the Yellowstone bacteria in the 1960s, 2 to the power 30 being about 107 crore",
-   "The 1985 immigration case (a boy returning from Ghana) and the 1986 to 1988 Leicestershire case: the youth's age of 17, about 5,000 men tested, the friend who gave blood",
-   "Innocence Project: founded 1992, more than 375 people freed by DNA",
-   "Phantom of Heilbronn: dates (2007 to 2009 for the hunt), about 40 scenes, three countries, the swab factory worker",
-   "Lalji Singh: the banded krait repeat, the years 1989 to 1991 for the first Indian court use and the kind of case, the opening date of the Centre for DNA Fingerprinting and Diagnostics, the basmati testing",
-   "Mary-Claire King and the Abuelas: 1984, the years 1976 to 1983, more than 130 grandchildren found",
-   "Mitochondrial DNA of about 16,500 letters. Richard III: found 2012, Turi King, two living relatives through his sister's female line, death in 1485",
-   "Cann, Stoneking and Wilson 1987",
-   "Uma Ramakrishnan's 2021 Similipal tiger finding. Samuel Wasser's ivory work. Paul Hebert 2003. River water and air DNA studies",
-   "Human Genome Project: 1990 to 2003, six countries, about 300 crore dollars, gaps filled in 2022 by the team co-led by Karen Miga and Adam Phillippy. Sanger 1977. Today's cost and time. GenomeIndia: 10,000 genomes finished in 2024",
-   "Pääbo: Neanderthal genome 2010, 1 to 2 in 100, Denisovan finger bone 2010, Nobel 2022, Neanderthals dying out about 40,000 years ago",
-   "Rakhigarhi 2019: one woman, about 4,500 years ago, and the sentence about present-day South Asian ancestry",
-   "Greenland DNA of about 20 lakh years (2022)",
-   "Height influenced by more than 12,000 places (Yengo 2022). Lewontin 1972: about 85 in 100",
-   "The names given as holders of the two views on behaviour genetics (Plomin, Lewontin, Turkheimer)",
-   "Lydia Fairchild 2002 and the court-witnessed birth. Marmoset chimerism. Donor DNA in blood after a bone marrow transplant",
-   "The 2018 California case and Barbara Rae-Venter's role. Erlich 2018. S. and Marper 2008. India's DNA bill: introduced 2019, withdrawn 2023. Stephen Sedley 2007. Usha Ramanathan's position. Alec Jeffreys's stated views",
-   "Agreed: Jonsson 2021 (381 twin pairs, about 5 differences), Taberlet and the first water DNA study of 2008, the zoo air studies, Azizul Haque and Hem Chandra Bose and the later official recognition",
-   "Challenging: Thompson and Schumann 1987, Parabon and Manfred Kayser, Nicholas Wade 2014 and the geneticists' letter, Robert Green and the Generation Study of 2024",
-   "How we found out: Landsteiner 1901, 10 September 1984 being a Monday, Vicky Wilson and her parents on the first film",
-   "Chandogya Upanishad 6.1.4 and the Milinda Panha chariot dialogue paraphrases and the Milinda Panha's date range. Thich Nhat Hanh 1988. Madhvacharya's century and place",
-   "Story: India ending paw-print tiger counts after 2005, saliva DNA from livestock bite wounds, sexing a tiger from droppings",
-   "The Shrinking Crowd Test is a die model and simulated 20,000 times: crowd after places 1 to 4 averaged about 36, 6, 1, 0.17 and 0.03, and a full match in about 1 try in 36"
+   "Genome sizes; about 1 in 1,000 letters differing; the chimpanzee comparison; the GATA repeat on chromosome 7 (about 6 to 15 repeats); about 20 places in standard profiles",
+   "PCR (Mullis 1983; Brock and Freeze, Yellowstone, 1960s); 1985 immigration case (a boy returning from Ghana); Leicestershire case (age 17, about 5,000 men, the workmate who gave blood)",
+   "Innocence Project (founded 1992, more than 375 freed); Phantom of Heilbronn dates, about 40 scenes, three countries",
+   "Mary-Claire King and the Abuelas (1984; 1976 to 1983; more than 130 grandchildren)",
+   "Richard III (2012, Turi King, two living relatives, died 1485); Cann, Stoneking and Wilson 1987; Ramakrishnan 2021 Similipal tigers; Wasser's ivory work; Hebert 2003",
+   "Human Genome Project (1990 to 2003, six countries, about 300 crore dollars, 2022 gaps filled); Sanger 1977; Paabo 2010 and Nobel 2022; Denisovan finger bone; Rakhigarhi 2019; Greenland DNA (2022)",
+   "Height and more than 12,000 places (Yengo 2022); Lewontin 1972; the views given for Plomin, Lewontin and Turkheimer",
+   "Lydia Fairchild 2002; marmoset chimerism; the 2018 California case and Barbara Rae-Venter; Erlich 2018; S. and Marper 2008; Stephen Sedley 2007",
+   "Agreed: Jonsson 2021 (381 twin pairs, about 5 differences); Taberlet and the 2008 water DNA study; the zoo air studies; Haque and Bose in the 1890s",
+   "Challenging: Thompson and Schumann 1987; Parabon and Kayser; Nicholas Wade 2014 and the geneticists' letter; Robert Green and the Generation Study 2024",
+   "How we found out: Landsteiner 1901; 10 September 1984; Vicky Wilson and her parents on the first film",
+   "Chandogya Upanishad 6.1.4; Milinda Panha chariot dialogue and its date range; Thich Nhat Hanh 1988; Madhvacharya's century",
+   "Story: India ending paw-print tiger counts after 2005; saliva DNA from livestock bite wounds; sexing a tiger from droppings",
+   "The Shrinking Crowd Test is a die model (simulated: about 36, 6, 1, 0.17 and 0.03 people left); it has not been tried by a person"
   ],
   "flashcard_words": [
    "DNA",
@@ -1077,7 +1064,7 @@
    "setup": [
     {
      "art": "Four paper strips of different lengths with GATA written in boxes.",
-     "caption": "1. Cut paper strips. Write GATA in boxes of 2 centimetres, repeating it 6, 8, 11 and 13 times along four strips."
+     "caption": "1. Cut paper strips. Write GATA in boxes of 1.5 centimetres, repeating it 6, 8, 11 and 13 times along four strips."
     },
     {
      "art": "Four strips lined up shortest to longest.",
@@ -1092,7 +1079,7 @@
     {
      "id": "a1s1",
      "mins": 8,
-     "do": "Cut four paper strips. On each strip, write the word GATA in boxes 2 centimetres long. Make one strip with 6 boxes, one with 8, one with 11 and one with 13.",
+     "do": "Cut four paper strips. On each strip, write the word GATA in boxes 1.5 centimetres long. Make one strip with 6 boxes, one with 8, one with 11 and one with 13.",
      "say": "What do you think will happen to the length as the repeats increase?",
      "kid": "Make four strips with 6, 8, 11 and 13 boxes of GATA.",
      "adult": false,
@@ -1101,7 +1088,7 @@
     {
      "id": "a1s2",
      "mins": 6,
-     "do": "Mix the strips. Put them in order from shortest to longest. Write the number of repeats beside each. Now ask a person to look away, and then take away one strip and hand the others back. Can they tell which repeat count is missing?",
+     "do": "Mix the strips. Put them in order from shortest to longest. Write the number of repeats beside each. Then cover the numbers and ask a person to put the strips in order by length alone. Can they tell which strip has the most repeats?",
      "say": "How can you tell the count from the length alone?",
      "kid": "Put the strips in order. Write the repeat count beside each.",
      "adult": false,
@@ -1820,12 +1807,12 @@
     },
     {
      "t": "fill",
-     "p": "A stretch of DNA is copied by doubling 10 times. About ____ copies result.",
+     "p": "A stretch of DNA is copied by doubling 8 times. About ____ copies result.",
      "a": [
-      "1,024"
+      "256"
      ],
-     "why": "Doubling 10 times gives 2 × 2 × ... ten times, which is 1,024.",
-     "outcome": 3
+     "why": "Doubling 8 times gives 2 × 2 × ... eight times, which is 256.",
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2133,10 +2120,10 @@
     },
     {
      "t": "odd",
-     "p": "Which holds no cells: a hair root, saliva on a cup, a paw print in mud, or tiger droppings?",
-     "a": "A paw print in mud",
-     "why": "A hair root, saliva and droppings contain cells. A paw print is a shape in mud, and holds no DNA by itself.",
-     "outcome": 5
+     "p": "Which does not carry cells: a hair root, saliva in a bite, tiger droppings, or a photo of a paw print?",
+     "a": "A photo of a paw print",
+     "why": "A hair root, saliva and droppings carry cells and so DNA. A photo shows only a shape.",
+     "outcome": 0
     },
     {
      "t": "mcq",
@@ -2311,8 +2298,8 @@
   },
   {
    "problem": "Suppose each place in a profile is shared by 1 person in 10, and a profile has 10 places. How many different profiles does this make? The world has about 800 crore people. What does this say about a stranger matching?",
-   "answer": "10 × 10 × ... ten times is 1,000 crore different profiles. That is more than 800 crore people, so it is likely that nobody else matches.",
-   "explain": "10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000,000, which is 1,000 crore. With 800 crore people, the chance that one more person matches is about 0.8, if the numbers are independent. Real profiles use about 20 places, so the chance is far smaller.",
+   "answer": "10 × 10 × ... ten times is 1,000 crore different profiles. That is more than 800 crore people, so a stranger could well match. Real profiles use more places.",
+   "explain": "10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 × 10 = 10,000,000,000, which is 1,000 crore. With 800 crore people, about 0.8 of a person would be expected to match by chance, if the numbers are independent. So 10 places would not be enough. Real profiles use about 20 places, so the chance is far smaller.",
    "math_unit": "math.fractions.ratio-and-proportion.L4",
    "context": "This problem multiplies the chances at 10 places to see how a profile can single out one person.",
    "why_maths": "Multiplying the chances at each place is how a list of common numbers turns into a rare list. It is the core sum behind a DNA profile."
@@ -2328,16 +2315,16 @@
  ],
  "jokes": [
   {
-   "j": "What did the letter A say to the letter T?",
-   "a": "'We make a good pair. Everyone says we were made for each other.'"
+   "j": "Why do the letters A and T always turn up together in DNA?",
+   "a": "Because A pairs with T on the ladder, and G pairs with C."
   },
   {
-   "j": "Why is a repeat in DNA never embarrassed?",
-   "a": "It just keeps on going: GATA, GATA, GATA."
+   "j": "Why is a repeat in DNA easy to count?",
+   "a": "It keeps going the same way: GATA, GATA, GATA."
   },
   {
    "j": "Why did the crowd of 36 shrink so fast?",
-   "a": "Every place was a very strict doorkeeper, and each one said, 'Only your number comes in.'"
+   "a": "At every place only the people with your number stayed, and that was about one in six."
   },
   {
    "j": "Why did the fingerprint go to school?",
@@ -2357,11 +2344,11 @@
   },
   {
    "j": "Why is the human genome such a long book?",
-   "a": "The author never found the delete key."
+   "a": "Three thousand million letters is a lot of reading, even for a computer."
   },
   {
-   "j": "What did the chromosome say to the spool?",
-   "a": "'Thanks for winding me up, but please do not tie me in knots.'"
+   "j": "Why does a chromosome look like a tangled thread?",
+   "a": "Because a very long DNA thread has to fit inside one tiny cell."
   }
  ],
  "spotted": [

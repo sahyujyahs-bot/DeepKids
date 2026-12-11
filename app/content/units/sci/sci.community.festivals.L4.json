@@ -26,7 +26,7 @@
    "concept": "Many festivals mark something that happens in the sky or in the seasons",
    "status": "defined",
    "definition": "A festival is a day or a few days that a community sets apart to mark something together. Many festivals mark a harvest, a new year, a full moon, or the longest or shortest day.",
-   "description": "Look at when festivals fall, and a pattern appears. Pongal in Tamil Nadu, Lohri in Punjab and Magh Bihu in Assam all come in mid-January, when the days have begun to grow longer. Buddha Purnima, Holi and Guru Nanak's birthday each fall on a full moon. Eid begins when a thin new Moon is first seen. Onam, Nuakhai in Odisha and Wangala in Meghalaya follow a harvest. Easter and the Parsi spring new year come near the day in March when day and night are equal. So a great many festivals are fixed by what the Sun, the Moon or the crops are doing. To set the date, someone has to keep track of the sky.",
+   "description": "Look at when festivals fall, and a pattern appears. Pongal in Tamil Nadu, Lohri in Punjab and Magh Bihu in Assam all come in mid-January, when the days have begun to grow longer. Buddha Purnima, Holi and Guru Nanak's birthday each fall on a full moon. Eid begins when a thin new Moon is first seen. Onam, Nuakhai in Odisha and Wangala in Meghalaya follow a harvest. Easter and Nowruz, the Iranian new year, come near the day in March when day and night are equal. So a great many festivals are fixed by what the Sun, the Moon or the crops are doing. To set the date, someone has to keep track of the sky.",
    "examples": [
     "Karthigai Deepam in Tamil Nadu falls on a full moon in November or December.",
     "Losar, the Tibetan and Ladakhi new year, begins at a new moon in late winter.",
@@ -45,7 +45,7 @@
    "examples": [
     "From one full moon to the next is 29 days, 12 hours and 44 minutes on average.",
     "One year is 365 days, 5 hours and 49 minutes.",
-    "In Tamil, Malayalam, Hindi and many other languages, a word for 'month' is also a word for the Moon."
+    "In Tamil and Malayalam the word thingal means both Moon and month, and the English word 'month' comes from 'moon'."
    ],
    "perspectives": [],
    "one_view": "These lengths are measured to a fraction of a second and are agreed.",
@@ -100,7 +100,7 @@
    "concept": "A calendar can follow both Moon and Sun by adding an extra month every few years",
    "status": "defined",
    "definition": "A lunisolar calendar has months that follow the Moon and adds a thirteenth month about seven times in nineteen years, so that the year stays in step with the Sun.",
-   "description": "The third answer keeps both. Months follow the Moon, so a full moon always falls in the middle of a month. The 11 missing days are allowed to pile up. When they come to about a month, a whole extra month is added. In Indian calendars it is called adhika masa. This happens about once in two and a half years. So Diwali, Holi, Dussehra, Ganesh Chaturthi, Ugadi and Buddha Purnima move back and forth by up to a month, but stay in their seasons. The Chinese, Tibetan and Jewish calendars work the same way. The fit is close: 235 Moon-months and 19 Sun-years both come to about 6,940 days, with only about two hours between them.",
+   "description": "The third answer keeps both. Months follow the Moon, so a full moon always falls in the middle of a month. The 11 missing days are allowed to pile up. When they come to about a month, a whole extra month is added. In Indian calendars it is called adhika masa. This happens about once in every two or three years. So Diwali, Holi, Dussehra, Ganesh Chaturthi, Ugadi and Buddha Purnima move back and forth by up to a month, but stay in their seasons. The Chinese, Tibetan and Jewish calendars work the same way. The fit is close: 235 Moon-months and 19 Sun-years both come to about 6,940 days, with only about two hours between them.",
    "examples": [
     "A hymn of the Rig Veda (1.25.8) speaks of one who knows the twelve months and the month that is born besides them.",
     "Chinese New Year always falls between 21 January and 20 February.",
@@ -117,7 +117,7 @@
    "definition": "A full moon happens when the Moon is on the far side of the Earth from the Sun. A new moon happens when the Moon is between the Earth and the Sun and cannot be seen.",
    "description": "In calendars that follow the Moon, the Moon's shape tells you the day of the month, and many festivals sit at its two extremes. At full moon the Moon is opposite the Sun in the sky. The Moon rises as the Sun sets and shines the whole night. Holi, Buddha Purnima, Raksha Bandhan, Guru Nanak's birthday and Karthigai Deepam fall on full moons. The Jewish Passover begins on one. At new moon the Moon is in the Sun's direction and its lit side faces away from us, so the night is fully dark. Diwali falls on a new-moon night, the darkest of its month. That is when grown-ups in many homes set out rows of lamps.",
    "examples": [
-    "Easter is the first Sunday after the first full moon after the March day of equal day and night. So Easter needs the Sun, the Moon and the week.",
+    "Easter is, roughly, the first Sunday after the first full moon on or after 21 March, by a church table of Moon dates. So Easter needs the Sun, the Moon and the week.",
     "Eid does not fall at the invisible new moon. It falls a day or two later, when the first thin crescent can be seen low in the west after sunset.",
     "The Mid-Autumn Festival of China and Vietnam is held at a full moon."
    ],
@@ -130,7 +130,7 @@
    "concept": "The tilted Earth gives a longest day, a shortest day and two days of equal light, and festivals gather at all four",
    "status": "defined",
    "definition": "The Earth's axis is tilted by about 23 and a half degrees. This gives the seasons, a longest day in June and a shortest day in December for India, and two days in March and September when day and night are equal.",
-   "description": "The Sun has turning points too. The Earth leans by about 23 and a half degrees as it goes round the Sun. In June the northern half leans towards the Sun, and India has its longest day, around 21 June. In December the northern half leans away, and the shortest day comes around 21 or 22 December. Twice a year, around 20 March and 22 or 23 September, day and night are equal everywhere. People in many lands placed festivals at these four points. Nowruz, the new year kept by Iranian and many Parsi families, begins at the March equal day. Christmas, the Chinese Dongzhi festival and the old northern festival of Yule sit close to the shortest day.",
+   "description": "The Sun has turning points too. The Earth leans by about 23 and a half degrees as it goes round the Sun. In June the northern half leans towards the Sun, and India has its longest day, around 21 June. In December the northern half leans away, and the shortest day comes around 21 or 22 December. Twice a year, around 20 March and 22 or 23 September, day and night are equal everywhere. People in many lands placed festivals at these four points. Nowruz, the new year kept by Iranian families and by some Parsi families, begins at the March equal day. Christmas, the Chinese Dongzhi festival and the old northern festival of Yule sit close to the shortest day.",
    "examples": [
     "In Chennai the longest day is only about an hour and a half longer than the shortest. In Srinagar the longest day is more than four hours longer than the shortest.",
     "South of the equator the seasons are reversed. The Inca festival of the Sun, Inti Raymi in Peru, is held in June, at their shortest day.",
@@ -178,7 +178,7 @@
    "definition": "A festival date can be fixed by actually seeing the Moon or by working out its position ahead of time. Communities disagree about which should count.",
    "description": "Even with a calendar chosen, someone has to name the day. There are two ways. One is to look. In much of the Muslim world, Eid begins only when trustworthy people have seen the new crescent with their own eyes. Clouds or geography can make this differ from place to place, so Kerala sometimes keeps Eid a day apart from the rest of India. The other way is to calculate. Astronomers can work out the Moon's position centuries ahead. Turkey and some councils of Muslim scholars use calculation. Hindu almanacs split in a similar way. In Tamil Nadu the older Vakya almanacs use formulas handed down for centuries, and the Drik almanacs use modern astronomy. Now and then the two give different days for one festival.",
    "examples": [
-    "Western churches fix Easter with a calendar reformed in 1582, and Eastern Orthodox churches with the older one. Their Easters are usually one to five weeks apart, and sometimes fall on the same day.",
+    "Western churches fix Easter with a calendar reformed in 1582, and Eastern Orthodox churches with the older one. Their Easters fall on the same day in some years, and one, four or five weeks apart in others.",
     "A printed calendar says 'Eid (subject to sighting of the Moon)'."
    ],
    "perspectives": [
@@ -198,7 +198,7 @@
    "concept": "Trees, corals and birds keep the same calendars, without any almanac",
    "status": "defined",
    "definition": "Many living beings time their flowering, breeding or travel by the length of the day, the temperature or the phase of the Moon.",
-   "description": "People are not the only ones who read the sky. In 1920 Wightman Garner and Harry Allard in the United States found that many plants flower only when the nights reach a certain length. Plants measure the dark hours. The golden flowers of the konna tree open around Vishu, and Kerala families place them in the first sight of the new year. In Jharkhand and nearby states, Adivasi communities hold Sarhul when the sal trees flower. On coral reefs, many kinds of coral release their eggs together on a few nights just after a full moon. In Nagaland, lakhs of Amur falcons stop every October and November on their way from Siberia to Africa. The village of Pangti, where people once hunted them, now protects them.",
+   "description": "People are not the only ones who read the sky. In 1920 Wightman Garner and Harry Allard in the United States found that many plants flower only when the nights reach a certain length. Plants measure the dark hours. The golden flowers of the konna tree open around Vishu, and Kerala families place them in the first sight of the new year. In Jharkhand and nearby states, Adivasi communities hold Sarhul when the sal trees flower. On coral reefs, many kinds of coral release their eggs together on a few nights just after a full moon. In Nagaland, more than a lakh of Amur falcons stop every October and November on their way from Siberia to Africa. The village of Pangti, where people once hunted them, now protects them.",
    "examples": [
     "Rice and chrysanthemum flower as the days shorten. Wheat and spinach flower as the days lengthen.",
     "The neelakurinji of the Western Ghats flowers about once in twelve years, and whole hillsides near Munnar turn blue."
@@ -260,7 +260,7 @@
     },
     {
      "who": "Many religious teachers across traditions",
-     "explanation": "The best giving expects nothing back. Teachings on dana, zakat, seva and charity all praise the gift made without counting."
+     "explanation": "The best giving expects nothing back. Teachings on dana, zakat, seva and charity all praise giving without a thought of reward."
     }
    ],
    "art": "A full grain bin with a rat nearby, and beside it the same grain in pots being carried to three neighbouring houses, with thin lines joining all the houses.",
@@ -393,7 +393,7 @@
    "evidence": "Some corals lay down a thin layer of skeleton each day and thicker bands each year. In 1963 John Wells counted the daily layers in fossil corals about 40 crore years old and found about 400 days in a year. The year was the same length, and each day was shorter."
   },
   {
-   "text": "India has had official calendars of both kinds side by side since 1957.",
+   "text": "Since 1957 India has had an official national calendar, used beside the everyday dates.",
    "evidence": "The national calendar, based on the Saka era and the seasons, is printed beside the everyday dates in the Gazette of India and announced on government radio. Festival holidays are still fixed each year from the traditional Sun, Moon and combined calendars of each community."
   }
  ],
@@ -514,7 +514,7 @@
   ]
  },
  "how_we_found_out": {
-  "story": "The earliest calendars in many lands counted twelve Moons and called that a year. It was believable, because twelve Moons bring the seasons round almost to where they began. Within a few years, though, harvest festivals fell before the harvest. People who watched the sky found the patch. A hymn of the Rig Veda already speaks of a thirteenth month. The Vedanga Jyotisha, an Indian text more than 2,000 years old, gives a rule of two extra months in every five years. By about 500 BCE, sky-watchers in Babylon were using the better rule of seven extra months in nineteen years, and Meton announced it in Athens in 432 BCE. In 46 BCE the astronomer Sosigenes of Alexandria helped Julius Caesar fix the Roman year at 365 and a quarter days. That was eleven minutes too long, and by 1582 the dates had slid ten days. Aloysius Lilius and Christopher Clavius designed the correction that most of the world now uses. In 499 CE Aryabhata had given the length of the year to within a few minutes. In 1955 Meghnad Saha's committee reviewed the many calendars then in use in India.",
+  "story": "The earliest calendars in many lands counted twelve Moons and called that a year. It was believable, because twelve Moons bring the seasons round almost to where they began. Within a few years, though, harvest festivals fell before the harvest. People who watched the sky found the patch. A hymn of the Rig Veda already speaks of a thirteenth month. The Vedanga Jyotisha, an Indian text more than 2,000 years old, gives a rule of two extra months in every five years. By about 500 BCE, sky-watchers in Babylon were using the better rule of seven extra months in nineteen years, and Meton announced it in Athens in 432 BCE. In 46 BCE the astronomer Sosigenes of Alexandria helped Julius Caesar fix the Roman year at 365 and a quarter days. That was eleven minutes too long, and by 1582 the dates had slid ten days. Aloysius Lilius and Christopher Clavius designed the correction that most of the world now uses. In 499 CE Aryabhata had given the length of the star-year to within a few minutes. In 1955 Meghnad Saha's committee reviewed the many calendars then in use in India.",
   "who": "Unnamed sky-watchers of India and Babylon, Lagadha (author of the Vedanga Jyotisha), Meton, Sosigenes, Aryabhata, Aloysius Lilius, Christopher Clavius, Meghnad Saha",
   "when": "Before 1000 BCE to 1955 CE",
   "wrong_idea": "Twelve Moon-months make a year, so a calendar of twelve Moons will keep festivals in their seasons."
@@ -770,7 +770,7 @@
   {
    "term": "Phase of the Moon",
    "meaning": "A phase of the Moon is one of the shapes it shows during its month, from thin crescent to full and back.",
-   "example": "The phase tells you roughly what day of the lunar month it is. The lesson on the Sun, Moon and stars explains why the Moon has shapes.",
+   "example": "The phase tells you roughly what day of the lunar month it is.",
    "art": "Four Moon shapes in a row."
   },
   {
@@ -979,7 +979,7 @@
        ]
       }
      ],
-     "parent": "Counts of 29 and 30 are both right. The Moon's month is about 29 and a half days, so the full moons fall 29 or 30 days apart. The shapes of the Moon are explained in the lesson on the Sun, Moon and stars, so do not teach them here."
+     "parent": "Counts of 29 and 30 are both right. The Moon's month is about 29 and a half days, so the full moons fall 29 or 30 days apart. The shapes of the Moon are not the point of this test."
     },
     {
      "id": "s2",
@@ -1370,7 +1370,7 @@
    "context": "In this activity you match festival customs to the harm they can cause to birds, water or air, and to a gentler way that keeps the festival.",
    "materials": [
     {
-     "item": "8 paper strips",
+     "item": "7 paper strips: 6 for the customs and 1 for your own",
      "qty": 1
     },
     {
@@ -1576,7 +1576,7 @@
    "context": "This is a design problem. A town is making a ground for a big mela, and you design the gates and lanes so that the crowd stays safe.",
    "problem": "Design a plan for a mela ground that is 200 metres long and 100 metres wide, so that a very large crowd moves safely. There is more than one good answer.",
    "constraints": [
-    "No part of the ground may have more than 4 people on each square metre.",
+    "Plan for no more than 2 people on each square metre when the ground is full.",
     "There must be at least two gates in and two exits, with lanes that go one way.",
     "There must be a first aid post, drinking water, toilets and a point for the lost and found.",
     "Everyone must be able to leave in a hurry, and the number to call for help, 112, must be on every sign."
@@ -1724,12 +1724,12 @@
    "a": "Every year it left 11 days sooner."
   },
   {
-   "j": "Why did the Sun and the Moon argue about the calendar?",
-   "a": "They could not agree on a date."
+   "j": "Why does a Moon-year need an extra month every two or three years?",
+   "a": "Because 11 days a year pile up faster than anyone can ignore."
   },
   {
    "j": "Why is the konna tree such a good calendar?",
-   "a": "She never forgets to flower on time."
+   "a": "Its flowers need no battery, and they open right on time for Vishu."
   },
   {
    "j": "What did the farmer say to the extra month?",
@@ -1737,15 +1737,15 @@
   },
   {
    "j": "What is a crowd marshal's favourite number?",
-   "a": "Four or less, on every square metre."
+   "a": "Two or fewer, on every square metre."
   },
   {
-   "j": "What did the lunar month say about fitting into the year?",
-   "a": "I am 29 and a half. Take me as I am."
+   "j": "How many days is a lunar month?",
+   "a": "Twenty-nine and a half, so half a day is always left over for the next one."
   },
   {
-   "j": "Why did the paper strip go to school?",
-   "a": "It wanted to learn to measure up."
+   "j": "How do you measure a Moon-year with a newspaper?",
+   "a": "Three hundred and fifty-four millimetres at a time."
   }
  ],
  "maths": [
@@ -1776,7 +1776,7 @@
   {
    "problem": "Lunisolar calendars add 7 extra months in every 19 years. How many Moon-months is that in all? Use 29 and a half days for a month, and 365 days for a year, and find the difference between the 19 Sun-years and the Moon-months.",
    "answer": "235 months, which is 6,932 and a half days. 19 Sun-years are 6,935 days, so the difference is only 2 and a half days.",
-   "explain": "19 × 12 = 228, and 228 + 7 = 235. 235 × 29.5 = 6,932.5. 19 × 365 = 6,935. And 6,935 - 6,932.5 = 2.5. So 7 extra months in 19 years nearly fills the gap.",
+   "explain": "19 × 12 = 228, and 228 + 7 = 235. 235 × 29.5 = 6,932.5. 19 × 365 = 6,935. And 6,935 - 6,932.5 = 2.5. So 7 extra months in 19 years nearly fills the gap. With the Moon's true month and the true year, the difference is only about two hours.",
    "math_unit": "math.multiplication.multi-digit.L4",
    "context": "This problem checks the rule of 7 extra months in 19 years with numbers.",
    "why_maths": "Testing a rule with numbers shows why calendar-makers settled on it."
@@ -2119,8 +2119,8 @@
     },
     {
      "t": "count",
-     "p": "A Sun-year is 365 days and a Moon-year is 354 days. How many days is the gap?",
-     "a": "11",
+     "p": "A Sun-year is 365 days and a Moon-year is 354 days. After 2 years, how many days is the gap?",
+     "a": "22",
      "why": "365 - 354 = 11. This is the gap that every calendar has to deal with.",
      "outcome": 1
     },
@@ -2138,9 +2138,9 @@
     },
     {
      "t": "fill",
-     "p": "A Moon-year is about ____ days shorter than a Sun-year.",
+     "p": "A Moon-only festival takes about ____ years to travel all the way round the seasons.",
      "a": [
-      "11"
+      "33"
      ],
      "why": "Twelve Moon-months make about 354 days, and the year has about 365.",
      "outcome": 1
@@ -2179,11 +2179,11 @@
     },
     {
      "t": "mcq",
-     "p": "Why do harvest festivals fall in different months across India?",
+     "p": "A cold hill village and a warm river village grow the same millet. The hill millet ripens a month later. What follows?",
      "opts": [
-      "People forget the date",
-      "Calendars differ in every village",
-      "Each region cuts its main crop at its own time, set by its rain"
+      "Both villages must hold the festival on one date",
+      "The hill village has no harvest festival",
+      "The two harvest festivals may fall about a month apart"
      ],
      "a": 2,
      "why": "Tamil Nadu cuts rice in January and Punjab cuts wheat in April. The festival follows the harvest.",
@@ -2211,11 +2211,11 @@
     },
     {
      "t": "mcq",
-     "p": "Which kite string spares birds' wings?",
+     "p": "Which plate is gentlest on the ground after a big feast?",
      "opts": [
-      "Plain cotton string without any glass coating",
-      "String coated with powdered glass",
-      "A thicker string with a coating"
+      "A plate made of leaves",
+      "A foam plate",
+      "A plastic plate with a coating"
      ],
      "a": 0,
      "why": "Glass-coated string can cut birds, and a plain string is gentler. The festival can still go on.",
@@ -2223,11 +2223,11 @@
     },
     {
      "t": "mcq",
-     "p": "About how many people on one square metre is where a crowd starts to be unsafe?",
+     "p": "A lane is 3 metres wide and 10 metres long. About how many people are in it when it holds 2 on every square metre?",
      "opts": [
-      "About one",
-      "About two",
-      "About five or six"
+      "30",
+      "120",
+      "60"
      ],
      "a": 2,
      "why": "At one or two people, everyone walks freely. At five or six, people cannot choose their steps.",
@@ -2394,9 +2394,9 @@
     },
     {
      "t": "fill",
-     "p": "In India the shortest day falls around 21 or 22 ____.",
+     "p": "In India the longest day falls around 21 ____.",
      "a": [
-      "December"
+      "June"
      ],
      "why": "The Earth's northern half leans away from the Sun in December, so the day is shortest.",
      "outcome": 3
@@ -2808,7 +2808,7 @@
    "t": "mcq",
    "p": "Which kite string is gentler on birds?",
    "opts": [
-    "Fly kites only at dusk, when birds roost",
+    "Nylon string with a metal coating",
     "String coated with powdered glass",
     "Plain cotton string with no coating"
    ],
