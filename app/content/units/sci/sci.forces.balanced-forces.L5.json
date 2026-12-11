@@ -354,7 +354,7 @@
    "perspectives": [
     {
      "who": "The Samkhya Karika of Ishvarakrishna, verses 12 and 13",
-     "explanation": "The three tendencies hold each other down, support each other and act together. The text compares them to the wick, the oil and the flame of a lamp, which are unlike each other and yet work as one for a single purpose."
+     "explanation": "The three tendencies hold each other down, support each other and act together. The text compares them to a lamp, whose wick, oil and flame are unlike each other and yet work as one for a single purpose."
     },
     {
      "who": "Edward Tryon, in the journal 'Nature' in 1973, and later cosmologists who took up the idea",
@@ -455,7 +455,7 @@
   "title": "The Bridge That Was Busy Standing Still",
   "mins": 9,
   "read_aloud": true,
-  "note": "A made-up story set in the East Khasi Hills of Meghalaya. The people are imagined. What is real: Khasi and Jaintia villagers grow bridges from the living aerial roots of the rubber fig tree, guiding young roots across a stream through hollowed trunks of the areca palm or along bamboo. The roots thicken and join over many years, and the bridges last far longer than wood in this very wet place. 'Kong' is a respectful Khasi word for a woman. How strongly a root thickens where it is pulled has been studied only a little.",
+  "note": "A made-up story set in the East Khasi Hills of Meghalaya. The people are imagined. What is real: Khasi and Jaintia villagers grow bridges from the living aerial roots of the rubber fig tree, guiding young roots across a stream through hollowed trunks of the areca palm or along bamboo. The roots thicken and join over many years, and the bridges last far longer than wood in this very wet place. 'Kong' is a Khasi word meaning elder sister, used before a woman's name. How strongly a root thickens where it is pulled has been studied only a little.",
   "text": [
    "It had rained for nine days in the hills below Sohra, and the stream under the root bridge ran brown and loud. Daphi, who was ten, sat at the near end of the bridge with her aunt, Kong Rimai, who looked after it. Two great rubber fig trees stood on the two banks. Their roots reached across the water and gripped each other like fingers, and flat stones lay along them for feet.",
    "A man in a yellow raincoat came down the path with a tablet in a plastic bag. He was Mr Sundar, an engineer from Chennai, and he built bridges of steel. He had come to measure this one.",
@@ -516,7 +516,7 @@
    },
    {
     "source": "Samkhya Karika of Ishvarakrishna, verses 12 and 13",
-    "teaching": "The three tendencies of nature hold each other down, support each other and act together. Like the wick, the oil and the flame of a lamp, they are unlike each other and work as one.",
+    "teaching": "The three tendencies of nature hold each other down, support each other and act together. Like a lamp, whose wick, oil and flame are unlike each other, they work as one.",
     "link": "In a tensegrity sculpture the wires pull and the sticks push, and neither could stand without the other. Samkhya says something of this shape about the whole of nature. The sculpture can be tested, and the teaching is a way of seeing."
    },
    {
@@ -593,16 +593,10 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation uses a 30 centimetre ruler, two rubber bands from the same packet, thread, a clothes hanger or a broom handle laid across two chair backs, a second ruler for measuring, and a small cloth pouch holding about ten coins or two spoons of rice. Hang everything low, about a hand-width above a folded towel, so that nothing can fall far. Keep the pouch light and tie the knots twice. Rubber bands are not perfect springs, so expect the pattern clearly and the sums only roughly. If the two bands are unequal, swap them and repeat. The backup, if no rubber bands are at hand, is two hair ties or two strips cut from one old balloon. The pouch weight can be checked on a kitchen scale. Without a scale, nine ten-rupee coins are expected to weigh about 70 grams, which has not been checked against the coin in use. The worked example of band stretch uses an assumed stiffness and is not a measured result. Fact check 11 Dec 2026: 31 items were checked. 1 was checked against web sources (Pratt's 1855 plumb-line figures) and 9 by arithmetic and program. 7 were corrected or softened (Hooke's rule as a puzzle of letters, Navier as one of the first methods, the plumb-line survey years and 'a third', turgor pressure, flamingo 'hours', sway size, the tree that 'knows' in the story). 3 'it' wordings for plant cells were changed. The rest come from reference knowledge and are listed above for a person to check. Second fact check (11 Dec 2026): 24 confirmed, 1 corrected, 0 softened, 7 left.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation uses a 30 centimetre ruler, two rubber bands from the same packet, thread, a clothes hanger or a broom handle laid across two chair backs, a second ruler for measuring, and a small cloth pouch holding about ten coins or two spoons of rice. Hang everything low, about a hand-width above a folded towel, so that nothing can fall far. Keep the pouch light and tie the knots twice. Rubber bands are not perfect springs, so expect the pattern clearly and the sums only roughly. If the two bands are unequal, swap them and repeat. The backup, if no rubber bands are at hand, is two hair ties or two strips cut from one old balloon. The pouch weight can be checked on a kitchen scale. Without a scale, nine ten-rupee coins are expected to weigh about 70 grams, which has not been checked against the coin in use. The worked example of band stretch uses an assumed stiffness and is not a measured result. Fact check 11 Dec 2026: 31 items were checked. 1 was checked against web sources (Pratt's 1855 plumb-line figures) and 9 by arithmetic and program. 7 were corrected or softened (Hooke's rule as a puzzle of letters, Navier as one of the first methods, the plumb-line survey years and 'a third', turgor pressure, flamingo 'hours', sway size, the tree that 'knows' in the story). 3 'it' wordings for plant cells were changed. The rest come from reference knowledge and are listed above for a person to check. Second fact check (11 Dec 2026): 24 confirmed, 1 corrected, 0 softened, 7 left. Fourth fact check 11 Dec 2026: 12 confirmed, 0 corrected, 2 softened, 0 still open, 3 need a home trial.",
   "main_investigation": "The Sharing Bands test: when a ruler hangs still from two rubber bands, how do the bands share a load as the load is moved? The child hangs the ruler from two equal bands near its ends, hangs the pouch at the middle and measures each band's length. The child then guesses what will happen to each band when the pouch is moved to the quarter mark and to one end, and measures three times at each place. Expected: the band nearer the pouch gets longer, the other gets shorter, and the two lengths added together stay about the same.",
   "verify": [
-   "A home trial of the Sharing Bands test: with ordinary thin rubber bands and a 60 to 70 gram pouch, the extra stretch should be a centimetre or more and the two band lengths should add to about the same in every row (check with two kinds of band). Nine ten-rupee coins should weigh about 70 grams (check your coins).",
-   "The pencil-tray card-on-cup activity: the card should stay on a plastic tumbler filled to the brim (a wet rim helps).",
-   "A bent clear plastic ruler seen through polarising sunglasses in front of a screen shows coloured bands (home trial; depends on the ruler).",
-   "Bernoulli's letter of 1717 and Navier's lectures of 1826: standard dates, not found on the pages fetched in the second check.",
-   "The living root bridge story: 'Kong' as a respectful Khasi word for a woman, and bridges lasting many generations (areca trunks as guides were confirmed). How much a root thickens when pulled is little studied.",
-   "Turgor pressure compared with a car tyre; Chang and Ting 2017 on flamingos; the India Meteorological Department's use of the Coriolis force; a standing person with eyes shut swaying by a centimetre or two: not fetched.",
-   "Samkhya Karika 12 and 13 were checked against a summary of the text; Tao Te Ching 42 and Tirukkural 118 are paraphrases that match the usual translations from memory only: needs a reader of the text."
+   "Fourth check 11 Dec 2026: home trials still needed for the Sharing Bands test (extra stretch of a centimetre or more, band lengths adding to about the same, with two kinds of band), the card on a brim-full plastic tumbler, and the bent plastic ruler seen through polarising sunglasses."
   ],
   "flashcard_words": [
    "force",

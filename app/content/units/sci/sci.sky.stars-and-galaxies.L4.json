@@ -673,11 +673,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. A phone torch does not make a sharp-edged circle, so the steps should have the child mark the edge where the bright patch fades and measure the same way each time. The widths should come out roughly doubling, not exactly. The lesson never asks the child to look at the Sun. Star viewing is offered only as an extra, because city skies and monsoon cloud often hide the stars. The astrology card states what tests have found and treats family customs with respect. No sky story is ranked above another.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. A phone torch does not make a sharp-edged circle, so the steps should have the child mark the edge where the bright patch fades and measure the same way each time. The widths should come out roughly doubling, not exactly. The lesson never asks the child to look at the Sun. Star viewing is offered only as an extra, because city skies and monsoon cloud often hide the stars. The astrology card states what tests have found and treats family customs with respect. No sky story is ranked above another. Fourth fact check 11 Dec 2026: 1 confirmed, 0 corrected, 0 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "The Spreading Torch: in a darkened room the child shines a phone torch or small torch straight at a wall from 1 step, 2 steps and 3 steps away, first guessing how the bright patch will change. The child marks and measures the width of the patch each time, three times at each distance, and should find it roughly doubles and triples while it gets dimmer. Then, with a second light if the home has one, such as a small LED lamp or another phone, the child finds how far back the brighter light must go to look the same as the dimmer one held near. Backup with one light only: compare the patch at 1 step on one sheet of paper with the patch at 2 steps on another.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, Henrietta Leavitt 'paid very little': hearing loss is well sourced; sources give 30 cents an hour, a little above the usual 25 cents for the women computers, so 'very little' is a judgement. Kept as it now reads, hedged 'by the usual account', by founder decision."
-  ],
+  "verify": [],
   "flashcard_words": [
    "star",
    "gas",

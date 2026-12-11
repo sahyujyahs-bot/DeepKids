@@ -212,7 +212,7 @@ Voyager 1, launched in 1977, is the farthest spacecraft from the Earth. It moves
 - e.g. Everything we know about every exoplanet has come from light collected by telescopes.
 
 ## Mostly agreed
-- Planets are common. Most stars that have been checked carefully have at least one. *How we know:* By late 2025 more than 6,000 exoplanets had been confirmed by at least two kinds of evidence each. The Kepler telescope's count, corrected for the planets it could not have seen, implies more planets than stars in our galaxy.
+- Planets are common. Most stars that have been checked carefully have at least one. *How we know:* By late 2025 more than 6,000 exoplanets had been confirmed. The Kepler telescope's count, corrected for the planets it could not have seen, implies more planets than stars in our galaxy.
 - Planet families can be packed far more tightly than ours. *How we know:* Thousands of dips recorded by Kepler and its follow-up telescopes show systems with five, six or seven planets all closer to their star than Mercury is to the Sun. The planets' pulls on one another shift the dip times, and those shifts confirm that they are real.
 - Seen from other stars, the Earth is itself a planet that crosses its sun. *How we know:* In 2021 Lisa Kaltenegger and Jackie Faherty used star positions from the Gaia spacecraft. They listed about 1,700 stars within about 325 light-years that are lined up to see the Earth cross the Sun. The lining up holds for some time in the last 5,000 years.
 

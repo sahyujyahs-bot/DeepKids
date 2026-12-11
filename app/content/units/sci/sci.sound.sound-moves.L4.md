@@ -85,7 +85,7 @@ Water particles can push on their neighbours too, so water is a medium. Put your
 - e.g. A swimmer under water hears the thud of feet on the pool wall and the hum of the pump. Voices from above are faint.
 - e.g. Fishers in many parts of the world have long listened through the hull or an oar for the sounds of fish shoals.
 ### Through a solid: steel carries sound about fifteen times faster than air · *defined*
-**Definition:** Sound travels through steel at more than 5,000 metres each second, and through wood along its grain at about 3,000 to 4,000.
+**Definition:** Sound travels through steel at more than 5,000 metres each second, and through wood along its grain at about 3,300 to 5,000.
 
 The scratch on the table showed that solids carry sound well. They also carry it fast. In 1808 the French scientist Jean-Baptiste Biot used an empty iron water pipe in Paris, nearly a kilometre long. A helper struck one end with a hammer. Biot, listening at the other end, heard each blow twice. The first sound came through the iron. The second came through the air inside the pipe, more than two seconds later. In steel, sound travels at more than 5,000 metres each second. That is about fifteen times its speed in air. Never test this on a railway line. Rails are dangerous places, and the idea can be tried on a long railing or a table.
 - e.g. Knock on one end of a long metal stair railing while a friend listens with an ear on the other end. The knock through the metal is sharp and immediate.
@@ -138,7 +138,7 @@ So far the solid has only carried a sound made elsewhere. Now make the solid the
 - e.g. A brass temple bell is made to ring for many seconds. A wooden clapper block is made to give a short, sharp beat.
 - e.g. Hold the steel tumbler in your whole hand and knock again. The ring is gone, because your hand now damps the vibration.
 - e.g. Some of the granite pillars of the Vitthala temple at Hampi in Karnataka give musical notes when tapped. Fine-grained stone damps a vibration very little.
-- **Makers of the veena, the mridangam and the violin:** Instrument makers choose wood because it damps, and choose which wood by how much. Jackwood is used for a veena or a mridangam, and spruce for a violin. These woods carry sound fast along the grain. They lose just enough to give a full tone that fades and does not ring like a bell.
+- **Makers of the veena, the mridangam and the violin:** Instrument makers choose wood because it damps, and choose which wood by how much. Jackwood is used for a veena or a mridangam, and spruce for the top of a violin. These woods carry sound fast along the grain. They lose just enough to give a full tone that fades and does not ring like a bell.
 ### When a sound dies away, its energy has become a tiny amount of heat · *defined*
 **Definition:** As sound passes through any material, some of the vibration is turned into heat. This is called absorption. Soft, loose, air-filled materials absorb sound strongly.
 
@@ -178,7 +178,7 @@ The largest object anyone has listened through is the Earth. When rock breaks in
 
 Sound bends towards the layer where it travels more slowly, as it did over the cool lake. The ocean has such a layer. Near the surface the water is warm, and sound is fast. Deeper down the water is cold, and sound slows. Deeper still, the enormous weight of water above makes the water stiffer, and sound speeds up again. So at about one kilometre down there is a layer where sound is slowest. Sound that starts in this layer and drifts up or down is bent back in. It cannot spread upward or downward, only sideways, so it loses little. Low sounds made there have been picked up thousands of kilometres away.
 - e.g. Fin whales and blue whales make very low, loud calls. Their calls have been recorded by underwater microphones hundreds to thousands of kilometres from the whale.
-- e.g. The engines and propellers of large ships fill the same waters with low sound, which is far louder now than a century ago.
+- e.g. The engines and propellers of large ships fill the same waters with low sound, which has grown far louder since the 1960s.
 - **Maurice Ewing and J. Lamar Worzel, in the 1940s:** They discovered the layer by setting off small explosions at sea and hearing them clearly more than a thousand kilometres away.
 - **Roger Payne and Douglas Webb, in 1971:** They calculated that before engine-driven ships, a fin whale's call could in good conditions have been heard by another whale across much of an ocean. Whether whales use the calls to keep in touch over such distances is not known.
 ### Many living beings listen through the ground, through stems and through their own bones · *defined*
@@ -207,7 +207,7 @@ An old question asks: if a tree falls in a forest and nobody is near, is there a
 - e.g. A dog whistle makes a vibration in the air that a dog hears and a person does not. Is it a sound?
 - e.g. In a forest with no people, the falling tree is felt through the ground by ants, sensed by nearby plants and heard by birds. 'Nobody' is rarely true.
 - **The Acoustical Society of America, in its standard list of terms:** The society gives two definitions side by side. Sound is a vibration travelling through a medium, and sound is also the sensation of hearing that such a vibration produces.
-- **The Nyaya school of Indian philosophy:** Nyaya thinkers hold that sound is a real quality out in the world, which the ear grasps. On this view a sound exists whether or not anyone is there to hear it.
+- **The Nyaya school of Indian philosophy:** Nyaya thinkers hold that sound is a real quality out in the world, which the ear grasps. On one reading of this view, a sound exists whether or not anyone is there to hear it.
 - **George Berkeley, an Irish philosopher, in 1710:** Berkeley argued that qualities such as sound and colour exist only in being perceived. On this view a vibration with no perceiver is not yet a sound.
 
 ## Mostly agreed
@@ -216,7 +216,7 @@ An old question asks: if a tree falls in a forest and nobody is near, is there a
 - Solids carry two kinds of vibration and fluids only one. *How we know:* Laboratory tests and earthquake records both show that solids pass on a push-and-pull vibration and also a slower side-to-side one. Liquids and gases pass on only the push-and-pull kind. This difference is how the liquid layer inside the Earth was found.
 
 ## How we found out
-**Athanasius Kircher, Robert Boyle, Robert Hooke, Jean-Baptiste Biot, Daniel Colladon, Charles Sturm, 1650 to 1826.** Ancient thinkers in India, Greece and Rome had reasoned that sound spreads through a medium like ripples. But was a medium truly needed? In 1650 the scholar Athanasius Kircher tested it in Rome. He fixed a bell inside a glass tube, removed the air with a column of mercury, and struck the bell with a magnet from outside. He heard it ring. He concluded that sound does not need air, and for a time this was believed, since the test seemed fair. In 1660 Robert Boyle and Robert Hooke, with a much better air pump, hung a ticking watch inside a jar by a thread. As the air went out, the tick faded almost to nothing. Kircher had probably been misled by his own apparatus. His vacuum was poor, and the sound may have reached him through the solid. In 1808 Jean-Baptiste Biot heard one hammer blow twice through a long iron pipe. In 1826 Daniel Colladon and Charles Sturm timed sound across Lake Geneva. Sound needed matter, and travelled fastest through the stiffest.  
+**Athanasius Kircher, Robert Boyle, Robert Hooke, Jean-Baptiste Biot, Daniel Colladon, Charles Sturm, 1650 to 1826.** Ancient thinkers in India, Greece and Rome had reasoned that sound spreads through a medium like ripples. But was a medium truly needed? In a book printed in Rome in 1650, the scholar Athanasius Kircher described a test of it. He fixed a bell inside a glass tube, removed the air with a column of mercury, and struck the bell with a magnet from outside. He heard it ring. He concluded that sound does not need air, and for a time this was believed, since the test seemed fair. In 1660 Robert Boyle and Robert Hooke, with a much better air pump, hung a ticking watch inside a jar by a thread. As the air went out, the tick faded almost to nothing. Kircher had probably been misled by his own apparatus. His vacuum was poor, and the sound may have reached him through the solid. In 1808 Jean-Baptiste Biot heard one hammer blow twice through a long iron pipe. In 1826 Daniel Colladon and Charles Sturm timed sound across Lake Geneva. Sound needed matter, and travelled fastest through the stiffest.  
 *What people believed before:* That sound can cross a space with no air in it. It was believable because Kircher really did hear his bell. The sound had probably reached him through the solid parts of the apparatus, a path he had not thought to block. Hanging the source by a thread removed that path, and the sound faded with the air.
 
 ## Challenging perspectives

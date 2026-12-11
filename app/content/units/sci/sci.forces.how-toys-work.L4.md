@@ -173,13 +173,13 @@ The needle shows that size matters. So how far can a toy be trusted? The diver's
 Each rule in this lesson has been used by toy makers for a very long time. In Channapatna in Karnataka, turners shape tops from the pale wood of the aale tree on a turning machine called a lathe. The turner keeps the weight low and even, and sets the tip exactly on the axis, or the top wobbles. In Thanjavur in Tamil Nadu, doll makers build the round-based dolls that stand back up. In Kondapalli in Andhra Pradesh, makers carve light softwood figures. Small clay carts with wheels were made in the cities of the Indus valley about 4,500 years ago. A good toy is a rule that someone understood well enough to build.
 - e.g. Arvind Gupta, an engineer who studied at the Indian Institute of Technology Kanpur, has spent decades showing how to make working science toys from matchsticks, old slippers, straws and bottles.
 - e.g. Sudarshan Khanna of the National Institute of Design in Ahmedabad recorded many folk toys made by street sellers across India, and the science in each.
-- e.g. Many women work as artisans in Channapatna today, some of them in groups they run themselves.
+- e.g. Many women work as artisans in Channapatna today.
 ### Other animals handle and test objects too, and scientists argue about what to call it · *debated*
 **Definition:** Play is doing something again and again for no reward that an observer can see. Whether an action by another animal counts as play is judged by rules that scientists have agreed on, and some cases are still argued over.
 
 People are animals, and we are not the only animals who test objects. In 2022 Samadi Galpayage and her team in London gave bumblebees small wooden balls. The bees rolled the balls again and again, though no food came of it. Younger bees rolled more than older ones. In 1999 Jennifer Mather and Roland Anderson watched octopuses in an aquarium. Some of them pushed a floating bottle away with a jet of water and waited for the tank's flow to bring the bottle back, many times over. Crows have been filmed sliding down snowy roofs on lids. What each animal experiences while doing this is not known.
 - e.g. Dolphins blow rings of air under water and then swim through or bite the rings.
-- e.g. Young Asian elephants in Kerala and Assam have been reported sliding down mud banks, climbing back and sliding again.
+- e.g. Young elephants have been seen taking turns to slide down a muddy slope, climbing back and sliding again.
 - **Gordon Burghardt, in 'The Genesis of Animal Play', 2005:** He set out five tests for play, such as being repeated, being started by the animal freely, and happening when the animal is fed and safe. By these tests, play has been claimed in mammals and birds, and for some reptiles, fishes, octopuses and insects.
 - **More cautious researchers of animal behaviour:** They ask for more evidence before using the word. A bee rolling a ball might be practising a movement used in feeding, or searching for food by a fixed routine. The action is agreed. The name and the reason are not.
 ### Why do a few rules cover so many things? Nobody knows · *idea*

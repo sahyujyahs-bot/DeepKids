@@ -48,7 +48,7 @@
 - **Light year**: The distance that light travels in one year. *e.g.* The nearest star beyond the Sun is more than 4 light years away.
 - **Consciousness**: Awareness, or what it is like to be someone who senses or thinks. Science has no final definition of it and does not agree on how it comes about. *e.g.* Nobody can say what a bee's experience of a flower is like, or whether there is any experience at all.
 - **Tejas**: The word used by thinkers of the Vaisheshika school in India for light and heat, one of the basic kinds of matter in their list. *e.g.* In that school's view, a ray of light is a stream of tiny pieces of tejas.
-- **Prism**: A piece of clear glass or plastic with flat sides. *e.g.* J. C. Bose bent short radio waves through a prism made of sulphur.
+- **Prism**: A piece of clear glass or plastic with flat sides. *e.g.* J. C. Bose bent short radio waves through prisms, and through a lens made of sulphur.
 - **Magnetism**: The push or pull of magnets, and of moving electric charges, on other magnets and on iron. *e.g.* A fridge magnet pulls on an iron pin without touching it.
 - **Reflection**: Light bouncing off a surface. *e.g.* A mirror sends light back at the same angle at which it arrived.
 - **Gravity**: The pull that things with mass have on each other. Scientists measure it very well and have no final answer to why mass pulls on mass. *e.g.* A dropped pencil falls because the Earth's gravity pulls it down.
@@ -101,7 +101,7 @@ Rub a balloon on dry hair and it lifts bits of paper without touching them. That
 ### Heinrich Hertz and Jagadish Chandra Bose made Maxwell's waves and showed that they behave like light · *defined*
 **Definition:** Electromagnetic waves made with electric sparks reflect, bend and cancel in the same way as light. They differ from light only in wavelength.
 
-Maxwell died before anyone had made his waves on purpose. In 1887 and 1888 Heinrich Hertz in Germany made them with electric sparks. His waves were about as long as a room. In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that made waves only about 5 millimetres long. With waves that short he could do the tests of a light laboratory on a table top. He reflected them from metal sheets. He bent them through prisms made of sulphur. He showed that a book could sort them by the direction in which they shake, as some crystals sort light. So these waves and light were the same kind of thing.
+Maxwell died before anyone had made his waves on purpose. In 1887 and 1888 Heinrich Hertz in Germany made them with electric sparks. His waves were about as long as a room. In Kolkata in the 1890s, Jagadish Chandra Bose built equipment that made waves only about 5 millimetres long. With waves that short he could do the tests of a light laboratory on a table top. He reflected them from metal sheets. He bent them through prisms, and through lenses made of glass or sulphur. He showed that a book could sort them by the direction in which they shake, as some crystals sort light. So these waves and light were the same kind of thing.
 - e.g. In a public showing in Kolkata in 1895, Bose's waves passed through walls and set off a bell in another room.
 - e.g. Bose chose not to patent most of his inventions. Some historians hold that a detector of the kind he described in 1899 was used when the first radio signal crossed the Atlantic Ocean in 1901. Who first invented it is still argued.
 - e.g. An earlier lesson on invisible light tells more about Bose's radio work.

@@ -73,7 +73,7 @@
    "definition": "Efficiency is the useful energy that comes out, divided by the total energy that went in. It is usually written as a percentage.",
    "description": "Engineers give the split a number. Suppose a marble is released 20 centimetres up the track, and the last marble of the row climbs to 14 centimetres. Then 14 parts out of 20 got through. Fourteen divided by 20 is 0.7, or 70 per cent. That is the efficiency of the relay. The other 30 per cent became heat and sound. Every machine has such a number. An old filament bulb turns about 5 per cent of its electrical energy into light. An LED bulb turns about 30 to 40 per cent into light. A large electric motor turns more than 90 per cent into movement. A petrol engine turns only about a quarter of the fuel's energy into movement.",
    "examples": [
-    "The big transformers that change voltage on power lines pass on about 99 per cent of the energy. They still need cooling, because 1 per cent of a huge flow is a great deal of heat.",
+    "The big transformers that change voltage on power lines pass on more than 99 per cent of the energy. They still need cooling, because less than 1 per cent of a huge flow is a great deal of heat.",
     "A clean, oiled bicycle chain passes on more than 95 per cent of the energy from the pedals to the wheel.",
     "No machine has ever shown an efficiency above 100 per cent. That would mean energy from nowhere."
    ],
@@ -157,7 +157,7 @@
    "definition": "Energy recovery means collecting energy that would have been wasted and using it again, before it has spread into the surroundings.",
    "description": "If waste is energy that has spread out, the trick is to catch it first. An ordinary brake turns a train's movement into heat in the brake blocks. In regenerative braking, the motors of an electric train are switched to work as generators while the train slows. The train's movement becomes electrical energy and goes back into the overhead line, where another train can use it. The Delhi Metro has used this since its early years and recovers roughly a third of the energy its trains draw. Electric scooters and cars do the same on a smaller scale. Heat can be caught too. A heat exchanger passes hot outgoing gas or water close to the cold incoming supply, so the heat crosses over.",
    "examples": [
-    "An electric car going down the ghat road from Ooty to Mettupalayam can arrive with more charge than it had at the top.",
+    "An electric car going down the ghat road from Ooty to Mettupalayam can arrive at the bottom with almost as much charge as it had at the top.",
     "In a dairy, hot milk that has just been heated to make it safe is run past cold incoming milk in thin plates. The outgoing milk cools and the incoming milk heats, with little fuel.",
     "Your nose is a heat exchanger. Air breathed out gives some of its heat and water back to the passages that the next cold breath will cross."
    ],
@@ -185,7 +185,7 @@
    "concept": "The kitchen's energy chain: chulha, gas stove and induction stove",
    "status": "defined",
    "definition": "A stove's efficiency is the share of the fuel's or the electricity's energy that ends up in the pot and the food.",
-   "description": "Cooking is the energy chain that every home runs daily. On an open three-stone fire or a simple mud chulha, only about 10 to 15 per cent of the wood's energy enters the pot. The rest heats the air and leaves as smoke. A gas stove puts about 55 to 60 per cent into the pot. An induction stove, which heats the base of the pot directly, reaches about 85 per cent. A pressure cooker helps any of them, because the food cooks in less time. The wasted share of a chulha matters for another reason. Its smoke fills the kitchen, and the people who cook, most often women, breathe it for hours.",
+   "description": "Cooking is the energy chain that every home runs daily. On an open three-stone fire or a simple mud chulha, only about 10 to 15 per cent of the wood's energy enters the pot. The rest heats the air and leaves as smoke. A gas stove puts about half into the pot. An induction stove, which heats the base of the pot directly, reaches about 85 per cent. A pressure cooker helps any of them, because the food cooks in less time. The wasted share of a chulha matters for another reason. Its smoke fills the kitchen, and the people who cook, most often women, breathe it for hours.",
    "examples": [
     "A lid on a pot keeps in heat that would leave with the steam, so less fuel is needed.",
     "A flame that licks up the sides of a small pot is heating the kitchen air, not the food.",
@@ -205,7 +205,7 @@
      "explanation": "A chulha with a closed firebox and a chimney can roughly double the share of heat that reaches the pot, and take the smoke outside. Many designs have failed because the designers did not first ask the cooks what they needed."
     }
    ],
-   "art": "Three stoves side by side, a mud chulha, a gas stove and an induction stove, each with the same pot and a bar beneath showing 10 to 15, 55 to 60 and 85 squares coloured out of 100.",
+   "art": "Three stoves side by side, a mud chulha, a gas stove and an induction stove, each with the same pot and a bar beneath showing 10 to 15, 50 and 85 squares coloured out of 100.",
    "context": "This card applies efficiency to cooking, and shows that the best choice depends on more than one number."
   },
   {
@@ -295,7 +295,7 @@
    "examples": [
     "The same theorem shows that another quantity, momentum, is conserved because the laws of nature are the same in every place.",
     "Noether worked at the University of Göttingen. For years she was not allowed a paid post because she was a woman, and she lectured under the name of a male colleague, David Hilbert.",
-    "Albert Einstein wrote in 1935 that she was the most significant creative mathematical genius produced since the higher education of women began."
+    "Albert Einstein wrote in 1935 that, in the judgment of the ablest living mathematicians, she was the most significant creative mathematical genius produced since the higher education of women began."
    ],
    "perspectives": [],
    "one_view": "Noether's theorem is a proved piece of mathematics and is used across all of modern physics.",
@@ -366,11 +366,11 @@
   },
   {
    "text": "A warm-blooded animal uses several times more food energy than a cold-blooded animal of the same size.",
-   "evidence": "Measurements of oxygen use show that a mammal or a bird at rest uses roughly five to ten times the energy of a lizard or a snake of the same weight. The mammal or bird holds a steady body temperature. So a python can go for weeks between meals, and a shrew of the same weight as a small lizard must eat every few hours."
+   "evidence": "Measurements of oxygen use show that a mammal or a bird at rest uses five to ten times or more the energy of a lizard or a snake of the same weight. The mammal or bird holds a steady body temperature. So a python can go for weeks between meals, and a shrew of the same weight as a small lizard must eat every few hours."
   },
   {
    "text": "Most of the energy of the petrol in a car never reaches the wheels.",
-   "evidence": "Government laboratories in several countries have tested cars on rolling roads. They find that about two thirds or more of the fuel's energy leaves as heat from the engine and the exhaust. A further share is lost in the gears and in idling. Only about one fifth or less moves the car."
+   "evidence": "Figures from the United States Department of Energy show that about two thirds or more of the fuel's energy leaves as heat from the engine and the exhaust. A further share is lost in the gears and in idling. Only about one sixth to one quarter moves the car."
   }
  ],
  "challenging": [
@@ -596,21 +596,11 @@
   ]
  },
  "playtest": {
-  "note": "Deep part only. Written on paper and not yet tried by a person. The main investigation uses no flame, no heat and no electricity. Track: cut a strip of corrugated card about 1 metre long and 8 centimetres wide, fold it lengthwise into a V-shaped channel, and rest each end on a pile of books about 10 centimetres high so that the middle sags down to the table in a smooth curve. Mark every centimetre along both slopes from the bottom. Round 1: release one marble from the 20 centimetre mark and note the highest mark it reaches on the other side, three tries. Round 2: stand 1, then 3, then 5 marbles touching in a row at the bottom, release from 20 again, and note how high the last marble climbs. The child guesses first. Expected: a lone marble climbs to somewhere between half and three quarters of its release mark, and each added marble lowers the climb a little. Round 3: swap a middle marble for a ball of atta dough of the same size. Expected: the last marble hardly moves. Share passed on is the climb divided by 20. Because both slopes are alike, distance along the slope stands in for height. Risks: a kink in the card, a channel too wide so that marbles wobble, marbles of different sizes. Backup with nothing to build: a carrom board. Flick the striker gently and squarely into a row of 1, 3 and 5 touching coins and measure how far the last coin slides. Second backup: 5 identical coins in the groove between two rulers taped to a table. What the test cannot tell: how the lost share divides between sound, heat in the glass and rolling friction on the card. No instrument at home can measure the tiny heating. Fact check and review 11 Dec 2026: 27 items looked at. 4 checked against web pages and fine (Delhi Metro regenerative braking recovers about 30 to 40 per cent of traction energy, so 'roughly a third' stands; S. S. Wilson's 1973 cyclist ranking; Kalpana Balakrishnan and the Sri Ramachandra team on household smoke; the firefly yield of 88 per cent in 1959 and 41 per cent in 2008). 4 fine by calculation (joule, idli, kilowatt-hour and kilocalorie figures; the LED chain 100 to 10 joules; the 93 kilowatt-hour saving; every one of the 12 Chain Pick answer keys, checked by program). 8 softened or corrected in the text (the tiger's share of sunlight, which is one part in ten thousand and not one in a thousand; the warm water at the end of the mill used to rinse crushed cane and not to wash it; Rillieux's treatment; Samkhya verse 9 with its five reasons; the Anamalai fireflies removed; the Charvaka view; steam temperature; the Sankey diagram wording). Marble Relay physics: a rolling marble keeps some energy as spin when it hits, so the biggest drop is from a lone marble to a row of one, and added marbles lower the climb only a little; the card channel must be thin and bendy so that it can sag, or be taped down in the middle. About 12 items stay listed. Second fact check (11 Dec 2026): 6 confirmed, 1 corrected (UJALA bulbs were sold, not handed out), 1 softened (Rillieux's fuel saving), 12 left.",
+  "note": "Deep part only. Written on paper and not yet tried by a person. The main investigation uses no flame, no heat and no electricity. Track: cut a strip of corrugated card about 1 metre long and 8 centimetres wide, fold it lengthwise into a V-shaped channel, and rest each end on a pile of books about 10 centimetres high so that the middle sags down to the table in a smooth curve. Mark every centimetre along both slopes from the bottom. Round 1: release one marble from the 20 centimetre mark and note the highest mark it reaches on the other side, three tries. Round 2: stand 1, then 3, then 5 marbles touching in a row at the bottom, release from 20 again, and note how high the last marble climbs. The child guesses first. Expected: a lone marble climbs to somewhere between half and three quarters of its release mark, and each added marble lowers the climb a little. Round 3: swap a middle marble for a ball of atta dough of the same size. Expected: the last marble hardly moves. Share passed on is the climb divided by 20. Because both slopes are alike, distance along the slope stands in for height. Risks: a kink in the card, a channel too wide so that marbles wobble, marbles of different sizes. Backup with nothing to build: a carrom board. Flick the striker gently and squarely into a row of 1, 3 and 5 touching coins and measure how far the last coin slides. Second backup: 5 identical coins in the groove between two rulers taped to a table. What the test cannot tell: how the lost share divides between sound, heat in the glass and rolling friction on the card. No instrument at home can measure the tiny heating. Fact check and review 11 Dec 2026: 27 items looked at. 4 checked against web pages and fine (Delhi Metro regenerative braking recovers about 30 to 40 per cent of traction energy, so 'roughly a third' stands; S. S. Wilson's 1973 cyclist ranking; Kalpana Balakrishnan and the Sri Ramachandra team on household smoke; the firefly yield of 88 per cent in 1959 and 41 per cent in 2008). 4 fine by calculation (joule, idli, kilowatt-hour and kilocalorie figures; the LED chain 100 to 10 joules; the 93 kilowatt-hour saving; every one of the 12 Chain Pick answer keys, checked by program). 8 softened or corrected in the text (the tiger's share of sunlight, which is one part in ten thousand and not one in a thousand; the warm water at the end of the mill used to rinse crushed cane and not to wash it; Rillieux's treatment; Samkhya verse 9 with its five reasons; the Anamalai fireflies removed; the Charvaka view; steam temperature; the Sankey diagram wording). Marble Relay physics: a rolling marble keeps some energy as spin when it hits, so the biggest drop is from a lone marble to a row of one, and added marbles lower the climb only a little; the card channel must be thin and bendy so that it can sag, or be taped down in the middle. About 12 items stay listed. Second fact check (11 Dec 2026): 6 confirmed, 1 corrected (UJALA bulbs were sold, not handed out), 1 softened (Rillieux's fuel saving), 12 left. Fourth fact check 11 Dec 2026: 19 confirmed, 2 corrected, 4 softened, 1 still open, 1 need a home trial.",
   "main_investigation": "The Marble Relay: a marble rolls down a sagging card channel into a row of marbles, and the last one climbs the other side. What share of the energy gets through a row of 1, 3 and 5 marbles, and what happens when one marble is swapped for a ball of dough?",
   "verify": [
-   "Efficiencies not opened this pass: large transformer about 99 per cent, clean bicycle chain above 95, open fire or mud chulha about 10 to 15, gas stove about 55 to 60, induction about 85. (Filament bulb, LED, motor, petrol engine, muscle and power station figures fit the reference table.)",
-   "India's transmission and distribution losses about 15 to 20 per cent: not opened this pass.",
-   "That energy planners in India draw national Sankey diagrams. An electric car gaining charge on the descent from Ooty to Mettupalayam. Not opened this pass.",
-   "Gillingham and colleagues 2013: the paper is confirmed, the wording 'well under half' was not checked against the paper.",
-   "Einstein's 1935 words about Noether: the exact wording was not on the page opened.",
-   "The early-universe glow stretched about 1,100 times. Sean Carroll's 2010 essay. Tamara Davis's 2010 article. Edward Tryon 1973. Not opened this pass.",
-   "The Nyaya and Vaisheshika reply to Samkhya, Lucretius Book 1, and the Paris Academy of Sciences in 1775: not found on the pages opened. (Samkhya Karika verse 9 and its five reasons are confirmed.)",
-   "Rillieux's fuel saving: no figure found, so 'more than half' now reads 'greatly'.",
-   "Warm-blooded animals using roughly five to ten times the energy of cold-blooded animals of the same weight. Car energy split. Not opened this pass.",
-   "Story figures (steam at about 400 degrees Celsius or more, turbine exhaust about 130, about 15 parts to electricity and 60 to juice, last water about 45 degrees, jaggery shed about 15 parts): they sit inside the ranges in papers on bagasse plants (boilers above 450 degrees, exhaust steam at 1.5 to 2.5 bar), but no single mill's heat balance was found. A sugar engineer should check.",
-   "Bhagavad Gita 2.16, the Isha Upanishad invocation and the cloud teaching in Thich Nhat Hanh's No Death, No Fear: needs a reader of the text.",
-   "The whole Marble Relay needs a home trial."
+   "Fourth check 11 Dec 2026: sugar mill story figures (steam about 400 degrees, exhaust about 130, 15 parts to electricity and 60 to juice, last water about 45, jaggery shed about 15 parts) are inside published ranges but no single mill heat balance was found; a sugar engineer should check.",
+   "Fourth check 11 Dec 2026: the whole Marble Relay needs a home trial."
   ],
   "flashcard_words": [
    "energy",

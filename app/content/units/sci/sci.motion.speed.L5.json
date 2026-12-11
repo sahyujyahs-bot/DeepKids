@@ -178,7 +178,7 @@
    "perspectives": [
     {
      "who": "Alan Wilson and his team, who fitted tracking collars to wild cheetahs in Botswana in 2013",
-     "explanation": "The collars recorded 367 hunts. The top speed was 93 kilometres per hour, but most hunts were run at about half of that. The cheetahs caught prey by speeding up, braking and turning harder than the land animals measured before. Top speed alone did not explain their hunting."
+     "explanation": "The collars recorded 367 runs, most of them hunts. The top speed was 93 kilometres per hour, but most hunts were run at about half of that. The cheetahs caught prey by speeding up, braking and turning harder than the land animals measured before. Top speed alone did not explain their hunting."
     },
     {
      "who": "Biologists who compare animals by body lengths per second",
@@ -624,15 +624,11 @@
   ]
  },
  "playtest": {
-  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a clear, straight stretch of floor 4 to 6 metres long, a measuring tape or a ruler, paper tape or chalk, and a phone stopwatch. It needs two walkers, for example the child and a grown-up or an older child. Walk, never run. The two walkers use two lanes side by side, about an arm's length apart, so that they pass and do not bump. Clear the floor of mats and toys first. If only 3 metres are free, both walkers walk heel to toe so that the times are long enough to measure. If a child is working alone, the second mover can be a ball rolled gently along the wall by the same child, though this is less steady. In the routine parts the Meeting Point worked example uses a 5 metre floor, walkers at 1.0 and 1.25 metres per second, and a meeting 2.22 metres from the slower walker's end. These were worked out by program and not yet walked at home. The slow walk of the two-speed experiment is one step every two seconds. Fact check 11 Dec 2026: 36 items were checked. 3 were checked against web sources (Dracula ant jaws, Weyand 2010, Srinivasan 2000) and 12 by arithmetic and program. 6 were corrected or softened (pronghorn speed, Srinivasan's tunnel distance, Aryabhata's statement marked as a reading, killer whale in place of marlins and tunas, Delhi-Kolkata wind made seasonal, bamboo card). The rest come from reference knowledge and are listed above for a person to check. Second fact check (11 Dec 2026): 38 confirmed, 0 corrected, 0 softened, 6 left.",
+  "note": "Written from reading and working out on paper, not yet tried at home. The main investigation needs a clear, straight stretch of floor 4 to 6 metres long, a measuring tape or a ruler, paper tape or chalk, and a phone stopwatch. It needs two walkers, for example the child and a grown-up or an older child. Walk, never run. The two walkers use two lanes side by side, about an arm's length apart, so that they pass and do not bump. Clear the floor of mats and toys first. If only 3 metres are free, both walkers walk heel to toe so that the times are long enough to measure. If a child is working alone, the second mover can be a ball rolled gently along the wall by the same child, though this is less steady. In the routine parts the Meeting Point worked example uses a 5 metre floor, walkers at 1.0 and 1.25 metres per second, and a meeting 2.22 metres from the slower walker's end. These were worked out by program and not yet walked at home. The slow walk of the two-speed experiment is one step every two seconds. Fact check 11 Dec 2026: 36 items were checked. 3 were checked against web sources (Dracula ant jaws, Weyand 2010, Srinivasan 2000) and 12 by arithmetic and program. 6 were corrected or softened (pronghorn speed, Srinivasan's tunnel distance, Aryabhata's statement marked as a reading, killer whale in place of marlins and tunas, Delhi-Kolkata wind made seasonal, bamboo card). The rest come from reference knowledge and are listed above for a person to check. Second fact check (11 Dec 2026): 38 confirmed, 0 corrected, 0 softened, 6 left. Fourth fact check 11 Dec 2026: 16 confirmed, 1 corrected, 1 softened, 0 still open, 2 need a home trial.",
   "main_investigation": "The Meeting Point test: can two speeds tell you where two walkers will meet? Each walker is timed alone over the measured floor three times at their own steady pace, and each speed is worked out in metres per second. The child guesses the meeting place and says why. The child then divides the length of the floor by the two speeds added together, multiplies by one walker's speed, and marks the predicted meeting place with tape. The two walkers start together from opposite ends, three times, and a watcher marks where they pass. Expected: they pass within about half a metre of the tape, and nearer to the slower walker's end.",
   "verify": [
-   "A home trial of the Meeting Point test: two walkers at a natural steady pace over 5 metres should repeat their own time within about half a second, and the real meeting place should agree with the sum within about half a metre. If not, lengthen the floor or slow the walk.",
-   "The two-speed walk times (about 8 seconds for 2 metres at 0.25 metres per second) and the paper river activity (worked out on paper only).",
-   "Hirt 2017 (474 species), Labonte 2024, Hutchinson 2003, Wilson 2013, Marras 2015, Svendsen 2016, Mischiati 2015, Atamian 2016: citations standard, papers not fetched in the second check. Parker Solar Probe's 6.9 lakh kilometres per hour and the SpaDeX docking date were not on the pages fetched.",
-   "Srinivasan 2000: the number of metres the tunnel bees signalled was not found (the lesson says only 'many times farther').",
-   "Aryabhata's equal-distance statement (the lesson says 'scholars usually read him as saying' and gives no verse) and Varahamihira's objection about birds (no chapter given in the lesson): needs a reader of the text.",
-   "Nyaya Sutra 1.1.5 with Vatsyayana, Aristotle Physics 6.9, and the Charvaka doubt about inference: paraphrases, needs a reader of the text (the Zhuangzi chapter 33 sayings were checked)."
+   "Fourth check 11 Dec 2026: home trial. The Meeting Point test: two walkers over 5 metres should repeat their times within about half a second, and the meeting place should agree with the sum within about half a metre.",
+   "Fourth check 11 Dec 2026: home trial. Real times for the two-speed walk, and the paper river activity, which so far is worked out on paper only."
   ],
   "flashcard_words": [
    "speed",
@@ -1261,7 +1257,7 @@
      "say": "Slow for the first half, quick for the second. How long does each half take?",
      "kid": "Walk three times. Write the time for each half and the total.",
      "adult": false,
-     "parent": "Most walks give about 8 seconds for the slow half and about 1.5 seconds for the brisk half."
+     "parent": "Most walks give about 8 seconds for the slow half and about 1.3 seconds for the brisk half."
     },
     {
      "id": "s3",

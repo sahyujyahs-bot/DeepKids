@@ -115,7 +115,7 @@ The loop can also be described with pressure. Over the hot place, air is being l
 **Definition:** A sea breeze is a wind that blows from the sea to the land during the day, because the land has become hotter than the sea.
 
 Now put the loop on a coast. Sunshine falls equally on sand and sea. The sand heats quickly. The sea heats slowly, because water needs much more heat to get hotter and because the heat mixes downward. By early afternoon the ground may be 10 degrees or more hotter than the sea surface. Air over the land is heated, and expands. Cooler, heavier air from the sea slides in underneath. That is the sea breeze. It blows at about 10 to 25 kilometres per hour and can reach 20 to 50 kilometres inland. High above, at about one kilometre, the air flows back out to sea.
-- e.g. In Chennai in May, the sea breeze usually arrives around midday or early afternoon. The temperature can drop by several degrees within an hour.
+- e.g. In Chennai in May, the sea breeze usually arrives around midday or early afternoon. The air then soon turns cooler.
 - e.g. On a hot day in Kozhikode or Visakhapatnam, flags near the shore hang limp in the morning and point inland by afternoon.
 - e.g. A line of small heaped clouds often forms a few kilometres inland, where the sea air pushes the land air up.
 ### By night the land cools faster than the sea, and the breeze turns round · *defined*
@@ -172,8 +172,8 @@ The monsoon looks like a sea breeze that takes a year for one cycle. Land hot, w
 ### Fast rivers of air, called jet streams, blow high above us · *defined*
 **Definition:** A jet stream is a narrow band of very fast wind, about 9 to 14 kilometres above the ground.
 
-The loops of this lesson have a top as well as a bottom. High up, where air flowing away from the Equator is turned by the Earth's spin, it gathers into narrow bands of very fast wind. These jet streams blow at 150 to 400 kilometres per hour, mostly from west to east. They steer storms beneath them. Over India the jets also mark the seasons. In winter a westerly jet lies south of the Himalaya. When it jumps to the north of the mountains, around early June, the monsoon can advance. During the monsoon, a jet from the east blows high above South India.
-- e.g. An aeroplane from Delhi to Tokyo, flying with the jet stream, takes about an hour less than the flight back.
+The loops of this lesson have a top as well as a bottom. High up, where air flowing away from the Equator is turned by the Earth's spin, it gathers into narrow bands of very fast wind. These jet streams usually blow at about 130 to 225 kilometres per hour, and sometimes over 400, mostly from west to east. They steer storms beneath them. Over India the jets also mark the seasons. In winter a westerly jet lies south of the Himalaya. When it jumps to the north of the mountains, around early June, the monsoon can advance. During the monsoon, a jet from the east blows high above South India.
+- e.g. An aeroplane from Delhi to Tokyo, flying with the jet stream, takes about two hours less than the flight back.
 - e.g. The easterly jet over South India in the monsoon months was discovered in 1958 by the Indian weather scientist P. Koteswaram.
 - e.g. In the monsoon months in Tamil Nadu, high thin clouds can be seen drifting from the east. At the ground the wind blows from the west.
 - **Wasaburo Ooishi, at a weather station near Tokyo, in the 1920s:** Ooishi tracked more than a thousand balloons and found very fast westerly winds high over Japan. He published his report in 1926 in Esperanto, a made-up language he hoped the whole world would read. Almost nobody read it. Pilots in the 1940s met the same winds and the discovery was credited to others.
@@ -198,7 +198,7 @@ The first loop in this lesson can be built into a house. Give hot air a way out 
 
 A wind that reverses on time is a free engine that runs both ways. Sailors of India, Arabia and East Africa learned its timetable long ago. A ship left Kerala or Gujarat for Arabia and Africa with the north-east wind of winter behind it. It came back in summer on the south-west wind. Pepper from the port of Muziris in Kerala reached Rome this way about 2,000 years ago, and Roman gold coins are still found in South India. Later the same winds carried ships of the Chola kings to South-east Asia. Whole coasts lived by this calendar.
 - e.g. A Greek sailing guide of the 1st century CE, the Periplus of the Erythraean Sea, describes the ports of India's west coast. It also gives the season for sailing to each.
-- e.g. Wooden sailing ships called dhows still carry goods between Gujarat, the Gulf and East Africa.
+- e.g. Wooden ships called dhows, now with engines, still carry goods between Gujarat, the Gulf and East Africa.
 - **The Periplus of the Erythraean Sea, 1st century CE:** The guide says that a Greek pilot named Hippalus first discovered the direct route across the open sea on the south-west wind.
 - **Historians of the Indian Ocean today:** They point out that Indian, Arab and East African sailors had used these winds long before any Greek ship came. Hippalus learned what local sailors already knew, and the Greek writer credited the Greek.
 - **Ahmad ibn Majid, an Arab navigator, in a book of about 1490 CE:** Ibn Majid wrote down the dates on which to leave each port for each destination, port by port. His book shows how exact the sailors' knowledge of the monsoon had become.
@@ -613,7 +613,7 @@ The giants turned slowly in the cool air. Jeyanthi wet her finger and held it up
    **Answer:** False. *Why:* False. It is nothing at the Equator and grows towards the poles.
 3. (mcq) A pilot flies from Delhi to Tokyo with a jet stream behind her. Compared with the flight home, the trip takes:  
    Options: More time / Less time / The same time  
-   **Answer:** Less time. *Why:* Jet streams blow from west to east at 150 to 400 kilometres per hour. Flying east with one gives a tailwind. The return flight meets it head-on.
+   **Answer:** Less time. *Why:* Jet streams blow from west to east, usually at about 130 to 225 kilometres per hour. Flying east with one gives a tailwind. The return flight meets it head-on.
 4. (match) Match each season to its wind and the places it waters.  
    **Answer:** June to September → south-west monsoon, Kerala and Mumbai; October to December → north-east monsoon, Chennai and the coast of Tamil Nadu; April and May → the land heats and pressure falls; January and February → dry air from the north-east over most of India. *Why:* The wind turns round between seasons. Each wind brings rain only where it has crossed the sea.
 5. (sort) Sort each place by the wind that brings its main yearly rain.  

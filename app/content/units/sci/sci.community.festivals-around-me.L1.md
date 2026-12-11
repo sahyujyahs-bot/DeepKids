@@ -103,7 +103,7 @@ Not every festival follows a crop. Some are held to remember. One person can for
 - e.g. Independence Day, on 15 August, remembers the day in 1947 when India became free. Republic Day, on 26 January, remembers the day in 1950 when India's Constitution began.
 - **Families in North India who celebrate Diwali:** Many of them light rows of lamps to remember the return of Rama to the city of Ayodhya.
 - **Families in Tamil Nadu and Karnataka who celebrate Deepavali:** Many of them remember the defeat of Narakasura on the same festival, and begin the day before sunrise.
-- **Jain families and Sikh families:** Jain families remember on this day that Mahavira reached freedom. Sikh families mark Bandi Chhor Divas, which remembers Guru Hargobind's release from prison in 1619. One day of lamps carries several memories.
+- **Jain families and Sikh families:** Jain families remember on this day that Mahavira reached freedom. Sikh families mark Bandi Chhor Divas, which remembers Guru Hargobind's release from prison, which many accounts place in 1619. One day of lamps carries several memories.
 ### Many festivals fill the dark with lights · *defined*
 **Definition:** Light travels out from a lamp in every direction. A person sees the lamp when some of its light enters their eyes.
 
@@ -208,7 +208,7 @@ Every festival in this lesson has the same five things: light, colour, food, mus
 - e.g. At Velankanni in Tamil Nadu, people of many faiths walk to the church festival in September.
 - e.g. In many towns, neighbours of every faith are invited home for biryani at Eid and for cake at Christmas.
 - e.g. You can ask a friend: 'Which festivals does your family take part in? What do you like best about them?'
-- **The Constitution of India, Article 25:** Every person in India is free to follow any faith, or none, and to take part in its festivals. The country itself has no religion of its own.
+- **The Constitution of India, its Preamble and Article 25:** Every person in India is free to follow any faith, or none, and to take part in its festivals. The country itself has no religion of its own.
 - **Some believers in every faith:** They hold that their own festival is the truest one. This is a belief about faith. No measurement can prove it or disprove it, and a person can hold it and still respect a neighbour's day.
 
 ## Mostly agreed

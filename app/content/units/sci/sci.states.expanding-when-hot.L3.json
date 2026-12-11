@@ -44,7 +44,7 @@
    "examples": [
     "The sum for the rail: 13 metres times 12 millionths times 50 degrees comes to about 0.008 metres, which is 8 millimetres.",
     "A steel bridge 500 metres long, heated by 40 degrees Celsius, grows by about 24 centimetres.",
-    "The Eiffel Tower in Paris is made of iron and stands a little taller on a hot summer day. Reports differ on how much: the tower's own website says a few millimetres, and some news reports say 10 to 15 centimetres. Nobody measures it every day."
+    "The Eiffel Tower in Paris is made of iron and stands a little taller on a hot summer day. Reports differ on how much: the tower's own website says a few millimetres, and some news reports say 12 to 15 centimetres. Nobody measures it every day."
    ],
    "perspectives": [],
    "one_view": "These are measured numbers that engineers use every day, so there is one view.",
@@ -627,11 +627,9 @@
   ]
  },
  "playtest": {
-  "note": "Written on paper only and not tried. Main investigation: chill an empty 1-litre plastic bottle in the fridge for about 15 minutes, stretch a balloon that has been blown up once over its mouth, then a grown-up stands the bottle in a bowl of hot water and later in a bowl of cold water with ice. The balloon should stand up in the hot bowl and go limp in the cold bowl. The water should be hot from the tap or a vessel, too hot to keep a hand in, and never boiling, because boiling water can soften a plastic bottle and can scald. Only a grown-up pours and moves hot water. The lift of the balloon is modest, so the backup is a wet coin laid on the mouth of the chilled bottle, which should click as hands heat the air, or a soap film across the mouth, which should bulge. The stuck lid and stuck tumblers are grown-up demonstrations. No test uses glass for hot water, a flame or mains electricity. The rubber band and the ball and ring are described and not done.",
+  "note": "Written on paper only and not tried. Main investigation: chill an empty 1-litre plastic bottle in the fridge for about 15 minutes, stretch a balloon that has been blown up once over its mouth, then a grown-up stands the bottle in a bowl of hot water and later in a bowl of cold water with ice. The balloon should stand up in the hot bowl and go limp in the cold bowl. The water should be hot from the tap or a vessel, too hot to keep a hand in, and never boiling, because boiling water can soften a plastic bottle and can scald. Only a grown-up pours and moves hot water. The lift of the balloon is modest, so the backup is a wet coin laid on the mouth of the chilled bottle, which should click as hands heat the air, or a soap film across the mouth, which should bulge. The stuck lid and stuck tumblers are grown-up demonstrations. No test uses glass for hot water, a flame or mains electricity. The rubber band and the ball and ring are described and not done. Fourth fact check 11 Dec 2026: 0 confirmed, 1 corrected, 0 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "Bottle, Balloon and Two Bowls: does the same air take up more room when hot?",
-  "verify": [
-   "Checked 2026-12-03: unverified after four searches, the Eiffel Tower height change between winter and summer: the tower's own site (toureiffel.paris) says a few millimetres, press reports say 12 to 15 centimetres and no measurement was found (text now states that reports differ and gives both)."
-  ],
+  "verify": [],
   "flashcard_words": [
    "expand",
    "contract",

@@ -688,11 +688,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. Nothing here was tried by hand. The Coin and Ruler Balance is a design on paper. A ruler on a round pencil is fiddly, so the balance should be made easier with a pencil that has flat sides, or with the ruler hung from a thread at its middle. Coins must be of the same kind and year style, since coins of one value can differ in weight. Small differences mean the balance will usually be close to the rule and not exact, so the writer of the experiment should say 'about'. Coins are a choking risk for children under five. The body figures (4 centimetres, 30 centimetres, about seven times) are rounded adult values and a child's arm will differ. The story's weights are invented. No quiz answer should rest on a fact in the verify list.",
+  "note": "Deep fields only. Nothing here was tried by hand. The Coin and Ruler Balance is a design on paper. A ruler on a round pencil is fiddly, so the balance should be made easier with a pencil that has flat sides, or with the ruler hung from a thread at its middle. Coins must be of the same kind and year style, since coins of one value can differ in weight. Small differences mean the balance will usually be close to the rule and not exact, so the writer of the experiment should say 'about'. Coins are a choking risk for children under five. The body figures (4 centimetres, 30 centimetres, about seven times) are rounded adult values and a child's arm will differ. The story's weights are invented. No quiz answer should rest on a fact in the verify list. Fourth fact check 11 Dec 2026: 1 confirmed, 0 corrected, 0 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "The Coin and Ruler Balance: balance a 30 centimetre ruler across a flat-sided pencil, put a stack of same-kind coins at a measured distance on one side, and guess, then find, where fewer coins must sit on the other side to balance. Try at least four pairs, record number of coins and distance for each side, and look for the rule that number times distance matches. Then use the rule to predict a new case before testing it. Backup: hang the ruler from a thread tied at its middle and hang the coins in small paper cups or from tape.",
-  "verify": [
-   "Checked 2026-12-03: unverified after four searches, the door handle about 80 centimetres from the hinges (door widths of 80 to 90 centimetres are confirmed by Indian building-code guides, but the handle position is not sourced; text now says 'a usual home door')."
-  ],
+  "verify": [],
   "flashcard_words": [
    "lever",
    "fulcrum",

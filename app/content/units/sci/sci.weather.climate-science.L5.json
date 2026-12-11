@@ -658,13 +658,13 @@
     "link": "The Buddha was speaking mainly of suffering and the mind, and not of ice. The lesson's loops are a small, measurable case of the same shape: the heat depends on the ice, and the ice depends on the heat."
    },
    {
-    "source": "Bhagavad Gita, the teaching on the turning wheel",
-    "teaching": "Krishna describes a wheel. Living beings come from food, food comes from rain, and rain comes from the right actions of beings. He says that a person who takes from this wheel and does not help to turn it lives in vain.",
+    "source": "Bhagavad Gita 3.14 to 3.16, the teaching on the turning wheel",
+    "teaching": "Krishna describes a wheel. Living beings come from food, food comes from rain, rain comes from sacrifice, and sacrifice comes from doing one's duty. He says that a person who takes from this wheel and does not help to turn it lives in vain.",
     "link": "This is a teaching about duty, and its picture of rain is not a scientific one. The lesson does show a real wheel of the same kind. Living beings take from the air and give back to it, and so help to set the climate they live in."
    },
    {
     "source": "Tattvartha Sutra, by the Jain teacher Umasvati, the saying on mutual support",
-    "teaching": "The saying teaches that living beings exist by supporting one another. No being lives by their own effort alone.",
+    "teaching": "The saying teaches that the work of living beings is to help one another.",
     "link": "The lesson found that plants and the drifting life of the sea take in about half of the carbon dioxide people add each year. That is support of a kind that can be measured in tonnes."
    }
   ],
@@ -742,11 +742,10 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The main investigation is a model run on paper, so its results are exact sums and need no hedging: with the rules below, feedback number 0 ends at 1 step, a half ends at 1.5 steps, and 1 ends at 7 steps with all six ice counters gone. The helper who writes the experiment should have the child guess each result first, and should say plainly what the paper model leaves out (the damping loop, clouds, seasons). A sunny-day test of a dark and a light surface can be an optional extra, never the main investigation, because it depends on the weather. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Ice Strip Model (e1) is a paper model with exact sums: feedback 0 ends at 1, a half ends at 1.5 and 1 ends at 7 with all six counters gone. The cooling test (e2) uses hot tap water poured by a grown-up, never boiled water, and its results say 'usually'. The ice cube test (a1) needs a sunny spot and is outside the core path. The coin and rice activities, the role play (a4) and the project have not been tried at home. No part uses a flame or mains electricity.",
+  "note": "Deep fields only. The main investigation is a model run on paper, so its results are exact sums and need no hedging: with the rules below, feedback number 0 ends at 1 step, a half ends at 1.5 steps, and 1 ends at 7 steps with all six ice counters gone. The helper who writes the experiment should have the child guess each result first, and should say plainly what the paper model leaves out (the damping loop, clouds, seasons). A sunny-day test of a dark and a light surface can be an optional extra, never the main investigation, because it depends on the weather. Every fact below came from memory and must be checked on the web before publishing. No quiz answer should rest on a fact in this list. Routine parts: the Ice Strip Model (e1) is a paper model with exact sums: feedback 0 ends at 1, a half ends at 1.5 and 1 ends at 7 with all six counters gone. The cooling test (e2) uses hot tap water poured by a grown-up, never boiled water, and its results say 'usually'. The ice cube test (a1) needs a sunny spot and is outside the core path. The coin and rice activities, the role play (a4) and the project have not been tried at home. No part uses a flame or mains electricity. Fourth fact check 11 Dec 2026: 5 confirmed, 0 corrected, 2 softened, 2 still open, 0 need a home trial.",
   "main_investigation": "The Ice Strip Model: draw a strip of 10 squares and a number line for temperature starting at 0. Put white counters, for ice, on 6 squares. Rule 1, the push: move the temperature marker up 1 step, once. Rule 2, melting: for every whole step the marker stands above 0, one ice counter must be off the strip. Rule 3, the loop: each time a counter comes off, move the marker up by the feedback number. Repeat rules 2 and 3 until nothing changes. Run it with the feedback number set to 0, then a half, then 1, guessing each result first. Then run a push of 1 step down, adding ice, to see the loop work in the cooling direction.",
   "verify": [
-   "Checked 2026-12-03: unverified after repeated searches, the climate-model box size 'about 100 kilometres' (sources give about 100 to 250 km, hedged with 'about') and the half-hour step (now worded 'often about half an hour'); Judith Curry's and Gavin Schmidt's own views on model trust (their 2018 and 2022 papers were confirmed, their stated views were not read first-hand); Dansgaard's work in the 1950s (the 1964 Tellus paper was confirmed).",
-   "Checked 2026-12-03: unverified after repeated searches, cultural items: the Buddha's dependent arising, the Bhagavad Gita wheel teaching and the Tattvartha Sutra saying by Umasvati (left hedged as teachings of these traditions, not as claims of science)."
+   "Fourth check 11 Dec 2026: Judith Curry's view that natural ocean swings matter more than the models show, and Gavin Schmidt's own view on trusting models, still need first-hand reading."
   ],
   "flashcard_words": [
    "climate",

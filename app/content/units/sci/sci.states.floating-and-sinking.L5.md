@@ -77,7 +77,7 @@ To find density you need volume. A box is easy: multiply length, width and heigh
 **Definition:** A solid object with a density less than that of a liquid floats in it. An object with a greater density sinks.
 
 With mass and volume measured, materials can be listed by density, in grams per cubic centimetre. Cork is about 0.2. Teak is about 0.65. Ice and coconut oil are about 0.92. Water is 1. Glass is about 2.5. Aluminium is 2.7. Steel is about 7.8. Silver is 10.5, lead 11.3 and gold 19.3. Now compare each with water. Everything below 1 floats in water. Everything above 1 sinks. The rule holds for a piece of any size. Cutting a thing in half halves its mass and its volume together, so the density stays the same. And the rule works for any liquid, if you compare with that liquid's density.
-- e.g. Most woods float, but a few, such as ebony, have a density above 1 and sink.
+- e.g. Most woods float, but a few, such as some kinds of ebony, have a density above 1 and sink.
 - e.g. Mercury, the liquid metal in old thermometers, has a density of 13.6. A steel bolt floats on mercury.
 - e.g. A whole watermelon floats and a single grape sinks. Size is not what settles it. The density of each fruit does.
 - **Al-Biruni, working in Ghazni in the 11th century CE, and Al-Khazini, who wrote The Book of the Balance of Wisdom in Merv in about 1121 CE:** They measured the densities of metals and gems with overflow vessels and fine balances, and listed them in tables. Many of their values are close to modern ones. Jewellers used the tables to tell a true gem from a false one.

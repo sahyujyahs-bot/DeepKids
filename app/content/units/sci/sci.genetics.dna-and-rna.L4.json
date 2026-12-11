@@ -359,7 +359,7 @@
     },
     {
      "who": "James Watson and Francis Crick in later years",
-     "explanation": "Both are reported to have said later that her data were important to their model. Crick is reported to have said that she was only two steps from the structure herself."
+     "explanation": "Both are reported to have said later that her data were important to their model. Aaron Klug, who worked with Franklin and later studied her notebooks, said that she was only two steps from the structure herself."
     }
    ],
    "art": "A tall metal-and-card model of the double helix on a table, with four portraits around it of equal size: a woman and three men, and a fifth smaller portrait of a young student.",
@@ -703,12 +703,9 @@
   ]
  },
  "playtest": {
-  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It is a model made of paper, and the steps must say so: it tests whether the pairing rule alone is enough to rebuild a ladder, and does not show real DNA. It needs two people besides the child, or the child can rebuild the two halves at two different times without looking at the first result. Scissors need an adult nearby. The well-known banana or strawberry DNA extraction can be an optional extra with an adult, because it needs surgical spirit and the white strands seen are DNA mixed with other material. The laser and spring demonstration is described only as something to see at a science centre. The lesson never asks a child about their own family or body, and heredity examples avoid assuming who raises a child.",
+  "note": "Deep fields only. The investigation was planned on paper and has not been tried. It is a model made of paper, and the steps must say so: it tests whether the pairing rule alone is enough to rebuild a ladder, and does not show real DNA. It needs two people besides the child, or the child can rebuild the two halves at two different times without looking at the first result. Scissors need an adult nearby. The well-known banana or strawberry DNA extraction can be an optional extra with an adult, because it needs surgical spirit and the white strands seen are DNA mixed with other material. The laser and spring demonstration is described only as something to see at a science centre. The lesson never asks a child about their own family or body, and heredity examples avoid assuming who raises a child. Fourth fact check 11 Dec 2026: 3 confirmed, 1 corrected, 0 softened, 0 still open, 0 need a home trial.",
   "main_investigation": "Half a Ladder Is Enough: the child builds a paper ladder of 12 rungs using four colours for A, T, G and C and the pairing rule, then records the order. The child predicts what will happen, then cuts the ladder down the middle of every rung. Each half goes to a different person in a different room, with a pile of loose half-rungs and only the pairing rule. Each rebuilds a full ladder. The child compares the two new ladders with each other and with the record, and notes which strips are old and which are new. A second round copies the copies, with one builder asked to work fast, to see if mistakes appear and are passed on. Backup for a home with one adult: the adult rebuilds one half, and the child rebuilds the other without looking.",
-  "verify": [
-   "Checked 2026-12-03: unverified after two searches, Whether Franklin knew Photo 51 was shown to Watson, and when the Perutz report reached Crick and Watson (December 1952 or February 1953): sources conflict; the unit says accounts differ.",
-   "Checked 2026-12-03: unverified after two searches, What Watson and Crick later said about Franklin's data, and Crick's remark that she was two steps from the structure: no source returned; the unit says 'are reported to have said' and 'is reported to have said'."
-  ],
+  "verify": [],
   "flashcard_words": [
    "cell",
    "nucleus",

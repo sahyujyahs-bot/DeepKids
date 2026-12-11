@@ -99,7 +99,7 @@ To draw a force diagram, first choose one thing. Draw it as a small box or a dot
 - e.g. A dabba being pushed along a table: the pull of the Earth down, the normal force of the table up, the push of the hand forward and the friction of the table backward. Friction is the grip of a surface that acts against sliding.
 - e.g. A falling mango, if we leave out the air: one arrow only, the pull of the Earth.
 - **Engineers, who call this drawing a free-body diagram:** Engineers say that the thing is 'freed' from its surroundings. Every neighbour that touched it is rubbed out and replaced by the force that neighbour gave. They draw one for each beam of a bridge before any steel is ordered.
-- **Physics teachers who study how children learn, such as John Clement in the United States in 1982:** They found that many learners first draw an arrow in the direction a thing is moving, even when nothing pushes that way. They see the diagram as a tool for catching this mistake, because every arrow must have a giver.
+- **Physics teachers who study how students learn, such as John Clement in the United States in 1982:** They found that many learners first draw an arrow in the direction a thing is moving, even when nothing pushes that way. They see the diagram as a tool for catching this mistake, because every arrow must have a giver.
 ### How to find every force: gravity first, then go round the edge and stop at every touch · *defined*
 **Definition:** To list the forces on a thing, count gravity once, and then count each place where something touches the thing.
 
@@ -149,7 +149,7 @@ Rest a 1 kilogram packet on a tray and tilt the tray. Gravity still pulls straig
 **Definition:** The pull of gravity on a thing on a slope can be split into a part pressing into the slope and a part pointing down along the slope. The normal force balances the first part. Friction, or a hand, must balance the second.
 
 If the tray pushes less, what else holds the packet? Think of gravity's pull as doing two jobs at once. One part presses the packet into the tray. The normal force balances that part exactly. The other part pulls the packet down along the tray. On the flat this part is zero. At 30 degrees it is half the weight, and at 45 degrees it is about 71 parts in 100. Something must balance it, or the packet slides. On a rough tray, friction balances it. So the force diagram of a packet resting on a slope has three arrows: gravity straight down, the normal force straight out of the slope, and friction pointing up along the slope.
-- e.g. A ramp for wheelchairs in India is built to rise no more than 1 metre in every 12 metres of length. On so gentle a slope the part of gravity pulling a wheelchair backward is about 8 parts in 100 of its weight.
+- e.g. By India's accessibility guidelines, a ramp for wheelchairs should rise no more than 1 metre in every 12 metres of length. On so gentle a slope the part of gravity pulling a wheelchair backward is about 8 parts in 100 of its weight.
 - e.g. A playground slide is steep and smooth, so friction cannot balance the pull along the slide, and you go down.
 - e.g. Terraced rice fields in Nagaland turn one steep slope into many level steps, so soil and water are not pulled downhill.
 - **Simon Stevin, in the Netherlands, in 1586:** Stevin pictured a loop of chain with evenly spaced beads hung over a triangle with one steep side and one gentle side. The chain does not start to turn by itself. From this he worked out how much of a weight pulls along a slope, long before force arrows were used.
@@ -182,7 +182,7 @@ Where on the thing should the normal-force arrow start? Stand a tall book uprigh
 You know where the floor is with your eyes shut. Sensors in the skin of your soles respond to pressure and report to the brain many times a second. Deeper down, single cells sense being squeezed. In 2010 Bertrand Coste, working in the laboratory of Ardem Patapoutian, found two proteins that open like tiny gates when a cell is pressed. They are named Piezo1 and Piezo2. Bodies also change slowly in response to the normal force. In 1892 the surgeon Julius Wolff described how bone grows denser along the lines where it is loaded. Astronauts float with no floor pushing on them, and they lose about 1 to 1.5 parts in 100 of the bone in their hips each month. A tree who sways in wind grows a thicker trunk than a tree tied to a stake.
 - e.g. The bones of the arm that holds the racket grow thicker in people who play tennis for years.
 - e.g. A climbing root that meets a stone senses the push of the stone and grows round it.
-- e.g. Astronauts on the International Space Station exercise about two hours a day against springs and straps, so that their bones are pushed as a floor would push them.
+- e.g. Astronauts on the International Space Station exercise about two hours a day with machines and elastic straps, so that their bones are pushed as a floor would push them.
 - **Plant biologists such as Janet Braam, who in 1990 found genes in a plant that switch on within minutes of a touch:** Plants sense pushes and bends, and they change how they grow in answer. Braam named these the touch genes. A seedling brushed each day grows shorter and sturdier.
 - **Scientists who describe these changes only as chemistry:** Some scientists prefer to say that a pressed cell lets charged atoms in and a chain of chemical steps follows. They avoid the words 'sense' and 'answer' for a single cell. The steps they describe are the same.
 ### Is the normal force a force of its own, or a name for countless tiny pushes? · *idea*
@@ -687,11 +687,11 @@ In the evening the lane grew quiet, and the mist came down over the tea. Nilofer
    **Answer:** The table really pushes up on the phone. *Why:* Newton counts two forces, gravity and the table's push. Einstein drops gravity as a force. Both agree that the table pushes up, which is what the sensor feels.
 
 ## Applications
-- Ramps for wheelchairs, prams and trolleys in India are built to rise no more than about 1 metre in 12. On so gentle a slope the surface still holds up nearly all of the weight, and friction needs to hold very little.
+- Ramps for wheelchairs, prams and trolleys in India should rise no more than about 1 metre in 12. On so gentle a slope the surface still holds up nearly all of the weight, and friction needs to hold very little.
 - A sharp knife, a needle and a drawing pin all put a push on a very small area, so the pressure is large. A cook in a kitchen sharpens a knife so that the same hand pressure cuts more easily.
 - Buildings stand on wide footings of concrete under every wall. The footings spread the weight of the building over a bigger area of soil, so the pressure on the soil is low.
 - Weighbridges for lorries in India use load cells under a platform. Each load cell measures the push of the ground that holds the lorry up, and the total gives the lorry's weight.
-- Astronauts on the International Space Station exercise about two hours a day with springs and straps. This gives their bones and muscles a push like the push of a floor.
+- Astronauts on the International Space Station exercise about two hours a day with machines and elastic straps. This gives their bones and muscles a push like the push of a floor.
 - Hill farmers terrace steep slopes into flat steps, as in the rice fields of Nagaland. Soil and water are then held by the ground and not pulled downhill.
 
 ## Spotted around us

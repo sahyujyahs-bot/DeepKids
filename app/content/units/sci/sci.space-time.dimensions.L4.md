@@ -150,7 +150,7 @@ Now move the Flatland story up by one. A ball with four dimensions passes throug
 - e.g. August Möbius pointed out in 1827 that a turn through a fourth dimension would change a left-handed shape into a right-handed one.
 - e.g. A knot in a loop of string can always be undone in four dimensions, because the string has an extra direction in which to step past itself.
 - **Mathematicians:** These are proved results about four-dimensional geometry. They are as certain as any fact about cubes.
-- **Physicists and careful sceptics:** In the 1870s some people claimed that spirits lived in a fourth dimension and could untie knots from there. Tests found trickery. A mathematical possibility is not a report of something seen.
+- **Physicists and careful sceptics:** In the 1870s some people claimed that spirits lived in a fourth dimension and could tie knots in a sealed loop of string from there. Careful critics found that the tests left easy room for tricks. A mathematical possibility is not a report of something seen.
 ### Time is counted as a fourth dimension, of a different kind from the three of space · *defined*
 **Definition:** An event is something that happens at a place and a time. Fixing an event takes four numbers: three for where and one for when.
 
@@ -634,9 +634,9 @@ Devika looked at the white cloth, empty now, and then at her two hands.
    **Answer:** a colour on a phone screen, from red, green and blue → 3; a robot arm with six joints → 6; a seat in a cinema hall on one floor → 2; a meeting, with place and time → 4. *Why:* Each number is one separate thing that can change without changing the others.
 14. (draw) Draw five slices that a flat being sees when a ball passes through, in order.  
    **Answer:** A dot, a small circle, a big circle as wide as the ball, a small circle and a dot.. *Why:* The slices start as a point, grow, shrink and vanish.
-15. (mcq) Some people said in the 1870s that spirits in a fourth dimension untie knots. What did tests find?  
-   Options: The spirits were confirmed / Knots cannot be untied / Trickery. A possibility in mathematics is not something seen  
-   **Answer:** Trickery. A possibility in mathematics is not something seen. *Why:* Tests found tricks. A shape that fits in mathematics does not show that a real fourth direction exists.
+15. (mcq) Some people said in the 1870s that spirits in a fourth dimension tie knots in sealed string. What did careful critics find?  
+   Options: The spirits were confirmed / Knots cannot be untied / Room for tricks. A possibility in mathematics is not something seen  
+   **Answer:** Room for tricks. A possibility in mathematics is not something seen. *Why:* The tests left easy room for tricks. A shape that fits in mathematics does not show that a real fourth direction exists.
 
 ## Videos
 - **Exploring other dimensions - Alex Rosenthal and George Zaidan** (TED-Ed, 5 min) id `C6kn6nXMWF0`: To see how a shape with one more direction than the cube can be pictured. *Check:* 
