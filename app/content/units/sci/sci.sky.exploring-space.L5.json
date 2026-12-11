@@ -101,7 +101,7 @@
    "concept": "Where a satellite flies decides what it can do",
    "status": "defined",
    "definition": "An orbit is the path of a satellite. Low orbits give close, sharp views and short laps. High orbits give wide views and slow laps.",
-   "description": "A low Earth orbit is a few hundred kilometres up. The International Space Station flies at about 400 kilometres and goes round in about 92 minutes. Low orbits suit close pictures of the ground. A polar orbit passes over both poles, so as the Earth turns below, the satellite sees every place. A Sun-synchronous orbit is a polar orbit tilted so that the satellite crosses each place at the same local time of day, which makes pictures easy to compare. A medium orbit, about 20,000 kilometres up, suits navigation satellites. Their lap takes about 12 hours. A high orbit, about 36,000 kilometres up, has a lap of a whole day.",
+   "description": "A low Earth orbit is a few hundred kilometres up. The International Space Station flies at about 400 kilometres and goes round in about 92 minutes. Low orbits suit close pictures of the ground. A polar orbit passes over both poles, so as the Earth turns below, the satellite sees every place. A Sun-synchronous orbit is a polar orbit tilted so that the satellite crosses each place at the same local time of day. This makes pictures easy to compare. A medium orbit, about 20,000 kilometres up, suits navigation satellites. Their lap takes about 12 hours. A high orbit, about 36,000 kilometres up, has a lap of a whole day.",
    "examples": [
     "India's Cartosat satellites fly low and take sharp pictures of the land.",
     "The space station crosses the sky in about 5 minutes as a bright, steady dot that does not blink, brighter than any star. NASA's Spot the Station page tells when to look.",
@@ -169,7 +169,7 @@
    "concept": "Two satellites chasing each other weighed the water under north India",
    "status": "defined",
    "definition": "GRACE was a pair of satellites that followed each other round the Earth. Changes in the gap between them showed where the Earth's pull was stronger or weaker.",
-   "description": "A heavy place on the Earth pulls a passing satellite a little more. GRACE had two satellites about 220 kilometres apart. When the first passed over a heavier patch, it sped up slightly, and the gap changed. A very exact measure of the gap, to a fraction of the width of a hair, gave a map of the Earth's pull each month. Since water is heavy, the map showed where water gathers and where it leaves. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti used GRACE to show that groundwater under Rajasthan, Punjab and Haryana was falling by about 18 cubic kilometres each year.",
+   "description": "A heavy place on the Earth pulls a passing satellite a little more. GRACE had two satellites about 220 kilometres apart. When the first passed over a heavier patch, it sped up slightly, and the gap changed. A very exact measure of the gap, to a fraction of the width of a hair, gave a map of the Earth's pull each month. Since water is heavy, the map showed where water gathers and where it leaves. In 2009 Matthew Rodell, Isabella Velicogna and James Famiglietti used GRACE data. They showed that groundwater under Rajasthan, Punjab and Haryana was falling by about 18 cubic kilometres each year.",
    "examples": [
     "18 cubic kilometres is about 18 trillion litres of water a year.",
     "The same pair of satellites measured ice melting in Greenland and Antarctica.",
@@ -287,7 +287,7 @@
    "concept": "A whisper across space: how a 23-watt radio on Voyager is heard 24 billion kilometres away",
    "status": "defined",
    "definition": "The Deep Space Network is a set of huge radio dishes round the world that talk to spacecraft far from the Earth. India has its own deep space dishes near Bengaluru.",
-   "description": "Voyager 1 is more than 24 billion kilometres from the Earth, farther than any other made thing. Its radio has a power of about 23 watts, about that of a fridge light. By the time the signal reaches the Earth, it is almost unimaginably faint. To catch it, people use dishes as wide as 70 metres. They also send each bit of a message slowly, repeat it and add extra bits, so that the real message can be pulled out of the noise. India's Deep Space Network has a 32-metre dish and an 18-metre dish at Byalalu near Bengaluru. They have been used for Chandrayaan and Mangalyaan.",
+   "description": "Voyager 1 is more than 24 billion kilometres from the Earth, farther than any other made thing. Its radio has a power of about 23 watts, about that of a fridge light. By the time the signal reaches the Earth, it is almost unimaginably faint. To catch it, people use dishes as wide as 70 metres. They also send each bit of a message slowly and add extra bits. Then the real message can be pulled out of the noise. India's Deep Space Network has a 32-metre dish and an 18-metre dish at Byalalu near Bengaluru. They have been used for Chandrayaan and Mangalyaan.",
    "examples": [
     "Voyager's message takes more than 23 hours to arrive, so a question and its answer take about two days.",
     "A message from Mars takes between about 3 and 22 minutes, depending on where the two planets are. So rovers drive themselves between messages.",
@@ -542,8 +542,8 @@
   "practice": {
    "title": "Five messages from a room",
    "mins": 3,
-   "say": "Sit still and close your eyes for one minute. In your head, list five messages that reach you from the room: a sound, the touch of the chair, a smell, the warmth on your skin and the light through your eyelids. Then open your eyes and notice how many more messages arrive at once. Which message told you most about the room?",
-   "kid": "Sit still and close your eyes for one minute. Find five messages from the room: a sound, a touch, a smell, warmth and the light through your eyelids. Then open your eyes. Which message told you most?"
+   "say": "Sit still and close your eyes for one minute. In your head, list five messages that reach you from the room: a sound, the touch of the chair, a smell, the heat on your skin and the light through your eyelids. Then open your eyes and notice how many more messages arrive at once. Which message told you most about the room?",
+   "kid": "Sit still and close your eyes for one minute. Find five messages from the room: a sound, a touch, a smell, heat and the light through your eyelids. Then open your eyes. Which message told you most?"
   },
   "ask": [
    "If every place is known by messages, what is different about a place you have never visited and one you live in?",

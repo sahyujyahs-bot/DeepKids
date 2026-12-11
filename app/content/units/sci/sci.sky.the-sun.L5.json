@@ -124,7 +124,7 @@
    "concept": "Light needs about 100,000 years to climb out of the Sun, because each step goes in a new direction",
    "status": "defined",
    "definition": "A random walk is a path of many short steps, each in a random direction. It takes you far less far from the start than a straight path of the same steps.",
-   "description": "Light moves fast, but not in a straight line inside the Sun. The gas there is so thick that light travels only a tiny distance, about a centimetre or less, before it is soaked up and sent out again in a new, random direction. This happens over and over, more times than any number you know. A straight run from the core to the surface, about 700,000 kilometres, would take light about 2 seconds. The random path takes somewhere between 10,000 and 170,000 years. Many books say 100,000. Double the radius of a random walk, and it takes about four times as many steps. Then the outer part of the Sun boils, and rising gas carries the heat the last stretch. Light crosses to us in 8 minutes.",
+   "description": "Light moves fast, but not in a straight line inside the Sun. The gas there is so thick that light travels only a tiny distance, about a centimetre or less. Then it is soaked up and sent out again in a new, random direction. This happens over and over, more times than any number you know. A straight run from the core to the surface, about 700,000 kilometres, would take light about 2 seconds. The random path takes somewhere between 10,000 and 170,000 years. Many books say 100,000. Double the radius of a random walk, and it takes about four times as many steps. Then the outer part of the Sun boils, and rising gas carries the heat the last stretch. Light crosses to us in 8 minutes.",
    "examples": [
     "In a dense crowd at a temple festival, you can see a gate 50 metres away and still take a very long time to reach it, if every nudge sends you in a random direction.",
     "Light now on a window left the Sun's surface 8 minutes ago, but the heat in it was made in the core thousands of years before.",
@@ -318,7 +318,7 @@
    "concept": "The Carrington storm of 1859 shows what the Sun can do to a world full of wires",
    "status": "defined",
    "definition": "A Carrington-class storm is the strongest kind of space storm on record, named after the storm of September 1859.",
-   "description": "On 1 September 1859, two English astronomers, Richard Carrington and Richard Hodgson, each saw a patch of a huge sunspot group flare up in white light for a few minutes. About 17 hours later, a great storm hit the Earth. Aurora were seen as far south as the Caribbean. Telegraph lines failed in Europe and North America, and some operators felt shocks. A few lines even worked for a while with their batteries switched off, on current from the sky alone. Today we depend on satellites, long power lines and radio, so a storm like that could do serious harm. Nobody can say when the next will come.",
+   "description": "On 1 September 1859, two English astronomers, Richard Carrington and Richard Hodgson, each saw a huge sunspot group flare up. A patch of it shone in white light for a few minutes. About 17 hours later, a great storm hit the Earth. Aurora were seen as far south as the Caribbean. Telegraph lines failed in Europe and North America, and some operators felt shocks. A few lines even worked for a while with their batteries switched off, on current from the sky alone. Today we depend on satellites, long power lines and radio, so a storm like that could do serious harm. Nobody can say when the next will come.",
    "examples": [
     "In July 2012 a cloud as strong as the 1859 one crossed the Earth's orbit, but the Earth had passed that spot about a week earlier.",
     "Magnetometers at Colaba Observatory in Bombay, now Mumbai, recorded great storms in the 1800s, and the records are still studied.",
@@ -333,7 +333,7 @@
    "concept": "Sun-like stars sometimes have flares far bigger than any seen on the Sun, and tree rings may show that the Sun did too",
    "status": "debated",
    "definition": "A superflare is a flare thousands of times stronger than the biggest flares seen on the Sun in modern times.",
-   "description": "The Kepler space telescope watched about 100,000 Sun-like stars for years and found superflares on some of them. Early work said a star like the Sun might have one every few hundred years. Later studies gave much longer waits, of several thousand years. Has the Sun had one? In 2012 Fusa Miyake, a Japanese physicist, found that rings in Japanese cedar trees from the year 774 or 775 CE held a sudden jump in carbon-14. It was as if a huge burst of radiation had struck the Earth in a single year. Other jumps have been found since. What caused them? A giant solar flare is one idea, and there are others.",
+   "description": "The Kepler space telescope watched about 100,000 Sun-like stars for years and found superflares on some of them. Early work said a star like the Sun might have one every few hundred years. Later studies gave much longer waits, of several thousand years. Has the Sun had one? In 2012 Fusa Miyake, a Japanese physicist, studied rings of Japanese cedar trees. The rings from the year 774 or 775 CE held a sudden jump in carbon-14. It was as if a huge burst of radiation had struck the Earth in a single year. Other jumps have been found since. What caused them? A giant solar flare is one idea, and there are others.",
    "examples": [
     "Carbon-14 is made when fast particles from space hit the air, and trees take it in as they grow. A jump in one ring is a record of a burst that year.",
     "The jump of 774 to 775 CE was about 20 times bigger than the normal rise and fall from the cycle.",
@@ -548,7 +548,7 @@
    "evidence": "In the Coin Walk, the number of steps depended on the winding path, not on how fast each step was. Neutrinos from the core and light from the surface also reach us at very different times, though both left the core in the same moment."
   },
   "three": {
-   "who_am_i": "The warmth in your body came from food, and the food from sunlight caught by plants. So you carry heat whose long climb out of the Sun began before any city was built. You have no single age, because your atoms, your warmth and your body each began at a different time.",
+   "who_am_i": "The heat in your body came from food, and the food from sunlight caught by plants. So you carry heat whose long climb out of the Sun began before any city was built. You have no single age, because your atoms, your heat and your body each began at a different time.",
    "what_is_life": "Nearly all life on land runs on sunlight caught by plants and algae. A leaf takes in light that was made in the core before there were cities, and uses it within a moment to make sugar. Life is a way of catching light and passing it on.",
    "what_is_this_world": "The world is joined by messages that travel at different speeds. Light, neutrinos, the wind and the storm clouds leave the Sun together and arrive at different times. What we call the Sun now is a mix of old news and new news."
   },
@@ -587,8 +587,8 @@
   "practice": {
    "title": "Sunlight on your hands",
    "mins": 3,
-   "say": "Find a patch of sunlight on the floor, a table or a wall, in a room or on a balcony. Never look at the Sun. Put your hands in the patch and keep your eyes on your hands. Feel the warmth. Take six slow breaths. As you breathe in, think: this light left the Sun 8 minutes ago. As you breathe out, think: the heat in it began its climb long before any city. Then take your hands out of the light.",
-   "kid": "Find a patch of sunlight on the floor. Never look up at the Sun. Put your hands in the patch and look only at your hands. Feel the warmth, and breathe slowly six times. Think: this light is 8 minutes old, and its heat is much older."
+   "say": "Find a patch of sunlight on the floor, a table or a wall, in a room or on a balcony. Never look at the Sun. Put your hands in the patch and keep your eyes on your hands. Feel the heat on your hands. Take six slow breaths. As you breathe in, think: this light left the Sun 8 minutes ago. As you breathe out, think: the heat in it began its climb long before any city. Then take your hands out of the light.",
+   "kid": "Find a patch of sunlight on the floor. Never look up at the Sun. Put your hands in the patch and look only at your hands. Feel the heat, and breathe slowly six times. Think: this light is 8 minutes old, and its heat is much older."
   },
   "ask": [
    "A letter has two ages, the day it was written and the day it was read. Which do you count, and why does it matter?",

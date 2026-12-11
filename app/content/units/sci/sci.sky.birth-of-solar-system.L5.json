@@ -1,0 +1,696 @@
+{
+ "id": "sci.sky.birth-of-solar-system.L5",
+ "title": "How the solar system was born: why rocky planets are close to the Sun and giants are far away",
+ "level": 5,
+ "summary": {
+  "text": "Four small rocky planets circle close to the Sun, and four giants circle far away. Why are they sorted like this, if one cloud made them all? In this lesson you find the line in the old cloud where ice could survive, follow how dust grew into planet cores, and see why some cores caught gas and others did not. You also see why scientists still argue about how giant planets begin, and why planet families round other stars do not look like ours.",
+  "art": "A flat spinning disc of gas and dust round a young Sun, with a dotted circle marking the frost line and small rocky bodies inside and large icy bodies outside it."
+ },
+ "intro": {
+  "hook": "List the eight planets by their distance from the Sun. The first four are small and rocky. The next four are huge, made mostly of gas and ice. Nothing in the list says why they are sorted this way. If one cloud made them all, why did it not make a jumble?",
+  "text": "The answer begins with a line in the old cloud. It was a place where the cold began to be deep enough for ice. In this lesson you find that line, with a ruler and some ice. Then you follow how dust grew into planet cores, how some cores caught gas, and where the best ideas still disagree. You also see why our own family of planets may be only one of many kinds.",
+  "art": "A girl laying a steel ruler with one end in a bowl of ice, a planet table on the page beside her, and a drawing of the Sun and eight planets above."
+ },
+ "outcomes": [
+  "I can list the clues that any story of the solar system's birth has to explain.",
+  "I can say why the cloud idea beat its rivals, and what problem about spin it had to solve.",
+  "I can say where each planet sits in astronomical units, and what each is made of.",
+  "I can explain what a frost line is and why there was more than one.",
+  "I can explain why the old cloud was hot near the Sun and cold far away.",
+  "I can describe how a core grows, and why only some cores caught gas.",
+  "I can name two ways that giant planets may form, and one reason each is doubted.",
+  "I can say why planet families round other stars do not look like ours."
+ ],
+ "explanations": [
+  {
+   "concept": "Any story of the solar system's birth has to explain seven clues",
+   "status": "defined",
+   "definition": "A theory has to explain all the clues, not only one. The solar system gives at least seven.",
+   "description": "Look at the solar system from above the Sun's north pole. Clue one: all eight planets go round the Sun the same way. Clue two: their orbits lie almost in one flat plane, within about 7 degrees of each other. Clue three: the orbits are nearly circles. Clue four: the Sun spins the same way too. Clue five: the four planets near the Sun are small and rocky, and the four far away are large. Clue six: the oldest meteorites, and rocks from the Moon and the Earth, are all about 4.4 to 4.57 billion years old. Clue seven: the Sun holds 99.86 percent of the mass but only a tiny share of the spin. A theory that explains only one clue is weak. One that explains all seven is strong.",
+   "examples": [
+    "Most moons go round their planets in that same direction too, in a flat plane.",
+    "Think of seven witnesses in a case. A story that fits one witness and not the rest is not enough.",
+    "Comets fall in from every direction. That shows that the far cloud they come from is round, while the planets come from a flat disc."
+   ],
+   "perspectives": [],
+   "one_view": "These clues are measured facts, so there is one honest view of them. The ideas that explain them differ, and come in the next cards.",
+   "art": "The solar system drawn from above and from the side, with arrows for the direction of each orbit and a thin flat plane marked.",
+   "context": "This card lists what any theory of the solar system's birth has to explain."
+  },
+  {
+   "concept": "Several stories were tried, and one spinning cloud won",
+   "status": "defined",
+   "definition": "The nebular hypothesis says the Sun and planets formed from one spinning cloud of gas and dust. It was proposed in the 1700s and rebuilt in the 1900s.",
+   "description": "In 1734 Emanuel Swedenborg, and in 1755 Immanuel Kant, suggested that the Sun and planets grew from one spinning cloud. In 1796 Pierre-Simon Laplace described it in more detail. Rivals appeared. In 1749 Georges-Louis Leclerc de Buffon said a comet hit the Sun and flung out the matter for the planets. Around 1900, Thomas Chamberlin and Forest Moulton said a star passing close pulled out a stream of gas. These ideas explained a few clues but made planet families very rare. In 1939 Lyman Spitzer showed that hot gas torn from the Sun would spread out and not clump. By the 1970s the cloud idea was back, rebuilt with more careful physics.",
+   "examples": [
+    "Buffon's idea needs one rare crash. The cloud idea needs only what clouds do all the time.",
+    "A good theory sticks its neck out. The cloud idea predicted discs round young stars, and the discs were found.",
+    "Telescopes now show discs of gas and dust round hundreds of young stars."
+   ],
+   "perspectives": [
+    {
+     "who": "Immanuel Kant, a philosopher, in 1755, and Pierre-Simon Laplace, a mathematician, in 1796",
+     "explanation": "Nature may form worlds by its own laws, from a spinning cloud that shrinks and flattens. Laplace gave the idea in detail, with rings of gas shed by the shrinking Sun that each become a planet."
+    },
+    {
+     "who": "Buffon in 1749, and Chamberlin and Moulton around 1900",
+     "explanation": "Planets came from a rare accident, a comet or a passing star pulling matter from the Sun. These ideas fit the flat, same-way pattern, but they would make planets extremely rare. Later calculations showed the matter would not clump."
+    },
+    {
+     "who": "The Tolkappiyam, an old Tamil grammar, in its section on the nature of things",
+     "explanation": "The world is a mixing of five, earth, fire, water, air and sky. This is not a theory of planets. It is an old way of saying that the variety of things comes from mixing. It cannot be tested by measuring."
+    },
+    {
+     "who": "The Taittiriya Upanishad, 2.1",
+     "explanation": "From the Self came space, from space air, from air fire, from fire water and from water the earth. It is a teaching about things unfolding in order, one from another. It is not a test of how planets formed."
+    }
+   ],
+   "art": "A row of four sketches: a swirling cloud, a comet hitting the Sun, a star passing and a flat disc with a bright centre.",
+   "context": "This card shows how the cloud idea beat its rivals and how old thinkers also saw order in how things began."
+  },
+  {
+   "concept": "The Sun holds almost all the mass but almost none of the spin, and that nearly sank the cloud idea",
+   "status": "idea",
+   "definition": "Angular momentum is the amount of spin a system has. It cannot just vanish. The Sun holds 99.86 percent of the mass of the solar system but only a tiny share of its spin.",
+   "description": "When a cloud shrinks, it must spin faster, like a skater who pulls in her arms. If the Sun had kept all the spin of the cloud, it would spin so fast that it would fly apart. In fact, the Sun turns once in about 25 days, quite slowly. Almost all the spin of the solar system, about 99 percent, is in the orbits of the planets. Jupiter alone holds about 60 percent. So spin must have been carried out of the middle into the disc. Laplace's version failed here. Today scientists think that magnetic fields and winds carry the spin out, though the details are still being worked out.",
+   "examples": [
+    "Turn slowly on the spot with your arms stretched out, then pull them in. You turn faster.",
+    "The Sun's equator turns at about 2 kilometres each second, while Jupiter moves round the Sun at about 13 kilometres each second.",
+    "In 1974 Donald Lynden-Bell and Jim Pringle showed that in a disc, a little material can move out and carry away the spin while most falls inward."
+   ],
+   "perspectives": [
+    {
+     "who": "Hannes Alfvén, a Swedish physicist, in 1942",
+     "explanation": "The young Sun's magnetic field could act like a brake, passing spin to the gas round it, which then flows outward."
+    },
+    {
+     "who": "Donald Lynden-Bell and Jim Pringle, in 1974",
+     "explanation": "In a disc of gas, friction between rings lets most of the gas sink inward and a little spread outward. The part that spreads out carries the spin."
+    },
+    {
+     "who": "Researchers who study winds blowing off the surface of discs, such as Roger Blandford and David Payne in 1982",
+     "explanation": "Magnetic winds that flow off the disc can carry away spin from the whole disc, not only from its edge."
+    }
+   ],
+   "art": "A skater with arms out and then in, and a young Sun with a disc, arrows of spin carried outward along magnetic lines.",
+   "context": "This card shows the hardest problem for the cloud idea, and how scientists think it was solved."
+  },
+  {
+   "concept": "A table of the planets shows the pattern: distance, density and weight",
+   "status": "defined",
+   "definition": "An astronomical unit, or AU, is the average distance from the Earth to the Sun, about 150 million kilometres. It is a handy ruler for the planets.",
+   "description": "Measure the planets in AU. Mercury is 0.39, Venus 0.72, Earth 1, Mars 1.52, Jupiter 5.2, Saturn 9.6, Uranus 19.2 and Neptune 30.1. Now look at density, how much is packed into each cubic centimetre. The four near ones are 3.9 to 5.5 grams, rock and metal. The giants are 0.7 to 1.6 grams, mostly gas and ice. Now weigh them. The four rocky planets together weigh only about 2 Earths. The four giants together weigh about 445 Earths, about 225 times as much. The sorting is sharp. Between Mars and Jupiter lies the asteroid belt, at about 2.2 to 3.3 AU.",
+   "examples": [
+    "Light takes about 8 minutes from the Sun to the Earth, about 43 minutes to Jupiter and about 4 hours to Neptune.",
+    "Jupiter alone weighs about 2.5 times as much as all the other planets together.",
+    "The Earth is the densest of the eight planets, because its own weight squeezes its rock and metal."
+   ],
+   "perspectives": [],
+   "one_view": "The table is measured, and the numbers are agreed. Why it has this pattern is the question for the rest of the lesson.",
+   "art": "A strip with the Sun at one end and eight planets placed by distance, small rocky ones in a group on the left and four large ones on the right, with the asteroid belt marked between.",
+   "context": "This card gives the numbers that the rest of the lesson sets out to explain."
+  },
+  {
+   "concept": "The cloud round the young Sun was hot near the Sun and cold far away",
+   "status": "defined",
+   "definition": "A dark rock in sunlight settles at a temperature that depends on how strong the sunlight is. The farther from the Sun, the weaker the sunlight, and the colder the rock.",
+   "description": "Sunlight spreads out as it travels. At twice the distance it is four times weaker, and at 5 times the distance it is 25 times weaker. A dark rock at the Earth's distance, with no air to warm it, settles near 5 degrees Celsius. At Jupiter's distance, where sunlight is 27 times weaker, the same rock settles near minus 150 degrees. At Neptune's distance it settles near minus 220 degrees. This is a simple model. The real young disc also had heat from falling gas, and its thick layers shaded its middle. The young Sun was only about 70 percent as bright as today. But the main pattern holds: hot inside, cold outside.",
+   "examples": [
+    "A patch of sunlight on a floor feels warm and the shade beside it feels cool. Move far from a source of heat and the heat fades.",
+    "Telescopes can map the temperature of discs round young stars, and they find the heat falling outward.",
+    "The same fall with distance is why Mercury is baked and Neptune is frozen."
+   ],
+   "perspectives": [],
+   "one_view": "The temperatures are model values. Real discs also have heat from falling gas and from their own thick layers, so the exact numbers are debated, though the pattern is not.",
+   "art": "A bar from hot red near a young Sun to cold blue far from it, with temperatures marked at the distances of the Earth, Jupiter and Neptune.",
+   "context": "This card shows why the old cloud had a warm inner part and a cold outer part."
+  },
+  {
+   "concept": "At about 3 AU, water turned from vapour to ice: the frost line",
+   "status": "defined",
+   "definition": "The frost line, or snow line, is the distance from the Sun beyond which water is frozen into ice grains instead of staying as vapour.",
+   "description": "In the thin gas of the young cloud, water freezes at about minus 120 degrees Celsius, much colder than in a freezer. In the cloud round the young Sun, that temperature was reached at about 3 AU, or about 450 million kilometres. That is in the middle of today's asteroid belt. Inside the line, water stayed as vapour, and only rock and metal were solid. Outside the line, water also became ice grains. So the building material changed at a line. The line was not fixed. It moved inward as the cloud cooled and outward as the Sun grew brighter. Best estimates put it between 2 and 5 AU at different stages.",
+   "examples": [
+    "Ceres, the biggest object in the asteroid belt, is about a quarter water by weight.",
+    "The asteroids in the inner belt are mostly dry rock, and those in the outer belt are darker and richer in water-bearing minerals.",
+    "In the Cold Ruler Line, breath fogged only on the cold part of a steel ruler, and a sharp line divided the fog from no fog."
+   ],
+   "perspectives": [
+    {
+     "who": "Many planet-formation researchers, who use about 2.7 to 3 AU for the early snow line",
+     "explanation": "Models of the young disc, and the sort of asteroids found at each distance, place the line near the middle of the belt."
+    },
+    {
+     "who": "Rebecca Martin and Mario Livio, who calculated the snow line's movement in 2012",
+     "explanation": "The line moved a good deal as the disc changed. It could have been much farther out when the disc was young and hot, and moved inward later. So no single value is right for all times."
+    }
+   ],
+   "art": "The Sun with a dotted circle at 3 AU, rock grains inside and rock grains coated in white ice outside, with the asteroid belt on the circle.",
+   "context": "This card names the line that sorts the planets, and says where it was."
+  },
+  {
+   "concept": "There was more than one line, and each kind of ice froze at its own distance",
+   "status": "defined",
+   "definition": "Each material freezes at its own temperature, so each had its own frost line at its own distance.",
+   "description": "Water was not the only thing that froze. Water froze at about minus 120 degrees Celsius. Carbon dioxide needed about minus 200, and carbon monoxide about minus 250. So each had its own line, and the colder ones lay farther out. The farther from the Sun, the more kinds of gas turned to ice. Comets and the icy bodies beyond Neptune carry these frozen gases, which is why a comet gives off carbon dioxide and carbon monoxide as it warms. In 2013 the ALMA telescope in Chile saw the carbon monoxide line in the disc of a young star, TW Hydrae, at about 30 AU. That is about as far as Neptune is from the Sun.",
+   "examples": [
+    "Pluto's surface has ices of nitrogen, methane and carbon monoxide, which the New Horizons spacecraft found in 2015.",
+    "A comet's tail begins when the Sun's heat turns its ice to gas.",
+    "A cold glass of water in a humid kitchen gathers drops on the outside. The glass is below the temperature at which water vapour turns to liquid."
+   ],
+   "perspectives": [],
+   "one_view": "The freezing temperatures are measured in laboratories, and ALMA has seen one line directly. The exact distances in our own disc are model values.",
+   "art": "A series of circles round a star, labelled water, carbon dioxide and carbon monoxide at increasing distance, with an arrow pointing outward.",
+   "context": "This card shows that the water line is only the first of several."
+  },
+  {
+   "concept": "Beyond the water line there was about three times more to build with",
+   "status": "defined",
+   "definition": "Solid material is what planet cores are built from. Ices added to the rock and metal and raised the supply of solid material beyond the line.",
+   "description": "The old cloud was mostly hydrogen and helium, about 98 percent of its mass. The rest was heavier things: rock and metal, and ices such as water, ammonia and methane. Inside the frost line, only rock and metal could be solid. That was a thin share, only about half of one percent of the cloud's mass. Outside the line, ices could be solid too. Together, rock, metal and ices made up about one and a half percent. So a growing core beyond the line found about three times more building material in its path. Where a planet began decided how much it had to build with.",
+   "examples": [
+    "Rock and metal are about 0.5 percent of a cloud's mass. Add the ices and the total is about 1.5 percent.",
+    "Jupiter and Saturn, at 5.2 and 9.6 AU, sit beyond the line. Mars, at 1.5 AU, sits inside it, and is small: 0.107 Earth masses.",
+    "A cook with only the dry store can make less than a cook who also has the cold room."
+   ],
+   "perspectives": [],
+   "one_view": "The shares of rock, metal and ice come from the make-up of the Sun and meteorites, and agree within some tens of percent. How far this alone explains the giants is argued in later cards.",
+   "art": "Two piles of building blocks: a small pile of rock and metal for inside the line, and a pile about three times as tall of rock, metal and white ice for outside.",
+   "context": "This card shows why more could be built beyond the line."
+  },
+  {
+   "concept": "A headwind in the gas made boulders spiral in towards the Sun",
+   "status": "idea",
+   "definition": "Gas in a disc is held up partly by its own pressure, so it goes round a little slower than a solid body at the same distance. A pebble in that gas feels a steady headwind and loses speed.",
+   "description": "A rock on its own would go round the Sun at a certain speed. But gas in the cloud is also pushed outward by its own pressure, so it goes a little slower, by about 50 metres each second. A pebble moving through the gas meets a headwind, like a cyclist on a windy road. The headwind slows the pebble, so it drifts inward. Boulders about a metre wide drift fastest, and could fall into the Sun in about a hundred years. That is a big problem. Pebbles must grow into larger bodies faster than they drift away. The drift also carries rock and ice inward from outside.",
+   "examples": [
+    "A cyclist loses speed against the wind, and a pebble loses speed against the gas.",
+    "A fine dust grain goes with the gas and hardly drifts. A boulder drifts most. A rock many kilometres wide hardly feels the wind.",
+    "Images from the ALMA telescope show dusty rings in discs, which may be places where drifting pebbles pile up."
+   ],
+   "perspectives": [],
+   "one_view": "The headwind follows from simple physics, and many teams have worked it out since Stuart Weidenschilling in 1977. How bodies survive it and grow is still an open question.",
+   "art": "A cyclist leaning into a wind, and beside it a pebble in a disc with arrows for gas speed and pebble speed, the pebble spiralling in.",
+   "context": "This card shows how solid grains moved inward through the gas of the young disc."
+  },
+  {
+   "concept": "At the frost line, drifting ice turns to vapour and then refreezes, building a bank of ice",
+   "status": "idea",
+   "definition": "A cold trap is a place where a gas that drifts in turns back to a solid. At the frost line, water vapour that spreads outward freezes again, so ice collects there.",
+   "description": "Ice-coated pebbles from farther out drift inward on the headwind. When they cross the frost line, the ice turns to vapour. The vapour spreads, as steam spreads from a pot, in all directions. Some of it drifts outward again and freezes onto grains beyond the line. So water is trapped and piles up just outside the line, like a queue at a gate that keeps getting longer. In 1988 David Stevenson and Jonathan Lunine suggested that this pile-up could build Jupiter's core quickly, just beyond the line. The idea is still being tested.",
+   "examples": [
+    "A cold glass in a humid afternoon gathers drops. Water vapour meets a cold surface and turns back into a liquid.",
+    "Jupiter sits at 5.2 AU, a little beyond where most models put the early snow line.",
+    "Computer models show that a bank of ice can make dense, fast-growing rocks."
+   ],
+   "perspectives": [
+    {
+     "who": "David Stevenson and Jonathan Lunine in 1988, and Shigeru Ida and Tristan Guillot in 2016",
+     "explanation": "The cold trap piles up solid material right at the line, which makes the first big cores form there and quickly."
+    },
+    {
+     "who": "Researchers who find the trap too weak or too short-lived",
+     "explanation": "They say that the pile-up may be too small to build a core, and that other pile-up places, such as a pressure bump in the gas, may matter more."
+    }
+   ],
+   "art": "A line across a disc, ice grains drifting in from the right, melting to vapour at the line and a bank of new ice growing just outside it.",
+   "context": "This card shows how the frost line could have helped to start the first giant planet."
+  },
+  {
+   "concept": "A giant planet begins as a core of about ten Earths, then catches gas in a race against the clock",
+   "status": "idea",
+   "definition": "Core accretion is the idea that a giant planet first builds a solid core, and when the core is heavy enough, its gravity pulls in a thick envelope of gas.",
+   "description": "A growing core pulls on the gas around it. While the core is small, the gas leaks away. When the core reaches about 10 times the mass of the Earth, its gravity can hold a thick atmosphere. Then the gas piles on faster and faster. Jupiter ended with about 318 Earth masses, most of it gas. But there is a deadline. The gas of a disc lasts only a few million years, and by about 10 million years most is gone. A core that finishes too late finds the gas gone. So a giant planet is the winner of a race between a growing core and a fading disc.",
+   "examples": [
+    "Saturn has about 95 Earth masses, and its core is estimated at a few to a few tens of Earth masses.",
+    "Among young stars, about half still have discs at about 3 million years, and almost none by about 10 million years.",
+    "Measurements by the Juno spacecraft since 2016 suggest that Jupiter's core is not a hard solid ball but a fuzzy mix."
+   ],
+   "perspectives": [],
+   "one_view": "Core accretion is the most widely used idea, and the next but one card gives its main rival.",
+   "art": "A bar showing a core growing in steps from 1 to 10 Earth masses, then a thick cloud of gas piling on, with a clock running down beside it.",
+   "context": "This card shows how a giant planet may start with a core and then catch gas."
+  },
+  {
+   "concept": "Uranus and Neptune are ice giants, because their cores grew too slowly to catch much gas",
+   "status": "idea",
+   "definition": "Ice giants are planets made mostly of water, ammonia and methane ices and rock, with only a thin outer layer of hydrogen and helium.",
+   "description": "Far from the Sun, everything takes longer. A planet's orbit is longer, and the material is thinner. Jupiter takes 11.9 years to go round the Sun. Neptune takes 165 years, nearly 14 times as long. A core meets new material much less often at Neptune's distance, so it grows more slowly. By the time Uranus and Neptune had cores of 10 to 15 Earth masses, most of the gas was gone. They caught only a few Earth masses of hydrogen and helium. Uranus weighs about 14.5 Earths, and Neptune about 17. They are called ice giants, though the inside is a hot, dense fluid and not ice as we know it.",
+   "examples": [
+    "Orbit times: Jupiter 11.9 years, Saturn 29.5, Uranus 84 and Neptune 165.",
+    "Only Voyager 2 has visited Uranus, in 1986, and Neptune, in 1989. We know much less about ice giants than about any other planet.",
+    "Many planets found round other stars are about the size of Neptune, so ice giants may be the most common giants of all."
+   ],
+   "perspectives": [],
+   "one_view": "The sizes and orbit times are measured. Exactly how Uranus and Neptune formed so far out, in so thin a disc, is a known difficulty, and it is listed among the open questions.",
+   "art": "Four giants in a row with their orbit times marked and the thickness of their gas layers drawn, thick for Jupiter and Saturn, thin for Uranus and Neptune.",
+   "context": "This card shows why the two outer giants are different from Jupiter and Saturn."
+  },
+  {
+   "concept": "How are giant planets made: from a core growing up, or from a clump of gas collapsing at once?",
+   "status": "debated",
+   "definition": "Core accretion builds a giant from a solid core that catches gas. Disc instability says a clump of gas in the disc can collapse directly into a giant planet.",
+   "description": "Scientists have two main ideas. Core accretion, developed by James Pollack and colleagues in 1996, grows a core first and then catches gas. It takes a few million years. Disc instability was proposed by Gerard Kuiper in 1951 and revived by Alan Boss in 1997. It says a heavy, cool disc can break into clumps. Each clump shrinks into a giant planet in only a few thousand years. The evidence is mixed. Giants are more common round stars rich in heavy elements, which favours cores. But some giants circle far out, where cores would take too long. Four planets of the star HR 8799 lie 15 to 70 AU out. They were photographed in 2008.",
+   "examples": [
+    "In 2005 Debra Fischer and Jeff Valenti showed that stars with more heavy elements are much more likely to have giant planets.",
+    "The Sun's four giants fit core accretion, but that does not prove the idea.",
+    "A newer idea, pebble accretion, from Michiel Lambrechts and Anders Johansen in 2012, lets cores grow fast by sweeping up drifting pebbles. It fits both quick growth and far-out giants."
+   ],
+   "perspectives": [
+    {
+     "who": "James Pollack and colleagues, in 1996",
+     "explanation": "A core grows first and then catches gas. This fits giants round stars with many heavy elements, and fits the heavy-element mass inside Jupiter and Saturn."
+    },
+    {
+     "who": "Alan Boss, in 1997, building on Gerard Kuiper's idea of 1951",
+     "explanation": "A cool, heavy disc breaks up under its own pull into giant clumps, with no need for a core. It can make giants very fast and very far out."
+    },
+    {
+     "who": "Michiel Lambrechts and Anders Johansen, in 2012",
+     "explanation": "Cores grow quickly when they sweep up pebbles that drift past. This blends the two sides, since it needs a core but does not take millions of years."
+    }
+   ],
+   "art": "Two columns: a core growing from small to large and then catching gas, and a disc breaking into a few bright clumps that shrink into planets.",
+   "context": "This card shows an open argument about how giant planets begin."
+  },
+  {
+   "concept": "Rocky planets were built slowly, by collisions, long after the giants began",
+   "status": "idea",
+   "definition": "Planetary embryos are bodies about the size of the Moon or Mars that formed early. Rocky planets grew by embryos colliding and merging over tens of millions of years.",
+   "description": "The inner disc held very little solid material. Embryos grew to about the size of the Moon or Mars within a few million years. Then, as the gas faded, embryos pulled on one another, crashed and merged. The Earth took tens of millions of years to finish, and the Moon-forming crash came perhaps 50 to 100 million years after the start. Radioactive clocks in meteorites suggest that Mars formed within only a few million years and then stopped growing. So Mars may be an embryo that never merged into something bigger, a survivor of the earliest days. Meanwhile, the core of Jupiter may have formed within about a million years.",
+   "examples": [
+    "A clock in the rocks: hafnium-182 turns into tungsten-182 with a half-life of about 9 million years. The tungsten in a planet's rock shows how early its metal core formed.",
+    "In Earth masses: Earth 1, Venus 0.82, Mars 0.11, Mercury 0.055.",
+    "Mercury is only 0.055 Earth masses but about 70 percent of it is iron, a puzzle that crashes may help to explain."
+   ],
+   "perspectives": [
+    {
+     "who": "Nicolas Dauphas and Ann Pourmand, in 2011",
+     "explanation": "Hafnium and tungsten clocks in Mars rocks show that Mars formed within about 2 to 4 million years. That is far faster than the Earth, so Mars looks like a leftover early embryo."
+    },
+    {
+     "who": "Kevin Walsh and colleagues, in 2011, using computer models of Jupiter's early movements",
+     "explanation": "Jupiter may have moved in and out early on, clearing material from the Mars region and leaving Mars small. This is the Grand Tack idea, and it is still being tested."
+    }
+   ],
+   "art": "A line of time marks from zero to 100 million years, with Jupiter's core, Mars, the Earth and the Moon's crash placed along it.",
+   "context": "This card shows that the planets were not all finished at the same moment."
+  },
+  {
+   "concept": "Meteorites sort into two families that never mixed, and Jupiter may have been the wall",
+   "status": "idea",
+   "definition": "Meteorites from asteroids fall into two groups with different mixes of isotopes, called non-carbonaceous and carbonaceous. They seem to come from two separate regions of the early disc.",
+   "description": "Atoms of one kind can come in several weights, called isotopes. For oxygen, the weights are 16, 17 and 18. Meteorites show two clear patterns in the mix of isotopes. One group, from rocky asteroids, matches the Earth, Mars and the Moon. The other group, from dark, carbon-rich asteroids, differs. The two groups did not mix for a few million years. In 2017 Thomas Kruijer and colleagues suggested that a wall kept them apart. The wall was the fast-growing core of Jupiter, which cleared a gap in the disc. This ties the first giant planet to the sorting of rock. Some researchers think another cause would work.",
+   "examples": [
+    "A small share of the carbon-rich group may have helped to bring water to the Earth, which is one reason the question matters.",
+    "The oldest solid bits in meteorites, called calcium-aluminium-rich inclusions, are about 4.567 billion years old.",
+    "Two atoms of oxygen can have the same chemistry but different weights, as two bags of rice can look the same and weigh 1 and 1.1 kilograms."
+   ],
+   "perspectives": [
+    {
+     "who": "Thomas Kruijer and colleagues, in 2017",
+     "explanation": "Jupiter's core formed within about a million years and grew big enough to open a gap in the disc. This kept the inner and outer reservoirs apart."
+    },
+    {
+     "who": "Ramon Brasser and Stephen Mojzsis, in 2020",
+     "explanation": "A pressure bump in the gas near the snow line could keep the two kinds apart, without needing a giant planet so early."
+    }
+   ],
+   "art": "A disc with a wall drawn as a gap at Jupiter's place, inner rocky grains in blue on one side and outer carbon-rich grains in brown on the other.",
+   "context": "This card shows how a pattern in meteorites may record the first giant planet."
+  },
+  {
+   "concept": "Jupiter has its own small solar system of moons, built and sorted the same way",
+   "status": "defined",
+   "definition": "Jupiter's four big moons are Io, Europa, Ganymede and Callisto. They formed in a disc of gas and dust round the young Jupiter, much as the planets formed round the Sun.",
+   "description": "Galileo saw Jupiter's four big moons in 1610. They orbit in a flat plane, all in the same direction, and almost in circles, just as the planets do round the Sun. They are also sorted. Io, the closest, has a density of 3.5 grams in each cubic centimetre, like rock. Europa has 3.0. Ganymede has 1.9, and Callisto, the farthest, has 1.8, like a mix of rock and ice. The young Jupiter was hot, so near it water stayed as vapour, and far from it water froze. It is a small frost line round a planet. Moons that do not fit, such as Neptune's Triton, which circles backward, are thought to have been captured.",
+   "examples": [
+    "Simon Marius, a German astronomer, said he saw the moons at about the same time as Galileo, and gave them the names we use today.",
+    "Triton is thought to be a captured body from the icy region beyond Neptune.",
+    "Ganymede is wider than the planet Mercury, and Callisto's surface is covered with ancient craters."
+   ],
+   "perspectives": [
+    {
+     "who": "Robin Canup and William Ward, in 2002",
+     "explanation": "The moons formed slowly from a thin disc that was fed with new gas and dust. Earlier moons spiralled into Jupiter and were lost, and the four we see are the last survivors."
+    },
+    {
+     "who": "Researchers who build models with a thicker, short-lived disc around Jupiter",
+     "explanation": "Moons could form fast in a heavy disc that was available only a short while. The two kinds of model give different predictions for the moons' make-up, and tests are ongoing."
+    }
+   ],
+   "art": "Jupiter in the middle with four moons at increasing distance, the first dark and rocky, the last pale with ice, and densities marked.",
+   "context": "This card shows the same process and the same sorting repeating on a smaller scale."
+  },
+  {
+   "concept": "Exceptions are clues too: Venus spins backwards and Uranus lies on its side",
+   "status": "debated",
+   "definition": "A rule in science has exceptions that point to events the rule does not cover. Venus, Uranus and Triton are exceptions to the flat, same-direction pattern.",
+   "description": "Almost all the big planets spin in the same direction as they go round the Sun. Venus spins the other way, and very slowly. One turn of Venus takes about 243 Earth days, which is longer than its year of 225 days. Uranus is tipped over, with its axis about 98 degrees from upright, so it rolls round the Sun like a ball. Many scientists think a big collision tipped Uranus. For Venus, ideas include a collision, and the pull of the Sun on its thick air. These exceptions do not break the cloud idea. They fit its last stage, when planets and embryos still crashed. Exceptions tell us that the story had later chapters.",
+   "examples": [
+    "On Venus the Sun rises in the west and sets in the east, once in about 117 Earth days.",
+    "Uranus's rings and moons are tipped along with it, which supports one big crash that also made its moons from a disc.",
+    "Mercury is a big ball of iron, with about 70 percent of its mass in its core, and one idea says a crash stripped away some of its rock."
+   ],
+   "perspectives": [
+    {
+     "who": "Erik Slattery and colleagues in 1992, and Jacob Kegerreis and colleagues in 2018",
+     "explanation": "A body about twice the size of the Earth hit the young Uranus and knocked it on its side. Computer models of the crash fit the tilt and some features of its moons."
+    },
+    {
+     "who": "Alessandro Morbidelli and colleagues, in 2012",
+     "explanation": "Uranus may have had a large early moon. As the moon pulled on a growing Uranus, the planet's tilt grew bit by bit, without one big crash."
+    },
+    {
+     "who": "Alexandre Correia and Jacques Laskar, in 2001",
+     "explanation": "Venus's thick air and the Sun's pull on it may have slowed and flipped its spin over time, so no collision is needed for Venus."
+    }
+   ],
+   "art": "Venus with an arrow spinning the wrong way, Uranus tipped on its side with rings like a bull's eye, and a small crash drawn between them.",
+   "context": "This card shows why exceptions are useful, and where scientists still argue."
+  },
+  {
+   "concept": "Most planet families round other stars do not look like ours, so 'rocky near, giants far' may be a pattern of one example",
+   "status": "debated",
+   "definition": "An exoplanet is a planet round another star. Thousands are known, and many differ greatly from the planets of the Sun.",
+   "description": "For a long time we knew one family of planets, so the pattern of rocky inside and giants outside looked like a rule. In 1995 Michel Mayor and Didier Queloz found a giant planet, 51 Pegasi b, that goes round its star every 4 days, very close in. Giants like that are called hot Jupiters. Later the Kepler telescope found that many planets are between the size of the Earth and Neptune, on tight orbits. Our family has no planet of that kind. Maybe giants form far out and then move inward. Maybe our family is unusual. Tools that find close-in planets most easily may also make them look more common than they are.",
+   "examples": [
+    "TRAPPIST-1 has seven planets about the size of the Earth, all closer to their dim star than Mercury is to the Sun.",
+    "Kepler-90 has eight planets, with small rocky ones inside and bigger ones outside, but all squeezed within the Earth's distance from the Sun.",
+    "More than 5,000 planets are known round other stars."
+   ],
+   "perspectives": [
+    {
+     "who": "Douglas Lin, Peter Bodenheimer and Derek Richardson, in 1996",
+     "explanation": "Hot Jupiters formed far out and moved inward by pulling on the disc. This rescues the idea that giants form beyond the frost line."
+    },
+    {
+     "who": "Konstantin Batygin, Peter Bodenheimer and Gregory Laughlin, in 2016",
+     "explanation": "Some hot Jupiters may have formed close to the star, since a close-in core can grow fast in a rich disc. This challenges the rule itself."
+    },
+    {
+     "who": "Astronomers who study how planets are found",
+     "explanation": "Methods that watch for dips in starlight or wobbles find close-in planets first. So our picture of what is common is biased, and we cannot yet say how typical the Sun's family is."
+    }
+   ],
+   "art": "A row of small star systems, a hot Jupiter close to its star, a tight row of seven Earth-size planets and the Sun's family drawn for comparison.",
+   "context": "This card shows that the rule learned from one family may not hold for others."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A young planet has been seen inside a gap in the disc round a young star.",
+   "evidence": "In 2018 astronomers using the Very Large Telescope in Chile photographed a glowing planet, PDS 70 b, inside a gap in a disc. Miriam Keppler led the team. A second planet, PDS 70 c, was found in 2019."
+  },
+  {
+   "text": "The Sun's equator is tilted about 7 degrees from the flat plane of the planets' orbits.",
+   "evidence": "Richard Carrington first measured this tilt in 1863 by following sunspots across the Sun. It is still measured the same way, by spacecraft. It is small, but it is not zero, and its cause is still being studied."
+  },
+  {
+   "text": "Mercury's surface is rich in elements that boil easily, such as potassium and sulphur, though it is the planet nearest the Sun.",
+   "evidence": "The MESSENGER spacecraft orbited Mercury from 2011 to 2015 and measured its surface with gamma rays and X-rays. Models that said Mercury lost its easily boiled elements to extreme heat did not fit."
+  },
+  {
+   "text": "Bodies from other planetary systems pass through ours.",
+   "evidence": "In 2017 the object 'Oumuamua, and in 2019 the comet Borisov, were found moving too fast to be bound to the Sun. Their orbits are open paths that come from outside the solar system."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "All the planets formed at the same time.",
+   "who": "Many school diagrams and older books",
+   "for": "The planets lie in one plane and go round the same way, as if made in one go.",
+   "against": "Radioactive clocks show that Jupiter's core formed within about a million years, Mars within a few million, and the Earth took tens of millions. The gas planets had to finish before the gas was gone.",
+   "status": "rejected",
+   "context": "The planets were made in one cloud over a long span, not in one instant."
+  },
+  {
+   "claim": "The Sun has a faint twin star called Nemesis, far out, that is still there.",
+   "who": "Richard Muller, Marc Davis and Piet Hut, in 1984",
+   "for": "About half of Sun-like stars have a companion. A faint companion might also explain a claimed 26-million-year pattern in the extinctions of life on Earth.",
+   "against": "Infrared surveys such as WISE, in 2014, found no such object. The claimed pattern of extinctions has not held up.",
+   "status": "rejected",
+   "context": "A bold idea was tested and did not hold, which is how science works."
+  },
+  {
+   "claim": "Jupiter has a solid, rocky core at its centre.",
+   "who": "Core accretion models, and many school books",
+   "for": "A giant planet must start by building a heavy core, and the heavy elements in Jupiter's make-up seem to need one.",
+   "against": "Measurements of Jupiter's pull by the Juno spacecraft suggest a fuzzy or spread-out core, where rock and ice mix into the gas. A huge crash early in Jupiter's life may have stirred the core up.",
+   "status": "debated",
+   "context": "Even the middle of the largest planet is not yet known."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "The same cloud made a rocky Earth and a giant Jupiter. If two things come from one source, what makes them end up so different?",
+   "kind": "deep",
+   "hint": "Think of two seeds from one mango in different soils, and then of what the cloud's cold and hot places might be like."
+  },
+  {
+   "q": "A single line in the cloud, a place where it was just cold enough for ice, helped to sort a whole family of planets. Where else does one line, such as a frost edge, a border or a deadline, sort things into two kinds?",
+   "kind": "big",
+   "hint": "Think of the frost on a Munnar hillside, the shore between land and sea, or the pass mark in an exam."
+  },
+  {
+   "q": "The Sun holds almost all the mass but almost none of the spin. Where does something go when it cannot be destroyed, only moved?",
+   "kind": "deep",
+   "hint": "Think of a skater's spin when she pulls in her arms, and ask where the spin is stored."
+  },
+  {
+   "q": "For a century our theory of planet making was built on one family of planets, our own. What mistakes are easy to make when a theory is built from one example?",
+   "kind": "big",
+   "hint": "Think of what you would conclude about all trees from seeing one banyan, and what hot Jupiters taught us."
+  },
+  {
+   "q": "Mars may be a baby planet that never grew up. When you decide if something is a planet, does it matter how it came to be, or only what it is now?",
+   "kind": "deep",
+   "hint": "Think of a person who is called a child because of age, and of Pluto's case, and ask what is the best question to ask."
+  },
+  {
+   "q": "Venus spins backwards and Uranus is tipped on its side, and a good theory has to deal with both. Is a theory stronger when it has no exceptions, or when it can explain them?",
+   "kind": "deep",
+   "hint": "Think of a rule for the rainy season that fails in one year, and what you would look for to learn why."
+  },
+  {
+   "q": "Isotopes show that meteorites come in two families. What would you need to find out before you could say that Jupiter, and not something else, kept them apart?",
+   "kind": "deep",
+   "hint": "List other things that could separate two groups, and ask what each would predict that the others would not."
+  },
+  {
+   "q": "Many peoples described the world as a mixing of a few things, such as earth, water, fire, air and sky. Is it a coincidence that the cloud also sorted into rock, ice and gas, or did the old thinkers notice something real?",
+   "kind": "big",
+   "hint": "Compare what each list means. One is a list of states or kinds of matter, the other of measured materials, and ask what they share."
+  },
+  {
+   "q": "The Earth lies where water can be liquid, with rock, ice and gas all within reach. If one line decided so much, how lucky or how likely is it that a planet like ours exists?",
+   "kind": "big",
+   "hint": "Think of how many planets we have counted and how many we can describe in detail."
+  }
+ ],
+ "story": {
+  "title": "Where the White Edge Stops",
+  "mins": 8,
+  "read_aloud": true,
+  "note": "Made up. Thenmozhi, Valliammal and Dr. Ruksana are invented. Munnar's tea gardens, with frost in the valley floors on cold December nights, are real, and many tea workers there come from Tamil-speaking families. The Tolkappiyam, an old Tamil grammar, does say that the first things of a poem are land and time. What is real in the science: ice survives only beyond a frost line in the old cloud, and the line moved.",
+  "text": [
+   "In December, the tea gardens above Munnar wake up white. Thenmozhi, who was nine, stood at the edge of the estate before dawn with her breath coming out in clouds. She had never seen so much frost. It lay on every leaf of the tea bushes, silver in the first grey light.",
+   "Beside her stood Valliammal, who supervised the pluckers and had worked on this estate since she was fifteen. 'Look,' said Valliammal. 'Not down there. Up the slope.' Thenmozhi looked. Halfway up the hill, the white stopped. Below the line, every bush was silver. Above it, the bushes were green and bare, as if someone had drawn a line across the hill with a ruler.",
+   "'Why there?' asked Thenmozhi.",
+   "'Cold air is heavy,' said Valliammal. 'At night it rolls down the hill like water and settles in the bottom of the valley. There it gets cold enough for dew to freeze. A little way up, it never does. So the line is the place where cold enough begins.' She smiled. 'Everyone on this estate knows where the white edge lies.'",
+   "At eight o'clock the sun reached the hill. The line began to move. It crept down the slope as the light warmed the bushes, and by nine the frost on the lowest bushes was gone. 'It was never fixed,' said Valliammal. 'Tomorrow it will sit a little higher or lower. And in July there is no white edge at all.'",
+   "Valliammal liked to quote the old Tamil grammar, the Tolkappiyam. 'It says the first things of any poem are two,' she said. 'Land and time. A frost is both. It is a place and an hour. Neither is enough without the other.'",
+   "That afternoon, a visitor came to the estate bungalow. Dr. Ruksana studied planets, and she had come to measure the temperature of the valley floor. She had a small thermometer on a long cord, and before dawn she had hung it in the air at three places on the slope: below the white edge, at the edge and above it. Below, the numbers had been under zero. At the edge, they were close to zero. Above, they were a few degrees warm. At tea, Thenmozhi told her about the white edge. 'The edge is only where the number crosses zero,' said Dr. Ruksana. She put down her cup. 'There was a white edge in the sky too,' she said.",
+   "'Before the planets, a cloud of gas and dust spun round the young Sun. Near the Sun it was too warm for ice. Far from it, it was cold. And in between, about three times as far from the Sun as the Earth is now, there was an edge. Inside it, only rock and metal could be solid. Outside it, ice could be solid too.'",
+   "'Did the edge move?' asked Thenmozhi.",
+   "'Yes. It crept in as the cloud cooled, and out when the Sun grew brighter. So what a grain of dust became depended on where it was, and also on when it was. Land and time.' She smiled at Valliammal. 'Your old grammar got that right.'",
+   "'And the planets?' asked Thenmozhi.",
+   "'Outside the edge there was about three times as much to build with. A core that grew there could become heavy enough to catch gas, before the gas blew away. Inside the edge, there was so little that the planets stayed small. That is why the four small rocky ones are near the Sun and the giants are far.' Dr. Ruksana took a breath. 'But the family you see in books is only the last picture. The whole story was a film, and the edge was moving all through it.'",
+   "Thenmozhi thought about that all evening. She thought about a grain of dust on one side of the edge in the morning and on the other side by afternoon, and she wondered which side was truly its home.",
+   "The next morning, she went back to the hill before dawn. The line was a little higher than yesterday. She counted the bushes between yesterday's line and today's. Seven. 'Tomorrow, eight,' she said, and wrote it in her notebook. She was thinking that rocky inside and icy outside was only how the film ended, and that every line she knew, the white edge, the shore, the shadow of the hill, might be moving too."
+  ],
+  "epiphany": "A line decides what things become, and the line is not fixed. The sorted family of planets is the last picture of a long film in which the frost line moved, and both where a grain was and when it was mattered.",
+  "ask": [
+   "Why did the white edge on the hill move through the morning?",
+   "Why does the old grammar say that place and time are both needed?",
+   "If the frost line in the old cloud had been twice as far out, what would the planets be like?",
+   "What would you measure to say where the white edge will be tomorrow?"
+  ],
+  "art": [
+   "A hillside of tea bushes at dawn, silver with frost in the valley and green above a sharp line, with a girl and a woman in shawls.",
+   "The same hill an hour later, with the line moved down the slope and sunlight on the upper bushes.",
+   "Two women and a girl at a table with tea cups, with a drawing of a young Sun and a dotted ring on a paper.",
+   "A girl with a notebook counting tea bushes between two marks in the early light."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In 1796 Pierre-Simon Laplace pictured the Sun leaving rings of gas as it shrank, each ring making a planet. Astronomers soon found that a ring of gas would not clump into one planet, and that the Sun spun far more slowly than the idea needed. By 1900 many liked tidal ideas, in which a passing star pulled gas from the Sun. But in 1939 Lyman Spitzer showed that hot gas torn from the Sun would spread out into space and not clump. In the 1940s Otto Schmidt in the Soviet Union and Carl von Weizsäcker in Germany revived the cloud, with dust that grows into bodies. Viktor Safronov in Moscow then worked out how dust sticks, how bodies pull on each other and how planets grow, in a book of 1969 that NASA translated in 1972. In the 1990s telescopes found flat discs round young stars, and in 2014 the ALMA telescope took a sharp picture of the rings in the disc round HL Tau.",
+  "who": "Pierre-Simon Laplace, Lyman Spitzer, Otto Schmidt, Carl von Weizsäcker, Viktor Safronov and the ALMA team",
+  "when": "1796 CE to 2014 CE",
+  "wrong_idea": "That the planets were pulled out of the Sun by a passing star, or shed from it as rings. Both fitted the flat, same-way pattern, and the star idea seemed to answer where the matter came from. But the star would be extremely rare, and the hot gas would not clump."
+ },
+ "roots": {
+  "context": "We have followed the old cloud as a line of frost sorted it into rocky and giant planets. Now we ask what this tells us about who we are, what life is and what this world is.",
+  "deep_truth": {
+   "truth": "In the Cold Ruler Line, a steel ruler with one end on ice showed a sharp line. Breath fogged on the cold part and not beyond it. When the ice was moved, the line moved. The old cloud had a line like this, and rocky and giant planets formed on its two sides. So a rocky planet and a giant are not two kinds made apart. They are one cloud on two sides of one moving line.",
+   "habit": "We sort planets into two kinds, rocky and giant, as if they were made by different makers. A boundary that looks like a wall between kinds may be only the line where one condition begins.",
+   "evidence": "In the Cold Ruler Line, the same ruler showed fog on one side and none on the other, and the line moved when the ice moved. In the planet table, density changes sharply at the asteroid belt, where the frost line once stood."
+  },
+  "three": {
+   "who_am_i": "You are made of both sides of the line. The rock and metal in your bones were made inside it. The water, which is most of your body, may have come from beyond it, since scientists still argue how much of the Earth's water came from outside the line.",
+   "what_is_life": "Life on Earth needs both rock and water, which were made on two sides of the line. A living being takes in minerals from rock and water from ice and turns them into a body. Life lives where the two sides meet.",
+   "what_is_this_world": "The world is shaped by lines, such as the frost line, the shore, the edge of a cloud and the edge of a season. At a line, one condition ends and another begins, and a line can move. A pattern we see now may be only the last picture of a long film."
+  },
+  "thread": "A cloud of gas and dust became rocky planets, giants, moons and comets, sorted by where it was cold enough for ice. The sorting was not the work of different makers. It was one cloud on two sides of a line that moved. The Earth, with its rock and its water, sits where the sides meet. Consciousness is the ground from which every such line arises, and the cloud, the line and the one who looks are that one ground. Many scientists do not accept this last step, and their view is given below.",
+  "teachings": [
+   {
+    "source": "The Tolkappiyam, an old Tamil grammar, in the Marapiyal section of the Porulatikaram",
+    "teaching": "The world is the mixing of five: earth, fire, water, air and sky.",
+    "link": "In the cloud, rock, ice and gas also mixed, and a line decided which was solid. The old text is not a theory of planets, but both say that the variety of things comes from mixing and place."
+   },
+   {
+    "source": "Taittiriya Upanishad 2.1",
+    "teaching": "From the Self came space, from space air, from air fire, from fire water and from water the earth.",
+    "link": "This is a list of things unfolding in order, one from another. The cloud also unfolded in order, from gas to grains to planets. The two lists are not the same, and the text is not a measurement."
+   },
+   {
+    "source": "Tao Te Ching, chapter 42",
+    "teaching": "The Way gives birth to one, one gives birth to two, two gives birth to three, and three gives birth to the ten thousand things.",
+    "link": "One cloud gave two sides of a line, and the two sides gave many worlds, moons and comets."
+   }
+  ],
+  "science": [
+   {
+    "text": "The Sun and planets formed from one spinning cloud about 4.6 billion years ago, and the cold outer part of the cloud held ices that the warm inner part could not.",
+    "status": "settled"
+   },
+   {
+    "text": "How giant planets form, by growing a core or by collapse of a clump of gas, is not yet settled.",
+    "status": "debated"
+   }
+  ],
+  "other_view": {
+   "who": "Most planet scientists, who treat the sorting as a matter of temperature, pressure and chance",
+   "view": "A line in a cloud is a fact about heat. It has no meaning beyond what the measurements show. They say that the sense that a line joins us to everything is a feeling people bring, not a finding."
+  },
+  "practice": {
+   "title": "A line you can feel",
+   "mins": 3,
+   "say": "On a sunny day, find where sunlight meets shade on a floor, a wall or the ground, in a room or on a balcony. Never look at the Sun. Hold one hand in the light and one in the shade, and keep your eyes on your hands. Feel the edge between warm and cool. Take six slow breaths, and think: a line like this helped to sort the planets.",
+   "kid": "Find where sunlight meets shade on the floor. Never look up at the Sun. Put one hand in the light and one in the shade, and look only at your hands. Feel the edge between warm and cool. Breathe slowly six times."
+  },
+  "ask": [
+   "If a line can move, which things you think of as fixed might be a line at a moment?",
+   "If rocky and giant planets are the same cloud on two sides of a line, what else that seems like two kinds might be one thing?",
+   "Where is the line between where you end and where the world begins, and does it ever move?"
+  ],
+  "art": "A girl's two hands, one in a patch of sunlight and one in shade on a floor, with a thin line between, and a faint picture of a young Sun and planets above."
+ },
+ "open_questions": [
+  {
+   "q": "Did Jupiter form right at the frost line, or farther out, and how fast?",
+   "why_open": "Cold-trap models and pebble models give different answers, and the meteorite clocks fit more than one story. Better pictures of young planets in discs may help."
+  },
+  {
+   "q": "What is inside Jupiter, Saturn, Uranus and Neptune?",
+   "why_open": "Juno suggests a fuzzy core in Jupiter. Saturn's rings seem to hold clues about its inside. Only one spacecraft has ever passed Uranus and Neptune, so their depths are mostly guesswork."
+  },
+  {
+   "q": "Why does the Sun's family have no planet between the size of the Earth and Neptune, when such planets are common elsewhere?",
+   "why_open": "It may be that our giants cleared them, or that they never formed, or that our family is unusual. The surveys that found them favour close-in planets, so it is hard to tell."
+  },
+  {
+   "q": "How did Uranus get tipped on its side, and by one crash or two?",
+   "why_open": "Computer models of a single crash and of a moon's pull both fit parts of the evidence. Only a new visit to Uranus is likely to settle it."
+  },
+  {
+   "q": "Did the Sun form in a crowded cluster, and how did that shape the outer solar system?",
+   "why_open": "The neat shape of the outer solar system suggests a quiet birth, while atoms in meteorites suggest a heavy star nearby. The Sun's sibling stars have not been found."
+  },
+  {
+   "q": "Why is Mars so small?",
+   "why_open": "Mars may be a leftover embryo, or may have been starved of material by Jupiter's early movements. Both ideas fit parts of the evidence."
+  }
+ ],
+ "sources": [
+  "Pollack, J. B. and others, 'Formation of the giant planets by concurrent accretion of solids and gas', Icarus 124, 1996. Boss, A. P., 'Giant planet formation by gravitational instability', Science 276, 1997.",
+  "Stevenson, D. J. and Lunine, J. I., 'Rapid formation of Jupiter by diffusive redistribution of water vapor in the solar nebula', Icarus 75, 1988.",
+  "Weidenschilling, S. J., 'Aerodynamics of solid bodies in the solar nebula', Monthly Notices of the Royal Astronomical Society 180, 1977.",
+  "Lynden-Bell, D. and Pringle, J. E., 'The evolution of viscous discs and the origin of the nebular variables', Monthly Notices of the Royal Astronomical Society 168, 1974.",
+  "Kruijer, T. S. and others, 'Age of Jupiter inferred from the distinct genetics and formation times of meteorites', Proceedings of the National Academy of Sciences 114, 2017. Brasser, R. and Mojzsis, S. J., Nature Astronomy 4, 2020.",
+  "Dauphas, N. and Pourmand, A., 'Hf-W-Th evidence for rapid growth of Mars', Nature 473, 2011.",
+  "Qi, C. and others, 'Imaging of the CO snow line in a solar nebula analog', Science 341, 2013.",
+  "Keppler, M. and others, 'Discovery of a planetary-mass companion within the gap of the transition disk around PDS 70', Astronomy and Astrophysics 617, 2018.",
+  "Fischer, D. A. and Valenti, J., 'The planet-metallicity correlation', The Astrophysical Journal 622, 2005. Lambrechts, M. and Johansen, A., Astronomy and Astrophysics 544, 2012.",
+  "Mayor, M. and Queloz, D., 'A Jupiter-mass companion to a solar-type star', Nature 378, 1995. Lin, D. N. C., Bodenheimer, P. and Richardson, D. C., Nature 380, 1996. Batygin, K., Bodenheimer, P. H. and Laughlin, G. P., The Astrophysical Journal 829, 2016.",
+  "Canup, R. M. and Ward, W. R., 'Formation of the Galilean satellites', The Astronomical Journal 124, 2002.",
+  "Wahl, S. M. and others, 'Comparing Jupiter interior structure models to Juno gravity measurements', Geophysical Research Letters 44, 2017. Liu, S.-F. and others, 'Formation of Jupiter's diluted core by a giant impact', Nature 572, 2019.",
+  "Martin, R. G. and Livio, M., 'On the evolution of the snow line in protoplanetary discs', Monthly Notices of the Royal Astronomical Society 425, 2012.",
+  "Founder material: the Class 4 unit on the birth of the solar system was built on and not repeated. The cards on the nebula, the collapse, the spinning and flattening, the growth of dust into planets, the blowing away of the gas, asteroids, comets, the Moon's crash, meteorite ages, other solar systems being born, whether planets moved, the Earth's water and origin stories are pointed to and not told again."
+ ],
+ "playtest": {
+  "note": "Not tried at home. The main investigation uses only a steel ruler, a bowl of ice water and the child's breath, and needs no flame, no mains electricity and no hot water. Ice water only. The line is easiest to see when the room is warm and humid, and may not show in a dry cold room, so a backup is given. The sums for the table of planets have been computed by program: the four rocky planets weigh about 1.98 Earth masses and the four giants about 444.6, a ratio of about 225. Videos are still to be found. A second activity a helper could write is the Spin Trade, in which a child turns on the spot with a water bottle in each hand, with arms out and then in, to feel the spin speed up.",
+  "main_investigation": "The Cold Ruler Line: lay a steel ruler (or a long steel strip or spoon) across a table with one end in a bowl of ice and water and the other in the room. Gently breathe a slow, long breath across the ruler from the warm end. Fog should appear on the cold part with a sharp end line. Mark it with a pencil dot on a strip of masking tape. Add more ice, then drain a little ice and add tap water at room temperature, and watch the line move. Predict first which way the line will go. Backup: a steel plate or katori taken from the freezer fogs at once and the fog edge moves as it warms, or sort the planet table by density and distance on paper to find the line in the numbers.",
+  "verify": [
+   "The seven clues, especially the tilt limit of about 7 degrees and the ages of 4.4 to 4.57 billion years.",
+   "The dates and names of the history: Swedenborg 1734, Kant 1755, Laplace 1796, Buffon 1749, Chamberlin and Moulton around 1900, Spitzer 1939, Schmidt and Weizsäcker in the 1940s, Safronov 1969 and its NASA translation in 1972, and the ALMA picture of HL Tau in 2014.",
+   "The Tolkappiyam wording on the five elements and its section name. The Taittiriya Upanishad 2.1 wording. Tao Te Ching chapter 42.",
+   "That the Sun holds 99.86 percent of the mass, a tiny share of the spin, and that Jupiter holds about 60 percent of the spin.",
+   "The Sun's rotation of about 25 days and its equatorial speed of about 2 km a second. Jupiter's orbital speed of about 13 km a second.",
+   "Hannes Alfvén's 1942 paper, Lynden-Bell and Pringle's 1974 paper and Blandford and Payne's 1982 paper.",
+   "The distances in AU and densities of the eight planets, the planet masses, the sum of about 2 and 445 Earths and the asteroid belt range of 2.2 to 3.3 AU.",
+   "The model temperatures for a dark rock of 5, minus 150 and minus 220 degrees Celsius, and that the young Sun was about 70 percent as bright.",
+   "The snow line location of about 3 AU, freezing of water at about minus 120 degrees Celsius in the disc, and Martin and Livio's 2012 result.",
+   "Ceres being about a quarter water by weight, and the inner and outer asteroid belt differences.",
+   "Freezing temperatures of carbon dioxide (about minus 200) and carbon monoxide (about minus 250), and the 2013 ALMA CO snow line at about 30 AU in TW Hydrae.",
+   "Pluto's surface ices found by New Horizons in 2015.",
+   "The rock and metal share of about 0.5 percent and the total solids share of about 1.5 percent, and the ratio of about three.",
+   "Headwind speed of about 50 metres a second and drift time of about 100 years for metre-sized boulders.",
+   "Stevenson and Lunine 1988, and Ida and Guillot 2016.",
+   "The 10 Earth-mass core threshold, Jupiter's mass of 318 Earths, disc lifetimes of about 3 to 10 million years, and Juno's fuzzy core results.",
+   "Orbit times and masses of the giants, and what Voyager 2 saw in 1986 and 1989.",
+   "Pollack et al 1996, Kuiper 1951, Boss 1997, Fischer and Valenti 2005, Lambrechts and Johansen 2012, and the HR 8799 planet distances of 15 to 70 AU and the 2008 photographs.",
+   "Mars forming in 2 to 4 million years (Dauphas and Pourmand 2011), Jupiter's core within about a million years, the Earth's 30 to 100 million years, the Moon-forming crash at 50 to 100 million years and the half-life of hafnium-182.",
+   "Mercury being about 70 percent iron by mass.",
+   "The two isotope families of meteorites, Kruijer 2017, Brasser and Mojzsis 2020 and the age of the oldest inclusions of 4.567 billion years.",
+   "The densities of Io, Europa, Ganymede and Callisto, the discovery of Jupiter's moons in 1610 and Simon Marius's role in naming them. The Canup and Ward 2002 model. Triton being a captured body.",
+   "Venus's rotation of about 243 days and year of 225 days, Uranus's tilt of about 98 degrees, and the named crash papers of Slattery et al 1992, Kegerreis et al 2018, Morbidelli et al 2012 and Correia and Laskar 2001.",
+   "51 Pegasi b in 1995, the Kepler findings, TRAPPIST-1 and Kepler-90 details, and more than 5,000 known planets.",
+   "PDS 70 b in 2018 and PDS 70 c in 2019, the Sun's tilt of about 7 degrees and Carrington's 1863 measurement, MESSENGER's findings on Mercury and the 2017 and 2019 interstellar visitors.",
+   "The Nemesis claim of 1984 and the 2014 WISE results, and the Juno findings on Jupiter's core and Liu et al 2019.",
+   "Whether the Munnar frost line sits where the story says, and that many tea workers there come from Tamil-speaking families."
+  ],
+  "flashcard_words": [
+   "nebula",
+   "disc",
+   "frost line",
+   "snow line",
+   "vapour",
+   "ice grain",
+   "density",
+   "astronomical unit",
+   "angular momentum",
+   "magnetic field",
+   "pebble",
+   "boulder",
+   "core",
+   "gas giant",
+   "ice giant",
+   "rocky planet",
+   "embryo",
+   "isotope",
+   "meteorite",
+   "orbit",
+   "exoplanet",
+   "hot Jupiter",
+   "migration",
+   "collision",
+   "accretion",
+   "asteroid belt",
+   "comet",
+   "theory",
+   "hypothesis",
+   "radioactive clock"
+  ]
+ }
+}

@@ -3,7 +3,7 @@
  "title": "Born knowing and learning: where a behaviour comes from, and what getting used to things shows",
  "level": 5,
  "summary": {
-  "text": "On a busy Chennai street, a pigeon walks between your feet. In a quiet field, the same kind of bird flies off when you are still far away. Did the street pigeon learn to be calm, or was she born that way? In this lesson you wear a soft band on your wrist and find out how fast your body stops feeling something that stays the same, and what brings the feeling back. Then you meet the experiments that scientists use to pull inborn and learned apart, and you find that 'inborn or learned?' is often the wrong question.",
+  "text": "On a busy Chennai street, a pigeon walks between your feet. In a quiet field, the same kind of bird flies off when you are still far away. Did the street pigeon learn to be calm, or was she born that way? In this lesson you wear a soft band and find out how fast your body stops feeling it, and what brings the feeling back. Then you meet the experiments that scientists use to pull inborn and learned apart, and you find that 'inborn or learned?' is often the wrong question.",
   "art": "A pigeon walking calmly between sandals on a busy street, and a pigeon in an empty field lifting off, with a child's wrist wearing a soft cloth band in the corner."
  },
  "intro": {
@@ -23,12 +23,12 @@
   {
    "concept": "One behaviour has four different 'where from?' questions, and 'inborn or learned?' answers only one",
    "status": "defined",
-   "definition": "Scientists ask four separate questions about any behaviour: what sets it off and how the body does it, how it grows in one life, what it is for, and how the kind came to have it over many generations. 'Inborn' and 'learned' are two answers to the second question only.",
+   "definition": "Scientists ask four separate questions about any behaviour. What sets it off, and how does the body do it? How does it grow in one life? What is it for? How did the kind come to have it over many generations? 'Inborn' and 'learned' are two answers to the second question only.",
    "description": "A kitten pounces on a moving string. What sets it off? Her eyes pick up the motion and her muscles do the rest. How did it grow? Play with her brothers and sisters makes the pounce better. What is it for? Many scientists think pouncing is practice for catching prey. How did cats come to pounce? Cats whose ancestors hunted well left more kittens. These four answers do not compete. A behaviour is called innate when it appears without any particular lesson, and learned when it needed experience. The Dutch scientist Niko Tinbergen set out the four questions in 1963 CE, so that scientists would stop talking past each other.",
    "examples": [
     "A kitten pouncing at a string: four questions, four different answers, all true together.",
-    "A crow ducking when a stone is thrown: the motion sets it off, an earlier scare may have shaped it, and it helps the crow stay safe.",
-    "A newborn gripping a finger: a reflex runs it, the body builds it before birth, it helps a baby hold on to a carer, and other primate babies grip too."
+    "A crow ducks when a stone is thrown. The motion sets it off, an earlier scare may have shaped it, and it helps the crow stay safe.",
+    "A newborn grips a finger. A reflex runs it, and the body builds it before birth. It helps a baby hold on to a carer, and other primate babies grip too."
    ],
    "perspectives": [
     {
@@ -46,8 +46,8 @@
   {
    "concept": "A behaviour cannot be cut into a share from genes and a share from experience",
    "status": "defined",
-   "definition": "Genes and surroundings work together to build a body that behaves, so the behaviour of one being cannot be split into a genes part and a world part. Scientists can ask a different question: when the members of a group differ, how much of the difference goes with differences in genes?",
-   "description": "The psychologist Donald Hebb is often reported to have answered the question 'how much of a person comes from genes and how much from surroundings?' with another question. How much of a field's area comes from its length, and how much from its width? A field 10 metres long and 6 metres wide has an area of 60 square metres. Make the width zero and the area is zero. Make the length zero and the area is zero too. Neither side owns a share. In the same way, with no genes there is no body to behave, and with no surroundings no body can grow. Song, language and play come out of both together.",
+   "definition": "Genes and surroundings work together to build a body that behaves. So the behaviour of one being cannot be split into a genes part and a world part. Scientists can ask a different question. When the members of a group differ, how much of the difference goes with differences in genes?",
+   "description": "The psychologist Donald Hebb is often reported to have been asked how much of a person comes from genes and how much from surroundings. He is said to have answered with another question. How much of a field's area comes from its length, and how much from its width? A field 10 metres long and 6 metres wide has an area of 60 square metres. Make the width zero and the area is zero. Make the length zero and the area is zero too. Neither side owns a share. In the same way, with no genes there is no body to behave, and with no surroundings no body can grow. Song, language and play come out of both together.",
    "examples": [
     "A field 10 metres by 6 metres has an area of 60 square metres. Cut the length to 5 and the area is 30. You cannot say which side 'caused' the area.",
     "Dosa batter rises only with rice, dal, tiny living microbes, a warm spot and time. You cannot say how much of the rise came from the dal.",
@@ -69,8 +69,8 @@
   {
    "concept": "Breeding shows that genes help shape behaviour, as in maze-running rats and herding dogs",
    "status": "defined",
-   "definition": "If animals chosen for a behaviour have young who show more of it, even when the young are raised in the same way, then differences in genes helped shape that behaviour.",
-   "description": "In the 1920s and 1930s CE, the psychologist Robert Tryon at the University of California in Berkeley bred together rats that made few mistakes in a maze. He bred together rats that made many mistakes too. After about 18 generations the two lines had grown far apart. People called them 'maze-bright' and 'maze-dull'. Later tests found a catch. The 'bright' rats were not better at every task, and the two lines also differed in things like how fearful they were. So breeding shows that genes matter, and it shows how a label like 'bright' can hide what really changed.",
+   "definition": "Suppose animals are chosen for a behaviour, and their young show more of it. If the young were all raised in the same way, then differences in genes helped shape that behaviour.",
+   "description": "In the 1920s and 1930s CE, the psychologist Robert Tryon at the University of California in Berkeley bred together rats. He chose rats that made few mistakes in a maze. He bred together rats that made many mistakes too. After about 18 generations the two lines had grown far apart. People called them 'maze-bright' and 'maze-dull'. Later tests found a catch. The 'bright' rats were not better at every task, and the two lines also differed in things like how fearful they were. So breeding shows that genes matter, and it shows how a label like 'bright' can hide what really changed.",
    "examples": [
     "Puppies of herding breeds often crouch and stare at moving things before any training, because shepherds went on choosing dogs that did this.",
     "The Chippiparai and the Kombai are old dog breeds from Tamil Nadu, kept for hunting and guarding by people who chose which dogs had puppies.",
@@ -166,7 +166,7 @@
      "explanation": "People who grow up knowing snakes learn what to watch for. They show that a fear of snakes can be shaped by knowledge. Snakes should still be watched from a distance, and a trained rescuer called if one enters a home."
     }
    ],
-   "art": "A young monkey watching another monkey recoil from a snake, with a faded flower beside it.",
+   "art": "A young monkey watching another monkey recoil from a snake, with a faded flower beside the snake.",
    "context": "This card asks whether fear of snakes is inborn or learned, and finds scientists still arguing."
   },
   {
@@ -196,7 +196,7 @@
    "concept": "Learning begins before birth: babies hear the melody of their family's language in the womb",
    "status": "defined",
    "definition": "A baby's ears work before birth. What she hears from inside the womb leaves a mark that shows up in her first days.",
-   "description": "In 1980 CE, Anthony DeCasper and William Fifer gave newborn babies, about two days old, a way to choose. Sucking in one pattern played the voice of the woman who had carried them, and sucking in another pattern played a stranger's voice. The babies sucked to hear the voice they knew. In 2009 CE, Birgit Mampe and colleagues recorded the cries of newborns a few days old. The cries of French babies tended to rise in pitch, as French speech often does. The cries of German babies tended to fall, as German often does. So the melody of a language had already shaped the baby. Science cannot say what the baby inside the womb understands.",
+   "description": "In 1980 CE, Anthony DeCasper and William Fifer gave newborn babies, about two days old, a way to choose. Sucking in one pattern played the voice of the woman who had carried them, and sucking in another pattern played a stranger's voice. The babies sucked to hear the voice they knew. In 2009 CE, Birgit Mampe and colleagues recorded the cries of newborns a few days old. The cries of French babies tended to rise in pitch, as French speech often does. The cries of German babies tended to fall, as German often does. So the melody of a language had already shaped the baby. Science cannot say what the baby inside the womb understands. Science has no final definition of life, and nobody knows what it is like to be a baby before birth.",
    "examples": [
     "Two-day-old babies sucked in the pattern that played the voice they had heard before birth.",
     "French newborns tended to cry with a rising melody, and German newborns with a falling one.",
@@ -242,11 +242,11 @@
    "concept": "A window in early life: the brain's wiring for sight needs the eyes to be used",
    "status": "defined",
    "definition": "A sensitive period is a stretch of early life when the body is especially ready to be shaped by experience. If the experience is missing then, the wiring may not finish properly.",
-   "description": "A newborn's eyes work, but the brain's wiring for sight is finished by use. In the 1960s CE, David Hubel and Torsten Wiesel studied young cats. If one eye was kept blurred in a short window of early life, the brain cells for that eye did not wire up properly, even when the eye itself was healthy. They shared a Nobel Prize in 1981 CE. In children, a 'lazy eye', called amblyopia, can arise when one eye sends a poor picture early on. Treatment works best in early childhood. Doctors give glasses, or put a patch over the stronger eye so that the weaker one must work. Imprinting in ducklings is another window.",
+   "description": "A newborn's eyes work, but the brain's wiring for sight is finished by use. In the 1960s CE, David Hubel and Torsten Wiesel studied young cats. In young cats, one eye was kept blurred in a short window of early life. The brain cells for that eye did not wire up properly, even when the eye itself was healthy. They shared a Nobel Prize in 1981 CE. In children, a 'lazy eye', called amblyopia, can arise when one eye sends a poor picture early on. Treatment works best in early childhood. Doctors give glasses, or put a patch over the stronger eye so that the weaker one must work. Imprinting in ducklings is another window.",
    "examples": [
     "A child with a lazy eye may need glasses or a patch, and treatment is most effective in early childhood.",
     "A duckling who imprints on the first moving thing she sees does it within a short window.",
-    "A baby bird that hears no song during its window may sing a poor song later."
+    "A baby bird that hears no song during her window may sing a poor song later."
    ],
    "perspectives": [],
    "art": "A child with a soft patch over one eye looking at a picture book, with a small drawing of the wiring from eye to brain.",
@@ -280,7 +280,7 @@
    "concept": "How quickly a new thing becomes ordinary differs from one individual to another, and part of it runs in families",
    "status": "defined",
    "definition": "Individuals of one kind, raised in the same way, can differ steadily in how they meet new things. Part of this difference is inherited.",
-   "description": "In the Netherlands, researchers led by Piet Drent studied wild great tits, small birds that nest in boxes. They put a new object in the bird's cage and noted how soon the bird went near it. Some birds went near it sooner, and some kept away longer. Each bird stayed much the same over months. Then the team bred from the quick explorers and from the slow explorers. Over a few generations the two lines grew apart. So how a bird meets something new is partly inherited. The speed at which a being treats a new thing as ordinary may be like this too.",
+   "description": "In the Netherlands, researchers led by Piet Drent studied wild great tits, small birds that nest in boxes. They put a new object in the bird's cage and noted how soon the bird went near the object. Some birds went near it sooner, and some kept away longer. Each bird stayed much the same over months. Then the team bred from the quick explorers and from the slow explorers. Over a few generations the two lines grew apart. So how a bird meets something new is partly inherited. The speed at which a being treats a new thing as ordinary may be like this too.",
    "examples": [
     "One great tit goes to a new object within minutes. Another keeps away for a long time, and each stays that way over months.",
     "Breeding from quick explorers and from slow explorers pulled the two lines apart in a few generations.",
@@ -303,7 +303,7 @@
    "concept": "City birds that stay calm near people: got used to it, or born that way?",
    "status": "debated",
    "definition": "Many city birds let a person come closer before flying off than country birds of the same kind. This could come from getting used to people in one life, from inherited calm over generations, or from both.",
-   "description": "In many towns and cities across the world, crows, mynahs and pigeons walk between people's feet. In many studies, city birds of one kind have let a person come closer before flying off than country birds of the same kind. Two things could explain this. One bird may get used to people over weeks, because their footsteps never hurt her. Or birds who were calmer may have raised more young in the city, so the calm grew over generations. Some researchers raised young birds from city and country parents in the same way. They found that part of the difference stayed. So habituation and inheritance probably both play a part.",
+   "description": "In many towns and cities across the world, crows, mynahs and pigeons walk between people's feet. Studies of one kind of bird often find that city birds let a person come closer than country birds do before flying off. Two things could explain this. One bird may get used to people over weeks, because their footsteps never hurt her. Or birds who were calmer may have raised more young in the city, so the calm grew over generations. Some researchers raised young birds from city and country parents in the same way. They found that part of the difference stayed. So habituation and inheritance probably both play a part.",
    "examples": [
     "A bird that sees the same harmless footsteps every day may stop flying off at them.",
     "Birds with calmer parents may raise more young in a busy place, so calm becomes common over generations.",
@@ -399,7 +399,7 @@
    "concept": "Old answers to 'where does knowing come from?' from India, Greece and Europe",
    "status": "debated",
    "definition": "People have asked for thousands of years whether knowing is already in us or comes from experience. Each tradition gave a different answer, and science today uses parts of several.",
-   "description": "The Greek philosopher Plato, in the Meno, about 380 BCE, told of a boy who seemed to remember geometry nobody had taught him. He thought learning is a kind of remembering. In 1689 CE the English philosopher John Locke argued that a newborn mind is like blank paper that experience writes on. In India, Tirukkural 396, written in Tamil, says that water springs from a sand-well as deep as one digs, and so knowledge flows as much as one learns. Bhagavad Gita 3.33 says that even the wise act according to their own nature. Modern science sits in between. A newborn has a starting guess, and experience builds on it.",
+   "description": "The Greek philosopher Plato, in the Meno, about 380 BCE, told of a boy who seemed to remember geometry nobody had taught him. He thought learning is a kind of remembering. In 1689 CE the English philosopher John Locke argued that a newborn mind is like blank paper that experience writes on. In India, Tirukkural 396, written in Tamil, says that water springs from a sand-well as deep as one digs. In the same way, knowledge flows as much as one learns. Bhagavad Gita 3.33 says that even the wise act according to their own nature. Modern science sits in between. A newborn has a starting guess, and experience builds on it.",
    "examples": [
     "Plato thought some knowing is already inside us.",
     "Locke thought experience writes everything on a blank mind.",
@@ -449,11 +449,11 @@
  "agreed": [
   {
    "text": "Young animals raised in bare cages grow up with differently built brains from young animals raised in rich surroundings.",
-   "evidence": "In the 1960s CE, Mark Rosenzweig and Marian Diamond at the University of California in Berkeley found that rats living in cages with toys and other rats had a thicker outer layer of the brain than rats living alone in plain cages. Marian Diamond went on to study this for decades."
+   "evidence": "In the 1960s CE, Mark Rosenzweig and Marian Diamond worked at the University of California in Berkeley. They found that rats living in cages with toys and other rats had a thicker outer layer of the brain. Rats living alone in plain cages had a thinner one. Marian Diamond went on to study this for decades."
   },
   {
-   "text": "Most behaviours in people and other animals are shaped by many genes, each with a very small effect, and not by a single gene for one behaviour.",
-   "evidence": "Large studies of the DNA of hundreds of thousands of people have found thousands of small differences linked to height, and a similar pattern for many behaviours. No single gene decides a whole behaviour."
+   "text": "Most behaviours in people and other animals are shaped by many genes, each with a very small effect. No single gene makes one whole behaviour.",
+   "evidence": "Large studies of the DNA of hundreds of thousands of people found thousands of small differences linked to height. Many behaviours show a similar pattern."
   },
   {
    "text": "Hearing is working in a baby before birth, so what she hears before birth can shape what she prefers afterwards.",
@@ -493,7 +493,7 @@
    "hint": "Think about when she could first hear, and what 'born' means if hearing begins before birth."
   },
   {
-   "q": "If breeding can make a fox tamer, is tameness something about the fox, or about the choices of the people who bred her?",
+   "q": "If breeding can make a fox tamer, is tameness a fact about the fox, or about the choices of the people who bred her?",
    "kind": "deep",
    "hint": "Ask who did the choosing, and what the foxes themselves were doing while they were chosen."
   },
@@ -528,7 +528,7 @@
    "hint": "Pick something that is touching you at this moment, and ask when you last noticed it."
   },
   {
-   "q": "If a monkey can learn fear of a snake in one lesson, and a snake catcher learns to feel calm near snakes, is fear a fact about snakes or a fact about learners?",
+   "q": "A monkey can learn fear of a snake in one lesson. A snake catcher learns to feel calm near snakes. Is fear a fact about snakes, or a fact about learners?",
    "kind": "deep",
    "hint": "Compare what the monkey and the snake catcher each know about the snake."
   }
@@ -548,7 +548,7 @@
    "'Same kind of bird,' said Ilakkiya. 'So the canteen ones learned. Easy.'",
    "'Maybe,' said her aunt. 'Here is a second guess. The canteen birds' mothers and grandmothers may have lived here too. Perhaps the calmer birds raised more young in a busy place, and calm runs in the family.'",
    "'How would you tell?'",
-   "'Some scientists have raised young birds from city nests and country nests in exactly the same way, with special permission. They found that part of the difference stayed. But I would never take a wild bird from her nest, and I will not do it now. I will have to find a gentler test.'",
+   "'Some scientists have raised young birds from city nests and country nests in exactly the same way, with special permission. They found that part of the difference stayed. But I would never take a wild bird from her nest, and I never will. I will have to find a gentler test.'",
    "Selvi akka, who ran the canteen, came over. She had heard everything. 'Let me give you a third guess,' she said. 'My shutter makes a big rattle at six o'clock. Every morning the crows are waiting before it is half up. That is not in their blood. That is my shutter.'",
    "Aunt Revathi laughed and wrote: Guess three. Learned what a sound means.",
    "Ilakkiya looked at the list. 'So it is three guesses,' she said. 'One, they got used to people. Two, they were born a bit calmer. Three, they learned what sounds mean.' She frowned. 'Which one is true?'",
@@ -625,7 +625,7 @@
    "title": "The Settling Minute",
    "mins": 3,
    "say": "Sit still. Notice your feet inside your socks or sandals. Ask yourself whether you have felt them in the last ten minutes. Now take a slow breath and notice them again. Then notice one more thing that has been there all the time, such as the chair under you. Ask yourself where the feeling was when you did not notice it.",
-   "kid": "Sit still. Feel your feet. You did not feel them a minute ago. Take a slow breath and feel them again. Find one more thing that has been there all the time, like the chair under you."
+   "kid": "Sit still. Feel your feet. You did not feel them a minute ago. Take a slow breath and feel them again. Find one more thing that has been there all the time. The chair under you is one."
   },
   "ask": [
    "What are you used to that someone else, in another place, would notice at once?",
@@ -644,7 +644,7 @@
    "why_open": "Two teams ran careful tests and read the results differently. A decisive test would need to separate faces from every other pattern the newborn could prefer."
   },
   {
-   "q": "How does experience before birth shape a baby's brain, and what is it like for her?",
+   "q": "How does experience before birth shape a baby's brain, and what is that like for her?",
    "why_open": "Scientists can measure that unborn babies hear and that newborns prefer what they heard. Nobody can yet say what a baby inside the womb senses or understands."
   },
   {
@@ -761,7 +761,7 @@
   },
   {
    "term": "Generation",
-   "meaning": "All the young born to one set of parents, then the next young born to them, and so on. Each step from parents to young is one generation.",
+   "meaning": "All the young born to one set of parents. Each step from parents to their young is one generation.",
    "example": "Grandparents, parents and children are three generations.",
    "art": "Three rows of animals, each row the young of the row above."
   },
@@ -874,6 +874,12 @@
    "art": "A baby curled inside her mother's body, with sound lines coming in."
   },
   {
+   "term": "Reflection",
+   "meaning": "What you see when light bounces back off a surface, such as a mirror, still water or a shiny eye.",
+   "example": "You see your face in a steel plate because of reflection.",
+   "art": "A child looking at her face in a steel plate."
+  },
+  {
    "term": "Nectar",
    "meaning": "The sweet liquid inside many flowers that bees and other animals drink.",
    "example": "A honeybee drinks nectar from a flower.",
@@ -932,7 +938,7 @@
       },
       {
        "f": "A kitten pounces on a rolling ball the first time she sees one.",
-       "b": "Best answer: both. The pounce is a lean the kitten has from the start, and play makes it better. Born or learned are both worth defending."
+       "b": "Best answer: both. The pounce is a lean the kitten has from the start, and play makes the pounce better. Born and learned are both worth defending."
       },
       {
        "f": "A child learns to ride a bicycle after a week of wobbles.",
@@ -1058,8 +1064,8 @@
    "days": 1,
    "context": "In this experiment you wear a soft band on your wrist and rate, every minute, how much you feel it. You find out whether your body stops noticing something that does not change, and what brings the feeling back. You need two volunteers, so that one can have a change and one can be the control.",
    "question": "Does a body stop feeling a band that stays the same, and what brings the feeling back?",
-   "predict": "Before you start, write the rating you expect at minute 1 and at minute 10, from 0 (not at all) to 3 (strongly). Say why you think so. Also guess what will happen when the band moves to a new spot.",
-   "fair_test": "Use the same kind of band for everyone, tied in the same way, on the same wrist. Everyone sits quietly and reads or draws for the same ten minutes. Everyone rates at the same moment, silently, on their own paper. Only one thing differs after minute 10: Volunteer 1 moves the band to a new spot, and Volunteer 2 leaves hers as she is, which makes her the control.",
+   "predict": "Before you start, write the rating you expect at minute 1 and at minute 10, from 0 (not at all) to 3 (strongly). Say why you think so. Also guess what will happen when the band moves to a new spot, and say why you think so.",
+   "fair_test": "Use the same kind of band for everyone, tied in the same way, on the same wrist. Everyone sits quietly and reads or draws for the same ten minutes. Everyone rates at the same moment, silently, on their own paper. Only one thing differs after minute 10. Volunteer 1 moves her band to a new spot. Volunteer 2 leaves hers as it is, which makes her the control.",
    "results_table": [
     "Minute",
     "Volunteer 1 rating (0 to 3)",
@@ -1142,7 +1148,7 @@
      "id": "s3",
      "mins": 5,
      "context": "This is the change step. You find out what brings the feeling back, and you run the control.",
-     "do": "At minute 10, after the rating, Volunteer 1 moves her band to the other wrist, then rates at minute 11. Volunteer 2 leaves her band exactly as it is and rates at minute 11 too. Then Volunteer 2 ties a small knot or a bead in her band, puts it back in the same spot and rates at minute 12.",
+     "do": "At minute 10, after the rating, Volunteer 1 moves her band to the other wrist, then rates at minute 11. Volunteer 2 leaves her band exactly as it is and rates at minute 11 too. Then Volunteer 2 ties a small knot in her band and puts it back in the same spot. She rates again at minute 12.",
      "say": "Volunteer 2's first rating shows what happens when nothing changes. If it jumps up anyway, being asked may be raising the rating.",
      "kid": "Rate once more after the change.",
      "ask": [
@@ -1189,7 +1195,7 @@
    "days": 1,
    "context": "In this experiment you ask a volunteer a question without using words. You repeat one sound until she stops noticing it, then you change the sound and see whether her notice returns. Scientists use the same idea to ask babies and animals what they can tell apart. A second round with no change shows what would have happened anyway.",
    "question": "If a sound repeats until a listener stops noticing it, does a different sound bring her notice back, more than the same sound does?",
-   "predict": "Before you start, guess what the rating will do over 12 taps of the same sound. Then guess what it will do when the sound changes to a different bowl, and what it will do when it does not change.",
+   "predict": "Before you start, guess what the rating will do over 12 taps of the same sound. Then guess what it will do when the sound changes to a different bowl, and when it does not change. Say why you think so.",
    "fair_test": "Use the same spoon and the same tapping force in every round. Tap once every 2 seconds, counting 'one-and-two' in your head. In Round A, change to a different tone after 12 taps. In Round B, do not change the tone. The listener keeps her eyes closed, and does not know which round it is.",
    "results_table": [
     "Taps",
@@ -1341,7 +1347,7 @@
      "buy": "b-binoculars"
     }
    ],
-   "record": "Four boxes on one page, headed 'What sets it off and how does her body do it?', 'How did it grow in her life?', 'What is it for?' and 'How did her kind come to have it?'. Write your best answer in each, and mark each one 'known' or 'my guess'.",
+   "record": "Draw four boxes on one page, one for each of the four questions. Write your best answer in each, and mark each one 'known' or 'my guess'.",
    "setup": [
     {
      "caption": "1. Find one bird doing something you can see, such as pecking, ducking, or walking away from a person.",
@@ -1372,7 +1378,7 @@
       {
        "q": "Which of the four boxes could you fill from watching alone?",
        "good": [
-        "The first one, what sets it off and how the body does it. The others need much longer watching or other studies."
+        "The first one, the trigger and the body's way. The others need much longer watching or other studies."
        ]
       }
      ],
@@ -1427,7 +1433,7 @@
      "id": "s2",
      "mins": 12,
      "context": "Now you change one side at a time and look for a share.",
-     "do": "Make the width 3, then 1, then 0, and then go back to width 6 and make the length 5, then 1, then 0. Fill in the area each time. Try to say how much of the area comes from the length. Then say what happens when length is zero.",
+     "do": "Make the width 3, then 1, then 0. Then go back to width 6 and make the length 5, then 1, then 0. Fill in the area each time. Try to say how much of the area comes from the length. Then say what happens when length is zero.",
      "say": "Try the sentence 'half the area came from the length'. See whether it makes sense.",
      "kid": "Fill in the table and see what happens to the area.",
      "ask": [
@@ -1559,7 +1565,7 @@
     {
      "id": "p1s5",
      "mins": 15,
-     "context": "Day 5. You change the tick and see whether noticing returns.",
+     "context": "Day 5. The tick changes halfway through.",
      "do": "Start the old tick and rate at minutes 1 and 5. At minute 6, change the tick to faster or slower. Rate at minute 7 and 10. Write what you think happened.",
      "say": "If the rating rose at minute 7, your body had told the new tick from the old one.",
      "kid": "Rate and write the numbers.",
@@ -1713,7 +1719,7 @@
       "four",
       "4"
      ],
-     "why": "The four are what sets it off and how the body does it, how it grew in one life, what it is for, and how the kind came to have it.",
+     "why": "The four are the trigger and the body's way, the growth in one life, the use, and the history of the kind.",
      "outcome": 0
     },
     {
@@ -1813,7 +1819,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a graph for the Wristband Test: minutes across, rating up. Show a rating that falls, then rises when the band is moved.",
+     "p": "Draw a Wristband Test graph: minutes across, rating up. Show a fall, then a rise when the band moves.",
      "a": "A line that starts high, falls over about ten minutes, then jumps up after the move.",
      "why": "A fall shows getting used to the band, and a rise shows that a change brought the feeling back.",
      "outcome": 3
@@ -1832,7 +1838,7 @@
       }
      ],
      "ask": "Which do you think matters more, and what would you need to test it?",
-     "a": "Answers vary. A good answer says that both may play a part and says what a test would need, such as watching one bird over time and comparing places.",
+     "a": "Answers vary. A good answer says both may play a part and names a test, such as watching one bird over time.",
      "why": "Both explanations can be true together, and a fair test would try to tell them apart.",
      "outcome": 2
     },
@@ -1858,7 +1864,7 @@
     },
     {
      "t": "count",
-     "p": "A bed is 9 metres by 4 metres. Cut the length to half. What is the new area in square metres?",
+     "p": "A bed is 9 metres by 4 metres. Its length is cut to half. What is the new area?",
      "a": "18",
      "why": "Half of 9 is 4.5. 4.5 × 4 = 18 square metres.",
      "outcome": 1
@@ -1888,7 +1894,7 @@
    "items": [
     {
      "t": "mcq",
-     "p": "Pigeon keepers pair only the best tumblers. After many generations, chicks tumble more, even in new lofts. What does this suggest?",
+     "p": "Pigeon keepers pair only the best tumblers. Over generations, chicks tumble more, even in new lofts. What does this suggest?",
      "opts": [
       "Genes help shape tumbling",
       "Tumbling is learned only",
@@ -1901,7 +1907,7 @@
     },
     {
      "t": "mcq",
-     "p": "Two lines of mice are bred, one from bold parents and one from shy parents. Which must be the same in a fair test?",
+     "p": "Two lines of mice come from bold and shy parents. What must be the same in a fair test?",
      "opts": [
       "Their parents",
       "Their behaviour at the start",
@@ -2045,7 +2051,7 @@
      "t": "mcq",
      "p": "You are watching a langur from a roadside and she walks towards you. What is the best step?",
      "opts": [
-      "Keep any food in a closed bag and step back calmly",
+      "Close your food bag and step back calmly",
       "Hold out food to calm her",
       "Stare at her to stop her",
       "Run away fast"
@@ -2070,7 +2076,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a kitten pouncing with four labels: what sets it off, how it grew, what it is for, and how the kind came to have it.",
+     "p": "Draw a kitten pouncing, with four labels: the trigger, the growth, the use and the history.",
      "a": "A kitten pouncing at a string with four labels, one for each question.",
      "why": "Each of the four questions has its own answer, and all four can be true together.",
      "outcome": 0
@@ -2098,14 +2104,14 @@
     },
     {
      "t": "truefalse",
-     "p": "In a study, 40 percent of the difference in reading scores among 1,000 children goes with genes. So 40 percent of each child's reading comes from her genes.",
+     "p": "Genes go with 40 percent of the differences in children's reading. So 40 percent of Meena's reading comes from her genes.",
      "a": false,
      "why": "False. The 40 percent is about differences across a group. It cannot be applied to one child.",
      "outcome": 1
     },
     {
      "t": "mcq",
-     "p": "Why can't we split a field's area between length and width, yet we can split a school's pupils between boys and girls?",
+     "p": "Why can't length and width have shares of a field's area, yet boys and girls have shares of a school's pupils?",
      "opts": [
       "Area comes from multiplying, and pupils come from adding",
       "Fields are bigger than schools",
@@ -2126,19 +2132,19 @@
     },
     {
      "t": "odd",
-     "p": "Which is the odd one out as a way of asking a baby a question? Sucking rate, looking time, heart rate, pointing to the answer.",
-     "a": "Pointing to the answer, because a young baby cannot do it. The others are things she can do.",
+     "p": "Odd one out as a way to question a baby: sucking rate, looking time, heart rate, pointing.",
+     "a": "Pointing to the answer, because a young baby cannot do that. The others are things she can do.",
      "why": "Getting-used-to tests use what a baby can already do.",
      "outcome": 4
     },
     {
      "t": "mcq",
-     "p": "In the Wristband Test, both volunteers' ratings fell. At minute 11, Volunteer 1's band was moved and Volunteer 2's stayed. Both ratings rose by the same amount. What should you conclude?",
+     "p": "At minute 11, one band is moved and one stays. Both ratings rise equally. What do you conclude?",
      "opts": [
       "The move made all the difference",
       "The band was lighter",
       "Volunteer 2 moved her band too",
-      "Being asked may raise ratings, so the move may not have mattered"
+      "Being asked may raise ratings by itself"
      ],
      "a": 3,
      "why": "The control rose as much as the changed band, so being asked is a likely cause.",
@@ -2146,7 +2152,7 @@
     },
     {
      "t": "write",
-     "p": "A city bird is calm. Describe one way to find out whether her calm is learned or inherited, without touching a wild bird.",
+     "p": "A city bird is calm. How could you test whether this is learned or inherited, without touching a wild bird?",
      "lines": 3,
      "a": "Watch the same bird over many weeks to see if she gets calmer, and compare birds in busy and quiet places. A stronger test would raise young the same way, but that needs special permission.",
      "why": "Watching over time tests learning. Raising young alike tests inheritance.",
@@ -2172,7 +2178,7 @@
     },
     {
      "t": "count",
-     "p": "A hall is 20 metres by 15 metres. A rug is 3 metres by 2 metres. How many rugs would cover the hall, with no gaps?",
+     "p": "A hall is 20 metres by 15. A rug is 3 metres by 2. How many rugs fill the hall?",
      "a": "50",
      "why": "20 × 15 = 300. 3 × 2 = 6. 300 ÷ 6 = 50.",
      "outcome": 1
@@ -2247,7 +2253,7 @@
     },
     {
      "t": "draw",
-     "p": "Draw a safe watching spot. Show where you sit, where the bird is, the distance between you and what is not there.",
+     "p": "Draw a safe watching spot. Show where you sit, where the bird is, the distance and what is missing.",
      "a": "A seat far from a tree with a bird, a labelled distance of at least 5 metres, and no food.",
      "why": "A safe spot keeps the bird's behaviour her own.",
      "outcome": 5
@@ -2284,14 +2290,14 @@
   },
   {
    "t": "mcq",
-   "p": "A field is 8 metres long and 5 wide. Why can't we say how much of its area the length made?",
+   "p": "A field is 8 metres long and 5 wide. Why can't the length claim a share of its area?",
    "opts": [
-    "Make either side zero and the area is zero, so both work together",
     "The length is bigger so it made more",
+    "With either side zero, the area is zero",
     "Area comes only from the width",
     "Only fields larger than 10 metres have shares"
    ],
-   "a": 0,
+   "a": 1,
    "why": "Area is length times width. Neither works alone. Behaviour is like this too, with genes and surroundings building it together.",
    "outcome": 1
   },
@@ -2299,18 +2305,18 @@
    "t": "mcq",
    "p": "Which question can scientists study sensibly?",
    "opts": [
-    "How much of the difference in speed among 100 children goes with genes?",
     "How much of Asha's own speed comes from her genes?",
-    "Which half of Asha is gene and which half is world?",
-    "How many genes make one run?"
+    "Which half of Asha is gene?",
+    "How many genes make one run?",
+    "How much of 100 children's speed differences goes with genes?"
    ],
-   "a": 0,
+   "a": 3,
    "why": "Scientists can compare differences across a group. They cannot cut one child's speed into a gene part and a world part.",
    "outcome": 1
   },
   {
    "t": "mcq",
-   "p": "On a made-up farm, a breeder chooses only the calmest hens for breeding. After 8 generations, chicks raised in the same way are calmer than the first ones. What does this show?",
+   "p": "On a farm, only the calmest hens are bred. After 8 generations, chicks raised alike are calmer. What does this show?",
    "opts": [
     "Genes helped shape calmness",
     "Calmness is entirely inborn and never learned",
@@ -2323,11 +2329,11 @@
   },
   {
    "t": "mcq",
-   "p": "Newborn tadpoles are tested on the day they hatch, before eating. Those from a pond rich in mosquito larvae react more to larva scent. What is the best reading?",
+   "p": "Tadpoles tested on hatching day, before eating, meet the scent of mosquito larvae. Those from a larva-rich pond react more. What is the best reading?",
    "opts": [
     "They learned the scent from eating larvae",
     "All tadpoles must react the same",
-    "A lean to react may be inherited and may differ between ponds",
+    "An inherited lean may differ between ponds",
     "Pond water teaches them in seconds"
    ],
    "a": 2,
@@ -2336,10 +2342,10 @@
   },
   {
    "t": "mcq",
-   "p": "Dev stops hearing a new wall clock's tick after three days. Today the tick is a little faster and he notices it at once. What does this show?",
+   "p": "Dev stops hearing a new clock's tick. When the tick speeds up, he notices at once. What does this show?",
    "opts": [
     "His ears are damaged",
-    "He got used to the old tick and his body can tell the new one from the old",
+    "He got used to it, and can tell the new tick",
     "Clocks cannot be heard after three days",
     "He is not paying attention to anything"
    ],
@@ -2354,7 +2360,7 @@
     "To make her feel the band less",
     "To keep the band warm",
     "To make the other volunteer feel more",
-    "To see whether being asked raises ratings even when nothing changes"
+    "To see whether being asked raises ratings anyway"
    ],
    "a": 3,
    "why": "A control shows what happens anyway. If her rating rose without a change, being asked may explain part of the other volunteer's rise.",
@@ -2362,11 +2368,11 @@
   },
   {
    "t": "mcq",
-   "p": "A scientist wants to know whether a three-month-old baby can tell a bell from a flute. The baby cannot talk. What could she do?",
+   "p": "Can a three-month-old baby tell a bell from a flute? She cannot talk. How could a scientist find out?",
    "opts": [
     "Ask the baby's carer what the baby thinks",
     "Play the flute once and watch",
-    "Play the bell until the baby loses interest, then play the flute",
+    "Play the bell until she loses interest, then the flute",
     "Play both together and hope"
    ],
    "a": 2,
@@ -2375,12 +2381,12 @@
   },
   {
    "t": "mcq",
-   "p": "A baby looks less and less at a red circle. A red square gets little more attention. A green circle gets a long look. What does this suggest?",
+   "p": "A baby tires of a red circle. A red square draws little interest, a green circle a long look. What does this suggest?",
    "opts": [
-    "She tells green from red but treats circle and square as alike",
+    "Colour matters to her more than shape",
     "She cannot see colour",
     "She likes circles more than squares",
-    "She tells circle from square but not colour"
+    "Shape matters to her more than colour"
    ],
    "a": 0,
    "why": "A long look returns for the green circle, so colour matters to her. The square brought little, so she treated the shape as much the same.",
@@ -2401,10 +2407,10 @@
   },
   {
    "t": "mcq",
-   "p": "A langur has grown used to people and sits calmly near a busy road. A visitor says this means she is safe. What is a better view?",
+   "p": "A langur sits calmly near a busy road, used to people. A visitor says she is safe. What is a better view?",
    "opts": [
     "Calm animals are never hurt by traffic",
-    "Her calm may bring her closer to vehicles and to harm",
+    "Her calm may bring her closer to vehicles and harm",
     "Langurs cannot be hurt by cars",
     "She is safe because people are kind"
    ],
@@ -2414,7 +2420,7 @@
   },
   {
    "t": "mcq",
-   "p": "A volunteer's ratings go 3, 3, 2, 1, 1, 0 over six minutes while the band stays the same. What was changing?",
+   "p": "A volunteer's ratings go 3, 3, 2, 1, 1, 0 while the band stays the same. What was changing?",
    "opts": [
     "How much her body noticed the band",
     "The band got looser by itself",
@@ -2458,7 +2464,7 @@
  "ask_kids": [
   "Which sound at home have you stopped hearing? What would bring it back?",
   "When you try a new food, how do you decide whether you like it? Does your answer change after a few tries?",
-  "If you could ask a young bird one question, what would it be? How could you find out without words?",
+  "If you could ask a young bird one question, what would the question be? How could you find out without words?",
   "Which of your skills did you learn by watching someone, and which did you just do the first time?"
  ],
  "jokes": [

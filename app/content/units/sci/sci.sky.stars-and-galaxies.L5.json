@@ -35,7 +35,7 @@
     "Shrink every light-year to one millimetre. Proxima Centauri is then 4 millimetres from the Sun. The middle of the Milky Way is 26 metres away, and Andromeda is 2.5 kilometres away."
    ],
    "perspectives": [],
-   "one_view": "A light-year is a measured length, so there is one honest view of the unit itself. How far away a particular star is can be less certain, and later cards say where.",
+   "one_view": "A light-year is a measured length, so there is one honest view of the measure itself. How far away a particular star is can be less certain, and later cards say where.",
    "art": "A ladder of rungs: the Moon at 1.3 light-seconds, the Sun at 8 light-minutes, Neptune at 4 light-hours, Proxima Centauri at 4.24 light-years, the Milky Way at 100,000 and Andromeda at 2.5 million.",
    "context": "This card gives the ruler used in every other card: how long light takes to cross a distance."
   },
@@ -67,7 +67,7 @@
    "concept": "Sort stars by colour and brightness, and they fall into groups",
    "status": "defined",
    "definition": "A Hertzsprung-Russell diagram is a graph of stars, with colour along the bottom, which tells the temperature, and brightness up the side.",
-   "description": "Take a star and ask two questions. What colour is it, which tells how hot it is? And how bright is it? Now put a dot on a graph for each star, with colour along the bottom and brightness up the side. The dots do not scatter everywhere. Most fall along one diagonal band, called the main sequence. A few bright red stars sit high above it. These are giants. A few hot but very faint stars sit far below it. These are white dwarfs. Ejnar Hertzsprung in Denmark and Henry Norris Russell in the United States found this pattern separately, about 1910. It stands on the work of Annie Jump Cannon at Harvard, who sorted hundreds of thousands of stars by the pattern of dark lines in their light.",
+   "description": "Take a star and ask two questions. What colour is it, which tells how hot it is? And how bright is it? Now put a dot on a graph for each star, with colour along the bottom and brightness up the side. The dots do not scatter everywhere. Most fall along one diagonal band, called the main sequence. A few bright red stars sit high above it. These are giants. A few hot but very faint stars sit far below it. These are white dwarfs. Ejnar Hertzsprung in Denmark and Henry Norris Russell in the United States found this pattern separately, about 1910. It stands on the work of Annie Jump Cannon at Harvard. She sorted hundreds of thousands of stars by the pattern of dark lines in their light.",
    "examples": [
     "The Sun sits in the middle of the main sequence band.",
     "Betelgeuse and Aldebaran, the red star of the nakshatra Rohini, lie high in the giants' corner.",
@@ -91,7 +91,7 @@
    "concept": "A cluster of same-age stars lets us read how a star ages from a crowd",
    "status": "defined",
    "definition": "A star cluster is a group of stars born together from one cloud. All its stars have the same age and differ only in mass.",
-   "description": "No one can watch one star for a billion years. So how do we know that the band of dots is a life story, and not just different kinds of stars, like mango trees and jackfruit trees? Clusters answer this. The stars in a cluster were born together, so they are the same age. Only their masses differ. In a young cluster, the band runs all the way up to the heaviest, bluest stars. In an older cluster, the top of the band is missing, because those heavy stars have already died. The point where the band stops is the turn-off point. Where it sits tells the cluster's age.",
+   "description": "No one can watch one star for a billion years. So how do we know that the band of dots is a life story? Maybe the dots are just different kinds of stars, like mango trees and jackfruit trees. Clusters answer this. The stars in a cluster were born together, so they are the same age. Only their masses differ. In a young cluster, the band runs all the way up to the heaviest, bluest stars. In an older cluster, the top of the band is missing, because those heavy stars have already died. The point where the band stops is the turn-off point. Where it sits tells the cluster's age.",
    "examples": [
     "The Pleiades, called Krittika in the Indian sky, are about 100 million years old, and their bright blue stars are still on the band.",
     "In the oldest clusters, about 12 billion years old, the turn-off point has dropped below the Sun's mass.",

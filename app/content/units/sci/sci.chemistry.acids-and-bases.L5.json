@@ -1,0 +1,634 @@
+{
+ "id": "sci.chemistry.acids-and-bases.L5",
+ "title": "Acids and bases: strong and weak acids, buffers that keep blood steady, and what acids really are",
+ "level": 5,
+ "summary": {
+  "text": "Vinegar is an acid, and so is the liquid in a car battery, yet you can pour one on a salad and must never touch the other. What makes one acid gentle and another fierce? In this lesson you see that 'strong' and 'weak' tell how willingly an acid hands over its hydrogen, which is a different question from how much acid there is. You find out how a weak acid and its partner can hold a liquid steady, using baking soda, lemon juice and cabbage water, and how your blood does the same trick with breath and kidneys. You also meet three different answers to the question 'What is an acid?' and see why chemists keep all three.",
+  "art": "A glass of cabbage water in three colours side by side, a lemon, a spoon of baking soda, and a drawn pair of lungs and kidneys linked to a drop of blood."
+ },
+ "intro": {
+  "hook": "Lemon juice, vinegar and the liquid in a car battery are all acids. You can squeeze the first on rice and put the second on a salad. You must never touch the third. What makes an acid gentle or fierce? And how does your blood, which gets acid from every muscle all day, stay within a hair's breadth of the same pH?",
+  "text": "Acids and bases are about giving and taking tiny charged particles. In this lesson you learn what is really handed over, why some acids hand it over eagerly and others hardly at all, and how a pair of partners can hold a liquid steady. With cabbage water, lemon juice and baking soda, you count drops and watch a steady colour break. Then you see how your own body does the same job all day.",
+  "art": "A child with a spoon of baking soda over a glass of purple cabbage water, a lemon cut in half, and a dropper made from a straw."
+ },
+ "outcomes": [
+  "I can say what a hydrogen ion is, and what it means to say that an acid gives a proton and a base takes one.",
+  "I can explain the difference between a strong acid and a weak acid, and the difference between strong and concentrated.",
+  "I can explain what a buffer is, how it works, and why it has a limit.",
+  "I can say how blood stays near pH 7.4, and what breathing and the kidneys do.",
+  "I can use a drop count to compare how much acid or buffer two liquids hold.",
+  "I can name two things about acids and bases that scientists still argue about."
+ ],
+ "explanations": [
+  {
+   "concept": "People used acids and alkalis for thousands of years before anyone knew what they were",
+   "status": "defined",
+   "definition": "'Acid' comes from the Latin acidus, sour. 'Alkali' comes from the Arabic al-qali, the ashes of a plant. Both words describe what the materials do, and not what they are.",
+   "description": "Cooks across India sour their food with tamarind, kokum, lime and curd. Each holds a different acid, and the old cooks did not know it. Ash from burnt plants, mixed with water, gave a slippery liquid that cleaned cloth and made soap. The Sushruta Samhita, a medical text of ancient India, describes how to prepare kshara, an alkali made from plant ash, and how to use it in treatment. Arabic writers used al-qali for the ash of saltwort plants, and the word reached English as alkali. In the 1660s Robert Boyle listed tests. Acids taste sour, dissolve some metals, turn some plant dyes red, and lose these powers when mixed with an alkali. Nobody yet knew why.",
+   "examples": [
+    "Papad khar, called appalakaram in Tamil, is an alkaline salt from plant ash that some Indian kitchens add to papad dough.",
+    "Tamarind holds tartaric acid, kokum another acid, and curd and buttermilk hold lactic acid.",
+    "Boyle noticed that a syrup made from violets turned red in acid and green in alkali, which made it one of the first indicators."
+   ],
+   "perspectives": [
+    {
+     "who": "The Sushruta Samhita, an Indian medical text composed over many centuries, with its oldest layers dated from about 600 BCE",
+     "explanation": "It describes how to make kshara from the ash of certain plants, to test it, and to use it for treating wounds and growths. It treats alkali as a useful tool and not as a mystery."
+    },
+    {
+     "who": "Arabic and Persian writers of the early centuries CE",
+     "explanation": "They gave the word al-qali, the ashes, to the material that cleaned and made soap. The word went into Latin and then into English as alkali."
+    },
+    {
+     "who": "Robert Boyle, in the 1660s",
+     "explanation": "Instead of asking what acids are made of, he listed what they do and how to test for them. This was a first step towards the idea of an indicator."
+    }
+   ],
+   "art": "A kitchen shelf with tamarind, lime and curd on one side and a pot of ash and a bar of soap on the other, linked by a drawn arrow marked kshara.",
+   "context": "This card says how acids and alkalis were known before there was any chemistry to explain them."
+  },
+  {
+   "concept": "A hydrogen ion is a bare proton and cannot swim alone: it hops onto a water molecule to make H3O+",
+   "status": "defined",
+   "definition": "A hydrogen atom is one proton and one electron. A hydrogen ion is the atom with its electron taken away, which is a lone proton. In water, each lone proton attaches to a water molecule, making H3O+, called a hydronium ion.",
+   "description": "The Class 4 lesson on pH counts hydrogen ions. Here we look at what one is. Take the electron from a hydrogen atom and a proton is left, about 100,000 times narrower than the atom. A bare proton pulls hard, since it is a single positive charge in a tiny space. In water, it grabs a water molecule at once. The result is H3O+, which chemists write as H+ for short. So 'an acid gives hydrogen ions' means 'an acid hands a proton to water'. The proton does not float free. It is passed from one water molecule to the next, like a baton in a relay, about a trillion times a second.",
+   "examples": [
+    "A baton passed along a line of runners moves much faster than any runner. A proton passed along water moves in the same way.",
+    "A cell's power machines are driven by streams of protons, as the Class 4 lesson 'The pH scale' tells.",
+    "A hydrogen ion in a glass of vinegar is never alone. It sits on a water molecule, and it moves by hopping."
+   ],
+   "perspectives": [
+    {
+     "who": "Theodor von Grotthuss, 1806",
+     "explanation": "He suggested that electricity passes through water by a chain of swaps, with each water molecule passing something on to the next. The picture is the first sketch of the proton relay."
+    },
+    {
+     "who": "Manfred Eigen and Georg Zundel, 1960s",
+     "explanation": "Eigen pictured the proton as sitting on one water molecule, surrounded by three others. Zundel pictured it shared between two. Computer sums today suggest that it flickers between both shapes in about a trillionth of a second."
+    }
+   ],
+   "art": "A row of water molecules drawn as small bent shapes, with a single bright proton jumping from one to the next like a baton in a relay.",
+   "context": "This card says what a hydrogen ion really is, and how it moves."
+  },
+  {
+   "concept": "An acid gives a proton and a base takes one, so the same particle can be an acid in one meeting and a base in another",
+   "status": "defined",
+   "definition": "In the view of Johannes Brønsted and Thomas Lowry, from 1923, an acid is a proton giver and a base is a proton taker.",
+   "description": "Put acetic acid, the acid of vinegar, in water. Acetic acid hands a proton to water. So acetic acid is the acid and water is the base. Now put ammonia in water. Water hands a proton to ammonia. So water is the acid and ammonia is the base. Water played both parts, giver in one meeting and taker in the other. Baking soda shows the same thing. Its particle is called bicarbonate. Meeting lemon juice, bicarbonate takes a proton, so it is a base. Meeting a strong base, it gives one away, so it is an acid. Whether something is an acid depends on whom it meets. Brønsted in Denmark and Lowry in England published the idea separately in 1923.",
+   "examples": [
+    "In a fizzing glass of fruit salt, citric acid gives protons to bicarbonate. The carbonic acid that forms falls apart into carbon dioxide gas, and that is the fizz.",
+    "Amino acids, the pieces of proteins, carry both a part that gives a proton and a part that takes one.",
+    "A person can be a teacher in one room and a student in another. Being an acid is a part that a particle plays in a meeting."
+   ],
+   "perspectives": [],
+   "one_view": "The Brønsted–Lowry idea is the one chemists use most for reactions in water. Other definitions are compared in a later card.",
+   "art": "Three small scenes, acetic acid handing a proton to water, water handing a proton to ammonia, and bicarbonate taking one from lemon juice, each with an arrow for the proton.",
+   "context": "This card says that acid and base are roles in a meeting, using the proton as the thing that moves."
+  },
+  {
+   "concept": "Strong acids let go of every hydrogen, and weak acids let go of only a few",
+   "status": "defined",
+   "definition": "A strong acid hands its proton to water in almost every molecule. A weak acid does so in only a small share of its molecules, and the rest hold on.",
+   "description": "Hydrochloric acid, the acid in a stomach, is strong. In water, every molecule hands over its proton. Acetic acid, the acid of vinegar, is weak. In a glass of vinegar, only about 1 molecule in 200 hands over its proton, and the other 199 hold on. This share does not change with how hard you stir. It is a fact about the acid. So two glasses with the same number of acid molecules can hold very different numbers of free hydrogen ions. Take 1 litre with the same number of molecules in each. The hydrochloric acid has pH 1, and the acetic acid has pH about 2.9. That is about 75 times fewer free hydrogen ions.",
+   "examples": [
+    "Citric acid in lemons, tartaric acid in tamarind and lactic acid in curd are all weak. Hydrochloric, nitric and sulphuric acids are strong.",
+    "In the glass of vinegar, 1 in 200 molecules has let go. In the glass of hydrochloric acid, all have let go.",
+    "A weak acid's share is like a crowd at a gate, where only a few people leave at a time while the rest stay."
+   ],
+   "perspectives": [
+    {
+     "who": "Svante Arrhenius, 1887",
+     "explanation": "The share of an acid's molecules that split in water can be found from how well the liquid carries electricity. Strong and weak acids differ in this share, and in every acid the share changes with how dilute the liquid is."
+    },
+    {
+     "who": "Peter Debye and Erich Hückel, 1923",
+     "explanation": "In strong acids, every molecule does split. The lower electrical flow in a concentrated strong acid comes from ions crowding and slowing each other, not from molecules holding on."
+    }
+   ],
+   "art": "Two glasses of the same size, one with 200 acid molecules all drawn split into two pieces, and one with 200 molecules of which only one is drawn split.",
+   "context": "This card gives the real meaning of strong and weak for an acid."
+  },
+  {
+   "concept": "Strong is not the same as concentrated: how willing an acid is and how much of it there is are two different questions",
+   "status": "defined",
+   "definition": "Strength is the share of acid molecules that hand over a proton. Concentration is how many acid molecules there are in a litre. A weak acid can be concentrated, and a strong acid can be dilute.",
+   "description": "Add a few drops of strong hydrochloric acid to a bucket of water, and you have a dilute strong acid. Take vinegar, which is a weak acid but holds a lot of it, and you have a concentrated weak acid. Which is more acidic? It depends on the numbers. One litre with 0.001 mole of hydrochloric acid has pH 3. One litre of ordinary vinegar has pH about 2.4. So the weak, concentrated acid holds about 4 times more free hydrogen ions. Now ask how much baking soda each can use up. The litre of vinegar can use about 70 grams, which is more than a dozen teaspoons. The litre of weak hydrochloric acid uses less than 0.1 gram. Strength tells how readily acid lets go. Concentration tells how much there is to let go.",
+   "examples": [
+    "A 5 percent vinegar is a weak acid, and it still dissolves the chalky scale in a kettle, because there is a lot of it.",
+    "A cup of strong acid poured into a swimming pool becomes a dilute strong acid, with a pH very near neutral.",
+    "To stop the fizz in 100 millilitres of vinegar, you need several spoons of baking soda. To stop it in 100 millilitres of pH 3 hydrochloric acid, you need a pinch."
+   ],
+   "perspectives": [],
+   "one_view": "This is a matter of arithmetic on measured values, so only one honest reading exists.",
+   "art": "Two glasses, a small one marked strong with a few molecules and a big one marked weak with a lot of molecules, and a spoon of baking soda beside each.",
+   "context": "This card separates two ideas that the word strong runs together."
+  },
+  {
+   "concept": "The pH scale does not stop at 0 and 14, and neutral is not always 7",
+   "status": "defined",
+   "definition": "pH counts tenfold steps of free hydrogen ions. Very strong, concentrated acids have a pH below 0, and very strong bases have a pH above 14. The neutral pH changes with temperature.",
+   "description": "A common picture shows the pH scale from 0 to 14. That is the useful middle. Concentrated hydrochloric acid, as sold, has a pH of about −1, because it holds about 100 times more hydrogen ions than the acid in your stomach. A pH of −1 means 10 times more hydrogen ions than pH 0. At the other end, a strong solution of caustic soda goes above 14. Neutral is the pH at which free hydrogen ions and hydroxide ions are equal in number. At 25 °C that is pH 7. At body heat, 37 °C, neutral is about 6.8. In boiling water it is about 6.1, and the water is still neutral.",
+   "examples": [
+    "Blood at pH 7.4 is slightly basic compared with neutral water at body heat, which is about 6.8.",
+    "A battery's liquid is about 30 percent sulphuric acid, and its pH is below 0.",
+    "A thermometer's reading is a number on a scale, and so is a pH. Both scales are tools, and the ends of the printed scale are not the ends of nature."
+   ],
+   "perspectives": [],
+   "one_view": "These values come from measured constants and are agreed. The Class 4 lesson on the pH scale gives the tenfold-step idea.",
+   "art": "A long pH scale from −2 to 16 with 0 to 14 shaded as the usual range, and a separate small marker for neutral at 25 °C, 37 °C and 100 °C.",
+   "context": "This card removes two false simplifications about the pH scale."
+  },
+  {
+   "concept": "Weak does not mean harmless, and strong does not mean dangerous: both the strength and the amount matter",
+   "status": "defined",
+   "definition": "How much harm an acid can do depends on how strong it is, how concentrated it is, and what else it does besides giving protons.",
+   "description": "Hydrochloric acid at pH 3 is a strong acid, and it is gentler on skin than lemon juice at pH 2, because it holds fewer hydrogen ions. A very concentrated weak acid, such as pure acetic acid, burns skin badly. Hydrofluoric acid is a weak acid, yet it is among the most dangerous, because the fluoride it carries goes deep into the body and attacks calcium. So never judge an acid by one word. Never handle a strong or concentrated acid or base without training. Kitchen acids and baking soda, in the amounts used in food, are safe to handle with ordinary care. Keep them away from eyes, rinse with plenty of water if they get on skin, and never mix cleaners.",
+   "examples": [
+    "Ordinary vinegar is about 5 percent acetic acid. Pure, or glacial, acetic acid is about 20 times more concentrated, and it burns.",
+    "Your stomach's acid is strong, and it is safe inside the stomach because of a thick wall of mucus.",
+    "A dilute strong acid and a concentrated weak acid can have the same pH. Only one of them will soak up a lot of baking soda."
+   ],
+   "perspectives": [],
+   "one_view": "The hazards of each chemical are measured and written on its label. No kitchen test needs a strong acid or base.",
+   "art": "A shelf with a bottle of vinegar, a lemon and a bag of baking soda in front, and a locked cupboard behind marked with a warning symbol.",
+   "context": "This card says that safety depends on strength, amount and the particular chemical."
+  },
+  {
+   "concept": "A weak acid comes with a partner base, and the pair together holds a liquid steady",
+   "status": "defined",
+   "definition": "When a weak acid hands over a proton, what is left is its partner base. Acetic acid's partner is acetate. Carbonic acid's partner is bicarbonate.",
+   "description": "Vinegar holds acetic acid. In the glass, a few acetic acid molecules have lost a proton and become acetate. The glass is a mix of the two, and they turn into one another all the time. An acid hands over a proton, and an acetate takes one back. Now add baking soda to vinegar. It takes protons from acetic acid, and the fizz is the carbon dioxide that forms. If you add less baking soda than the vinegar can use, some acetic acid stays and some acetate has formed. You now hold both partners in one glass in good amounts. That mixture is the key to the next card. The lesson on reactions that go both ways explains the balance between the two.",
+   "examples": [
+    "The hand-warmer that gets hot when you click it holds sodium acetate, the partner of vinegar's acid.",
+    "Carbonic acid and bicarbonate are a partner pair in fizzy water and in your blood.",
+    "Ammonium, ammonia with a proton added, and ammonia are a partner pair as well."
+   ],
+   "perspectives": [],
+   "one_view": "The idea of partner pairs is agreed in chemistry, and is the same as the pairs of Brønsted and Lowry.",
+   "art": "A glass of vinegar with a few acetic acid molecules and a few acetate molecules swapping a proton in the middle, with a spoon of baking soda beside it.",
+   "context": "This card names the two partners that make a buffer."
+  },
+  {
+   "concept": "A buffer is a weak acid and its partner together, and when you add acid or base, the pH hardly moves",
+   "status": "defined",
+   "definition": "A buffer is a liquid that holds a pair of partners in good amounts. Added acid is soaked up by the partner base. Added base is soaked up by the weak acid.",
+   "description": "Take 100 millilitres of pure water, pH 7. Add a squeeze of acid that holds 0.0001 mole of hydrogen ions. The pH falls from 7 to 3, which is 10,000 times more hydrogen ions. Now take 100 millilitres of an acetic acid and acetate buffer, with 0.005 mole of each, pH 4.76. Add the same squeeze. The pH falls only to 4.74, a change of about 4 percent in hydrogen ions. Why? The acid you added met acetate, which took the protons and turned into acetic acid. Acetic acid is weak, so it holds the protons loosely. The same buffer soaks up a base too, since acetic acid gives a proton to the base. Two partners, one for each push.",
+   "examples": [
+    "Eye drops are buffered to match the pH of tears, about 7.4.",
+    "Swimming pools use baking soda to keep the water's pH steady.",
+    "Milk and curd are buffered by proteins and by lactic acid and its partner, which is why milk does not turn sour all at once."
+   ],
+   "perspectives": [],
+   "one_view": "Buffers are well understood and used all over chemistry and biology. The numbers come from the equation worked out by Lawrence Henderson in 1908 and Karl Hasselbalch in 1916.",
+   "art": "Two beakers, one of plain water with its pH arrow falling fast and one of a buffer with its pH arrow barely moving, each with the same squeeze of acid falling in.",
+   "context": "This card gives the main idea of the lesson, a pair of partners that holds a liquid steady."
+  },
+  {
+   "concept": "Each weak acid has its own balance point, and a buffer works best close to it",
+   "status": "defined",
+   "definition": "For each weak acid there is a pH at which half of its molecules have handed over a proton. Chemists call this the acid's pKa. A buffer built from that acid works best within about one step of it.",
+   "description": "At the acid's own pH, half is acid and half is partner. Go lower, and more is acid. Go higher, and more is partner. Acetic acid's number is 4.76. Carbonic acid's, in blood, is about 6.1. Ammonium's is 9.25. So acetic acid buffers best near pH 4 to 6, carbonic acid near 5 to 7, and ammonium near 8 to 10. A cook who wants to hold a pickle near pH 4 reaches for vinegar or lime, which hold weak acids with numbers close by. A body that wants to hold pH 7.4 uses a mix of buffers with numbers around it: carbonic acid (6.1), phosphate (7.2) and the protein parts called histidines (about 6).",
+   "examples": [
+    "The numbers for some weak acids: citric acid 3.1, acetic acid 4.8, carbonic acid 6.4 in plain water and 6.1 in blood, phosphate 7.2, ammonium 9.3.",
+    "A buffer for a swimming pool, a buffer for eye drops and a buffer for blood use different pairs, since each is chosen to match the pH it must hold.",
+    "Curd holds lactic acid, whose number is about 3.9, so it buffers well near the sourness that curd has."
+   ],
+   "perspectives": [],
+   "one_view": "The balance points are measured for each acid and are agreed. They depend a little on temperature and on what else is in the liquid.",
+   "art": "A strip of pH from 3 to 10 with five coloured bars, one for each partner pair, each centred on its own number and showing where it works best.",
+   "context": "This card says how to choose a buffer for a job, and why a body uses several."
+  },
+  {
+   "concept": "A buffer has a limit: when the partner has been used up, the pH drops fast",
+   "status": "defined",
+   "definition": "A buffer can soak up only as much acid as it has partner base. This amount is its capacity. When it is used up, the next small push moves the pH a lot.",
+   "description": "Think of a sponge in a sink. It soaks up a lot of spilled water. When it is full, the next spill runs on to the floor. A buffer is a chemical sponge. Add acid drop by drop to a baking soda solution. Each drop is soaked up by bicarbonate. The liquid fizzes, because the carbonic acid formed falls apart into carbon dioxide, and the pH changes slowly. After many drops the bicarbonate is nearly gone, and the pH drops quickly. The number of drops before the drop in pH is a measure of the buffer's capacity. A bigger buffer, with more partner in it, lasts longer. This is what happens in the drop count in the investigation of this lesson.",
+   "examples": [
+    "A pinch of baking soda in a glass of water can soak up dozens of drops of lemon juice, while a glass of plain water changes with just a few.",
+    "Tap water in many Indian cities carries some natural bicarbonate, so it buffers a little, and more in cities with hard water.",
+    "A bucket with a small leak can hold its level for a long time, and then it runs dry quickly when the supply stops."
+   ],
+   "perspectives": [],
+   "one_view": "The idea of capacity is agreed. How much a given liquid holds is found by experiment, with the drop count.",
+   "art": "A graph with drops added on the bottom and pH on the side, showing a long flat stretch and then a sudden drop, beside a sponge soaking up water until it is full.",
+   "context": "This card says that steadiness has a cost and an end."
+  },
+  {
+   "concept": "Blood is held at pH 7.4 by carbonic acid and bicarbonate in a ratio of about 1 to 20, with help from proteins and phosphate",
+   "status": "defined",
+   "definition": "Blood stays between pH 7.35 and 7.45. The main buffer is carbonic acid and its partner, bicarbonate, in a ratio of about 1 to 20.",
+   "description": "Muscles make acids all day, such as carbon dioxide, which forms carbonic acid, and lactic acid. Blood carries about 24 millimoles of bicarbonate in each litre, and about 1.2 of dissolved carbon dioxide. That is a ratio of 20 to 1. With carbonic acid's own number near 6.1, a ratio of 20 to 1 gives 7.4. Haemoglobin inside red blood cells, proteins in the plasma and phosphate soak up protons as well. If blood falls below about 6.8 or rises above about 7.8, a person cannot live. One step of 0.1 in blood pH is about a 26 percent change in hydrogen ions. So the body keeps the swing to about 0.05 on either side.",
+   "examples": [
+    "During a hard run, muscles make lactic acid. Blood's bicarbonate takes the protons, and the carbonic acid that forms leaves as carbon dioxide in the breath.",
+    "People who live at 3,500 metres in Leh breathe more than people on the coast, and carry less bicarbonate in their blood.",
+    "A sample of blood taken to a laboratory can be tested for its pH and bicarbonate. Doctors read these numbers in people who are very ill."
+   ],
+   "perspectives": [
+    {
+     "who": "Lawrence Henderson, 1913",
+     "explanation": "In his book The Fitness of the Environment, he said that the properties of water, carbon dioxide and the buffers in blood fit life so well that they are amazing. He saw the fitness as a clue to a purpose in nature."
+    },
+    {
+     "who": "Darwinian biologists",
+     "explanation": "Life is fitted to whatever chemistry there is, since living beings that did not fit did not last. The fit goes from the world to life, not the other way."
+    }
+   ],
+   "art": "A drop of blood at the centre with arrows to a pair of lungs, a pair of kidneys and a pair of buffers, the carbonic acid and bicarbonate pair marked 1 to 20.",
+   "context": "This card gives the working buffer of the body, with numbers."
+  },
+  {
+   "concept": "Breath steers blood pH in seconds and the kidneys steer it over hours, so a body buffer is a store with a supply line",
+   "status": "defined",
+   "definition": "Carbon dioxide in the blood makes carbonic acid. So breathing out more carbon dioxide lowers the acid, and breathing less raises it. The kidneys, over hours and days, adjust bicarbonate.",
+   "description": "Breathe fast and deep for a minute, and you blow out carbon dioxide. The blood's carbonic acid falls, and its pH rises a little. Some people who breathe fast from fright feel tingling in the fingers, or dizzy, because of this shift. Breathe slowly, or hold your breath, and carbon dioxide builds up, and the pH falls. Your brain has sensors that notice the change and make you breathe faster or slower at once, with no thought. The kidneys work slower. They send hydrogen ions into urine, and keep or rebuild bicarbonate, over hours and days. So the buffer is not a fixed amount. It is a store being spent and refilled all day.",
+   "examples": [
+    "When you hold your breath in a swimming pool, the urge to breathe comes from rising carbon dioxide long before the oxygen runs low.",
+    "A person who flies from the coast to Leh breathes faster to make up for thin air, and the kidneys take two or three days to adjust.",
+    "A cough or a sigh is also a breath that changes your blood a little, and you do not notice."
+   ],
+   "perspectives": [
+    {
+     "who": "Physiologists who study breathing",
+     "explanation": "Slow breathing raises the carbon dioxide in the blood a little, and fast breathing lowers it. These changes in breath and in pH are measured. Claims about health from breathing exercises vary in strength, and researchers are still testing them."
+    },
+    {
+     "who": "The tradition of pranayama, described in texts such as the Hatha Yoga Pradipika, about the 15th century CE",
+     "explanation": "Breath control is taught as a way to steady the mind and the body. The text names breathing practices in detail. Modern researchers are testing what they do to heart rhythm, carbon dioxide and calm."
+    }
+   ],
+   "art": "A diagram showing breath, blood and kidney as three linked circles, with the breath circle marked seconds and the kidney circle marked hours and days.",
+   "context": "This card says how breath and kidneys keep the buffer topped up."
+  },
+  {
+   "concept": "Each indicator switches colour at its own pH, so the right one depends on the job: cabbage, turmeric and tea",
+   "status": "defined",
+   "definition": "An indicator is a dye that is itself a weak acid, with one colour when it holds a proton and another when it has let it go. So it changes colour around its own balance point.",
+   "description": "Red cabbage water is red-pink at pH 2, purple near 6 to 7, blue near 8, and green at 10 or more. Its dye has several steps, so it shows many colours. Turmeric is different. Its yellow dye, curcumin, stays yellow in acids and in weak bases, and turns red-brown above about pH 8 to 9. That is how traditional kumkum is made. Turmeric is mixed with lime, the base called chuna, and the yellow turns red. Chuna burns skin and is never handled by children. Tea turns paler when lemon is squeezed into it, and darker with a pinch of baking soda. So three kitchen dyes have three different switch points.",
+   "examples": [
+    "A turmeric stain on a white shirt turns red in soapy wash water, and yellow again in lemon juice.",
+    "Butterfly pea flowers, called sangu pushpam in Tamil, make a blue tea that turns purple and then pink when lemon is added.",
+    "The colour of cabbage water in a glass of tap water depends on the water. Hard water, with more bicarbonate, often looks bluer than soft water."
+   ],
+   "perspectives": [],
+   "one_view": "The switch points are measured for each dye. The Class 4 lesson on the pH scale tells how indicators work.",
+   "art": "Three strips of colour for pH 2 to 12, one for cabbage with many colours, one for turmeric with a single jump from yellow to red, and one for tea with a slow change.",
+   "context": "This card says that every indicator has its own switch point."
+  },
+  {
+   "concept": "Counting drops is a measurement: a titration finds how much acid a liquid holds",
+   "status": "defined",
+   "definition": "A titration adds a liquid of known strength drop by drop to a measured amount of another liquid, until an indicator changes colour. The number of drops says how much of the unknown there was.",
+   "description": "In 1791 François-Antoine-Henri Descroizilles in France built the first burette, a narrow measuring tube, to check the strength of bleach. In the 1820s Joseph Louis Gay-Lussac improved it. Today a dairy tests the sourness of milk by titration. A fixed amount of milk is mixed with an indicator, and a base is added drop by drop until a colour appears. Fresh milk needs only a little. Milk that has begun to sour has made lactic acid, and needs more. The number of drops, which the dairy turns into a percentage, tells whether to accept the milk. At home, a drop count can compare two lemons. The juice that needs more baking soda solution to reach purple holds more acid.",
+   "examples": [
+    "In the investigation, the number of drops of lemon juice that a cup soaks up is the measurement.",
+    "Fair comparisons use the same dropper, the same amount of water, and the same indicator each time, since drop size and amounts change the count.",
+    "Two lemons from the same tree can differ by a lot in sourness, so a drop count should be repeated."
+   ],
+   "perspectives": [],
+   "one_view": "Titration is a standard method and is agreed. Its accuracy depends on the dropper, the indicator and how carefully the count is done.",
+   "art": "A narrow tube of liquid dripping into a glass of milk with a few drops of indicator, and a dairy worker writing down the number of drops.",
+   "context": "This card turns the drop count into a real method used in dairies and laboratories."
+  },
+  {
+   "concept": "Amino acids, nucleic acids, fatty acids and vitamin C are all called acids because each has a part that can give up a proton",
+   "status": "defined",
+   "definition": "Amino acids, nucleic acids, fatty acids and ascorbic acid are all named acids because each has a part that can give up a proton.",
+   "description": "Amino acids, the pieces of proteins, hold a part that gives a proton and a part that takes one. So an amino acid can be both. Fatty acids, the parts of fats and oils, have one proton-giving end and a long tail of carbon. DNA stands for deoxyribonucleic acid. Its backbone is a chain of phosphate groups, and each has given up a proton. That leaves a negative charge on each link. So the whole DNA molecule is strongly negative, a fact that scientists use to move DNA pieces through a jelly with electricity, and sort them by size. Vitamin C is ascorbic acid, a weak acid found in amla, guava and lime.",
+   "examples": [
+    "Amla pickle, nellikai in Tamil and usirikaya in Telugu, is sour partly because of ascorbic acid.",
+    "Butyric acid is a fatty acid that gives ghee and old butter their smell.",
+    "Glutamic acid, an amino acid, gives food a savoury taste. Kikunae Ikeda found it in kombu seaweed in 1908. Ripe tomato holds a lot of it, and it is part of the savour of rasam."
+   ],
+   "perspectives": [],
+   "one_view": "That these are acids in the proton-giving sense is agreed. Their other roles in the body are told in lessons on proteins and DNA.",
+   "art": "Four small molecule drawings, an amino acid, a fatty acid, a chain of DNA and vitamin C, each with the proton-giving part circled.",
+   "context": "This card shows how widely the idea of an acid reaches into biology."
+  },
+  {
+   "concept": "What is an acid, really? Chemists keep three answers because each works best in a different place",
+   "status": "debated",
+   "definition": "Arrhenius (1887): an acid gives hydrogen ions in water. Brønsted and Lowry (1923): an acid gives a proton to anything. Lewis (1923): an acid takes a pair of electrons.",
+   "description": "Arrhenius's answer works for water, and for strong and weak acids in water, but it needs water. Brønsted and Lowry's answer works for any liquid and for gases. So it covers ammonia gas meeting hydrogen chloride gas to make a white smoke of ammonium chloride. Gilbert Lewis's answer covers reactions with no proton at all. In it, a base is anything that offers a pair of electrons, and an acid is anything that takes the pair. Boron trifluoride, a gas that has no hydrogen, acts as a strong Lewis acid. A wider definition covers more reactions, but says less about each. No one has a final answer, and chemists use whichever fits the job.",
+   "examples": [
+    "A bottle of ammonia solution and a bottle of hydrochloric acid, left open side by side, make a white smoke in the air between them. That reaction is a proton hand-over, and happens in gas.",
+    "Boron trifluoride and ammonia join without any proton moving. Ammonia offers a pair of electrons and boron trifluoride takes it.",
+    "A word that sounds exact, like acid, can have more than one meaning in the hands of experts."
+   ],
+   "perspectives": [
+    {
+     "who": "Svante Arrhenius, Sweden, 1884 to 1887",
+     "explanation": "His examiners at Uppsala gave his thesis the lowest passing mark. Wilhelm Ostwald in Riga supported him, and he won the 1903 Nobel Prize in Chemistry. In his view, an acid is whatever gives hydrogen ions in water."
+    },
+    {
+     "who": "Johannes Brønsted in Denmark and Thomas Lowry in England, 1923",
+     "explanation": "An acid is a proton giver and a base a proton taker, in any liquid or gas. This made the idea of partner pairs possible."
+    },
+    {
+     "who": "Gilbert Lewis, USA, 1923",
+     "explanation": "The key is the electron pair and not the proton. A base offers a pair and an acid takes it. This covers many reactions in metals and in organic chemistry."
+    }
+   ],
+   "art": "Three overlapping circles, one for each definition, with the proton giver in the Arrhenius and Brønsted circle and the electron-pair taker in the largest Lewis circle.",
+   "context": "This card says that even the word acid has no single final definition."
+  },
+  {
+   "concept": "The strongest acids ever made are in no kitchen, and the record for 'strongest' keeps being broken",
+   "status": "defined",
+   "definition": "A superacid is an acid stronger than 100 percent sulphuric acid. It gives protons to molecules that no ordinary acid can touch.",
+   "description": "In the 1960s George Olah, a Hungarian-born chemist working in the USA, found that a mix of two strong substances gave an acid so strong that a candle left in it from a party dissolved. He called it magic acid. He used superacids to hold carbon compounds in shapes that last only a split second in water, and won the 1994 Nobel Prize in Chemistry. Fluoroantimonic acid, one of the strongest known, is more than a million million times stronger than 100 percent sulphuric acid. To measure such acids, Louis Hammett made a scale in 1932 that goes far below pH 0. These acids are made and kept only by trained chemists in special containers. No home or school test is safe.",
+   "examples": [
+    "Concentrated sulphuric acid is the old measuring stick, and superacids are far past it.",
+    "Superacids help make fuels and medicines in industry, always in sealed equipment and with trained staff.",
+    "No kitchen or classroom test for this lesson uses a strong acid or a strong base."
+   ],
+   "perspectives": [],
+   "one_view": "The strength of superacids is measured on special scales and is agreed. The records change as new ones are made.",
+   "art": "A drawn scale going far below the usual pH 0 mark, with a lemon at the top, battery acid near the middle and magic acid and fluoroantimonic acid far below, behind a locked door.",
+   "context": "This card shows how far the idea of acid strength reaches, and that the extremes belong to trained chemists."
+  }
+ ],
+ "agreed": [
+  {
+   "text": "A hydrogen ion moves through water about seven times faster than a sodium ion does.",
+   "evidence": "Friedrich Kohlrausch in Germany, from the 1870s, measured how easily solutions carry electricity and worked out how fast each kind of ion moves. Hydrogen ions came out far ahead of every other ion, about seven times faster than sodium ions. The reason is that the proton does not swim. It hops from one water molecule to the next, as in the relay picture."
+  },
+  {
+   "text": "Biologists use specially designed buffers that hold a pH steady without upsetting enzymes.",
+   "evidence": "In 1966 Norman Good and colleagues published a list of buffers, such as HEPES, chosen to work near pH 7 and to leave living material alone. Laboratories around the world use them, since an enzyme can stop working when its buffer is wrong."
+  }
+ ],
+ "challenging": [
+  {
+   "claim": "Lactic acid builds up in tired muscles and causes the burn of hard exercise.",
+   "who": "Exercise physiologists, with A. V. Hill and Otto Meyerhof in the 1920s on one side, and researchers such as George Brooks and Robert Robergs on the other",
+   "for": "Hill and Meyerhof showed that hard-working muscle makes lactic acid, and for a hundred years lactic acid was blamed for tiredness and soreness.",
+   "against": "Brooks showed that lactate, the partner of lactic acid, is also a fuel, moved from muscle to muscle and to the heart. Robergs argued that the hydrogen ions of hard exercise come from the breakdown of the energy molecule ATP and not from lactic acid itself. Others reply that lactate is still a useful sign of the acid load.",
+   "status": "debated",
+   "context": "Even the cause of the burn in your legs is argued by experts. This is here to show that a familiar story can be incomplete."
+  },
+  {
+   "claim": "Any liquid has one exact pH.",
+   "who": "Chemists who use pH meters, and analytical chemists who study how pH is defined",
+   "for": "A modern pH meter gives a number to 0.01, and the numbers agree in laboratories everywhere.",
+   "against": "In theory, pH is defined by the activity of hydrogen ions, which is a kind of effective strength that cannot be measured for one kind of ion on its own. The meter's reading depends on agreed conventions and on how salty the liquid is. For very strong or very salty liquids, the number is only approximate.",
+   "status": "debated",
+   "context": "The numbers are useful and reliable in daily work. Specialists still argue about what exactly they mean."
+  },
+  {
+   "claim": "The oceans are becoming acidic.",
+   "who": "Scientists who prefer to speak of the oceans losing alkalinity, and the majority who use the word acidification",
+   "for": "Since the 1800s, the average pH of the surface sea has fallen from about 8.2 to about 8.1. That is about 26 percent more hydrogen ions, and it harms shell and coral builders.",
+   "against": "A small group points out that the sea's pH is still above 7, so the sea is basic and not acidic. They prefer words such as 'decreasing alkalinity', since 'acidification' may mislead. The majority say that acidification means moving towards acid, which is true.",
+   "status": "minority",
+   "context": "The numbers are agreed, and the argument is about words. It is here to show that the choice of a word can change how a fact is heard."
+  }
+ ],
+ "big_questions": [
+  {
+   "q": "Water hands over a proton in one meeting and takes one in another. Is 'acid' a kind of thing, or a part played in a meeting?",
+   "kind": "deep",
+   "hint": "Think of a person who is a teacher in one room and a student in another."
+  },
+  {
+   "q": "A weak acid in a big glass can use up more baking soda than a strong acid in a small one. What does 'strong' measure, then?",
+   "kind": "deep",
+   "hint": "Think about the difference between how willing a crowd is to leave and how big the crowd is."
+  },
+  {
+   "q": "Neutral water has a pH of about 6.8 at body heat, yet blood at 7.4 is called normal. What does 'normal' mean for a living being?",
+   "kind": "deep",
+   "hint": "Think about what a number is a measure of, and who decided which number counts as normal."
+  },
+  {
+   "q": "A buffer's two partners work against each other, yet together they hold a liquid still. How can two opposing pushes make something steady?",
+   "kind": "deep",
+   "hint": "Think of two people pushing on opposite sides of a door."
+  },
+  {
+   "q": "Your blood is held steady by breath, kidneys and chemistry together. Where would you say that you end and the air begins?",
+   "kind": "big",
+   "hint": "Follow a molecule of carbon dioxide from a muscle to the air outside the room."
+  },
+  {
+   "q": "A visitor from the plains and a child of Ladakh hold the same blood pH with different breathing. Which body is normal, and why do we feel we must pick one?",
+   "kind": "big",
+   "hint": "Think about whether any one way of holding steady can be called right for every place."
+  },
+  {
+   "q": "Cooks and healers in India soured food with tamarind and made soap from ash long before anyone knew about protons. What did they know, and what did they not?",
+   "kind": "big",
+   "hint": "Think about the difference between knowing what to do and knowing why it works."
+  },
+  {
+   "q": "Three definitions of an acid give three different groups of acids. Does nature have a true list, or do chemists make one to suit their work?",
+   "kind": "deep",
+   "hint": "Think of different maps of one city, made for walkers, drivers and bus riders."
+  },
+  {
+   "q": "If steadiness always costs a store that must be refilled, what keeps life going when every store has a limit?",
+   "kind": "big",
+   "hint": "Think about where the air you breathe and the food you eat come from."
+  }
+ ],
+ "story": {
+  "title": "Two Ways to Be Steady",
+  "mins": 9,
+  "read_aloud": true,
+  "note": "Tsering, Dr Stanzin Dolma and Murali are made up, and the clinic is imagined. Leh and its height of about 3,500 metres are real. The science in the story is true: thin air, faster breathing, the pH of blood, tingling from fast breathing, and the kidneys adjusting over days. The three forces of Sowa Rigpa, the Tibetan medical tradition of Ladakh, are real. What a body feels, in a plain sense, is described in words that a person would use.",
+  "text": [
+   "In June, the air in Leh is thin and clear, and the mountains look close enough to touch. Tsering, who was eleven, sat on a bench outside the clinic where Dr Stanzin Dolma worked, doing her homework. A tourist came up the steps slowly, with his hand on the rail.",
+   "'Murali,' he told the nurse. 'From Chennai. I flew in yesterday morning.' He was breathing fast, as if he had run up a hill, though he had only walked a few steps. 'My fingers are tingling. And I have a headache.'",
+   "Dr Dolma sat him down. 'You are breathing like a runner, and you are sitting still. Do you know why?'",
+   "'Is the air bad?'",
+   "'The air is clean. It is thin. At this height, each breath holds about two-thirds of the oxygen that a breath holds in Chennai. So your body breathes faster to make up for it.'",
+   "Tsering had put down her pencil. 'And the tingling?'",
+   "The doctor smiled at her. 'Good question. Fast breathing blows out more carbon dioxide than usual. Carbon dioxide makes a weak acid in the blood. With less of it, the blood leans a little towards the base side. Not by much. Blood is held between 7.35 and 7.45 on the pH scale, so even a small slip is felt. The tingle is a message that something is a little off.'",
+   "'But blood has buffers,' said Tsering. She had learned this at school. 'It should not move.'",
+   "'It does not move far. The buffer holds most of it. But your breath is pushing from one side, and the buffer has a limit. Your kidneys are the second hand. They can change how much bicarbonate your blood holds. But they work in hours and days, not seconds. For two or three days, the breath is ahead of the kidneys, and you feel strange.'",
+   "'So what do I do?' asked Murali.",
+   "'Rest. Drink water. Walk slowly. Give your kidneys time to catch up. In two or three days, you will be breathing a little more than you did at home, and your blood will hold a little less bicarbonate, and you will feel well.'",
+   "'And my blood will be the same as in Chennai?'",
+   "'The same pH. A different amount of breath and bicarbonate to hold it there.'",
+   "'And mine?' said Tsering. 'I never get tingling.'",
+   "'People whose families have lived on this high plateau for many generations often breathe a little more even at rest,' said Dr Dolma. 'They tend to carry less haemoglobin than newcomers who have settled here. Researchers have found these differences. Your body is set differently. Same pH, a different way of keeping it.'",
+   "'Then whose blood is normal?'",
+   "'Normal is a number in a book,' said the doctor, 'and every body holds the number in its own way. The way depends on where the body lives.' She nodded towards the shelf in the corner, where an old woman in a chuba had left a box of dried herbs. 'The old medicine of this land, Sowa Rigpa, speaks of three forces, and one is rlung, the wind, which means breath and movement. The healers watched the breath and the person for centuries. They did not measure carbon dioxide. They noticed that breath and steadiness go together.'",
+   "On the third day, Murali walked up the clinic steps without stopping. His fingers no longer tingled. 'It is strange,' he said to Tsering. 'My body had to learn this air.'",
+   "'Your body did not change what it is,' said Tsering. 'It only changed what it spends to stay the same.'",
+   "That evening, Tsering took a breath and held it. She felt the pull rise in her chest, the urge to breathe, and she let it out. 'It is not the air I am short of,' she said to the empty room. 'It is the carbon dioxide piling up. My body is asking me to give it back.'",
+   "Outside, the snow on the high peaks turned gold, and then pink, and then grey."
+  ],
+  "epiphany": "Steady is not still. A body stays the same by spending and refilling all the time, and two bodies can hold the same number in two different ways.",
+  "ask": [
+   "If two bodies hold the same pH in different ways, which one is the normal body?",
+   "What in your own life stays steady only because something is being spent and refilled?"
+  ],
+  "art": [
+   "A tourist climbing the clinic steps in Leh with a hand on the rail, and a girl on a bench with her homework.",
+   "Dr Stanzin Dolma explaining breath with her hands to the girl and the tourist.",
+   "A girl holding her breath at dusk with snow peaks turning gold behind her."
+  ]
+ },
+ "how_we_found_out": {
+  "story": "In the late 1770s Antoine Lavoisier in France decided that every acid must contain a gas he had just found. He called it oxygen, from Greek words meaning acid-maker. It fitted what he saw, since sulphur, phosphorus and carbon each made an acid when burned in the gas. In 1810 Humphry Davy in London tested the acid then called muriatic acid, now called hydrochloric acid. Every attempt to find oxygen in it failed, and he concluded that it held only hydrogen and chlorine. In 1815 he proposed that hydrogen, not oxygen, is the key. In 1838 Justus von Liebig added that acids hold hydrogen that metals can replace. In 1884 Svante Arrhenius in Sweden proposed that acids split in water into charged pieces. His examiners gave the thesis the lowest passing mark, and Wilhelm Ostwald in Riga supported him. In 1903 Arrhenius won the Nobel Prize. In 1923 Johannes Brønsted and Thomas Lowry changed the idea again: an acid hands over a proton.",
+  "who": "Antoine Lavoisier, Humphry Davy, Justus von Liebig, Svante Arrhenius, Johannes Brønsted and Thomas Lowry",
+  "when": "Late 1770s CE to 1923 CE",
+  "wrong_idea": "That every acid must contain oxygen."
+ },
+ "roots": {
+  "context": "You have counted drops, and watched a steady colour break when a store ran out. Now we ask what steadiness tells us about ourselves and the world.",
+  "deep_truth": {
+   "truth": "Your baking soda cup took many drops of lemon juice, and its colour hardly changed. Then, after enough drops, the colour jumped. The cup had been spending a store of baking soda, and the colour stayed steady until the store was gone. Your blood works the same way, with lungs and kidneys refilling its store all day. So a steady thing may be a thing that is being spent and renewed.",
+   "habit": "We say a thing is the same when nothing seems to change in it. That habit makes steadiness look like stillness, and it hides the work that holds the thing in place. The cup stayed the same colour only because baking soda was being used up at every drop.",
+   "evidence": "In Drop Count, the plain water changed colour after a few drops, and the baking soda cup took many more. The two cups ended in the same colour, but the second had spent its store to get there."
+  },
+  "three": {
+   "who_am_i": "Your blood stays at pH 7.4 because every breath you take, and every hour your kidneys work, refills a store. So you are not a fixed thing. You are a steady pattern kept up by constant exchange with the air and the world around you.",
+   "what_is_life": "Every living being holds steady by spending and refilling. A bacterium, a banyan and a person all keep their inside different from the outside by using energy and taking in materials. Science has no agreed definition of life. Keeping steady by exchange appears in nearly every working definition.",
+   "what_is_this_world": "A river, a flame and a buffer look still and are in motion. Many steady things in the world last in the same way, because something flows through them. Even the sea's pH is held by buffers that have limits."
+  },
+  "thread": "The cup of baking soda showed that steadiness can be a store being spent. The blood showed that a body can refill its store through breath and kidneys, in two different ways at two different speeds. Both point to a world in which things last not by being still, but by being kept going by exchange with what is around them. The steady thing and its surroundings are not separate. This is a small, checkable picture of an old idea, that the one and the many are joined by flow.",
+  "teachings": [
+   {
+    "source": "Heraclitus of Ephesus, about 500 BCE, as reported by Plato in the Cratylus (402a)",
+    "teaching": "Everything moves and nothing stays still. You cannot step twice into the same river.",
+    "link": "A buffer looks still, and is a store being spent and refilled. Blood at 7.4 is the same river: the same number, with different water passing through."
+   },
+   {
+    "source": "Chandogya Upanishad 5.1",
+    "teaching": "The faculties of the body quarrel over which is the best. Each leaves in turn, and the body goes on. But when prana, the breath, begins to leave, the others are pulled up with it, as a horse pulls up its pegs. They agree that breath is the chief.",
+    "link": "In the lesson, breath is what steers the pH of the blood in seconds. The text is a story about the importance of breath, and does not speak of carbon dioxide, but the two meet in the idea that breath holds the body steady."
+   },
+   {
+    "source": "Dhammapada 277",
+    "teaching": "All conditioned things are impermanent.",
+    "link": "A buffer is steady only while its conditions last, since it depends on its store. The saying is about things in general. The lesson gives one small case where a steady thing depends on conditions that can run out."
+   }
+  ],
+  "science": [
+   {
+    "text": "Blood pH is held between 7.35 and 7.45 by buffers, breathing and the kidneys, and steadiness depends on constant exchange and has limits.",
+    "status": "settled"
+   },
+   {
+    "text": "Some biologists describe all living beings as steady states far from balance, kept going by flows of energy and matter, an idea put forward by Erwin Schrödinger in 1944 and developed by Ilya Prigogine.",
+    "status": "idea"
+   }
+  ],
+  "other_view": {
+   "who": "Physicalist biologists, and the Charvaka thinkers of ancient India",
+   "view": "The steadiness of blood is chemistry and feedback, and nothing more is needed to explain it. Talk of a self that is kept steady adds a story to the chemistry. Others reply that feedback loops that keep a thing going are exactly what we mean when we speak of a living being."
+  },
+  "practice": {
+   "title": "Three slow breaths",
+   "mins": 3,
+   "say": "Sit comfortably. Breathe in slowly, counting four. Breathe out slowly, counting six. Do this three times. As you breathe out, notice that the air leaving you carries carbon dioxide that your muscles made a few moments ago. With each slow breath, you are adjusting your blood a very small amount. Ask yourself what is being spent and refilled in you right now.",
+   "kid": "Breathe in for a count of four. Breathe out for a count of six. Do this three times. The air you breathe out was made in you a few moments ago. What is being spent and refilled in you right now?"
+  },
+  "ask": [
+   "If a steady thing is always being spent and renewed, what exactly is the thing that stays the same?",
+   "Where does the air that holds your blood steady come from, and where does it go?",
+   "What would you want to find out about a liquid that looks still?"
+  ],
+  "art": "A girl on a bench at dusk in Leh breathing slowly, with faint drawn lines showing breath, blood and kidneys joined in a loop, and snow peaks behind her."
+ },
+ "open_questions": [
+  {
+   "q": "How exactly does a proton move through water?",
+   "why_open": "The relay picture is agreed, but whether the proton sits mostly on one water molecule or is shared between two, and how the flickering between shapes works, is still studied with lasers and computers."
+  },
+  {
+   "q": "What is the pH inside a single living cell, and how finely can it be mapped?",
+   "why_open": "Cells hold different pH in different parts, such as the cell fluid, the power-house parts and the digesting pouches. Tools to read the pH of tiny regions are new, and the readings depend on the dye used."
+  },
+  {
+   "q": "Is there a limit to how strong an acid can be?",
+   "why_open": "The record for strongest acid has been broken several times. Whether a final limit exists, or only a limit of what can be made and held, is not known."
+  },
+  {
+   "q": "How much more can the oceans' buffer take before shell and coral builders suffer badly?",
+   "why_open": "The sea's carbonate buffer is large, but it has a limit. Reefs, shells and plankton differ a great deal in how they cope, and the answer is still being measured."
+  }
+ ],
+ "sources": {
+  "founder": [
+   "Existing DeepKids lessons sci.chemistry.acids-and-bases.L3, sci.chemistry.acids-and-bases.L4 and sci.chemistry.equilibrium.L5 (read to avoid repeating them)"
+  ],
+  "science": [
+   "S. Arrhenius, 'On the dissociation of substances in aqueous solution', Zeitschrift für physikalische Chemie, 1887",
+   "J. N. Brønsted, 'Some remarks on the concept of acids and bases', Recueil des Travaux Chimiques, 1923",
+   "T. M. Lowry, 'The uniqueness of hydrogen', Chemistry and Industry, 1923",
+   "G. N. Lewis, 'Valence and the Structure of Atoms and Molecules', 1923",
+   "L. J. Henderson, 'Concerning the relationship between the strength of acids and their capacity to preserve neutrality', 1908",
+   "L. J. Henderson, 'The Fitness of the Environment', 1913",
+   "S. P. L. Sørensen, 'Enzyme studies II: the measurement and meaning of hydrogen ion concentration', 1909",
+   "P. Debye and E. Hückel, 'The theory of electrolytes', 1923",
+   "H. Davy, 'On a combination of oxymuriatic gas and oxygen gas', Philosophical Transactions, 1810",
+   "N. E. Good and others, 'Hydrogen ion buffers for biological research', Biochemistry, 1966",
+   "G. A. Olah, 'Superacids', 1985",
+   "L. P. Hammett and A. J. Deyrup, 'A series of simple basic indicators', Journal of the American Chemical Society, 1932",
+   "G. A. Brooks, 'The science and translation of lactate shuttle theory', Cell Metabolism, 2018",
+   "R. A. Robergs and others, 'Biochemistry of exercise-induced metabolic acidosis', American Journal of Physiology, 2004",
+   "C. M. Beall, 'Two routes to functional adaptation: Tibetan and Andean high-altitude natives', Proceedings of the National Academy of Sciences, 2007",
+   "E. Schrödinger, 'What Is Life?', 1944",
+   "The Sushruta Samhita, Sutrasthana, chapter on the preparation of kshara"
+  ]
+ },
+ "playtest": {
+  "note": "Only the deep fields are written here. The main investigation uses only kitchen things: red cabbage cold-brewed by a grown-up (chopped leaves soaked in cold water for about an hour, or overnight in the fridge, then strained, with no heating), lemon juice, baking soda, plain water, clear plastic cups, a spoon, a drinking straw used as a dropper by closing the top with a finger, and a pen to count drops. Tea and turmeric paste can be used as second and third indicators. No strong acid or base, no tasting of any test liquid, no mixing of cleaners, and no heating is used. The child predicts which cup needs the most drops of lemon juice to turn pink. A cup with plain water and cabbage water should turn pink after a few drops. A cup with a small pinch of baking soda (about one-sixteenth of a teaspoon in 100 millilitres) should fizz, and should need dozens of drops, perhaps 50 to 150, because drop size and lemon juice differ. Tap water in some cities has bicarbonate of its own, so the plain cup may need more drops there, and the ratio between the two cups is what matters. If a cup shows no colour change, use fresher cabbage water or a smaller pinch. The child does not know beforehand how many more drops the baking soda cup will take, or that the colour changes slowly at first and then jumps. A parent should know that the baking soda cup is itself a buffer, since bicarbonate and carbonic acid are a partner pair, the same pair that holds blood steady.",
+  "main_investigation": "Drop Count: how many drops of lemon juice can a cup of baking soda soak up?",
+  "verify": [
+   "Latin acidus, Arabic al-qali, the Sushruta Samhita description of kshara (chapter and date of the oldest layers), Boyle in the 1660s and the violet syrup, and papad khar or appalakaram in Indian kitchens.",
+   "The relay of protons about once a trillionth of a second, Grotthuss 1806, and the Eigen and Zundel pictures.",
+   "Brønsted and Lowry in 1923, and the roles of water and bicarbonate.",
+   "Vinegar's share of about 1 in 200 molecules, the pH figures 1 and 2.9 at the same number of molecules, and the figure of about 75 times fewer hydrogen ions.",
+   "Arrhenius 1887, and Debye and Hückel 1923.",
+   "The pH figures of 3 for 0.001 mole of hydrochloric acid and about 2.4 for vinegar, the 70 grams of baking soda per litre of vinegar, and less than 0.1 gram for the weak hydrochloric acid.",
+   "Concentrated hydrochloric acid at about pH −1, the neutral pH of about 6.8 at 37 °C and about 6.1 at 100 °C, and battery acid's pH below 0.",
+   "Pure acetic acid being about 20 times more concentrated than vinegar, and the danger of hydrofluoric acid.",
+   "The buffer sums: pH 7 to 3 for water with 0.0001 mole of acid, and pH 4.76 to 4.74 for the acetic acid and acetate buffer with 0.005 mole of each in 100 millilitres.",
+   "The pKa values for citric, acetic, carbonic, phosphate and ammonium acids, and that of lactic acid at about 3.9.",
+   "Blood's pH range of 7.35 to 7.45, the figures of 24 and 1.2 millimoles per litre, the ratio of 20 to 1, and the limits of about 6.8 and 7.8.",
+   "Fast breathing causing tingling, the role of the kidneys over hours and days, and the urge to breathe being set mainly by carbon dioxide.",
+   "Henderson 1913, the Hatha Yoga Pradipika as a text of about the 15th century CE, and how researchers view breathing exercises.",
+   "Cabbage colours at different pH, the pH at which curcumin turns red-brown, the traditional making of kumkum with lime, and the colour change of butterfly pea tea.",
+   "Descroizilles in 1791, Gay-Lussac in the 1820s, and the way dairies test acidity of milk.",
+   "DNA backbone being negatively charged, amla's vitamin C, butyric acid in ghee, glutamic acid and Ikeda in 1908, and the glutamate content of ripe tomato.",
+   "The three definitions, with Arrhenius's low thesis mark and Ostwald's support, the 1903 Nobel Prize, and the boron trifluoride example.",
+   "Olah's magic acid and the candle story, the 1994 Nobel Prize, the claim for fluoroantimonic acid, and Hammett's scale in 1932.",
+   "The proton's speed being about seven times a sodium ion's, Kohlrausch from the 1870s, and Good's buffers in 1966.",
+   "The lactic acid debate with Hill, Meyerhof, Brooks and Robergs, the pH definition issue, and the figures on ocean pH of 8.2 and 8.1 and the 26 percent change.",
+   "The air pressure of about two-thirds at 3,500 metres in Leh, acclimatisation over two or three days, the higher resting breathing and lower haemoglobin in people native to the high plateau, and Sowa Rigpa's three forces including rlung.",
+   "Lavoisier's late 1770s idea, Davy 1810 and 1815, Liebig 1838, and Arrhenius 1884.",
+   "Heraclitus in Plato's Cratylus 402a, Chandogya Upanishad 5.1 and Dhammapada 277."
+  ],
+  "flashcard_words": [
+   "acid",
+   "base",
+   "alkali",
+   "proton",
+   "hydrogen ion",
+   "hydronium",
+   "strong acid",
+   "weak acid",
+   "concentration",
+   "pH",
+   "neutral",
+   "partner base",
+   "buffer",
+   "capacity",
+   "bicarbonate",
+   "carbonic acid",
+   "acetate",
+   "indicator",
+   "titration",
+   "amino acid",
+   "nucleic acid",
+   "fatty acid",
+   "ascorbic acid",
+   "haemoglobin",
+   "kidney",
+   "superacid"
+  ]
+ }
+}
